@@ -30,6 +30,7 @@ ap.add_argument("--from", dest="frm", default="2007-01-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--share", default="0/1", help="k/n: every n-th control from the k-th (run the shares side by side)")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -70,7 +71,7 @@ for i, g in enumerate(facts0["guides"]):
         if "eps_adj" in g:
             cs.append((f"FY{g['fy']} EPS target of {g['published']} ({g['doc']}), +$0.10", g["published"],
                        lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
-        else:                                                      # 2013: no EPS target in numbers, sales in words
+        elif "note" in g:                                          # from 2013: no EPS target in numbers, sales in words
             cs.append((f"FY{g['fy']} guide in words of {g['published']} ({g['doc']}), words removed", g["published"],
                        lambda f, i=i: f["guides"][i].pop("note")))
         if "rev_lc_pct" in g:
@@ -83,6 +84,12 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividends of {d['published']} ({d['source']}), +$0.04 a year", d["published"],
                    lambda f, i=i: f["dividends"][i].update(annual=round(f["dividends"][i]["annual"] + 0.04, 2))))
+for i, sp in enumerate(facts0["splits"]):
+    if inside(sp):                                                 # the ratio's own source renamed: only dates on or after it may show it
+        cs.append((f"ADS ratio change of {sp['published']}, its source shown under another id", sp["published"],
+                   lambda f, i=i: (f["sources"].update(AZ999=f["sources"][f["splits"][i]["source"]]), f["splits"][i].update(source="AZ999"))))
+K, N = (int(x) for x in a.share.split("/"))
+cs = cs[K::N]
 try:
     base = build_all(facts0)
     bad = live = 0

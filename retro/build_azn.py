@@ -7,31 +7,36 @@ health care signals (retro/templates/azn_engine.py.tmpl, the JNJ engine with Ast
 the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded: Yahoo's AZN series is the New York line in
-     dollars, and its factors after AS_OF (2015-07-27 2:1, 2026-02-02 1:2) are undone; a factor inside the P/E window or on or before
-     AS_OF needs a split record, else the date is refused,
+     dollars, and its factors after AS_OF are undone; a factor inside the P/E window or on or before AS_OF needs a split record, else
+     the date is refused. The one encoded is 2015-07-27, two ADSs to one ordinary share: every per-share fact published before it is
+     halved for later dates (build_unp.on_basis), and the fact sheet stores later ones per ADS,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-The fiscal year is the calendar year. EPS is IFRS diluted EPS as reported (one ADS is one ordinary share); UK GAAP before 2003; the
+The fiscal year is the calendar year. EPS is IFRS diluted EPS as reported (one ADS is one ordinary share to 2015-07-26, half of one from
+2015-07-27); UK GAAP before 2003; the
 company's figure before exceptional items where it lists any (1999-2002, 2004). Core EPS, which also removes recurring amortization,
 is shown and never used. The method r2 inputs map as follows (retro/README.md, "AZN"):
-  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; none in 2013), shown only, so the last full year's
+  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; words only from 2013), shown only, so the last full year's
     EPS stands (the rollover rule),
   - forward revenue growth: the fiscal-year sales guide at constant exchange rates where it is a number (2007: 7 to 8 percent; 2009: 'in
-    line with 2008 levels', read as 0%; none in 2010-2013), until a later release replaces it by words; else the latest quarter's sales growth at constant
+    line with 2008 levels', read as 0%; none in 2010-2013; 2014 and 2015: 'in line with' the year before, 0%), until a later release replaces it by words; else the latest quarter's sales growth at constant
     exchange rates; plus the net buyback,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
 The P/E window starts on 1999-04-06, the merged company's first trading day (the AVGO listing rule), until ten years have passed.
 No disruption theme in the registry is live for a health care company in 2008-2009 (OFFSHORE is scoped to IT services); the builder
-refuses a later live theme until its reading for AstraZeneca is decided ('theme_reads' in the vintages).
+refuses a later live theme until its reading for AstraZeneca is decided ('theme_reads' in the vintages). Revenue is the income statement's
+headline line: sales to Q4 2014, total revenue (product sales and externalisation revenue) from Q1 2015; the gross margin stays on product sales.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
-the first trading day after it. Every release of 2007-2009 came out on a Thursday at 07:00 New York time.
+the first trading day after it. Every release came out before the New York open, on a Thursday but for 2015-04-24 and 2016-04-29: those
+two Fridays are their week's last trading day, so the week's date is the release day itself.
 
 Output goes to staging/retrospective/AZN until the series is added to the archive (--out archive/retrospective/AZN).
 
 Usage
   python3 retro/build_azn.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_azn.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_azn.py --weekly 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AZN/20*/ --no-index
 """
 import argparse
@@ -148,21 +153,23 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     # on_basis restates a dividend under its 'quarterly' key; AstraZeneca's facts are a full year's two payments ('annual')
     facts = {**facts, "dividends": [{**d, "quarterly": d["annual"]} for d in facts["dividends"]]}
+    in_effect = [s for s in facts["splits"] if s["effective"] <= as_of]
+    assert all(s["published"] <= as_of for s in in_effect), (as_of, "a split's source must be public")
     facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in AZN 2008-2013)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in AZN 2008-2017)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2013 (OFFSHORE is scoped to IT services, CLOUD, live
-    # from 2012-10-30, to on-premise IT: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2017 (OFFSHORE is scoped to IT services, CLOUD, live
+    # from 2012-10-30, to on-premise IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, name no health care business: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the AZN builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -170,6 +177,16 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: the AZN builder has no encoding for a change of company name; decide one first")
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
+    # from the change of the ADS ratio every per-share figure is per ADS; the notes quote the filings' own per-ordinary-share amounts
+    per_ads = lambda t: t
+    if in_effect:
+        assert len(in_effect) == 1 and in_effect[0]["ratio"] == 2.0, "one ratio change is encoded"
+        sp = in_effect[0]
+        per_ads = lambda t: f"half the amount per ordinary share, two ADSs to one from {sp['effective']}, {sp['source']}: {t}"
+        h = {**h, "business_line": h["business_line"].replace("each representing one ordinary share", "each representing half an ordinary share"),
+             "normalization": (f"per ADS: every figure is half the company's per ordinary share, as two ADSs represent one from {sp['effective']} ({sp['source']}); "
+                               "amounts in this note are per ordinary share: " + h["normalization"].replace(" (one ADS is one ordinary share)", ""))}
+        assert "half an ordinary share" in h["business_line"]
     # a Q4 print's full-year actuals extend the annual history from its release until the next 20-F vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -256,6 +273,7 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [(d["published"], d["quarterly"], d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
     divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    dividend_note = per_ads(dividend_note)
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -318,7 +336,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release of 2007-2013 came out before the open on a Thursday, so the week's date is the next trading day)
+    # (every release came out before the open; two came on a Friday, 2015-04-24 and 2016-04-29, so that day is the week's date)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
@@ -341,9 +359,12 @@ def build(as_of, facts, raw, spx, engine, out):
                    "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior")
     latest_view = {**latest, "us_pct": us_now, "intl_pct": intl_now}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
+    eps_note = latest.get("eps_note")
+    if in_effect and eps_note and "per ordinary share" not in eps_note:           # a print from before the change of ratio
+        eps_note += "; amounts per ordinary share, two ADSs"
     pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
     volumes = (f"US and rest-of-world sales: {geo_note}; sales growth at constant exchange rates {latest['lc_pct']:+.0f}% ({latest['lc_note']})"
-               + (f"; {latest['eps_note']}" if latest.get("eps_note") else "") + (f"; {latest['note']}" if latest.get("note") else ""))
+               + (f"; {eps_note}" if eps_note else "") + (f"; {latest['note']}" if latest.get("note") else ""))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest therapy area
     sw, gw_basis = "sales", "sales"
     lead = lead_v / sum(v for _, v, _ in groups) * 100
@@ -379,7 +400,7 @@ PIT_PROFILE = {{
 }}
 
 # ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
-CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded (Yahoo's close x{fx:g}: its later factors undone)
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded{'' if in_effect else f' (Yahoo{chr(39)}s close x{fx:g}: its later factors undone)'}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
@@ -396,7 +417,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, USD bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{' of ADS equivalents, two to an ordinary share' if in_effect else ''}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pre-tax margin, {h["prev_fy_pretax_margin_note"]}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # the same, for the EPS check

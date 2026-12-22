@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AZN",
+ "company": "AstraZeneca PLC",
+ "as_of": "2014-03-21",
+ "price_date": "2014-03-21",
+ "price": 64.14,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'As well as facing generic competition upon expiry or loss of IP rights, we also face the risk that generic drug manufacturers seek to market generic versions of our products prior to expiries of our patents and/or the Regulatory Exclusivity periods.' (FY2013 20-F); 'The risk of competition from generics following loss of patent protection or patent expiry of one of our products or an ‘at risk’ launch by a competitor or the launch of a generic competitor in the same class as one of our products, with the potential adverse effects on sales volumes and prices.' (FY2013 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2013 20-F, where the company calls itself 'an innovation-driven, global, prescription-based biopharmaceutical business', does not contain the word 'cloud'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'As well as facing generic competition upon expiry or loss of IP rights, we also face the risk that generic drug manufacturers seek to market generic versions of our products prior to expiries of our patents and/or the Regulatory Exclusivity periods.' (FY2013 20-F); 'The risk of competition from generics following loss of patent protection or patent expiry of one of our products or an ‘at risk’ launch by a competitor or the launch of a generic competitor in the same class as one of our products, with the potential adverse effects on sales volumes and prices.' (FY2013 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2013 20-F, where the company calls itself 'an innovation-driven, global, prescription-based biopharmaceutical business', does not contain the word 'cloud'. durable franchise (obsolescence risk 2/5); price rich; +186% to EPP floor; model-vs-market gap -2.92; conservative 2yr -56%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 22.44,
+  "epp_gap_pct": 185.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.15,
+  "sca": -0.1,
+  "adj_composite": 0.85,
+  "market_composite": 3.77,
+  "adj_gap": -2.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -56.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.35,
+    "pe": 6.9,
+    "price": 2,
+    "desc": "EPS -58.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.01,
+    "pe": 11.7,
+    "price": 24,
+    "desc": "EPS +-0.7%/yr (Q4 CER growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.05,
+    "pe": 15.9,
+    "price": 33,
+    "desc": "EPS +0.2%/yr (FY04-FY13 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.91,
+    "pe": 24.0,
+    "price": 94,
+    "desc": "EPS +38.4%/yr (best 2-yr run FY04-FY13); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 124.6,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 185.8,
+   "adj_gap": -2.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AZN (retrospective, 2014-03-21) ✕ AVOID — Ratio B infx (96.9% downside to Bear $2 / +-48.6% upside to Bull $33) | Adj composite 0.85 vs market 3.77: gap -2.92 [OVERVALUED] | +186% above the EPP floor $22 (11x FY14E $2.04) | Conservative 2-yr case: -56.0% total (-28.0%/yr) | At 31.4x FY14E the 15% hurdle price $85 sits above the BULL case; US sales -6.7% in Q4 2013, forward revenues -4% (no FY14 sales guide in numbers, Q4 2013 growth at constant exchange rates); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AZ5",
+   "published": "2007-03-27",
+   "filed": "2007-03-27 14:10 ET, during the session",
+   "title": "AstraZeneca FY2006 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307000768/dp04982_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ9",
+   "published": "2008-03-12",
+   "filed": "2008-03-12 11:30 ET, during the session",
+   "title": "AstraZeneca FY2007 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010308000636/dp09021d_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ14",
+   "published": "2009-03-17",
+   "filed": "2009-03-17 13:27 ET, during the session",
+   "title": "AstraZeneca FY2008 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000555/dp12778_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ19",
+   "published": "2010-03-25",
+   "filed": "2010-03-25 14:05 ET, during the session",
+   "title": "AstraZeneca FY2009 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310000863/dp16961_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ24",
+   "published": "2011-04-28",
+   "filed": "2011-04-28 13:12 ET, during the session",
+   "title": "AstraZeneca FY2010 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010311001574/dp21743_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ29",
+   "published": "2012-03-28",
+   "filed": "2012-03-28 14:37 ET, during the session",
+   "title": "AstraZeneca FY2011 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010312001564/dp29467_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ35",
+   "published": "2013-03-26",
+   "filed": "2013-03-25 16:45 ET, after the close",
+   "title": "AstraZeneca FY2012 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010313001915/dp36881_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ40",
+   "published": "2014-03-21",
+   "filed": "2014-03-20 16:47 ET, after the close",
+   "title": "AstraZeneca FY2013 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010314001994/dp44853_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ39",
+   "published": "2014-02-06",
+   "filed": "released 2014-02-06 at 07:00 London time, before the New York open ('On Thursday, 6 February 2014, AstraZeneca will release fourth quarter and full year results for 2013 at 07:00 GMT'); its 6-K accepted 2014-02-06 08:05 ET, before the open",
+   "title": "AstraZeneca Q4 2013 results release (6 February 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163814000149/azn201402066k.htm",
+   "supports": "Q4 2013 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "W0",
+   "published": "2014-03-21",
+   "title": "Yahoo Finance daily prices, AZN (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AZN/history",
+   "supports": "close $64.14 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
