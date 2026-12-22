@@ -6,7 +6,8 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/gild/controls_gild.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its U.S. antiviral
-sales by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue, and its first year's EPS.
+sales by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue, and its first year's EPS; from 2010
+each product sales guide's ends by $100M and each restated year's EPS by $0.10.
 """
 import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
@@ -58,6 +59,16 @@ for i, v in enumerate(facts0["history_vintages"]):
         for what, k, y, x in ((f"{y1} EPS +$0.01", "eps_normalized", y1, 0.01), (f"{y1} revenue +$0.5B", "revenue_usd_b", y1, 0.5),
                               (f"{y0} EPS +$0.01", "eps_normalized", y0, 0.01)):
             CS.append((f"{v['fy_label']} vintage, {what}", v["published"], lambda f, i=i, k=k, y=y, x=x: bump(f["history_vintages"][i][k], y, x)))
+
+for i, gd in enumerate(facts0["guides"]):              # (GILD 2010-2013) the product sales guides and a Q4 print's restated year
+    if a.frm <= gd["published"] <= a.to:
+        CS.append((f"FY{gd['fy'] % 100:02d} product sales guide of the {gd['doc']}, both ends +$100M", gd["published"],
+                   lambda f, i=i: f["guides"][i].update(product_sales_guide_m=[x + 100 for x in f["guides"][i]["product_sales_guide_m"]])))
+for i, p in enumerate(facts0["prints"]):
+    for y in p.get("fy_actual", {}).get("restates", {}):
+        if a.frm <= p["published"] <= a.to:
+            CS.append((f"{p['quarter']} print, restated {y} EPS +$0.10", p["published"],
+                       lambda f, i=i, y=y: bump(f["prints"][i]["fy_actual"]["restates"][y], "eps", 0.10)))
 
 
 def build_all(n):

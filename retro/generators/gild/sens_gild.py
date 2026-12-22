@@ -13,6 +13,8 @@ import build_gild as B  # noqa: E402
 import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+for _k in ("history_vintages", "prints", "guides"):         # the sheet also holds later ranges: this script reads its own two years
+    facts0[_k] = [x for x in facts0[_k] if x["published"] < "2010-01-01"]
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("GILD"), load_series("^GSPC")
 dates = weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])

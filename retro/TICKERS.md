@@ -4462,13 +4462,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- GILD notes start -->
   GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
-  (2008-01-04 to 2009-12-31, 105 dates, none refused). Builder `retro/build_gild.py`, generator `retro/generators/gild/gen_gild.py`.
+  (2008-01-04 to 2013-12-31, 314 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, then `gen_gild_2010.py`.
   EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
   GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
-  with 2002. No filing gives a guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency.
-  Per-share facts are stored as printed and restated by the `splits` records (2001, 2002, 2004, 2007). The 2013-01-28 split has no record
-  yet: the builder refuses dates from it. It also refuses guides, dividends, events, excluded latest years and any theme but OFFSHORE until
-  encoded (build_mrk.py has patterns). The 27 anachronism dates are upper bounds from earnings 8-Ks: tighten one if a later range needs it.
+  with 2002. No filing gives an EPS guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency,
+  or a full-year net product sales guide once a filing prints it (Q1 2011, Q1 2013, Q3 2013), read as growth on last year's product sales.
+  Per-share facts are stored as printed and restated by the `splits` records (2001, 2002, 2004, 2007, 2013-01-28). FY2008 is $2.06 from
+  2010-01-27. CLOUD is read as out of scope (`theme_readings`). 2010-2012 are CHEAP on every date; 2013 is 6 CHEAP, 8 FAIR, 39 RICH, as the
+  price outruns FY12's EPS. The builder refuses dividends, events, excluded latest years and any live theme without a reading. For 2014: that
+  year's guide excludes Sovaldi, so decide its basis first. Anachronism dates of names from 2014 on are still upper bounds.
   Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
