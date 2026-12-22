@@ -4622,7 +4622,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ECL (in progress)
 <!-- ECL notes end -->
 <!-- BAS notes start -->
-  BAS (in progress)
+  BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
+  (2008-01-04 to 2009-12-30, 105 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
+  its own day and counts from the next Xetra trading day). EPS is reported EPS from the ten-year summaries: IFRS from 2004, German GAAP before; 2001 is excluded
+  (extraordinary income, a loss without it). BASF's adjusted EPS, first printed on 2009-07-30, stays out: it also removes recurring amortization. No EPS is guided, so the
+  last full year's stands; BASE is the one sales figure ("close to €58 billion" for 2007), then the latest quarter's sales growth less stated currency points. The 2:1 split of
+  2008-06-27 has its record. Signals: Oil & Gas EBIT, Chemicals EBIT, sales, EBIT margin, pre-tax margin. CYCLICAL, no live theme. CHEAP 80 (all of 2008), RICH 19, FAIR 6. A
+  five-year P/E window would move 38 classes, IFRS years only 19. The next range is a new `gen_bas_2010.py`; the builder stops at anything not yet encoded (a segment's
+  year-ago loss, dividends, events, CLOUD). Details: README, "BAS". FINDINGS.md and outcome.json are hindsight.
 <!-- BAS notes end -->
 <!-- SGO notes start -->
   SGO (in progress)
