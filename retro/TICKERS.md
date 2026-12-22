@@ -4450,7 +4450,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- GILD notes end -->
 
 <!-- SNW notes start -->
-  SNW (sanofi-aventis, later Sanofi): in progress, no range merged yet.
+  SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
+  `staging/retrospective/SNW` (2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused). SNW is the Xetra symbol, the series key
+  only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
+  company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
+  year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
+  call). Releases count from their own dateline, not the later 6-K. Yahoo's closes before 2022-05-06 carry an unlisted factor of 1.005463,
+  corrected in `retro_tool.add_unlisted_factor()` for SAN.PA only; dates from it are refused until encoded. DURABLE, no live theme; CHEAP
+  on all 105 dates. The SNY profile, reports and root models are 2026 analyses, never inputs (retro/README.md, "SNW").
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
