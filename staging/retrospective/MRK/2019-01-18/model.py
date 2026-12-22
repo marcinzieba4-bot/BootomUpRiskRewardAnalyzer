@@ -216,7 +216,7 @@ VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 
 # ── FACTS: latest print (MK69, published 2018-10-25) and FY18 guide ──
-LATEST          = {'quarter': 'Q3 2018', 'release': 'Oct 25', 'sales_b': 10.794, 'sales_pct': 4.5, 'lc_pct': 6.0, 'us_pct': 9.0, 'intl_pct': 1.0, 'gross_margin': 66.47, 'gross_margin_bp': -2694.2, 'pretax_margin': 24.69, 'pretax_margin_bp': 2275.3, 'eps_q': 0.73, 'eps_q_prior': -0.02}
+LATEST          = {'quarter': 'Q3 2018', 'release': 'Oct 25', 'sales_b': 10.794, 'sales_pct': 4.5, 'lc_pct': 6.0, 'us_pct': 9.0, 'intl_pct': 1.0, 'gross_margin': 66.47, 'gross_margin_bp': -149.9, 'pretax_margin': 24.69, 'pretax_margin_bp': 2275.3, 'eps_q': 0.73, 'eps_q_prior': -0.02}
 PREV_US         = (-2.0, 'Q2 2018')
 EPP_TODAY_EPS   = 2.44   # FY2018E GAAP EPS, guide midpoint
 EPS_LABEL       = 'FY2018E GAAP EPS, guide midpoint'
@@ -231,7 +231,7 @@ SHARES_DIL_B    = 2.6780
 GROUPS          = [('Pharmaceutical segment', 35.39, 0.7), ("Other segments (as the 10-K's segment note names them)", 4.272, 10.6), ('Other revenues', 0.46, -42.1)]
 GROUPS_BASIS    = 'FY17 sales by segment, the rest as other revenues (FY2017 10-K)'
 NEXT_PRINT      = 'Q4 2018 print (early February)'
-SHARE_GAIN_TEXT = 'Franchise: FY17 sales +0.8% (U.S. -5.7%, international +6.4%), Pharmaceutical segment 88% of sales; Q3 gross margin 66.47% (-2694.2bp)'
+SHARE_GAIN_TEXT = 'Franchise: FY17 sales +0.8% (U.S. -5.7%, international +6.4%), Pharmaceutical segment 88% of sales; Q3 gross margin 66.47% (-149.9bp)'
 BALANCE_TEXT    = 'FY17 year-end cash and short-term investments $8.50B, FY17 free cash flow $4.56B, dividend $1.92 a year, dividends $0.48 a quarter; purchases of treasury stock $4,014.0M in 2017 (FY2017 10-K, statement of cash flows)'
 VOLUMES_TEXT    = "U.S. and international sales: U.S. sales $5,030M +9%, international $5,764M +1% (the release's sales table by geography, as stated); sales growth ex-exchange +6.0% (sales +4.5% as the statement of income reports them; +6% excluding exchange as exhibit 99.2's sales table states it (acquisitions and divestitures in, as published) ('1Q | 2Q | 3Q | Sep YTD | 1Q | 2Q | 3Q | Sep YTD | 4Q | Full Year | Nom % | Ex-Exch % | Nom % | Ex-Exch % / TOTAL SALES (1) | 10,037 | 10,465 | 10,794 | 31,296 | 9,434 | 9,930 | 10,325 | 29,689 | 10,433 | 40,122 | 5 | 6 | 5 | 5')); GAAP diluted EPS $0.73 against $(0.02) (the company's non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)"
 CAPITAL_RETURN  = 'dividends as the latest 10-K states them; the release states no new dividend rate'

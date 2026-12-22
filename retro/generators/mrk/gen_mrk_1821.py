@@ -370,10 +370,12 @@ THEMES = {fy: theme_reads(fy) for fy in TENK}
 # ══════════════════════════════════════════════════════════════════════════════════
 def statement(p):
     lines = text(p).split("\n")
-    h = next(i for i, l in enumerate(lines) if re.match(r"[1-4]Q\d\d \| [1-4]Q\d\d\b", l))
+    h = next(i for i, l in enumerate(lines) if re.match(r"[1-4]Q\d\d \| [1-4]Q\d\d\b", l)    # the statement (its first row is Sales),
+             and lines[i + 1].startswith("Sales |"))                                         # not a reconciliation
     lo, hi = h, h + 40
+    hi = next((i for i in range(h + 2, h + 40) if re.match(r"[1-4]Q\d\d \| |GAAP TO NON-GAAP", lines[i])), hi)   # this table only
     cont = any(re.match(r"Income from Continuing Operations Before Taxes \|", l) for l in lines[lo:hi])
-    spec = [("sales", r"Sales"), ("cos", r"(Materials and production|Cost of sales) ?(\(\d\))?"),
+    spec = [("sales", r"Sales"), ("cos", r"(Materials and production|Cost of sales)( ?\(\d\))*"),
             ("pretax", r"(\(Loss\) )?Income( \(Loss\))?( from Continuing Operations)? (B|b)efore Taxes ?(\(\d\))?"),
             ("taxes", r"(Taxes on Income|Income Tax (\(Benefit\) )?Provision( \(Benefit\))?) ?(\(\d\))?"),
             ("shares", r"Average Shares Outstanding Assuming Dilution ?(\(\d\))?")]
