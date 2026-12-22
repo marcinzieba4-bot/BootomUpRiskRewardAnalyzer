@@ -446,5 +446,330 @@ for q, acc, sid, nxt in REL:
                           "tax_note": f"FY{fy % 100:02d} taxes on income ${st['taxes'][2]:,.1f}M / pre-tax ${st['pretax'][2]:,.1f}M"}
     PRINTS.append(p)
 PQ = {p["quarter"]: p for p in PRINTS}
-for p in PRINTS:
-    print(p["quarter"], p["published"], p["sales_pct"], p["lc_pct"], p["us_pct"], p["intl_pct"], p["eps_q"], p.get("fy_actual", {}).get("eps_gaap"))
+
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+# 3. The one-off tests (the AAPL FY2002 test and its mirror), as decided in 2010-2013: per share and after tax, on the items each
+#    reconciliation lists other than 'Acquisition-related costs' / 'Acquisition- and divestiture-related costs' (the amortization of
+#    acquired intangibles and purchase accounting adjustments to inventories, with intangible impairments: recurring) and their
+#    after-tax share attributable to noncontrolling interests; restructuring, legal charges, gains on divestitures, the debt
+#    extinguishment loss, the Venezuela exchange losses, the additional health care reform fee and the AstraZeneca collaboration
+#    charge are listed one-offs; the reconciliation's income tax on its items is apportioned to the one-off items by their share of
+#    the pre-tax items (MRK's frozen encoding)
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+RECURRING_RX = r"(Acquisition-related costs|Acquisition- and divestiture-related costs)"
+clean = lambda lab: re.sub(r"\s*(\(\d\)|\d(,\d)*)$", "", lab)
+
+
+def recon_items(p, lo, hi, col):
+    lines = text(p).split("\n")
+    items, after = {}, {}
+    total = tax = dni = None
+    for i in range(lo, hi):
+        l = lines[i]
+        if "|" not in l:
+            continue
+        lab = l.split("|")[0].strip()
+        v = nums(l)
+        if not v:
+            continue
+        x = v[col] if len(v) > col else None
+        quote(p, l)
+        if lab.startswith("Net decrease (increase) in income before taxes"):
+            total = x
+        elif re.match(r"(Estimated )?[Ii]ncome tax \(benefit\) expense", lab):
+            tax = x
+        elif lab.startswith("Decrease (increase) in net income"):
+            dni = x
+        elif total is None:
+            items[clean(lab)] = x
+        elif tax is not None and dni is None:
+            after[clean(lab)] = x
+    assert total is not None and tax is not None and dni is not None, (p, lo)
+    assert abs(sum(items.values()) - total) <= 1.5, (p, items, total)
+    assert abs(total + tax + sum(after.values()) - dni) <= 1.5, (p, total, tax, after, dni)
+    return items, total, tax, after, dni
+
+
+def one_off(items, total, tax, after):
+    """(one-off items after tax, the recurring acquisition-related costs before tax, the one-off items before tax)"""
+    rec = sum(v for k, v in items.items() if re.match(RECURRING_RX, k))
+    one = total - rec
+    return round(one * (1 + tax / total) + sum(v for k, v in after.items() if not re.match(RECURRING_RX, k)), 1), rec, one
+
+
+def verdict(ni, one_at):
+    e0 = ni + one_at
+    if one_at > 0 and ni < e0 / 2:
+        return "AAPL"
+    if one_at < 0 and ni > 2 * e0:
+        return "mirror"
+    return None
+
+
+TESTS = {}
+for q in ("Q4 2013", "Q4 2014", "Q4 2015", "Q4 2016"):
+    y = int(q[3:])
+    pr = PREL[q]
+    lo = line_index(pr, r"^Acquisition(- and divestiture)?-related costs.*\| \$?[\d,]+ \| \$?[\d,]+ \| \$?[\d,]+ \| \$?[\d,]+$")
+    hi = line_index(pr, r"^Decrease \(increase\) in net income", 0, lo) + 1
+    items, total, tax, after, dni = recon_items(pr, lo, hi, 2)
+    nil = find_row(pr, r"GAAP net income ?\(?\d?\)?", lo - 10, lo)[0]
+    ni = nums(nil)[2]
+    one_at, rec, one = one_off(items, total, tax, after)
+    TESTS[y] = {"items": items, "total": total, "tax": tax, "ni": ni, "one_at": one_at, "rec": rec, "one": one,
+                "verdict": verdict(ni, one_at), "eps": PQ[q]["fy_actual"]["eps_gaap"], "shares": PQ[q]["fy_actual"]["diluted_shares_m"],
+                "q": q}
+    assert abs(ni - SEL[y][y]["ni"]) <= 0.5 or y == 2016, (y, ni)
+
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+# 4. Guides: the fiscal-year GAAP EPS range (its midpoint the current year's EPS unless the one-off test on its own reconciliation is
+#    met at the midpoint), the non-GAAP range beside it (shown only), and the revenue range in dollars (read as reported growth on the
+#    last full year's sales, as the FY2010 range was; its stated exchange effect in the note only)
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+B = r"\$(\d\.\d\d)"
+sm = lambda x: f"${x:.2f}" if x >= 0 else f"-${-x:.2f}"
+GUIDE_SPEC = [   # key, fy, the GAAP EPS sentence (its two figures)
+    ("Q4 2013", 2014, rf"Merck expects full-year 2014 non-GAAP EPS to be between \$3\.35 and \$3\.53, and 2014 GAAP EPS to be between {B} and {B}"),
+    ("Q1 2014", 2014, rf"Merck reiterated that it expects full-year 2014 non-GAAP EPS to be between \$3\.35 and \$3\.53, and 2014 GAAP EPS to be between {B} and {B}"),
+    ("Q2 2014", 2014, rf"Merck now expects full-year 2014 GAAP EPS to be between {B} and {B}"),
+    ("Q3 2014", 2014, rf"Merck now expects the company’s full-year 2014 GAAP EPS range to be between {B} and {B}"),
+    ("Q4 2014", 2015, rf"Merck expects its full-year 2015 GAAP EPS range to be between {B} and {B}"),
+    ("Q1 2015", 2015, rf"The company has lowered its full-year 2015 GAAP EPS range to be between {B} and {B}"),
+    ("Q2 2015", 2015, rf"The company has lowered its full-year 2015 GAAP EPS range to be between {B} and {B}"),
+    ("Q3 2015", 2015, rf"The company also has raised its full-year 2015 GAAP EPS range to be between {B} and {B}"),
+    ("Q4 2015", 2016, rf"Merck expects its full-year 2016 GAAP EPS to be between {B} and {B}"),
+    ("Q1 2016", 2016, rf"Merck continues to expect its full-year 2016 GAAP EPS to be between {B} and {B}"),
+    ("Q2 2016", 2016, rf"Merck has lowered its full-year 2016 GAAP EPS range to be between {B} and {B}"),
+    ("Q3 2016", 2016, rf"Merck has narrowed and raised its full-year 2016 GAAP EPS to be between {B} and {B}"),
+    ("Q4 2016", 2017, rf"Merck expects its full-year 2017 GAAP EPS to be between {B} and {B}"),
+    ("Q1 2017", 2017, rf"Merck has narrowed and raised its full-year 2017 GAAP EPS range to be between {B} and {B}"),
+    ("Q2 2017", 2017, rf"Merck has reduced its full-year 2017 GAAP EPS range to be between {B} and {B}"),
+    ("Q3 2017", 2017, rf"Merck has narrowed and raised its full-year 2017 GAAP EPS range to be between {B} and {B}"),
+]
+REV_RX = (r"[^.]*full-year (20\d\d) revenues? (?:range )?to be between \$(\d\d\.\d) billion and \$(\d\d\.\d) billion(?:[^.]|\.\d)*\.")
+GUIDES = []
+for key, fy, grx in GUIDE_SPEC:
+    p = PREL[key]
+    doc = f"{key} release"
+    mg = re.search(grx, norm(text(p)))
+    assert mg, (doc, grx[:60])
+    quote(p, mg.group(0))
+    lo, hi = float(mg.group(1)), float(mg.group(2))
+    L = text(p).split("\n")
+    r0 = next(i for i, l in enumerate(L) if re.fullmatch(rf"GAAP EPS \| \$ ?{lo:.2f} to \${hi:.2f}", l.strip()))
+    quote(p, L[r0])
+    r1 = line_index(p, r"^Decrease \(increase\) in net income", 0, r0) + 1
+    na = next(l for l in L[r0:r1] if l.startswith("Non-GAAP EPS that excludes items listed below"))
+    quote(p, na)
+    ma = re.search(r"\$ ?(\d\.\d\d) to \$ ?(\d\.\d\d)", na)
+    assert ma, (doc, na)
+    alo, ahi = float(ma.group(1)), float(ma.group(2))
+    ends = []
+    for col in (0, 1):
+        def colv(l, col=col):
+            m2 = re.findall(r"\(?\$?[\d,]+(?:\.\d+)?\)?", l.split("|", 1)[1])
+            return num(m2[col] if len(m2) > col else m2[0])
+        items, after = {}, {}
+        total = tax = dni = None
+        for i in range(r0, r1):
+            l = L[i]
+            if "|" not in l:
+                continue
+            lab = l.split("|")[0].strip()
+            if re.match(r"(GAAP EPS|Difference|Non-GAAP|\$ in millions)", lab):
+                continue
+            quote(p, l)
+            v = colv(l)
+            if lab.startswith("Net decrease (increase) in income before taxes"):
+                total = v
+            elif re.match(r"(Estimated )?[Ii]ncome tax \(benefit\) expense", lab):
+                tax = v
+            elif lab.startswith("Decrease (increase) in net income"):
+                dni = v
+            elif total is None:
+                items[clean(lab)] = v
+            elif tax is not None and dni is None:
+                after[clean(lab)] = v
+        assert abs(sum(items.values()) - total) <= 1.5 and abs(total + tax + sum(after.values()) - dni) <= 1.5, (doc, items, total, tax, dni)
+        dif_row = next(l for l in L[r0:r1] if l.startswith("Difference"))
+        eps_dif = colv(dif_row)
+        one_at, rec, one = one_off(items, total, tax, after)
+        shares = dni / eps_dif
+        g = (lo, hi)[col]
+        ends.append({"gaap": g, "one_at_ps": round(one_at / shares, 3), "items": items})
+    mid, one_mid = (lo + hi) / 2, (ends[0]["one_at_ps"] + ends[1]["one_at_ps"]) / 2
+    ones = lambda e: ", ".join(f"{k} {v:,.0f}" for k, v in e["items"].items() if not re.match(RECURRING_RX, k))
+    g = {"fy": fy, "published": dated(ACC[key])[0], "source": SID[key], "doc": doc, "eps_guide": [lo, hi], "eps_quote": mg.group(0),
+         "eps_adj": [alo, ahi], "eps_adj_quote": na.strip(),
+         "one_off_test": (f"its reconciliation's one-off items ({ones(ends[0])}" + (f" to {ones(ends[1])}" if ones(ends[1]) != ones(ends[0]) else "")
+                          + f" before tax, the recurring acquisition- and divestiture-related costs left out) come to about "
+                          f"{sm(ends[0]['one_at_ps'])}" + (f" to {sm(ends[1]['one_at_ps'])}" if ends[1]['one_at_ps'] != ends[0]['one_at_ps'] else "")
+                          + f" a share after tax against the GAAP range (midpoint ${mid:.3f} against about {sm(one_mid)} of one-offs a share; "
+                          "a negative figure is a net benefit)")}
+    if verdict(mid, one_mid):
+        g["distorted"] = (f"its own reconciliation's one-off items (about ${one_mid:.2f} a share after tax, the recurring acquisition-related "
+                          "costs left out) meet the one-off test against the range's midpoint, so it gives no field and the last full "
+                          "year's EPS stands")
+    mr = re.search(REV_RX, norm(text(p)))
+    assert mr and int(mr.group(1)) == fy, (doc, "revenue range")
+    quote(p, mr.group(0).strip())
+    g["rev_quote"] = mr.group(0).strip()
+    g["rev_guide_usd_b"] = [float(mr.group(2)), float(mr.group(3))]
+    g["rev_basis_note"] = ("as reported, its stated exchange effect and the acquisitions and divestitures in it as published (the FY2010 "
+                           "dollar-range reading)")
+    GUIDES.append(g)
+GUIDES.sort(key=lambda g: (g["published"], g["source"]))
+
+
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+# 5. The Q4 prints' years and their tests; the 8-K of 2017-02-23 revising the fourth quarter and the year of 2016
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+def items_text(t):
+    return ", ".join(f"{k} ${v:,.0f}M" for k, v in t["items"].items() if v and not re.match(RECURRING_RX, k))
+
+
+def kept_text(y, t=None):
+    t = t or TESTS[y]
+    e0 = (t["ni"] + t["one_at"]) / t["shares"]
+    return (f"${t['eps']:.2f} kept: its reconciliation's one-off items ({items_text(t)}; the recurring ${t['rec']:,.0f}M of "
+            f"acquisition-related costs left out) come to "
+            f"{'$' if t['one_at'] >= 0 else '-$'}{abs(t['one_at']):,.0f}M after tax (the reconciliation's tax apportioned by amount), about "
+            f"{sm(t['one_at'] / t['shares'])} a share against ${e0:.2f} without them (neither test is met; a negative figure is a net benefit)")
+
+
+for q in ("Q4 2013", "Q4 2014", "Q4 2015", "Q4 2016"):
+    a = PQ[q]["fy_actual"]
+    y = a["fy"]
+    assert TESTS[y]["verdict"] is None
+    a["normalization_note"] = (f"FY{y % 100:02d} ${a['eps_gaap']:.2f} GAAP diluted EPS from the {q} release ({kept_text(y)}; the company's "
+                               "non-GAAP figure also removes the recurring acquisition-related costs: shown only)")
+    a["eps_normalized"] = a["eps_gaap"]
+
+# the 8-K of 2017-02-23 (after the close, so public 2017-02-24): the uprifosbuvir impairment revises Q4 2016 and the year (restated,
+# the 2013-02-19 encoding); it states the EPS only, so the print's pre-tax figures stay as the release printed them until the FY2016 10-K
+RV = sentence(PREV, r"Merck’s previously reported fourth-quarter 2016 generally accepted accounting principles \(GAAP\) diluted earnings "
+                    r"per share \(EPS\) were reduced from \$0\.42 to a loss of \$0\.22, and full-year 2016 GAAP EPS were reduced from "
+                    r"\$2\.04 to \$1\.41")
+CH29 = sentence(PREV, r"resulting in the recognition of a pre-tax impairment charge of \$2\.9 billion \(\$1\.9 billion after taxes\)")
+assert PQ["Q4 2016"]["eps_q"] == 0.42 and PQ["Q4 2016"]["fy_actual"]["eps_gaap"] == 2.04 and SEL[2016][2016]["eps"] == 1.41
+t16 = {**TESTS[2016], "ni": SEL[2016][2016]["ni"], "eps": 1.41}
+assert verdict(t16["ni"], t16["one_at"]) is None
+PQ["Q4 2016"]["restated"] = [{
+    "published": SOURCES["MK60"]["published"], "source": "MK60",
+    "note": (f"revised by the 8-K of 2017-02-23: '{RV}' ('{CH29}', an impairment of an acquired intangible, inside the recurring "
+             "acquisition-related costs; the 8-K states no pre-tax income, so the quarter's margins stay as released)"),
+    "eps_q": -0.22,
+    "fy_actual": {"eps_gaap": 1.41, "eps_normalized": 1.41,
+                  "normalization_note": (f"FY16 $1.41 GAAP diluted EPS as the 8-K of 2017-02-23 revises it (the impairment in the "
+                                         "recurring acquisition-related costs; the year's one-off items unchanged, neither test met: kept)")}}]
+
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+# 6. The history vintages (FY2013-FY2016 10-Ks): the ten fiscal years to the latest one, each year from the latest filing that
+#    reports it; the history and the P/E window still start with 2011 (2009 and 2010 took the years before them); no year of
+#    2013-2016 is distorted
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+NORM_HEAD = ("diluted EPS attributable to Merck & Co., Inc. common shareholders, GAAP, each year from the latest filing that reports it "
+             "(Item 6); the company's non-GAAP EPS also removes the amortization of acquired intangibles, purchase accounting adjustments "
+             "and intangible impairments ('acquisition-related costs', from the Q4 2014 release 'acquisition- and divestiture-related "
+             "costs') and the restructuring costs, which recur, so it is shown only; one-off tests: ")
+NORM_HEAD_13 = NORM_HEAD.replace(", from the Q4 2014 release 'acquisition- and divestiture-related costs')", ")")
+V_BASE = {k: V12[k] for k in ("eps_gaap", "eps_sources", "revenue_usd_b", "diluted_shares_m")}
+
+
+def vintage(fy):
+    p = P10K[fy]
+    eps, es = {}, {}
+    rev, sh = {}, {}
+    for y in range(fy - 9, fy + 1):
+        f = max((f for f in SEL if f <= fy and y in SEL[f]), default=None)
+        if f is not None:
+            s = SEL[f][y]
+            eps[str(y)], rev[str(y)], sh[str(y)], es[str(y)] = s["eps"], round(s["sales"] / 1000, 4), s["shares"], TENK_ID[f]
+        else:     # the years the new 10-Ks no longer print: the FY2012 vintage's, on their own sources
+            eps[str(y)], es[str(y)] = V12["eps_gaap"][str(y)], V12["eps_sources"][str(y)]
+            if str(y) in V12["revenue_usd_b"]:
+                rev[str(y)], sh[str(y)] = V12["revenue_usd_b"][str(y)], V12["diluted_shares_m"][str(y)]
+    s, s0 = SEL[fy][fy], SEL[fy][fy - 1]
+    g = GEO[fy]
+    us, us0 = g[fy][0], g[fy - 1][0]
+    ocf = nums(find_row(p, r"Net Cash Provided by Operating Activities")[0])[0]
+    capex = abs(nums(find_row(p, r"Capital expenditures", line_index(p, r"^Net Cash Provided by Operating Activities"))[0])[0])
+    cash = nums(find_row(p, r"Cash and cash equivalents")[0])[0]
+    sti = nums(find_row(p, r"Short-term investments")[0])[0]
+    buy = abs(nums(find_row(p, r"Purchases of treasury stock")[0])[0])
+    opening, patent, generic = sentence(p, OPENING_RX[fy]), sentence(p, PATENT_RX), sentence(p, GENERIC_RX)
+    divs, rate = DIV_RX[fy]
+    dsent = sentence(p, divs)
+    keep = lambda d: {k: x for k, x in d.items() if int(k) >= 2011}
+    kept = [f"{y}: {kept_text(y, {**TESTS[y], 'ni': SEL[fy][y]['ni'], 'eps': SEL[fy][y]['eps']})}" for y in range(2013, fy + 1)]
+    v = {"published": SOURCES[TENK_ID[fy]]["published"], "sources": sorted(set(es.values()) | {TENK_ID[fy]}, key=lambda x: int(x[2:])),
+         "company": "Merck & Co., Inc.", "exchange": "NYSE", "fy_label": f"FY{fy % 100:02d}",
+         "business_line": ("prescription medicines, vaccines, biologic therapies, animal health and consumer care products" if fy == 2013
+                           else "prescription medicines, vaccines, biologic therapies and animal health products (the Consumer Care "
+                                "business sold on 2014-10-01)"),
+         "eps_gaap": dict(eps), "eps_normalized": keep(eps), "eps_sources": es,
+         "revenue_usd_b": keep(rev), "revenue_sources": {k: es[k] for k in keep(rev)}, "revenue_label": "sales",
+         "diluted_shares_m": keep(sh), "shares_sources": {k: es[k] for k in keep(sh)},
+         "shares_note": "average common shares outstanding assuming dilution, millions (selected financial data)",
+         "margin_signal_name": "Pre-tax margin change",
+         "prev_fy_pretax_margin": round(s["pretax"] / s["sales"] * 100, 2),
+         "prev_fy_pretax_margin_note": f"FY{fy % 100:02d} income before taxes ${s['pretax']:,.1f}M / sales ${s['sales']:,.1f}M (FY{fy} 10-K)",
+         "prev_fy_gross_margin": round((s["sales"] - s["cos"]) / s["sales"] * 100, 2),
+         "prev_fy_sales_growth": pct(s["sales"], s0["sales"]),
+         "prev_fy_us_pct": pct(us, us0), "prev_fy_intl_pct": pct(g[fy][1] - us, g[fy - 1][1] - us0),
+         "tax_rate": round(s["taxes"] / s["pretax"], 4),
+         "tax_note": f"FY{fy % 100:02d} taxes on income ${s['taxes']:,.1f}M / pre-tax ${s['pretax']:,.1f}M (FY{fy} 10-K)",
+         "fcf_label": f"FY{fy % 100:02d}", "fcf_b": round((ocf - capex) / 1000, 2),
+         "fcf_note": f"net cash provided by operating activities ${ocf:,.1f}M less capital expenditures ${capex:,.1f}M",
+         "cash_b": round((cash + sti) / 1000, 2),
+         "cash_note": f"cash and cash equivalents ${cash:,.1f}M and short-term investments ${sti:,.1f}M at December 31",
+         "dividend_annual": round(rate * 4, 2), "dividend_note": f"${rate:.2f} quarterly: '{dsent}' (FY{fy} 10-K)",
+         "cash_return_text": (f"dividends ${rate:.2f} a quarter; purchases of treasury stock ${buy:,.1f}M in {fy} (FY{fy} 10-K, statement of "
+                              "cash flows)"),
+         "groups": segments(fy), "groups_basis": f"FY{fy % 100:02d} sales by segment, the rest as other revenues (FY{fy} 10-K)",
+         "why": (f"'{opening}' (FY{fy} 10-K, Item 1); its risk factors: '{patent}' and '{generic}'; no 10-K of FY2009 to FY{fy} calls the "
+                 "business cyclical"),
+         "pe_window_start": "2011-01-01", "eps_first_excluded": copy.deepcopy(V12["eps_first_excluded"]),
+         "note_sources": [SID[TESTS[y]["q"]] for y in range(2013, fy + 1)],
+         "theme_reads": theme_reads(fy),
+         "normalization": (NORM_HEAD_13 if fy == 2013 else NORM_HEAD) + "; ".join(
+             [f"2011 and 2012: kept as the FY2012 vintage tested them"] + kept)}
+    return v
+
+
+VINTAGES = [vintage(fy) for fy in TENK]
+
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+# 7. Write: the base, unchanged, then the 2014-2017 facts appended
+# ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+FACTS = copy.deepcopy(BASE)
+for k, x in BASE0.items():
+    assert FACTS[k] == x, k
+FACTS["_doc_2014_2017"] = ("Merck & Co., Inc. (NYSE: MRK) 2014-2017, appended by retro/generators/mrk/gen_mrk_1417.py from the filings of "
+                           "the registrant CIK 310158 (retro/README.md, 'MRK 2014-2017'). Method r2.")
+FACTS["sources"] = dict(sorted({**BASE["sources"], **SOURCES}.items(), key=lambda kv: int(kv[0][2:])))
+FACTS["history_vintages"] = BASE["history_vintages"] + VINTAGES
+FACTS["prints"] = BASE["prints"] + PRINTS
+FACTS["guides"] = BASE["guides"] + GUIDES
+order = ["_doc_2008_2009", "_doc_2010_2013", "_doc_2014_2017", "ticker", "sources", "history_vintages", "prints", "guides", "dividends",
+         "events", "company_names", "successor_issuers", "pending_deals", "splits", "distributions", "theme_readings", "rule_t",
+         "price_basis"]
+assert set(order) == set(FACTS), set(FACTS) ^ set(order)
+FACTS = {k: FACTS[k] for k in order}
+out = json.dumps(FACTS, indent=1, ensure_ascii=False) + "\n"
+if CHECK:
+    with open(OUT, encoding="utf-8") as fh:
+        assert fh.read() == out, "the generated fact sheet differs from the committed one"
+    print("MRK.json matches")
+else:
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(out)
+    print(f"wrote {OUT}: {len(PRINTS)} prints, {len(GUIDES)} guides, {len(VINTAGES)} vintages, {len(SOURCES)} sources added")
+for y, t in sorted(TESTS.items()):
+    print(f"  FY{y}: NI {t['ni']:,.0f}, one-offs {t['one']:,.0f} pre-tax, {t['one_at']:,.0f} after tax, recurring {t['rec']:,.0f}: {t['verdict']}")
+for g in GUIDES:
+    print(f"  {g['doc']:<16} FY{g['fy']} GAAP {g['eps_guide']} non-GAAP {g['eps_adj']} rev {g['rev_guide_usd_b']}")
+ck = {p: sorted(set(v)) for p, v in CHECKLIST.items() if v}
+with open(os.path.join(D, "checklist_mrk_1417.json"), "w", encoding="utf-8") as fh:
+    json.dump(ck, fh, indent=1, ensure_ascii=False)
+print(f"checklist: {sum(len(v) for v in ck.values())} strings in {len(ck)} files")
