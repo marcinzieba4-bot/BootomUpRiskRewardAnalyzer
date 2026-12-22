@@ -285,7 +285,7 @@ for y, x in ONE_OFF.items():      # the AAPL FY2002 test and its AVGO mirror: re
     assert 0.5 < INC[y] / w < 2, (y, INC[y], w)
 
 NORM = ("GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing "
-        "that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) "
+        "that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) "
         "come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M)")
 CUM = ("2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; "
        "$0.87 and $0.97 after it)")
@@ -350,7 +350,7 @@ V.append({**base, **h, "published": SOURCES[F06]["published"], "sources": [F06, 
           "why": why(F06, K06, "Any material decrease in market prices of copper or gold would materially and adversely affect our results of "
                      "operations and financial condition.",
                      ["The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a "
-                      "lesser extent, gold and molybdenum."], "it does not contain the word cyclical, so DURABLE, the MU and NEM rule")})
+                      "lesser extent, gold and molybdenum."], "it does not contain the word cyclical, so DURABLE, the MU rule")})
 for p in (K06, D[F06]):
     assert "cyclical" not in text(p)[0].lower(), p
 
@@ -365,7 +365,7 @@ V.append({**base, **hist(F07, 2007, [F01, F02, F03, F04, F05, F06, F07]), "publi
           "sources": [F07, F06, F05, F04, F03, F02], "fy_label": "FY07",
           "normalization": NORM + "; 2003-2007 from the FY2007 10-K, 1998-2002 from the FY2002-FY2006 ones; " + CUM + "; 2007 at GAAP $7.41 "
           "with Phelps Dodge from 2007-03-20 (listed after-tax items: $793M of purchase accounting, $106M on the copper price protection "
-          "program, $132M on debt, $52M of gains, against $2,734M; no figure without them)",
+          "program, $132M on debt, $52M of gains, against $2,734M; the FY2007 10-K gives no figure without them)",
           "pe_window_start": None, "prev_fy_margin": round(pt07[0] / T[F07]["rev"]["2007"] * 100, 2),
           "prev_fy_margin_note": f"FY07 income from continuing operations before income taxes and minority interests ${pt07[0]:,.0f}M / revenues "
                                  f"${T[F07]['rev']['2007']:,.0f}M (FY2007 10-K)",
@@ -396,8 +396,8 @@ for s in ("Adjustments to prior period copper sales | 268 | 114 | 0.30 | (42) | 
 EXCL08 = ("a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory "
           "write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in "
           "both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no "
-          "figure excludes only the one-offs (the PEP 2008 core and NEM adjusted-net-income rule); excluded as the latest year (the XOM FY2020 "
-          "rule), its own days leave the P/E window")
+          "figure excludes only the one-offs (the PEP 2008 core rule); excluded as the latest year, its own "
+          "days leave the P/E window")
 h8 = hist(F08, 2008, [F02, F03, F04, F05, F06, F07, F08])
 assert h8["eps_normalized"].pop("2008") == -29.72
 h8["eps_sources"].pop("2008")
@@ -420,7 +420,7 @@ V.append({**base, **h8, "published": SOURCES[F08]["published"], "sources": [F08,
                      ["The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our "
                       "ability to acquire and develop quality deposits",
                       "Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings "
-                      "and cash flows"], "it calls its own markets cyclical, so CYCLICAL, the NEM FY2018 and CB rule")})
+                      "and cash flows"], "it calls its own markets cyclical, so CYCLICAL, the CB rule")})
 quote(D[F08], "Consolidated unit net cash costs related to our copper mining operations totaled $1.16 per pound of copper in 2008, compared with "
       "$0.76 per pound of copper in 2007")
 quote(path("0000831259-08-000012", "EX-99.1__ex99-1.rows.txt"), "Unit net cash costsb | $1.08 | $0.71 | $0.75 | $0.70")

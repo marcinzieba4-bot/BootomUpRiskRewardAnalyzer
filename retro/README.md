@@ -79530,6 +79530,13 @@ Controls and checks (before any outcome):
   planted and the other kind, later outlooks for every guided year, later dividend records, a later split, distribution, name and listing,
   and prices from the cutoff multiplied by 10. Positive controls: a planted print dated 2008-06-03 reaches 2008-06-06 and not
   2008-05-30, and one whose source is published after AS_OF is refused.
+- **Text correction after the outcomes were computed** (the coordinating session's review point, 2026-12-22). A first build carried
+  sentences about later filings or events, which neither the validator, the leak scan nor the firewall catches in template text: an engine
+  comment naming FY2008 a loss in every model (the 2008 ones included), "a later split" beside the price factor, rule labels naming later
+  years (NEM FY2018, XOM FY2020) and "no filing" sentences without a date. Each vintage now speaks only for its own and earlier filings,
+  and the rest for filings public on AS_OF. Words only: price, metrics, scenarios, robustness, class, kind and tier are identical on all
+  105 dates, no report changed, no rule or parameter moved. The run, the leak scan (0 hits), `verbatim.py` (253/253) and the firewall (14
+  cutoffs) were repeated on the corrected models and pass.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP and BUY on all 105 dates,** and on all eight robustness variants of each. By anchor and print:

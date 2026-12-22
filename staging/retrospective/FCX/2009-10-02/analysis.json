@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the NEM FY2018 and CB rule)",
+  "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the NEM FY2018 and CB rule). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -32% to EPP floor; model-vs-market gap +1.56; conservative 2yr +91%.",
+  "quality_note": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -32% to EPP floor; model-vs-market gap +1.56; conservative 2yr +91%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -238,7 +238,7 @@
    "published": "2009-10-02",
    "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/FCX/history",
-   "supports": "close $65.86 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-10-04"
+   "supports": "close $65.86 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-10-04"
   }
  ],
  "warnings": [],

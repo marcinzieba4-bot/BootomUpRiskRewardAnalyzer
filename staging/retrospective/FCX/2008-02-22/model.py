@@ -96,7 +96,7 @@ SOURCES = [
         "published": "2008-02-22",
         "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
         "url": "https://finance.yahoo.com/quote/FCX/history",
-        "supports": "close $99.36 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-02-23"
+        "supports": "close $99.36 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-02-23"
     }
 ]
 
@@ -104,7 +104,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'DURABLE',
     "risk": 2,
-    "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU and NEM rule)",
+    "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU rule)",
     "theme_watch": [],
     "evidence": [],
 }
@@ -126,7 +126,7 @@ REF_LOW         = 53.09   # lowest close of the last 52 weeks, 2007-03-05
 REF_LOW_LABEL   = 'March'
 
 # ── FACTS: company history (FC9, FC8, FC7, FC6, FC5, FC4, FC14, vintage 2007-03-01) ──
-EPS_NORM      = {1998: 0.67, 1999: 0.61, 2000: 0.26, 2001: 0.53, 2002: 0.89, 2003: 1.07, 2004: 0.85, 2005: 4.67, 2006: 6.63, 2007: 7.41}   # GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2002-2006 from the FY2006 10-K, 1997-2001 from the FY2001-FY2005 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); FY07 from FC14 (2008-01-24): GAAP diluted EPS from continuing operations $7.41, with Phelps Dodge from 2007-03-20 (its listed special items, $981M after tax, against $2,734M; the release gives no figure without them)
+EPS_NORM      = {1998: 0.67, 1999: 0.61, 2000: 0.26, 2001: 0.53, 2002: 0.89, 2003: 1.07, 2004: 0.85, 2005: 4.67, 2006: 6.63, 2007: 7.41}   # GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2002-2006 from the FY2006 10-K, 1997-2001 from the FY2001-FY2005 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); FY07 from FC14 (2008-01-24): GAAP diluted EPS from continuing operations $7.41, with Phelps Dodge from 2007-03-20 (its listed special items, $981M after tax, against $2,734M; the release gives no figure without them)
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {}
 REVENUE_HIST  = {1998: 1.757132, 1999: 1.887328, 2000: 1.86861, 2001: 1.838866, 2002: 1.910462, 2003: 2.212165, 2004: 2.371866, 2005: 4.179118, 2006: 5.7905, 2007: 16.939}   # revenues, USD bn
@@ -144,7 +144,7 @@ LATEST          = {'quarter': 'Q4 2007', 'release': 'Jan 23', 'sales_b': 4.184, 
 PREV_SALES      = (192.9, 'Q3 2007')   # the previous print's copper sold growth
 EPP_TODAY_EPS   = 7.41   # FY2008E: no EPS guide in numbers, FY07's $7.41 (GAAP) stands
 EPS_LABEL       = "FY2008E: no EPS guide in numbers, FY07's $7.41 (GAAP) stands"
-FWD_GUIDE       = (154.7, 154.7)   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = (154.7, 154.7)   # no revenue guide in any filing public on AS_OF: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'Q4 2007 revenue growth (no revenue guide)', 'Q4 2007', 'Q4 revenue YoY'
 GUIDE_TEXT      = "FY08 outlook (Q4 2007 release, 2008-01-24, display only): 'Consolidated 2008 sales from mines are expected to approximate 4.3 billion pounds of copper, 1.3 million ounces of gold and 75 million pounds of molybdenum, including 885 million pounds of copper, 170 thousand ounces of gold and 19 million pounds of molybdenum for first-quarter 2008.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q4 2007 revenue growth"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
@@ -198,8 +198,8 @@ def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
 
 # Short history (the bounds rule, retro/README.md "AVGO"): where a rule cannot be measured, its own bound stands: BEAR's 0% cap,
-# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. Freeport-McMoRan's history in 2008-2009
-# is ten fiscal years (FY2008, a loss, is excluded as the latest one); every line is r2's.
+# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. With ten fiscal
+# years every line is r2's.
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]

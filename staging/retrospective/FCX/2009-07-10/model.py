@@ -96,7 +96,7 @@ SOURCES = [
         "published": "2009-07-10",
         "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
         "url": "https://finance.yahoo.com/quote/FCX/history",
-        "supports": "close $46.64 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-07-12"
+        "supports": "close $46.64 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-07-12"
     }
 ]
 
@@ -104,7 +104,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'CYCLICAL',
     "risk": 2,
-    "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the NEM FY2018 and CB rule)",
+    "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
     "theme_watch": [],
     "evidence": [],
 }
@@ -126,9 +126,9 @@ REF_LOW         = 16.80   # lowest close of the last 52 weeks, 2008-12-05
 REF_LOW_LABEL   = 'December'
 
 # ── FACTS: company history (FC11, FC10, FC9, FC8, FC7, FC6, vintage 2009-02-27) ──
-EPS_NORM      = {1999: 0.61, 2000: 0.26, 2001: 0.53, 2002: 0.89, 2003: 1.07, 2004: 0.85, 2005: 4.67, 2006: 6.63, 2007: 7.41}   # GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2004-2007 from the FY2008 10-K, 1999-2003 from the FY2003-FY2007 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20
+EPS_NORM      = {1999: 0.61, 2000: 0.26, 2001: 0.53, 2002: 0.89, 2003: 1.07, 2004: 0.85, 2005: 4.67, 2006: 6.63, 2007: 7.41}   # GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2004-2007 from the FY2008 10-K, 1999-2003 from the FY2003-FY2007 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20
 EPS_FIRST_EXCLUDED = ''
-EPS_EXCLUDED  = {2008: "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core and NEM adjusted-net-income rule); excluded as the latest year (the XOM FY2020 rule), its own days leave the P/E window"}
+EPS_EXCLUDED  = {2008: "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core rule); excluded as the latest year, its own days leave the P/E window"}
 REVENUE_HIST  = {1999: 1.887328, 2000: 1.86861, 2001: 1.838866, 2002: 1.910462, 2003: 2.212, 2004: 2.372, 2005: 4.179, 2006: 5.791, 2007: 16.939, 2008: 17.796}   # revenues, USD bn
 SHARES_HIST   = {1999: 164.567, 2000: 154.519, 2001: 144.938, 2002: 146.418, 2003: 159.0, 2004: 185.0, 2005: 220.0, 2006: 221.0, 2007: 397.0, 2008: 382.0}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2009E', 'FY09E', 'FY2011E', 'FY08'
@@ -144,7 +144,7 @@ LATEST          = {'quarter': 'Q1 2009', 'release': 'Apr 22', 'sales_b': 2.602, 
 PREV_SALES      = (36.3, 'Q4 2008')   # the previous print's copper sold growth
 EPP_TODAY_EPS   = 7.41   # FY2009E: no EPS guide in numbers, FY07's $7.41 (GAAP) stands (FY08 excluded: a loss)
 EPS_LABEL       = "FY2009E: no EPS guide in numbers, FY07's $7.41 (GAAP) stands (FY08 excluded: a loss)"
-FWD_GUIDE       = (-54.1, -54.1)   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = (-54.1, -54.1)   # no revenue guide in any filing public on AS_OF: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'Q1 2009 revenue growth (no revenue guide)', 'Q1 2009', 'Q1 revenue YoY'
 GUIDE_TEXT      = "FY09 outlook (Q1 2009 release, 2009-04-23, display only): 'Consolidated sales from mines are expected to approximate 3.9 billion pounds of copper, 2.3 million ounces of gold and 50 million pounds of molybdenum for the year 2009, including 955 million pounds of copper, 650 thousand ounces of gold and 11 million pounds of molybdenum for second-quarter 2009.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q1 2009 revenue growth"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
@@ -198,8 +198,8 @@ def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
 
 # Short history (the bounds rule, retro/README.md "AVGO"): where a rule cannot be measured, its own bound stands: BEAR's 0% cap,
-# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. Freeport-McMoRan's history in 2008-2009
-# is ten fiscal years (FY2008, a loss, is excluded as the latest one); every line is r2's.
+# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. With ten fiscal
+# years every line is r2's.
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]

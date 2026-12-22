@@ -218,7 +218,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids = [g["source"]]
         cat3 = (f"(3) The {fy_now} outlook — metal sales volumes, not revenue or EPS ({g['doc']}): metal prices set revenue")
     else:
-        guide_text = (f"{fy_now}: no outlook in scope; no filing guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
+        guide_text = (f"{fy_now}: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "revenue growth)")
         cat3 = f"(3) A {fy_now} outlook — none yet: Freeport-McMoRan guides metal sales volumes, not revenue or EPS"
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
@@ -292,7 +292,7 @@ def build(as_of, facts, raw, spx, engine, out):
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/FCX/history",
-                    "supports": f"close ${close:.2f} as traded on AS_OF (Yahoo's x{fx:g}, a later split), 52-week range, realized vol, beta, the {window_label} P/E "
+                    "supports": f"close ${close:.2f} as traded on AS_OF (Yahoo's adjusted close x{fx:g}), 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
@@ -373,7 +373,7 @@ LATEST          = {R(L)}
 PREV_SALES      = {R(prev)}   # the previous print's copper sold growth
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing public on AS_OF: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
