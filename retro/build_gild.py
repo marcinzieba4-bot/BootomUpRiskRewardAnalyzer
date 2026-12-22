@@ -15,13 +15,16 @@ Gilead's fiscal year is the calendar year. EPS for 2002-2006 is the company's fu
 items (2003 and 2006 are GAAP losses on purchased in-process research and development); from 2007 its non-GAAP EPS also removes
 stock-based compensation, which recurs, so GAAP diluted EPS stands. 2001 is distorted by one-off gains and 1997-2000 are losses, so
 the history and the P/E window start with 2002. The method r2 inputs map as follows (retro/README.md, "GILD"):
-  - current-FY EPS: no filing gives an EPS guide (2008-2013), so the last full year's EPS stands (the rollover rule, the ISRG and TMO reading),
+  - current-FY EPS: no filing gives an EPS guide (2008-2017), so the last full year's EPS stands (the rollover rule, the ISRG and TMO reading),
   - forward revenue growth: no filing gives a revenue guide, so the latest quarter's total revenue growth, excluding the currency
     effect on revenues where the release states it (from Q1 2008), else as reported,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
 From 2010 (retro/README.md, "GILD 2010-2013"): three releases print a full-year net product sales guide, read as growth on the last
 full year's product sales and used while it is the current year's guide; the Q4 2009 release restates FY2008's EPS; the split effective
 2013-01-28 is a split record, and a print older than it says that its quoted per-share figures are as printed.
+From 2014 (retro/README.md, "GILD 2014-2017"): every release prints such a guide. The two that exclude one product ('excludes' on the guide)
+are read on last year's product sales without it. The first dividend enters with the first filing that states its rate ('dividends', the
+build_mrk.py encoding: the latest quarterly rate x4, or the vintage's), and a vintage may carry its own closing sentence ('key_tail').
 
 Output goes to staging/retrospective/GILD until the series is added to the archive (--out archive/retrospective/GILD).
 
@@ -150,15 +153,14 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biopharmaceutical company in 2008-2013 (OFFSHORE is scoped to IT services,
-    # CLOUD, live from 2012-10-30, to hardware and data centers: the fact sheet's theme_readings; the others are not live yet); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biopharmaceutical company in 2008-2017 (OFFSHORE is scoped to IT services;
+    # CLOUD, from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION, from 2015, to other businesses: the fact sheet's theme_readings; the
+    # others are not live yet); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the GILD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
     if [c for c in facts.get("company_names", []) if c["published"] <= as_of]:
         sys.exit(f"{as_of}: the GILD builder has no encoding for a change of company name; decide one first")
-    if [d for d in facts["dividends"] if d["published"] <= as_of]:
-        sys.exit(f"{as_of}: the GILD builder has no encoding for a dividend (no filing of 2008-2013 gives one); decide one first")
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -225,18 +227,29 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = [round((v / p0 - 1) * 100, 1) for v in (lo, hi)]
         g_now = sum(fwd) / 2
         fwd_label, fwd_short, fwd_period = f"{fy_now} net product sales guide", f"{fy_now} product sales guide", fy_now
+        ex = g.get("excludes")                     # (2014) a guide that leaves a product out is read on last year without it: like for like
+        if ex:
+            fwd_label, fwd_short = f"{fwd_label} excluding {ex['product']}", f"{fwd_short} ex-{ex['product']}"
         fwd_kind = (f"net product sales guide ${lo / 1000:.1f}-{hi / 1000:.1f}B ({g['doc']}: '{g['product_sales_quote']}') on FY{g['prior_fy'] % 100:02d}'s "
-                    f"${p0 / 1000:.3f}B ({g['prior_source']})")
+                    f"${p0 / 1000:.3f}B ({g['prior_source']})"
+                    + (f"; the range is guidance '{ex['quote']}', so its base year leaves out ${ex['prior_m']:,.1f}M of {ex['product']} too" if ex else ""))
         fy_rev_b = last_rev * (1 + g_now / 100)
-        fy_rev_label = f"the {fy_now} product sales guide's midpoint growth, applied to FY{(cur_fy - 1) % 100:02d} total revenues"
+        fy_rev_label = f"the {fy_now} product sales guide's midpoint growth{' (excluding ' + ex['product'] + ')' if ex else ''}, applied to FY{(cur_fy - 1) % 100:02d} total revenues"
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(x['doc'] for x in guides))}): net product sales ${lo / 1000:.1f}-{hi / 1000:.1f}B "
                       f"({fwd[0]:+.1f}% to {fwd[1]:+.1f}% on FY{g['prior_fy'] % 100:02d}'s ${p0 / 1000:.2f}B), non-GAAP product gross margin "
                       f"{g['gross_margin_words']}; no EPS or total revenue figure (only the {g['eps_impact']} a share of items its non-GAAP figures leave out)")
+        if ex:
+            guide_text += f"; guidance '{ex['quote']}', so both the range and FY{g['prior_fy'] % 100:02d}'s base leave that product out"
+        if g.get("scope_note"):
+            guide_text += f"; updated {g['scope_note']}"
         eps_label = f"{fy_e}: no EPS guide in any filing (product sales only), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
 
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]          # none declared or paid
+    # ── dividend: the latest quarterly rate, from the first filing that states it (2015 on), else the vintage's (none before) ──
+    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
+    divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -271,6 +284,7 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Its revenues rest on a limited number of HIV products, by the company's own risk\n"
                 "  factors; the bear needs a lost place in HIV treatment or lower prices to stop that growth.")
+    key_tail = h.get("key_tail", key_tail)
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     readings = facts.get("theme_readings", {})
@@ -281,7 +295,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why += ("; no disruption theme in the registry is live for a biopharmaceutical company on this date (of the live themes, "
                 f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
     cat3 = f"(3) A numeric {fy_now} guide in a filing — none in force" if not guides else \
-        f"(3) The {fy_now} net product sales guide — ${lo / 1000:.1f}-{hi / 1000:.1f}B in the {guides[-1]['doc']}"
+        f"(3) The {fy_now} net product sales guide — ${lo / 1000:.1f}-{hi / 1000:.1f}B in the {guides[-1]['doc']}" + (f", excluding {guides[-1]['excludes']['product']}" if guides[-1].get("excludes") else "")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where acquired research charges and royalties land")
 
@@ -295,7 +309,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [x for g in guides for x in (g["source"], g["prior_source"])] + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [x for g in guides for x in (g["source"], g["prior_source"])] + ([dividend_src] if dividend_src else []) + [s["source"] for s in facts["splits"] if window[0] < s["effective"] <= as_of]
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, GILD and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/GILD/history",
