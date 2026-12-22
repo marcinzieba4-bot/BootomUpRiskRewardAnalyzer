@@ -4492,7 +4492,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- SNW notes start -->
   SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
-  `staging/retrospective/SNW` (2008-2013: 314 weekly dates, 2008-01-04 to 2013-12-31, none refused). SNW is the Xetra symbol, the series key
+  `staging/retrospective/SNW` (2008-2017: 523 weekly dates, 2008-01-04 to 2017-12-29, none refused). SNW is the Xetra symbol, the series key
   only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
   company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
   year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
@@ -4504,6 +4504,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Q2 2010 (`eu_label`), the name Sanofi from 2011-05-09, CLOUD read as out of scope on each 20-F's words. CHEAP 138, FAIR 2, RICH 69 (RICH
   from 2012-10-26). 2005 kept is again the largest encoding call (69 classes); a three-year P/E window moves 112. To extend: 2004-2005 roll
   out of the ten years from FY2014, new themes need `theme_reads`, dates from 2022-05-06 stay refused (retro/README.md, "SNW 2010-2013").
+  2014-2017 (`gen_snw_2014.py`, 209 dates): RICH on every date (AVOID 206, WATCHLIST 3); only a shorter P/E window (22 classes) or extreme signals move
+  any. IAS 19R and IFRIC 21 restate 2011-2013 EPS from the 20-F that does so (2012 €3.68). Animal Health leaves sales from the Q4 2015 release
+  (regions from Appendix 1's total without it) but stays in total EPS; VaxServe leaves in 2016. The line is Europe again from Q1 2016. A Q4
+  release's year beyond ten drops the earliest. 2017 growth includes acquired businesses. To extend: FY2017's EPS holds the Animal Health
+  gain (mirror test), new themes EV and CRYPTO need `theme_reads` (retro/README.md, "SNW 2014-2017").
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
