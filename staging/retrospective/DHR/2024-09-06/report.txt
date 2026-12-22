@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  DHR  ·  Danaher Corporation  ·  $266.20  ·  RETROSPECTIVE as of 2024-09-06
+  Signal: ✕ AVOID   Ratio B: 6.52x   Adj gap: -1.49  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2024-09-06; latest print Q2 2024 (2024-07-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Biotechnology             $     6.9  $   6.9  $   7.9      +0.0      +1.0
+    -18.1% revenues in 2023
+  Life Sciences             $     6.9  $   6.9  $   7.9      +0.0      +1.0
+    +1.5% revenues in 2023
+  Diagnostics               $     9.2  $   9.2  $  10.6      +0.0      +1.4
+    -11.7% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    23.0  $  23.0  $  26.4      +0.0      +3.4
+  FY2024E = FY23 $23.89B × (1 − 3.5%: no FY24 revenue guide, Q2 2024 core growth, applied to the year); split pro rata to 2023 sales by segment ($ millions), continuing operations
+  Q2 2024 (2024-07-23): sales $5.74B -2.9%; core -3.5%;
+  operating margin 20.34% (+67.0bp), net 15.79% (+23.0bp); EPS $1.22 vs $1.24 (-1.6%), adjusted where the release reconciles both quarters, else GAAP
+  Activity: Q2 2024 sales -2.9%, core -3.5% (core sales growth as the release's table states it, the total company's quarter ('Core sales (decline) growth (non-GAAP) | (3.5)% | (7.0)% | (5.5)% | 3.0%')); GAAP diluted EPS per common share from continuing operations (the adjusted figures also remove amortization); sales, operating profit and net earnings (from continuing operations once a business is discontinued, before the preferred dividends) from the release's statements, the year-ago quarter from its own column
+  FY24: no EPS range or margin figure in any filing since the 2020 guidance was withdrawn; core revenue growth outlooks in words only (no field)
+
+  FY2024E EPS check:  $23.0B × 21.1% pre-tax × (1−16.3%) ÷ 0.742B  =  $5.47  (FY2024E: no EPS range in any filing since the 2020 guidance was withdrawn (2020-04-13; the releases give core revenue growth outlooks only), so FY23's $5.65 (GAAP) stands (the rollover rule))
+  FY2026E BEAR check: $23.0B × 21.1% ÷ 0.749B  =  $5.43  (scenario $2.51)
+  FY2026E BULL check: $26.4B × 21.5% ÷ 0.749B  =  $6.35  (scenario $6.91)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Core revenue growth                 -2.0%    ≥2.0%    ≥6.0%    ≥9.0%     -3.5%  ⚠ BEAR  █░░░
+  EPS growth (adjusted where stated)   -44.0%  ≥-10.0%   ≥24.0%   ≥39.0%     -1.6%  ◦ BASE  ██░░
+  Sales growth                       -16.0%    ≥0.0%   ≥16.0%   ≥30.0%     -2.9%  ⚠ BEAR  █░░░
+  Op. margin chg                    -290.0bp  ≥-130.0bp  ≥20.0bp  ≥210.0bp   +67.0bp  ▲ BULL  ███░
+  Net margin change (GAAP)          -220.0bp  ≥-90.0bp  ≥40.0bp  ≥190.0bp   +23.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.09 / 4.00  (back-solved from $266 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.60  →  Gap -1.49  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 sales -10.3% as reported (acquisitions in), core -10.0% (the 2023 10-K's components of sales growth, continuing operations: 'Core sales (decline) growth (non-GAAP) | (10.0)% | 10.0%'); Q2 core -3.5%, operating margin 20.34% (+67bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 47.1x FY24E vs a 35.5x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY24 revenue guide, Q2 2024 core growth -3.5% vs a 9.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 free cash flow $5.11B (operating cash flow $6.490B less capital spending $1.383B), dividends $0.96 a year, On July 16, 2013, the Company's Board of Directors approved a repurchase program (the "Repurchase Program") authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Core revenue growth                  -3.5%     -2.0%   +1.5%  Short-cycle industrial and OEM demand…
+  EPS growth (adjusted where stated)     -1.6%    -44.0%  -42.4%  Deleverage outruns cost actions and a…
+  Sales growth                         -2.9%    -16.0%  -13.1%  Volumes, a stronger dollar and fewer …
+  Op. margin chg                     +67.0bp  -290.0bp  -357.0bp  Deleverage and mix squeeze margins
+  Net margin change (GAAP)           +23.0bp  -220.0bp  -243.0bp  Restructuring, interest and tax add t…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$114  (model)  /  $72 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Core revenue growth went from -4.0% (Q1 2024) to -3.5% (Q2 2024);
+  the bear case needs EPS (-1.6% now) and sales
+  (-2.9% now) to give way as well. Three segments, bioprocessing, life-science instruments and diagnostics;
+  the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.65  (FY2024E: no EPS range in any filing since the 2020 guidance was withdrawn (2020-04-13; the releases give core revenue growth outlooks only), so FY23's $5.65 (GAAP) stands (the rollover rule))
+  Min viable P/E at panic:          29x  [median of calendar-year P/E lows: 2014 31.3x, 2015 40.5x, 2016 28.4x, 2017 25.6x, 2018 27.2x, 2019 29.9x, 2020 24.8x, 2021 29.2x, 2022 28.0x, 2023 32.8x, 2024 39.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $164/share
+  Current $266 vs Updated EPP $164:  +62%  ⚠ far above floor — large drawdown room
+  Bear $72 vs Updated EPP $164:  -56%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Core revenue growth                          2.0       +5.5   BASE floor (vs -4 now)
+  EPS growth (adjusted where stated)           -10.0       -8.4   BASE floor (vs -2 now)
+  Sales growth                                 0.0       +2.9   BASE floor (vs -3 now)
+  Op. margin chg                            -130.0     -197.0   BASE floor (vs +67 now)
+  Net margin change (GAAP)                   -90.0     -113.0   BASE floor (vs +23 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.65 × (1+0.0%)² = $5.65
+  At 35x P/E (conservative):  $198/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $198  (▼68 from $266)
+  Conservative total return:  -25% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (47.1x)
+  mean-reverts to 35x. Breakeven at 35x needs FY2026E EPS of $7.55,
+  i.e. 15.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $182.09  –  $281.70  (at 84th pct of range)
+  Annual dividend:      $0.96/share  (yield 0.4%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.74
+  1-sigma range (1yr):  $194  –  $339  ($266 ± 27%)
+  2-sigma range (1yr):  $121  –  $412
+  ────────────────────────────────────────────────────────────
+  Bear $72 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A diversified manufacturer with a 0.7 beta: the stock is +44% off its October
+  low while Core revenue growth went from -4.0% (Q1 2024) to -3.5% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.51  28.6x  $     72    29.4%      4.2%   +25.2pp  EPS -33.3%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        5.22  35.5x  $    185    52.7%     14.7%   +38.0pp  EPS -3.9%/yr (Q2 core growth + margin + buyback); P/E at its 10-yr median
+  BULL        6.91  42.8x  $    296    15.1%     51.1%   -36.1pp  EPS +10.6%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.62  45.2x  $    570     2.9%     30.0%   -27.2pp  EPS +49.4%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $180  /  Market EV: $353  /  Current: $266
+  Conservative EV (2yr, ④): $198 + $1.98 divs = $200 total value
+  Downside (→ Bear $72): 73.0%   Upside (→ Bull $296): 11.2%   Ratio B 6.52x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $266 the market needs $352 in two years —
+  above the BULL case. That is a market composite of 3.09 against a model
+  read of 1.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.52x     +62%    -1.49  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.15x     +62%    -1.34  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +62%    -1.65  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.95x     +62%    -1.44  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.43x     +62%    -1.54  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.52x     +62%    -1.19  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.52x     +47%    -1.49  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.52x     +62%    -1.33  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print — the next read on core revenue growth (-3.5% now) and revenues (-2.9% now)
+  (2) Margins — operating +67.0bp in Q2 2024 (as the release reports it): volume, mix, restructuring and acquisitions
+  (3) The FY24 outlook — none in any filing (given on the calls)
+  (4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items its adjusted EPS removes
+  (5) Capital return at 47x — On July 16, 2013, the Company's Board of Directors approved a repurchase program (the "Repurchase Program") authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $164  |  ADD below ~$157  |  TRIM above $296
+════════════════════════════════════════════════════════════════════════
+

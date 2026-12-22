@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  DHR  ·  Danaher Corporation  ·  $184.84  ·  RETROSPECTIVE as of 2025-09-26
+  Signal: ◐ WATCHLIST   Ratio B: 1.19x   Adj gap: -1.03  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2025-09-26; latest print Q2 2025 (2025-07-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Biotechnology             $     7.0  $   7.0  $   8.2      +0.0      +1.2
+    -5.8% revenues in 2024
+  Life Sciences             $     7.5  $   7.5  $   8.8      +0.0      +1.3
+    +2.6% revenues in 2024
+  Diagnostics               $    10.1  $  10.1  $  11.8      +0.0      +1.7
+    +2.2% revenues in 2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.6  $  24.6  $  28.8      +0.0      +4.2
+  FY2025E = FY24 $23.88B × (1 + 3.0%: FY25 core revenue growth guide (Q2 2025 release), applied to the year); split pro rata to 2024 sales by segment ($ millions)
+  Q2 2025 (2025-07-22): sales $5.94B +3.4%; core +1.5%;
+  operating margin 12.80% (-754.0bp), net 9.35% (-644.0bp); EPS $0.77 vs $1.22 (-36.9%), adjusted where the release reconciles both quarters, else GAAP
+  Activity: Q2 2025 sales +3.4%, core +1.5% (core sales growth as the release's table states it, the total company's quarter ('Core sales growth (decline) (non-GAAP) | 1.5% | 6.0% | (2.5)% | 2.0%')); GAAP diluted EPS per common share (the quarter's impairment charges in; the adjusted figures also remove amortization); sales, operating profit and net earnings (from continuing operations once a business is discontinued, before the preferred dividends) from the release's statements, the year-ago quarter from its own column
+  FY25: no EPS range or margin figure in any filing since the 2020 guidance was withdrawn; core revenue growth 3% to 3% (Q2 2025 release: 'For full year 2025, there is no change to the Company’s expectation that non-GAAP core revenue will grow approximately 3% year-over-year.'); adjusted EPS $7.70-7.80 (Q2 2025 release; shown only: it also removes amortization, and no GAAP range is filed)
+
+  FY2025E EPS check:  $24.6B × 19.5% pre-tax × (1−16.1%) ÷ 0.719B  =  $5.59  (FY2025E: the Q2 2025 release's adjusted EPS range $7.70-7.80 shown only ('The Company is also increasing its full year adjusted diluted net earnings per common share guidance to a range of $7.70 to $7.80 versus previous guidance of $7.60 to $7.75.'; the range is the company's adjusted diluted EPS, which also removes the amortization of acquisition-related intangible assets, a recurring cost (the AVGO, PFE, V, TMO, SYK and AMGN rule), and no GAAP range is filed (the releases reconcile only the amortization: 'except for estimated amortization of acquisition-related intangible assets of $1.7 billion for the year ending December 31, 2025'); nothing is derived, so the last full year's GAAP EPS stands (the rollover rule)), so FY24's $5.29 (GAAP) stands)
+  FY2027E BEAR check: $24.6B × 19.5% ÷ 0.725B  =  $5.54  (scenario $2.35)
+  FY2027E BULL check: $28.8B × 19.9% ÷ 0.725B  =  $6.62  (scenario $6.55)
+  Every 1pp of pre-tax margin ≈ $0.29 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Core revenue growth                 -2.0%    ≥2.0%    ≥6.0%    ≥9.0%     +1.5%  ⚠ BEAR  █░░░
+  EPS growth (adjusted where stated)   -44.0%  ≥-10.0%   ≥24.0%   ≥39.0%    -36.9%  ⚠ BEAR  █░░░
+  Sales growth                       -16.0%    ≥0.0%   ≥16.0%   ≥30.0%     +3.4%  ◦ BASE  ██░░
+  Op. margin chg                    -290.0bp  ≥-130.0bp  ≥20.0bp  ≥210.0bp  -754.0bp  ⚠ BEAR  █░░░
+  Net margin change (GAAP)          -220.0bp  ≥-90.0bp  ≥40.0bp  ≥190.0bp  -644.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   2.37 / 4.00  (back-solved from $185 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 1.34  →  Gap -1.03  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 sales -0.1% as reported (acquisitions in), core -1.5% (the 2024 10-K's components of sales growth: 'Core sales decline (non-GAAP) | (1.5)% | (10.0)%'); Q2 core +1.5%, operating margin 12.80% (-754bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 34.9x FY25E vs a 35.9x 10-yr median (47th percentile of its own range)  (+0.05 × 25%  =  +0.013)
+    -  Growth vs own history: FY25 core revenue guide (Q2 2025 release) +3% vs a 9.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY24 free cash flow $5.30B (operating cash flow $6.688B less capital spending $1.392B), dividends $1.08 a year, On July 22, 2024, the Company's Board of Directors approved a new repurchase program (the "New Repurchase Program") authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Core revenue growth                  +1.5%     -2.0%   -3.5%  Short-cycle industrial and OEM demand…
+  EPS growth (adjusted where stated)    -36.9%    -44.0%   -7.1%  Deleverage outruns cost actions and a…
+  Sales growth                         +3.4%    -16.0%  -19.4%  Volumes, a stronger dollar and fewer …
+  Op. margin chg                    -754.0bp  -290.0bp  +464.0bp  Deleverage and mix squeeze margins
+  Net margin change (GAAP)          -644.0bp  -220.0bp  +424.0bp  Restructuring, interest and tax add t…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$113  (model)  /  $67 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Core revenue growth went from +0.0% (Q1 2025) to +1.5% (Q2 2025);
+  the bear case needs EPS (-36.9% now) and sales
+  (+3.4% now) to give way as well. Three segments, bioprocessing, life-science instruments and diagnostics;
+  the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.29  (FY2025E: the Q2 2025 release's adjusted EPS range $7.70-7.80 shown only ('The Company is also increasing its full year adjusted diluted net earnings per common share guidance to a range of $7.70 to $7.80 versus previous guidance of $7.60 to $7.75.'; the range is the company's adjusted diluted EPS, which also removes the amortization of acquisition-related intangible assets, a recurring cost (the AVGO, PFE, V, TMO, SYK and AMGN rule), and no GAAP range is filed (the releases reconcile only the amortization: 'except for estimated amortization of acquisition-related intangible assets of $1.7 billion for the year ending December 31, 2025'); nothing is derived, so the last full year's GAAP EPS stands (the rollover rule)), so FY24's $5.29 (GAAP) stands)
+  Min viable P/E at panic:          29x  [median of calendar-year P/E lows: 2015 40.8x, 2016 28.4x, 2017 25.6x, 2018 27.2x, 2019 29.9x, 2020 24.8x, 2021 29.2x, 2022 28.0x, 2023 32.8x, 2024 42.5x, 2025 33.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $153/share
+  Current $185 vs Updated EPP $153:  +20%  moderate distance to floor
+  Bear $67 vs Updated EPP $153:  -56%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Core revenue growth                          2.0       +0.5   BASE floor (vs +2 now)
+  EPS growth (adjusted where stated)           -10.0      +26.9   BASE floor (vs -37 now)
+  Sales growth                                 0.0       -3.4   BASE floor (vs +3 now)
+  Op. margin chg                            -130.0     +624.0   BASE floor (vs -754 now)
+  Net margin change (GAAP)                   -90.0     +554.0   BASE floor (vs -644 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.29 × (1+0.6%)² = $5.35
+  At 35x P/E (conservative):  $187/share
+  + Cumul. dividends (2yr):  +$2.22/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $187  (▲2 from $185)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  At 34.9x the multiple is already near its 35x median, so the conservative
+  case is a growth question: breakeven at 35x needs FY2027E EPS of $5.22,
+  i.e. -0.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $171.00  –  $279.59  (at 13th pct of range)
+  Annual dividend:      $1.08/share  (yield 0.6%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 0.95
+  1-sigma range (1yr):  $128  –  $242  ($185 ± 31%)
+  2-sigma range (1yr):  $70  –  $299
+  ────────────────────────────────────────────────────────────
+  Bear $67 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A diversified manufacturer with a 0.9 beta: the stock is +6% off its April
+  low while Core revenue growth went from +0.0% (Q1 2025) to +1.5% (Q2 2025).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.35  28.6x  $     67    68.8%     11.7%   +57.1pp  EPS -33.3%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        5.56  35.9x  $    200    23.3%     40.7%   -17.4pp  EPS +2.6%/yr (FY25 core guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.55  43.3x  $    284     6.7%     40.0%   -33.4pp  EPS +11.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.81  46.4x  $    548     1.3%      7.6%    -6.3pp  EPS +49.4%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $119  /  Market EV: $244  /  Current: $185
+  Conservative EV (2yr, ④): $187 + $2.22 divs = $189 total value
+  Downside (→ Bear $67): 63.8%   Upside (→ Bull $284): 53.6%   Ratio B 1.19x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $185 the market needs $244 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.37 against a model
+  read of 1.34: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.19x     +20%    -1.03  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.96x     +20%    -0.76  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.39x     +20%    -1.38  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.08x     +20%    -0.98  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.33x     +20%    -1.09  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.19x     +20%    -0.73  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.19x      +9%    -1.03  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.19x     +20%    -0.86  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2025 print — the next read on core revenue growth (+1.5% now) and revenues (+3.4% now)
+  (2) Margins — operating -754.0bp in Q2 2025 (as the release reports it): volume, mix, restructuring and acquisitions
+  (3) The FY25 outlook — none in any filing (given on the calls)
+  (4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items its adjusted EPS removes
+  (5) Capital return at 35x — On July 22, 2024, the Company's Board of Directors approved a new repurchase program (the "New Repurchase Program") authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $153  |  ADD below ~$170  |  TRIM above $284
+════════════════════════════════════════════════════════════════════════
+
