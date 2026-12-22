@@ -3011,6 +3011,16 @@ try:
                                                   "completed_source": last["source"], "note": "PLANTED", "completed_note": "PLANTED"})
         f["pending_deals"].append({"published": later, "source": last["source"], "quote": "PLANTED", "closed_by_distribution": True,
                                    "note": "PLANTED"})
+        # (MRK 2022-2026) later non-GAAP-only outlooks (adj_only) for every year guided before CUTOFF and the cutoff's year and the
+        # next; the planted Q4 print restating every second year of the vintage as distorted on a restated basis (with revenue and
+        # shares), the others at a planted EPS
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=10)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "eps_adj": [9.1, 9.2], "eps_adj_quote": "PLANTED",
+                                "adj_only": "PLANTED", "rev_guide_usd_b": [0.1, 0.2], "rev_quote": "PLANTED"})
+        last["fy_actual"]["restates"] = {y: ({"eps": 0.01, "note": "PLANTED", "excluded": "PLANTED", "revenue_usd_b": 0.01,
+                                              "diluted_shares_m": 1.0} if int(y) % 2 else {"eps": 0.01, "note": "PLANTED"})
+                                         for y in v0["eps_normalized"]}
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)

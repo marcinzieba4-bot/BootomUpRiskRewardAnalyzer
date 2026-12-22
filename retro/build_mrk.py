@@ -232,7 +232,15 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
             y = str(a["fy"])
             for ry, rr in a.get("restates", {}).items():   # (MRK 2010-2013) a year the Q4 release restates, from its date
-                if ry in h["eps_normalized"]:
+                if ry in h["eps_normalized"] and rr.get("excluded"):
+                    # (MRK 2022-2026) re-tested on its restated basis and distorted (the Q4 2021 release's FY2020 on continuing
+                    # operations): it moves to the excluded years, its restated revenue and shares with it
+                    h["eps_normalized"] = {k: v for k, v in h["eps_normalized"].items() if k != ry}
+                    h["eps_excluded"] = {**h.get("eps_excluded", {}), ry: rr["excluded"]}
+                    h["revenue_usd_b"] = {**h["revenue_usd_b"], ry: rr["revenue_usd_b"]}
+                    h["diluted_shares_m"] = {**h["diluted_shares_m"], ry: rr["diluted_shares_m"]}
+                    h["normalization"] = f'{h["normalization"]}; {rr["note"]}'
+                elif ry in h["eps_normalized"]:
                     h["eps_normalized"] = {**h["eps_normalized"], ry: rr["eps"]}
                     h["normalization"] = f'{h["normalization"]}; {rr["note"]}'
 
@@ -291,7 +299,7 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(g) <= {"fy", "published", "source", "doc", "eps_guide", "eps_quote", "eps_adj", "eps_adj_quote", "distorted",
                           "withdrawn", "extra_sources", "one_off_test", "rev_quote", "rev_guide_usd_b", "rev_growth_lc", "rev_note",
                           "rev_growth_nominal", "rev_fx_points", "rev_words", "rev_basis_note", "rev_growth_stated",
-                          "rev_growth_note", "eps_basis_note"}, \
+                          "rev_growth_note", "eps_basis_note", "adj_only"}, \
             (g["doc"], "a guide field with no encoding yet")            # (MRK 2014-2017) rev_basis_note; (MRK 2018-2021) the rest
     wd = [g for g in guides if "withdrawn" in g]
     live = [g for g in guides if not wd or g["published"] > wd[-1]["published"]]     # a withdrawal voids the earlier fields
@@ -306,7 +314,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
                else f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) fails the one-off test" if bad_guide
-               else f"the {wd[-1]['doc']} ended the guide" if wd else "no numeric GAAP EPS guide yet")
+               else f"the {wd[-1]['doc']} ended the guide" if wd
+               else f"the outlook gives non-GAAP EPS only ({ga['doc']}), no GAAP range" if ga and ga.get("adj_only")
+               else "no numeric GAAP EPS guide yet")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
                      "".join(f" (FY{y % 100:02d} is excluded: a distorted year)" for y in range(last_fy + 1, cur_fy)))
     # no revenue guide in numbers (every sales outlook is words): the latest quarter's sales growth excluding exchange, as the release
@@ -359,6 +369,9 @@ def build(as_of, facts, raw, spx, engine, out):
                ([f"the company's non-GAAP EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes the recurring amortization of "
                  f"acquired intangibles and the restructuring costs, {ga['doc']})"] if ga and cur_fy >= 2010 else []) + \
                ([f"the GAAP range's one-off test: {ge['one_off_test']}"] if ge and ge.get("one_off_test") else []) + \
+               ([f"from the {ga['doc']}: {ga['adj_only']}" + (f"; the {ge['doc']}'s GAAP range stands, as no filing withdraws "
+                 "it (the UNH, MMM and PCG reading)" if ge else "")]
+                if ga and ga.get("adj_only") else []) + \
                ([f"the GAAP range's basis: {ge['eps_basis_note']}"] if ge and ge.get("eps_basis_note") else []) + \
                ([rev_bit] if rev_bit else []) + \
                ([f"GAAP range not used: {ge['distorted']}"] if bad_guide else []) + \

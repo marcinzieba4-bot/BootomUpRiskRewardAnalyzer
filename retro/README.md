@@ -75749,6 +75749,161 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2018-2021 findings"): hypotheses, never inputs.
 
+### MRK 2022-2026: five more vintages, 2020 on continuing operations and 2023 distorted, the business development charges in the one-off tests, a non-GAAP-only outlook from Q2 2023
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at 2e6a12cd0b (106 tickers), as the coordinating session named it;
+nothing else was merged in. The 2008-2021 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were built,
+validated, committed and run through the firewall. PFE's, BMY's, LLY's, VMC's, MNST's, DUK's, XOM's, AMGN's, ADBE's and MA's sections, and
+the ABT, D, WFC (re-tests of restated years), UNH, MMM and PCG (a GAAP range standing beside adjusted-only outlooks) and ABBV and DHR
+(adjusted-only outlooks) encodings, were read for method encodings only; no figure, threshold, outcome or finding of another ticker enters
+an MRK model, and the other tickers of this batch (ABBV, DHR, ABT, JNJ, BSX) are separate. The method is still r2. No 2026 analysis was
+opened.
+
+```bash
+python3 retro/tools/edgar.py index 310158 <sgp>
+python3 retro/tools/edgar.py fetch 310158 <sgp> --from 2022-01-01 --to 2026-12-21 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/mrk/gen_mrk_2226.py <mrk> <sgp>     # appends 2022-2026 to the 2008-2021 sheet (--check compares)
+python3 -I retro/tools/verbatim.py <sgp>/checklist_mrk_2226.json                      # 461/461
+python3 retro/build_mrk.py --weekly 2008-01-01 2013-12-31; python3 retro/build_mrk.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_mrk.py --weekly 2018-01-01 2021-12-31                             # regression: the 731 models byte for byte
+python3 retro/build_mrk.py --weekly 2022-01-03 2026-12-18                             # 259 dates, 2022-01-07 .. 2026-12-18
+python3 retro/generators/mrk/controls_mrk.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18
+python3 retro/generators/mrk/sens_mrk_2226.py <scratch>
+python3 retro/tools/forward_refs.py MRK --from 2022-01-01 --to 2026-12-18; python3 retro/tools/leak_scan.py MRK --from 2022-01-01
+python3 -I retro/tools/selftext.py MRK --filings <sgp> --from 2022-01-01 --to 2026-12-18 --allow CIK
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name ("BottomUpRetro research-bot"; the owner's email was not used); `efts.sec.gov` answered two anachronism
+queries and returned an internal server error for two others; Yahoo's chart API served the prices (no factor after the 2021 Organon
+distribution, so none to encode). Every filing is the registrant CIK 310158's. Read, in short scripted excerpts (a grep for the line
+needed, lines cut to about 200 characters; scripts extract and assert the figures): the earnings releases of Q4 2021 to Q3 2026 (8-K Item
+2.02, exhibits 99.1 and 99.2: the headline bullets, the consolidated statement of income, the sales tables by quarter and by geography,
+the net income reconciliation, the "Financial Outlook" sentences, tables and footnotes and the GAAP EPS guidance reconciliations); the
+statement of income, the earnings per share note, the geographic and segment sales, cash flow, balance sheet, Item 1 opening, patent and
+generic-competition risk factors, climate, AI, GLP-1 and cloud sentences and the dividend sentence of the FY2021-FY2025 10-Ks (Item 6 is
+reserved in each); the Item 2.02/8.01 8-K of 2022-04-20 (recast 2021 and 2020 non-GAAP figures for the 2022 change of non-GAAP treatment,
+text only, as the Q1 2022 release repeats it). Every other 8-K of the range was listed by its items (note offerings of 2023-05-17,
+2024-05-30, 2025-09-09, 2025-12-04 and 2026-05-22, officer and by-law changes, meeting votes); none gives an EPS or revenue guide. The
+10-K/A of 2024-04-11 refiles certifications only (no vintage). **Not read:** the 10-Qs, the proxy statements, the conference calls and
+slides (never filed), the 10-Ks beyond the parts named. Sources `MK88`-`MK112`; each date is EDGAR's acceptance time (every release before
+the open; each 10-K after the close).
+
+Decided on 2026-12-22, before any 2022-2026 model was built or any outcome computed:
+
+- **Five vintages,** the FY2021 (2022-02-28), FY2022 (2023-02-27), FY2023 (2024-02-27), FY2024 (2025-02-26) and FY2025 (2026-02-25)
+  10-Ks. Item 6 is reserved, so each takes its statement of income's three years (diluted shares from the earnings per share note) and
+  carries the earlier years from the latest earlier vintage on their own sources; each later 10-K repeats the years it shares with the one
+  before (asserted). The FY2021 10-K restates 2019-2021 on continuing operations (Organon & Co. discontinued from 2021-06-02: 2019 $2.21,
+  2020 $1.78, 2021 $4.86), while 2018 and earlier keep Organon as first published (a seam, as published: the IBM Kyndryl and DTE DT
+  Midstream reading). Acquisitions (Acceleron, Imago, Prometheus, Harpoon, EyeBio, Verona Pharma, Cidara, Terns) are in the figures as
+  published; none was pending text in a filing the models read (no deal 8-K was filed), so no pending-deal record is added.
+- **EPS stays GAAP diluted EPS** from continuing operations where reported, as decided in 2008: the company's non-GAAP EPS still removes the
+  acquisition- and divestiture-related costs, the restructuring costs and the equity securities' marks, which recur; shown only.
+- **The one-off tests, on MRK's frozen encoding** (the Q4 reconciliation's items other than the recurring acquisition- and
+  divestiture-related costs and the equity securities' marks, decided in 2010-2013 and 2018-2021, the reconciliation's tax apportioned to
+  them by amount). **New: the business development charges.** "Beginning in 2022, Merck will no longer exclude expenses for upfront and
+  milestone payments related to collaborations and licensing agreements, or charges related to pre-approval assets obtained in
+  transactions accounted for as asset acquisitions" (the Q1 2022 release), so those charges, which MRK has read as listed one-offs since
+  2010 (Viralytics, Peloton, VelosBio, OncoImmune, Pandion: "every item the filings list"), leave the reconciliation. Each Q4 release still
+  lists them in its headline, after tax per share ("GAAP and Non-GAAP EPS Include Charges of $6.21 per Share for Certain Business
+  Development Transactions"), so they are added to the one-off items at that figure times the year's diluted shares (decided here, so
+  that the company's change of presentation does not change the method's reading).
+  - **2020, re-tested on continuing operations: distorted** (the batch's deciding call). The Q4 2021 release restates FY2020 on
+    continuing operations ($1.78) and lists its items on the old basis; restructuring ($880M), the COVID-19 programmes ($305M), VelosBio
+    ($2,660M), the collaborations ($1,076M) and OncoImmune ($462M) leave $5,363M before tax, $4,931M after the apportioned tax, against
+    $4,519M of net income from continuing operations: under half the $9,450M without them (the AAPL FY2002 test), re-tested on the basis
+    the restating filing reports (the ABT 2014, D 2014 and WFC re-test). The margin is narrow ($206M under the line), and it rests on the
+    2018-2021 reading of the equity securities' $1,292M of 2020 gains as a recurring mark (read as a one-off benefit, 2020 would pass).
+    The Q4 2021 print restates FY2020 from its date (`restates` with `excluded`, new in `build_mrk.py`), and with 2021 kept, 2020 takes
+    the years before it (MRK's 2007, 2010 and 2017 rule, unchanged), so from 2022-02-04 the history and the P/E window start with 2021.
+  - **2023 is distorted:** GAAP $0.14; restructuring ($933M) and the Zetia antitrust settlements ($573M) come to $1,289M after tax, plus
+    the headline's $6.21 a share of business development charges (Prometheus, Daiichi Sankyo, Kelun-Biotech and others: $15,817M), against
+    $365M of net income (without the headline charges it is distorted too). As the latest year it is excluded with its own days ("ex-FY23",
+    2024-02-02 to 2025-01-31); from the Q4 2024 print it takes the years before it, so the history and the window start with 2024.
+  - 2021 ($4.86; $2,533M after tax, Pandion in the reconciliation), 2022 ($5.71; $478M, no headline charge), 2024 ($6.74; $595M plus the
+    headline's net $1.28 a share, $3,847M) and 2025 ($7.28; $2,095M plus $0.20 a share, $2,597M) are kept.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint** while the releases give one (Q4 2021 to Q1 2023: FY2022 $5.76-5.91 to
+  $5.68-5.73 from continuing operations, FY2023 $5.86-6.01 and $5.85-5.97, the Zetia charge and the footnoted $0.53 and $0.52 of Imago
+  and Kelun charges in), each passing the one-off test on its own reconciliation plus the charges its footnote says it includes. From the
+  Q2 2023 release the outlook gives non-GAAP EPS only ("Merck has not provided a reconciliation of forward-looking non-GAAP ... EPS to the
+  most directly comparable GAAP measures"; $2.95-3.05 with the Prometheus charge to $2.77-2.82 for 2026): no field (`adj_only`, new in
+  `build_mrk.py`; the ABBV and DHR encoding). For 2023 the Q1 2023 GAAP range stands, as no filing withdraws it (the UNH 2016, MMM 2022
+  and PCG reading); from 2024, with no GAAP range, the last full year's EPS stands (the rollover rule): FY22's $5.71 for FY2024 (FY2023
+  excluded), FY24's $6.74 for FY2025 and FY25's $7.28 for FY2026.
+- **Forward revenue growth.** Every release gives the year's sales range in dollars ($56.1-57.6B for 2022 to $66.8-67.3B for 2026), read as
+  growth on the last full year's sales as before; the Q1-Q3 2022 releases' stated "sales growth of 17% to 19%" (to "20% to 21%") wins,
+  as decided in 2018-2021.
+- **The prints.** Growth ex-exchange is the sales table's own "Ex-Exch %"; U.S. and international growth from the sales table by
+  geography, as stated; to Q4 2022 the statement of income from continuing operations, as each release recasts the year-ago quarter. A
+  full-year change printed as a dash (Q3 2023) and the Q4 2024 table's "FullYear" heading are read by the generator (no figure moves).
+- **Dividends:** each vintage's rate as its 10-K states it, the January declaration: $0.69, $0.73, $0.77, $0.81, $0.85 a quarter.
+- **Live themes,** read on each 10-K's own words: CLOUD (Merck's own information systems), ECOMMERCE, STREAMING, EV and CRYPTO (no such
+  words; the animal health vaccine "Bovilis Cryptium" is no crypto word), ENERGY_TRANSITION (climate change a risk to its own operations),
+  GENAI (live 2022-11-30: its scope names no drug maker; the FY2023-FY2025 10-Ks' AI words are Merck's own tools and their risks) and GLP1
+  (live 2023-08-08: its scope names snacks, beverages and devices; the FY2024-FY2025 10-Ks' GLP-1 words are Merck's own licensed oral
+  candidate MK-4082, its own market, the LLY and AMGN reading), all out of scope, the watch list empty. No 10-K calls the business
+  cyclical (asserted): DURABLE. The models print Merck & Co., Inc. and NYSE: MRK on every date (the 2026 releases' "Merck & Co., Inc.,
+  Rahway, N.J., USA" is the same registrant).
+- **Anachronism list:** CAPVAXIVE (2024-07-30), ENFLONSIA (2025-07-29) and KEYTRUDA QLEX (2025-10-30) join `taxonomy_eras.json`, each an
+  upper bound (approx); no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates,** none refused, no warning. A first run warned on 48 dates of 2022 and 26 of 2023-2024: the
+  sources' "supports" line named the later switch to non-GAAP-only guidance (a text-only leak) and a precedent was named with a later year
+  ("PCG 2025"); both were fixed and the range rebuilt before any outcome.
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte with the new builder and sheet; `gen_mrk_2226.py --check` reproduces
+  the sheet from the filings (the earlier generators were not re-run against refetched filings; their sheet is asserted unchanged).
+- **Verbatim** 461/461 quoted strings in 45 files.
+- **Controls** (`controls_mrk.py`, extended for the restated distorted year and the non-GAAP-only outlooks): each print's growth ex-exchange, quarter EPS and
+  U.S. growth, each Q4 print's full-year EPS, each vintage's last kept year, each GAAP EPS and revenue guide, each stated growth, the Q4
+  2021 print's restated year (its EPS, and kept instead of distorted) and each non-GAAP-only outlook: 95 controls, none changes a model
+  dated before its publication; 2 inert (Q4 2023's full-year EPS and the restated 2020's EPS: both years are excluded).
+- **Leak scan:** 44 hits in 104,190 (model, later token) pairs: 42 are "3583" from 2022-07-22 to 2022-10-21 (a 2017 source URL's file name,
+  `a17-3583_1ex99d1.htm`, against Q3 2022's pre-tax income of $3,583M) and 2 a close of $76.32 against FY2024's 76.32% gross margin;
+  arithmetic, not leaks; positive control 259 of 259. **Forward references:** 0 in 70 facts. **Self-text:** 97 misses in 2,216 tokens,
+  each a figure this batch computes (the one-off items after tax), a carried note of 2007 or 2017 (whose filings are outside this range's
+  download) or the theme's name GLP, none a word or year from a later filing.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 29 cutoffs (2014-01-06, 2018-01-01, 2022-01-03, every print, guide and vintage date of the range, and 2026-12-21: 314 to 990 dates
+  each), 0 files changed and no planted text. New plants: later non-GAAP-only outlooks for every guided year and the cutoff's year and
+  the next, and the planted Q4 print restating every second year of the vintage as distorted on a restated basis. The price caches
+  parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 131, CHEAP 117, FAIR 11 of 259 dates;** legacy tier BUY 138, AVOID 54, ACCUMULATE 34, WATCHLIST 33.
+- **January 2022** (FY2020 vintage, the window 2018 on): FY21E at the Q3 2021 midpoint, $4.735, at 17x against a 23x median: CHEAP.
+- **From the Q4 2021 print** (the window from 2021, 1.1-2.1 years): FY2022 midpoints ($5.71-5.96) at 13-16x against a 15.6x median: CHEAP to
+  2022-11-11; at 17-20x on the FY2022 and FY2023 GAAP midpoints, RICH on 48 of the 63 dates from 2022-11-18 to 2024-01-26 (CHEAP on 13, FAIR
+  on 2).
+- **"ex-FY23"** (2024-02-02 to 2025-01-31): FY22's $5.71 for FY2024 at 17-23x: RICH to 2024-07-26, FAIR, then CHEAP from 2024-10-04.
+- **From the Q4 2024 print** (the window from 2024): FY24's $6.74 at 11-14x, CHEAP on all 41 dates to 2025-11-14, RICH from 2025-11-21;
+  FY25's $7.28 for 2026 at 15-21x against a 15-16x median: RICH on all 46 dates from 2026-02-04.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed, classified offline; `sens_mrk_2226.py`; no outcome):
+- **both 2020 and 2023 kept**: 134 classes, 117 tiers (105 RICH to CHEAP, 27 others);
+- **every data signal at its BEAR value**: 87 classes (CHEAP to RICH 72); at XBULL: 62 classes (RICH to FAIR 55);
+- **2020 on continuing operations kept** (not distorted; the window from 2018 in 2022-2024): 85 classes, 65 tiers (74 RICH to CHEAP, 11 FAIR
+  to CHEAP, 2022-11-18 to 2024-09-27) — the batch's deciding call;
+- **the non-GAAP guides as current-year EPS**: 77 classes, 117 tiers;
+- **2023 kept at GAAP $0.14** (not excluded; the window stays from 2021): 38 classes, 97 tiers (2024-07-31 to 2026-05-15);
+- **no revenue guide read**: 12 classes; **the Q2 2023 non-GAAP-only outlook read as ending the FY2023 GAAP range**: 6 classes;
+- **the 2022 dollar ranges instead of the stated growth, BASE on reported sales growth, a five-year P/E window** (the window is under
+  five years on every date): 0 each.
+
+Judgement calls that could carry hindsight:
+- 2020 on continuing operations re-tested and found distorted, by $206M on the frozen apportionment and the 2018-2021 reading of the
+  equity securities' marks as recurring; with the frozen rule that a distorted year takes the years before it, this leaves a 1.1- to
+  2.1-year window in 2022-2023 (85 classes if kept, 134 with 2023 kept too);
+- the headline's business development charges added to the one-off items (decided here; without them 2023 is distorted all the same and
+  no other year moves);
+- GAAP EPS and GAAP ranges rather than the company's non-GAAP figures (77 classes), the Q1 2023 GAAP range left standing beside the
+  non-GAAP-only outlooks of 2023 (6 classes), and from 2024 the last full year's EPS for the current year;
+- the history keeping Organon in 2018 and earlier (cut by 2020's exclusion from 2022-02-04);
+- the signals, DURABLE and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2022-2026 findings"): hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
