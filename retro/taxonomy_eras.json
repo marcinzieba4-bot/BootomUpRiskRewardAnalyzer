@@ -5383,6 +5383,54 @@
     "first_seen": "2023-04-25",
     "approx": true,
     "note": "the environmental and applied solutions business Danaher separated in 2023 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 41 hits): the 10-Q 0000313616-23-000125 filed 2023-04-25; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "KEYTRUDA",
+    "first_seen": "2014-10-27",
+    "approx": true,
+    "note": "Merck's anti-PD-1 therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 2 hits by the first year with any, the 8-K 0001104659-14-073810); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "GARDASIL 9",
+    "first_seen": "2015-01-13",
+    "approx": true,
+    "note": "Merck's nine-valent HPV vaccine (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 13 hits by the first year with any, the SC TO-T/A 0001193125-15-008748); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "ZEPATIER",
+    "first_seen": "2016-02-03",
+    "approx": true,
+    "note": "Merck's hepatitis C therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 12 hits by the first year with any, the 8-K 0001104659-16-093377); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "BELSOMRA",
+    "first_seen": "2014-10-27",
+    "approx": true,
+    "note": "Merck's insomnia therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 2 hits by the first year with any, the 8-K 0001104659-14-073810); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "LYNPARZA",
+    "first_seen": "2017-07-28",
+    "approx": true,
+    "note": "the PARP inhibitor Merck co-develops with AstraZeneca (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 4 hits by the first year with any, the 8-K 0001104659-17-047544); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "PREVYMIS",
+    "first_seen": "2017-11-07",
+    "approx": true,
+    "note": "Merck's CMV prophylaxis (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 1 hits by the first year with any, the 10-Q 0000310158-17-000045); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "LAGEVRIO",
+    "first_seen": "2021-11-05",
+    "approx": true,
+    "note": "Merck's COVID-19 antiviral (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 1 hits by the first year with any, the 10-Q 0000310158-21-000032); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "WINREVAIR",
+    "first_seen": "2024-04-11",
+    "approx": true,
+    "note": "Merck's pulmonary arterial hypertension therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 9 hits by the first year with any, the DEF 14A 0001193125-24-093204); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
    }
   ]
  }
