@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone; here each print's worldwide operational growth (lc_pct, which
 the builder's raw-figure check does not derive) is lowered by 3 points and its quarter EPS raised by $0.01, each Q4 print's full-year
 EPS is raised by $0.10, each vintage's last-year EPS and revenue are raised, each fiscal-year EPS guide excluding special items
-(shown only) by $0.10, each dividend rate by $0.01, and each fiscal year end in the window moved three days earlier.
+(shown only) by $0.10, each sales guide (2016-2017) by $1.0 billion and its stated operational growth by a point, each dividend rate by $0.01, and each fiscal year end in the window moved three days earlier.
 """
 import argparse
 import contextlib
@@ -69,6 +69,13 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} EPS guide excluding special items of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
+        if "rev_guide_usd_b" in g:     # (2014-2017) the sales guides in dollars, with the operational growth where stated
+            cs.append((f"FY{g['fy']} sales guide of {g['published']} ({g['doc']}), +$1.0 billion and operational growth +1 point",
+                       g["published"],
+                       lambda f, i=i: f["guides"][i].update(
+                           rev_guide_usd_b=[round(x + 1.0, 1) for x in f["guides"][i]["rev_guide_usd_b"]],
+                           **({"rev_lc_pct": [x + 1 for x in f["guides"][i]["rev_lc_pct"]]}
+                              if "rev_lc_pct" in f["guides"][i] else {}))))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} ({d['source']}), +$0.01 a quarter", d["published"],

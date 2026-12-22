@@ -36,6 +36,9 @@ Usage
   python3 retro/build_jnj.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_jnj.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_jnj.py --weekly 2010-01-04 2013-12-31     # 2010-2013 (retro/README.md, "JNJ 2010-2013")
+  python3 retro/build_jnj.py --weekly 2014-01-06 2017-12-31     # 2014-2017 (retro/README.md, "JNJ 2014-2017"): from the Q4 2015
+                                                                # release the sales guides in dollars feed BASE (the stated
+                                                                # operational growth where given, else growth on the last year)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/JNJ/<AS_OF>
 """
 import argparse
@@ -243,13 +246,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     # what the special items recur as: purchased in-process R&D (2007-2009); from the 2010 guides also the litigation and product
     # liability items the releases list in every year from 2008 (the 2010-2013 wording; the 2008-2009 models keep theirs)
+    # (2014-2017) from the 2015 guides the company's adjusted EPS also excludes the after-tax intangible amortization expense
     RECUR, RECUR_LONG = (("purchased in-process R&D", "purchased in-process research and development") if cur_fy < 2010 else
                          ("in-process R&D charges and litigation items",
-                          "in-process research and development charges and the litigation and product liability items"))
+                          "in-process research and development charges and the litigation and product liability items")
+                         if cur_fy < 2015 else
+                         ("in-process R&D charges, litigation items and the after-tax intangible amortization expense",
+                          "in-process research and development charges, the litigation and product liability items and the "
+                          "after-tax intangible amortization expense"))
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, ga, gr, gx = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b"), stated("rev_withdrawn")
-    assert ge is None and gr is None and gx is None, (as_of, "a GAAP EPS or revenue guide needs its JNJ reading first")
+    # (2014-2017) the sales guides in dollars from the Q4 2015 release (and the 8-K of 2016-01-19 for FY2015) are read; a GAAP EPS
+    # guide or a withdrawal still needs its JNJ reading first
+    assert ge is None and gx is None, (as_of, "a GAAP EPS guide or a withdrawn range needs its JNJ reading first")
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
     if ge and not loss_guide:
         eps_now = round(sum(ge["eps_guide"]) / 2, 3)
@@ -266,7 +276,15 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_prev_s = f"FY{max(rev) % 100:02d}"
     # a revenue range the company puts 'up for review' (the Q1 2007 release) is withdrawn: a range counts only if stated after it
     withdrawn = bool(gx) and not (gr and gr["published"] > gx["published"])
-    if gr and not withdrawn:
+    if gr and not withdrawn and gr.get("rev_lc_pct"):
+        # (JNJ 2016-2017) the fiscal-year sales guide states the operational growth (excluding currency) its dollar range
+        # reflects: method r2's local-currency guide (the TMO stated-growth reading); the dollar range sets the bridge
+        fwd = list(gr["rev_lc_pct"])
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide, operational growth", f"{fy_now} guide", fy_now
+        fwd_kind = (f"fiscal-year {gr['rev_label']} guide {usd_rng(*gr['rev_guide_usd_b'])} reflecting operational growth of "
+                    f"{pct_range(*fwd)} ({gr['doc']}; no next-quarter guide)")
+        fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} sales guide midpoint"
+    elif gr and not withdrawn:
         # the fiscal-year total revenue range in dollars, read as growth on the last full year's total revenues in the history
         # (the UNH, LLY and HON dollar-level rule); no next-quarter guide
         fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
@@ -294,9 +312,11 @@ def build(as_of, facts, raw, spx, engine, out):
                 if ge else ["no GAAP EPS range"]) + \
                ([f"EPS ${eps_rng(*ga['eps_adj'])} excluding special items ('{ga['adj_quote']}'; shown only: the company's "
                  f"special items include {RECUR_LONG}, which recur{'s' if cur_fy < 2010 else ''})"] if ga else []) + \
-               ["no sales guide in numbers"] + \
-               ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B)"]
-                if gr else []) + \
+               ([] if gr else ["no sales guide in numbers"]) + \
+               ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} (operational growth {pct_range(*fwd)} as stated, "
+                 f"'{gr['rev_quote']}', {gr['doc']})" if gr.get("rev_lc_pct") else
+                 f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; "
+                 f"'{gr['rev_quote']}', {gr['doc']})"] if gr else []) + \
                ([f"revenue range withdrawn ('{gx['rev_withdrawn']}', {gx['doc']})"] if withdrawn else []) + \
                ([g["note"] for g in guides[-1:] if g.get("note")])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)

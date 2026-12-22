@@ -5241,6 +5241,21 @@
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-24-000088, accepted 2024-10-15 07:37 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
    },
    {
+    "term": "Auris Health",
+    "first_seen": "2019-02-21",
+    "note": "the robotics company Johnson & Johnson agreed to acquire in 2019; first in a filing under CIK 200406 in the FY2018 10-K 0000200406-19-000009, accepted 2019-02-20 16:40 ET (after the close, so the next trading day); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K, 54 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
+    "term": "Abiomed",
+    "first_seen": "2022-11-01",
+    "note": "the heart-pump maker Johnson & Johnson agreed to acquire in 2022; first in a filing under CIK 200406 in the 8-K 0001193125-22-274491, accepted 2022-11-01 07:30 ET (before the open); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K, 60 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
+    "term": "Shockwave Medical",
+    "first_seen": "2024-04-16",
+    "note": "the intravascular lithotripsy company Johnson & Johnson agreed to acquire in 2024; first in a filing under CIK 200406 in the 8-K/A 0000200406-24-000036, accepted 2024-04-16 12:16 ET (during the session); earliest hit of EDGAR full-text search (10-K, 10-Q, 8-K and amendments, 19 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
     "term": "Viekira",
     "first_seen": "2015-01-30",
     "approx": true,
