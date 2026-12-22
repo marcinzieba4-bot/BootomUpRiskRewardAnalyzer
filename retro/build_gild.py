@@ -122,8 +122,8 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
-    encoded = {s["effective"] for s in facts["splits"]}
-    assert encoded <= set(yahoo) and all(yahoo[s["effective"]] == s["ratio"] for s in facts["splits"]), "a split must match the price data"
+    encoded = {s["effective"] for s in facts["splits"] if s["effective"] <= as_of}
+    assert all(yahoo.get(s["effective"]) == s["ratio"] for s in facts["splits"] if s["effective"] <= as_of), (as_of, "a split must match the price data")
     unencoded = sorted(d for d in yahoo if d not in encoded)
     if unencoded and as_of >= unencoded[0]:
         sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its split record first")
