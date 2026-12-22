@@ -182,11 +182,25 @@
  "summary": "DTEGY (retrospective, 2018-05-04) ◉ BUY — Ratio B 0.72x (38.7% downside to Bear $10.68 / +53.9% upside to Bull $26.82) | Adj composite 2.39 vs market 2.52: gap -0.13 [FAIRLY VALUED] | +9% vs the EPP floor $15.94 (18x FY18E $0.89) | Conservative 2-yr case: +21.0% total (+10.0%/yr CAGR) | At 19.7x FY18E the 15% hurdle price $23.05 sits between the BASE and BULL cases; revenue -2.0% YoY in Q4 2017, forward revenues -2% (Q4 2017 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
-   "id": "R2005A",
-   "published": "2006-03-02",
-   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
-   "title": "Deutsche Telekom annual report 2005",
-   "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+   "id": "R2002A",
+   "published": "2003-04-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+   "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+   "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar. PDF pp. 3, 118, 122, 193."
+  },
+  {
+   "id": "R2003A",
+   "published": "2004-03-30",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+   "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 104, 115, 119, 198."
+  },
+  {
+   "id": "R2004A",
+   "published": "2005-03-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+   "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 131, 141, 145, 224."
   },
   {
    "id": "R2006Q4",
@@ -330,5 +344,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

@@ -1042,11 +1042,29 @@
       "title": "Deutsche Telekom Q3 2026 investor presentation",
       "supports": "Planned dividend for the unfinished year. PDF pp. 4."
     },
+    "R2002A": {
+      "published": "2003-04-15",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+      "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+      "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar. PDF pp. 3, 118, 122, 193."
+    },
+    "R2003A": {
+      "published": "2004-03-30",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+      "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+      "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 104, 115, 119, 198."
+    },
+    "R2004A": {
+      "published": "2005-03-15",
+      "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+      "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+      "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 131, 141, 145, 224."
+    },
     "R2005A": {
       "published": "2006-03-02",
       "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
       "title": "Deutsche Telekom annual report 2005",
-      "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+      "supports": "FY2003-FY2005 IFRS statements, a Rule T candidate that the FY2006 report supersedes for every change. FY06 results calendar. PDF pp. 107, 108, 110, 212."
     },
     "R2006Q4": {
       "published": "2007-03-01",
@@ -6266,96 +6284,717 @@
   "rule_t": {
     "published": "2007-03-01",
     "sources": [
-      "R2005A",
+      "R2002A",
+      "R2003A",
+      "R2004A",
       "R2006Q4"
     ],
-    "raw": {
-      "2003": {
-        "revenue": 55596,
-        "ebitda": 18654,
-        "ebit": 8349,
-        "cash": 15053,
-        "profit": 2063
+    "changes": {
+      "revenue": {
+        "1997": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 32.3
+          },
+          "current": {
+            "revenue": 34.5
+          },
+          "value": 6.81
+        },
+        "1998": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 34.5
+          },
+          "current": {
+            "revenue": 35.1
+          },
+          "value": 1.74
+        },
+        "1999": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.1
+          },
+          "current": {
+            "revenue": 35.5
+          },
+          "value": 1.14
+        },
+        "2000": {
+          "source": "R2003A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.5
+          },
+          "current": {
+            "revenue": 40.9
+          },
+          "value": 15.21
+        },
+        "2001": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 40.9
+          },
+          "current": {
+            "revenue": 48.3
+          },
+          "value": 18.09
+        },
+        "2002": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 48.3
+          },
+          "current": {
+            "revenue": 53.7
+          },
+          "value": 11.18
+        },
+        "2003": {
+          "source": "R2004A",
+          "unit": "m",
+          "prior": {
+            "revenue": 53689.0
+          },
+          "current": {
+            "revenue": 55838.0
+          },
+          "value": 4.0
+        },
+        "2004": {
+          "source": "R2006Q4",
+          "unit": "bn",
+          "prior": {
+            "revenue": 55.6
+          },
+          "current": {
+            "revenue": 57.3
+          },
+          "value": 3.06
+        },
+        "2005": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 57353.0
+          },
+          "current": {
+            "revenue": 59604.0
+          },
+          "value": 3.92
+        },
+        "2006": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 59604.0
+          },
+          "current": {
+            "revenue": 61347.0
+          },
+          "value": 2.92
+        }
       },
-      "2004": {
-        "revenue": 57353,
-        "ebitda": 19392,
-        "ebit": 6265,
-        "cash": 16720,
-        "profit": 1594
+      "ebitda": {
+        "1997": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 16.3
+          },
+          "current": {
+            "ebitda": 17.2
+          },
+          "value": 5.52
+        },
+        "1998": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 17.2
+          },
+          "current": {
+            "ebitda": 17.4
+          },
+          "value": 1.16
+        },
+        "1999": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 17.4
+          },
+          "current": {
+            "ebitda": 14.5
+          },
+          "value": -16.67
+        },
+        "2000": {
+          "source": "R2003A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 14.5
+          },
+          "current": {
+            "ebitda": 20.7
+          },
+          "value": 42.76
+        },
+        "2001": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 20.7
+          },
+          "current": {
+            "ebitda": 18.1
+          },
+          "value": -12.56
+        },
+        "2002": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 18.1
+          },
+          "current": {
+            "ebitda": 16.1
+          },
+          "value": -11.05
+        },
+        "2003": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 16.1
+          },
+          "current": {
+            "ebitda": 18.5
+          },
+          "value": 14.91
+        },
+        "2004": {
+          "source": "R2006Q4",
+          "unit": "bn",
+          "prior": {
+            "ebitda": 18.6
+          },
+          "current": {
+            "ebitda": 19.4
+          },
+          "value": 4.3
+        },
+        "2005": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "ebitda": 19392.0
+          },
+          "current": {
+            "ebitda": 20119.0
+          },
+          "value": 3.75
+        },
+        "2006": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "ebitda": 20119.0
+          },
+          "current": {
+            "ebitda": 16321.0
+          },
+          "value": -18.88
+        }
       },
-      "2005": {
-        "revenue": 59604,
-        "ebitda": 20119,
-        "ebit": 7622,
-        "cash": 14998,
-        "profit": 5589
+      "ebit": {
+        "1997": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 32.3,
+            "ordinary": 3.4,
+            "financial": -3.9
+          },
+          "current": {
+            "revenue": 34.5,
+            "ordinary": 3.7,
+            "financial": -4.0
+          },
+          "value": -28.2
+        },
+        "1998": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 34.5,
+            "ordinary": 3.7,
+            "financial": -4.0
+          },
+          "current": {
+            "revenue": 35.1,
+            "ordinary": 5.1,
+            "financial": -3.3
+          },
+          "value": 161.3
+        },
+        "1999": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.1,
+            "ordinary": 5.1,
+            "financial": -3.3
+          },
+          "current": {
+            "revenue": 35.5,
+            "ordinary": 3.2,
+            "financial": -2.9
+          },
+          "value": -674.9
+        },
+        "2000": {
+          "source": "R2003A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.5,
+            "ordinary": 3.1,
+            "financial": -2.9
+          },
+          "current": {
+            "revenue": 40.9,
+            "ordinary": 6.4,
+            "financial": -1.2
+          },
+          "value": 168.0
+        },
+        "2001": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 40.9,
+            "ordinary": 6.4,
+            "financial": -1.2
+          },
+          "current": {
+            "revenue": 48.3,
+            "ordinary": -2.5,
+            "financial": -5.3
+          },
+          "value": -1278.5
+        },
+        "2002": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 48.3,
+            "ordinary": -2.5,
+            "financial": -5.3
+          },
+          "current": {
+            "revenue": 53.7,
+            "ordinary": -27.1,
+            "financial": -6.0
+          },
+          "value": -4508.9
+        },
+        "2003": {
+          "source": "R2004A",
+          "unit": "m",
+          "prior": {
+            "revenue": 53689.0,
+            "operating": -21128.0
+          },
+          "current": {
+            "revenue": 55838.0,
+            "operating": 5429.0
+          },
+          "value": 4907.5
+        },
+        "2004": {
+          "source": "R2006Q4",
+          "unit": "bn",
+          "prior": {
+            "revenue": 55.6,
+            "operating": 8.3
+          },
+          "current": {
+            "revenue": 57.3,
+            "operating": 6.3
+          },
+          "value": -393.3
+        },
+        "2005": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 57353.0,
+            "operating": 6265.0
+          },
+          "current": {
+            "revenue": 59604.0,
+            "operating": 7622.0
+          },
+          "value": 186.4
+        },
+        "2006": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 59604.0,
+            "operating": 7622.0
+          },
+          "current": {
+            "revenue": 61347.0,
+            "operating": 5287.0
+          },
+          "value": -417.0
+        }
       },
-      "2006": {
-        "revenue": 61347,
-        "ebitda": 16321,
-        "ebit": 5287,
-        "cash": 14195,
-        "profit": 3165
+      "cash": {
+        "1997": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 32.3,
+            "cash": 11.4
+          },
+          "current": {
+            "revenue": 34.5,
+            "cash": 11.6
+          },
+          "value": -167.1
+        },
+        "1998": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 34.5,
+            "cash": 11.6
+          },
+          "current": {
+            "revenue": 35.1,
+            "cash": 13.5
+          },
+          "value": 483.8
+        },
+        "1999": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.1,
+            "cash": 13.5
+          },
+          "current": {
+            "revenue": 35.5,
+            "cash": 9.6
+          },
+          "value": -1141.9
+        },
+        "2000": {
+          "source": "R2003A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 35.5,
+            "cash": 9.6
+          },
+          "current": {
+            "revenue": 40.9,
+            "cash": 10.0
+          },
+          "value": -259.2
+        },
+        "2001": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 40.9,
+            "cash": 10.0
+          },
+          "current": {
+            "revenue": 48.3,
+            "cash": 11.9
+          },
+          "value": 18.8
+        },
+        "2002": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "revenue": 48.3,
+            "cash": 11.9
+          },
+          "current": {
+            "revenue": 53.7,
+            "cash": 12.5
+          },
+          "value": -136.0
+        },
+        "2003": {
+          "source": "R2004A",
+          "unit": "m",
+          "prior": {
+            "revenue": 53689.0,
+            "cash": 12463.0
+          },
+          "current": {
+            "revenue": 55838.0,
+            "cash": 14316.0
+          },
+          "value": 242.5
+        },
+        "2004": {
+          "source": "R2006Q4",
+          "unit": "bn",
+          "prior": {
+            "revenue": 55.6,
+            "cash": 15.1
+          },
+          "current": {
+            "revenue": 57.3,
+            "cash": 16.7
+          },
+          "value": 198.7
+        },
+        "2005": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 57353.0,
+            "cash": 16720.0
+          },
+          "current": {
+            "revenue": 59604.0,
+            "cash": 14998.0
+          },
+          "value": -399.0
+        },
+        "2006": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "revenue": 59604.0,
+            "cash": 14998.0
+          },
+          "current": {
+            "revenue": 61347.0,
+            "cash": 14195.0
+          },
+          "value": -202.4
+        }
+      },
+      "profit": {
+        "1997": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "profit": 0.9
+          },
+          "current": {
+            "profit": 1.7
+          },
+          "value": 88.89
+        },
+        "1998": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "profit": 1.7
+          },
+          "current": {
+            "profit": 2.2
+          },
+          "value": 29.41
+        },
+        "1999": {
+          "source": "R2002A",
+          "unit": "bn",
+          "prior": {
+            "profit": 2.2
+          },
+          "current": {
+            "profit": 1.3
+          },
+          "value": -40.91
+        },
+        "2000": {
+          "source": "R2003A",
+          "unit": "bn",
+          "prior": {
+            "profit": 1.3
+          },
+          "current": {
+            "profit": 5.9
+          },
+          "value": 353.85
+        },
+        "2001": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "profit": 5.9
+          },
+          "current": {
+            "profit": -3.5
+          },
+          "value": -159.32
+        },
+        "2002": {
+          "source": "R2004A",
+          "unit": "bn",
+          "prior": {
+            "profit": -3.5
+          },
+          "current": {
+            "profit": -24.6
+          },
+          "value": -602.86
+        },
+        "2003": {
+          "source": "R2004A",
+          "unit": "m",
+          "prior": {
+            "profit": -24587.0
+          },
+          "current": {
+            "profit": 1253.0
+          },
+          "value": 105.1
+        },
+        "2004": {
+          "source": "R2006Q4",
+          "unit": "bn",
+          "prior": {
+            "profit": 2.1
+          },
+          "current": {
+            "profit": 1.6
+          },
+          "value": -23.81
+        },
+        "2005": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "profit": 1594.0
+          },
+          "current": {
+            "profit": 5589.0
+          },
+          "value": 250.63
+        },
+        "2006": {
+          "source": "R2006Q4",
+          "unit": "m",
+          "prior": {
+            "profit": 5589.0
+          },
+          "current": {
+            "profit": 3165.0
+          },
+          "value": -43.37
+        }
       }
     },
     "values": {
       "revenue": {
-        "2004": 3.16,
+        "1997": 6.81,
+        "1998": 1.74,
+        "1999": 1.14,
+        "2000": 15.21,
+        "2001": 18.09,
+        "2002": 11.18,
+        "2003": 4.0,
+        "2004": 3.06,
         "2005": 3.92,
         "2006": 2.92
       },
       "ebitda": {
-        "2004": 3.96,
+        "1997": 5.52,
+        "1998": 1.16,
+        "1999": -16.67,
+        "2000": 42.76,
+        "2001": -12.56,
+        "2002": -11.05,
+        "2003": 14.91,
+        "2004": 4.3,
         "2005": 3.75,
         "2006": -18.88
       },
       "ebit": {
-        "2004": -409.4,
+        "1997": -28.2,
+        "1998": 161.3,
+        "1999": -674.9,
+        "2000": 168.0,
+        "2001": -1278.5,
+        "2002": -4508.9,
+        "2003": 4907.5,
+        "2004": -393.3,
         "2005": 186.4,
         "2006": -417.0
       },
       "cash": {
-        "2004": 207.7,
+        "1997": -167.1,
+        "1998": 483.8,
+        "1999": -1141.9,
+        "2000": -259.2,
+        "2001": 18.8,
+        "2002": -136.0,
+        "2003": 242.5,
+        "2004": 198.7,
         "2005": -399.0,
         "2006": -202.4
       },
       "profit": {
-        "2004": -22.73,
+        "1997": 88.89,
+        "1998": 29.41,
+        "1999": -40.91,
+        "2000": 353.85,
+        "2001": -159.32,
+        "2002": -602.86,
+        "2003": 105.1,
+        "2004": -23.81,
         "2005": 250.63,
         "2006": -43.37
       }
     },
     "thresholds": {
       "revenue": [
-        3,
-        3,
-        3,
-        4
+        -2,
+        1,
+        4,
+        18
       ],
       "ebitda": [
-        -42,
+        -40,
         -19,
-        4,
-        4
+        2,
+        43
       ],
       "ebit": [
-        -420,
-        -420,
-        -410,
-        190
+        -8810,
+        -4510,
+        -210,
+        4910
       ],
       "cash": [
-        -600,
-        -400,
-        -200,
-        210
+        -2130,
+        -1140,
+        -150,
+        480
       ],
       "profit": [
-        -64,
-        -43,
-        -23,
-        251
+        -1209,
+        -603,
+        3,
+        354
       ]
     }
   },

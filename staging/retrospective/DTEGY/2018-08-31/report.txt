@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $16.05  ·  RETROSPECTIVE as of 2018-08-31
   Signal: ◉ BUY   Ratio B: 0.55x   Adj gap: -0.29  [MODESTLY OVERVALUED]
-  Point-in-time: 22 sources, latest published 2018-08-31; latest print Q2 2018 (2018-08-09)
+  Point-in-time: 24 sources, latest published 2018-08-31; latest print Q2 2018 (2018-08-09)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2018E revenue, EUR bn  →  FY2020E BEAR / BULL)
@@ -44,11 +44,11 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ──────────────────────────────────────────────────────────────────────
-  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     -2.8%  ⚠ BEAR  █░░░
-  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%     -7.2%  ◦ BASE  ██░░
-  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  -217.6bp  ▲ BULL  ███░
-  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +165.7bp  ▲ BULL  ███░
-  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%    -43.4%  ⚠ BEAR  █░░░
+  Net revenue growth                     -2.0%     ≥1.0%     ≥4.0%    ≥18.0%     -2.8%  ⚠ BEAR  █░░░
+  EBITDA growth                         -40.0%   ≥-19.0%     ≥2.0%    ≥43.0%     -7.2%  ◦ BASE  ██░░
+  EBIT margin change                  -8810.0bp  ≥-4510.0bp  ≥-210.0bp  ≥4910.0bp  -217.6bp  ◦ BASE  ██░░
+  Operating cash margin change        -2130.0bp  ≥-1140.0bp  ≥-150.0bp  ≥480.0bp  +165.7bp  ▲ BULL  ███░
+  Parent net profit growth            -1209.0%  ≥-603.0%     ≥3.0%   ≥354.0%    -43.4%  ◦ BASE  ██░░
   Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.95 / 4.00
@@ -66,20 +66,16 @@
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
   Signal                               Current  Reference  Change  Trigger
-  Net revenue growth                     -2.8%      +3.0%     +5.8pp  Customer or price pressure
-  EBITDA growth                          -7.2%     -42.0%    -34.8pp  Service gross profit weakens
-  EBIT margin change                  -217.6bp   -420.0bp   -202.4bp  Operating costs outpace sales
-  Operating cash margin change        +165.7bp   -600.0bp   -765.7bp  Less cash collected per euro of sales
-  Parent net profit growth              -43.4%     -64.0%    -20.6pp  Less income reaches ordinary shares
+  Net revenue growth                     -2.8%      -2.0%     +0.8pp  Customer or price pressure
+  EBITDA growth                          -7.2%     -40.0%    -32.8pp  Service gross profit weakens
+  EBIT margin change                  -217.6bp  -8810.0bp  -8592.4bp  Operating costs outpace sales
+  Operating cash margin change        +165.7bp  -2130.0bp  -2295.7bp  Less cash collected per euro of sales
+  Parent net profit growth              -43.4%   -1209.0%  -1165.6pp  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Three annual changes set the bands. Ties take the higher score.
-  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
-  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
-  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Ten annual changes (FY1997-FY2006: German GAAP to FY2003, then IFRS) set the bands.
+  Every band is distinct, so each reference value scores BEAR.
   Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
-  Reference values / 1                           1.55         48.9%           $15.33
-  Reference values / 2 (neutral)                 1.70         36.7%           $16.48
   Five BEAR scores / 2 (neutral)                 1.15         72.2%           $13.12
   All six scores at BEAR / 1                     1.00         72.2%           $13.12
   Each weighted price blends all four cases. BEAR alone is $10.50.
@@ -105,11 +101,11 @@
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
   Signal                                Conservative  vs Current  Rationale
-  Net revenue growth                             3.0       +5.8   BASE floor (vs -2.8% now)
+  Net revenue growth                             1.0       +3.8   BASE floor (vs -2.8% now)
   EBITDA growth                                -19.0      -11.8   BASE floor (vs -7.2% now)
-  EBIT margin change                          -420.0     -202.4   BASE floor (vs -217.6bp now)
-  Operating cash margin change                -400.0     -565.7   BASE floor (vs +165.7bp now)
-  Parent net profit growth                     -43.0       +0.4   BASE floor (vs -43.4% now)
+  EBIT margin change                         -4510.0    -4292.4   BASE floor (vs -217.6bp now)
+  Operating cash margin change               -1140.0    -1305.7   BASE floor (vs +165.7bp now)
+  Parent net profit growth                    -603.0     -559.6   BASE floor (vs -43.4% now)
   Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $0.86 × (1+0.0%)² = $0.86

@@ -30,6 +30,8 @@ A review of each series against method r2, the filings and the Claude-built prec
 
 **Method r4 (same day, owner decision).** The owner then capped the age of the EPS anchor: a week is built only if its anchor is the current year's guide, the latest full year, or a year carried across one excluded year ([rule](README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age)). TTWO, EA and DTEGY move to r4. It drops 241 TTWO weeks, 194 EA weeks and 208 DTEGY weeks, and the remaining weeks' numbers are unchanged. VZ, T and TMUS never carry an anchor that old. The TTWO and DTEGY tables in this file were re-measured on the r4 series.
 
+**DTEGY Rule T (same day, owner decision).** The owner approved the ten-year calibration of DTEGY's signal bands, FY1997–FY2006 with the German GAAP years from Deutsche Telekom's 2002–2004 annual reports, keeping the 2002 write-down seam as published ([details](generators/dtegy/README.md#decade-rule-t-owner-decision-3-2026-12-21)). It is r2's own Rule T, so DTEGY stays on r4. Against the r4 series, the proxy changes on 702 of 781 weeks and the price state on 70, with no tier moves. The DTEGY rows in this file were re-measured.
+
 ## Validation before scoring
 
 1. Reconstruct as-of prices, run the standard point-in-time validator and compare the engine, printed report, classification and exported metrics. Check the original publication clock independently of the quarter end. The weekly rule uses the first session strictly after a newly eligible release when one exists that week. Otherwise it takes the week's last session.
@@ -43,7 +45,7 @@ A review of each series against method r2, the filings and the Claude-built prec
 | TMUS | 565 | 89 | 44 | 44 | 17 | 14 | 0 | 466,607 | 16 |
 | VZ | 989 | 310 | 77 | 77 | 48 | 77 | 0 | 1,102,631 | 0 |
 | T | 989 | 229 | 77 | 77 | 43 | 64 | 0 | 1,931,073 | 51 |
-| DTEGY | 781 | 103 | 61 | 61 | 16 | 16 | 0 | 1,481,455 | 726 |
+| DTEGY | 781 | 106 | 61 | 61 | 16 | 16 | 0 | 1,479,598 | 726 |
 | EA | 777 | 173 | 61 | — | — | — | 72 | 1,368,660 | 153 |
 
 TTWO, DTEGY and EA are counted after method r4 dropped the weeks whose EPS anchor is over two fiscal years old. Their replays also rebuild every dropped week and require the cap to reject it: 241 TTWO and 208 DTEGY weeks. EA's replay could not be re-run because its recent prices answer 403, so its response counts are omitted.
@@ -58,7 +60,7 @@ The match and warning breakdowns in the TTWO, DTEGY and EA bullets were counted 
 * [TMUS](generators/tmus/README.md) matches 967 verbatim excerpts and 360 current and comparative financial statement amounts using original-accession XBRL. Three numeric matches are P/E counts. The other 13 are a $1,085M decline in quarterly equipment sales, disclosed in July 2022 ($4,130M against $5,215M).
 * [VZ](generators/vz/README.md) verifies 4,225 excerpts and 708 statement cells across 59 quarterly reports. Each revision has its own effective date. Fiscal 2010 and 2016 have gaps between initial and adjusted EPS availability; on 2011-01-26 FY2010 is excluded as distorted. Dividend declarations without a time enter the next session. The Claude review added 10 excerpts from four filings, checked separately. Both the calendar and token scans were clear.
 * [T](generators/t/README.md) matches 1,295 excerpts. Dividend timing uses contemporary evidence and the issuer's payment history. The 2008 increase is dated conservatively from documented public availability. The calendar scan was clear. All 51 numeric matches trace to the reported quarterly comparisons, including sales changes of $1,775M, $1,023M and $1,142M and a $2,625M change in the nonoperating balance.
-* [DTEGY](generators/dtegy/README.md) checks 97 PDF hashes, 887 page and field references, 100 verbatim profile quotes and 5,619 ECB fixings. Of 1,074 numeric matches, 956 are URL fragments, four are translated dividends or EPS, and 114 are reported changes in EBIT or revenue (€1,785M, €2,356M and €3,867M). All 52 calendar warnings refer to €2,024M of FY2008 group earnings.
+* [DTEGY](generators/dtegy/README.md) checks 100 PDF hashes, 926 page and field references, 100 verbatim profile quotes and 5,619 ECB fixings. Of 1,074 numeric matches, 956 are URL fragments, four are translated dividends or EPS, and 114 are reported changes in EBIT or revenue (€1,785M, €2,356M and €3,867M). All 52 calendar warnings refer to €2,024M of FY2008 group earnings.
 * [EA](generators/ea/README.md) verifies 2,641 source fragments. There are 57 interim release comparisons and one final 10-Q used directly. The 72 calendar warnings are latest-print amounts (net bookings, revenue and margin changes) on 55 dates, 17 counts of eligible P/E observations and 9 fiscal source names such as Q1-2025. The 264 numeric matches cover P/E sample sizes (170), quarterly calculations (78), public guidance (12) and calibration thresholds (4). The 52 matches added in the Claude review are the P/E day count 1,259 on the FY2020 dates, whose window now holds FY2015–FY2019 only.
 
 ### EA price reconstruction
@@ -79,7 +81,7 @@ As-traded closes over 2,513 overlapping sessions in the Macrotrends captures for
 
 Each line compares the saved model with one alternative using only data public on the same day. The denominator includes dates on which that alternative has no effect. The five period columns count changes among CHEAP, FAIR and RICH. The remaining columns count changes over the full series. “Tier” is the legacy Ratio B recommendation. “Prices” means at least one scenario price changed. “Floor” means the EPP amount changed. Changes need not be in the same direction. Do not sum rows because the same week can change in more than one test.
 
-The two signal extremes set the five operating observations to their BEAR or XBULL cutoffs. The theme score stays fixed. Deutsche Telekom has ties at the BEAR cutoffs. The separate five-score test uses 2% sales growth and a −430 bp EBIT margin change to make all five operating signals score BEAR. The proxy moves from 1.70 at the nominal cutoffs to 1.15 under the stricter test. Flat shares removes the historical net share change from BASE. Zero dividend removes the forecast payout while leaving entry prices untouched. A five-year window recalculates the multiple distribution, the annual lows and the current percentile. Issuer-specific variants and exclusions are defined in the linked sensitivity code.
+The two signal extremes set the five operating observations to their BEAR or XBULL cutoffs. The theme score stays fixed. Deutsche Telekom's bands had ties at the BEAR cutoffs, and a separate five-score test broke them; both ended with the decade Rule T, so its BEAR cutoffs already put all five operating signals at BEAR. Flat shares removes the historical net share change from BASE. Zero dividend removes the forecast payout while leaving entry prices untouched. A five-year window recalculates the multiple distribution, the annual lows and the current percentile. Issuer-specific variants and exclusions are defined in the linked sensitivity code.
 
 ### [TTWO](generators/ttwo/sensitivity.py) · 748 starts
 
@@ -148,20 +150,19 @@ Since the Claude review (2026-12-21) the saved model itself skips one-sided reve
 
 ### [DTEGY](generators/dtegy/sensitivity.py) · 781 starts
 
-Measured on the method r4 series (2026-12-21), with the 208 weeks whose EPS anchor is over two fiscal years old dropped.
+Measured on the method r4 series with the decade Rule T (2026-12-21), with the 208 weeks whose EPS anchor is over two fiscal years old dropped.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 0 | 0 | 40 | 94 | 26 | 160 | 0 | 781 | 0 | 0 |
-| XBULL cutoffs | 1 | 0 | 18 | 22 | 25 | 66 | 0 | 769 | 0 | 0 |
-| Five operating scores at BEAR | 0 | 0 | 40 | 131 | 90 | 261 | 0 | 781 | 0 | 0 |
-| Flat shares | 0 | 0 | 4 | 0 | 0 | 4 | 9 | 0 | 610 | 0 |
+| BEAR cutoffs | 0 | 0 | 6 | 128 | 98 | 232 | 0 | 781 | 0 | 0 |
+| XBULL cutoffs | 1 | 0 | 52 | 35 | 30 | 118 | 0 | 781 | 0 | 0 |
+| Flat shares | 0 | 0 | 2 | 1 | 0 | 3 | 9 | 0 | 610 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 0 | 0 | 23 | 26 | 60 | 109 | 205 | 0 | 721 | 497 |
-| Current exchange rate throughout P/E history | 0 | 0 | 41 | 13 | 23 | 77 | 148 | 0 | 781 | 520 |
-| Issuer-adjusted EPS throughout | 0 | 4 | 40 | 87 | 173 | 304 | 325 | 0 | 781 | 781 |
-| Issuer-adjusted EPS plus point guidance | 0 | 4 | 40 | 87 | 165 | 296 | 325 | 0 | 781 | 781 |
-| Cumulative revenue growth instead of latest quarter | 0 | 0 | 17 | 21 | 6 | 44 | 45 | 0 | 527 | 0 |
+| Five-year P/E | 0 | 0 | 8 | 23 | 74 | 105 | 205 | 0 | 721 | 497 |
+| Current exchange rate throughout P/E history | 0 | 0 | 47 | 17 | 29 | 93 | 148 | 0 | 781 | 520 |
+| Issuer-adjusted EPS throughout | 0 | 3 | 6 | 87 | 176 | 272 | 325 | 0 | 781 | 781 |
+| Issuer-adjusted EPS plus point guidance | 0 | 3 | 6 | 87 | 169 | 265 | 325 | 0 | 781 | 781 |
+| Cumulative revenue growth instead of latest quarter | 0 | 0 | 16 | 17 | 6 | 39 | 45 | 0 | 527 | 0 |
 
 ### [EA](generators/ea/sensitivity.py) · 777 starts (table measured on 971)
 
@@ -184,7 +185,7 @@ When the market-implied score reaches a flat end of the house valuation curve, s
 
 ## How much did valuation add?
 
-> **Note (2026-12-21).** Not recomputed after the Claude review or the moves to methods r3 and r4: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4 or DTEGY's decade Rule T: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
 
@@ -203,7 +204,7 @@ The [scorecard calculation](tools/extended_scorecard.py) also compares rank corr
 
 ## Hindsight checks
 
-> **Note (2026-12-21).** Not recomputed after the Claude review or the moves to methods r3 and r4: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4 or DTEGY's decade Rule T: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The medians below use completed two-year entries. “Held” counts starts meeting the price-state test. The linked report for each stock explains the timing, repeated starts and changes in the reported business. These descriptive results do not determine the parameters above.
 

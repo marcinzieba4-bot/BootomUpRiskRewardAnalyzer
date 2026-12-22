@@ -175,11 +175,528 @@
       "Q3 indicates a planned €1.10 dividend for the current year, subject to approval."
     ]
   },
+  "R2002A": {
+    "published": "2003-04-15",
+    "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+    "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar.",
+    "sha256": "8c851ca83d220493efa1afeeb50a6351b82e6eb9b607af91a2738f688fe0435d",
+    "evidence": {
+      "publication": [
+        193,
+        "Phone + 49 2 28 1 81–49 49 Release of the 2002 annual report April 15, 2003"
+      ],
+      "summary.revenue": [
+        3,
+        "Net revenue 11.1 % 53.7 48.3 40.9 35.5 35.1 34.5 32.3",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "summary.financial": [
+        3,
+        "Financial income/expense, net -12.6 % -6.0 -5.3 -1.2 -2.9 -3.3 -4.0 -3.9",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "summary.ordinary": [
+        3,
+        "Results from ordinary business activities n.a. -26.8 -2.5 6.5 3.2 5.1 3.7 3.4",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "summary.profit": [
+        3,
+        "Net income/loss n.a. -24.6 -3.5 5.9 1.3 2.2 1.7 0.9",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "summary.ebitda": [
+        3,
+        "EBITDA a, e, f -10.8 % 16.1 18.1 20.7 14.5 17.4 17.2 16.3",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "summary.cash": [
+        3,
+        "Net cash provided by operating activities 4.4 % 12.5 11.9 10.0 9.6 13.5 11.6 11.4",
+        [
+          560,
+          0,
+          560,
+          1000
+        ]
+      ],
+      "statements.revenue": [
+        118,
+        "Net revenue 1 53,689 48,309 40,939"
+      ],
+      "statements.financial": [
+        118,
+        "Financial income (expense), net 8 (6,022) (5,348) (1,230)"
+      ],
+      "statements.ordinary": [
+        118,
+        "Results from ordinary business activities (26,786) (2,504) 6,492"
+      ],
+      "statements.profit": [
+        118,
+        "Net income/(loss) (24,587) (3,454) 5,926"
+      ],
+      "statements.cash": [
+        122,
+        "Net cash provided by operating activities 30 12,463 11,934 10,000"
+      ]
+    },
+    "rule_t": {
+      "bn": {
+        "revenue": [
+          "summary.revenue",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ],
+        "financial": [
+          "summary.financial",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ],
+        "ordinary": [
+          "summary.ordinary",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ],
+        "profit": [
+          "summary.profit",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ],
+        "ebitda": [
+          "summary.ebitda",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ],
+        "cash": [
+          "summary.cash",
+          [
+            2002,
+            2001,
+            2000,
+            1999,
+            1998,
+            1997,
+            1996
+          ]
+        ]
+      },
+      "m": {
+        "revenue": [
+          "statements.revenue",
+          [
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "financial": [
+          "statements.financial",
+          [
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "ordinary": [
+          "statements.ordinary",
+          [
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "profit": [
+          "statements.profit",
+          [
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "cash": [
+          "statements.cash",
+          [
+            2002,
+            2001,
+            2000
+          ]
+        ]
+      }
+    }
+  },
+  "R2003A": {
+    "published": "2004-03-30",
+    "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+    "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar.",
+    "sha256": "47c85de562c20408563ab564fbd81f054417658726ee356a73f9c5ec8c1ddcae",
+    "evidence": {
+      "publication": [
+        198,
+        "Publication of the 2003 Annual Report March 30, 2004"
+      ],
+      "summary.revenue": [
+        2,
+        "Net revenue 4.0 % 55.8 53.7 48.3 40.9 35.5"
+      ],
+      "summary.ordinary": [
+        2,
+        "Results from ordinary business activities n.a. 1.4 -27.2 -2.5 6.4 3.1"
+      ],
+      "summary.profit": [
+        2,
+        "Net income/loss n.a. 1.3 -24.6 -3.5 5.9 1.3"
+      ],
+      "summary.ebitda": [
+        2,
+        "EBITDAa, b, c 14.6 % 18.5 16.1 18.1 20.7 14.5"
+      ],
+      "summary.cash": [
+        2,
+        "Net cash provided by operating activities 14.9 % 14.3 12.5 11.9 10.0 9.6"
+      ],
+      "reconciliation.financial": [
+        104,
+        "Financial income/(expense), net (4.0) (6.0) 2.0 33.1 (5.3) (1.2) (2.9)"
+      ],
+      "statements.revenue": [
+        115,
+        "Net revenue 1 55,838 53,689 48,309"
+      ],
+      "statements.operating": [
+        115,
+        "Operating results 5,429 (21,128) 2,787"
+      ],
+      "statements.profit": [
+        115,
+        "Net income/(loss) 1,253 (24,587) (3,454)"
+      ],
+      "statements.cash": [
+        119,
+        "Net cash provided by operating activities 31 14,316 12,463 11,934"
+      ]
+    },
+    "rule_t": {
+      "bn": {
+        "revenue": [
+          "summary.revenue",
+          [
+            2003,
+            2002,
+            2001,
+            2000,
+            1999
+          ]
+        ],
+        "ordinary": [
+          "summary.ordinary",
+          [
+            2003,
+            2002,
+            2001,
+            2000,
+            1999
+          ]
+        ],
+        "profit": [
+          "summary.profit",
+          [
+            2003,
+            2002,
+            2001,
+            2000,
+            1999
+          ]
+        ],
+        "ebitda": [
+          "summary.ebitda",
+          [
+            2003,
+            2002,
+            2001,
+            2000,
+            1999
+          ]
+        ],
+        "cash": [
+          "summary.cash",
+          [
+            2003,
+            2002,
+            2001,
+            2000,
+            1999
+          ]
+        ],
+        "financial": [
+          "reconciliation.financial",
+          [
+            2003,
+            2002,
+            null,
+            null,
+            2001,
+            2000,
+            1999
+          ]
+        ]
+      },
+      "m": {
+        "revenue": [
+          "statements.revenue",
+          [
+            2003,
+            2002,
+            2001
+          ]
+        ],
+        "operating": [
+          "statements.operating",
+          [
+            2003,
+            2002,
+            2001
+          ]
+        ],
+        "profit": [
+          "statements.profit",
+          [
+            2003,
+            2002,
+            2001
+          ]
+        ],
+        "cash": [
+          "statements.cash",
+          [
+            2003,
+            2002,
+            2001
+          ]
+        ]
+      }
+    }
+  },
+  "R2004A": {
+    "published": "2005-03-15",
+    "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+    "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar.",
+    "sha256": "57cd5cbd5510107f3edaaf14f93d4e313cf9e88ea4f5ded862d1d0d395c04f35",
+    "evidence": {
+      "publication": [
+        224,
+        "Publication of the 2004 Annual Report March 15, 2005"
+      ],
+      "summary.revenue": [
+        2,
+        "Net revenue 3.7 57.9 55.8 53.7 48.3 40.9"
+      ],
+      "summary.ordinary": [
+        2,
+        "Results from ordinary business activities n.a. 6.5 1.4 (27.1) (2.5) 6.4"
+      ],
+      "summary.profit": [
+        2,
+        "Net income (loss) n.a. 4.6 1.3 (24.6) (3.5) 5.9"
+      ],
+      "summary.ebitda": [
+        2,
+        "EBITDAa, b, c 20.8 22.3 18.5 16.1 18.1 20.7"
+      ],
+      "summary.cash": [
+        2,
+        "Net cash provided by operating activities 13.9 16.3 14.3 12.5 11.9 10.0"
+      ],
+      "reconciliation.financial": [
+        131,
+        "Financial income (expense), net (3.4) (4.0) 0.6 17.5 (6.0) (5.3) (1.2)"
+      ],
+      "statements.revenue": [
+        141,
+        "Net revenue 1 57,880 55,838 53,689"
+      ],
+      "statements.operating": [
+        141,
+        "Operating results 9,868 5,429 (21,128)"
+      ],
+      "statements.profit": [
+        141,
+        "Net income (loss) 4,634 1,253 (24,587)"
+      ],
+      "statements.cash": [
+        145,
+        "Net cash provided by operating activities 31 16,307 14,316 12,463"
+      ]
+    },
+    "rule_t": {
+      "bn": {
+        "revenue": [
+          "summary.revenue",
+          [
+            2004,
+            2003,
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "ordinary": [
+          "summary.ordinary",
+          [
+            2004,
+            2003,
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "profit": [
+          "summary.profit",
+          [
+            2004,
+            2003,
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "ebitda": [
+          "summary.ebitda",
+          [
+            2004,
+            2003,
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "cash": [
+          "summary.cash",
+          [
+            2004,
+            2003,
+            2002,
+            2001,
+            2000
+          ]
+        ],
+        "financial": [
+          "reconciliation.financial",
+          [
+            2004,
+            2003,
+            null,
+            null,
+            2002,
+            2001,
+            2000
+          ]
+        ]
+      },
+      "m": {
+        "revenue": [
+          "statements.revenue",
+          [
+            2004,
+            2003,
+            2002
+          ]
+        ],
+        "operating": [
+          "statements.operating",
+          [
+            2004,
+            2003,
+            2002
+          ]
+        ],
+        "profit": [
+          "statements.profit",
+          [
+            2004,
+            2003,
+            2002
+          ]
+        ],
+        "cash": [
+          "statements.cash",
+          [
+            2004,
+            2003,
+            2002
+          ]
+        ]
+      }
+    }
+  },
   "R2005A": {
     "published": "2006-03-02",
     "title": "Deutsche Telekom annual report 2005",
     "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
-    "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar.",
+    "supports": "FY2003-FY2005 IFRS statements, a Rule T candidate that the FY2006 report supersedes for every change. FY06 results calendar.",
     "sha256": "12032811619dff59b6cb31ab2e288f94cfd51959bd33f61a1c9806b62150edac",
     "evidence": {
       "2003.revenue": [
@@ -210,6 +727,42 @@
         212,
         "Phone +49 228 181–4949 and conference call March 2, 2006"
       ]
+    },
+    "rule_t": {
+      "m": {
+        "revenue": [
+          "2003.revenue",
+          [
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "operating": [
+          "2003.ebit",
+          [
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "cash": [
+          "2003.cash",
+          [
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "profit": [
+          "2003.profit",
+          [
+            2005,
+            2004,
+            2003
+          ]
+        ]
+      }
     }
   },
   "R2006Q4": {
@@ -358,6 +911,26 @@
       "debt": [
         1,
         "Internet customers with a billing relationship (total) f, j, k 16.6 15.2 14.5 13.5 12.5 Net debt a, d 2.4 39.6 38.6 39.9 51.1"
+      ],
+      "overview.revenue": [
+        1,
+        "Total number of lines b 11.7 8.6 6.1 4.1 2.9 Net revenue 2.9 61.3 59.6 57.3 55.6"
+      ],
+      "overview.ebit": [
+        1,
+        "International e, i 1.4 0.6 0.3 0.1 0.04 Profit from operations (EBIT) (30.6) 5.3 7.6 6.3 8.3"
+      ],
+      "overview.profit": [
+        1,
+        "ISP calling plans (total) f 8.0 5.5 3.8 2.5 – Net profit b (43.3) 3.2 5.6 1.6 2.1"
+      ],
+      "overview.ebitda": [
+        1,
+        "Narrowband a EBITDA a, c, d (18.9) 16.3 20.1 19.4 18.6"
+      ],
+      "overview.cash": [
+        1,
+        "Net cash from operating activities (5.4) 14.2 15.0 16.7 15.1"
       ]
     },
     "profile": {
@@ -373,6 +946,111 @@
           "page": 65,
           "text": "T-Systems will make increasing use of off-shore and near-shore locations"
         }
+      }
+    },
+    "rule_t": {
+      "bn": {
+        "revenue": [
+          "overview.revenue",
+          [
+            2006,
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "operating": [
+          "overview.ebit",
+          [
+            2006,
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "profit": [
+          "overview.profit",
+          [
+            2006,
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "ebitda": [
+          "overview.ebitda",
+          [
+            2006,
+            2005,
+            2004,
+            2003
+          ]
+        ],
+        "cash": [
+          "overview.cash",
+          [
+            2006,
+            2005,
+            2004,
+            2003
+          ]
+        ]
+      },
+      "m": {
+        "revenue": [
+          "revenue",
+          [
+            2006,
+            2005,
+            null,
+            null,
+            2004
+          ]
+        ],
+        "operating": [
+          "ebit",
+          [
+            2006,
+            2005,
+            2004
+          ]
+        ],
+        "cash": [
+          "cash",
+          [
+            2006,
+            2005,
+            2004
+          ]
+        ],
+        "profit": [
+          "2004.profit",
+          [
+            2006,
+            null,
+            null,
+            2005,
+            null,
+            null,
+            2004,
+            null,
+            null
+          ]
+        ],
+        "ebitda": [
+          "ebitda",
+          [
+            2006,
+            null,
+            null,
+            2005,
+            null,
+            null,
+            2004,
+            null,
+            null
+          ]
+        ]
       }
     }
   },

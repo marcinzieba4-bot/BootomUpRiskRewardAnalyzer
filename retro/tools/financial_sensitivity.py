@@ -52,18 +52,6 @@ def signal_stress(g, case):
         column = 2 if case == 'signals_bear' else 5
         for i, row in enumerate(signals[:-1]):
             signals[i] = (*row[:6], row[column], *row[7:])
-    elif case == 'strict_bear':
-        # Tied Rule T cutoffs can score above BEAR even at the BEAR value.
-        # Move only ties beyond BASE, by one calibration step. Leave theme fixed.
-        if g['TICKER'] != 'DTEGY':
-            raise ValueError('Strict stress uses Deutsche Telekom calibration units')
-        for i, row in enumerate(signals[:-1]):
-            _, unit, bear, base, _, _, _, higher, _ = row
-            value = bear
-            if bear == base:
-                step = 10 if unit.startswith('bp') else 1
-                value = base - step if higher else base + step
-            signals[i] = (*row[:6], value, *row[7:])
     elif case in ('expense_base', 'expense_drop', 'margin_base'):
         name = 'Net margin change' if case == 'margin_base' else 'Expense growth less revenue'
         i, = [idx for idx, row in enumerate(signals) if row[0] == name]
@@ -83,10 +71,6 @@ def classify(engine, tax, inputs, case):
         exec(engine[0], g)
         signal_stress(g, case)
         exec(engine[1], g)
-    if case == 'strict_bear':
-        scores = [g['score_signal'](r[6], *r[3:6], r[7]) for r in g['SIGNALS']]
-        if scores != [1, 1, 1, 1, 1, 2]:
-            raise ValueError(f'Unexpected DTEGY stress scores {scores}')
     result = g['RESULT']
     q = rt.retro_classify(dict(result, report=report.getvalue()), g['PIT_PROFILE'], tax)
     if (q['_rb'], q['_adj'], q['_cons']) != (result['ratio_b'], result['adj_gap'], result['cons_return_2yr']):

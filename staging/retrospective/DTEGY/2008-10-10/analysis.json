@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.91x; +1% to EPP floor; model-vs-market gap -0.74; conservative 2yr +42%.",
+  "quality_note": "Deutsche Telekom's FY2007 annual report (2008-02-28) says 'Deutsche Telekom continued to operate in an extremely intensive competitive and tough regulatory environment in the 2007 financial year'. That is a competition and regulation risk, not an obsolescence one. International business was 50.9% of FY2007 revenue and year-end net debt was €37.2bn. OFFSHORE is on watch through the IT services business the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.91x; +1% to EPP floor; model-vs-market gap -0.89; conservative 2yr +42%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -43,11 +43,11 @@
   "epp": 12.06,
   "epp_gap_pct": 0.8,
   "epp_adj": 0.0,
-  "proxy_composite": 2.25,
+  "proxy_composite": 2.1,
   "sca": 0.118,
-  "adj_composite": 2.368,
+  "adj_composite": 2.218,
   "market_composite": 3.11,
-  "adj_gap": -0.74,
+  "adj_gap": -0.89,
   "valuation": "OVERVALUED",
   "cons_return_2yr": 41.9,
   "scenarios": {
@@ -82,7 +82,7 @@
    "variant": "Main case",
    "ratio_b": 1.91,
    "epp_gap_pct": 0.8,
-   "adj_gap": -0.74,
+   "adj_gap": -0.89,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
@@ -92,8 +92,8 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 1.52,
    "epp_gap_pct": 0.8,
-   "adj_gap": -0.08,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 41.9,
    "price_state": "FAIR"
@@ -102,7 +102,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 4.12,
    "epp_gap_pct": 0.8,
-   "adj_gap": -1.56,
+   "adj_gap": -1.71,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
@@ -112,17 +112,17 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.7,
    "epp_gap_pct": 0.8,
-   "adj_gap": -0.37,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 41.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.18,
    "epp_gap_pct": 0.8,
-   "adj_gap": -1.01,
+   "adj_gap": -1.16,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
@@ -132,8 +132,8 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.91,
    "epp_gap_pct": 0.8,
-   "adj_gap": -0.44,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
    "price_state": "RICH"
@@ -142,7 +142,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.91,
    "epp_gap_pct": -19.3,
-   "adj_gap": -0.54,
+   "adj_gap": -0.69,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
@@ -152,8 +152,8 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.91,
    "epp_gap_pct": 0.8,
-   "adj_gap": -0.12,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 41.9,
    "price_state": "RICH"
@@ -163,14 +163,28 @@
   "FAIR",
   "RICH"
  ],
- "summary": "DT (retrospective, 2008-10-10) ✕ AVOID — Ratio B 1.91x (70.2% downside to Bear $3.62 / +36.7% upside to Bull $16.62) | Adj composite 2.37 vs market 3.11: gap -0.74 [OVERVALUED] | +1% vs the EPP floor $12.06 (12x FY08E $1.00) | Conservative 2-yr case: +41.9% total (+19.1%/yr CAGR) | At 12.1x FY08E the 15% hurdle price $16.08 sits between the BASE and BULL cases; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market read.",
+ "summary": "DT (retrospective, 2008-10-10) ✕ AVOID — Ratio B 1.91x (70.2% downside to Bear $3.62 / +36.7% upside to Bull $16.62) | Adj composite 2.22 vs market 3.11: gap -0.89 [OVERVALUED] | +1% vs the EPP floor $12.06 (12x FY08E $1.00) | Conservative 2-yr case: +41.9% total (+19.1%/yr CAGR) | At 12.1x FY08E the 15% hurdle price $16.08 sits between the BASE and BULL cases; revenue -2.9% YoY in Q2 2008, forward revenues -2.9% (Q2 2008 reported revenue growth); OFFSHORE on watch, no market read.",
  "sources": [
   {
-   "id": "R2005A",
-   "published": "2006-03-02",
-   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
-   "title": "Deutsche Telekom annual report 2005",
-   "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+   "id": "R2002A",
+   "published": "2003-04-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+   "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+   "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar. PDF pp. 3, 118, 122, 193."
+  },
+  {
+   "id": "R2003A",
+   "published": "2004-03-30",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+   "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 104, 115, 119, 198."
+  },
+  {
+   "id": "R2004A",
+   "published": "2005-03-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+   "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 131, 141, 145, 224."
   },
   {
    "id": "R2006Q4",
@@ -237,5 +251,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

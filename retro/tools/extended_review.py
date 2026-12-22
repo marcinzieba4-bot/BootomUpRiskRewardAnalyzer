@@ -154,8 +154,6 @@ def replay(builder, limited, prices, spx, source, model, work, tests):
 def stresses(builder, limited, inputs, prices, spx):
     for name in ('signals_bear', 'signals_xbull'):
         yield name, {}
-    if inputs['TICKER'] == 'DTEGY':
-        yield 'strict_bear', {}
     shares = inputs['SHARES_HIST']
     yield 'flat_shares', dict(SHARES_HIST=dict.fromkeys(shares, shares[max(shares)]))
     if inputs['TICKER'] != 'TTWO':

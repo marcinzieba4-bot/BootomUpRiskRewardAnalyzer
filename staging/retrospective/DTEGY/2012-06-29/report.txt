@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DTEGY  ·  OTCQX  ·  Deutsche Telekom AG ADR  ·  $10.93  ·  RETROSPECTIVE as of 2012-06-29
-  Signal: ✕ AVOID   Ratio B: 16.87x   Adj gap: -1.76  [OVERVALUED]
-  Point-in-time: 18 sources, latest published 2012-06-29; latest print Q1 2012 (2012-05-10)
+  Signal: ✕ AVOID   Ratio B: 16.87x   Adj gap: -1.91  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2012-06-29; latest print Q1 2012 (2012-05-10)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2012E revenue, EUR bn  →  FY2014E BEAR / BULL)
@@ -40,16 +40,16 @@
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
   ──────────────────────────────────────────────────────────────────────
-  Net revenue growth                     +3.0%     ≥3.0%     ≥3.0%     ≥4.0%     -1.1%  ⚠ BEAR  █░░░
-  EBITDA growth                         -42.0%   ≥-19.0%     ≥4.0%     ≥4.0%     -8.1%  ◦ BASE  ██░░
-  EBIT margin change                  -420.0bp  ≥-420.0bp  ≥-410.0bp  ≥190.0bp  -282.3bp  ▲ BULL  ███░
-  Operating cash margin change        -600.0bp  ≥-400.0bp  ≥-200.0bp  ≥210.0bp  +231.5bp  ★ XBULL  ████
-  Parent net profit growth              -64.0%   ≥-43.0%   ≥-23.0%   ≥251.0%    -50.4%  ⚠ BEAR  █░░░
+  Net revenue growth                     -2.0%     ≥1.0%     ≥4.0%    ≥18.0%     -1.1%  ⚠ BEAR  █░░░
+  EBITDA growth                         -40.0%   ≥-19.0%     ≥2.0%    ≥43.0%     -8.1%  ◦ BASE  ██░░
+  EBIT margin change                  -8810.0bp  ≥-4510.0bp  ≥-210.0bp  ≥4910.0bp  -282.3bp  ◦ BASE  ██░░
+  Operating cash margin change        -2130.0bp  ≥-1140.0bp  ≥-150.0bp  ≥480.0bp  +231.5bp  ▲ BULL  ███░
+  Parent net profit growth            -1209.0%  ≥-603.0%     ≥3.0%   ≥354.0%    -50.4%  ◦ BASE  ██░░
   Adjacent service risks                +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Proxy composite:    2.10 / 4.00
+  Proxy composite:    1.95 / 4.00
   Market composite:   3.90 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 2.14  →  Gap -1.76  [OVERVALUED]
+  SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 1.99  →  Gap -1.91  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY2011 revenue -6.0% to €58.7bn, 55.1% international; Q1 2012 EBITDA -8.1% YoY  (+0.40 × 20%  =  +0.080)
@@ -60,25 +60,21 @@
   ② BEAR CASE ANATOMY  (reference values and downside tests)
   ──────────────────────────────────────────────────────────────────────
   Signal                               Current  Reference  Change  Trigger
-  Net revenue growth                     -1.1%      +3.0%     +4.1pp  Customer or price pressure
-  EBITDA growth                          -8.1%     -42.0%    -33.9pp  Service gross profit weakens
-  EBIT margin change                  -282.3bp   -420.0bp   -137.7bp  Operating costs outpace sales
-  Operating cash margin change        +231.5bp   -600.0bp   -831.5bp  Less cash collected per euro of sales
-  Parent net profit growth              -50.4%     -64.0%    -13.6pp  Less income reaches ordinary shares
+  Net revenue growth                     -1.1%      -2.0%     -0.9pp  Customer or price pressure
+  EBITDA growth                          -8.1%     -40.0%    -31.9pp  Service gross profit weakens
+  EBIT margin change                  -282.3bp  -8810.0bp  -8527.7bp  Operating costs outpace sales
+  Operating cash margin change        +231.5bp  -2130.0bp  -2361.5bp  Less cash collected per euro of sales
+  Parent net profit growth              -50.4%   -1209.0%  -1158.6pp  Less income reaches ordinary shares
   Adjacent service risks                +2.0/4     +1.0/4     -1.0/4  IT or media contracts migrate
 
-  Three annual changes set the bands. Ties take the higher score.
-  Sales growth of +3% scores BULL. An EBIT margin change of -420 bp scores BASE.
-  EBITDA growth of +4% scores XBULL. Sales skip BASE and EBITDA skips BULL.
-  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR and reduces the score by 0.55.
+  Ten annual changes (FY1997-FY2006: German GAAP to FY2003, then IFRS) set the bands.
+  Every band is distinct, so each reference value scores BEAR.
   Stress (operating inputs / theme score)       Proxy   BEAR weight   Weighted price
-  Reference values / 1                           1.55         48.9%            $5.78
-  Reference values / 2 (neutral)                 1.70         36.7%            $6.73
   Five BEAR scores / 2 (neutral)                 1.15         72.2%            $3.97
   All six scores at BEAR / 1                     1.00         72.2%            $3.97
   Each weighted price blends all four cases. BEAR alone is $1.82.
   Below the lowest model midpoint (1.25), the scenario weights stay flat.
-  Today's proxy gives BEAR a 16.3% weight. These weights are model assumptions.
+  Today's proxy gives BEAR a 20.2% weight. These weights are model assumptions.
 
   KEY TRIGGER: net revenue went from -3.7% (Q4 2011) to -1.1% YoY (Q1 2012), -3.2% QoQ.
   The bear case needs EPS to fall 43.5% a year, as in FY2006, the worst year in FY05-FY10 ex-FY07 ex-FY08 ex-FY09,
@@ -99,11 +95,11 @@
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
   Signal                                Conservative  vs Current  Rationale
-  Net revenue growth                             3.0       +4.1   BASE floor (vs -1.1% now)
+  Net revenue growth                             1.0       +2.1   BASE floor (vs -1.1% now)
   EBITDA growth                                -19.0      -10.9   BASE floor (vs -8.1% now)
-  EBIT margin change                          -420.0     -137.7   BASE floor (vs -282.3bp now)
-  Operating cash margin change                -400.0     -631.5   BASE floor (vs +231.5bp now)
-  Parent net profit growth                     -43.0       +7.4   BASE floor (vs -50.4% now)
+  EBIT margin change                         -4510.0    -4227.7   BASE floor (vs -282.3bp now)
+  Operating cash margin change               -1140.0    -1371.5   BASE floor (vs +231.5bp now)
+  Parent net profit growth                    -603.0     -552.6   BASE floor (vs -50.4% now)
   Adjacent service risks                         2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $0.49 × (1+0.0%)² = $0.49
@@ -134,30 +130,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        0.16   11.4x  $   1.82    16.3%      1.2%   +15.0pp  EPS -43.5%/yr (worst year FY05-FY10 ex-FY07 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct
-  BASE        0.48   18.5x  $   8.88    56.8%      4.3%   +52.5pp  EPS -1.0%/yr (quarterly sales growth + margin + buyback); P/E at its 7.5-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 median
-  BULL        0.48   23.9x  $  11.47    22.7%     15.0%    +7.7pp  EPS -1.0%/yr (FY05-FY10 ex-FY07 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       0.48   25.8x  $  12.38     4.3%     79.5%   -75.2pp  EPS -1.0%/yr (no 2-yr run in FY05-FY10 ex-FY07 ex-FY08 ex-FY09: BULL's rate); P/E at its 90th pct
+  BEAR        0.16   11.4x  $   1.82    20.2%      1.2%   +18.9pp  EPS -43.5%/yr (worst year FY05-FY10 ex-FY07 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        0.48   18.5x  $   8.88    59.6%      4.3%   +55.3pp  EPS -1.0%/yr (quarterly sales growth + margin + buyback); P/E at its 7.5-yr ex-FY07 ex-FY08 ex-FY09 ex-FY11 median
+  BULL        0.48   23.9x  $  11.47    17.1%     15.0%    +2.1pp  EPS -1.0%/yr (FY05-FY10 ex-FY07 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.48   25.8x  $  12.38     3.2%     79.5%   -76.2pp  EPS -1.0%/yr (no 2-yr run in FY05-FY10 ex-FY07 ex-FY08 ex-FY09: BULL's rate); P/E at its 90th pct
 
-  Proxy EV (2yr): $8.47  /  Market EV: $11.96  /  Current: $10.93
+  Proxy EV (2yr): $8.01  /  Market EV: $11.96  /  Current: $10.93
   Conservative EV (2yr, ④): $8.84 + $1.82 divs = $10.65 total value
   Return to Bear $1.82 is -83.3%. Return to Bull $11.47 is +4.9%. Ratio B 16.87x  →  ✕ AVOID
   The 15%/yr hurdle requires $14.45 in two years, above the BULL case.
   At the median 18.5x, that target requires $0.78 per ADR or +26.1% EPS CAGR before dividends, holding FX fixed.
-  The closest market composite is 3.90 against a model reading of 2.14.
+  The closest market composite is 3.90 against a model reading of 1.99.
   Warning — Closest grid EV $11.96 misses the hurdle target by $2.49. Interpret the composite gap with caution.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                      16.87x     +31%    -1.76  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     6.17x     +31%    -1.66  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx     +31%    -1.63  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                          10.17x     +31%    -1.66  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                          45.80x     +31%    -1.63  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)            16.87x     +31%    -1.46  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                16.87x     +11%    -1.76  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                   16.87x     +31%    -1.76  OVERVALUED / AVOID
+  Main case                                      16.87x     +31%    -1.91  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.17x     +31%    -1.81  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +31%    -1.78  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                          10.17x     +31%    -1.81  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                          45.80x     +31%    -1.78  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            16.87x     +31%    -1.61  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                16.87x     +11%    -1.91  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   16.87x     +31%    -1.91  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

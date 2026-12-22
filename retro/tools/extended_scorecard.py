@@ -20,7 +20,7 @@ from retro_tool import price_state
 
 NAMES = {
     'signals_bear': 'BEAR cutoffs', 'signals_xbull': 'XBULL cutoffs',
-    'strict_bear': 'Five operating scores at BEAR', 'flat_shares': 'Flat shares',
+    'flat_shares': 'Flat shares',
     'no_dividend': 'Zero forecast dividend', 'pe_5y': 'Five-year P/E',
     'gaap_positive': 'All positive GAAP years', 'last_usable_eps': 'Last usable EPS',
     'reported_growth': 'Reported revenue growth', 'no_margin_guide': 'No margin guide',

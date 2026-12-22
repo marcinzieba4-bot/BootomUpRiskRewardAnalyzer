@@ -20,7 +20,7 @@ import subprocess
 import unicodedata
 from zipfile import ZipFile
 
-from gen_dtegy import extract, OUT, SOURCES, ECB
+from gen_dtegy import extract, OUT, SOURCES, ECB, RULE_T_DATE
 
 
 def clean(text):
@@ -54,8 +54,14 @@ def verify(directory, download, profiles=False):
         assert sha256(path.read_bytes()).hexdigest() == record['sha256'], (key, 'different PDF')
         text = subprocess.run(['pdftotext', '-layout', str(path), '-'], check=True, capture_output=True)
         pages = [set(map(clean, page.split('\n'))) for page in text.stdout.decode('utf-8').split('\f')]
-        for field, (number, excerpt) in record['evidence'].items():
-            assert excerpt in pages[number-1], (key, number, field)
+        for field, (number, excerpt, *crop) in record['evidence'].items():
+            if crop:    # a table set beside other columns, read inside its box (x, y, width, height)
+                box = [a for o, v in zip('xyWH', crop[0]) for a in (f'-{o}', str(v))]
+                part = subprocess.run(['pdftotext', '-layout', '-f', str(number), '-l', str(number), *box, str(path), '-'],
+                                      check=True, capture_output=True)
+                assert excerpt in set(map(clean, part.stdout.decode('utf-8').split('\n'))), (key, number, field)
+            else:
+                assert excerpt in pages[number-1], (key, number, field)
         quoted = list(quotes(record.get('profile', {})))
         if quoted:
             plain = subprocess.run(['pdftotext', str(path), '-'], check=True, capture_output=True)
@@ -93,6 +99,10 @@ def main():
     for group in ('prints', 'dividends', 'events', 'profiles', 'alternate_guides', 'listings', 'fx'):
         for row in facts[group]:
             assert registry[row['source']]['published'] <= row['published']
+    rule = facts['rule_t']
+    assert rule['published'] <= RULE_T_DATE
+    for k in rule['sources']:
+        assert registry[k]['published'] <= rule['published']
     for h in facts['history_vintages']:
         for k in h['sources'] + h['date_sources']:
             assert registry[k]['published'] <= h['published']

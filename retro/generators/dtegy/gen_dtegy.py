@@ -41,10 +41,6 @@ def check_cell(key, field, target):
 
 def annual_rows():
     data = {}
-    first = dict(revenue=55596, ebit=8349, depreciation=10305, cash=15053, profit=2063)
-    for field, value in first.items():
-        check_cell('R2005A', '2003.' + field, value)
-    data[2003] = {**first, 'ebitda': first['ebit'] + first['depreciation']}
     with (HERE / 'annual.csv').open() as f:
         for record in csv.DictReader(f):
             year = int(record.pop('year'))
@@ -130,24 +126,72 @@ def history(annual, year):
                 current=annual[year], prior=annual[year - 1])
 
 
-def rule_t(data):
-    v = {field: {} for field in METRICS}
-    for y in range(2004, 2007):
-        a, b = data[y - 1], data[y]
+# Rule T reads the decade of the FY2006 vintage, the latest annual report public on the
+# first model date. Each change comes from the latest report published by then that
+# reports both years. Within it the statements (EUR millions) win over the summaries
+# (EUR billions). The FY1997-FY2003 changes are German GAAP (HGB), the rest IFRS.
+RULE_T_DATE, RULE_T_YEARS = '2008-01-04', range(1997, 2007)
+NUMBER = re.compile(r'\(?-?\d[\d,]*(?:\.\d+)?\)?')
+
+
+def table_row(key, field, years):
+    """Map the last numbers of an evidence line to its columns (None skips a change column)."""
+    tokens = NUMBER.findall(line(key, field))
+    assert len(tokens) >= len(years), (key, field)
+    row = {}
+    for year, token in zip(years, tokens[-len(years):]):
+        if year is not None:
+            assert token.startswith('(') == token.endswith(')'), (key, field, token)
+            value = float(token.strip('()-').replace(',', ''))
+            row[year] = -value if token[0] in '(-' else value
+    return row
+
+
+def rule_t_rows(field, rows):
+    if field == 'ebit':
+        return ['revenue', 'operating'] if 'operating' in rows else ['revenue', 'ordinary', 'financial']
+    return ['revenue', 'cash'] if field == 'cash' else [field]
+
+
+def rule_t_change(field, a, b):
+    """Growth over the absolute prior amount (HGB losses), margins in basis points."""
+    if field in ('ebit', 'cash'):
+        def margin(r):
+            amount = r['cash'] if field == 'cash' else r.get('operating', r.get('ordinary', 0) - r.get('financial', 0))
+            return amount / r['revenue']
+        return round((margin(b) - margin(a)) * 10000, 1)
+    return round((b[field] - a[field]) / abs(a[field]) * 100, 2)
+
+
+def rule_t(annual):
+    tables = []
+    for key, src in SOURCES.items():
+        for unit, spec in src.get('rule_t', {}).items():
+            assert src['published'] <= RULE_T_DATE
+            rows = {name: table_row(key, field, years) for name, (field, years) in spec.items()}
+            tables.append(dict(source=key, unit=unit, published=src['published'], rows=rows))
+            if (key, unit) == ('R2006Q4', 'm'):
+                for name, row in rows.items():
+                    assert all(annual[y]['ebit' if name == 'operating' else name] == v for y, v in row.items())
+    changes, values, used = {f: {} for f in METRICS}, {f: {} for f in METRICS}, set()
+    for y in RULE_T_YEARS:
         for field in METRICS:
-            if field in ('ebit', 'cash'):
-                change = round((b[field] / b['revenue'] - a[field] / a['revenue']) * 10000, 1)
-            else:
-                change = round((b[field] / a[field] - 1) * 100, 2)
-            v[field][y] = change
+            fits = [t for t in tables if all({y - 1, y} <= set(t['rows'].get(r, {})) for r in rule_t_rows(field, t['rows']))]
+            rank = max((t['published'], t['unit'] == 'm') for t in fits)
+            best, = [t for t in fits if (t['published'], t['unit'] == 'm') == rank]
+            names = rule_t_rows(field, best['rows'])
+            a, b = ({r: best['rows'][r][x] for r in names} for x in (y - 1, y))
+            values[field][y] = rule_t_change(field, a, b)
+            changes[field][y] = dict(source=best['source'], unit=best['unit'], prior=a, current=b, value=values[field][y])
+            used.add(best['source'])
     bounds = {}
-    for field, values in v.items():
-        lo, med, hi = sorted(values.values())
+    for field, v in values.items():
+        s = sorted(v.values())
+        med = s[len(s) // 2] if len(s) % 2 else (s[len(s) // 2 - 1] + s[len(s) // 2]) / 2
         unit = 10 if field in ('ebit', 'cash') else 1
-        bounds[field] = [math.floor(x / unit + .5) * unit for x in (2 * lo - med, lo, med, hi)]
-    return dict(published=SOURCES['R2006Q4']['published'], sources=['R2005A', 'R2006Q4'],
-                raw={y: {k: data[y][k] for k in METRICS} for y in range(2003, 2007)},
-                values=v, thresholds=bounds)
+        bounds[field] = [math.floor(x / unit + .5) * unit for x in (2 * s[0] - med, s[0], med, s[-1])]
+    sources = sorted(used, key=lambda k: SOURCES[k]['published'])
+    return dict(published=SOURCES[sources[-1]]['published'], sources=sources, changes=changes, values=values, thresholds=bounds)
 
 
 def extract():
@@ -184,7 +228,7 @@ def extract():
         assert all(a['published'] < b['published'] for a, b in zip(series, series[1:]))
     sources = {}
     for k, src in SOURCES.items():
-        pages = ', '.join(map(str, sorted({p for p, _ in src['evidence'].values()})))
+        pages = ', '.join(map(str, sorted({e[0] for e in src['evidence'].values()})))
         sources[k] = {x: src[x] for x in ('published', 'url', 'title', 'supports')}
         if pages:
             sources[k]['supports'] += f' PDF pp. {pages}.'

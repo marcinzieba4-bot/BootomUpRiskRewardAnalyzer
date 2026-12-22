@@ -41,14 +41,14 @@
   "why": "Deutsche Telekom's FY2020 annual report (2021-02-26) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 75.5% of FY2020 revenue and year-end net debt was €120.2bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks."
  },
  "classification": {
-  "quality_class": "QUALITY, NEUTRALLY VALUED",
-  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "FAIR",
-  "quality_note": "Deutsche Telekom's FY2020 annual report (2021-02-26) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 75.5% of FY2020 revenue and year-end net debt was €120.2bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.66x; +17% to EPP floor; model-vs-market gap -0.49; conservative 2yr +3%.",
+  "price_state": "RICH",
+  "quality_note": "Deutsche Telekom's FY2020 annual report (2021-02-26) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 75.5% of FY2020 revenue and year-end net debt was €120.2bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.66x; +17% to EPP floor; model-vs-market gap -0.84; conservative 2yr +3%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -59,12 +59,12 @@
   "epp": 17.35,
   "epp_gap_pct": 16.7,
   "epp_adj": 0.0,
-  "proxy_composite": 2.95,
+  "proxy_composite": 2.6,
   "sca": 0.02,
-  "adj_composite": 2.97,
+  "adj_composite": 2.62,
   "market_composite": 3.46,
-  "adj_gap": -0.49,
-  "valuation": "MODESTLY OVERVALUED",
+  "adj_gap": -0.84,
+  "valuation": "OVERVALUED",
   "cons_return_2yr": 2.9,
   "scenarios": {
    "BEAR": {
@@ -98,18 +98,18 @@
    "variant": "Main case",
    "ratio_b": 1.66,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.49,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 2.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.91,
    "epp_gap_pct": 16.7,
-   "adj_gap": 0.29,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 2.9,
    "price_state": "FAIR"
@@ -118,7 +118,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 4.29,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.8,
+   "adj_gap": -1.15,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.9,
@@ -128,17 +128,17 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.39,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.32,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 2.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.01,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.68,
+   "adj_gap": -1.03,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.9,
@@ -148,46 +148,59 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.66,
    "epp_gap_pct": 16.7,
-   "adj_gap": -0.19,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 2.9,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.66,
    "epp_gap_pct": -0.8,
-   "adj_gap": -0.29,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 2.9,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.66,
    "epp_gap_pct": 16.7,
-   "adj_gap": 0.04,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 2.9,
    "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
   "FAIR",
   "RICH"
  ],
- "summary": "DTEGY (retrospective, 2021-10-01) ◐ WATCHLIST — Ratio B 1.66x (43.3% downside to Bear $11.49 / +26.1% upside to Bull $25.54) | Adj composite 2.97 vs market 3.46: gap -0.49 [MODESTLY OVERVALUED] | +17% vs the EPP floor $17.35 (17x FY21E $1.02) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | At 19.8x FY21E the 15% hurdle price $26.78 sits above the BULL case; revenue -1.7% YoY in Q2 2021, forward revenues -1.7% (Q2 2021 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
+ "summary": "DTEGY (retrospective, 2021-10-01) ◐ WATCHLIST — Ratio B 1.66x (43.3% downside to Bear $11.49 / +26.1% upside to Bull $25.54) | Adj composite 2.62 vs market 3.46: gap -0.84 [OVERVALUED] | +17% vs the EPP floor $17.35 (17x FY21E $1.02) | Conservative 2-yr case: +2.9% total (+1.4%/yr CAGR) | At 19.8x FY21E the 15% hurdle price $26.78 sits above the BULL case; revenue -1.7% YoY in Q2 2021, forward revenues -1.7% (Q2 2021 reported revenue growth); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
-   "id": "R2005A",
-   "published": "2006-03-02",
-   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
-   "title": "Deutsche Telekom annual report 2005",
-   "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+   "id": "R2002A",
+   "published": "2003-04-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+   "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+   "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar. PDF pp. 3, 118, 122, 193."
+  },
+  {
+   "id": "R2003A",
+   "published": "2004-03-30",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+   "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 104, 115, 119, 198."
+  },
+  {
+   "id": "R2004A",
+   "published": "2005-03-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+   "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 131, 141, 145, 224."
   },
   {
    "id": "R2006Q4",
@@ -317,5 +330,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

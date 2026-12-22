@@ -92,7 +92,7 @@ CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 
 # ── SIGNALS (thresholds frozen; values are the latest reported quarter) ───────
-# Rule T thresholds are frozen from the era's dated annual comparisons.
+# Rule T thresholds are frozen from the ten FY1997-FY2006 annual changes public on 2008-01-04.
 SIGNALS = [
     ('Net revenue growth', '% YoY', *RULE_T['revenue'], LATEST['sales_pct'], True,
      'Customer or price pressure'),
@@ -347,22 +347,16 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     print(f"  {name_:<34}  {_now(cv, u):>8}  {f'{bv:+.1f}{u}':>9}  "
           f"{_now(bv - cv if cv is not None else None, delta_unit):>9}  {trigger}")
 
-# A reference value in a tied band can score above BEAR. These comparisons
-# keep all scenario prices fixed and vary only the raw proxy weights.
+# The ten annual changes leave no ties, so every reference value scores BEAR. These
+# comparisons keep all scenario prices fixed and vary only the raw proxy weights.
+assert all(s[2] < s[3] < s[4] < s[5] for s in SIGNALS) and bear_composite == sum(WEIGHTS)
 _neutral = SIGNALS[-1][6]
 _ref_neutral = bear_composite + (_neutral - SIGNALS[-1][2]) * WEIGHTS[-1]
-_strict_neutral = sum(WEIGHTS[:-1]) + _neutral * WEIGHTS[-1]
-_strict_all = sum(WEIGHTS)
-print("\n  Three annual changes set the bands. Ties take the higher score.")
-print(f"  Sales growth of {RULE_T['revenue'][0]:+g}% scores BULL. An EBIT margin change of {RULE_T['ebit'][0]:+g} bp scores BASE.")
-print(f"  EBITDA growth of {RULE_T['ebitda'][2]:+g}% scores XBULL. Sales skip BASE and EBITDA skips BULL.")
-print(f"  Moving sales and EBIT below the tied cutoffs takes all five operating signals to BEAR "
-      f"and reduces the score by {_ref_neutral - _strict_neutral:.2f}.")
+print("\n  Ten annual changes (FY1997-FY2006: German GAAP to FY2003, then IFRS) set the bands.")
+print("  Every band is distinct, so each reference value scores BEAR.")
 print(f"  {'Stress (operating inputs / theme score)':<43}  {'Proxy':>6}  {'BEAR weight':>12}  {'Weighted price':>15}")
-for label, raw_score in (("Reference values / 1", bear_composite),
-                         ("Reference values / 2 (neutral)", _ref_neutral),
-                         ("Five BEAR scores / 2 (neutral)", _strict_neutral),
-                         ("All six scores at BEAR / 1", _strict_all)):
+for label, raw_score in (("Five BEAR scores / 2 (neutral)", _ref_neutral),
+                         ("All six scores at BEAR / 1", bear_composite)):
     weights = softmax_probs(raw_score)
     print(f"  {label:<43}  {raw_score:6.2f}  {weights['BEAR']:12.1%}  {_usd(expected_price(weights, SCENARIOS)):>15}")
 print(f"  Each weighted price blends all four cases. BEAR alone is {_usd(SCENARIOS['BEAR'][2])}.")

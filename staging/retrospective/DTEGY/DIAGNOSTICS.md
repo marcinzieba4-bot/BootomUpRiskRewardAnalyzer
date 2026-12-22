@@ -2,7 +2,7 @@
 
 **Hindsight only.** [Findings](FINDINGS.md) · [Sensitivity definitions](../../../retro/generators/dtegy/sensitivity.py) · [Audit](../../../retro/extended_checks.md) · [Calculation](../../../retro/tools/extended_scorecard.py)
 
-Of 781 starts, **677** from 2008-01-04 through 2024-12-13 have two-year outcomes. The remaining 104 have no verdict. Every alternative faces the same realized prices, cash payments and SPY returns. The original forecasts and labels remain fixed.
+Of 781 starts, **678** from 2008-01-04 through 2024-12-20 have two-year outcomes. The remaining 103 have no verdict. Every alternative faces the same realized prices, cash payments and SPY returns. The original forecasts and labels remain fixed.
 
 ## Which inputs ranked subsequent returns?
 
@@ -10,13 +10,13 @@ Each number is a Spearman rank correlation with the stock’s two-year total ret
 
 | Starts | N | Entry price | Proxy | Ratio B | Conservative |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 677 | +0.030 | +0.044 | -0.257 | +0.259 |
-| First week of each run | 35 | -0.011 | -0.204 | -0.212 | +0.436 |
-| 2008–09 | 60 | -0.910 | -0.427 | -0.459 | +0.513 |
-| 2010–13 | 105 | -0.912 | +0.186 | -0.649 | +0.832 |
-| 2014–17 | 149 | -0.594 | -0.331 | -0.347 | +0.363 |
-| 2018–21 | 209 | -0.184 | +0.401 | -0.099 | +0.152 |
-| 2022–26 | 154 | -0.379 | -0.059 | -0.396 | +0.465 |
+| All weeks | 678 | +0.028 | -0.031 | -0.257 | +0.260 |
+| First week of each run | 29 | +0.149 | +0.057 | +0.085 | +0.137 |
+| 2008–09 | 60 | -0.910 | -0.889 | -0.459 | +0.513 |
+| 2010–13 | 105 | -0.912 | +0.140 | -0.649 | +0.832 |
+| 2014–17 | 149 | -0.594 | -0.174 | -0.347 | +0.363 |
+| 2018–21 | 209 | -0.184 | +0.330 | -0.099 | +0.152 |
+| 2022–26 | 155 | -0.391 | -0.099 | -0.393 | +0.465 |
 
 A run starts when the archived CHEAP, FAIR or RICH label changes, including the first observation. Each run contributes its first week even if a different rule would move the start. This limits repetition. Nearby runs can still share much of their return path. Price levels and business mix drift over time, so inspect the periods alongside the pooled figures.
 
@@ -30,13 +30,13 @@ Each comparison column shows the number of passes if every entry had received th
 
 | Starts | N | Original | Always CHEAP | Always FAIR | Always RICH |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 677 | 359 | 303 | 277 | 373 |
-| First week of each run | 35 | 9 | 11 | 7 | 24 |
+| All weeks | 678 | 385 | 303 | 277 | 374 |
+| First week of each run | 29 | 7 | 7 | 5 | 22 |
 | 2008–09 | 60 | 47 | 12 | 41 | 47 |
 | 2010–13 | 105 | 35 | 70 | 45 | 35 |
-| 2014–17 | 149 | 114 | 1 | 30 | 148 |
-| 2018–21 | 209 | 89 | 95 | 90 | 114 |
-| 2022–26 | 154 | 74 | 125 | 71 | 29 |
+| 2014–17 | 149 | 142 | 1 | 30 | 148 |
+| 2018–21 | 209 | 87 | 95 | 90 | 114 |
+| 2022–26 | 155 | 74 | 125 | 71 | 30 |
 
 ### Reading the alternative tests
 
@@ -46,31 +46,29 @@ Original and Test count passes. Moved counts changed states. Gained and Lost cou
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 677 | 359 | 452 | 146 | 103 | 10 | +93 |
-| XBULL cutoffs | 677 | 359 | 362 | 58 | 22 | 19 | +3 |
-| Five operating scores at BEAR | 677 | 359 | 475 | 215 | 154 | 38 | +116 |
-| Flat shares | 677 | 359 | 358 | 4 | 0 | 1 | -1 |
-| Zero forecast dividend | 677 | 359 | 359 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 677 | 359 | 380 | 78 | 32 | 11 | +21 |
-| Current exchange rate throughout P/E history | 677 | 359 | 354 | 75 | 13 | 18 | -5 |
-| Issuer-adjusted EPS throughout | 677 | 359 | 453 | 210 | 128 | 34 | +94 |
-| Issuer-adjusted EPS plus point guidance | 677 | 359 | 453 | 210 | 128 | 34 | +94 |
-| Cumulative revenue growth instead of latest quarter | 677 | 359 | 372 | 44 | 15 | 2 | +13 |
+| BEAR cutoffs | 678 | 385 | 476 | 180 | 126 | 35 | +91 |
+| XBULL cutoffs | 678 | 385 | 362 | 109 | 25 | 48 | -23 |
+| Flat shares | 678 | 385 | 383 | 3 | 0 | 2 | -2 |
+| Zero forecast dividend | 678 | 385 | 385 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 678 | 385 | 414 | 61 | 29 | 0 | +29 |
+| Current exchange rate throughout P/E history | 678 | 385 | 350 | 87 | 12 | 47 | -35 |
+| Issuer-adjusted EPS throughout | 678 | 385 | 450 | 171 | 99 | 34 | +65 |
+| Issuer-adjusted EPS plus point guidance | 678 | 385 | 450 | 171 | 99 | 34 | +65 |
+| Cumulative revenue growth instead of latest quarter | 678 | 385 | 391 | 39 | 18 | 12 | +6 |
 
 ### First weeks of original runs
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 35 | 9 | 24 | 23 | 17 | 2 | +15 |
-| XBULL cutoffs | 35 | 9 | 13 | 13 | 6 | 2 | +4 |
-| Five operating scores at BEAR | 35 | 9 | 25 | 24 | 18 | 2 | +16 |
-| Flat shares | 35 | 9 | 8 | 2 | 0 | 1 | -1 |
-| Zero forecast dividend | 35 | 9 | 9 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 35 | 9 | 12 | 14 | 5 | 2 | +3 |
-| Current exchange rate throughout P/E history | 35 | 9 | 6 | 15 | 1 | 4 | -3 |
-| Issuer-adjusted EPS throughout | 35 | 9 | 20 | 21 | 12 | 1 | +11 |
-| Issuer-adjusted EPS plus point guidance | 35 | 9 | 20 | 21 | 12 | 1 | +11 |
-| Cumulative revenue growth instead of latest quarter | 35 | 9 | 11 | 10 | 2 | 0 | +2 |
+| BEAR cutoffs | 29 | 7 | 23 | 20 | 16 | 0 | +16 |
+| XBULL cutoffs | 29 | 7 | 8 | 16 | 4 | 3 | +1 |
+| Flat shares | 29 | 7 | 7 | 0 | 0 | 0 | 0 |
+| Zero forecast dividend | 29 | 7 | 7 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 29 | 7 | 12 | 11 | 5 | 0 | +5 |
+| Current exchange rate throughout P/E history | 29 | 7 | 4 | 14 | 1 | 4 | -3 |
+| Issuer-adjusted EPS throughout | 29 | 7 | 15 | 17 | 9 | 1 | +8 |
+| Issuer-adjusted EPS plus point guidance | 29 | 7 | 15 | 17 | 9 | 1 | +8 |
+| Cumulative revenue growth instead of latest quarter | 29 | 7 | 9 | 7 | 2 | 0 | +2 |
 
 ## Did the result persist across entry periods?
 
@@ -82,9 +80,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 148 | 40 | 34 | 0 | +34 |
-| 2018–21 | 209 | 89 | 141 | 94 | 62 | 10 | +52 |
-| 2022–26 | 154 | 74 | 81 | 12 | 7 | 0 | +7 |
+| 2014–17 | 149 | 142 | 148 | 6 | 6 | 0 | +6 |
+| 2018–21 | 209 | 87 | 158 | 128 | 94 | 23 | +71 |
+| 2022–26 | 155 | 74 | 88 | 46 | 26 | 12 | +14 |
 
 ### XBULL cutoffs
 
@@ -92,19 +90,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 1 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 98 | 18 | 0 | 16 | -16 |
-| 2018–21 | 209 | 89 | 97 | 22 | 11 | 3 | +8 |
-| 2022–26 | 154 | 74 | 85 | 17 | 11 | 0 | +11 |
-
-### Five operating scores at BEAR
-
-| Period | N | Original | Test | Moved | Gained | Lost | Net |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
-| 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 148 | 40 | 34 | 0 | +34 |
-| 2018–21 | 209 | 89 | 158 | 131 | 95 | 26 | +69 |
-| 2022–26 | 154 | 74 | 87 | 44 | 25 | 12 | +13 |
+| 2014–17 | 149 | 142 | 98 | 52 | 0 | 44 | -44 |
+| 2018–21 | 209 | 87 | 97 | 35 | 14 | 4 | +10 |
+| 2022–26 | 155 | 74 | 85 | 21 | 11 | 0 | +11 |
 
 ### Flat shares
 
@@ -112,9 +100,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 113 | 4 | 0 | 1 | -1 |
-| 2018–21 | 209 | 89 | 89 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 74 | 74 | 0 | 0 | 0 | 0 |
+| 2014–17 | 149 | 142 | 140 | 2 | 0 | 2 | -2 |
+| 2018–21 | 209 | 87 | 87 | 1 | 0 | 0 | 0 |
+| 2022–26 | 155 | 74 | 74 | 0 | 0 | 0 | 0 |
 
 ### Zero forecast dividend
 
@@ -122,9 +110,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 114 | 0 | 0 | 0 | 0 |
-| 2018–21 | 209 | 89 | 89 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 74 | 74 | 0 | 0 | 0 | 0 |
+| 2014–17 | 149 | 142 | 142 | 0 | 0 | 0 | 0 |
+| 2018–21 | 209 | 87 | 87 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 74 | 74 | 0 | 0 | 0 | 0 |
 
 ### Five-year P/E
 
@@ -132,9 +120,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 125 | 23 | 13 | 2 | +11 |
-| 2018–21 | 209 | 89 | 91 | 26 | 5 | 3 | +2 |
-| 2022–26 | 154 | 74 | 82 | 29 | 14 | 6 | +8 |
+| 2014–17 | 149 | 142 | 147 | 8 | 5 | 0 | +5 |
+| 2018–21 | 209 | 87 | 93 | 23 | 6 | 0 | +6 |
+| 2022–26 | 155 | 74 | 92 | 30 | 18 | 0 | +18 |
 
 ### Current exchange rate throughout P/E history
 
@@ -142,29 +130,29 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 100 | 41 | 0 | 14 | -14 |
-| 2018–21 | 209 | 89 | 86 | 13 | 1 | 4 | -3 |
-| 2022–26 | 154 | 74 | 86 | 21 | 12 | 0 | +12 |
+| 2014–17 | 149 | 142 | 97 | 47 | 0 | 45 | -45 |
+| 2018–21 | 209 | 87 | 86 | 17 | 1 | 2 | -1 |
+| 2022–26 | 155 | 74 | 85 | 23 | 11 | 0 | +11 |
 
 ### Issuer-adjusted EPS throughout
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
-| 2010–13 | 105 | 35 | 37 | 4 | 3 | 1 | +2 |
-| 2014–17 | 149 | 114 | 146 | 40 | 32 | 0 | +32 |
-| 2018–21 | 209 | 89 | 124 | 87 | 52 | 17 | +35 |
-| 2022–26 | 154 | 74 | 99 | 79 | 41 | 16 | +25 |
+| 2010–13 | 105 | 35 | 36 | 3 | 2 | 1 | +1 |
+| 2014–17 | 149 | 142 | 147 | 6 | 5 | 0 | +5 |
+| 2018–21 | 209 | 87 | 121 | 87 | 51 | 17 | +34 |
+| 2022–26 | 155 | 74 | 99 | 75 | 41 | 16 | +25 |
 
 ### Issuer-adjusted EPS plus point guidance
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
-| 2010–13 | 105 | 35 | 37 | 4 | 3 | 1 | +2 |
-| 2014–17 | 149 | 114 | 146 | 40 | 32 | 0 | +32 |
-| 2018–21 | 209 | 89 | 124 | 87 | 52 | 17 | +35 |
-| 2022–26 | 154 | 74 | 99 | 79 | 41 | 16 | +25 |
+| 2010–13 | 105 | 35 | 36 | 3 | 2 | 1 | +1 |
+| 2014–17 | 149 | 142 | 147 | 6 | 5 | 0 | +5 |
+| 2018–21 | 209 | 87 | 121 | 87 | 51 | 17 | +34 |
+| 2022–26 | 155 | 74 | 99 | 75 | 41 | 16 | +25 |
 
 ### Cumulative revenue growth instead of latest quarter
 
@@ -172,6 +160,6 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 60 | 47 | 47 | 0 | 0 | 0 | 0 |
 | 2010–13 | 105 | 35 | 35 | 0 | 0 | 0 | 0 |
-| 2014–17 | 149 | 114 | 115 | 17 | 3 | 2 | +1 |
-| 2018–21 | 209 | 89 | 99 | 21 | 10 | 0 | +10 |
-| 2022–26 | 154 | 74 | 76 | 6 | 2 | 0 | +2 |
+| 2014–17 | 149 | 142 | 133 | 16 | 3 | 12 | -9 |
+| 2018–21 | 209 | 87 | 99 | 17 | 12 | 0 | +12 |
+| 2022–26 | 155 | 74 | 77 | 6 | 3 | 0 | +3 |

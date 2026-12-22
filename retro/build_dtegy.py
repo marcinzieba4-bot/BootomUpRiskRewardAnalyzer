@@ -33,9 +33,9 @@ SYMBOL = 'DTEGY'
 FACTS = HERE / 'facts' / 'DTEGY.json'
 ENGINE = HERE / 'templates' / 'dtegy_engine.py.tmpl'
 OUT = HERE.parent / 'staging' / 'retrospective' / SYMBOL
-THRESHOLDS = dict(revenue=[3, 3, 3, 4], ebitda=[-42, -19, 4, 4],
-                  ebit=[-420, -420, -410, 190], cash=[-600, -400, -200, 210],
-                  profit=[-64, -43, -23, 251])
+THRESHOLDS = dict(revenue=[-2, 1, 4, 18], ebitda=[-40, -19, 2, 43],
+                  ebit=[-8810, -4510, -210, 4910], cash=[-2130, -1140, -150, 480],
+                  profit=[-1209, -603, 3, 354])
 
 
 def last(rows, as_of):
@@ -81,19 +81,29 @@ def operating_bridge(p, annual):
 
 
 def rule_t(rt):
-    raw = {int(y): row for y, row in rt['raw'].items()}
-    assert sorted(raw) == [2003, 2004, 2005, 2006]
+    """Rule T over the ten FY1997-FY2006 changes in the fact sheet (HGB to FY2003, then IFRS): XBULL the best,
+    BULL the median, BASE the worst, BEAR one median-to-worst step beyond it. Growth is over the absolute prior
+    amount; margins are in basis points. Rounded half up to whole percent and to 10 bp."""
+    assert rt['published'] <= '2008-01-04'    # the first weekly date
     for k in THRESHOLDS:
+        changes = rt['changes'][k]
+        assert sorted(map(int, changes)) == list(range(1997, 2007))
         values = []
-        unit = 10 if k in ('ebit', 'cash') else 1
-        for y in range(2004, 2007):
-            a, b = raw[y - 1], raw[y]
-            v = (round((b[k] / b['revenue'] - a[k] / a['revenue']) * 10000, 1) if unit == 10
-                 else round((b[k] / a[k] - 1) * 100, 2))
-            assert v == rt['values'][k][str(y)]
+        for y, c in changes.items():
+            a, b = c['prior'], c['current']
+            if k in ('ebit', 'cash'):
+                def margin(r):
+                    amount = r['cash'] if k == 'cash' else r.get('operating', r.get('ordinary', 0) - r.get('financial', 0))
+                    return amount / r['revenue']
+                v = round((margin(b) - margin(a)) * 10000, 1)
+            else:
+                v = round((b[k] - a[k]) / abs(a[k]) * 100, 2)
+            assert v == c['value'] == rt['values'][k][y] and c['source'] in rt['sources']
             values.append(v)
-        lo, mid, hi = sorted(values)
-        assert [math.floor(x / unit + .5) * unit for x in (2 * lo - mid, lo, mid, hi)] == THRESHOLDS[k]
+        s = sorted(values)
+        med = (s[4] + s[5]) / 2
+        unit = 10 if k in ('ebit', 'cash') else 1
+        assert [math.floor(x / unit + .5) * unit for x in (2 * s[0] - med, s[0], med, s[-1])] == THRESHOLDS[k]
     assert rt['thresholds'] == THRESHOLDS
     return rt['thresholds']
 

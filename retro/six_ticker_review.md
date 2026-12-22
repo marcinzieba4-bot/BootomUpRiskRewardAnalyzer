@@ -57,7 +57,7 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 
 ## Owner decisions
 
-Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4; the others are open. Each of the open ones needs a
+Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, and decision 3 as a correction to DTEGY's builder; the others are open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -92,6 +92,13 @@ measured by rebuilding with one change. No returns were consulted.
 3. **DTEGY Rule T on three years (FY03-06).** The bands are degenerate: revenue never scores BASE on any date.
    Deutsche Telekom's 2002-2004 20-F filings give ten pre-2008 years under HGB. The revenue band alone would move 26
    classes. This also needs a ruling on the 2002 write-down seam.
+   **Implemented (owner's ruling: keep the seam as published, as XOM, LOW and AVGO do).** The decade calibration is r2's
+   own Rule T, so DTEGY stays on r4 and every week was re-run ([details](generators/dtegy/README.md#decade-rule-t-owner-decision-3-2026-12-21)).
+   - The ten changes FY1997-FY2006 come from Deutsche Telekom's annual reports (2002-2004 for HGB, 2006 for IFRS), each
+     from the latest report published by 2008-01-04 that reports both years. The 20-Fs repeat the same figures.
+   - Bands: revenue [-2, 1, 4, 18]%, EBITDA [-40, -19, 2, 43]%, EBIT margin [-8810, -4510, -210, 4910] bp, cash margin
+     [-2130, -1140, -150, 480] bp, profit [-1209, -603, 3, 354]%. Revenue now scores BASE on 104 weeks.
+   - Against r4: the proxy changes on 702 of 781 weeks and the price state on 70; no tier moves.
 4. **T's P/E window after the 2011 pension recast.** The recast made FY2008 a loss, and the builder starts the window
    after it, as r2's wording says. That leaves 2 to 8 years of P/E history on 411 dates. Dropping only that year's own
    days, as XOM, AVGO and NKE do, would move 51 classes and 98 tiers.
@@ -155,6 +162,17 @@ measured by rebuilding with one change. No returns were consulted.
 - The FINDINGS notes name r4. The hindsight tables in `extended_checks.md` were not recomputed, and their notes say so.
 - The FINDINGS prose, unread, links to dropped weeks: 24 links in TTWO's, 15 in DTEGY's and 10 in EA's (counted by path
   only). They were left as they are, and the notes point to commit 85e267a991, which still has those reports.
+
+**DTEGY Rule T (decision 3), the same day:**
+- The owner chose between keeping the 2002 seam and starting at FY2003 after seeing the bands each would give, measured
+  from the filings. No outcome was consulted, and the bands were not compared on returns.
+- The bands as built differ from those shown in one cutoff: EBIT BULL is -210 bp, not -220 bp. Applying the rule
+  mechanically found that the 2006 report restates FY2003 under IFRS, so it supplies the FY2004 change.
+- Claude had seen the three TTWO return rows of the r3 slip before this work. The calibration rule comes from the r2
+  text and the XOM and LOW precedents, not from those rows.
+- The outcome files of the 702 changed weeks were re-scored unread. The index, DTEGY's series table, its FINDINGS
+  tables and its `DIAGNOSTICS.md` were regenerated unread. The FINDINGS note names the recalibration.
+- The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
 
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.

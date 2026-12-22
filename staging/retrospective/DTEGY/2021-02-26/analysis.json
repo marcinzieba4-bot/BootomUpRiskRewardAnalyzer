@@ -48,7 +48,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Deutsche Telekom's FY2020 annual report (2021-02-26) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 75.5% of FY2020 revenue and year-end net debt was €120.2bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.28x; +0% to EPP floor; model-vs-market gap +2.21; conservative 2yr +86%.",
+  "quality_note": "Deutsche Telekom's FY2020 annual report (2021-02-26) says 'The telecommunications industry continues to be characterized by intense competition'. That is a competition and regulation risk, not an obsolescence one. International business was 75.5% of FY2020 revenue and year-end net debt was €120.2bn. OFFSHORE, CLOUD and STREAMING are on watch through the IT services and TV businesses the same report describes; no dated evidence shows the market pricing displacement of Deutsche Telekom's networks. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.28x; +0% to EPP floor; model-vs-market gap +2.06; conservative 2yr +86%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -59,11 +59,11 @@
   "epp": 18.13,
   "epp_gap_pct": 0.1,
   "epp_adj": 0.0,
-  "proxy_composite": 3.4,
+  "proxy_composite": 3.25,
   "sca": 0.35,
-  "adj_composite": 3.75,
+  "adj_composite": 3.6,
   "market_composite": 1.54,
-  "adj_gap": 2.21,
+  "adj_gap": 2.06,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 86.1,
   "scenarios": {
@@ -98,7 +98,7 @@
    "variant": "Main case",
    "ratio_b": 0.28,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.21,
+   "adj_gap": 2.06,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -108,7 +108,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.21,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.34,
+   "adj_gap": 2.19,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -118,7 +118,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 0.41,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.08,
+   "adj_gap": 1.93,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -128,7 +128,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.25,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.25,
+   "adj_gap": 2.1,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -138,7 +138,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.31,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.18,
+   "adj_gap": 2.03,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -148,7 +148,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.28,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.51,
+   "adj_gap": 2.36,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -158,7 +158,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.28,
    "epp_gap_pct": -14.9,
-   "adj_gap": 2.41,
+   "adj_gap": 2.26,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -168,7 +168,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.28,
    "epp_gap_pct": 0.1,
-   "adj_gap": 2.32,
+   "adj_gap": 2.17,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 86.1,
@@ -178,14 +178,28 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DTEGY (retrospective, 2021-02-26) ◉ BUY — Ratio B 0.28x (34.3% downside to Bear $11.93 / +121.8% upside to Bull $40.25) | Adj composite 3.75 vs market 1.54: gap +2.21 [UNDERVALUED] | +0% vs the EPP floor $18.13 (17x FY21E $1.07) | Conservative 2-yr case: +86.1% total (+36.4%/yr CAGR) | At 17.0x FY21E the 15% hurdle price $24.00 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth including Sprint); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
+ "summary": "DTEGY (retrospective, 2021-02-26) ◉ BUY — Ratio B 0.28x (34.3% downside to Bear $11.93 / +121.8% upside to Bull $40.25) | Adj composite 3.60 vs market 1.54: gap +2.06 [UNDERVALUED] | +0% vs the EPP floor $18.13 (17x FY21E $1.07) | Conservative 2-yr case: +86.1% total (+36.4%/yr CAGR) | At 17.0x FY21E the 15% hurdle price $24.00 sits at or below the BASE case; revenue +29.3% YoY in Q4 2020, forward revenues +29.3% (Q4 2020 reported revenue growth including Sprint); OFFSHORE, CLOUD, STREAMING on watch, no market read.",
  "sources": [
   {
-   "id": "R2005A",
-   "published": "2006-03-02",
-   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2005.pdf",
-   "title": "Deutsche Telekom annual report 2005",
-   "supports": "FY03 IFRS comparatives used in the initial Rule T calibration. FY06 results calendar. PDF pp. 107, 108, 110, 212."
+   "id": "R2002A",
+   "published": "2003-04-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2002.pdf",
+   "title": "Deutsche Telekom annual report 2002 (German GAAP)",
+   "supports": "German GAAP (HGB) seven-year summary and FY2000-FY2002 statements for the decade Rule T calibration. Release date from its own financial calendar. PDF pp. 3, 118, 122, 193."
+  },
+  {
+   "id": "R2003A",
+   "published": "2004-03-30",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2003.pdf",
+   "title": "Deutsche Telekom annual report 2003 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2001-FY2003 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 104, 115, 119, 198."
+  },
+  {
+   "id": "R2004A",
+   "published": "2005-03-15",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/d/NYSE_DT_2004.pdf",
+   "title": "Deutsche Telekom annual report 2004 (German GAAP)",
+   "supports": "German GAAP (HGB) five-year summary, EBITDA reconciliation and FY2002-FY2004 statements for the decade Rule T calibration. Publication date from its own financial calendar. PDF pp. 2, 131, 141, 145, 224."
   },
   {
    "id": "R2006Q4",
@@ -308,5 +322,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }
