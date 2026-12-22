@@ -76093,6 +76093,42 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2022-2026 findings"): hypotheses, never inputs.
 
+## ELV (WellPoint, Inc., later Anthem and Elevance Health): the hundred-and-seventh ticker, in staging
+
+<!-- ELV section: in progress -->
+
+<!-- end of ELV -->
+
+## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging
+
+<!-- VRTX section: in progress -->
+
+<!-- end of VRTX -->
+
+## GILD (Gilead Sciences, Inc.): the hundred-and-ninth ticker, in staging
+
+<!-- GILD section: in progress -->
+
+<!-- end of GILD -->
+
+## SNW (sanofi-aventis, later Sanofi): the hundred-and-tenth ticker, in staging
+
+<!-- SNW section: in progress -->
+
+<!-- end of SNW -->
+
+## AZN (AstraZeneca PLC): the hundred-and-eleventh ticker, in staging
+
+<!-- AZN section: in progress -->
+
+<!-- end of AZN -->
+
+## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging
+
+<!-- NOV section: in progress -->
+
+<!-- end of NOV -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
