@@ -38,6 +38,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 LLY          # the LLY series (Eli Lilly and Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 UNH          # the UNH series (UnitedHealth Group) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ECL          # the ECL series (Ecolab Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 ECL          # its 2010-2013 dates (cutoffs at each kind of fact of the range)
     python3 retro/tools/firewall.py 2009-01-01 CRM          # the CRM series (salesforce.com) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SCHW         # the SCHW series (The Charles Schwab Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NEE          # the NEE series (FPL Group, FPL) in staging/retrospective
@@ -1139,7 +1140,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                      raw=dict(rev_m=4, rev_prior_m=10, cogs_m=4, cogs_prior_m=1, oi_m=-2, oi_prior_m=5, special_m=0, special_prior_m=0,
                               special_cogs_m=0, special_cogs_prior_m=0, eps_q=0.01, eps_q_prior=9.99, eps_gaap=0.01, eps_gaap_prior=9.99,
-                              dil_sh_m=1.0, fc_m=4, fc_prior_m=10)),
+                              dil_sh_m=1.0, fc_m=4, fc_prior_m=10),
+                     basis="PLANTED"),                                       # (ECL 2010-2013) what the growth is measured against
          "MMM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      lc_pct=-60.0, price_pct=-60.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
                      diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
@@ -5903,6 +5905,11 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
         v["shares_published"]["2099"] = later
+        # (ECL 2010-2013) planted texts and growth note on the vintage, a pro forma base for every year's print, a later dividend 8-K
+        v.update(trade="PLANTED", key_buyers="PLANTED", cloud_note="PLANTED", fc_growth_note="PLANTED")
+        last["fy_actual"]["fc_growth_note"] = "PLANTED"
+        last["pf_base"] = {"fy": last["fy_actual"]["fy"], "rev_b": 0.01, "source": last["source"], "note": "PLANTED", "row": "PLANTED"}
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], **GUIDE_PLANT})
