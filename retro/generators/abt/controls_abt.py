@@ -13,7 +13,9 @@ line after it. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2008-01-
 print's reported growth is checked against its statement, so only its EPS moves; each Q4 print's restated prior year is raised, or
 kept at an absurd EPS where it is excluded): --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31. For 2018-2021
 (each organic sales guide lowered by a point, the 2020 suspension dropped, each 'at least' bound's text replaced): --from 2018-01-01
---to 2021-12-31 --start 2017-10-01 --end 2021-12-31.
+--to 2021-12-31 --start 2017-10-01 --end 2021-12-31. For 2022-2026 (also each adjusted-only guide's, sales guide's and margin
+outlook's text, the comparable basis's end dropped, each deal's and GLP-1 quote's text): --from 2022-01-01 --to 2026-12-18 --start
+2021-10-01 --end 2026-12-18.
 """
 import argparse
 import contextlib
@@ -111,6 +113,19 @@ for i, g in enumerate(facts0["guides"]):          # (ABT 2018-2021) organic sale
     if inside(g) and g.get("eps_bound"):
         cs.append((f"FY{g['fy']} GAAP EPS bound of {g['published']} ({g['doc']}), text CONTROL", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_bound="CONTROL")))
+for i, g in enumerate(facts0["guides"]):          # (ABT 2022-2026) adjusted-only guides, sales-guide texts, the comparable basis
+    for k in ("eps_adj_only", "rev_text", "margin_text"):
+        if inside(g) and g.get(k):
+            cs.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}), {k} text CONTROL", g["published"],
+                       lambda f, i=i, k=k: f["guides"][i].update({k: "CONTROL"})))
+    if inside(g) and g.get("rev_basis_end"):
+        cs.append((f"FY{g['fy']} comparable sales guide of {g['published']} ({g['doc']}), its basis end not read", g["published"],
+                   lambda f, i=i: f["guides"][i].pop("rev_basis_end")))
+for key in ("deals", "theme_quotes"):             # (ABT 2022-2026) deal and GLP-1 texts
+    for i, x in enumerate(facts0.get(key, [])):
+        if inside(x):
+            cs.append((f"{key} of {x['published']}, quote CONTROL", x["published"],
+                       lambda f, i=i, key=key: f[key][i].update(quote="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"],

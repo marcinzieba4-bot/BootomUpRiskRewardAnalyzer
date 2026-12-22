@@ -376,3 +376,92 @@ drawdown -36.2 -32.8
   +28% to +35% organic growth as forward growth. A hypothesis for the live model only: a quarter's organic growth inflated by a
   temporary product (testing) is a poor proxy for forward growth where no fiscal-year sales guide is given.
 - 3-year horizons: all 52 of 2018 cleared the hurdle, 20 of 52 for 2019, none of 2020's 53 or 2021's 52.
+
+# ABT 2022-2026 (hindsight)
+
+Patterns seen in `outcome.json` for the 259 ABT weekly dates of 2022-01-07 to 2026-12-18, all Abbott Laboratories (NYSE: ABT). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The range was scored only after its point-in-time
+set-up, build, validation outputs, index, README section and firewall result were committed and pushed (bfe092ecad, a75c912a65,
+8f8f40e0d9), on 2026-12-22; the 2008-2021 outcomes, `SERIES.md` and this file's earlier sections were first opened after that. The 155
+dates to 2024-12-20 have a 2-year horizon, the 102 of 2022-2023 a 3-year one; the 104 dates from 2024-12-27 have none yet (2025's have a
+1-year one to 2025-12-19). Yahoo books no ABT factor in any horizon. Dividends are in the total returns. The 15%/yr hurdle is +32.2%
+over two years. "Call held" is `call_check_2y`.
+
+## ABT 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 52 | +1.0% | -15.4% to +29.8% | 0 | 0 | -3.1% | 0 |
+| FY21E $3.6 (2022-01-07 to 2022-01-21) | 3 | -8.0% | -15.4% to -5.7% | 0 | 0 | -18.6% | 0 |
+| FY22E $3.94 (2022-01-27 to 2022-10-14) | 38 | -0.1% | -10.5% to +22.1% | 0 | 0 | -4.2% | 0 |
+| FY22E $3.78 (2022-10-20 to 2022-12-30) | 11 | +14.4% | +6.6% to +29.8% | 0 | 0 | +4.1% | 0 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | -8.0% | -15.4% to -5.7% | 0 | 0 | -18.6% | 0 |
+| latest print Q4 2021 (2022-01-27 to 2022-04-14) | 12 | -3.7% | -10.5% to +8.9% | 0 | 0 | -13.4% | 0 |
+| latest print Q1 2022 (2022-04-21 to 2022-07-15) | 13 | -2.3% | -9.7% to +4.9% | 0 | 0 | -3.5% | 0 |
+| latest print Q2 2022 (2022-07-21 to 2022-10-14) | 13 | +14.6% | -4.1% to +22.1% | 0 | 0 | +2.8% | 0 |
+| latest print Q3 2022 (2022-10-20 to 2022-12-30) | 11 | +14.4% | +6.6% to +29.8% | 0 | 0 | +4.1% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -11.8% to +45.1%
+1y range -19.2 5.5 excess 2y -52.1 -13.4
+drawdown -33.5 -21.3
+
+## ABT 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-11-10) | 8 | +38.8% | +3.0% to +48.9% | 5 | 0 | +33.4% | 5 |
+| class RICH, legacy tier BUY (2023-01-26 to 2023-12-29) | 43 | +28.5% | +12.8% to +46.1% | 14 | 0 | +14.2% | 29 |
+| class FAIR, legacy tier BUY (2023-11-17 to 2023-11-17) | 1 | +35.2% | +35.2% to +35.2% | 1 | 0 | +28.8% | 0 |
+| FY22E $3.78 (2023-01-06 to 2023-01-20) | 3 | +4.4% | +3.0% to +4.4% | 0 | 0 | -1.2% | 0 |
+| FY23E $3.15 (2023-01-26 to 2023-07-14) | 25 | +28.5% | +16.5% to +46.1% | 8 | 0 | +10.9% | 17 |
+| FY23E $3.12 (2023-07-21 to 2023-10-13) | 13 | +33.3% | +12.8% to +48.9% | 7 | 0 | +21.5% | 7 |
+| FY23E $3.16 (2023-10-19 to 2023-12-29) | 11 | +28.1% | +17.3% to +41.9% | 5 | 0 | +24.8% | 10 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | +4.4% | +3.0% to +4.4% | 0 | 0 | -1.2% | 0 |
+| latest print Q4 2022 (2023-01-26 to 2023-04-14) | 12 | +33.5% | +16.5% to +46.1% | 6 | 0 | +10.7% | 6 |
+| latest print Q1 2023 (2023-04-20 to 2023-07-14) | 13 | +28.5% | +21.2% to +35.5% | 2 | 0 | +11.3% | 11 |
+| latest print Q2 2023 (2023-07-21 to 2023-10-13) | 13 | +33.3% | +12.8% to +48.9% | 7 | 0 | +21.5% | 7 |
+| latest print Q3 2023 (2023-10-19 to 2023-12-29) | 11 | +28.1% | +17.3% to +41.9% | 5 | 0 | +24.8% | 10 |
+3y (50 dates with one): 0 of 52 cleared, 0 beat SPY; range -17.5% to +25.1%
+1y range -8.8 29.6 excess 2y -52.5 -2.7
+drawdown -21.3 -17.3
+
+## ABT 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2024-01-05 to 2024-01-19) | 3 | +12.9% | +10.2% to +18.2% | 0 | 0 | +13.9% | 3 |
+| class CHEAP, legacy tier BUY (2024-01-25 to 2024-12-20) | 47 | -4.3% | -15.0% to +7.8% | 0 | 0 | +7.9% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2024-03-08 to 2024-03-08) | 1 | -5.6% | -5.6% to -5.6% | 0 | 0 | +5.4% | 0 |
+| FY23E $3.16 (2024-01-05 to 2024-01-19) | 3 | +12.9% | +10.2% to +18.2% | 0 | 0 | +13.9% | 3 |
+| FY24E $3.3 (2024-01-25 to 2024-04-12) | 12 | -0.3% | -5.6% to +3.5% | 0 | 0 | +13.1% | 0 |
+| FY24E $3.33 (2024-04-18 to 2024-07-12) | 13 | -11.0% | -15.0% to -3.6% | 0 | 0 | +15.3% | 0 |
+| FY24E $3.35 (2024-07-19 to 2024-10-11) | 13 | -0.6% | -10.1% to +7.8% | 0 | 0 | -1.5% | 0 |
+| FY24E $3.37 (2024-10-17 to 2024-12-20) | 10 | -4.9% | -8.4% to -1.5% | 0 | 0 | -8.8% | 0 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +12.9% | +10.2% to +18.2% | 0 | 0 | +13.9% | 3 |
+| latest print Q4 2023 (2024-01-25 to 2024-04-12) | 12 | -0.3% | -5.6% to +3.5% | 0 | 0 | +13.1% | 0 |
+| latest print Q1 2024 (2024-04-18 to 2024-07-12) | 13 | -11.0% | -15.0% to -3.6% | 0 | 0 | +15.3% | 0 |
+| latest print Q2 2024 (2024-07-19 to 2024-10-11) | 13 | -0.6% | -10.1% to +7.8% | 0 | 0 | -1.5% | 0 |
+| latest print Q3 2024 (2024-10-17 to 2024-12-20) | 10 | -4.9% | -8.4% to -1.5% | 0 | 0 | -8.8% | 0 |
+3y: none yet
+1y range 0.0 33.0 excess 2y -59.4 -23.1
+drawdown -41.1 -17.3
+
+## What the 2022-2026 labels suggest (hypotheses only)
+
+- **Calls held: CHEAP 5 of 108, RICH 32 of 46, FAIR 0 of 1** (the dates with a 2-year horizon). Scenario landings at two years: BEAR
+  80, BASE 75; none reached BULL or XBULL.
+- **All 52 CHEAP dates of 2022 missed** (median +1.0% over two years, none beating SPY, drawdowns of 21-34%): FY21's $3.94 and FY22E,
+  both carrying the COVID-19 testing boom, set the P/E at 25-38x against a window whose 2020-2021 days were priced on the same boom, and
+  BASE took the testing quarters' organic growth. This repeats the 2021 finding of the section above (a quarter's organic growth
+  inflated by testing as forward growth); a hypothesis for the live model only.
+- **2023's 43 RICH dates mostly held** (29 of 43 under the hurdle, the 3 of January 2024 too, median +28.5%, none beating SPY): BASE took the negative organic
+  growth of the testing run-off quarters (-14.5% to -1.5%). The 5 CHEAP dates of October-November 2023 returned +34% to +49% and
+  cleared; the 3 of January 2023 did not.
+- **All 48 CHEAP dates of 2024 missed** (median about -4% over two years, -15% to +8%, none beating SPY): FY24E's $3.30-3.37 at 30-35x read as cheap
+  against a window still holding 2020-2022's high multiples. A hypothesis only: a seven-year window that spans a one-off demand boom
+  (testing) may keep the median high after it ends; the five-year window sensitivity (73 classes, 29 CHEAP to FAIR from 2023-10-13)
+  moved some of these dates before any outcome was seen.
+- **2025 (1-year labels only):** the 43 FAIR dates fell 10-35% over one year and the 4 RICH dates 27-36%, none beating SPY; the
+  FAIR reading rests on FY23's $3.26 standing while 2024 is excluded and the 2025 guides are adjusted only. Too early for a 2-year call.
+- **2026 (no horizon yet):** the CHEAP dates from the Q4 2025 print rest on the one-year window that the 2024 reading leaves; nothing can
+  be said of them yet.
+- 3-year horizons: none of 2022's 52 or 2023's 50 cleared the hurdle or beat SPY.
