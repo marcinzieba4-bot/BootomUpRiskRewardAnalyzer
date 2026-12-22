@@ -4442,7 +4442,11 @@ touching either directory.
   CHEAP 28, FAIR 21; 2010 kept moves 152 classes (retro/README.md, "MRK 2010-2013"). From 2014: 208 dates to 2017-12-29, none refused;
   GAAP still, every year kept (2014's $4.07 with the Consumer Care gain passes the mirror test on the frozen tax apportionment, the call:
   excluded, 54 classes), the 8-K of 2017-02-23 restating 2016 to $1.41; GAAP range midpoints, the dollar revenue ranges as BASE; four live
-  themes out of scope on each 10-K's words; RICH 167, CHEAP 23, FAIR 18; the non-GAAP guides move 187 classes (retro/README.md, "MRK 2014-2017").
+  themes out of scope on each 10-K's words; RICH 167, CHEAP 23, FAIR 18; the non-GAAP guides move 187 classes (retro/README.md, "MRK 2014-2017"). From 2018: 209 dates to 2021-12-31, none refused; 2017 ($0.93, the tax reform
+  charge and the AstraZeneca charge) distorted by the AAPL test, excluded, then from the Q4 2018 print the history and window start with 2018;
+  2018-2020 GAAP kept; GAAP range midpoints, 2021's stated sales growth over the dollar range; the Organon spin-off (2021-06-03, Yahoo's
+  1048:1000) a `distributions` record, prices as traded, the history keeping Organon, Q2-Q3 2021 continuing operations; CHEAP 170, RICH 23,
+  FAIR 16; the signals at BEAR move 60 classes, the non-GAAP guides 35, 2017 kept 17 (retro/README.md, "MRK 2018-2021").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
