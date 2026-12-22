@@ -4610,7 +4610,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   window 13, all toward CHEAP, none on the last dates. CHEAP is against its own ten years: the FY2026 outlook is about flat. FY2026's reported EPS will hold the 340B reversal and needs the one-off test (README, "NOV 2022-2026").
 <!-- NOV notes end -->
 <!-- FCX notes start -->
-  FCX (in progress)
+  FCX (Freeport-McMoRan Copper & Gold Inc., NYSE: FCX, CIK 831259), the hundred-and-thirteenth ticker, sits in `staging/retrospective/FCX`
+  (2008-01-04 to 2009-12-31 so far, 105 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
+  `retro/generators/fcx/gen_fcx.py`. Yahoo's one line is the former Class B stock; prices are x2 for the 2011 split and per-share facts are as
+  published (the builder refuses dates from 2011-02-02 until the split is encoded). EPS is GAAP diluted from continuing operations before
+  accounting changes; FY2008 (a loss, whose adjusted figure also removes recurring items) is excluded, so FY07's $7.41 anchors all of 2009.
+  Phelps Dodge (2007-03-19) is in revenue and shares as published. No guide is an input: sales volumes are display only and BASE takes the
+  quarter's revenue growth. Signals: copper sold, unit net cash cost (in cents), revenue, EPS, pre-tax margin. CYCLICAL from the FY2008 10-K.
+  Dividend changes, the suspension of 2008-12-05 included, are dated records. A five-year P/E window would move 27 classes. The outcomes
+  and FINDINGS.md are hindsight only.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
   LIN (in progress)
