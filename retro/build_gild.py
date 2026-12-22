@@ -15,7 +15,7 @@ Gilead's fiscal year is the calendar year. EPS for 2002-2006 is the company's fu
 items (2003 and 2006 are GAAP losses on purchased in-process research and development); from 2007 its non-GAAP EPS also removes
 stock-based compensation, which recurs, so GAAP diluted EPS stands. 2001 is distorted by one-off gains and 1997-2000 are losses, so
 the history and the P/E window start with 2002. The method r2 inputs map as follows (retro/README.md, "GILD"):
-  - current-FY EPS: no filing gives an EPS guide (2008-2017), so the last full year's EPS stands (the rollover rule, the ISRG and TMO reading),
+  - current-FY EPS: no filing before 2020 gives an EPS guide, so the last full year's EPS stands (the rollover rule, the ISRG and TMO reading),
   - forward revenue growth: no filing gives a revenue guide, so the latest quarter's total revenue growth, excluding the currency
     effect on revenues where the release states it (from Q1 2008), else as reported,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
@@ -25,6 +25,10 @@ full year's product sales and used while it is the current year's guide; the Q4 
 From 2014 (retro/README.md, "GILD 2014-2017"): every release prints such a guide. The two that exclude one product ('excludes' on the guide)
 are read on last year's product sales without it. The first dividend enters with the first filing that states its rate ('dividends', the
 build_mrk.py encoding: the latest quarterly rate x4, or the vintage's), and a vintage may carry its own closing sentence ('key_tail').
+From 2018 (retro/README.md, "GILD 2018-2021"): FY2017 and FY2020 fail the one-off test. Each is excluded as the latest year, its own days
+out of the P/E window, and stays a gap after (the NKE FY2018 rule). A GAAP diluted EPS range, in the releases from Q4 2019 on, gives the
+current year's EPS at its midpoint, unless the midpoint is a loss or the range fails the one-off test ('distorted'): then the last full
+year in the history stands.
 
 Output goes to staging/retrospective/GILD until the series is added to the archive (--out archive/retrospective/GILD).
 
@@ -171,12 +175,14 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            assert not a.get("excluded"), (as_of, "a distorted Q4 year needs its encoding first (retro/build_mrk.py has one)")
             for ry, rr in a.get("restates", {}).items():               # a year the Q4 release restates, from its date (FY2008)
                 assert not [s for s in facts["splits"] if p["published"] < s["effective"] <= as_of], (as_of, "a restated year needs its split basis")
                 h["eps_normalized"] = {**h["eps_normalized"], ry: rr["eps"]}
                 h["normalization"] += "; " + rr["note"]
-            h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_normalized"]}
+            if a.get("excluded"):                      # (2018-2021) a distorted latest year leaves alone with its own days (the NKE FY2018 rule)
+                h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded"]}
+            else:
+                h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_normalized"]}
             h.update(fy_label=a["fy_label"],
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
@@ -186,7 +192,6 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_us_pct=a["us_pct"], prev_fy_intl_pct=a["intl_pct"], geo_basis=a["geo_basis"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
-    assert not h.get("eps_excluded"), (as_of, "an excluded latest year needs its encoding first (retro/build_mrk.py has one)")
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
@@ -194,6 +199,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prev = (public[i - 1]["us_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     first_excl = {int(k): v for k, v in h.get("eps_first_excluded", {}).items()}
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}     # (2018-2021) distorted years: gaps in the history and the window
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)        # the last full year in the history: cur_fy - 1 unless that year is excluded
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
@@ -203,7 +209,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── no filing gives an EPS or revenue guide (the releases point to the conference call): the last full year's EPS stands (the
     #    rollover rule), and the latest quarter's total revenue growth carries forward, excluding the currency effect where stated ──
     eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide in any filing, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    gap_text = "".join(f" (FY{y % 100:02d} is excluded: a distorted year)" for y in range(last_fy + 1, cur_fy))
+    eps_label = f"{fy_e}: no EPS guide in any filing, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
     q2 = latest["quarter"][:2]
     g_now = latest["lc_pct"]
     basis = "ex-exchange" if latest["lc_stated"] else "as reported"
@@ -218,7 +225,7 @@ def build(as_of, facts, raw, spx, engine, out):
     #    product sales, carried to total revenues (it gives no revenue, EPS or currency figure); it wins over the latest quarter ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert {k for k in g if "guide" in k} == {"product_sales_guide_m"}, (as_of, "a guide field with no encoding yet", sorted(g))
+        assert {k for k in g if "guide" in k} - {"eps_guide"} == {"product_sales_guide_m"}, (as_of, "a guide field with no encoding yet", sorted(g))
         assert g["prior_fy"] == cur_fy - 1, (as_of, "the guide's base year")
     if guides:
         g = guides[-1]
@@ -242,7 +249,25 @@ def build(as_of, facts, raw, spx, engine, out):
             guide_text += f"; guidance '{ex['quote']}', so both the range and FY{g['prior_fy'] % 100:02d}'s base leave that product out"
         if g.get("scope_note"):
             guide_text += f"; updated {g['scope_note']}"
-        eps_label = f"{fy_e}: no EPS guide in any filing (product sales only), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        eps_label = f"{fy_e}: no EPS guide in any filing (product sales only), FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
+        # ── (2020 on) a GAAP diluted EPS range: its midpoint is the current year's EPS; a loss midpoint has no P/E and a range that fails the
+        #    one-off test gives no field, so the last full year in the history stands (the build_mrk.py encoding) ──
+        if "eps_guide" in g:
+            e_lo, e_hi = g["eps_guide"]
+            usd = lambda v: f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"
+            rng, mid = f"{usd(e_lo)} to {usd(e_hi)}", round((e_lo + e_hi) / 2, 3)
+            if mid > 0 and not g.get("distorted"):
+                eps_now = mid
+                eps_label = f"{fy_e} GAAP EPS, midpoint of the {g['doc']}'s {rng}"
+                fate = "its midpoint is the current year's EPS"
+            else:
+                bad = "is a loss at its midpoint, which has no P/E" if mid <= 0 else "fails the one-off test"
+                eps_label = f"{fy_e}: the GAAP EPS guide ({rng}, {g['doc']}) {bad}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
+                fate = f"it {bad}" + (f": {g['distorted']}" if mid > 0 else "") + f", so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+            a_lo, a_hi = g["eps_adj"]
+            guide_text = guide_text[:guide_text.index("; no EPS or total revenue figure")] + \
+                (f"; GAAP diluted EPS {rng}: {fate}; the non-GAAP range ${a_lo:.2f} to ${a_hi:.2f} leaves out {g['eps_impact']} a share and is shown only; "
+                 "no total revenue figure")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
 
@@ -265,9 +290,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    gone = sorted({fy(d) for d in window} & set(excluded))         # an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr")
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -325,7 +352,8 @@ def build(as_of, facts, raw, spx, engine, out):
                + (f"; {latest['note']}" if latest.get("note") else "")
                + "".join(f"; per-share figures quoted from this release are as printed, before the {s['ratio']}-for-1 split effective {s['effective']}"
                          for s in facts["splits"] if latest["published"] < s["effective"] <= as_of))
-    excl_text = "".join(f"; before the history: FY{y % 100:02d} {t}" for y, t in sorted(first_excl.items()))
+    excl_text = "".join(f"; FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) + \
+        "".join(f"; before the history: FY{y % 100:02d} {t}" for y, t in sorted(first_excl.items()))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest product
     sw, gw_basis = "revenues", "revenues"
     lead = lead_v / sum(v for _, v, _ in groups) * 100

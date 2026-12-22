@@ -475,7 +475,8 @@ GILD: a print whose revenue, U.S. and international antiviral growth, growth ex-
 absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a later vintage whose texts,
 figures, groups, publication dates, window start and first excluded year are planted, a later guide for the cutoff's year and its
 neighbours, and the generic dividend, company name and split (in memory; GILD 2008-2009; from 2010-2013 the guide in its own encoding and a
-restated year on the planted Q4 actuals; from 2014-2017 the planted guide leaves a product out, and the later vintage has its own closing words);
+restated year on the planted Q4 actuals; from 2014-2017 the planted guide leaves a product out, and the later vintage has its own closing words;
+from 2018-2021 the planted full year is excluded, the later vintage excludes a year, and the planted guide holds a GAAP EPS range);
 BSX: a print whose net sales, U.S. and international sales, margins, EPS, notes, raw
 figures and next-quarter guide (with a stated constant-currency range) are absurd, absurd full-year actuals on it, a later Q4
 print whose full-year actuals exclude its own year, a later restatement of every print public before CUTOFF, a later vintage
@@ -6086,12 +6087,14 @@ try:
                              "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0,
                              "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0,
                              "geo_basis": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
-                             "restates": {str(max(rep_y)): {"eps": 0.01, "note": "PLANTED"}}}                    # (GILD 2010-2013)
+                             "restates": {str(max(rep_y)): {"eps": 0.01, "note": "PLANTED"}},                    # (GILD 2010-2013)
+                             "excluded": "PLANTED", "one_off_test": {"words": "PLANTED"}}                        # (GILD 2018-2021)
         v.update(business_line="PLANTED", normalization="PLANTED", why="PLANTED", geo_basis="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", fcf_b=999.0,
                  fcf_note="PLANTED", cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_us_pct=-60.0,
                  prev_fy_intl_pct=-60.0, pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"}, key_tail="PLANTED",
+                 eps_excluded={"2096": "PLANTED"},                                                              # (GILD 2018-2021)
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]},
                  shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
@@ -6099,7 +6102,8 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "product_sales_guide_m": [1.0, 2.0],
                                 "product_sales_quote": "PLANTED", "gross_margin_words": "PLANTED", "eps_impact": "PLANTED", "prior_fy": y - 1,
                                 "prior_product_sales_m": 999.0, "prior_source": last["source"],         # (GILD 2010-2013) the guide's encoding
-                                "excludes": {"product": "PLANTED", "quote": "PLANTED", "prior_m": 1.0}, "scope_note": "PLANTED"})   # (GILD 2014-2017)
+                                "excludes": {"product": "PLANTED", "quote": "PLANTED", "prior_m": 1.0}, "scope_note": "PLANTED",   # (GILD 2014-2017)
+                                "eps_guide": [0.01, 0.02], "eps_quote": "PLANTED", "eps_adj": [0.01, 0.02], "excluded_per_share": 9.99})   # (GILD 2018-2021)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
