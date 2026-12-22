@@ -75864,7 +75864,11 @@ Controls and checks (before any outcome):
   arithmetic, not leaks; positive control 259 of 259. **Forward references:** 0 in 70 facts. **Self-text:** 97 misses in 2,216 tokens,
   each a figure this batch computes (the one-off items after tax), a carried note of 2007 or 2017 (whose filings are outside this range's
   download) or the theme's name GLP, none a word or year from a later filing.
-- **Firewall:** (run after the build, validation outputs and this section were committed and pushed, before any outcome; result below)
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 29 cutoffs (2014-01-06, 2018-01-01, 2022-01-03, every print, guide and vintage date of the range, and 2026-12-21: 314 to 990 dates
+  each), 0 files changed and no planted text. New plants: later non-GAAP-only outlooks for every guided year and the cutoff's year and
+  the next, and the planted Q4 print restating every second year of the vintage as distorted on a restated basis. The price caches
+  parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 131, CHEAP 117, FAIR 11 of 259 dates;** legacy tier BUY 138, AVOID 54, ACCUMULATE 34, WATCHLIST 33.
