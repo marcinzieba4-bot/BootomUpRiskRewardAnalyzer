@@ -465,13 +465,13 @@ for sid, acc, fy, grx, arx, doc in GUIDE_SPEC:
     lo, hi = g["eps_guide"]
     alo, ahi = g["eps_adj"]
     # the AAPL FY2002 test and its mirror on the guide's own reconciliation (the items between the two ranges): a GAAP range
-    # whose listed items exceed it (reported under half the EPS without them) gives no field (the SYK 2015 and LLY 2008 reading)
+    # whose listed items exceed it (reported under half the EPS without them) gives no field (the SYK and LLY reading of a range with no usable P/E)
     mid, amid = (lo + hi) / 2, (alo + ahi) / 2
     if mid < amid / 2 or mid > amid * 2:
         g["distorted"] = (f"the GAAP range's midpoint ${mid:.2f} is under half the ${amid:.2f} midpoint of the non-GAAP range "
                           f"the same filing gives (the items between them, ${amid - mid:.2f} a share at the midpoints, exceed the "
                           "year's earnings: the AAPL FY2002 test), so it gives no field and the last full year's EPS stands "
-                          "(the SYK 2015 and LLY 2008 reading)")
+                          "(the SYK and LLY reading of a range with no usable P/E)")
     GUIDES.append(g)
 # the Q2 2008 release withdraws the 2008 EPS guide; the merger's completion ends the stand-alone 2009 guide in the Q3 2009
 # release's own words
@@ -534,12 +534,19 @@ TESTS = {
     "2007": EXCL_2007,
     "2008": f"'{H08}' (a net $0.22 of listed benefits, the AstraZeneca LP gain less restructuring, against $3.42 without them): kept",
 }
-NORMALIZATION = ("diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6; the FY2003 "
+TEST_FY = {"1997-2003": 2003, "2004": 2004, "2005": 2005, "2006": 2006, "2007": 2007, "2008": 2008}
+
+
+def normalization(vfy):
+    """the vintage's normalization note: the tests of the years it reports, nothing later"""
+    return NORMALIZATION_HEAD + "; ".join(f"{k}: {v}" for k, v in TESTS.items() if k != "2007" and TEST_FY[k] <= vfy)
+
+
+NORMALIZATION_HEAD = ("diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6; the FY2003 "
                  "annual report restates 1997-2003 with Medco Health discontinued); the company's EPS 'excluding restructuring "
-                 "charges', then 'non-GAAP EPS that adjusts for certain items', also removes the global restructuring program's "
+                 "charges', then 'non-GAAP EPS' (the 8-K of 2007-12-11 on), also removes the global restructuring program's "
                  "costs, booked every year from 2005 (and in 2006 the Sirna acquired research charge but not GlycoFi's), so it does "
-                 "not exclude only one-offs and is shown only (the PFE, BMY, LLY and ABT rule); one-off tests: "
-                 + "; ".join(f"{k}: {v}" for k, v in TESTS.items() if k != "2007"))
+                 "not exclude only one-offs and is shown only (the PFE, BMY, LLY and ABT rule); one-off tests: ")
 
 # ══════════════════════════════════════════════════════════════════
 # 5. The history vintages (FY2006, FY2007, FY2008 10-Ks)
@@ -619,7 +626,7 @@ def vintage(fy):
          "groups": segments(fy), "groups_basis": f"FY{fy % 100:02d} revenues by segment, the rest as other (FY{fy} 10-K, segment note)",
          "why": (f"'{OPENING[fy]}' (FY{fy} 10-K, Item 1); its risk factors: '{RISK[fy][0]}' and '{RISK[fy][1]}'; no 10-K of "
                  "FY2006-FY2008 calls the business cyclical"),
-         "pe_window_start": "", "normalization": NORMALIZATION}
+         "pe_window_start": "", "normalization": normalization(fy)}
     quote(p, f"{fy} | 1.52 | 0.38 | 0.38 | 0.38 | 0.38")
     if fy >= 2007:
         v["eps_excluded"] = {"2007": EXCL_2007}
