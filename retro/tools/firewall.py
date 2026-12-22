@@ -134,6 +134,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE"; to 2014-01-01: "IBE 2010-2013"; to 2018-01-01: "IBE 2014-2017"; to 2022-01-01: "IBE 2018-2021"; to 2026-12-12: "IBE 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2010-01-01 BAS          # the BAS series (BASF, Xetra; retro/README.md, "BAS")
+    python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
@@ -2358,10 +2359,11 @@ if TICKER == "BAS":   # (retro/README.md, "BAS") the model test (no gate: every 
                  prev_fy_ch_pct=-60.0, tax_rate=0.99, fcf_b=999.0, cash_b=999.0, dividend_annual=9.99)
         for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
             v[k] = {y: x for y in v0[k]}
+        v["theme_reads"] = {"CLOUD": "PLANTED"}      # (BAS 2010-2013) a later annual report's reading of a live theme
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "sales_b": 0.01,
-                                "sales_growth": -99.0, "sales_quote": "PLANTED"})
+                                "sales_growth": -99.0, "sales_quote": "PLANTED", "sales_word": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "company_names", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "ratio": 9.0, "name": "PLANTED", "note": "PLANTED"})
