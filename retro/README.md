@@ -75565,8 +75565,8 @@ Seen in the build (method behaviour, not tuned):
 - **CHEAP 170, RICH 23, FAIR 16 of 209 dates;** legacy tier BUY 162, AVOID 28, WATCHLIST 15, ACCUMULATE 4.
 - **January 2018** (RICH 4): FY17E at the Q3 2017 midpoint against a 2011-2017 window.
 - **2018-02-02 to 2019-01-25** ("ex-FY17"): CHEAP 17, FAIR 16, RICH 19 on the FY2018 GAAP midpoints ($2.41-3.12, 18-30x).
-- **From the Q4 2018 print** (CHEAP on all 153): the window holds only 2018 onward, whose 2018 days sit at 23-33x FY2018's $2.32, while the
-  FY2019-FY2021 GAAP midpoints ($3.78-5.62) put the price at 14-19x.
+- **From the Q4 2018 print** (CHEAP on all 153): the window holds only 2018 onward, whose 2018 days sit at about 23x and more on FY2018's $2.32 (a median of 23-27x), while the
+  FY2019-FY2021 GAAP midpoints ($3.78-5.62) put the price at 14-24x, under the window's median.
 
 How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_mrk_1821.py`; no outcome):
 - **every data signal at its BEAR value**: 60 classes (CHEAP to RICH 41); at XBULL: 0;
