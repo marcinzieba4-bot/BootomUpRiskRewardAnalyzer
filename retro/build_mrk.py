@@ -290,7 +290,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in guides:
         assert set(g) <= {"fy", "published", "source", "doc", "eps_guide", "eps_quote", "eps_adj", "eps_adj_quote", "distorted",
                           "withdrawn", "extra_sources", "one_off_test", "rev_quote", "rev_guide_usd_b", "rev_growth_lc", "rev_note",
-                          "rev_growth_nominal", "rev_fx_points", "rev_words"}, (g["doc"], "a guide field with no encoding yet")
+                          "rev_growth_nominal", "rev_fx_points", "rev_words", "rev_basis_note"}, \
+            (g["doc"], "a guide field with no encoding yet")            # (MRK 2014-2017) rev_basis_note
     wd = [g for g in guides if "withdrawn" in g]
     live = [g for g in guides if not wd or g["published"] > wd[-1]["published"]]     # a withdrawal voids the earlier fields
     stated = lambda k: next((g for g in reversed(live) if k in g), None)
@@ -328,7 +329,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide", f"{fy_now} guide", fy_now
         fwd_kind = (f"fiscal-year revenue guide ${gr['rev_guide_usd_b'][0]:.1f}-{gr['rev_guide_usd_b'][1]:.1f}B on FY{(cur_fy - 1) % 100:02d}'s "
-                    f"${last_rev:.3f}B, Schering-Plough in it as published ({gr['doc']})")
+                    f"${last_rev:.3f}B, " + gr.get("rev_basis_note", "Schering-Plough in it as published") + f" ({gr['doc']})")
         fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} revenue guide midpoint"
         rev_bit = (f"revenue ${gr['rev_guide_usd_b'][0]:.1f}-{gr['rev_guide_usd_b'][1]:.1f}B ({fwd[0]:+.1f}% to {fwd[1]:+.1f}% on "
                    f"FY{(cur_fy - 1) % 100:02d}'s ${last_rev:.2f}B): '{gr['rev_quote']}'")
@@ -402,7 +403,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # (MRK 2010-2013) CLOUD (live 2012-10-30) is read as out of scope (the fact sheet's theme_readings: its registered scope names no
     # pharmaceutical business, and no Merck 10-K of FY2009-FY2012 contains the word cloud); from its live date the 'why' quotes every
     # live theme's scope (the AMGN, LLY, NEM and ABT wording)
-    readings = facts.get("theme_readings", {})
+    # (MRK 2014-2017) a vintage that reads the live themes on its own 10-K's words (theme_reads) wins over the sheet's readings
+    readings = h.get("theme_reads") or facts.get("theme_readings", {})
     assert all(k == "OFFSHORE" or k in readings for _, k, _ in live), (as_of, "a live theme needs its scope reading for Merck first", live)
     why = h["why"]
     if [k for _, k, _ in live] != ["OFFSHORE"]:
