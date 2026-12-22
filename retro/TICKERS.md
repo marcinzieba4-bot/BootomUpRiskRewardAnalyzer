@@ -4624,8 +4624,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   earlier years as the eleven-year summaries restate them (SFAS No. 123R). Sales are guided in words, so BASE takes the latest quarter's fixed-currency growth from the segment table. The next
   quarter's gross margin and SG&A ranges are text only. Yahoo carries the splits of 1998-01-16 and 2003-06-09 and no factor after them; the builder refuses any new one. RICH 5 (January and
   February 2008), CHEAP 100 (all dates from 2008-02-13). Largest calls: every signal at BEAR 45 classes, 2009 on a derived GAAP EPS 17, no EPS guide 17. DURABLE, no live theme.
-  Next (2010-2013): extend with a `gen_ecl_1013.py`; the Q4 2009 release renames "pro forma" EPS "adjusted", so the EPS table's row label changes; CLOUD needs its scope reading from
-  2012-10-30; look in the filings for any distribution, as Yahoo lists none (README, "ECL").
+  2010-2013 (`gen_ecl_2010.py`): 209 dates, 2010-01-08 to 2013-12-31, none refused; CHEAP 160, RICH 45, FAIR 4. From the FY2010 10-K every year's EPS is the summary's adjusted row. Nalco
+  (merged 2011-12-01): 2012's sales growth is against the releases' pro forma 2011, margins and EPS as published; Champion (2013-04-10) stays in the growth. Merger shares stay in the net
+  buyback. Dividends from the 8-Ks of 2011-12-02 and 2012-12-07; the 8-K of 2013-04-26 (four segments) is a vintage. CLOUD out of scope. Largest calls: every signal at BEAR 123 classes, no
+  EPS guide 81, GAAP history and ranges 70, a five-year window 57, 2012 as reported 19.
+  Next (2014-2017): `gen_ecl_2014.py`; the Q4 2013 release's year-ago quarter is the adjusted $0.89; the builder needs a dividend note for each later vintage, a `cloud_note` and a scope
+  reading for ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12: the energy segment); rule T stays 1997-2006 (README, "ECL 2010-2013").
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (in progress)
