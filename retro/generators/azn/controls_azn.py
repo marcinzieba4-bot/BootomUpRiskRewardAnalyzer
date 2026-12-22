@@ -67,8 +67,12 @@ for i, v in enumerate(facts0["history_vintages"]):
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
-        cs.append((f"FY{g['fy']} EPS target of {g['published']} ({g['doc']}), +$0.10", g["published"],
-                   lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
+        if "eps_adj" in g:
+            cs.append((f"FY{g['fy']} EPS target of {g['published']} ({g['doc']}), +$0.10", g["published"],
+                       lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
+        else:                                                      # 2013: no EPS target in numbers, sales in words
+            cs.append((f"FY{g['fy']} guide in words of {g['published']} ({g['doc']}), words removed", g["published"],
+                       lambda f, i=i: f["guides"][i].pop("note")))
         if "rev_lc_pct" in g:
             cs.append((f"FY{g['fy']} sales guide of {g['published']} ({g['doc']}), +1 point", g["published"],
                        lambda f, i=i: f["guides"][i].update(rev_lc_pct=[x + 1 for x in f["guides"][i]["rev_lc_pct"]])))

@@ -14,10 +14,10 @@ the builder
 The fiscal year is the calendar year. EPS is IFRS diluted EPS as reported (one ADS is one ordinary share); UK GAAP before 2003; the
 company's figure before exceptional items where it lists any (1999-2002, 2004). Core EPS, which also removes recurring amortization,
 is shown and never used. The method r2 inputs map as follows (retro/README.md, "AZN"):
-  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2009), shown only, so the last full year's
+  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; none in 2013), shown only, so the last full year's
     EPS stands (the rollover rule),
   - forward revenue growth: the fiscal-year sales guide at constant exchange rates where it is a number (2007: 7 to 8 percent; 2009: 'in
-    line with 2008 levels', read as 0%), until a later release replaces it by words; else the latest quarter's sales growth at constant
+    line with 2008 levels', read as 0%; none in 2010-2013), until a later release replaces it by words; else the latest quarter's sales growth at constant
     exchange rates; plus the net buyback,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
 The P/E window starts on 1999-04-06, the merged company's first trading day (the AVGO listing rule), until ten years have passed.
@@ -31,6 +31,7 @@ Output goes to staging/retrospective/AZN until the series is added to the archiv
 
 Usage
   python3 retro/build_azn.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_azn.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AZN/20*/ --no-index
 """
 import argparse
@@ -153,15 +154,15 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in AZN 2008-2009)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in AZN 2008-2013)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a health care company in 2008-2009 (OFFSHORE is scoped to IT services;
-    # the others are not live yet); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2013 (OFFSHORE is scoped to IT services, CLOUD, live
+    # from 2012-10-30, to on-premise IT: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the AZN builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -294,7 +295,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    # 2008-2009: OFFSHORE alone is live, scoped to IT services (not a health care company); every later live theme needs its reading for
+    # to 2012-10-29 OFFSHORE alone is live, scoped to IT services (not a health care company); every later live theme needs its reading for
     # AstraZeneca first, decided on the annual reports' own words, in the vintage's 'theme_reads'
     reads = h.get("theme_reads", {})
     later = [(f, k, sc) for f, k, sc in live if k != "OFFSHORE"]
@@ -317,7 +318,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release of 2007-2009 came out before the open on a Thursday, so the week's date is the next trading day)
+    # (every release of 2007-2013 came out before the open on a Thursday, so the week's date is the next trading day)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
