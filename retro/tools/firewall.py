@@ -474,7 +474,8 @@ CUTOFF and for the cutoff's year and the next, a later distribution, and the gen
 GILD: a print whose revenue, U.S. and international antiviral growth, growth ex-exchange, margins, EPS, notes and raw figures are
 absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a later vintage whose texts,
 figures, groups, publication dates, window start and first excluded year are planted, a later guide for the cutoff's year and its
-neighbours, and the generic dividend, company name and split (in memory; GILD 2008-2009);
+neighbours, and the generic dividend, company name and split (in memory; GILD 2008-2009; from 2010-2013 the guide in its own encoding and a
+restated year on the planted Q4 actuals);
 BSX: a print whose net sales, U.S. and international sales, margins, EPS, notes, raw
 figures and next-quarter guide (with a stated constant-currency range) are absurd, absurd full-year actuals on it, a later Q4
 print whose full-year actuals exclude its own year, a later restatement of every print public before CUTOFF, a later vintage
@@ -6077,14 +6078,15 @@ try:
     if TICKER == "GILD":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later vintage whose every text and figure the models quote is planted (with per-year publication
                            # dates for the split helper, a window start and a first excluded year); a later guide, dividend and split
-                           # (none has an encoding in GILD 2008-2009: each is refused or misread if it reaches an earlier date)
+                           # (a dividend has no encoding in GILD 2008-2013: it is refused if it reaches an earlier date)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"]
                                                           if p.get("fy_actual") and p["published"] < cutoff}
         last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_gaap": 0.01, "eps_normalized": 0.01, "revenue_usd_b": 0.01,
                              "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0,
                              "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0,
-                             "geo_basis": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED"}
+                             "geo_basis": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                             "restates": {str(max(rep_y)): {"eps": 0.01, "note": "PLANTED"}}}                    # (GILD 2010-2013)
         v.update(business_line="PLANTED", normalization="PLANTED", why="PLANTED", geo_basis="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", fcf_b=999.0,
                  fcf_note="PLANTED", cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_pretax_margin=-50.0,
@@ -6094,8 +6096,9 @@ try:
                  eps_published={y: later for y in v["eps_normalized"]},
                  shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
         for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
-                                "rev_guide_usd_b": [0.1, 0.2]})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "product_sales_guide_m": [1.0, 2.0],
+                                "product_sales_quote": "PLANTED", "gross_margin_words": "PLANTED", "eps_impact": "PLANTED", "prior_fy": y - 1,
+                                "prior_product_sales_m": 999.0, "prior_source": last["source"]})        # (GILD 2010-2013) the guide's encoding
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
