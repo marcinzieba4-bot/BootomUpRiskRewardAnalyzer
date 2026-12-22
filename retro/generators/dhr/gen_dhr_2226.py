@@ -460,7 +460,7 @@ def main():
                               "Net earnings from continuing operations | 1,788 | 1,241 | 6,347 | 3,646", "Diluted | 2.39 | 1.66 | 8.50 | 4.89 | (a)",
                               "Diluted | 738.4 | 724.5 | 736.8 | 718.7"], "Core sales growth (non-GAAP) | 19.5% | 23.0%",
          dict(rev=8148, rev0=6760, oi=2154, oi0=1601, ni=1788, ni0=1241, eps=2.39, eps0=1.66, sh=738.4, core=19.5),
-         f"GAAP diluted EPS per common share from continuing operations, with the loss on the 2025 Euronotes' early retirement and the "
+         f"GAAP diluted EPS per common share from continuing operations, with the loss on the early extinguishment of debt and the "
          f"investment gains ({amort})"),
         ("Q1 2022", "DH112", ["Sales | 7,688 | 6,858", "Operating profit | 2,172 | 1,997", "Net earnings | 1,725 | 1,702", "Diluted | 2.31 | 2.29",
                               "Diluted | 737.7 | 735.1"], "Core sales growth (non-GAAP) | 12.0%",

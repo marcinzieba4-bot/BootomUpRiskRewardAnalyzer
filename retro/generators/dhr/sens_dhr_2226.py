@@ -80,6 +80,7 @@ f["guides"].sort(key=lambda g: g["published"])
 V["the adjusted-only ranges (amortization out) as the guides"] = (f, engine0, B)
 # 2. those guides and the company's adjusted EPS in the history and the Q4 full years (each release's own figures: FY21 $10.05, FY22
 # $10.95, then $9.71 without Veralto, FY23 $7.58, FY24 $7.48, FY25 $7.80; the earlier years stay GAAP)
+f = copy.deepcopy(f)
 ADJ = {"2021": 10.05, "2022": 10.95, "2023": 7.58, "2024": 7.48, "2025": 7.80}
 for v in f["history_vintages"]:
     if v["published"] >= "2022-01-01":
