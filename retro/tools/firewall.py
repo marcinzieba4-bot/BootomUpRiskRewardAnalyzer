@@ -5663,7 +5663,8 @@ try:
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["rev_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                     "core_range": [-50.0, -40.0], "note": "PLANTED"})
-        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
+        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",
+                                                     "GENAI", "GLP1")})     # (DHR 2022-2026) GENAI and GLP1
         # (DHR 2018-2021) a later core growth guide for every guided quarter and the cutoff's quarters, and a later withdrawal of every
         # guided year and the cutoff's year and the next
         f["q_rev_guides"] = [g for g in f.get("q_rev_guides", []) if g["published"] < cutoff]
@@ -5674,6 +5675,11 @@ try:
         f["withdrawals"] = [w for w in f.get("withdrawals", []) if w["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {cy, cy + 1}):
             f["withdrawals"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        # (DHR 2022-2026) a later adjusted-only EPS range (shown only) for every such guided year and the cutoff's year and the next
+        f["adj_only_guides"] = [g for g in f.get("adj_only_guides", []) if g["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["adj_only_guides"]} | {cy, cy + 1}):
+            f["adj_only_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                         "adj_range": [0.01, 0.02], "adj_why": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)

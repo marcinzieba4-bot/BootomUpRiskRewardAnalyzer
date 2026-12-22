@@ -60,6 +60,13 @@ year's EPS stands; a quarter's core growth guide (the next quarter's range, or a
 rule) is BASE's first input (q_rev_guides); EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's own 10-K like the
 other live themes.
 
+2022-2026 (retro/README.md, "DHR 2022-2026"): five more vintages (the FY2021-FY2025 10-Ks, Item 6 reserved, so three statement years
+each, the rest carried); the Veralto spin-off (one Veralto share for every three Danaher shares, 2023-09-30) is the second
+'distributions' record: Yahoo books it as a 1128:1000 split on 2023-10-02, undone for the days before it (prices as traded); Veralto is
+discontinued from the Q4 2023 release; no GAAP EPS range is filed, and from the Q1 2025 release the year's adjusted EPS range (which also
+removes amortization) is shown only (adj_only_guides), so the last full year's GAAP EPS stands; GENAI (2022-11-30) and GLP1 (2023-08-08)
+are read on each vintage's own 10-K like the other live themes.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (each release's date is the day it became public before the open: an 8-K accepted after the close
 counts from the next trading day).
@@ -97,11 +104,13 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "opm", "opm_bp", "nm", "nm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "organic_note", "note", "fy_actual"}
 LATER_FACTORS = {"2010-06-14": 2.0, "2016-07-05": 1.319, "2023-10-02": 1.128}   # Yahoo's factors after 2009: a split, two distributions
-ENCODED_DISTS = {"2016-07-05"}    # (DHR 2014-2017) Yahoo factors encoded as distributions: the Fortive spin-off
+ENCODED_DISTS = {"2016-07-05", "2023-10-02"}    # (DHR 2014-2017) Yahoo factors encoded as distributions: the Fortive spin-off
+# (DHR 2022-2026) and the Veralto spin-off
 REV_GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "core_range", "note"}   # (DHR 2014-2017) a fiscal-year core growth range
 Q_REV_GUIDE_KEYS = {"quarter", "fy", "q", "published", "source", "doc", "quote", "core_range", "note"}   # (DHR 2018-2021) a quarter's
 # core growth range: the next quarter's, or an estimate for the quarter just ended (the TMO and AMD rule), read ahead of the fiscal year's
 WITHDRAWAL_KEYS = {"fy", "published", "source", "quote", "note"}   # (DHR 2018-2021) a filing that withdraws the year's guidance
+ADJ_ONLY_KEYS = {"fy", "published", "source", "doc", "quote", "adj_range", "adj_why"}   # (DHR 2022-2026) an adjusted-only EPS range
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "basis", "gaap_range", "gaap_row", "q_eps_note", "note",
               "adj_range", "adj_row", "adj_why"}   # (DHR 2014-2017) the adjusted range, which also removes amortization, shown only   # (DHR
 # 2010-2013) a fiscal-year EPS range, GAAP or the company's adjusted range (one-offs out), with the GAAP range and the quarter's range shown
@@ -191,6 +200,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for w in wds:
         assert set(w) == WITHDRAWAL_KEYS, (w["source"], "a withdrawal field with no encoding")
     withdrawn = lambda g: any(w["fy"] == g["fy"] and g["published"] <= w["published"] for w in wds)
+    ags = [g for g in facts.get("adj_only_guides", []) if g["published"] <= as_of]       # (DHR 2022-2026) shown only
+    for g in ags:
+        assert set(g) == ADJ_ONLY_KEYS and len(g["adj_range"]) == 2, (g["doc"], "an adjusted-only guide field with no encoding")
     for v in facts["history_vintages"]:            # calendar fiscal years
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert end == f"{y}-12-31", (y, end)
@@ -279,6 +291,11 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: the year's guidance withdrawn ({wd[-1]['source']}, {wd[-1]['published']}: '{wd[-1]['quote']}') and no "
                      f"EPS range given since, so FY{last_fy % 100:02d}'s ${money(eps_now)} ({basis(last_fy)}) stands (the rollover rule)")
+    elif [g for g in ags if g["fy"] == cur_fy]:          # (DHR 2022-2026) an adjusted-only EPS range, shown only
+        eps_now = eps_hist[last_fy]
+        ag = [g for g in ags if g["fy"] == cur_fy][-1]
+        eps_label = (f"{fy_e}: the {ag['doc']}'s adjusted EPS range {_rng(ag['adj_range'])} shown only ('{ag['quote']}'; {ag['adj_why']}), "
+                     f"so FY{last_fy % 100:02d}'s ${money(eps_now)} ({basis(last_fy)}) stands")
     elif [w for w in wds if w["fy"] < cur_fy]:          # (DHR 2018-2021) after a withdrawn year, no EPS range filed again
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: no EPS range in any filing since the {wds[-1]['fy']} guidance was withdrawn ({wds[-1]['published']}; the "
@@ -324,6 +341,10 @@ def build(as_of, facts, raw, spx, engine, out):
                       + (f"core revenue growth {rg['core_range'][0]:g}% to {rg['core_range'][1]:g}% ({rg['doc']}; {rg['note']}); no margin "
                          f"guide in numbers" if rg else "no revenue or margin guide in numbers"))
 
+    ag_now = [g for g in ags if g["fy"] == cur_fy]
+    if ag_now and not ge:                               # (DHR 2022-2026) the adjusted-only EPS range, display only
+        guide_text += (f"; adjusted EPS {_rng(ag_now[-1]['adj_range'])} ({ag_now[-1]['doc']}; shown only: it also removes amortization, "
+                       "and no GAAP range is filed)")
     if wd and not ge:                                   # (DHR 2018-2021)
         guide_text = (f"{fy_now}: the guidance withdrawn ({wd[-1]['source']}, {wd[-1]['published']}: '{wd[-1]['quote']}'); no EPS, "
                       "fiscal-year revenue or margin figure given since in any filing")
@@ -375,7 +396,10 @@ def build(as_of, facts, raw, spx, engine, out):
                                            ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                            ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                            ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (DHR 2018-2021)
-                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), (as_of, live)
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],   # (DHR
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",    # 2022-
+                                            "GLP1"]), (as_of, live)                                                                          # 2026)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         readings = "; ".join(f"{k}: {h['theme_reads'][k]}" for _, k, _ in live if k != "OFFSHORE")
         why = (h["why"] + f"; no disruption theme in the registry is live for a diversified manufacturer on this date (of the live "
@@ -414,7 +438,7 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides] + split_ids
            + [listing[-1]["source"]] + ([rg["source"]] if rg else []) + [x["source"] for x in dist_now]
-           + ([qg["source"]] if qg else []) + [w["source"] for w in wd])
+           + ([qg["source"]] if qg else []) + [w["source"] for w in wd] + [g["source"] for g in ag_now[-1:]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",

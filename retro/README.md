@@ -74797,6 +74797,167 @@ Judgement calls that could carry hindsight:
 The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
 `staging/retrospective/DHR/FINDINGS.md`.
 
+### DHR 2022-2026: five vintages, the Veralto distribution, no GAAP EPS range (adjusted-only ranges shown), core growth guides, GENAI and GLP1 read on the filings
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for DHR, 2022-2026. same rules as before"); the code is the
+coordinator's branch `claude/loving-albattani-a2z88z` (b6f87c45f6, the DHR 2018-2021 merge), worked on as `claude/dhr-retro-2022-2026`;
+nothing else was merged in. ABBV, ABT, MRK, JNJ and BSX were being built by other sessions at the same time and are separate. Built in a
+new session without opening the 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md`; TMO, HON, MMM, SYK, ISRG, AMGN, ADBE and MA (and, for
+the adjusted-only guide reading, LLY, ABBV and UNH) were read for method encodings only, and no 2026 analysis of Danaher was opened.
+
+```bash
+python3 retro/tools/edgar.py index 313616 <dir>
+python3 retro/tools/edgar.py fetch 313616 <dir> --from 2021-12-20 --to 2026-12-22 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/dhr/gen_dhr_2226.py --filings <dir> --facts-in <2008-2021 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_dhr_2226.json                               # 303/303
+python3 retro/build_dhr.py --weekly 2008-01-01 2021-12-31; python3 retro/build_dhr.py 2013-12-31   # the 732 earlier models, byte-identical
+python3 retro/build_dhr.py --weekly 2022-01-01 2026-12-18                                       # 259 dates, 2022-01-07 .. 2026-12-18
+for d in staging/retrospective/DHR/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/dhr/controls_dhr.py --from 2021-12-20 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18
+python3 retro/generators/dhr/sens_dhr_2226.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c DHR; done
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Yahoo's chart API
+served DHR and the S&P 500 (the cache refreshed once, last close 2026-12-21).
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02,
+exhibit 99.1: the opening paragraphs with the guidance sentences, the reconciliations of adjusted EPS, the core sales growth tables, the
+forecast and forward-looking tables, the statements of earnings and the segment tables); the statements of earnings, cash flows and
+segments, Items 1, 1A, 5 and 7's core growth tables of the FY2021-FY2025 10-Ks (Item 6 "RESERVED" in each); the January Item 2.02 8-Ks
+with their conference slides (2022-01-11, 2023-01-09, 2024-01-08, 2025-01-13, 2026-01-12); the Veralto separation 8-K of 2023-10-02 (its
+Item 1.01 and 8.01 text and exhibit 99.2; the information statement, exhibit 99.1, unread beyond its title) and Veralto's notes 8-K of
+2023-09-12; the Masimo agreement 8-K of 2026-02-17 and the chief executive's succession 8-K of 2026-08-03. Every other 8-K of 2021-12-20 to
+2026-12-18 was read by its items and exhibits: officers, meetings and by-laws (5.02, 5.03, 5.04, 5.07), the segment recast notice of
+2023-01-18 (7.01: the historical data posted on the website, no consolidated statement revised), credit facilities and notes (1.01, 2.03,
+8.01: 2023-08-14, 2023-08-31, 2026-04-17, 2026-04-29, 2026-06-03) and the founders' RSU waiver (8.01, 2026-10-13); none states a guided
+number. **Not read:** the 10-Qs beyond their listing (the releases carry every figure the models use), the proxy statements, the 10-K
+exhibits, the calls, slides and earnings presentations the releases point to on the website (not filed), and the Masimo "note" posted on
+the website. The source ids are `DH109`-`DH141`, each dated by EDGAR's acceptance time. Decided on 2026-12-22, before any 2022-2026 model
+was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Danaher Corporation, NYSE: DHR on every date; no change of name, listing or issuer. Three
+  segments in the FY2021 10-K, four from the Q4 2022 release (Biotechnology split from Life Sciences; the 8-K of 2023-01-18), three from
+  the FY2023 10-K (Environmental & Applied Solutions gone with Veralto); display only.
+- **The Veralto distribution** (one Veralto share for every three Danaher shares, completed 2023-09-30; the 8-K of 2023-10-02, before the
+  open) is the second `distributions` record (the Fortive encoding): Yahoo books it as a 1128:1000 split on 2023-10-02, the first trading
+  day without Veralto, and books no dividend for it (checked in the chart's events, unlike the Fortive spin-off's $24.56), so from that
+  date its factor is undone for the days before it and every price stays as traded (the window's days before it with Veralto). Per-share
+  facts are not restated and the history keeps Veralto until the Q4 2023 release (2024-01-30) and the FY2023 10-K restate it (Veralto
+  discontinued). Yahoo records no other factor in the range; the builder still asserts every factor and refuses one without a record.
+- **Abcam** (December 2023), **Masimo** (agreed 2026-02-17; text until the Q2 2026 release states its completion, then in the figures as
+  published) and the pending **StatLab** purchase (text); pro forma figures unused.
+- **Release timing.** Every earnings release was accepted after the close (17:37-19:58 ET) but Q1 2025's (06:08 ET, before the open), so
+  each counts from the next trading day; the 10-Ks were all accepted after the close (dated 2022-02-24, 2023-02-23, 2024-02-22, 2025-02-21
+  and 2026-02-25).
+- **Five more history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the
+  FY2021-FY2025 10-Ks, Item 6 reserved, so each takes its statement of earnings' three years and carries the rest (`carry`, the 2020
+  encoding). The FY2023 10-K's 2021-2023 are from continuing operations without Veralto (FY21 $7.28, FY22 $8.47, FY23 $5.65), **2014-2020
+  carried with the Veralto businesses in, a seam as published**. Each Q4 print precedes its 10-K by three to four weeks and its full year
+  extends the history until then; the Q4 2023 release's FY2022 without Veralto ($8.47) restates the vintage's $9.66 from 2024-01-30
+  (`fy_actual.restates`, the 2008 encoding).
+- **EPS: GAAP diluted EPS per common share from continuing operations, as decided in 2014-2017:** every release's adjusted EPS also
+  removes the amortization of acquisition-related intangible assets, which recurs (the AVGO, PFE, V, TMO, SYK and AMGN rule). FY21 $8.50
+  (then $7.28 without Veralto), FY22 $9.66 (then $8.47), FY23 $5.65, FY24 $5.29, FY25 $5.03. **The one-off test** on each year's items
+  other than amortization, net after tax ((adjusted less GAAP EPS) times the diluted shares less the release's after-tax amortization): 2021
+  $15M of benefits, 2022 $247M of benefits (the discrete tax benefits), 2023 $208M, 2024 $269M and 2025 $572M of charges (impairments,
+  investment losses, the contract termination), against $4.2-7.0 billion: no year is excluded.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule). No filing of the range states a GAAP EPS range: the
+  2022-2024 releases guide core revenue growth only, and from the Q1 2025 release each release states the year's **adjusted** EPS range
+  only (FY2025 $7.60-7.75 to $7.70-7.80; FY2026 $8.35-8.50 to $8.57-8.62), which also removes the recurring amortization and is never
+  reconciled to a GAAP figure (the releases state only the year's estimated amortization, "$1.7 billion": nothing is derived). So the
+  adjusted ranges are shown only (`adj_only_guides`, new in `build_dhr.py`; the LLY 2026, ABBV 2022 and UNH 2016 reading) and FY20's $4.89
+  stands for FY2021 on the 3 January 2022 dates, FY21's $8.50 for FY2022, FY22's $9.66 for FY2023, FY23's $5.65 for FY2024, FY24's $5.29 for
+  FY2025 and FY25's $5.03 for FY2026. The slides of 2026-01-12 ("FY 2025 adjusted EPS expected to be toward the high-end of our guidance
+  range") and the 8-K of 2026-08-03 ("no change ... to guidance") are words.
+- **Forward revenue growth: a quarter's core growth guide first, then the fiscal year's, then the latest quarter's core growth as
+  stated** (the 2018-2021 encodings). The quarter guides: the Q4 2021 release's forecast table's Q1 2022 "~10%" (a point), the 8-K of
+  2025-01-13's Q4 2024 "essentially flat" (an estimate for the quarter just ended, the TMO and AMD rule; 0%, the LLY rule), the Q2 2026
+  release's Q3 2026 2.0-3.0% and the Q3 2026 release's Q4 2026 "approximately 3.0%"; every other next-quarter outlook is words. The
+  fiscal-year guides: FY2025 "approximately 3%" (the Q4 2024, Q1 and Q2 2025 releases; the Q3 2025 "low-single digits" is words and leaves
+  the point standing) and FY2026 3-6% (the slides of 2026-01-12, inert as FY2025 is still the current year then, and the Q4 2025 and Q1 2026
+  releases), 3.0-4.0% (Q2 2026) and "~+2.5%" (the Q3 2026 forward-looking table's year column). The 2022-2024 fiscal-year outlooks are words.
+  **The core growth read is the total company's** (the measure of 2008-2021, COVID-19 related revenue in): the 2022-2023 releases' base
+  business core growth and the 2026 releases' core growth excluding respiratory testing are display only. **No guided margin step** (the
+  2026 forecast tables' adjusted operating profit margin removes amortization: display only).
+- **Prints:** the GAAP figures from each release's statements (continuing operations once a business is discontinued; net earnings before
+  the preferred dividends for the net margin, the mandatory convertible preferred stock to its conversion as published), EPS GAAP per
+  common share from continuing operations, each against its own year-ago column (the Q4 2023 and 2024 releases' restated without
+  Veralto); Q3 2023 carries Veralto (distributed after the quarter); Q1 2025's "—%" core growth is 0.
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged (the 2024-2025 repurchases in the counts as published).
+- **Dividends:** no 10-K has an Item 6, so each 10-K's stated quarterly rate times four ($0.84, $1.00, $0.96 after the distribution, $1.08,
+  $1.28; the SYK reading of the FY2020 vintage); no release states a rate.
+- **Themes and kind.** CYCLICAL still (each 10-K: "Our growth can suffer if the markets into which we sell our products and services
+  decline, do not grow as anticipated or experience cyclicality." and its periodic, cyclical downturns sentence; label only). Every live
+  theme is read on the vintage's own 10-K (`theme_reads`), all out of scope, so the watch list stays empty: CLOUD, STREAMING, EV and
+  CRYPTO (no word), ECOMMERCE (the FY2021-FY2022 10-Ks' water quality business's own sales channel; no word from the FY2023 10-K),
+  ENERGY_TRANSITION (no reserves or refinery; petroleum-based products an input; the 10-Ks' climate words are risks to Danaher's own
+  facilities and supply chains), **GENAI** (live 2022-11-30; no 10-K contains "generative"; the AI words are its served markets'
+  technological development (FY2021-FY2022) and Danaher's own adoption and its risks (FY2023-FY2025); Danaher sells instruments,
+  consumables and diagnostic tests, not what the scope names) and **GLP1** (live 2023-08-08; no 10-K contains GLP-1, obesity, weight loss
+  or diabetes; laboratory and diagnostic products, not the scope's snacks, beverages or devices). The batch's theme call is GLP1 out of
+  scope for a diagnostics maker.
+- **Anachronism list:** nothing added (Veralto is on it from 2023-04-25; Abcam, Masimo and StatLab were existing companies).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates,** none with a warning (a first draft's Q4 2021 print note named a note series by its maturity year, a false calendar-year warning on 12 dates; the note was rewritten and the 12 models rebuilt and re-run before any commit of validation outputs).
+- **Regression:** the 732 2008-2021 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_dhr.py`, in memory): each print's sales +10%, each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue, each core revenue growth guide (fiscal-year and quarter) +5 points and each adjusted-only EPS range +$0.10 (shown
+  only, so the text moves): 49 controls, none changes a model dated before its publication; 48 change the first weekly date on or after it,
+  and 1 is inert (the slides' FY2026 range of 2026-01-12, superseded by the Q4 2025 release's identical range before FY2026 is current).
+- **Leak scan:** 18 hits in 105,065 (model, later token) pairs, all benign: each Q4 print's "FY21/FY22/FY23/FY24/FY25 operating profit on sales, as reported" on the three or four dates before the 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 259 of 259 models. **Forward references:** 0 in 77 facts (the same rewritten Q4 2021 note). **Self-text scan:** 0 misses in 631 tokens (`--allow TV "The FY"`: "pay-TV" and
+  "The FY2021 10-K" in the theme readings and the "why").
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 37 cutoffs (2022-01-02, every print, vintage, guide, adjusted-only range, quarter guide, Item 2.02 8-K and text-only 8-K date of the range, the distribution's 2023-10-02, GENAI's 2022-11-30, GLP1's 2023-08-08 and 2026-12-19: 732 to 991 dates each, the 2008-2021 models included), 0 files changed and no planted text.
+  The DHR plants now include a later adjusted-only EPS range for every such guided year and the cutoff's year and the next, and the
+  later vintage's GENAI and GLP1 readings.
+
+Seen in the build (method behaviour, not tuned). The window's median moves from 32.4x to 38.9x; its earlier days carry the as-traded
+prices with Fortive (to 2016-07-05), the Dental business (to 2019-12-18) and Veralto (to 2023-10-02) against EPS as each filing published
+it:
+- **RICH 160, CHEAP 85, FAIR 14 of 259 dates;** legacy tier AVOID 120, BUY 99, WATCHLIST 34, ACCUMULATE 6.
+- **FY21E: FY20's $4.89** (2022-01-07 to 2022-01-21, 3 dates): 57.4-60.5x against 32.4x, RICH.
+- **FY22E: FY21's $8.50** (2022-01-28 to 2023-01-20, 52 dates): 28.1-35.2x against 31.5-32.2x, CHEAP on all 52 (BASE the Q1 2022 ~10%
+  point, then core growth of 12.0%, 9.5%, 10.0%).
+- **FY23E: FY22's $9.66 with Veralto** (2023-01-25 to 2024-01-26, 53 dates): 19.9-27.9x against 30.9-31.4x; CHEAP 33, RICH 18, FAIR 2, as
+  BASE falls with core growth (+7.5% on Q4 2022, then -4.0%, -7.0% and -11.5%); from 2023-10-02 the price is ex-Veralto against EPS with it.
+- **FY24E: FY23's $5.65** (2024-01-31 to 2025-01-24, 52 dates): 40.5-49.0x against 33.7-36.3x, RICH on all.
+- **FY25E: FY24's $5.29** (2025-01-30 to 2026-01-23, 52 dates): 34.4-45.1x against 35.9-36.3x; RICH 49, FAIR 3.
+- **FY26E: FY25's $5.03** (2026-01-29 to 2026-12-18, 47 dates): 32.2-46.4x against 36.7-38.9x; RICH 38, FAIR 9.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_dhr_2226.py`; no outcome consulted):
+- **the adjusted EPS (amortization out) as history and guides from 2021** (FY21 $10.05, FY22 $10.95, then $9.71 without Veralto, FY23 $7.58,
+  FY24 $7.48, FY25 $7.80, and the adjusted-only ranges as guides): 116 classes (RICH to CHEAP 101, FAIR to CHEAP 14, RICH to FAIR 1), 157
+  tiers, 2023-05-05 to 2026-12-18: the largest; **the adjusted-only ranges as the guides alone:** 87 classes (RICH to CHEAP 78, FAIR to
+  CHEAP 9), 2025-04-23 on;
+- **every data signal at its BEAR value:** 65 classes (CHEAP to RICH 45, CHEAP to FAIR 8, FAIR to RICH 12); **at XBULL:** 60;
+- **a five-year P/E window:** 22 classes, 35 tiers;
+- **base business core growth as the prints' core growth (Q4 2021 to Q4 2023):** 18 classes (RICH to CHEAP 16, FAIR to CHEAP 2);
+- **the Veralto distribution read as a split:** 9 classes (CHEAP to RICH 5, FAIR to RICH 4), 7 tiers;
+- **BASE on the latest quarter's reported sales growth:** 7 classes; **no net buyback term:** 1;
+- **no quarter core growth guide, no FY2025-FY2026 core growth guide, the Q3 2025 words read as ending the FY2025 point:** no class.
+The RICH calls of 2024-2026 rest on the GAAP history and the rollover rule (amortization in, no GAAP range filed) against a window whose
+earlier EPS was the company's adjusted figures to 2014 and whose earlier prices carry Fortive, the Dental business and Veralto; the 2022
+CHEAP calls on FY21's $8.50 (the COVID-19 testing year) against that window.
+
+Judgement calls that could carry hindsight:
+- the GAAP history and the adjusted-only ranges shown only (no GAAP figure derived from the stated amortization), as decided in 2014-2017,
+  the company's adjusted figures removing recurring amortization (116 and 87 classes the other way);
+- the total company's core growth (COVID-19 testing in) for the signal and BASE rather than base business core growth (18 classes);
+- the Veralto distribution as a distribution, prices before it as traded and FY2022 kept with Veralto until the Q4 2023 release (9 classes
+  the other way), and the FY2023 10-K's seam (2014-2020 with Veralto, 2021 on without);
+- the estimate for a quarter just ended read as its guide (Q4 2024, 2 dates) and the FY2026 slide range read from a text layer (inert);
+- the signals and their frozen 1997-2006 thresholds (65 and 60 classes at BEAR and XBULL), chosen by a builder who knows 2008-2026;
+- the ten-year window as written (22 classes on five years);
+- CYCLICAL from the 10-Ks' own words (label only) and every live theme, GENAI and GLP1 included, read as out of scope;
+- the parts of the filings listed as not read.
+
+The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
+`staging/retrospective/DHR/FINDINGS.md`.
+
 ## MRK (Merck & Co., Inc.): the hundred-and-fourth ticker, in staging, 2008-2009
 
 The MRK series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

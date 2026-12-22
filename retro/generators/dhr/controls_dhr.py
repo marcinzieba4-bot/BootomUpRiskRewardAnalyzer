@@ -11,7 +11,8 @@ EPS and revenue are raised. DHR has no guide or dividend fact in 2008-2009; from
 (DHR 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31); from 2014 each core revenue growth range
 is raised 5 points (DHR 2014-2017: --from 2013-12-20 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31); from 2018 each quarter's
 core growth guide is raised 5 points and the 2020 withdrawal removed (DHR 2018-2021: --from 2017-12-20 --to 2021-12-31 --start
-2018-01-01 --end 2021-12-31).
+2018-01-01 --end 2021-12-31); from 2025 each adjusted-only EPS range (shown only) is raised $0.10 (DHR 2022-2026: --from 2021-12-20
+--to 2026-12-18 --start 2022-01-01 --end 2026-12-18).
 """
 import argparse
 import contextlib
@@ -102,6 +103,10 @@ for i, w in enumerate(facts0.get("withdrawals", [])):   # (DHR 2018-2021) a with
     if inside(w):
         cs.append((f"FY{w['fy']} withdrawal of {w['published']} removed", w["published"],
                    lambda f, i=i: f["withdrawals"].pop(i)))
+for i, g in enumerate(facts0.get("adj_only_guides", [])):   # (DHR 2022-2026) each adjusted-only EPS range (shown only), +$0.10
+    if inside(g):
+        cs.append((f"FY{g['fy']} adj_range of {g['published']} ({g['doc']}), +0.10", g["published"],
+                   lambda f, i=i: f["adj_only_guides"][i].update(adj_range=[round(x + 0.10, 2) for x in f["adj_only_guides"][i]["adj_range"]])))
 for i, d in enumerate(facts0["dividends"]):      # (TMO 2010-2013) each dividend rate, +$0.05 a quarter
     if inside(d):
         cs.append((f"dividend of {d['published']}, +$0.05 a quarter", d["published"],
