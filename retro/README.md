@@ -72042,7 +72042,10 @@ Controls and checks (before any outcome):
   in 259 of 259.
 - **Regression:** the 731 models of 2008-2021 rebuild byte for byte; the builder's new branches (a history restatement, a growth-only
   sales guide, an in-scope theme off the watch list) are reached only from 2023-08-30, 2023-12-05 and 2023-08-08.
-- **Firewall:** FIREWALL_LINE
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 35
+  cutoffs (2022-01-07, every print, revision, recast, vintage, dividend and guide date of the range, the live dates of GENAI and
+  GLP1, and 2026-12-19: 731 to 990 dates each). The plants are the 2008-2021 ones plus, new, a later history restatement of every
+  year of the latest vintage with absurd figures and a still later sales guide stating the operational growth alone.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 206, FAIR 36, CHEAP 17 of 259 dates** (legacy tiers AVOID 162, WATCHLIST 50, ACCUMULATE 35, BUY 12). 2022: RICH 41, FAIR
