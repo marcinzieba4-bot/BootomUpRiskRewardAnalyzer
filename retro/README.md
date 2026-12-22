@@ -72725,7 +72725,12 @@ Controls and checks (before any outcome):
   209 of 209 models. **Forward references:** 0 in 68 facts (a first draft's guide notes named the later Q1 2014, Q3 2014 and Q3 2015
   releases; rewritten before any validation output). **Self-text scan:** 0 misses in 766 tokens with "The FY", "Five" and "TV" (the
   STREAMING reading's "pay-TV", a word of the theme's registered scope) allowed.
-- **Firewall:** see below (run after the build, validation outputs and this section were committed and pushed, before any outcome).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 29 cutoffs (every print, vintage, guide, core revenue guide and Item 2.02 8-K date of the range, the distribution's filing and
+  effective dates, ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04, ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 316 to 523 dates
+  each, the 2008-2013 models included), 0 files changed and no planted text. The DHR plants now include a later core revenue range for
+  every guided year and the cutoff's year and the next, the planted guides' adjusted range, and the later vintage's theme readings; the
+  planted later split skips the distribution's date as well as the split records' (it goes on 2023-10-02).
 
 Seen in the build (method behaviour, not tuned). The window's median is 19.6-20.3x to the FY2016 10-K and 24.9-25.5x after it, once
 2012-2016 are restated without Fortive while their prices stay as traded with it:
