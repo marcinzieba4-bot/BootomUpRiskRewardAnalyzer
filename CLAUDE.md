@@ -4334,7 +4334,11 @@ touching either directory.
   with 2007 (one to three years, the bounds rule); the GAAP EPS ranges' midpoints, sales guides in words (BASE the latest quarter's growth
   ex-exchange); the Hospira spin-off a `distributions` record, the 2013 AbbVie factor undone and refused from; DURABLE, no live theme;
   CHEAP 104, FAIR 1 of 105 dates; the signals at BEAR move 10 classes, every EPS-basis reading at most 3; any ABT profile or root model is a
-  2026 analysis, never an input; ABBV, DHR, MRK, JNJ and BSX are separate (retro/README.md, "ABT").
+  2026 analysis, never an input; ABBV, DHR, MRK, JNJ and BSX are separate (retro/README.md, "ABT"). From 2010: 209 dates to 2013-12-31, none
+  refused; the FY2009-FY2012 10-Ks four more vintages, GAAP every year ($3.69, $2.96, $3.01, $3.72; each passes the one-off tests), the GAAP
+  EPS ranges as published; the AbbVie separation (2013-01-02) a second `distributions` record, prices as traded, the history keeping AbbVie
+  as published while the FY2013 guides are without it; CLOUD out of scope; CHEAP 121, RICH 73, FAIR 15 (RICH on all 50 dates from the Q4
+  2012 print); the ongoing EPS moves 38-46 classes; built in a new session without opening the 2008-2009 outcomes (retro/README.md, "ABT 2010-2013").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
