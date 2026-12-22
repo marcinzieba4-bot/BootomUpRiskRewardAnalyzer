@@ -4446,7 +4446,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->
-  GILD (Gilead Sciences, Inc.): in progress, no range merged yet.
+  GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused). Builder `retro/build_gild.py`, generator `retro/generators/gild/gen_gild.py`.
+  EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
+  GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
+  with 2002. No filing gives a guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency.
+  Per-share facts are stored as printed and restated by the `splits` records (2001, 2002, 2004, 2007). The 2013-01-28 split has no record
+  yet: the builder refuses dates from it. It also refuses guides, dividends, events, excluded latest years and any theme but OFFSHORE until
+  encoded (build_mrk.py has patterns). The 27 anachronism dates are upper bounds from earnings 8-Ks: tighten one if a later range needs it.
+  Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
 <!-- SNW notes start -->
