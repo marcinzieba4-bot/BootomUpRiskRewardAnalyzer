@@ -1,0 +1,232 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SNW",
+ "company": "Sanofi",
+ "as_of": "2015-05-15",
+ "price_date": "2015-05-15",
+ "price": 88.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of healthcare products.' (FY2014 20-F, Item 4); its words on generics: 'We are faced with intense competition from generic products, biosimilars and brand-name drugs including from retail chains and distributors' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2014 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2014 20-F nowhere contains the word cloud; ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2014 20-F nowhere contains the word e-commerce, and its words on online sales are the approval of online sales of non-prescription drugs in Japan and a common EU logo for online pharmacies), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of healthcare products.' (FY2014 20-F, Item 4); its words on generics: 'We are faced with intense competition from generic products, biosimilars and brand-name drugs including from retail chains and distributors' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2014 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2014 20-F nowhere contains the word cloud; ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2014 20-F nowhere contains the word e-commerce, and its words on online sales are the approval of online sales of non-prescription drugs in Japan and a common EU logo for online pharmacies), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 9.55x; +91% to EPP floor; model-vs-market gap -1.38; conservative 2yr -33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 9.55,
+  "ratio_b_fmt": "9.55x",
+  "epp": 46.2,
+  "epp_gap_pct": 90.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.75,
+  "sca": -0.016,
+  "adj_composite": 1.634,
+  "market_composite": 3.01,
+  "adj_gap": -1.38,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -32.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.87,
+    "pe": 11.6,
+    "price": 22,
+    "desc": "EPS -24.7%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.47,
+    "pe": 16.9,
+    "price": 59,
+    "desc": "EPS +2.5%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.83,
+    "pe": 24.9,
+    "price": 95,
+    "desc": "EPS +7.8%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.64,
+    "pe": 28.6,
+    "price": 219,
+    "desc": "EPS +52.2%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 9.55,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.92,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.66,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 13.63,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 9.55,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 9.55,
+   "epp_gap_pct": 57.0,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 9.55,
+   "epp_gap_pct": 90.6,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SNW (retrospective, 2015-05-15) ✕ AVOID — Ratio B 9.55x (75.0% downside to Bear €22 / +7.9% upside to Bull €95) | Adj composite 1.63 vs market 3.01: gap -1.38 [OVERVALUED] | +91% above the EPP floor €46 (14x FY15E €3.30) | Conservative 2-yr case: -32.8% total (-16.4%/yr) | At 26.7x FY15E the 15% hurdle price €116 sits above the BULL case; U.S. sales +1.0% in Q1 2015, forward revenues +2.4% (no FY15 sales guide, Q1 2015 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SW5",
+   "published": "2008-03-07",
+   "filed": "accepted 2008-03-07 14:52 Paris time, during the session",
+   "title": "sanofi-aventis FY2007 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508049502/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW6",
+   "published": "2009-03-05",
+   "filed": "accepted 2009-03-04 21:11 Paris time, after the close",
+   "title": "sanofi-aventis FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509044756/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW22",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 15:06 Paris time, during the session",
+   "title": "sanofi-aventis FY2009 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312510054671/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW27",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-03-01 12:59 Paris time, during the session",
+   "title": "sanofi-aventis FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312511050947/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW43",
+   "published": "2014-03-07",
+   "filed": "accepted 2014-03-07 17:04 Paris time, during the session",
+   "title": "Sanofi FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000104746914001951/a2217900z20-f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW48",
+   "published": "2015-03-12",
+   "filed": "accepted 2015-03-11 19:39 Paris time, after the close",
+   "title": "Sanofi FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000104746915001974/a2222977z20-f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW47",
+   "published": "2015-02-05",
+   "filed": "release dated 2015-02-05, no hour given, so used from the next trading day",
+   "title": "Sanofi Q4 2014 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000110465915006892/a15-3838_1ex99d1.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW49",
+   "published": "2015-04-30",
+   "filed": "release dated 2015-04-30, public by that day's Paris close (its 6-K was accepted at 15:52 Paris time that day)",
+   "title": "Sanofi Q1 2015 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000110465915032081/a15-10423_1ex99d1.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2015-05-15",
+   "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAN.PA/history",
+   "supports": "close €88.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2043 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-22"
+}
