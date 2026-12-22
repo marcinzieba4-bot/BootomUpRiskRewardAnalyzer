@@ -100,6 +100,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
     python3 retro/tools/firewall.py 2013-03-01 ABBV         # the ABBV gate, and from 2013-03-15 its models (AbbVie Inc.; retro/README.md, "ABBV")
+    python3 retro/tools/firewall.py 2015-02-01 ABBV         # ABBV 2014-2017: also a planted full year, revenue guide and deal (retro/README.md, "ABBV 2014-2017")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
     python3 retro/tools/firewall.py 2022-01-01 PG           # PG 2018-2021: also planted EV and CRYPTO readings on the later vintage
@@ -1564,13 +1565,19 @@ if TICKER == "ABBV":   # (retro/README.md, "ABBV") the gate's test (the DOW and 
                     next_print="PLANTED", xc_note="PLANTED", shares_note="PLANTED", us_pct=-99.0, intl_pct=-99.0, intl_xc_pct=-99.0,
                     sales_xc_pct=-99.0, eps_adjusted=9.99, eps_adjusted_why="PLANTED", **build_abbv.derived(r),
                     guide={"fy": 2100, "eps": [0.01, 0.02], "basis": "diluted", "quotes": ["PLANTED"], "eps_adjusted": [0.03, 0.04],
-                           "adj_quote": "PLANTED", "adj_why": "PLANTED"})
+                           "adj_quote": "PLANTED", "adj_why": "PLANTED", "rev_guide_usd_b": 99.0, "rev_quote": "PLANTED"},
+                    fy_actual={"fy": 2099, "eps_gaap": 99.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "net_income_m": 9.0,
+                               "diluted_shares_m": 1.0, "op_margin": -99.0, "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0,
+                               "one_off_test": {"kept": True}, "excluded": False})   # (ABBV 2014-2017) a planted full year and revenue guide
         f["prints"].append(last)
+        f.setdefault("deals", []).append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "agreed",
+                                          "quote": "PLANTED"})
         v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
         v.update(published=later, source=last["source"], fy_label="FY99", eps_normalized={k: 0.01 for k in v["eps_normalized"]},
                  revenue_usd_b={k: 0.01 for k in v.get("revenue_usd_b", {})}, groups=[["PLANTED", 1, -99]],
                  **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "business_quote", "humira_quote",
                                             "patent_quote", "biosimilar_quote", "lipid_quote", "groups_basis", "fcf_label")},
+                 **({"why_quotes": ["PLANTED"], "risk_quotes": ["PLANTED"]} if "why_quotes" in v else {}),
                  **{k: -99.0 for k in ("prev_fy_op_margin", "check_pretax_margin", "tax_rate", "fcf_b", "prev_fy_sales_growth")})
         f["history_vintages"].append(v)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED",

@@ -3,6 +3,11 @@
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
     python3 retro/generators/abbv/controls_abbv.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
+    python3 retro/generators/abbv/controls_abbv.py --from 2014-01-01 --to 2017-12-31 --facts-after 2013-12-31 --window 120
+                                                    # ABBV 2014-2017: each control on the dates 120 days either side of its fact
+
+(ABBV 2014-2017) also: each 8-K guide revision's range (+0.10), each revenue guide in dollars (+1B), each guide's no-field reason, each
+Q4 release's full year (its EPS +0.10, or its exclusion reason where excluded) and each deal fact's quote.
 
 One control per fact: each print's U.S. net sales growth (+1 point), international growth excluding exchange (+1 point), net sales (raw,
 its derived values re-derived), its fiscal-year GAAP EPS guide (+0.10 on both ends) or, where it gives none, its reason's words, its
@@ -41,6 +46,7 @@ def main():
     ap.add_argument("--from", dest="start", default="2008-01-01")
     ap.add_argument("--to", dest="end", default="2013-12-31")
     ap.add_argument("--facts-after", default="0000-00-00")
+    ap.add_argument("--window", type=int, default=0, help="rebuild only the dates this many days either side of each fact (0: all)")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
     engine = open(B.ENGINE, encoding="utf-8").read()
@@ -67,9 +73,28 @@ def main():
         else:
             ctl.append((f"{p['quarter']} EPS guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(eps=[x + 0.10 for x in f["prints"][i]["guide"]["eps"]])))
+        if p["guide"].get("rev_guide_usd_b"):
+            ctl.append((f"{p['quarter']} revenue guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(rev_guide_usd_b=f["prints"][i]["guide"]["rev_guide_usd_b"] + 1)))
+        if p["guide"].get("no_field"):
+            ctl.append((f"{p['quarter']} no-field reason", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(no_field="CONTROL")))
+        if p.get("fy_actual"):
+            if p["fy_actual"]["excluded"]:
+                ctl.append((f"{p['quarter']} full year's exclusion reason", p["published"],
+                            lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_why="CONTROL")))
+            else:
+                ctl.append((f"{p['quarter']} full year's EPS", p["published"],
+                            lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_gaap=f["prints"][i]["fy_actual"]["eps_gaap"] + 0.10)))
         if p.get("eps_adjusted"):
             ctl.append((f"{p['quarter']} adjusted EPS (display)", p["published"],
                         lambda f, i=i: f["prints"][i].update(eps_adjusted=f["prints"][i]["eps_adjusted"] + 0.10)))
+    for k, gd in enumerate(facts.get("guides", [])):
+        ctl.append((f"8-K guide of {gd['published']}", gd["published"],
+                    lambda f, k=k: f["guides"][k].update(eps=[x + 0.10 for x in f["guides"][k]["eps"]])))
+    for k, dl in enumerate(facts.get("deals", [])):
+        ctl.append((f"{dl['deal']} {dl['status']} {dl['published']}", dl["published"],
+                    lambda f, k=k: f["deals"][k].update(quote="CONTROL")))
     for k, dv in enumerate(facts["dividends"]):
         ctl.append((f"dividend of {dv['published']}", dv["published"],
                     lambda f, k=k: f["dividends"][k].update(annual=f["dividends"][k]["annual"] + 0.10)))
@@ -94,10 +119,16 @@ def main():
     for name, pub, fn in ctl:
         f = copy.deepcopy(facts)
         fn(f)
-        m = models(f, dates, raw, spx, engine)
-        changed = [d for d in dates if m[d] != base[d]]
+        if a.window:
+            import datetime as _dt
+            p0 = _dt.date.fromisoformat(pub)
+            near = [d for d in dates if abs((_dt.date.fromisoformat(d) - p0).days) <= a.window]
+        else:
+            near = dates
+        m = models(f, near, raw, spx, engine)
+        changed = [d for d in near if m[d] != base[d]]
         early = [d for d in changed if d < pub]
-        first = next((d for d in dates if d >= pub), None)
+        first = next((d for d in near if d >= pub), None)
         inert = first is not None and first not in changed
         ok = not early
         bad += not ok

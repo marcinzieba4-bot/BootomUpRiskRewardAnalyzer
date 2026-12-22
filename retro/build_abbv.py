@@ -3,6 +3,7 @@
 ABBV (AbbVie Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31      # 271 refused (2008-01-04 .. 2013-03-08), 43 built (2013-03-15 .. 2013-12-31)
+    python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31      # ABBV 2014-2017: every weekly date built
     python3 retro/build_abbv.py --gate-md                           # rewrite staging/retrospective/ABBV/GATE.md (every range)
     python3 retro/build_abbv.py --check START END --json            # the dates that pass the gate as JSON (firewall.py's ABBV gate test)
     python3 retro/build_abbv.py 2013-03-15                          # one date
@@ -58,8 +59,8 @@ FACTS = os.path.join(HERE, "facts", "ABBV.json")
 ENGINE = os.path.join(HERE, "templates", "abbv_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "ABBV")
 SYMBOL = "ABBV"
-GATE_RANGES = [("2008-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"   # the facts were read to the end of 2013: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
+LAST_BUILT = "2017-12-31"   # the facts were read to the end of 2017 (ABBV 2014-2017): later dates need the next batch's facts first
 PRE_LISTING_END = "2012-12-30"   # the last Sunday before the listing week (2012-12-31 .. 2013-01-04)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us_sales": (7, 7, 8, 11), "intl_sales": (6, 8, 10, 12), "revenue": (-7, 0, 8, 12),
@@ -70,9 +71,12 @@ DERIVED = ("sales_b", "sales_pct", "gross_margin", "gross_margin_bp", "op_margin
 STATED = ("us_pct", "intl_pct", "intl_xc_pct", "sales_xc_pct")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_note", "raw", "xc_note", "shares_note",
               "next_print", "guide", "eps_adjusted", "eps_adjusted_why", "restated", "guide_words", "fy_actual", *DERIVED, *STATED}
-GUIDE_KEYS = {"fy", "eps", "basis", "quotes", "none_given", "eps_adjusted", "adj_quote", "adj_why", "note"}
-# the themes read for ABBV on these dates (every theme live by 2013-12-31; CLOUD on the 10-K's words)
-LIVE_READ = {"OFFSHORE", "CLOUD"}
+GUIDE_KEYS = {"fy", "eps", "basis", "quotes", "none_given", "eps_adjusted", "adj_quote", "adj_why", "note",
+              "rev_quote", "rev_guide_usd_b", "no_field", "one_off_estimate"}   # the last four from ABBV 2014-2017
+# the themes read for ABBV on these dates (every theme live by 2017-12-31; CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION on each
+# 10-K's words; OFFSHORE names IT services)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
 def trading_days(symbol):
@@ -168,14 +172,33 @@ def check_print(p):
 
 
 def history(as_of, facts):
-    """The latest vintage public on AS_OF (the information statements carry no EPS, so the gate refuses their dates)."""
+    """The latest vintage public on AS_OF (the information statements carry no EPS, so the gate refuses their dates), extended by the
+    Q4 releases' years until the next 10-K (ABBV 2014-2017: a Q4 release before the open, its 10-K some weeks later)."""
     vs = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     h = json.loads(json.dumps(vs[-1]))
-    for t in h["one_off_tests"].values():
-        assert t["kept"], (h["source"], t)   # every year of 2008-2012 passes the one-off tests
+    for y, t in h["one_off_tests"].items():
+        assert t["kept"] == (y not in h["eps_excluded"]), (h["source"], y, t)   # a year fails the one-off tests only where excluded
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:
         check_print(p)
+    h["extended"] = ""
+    last = max(int(y) for y in set(h["eps_normalized"]) | set(h["eps_excluded"]))
+    for p in public:
+        a = p.get("fy_actual")
+        if not a or a["fy"] <= last:
+            continue
+        y = str(a["fy"])
+        assert a["one_off_test"]["kept"] == (not a["excluded"]), (p["quarter"], a["one_off_test"])
+        if a["excluded"]:
+            h["eps_excluded"] = {**h["eps_excluded"], y: a["excluded_why"]}
+        else:
+            h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_gaap"]}
+        h["revenue_usd_b"] = {**h["revenue_usd_b"], y: round(a["revenue_m"] / 1000, 4)}
+        h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
+        h.update(prev_fy_op_margin=a["op_margin"], check_pretax_margin=a["pretax_margin"], check_year=a["fy"], tax_rate=a["tax_rate"],
+                 prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{a['fy'] % 100:02d}")
+        h["extended"] += (f"; extended by the {p['quarter']} release ({p['source']}, {p['published']}) until its 10-K: FY{a['fy'] % 100:02d} "
+                          + (f"GAAP ${a['eps_gaap']:.2f}, excluded" if a["excluded"] else f"GAAP ${a['eps_gaap']:.2f}"))
     assert h["eps_normalized"], (as_of, "the gate passed with no year in the EPS history")
     return h, public
 
@@ -191,7 +214,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert min(raw) == facts["series_start"] == listing
     px = raw   # no split or distribution: the close as traded; the series starts with regular-way trading
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    for k in ("events", "company_names", "restatements", "guides", "guide_words"):
+    for k in ("events", "company_names", "restatements", "guide_words"):
         assert not [e for e in facts[k] if e["published"] <= as_of], (k, "needs its encoding first")
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]
     h, public = history(as_of, facts)
@@ -212,17 +235,31 @@ def build(as_of, facts, raw, spx, engine, out):
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     src_doc = "FY2012 10-K" if latest["quarter"] == "FY2012" else f"{latest['quarter']} release"
+    # (ABBV 2014-2017) an 8-K's numeric revision of the year's GAAP range after the latest print replaces the print's (Item 7.01)
+    g_src = src_doc
+    for x in facts["guides"]:
+        if latest["published"] < x["published"] <= as_of and x["fy"] == cur_fy:
+            assert set(x) <= GUIDE_KEYS | {"published", "source", "kind"}, (x["source"], "a guide field with no encoding yet")
+            g, g_src = x, f"8-K of {x['published']}"
+    # the year's revenue guide in dollars: the latest numeric one public for the current year (words keep it), read as growth on the
+    # last full year (the UNH, LLY and HON rule)
+    rg = [p for p in public if p["guide"]["fy"] == cur_fy and p["guide"].get("rev_guide_usd_b")]
+    rev_g = rg[-1] if rg else None
 
     # ── current-FY EPS: the latest GAAP EPS guide's midpoint; none given, the last full year's EPS stands (the rollover rule) ──
     _d = lambda v: f"${v[0]:.2f}" if v[0] == v[1] else f"${v[0]:.2f}-{v[1]:.2f}"
-    no_field = g["eps"] is None
-    if no_field:
+    no_field = g["eps"] is None or bool(g.get("no_field"))
+    if g["eps"] is None:
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: no GAAP EPS guide in a filing ({src_doc}: no 2013 earnings per share figure), so FY{last_fy % 100:02d}'s "
                      f"GAAP ${money(eps_now)} stands (the rollover rule)")
+    elif g.get("no_field"):
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: the GAAP diluted EPS guide {_d(g['eps'])} ({g_src}) gives no field ({g['no_field']}), so "
+                     f"FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands (the rollover rule)")
     else:
         eps_now = round(sum(g["eps"]) / 2, 4)
-        eps_label = f"{fy_e}: GAAP diluted EPS guide {_d(g['eps'])} ({src_doc}), midpoint ${money(eps_now)}"
+        eps_label = f"{fy_e}: GAAP diluted EPS guide {_d(g['eps'])} ({g_src}), midpoint ${money(eps_now)}"
     xc = latest["sales_xc_pct"]
     fwd = [xc, xc]
     per = latest["quarter"]
@@ -231,11 +268,29 @@ def build(as_of, facts, raw, spx, engine, out):
                                         latest["next_print"].split(" results")[0])
     fwd_comment = ("no revenue guide in numbers: the latest period's net sales growth excluding exchange (method r2's local-currency "
                    "fallback)")
-    guide_text = (f"{fy_now} outlook ({src_doc}): "
-                  + (f"GAAP diluted EPS none in numbers ({g['none_given']})" if no_field else
-                     f"GAAP diluted EPS {_d(g['eps'])} ('{g['quotes'][0]}'); adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': "
-                     f"{g['adj_why']})")
-                  + "; no revenue or margin guide in numbers")
+    if rev_g:
+        base_y = cur_fy - 1
+        base_b = {int(k): v for k, v in h["revenue_usd_b"].items()}[base_y]
+        gr = round((rev_g["guide"]["rev_guide_usd_b"] / base_b - 1) * 100, 2)
+        fwd = [gr, gr]
+        fwd_label = (f"the {fy_now} net revenue guide of about ${rev_g['guide']['rev_guide_usd_b']:g}B ({rev_g['quarter']} release) on "
+                     f"FY{base_y % 100:02d}'s ${base_b:.3f}B")
+        fwd_short = f"{fy_now} revenue guide"
+        fwd_comment = (f"the {fy_now} revenue guide in dollars, read as growth on FY{base_y % 100:02d} (the UNH, LLY and HON rule), as "
+                       f"published: '{rev_g['guide']['rev_quote']}'")
+    if latest["quarter"] == "FY2012" or latest["published"] < "2014-01-01":
+        guide_text = (f"{fy_now} outlook ({src_doc}): "
+                      + (f"GAAP diluted EPS none in numbers ({g['none_given']})" if no_field else
+                         f"GAAP diluted EPS {_d(g['eps'])} ('{g['quotes'][0]}'); adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': "
+                         f"{g['adj_why']})")
+                      + "; no revenue or margin guide in numbers")
+    else:
+        guide_text = (f"{fy_now} outlook ({g_src}): GAAP diluted EPS {_d(g['eps'])} ('{g['quotes'][0]}')"
+                      + (f", no field ({g['no_field']})" if g.get("no_field") else "")
+                      + f"; adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': {g['adj_why']})"
+                      + (f"; revenue about ${rev_g['guide']['rev_guide_usd_b']:g}B ('{rev_g['guide']['rev_quote']}')" if rev_g else
+                         f"; revenue: '{g['rev_quote']}' (no figure)" if g.get("rev_quote") else "; no revenue guide in numbers")
+                      + "; no margin guide in numbers")
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
     days = sorted(d for d in px if d <= as_of)
@@ -271,8 +326,13 @@ def build(as_of, facts, raw, spx, engine, out):
     ref = min(yr, key=lambda d: px[d][2])
 
     # ── durability and themes, from the vintage's own words ──
-    why = (f"{h['fy_label']} 10-K ({h['source']}): '{h['business_quote']}' '{h['humira_quote']}' '{h['lipid_quote']}' Risk factors: "
-           f"'{h['patent_quote']}' '{h['biosimilar_quote']}' The kind is DURABLE: no AbbVie filing calls the business cyclical")
+    if "why_quotes" in h:   # (ABBV 2014-2017) each 10-K's own business, HUMIRA share and HUMIRA patent sentences and risk headings
+        vin = [v for v in facts["history_vintages"] if v["source"] == h["source"]][0]["fy_label"]   # the 10-K's own year
+        why = (f"{vin} 10-K ({h['source']}): " + " ".join(f"'{q}'" for q in h["why_quotes"]) + " Risk factors: "
+               + " ".join(f"'{q}'" for q in h["risk_quotes"]) + " The kind is DURABLE: no AbbVie filing calls the business cyclical")
+    else:
+        why = (f"{h['fy_label']} 10-K ({h['source']}): '{h['business_quote']}' '{h['humira_quote']}' '{h['lipid_quote']}' Risk factors: "
+               f"'{h['patent_quote']}' '{h['biosimilar_quote']}' The kind is DURABLE: no AbbVie filing calls the business cyclical")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the ABBV filings were not read for", live_k)
@@ -289,7 +349,12 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no theme in the registry is live for a research-based pharmaceutical company on this date; none has dated evidence"
     key_tail = ("Loss of exclusivity and biosimilars are the company's own named risks; the bear needs\n"
                 "  HUMIRA's growth to stall while the lipid franchise erodes, not one quarter's currency.")
-    cat3 = f"(3) The {fy_now} outlook — GAAP diluted EPS " + ("none in numbers in a filing" if no_field else _d(g["eps"]))
+    if as_of >= "2014-01-01":
+        key_tail = ("Loss of exclusivity and biosimilars are the company's own named risks; the bear needs\n"
+                    "  a HUMIRA biosimilar to take share, not one quarter's currency.")
+    cat3 = f"(3) The {fy_now} outlook — GAAP diluted EPS " + ("none in numbers in a filing" if g["eps"] is None else
+                                                             f"{_d(g['eps'])}, no field (fails the one-off test)" if no_field else
+                                                             _d(g["eps"]))
     cat4 = f"(4) Free cash flow — {h['fcf_label']} ${h['fcf_b']:.2f}B: operating cash flow less capital expenditures"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -313,12 +378,31 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     buy_txt = "net share change in BASE" if len(shares) > 1 else "no AbbVie share count over two years yet: no net buyback"
     balance_tail = (f", dividend ${div['annual']:.2f} a year; {buy_txt}" if div else f", no dividend declared yet; {buy_txt}")
+    # (ABBV 2014-2017) a deal is text while pending (its agreement's filing), and in the figures as published from its close
+    dl = [x for x in facts.get("deals", []) if x["published"] <= as_of]
+    for x in dl:
+        assert set(x) <= DEAL_KEYS and x["status"] in ("agreed", "closed", "terminated"), x
+    state = {}
+    for x in dl:
+        state[x["deal"]] = x
+    pending = [x for x in state.values() if x["status"] == "agreed"]
+    for x in pending:
+        balance_tail += f"; pending, text only: the {x['deal']} agreement ({x['source']}, {x['published']}: '{x['quote']}')"
+    for x in state.values():
+        if x["status"] != "agreed" and minus_years(as_of, 1) < x["published"]:
+            balance_tail += (f"; the {x['deal']} transaction {x['status']} ({x['source']}, {x['published']})"
+                             + (": in the figures as published from its close" if x["status"] == "closed" else ""))
     ids = [h["source"]] + [p["source"] for p in prints] + ["ABBV1"]   # ABBV1: the Form 10's 2009 statement and sales, rule T's first year
     if i > 0:
         ids += [public[i - 1]["source"]]
     ids += [r["source"] for r in facts.get("theme_reads", []) if r["published"] <= as_of and r["theme"] in live_k][-1:]
     ids += [x["source"] for x in progs][-1:]
     ids += [facts["listing"]["source"], div["source"] if div else nd["source"]]
+    if g_src != src_doc:
+        ids += [g["source"]]
+    if rev_g:
+        ids += [rev_g["source"]]
+    ids += [x["source"] for x in state.values() if x["status"] == "agreed" or minus_years(as_of, 1) < x["published"]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, AbbVie Inc. common stock (NYSE: ABBV) and S&P 500, truncated at AS_OF",
@@ -340,10 +424,13 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev = rev[last_rev_y] * (1 + xc / 100)
     fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth excluding exchange ({xc:+.1f}%) on "
                     f"FY{last_rev_y % 100:02d} (display)")
+    if rev_g:
+        fy_rev = rev_g["guide"]["rev_guide_usd_b"]
+        fy_rev_label = f"the {fy_now} net revenue guide, about ${fy_rev:g}B ({rev_g['quarter']} release)"
     sh_now = r_["dil_sh_m"]
     franchise_q = f"{per.split()[0]} U.S. net sales {latest['us_pct']:+.1f}%, net sales {xc:+.1f}% excluding exchange"
     R = repr
-    norm_note = h["normalization"]
+    norm_note = h["normalization"] + h["extended"]
     excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year excluded"
     head = f'''#!/usr/bin/env python3
 """
