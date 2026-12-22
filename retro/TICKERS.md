@@ -4446,6 +4446,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $5.06-5.12, without the NextRx gain. Merger shares make the buyback term negative (BASE about -10 to -12%/yr). CHEAP 101, RICH 4, BUY on
   all; FY1999 or the 2000-2001 EPS move 4 classes, the signals at BEAR 25, the adjusted basis none. To extend: a dividend encoding, the
   change of name and symbol (retro/README.md, "ELV").
+  2010-2013: 209 more weeks to 2013-12-31 (`gen_elv_2010.py`), still WellPoint (WLP). "At least" EPS guides are bounds, no field, so the last
+  year's EPS stands in 2010 and 2013 and to July of 2011 and 2012. FY2009 stays at GAAP $9.88 with the NextRx gain (49.75% of net income, the
+  rule's line 50%): the largest call, 39-80 classes. First dividend 2011-02-24 ($1.00 a year, then $1.15, $1.50). Cost of products joins cost
+  of drugs in operating gain; CLOUD does not apply. CHEAP 154, RICH 28, FAIR 27; BUY 170, ACCUMULATE 39. Bounds as points move 40 classes,
+  the signals 55-64. To extend: check the January-February 2014 filings for restated years; the change of name and symbol.
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
