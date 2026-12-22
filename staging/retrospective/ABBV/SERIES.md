@@ -47,3 +47,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $52.59 | AbbVie Inc. 8-K | 1.85 | -2.10 | 67.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.0% | -1.6pp | +18.5% | ✓ |
 | 2013-12-27 | $52.55 | AbbVie Inc. 8-K | 1.85 | -2.10 | 61.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | +2.0pp | +18.4% | ✗ |
 | 2013-12-31 | $52.81 | AbbVie Inc. 8-K | 1.85 | -2.10 | 146.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.2% | +4.3pp | +17.6% | ✗ |
+| 2014-01-03 | $52.30 | AbbVie Inc. 8-K | 1.85 | -2.00 | 39.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | +4.4pp | +18.7% | ✗ |
+| 2014-01-10 | $50.90 | AbbVie Inc. 8-K | 1.85 | -2.00 | 8.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | +8.0pp | +21.6% | ✗ |
+| 2014-01-17 | $50.06 | AbbVie Inc. 8-K | 1.85 | -2.00 | 6.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | +15.6pp | +23.3% | ✗ |
+| 2014-01-24 | $47.79 | AbbVie Inc. 8-K | 1.85 | -1.98 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | +20.2pp | +29.0% | ✗ |
+| 2014-01-31 | $49.23 | AbbVie Inc. 8-K | 1.50 | -2.33 | 14.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.3% | +6.1pp | +25.0% | ✗ |
+| 2014-02-07 | $48.89 | AbbVie Inc. 8-K | 1.50 | -2.48 | 23.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | +7.4pp | +25.7% | ✗ |
+| 2014-02-14 | $50.73 | AbbVie Inc. 8-K | 1.50 | -2.35 | 102.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | +5.4pp | +21.0% | ✗ |
+| 2014-02-21 | $51.04 | AbbVie Inc. 8-K | 1.50 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.9% | +5.1pp | +20.1% | ✗ |
+| 2014-02-28 | $50.91 | AbbVie Inc. 8-K | 1.50 | -2.35 | 310.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.6% | +8.5pp | +20.2% | ✗ |
+| 2014-03-07 | $51.46 | AbbVie Inc. 8-K | 1.50 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.1% | +6.3pp | +18.8% | ✗ |
+| 2014-03-14 | $51.21 | AbbVie Inc. 8-K | 1.50 | -2.35 | 35.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | +5.2pp | +19.3% | ✗ |
+| 2014-03-21 | $53.46 | AbbVie Inc. 8-K | 1.50 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.0% | -2.4pp | +14.1% | ✓ |
+| 2014-03-28 | $50.98 | AbbVie Inc. 8-K | 1.50 | -2.35 | 27.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.6% | +3.6pp | +19.7% | ✗ |
+| 2014-04-04 | $52.20 | AbbVie Inc. 8-K | 1.50 | -2.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.8% | +5.7pp | +16.8% | ✗ |
+| 2014-04-11 | $46.46 | AbbVie Inc. 8-K | 1.50 | -2.07 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | +16.3pp | +31.2% | ✗ |
+| 2014-04-17 | $48.55 | AbbVie Inc. 8-K | 1.50 | -2.28 | 7.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +14.9pp | +25.5% | ✗ |
+| 2014-04-25 | $49.14 | AbbVie Inc. 8-K | 2.25 | -1.54 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +15.8pp | +23.8% | ✗ |
+| 2014-05-02 | $51.18 | AbbVie Inc. 8-K | 2.25 | -1.60 | 34.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +12.9pp | +18.7% | ✗ |
+| 2014-05-09 | $52.26 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | +15.6pp | +16.2% | ✗ |
+| 2014-05-16 | $52.93 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | +11.2pp | +14.6% | ✗ |
+| 2014-05-23 | $53.95 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | +5.2pp | +12.2% | ✗ |
+| 2014-05-30 | $54.33 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | +9.4pp | +11.3% | ✗ |
+| 2014-06-06 | $55.10 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | +8.9pp | +9.6% | ✗ |
+| 2014-06-13 | $54.16 | AbbVie Inc. 8-K | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | +6.4pp | +11.3% | ✗ |
+| 2014-06-20 | $53.30 | AbbVie Inc. 8-K | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | +9.9pp | +12.8% | ✗ |
+| 2014-06-27 | $56.79 | AbbVie Inc. 8-K | 2.25 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | +4.1pp | +5.5% | ✗ |
+| 2014-07-03 | $58.22 | AbbVie Inc. 8-K | 2.25 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | +4.4pp | +2.8% | ✗ |
+| 2014-07-11 | $54.96 | AbbVie Inc. 8-K | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | +10.8pp | +8.7% | ✗ |
+| 2014-07-18 | $54.91 | AbbVie Inc. 8-K | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | +9.6pp | +8.6% | ✗ |
+| 2014-07-25 | $53.18 | AbbVie Inc. 8-K | 1.80 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | +14.9pp | +11.9% | ✗ |
+| 2014-08-01 | $52.48 | AbbVie Inc. 8-K | 1.80 | -2.03 | 54.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +18.4pp | +13.2% | ✗ |
+| 2014-08-08 | $52.82 | AbbVie Inc. 8-K | 1.80 | -2.03 | 160.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | +16.3pp | +12.3% | ✗ |
+| 2014-08-15 | $53.90 | AbbVie Inc. 8-K | 1.80 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | +16.5pp | +10.0% | ✗ |
+| 2014-08-22 | $55.20 | AbbVie Inc. 8-K | 1.80 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | +15.0pp | +7.4% | ✗ |
+| 2014-08-29 | $55.28 | AbbVie Inc. 8-K | 1.80 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | +11.2pp | +7.3% | ✗ |
+| 2014-09-05 | $55.94 | AbbVie Inc. 8-K | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +9.3pp | +6.1% | ✗ |
+| 2014-09-12 | $57.88 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +5.0pp | +2.7% | ✗ |
+| 2014-09-19 | $59.06 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | +3.0pp | +0.8% | ✗ |
+| 2014-09-26 | $59.19 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.3% | +2.7pp | +0.8% | ✗ |
+| 2014-10-03 | $58.69 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.8% | +0.7pp | +2.0% | ✗ |
+| 2014-10-10 | $54.97 | AbbVie Inc. 8-K | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +4.0pp | +9.1% | ✗ |
+| 2014-10-17 | $53.37 | AbbVie Inc. 8-K | 1.80 | -2.15 | 54.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | +3.5pp | +12.6% | ✗ |
+| 2014-10-24 | $60.29 | AbbVie Inc. 8-K | 1.80 | -2.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.5% | -5.2pp | -0.0% | ✓ |
+| 2014-10-31 | $63.46 | AbbVie Inc. 8-K | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.5% | -12.1pp | -4.8% | ✓ |
+| 2014-11-07 | $61.50 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.8% | -6.2pp | -2.0% | ✓ |
+| 2014-11-14 | $64.00 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.1% | -5.1pp | -5.8% | ✓ |
+| 2014-11-21 | $67.36 | AbbVie Inc. 8-K | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.9% | -14.6pp | -10.5% | ✓ |
+| 2014-11-28 | $69.20 | AbbVie Inc. 8-K | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -18.4pp | -12.9% | ✓ |
+| 2014-12-05 | $69.71 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -16.9pp | -13.5% | ✓ |
+| 2014-12-12 | $65.27 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -15.2pp | -7.4% | ✓ |
+| 2014-12-19 | $67.71 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.8% | -15.2pp | -10.6% | ✓ |
+| 2014-12-26 | $66.98 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -13.0pp | -9.5% | ✓ |
+| 2015-01-02 | $65.89 | AbbVie Inc. 8-K | 2.15 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -11.5pp | -7.9% | ✓ |
+| 2015-01-09 | $65.78 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -11.0pp | -7.6% | ✓ |
+| 2015-01-16 | $64.54 | AbbVie Inc. 8-K | 2.15 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.9% | -14.0pp | -5.6% | ✓ |
+| 2015-01-23 | $62.43 | AbbVie Inc. 8-K | 2.15 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -9.8pp | -2.3% | ✓ |
+| 2015-01-30 | $60.35 | AbbVie Inc. 8-K | 2.35 | +0.15 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.5% | -11.0pp | +1.2% | ✓ |
+| 2015-02-06 | $56.90 | AbbVie Inc. 8-K | 2.35 | +0.48 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +14.4% | -1.2pp | +7.6% | ✗ |
+| 2015-02-13 | $58.05 | AbbVie Inc. 8-K | 2.35 | +0.37 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +11.9% | -3.2pp | +5.7% | ✓ |
+| 2015-02-20 | $61.30 | AbbVie Inc. 8-K | 2.35 | -0.01 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.0% | -7.4pp | +0.3% | ✓ |
+| 2015-02-27 | $60.50 | AbbVie Inc. 8-K | 2.35 | +0.09 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.2% | -6.5pp | +1.8% | ✓ |
+| 2015-03-06 | $55.64 | AbbVie Inc. 8-K | 2.35 | +0.61 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.2% | +3.4pp | +11.0% | ✓ |
+| 2015-03-13 | $58.00 | AbbVie Inc. 8-K | 2.35 | +0.34 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.2% | +1.4pp | +6.7% | ✓ |
+| 2015-03-20 | $60.40 | AbbVie Inc. 8-K | 2.35 | +0.08 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.3% | -0.4pp | +2.8% | ✓ |
+| 2015-03-27 | $57.65 | AbbVie Inc. 8-K | 2.35 | +0.34 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +22.4% | +4.5pp | +8.0% | ✓ |
+| 2015-04-02 | $57.01 | AbbVie Inc. 8-K | 2.35 | +0.40 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +22.1% | +3.6pp | +9.5% | ✓ |
+| 2015-04-10 | $62.00 | AbbVie Inc. 8-K | 2.35 | -0.16 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.0% | -4.3pp | +0.9% | ✓ |
+| 2015-04-17 | $62.29 | AbbVie Inc. 8-K | 2.35 | -0.23 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.6% | -6.5pp | +0.6% | ✓ |
+| 2015-04-24 | $66.07 | AbbVie Inc. 8-K | 3.40 | +0.63 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.8% | -11.4pp | -5.1% | ✓ |
+| 2015-05-01 | $64.32 | AbbVie Inc. 8-K | 3.40 | +0.97 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.5% | -7.0pp | -2.4% | ✓ |
+| 2015-05-08 | $65.24 | AbbVie Inc. 8-K | 3.40 | +0.83 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.5% | -8.9pp | -3.6% | ✓ |
+| 2015-05-15 | $65.99 | AbbVie Inc. 8-K | 3.40 | +0.71 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +8.0% | -9.3pp | -4.6% | ✓ |
+| 2015-05-22 | $65.48 | AbbVie Inc. 8-K | 3.40 | +0.88 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.9% | -9.7pp | -3.7% | ✓ |
+| 2015-05-29 | $66.59 | AbbVie Inc. 8-K | 3.40 | +0.66 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.1% | -12.6pp | -5.2% | ✓ |
+| 2015-06-05 | $67.40 | AbbVie Inc. 8-K | 3.40 | +0.45 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.0% | -13.6pp | -6.2% | ✓ |
+| 2015-06-12 | $67.05 | AbbVie Inc. 8-K | 3.40 | +0.53 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.5% | -9.6pp | -5.5% | ✓ |
+| 2015-06-19 | $69.48 | AbbVie Inc. 8-K | 3.40 | +0.08 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +9.3% | -11.1pp | -8.5% | ✓ |
+| 2015-06-26 | $70.46 | AbbVie Inc. 8-K | 3.40 | -0.10 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +9.7% | -10.5pp | -9.5% | ✓ |
+| 2015-07-02 | $68.21 | AbbVie Inc. 8-K | 3.40 | +0.38 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.0% | -8.0pp | -6.2% | ✓ |
+| 2015-07-10 | $69.23 | AbbVie Inc. 8-K | 3.40 | +0.18 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.4% | -10.8pp | -7.3% | ✓ |
+| 2015-07-17 | $69.99 | AbbVie Inc. 8-K | 3.40 | +0.04 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +10.6% | -9.2pp | -8.1% | ✓ |
+| 2015-07-24 | $68.08 | AbbVie Inc. 8-K | 3.20 | -0.04 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.5% | -7.5pp | -5.2% | ✓ |
+| 2015-07-31 | $70.01 | AbbVie Inc. 8-K | 3.20 | -0.27 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +7.3% | -14.2pp | -7.7% | ✓ |
+| 2015-08-07 | $68.62 | AbbVie Inc. 8-K | 3.20 | -0.07 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +10.7% | -12.9pp | -5.7% | ✓ |
+| 2015-08-14 | $68.65 | AbbVie Inc. 8-K | 3.20 | +0.03 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.0% | -12.0pp | -5.6% | ✓ |
+| 2015-08-21 | $65.90 | AbbVie Inc. 8-K | 3.20 | +0.52 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.4% | -12.9pp | -1.6% | ✓ |
+| 2015-08-28 | $63.98 | AbbVie Inc. 8-K | 3.20 | +0.83 | 1.25x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.0% | -5.3pp | +1.6% | ✗ |
+| 2015-09-04 | $59.77 | AbbVie Inc. 8-K | 3.20 | +1.26 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.1% | +0.7pp | +9.1% | ✓ |
+| 2015-09-11 | $59.35 | AbbVie Inc. 8-K | 3.20 | +1.31 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.5% | +23.3pp | +10.4% | ✓ |
+| 2015-09-18 | $61.22 | AbbVie Inc. 8-K | 3.20 | +1.07 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.1% | +14.6pp | +7.8% | ✓ |
+| 2015-09-25 | $55.74 | AbbVie Inc. 8-K | 3.20 | +1.64 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.8% | +29.9pp | +19.2% | ✓ |
+| 2015-10-02 | $55.82 | AbbVie Inc. 8-K | 3.20 | +1.64 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.4% | +36.3pp | +19.9% | ✓ |
+| 2015-10-09 | $55.64 | AbbVie Inc. 8-K | 3.20 | +1.63 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.6% | +40.9pp | +21.2% | ✓ |
+| 2015-10-16 | $56.53 | AbbVie Inc. 8-K | 3.20 | +1.57 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.6% | +39.5pp | +20.4% | ✓ |
+| 2015-10-23 | $50.34 | AbbVie Inc. 8-K | 3.20 | +1.82 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.4% | +69.5pp | +36.5% | ✓ |
+| 2015-10-30 | $59.55 | AbbVie Inc. 8-K | 3.70 | +1.98 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.9% | +33.0pp | +16.4% | ✓ |
+| 2015-11-06 | $64.13 | AbbVie Inc. 8-K | 3.70 | +1.53 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.5% | +24.9pp | +9.2% | ✓ |
+| 2015-11-13 | $59.86 | AbbVie Inc. 8-K | 3.70 | +1.98 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.0% | +34.9pp | +18.1% | ✓ |
+| 2015-11-20 | $61.11 | AbbVie Inc. 8-K | 3.70 | +1.90 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.1% | +33.3pp | +16.7% | ✓ |
+| 2015-11-27 | $60.00 | AbbVie Inc. 8-K | 3.70 | +1.97 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.1% | +38.5pp | +19.8% | ✓ |
+| 2015-12-04 | $57.18 | AbbVie Inc. 8-K | 3.70 | +2.12 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.0% | +44.6pp | +27.0% | ✓ |
+| 2015-12-11 | $54.04 | AbbVie Inc. 8-K | 3.70 | +2.30 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.5% | +51.0pp | +35.6% | ✓ |
+| 2015-12-18 | $55.74 | AbbVie Inc. 8-K | 3.70 | +2.19 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.8% | +46.1pp | +32.7% | ✓ |
+| 2015-12-24 | $58.46 | AbbVie Inc. 8-K | 3.70 | +2.04 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.3% | +41.7pp | +27.6% | ✓ |
+| 2015-12-31 | $59.24 | AbbVie Inc. 8-K | 3.70 | +2.02 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.4% | +35.9pp | +26.9% | ✓ |
+| 2016-01-08 | $55.65 | AbbVie Inc. 8-K | 3.70 | +2.20 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.5% | +39.9pp | +36.3% | ✓ |
+| 2016-01-15 | $57.34 | AbbVie Inc. 8-K | 3.70 | +2.09 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.7% | +30.7pp | +33.4% | ✓ |
+| 2016-01-22 | $58.83 | AbbVie Inc. 8-K | 3.70 | +2.02 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.5% | +36.2pp | +31.4% | ✓ |
+| 2016-01-29 | $54.90 | AbbVie Inc. 8-K | 3.25 | +2.43 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +131.9% | +80.1pp | +42.6% | ✓ |
+| 2016-02-05 | $53.12 | AbbVie Inc. 8-K | 3.25 | +2.45 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.5% | +70.1pp | +49.4% | ✓ |
+| 2016-02-12 | $52.58 | AbbVie Inc. 8-K | 3.25 | +2.47 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +122.3% | +75.2pp | +52.9% | ✓ |
+| 2016-02-19 | $54.29 | AbbVie Inc. 8-K | 3.25 | +2.42 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +127.6% | +80.5pp | +49.7% | ✓ |
+| 2016-02-26 | $56.00 | AbbVie Inc. 8-K | 3.25 | +2.39 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +125.9% | +78.7pp | +47.1% | ✓ |
+| 2016-03-04 | $56.15 | AbbVie Inc. 8-K | 3.25 | +2.38 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +113.7% | +74.8pp | +48.3% | ✓ |
+| 2016-03-11 | $57.73 | AbbVie Inc. 8-K | 3.25 | +2.34 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.3% | +73.1pp | +46.0% | ✓ |
+| 2016-03-18 | $56.57 | AbbVie Inc. 8-K | 3.25 | +2.35 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +109.8% | +71.1pp | +50.8% | ✓ |
+| 2016-03-24 | $56.12 | AbbVie Inc. 8-K | 3.25 | +2.35 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.5% | +50.9pp | +53.5% | ✓ |
+| 2016-04-01 | $57.42 | AbbVie Inc. 8-K | 3.25 | +2.33 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.5% | +41.8pp | +51.0% | ✓ |
+| 2016-04-08 | $58.47 | AbbVie Inc. 8-K | 3.25 | +2.31 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.1% | +30.5pp | +49.1% | ✓ |
+| 2016-04-15 | $59.51 | AbbVie Inc. 8-K | 3.25 | +2.09 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.3% | +31.2pp | +47.3% | ✓ |
+| 2016-04-22 | $61.42 | AbbVie Inc. 8-K | 3.25 | +2.06 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.5% | +27.4pp | +43.7% | ✓ |
+| 2016-04-29 | $61.00 | AbbVie Inc. 8-K | 2.90 | +1.53 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.7% | +36.9pp | +45.6% | ✓ |
+| 2016-05-06 | $62.51 | AbbVie Inc. 8-K | 2.90 | +1.49 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.8% | +35.0pp | +43.2% | ✓ |
+| 2016-05-13 | $62.00 | AbbVie Inc. 8-K | 2.90 | +1.50 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.7% | +38.9pp | +45.5% | ✓ |
+| 2016-05-20 | $59.69 | AbbVie Inc. 8-K | 2.90 | +1.56 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.5% | +49.9pp | +52.4% | ✓ |
+| 2016-05-27 | $62.71 | AbbVie Inc. 8-K | 2.90 | +1.47 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.7% | +35.8pp | +46.3% | ✓ |
+| 2016-06-03 | $65.00 | AbbVie Inc. 8-K | 2.90 | +1.39 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.1% | +24.5pp | +42.0% | ✓ |
+| 2016-06-10 | $61.00 | AbbVie Inc. 8-K | 2.90 | +1.52 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +36.5pp | +52.3% | ✓ |
+| 2016-06-17 | $60.01 | AbbVie Inc. 8-K | 2.90 | +1.56 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.9% | +36.1pp | +55.8% | ✓ |
+| 2016-06-24 | $59.86 | AbbVie Inc. 8-K | 2.90 | +1.56 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.2% | +25.3pp | +57.0% | ✓ |
+| 2016-07-01 | $62.71 | AbbVie Inc. 8-K | 2.90 | +1.46 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.3% | +22.5pp | +50.5% | ✓ |
+| 2016-07-08 | $64.16 | AbbVie Inc. 8-K | 2.90 | +1.41 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.4% | +25.4pp | +47.6% | ✓ |
+| 2016-07-15 | $63.32 | AbbVie Inc. 8-K | 2.90 | +1.44 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.7% | +27.7pp | +50.4% | ✓ |
+| 2016-07-22 | $63.81 | AbbVie Inc. 8-K | 2.90 | +1.42 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.4% | +15.2pp | +49.8% | ✓ |
+| 2016-07-29 | $66.23 | AbbVie Inc. 8-K | 3.10 | +1.19 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.4% | +11.4pp | +44.9% | ✓ |
+| 2016-08-05 | $66.54 | AbbVie Inc. 8-K | 3.10 | +1.15 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +53.7% | +19.4pp | +44.9% | ✓ |
+| 2016-08-12 | $67.19 | AbbVie Inc. 8-K | 3.10 | +1.08 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +51.2% | +17.2pp | +44.3% | ✓ |
+| 2016-08-19 | $67.10 | AbbVie Inc. 8-K | 3.10 | +1.09 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.8% | +21.0pp | +45.3% | ✓ |
+| 2016-08-26 | $64.61 | AbbVie Inc. 8-K | 3.10 | +1.33 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.7% | +23.0pp | +51.6% | ✓ |
+| 2016-09-02 | $64.12 | AbbVie Inc. 8-K | 3.10 | +1.39 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.7% | +21.4pp | +53.5% | ✓ |
+| 2016-09-09 | $63.36 | AbbVie Inc. 8-K | 3.10 | +1.44 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.7% | +18.4pp | +55.7% | ✓ |
+| 2016-09-16 | $63.27 | AbbVie Inc. 8-K | 3.10 | +1.44 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.3% | +20.0pp | +56.1% | ✓ |
+| 2016-09-23 | $64.98 | AbbVie Inc. 8-K | 3.10 | +1.29 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | +11.1pp | +52.2% | ✓ |
+| 2016-09-30 | $63.07 | AbbVie Inc. 8-K | 3.10 | +1.46 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.1% | +20.2pp | +57.1% | ✓ |
+| 2016-10-07 | $62.93 | AbbVie Inc. 8-K | 3.10 | +1.45 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.1% | +20.7pp | +57.6% | ✓ |
+| 2016-10-14 | $60.17 | AbbVie Inc. 8-K | 3.10 | +1.58 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.9% | +26.9pp | +64.8% | ✓ |
+| 2016-10-21 | $60.98 | AbbVie Inc. 8-K | 3.10 | +1.54 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.3% | +20.7pp | +62.5% | ✓ |
+| 2016-10-28 | $57.60 | AbbVie Inc. 8-K | 2.15 | -0.02 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +50.9% | +21.5pp | +71.7% | ✗ |
+| 2016-11-04 | $56.04 | AbbVie Inc. 8-K | 2.15 | +0.11 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +52.9% | +17.9pp | +76.1% | ✗ |
+| 2016-11-11 | $63.10 | AbbVie Inc. 8-K | 2.15 | -0.66 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +50.5% | +17.6pp | +56.1% | ✗ |
+| 2016-11-18 | $60.52 | AbbVie Inc. 8-K | 2.15 | -0.31 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.4% | +31.6pp | +62.6% | ✗ |
+| 2016-11-25 | $60.51 | AbbVie Inc. 8-K | 2.15 | -0.31 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.7% | +28.4pp | +62.4% | ✗ |
+| 2016-12-02 | $59.43 | AbbVie Inc. 8-K | 2.15 | -0.18 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +69.0% | +39.0pp | +65.2% | ✗ |
+| 2016-12-09 | $61.54 | AbbVie Inc. 8-K | 2.15 | -0.47 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +51.3% | +30.6pp | +59.4% | ✗ |
+| 2016-12-16 | $62.22 | AbbVie Inc. 8-K | 2.15 | -0.56 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +47.5% | +28.0pp | +57.4% | ✗ |
+| 2016-12-23 | $62.34 | AbbVie Inc. 8-K | 2.15 | -0.57 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +46.1% | +35.1pp | +56.6% | ✗ |
+| 2016-12-30 | $62.62 | AbbVie Inc. 8-K | 2.15 | -0.61 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +55.3% | +40.1pp | +55.7% | ✗ |
+| 2017-01-06 | $63.79 | AbbVie Inc. 8-K | 2.15 | -0.76 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +49.3% | +33.8pp | +52.6% | ✗ |
+| 2017-01-13 | $61.99 | AbbVie Inc. 8-K | 2.15 | -0.54 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +51.3% | +32.9pp | +56.7% | ✗ |
+| 2017-01-20 | $61.15 | AbbVie Inc. 8-K | 2.15 | -0.42 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.1% | +35.2pp | +58.3% | ✗ |
+| 2017-01-27 | $60.00 | AbbVie Inc. 8-K | 2.20 | +0.60 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.2% | +24.8pp | +60.6% | ✓ |
+| 2017-02-03 | $60.67 | AbbVie Inc. 8-K | 2.20 | +0.57 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.5% | +21.5pp | +57.6% | ✓ |
+| 2017-02-10 | $60.42 | AbbVie Inc. 8-K | 2.20 | +0.58 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.8% | +21.6pp | +57.2% | ✓ |
+| 2017-02-17 | $61.77 | AbbVie Inc. 8-K | 2.20 | +0.53 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.5% | +19.3pp | +52.7% | ✓ |
+| 2017-02-24 | $62.09 | AbbVie Inc. 8-K | 2.20 | +0.51 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.5% | +17.4pp | +50.9% | ✓ |
+| 2017-03-03 | $63.34 | AbbVie Inc. 8-K | 2.20 | +0.45 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.8% | +15.1pp | +46.8% | ✓ |
+| 2017-03-10 | $65.88 | AbbVie Inc. 8-K | 2.20 | +0.24 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +27.7% | +8.1pp | +39.9% | ✓ |
+| 2017-03-17 | $65.69 | AbbVie Inc. 8-K | 2.20 | +0.25 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +33.8% | +10.9pp | +39.2% | ✓ |
+| 2017-03-24 | $65.62 | AbbVie Inc. 8-K | 2.20 | +0.24 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.6% | +7.8pp | +38.6% | ✓ |
+| 2017-03-31 | $65.16 | AbbVie Inc. 8-K | 2.20 | +0.24 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +33.8% | +9.7pp | +39.1% | ✓ |
+| 2017-04-07 | $65.54 | AbbVie Inc. 8-K | 2.20 | +0.21 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +37.4% | +10.4pp | +38.1% | ✓ |
+| 2017-04-13 | $64.13 | AbbVie Inc. 8-K | 2.20 | +0.32 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +36.9% | +7.8pp | +40.8% | ✓ |
+| 2017-04-21 | $63.82 | AbbVie Inc. 8-K | 2.20 | +0.35 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.5% | +4.6pp | +41.1% | ✓ |
+| 2017-04-28 | $65.94 | AbbVie Inc. 8-K | 2.35 | +0.67 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.5% | +4.0pp | +36.1% | ✓ |
+| 2017-05-05 | $66.99 | AbbVie Inc. 8-K | 2.35 | +0.60 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.0% | +1.1pp | +33.3% | ✓ |
+| 2017-05-12 | $66.06 | AbbVie Inc. 8-K | 2.35 | +0.66 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.9% | +3.1pp | +34.5% | ✓ |
+| 2017-05-19 | $65.58 | AbbVie Inc. 8-K | 2.35 | +0.68 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.9% | +7.7pp | +34.7% | ✓ |
+| 2017-05-26 | $66.06 | AbbVie Inc. 8-K | 2.35 | +0.66 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.8% | +10.6pp | +33.0% | ✓ |
+| 2017-06-02 | $67.25 | AbbVie Inc. 8-K | 2.35 | +0.53 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.5% | +7.6pp | +30.1% | ✓ |
+| 2017-06-09 | $69.67 | AbbVie Inc. 8-K | 2.35 | +0.36 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.2% | -1.1pp | +24.9% | ✓ |
+| 2017-06-16 | $71.05 | AbbVie Inc. 8-K | 2.35 | +0.24 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.6% | -2.3pp | +21.9% | ✓ |
+| 2017-06-23 | $72.64 | AbbVie Inc. 8-K | 2.35 | +0.13 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.1% | -7.1pp | +18.7% | ✓ |
+| 2017-06-30 | $72.51 | AbbVie Inc. 8-K | 2.35 | +0.14 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +10.0% | -15.5pp | +18.4% | ✗ |
+| 2017-07-07 | $72.03 | AbbVie Inc. 8-K | 2.35 | +0.18 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.1% | -16.5pp | +18.7% | ✗ |
+| 2017-07-14 | $73.11 | AbbVie Inc. 8-K | 2.35 | +0.09 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.3% | -20.3pp | +16.2% | ✗ |
+| 2017-07-21 | $74.63 | AbbVie Inc. 8-K | 2.35 | -0.02 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.8% | -22.8pp | +13.2% | ✗ |
+| 2017-07-28 | $70.44 | AbbVie Inc. 8-K | 2.20 | +0.04 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.8% | -19.8pp | +19.3% | ✗ |
+| 2017-08-04 | $70.99 | AbbVie Inc. 8-K | 2.20 | +0.00 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.5% | -19.9pp | +17.6% | ✗ |
+| 2017-08-11 | $70.63 | AbbVie Inc. 8-K | 2.20 | +0.03 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.4% | -20.3pp | +17.3% | ✗ |
+| 2017-08-18 | $69.96 | AbbVie Inc. 8-K | 2.20 | +0.05 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.7% | -20.5pp | +17.5% | ✗ |
+| 2017-08-25 | $72.48 | AbbVie Inc. 8-K | 2.20 | -0.15 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.3% | -19.4pp | +12.6% | ✗ |
+| 2017-09-01 | $75.42 | AbbVie Inc. 8-K | 2.20 | -0.47 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.0% | -25.1pp | +7.4% | ✗ |
+| 2017-09-08 | $85.34 | AbbVie Inc. 8-K | 2.20 | -1.47 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.0% | -37.1pp | -5.6% | ✓ |
+| 2017-09-15 | $87.37 | AbbVie Inc. 8-K | 2.20 | -1.65 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.8% | -35.3pp | -8.4% | ✓ |
+| 2017-09-22 | $87.48 | AbbVie Inc. 8-K | 2.20 | -1.65 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.7% | -32.5pp | -9.0% | ✓ |
+| 2017-09-29 | $88.86 | AbbVie Inc. 8-K | 2.20 | -1.65 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.4% | -29.2pp | -10.9% | ✓ |
+| 2017-10-06 | $90.49 | AbbVie Inc. 8-K | 2.20 | -1.65 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.3% | -29.1pp | -13.0% | ✓ |
+| 2017-10-13 | $90.67 | AbbVie Inc. 8-K | 2.20 | -1.65 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.1% | -30.4pp | -13.6% | ✓ |
+| 2017-10-20 | $96.10 | AbbVie Inc. 8-K | 2.20 | -1.65 | 9.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.2% | -32.2pp | -18.8% | ✓ |
+| 2017-10-27 | $91.93 | AbbVie Inc. 8-K | 2.35 | -1.51 | 17.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.2% | -29.3pp | -15.2% | ✓ |
+| 2017-11-03 | $92.31 | AbbVie Inc. 8-K | 2.35 | -1.51 | 20.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.9% | -25.4pp | -15.5% | ✓ |
+| 2017-11-10 | $95.43 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.5% | -26.2pp | -18.4% | ✓ |
+| 2017-11-17 | $93.61 | AbbVie Inc. 8-K | 2.35 | -1.51 | 40.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -21.9pp | -16.8% | ✓ |
+| 2017-11-24 | $94.72 | AbbVie Inc. 8-K | 2.35 | -1.51 | 45.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -24.3pp | -17.8% | ✓ |
+| 2017-12-01 | $96.32 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.7% | -23.6pp | -19.2% | ✓ |
+| 2017-12-08 | $95.95 | AbbVie Inc. 8-K | 2.35 | -1.51 | 1179.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.1% | -23.7pp | -18.9% | ✓ |
+| 2017-12-15 | $97.45 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.8% | -24.3pp | -20.2% | ✓ |
+| 2017-12-22 | $98.21 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.1% | -25.0pp | -20.7% | ✓ |
+| 2017-12-29 | $96.71 | AbbVie Inc. 8-K | 2.35 | -1.54 | 205.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -24.6pp | -19.4% | ✓ |
