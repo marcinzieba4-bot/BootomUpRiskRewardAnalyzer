@@ -7,7 +7,8 @@ does (a fact that changes nothing is 'inert').
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its stated U.S. growth lowered 5 points; each Q4 print's
 full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01; each outlook's quote is replaced; each dividend is set to
-9.99.
+9.99; each change of company name is replaced. PART=k/n runs every nth control (independent parts); for 2010-2013:
+    PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
 """
 import argparse
 import contextlib
@@ -78,6 +79,11 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
+for i, n in enumerate(facts0["company_names"]):
+    if inside(n):
+        cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
+PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
+cs = cs[PART[0]::PART[1]]
 try:
     base = build_all(facts0)
     bad = live = 0

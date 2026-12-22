@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SNW",
+ "company": "Sanofi",
+ "as_of": "2013-02-15",
+ "price_date": "2013-02-15",
+ "price": 71.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2011 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2011 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2011 20-F nowhere contains the word cloud), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2011 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2011 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2011 20-F nowhere contains the word cloud), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.34x; +37% to EPP floor; model-vs-market gap -1.17; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.34,
+  "ratio_b_fmt": "1.34x",
+  "epp": 52.64,
+  "epp_gap_pct": 36.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.3,
+  "sca": -0.037,
+  "adj_composite": 1.262,
+  "market_composite": 2.43,
+  "adj_gap": -1.17,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -8.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.15,
+    "pe": 11.5,
+    "price": 25,
+    "desc": "EPS -24.4%/yr (worst year FY04-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.31,
+    "pe": 16.2,
+    "price": 54,
+    "desc": "EPS -6.2%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 9.1-yr median"
+   },
+   "BULL": {
+    "eps": 4.31,
+    "pe": 24.8,
+    "price": 107,
+    "desc": "EPS +7.1%/yr (FY04-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.71,
+    "pe": 34.5,
+    "price": 300,
+    "desc": "EPS +52.2%/yr (best 2-yr run FY04-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.23,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 12.5,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -8.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SNW (retrospective, 2013-02-15) ◐ WATCHLIST — Ratio B 1.34x (65.2% downside to Bear €25 / +48.8% upside to Bull €107) | Adj composite 1.26 vs market 2.43: gap -1.17 [OVERVALUED] | +37% above the EPP floor €53 (14x FY13E €3.76) | Conservative 2-yr case: -8.4% total (-4.2%/yr) | At 19.1x FY13E the 15% hurdle price €95 sits between the BASE and BULL cases; U.S. sales -3.6% in Q4 2012, forward revenues -1.7% (no FY13 sales guide, Q4 2012 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SW4",
+   "published": "2007-04-03",
+   "filed": "accepted 2007-04-03 15:25 Paris time, during the session",
+   "title": "sanofi-aventis FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312507072848/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW5",
+   "published": "2008-03-07",
+   "filed": "accepted 2008-03-07 14:52 Paris time, during the session",
+   "title": "sanofi-aventis FY2007 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508049502/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW6",
+   "published": "2009-03-05",
+   "filed": "accepted 2009-03-04 21:11 Paris time, after the close",
+   "title": "sanofi-aventis FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509044756/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW22",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 15:06 Paris time, during the session",
+   "title": "sanofi-aventis FY2009 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312510054671/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW27",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-03-01 12:59 Paris time, during the session",
+   "title": "sanofi-aventis FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312511050947/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW33",
+   "published": "2012-03-07",
+   "filed": "accepted 2012-03-06 19:42 Paris time, after the close",
+   "title": "Sanofi FY2011 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312512098598/d279567d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW32",
+   "published": "2012-02-08",
+   "filed": "release dated 2012-02-08, no hour given, so used from the next trading day",
+   "title": "Sanofi Q4 2011 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312512046290/d296731dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW34",
+   "published": "2012-04-27",
+   "filed": "release dated 2012-04-27, public by that day's Paris close (its 6-K was accepted at 17:09 Paris time that day)",
+   "title": "Sanofi Q1 2012 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312512189128/d344421dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW35",
+   "published": "2012-07-26",
+   "filed": "release dated 2012-07-26, no hour given, so used from the next trading day",
+   "title": "Sanofi Q2 2012 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312512316621/d386238dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW36",
+   "published": "2012-10-25",
+   "filed": "release dated 2012-10-25, no hour given, so used from the next trading day",
+   "title": "Sanofi Q3 2012 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312512434995/d430209dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW37",
+   "published": "2013-02-07",
+   "filed": "release dated 2013-02-07, no hour given, so used from the next trading day",
+   "title": "Sanofi Q4 2012 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312513042850/d481869dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2013-02-15",
+   "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAN.PA/history",
+   "supports": "close €71.90 as traded on AS_OF, 52-week range, realized vol, beta, the 9.1-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
