@@ -76881,8 +76881,13 @@ at their first appearance in these downloads (approximate).
 - Gate controls 34 of 34 (one vacuous: the Q4 2007 release and its 10-K share a date). Model controls 29: none changes an earlier date; 28
   change the first date after publication, and the Q3 2011 print's R&D changes none, as only its revenue is shown.
 - Firewall: at the 26 cutoffs above, planted later facts and prices change no earlier refusal or model.
-- After the merge with the later ranges (2026-12-22): all 101 models and all 464 later ones rebuild byte for byte, and the three generators
-  reproduce every fact of both sides.
+- After the merge with the later ranges (2026-12-22):
+  - all 101 models and all 464 later ones rebuild byte for byte, and all 426 refusals stand;
+  - the three generators, run in turn, reproduce every fact of both sides (339, 494 and 392 strings verbatim);
+  - the controls of all three ranges pass (34 and 29; 22 and 53; 71);
+  - the leak scan of all 565 models gives 116 hits, all read: a year's figures shown from a Q4 release before its 10-K, and percentiles or a
+    price that equal a later figure;
+  - the firewall passes at 12 cutoffs from 2009-02-10 to 2026-12-08 (2018-02-01 has an empty control window, so it exits 1 by design).
 
 **Sensitivity** (offline, no outcome consulted):
 
