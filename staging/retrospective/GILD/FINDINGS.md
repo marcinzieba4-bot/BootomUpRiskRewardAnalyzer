@@ -55,3 +55,98 @@ years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the
   been nearer the outcome in 2008, but none of them changed the 2009 calls. Choosing among them now would be tuning on the result.
 
 One stock over two years, with overlapping two-year windows: these dates are close to one or two independent observations, not 105.
+
+# GILD 2010-2013 (hindsight)
+
+The 209 weekly dates from 2010-01-08 to 2013-12-31, scored after their build, validation outputs, README part, controls and firewall result
+were committed and pushed (46843b732a), on 2026-12-22. The same warning applies: **labels and hypotheses**, never inputs. Every date has its
+6-month, 1-, 2- and 3-year horizons; the latest ends in December 2016. Returns are adjusted for the 2013 split and include the dividends paid
+from 2015. The tables come from `retro/generators/gild/findings_tables.py 2010,2011,2012,2013`.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-12-31) | 52 | +48.2% | -4.9% to +103.4% | 34 | 37 | +27.1% | 37 |
+| FY09E $2.1 (2010-01-08 to 2010-01-22) | 3 | -1.4% | -4.0% to +3.0% | 0 | 0 | -11.8% | 0 |
+| FY10E $2.82 (2010-01-28 to 2010-12-31) | 49 | +57.1% | -4.9% to +103.4% | 34 | 37 | +28.0% | 37 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-22) | 3 | -1.4% | -4.0% to +3.0% | 0 | 0 | -11.8% | 0 |
+| latest print Q4 2009 (2010-01-28 to 2010-04-16) | 12 | +1.7% | -4.9% to +17.9% | 0 | 0 | -12.2% | 0 |
+| latest print Q1 2010 (2010-04-22 to 2010-07-16) | 13 | +39.4% | +25.6% to +62.6% | 10 | 13 | +21.4% | 13 |
+| latest print Q2 2010 (2010-07-22 to 2010-10-15) | 13 | +73.5% | +57.1% to +92.2% | 13 | 13 | +35.9% | 13 |
+| latest print Q3 2010 (2010-10-21 to 2010-12-31) | 11 | +97.4% | +69.1% to +103.4% | 11 | 11 | +43.3% | 11 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +66.0% to +314.3%
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | +172.2% | +103.5% to +285.5% | 52 | 52 | +94.4% | 52 |
+| FY10E $2.82 (2011-01-07 to 2011-01-21) | 3 | +105.0% | +103.5% to +105.0% | 3 | 3 | +52.1% | 3 |
+| FY11E $3.32 (2011-01-27 to 2011-12-30) | 49 | +176.4% | +103.8% to +285.5% | 49 | 49 | +95.5% | 49 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-21) | 3 | +105.0% | +103.5% to +105.0% | 3 | 3 | +52.1% | 3 |
+| latest print Q4 2010 (2011-01-27 to 2011-04-15) | 12 | +115.8% | +103.8% to +143.1% | 12 | 12 | +53.9% | 12 |
+| latest print Q1 2011 (2011-04-21 to 2011-07-22) | 14 | +164.4% | +146.2% to +181.3% | 14 | 14 | +88.9% | 14 |
+| latest print Q2 2011 (2011-07-28 to 2011-10-21) | 13 | +214.7% | +189.9% to +231.4% | 13 | 13 | +136.1% | 13 |
+| latest print Q3 2011 (2011-10-28 to 2011-12-30) | 10 | +278.3% | +221.2% to +285.5% | 10 | 10 | +170.0% | 10 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +227.0% to +463.4%
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-12-28) | 52 | +223.5% | +159.2% to +272.9% | 52 | 52 | +163.8% | 52 |
+| FY11E $3.32 (2012-01-06 to 2012-01-27) | 4 | +230.5% | +223.7% to +242.4% | 4 | 4 | +154.8% | 4 |
+| FY12E $3.55 (2012-02-03 to 2012-12-28) | 48 | +221.5% | +159.2% to +272.9% | 48 | 48 | +163.8% | 48 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-27) | 4 | +230.5% | +223.7% to +242.4% | 4 | 4 | +154.8% | 4 |
+| latest print Q4 2011 (2012-02-03 to 2012-04-20) | 12 | +207.7% | +174.5% to +269.3% | 12 | 12 | +172.5% | 12 |
+| latest print Q1 2012 (2012-04-27 to 2012-07-20) | 13 | +223.5% | +183.4% to +246.8% | 13 | 13 | +177.9% | 13 |
+| latest print Q2 2012 (2012-07-27 to 2012-10-19) | 13 | +225.7% | +202.6% to +272.9% | 13 | 13 | +161.1% | 13 |
+| latest print Q3 2012 (2012-10-25 to 2012-12-28) | 10 | +183.0% | +159.2% to +234.3% | 10 | 10 | +144.9% | 10 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +174.2% to +382.7%
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-02-06) | 6 | +158.5% | +144.2% to +166.0% | 6 | 6 | +131.1% | 6 |
+| class FAIR, legacy tier BUY (2013-02-15 to 2013-02-22) | 2 | +145.0% | +141.7% to +145.0% | 2 | 2 | +122.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2013-03-01 to 2013-03-15) | 2 | +138.3% | +120.5% to +138.3% | 2 | 2 | +114.3% | 0 |
+| class FAIR, legacy tier WATCHLIST (2013-03-08 to 2013-04-05) | 4 | +124.1% | +106.4% to +124.8% | 4 | 4 | +105.9% | 0 |
+| class RICH, legacy tier AVOID (2013-04-12 to 2013-12-31) | 36 | +77.3% | +37.7% to +126.1% | 36 | 36 | +70.7% | 0 |
+| class RICH, legacy tier WATCHLIST (2013-04-26 to 2013-06-28) | 3 | +133.9% | +101.8% to +146.2% | 3 | 3 | +100.6% | 0 |
+| FY12E $3.55 (2013-01-04 to 2013-01-25) | 4 | +161.8% | +150.7% to +166.0% | 4 | 4 | +131.7% | 4 |
+| FY12E $1.77 (2013-02-01 to 2013-02-01) | 1 | +158.5% | +158.5% to +158.5% | 1 | 1 | +125.7% | 1 |
+| FY13E $1.64 (2013-02-06 to 2013-12-31) | 48 | +94.0% | +37.7% to +146.2% | 48 | 48 | +78.2% | 1 |
+| latest print Q3 2012 (2013-01-04 to 2013-02-01) | 5 | +158.5% | +150.7% to +166.0% | 5 | 5 | +131.1% | 5 |
+| latest print Q4 2012 (2013-02-06 to 2013-04-26) | 12 | +124.1% | +90.7% to +145.0% | 12 | 12 | +107.6% | 1 |
+| latest print Q1 2013 (2013-05-03 to 2013-07-19) | 12 | +106.1% | +90.4% to +146.2% | 12 | 12 | +86.0% | 0 |
+| latest print Q2 2013 (2013-07-26 to 2013-10-25) | 14 | +73.2% | +52.0% to +103.9% | 14 | 14 | +69.4% | 0 |
+| latest print Q3 2013 (2013-10-31 to 2013-12-31) | 10 | +44.6% | +37.7% to +62.1% | 10 | 10 | +43.8% | 0 |
+3y (53 dates with one): 27 of 53 cleared, 33 beat SPY; range -0.5% to +162.3%
+
+## What 2010-2013 shows
+
+- **The CHEAP call worked, after a late start.** It "held" on 147 of 162 dates and cleared the two-year hurdle on 144. The 15 misses
+  are the first 15 dates, 2010-01-08 to 2010-04-16, bought at $44-49 before the stock fell to $32. From 2010-04-22 every CHEAP date held.
+- **The size came late.** The median two-year return was +48% for 2010, +172% for 2011 and +224% for 2012. All 156 dates of 2010-2012
+  also cleared the three-year hurdle.
+- **The RICH call failed completely.** All 39 RICH dates of 2013 cleared the +32.2% hurdle and beat SPY over two years (+37.7% to +146.2%),
+  and so did all 8 FAIR dates. AVOID was the wrong tier on all 36 of its dates.
+- **The late RICH dates look better at three years.** Two-year returns shrink through 2013, from about +145% in June to +38% at year-end. At
+  three years only 27 of the 53 dates cleared the hurdle, and the return of 2013-12-31 was -0.5%.
+- **Why RICH failed:** the current-year EPS was FY12's $1.64, while earnings multiplied once the hepatitis C drugs were sold. No filing gave a figure
+  for that, and method r2 has no input for a pipeline. The rule read a price that anticipated new earnings as a multiple on old ones.
+- **Over six years the class followed the multiple, not the outcome:** CHEAP failed in 2008-2009, worked in 2010-2012 and RICH failed in 2013.
+
+## Hypotheses from 2010-2013 to test on other tickers or periods (not rules)
+
+- When no filing gives an EPS guide, a RICH reading on last year's EPS may carry little information for a company with a late-stage product
+  close to launch. The dated evidence would be the filings' own phase 3 and submission dates.
+- A CHEAP reading may need the multiple to be low against recent years too. In early 2010 the stock stood at 16-21x against a median
+  of 25-26x that still held the growth years, and it fell to about 11x first.
+- The variants that disagree with the main case do not separate good dates from bad ones here: they agree on the 2010 misses and on most of the
+  RICH dates that failed.
+
+One stock with overlapping windows and one large product launch behind most of the return: these 209 dates are a handful of independent
+observations at best.
