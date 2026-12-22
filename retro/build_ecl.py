@@ -34,14 +34,18 @@ vintages take it; in 2012 both sales growth rates are against the releases' pro 
 comparable figure where it calls the plain one not meaningful), the margins and EPS as published; a special charge booked in net sales is
 left out of the margins; a dividend declared in its own 8-K after the vintage sets the rate (the OKE rule); the 8-K of 2013-04-26 that
 regroups the segments is a vintage of its own (the MSFT recast rule); from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope.
+From 2014 (retro/README.md, "ECL 2014-2017"): the Q4 2013 release came on a Friday before the open, so its own day is that week's date; the
+FY2015 and FY2016 10-Ks print five years of selected data, and each earlier year keeps the latest 10-K that reported it; ECOMMERCE, STREAMING
+and ENERGY_TRANSITION are read as out of scope from each 10-K's own words (retail_note, energy_note); a range restated with words on its lower
+end keeps its numbers, the words in the guide's note.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday.
+is the first trading day after it. No earnings 8-K of 2007-2013 or after 2014-02-21 came on a Friday.
 
 Output goes to staging/retrospective/ECL until the series is added to the archive (--out archive/retrospective/ECL).
 
 Usage
-  python3 retro/build_ecl.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_ecl.py --weekly 2008-01-01 2017-12-31
   python3 retro/build_ecl.py 2008-02-13
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ECL/<AS_OF>
 """
@@ -281,7 +285,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a cleaning and sanitizing company on
     # these dates (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for ECL first", live)
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # each read for ECL below (retro/README.md, "ECL")
+    assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for ECL first", live)
     trade = h.get("trade", "cleaning and sanitizing")   # (ECL 2010-2013) from the FY2011 10-K, after the Nalco merger
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", f"No live theme covers {trade}"
@@ -290,9 +295,16 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     if len(live) > 1:                              # (ECL 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: neither "
+        neither = "neither" if len(live) == 2 else "none"
+        why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: {neither} "
                 f"names one), so the watch list is empty; {h['cloud_note']}")
+        for k, note in (("ECOMMERCE", "retail_note"), ("ENERGY_TRANSITION", "energy_note")):   # (ECL 2014-2017) the scopes nearest its
+            if k in [x for _, x, _ in live]:                                                    # customers, from the 10-K's own words
+                why += "; " + h[note]
         theme_summary = f"no theme in the registry is live for a {trade} company on this date (CLOUD and OFFSHORE are scoped to IT)"
+        if len(live) > 2:
+            theme_summary = (f"no theme in the registry is live for a {trade} company on this date ({', '.join(k for _, k, _ in live)}: none names "
+                             "its business)")
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
