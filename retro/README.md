@@ -79651,7 +79651,11 @@ Controls and checks (before any outcome):
   outlook in its quotation. **Self-text scan:** 0 misses in 556 tokens.
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte. No shared code changed; `firewall.py`'s FCX plant gains a print's
   `gap_text`, a vintage's `cloud_words` and a later deal.
-- **Firewall:** run after this section is committed and pushed, before any outcome.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  17 cutoffs (2010-01-01, 2010-01-21, 2010-02-26, 2010-10-22, 2010-12-09, 2011-01-20, 2011-02-02, 2011-02-28, 2012-01-20, 2012-02-28, 2012-10-30,
+  2012-12-05, 2013-01-22, 2013-02-25, 2013-06-03, 2013-07-23 and 2014-01-01: 105 to 314 dates each), 0 files changed and no planted text. Its first
+  run stopped from 2011-02-28 on: `on_basis` walked over the planted later vintage as well. It now reads only facts public on AS_OF; no
+  model changed.
 
 Seen in the build (method behaviour, not tuned): **187 CHEAP and 22 FAIR; 184 BUY and 25 ACCUMULATE; 132 dates keep one class in all
 eight robustness variants.**
