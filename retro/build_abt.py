@@ -34,6 +34,16 @@ the GAAP EPS ranges of every release, CLOUD read as out of scope from its live d
 second 'distributions' record (prices as traded, the history keeping AbbVie as each filing publishes it; from that date the business
 line is the one the distribution 8-K states for Abbott after it).
 
+2022-2026 (retro/README.md, "ABT 2022-2026"): five more vintages (the FY2021-FY2025 10-Ks, each its statement of earnings' three
+years, the earlier years carried); 2024 fails the mirror of the one-off test (the $7.497 billion valuation allowance release), so it is
+excluded as the latest year from the Q4 2024 print and, once 2025 is in, takes the years before it (the history and the window start
+with 2025, as for 2006, 2012 and 2017); 'at least' GAAP figures are bounds and from the 2025 guidance every EPS guide is adjusted only,
+so neither gives a field ('eps_adj_only'); the organic sales growth ranges on the company's definition are BASE, ranges excluding
+COVID-19 testing sales and words give none ('rev_text'), and the 2026 comparable ranges (Exact Sciences' prior-year sales in: pro
+forma) end the year's organic field ('rev_basis_end'); from Q1 2026 the quarter's growth excluding exchange is the release's 'Total
+reported excl. foreign exchange impact'; deals and the Q3 2023 release's GLP-1 words are text; GENAI is read as out of scope and GLP1
+as in scope but off the watch list.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where
 it is the first trading day after it. Every earnings 8-K of Q3 2007 to Q3 2009 was accepted before the open, so each print's
 'published' date is its release day and the week's date the next trading day.
@@ -167,6 +177,8 @@ def _src_of_note(facts, h):
         out.append("AB61")
     if "2017" in h.get("eps_excluded", {}) or "2017" in h.get("eps_first_excluded", {}):   # (ABT 2018-2021) the tax reform year
         out.append("AB69")
+    if "2024" in h.get("eps_excluded", {}) or "2024" in h.get("eps_first_excluded", {}):   # (ABT 2022-2026) the valuation allowance year
+        out.append("AB103")
     return out
 
 
@@ -300,6 +312,9 @@ def build(as_of, facts, raw, spx, engine, out):
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
                else f"the {fy_now} guide was suspended ({void[-1]['doc']}) and no numeric GAAP EPS range follows" if void
                else "the GAAP EPS guide is a one-sided bound ('at least'), no field" if stated("eps_bound")
+               # (ABT 2022-2026) from the 2025 guidance every EPS guide is adjusted only: no GAAP figure, no field
+               else f"the {fy_now} EPS guide is adjusted only ({stated('eps_adj_only')['doc']}; it also removes recurring amortization), "
+                    f"no GAAP figure, no field" if stated("eps_adj_only")
                else "no numeric GAAP EPS guide yet")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
                      "".join(f" (FY{y % 100:02d} is excluded: a distorted year)" for y in range(last_fy + 1, cur_fy)))
@@ -315,7 +330,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide in numbers (the outlook is words): {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} sales growth ex-exchange, applied to the year"
-    gr = stated("rev_guide")
+    # (ABT 2022-2026) a guide on a basis the method does not use (the 2026 comparable ranges with Exact Sciences' prior-year sales, pro
+    # forma) ends the year's earlier organic field (the D and SRE basis-statement reading); BASE falls back to the latest quarter
+    be = [i for i, g in enumerate(guides) if g.get("rev_basis_end")]
+    gr = next((g for g in reversed(guides[be[-1] + 1:] if be else guides) if "rev_guide" in g), None)
+    rt = next((g for g in reversed(guides) if "rev_text" in g), None)
+    if rt and not gr:   # (ABT 2022-2026) a sales guide in words, excluding COVID-19 testing sales or on the comparable basis: no field
+        fwd_label = f"no {fy_now} sales guide usable as a field, {latest['quarter']} sales growth ex-exchange"
+        fwd_kind = (f"no sales guide usable as a field ({rt['doc']}: {rt['rev_text']}): {latest['quarter']} {latest['lc_note']}")
     if gr:   # (ABT 2018-2021) a fiscal-year organic sales growth guide in numbers: BASE's input (r2: no next-quarter guide)
         lo, hi = gr["rev_guide"]
         fwd, g_now = [lo, hi], (lo + hi) / 2
@@ -333,7 +355,11 @@ def build(as_of, facts, raw, spx, engine, out):
                [g["note"] for g in guides if g.get("note") and g["published"] >= (ge or guides[0])["published"]][-1:] + \
                ([f"organic sales growth {gr['rev_guide'][0]:.1f}-{gr['rev_guide'][1]:.1f}% ({gr['doc']})"] if gr else []) + \
                [g["eps_bound"] + (f"; {g['eps_adj_bound']}" if g.get("eps_adj_bound") else "") for g in guides[-1:] if g.get("eps_bound")] + \
-               ([f"the earlier {fy_now} guide suspended ({void[-1]['doc']})"] if void else [])
+               ([f"the earlier {fy_now} guide suspended ({void[-1]['doc']})"] if void else []) + \
+               [g["eps_adj_only"] for g in guides[-1:] if g.get("eps_adj_only")] + \
+               [g["rev_text"] for g in guides[-1:] if g.get("rev_text")] + \
+               ([be_g["rev_basis_end"] for be_g in [guides[be[-1]]]] if be else []) + \
+               [g["margin_text"] for g in guides if g.get("margin_text")][-1:]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     elif void:
         guide_text = f"{fy_now} guide suspended ({void[-1]['doc']}: '{void[-1]['withdrawn_quote']}'); no numeric guide since"
@@ -395,15 +421,28 @@ def build(as_of, facts, raw, spx, engine, out):
     # words too (the vintage's 'theme_note', gen_abt_1417.py asserts the words are absent): all out of scope
     # (ABT 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) too: no FY2017-FY2020 10-K contains their words (gen_abt_1821.py
     # asserts it) and neither scope names a health care business: out of scope
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
-    assert [k for _, k, _ in live] == known[:len(live)] and len(live) <= 7 and \
+    # (ABT 2022-2026) GENAI (2022-11-30) is read as out of scope (its scope names no health care business; the FY2025 10-K's one AI
+    # sentence is a competitive risk) and GLP1 (2023-08-08) as in scope (diabetes and cardio devices) but off the watch list, as no
+    # Abbott 10-K names GLP-1 drugs, obesity or weight loss and the Q3 2023 release names GLP-1 medications only as complementary
+    # (each vintage's 'genai_reading' and 'glp1_reading', the fact sheet's 'theme_quotes'; text only)
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
+    assert [k for _, k, _ in live] == known[:len(live)] and len(live) <= 9 and \
         (len(live) <= 2 or "theme_note" in h), (as_of, "a live theme needs its scope reading for Abbott first", live)
-    why = h["why"]
+    why, theme_ids = h["why"], []
     if [k for _, k, _ in live] != ["OFFSHORE"]:
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         reading = h.get("theme_note", "no Abbott 10-K to this date names cloud computing")
-        why += ("; no disruption theme in the registry is live for a diversified health care company on this date (of the live "
-                f"themes, {scopes}: none names a health care business, and {reading}), so the watch list is empty")
+        if len(live) <= 7:
+            why += ("; no disruption theme in the registry is live for a diversified health care company on this date (of the live "
+                    f"themes, {scopes}: none names a health care business, and {reading}), so the watch list is empty")
+        else:   # (ABT 2022-2026)
+            assert "genai_reading" in h and (len(live) <= 8 or "glp1_reading" in h), (as_of, "a GENAI or GLP1 reading for the vintage")
+            quotes = [q for q in facts.get("theme_quotes", []) if q["published"] <= as_of and q["theme"] == "GLP1"]
+            theme_ids += [q["source"] for q in quotes[-1:] if len(live) > 8]
+            why += (f"; of the live themes, {scopes}: the first seven name no health care business ({reading}); {h['genai_reading']}"
+                    + (f"; {h['glp1_reading']}" if len(live) > 8 else "")
+                    + "".join(f"; the {q['source']} words '{q['quote']}': {q['reading']}" for q in quotes[-1:] if len(live) > 8)
+                    + "; so the watch list is empty")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
@@ -418,13 +457,23 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
+    # (ABT 2022-2026) deals: the latest state of each, text only (a pending deal is text; a completed one is in the figures as published)
+    deal_text, deal_ids = "", []
+    for name in dict.fromkeys(d["deal"] for d in facts.get("deals", [])):
+        st_ = [d for d in facts["deals"] if d["deal"] == name and d["published"] <= as_of]
+        if st_:
+            d = st_[-1]
+            deal_ids.append(d["source"])
+            deal_text += (f"; {name}: '{d['quote']}' ({d['source']}, {d['published']}; "
+                          + {"agreed": "pending: text only", "completed": "completed: in the figures as published from the next print",
+                             "intention": "an intention: text only"}[d["kind"]] + ")")
     if after:   # (ABT 2010-2013) after the AbbVie separation the business line the distribution 8-K states for Abbott after it
         h["business_line"] = after[-1]["business_line_after"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
            + [x["source"] for x in dists if x["effective"] <= as_of and window[0] < x["effective"]]
-           + list(dict.fromkeys(_src_of_note(facts, h))))
+           + list(dict.fromkeys(_src_of_note(facts, h))) + deal_ids + theme_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, ABT and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ABT/history",
@@ -521,7 +570,7 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (U.S. {pv(h['prev_fy_us_pct'])}, international {pv(h['prev_fy_intl_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and short-term investments ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and short-term investments ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}" + deal_text)}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(latest["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

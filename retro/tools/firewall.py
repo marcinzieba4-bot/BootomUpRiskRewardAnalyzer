@@ -2918,6 +2918,21 @@ try:
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=5 + k)).isoformat(),
                                     "source": last["source"], "doc": "PLANTED", **extra})
         last["raw"].update(organic_us_pct=-99.0, organic_intl_pct=-99.0)
+        # (ABT 2022-2026) later adjusted-only guides, sales-guide texts, organic ranges, a comparable basis end and margin outlooks for
+        # every guided year and the cutoff's year and the next; a later deal of every kind and a later GLP-1 quote; the later vintage's
+        # theme readings and carried years; the planted print's comparable growth
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for k, extra in enumerate(({"eps_adj": [0.5, 0.6], "eps_adj_only": "PLANTED", "rev_guide": [-97.0, -96.0], "rev_quote": "PLANTED"},
+                                       {"rev_text": "PLANTED", "rev_basis_end": "PLANTED", "margin_text": "PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=8 + k)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", **extra})
+        for kind in ("agreed", "completed", "intention"):
+            f.setdefault("deals", []).append({"published": later, "source": last["source"], "kind": kind, "deal": "PLANTED",
+                                              "quote": "PLANTED"})
+        f.setdefault("theme_quotes", []).append({"published": later, "source": last["source"], "theme": "GLP1", "quote": "PLANTED",
+                                                 "reading": "PLANTED"})
+        v.update(genai_reading="PLANTED", glp1_reading="PLANTED", carried_from={"2099": "PLANTED"})
+        last["raw"].update(comparable_pct=99.9, summary_layout="PLANTED")
     if TICKER == "MRK":    # (the ABT block) absurd full-year actuals on the planted print, for the year after the latest vintage (or
                            # Q4 print) before CUTOFF; a later Q4 print whose year is excluded; a later vintage with planted texts, figures,
                            # groups, window start, excluded and first excluded years; later guides (GAAP, non-GAAP, a distorted range, a
