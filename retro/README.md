@@ -72734,7 +72734,10 @@ Controls and checks (before any outcome):
   earlier date (3 earlier facts, inert here).
 - **Leak scan:** 0 hits in 51,267 (model, later token) pairs; positive control in 209 of 209 models. **Forward references:** 0 in 70
   facts. **Self-text scan:** 0 misses in 784 tokens (`--allow BX`).
-- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): FIREWALL_RESULT. New plants:
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at 28 cutoffs
+  (2014-01-01, every print, vintage, guide, restatement and guide-words date of the range, ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04,
+  ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 314 to 523 dates each), 0 files changed and no planted text. Both price caches
+  parse after the runs. New plants:
   a later print with only a stated U.S. and international growth and a stated operational basis, a later Q4 print whose year is
   distorted, and the later vintage's theme readings.
 
