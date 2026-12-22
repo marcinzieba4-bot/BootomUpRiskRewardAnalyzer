@@ -1,0 +1,205 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VRTX",
+ "company": "Vertex Pharmaceuticals Incorporated",
+ "as_of": "2012-08-10",
+ "price_date": "2012-08-10",
+ "price": 51.66,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals; OWNER EXCEPTION: FY2011's GAAP $0.14 anchors every date although the one-off test of r2 excludes it",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2011 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); competition, in its words: 'Our competitors may develop or commercialize more effective, safer or more affordable products than we are able to develop or commercialize or obtain more effective patent protection'; its demand is seasonal, not cyclical: 'We believe that sales of INCIVEK will be subject to some seasonal fluctuations as, for example, historically fewer patients have started treatment for HCV infection during late November and December than during other periods of the year.' (the META reading of a season); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a medicines maker",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2011 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); competition, in its words: 'Our competitors may develop or commercialize more effective, safer or more affordable products than we are able to develop or commercialize or obtain more effective patent protection'; its demand is seasonal, not cyclical: 'We believe that sales of INCIVEK will be subject to some seasonal fluctuations as, for example, historically fewer patients have started treatment for HCV infection during late November and December than during other periods of the year.' (the META reading of a season); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a medicines maker. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; +76% to EPP floor; model-vs-market gap +0.90; conservative 2yr +29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.73,
+  "ratio_b_fmt": "0.73x",
+  "epp": 29.4,
+  "epp_gap_pct": 75.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.35,
+  "sca": 0.008,
+  "adj_composite": 3.257,
+  "market_composite": 2.36,
+  "adj_gap": 0.9,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 29.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.14,
+    "pe": 242.2,
+    "price": 34,
+    "desc": "Flat EPS (no EPS change in FY11-FY11 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.21,
+    "pe": 322.2,
+    "price": 68,
+    "desc": "EPS +23.6%/yr (FY12 guide + margin + buyback); P/E at its 1.6-yr median"
+   },
+   "BULL": {
+    "eps": 0.21,
+    "pe": 362.9,
+    "price": 76,
+    "desc": "EPS +23.6%/yr (no FY11-FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.21,
+    "pe": 399.6,
+    "price": 84,
+    "desc": "EPS +23.6%/yr (no 2-yr run in FY11-FY11: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 1.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.33,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 73.2,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 75.7,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "VRTX (retrospective, 2012-08-10) ◉ BUY — Ratio B 0.73x (34.2% downside to Bear $34 / +47.1% upside to Bull $76) | Adj composite 3.26 vs market 2.36: gap +0.90 [UNDERVALUED] | +76% above the EPP floor $29 (210x FY12E $0.14) | Conservative 2-yr case: +29.0% total (+14.5%/yr) | At 369.0x FY12E the 15% hurdle price $68 sits between the BASE and BULL cases; revenue +265.6% and R&D +13.2% in Q2 2012, forward revenues +15.7-31.5% (FY12 INCIVEK net revenues guide $1.1-1.25B vs FY11's $0.951B (VRT35)); no theme in the registry is live for a medicines maker on this date.",
+ "sources": [
+  {
+   "id": "VRT18",
+   "published": "2012-02-23",
+   "filed": "2012-02-22 17:08 ET (after the close)",
+   "accession": "0001047469-12-001298",
+   "title": "Vertex FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000104746912001298/a2206536z10-k",
+   "supports": "Item 6, the five-year selected financial data: total revenues, net loss or income, its per-share figure and the diluted shares; Item 5 (the listing and the dividend policy)"
+  },
+  {
+   "id": "VRT17",
+   "published": "2012-02-03",
+   "filed": "2012-02-02 16:30 ET (after the close)",
+   "accession": "0001104659-12-006229",
+   "title": "Vertex Q4 2011 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000110465912006229/a12-3737_1ex99d1",
+   "supports": "the consolidated statement of operations for the fourth quarter and the year 2011; the reconciliation of GAAP to non-GAAP for the year; the impairment note"
+  },
+  {
+   "id": "VRT34",
+   "published": "2012-04-27",
+   "filed": "2012-04-26 16:20 ET (after the close)",
+   "accession": "0001104659-12-029068",
+   "title": "Vertex Q1 2012 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000110465912029068/a12-10400_1ex99d1",
+   "supports": "the consolidated statement of operations: diluted loss or earnings per share for the quarter and the year to date and their year-ago columns"
+  },
+  {
+   "id": "VRT35",
+   "published": "2012-07-31",
+   "filed": "2012-07-30 16:32 ET (after the close)",
+   "accession": "0001104659-12-052252",
+   "title": "Vertex Q2 2012 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000110465912052252/a12-16909_1ex99d1",
+   "supports": "the consolidated statement of operations: diluted loss or earnings per share for the quarter and the year to date and their year-ago columns"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-08-10",
+   "title": "Yahoo Finance daily prices, Vertex common stock (Nasdaq: VRTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VRTX/history",
+   "supports": "close $51.66 as traded on AS_OF, 52-week range, realized vol, beta, the 1.6-yr P/E distribution from the history start (2011-01-03)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2015 after 2012 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-22"
+}

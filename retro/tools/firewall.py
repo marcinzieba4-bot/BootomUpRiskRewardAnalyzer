@@ -1251,9 +1251,11 @@ if git("status", "--porcelain", "retro/facts", OUTDIR).strip():
 
 later = (dt.date.fromisoformat(cutoff) + dt.timedelta(days=10)).isoformat()
 if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "VRTX"): in memory, a later 10-K vintage and a later Q4 release's
-                       # year (positive, with a clean one-off test), a later interim, listing, no-dividend statement and split, and a later
-                       # test that clears 2011; every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must
-                       # change the gate's result on every date after it until a real later vintage or Q4 release replaces it
+                       # year (positive with a clean one-off test where the real facts refuse the dates after it, losses where they pass),
+                       # a later interim, listing, no-dividend statement and split, and a later test that clears 2011; every weekly date
+                       # before CUTOFF must keep its exact refusal or pass, and the planted vintage must change the gate's result on every
+                       # date after it until a real later vintage or Q4 release replaces it. Then the built models (the MRNA test): a later
+                       # print with a full year, vintage with model fields, guide and price x10 on disk; every earlier model byte-identical
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_vrtx
     with open(FACTS, encoding="utf-8") as fh:
@@ -1261,26 +1263,80 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
     f1 = copy.deepcopy(f0)
     vrtx, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
     g = lambda d, f: build_vrtx.gate(d, f, {k: c for k, c in vrtx.items() if k <= d})
+    probe = [d for d in sorted(spx) if d >= later][:1]
+    sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
-                    "net_income_m": 99.99, "eps_diluted": 99.99, "diluted_shares_m": 1.0, "source": "PLANTED"}
+                    "net_income_m": 99.99 * sign, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "source": "PLANTED"}
     test = lambda y: {"published": later, "source": "PLANTED", "fy": y, "income_m": 99.99, "eps_diluted": 99.99, "lines": [],
                       "one_off_adjustment_m": 0, "income_without_m": 99.99, "distorted": False, "figure_without_published": None}
-    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2099": yr(2099)}})
+    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2011": yr(2011), "2099": yr(2099)}})
     f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2098, "period": yr(2098)})
     f1["one_off_tests"] += [test(2098), test(2099), test(2011)]
     f1["interims"].append({"published": later, "source": "PLANTED", "fy": 2097, "q": 3, "months": 9, "quarter_eps_diluted": 99.99,
                            "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
     for k in ("listings", "no_dividend", "splits"):
         f1[k].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
-    before = build_vrtx.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+    ew = lambda r0, r1: ((build_vrtx.weekly_dates(r0, min(r1, "2012-01-29"), spx) if r0 < build_vrtx.MODEL_FROM else [])
+                         + (build_vrtx.earnings_weeks(max(r0, build_vrtx.MODEL_FROM), r1, sorted(spx), f0["prints"]) if r1 >= build_vrtx.MODEL_FROM else []))
+    before = ew("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
     nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
-    after = [d for d in build_vrtx.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
-             if d < nxt]
+    after = [d for d in ew(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()) if d < nxt]
     changed = [d for d in before if g(d, f0) != g(d, f1)]
     moved = [d for d in after if g(d, f0) != g(d, f1)]
     print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
           f"control: {len(moved)} of {len(after)} dates after {later} changed")
-    sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
+    gate_bad = bool(changed) or not after or len(moved) != len(after)
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q4 2099", fy=2099, q=4, sales_b=0.001,
+                    sales_pct=0.0, other_pct=0.0, rd_pct=0.0, opex_gap_pp=0.0, pretax_margin=100.0, pretax_margin_bp=0.0, next_print="PLANTED",
+                    raw={k: 1.0 for k in last["raw"]}, fy_actual={"fy": 2099, "eps_gaap": 9.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "product_m": 0.5,
+                               "product_prior_m": 0.4, "pretax_m": 0.1, "tax_m": 0.0, "diluted_shares_m": 1.0})
+        f["prints"].append(last)
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff and "eps_normalized" in x), key=lambda x: x["published"]))
+        v.update(published=later, fy_label="PLANTED", last_reported=2098, eps_normalized={"2011": 9.99}, revenue_usd_b={"2011": 0.1}, product_usd_b={"2011": 0.1},
+                 diluted_shares_m={"2011": 1.0}, competition_quote="PLANTED", season_quote="PLANTED", no_dividend_quote="PLANTED",
+                 groups=[["PLANTED", 1, -99], ["PLANTED", 1, -99]], groups_basis="PLANTED")
+        f["history_vintages"].append(v)
+        for y in range(2012, 2015):
+            f["guides"].append({"published": later, "source": last["source"], "fy": y, "quote": "PLANTED", "field": True, "kind": "fy", "basis": "revenue",
+                                "usd_b": [0.1, 0.2]})
+        for k in ("listings", "no_dividend"):
+            f[k].append({"published": later, "source": last["source"], "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
 if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/README.md, "MRNA"): in memory, a later 10-K vintage, a later Q4
                        # release's year, a later interim, a later listing and a later no-dividend statement; the planted vintage's years are
                        # positive where the real facts refuse the dates after the plant and losses where they pass them ("MRNA 2022-2026"), so

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VRTX  ·  Vertex Pharmaceuticals Incorporated  ·  $58.08  ·  RETROSPECTIVE as of 2012-09-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.16x   Adj gap: +0.12  [FAIRLY VALUED]
+  Point-in-time: 5 sources, latest published 2012-09-14; latest print Q2 2012 (2012-07-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net product revenues      $   1.175  $ 1.175  $ 1.175    +0.000    +0.000
+    new in FY2011 (no prior year)
+  Royalty and collaborativ  $   0.568  $ 0.568  $ 0.568    +0.000    +0.000
+    +220.7% revenues in FY2011
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   1.743  $ 1.743  $ 1.743    +0.000    +0.000
+  FY2012E = FY2011 $1.411B × (1 + 23.6%: FY12 INCIVEK net revenues guide $1.1-1.25B vs FY11's $0.951B (VRT35), applied to the year); split pro rata to FY2011 revenues (net product revenues; royalty and collaborative revenues)
+  Q2 2012 (2012-07-30): revenue $0.418B +265.6%; royalty and collaborative +12.9%;
+  R&D +13.2%; pre-tax margin -3.44% (+14938.3bp); EPS $(0.31) vs $(0.85)
+  Activity: total revenue $418M vs $114M (net product revenues $373M vs $75M); R&D $197M vs $174M, SG&A $118M vs $97M; income (loss) before income taxes $(14)M vs $(175)M; EPS GAAP, diluted
+  FY12: 'The company expects full-year 2012 INCIVEK net revenues to be in the range of $1.1 billion to $1.25 billion.' (VRT35, 2012-07-31); no EPS or margin guide (operating expense outlooks are components, display only)
+
+  FY2012E EPS check:  $1.743B × 4.3% pre-tax × (1−31.9%) ÷ 0.211B  =  $0.24  (FY2012E: no EPS guide, FY11's GAAP $0.14 stands, kept by the owner although one-offs distort it)
+  FY2014E BEAR check: $1.743B × 4.3% ÷ 0.211B  =  $0.24  (scenario $0.14)
+  FY2014E BULL check: $1.743B × 4.7% ÷ 0.211B  =  $0.26  (scenario $0.21)
+  Every 1pp of pre-tax margin ≈ $0.06 EPS ≈ $18/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                     -91.0%  ≥-42.0%    ≥7.0%   ≥57.0%   +265.6%  ★ XBULL  ████
+  Royalty and collaborative revenue   -91.0%  ≥-42.0%    ≥7.0%   ≥57.0%    +12.9%  ▲ BULL  ███░
+  R&D expense growth                 +83.0%   ≤53.0%   ≤23.0%   ≤-4.0%    +13.2%  ▲ BULL  ███░
+  Opex growth less revenue          +83.0pp  ≤52.0pp  ≤21.0pp  ≤-50.0pp  -249.4pp  ★ XBULL  ████
+  Pre-tax margin change             -69830.0bp  ≥-36830.0bp  ≥-3820.0bp  ≥12270.0bp  +14938.3bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   3.13 / 4.00  (back-solved from $58 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 3.25  →  Gap +0.12  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY2011 revenue +883.9%; Q2 revenue +265.6%, pre-tax margin -3.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 414.9x FY12E vs a 325.6x 1.7-yr median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: FY12 INCIVEK net revenues guide $1.1-1.25B vs FY11's $0.951B (VRT35) +15.7-31.5%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash, cash equivalents and marketable securities $1,223.3M; $400.0M of convertible notes due 2015 (Q2 2012 release); no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                     +265.6%    -91.0%  -356.6%  Product sales and collaboration reven…
+  Royalty and collaborative revenue    +12.9%    -91.0%  -103.9%  Partners' payments end
+  R&D expense growth                  +13.2%    +83.0%  +69.8%  Pipeline spending outruns revenue
+  Opex growth less revenue          -249.4pp   +83.0pp  +332.4pp  R&D and SG&A outgrow revenue
+  Pre-tax margin change             +14938.3bp  -69830.0bp  -84768.3bp  The margin falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a med…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45  (model)  /  $35 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: revenue growth went from +495.6% (Q1 2012) to +265.6% (Q2 2012);
+  the bear case needs royalty and collaborative revenue (+12.9% now) and the
+  pre-tax margin (+14938bp now) to give way as well. The EPS base is one year's $0.14,
+  so a cent of it moves every price here by about 7%.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.14  (FY2012E: no EPS guide, FY11's GAAP $0.14 stands, kept by the owner although one-offs distort it)
+  Min viable P/E at panic:          210x  [median of calendar-year P/E lows: 2011 190.0x, 2012 230.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29/share
+  Current $58 vs Updated EPP $29:  +98%  ⚠ far above floor — large drawdown room
+  Bear $35 vs Updated EPP $29:  +19%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                             -42.0     -307.6   BASE floor (vs +266 now)
+  Royalty and collaborative revenue           -42.0      -54.9   BASE floor (vs +13 now)
+  R&D expense growth                          53.0      +39.8   BASE floor (vs +13 now)
+  Opex growth less revenue                    52.0     +301.4   BASE floor (vs -249 now)
+  Pre-tax margin change                   -36830.0   -51768.3   BASE floor (vs +14938 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.14 × (1+21.6%)² = $0.21
+  At 325x P/E (conservative):  $67/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $67  (▲9 from $58)
+  Conservative total return:  +16% over 2yr  = +8%/yr
+
+  21.6% EPS growth is what is left once the premium multiple (414.9x)
+  mean-reverts to 325x. Breakeven at 325x needs FY2014E EPS of $0.18,
+  i.e. 13.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $26.50  –  $66.10  (at 80th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   67% annualized
+  Beta vs broad market: 0.70
+  1-sigma range (1yr):  $19  –  $97  ($58 ± 67%)
+  2-sigma range (1yr):  $-19  –  $136
+  ────────────────────────────────────────────────────────────
+  Bear $35 requires:  ~0.6σ price move  (within normal vol range)
+  A small molecule medicines company with a 0.7 beta: the stock is +118% off its November
+  low while revenue growth went from +495.6% (Q1 2012) to +265.6% (Q2 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.14  248.1x  $     35     3.0%      4.0%    -1.1pp  Flat EPS (no EPS change in FY11-FY11 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.21  325.6x  $     68    10.4%     14.1%    -3.7pp  EPS +23.6%/yr (FY12 guide + margin + buyback); P/E at its 1.7-yr median
+  BULL        0.21  371.8x  $     78    36.2%     49.0%   -12.9pp  EPS +23.6%/yr (no FY11-FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       0.21  401.9x  $     84    50.5%     32.9%   +17.6pp  EPS +23.6%/yr (no 2-yr run in FY11-FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $79  /  Market EV: $77  /  Current: $58
+  Conservative EV (2yr, ④): $67 + $0.00 divs = $67 total value
+  Downside (→ Bear $35): 39.7%   Upside (→ Bull $78): 34.3%   Ratio B 1.16x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $58 the market needs $77 in two years —
+  between the BASE and BULL cases. That is a market composite of 3.13 against a model
+  read of 3.25: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.16x     +98%    +0.12  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.77x     +98%    +0.91  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.83x     +98%    -0.50  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.01x     +98%    +0.47  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.34x     +98%    -0.11  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.16x     +98%    +0.42  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.16x     +95%    +0.12  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.16x     +98%    +0.82  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2012 release — the next read on revenue (+265.6% now) and R&D (+13.2% now)
+  (2) Pre-tax margin — +14938.3bp in Q2 2012: sales against research, selling and manufacturing costs
+  (3) The FY12 outlook — FY12 INCIVEK net revenues guide $1.1-1.25B vs FY11's $0.951B (VRT35)
+  (4) Spending — R&D +13.2% and R&D plus SG&A against revenue -249.4pp in Q2 2012: the cost of the pipeline against the revenue that funds it
+  (5) Capital return at 415x — no dividend and no repurchase program; the share count's net change is in BASE: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $29  |  ADD below ~$58  |  TRIM above $78
+════════════════════════════════════════════════════════════════════════
+
