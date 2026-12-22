@@ -105,7 +105,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Ecolab develops and markets premium products and services for the hospitality, foodservice, health care and industrial markets.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous national, regional and local competitors.' No Ecolab 10-K of FY2006-FY2008 calls the business cyclical",
+    "why": "'Ecolab develops and markets premium products and services for the hospitality, foodservice, health care and industrial markets.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous national, regional and local competitors.' The FY2008 10-K does not contain the word cyclical",
     "theme_watch": [],
     "evidence": [],
 }

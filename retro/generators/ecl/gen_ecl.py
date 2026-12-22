@@ -555,7 +555,7 @@ for y in (2006, 2007, 2008):
         "dividend_note": f"${DIVQ[y][1]:.4g} a quarter, the rate declared for the fourth quarter of {y}: '{quote(p, DIVW[y])}' ({sid})",
         "dividend_row": quote(p, DIVQ[y][0]),
         "groups": gr, "groups_basis": f"{y} net sales by reportable segment at management's fixed currency rates",
-        "why": f"'{general}' A risk factor: '{risk}'; another: '{comp}' No Ecolab 10-K of FY2006-FY2008 calls the business cyclical",
+        "why": f"'{general}' A risk factor: '{risk}'; another: '{comp}' The FY{y} 10-K does not contain the word cyclical",
         "ocf_b": round(oc / 1000, 4), "capex_b": round(cp / 1000, 4), "fcf_b": round((oc - cp) / 1000, 4), "fcf_label": f"FY{y % 100:02d}",
         "cash_return_text": quote(p, BUY[y])[:-1], "pe_window_start": None})
 assert abs(VINT[0]["dividend_annual"] - 0.46) < 1e-9 and VINT[1]["dividend_annual"] == 0.52 and VINT[2]["dividend_annual"] == 0.56
