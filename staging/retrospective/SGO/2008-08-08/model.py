@@ -159,7 +159,7 @@ def _f(v):
 
 # Short history (the bounds rule of method r2): where a rule cannot be measured, its own bound stands: BEAR's 0% cap, BULL's
 # BASE floor, XBULL's BULL floor, no net buyback from one share count, a neutral growth factor from one revenue year
-# (retro/README.md, "SGO": the ten-year table always gives enough years here, so each line is r2's).
+# (retro/README.md, "SGO": a ten-year table gives enough years, so each line is r2's).
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]

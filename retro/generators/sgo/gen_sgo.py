@@ -315,7 +315,8 @@ for fy, f, rel in ((2006, R06, E06), (2007, R07, E07), (2008, R08, E08)):
         "dividend_annual": DIVS_V[fy], "dividend_note": f"the dividend for {fy} (document de référence {fy})",
         "groups": GROUPS[fy], "groups_basis": f"{l} sales by division before internal sales, growth at comparable structure and exchange rates",
         "kind": WHY[fy][1], "why": WHY[fy][0], "pe_window_start": f"{fy - 9}-01-01",
-        "normalization": ("the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the "
+        "normalization": ("the company's recurring EPS ("
+                          + ("bénéfice net par action, hors plus-values" if fy == 2006 else "bénéfice net courant par action, to 2006 'hors plus-values'") + "): recurring net income over the "
                           "shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs"
                           + (" and the glass-cartel fines" if fy >= 2007 else "") + (" and other significant non-recurring provisions" if fy == 2008 else "")
                           + "; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002")})
@@ -440,7 +441,7 @@ for q, f, fy, eps in (("Q4 2007", E07, 2007, r"BNPA \(Bénéfice Net Par Action\
         "fy": fy, "fy_label": v["fy_label"], "eps_normalized": e, "revenue_eur_b": r["sales"] / 1000, "shares_m": v["shares_m"][str(fy)],
         **{k: v[k] for k in ("prev_fy_op_margin", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_rec_growth",
                              "tax_rate", "tax_note", "fcf_label", "cf_b", "fcf_b", "net_debt_b", "groups", "groups_basis", "prev_fy_op_margin_note")},
-        "normalization_note": f"{v['fy_label']} from the {q} release ({'estimated and unaudited, ' if fy == 2007 else ''}recurring EPS €{e:.2f})"}
+        "normalization_note": f"{v['fy_label']} from the {q} release ({'estimated and unaudited, ' if fy == 2007 else ''}recurring EPS €{e:.2f}, glass fines excluded)"}
 
 # ══════════════════════════════════════════════════════════════════
 # 5. Outlooks (all in words or one-sided: no field), dividends, dated notes

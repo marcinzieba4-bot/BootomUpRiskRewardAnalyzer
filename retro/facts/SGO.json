@@ -296,7 +296,7 @@
    "kind": "DURABLE",
    "why": "one of its own aims in rebuilding the group was a 'réduction des risques tant au plan de la cyclicité de ces mêmes métiers' (translation: a reduction of risks as to the cyclicality of these same businesses; document de référence 2006); it does not call its business cyclical",
    "pe_window_start": "1997-01-01",
-   "normalization": "the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002"
+   "normalization": "the company's recurring EPS (bénéfice net par action, hors plus-values): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002"
   },
   {
    "published": "2008-04-09",
@@ -790,7 +790,7 @@
     ],
     "groups_basis": "FY07 sales by division before internal sales, growth at comparable structure and exchange rates",
     "prev_fy_op_margin_note": "FY07 operating result €4,108M / sales €43,421M",
-    "normalization_note": "FY07 from the Q4 2007 release (estimated and unaudited, recurring EPS €5.65)"
+    "normalization_note": "FY07 from the Q4 2007 release (estimated and unaudited, recurring EPS €5.65, glass fines excluded)"
    }
   },
   {
@@ -1033,7 +1033,7 @@
     ],
     "groups_basis": "FY08 sales by division before internal sales, growth at comparable structure and exchange rates",
     "prev_fy_op_margin_note": "FY08 operating result €3,649M / sales €43,800M",
-    "normalization_note": "FY08 from the Q4 2008 release (recurring EPS €5.00)"
+    "normalization_note": "FY08 from the Q4 2008 release (recurring EPS €5.00, glass fines excluded)"
    }
   },
   {

@@ -80200,6 +80200,10 @@ forward references 0; self-text scan 38 misses, all read: English renderings of 
 **Firewall:** 0 files changed and no planted text at all 13 cutoffs with models before them: 2008-01-24, 04-09, 04-30, 07-24, 10-22 and
 11-12, 2009-02-20, 03-18, 03-26, 04-29, 07-23 and 10-22, and 2010-01-01 (3 to 105 models). 2008-01-01 has none. The price files parse after the runs.
 
+**Text fix after the outcomes (2026-12-22, prompted by the coordinating session).** Every sentence that spans years was read for words about later
+documents. The kind sentences already spoke for their own document only. The EPS note of the 2006 vintage (14 dates) named the measure as later documents do, and
+an engine comment spoke for every table; both now speak for their own date. Text only: no figure, class or tier changes on any date.
+
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - recurring rather than reported EPS (56 classes, the largest call);
 - per-share figures left on the shares before the rights issue (20 or 9 classes, all but two of them toward RICH): the CHEAP reading of 2009 leans on it;
