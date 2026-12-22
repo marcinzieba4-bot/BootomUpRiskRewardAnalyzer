@@ -4623,13 +4623,17 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
-  (2008-01-04 to 2009-12-30, 105 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
+  (2008-01-04 to 2013-12-30, 314 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
   its own day and counts from the next Xetra trading day). EPS is reported EPS from the ten-year summaries: IFRS from 2004, German GAAP before; 2001 is excluded
   (extraordinary income, a loss without it). BASF's adjusted EPS, first printed on 2009-07-30, stays out: it also removes recurring amortization. No EPS is guided, so the
   last full year's stands; BASE is the one sales figure ("close to €58 billion" for 2007), then the latest quarter's sales growth less stated currency points. The 2:1 split of
   2008-06-27 has its record. Signals: Oil & Gas EBIT, Chemicals EBIT, sales, EBIT margin, pre-tax margin. CYCLICAL, no live theme. CHEAP 80 (all of 2008), RICH 19, FAIR 6. A
   five-year P/E window would move 38 classes, IFRS years only 19. The next range is a new `gen_bas_2010.py`; the builder stops at anything not yet encoded (a segment's
   year-ago loss, dividends, events, CLOUD). Details: README, "BAS". FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (209 dates, `gen_bas_2010.py`, which runs `gen_bas.py` first and must be used from now on): 2009 is kept at its reported €1.54 (the Ciba and other special items stay under
+  the one-off test), so it is the standing EPS until 2011-02-25 (RICH on all 52 dates; 41 classes hinge on it). The 2012 figures restated for IFRS 10/11 and IAS 19 are a vintage from
+  2013-03-25. One sales figure ("around €63 billion" for 2010). CLOUD is out of scope. CHEAP 103, RICH 75, FAIR 31. IFRS years only would move 66 classes. The next range is a new
+  `gen_bas_2014.py`; ECOMMERCE, STREAMING and ENERGY_TRANSITION need a reading in the vintage's `theme_reads`. Details: README, "BAS 2010-2013".
 <!-- BAS notes end -->
 <!-- SGO notes start -->
   SGO (in progress)
