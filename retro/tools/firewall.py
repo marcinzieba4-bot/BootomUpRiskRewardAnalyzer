@@ -2998,6 +2998,18 @@ try:
         v["note_sources"] = [last["source"]]
         # (MRK 2014-2017) the later vintage reading every registered theme with planted words
         v["theme_reads"] = {k: "PLANTED" for k in json.load(open(os.path.join(ROOT, "retro", "taxonomy_eras.json")))["themes"]}
+        # (MRK 2018-2021) later stated sales growth and GAAP basis notes for every year guided before CUTOFF and the cutoff's year and
+        # the next; a later note on every distribution; a later distribution and a later pending deal it would close
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=9)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "rev_guide_usd_b": [0.1, 0.2], "rev_quote": "PLANTED",
+                                "rev_growth_stated": [-80.0, -70.0], "rev_growth_note": "PLANTED", "eps_basis_note": "PLANTED"})
+        for x in f.get("distributions", []):
+            x["later_notes"] = x.get("later_notes", []) + [{"published": later, "source": last["source"], "note": "PLANTED"}]
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "PLANTED",
+                                                  "completed_source": last["source"], "note": "PLANTED", "completed_note": "PLANTED"})
+        f["pending_deals"].append({"published": later, "source": last["source"], "quote": "PLANTED", "closed_by_distribution": True,
+                                   "note": "PLANTED"})
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)

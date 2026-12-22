@@ -75555,7 +75555,11 @@ Controls and checks (before any outcome):
   sales read from a reconciliation table): fixed and rebuilt before any outcome (27 models changed). **Forward references:** 0 (a first
   draft's pending-deal record named its closing date; it now refers to the distribution record). **Self-text:** 70 misses in 1,769 tokens,
   each a carried note of 2007-2010 or a figure this batch computes (the one-off items after tax), none a word or year.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 26 cutoffs (2010-01-04, 2014-01-06, 2018-01-01, every print, vintage, guide, revision and distribution date of the range, the
+  pending deal's and the recast's dates, and 2022-01-01: 105 to 731 dates each), 0 files changed and no planted text. New plants: later
+  stated sales growth and GAAP basis notes, a later note on every distribution, a later distribution and a later pending deal it would
+  close. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 170, RICH 23, FAIR 16 of 209 dates;** legacy tier BUY 162, AVOID 28, WATCHLIST 15, ACCUMULATE 4.
