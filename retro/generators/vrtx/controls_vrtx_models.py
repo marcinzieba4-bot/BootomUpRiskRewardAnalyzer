@@ -26,7 +26,7 @@ facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("VRTX"), load_series("^GSPC")
 vrtx = B.trading_days("VRTX")
-dates = [d for d in weekly_dates(max(START, B.MODEL_FROM), END, sorted(spx), facts0["prints"])
+dates = [d for d in weekly_dates(max(START, B.M12.FROM), END, sorted(spx), facts0["prints"])
          if not B.gate(d, facts0, vrtx)]
 tmp = tempfile.mkdtemp()
 
@@ -89,6 +89,7 @@ for i, e in enumerate(facts0["events"]):
     if inrange(e["published"]):
         C.append((f"{e['kind']} event of {e['published']} ({e['source']})", e["published"],
                   lambda f, i=i: f["events"][i].update(quote=f["events"][i]["quote"] + " CTRL")))
+assert len(dates) == 101 or len(sys.argv) > 2, len(dates)
 base = build_all(facts0)
 bad = first_hit = inert = 0
 for name, pub, fn in C:
