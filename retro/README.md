@@ -73704,8 +73704,12 @@ filed). Source ids `BX145`-`BX182`. Decided on 2026-12-22, before any 2022-2026 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 259 dates, with no warning** (run in one process with the shared index rebuilt once at the end, as
   each run's own index rebuild took 30 seconds); **the 732 earlier models rebuild byte for byte** from the four earlier ranges' commands.
-- **Controls** (`controls_bsx_2226.py`, in memory): CONTROLS_PENDING (run on a copy of `retro/` with its own price cache, apart from
-  the firewall, which rewrites the shared one).
+- **Controls** (`controls_bsx_2226.py`, in memory; run on a copy of `retro/` with its own price cache, apart from the firewall, which
+  rewrites the shared one): each print's quarter EPS and constant-currency growth, its next-quarter reported-growth guide and its U.S.
+  dollars, each Q4 print's full-year net sales and EPS, each vintage's last-year net sales and last kept EPS year, each fiscal-year GAAP
+  EPS guide, growth guide and adjusted-only guide, the non-reaffirmation's and the withdrawal's words, the 2026-09-08 withdrawal of the Q3
+  2026 guide, the words on the 2022 and 2026 guides and the two 2026 repurchase facts: 121 controls, all 121 change the first weekly date
+  on or after their publication, none an earlier date, none inert.
 - **Leak scan:** 0 hits in 101,432 (model, later token) pairs after dropping 29,130 carried tokens; positive control in 259 of 259
   models. **Forward references:** 0 in 88 facts. **Self-text scan** (`--allow BX`): 35 misses in 1,264 tokens, none a leak: the
   computed international dollars and the carried FY2019 one-off sums (method figures), the carried 2008 vintages' quotes of filings
