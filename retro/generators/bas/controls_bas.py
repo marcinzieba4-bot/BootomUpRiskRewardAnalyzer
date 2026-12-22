@@ -3,11 +3,12 @@
 the range, and require that no model dated before the fact's publication changes; report whether the first weekly date on or after it
 does (a fact that changes nothing is 'inert').
 
-    python3 retro/generators/snw/controls_bas.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/bas/controls_bas.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/bas/controls_bas.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31      # 2010-2013
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its Oil & Gas EBIT raised EUR 100M (its growth re-derived); each Q4
 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced;
-the 2007 sales figure is raised EUR 5 billion; the change of name and the split's record are replaced. PART=k/n runs every nth control.
+a sales figure (2007, 2010) is raised EUR 5 billion; a reading of CLOUD is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -81,6 +82,9 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01", v["published"], lambda f, i=i, y=y: f["history_vintages"][i][
             "eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
         cs.append((f"{v['fy_label']} vintage, dividend 9.99", v["published"], lambda f, i=i: f["history_vintages"][i].update(dividend_annual=9.99)))
+    if inside(v) and v.get("theme_reads"):
+        cs.append((f"{v['fy_label']} vintage, its reading of CLOUD", v["published"], lambda f, i=i: f["history_vintages"][i].update(
+            theme_reads={"CLOUD": "CONTROL"})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
@@ -90,7 +94,7 @@ for i, g in enumerate(facts0["guides"]):
 for i, n in enumerate(facts0["company_names"]):
     if inside(n):
         cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
-for i, x in enumerate(facts0["splits"]):      # moved in the record only: the source it cites changes, on its first day and after it
+for i, x in enumerate(y for y in facts0["splits"] if a.start <= y["effective"]):      # moved in the record only: the source it cites changes, on its first day and after it
     cs.append((f"split effective {x['effective']}, source replaced", x["effective"], lambda f, i=i: f["splits"][i].update(source="BF1")))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
