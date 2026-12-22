@@ -106,7 +106,7 @@ def drop_before(y0):
     return edit
 
 
-CUT = [('    assert not h.get("eps_excluded"), (as_of, "an excluded latest year needs its encoding first (retro/build_mrk.py has one)")\n',
+CUT = [('    latest = prints[-1]\n', '    latest = prints[-1]\n'       # (re-anchored by GILD 2018-2021: the builder now holds the gap encoding itself)
         '    for y in sorted(int(k) for k in h.get("eps_excluded", {})):\n        if y < max(reported(h)):\n'
         '            h.pop("eps_excluded")\n            h.update({k: {a: b for a, b in h[k].items() if int(a) > y} for k in '
         '("eps_normalized", "revenue_usd_b", "diluted_shares_m")}, pe_window_start=f"{y + 1}-01-01")\n'),

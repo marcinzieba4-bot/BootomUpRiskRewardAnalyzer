@@ -7,7 +7,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its U.S. antiviral
 sales by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue, and its first year's EPS; from 2010
-each product sales guide's ends by $100M and each restated year's EPS by $0.10; from 2014 each quarterly dividend rate by $0.10.
+each product sales guide's ends by $100M and each restated year's EPS by $0.10; from 2014 each quarterly dividend rate by $0.10; from 2018
+each GAAP EPS range's ends by $0.10 and each excluded full year put back at GAAP (its EPS alone changes nothing while it is out).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
@@ -75,6 +76,13 @@ for i, p in enumerate(facts0["prints"]):
 for i, d in enumerate(facts0["dividends"]):            # (GILD 2014-2017) the dividend rates
     if a.frm <= d["published"] <= a.to:
         CS.append((f"${d['quarterly']:.2f} quarterly dividend, +$0.10", d["published"], lambda f, i=i: bump(f["dividends"][i], "quarterly", 0.10)))
+for i, gd in enumerate(facts0["guides"]):              # (GILD 2018-2021) the GAAP EPS ranges and the excluded full years
+    if a.frm <= gd["published"] <= a.to and "eps_guide" in gd:
+        CS.append((f"FY{gd['fy'] % 100:02d} GAAP EPS range of the {gd['doc']}, both ends +$0.10", gd["published"],
+                   lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.1, 2) for x in f["guides"][i]["eps_guide"]])))
+for i, p in enumerate(facts0["prints"]):
+    if a.frm <= p["published"] <= a.to and p.get("fy_actual", {}).get("excluded"):
+        CS.append((f"{p['quarter']} print, FY{p['fy'] % 100:02d} put back at GAAP", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].pop("excluded")))
 _k, _n = map(int, a.part.split("/"))
 CS = CS[:1] + CS[1:][_k::_n]
 
