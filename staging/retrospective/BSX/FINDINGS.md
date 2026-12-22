@@ -403,3 +403,122 @@ drawdown -25.2 -25.2
   (three-year returns +59% to +134%, every date clearing the hurdle). The 2013 and 2014-2017 hypothesis (a GAAP anchor far under the
   company's adjusted EPS and a window of stale multiples make a recovering stock look rich) is the same rule producing the same pattern,
   not a fresh test.
+
+# BSX 2022-2026 findings (hindsight)
+
+Patterns seen in `outcome.json` for the 259 BSX weekly dates from 2022-01-07 to 2026-12-18, all Boston Scientific Corporation (NYSE: BSX).
+They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
+point-in-time build, validation outputs, README section and firewall result were committed and pushed (1fb6bb6943, 2619517d05 and
+f857977f5e), on 2026-12-22; the 2008-2021 findings above were first read after those commits. The 155 dates to 2024-12-20 have their
+2-year horizon (and the 2022-2023 ones their 3-year one); the 52 dates of 2024-12-27 to 2025-12-19 have only a 1-year horizon, the 26 of
+2025-12-26 to 2026-06-18 only a 6-month one, and the last 26 none: their classes cannot be scored yet. No dividend was paid on the common
+stock. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`, as above. The tables come from
+`retro/generators/bsx/findings_tables_2226.py 2022,2023,2024,2025,2026`. Scenario landing at two years (155 dates): XBULL 92, BEAR 34,
+BULL 17, BASE 12.
+
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2022-01-07 to 2022-07-15) | 13 | +53.2% | +38.1% to +111.6% | 13 | 13 | +24.1% | 0 |
+| class FAIR, legacy tier WATCHLIST (2022-01-14 to 2022-07-22) | 5 | +101.1% | +33.6% to +105.3% | 5 | 5 | +60.1% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2022-02-03 to 2022-03-25) | 4 | +54.7% | +51.1% to +54.7% | 4 | 4 | +25.3% | 4 |
+| class CHEAP, legacy tier BUY (2022-03-11 to 2022-03-11) | 1 | +58.6% | +58.6% to +58.6% | 1 | 1 | +30.7% | 1 |
+| class RICH, legacy tier AVOID (2022-04-28 to 2022-12-30) | 24 | +100.3% | +71.2% to +119.0% | 24 | 24 | +64.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2022-05-06 to 2022-06-03) | 5 | +83.6% | +77.6% to +92.1% | 5 | 5 | +45.7% | 0 |
+| FY21E $0.84 (2022-01-07 to 2022-01-28) | 4 | +41.8% | +33.6% to +43.0% | 4 | 4 | +22.3% | 0 |
+| FY22E $0.99 (2022-02-03 to 2022-04-22) | 12 | +53.4% | +48.6% to +58.6% | 12 | 12 | +24.7% | 5 |
+| FY22E $0.83 (2022-04-28 to 2022-07-22) | 13 | +101.0% | +71.2% to +111.6% | 13 | 13 | +58.9% | 0 |
+| FY22E $0.725 (2022-07-28 to 2022-10-21) | 13 | +100.3% | +78.2% to +119.0% | 13 | 13 | +59.7% | 0 |
+| FY22E $0.6 (2022-10-27 to 2022-12-30) | 10 | +102.2% | +91.9% to +110.5% | 10 | 10 | +65.3% | 0 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-28) | 4 | +41.8% | +33.6% to +43.0% | 4 | 4 | +22.3% | 0 |
+| latest print Q4 2021 (2022-02-03 to 2022-04-22) | 12 | +53.4% | +48.6% to +58.6% | 12 | 12 | +24.7% | 5 |
+| latest print Q1 2022 (2022-04-28 to 2022-07-22) | 13 | +101.0% | +71.2% to +111.6% | 13 | 13 | +58.9% | 0 |
+| latest print Q2 2022 (2022-07-28 to 2022-10-21) | 13 | +100.3% | +78.2% to +119.0% | 13 | 13 | +59.7% | 0 |
+| latest print Q3 2022 (2022-10-27 to 2022-12-30) | 10 | +102.2% | +91.9% to +110.5% | 10 | 10 | +65.3% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +100.2% to +182.5%
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 37 | +96.7% | +65.2% to +122.8% | 37 | 37 | +78.9% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2023-02-02 to 2023-03-24) | 3 | +112.9% | +106.3% to +112.9% | 3 | 3 | +74.6% | 3 |
+| class CHEAP, legacy tier BUY (2023-02-10 to 2023-03-10) | 5 | +122.1% | +102.5% to +128.0% | 5 | 5 | +73.9% | 5 |
+| class FAIR, legacy tier ACCUMULATE (2023-03-31 to 2023-04-21) | 4 | +83.1% | +79.1% to +98.6% | 4 | 4 | +69.7% | 0 |
+| class FAIR, legacy tier WATCHLIST (2023-10-27 to 2023-11-10) | 2 | +106.8% | +95.7% to +106.8% | 2 | 2 | +100.4% | 0 |
+| class RICH, legacy tier WATCHLIST (2023-11-03 to 2023-11-03) | 1 | +87.7% | +87.7% to +87.7% | 1 | 1 | +89.5% | 0 |
+| FY22E $0.6 (2023-01-06 to 2023-01-27) | 4 | +116.3% | +97.0% to +122.8% | 4 | 4 | +70.8% | 0 |
+| FY23E $1.16 (2023-02-02 to 2023-04-21) | 12 | +112.9% | +79.1% to +128.0% | 12 | 12 | +72.4% | 8 |
+| FY23E $0.975 (2023-04-27 to 2023-07-21) | 13 | +96.7% | +86.8% to +104.7% | 13 | 13 | +70.3% | 0 |
+| FY23E $0.9 (2023-07-28 to 2023-10-20) | 13 | +100.7% | +81.0% to +110.5% | 13 | 13 | +86.7% | 0 |
+| FY23E $1.02 (2023-10-27 to 2023-12-29) | 10 | +79.9% | +65.2% to +106.8% | 10 | 10 | +83.0% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-27) | 4 | +116.3% | +97.0% to +122.8% | 4 | 4 | +70.8% | 0 |
+| latest print Q4 2022 (2023-02-02 to 2023-04-21) | 12 | +112.9% | +79.1% to +128.0% | 12 | 12 | +72.4% | 8 |
+| latest print Q1 2023 (2023-04-27 to 2023-07-21) | 13 | +96.7% | +86.8% to +104.7% | 13 | 13 | +70.3% | 0 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-20) | 13 | +100.7% | +81.0% to +110.5% | 13 | 13 | +86.7% | 0 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | +79.9% | +65.2% to +106.8% | 10 | 10 | +83.0% | 0 |
+3y (50 dates with one): 9 of 52 cleared, 5 beat SPY; range -21.1% to +111.1%
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-20) | 34 | -42.6% | -53.4% to +64.2% | 4 | 3 | -4.4% | 30 |
+| class FAIR, legacy tier WATCHLIST (2024-02-01 to 2024-05-24) | 17 | +1.0% | -29.4% to +44.3% | 1 | 0 | +40.3% | 1 |
+| FY23E $1.02 (2024-01-05 to 2024-01-26) | 4 | +59.7% | +44.5% to +64.2% | 4 | 3 | +68.4% | 0 |
+| FY24E $1.4 (2024-02-01 to 2024-04-19) | 12 | +5.5% | -9.2% to +44.3% | 1 | 0 | +46.7% | 1 |
+| FY24E $1.46 (2024-04-25 to 2024-07-19) | 13 | -37.0% | -43.2% to -15.3% | 0 | 0 | +13.9% | 8 |
+| FY24E $1.36 (2024-07-25 to 2024-10-18) | 13 | -42.7% | -50.9% to -33.8% | 0 | 0 | -10.0% | 13 |
+| FY24E $1.29 (2024-10-24 to 2024-12-20) | 9 | -50.1% | -53.4% to -46.3% | 0 | 0 | -31.9% | 9 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-26) | 4 | +59.7% | +44.5% to +64.2% | 4 | 3 | +68.4% | 0 |
+| latest print Q4 2023 (2024-02-01 to 2024-04-19) | 12 | +5.5% | -9.2% to +44.3% | 1 | 0 | +46.7% | 1 |
+| latest print Q1 2024 (2024-04-25 to 2024-07-19) | 13 | -37.0% | -43.2% to -15.3% | 0 | 0 | +13.9% | 8 |
+| latest print Q2 2024 (2024-07-25 to 2024-10-18) | 13 | -42.7% | -50.9% to -33.8% | 0 | 0 | -10.0% | 13 |
+| latest print Q3 2024 (2024-10-24 to 2024-12-20) | 9 | -50.1% | -53.4% to -46.3% | 0 | 0 | -31.9% | 9 |
+3y: none yet
+
+## The dates with no 2-year horizon yet (2024-12-27 to 2026-12-18)
+
+1-year total return (52 dates, 2024-12-27 to 2025-12-19):
+
+| Group | Dates | Median 1-yr total return | Range | Beat SPY |
+|---|---|---|---|---|
+| RICH (2024-12-27 to 2025-07-18) | 14 | -52.4% | -58.5% to +6.0% | 0 |
+| FAIR (2025-02-06 to 2025-09-12) | 16 | -49.8% | -58.3% to -26.0% | 0 |
+| CHEAP (2025-03-07 to 2025-12-19) | 22 | -53.9% | -58.3% to -28.0% | 0 |
+| FY24E $1.29 (2024-12-27 to 2025-01-31) | 6 | +2.9% | -10.7% to +6.0% | 0 |
+| FY25E $1.9 (2025-02-06 to 2025-05-23) | 16 | -30.4% | -50.3% to -26.0% | 0 |
+| FY25E $1.25 (2025-05-30 to 2025-07-18) | 8 | -55.3% | -58.5% to -52.4% | 0 |
+| FY25E $1.91 (2025-07-24 to 2025-10-17) | 13 | -55.4% | -58.3% to -49.8% | 0 |
+| FY25E $1.99 (2025-10-23 to 2025-12-19) | 9 | -55.5% | -58.3% to -52.5% | 0 |
+
+6-month total return (26 dates, 2025-12-26 to 2026-06-18):
+
+| Group | Dates | Median 6-month total return | Range | Beat SPY |
+|---|---|---|---|---|
+| CHEAP (2025-12-26 to 2026-06-18) | 26 | -32.2% | -54.0% to -0.6% | 1 |
+| FY25E $1.99 (2025-12-26 to 2026-01-30) | 6 | -52.3% | -54.0% to -49.3% | 0 |
+| FY26E $1.94 (2026-02-05 to 2026-06-18) | 20 | -30.8% | -39.3% to -0.6% | 1 |
+
+No horizon yet: the 26 dates of 2026-06-26 to 2026-12-18, all CHEAP on FY25's $1.94 (FY26E).
+
+## What the labels suggest (hypotheses only)
+
+- **The 2022-2023 RICH calls failed and the CHEAP ones held.** All 67 RICH dates of 2022-2023 (at 47-78x the falling GAAP guide
+  midpoints, the 43rd-100th percentile of a window holding only 2018's and 2021's days) returned +65% to +123% over two years and beat SPY;
+  the 13 CHEAP dates (February-March 2022 and 2023, at 40-44x a fresh guide midpoint) returned +51% to +128%. The GAAP EPS anchor (the
+  company's guides with amortization and its listed charges in) priced the stock at a high multiple while the business compounded: a
+  hypothesis that GAAP EPS understated the earning power in these years, which the method's amortization reading (recurring) does not
+  test. The adjusted-EPS sensitivity (88 classes, most FAIR and CHEAP to RICH) would not have helped.
+- **The 2024 RICH calls held.** The 30 RICH dates of 2024-05-31 to 2024-12-20 (at 52-79x the FY2024 guide midpoints) all missed the
+  hurdle and lagged SPY over two years (-34% to -53%); the four of January 2024 (FY23E $1.02) did not (+45% to +64%). The 17 FAIR dates of February-May 2024 ranged from
+  -29% to +44%.
+- **The 2025-2026 dates all fell, whatever the class.** The 1-year returns of every 2025 date are -26% to -58% (but for the six of
+  January 2025, +3% median), RICH, FAIR and CHEAP alike, and the 6-month returns of the CHEAP dates of 2026 -1% to -54%: the decline the
+  2026 releases and 8-Ks describe (the slowing growth guides, the cybersecurity incident of August 2026, the fourth-quarter 2026 decline
+  guide) came after the classes were set. The CHEAP calls of 2026 rest on FY25's $1.94 (no GAAP guide for 2026) and on the window's
+  2018-2025 multiples; whether they hold is not yet known.
+- **FY2022's exclusion** (the batch's own largest call): kept at GAAP, it would have turned 43 RICH dates of 2023-03-31 to 2025-09-12 to
+  FAIR and 18 more to CHEAP. Not a rule change: one range's labels, and the hypotheses above are never inputs.

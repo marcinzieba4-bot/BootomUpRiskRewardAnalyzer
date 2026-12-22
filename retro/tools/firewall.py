@@ -5602,6 +5602,21 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),  # (BSX 2018-2021)
                                 "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": True,       # a withdrawal
                                 "rev_guide_pct": [-50.0, -40.0]})                                                       # and a growth guide
+        # (BSX 2022-2026) a later adjusted-only guide and a later GAAP EPS non-reaffirmation of every guided year and the cutoff's year
+        # and the next, a later print whose next-quarter guide is a decline with adjusted EPS only, and the later vintage's GENAI and
+        # GLP1 readings
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "eps_adj": [9.1, 9.2],
+                                "adj_only": True, "rev_guide_pct": [-60.0, -55.0]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": True, "scope": "eps"})
+        dg = copy.deepcopy(last)
+        dg.update(quarter="Q1 2100", fy=2100, q=1, published=later)
+        dg["q_guide"] = {**(dg["q_guide"] or {}), "quarter": "Q2 2100", "rep_range": [-70.0, -60.0], "rep_quote": "PLANTED",
+                         "eps_gaap": None, "eps_adj": [9.1, 9.2], "eps_quote": "PLANTED", "year_ago_m": 1.0, "year_ago_source": last["source"]}
+        f["prints"].append(dg)
+        v.update(theme_reads={**v["theme_reads"], "GENAI": "PLANTED", "GLP1": "PLANTED"})
     if TICKER == "DHR":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, restating
                            # every year of it, and a later vintage whose every text and figure the models quote is planted (DHR 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])

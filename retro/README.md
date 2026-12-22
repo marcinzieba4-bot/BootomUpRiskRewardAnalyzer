@@ -73713,6 +73713,182 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
 
+### BSX 2022-2026: five more vintages (Item 6 reserved), FY2022 excluded as distorted, FY2021 and FY2023-FY2025 kept at GAAP, the 2025 GAAP EPS guide not reaffirmed, the adjusted-only 2026 guides, the cybersecurity withdrawal of 2026-09-08, GENAI and GLP1 read on the filings
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for BSX, 2022-2026. same rules as before"); the code is the
+branch `claude/loving-albattani-a2z88z` at cfeb1f1bdf (106 tickers), as the coordinating session named it; nothing else was merged in.
+ABBV, DHR, ABT, MRK and JNJ were extended in other sessions at the same time; this section touches none of them. Built in a new session
+without opening BSX's 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md` before this range's models were built, validated, committed and
+pushed. The 2026 analyses (any BSX profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py`, any root signal
+model) were not opened. BSX's last range: 259 dates, 2022-01-07 to 2026-12-18 (the last complete week before the 2026-12-22 build; ABBV's
+2022-2026 range ends the same day), none refused, 991 dates in all.
+
+```bash
+python3 retro/tools/edgar.py index 885725 <dir>
+python3 retro/tools/edgar.py fetch 885725 <dir> --from 2017-12-01 --to 2026-12-22 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/bsx/gen_bsx_1821.py <dir> --check           # the base, byte for byte (on the 2008-2021 sheet)
+python3 -I retro/generators/bsx/gen_bsx_2226.py <dir>                   # appends 2022-2026 (--check: byte for byte)
+python3 -I retro/tools/verbatim.py <dir>/checklist_bsx_2226.json        # 561/561
+python3 retro/build_bsx.py --weekly 2022-01-01 2026-12-18               # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/bsx/controls_bsx_2226.py; python3 retro/generators/bsx/sens_bsx_2226.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), `efts.sec.gov`
+answered the same client for the anachronism dates, and Yahoo's chart API served BSX's series (no split, distribution or dividend after
+2003, so the close is the price as traded and the builder's refusals of an unencoded factor never fire). Read by the session's model
+directly: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02, exhibit 99.1: the text, the guidance paragraphs, the three-
+and twelve-month statements of operations, the worldwide and regional sales tables, the non-GAAP reconciliations and guidance
+reconciliations); the statements of operations, net sales by business and by region, balance sheets and cash flow statements and Items
+1 and 5 of the FY2021-FY2025 10-Ks (each searched whole for "cyclical", "cloud", "e-commerce", "streaming", "climate change", "greenhouse
+gas", "electric vehicle", the crypto words, "artificial intelligence", "generative AI", "GLP-1", "obesity" and the weight-loss drug
+words); the 10-K/A of 2024-02-21 (it amends only exhibit 23, the auditor's consent: no vintage); the statements of operations of the
+fifteen 10-Qs of 2022-2026 (each equal to its release on net sales, income before income taxes and EPS, asserted); every other 8-K of
+January 2022 to December 2026 by its items and exhibits (officers and directors, the annual meetings, credit agreements, notes, tender
+offers and debt issues, the Baylis, Axonics, Penumbra and MiRus 8-Ks, the 2023 mandatory conversion of the preferred stock, the 2024
+derivative settlement, the ACURATE 8-K of 2025-05-28, the repurchase 8-Ks of 2026, the 2026 restructuring, the two cybersecurity 8-Ks
+and the coil sale agreement). **Not read:** the 10-Qs beyond their statements of operations, the proxy statements, the Penumbra
+registration and proxy documents, and the conference calls, investor day material and website material the releases point to (never
+filed). Source ids `BX145`-`BX182`. Decided on 2026-12-22, before any 2022-2026 model was built or any outcome computed:
+
+- **Release timing.** Every earnings release of the range was accepted before the open (06:32-06:43 ET) and is dated its own day; a
+  weekly date is the first trading day after it. The FY2021-FY2025 10-Ks were accepted after the close and count from 2022-02-24,
+  2023-02-24, 2024-02-21, 2025-02-19 and 2026-02-18; each Q4 print's year extends the history in between, as since 2008.
+- **Five more vintages.** The FY2021-FY2025 10-Ks reserve Item 6, so each takes its statement of operations' three years (net sales,
+  income before income taxes, diluted EPS and shares) and carries the earlier years from the latest earlier vintage, each year keeping
+  the source that first printed it (the AWK, ABBV and ADBE encoding), the ten fiscal years to the latest one (2011 leaves at the Q4 2021
+  print, which drops FY11's $0.29, the last of the 2010-2013 batch's kept years; 2012 with the FY2022 10-K and so on). No year's net sales,
+  EPS or shares is restated by a later 10-K (asserted), and no 10-K of the range prints quarterly results (Item 8's supplementary data
+  was no longer required), so each Q4 print's year is asserted equal to the 10-K's statement. The year-end cash shown is the balance
+  sheet's cash and cash equivalents (display only, as Item 6 no longer prints the earlier figure). From the FY2021 vintage the statement
+  labels change (EPS "- diluted" from 2023, "Cost of products sold (excluding amortization expense)" from Q3 2025, net income
+  "attributable to Boston Scientific common stockholders" from Q1 2023), read by their own rows.
+- **EPS as decided in 2008:** GAAP from 2006, a loss excluded as the latest year and then a gap, and each positive year faced with the
+  AAPL FY2002 test and its mirror on its Q4 release's twelve-month reconciliation, every line but the amortization expense (which recurs)
+  summed after tax in the "Net Income (Loss)" column (the reading decided for FY2011 in 2010-2013 and kept since).
+  - **FY2021** (GAAP $0.69): the listed lines net a $674M charge (impairments $318M, litigation $331M, restructuring $169M, investment
+    impairments $137M, deferred tax $132M, EU MDR $45M against the $453M acquisition and divestiture net credit) under the $1,041M of net
+    income: **kept**.
+  - **FY2022** (GAAP $0.45): the listed lines net $1,121M (acquisition and divestiture $338M, debt extinguishment $149M, deferred tax
+    $140M, litigation $133M, discrete tax $129M, impairments $102M, restructuring $96M, EU MDR $62M, investment gains $(28)M) against
+    $698M of net income: distorted by **the AAPL FY2002 test**, excluded as the latest year from the Q4 2022 print (2023-02-01) and then a
+    gap ("ex-FY22"); the adjusted $1.71 also removes amortization, so no filing publishes the year excluding only one-offs. Left out of
+    the sum, the two tax lines (deferred and discrete, $269M) would still leave $852M against $698M: the reading holds either way.
+  - **FY2023** ($1.07; $720M against $1,592M), **FY2024** ($1.25; $1,138M against $1,846M) and **FY2025** ($1.94; $914M against $2,892M):
+    **kept at GAAP**.
+  So the history holds FY18's $1.19 and FY21's $0.69 from the Q4 2021 print, then FY23 $1.07, FY24 $1.25 and FY25 $1.94 as each Q4 print
+  adds them; BEAR is the 0% cap on every date (no two consecutive kept years to the Q4 2024 print, then FY23-FY25 rising) and BULL the
+  CAGR from FY18 to the latest kept year, at least BASE (the frozen engine); the window holds 2018's, 2021's and from 2023 each year's
+  days (2012-2017, 2019, 2020 and 2022 excluded), 4.0 to 9.0 years long.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** used as published with its one-offs in: FY2022 $0.94-1.04 to $0.57-0.63;
+  FY2023 $1.11-1.21 to $1.00-1.04; FY2024 $1.38-1.42 to $1.28-1.30; FY2025 $1.86-1.93, then $1.89-1.93 and $1.97-2.01. The first four
+  dates of 2022 keep the Q3 2021 release's FY2021 $0.83-0.85. The adjusted ranges remove amortization and are shown only.
+  - **The 8-K of 2025-05-28** (Item 8.01, before the open; the ACURATE valve discontinuation) says the company "is not reaffirming its
+    second quarter and full year 2025 GAAP EPS guidance issued on April 23, 2025" while it "expects to achieve" the sales and adjusted
+    EPS guidance: read as a withdrawal of the GAAP EPS field only (`withdrawn` with `scope` "eps", new in `build_bsx.py`; the sales guide
+    stands), so FY24's $1.25 stands for FY2025E on 8 dates (2025-05-30 to 2025-07-18) until the Q2 2025 release's $1.89-1.93 (unread, the
+    $1.86-1.93 of April stands: 8 classes).
+  - **The 2026 guides are adjusted EPS only** (the Q4 2025 release: "The company estimates adjusted EPS, excluding certain charges
+    (credits), of $3.43 to $3.49."; no GAAP figure in the text or the guidance reconciliation), so no field (`adj_only`, new; the LLY
+    FY2026 and UNH 2016 reading): FY25's $1.94 stands for FY2026E from the Q4 2025 print to the last date (46 dates).
+  - **The 8-K of 2026-09-08** (Item 1.05, before the open; the cybersecurity incident identified on 2026-08-25 per the 8-K of 2026-08-26)
+    says the company "believes that it is unlikely to meet the net sales growth and adjusted EPS guidance ranges for the third quarter and
+    full year 2026 that the Company previously provided on July 29, 2026", with no new figure: read as a withdrawal of the Q3 2026 guide
+    (`q_updates`, kind "withdrawn", the 2020 encoding) and of the FY2026 guidance (`withdrawn`), so BASE is the latest quarter's net sales
+    growth (Q2 2026 +7.5%) from 2026-09-11 to the Q3 2026 print (7 dates); unread, the 3-5% guide stands and no class moves. The 8-K of
+    2026-08-26 ("has not yet determined whether the incident is reasonably likely to have a material impact") is words on the FY2026
+    guide (`adds_nothing`, quoted).
+- **Forward revenue growth as decided in 2018:** every release's next-quarter guide is stated as growth against the prior year period on
+  a reported basis (`rep_range`, the level rule's own output; organic ranges unused), the Q3 2026 release's a decline ("estimates net
+  sales to decline in the fourth quarter of 2026 ... by approximately (3.0) to (1.0) percent", -3% to -1%); from the Q4 2025 release the
+  quarter's EPS guide is adjusted only (shown). The fiscal-year growth guides (6-8% to 4.25%, points as one value) set the segment bridge
+  only (`rev_guide_pct`). No margin guide in numbers. No preliminary sales 8-K was filed in the range. The net buyback term is the decade
+  rate of the diluted shares (the 2023 preferred conversion and the 2026 accelerated repurchase in it, as published).
+- **Signals unchanged** (the frozen rule-T thresholds of 2008), U.S. and international in dollars from each release's regional table as
+  in 2018-2021: U.S. as printed, international the net sales less U.S. less the business the release prints outside the regional total
+  (Specialty Pharmaceuticals in the year-ago Q4 2021 column; from Q4 2022 "Other", the Italian government payback sales reserves "not
+  allocated to reportable segments"), the three regions (EMEA, APAC, Latin America and Canada, named LACA from 2023) summed and asserted
+  within rounding. Constant-currency growth (display) is the worldwide row's "Operational Basis" column.
+- **Deals and capital.** Baylis Medical (2022-02-14), Apollo Endosurgery, Acotec, Relievant, Axonics (2024-11-15), Silk Road Medical,
+  Bolt Medical, Intera, Nalu Medical and Valencia Technologies are in the figures as published from their closings, as is the MiRus
+  equity investment (2026-05-15); the 2025 discontinuation of the ACURATE valves is in the prints as published; pending deals are text: the
+  Penumbra merger (agreed 2026-01-14, pending on every later date; its debt financing of 2026-11-20 and 2026-12-01 text) and the
+  embolization coils sale to Merit Medical (agreed 2026-12-07, conditional on it). The 5.50% mandatory convertible preferred stock
+  converted on 2023-06-01 (net income available to common stockholders before it, as published). No dividend (each 10-K: "We did not pay
+  a cash dividend in ..."); the $5.0 billion repurchase authorization of 2026-02-18 and the $2 billion accelerated share repurchase of
+  2026-05-18 are text (`buyback_programs`), the repurchases reaching BASE through the diluted shares.
+- **Themes.** DURABLE, risk 2 (no FY2021-FY2025 10-K contains "cyclical"). GENAI (live 2022-11-30) and GLP1 (live 2023-08-08) join the
+  live themes, each read on the vintage 10-K's own words (`theme_reads`): GENAI out of scope (the FY2023-FY2025 10-Ks' AI words are
+  Boston Scientific's own business and products and a cyber risk; the FY2021-FY2022 10-Ks have none); GLP1 read as **in scope**, as its
+  registered scope names cardio devices, which Boston Scientific makes, but **off the watch list**: no Boston Scientific filing of the
+  range names GLP-1 or any other weight-loss drug (the PEP and SYK GLP1 rule); its 10-Ks' obesity words are its own endobariatric devices
+  (from the FY2022 10-K's Apollo Endosurgery). The other themes as before, all out of scope; the watch list empty on every date.
+- **Anachronism list:** FARAPOINT (2023-10-26), Nalu Medical (2025-10-22), SEISMIQ (2026-02-04) and MiRus (2026-05-18) join
+  `taxonomy_eras.json`, each the earliest file date in EDGAR full-text search results under CIK 885725 (all hits returned); no model of
+  any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates, with no warning** (run in one process with the shared index rebuilt once at the end, as
+  each run's own index rebuild took 30 seconds); **the 732 earlier models rebuild byte for byte** from the four earlier ranges' commands.
+- **Controls** (`controls_bsx_2226.py`, in memory; run on a copy of `retro/` with its own price cache, apart from the firewall, which
+  rewrites the shared one): each print's quarter EPS and constant-currency growth, its next-quarter reported-growth guide and its U.S.
+  dollars, each Q4 print's full-year net sales and EPS, each vintage's last-year net sales and last kept EPS year, each fiscal-year GAAP
+  EPS guide, growth guide and adjusted-only guide, the non-reaffirmation's and the withdrawal's words, the 2026-09-08 withdrawal of the Q3
+  2026 guide, the words on the 2022 and 2026 guides and the two 2026 repurchase facts: 121 controls, all 121 change the first weekly date
+  on or after their publication, none an earlier date, none inert.
+- **Leak scan:** 0 hits in 101,432 (model, later token) pairs after dropping 29,130 carried tokens; positive control in 259 of 259
+  models. **Forward references:** 0 in 88 facts. **Self-text scan** (`--allow BX`): 35 misses in 1,264 tokens, none a leak: the
+  computed international dollars and the carried FY2019 one-off sums (method figures), the carried 2008 vintages' quotes of filings
+  before the download window ("Medinol", "MD&A", "American Jobs Creation Act.") and "GLP" of the theme reading's own words.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at 35 cutoffs
+  (2022-01-01, every print, vintage, guide, non-reaffirmation, withdrawal, guide-words and repurchase date of the range, GENAI's
+  2022-11-30, GLP1's 2023-08-08 and 2026-12-19: 732 to 991 dates each), 0 files changed and no planted text. Both price caches parse and
+  hold the prices as traded after the runs. New plants: a later adjusted-only guide and a later GAAP EPS non-reaffirmation of every guided
+  year, a later print whose next-quarter guide is a decline with adjusted EPS only, and the later vintage's GENAI and GLP1 readings.
+
+Seen in the build (method behaviour, not tuned). The window holds 2018's days at $1.19, 2021's at $0.69 and from 2023 each date's own year
+at its current-FY EPS (a median of 40-61x, 47-54x from 2024):
+- **RICH 115, CHEAP 87, FAIR 57 of 259 dates;** legacy tier AVOID 109, BUY 65, ACCUMULATE 53, WATCHLIST 32; the eight robustness
+  variants agree on 130.
+- **2022:** FAIR or CHEAP at 42-53x the FY2021 and FY2022 guide midpoints to 2022-04-22 (the 46th-96th percentile), RICH and FAIR at
+  43-59x as the FY2022 range falls to $0.725, RICH on all 14 dates from the Q3 2022 print at 69-78x the $0.60 midpoint (the 85th-100th).
+- **2023:** CHEAP or FAIR at 40-45x the $1.16 FY2023 midpoint after the Q4 2022 print, RICH at 52-60x as the range falls to $0.90-0.975,
+  RICH or FAIR at 49-60x the $1.02 from the Q3 2023 print.
+- **2024:** FAIR at 46-52x the $1.40 and $1.455 midpoints to 2024-05-24, RICH from 2024-05-31 at 52-79x as the range falls to $1.29 (the
+  95th-100th percentile from the Q3 2024 print).
+- **2025:** FAIR or CHEAP at 47-56x the $1.895 midpoint, RICH on the 8 dates of FY24's $1.25 after the 8-K of 2025-05-28 (80-85x), FAIR or
+  CHEAP at 44-56x the $1.91 and $1.99 midpoints.
+- **2026:** CHEAP on all 46 dates from the Q4 2025 print at 22-40x FY25's $1.94 (the 0th-21st percentile), as the price falls through
+  the year; BASE the 10.5-12.0%, 5.5-7.5% and 3-5% guides, Q2 2026's +7.5% after the withdrawal, then the -3% to -1% decline guide.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed, classified offline; `sens_bsx_2226.py`; no outcome
+consulted):
+- **FY2017 kept at GAAP** (the 2018-2021 call, the AAPL FY2002 test not applied: $0.08 in the history and 2017's days in the window): 171
+  classes (95 RICH to CHEAP, 57 FAIR to CHEAP, 19 RICH to FAIR), 194 tiers: the series' largest call still;
+- **every data signal at its BEAR value:** 96 classes; **at its XBULL value:** 53;
+- **the company's adjusted EPS throughout** (amortization read as a one-off: 2012-2025 at their adjusted figures and the adjusted guides,
+  2026's included): 88 classes (50 FAIR and 38 CHEAP to RICH), 105 tiers;
+- **FY2019 kept at GAAP** (the 2018-2021 mirror-test call): 87 classes;
+- **BASE on the latest quarter's constant-currency growth on every date:** 62; **FY2022 kept at GAAP** (the AAPL FY2002 test not
+  applied: $0.45 in the history and 2022's days in the window): 61 classes (43 RICH to FAIR, 17 FAIR to CHEAP, 1 RICH to CHEAP, 2023-03-31
+  to 2025-09-12), 86 tiers: **the batch's own largest call**; **a five-year P/E window:** 56;
+- **no net buyback term:** 12; **the U.S. and international dollars unused:** 9; **the 2025 GAAP EPS non-reaffirmation unread:** 8 (5
+  RICH to CHEAP, 3 RICH to FAIR, 2025-05-30 to 2025-07-18); **the 2026-09-08 withdrawal unread:** none.
+
+Judgement calls that could carry hindsight:
+- FY2022 excluded as distorted on its listed one-offs summed (61 classes kept), the deferred and discrete tax lines counted among them
+  as since 2010 (left out, FY2022 is still excluded); FY2021 and FY2023-FY2025 kept on the same reading;
+- the 8-K of 2025-05-28's "not reaffirming" read as a withdrawal of the GAAP EPS field only (8 classes), and the 8-K of 2026-09-08's
+  "unlikely to meet" as a withdrawal of the Q3 and full year 2026 guidance (no class);
+- the adjusted-only 2026 guides given no field, so FY25's $1.94 prices FY2026 on 46 dates (the 2026 CHEAP dates rest on it, and on the
+  window's 2018-2025 multiples);
+- GLP1 read as in scope (cardio devices) yet off the watch list for want of a filing that names weight-loss drugs; GENAI out of scope;
+- the decisions carried from 2008-2021 (GAAP from 2006, amortization read as recurring, the summed one-off reading, the exclusions of
+  FY2017 and FY2019, the signals and their frozen thresholds), which this batch did not revisit;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
+
 ## DHR (Danaher Corporation): the hundred-and-second ticker, in staging, 2008-2009
 
 The DHR series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
