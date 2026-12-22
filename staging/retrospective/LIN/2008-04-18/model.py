@@ -135,7 +135,7 @@ REF_LOW         = 63.62   # lowest close of the last 52 weeks, 2007-04-19
 REF_LOW_LABEL   = 'April'
 
 # ── FACTS: company history (PX11, PX6, PX7, PX8, PX9, PX10, PX13, vintage 2008-02-27) ──
-EPS_NORM      = {1998: 1.3, 1999: 1.36, 2000: 1.13, 2001: 1.32, 2002: 1.66, 2003: 1.77, 2004: 2.1, 2005: 2.5, 2006: 3.0, 2007: 3.62}   # diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing prints EPS without only those); per-share figures published before the 2-for-1 split effective 2003-12-16 halved (PX10)
+EPS_NORM      = {1998: 1.3, 1999: 1.36, 2000: 1.13, 2001: 1.32, 2002: 1.66, 2003: 1.77, 2004: 2.1, 2005: 2.5, 2006: 3.0, 2007: 3.62}   # diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing public by this 10-K prints EPS without only those); per-share figures published before the 2-for-1 split effective 2003-12-16 halved (PX10)
 REVENUE_HIST  = {1998: 4.833, 1999: 4.639, 2000: 5.043, 2001: 5.158, 2002: 5.128, 2003: 5.613, 2004: 6.594, 2005: 7.656, 2006: 8.324, 2007: 9.402}   # sales, USD bn
 SHARES_HIST   = {1998: 326.712, 1999: 324.445, 2000: 322.185, 2001: 327.014, 2002: 329.489, 2003: 330.991, 2004: 331.403, 2005: 329.685, 2006: 329.293, 2007: 324.842}   # diluted, millions (after the split)
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2008E', 'FY08E', 'FY2010E', 'FY07'
@@ -205,7 +205,7 @@ def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
 
 # Short history (the bounds rule of method r2): where a rule cannot be measured, its own bound stands: BEAR's 0% cap, BULL's
-# BASE floor, XBULL's BULL floor, no net buyback from one share count. Praxair's history holds ten years with no year
+# BASE floor, XBULL's BULL floor, no net buyback from one share count. The history above holds ten years with no year
 # excluded (retro/README.md, "LIN"), so every rule is measured; each line is r2's.
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)

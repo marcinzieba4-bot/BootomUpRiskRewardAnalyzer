@@ -30,7 +30,7 @@ def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
 
 # Short history (the bounds rule of method r2): where a rule cannot be measured, its own bound stands: BEAR's 0% cap, BULL's
-# BASE floor, XBULL's BULL floor, no net buyback from one share count. Praxair's history holds ten years with no year
+# BASE floor, XBULL's BULL floor, no net buyback from one share count. The history above holds ten years with no year
 # excluded (retro/README.md, "LIN"), so every rule is measured; each line is r2's.
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)

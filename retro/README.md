@@ -79693,6 +79693,11 @@ Controls and checks (before any outcome):
 - **Firewall** (after the build was committed and pushed): 0 files changed and no planted text at all 13 cutoffs (1 to 105 dates each). A
   planted print dated 2008-07-01 reaches 2008-07-03 and not 2008-06-27, and the same print citing a later source stops the builder.
 - **Regression:** only LIN's entries were added to the firewall tool and `taxonomy_eras.json`; two MMM dates rebuild unchanged.
+- **Sentences that span years** (checked on 2026-12-22 after the outcomes, at the coordinating session's request, as `leak_scan` cannot see
+  them): the "why" quotes and judges its own 10-K only (the generator now asserts, 10-K by 10-K, that every "cyclical" is said of the
+  customers). Two texts were not tied to a date and now are: the FY2000-FY2001 note ("no filing public by this 10-K prints EPS without only
+  those") and an engine comment on the history. Text only: every metric, class and tier is unchanged, and the validator, the scans and the
+  firewall at all 13 cutoffs were rerun with the same results.
 
 Seen in the build (method behaviour, not tuned). The window's median multiple is 17.9x-18.2x and the EPP floor 14x on every date:
 - **RICH 76, CHEAP 24, FAIR 5 of 105 dates;** legacy tier AVOID 48, BUY 26, WATCHLIST 17, ACCUMULATE 14. 2008: RICH 33, CHEAP 14, FAIR 5; 2009:
