@@ -55,10 +55,18 @@ for i, p in enumerate(facts0["prints"]):
         cs.append((f"{p['quarter']} print, operational growth -3 points and quarter EPS +$0.01", p["published"],
                    lambda f, i=i: f["prints"][i].update(lc_pct=f["prints"][i]["lc_pct"] - 3,
                                                         eps_q=round(f["prints"][i]["eps_q"] + 0.01, 2))))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:   # (2018-2021) an excluded year: its revenue instead
+            cs.append((f"{p['quarter']} print, excluded full year's revenue +$0.5 billion", p["published"],
+                       lambda f, i=i: f["prints"][i]["fy_actual"].update(
+                           revenue_usd_b=round(f["prints"][i]["fy_actual"]["revenue_usd_b"] + 0.5, 3))))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+    for k, r in enumerate(p.get("restated", [])):       # (2018-2021) a print's later revision: its EPS +$0.01
+        if inside(r):
+            cs.append((f"{p['quarter']} revision of {r['published']} ({r['source']}), EPS +$0.01", r["published"],
+                       lambda f, i=i, k=k: f["prints"][i]["restated"][k].update(eps_q=round(f["prints"][i]["restated"][k]["eps_q"] + 0.01, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])

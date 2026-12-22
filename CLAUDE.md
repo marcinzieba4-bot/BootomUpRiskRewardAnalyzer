@@ -4324,6 +4324,10 @@ touching either directory.
   the sales guides in dollars from the Q4 2015 release feed BASE (the stated operational growth where given, else growth on the last
   year; the 8-K of 2016-01-19's FY2015 range a guide for the year just ended); four live themes out of scope on the 10-Ks' words;
   RICH and AVOID on all 208 dates, BEAR 2011's -27.0%/yr; no tested call moves more than 2 classes (retro/README.md, "JNJ 2014-2017").
+  From 2018: 209 dates to 2021-12-31, none refused (`gen_jnj_1821.py`); FY2017 ($0.47, the provisional $13.6 billion tax charge) excluded
+  by the AAPL test ("ex-FY17"; kept, 0 classes), FY18-FY20 GAAP; the guides are tables from Q1 2019, operational sales growth as BASE, the
+  2021 guides with the COVID-19 vaccine; the 8-K of 2019-10-23 revises the Q3 2019 print (`restated`, new in the builder); EV and CRYPTO
+  out of scope; RICH and AVOID on all 209; the adjusted guides as fields move 73 classes (retro/README.md, "JNJ 2018-2021").
   ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2026-12-18; 2008-01-04 to 2013-03-08 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the PM machinery (`build_abbv.py`
   with its gate, `abbv_engine.py.tmpl`, `retro/generators/abbv/`); Abbott distributed AbbVie on 2013-01-01 and the stock traded regular way
