@@ -773,7 +773,7 @@
     "FC4"
    ],
    "fy_label": "FY06",
-   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2002-2006 from the FY2006 10-K, 1997-2001 from the FY2001-FY2005 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it)",
+   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2002-2006 from the FY2006 10-K, 1997-2001 from the FY2001-FY2005 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it)",
    "pe_window_start": null,
    "prev_fy_margin": 48.8,
    "prev_fy_margin_note": "FY06 income before income taxes and minority interests $2,825.9M / revenues $5,790.5M (FY2006 10-K)",
@@ -813,7 +813,7 @@
    ],
    "groups_basis": "FY06 revenues by product (FY2006 10-K, net of treatment and refining charges)",
    "kind": "DURABLE",
-   "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU and NEM rule)"
+   "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU rule)"
   },
   {
    "company": "Freeport-McMoRan Copper & Gold Inc.",
@@ -904,7 +904,7 @@
     "FC5"
    ],
    "fy_label": "FY07",
-   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2003-2007 from the FY2007 10-K, 1998-2002 from the FY2002-FY2006 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20 (listed after-tax items: $793M of purchase accounting, $106M on the copper price protection program, $132M on debt, $52M of gains, against $2,734M; no figure without them)",
+   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2003-2007 from the FY2007 10-K, 1998-2002 from the FY2002-FY2006 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20 (listed after-tax items: $793M of purchase accounting, $106M on the copper price protection program, $132M on debt, $52M of gains, against $2,734M; the FY2007 10-K gives no figure without them)",
    "pe_window_start": null,
    "prev_fy_margin": 36.21,
    "prev_fy_margin_note": "FY07 income from continuing operations before income taxes and minority interests $6,133M / revenues $16,939M (FY2007 10-K)",
@@ -956,7 +956,7 @@
    "exchange": "NYSE",
    "business_line": "copper, gold and molybdenum mining",
    "eps_excluded": {
-    "2008": "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core and NEM adjusted-net-income rule); excluded as the latest year (the XOM FY2020 rule), its own days leave the P/E window"
+    "2008": "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core rule); excluded as the latest year, its own days leave the P/E window"
    },
    "eps_first_excluded": {},
    "margin_signal_name": "Pre-tax margin change",
@@ -1043,7 +1043,7 @@
    "note_sources": [
     "FC19"
    ],
-   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; no filing gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2004-2007 from the FY2008 10-K, 1999-2003 from the FY2003-FY2007 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20",
+   "normalization": "GAAP diluted EPS from continuing operations before the cumulative effect of accounting changes, each year from the latest filing that reports it; none of these filings gives an EPS excluding one-offs for 1997-2006, and no year's listed items (the selected data's own notes) come near the AAPL FY2002 test or its mirror (the largest: 2004, $57.3M of net gains in $156.8M); 2004-2007 from the FY2008 10-K, 1999-2003 from the FY2003-FY2007 ones; 2002 and 2003 before the cumulative effect of accounting changes ($0.89 and $1.07 in the FY2004 and FY2005 statements of income; $0.87 and $0.97 after it); 2007 at GAAP $7.41 with Phelps Dodge from 2007-03-20",
    "pe_window_start": null,
    "prev_fy_margin": -74.79,
    "prev_fy_margin_note": "FY08 loss from continuing operations before income taxes, minority interests and equity in affiliates $-13,309M / revenues $17,796M (FY2008 10-K)",
@@ -1088,7 +1088,7 @@
    ],
    "groups_basis": "FY08 revenues by product (FY2008 10-K, net of treatment and refining charges)",
    "kind": "CYCLICAL",
-   "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the NEM FY2018 and CB rule)"
+   "why": "'We are one of the world’s largest copper, gold and molybdenum mining companies in terms of reserves and production.' 'The metals markets are cyclical and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended declines in the market prices of copper, gold and/or molybdenum could continue to adversely affect our earnings and cash flows' (the FY2008 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)"
   }
  ],
  "prints": [
@@ -1467,7 +1467,7 @@
     "fcf_b": 0.662,
     "fcf_note": "operating cash flow $3,370M less capital expenditures $2,708M (Q4 2008 release)",
     "note": "a loss, excluded",
-    "eps_excluded": "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core and NEM adjusted-net-income rule); excluded as the latest year (the XOM FY2020 rule), its own days leave the P/E window"
+    "eps_excluded": "a loss: $(29.72) a diluted share, with $(17.34) of asset impairments, $(15.69) of goodwill impairment and $(1.26) of inventory write-downs listed; the Q4 2008 release's 'Adjusted net income' ($7.16 for 2008, $9.48 for 2007) also removes items it lists in both years ('Adjustments to prior period copper sales', 'Purchase accounting impacts', losses on early extinguishment of debt), so no figure excludes only the one-offs (the PEP 2008 core rule); excluded as the latest year, its own days leave the P/E window"
    },
    "adj_note": "the company's 'Adjusted net income' $0.06 a share for the quarter and $7.16 for the year"
   },

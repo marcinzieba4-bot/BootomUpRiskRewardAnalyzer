@@ -230,7 +230,7 @@
    "published": "2009-01-28",
    "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/FCX/history",
-   "supports": "close $28.07 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-01-29"
+   "supports": "close $28.07 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-01-29"
   }
  ],
  "warnings": [

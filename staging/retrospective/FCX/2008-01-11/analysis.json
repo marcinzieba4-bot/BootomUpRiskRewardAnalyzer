@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU and NEM rule)",
+  "why": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU and NEM rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; +1% to EPP floor; model-vs-market gap +1.77; conservative 2yr +1227%.",
+  "quality_note": "'Any material decrease in market prices of copper or gold would materially and adversely affect our results of operations and financial condition.' 'The earnings and cash flows of the combined company will be affected significantly by the market prices of copper and, to a lesser extent, gold and molybdenum.' (the FY2006 10-K's own words; it does not contain the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; +1% to EPP floor; model-vs-market gap +1.77; conservative 2yr +1227%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -230,7 +230,7 @@
    "published": "2008-01-11",
    "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/FCX/history",
-   "supports": "close $94.12 as traded on AS_OF (Yahoo's x2, a later split), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-12"
+   "supports": "close $94.12 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-12"
   }
  ],
  "warnings": [],
