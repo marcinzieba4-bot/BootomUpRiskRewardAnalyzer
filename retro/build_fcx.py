@@ -7,7 +7,8 @@ with a copper miner's signals and Freeport-McMoRan's own rule-T thresholds (retr
 date the builder
   1. selects only the history vintage, prints, outlooks and dividend records whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded: Yahoo's close times its split factors after
-     AS_OF (the 2-for-1 split of 2011-02-02, x2 on every date before it); every per-share fact is as published before that split,
+     AS_OF (the 2-for-1 split of 2011-02-02, x2 on every date before it, x1 from it on); a per-share fact published before the
+     split is divided by 2 (and a share count doubled) from the split's effective date on ('splits', on_basis below),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 Freeport-McMoRan's fiscal year is the calendar year. The method r2 inputs map as follows (retro/README.md, "FCX"; decided before any
@@ -23,8 +24,10 @@ FCX model was built or scored):
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - a Q4 release comes about a month before its 10-K: its full year ('fy_actual') extends the vintage from the print until the 10-K.
 The kind is DURABLE until the FY2008 10-K, which says 'The metals markets are cyclical' (the NEM FY2018 rule). No disruption theme in
-taxonomy_eras.json is live for a miner in 2008-2009, so the builder refuses events, a change of name, a live theme other than OFFSHORE
-and any date on or after the 2011 split until an encoding is decided.
+taxonomy_eras.json is live for a miner in 2008-2013: from CLOUD's live date (2012-10-30) the 'why' quotes the live themes' registered
+scopes and what the 10-K says of cloud (the NEM 2010-2013 reading). The builder refuses events, a change of name, a live theme other
+than OFFSHORE and CLOUD, a distribution and an unencoded split until an encoding is decided. The oil and gas acquisitions announced on
+2012-12-05 are text only ('deals') until a print reports them; from Q2 2013 they are in the figures as published (the Phelps Dodge rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -32,7 +35,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/FCX until the series is added to the archive (--out archive/retrospective/FCX).
 
 Usage
-  python3 retro/build_fcx.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_fcx.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FCX/<AS_OF>
 """
 import argparse
@@ -54,7 +57,7 @@ FACTS = os.path.join(HERE, "facts", "FCX.json")
 ENGINE = os.path.join(HERE, "templates", "fcx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "FCX")
 SYMBOL = "FCX"
-YAHOO_FACTORS = {"2011-02-02": 2.0}        # the 2-for-1 split of February 2011, after every built date
+YAHOO_FACTORS = {"2011-02-02": 2.0}        # the 2-for-1 split of February 2011
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"cu": (-48, -23, 1, 47), "cost": (106, 53, 0, -33), "revenue": (-30, -12, 6, 76), "eps": (-135, -57, 20, 449),
                      "margin": (-1090, -560, -20, 2450)}
@@ -123,6 +126,41 @@ def check_print(p):
         assert a["eps"] > 0 or a.get("eps_excluded"), (p["quarter"], "a year without positive EPS is excluded")
 
 
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis (the shared split rule of build_unp.py, on FCX's fields): a split
+    effective on or before AS_OF divides the per-share values published before its effective date by its ratio and multiplies the share
+    counts. A vintage's year counts from the publication of the filing it was taken from ('eps_sources', 'shares_sources')."""
+    splits = [s for s in facts["splits"] if s["published"] <= as_of and s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    pub = lambda sid: f["sources"][sid]["published"]
+    of = "; ".join(f"the {s['ratio']}-for-1 split effective {s['effective']} ({s['source']})" for s in splits)
+    for v in f["history_vintages"]:
+        old = sorted(y for y in v["eps_normalized"] if k(pub(v["eps_sources"][y])) != 1)
+        v["eps_normalized"] = {y: e / k(pub(v["eps_sources"][y])) for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: n * k(pub(v["shares_sources"][y])) for y, n in v["diluted_shares_m"].items()}
+        if old:
+            v["normalization"] += f"; {old[0]}-{old[-1]} restated here for {of}, which their filings precede"
+    for p in f["prints"]:
+        r = k(p["published"])
+        if r != 1:
+            p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r, p["eps_q_prior"] / r, p["diluted_shares_m"] * r
+            p["eps_note"] += f" as published, before {of}"
+            if p.get("fy_actual"):
+                a = p["fy_actual"]
+                a["eps"], a["diluted_shares_m"] = a["eps"] / r, a["diluted_shares_m"] * r
+                a["note"] += f"; as published, divided by {r} for {of}"
+    for d in f["dividends"]:
+        r = k(d["published"])
+        if r != 1:
+            d["quarterly"] /= r
+            d["note"] += f"; as published, divided by {r} for {of}"
+            d["capital"] += f" (as published, before {of})"
+    return f, [s["source"] for s in splits]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -130,11 +168,12 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert yahoo == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones", yahoo)
-    if as_of >= min(yahoo):                        # a date on or after the split needs its split record and share basis (on_basis) first
-        sys.exit(f"{as_of}: Yahoo's factor of {min(yahoo)} needs its encoding first")
+    public_splits = {s["effective"]: float(s["ratio"]) for s in facts["splits"] if s["published"] <= as_of and s["effective"] <= as_of}
+    if public_splits != {d: x for d, x in yahoo.items() if d <= as_of}:     # a date on or after a split needs its split record (on_basis)
+        sys.exit(f"{as_of}: Yahoo's factors and the split records in effect differ: {public_splits}")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
-    assert not [x for k in ("splits", "distributions") for x in facts.get(k, []) if x["published"] <= as_of], (as_of, "no split or distribution encoding")
+    assert not [x for x in facts.get("distributions", []) if x["published"] <= as_of], (as_of, "no distribution encoding")
     for v in facts["history_vintages"]:
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -144,7 +183,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    facts = copy.deepcopy(facts)
+    facts, split_ids = on_basis(copy.deepcopy(facts), as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -216,11 +255,16 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now} outlook ({g['doc']}, {g['published']}, display only): '{g['display']}' — {g['unused']}; BASE takes "
                       f"{latest['quarter']} revenue growth")
         guide_ids = [g["source"]]
-        cat3 = (f"(3) The {fy_now} outlook — metal sales volumes, not revenue or EPS ({g['doc']}): metal prices set revenue")
+        cat3 = (f"(3) The {fy_now} outlook — " + ("metal and oil sales volumes, not revenue or EPS (" + g["doc"] + "): metal and oil prices set revenue"
+                if "MMBOE" in g["display"] else f"metal sales volumes, not revenue or EPS ({g['doc']}): metal prices set revenue"))
     else:
         guide_text = (f"{fy_now}: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "revenue growth)")
         cat3 = f"(3) A {fy_now} outlook — none yet: Freeport-McMoRan guides metal sales volumes, not revenue or EPS"
+    deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # announced or completed acquisitions: text only
+    if deals:
+        guide_text += f"; acquisitions {deals[-1]['text']}"
+        guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
 
@@ -272,10 +316,15 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the bear needs prices to stop covering costs, debt and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for a copper miner first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for a copper miner first", live)
     why = h["why"]
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEE and NEM 2010-2013)
+        assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for a copper miner on this date (of the live themes, "
+                f"{scopes}: none names a miner, and {h['cloud_words']}), so the watch list is empty")
     cat4 = (f"(4) Volumes — copper sold {latest['cu_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
-            "the gap is price, gold, molybdenum and the acquired mines")
+            + latest.get("gap_text", "the gap is price, gold, molybdenum and the acquired mines"))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -288,7 +337,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src] + listing_ids)
+           + [dividend_src] + listing_ids + split_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/FCX/history",
