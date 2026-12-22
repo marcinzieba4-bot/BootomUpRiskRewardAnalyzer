@@ -5400,6 +5400,12 @@
     "note": "the environmental and applied solutions business Danaher separated in 2023 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 41 hits): the 10-Q 0000313616-23-000125 filed 2023-04-25; not read beyond the search result; no model of any ticker contains the word"
    },
    {
+    "term": "Cytiva",
+    "first_seen": "2020-02-21",
+    "approx": true,
+    "note": "the name of the GE Biopharma business Danaher acquired in 2020 (DHR 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 2019-2021, 22 hits): the FY2019 10-K 0000313616-20-000041 filed 2020-02-21; no model dated before it contains the word"
+   },
+   {
     "term": "Asthmatx",
     "first_seen": "2010-09-20",
     "approx": true,

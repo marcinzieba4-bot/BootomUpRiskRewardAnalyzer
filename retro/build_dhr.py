@@ -52,6 +52,14 @@ GAAP range of the release's forecast table (adj_range shown only) and the histor
 and Q4 2014 releases' fiscal-year core revenue growth ranges are BASE's fiscal-year revenue guide (rev_guides); from ECOMMERCE's
 2015-01-01 each vintage's own 10-K words are read for every live theme (theme_reads).
 
+2018-2021 (retro/README.md, "DHR 2018-2021"): four more vintages (the FY2017-FY2020 10-Ks; the FY2020 10-K has no Item 6, so its
+statements' three years); Envista (the Dental business) is split off by an exchange offer in 2019 and discontinued from the Q4 2019
+release, Cytiva in the figures from 2020-03-31, as published; the 8-K of 2020-04-13 withdraws the 2020 guidance (withdrawals: every
+earlier EPS and revenue guide of the year void from that date), and no filing states an EPS range again to 2021-12-31, so the last full
+year's EPS stands; a quarter's core growth guide (the next quarter's range, or an estimate for the quarter just ended: the TMO and AMD
+rule) is BASE's first input (q_rev_guides); EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's own 10-K like the
+other live themes.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (each release's date is the day it became public before the open: an 8-K accepted after the close
 counts from the next trading day).
@@ -91,6 +99,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
 LATER_FACTORS = {"2010-06-14": 2.0, "2016-07-05": 1.319, "2023-10-02": 1.128}   # Yahoo's factors after 2009: a split, two distributions
 ENCODED_DISTS = {"2016-07-05"}    # (DHR 2014-2017) Yahoo factors encoded as distributions: the Fortive spin-off
 REV_GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "core_range", "note"}   # (DHR 2014-2017) a fiscal-year core growth range
+Q_REV_GUIDE_KEYS = {"quarter", "fy", "q", "published", "source", "doc", "quote", "core_range", "note"}   # (DHR 2018-2021) a quarter's
+# core growth range: the next quarter's, or an estimate for the quarter just ended (the TMO and AMD rule), read ahead of the fiscal year's
+WITHDRAWAL_KEYS = {"fy", "published", "source", "quote", "note"}   # (DHR 2018-2021) a filing that withdraws the year's guidance
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "basis", "gaap_range", "gaap_row", "q_eps_note", "note",
               "adj_range", "adj_row", "adj_why"}   # (DHR 2014-2017) the adjusted range, which also removes amortization, shown only   # (DHR
 # 2010-2013) a fiscal-year EPS range, GAAP or the company's adjusted range (one-offs out), with the GAAP range and the quarter's range shown
@@ -174,6 +185,12 @@ def build(as_of, facts, raw, spx, engine, out):
         px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     for g in [g for g in facts.get("rev_guides", []) if g["published"] <= as_of]:
         assert set(g) == REV_GUIDE_KEYS and len(g["core_range"]) == 2, (g["doc"], "a revenue guide field with no encoding")
+    for g in [g for g in facts.get("q_rev_guides", []) if g["published"] <= as_of]:     # (DHR 2018-2021)
+        assert set(g) == Q_REV_GUIDE_KEYS and len(g["core_range"]) == 2, (g["doc"], "a quarter guide field with no encoding")
+    wds = [w for w in facts.get("withdrawals", []) if w["published"] <= as_of]          # (DHR 2018-2021)
+    for w in wds:
+        assert set(w) == WITHDRAWAL_KEYS, (w["source"], "a withdrawal field with no encoding")
+    withdrawn = lambda g: any(w["fy"] == g["fy"] and g["published"] <= w["published"] for w in wds)
     for v in facts["history_vintages"]:            # calendar fiscal years
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert end == f"{y}-12-31", (y, end)
@@ -249,7 +266,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── no guide in any filing of the range: the last full year's EPS stands (the rollover rule) and the latest quarter's core
     # revenue growth is the forward revenue input ──
-    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy and not withdrawn(g)]
+    wd = [w for w in wds if w["fy"] == cur_fy]          # (DHR 2018-2021) the year's guidance withdrawn
     ge = guides[-1] if guides else None                 # (DHR 2010-2013) the latest fiscal-year EPS range public on AS_OF
     _rng = lambda r: f"${money(r[0])}-{money(r[1])}"
     if ge:
@@ -257,6 +275,15 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = (f"{fy_e}: midpoint of the {ge['doc']}'s {ge['basis']} EPS range {_rng(ge['eps_guide'])}"
                      + (f" (GAAP {_rng(ge['gaap_range'])} with the listed one-offs it excludes)" if ge.get("gaap_range") else "")
                      + (f" (the adjusted {_rng(ge['adj_range'])} shown only: {ge['adj_why']})" if ge.get("adj_range") else ""))
+    elif wd:
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: the year's guidance withdrawn ({wd[-1]['source']}, {wd[-1]['published']}: '{wd[-1]['quote']}') and no "
+                     f"EPS range given since, so FY{last_fy % 100:02d}'s ${money(eps_now)} ({basis(last_fy)}) stands (the rollover rule)")
+    elif [w for w in wds if w["fy"] < cur_fy]:          # (DHR 2018-2021) after a withdrawn year, no EPS range filed again
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: no EPS range in any filing since the {wds[-1]['fy']} guidance was withdrawn ({wds[-1]['published']}; the "
+                     f"releases give core revenue growth outlooks only), so FY{last_fy % 100:02d}'s ${money(eps_now)} ({basis(last_fy)}) "
+                     "stands (the rollover rule)")
     else:
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: no EPS guide in any filing (the outlook is given on the calls), so FY{last_fy % 100:02d}'s "
@@ -266,7 +293,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"no {fy_now} revenue guide, {latest['quarter']} core growth"
     fwd_short, fwd_period = f"{latest['quarter'][:2]} core growth", latest["quarter"]
     fy_rev_label = f"no {fy_now} revenue guide, {latest['quarter']} core growth, applied to the year"
-    rgs = [g for g in facts.get("rev_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    rgs = [g for g in facts.get("rev_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy and not withdrawn(g)]
     rg = rgs[-1] if rgs else None                       # (DHR 2014-2017) the fiscal year's core revenue growth range
     if rg:
         fwd = list(rg["core_range"])
@@ -274,16 +301,34 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label = f"{fy_now} core revenue guide ({rg['doc']})"
         fwd_short, fwd_period = f"{fy_now} core guide", fy_now
         fy_rev_label = f"{fy_now} core revenue growth guide ({rg['doc']}), applied to the year"
+    printed = {p["quarter"] for p in facts["prints"] if p["published"] <= as_of}
+    qgs = [g for g in facts.get("q_rev_guides", []) if g["published"] <= as_of and g["quarter"] not in printed]
+    qg = qgs[-1] if qgs else None                       # (DHR 2018-2021) a quarter's core growth guide, read first
+    if qg:
+        fwd = list(qg["core_range"])
+        fwd_kind = f"{qg['quarter']} core revenue growth guide, the {qg['doc']}: '{qg['quote']}' ({qg['note']})"
+        fwd_label = f"{qg['quarter']} core revenue guide ({qg['doc']})"
+        fwd_short, fwd_period = f"{qg['quarter'][:2]} core guide", qg["quarter"]
+        fy_rev_label = f"{qg['quarter']} core revenue growth guide ({qg['doc']}), applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     guide_text = (f"{fy_now}: no guide in any filing (no EPS, revenue or margin figure for a period ahead in a release, 10-K or other "
                   f"8-K; the outlook is given on the calls and in the full earnings report on the website, neither filed)")
+    if [w for w in wds if w["fy"] < cur_fy] and not ge:      # (DHR 2018-2021)
+        guide_text = (f"{fy_now}: no EPS range or margin figure in any filing since the {wds[-1]['fy']} guidance was withdrawn; "
+                      + (f"core revenue growth {rg['core_range'][0]:g}% to {rg['core_range'][1]:g}% ({rg['doc']}: '{rg['quote']}')"
+                         if rg else "core revenue growth outlooks in words only (no field)"))
     if ge:                                              # (DHR 2010-2013)
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): EPS {_rng(ge['eps_guide'])} "
                       f"({ge['basis']}; '{ge['quote']}'; {ge['note']}); the next quarter: '{ge['q_eps_note']}' (display only); "
                       + (f"core revenue growth {rg['core_range'][0]:g}% to {rg['core_range'][1]:g}% ({rg['doc']}; {rg['note']}); no margin "
                          f"guide in numbers" if rg else "no revenue or margin guide in numbers"))
 
+    if wd and not ge:                                   # (DHR 2018-2021)
+        guide_text = (f"{fy_now}: the guidance withdrawn ({wd[-1]['source']}, {wd[-1]['published']}: '{wd[-1]['quote']}'); no EPS, "
+                      "fiscal-year revenue or margin figure given since in any filing")
+    if qg:
+        guide_text += f"; core revenue growth for {qg['quarter']}: {qg['core_range'][0]:g}% to {qg['core_range'][1]:g}% ({qg['doc']}; {qg['note']})"
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -328,7 +373,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if h.get("theme_reads"):  # (DHR 2014-2017) every live theme with its registered scope and the vintage's own 10-K reading
         assert [k for _, k, _ in live] in (["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                            ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), (as_of, live)
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (DHR 2018-2021)
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), (as_of, live)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         readings = "; ".join(f"{k}: {h['theme_reads'][k]}" for _, k, _ in live if k != "OFFSHORE")
         why = (h["why"] + f"; no disruption theme in the registry is live for a diversified manufacturer on this date (of the live "
@@ -347,6 +394,7 @@ def build(as_of, facts, raw, spx, engine, out):
     kind, pit_risk = h["kind"], 2
     assert kind == "CYCLICAL", (as_of, kind)
     cat3 = (f"(3) The {fy_now} EPS range — {_rng(ge['eps_guide'])} ({ge['basis']}, the {ge['doc']})" if ge else
+            f"(3) The {fy_now} outlook — withdrawn ({wd[-1]['published']}), none given since" if wd else
             f"(3) The {fy_now} outlook — none in any filing (given on the calls)")
     cat4 = ("(4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items "
             "its adjusted EPS removes")
@@ -365,7 +413,8 @@ def build(as_of, facts, raw, spx, engine, out):
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides] + split_ids
-           + [listing[-1]["source"]] + ([rg["source"]] if rg else []) + [x["source"] for x in dist_now])
+           + [listing[-1]["source"]] + ([rg["source"]] if rg else []) + [x["source"] for x in dist_now]
+           + ([qg["source"]] if qg else []) + [w["source"] for w in wd])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",

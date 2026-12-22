@@ -5599,7 +5599,17 @@ try:
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["rev_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                     "core_range": [-50.0, -40.0], "note": "PLANTED"})
-        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
+        # (DHR 2018-2021) a later core growth guide for every guided quarter and the cutoff's quarters, and a later withdrawal of every
+        # guided year and the cutoff's year and the next
+        f["q_rev_guides"] = [g for g in f.get("q_rev_guides", []) if g["published"] < cutoff]
+        cy = int(cutoff[:4])
+        for qq in sorted({g["quarter"] for g in f["q_rev_guides"]} | {f"Q{n} {y}" for y in (cy, cy + 1) for n in (1, 2, 3, 4)}):
+            f["q_rev_guides"].append({"quarter": qq, "fy": int(qq[-4:]), "q": int(qq[1]), "published": later, "source": last["source"],
+                                      "doc": "PLANTED", "quote": "PLANTED", "core_range": [-50.0, -40.0], "note": "PLANTED"})
+        f["withdrawals"] = [w for w in f.get("withdrawals", []) if w["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["guides"]} | {cy, cy + 1}):
+            f["withdrawals"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)

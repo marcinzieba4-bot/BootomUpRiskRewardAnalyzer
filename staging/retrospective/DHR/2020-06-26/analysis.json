@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DHR",
+ "company": "Danaher Corporation",
+ "as_of": "2020-06-26",
+ "price_date": "2020-06-26",
+ "price": 171.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified manufacturer signals with Danaher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Danaher Corporation designs, manufactures and markets professional, medical, industrial and commercial products and services, which are typically characterized by strong brand names, innovative technology and major market positions.' 'Our business consists of three segments: Life Sciences; Diagnostics; and Environmental & Applied Solutions.' (Envista: 'In the fourth quarter of 2019, Danaher divested its remaining ownership of Envista’s common stock through a split-off exchange offer (the “Split-Off”).') The FY2019 10-K's risk factors say 'Our growth could suffer if the markets into which we sell our products and services decline, do not grow as anticipated or experience cyclicality.' and 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); no disruption theme in the registry is live for a diversified manufacturer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a maker of instruments, medical, industrial and commercial products), so the watch list is empty; each live theme read on the vintage's own 10-K: CLOUD: the FY2019 10-K does not contain the word 'cloud': Danaher is not a provider of on-premise hardware, storage, databases or data-center outsourcing that the cloud displaces; ECOMMERCE: the FY2019 10-K names e-commerce as one of its own water quality business's sales channels ('Sales are made through the business’ direct sales personnel, e-commerce, independent representatives and independent distributors.'): Danaher's own channel, not physical retail that e-commerce displaces; STREAMING: the FY2019 10-K does not contain the word 'streaming': Danaher has no television network or pay-TV business; ENERGY_TRANSITION: Danaher holds no oil, gas or coal reserves and no refinery; petroleum is an input it buys ('plastics and other petroleum-based products') (the FY2019 10-K does not contain the word 'climate'); EV: the FY2019 10-K does not contain the word 'electric vehicle': Danaher makes no internal-combustion powertrains or auto parts and no longer sells fuel-station equipment (the retail/commercial petroleum business left with Fortive in 2016)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Danaher Corporation designs, manufactures and markets professional, medical, industrial and commercial products and services, which are typically characterized by strong brand names, innovative technology and major market positions.' 'Our business consists of three segments: Life Sciences; Diagnostics; and Environmental & Applied Solutions.' (Envista: 'In the fourth quarter of 2019, Danaher divested its remaining ownership of Envista’s common stock through a split-off exchange offer (the “Split-Off”).') The FY2019 10-K's risk factors say 'Our growth could suffer if the markets into which we sell our products and services decline, do not grow as anticipated or experience cyclicality.' and 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); no disruption theme in the registry is live for a diversified manufacturer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a maker of instruments, medical, industrial and commercial products), so the watch list is empty; each live theme read on the vintage's own 10-K: CLOUD: the FY2019 10-K does not contain the word 'cloud': Danaher is not a provider of on-premise hardware, storage, databases or data-center outsourcing that the cloud displaces; ECOMMERCE: the FY2019 10-K names e-commerce as one of its own water quality business's sales channels ('Sales are made through the business’ direct sales personnel, e-commerce, independent representatives and independent distributors.'): Danaher's own channel, not physical retail that e-commerce displaces; STREAMING: the FY2019 10-K does not contain the word 'streaming': Danaher has no television network or pay-TV business; ENERGY_TRANSITION: Danaher holds no oil, gas or coal reserves and no refinery; petroleum is an input it buys ('plastics and other petroleum-based products') (the FY2019 10-K does not contain the word 'climate'); EV: the FY2019 10-K does not contain the word 'electric vehicle': Danaher makes no internal-combustion powertrains or auto parts and no longer sells fuel-station equipment (the retail/commercial petroleum business left with Fortive in 2016). cyclical (obsolescence risk 2/5); price rich; +95% to EPP floor; model-vs-market gap -1.27; conservative 2yr -44%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 88.02,
+  "epp_gap_pct": 95.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.7,
+  "sca": -0.1,
+  "adj_composite": 2.5,
+  "market_composite": 3.77,
+  "adj_gap": -1.27,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -44.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.92,
+    "pe": 19.1,
+    "price": 37,
+    "desc": "EPS -23.3%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.9,
+    "pe": 29.9,
+    "price": 87,
+    "desc": "EPS -5.7%/yr (Q2 core guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.47,
+    "pe": 36.8,
+    "price": 128,
+    "desc": "EPS +3.1%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.97,
+    "pe": 43.6,
+    "price": 217,
+    "desc": "EPS +23.5%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 75.6,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 95.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DHR (retrospective, 2020-06-26) ✕ AVOID — Ratio B infx (78.5% downside to Bear $37 / +-25.5% upside to Bull $128) | Adj composite 2.50 vs market 3.77: gap -1.27 [OVERVALUED] | +95% above the EPP floor $88 (27x FY20E $3.26) | Conservative 2-yr case: -44.1% total (-22.1%/yr) | At 52.7x FY20E the 15% hurdle price $227 sits above the BULL case; core revenues +4.5% and EPS +80.0% (adjusted where stated) in Q1 2020, forward revenues -10% to +0% (Q2 2020 core revenue guide (Q1 2020 earnings release)); no theme in the registry is live for a diversified manufacturer on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV are read as out of scope on the vintage's own 10-K); none has dated evidence.",
+ "sources": [
+  {
+   "id": "DH96",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-21 07:32 ET (before the open)",
+   "title": "Danaher Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361620000041/0000313616-20-000041.txt",
+   "supports": "Item 6 (2015-2019 from continuing operations, Envista discontinued), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH95",
+   "published": "2020-01-30",
+   "filed": "accepted 2020-01-30 06:15 ET (before the open)",
+   "title": "Danaher Corporation Q4 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361620000005/0000313616-20-000005.txt",
+   "supports": "the Q4 2019 print and FY2019 actuals (Envista discontinued); the FY2020 EPS forecast table and core revenue assumption"
+  },
+  {
+   "id": "DH86",
+   "published": "2019-02-21",
+   "filed": "accepted 2019-02-20 19:10 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361619000035/0000313616-19-000035.txt",
+   "supports": "Item 6 (2014-2018), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH80",
+   "published": "2018-02-21",
+   "filed": "accepted 2018-02-20 18:34 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361618000038/0000313616-18-000038.txt",
+   "supports": "Item 6 (2013-2017), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH73",
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-22 18:11 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361617000066/0000313616-17-000066.txt",
+   "supports": "Item 6 (2012-2016 from continuing operations, Fortive discontinued), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH65",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-24 18:11 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361616000145/0000313616-16-000145.txt",
+   "supports": "Item 6 (2011-2015), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH62",
+   "published": "2015-11-25",
+   "filed": "accepted 2015-11-24 18:15 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation 8-K updating the FY2014 10-K's Items 6, 7 and 8 for the Communications business (discontinued)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361615000110/0000313616-15-000110.txt",
+   "supports": "the recast vintage: 2010-2014 from continuing operations (selected data, statements, segments)"
+  },
+  {
+   "id": "DH99",
+   "published": "2020-05-07",
+   "filed": "accepted 2020-05-06 16:30 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q1 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361620000091/0000313616-20-000091.txt",
+   "supports": "the Q1 2020 print and the Q2 2020 core revenue growth range"
+  },
+  {
+   "id": "DHS1",
+   "published": "1998-06-01",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 1998-06-01), as the FY1999 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 1998 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "DHS2",
+   "published": "2004-05-21",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 2004-05-21); the FY2004 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 2004 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "DHS3",
+   "published": "2010-06-14",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 2010-06-14); the Q2 2010 and later releases and 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 2010 two-for-one split (per-share figures published before it halved, share counts doubled)"
+  },
+  {
+   "id": "DH8",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 08:27 ET (before the open)",
+   "title": "Danaher Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312507043522/0001193125-07-043522.txt",
+   "supports": "Item 6 (2002-2006), the statements, segments, risk factors; rule T: the 2002-2004 changes, 2006 core growth"
+  },
+  {
+   "id": "DH67",
+   "published": "2016-06-02",
+   "filed": "accepted 2016-06-01 16:16 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation 8-K of 2016-06-01 (Items 5.02 and 8.01: the Fortive distribution's record date, distribution date and ratio)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312516609932/0001193125-16-609932.txt",
+   "supports": "the Fortive distribution: one Fortive share for every two Danaher shares, distribution date July 2, 2016"
+  },
+  {
+   "id": "DH98",
+   "published": "2020-04-13",
+   "filed": "accepted 2020-04-13 07:10 ET (before the open)",
+   "title": "Danaher Corporation 8-K of 2020-04-13 (Item 2.02, exhibit 99.1: first quarter estimates; the 2020 guidance withdrawn)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361620000081/0000313616-20-000081.txt",
+   "supports": "the withdrawal of the 2020 guidance; Q1 2020 core revenue growth estimated for the quarter just ended"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-06-26",
+   "title": "Yahoo Finance daily prices, Danaher Corporation common stock (NYSE: DHR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "close $171.71 as traded on AS_OF (Yahoo's close x1.128: the factors Yahoo records after AS_OF undone), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-06-28; the spin-off of 2016-07-05 undone for the days before it (x1.319), so those prices are as traded, with the distributed business"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

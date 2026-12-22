@@ -310,3 +310,118 @@ drawdown -13.4 -9.7
 3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +52.3% to +162.1%
 1y range 6.0 28.9 excess 2y 9.1 53.7
 drawdown -13.4 -13.4
+
+
+# DHR 2018-2021 (HINDSIGHT: labels, never inputs)
+
+Written after the 209 models, validation outputs, README section ("DHR 2018-2021") and firewall result were committed and pushed, from
+the outcome.json files (`retro/generators/dhr/findings_tables_1821.py 2018,2019,2020,2021`). These are hypotheses about the method on one
+stock, not rules: nothing here may feed a fact sheet, a builder, a parameter or another ticker. Prices are as Yahoo's split- and
+distribution-adjusted series makes them; the benchmark is SPY.
+
+**Distributions.** No 2-year or 3-year horizon of a 2018-2021 date spans the Fortive double count of 2016-07-05 (the script's correction
+is nil: 0 returns and 0 call checks change). The Envista split-off of 2019-12-18 was an exchange (no Yahoo factor, no cash event), and
+Yahoo books the 2023-10-02 Veralto distribution only as its 1128:1000 split factor, with no matching cash "dividend" in the series'
+events, so the 3-year horizons of the 2021 dates that span it are not double-counted.
+
+**Summary.** The method called 208 of 209 dates RICH (AVOID on all 209). 150 landed at the XBULL scenario, 24 at BULL, 35 at BASE.
+
+| Class | Dates | Median 2-yr total return | Cleared 15%/yr hurdle | Beat SPY over 2 years | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|
+| RICH | 208 | +64.3% | 140 | 166 | +50.8% | 42 |
+| FAIR | 1 | -2.4% | 0 | 0 | +7.1% | 1 |
+
+The RICH call ("should miss the hurdle and lag the benchmark") held on 42 of 208 dates, every one of them from 2020-10-23 on; on the
+146 dates of 2018-01-05 to 2020-10-16 it held on none (2-year returns +12.3% to +143.2%, beating SPY on all 146).
+
+Observations (hypotheses):
+- **2018-2019** (104 dates, all RICH at 26-48x the year's GAAP range against a window median of 25-27x): 2-year returns +26.5% to +143.2%,
+  clearing the hurdle on 102 and beating SPY on all 104; 3-year returns cleared on all 104. The GAAP ranges (amortization in) against a
+  window whose earlier EPS was the company's adjusted figures, and the COVID-era bioprocessing and diagnostics demand that followed
+  (Cytiva and Cepheid in the figures from 2020), meant RICH was no signal of a low return here.
+- **FY19's $3.26 standing after the 2020 withdrawal** (2020-04-17 to 2021-01-22, 41 dates, 48-75x): the dates to the Q2 2020 print
+  returned +34.8% to +60.9% over 2 years and cleared the hurdle; from the Q3 2020 print (2020-10-23 on) the 2-year returns fell to +1.3% to
+  +24.0%, none cleared the hurdle, and the RICH call held on 3 of 11. The withdrawal itself moved no class (the sensitivity run).
+- **2021** (FY20's $4.89 standing, 43.9-68.0x against 30.3-32.4x): 2-year returns -31.4% to +16.8%, none cleared the hurdle, 12 beat SPY
+  (all to the Q4 2020 print's dates); the RICH call held on 39 of 51 and on every date from the Q1 2021 print (2021-04-23). The one FAIR
+  date (2021-06-04) returned -2.4% over 2 years, 6.5 points behind SPY, inside the tool's FAIR band (the call held).
+- The sensitivity run's largest calls, a five-year window (63 classes) and the company's adjusted ranges as guides (62, RICH to FAIR,
+  2018-01-31 to 2021-06-18), would have softened the 2018-2020 RICH calls whose dates returned the most; the 2021 dates they also touch
+  (to 2021-06-18) fell. A hypothesis about the GAAP-against-adjusted basis mix of this range, not a rule.
+- The worst drawdown inside any 2-year window was -36.5% (a 2021 date); 3-year returns cleared the hurdle on 121 of 209 (2018 52, 2019 52,
+  2020 17, 2021 0).
+- Today's profile calls Danaher DURABLE (a life-science tools compounder); the dated filings of 2018-2021 call it CYCLICAL. The drift is
+  recorded, not used.
+
+## Tables (2018-2021)
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +85.3% | +26.5% to +143.2% | 50 | 52 | +49.7% | 0 |
+| FY17E $3.250 (Q3 2017 GAAP range) (2018-01-05 to 2018-01-26) | 4 | +63.5% | +57.6% to +64.2% | 4 | 4 | +35.9% | 0 |
+| FY18E $3.550 (Q4 2017 GAAP range) (2018-01-31 to 2018-04-13) | 11 | +48.6% | +26.5% to +72.9% | 9 | 11 | +43.9% | 0 |
+| FY18E $3.655 (Q1 2018 GAAP range) (2018-04-20 to 2018-07-13) | 13 | +67.8% | +55.1% to +85.6% | 13 | 13 | +44.1% | 0 |
+| FY18E $3.675 (Q2 2018 GAAP range) (2018-07-20 to 2018-10-12) | 13 | +99.9% | +89.1% to +119.7% | 13 | 13 | +53.0% | 0 |
+| FY18E $3.735 (Q3 2018 GAAP range) (2018-10-19 to 2018-12-28) | 11 | +123.9% | +106.3% to +143.2% | 11 | 11 | +73.9% | 0 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +63.5% | +57.6% to +64.2% | 4 | 4 | +35.9% | 0 |
+| latest print Q4 2017 (2018-01-31 to 2018-04-13) | 11 | +48.6% | +26.5% to +72.9% | 9 | 11 | +43.9% | 0 |
+| latest print Q1 2018 (2018-04-20 to 2018-07-13) | 13 | +67.8% | +55.1% to +85.6% | 13 | 13 | +44.1% | 0 |
+| latest print Q2 2018 (2018-07-20 to 2018-10-12) | 13 | +99.9% | +89.1% to +119.7% | 13 | 13 | +53.0% | 0 |
+| latest print Q3 2018 (2018-10-19 to 2018-12-28) | 11 | +123.9% | +106.3% to +143.2% | 11 | 11 | +73.9% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +110.5% to +222.3%
+1y range 3.1 55.9 excess 2y 35.5 111.1
+drawdown -28.2 -13.4
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +111.9% | +69.7% to +136.4% | 52 | 52 | +70.7% | 0 |
+| FY18E $3.735 (Q3 2018 GAAP range) (2019-01-04 to 2019-01-25) | 4 | +125.3% | +121.6% to +133.3% | 4 | 4 | +78.9% | 0 |
+| FY19E $3.900 (Q4 2018 GAAP range) (2019-01-30 to 2019-04-12) | 11 | +77.7% | +69.7% to +122.3% | 11 | 11 | +57.1% | 0 |
+| FY19E $3.380 (Q1 2019 GAAP range) (2019-04-18 to 2019-07-12) | 13 | +92.5% | +75.7% to +99.6% | 13 | 13 | +60.7% | 0 |
+| FY19E $3.405 (Q2 2019 GAAP range) (2019-07-19 to 2019-10-18) | 14 | +122.3% | +101.4% to +136.4% | 14 | 14 | +71.1% | 0 |
+| FY19E $3.395 (Q3 2019 GAAP range) (2019-10-25 to 2019-12-27) | 10 | +120.0% | +106.6% to +127.9% | 10 | 10 | +83.9% | 0 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +125.3% | +121.6% to +133.3% | 4 | 4 | +78.9% | 0 |
+| latest print Q4 2018 (2019-01-30 to 2019-04-12) | 11 | +77.7% | +69.7% to +122.3% | 11 | 11 | +57.1% | 0 |
+| latest print Q1 2019 (2019-04-18 to 2019-07-12) | 13 | +92.5% | +75.7% to +99.6% | 13 | 13 | +60.7% | 0 |
+| latest print Q2 2019 (2019-07-19 to 2019-10-18) | 14 | +122.3% | +101.4% to +136.4% | 14 | 14 | +71.1% | 0 |
+| latest print Q3 2019 (2019-10-25 to 2019-12-27) | 10 | +120.0% | +106.6% to +127.9% | 10 | 10 | +83.9% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +68.8% to +208.1%
+1y range -4.0 82.0 excess 2y 25.0 82.7
+drawdown -28.2 -28.2
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +44.6% | +1.3% to +137.3% | 38 | 50 | +61.6% | 3 |
+| FY19E $3.395 (Q3 2019 GAAP range) (2020-01-03 to 2020-01-24) | 4 | +92.6% | +71.6% to +105.9% | 4 | 4 | +74.8% | 0 |
+| FY20E $4.010 (Q4 2019 GAAP range) (2020-01-31 to 2020-04-09) | 11 | +86.8% | +64.5% to +137.3% | 11 | 11 | +95.3% | 0 |
+| FY20E $3.26 (FY19's, GAAP; no guide) (2020-04-17 to 2020-12-31) | 38 | +38.9% | +1.3% to +78.0% | 23 | 35 | +40.5% | 3 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-24) | 4 | +92.6% | +71.6% to +105.9% | 4 | 4 | +74.8% | 0 |
+| latest print Q4 2019 (2020-01-31 to 2020-05-01) | 14 | +84.7% | +57.2% to +137.3% | 14 | 14 | +91.0% | 0 |
+| latest print Q1 2020 (2020-05-08 to 2020-07-17) | 11 | +50.6% | +34.8% to +60.9% | 11 | 11 | +69.3% | 0 |
+| latest print Q2 2020 (2020-07-24 to 2020-10-16) | 13 | +37.9% | +12.3% to +46.2% | 9 | 13 | +39.2% | 0 |
+| latest print Q3 2020 (2020-10-23 to 2020-12-31) | 11 | +16.7% | +1.3% to +24.0% | 0 | 8 | +21.6% | 3 |
+3y (53 dates with one): 17 of 53 cleared, 18 beat SPY; range -9.0% to +99.8%
+1y range 19.3 79.1 excess 2y -12.3 54.1
+drawdown -28.7 -21.1
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 51 | -11.7% | -31.4% to +16.8% | 0 | 12 | -7.0% | 39 |
+| class FAIR, legacy tier AVOID (2021-06-04 to 2021-06-04) | 1 | -2.4% | -2.4% to -2.4% | 0 | 0 | +7.1% | 1 |
+| FY20E $3.26 (FY19's, GAAP; no guide) (2021-01-08 to 2021-01-22) | 3 | +16.0% | +4.5% to +16.4% | 0 | 2 | +12.7% | 1 |
+| FY21E $4.89 (FY20's, GAAP; no guide) (2021-01-29 to 2021-12-31) | 49 | -11.9% | -31.4% to +16.8% | 0 | 10 | -9.5% | 39 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-22) | 3 | +16.0% | +4.5% to +16.4% | 0 | 2 | +12.7% | 1 |
+| latest print Q4 2020 (2021-01-29 to 2021-04-16) | 12 | +12.5% | +4.3% to +16.8% | 0 | 10 | +16.8% | 2 |
+| latest print Q1 2021 (2021-04-23 to 2021-07-16) | 13 | -8.6% | -15.3% to -2.0% | 0 | 0 | +1.0% | 13 |
+| latest print Q2 2021 (2021-07-23 to 2021-10-15) | 13 | -19.3% | -24.1% to -11.5% | 0 | 0 | -18.9% | 13 |
+| latest print Q3 2021 (2021-10-22 to 2021-12-31) | 11 | -22.3% | -31.4% to -17.6% | 0 | 0 | -21.0% | 11 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -20.3% to +34.4%
+1y range -21.6 32.6 excess 2y -27.0 11.5
+drawdown -36.5 -28.7
