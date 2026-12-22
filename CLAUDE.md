@@ -4377,6 +4377,11 @@ touching either directory.
   summed (kept, 48 classes of 2017 move, the batch's call), so FY11's $0.29 is the only EPS year from 2016 (`bsx2_engine.py.tmpl`, the bounds
   rule); the GAAP guide midpoints as published, the operational next-quarter ranges from 2016, the releases' stated U.S. or international
   growth as the signals; RICH and AVOID on all 209; built in a new session without opening the 2008-2013 outcomes (retro/README.md, "BSX 2014-2017").
+  From 2018 (`gen_bsx_1821.py`): 209 dates to 2021-12-31, none refused; FY2017 ($0.08, the TCJA) excluded by the AAPL test and FY2019
+  ($3.33, the $4,102M deferred tax benefit) by its mirror, FY2018 kept at GAAP $1.19, FY2020 a loss; the 2020-03-30 withdrawal (`withdrawn`)
+  leaves FY18's $1.19 for 2020; reported-growth quarter guides and the preliminary sales 8-Ks (the TMO rule) as BASE; U.S. and
+  international dollars again; EV and CRYPTO out of scope; RICH 200, FAIR 8, CHEAP 1; FY2017 kept moves 188 classes; built in a new
+  session without opening the 2008-2017 outcomes (retro/README.md, "BSX 2018-2021").
   DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
