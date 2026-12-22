@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  WLP  ·  WellPoint, Inc.  ·  $54.49  ·  RETROSPECTIVE as of 2008-08-22
+  Signal: ◉ BUY   Ratio B: -0.09x   Adj gap: +0.17  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2008-08-22; latest print Q2 2008 (Jul 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E operating revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial and Consumer Busi  $ 43.37  $43.37  $75.72    +0.00   +32.35
+    +3.7% operating revenue in FY07
+  Specialty, Senior & State-Sp  $ 12.37  $12.37  $21.60    +0.00    +9.23
+    +18.8% operating revenue in FY07
+  Other                         $  6.16  $ 6.16  $10.76    +0.00    +4.60
+    +10.0% operating revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 61.90  $61.90  $108.08    +0.00   +46.18
+  FY2008E = FY07 $60.122B × (1 + 3.0%: FY08 operating revenue guide (Q2 2008 release)); split pro rata to FY07 operating revenue from external customers (FY07 growth)
+  Q2 2008 (Jul 23): operating revenue $15.477B +3.1% YoY (+0.7% QoQ); premiums +2.9%; administrative fees and other revenue +5.0%;
+  benefit expense ratio 83.34% (+150.2bp); SG&A expense ratio 14.33% (-72.0bp); operating gain margin 7.65% (-56.7bp); EPS $1.44 vs $1.35
+  Operating revenue $15,477.0M vs $15,013.6M a year earlier, $15,366.6M the quarter before (premiums, administrative fees and other revenue); premiums $14,344.9M (+2.9%), administrative fees $966.0M and other revenue $166.1M (+5.0% together); net investment income $217.6M (-14.1%), outside operating revenue; diluted EPS $1.44 vs $1.35 a year earlier (GAAP), including net realized investment losses of $0.03; diluted shares 522.6M vs 617.9M a year earlier; medical members 35.3M at the quarter's end
+  FY08 guide (8-K of 2007-12-11, Q4 2007 release, 8-K of 2008-03-10, Q1 2008 release, Q2 2008 release): EPS $5.42-5.57 (Q2 2008 release: net income per share, GAAP, with $0.06 of net realized losses); operating revenue about $61.9B (+3% on FY07's $60.12B; Q2 2008 release); no operating margin guide in numbers
+
+  FY2008E EPS check:  $61.900B × 8.8% pre-tax × (1−36.4%) ÷ 0.523B  =  $6.59  (FY2008E EPS, guide midpoint ($5.42-5.57, Q2 2008 release))
+  FY2010E BEAR check: $61.900B × 8.8% ÷ 0.680B  =  $5.06  (scenario $5.50)
+  FY2010E BULL check: $108.080B × 9.2% ÷ 0.680B  =  $9.25  (scenario $8.75)
+  Every 1pp of pre-tax margin ≈ $0.754 EPS ≈ $10.93/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     +2.9%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp  +150.2bp  ⚠ BEAR  █░░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%     +5.0%  ⚠ BEAR  █░░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp   -72.0bp  ◦ BASE  ██░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   -56.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   1.48 / 4.00  (back-solved from $54.49 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.65  →  Gap +0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY07 operating revenue +7.1%, premiums +7.5%, benefit expense ratio 82.41%; Q2 benefit expense ratio 83.34% (+150bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.9x FY08E vs a 14.5x 6.8-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY08 operating revenue guide +3% vs a 27.0% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY07 cash and investments $21.25B, cash flows from operations $4.34B, debt-to-total-capital 28.2%, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         +2.9%    +11.0%   +8.1%  Fully insured membership and premium …
+  Benefit expense ratio               +150.2bp  +250.0bp  +99.8bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)         +5.0%     -7.0%  -12.0%  Self-funded clients and services shrink
+  SG&A expense ratio                   -72.0bp   +20.0bp  +92.0bp  Administrative costs outgrow revenue
+  Operating gain margin change         -56.7bp  -120.0bp  -63.3bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$68.19  (model)  /  $62.15 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: operating revenue went from +3.5% (Q1 2008) to +3.1% YoY (Q2 2008), +0.7% on the quarter before;
+  the bear case needs the benefit expense ratio (+150.2bp YoY now) rising further
+  and premium growth (+2.9% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.50  (FY2008E EPS, guide midpoint ($5.42-5.57, Q2 2008 release))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2001 12.4x, 2002 10.4x, 2003 9.9x, 2004 12.0x, 2005 14.1x, 2006 14.0x, 2007 13.4x, 2008 7.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $65.94/share
+  Current $54.49 vs Updated EPP $65.94:  -17%  ✓ BELOW panic floor — deep-value zone
+  Bear $62.15 vs Updated EPP $65.94:  -6%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0      +16.1   BASE floor (vs +3 now)
+  Benefit expense ratio                        120.0      -30.2   BASE floor (vs +150 now)
+  Fee revenue (admin fees+other)                 9.0       +4.0   BASE floor (vs +5 now)
+  SG&A expense ratio                           -30.0      +42.0   BASE floor (vs -72 now)
+  Operating gain margin change                 -10.0      +46.7   BASE floor (vs -57 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.50 × (1+0.0%)² = $5.50
+  At 14x P/E (conservative):  $76.93/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $76.93  (▲22.44 from $54.49)
+  Conservative total return:  +41% over 2yr  = +21%/yr
+
+  At 9.9x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2010E EPS of $3.89,
+  i.e. -15.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.02  –  $90.00  (at 24th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         44% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.22
+  1-sigma range (1yr):  $30.46  –  $78.52  ($54.49 ± 44%)
+  2-sigma range (1yr):  $6.43  –  $102.55
+  ────────────────────────────────────────────────────────────
+  Bear $62.15 requires:  ~-0.3σ price move  (within normal vol range)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +26% off its March
+  low (52 weeks) while operating revenue went from +3.5% (Q1 2008) to +3.1% YoY (Q2 2008), +0.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.50   11.3x  $  62.15    68.8%     54.7%   +14.0pp  EPS +0.0%/yr (worst year FY00-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.34   14.5x  $  62.93    23.3%     33.8%   -10.5pp  EPS -11.1%/yr (FY08 guide + margin + buyback); P/E at its 6.8-yr median
+  BULL        8.75   15.6x  $ 136.50     6.7%      9.7%    -3.0pp  EPS +26.2%/yr (FY00-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.39   17.0x  $ 193.63     1.3%      1.8%    -0.6pp  EPS +44.0%/yr (best 2-yr run FY00-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $68.95  /  Market EV: $72.01  /  Current: $54.49
+  Conservative EV (2yr, ④): $76.93 + $0.00 divs = $76.93 total value
+  Downside (→ Bear $62.15): -14.1%   Upside (→ Bull $136.50): 150.5%   Ratio B -0.09x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $54.49 the market needs $72.06 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.48 against a model
+  read of 1.65: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.09x     -17%    +0.17  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.20x     -17%    +0.65  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.02x     -17%    -0.25  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.11x     -17%    +0.29  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.07x     -17%    +0.04  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.09x     -17%    +0.47  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.09x     -34%    +0.17  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.09x     -17%    +0.43  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2008 print (the quarter ends in Sep) — operating revenue against the FY08 operating revenue guide: +3% YoY
+  (2) Medical costs — the benefit expense ratio was 83.34% in Q2 2008 (+150.2bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY08 EPS guide — $5.42-5.57 (Q2 2008 release)
+  (4) Administrative costs — SG&A expense ratio 14.33% in Q2 2008 (-72.0bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 10x — dividend none: 'No cash dividends have been paid on our common stock.' (FY07 10-K); diluted shares 522.6M vs 617.9M a year earlier
+  ◉ BUY  |  EPP floor $65.94  |  ADD below ~$53.49  |  TRIM above $136.50
+════════════════════════════════════════════════════════════════════════
+

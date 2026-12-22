@@ -22,9 +22,9 @@ import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 
 F0 = json.load(open(B.FACTS, encoding="utf-8"))
-E0 = open(B.ENGINE, encoding="utf-8").read()
+E0 = open(B.ENGINE_2012, encoding="utf-8").read()
 RAW, SPX = load_series("VRTX"), load_series("^GSPC")
-DATES = weekly_dates(B.MODEL_FROM, "2013-12-31", sorted(SPX), F0["prints"])
+DATES = weekly_dates(B.M12.FROM, B.M12.THROUGH, sorted(SPX), F0["prints"])
 TAX = T.load_taxonomy()
 VALS = {"sales_pct": (-91.0, 57.0), "other_pct": (-91.0, 57.0), "rd_pct": (83.0, -4.0), "opex_gap_pp": (83.0, -50.0), "pretax_margin_bp": (-69830.0, 12270.0)}
 
@@ -64,7 +64,7 @@ def no_guides(f):
 def kept_at(eps):              # 2011 at another EPS: the class cannot depend on the level alone, as every P/E scales with it
     def fn(f):
         for v in f["history_vintages"]:
-            if v.get("eps_normalized"):
+            if v.get("last_reported") and v["eps_normalized"]:
                 v["eps_normalized"]["2011"] = eps
         for p in f["prints"]:
             if p["quarter"] == "Q4 2011":
@@ -91,7 +91,7 @@ def one(name):
     res = {}
     for d in DATES:
         with contextlib.redirect_stdout(io.StringIO()):
-            B.build(d, f, RAW, SPX, e, out)
+            B.M12.build(d, f, RAW, SPX, e, out, B.rule_t)
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             g = runpy.run_path(os.path.join(out, d, "model.py"), run_name="__retro__")

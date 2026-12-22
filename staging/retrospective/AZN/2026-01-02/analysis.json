@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AZN",
+ "company": "AstraZeneca PLC",
+ "as_of": "2026-01-02",
+ "price_date": "2026-01-02",
+ "price": 91.57,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'A number of our products are subject to generic competition in one or more markets.' (FY2024 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2024 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of fossil fuels only as its own energy use ('displace fossil energy sources close to where we consume that energy'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of electric vehicles only as its own fleet ('continuing the transition to electric vehicles in our road fleet (EV100) by the end of 2025'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'crypto'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of generative AI only as a gain for its own industry ('Generative AI is estimated to produce $60 billion to $110 billion in economic value annually for the pharmaceutical industry'); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of GLP-1 only as a medicine of its own in development ('AZD5004, an investigational oral once-daily GLP-1RA for the treatment of obesity')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'A number of our products are subject to generic competition in one or more markets.' (FY2024 20-F); 'Generic products may be launched ‘at risk’ and our patents may be revoked, circumvented or found not to be infringed.' (FY2024 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of fossil fuels only as its own energy use ('displace fossil energy sources close to where we consume that energy'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of electric vehicles only as its own fleet ('continuing the transition to electric vehicles in our road fleet (EV100) by the end of 2025'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', does not contain the word 'crypto'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of generative AI only as a gain for its own industry ('Generative AI is estimated to produce $60 billion to $110 billion in economic value annually for the pharmaceutical industry'); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2024 20-F, where the company calls itself 'a global, science-led, patient-focused pharmaceutical business', speaks of GLP-1 only as a medicine of its own in development ('AZD5004, an investigational oral once-daily GLP-1RA for the treatment of obesity'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.88x; +31% to EPP floor; model-vs-market gap +0.33; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.88,
+  "ratio_b_fmt": "2.88x",
+  "epp": 69.75,
+  "epp_gap_pct": 31.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.95,
+  "sca": 0.074,
+  "adj_composite": 3.024,
+  "market_composite": 2.69,
+  "adj_gap": 0.33,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": -0.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.16,
+    "pe": 23.3,
+    "price": 27,
+    "desc": "EPS -28.3%/yr (worst year FY15-FY24 ex-FY19 ex-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.61,
+    "pe": 35.4,
+    "price": 92,
+    "desc": "EPS +7.7%/yr (Q3 CER growth + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 2.63,
+    "pe": 43.4,
+    "price": 114,
+    "desc": "EPS +8.1%/yr (FY15-FY24 ex-FY19 ex-FY21 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.8,
+    "pe": 55.1,
+    "price": 264,
+    "desc": "EPS +46.0%/yr (best 2-yr run FY15-FY24 ex-FY19 ex-FY21); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.88,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 47.25,
+   "epp_gap_pct": 31.3,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.88,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.88,
+   "epp_gap_pct": 19.7,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.88,
+   "epp_gap_pct": 31.3,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "AZN (retrospective, 2026-01-02) ✕ AVOID — Ratio B 2.88x (70.5% downside to Bear $27 / +24.5% upside to Bull $114) | Adj composite 3.02 vs market 2.69: gap +0.33 [MODESTLY UNDERVALUED] | +31% above the EPP floor $70 (31x FY25E $2.25) | Conservative 2-yr case: -0.5% total (-0.2%/yr) | At 40.7x FY25E the 15% hurdle price $121 sits above the BULL case; US sales +8.4% in Q3 2025, forward revenues +10% (no FY25 sales guide in numbers, Q3 2025 growth at constant exchange rates); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AZ61",
+   "published": "2018-03-07",
+   "filed": "2018-03-06 16:51 ET, after the close",
+   "title": "AstraZeneca FY2017 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465918015257/a18-6003_1ex15d1.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ66",
+   "published": "2019-03-06",
+   "filed": "2019-03-05 16:35 ET, after the close",
+   "title": "AstraZeneca FY2018 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465919012881/a19-3601_1ex15d1.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ71",
+   "published": "2020-03-04",
+   "filed": "2020-03-03 16:21 ET, after the close",
+   "title": "AstraZeneca FY2019 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465920028557/a20-5700_1ex15d1.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ77",
+   "published": "2021-02-16",
+   "filed": "2021-02-16 06:08 ET, before the open",
+   "title": "AstraZeneca FY2020 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465921022456/a21-3954_1ex15d1.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ82",
+   "published": "2022-02-23",
+   "filed": "2022-02-22 17:13 ET, after the close",
+   "title": "AstraZeneca FY2021 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465922025720/azn-20211231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ87",
+   "published": "2023-02-22",
+   "filed": "2023-02-21 16:45 ET, after the close",
+   "title": "AstraZeneca FY2022 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465923023818/azn-20221231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ92",
+   "published": "2024-02-21",
+   "filed": "2024-02-20 16:32 ET, after the close",
+   "title": "AstraZeneca FY2023 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ97",
+   "published": "2025-02-19",
+   "filed": "2025-02-18 16:06 ET, after the close",
+   "title": "AstraZeneca FY2024 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014750/azn-20241231xex15d1.htm",
+   "supports": "income and cash flow statements, balance sheet, the years' record, sales by therapy area and in the US, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ96",
+   "published": "2025-02-06",
+   "filed": "released 2025-02-06 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 6 February 2025, at 11:00 UK time', 06:00 in New York); its 6-K accepted 2025-02-06 09:53 ET",
+   "title": "AstraZeneca Q4 2024 results release (6 February 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/a1107w.htm",
+   "supports": "Q4 2024 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  {
+   "id": "AZ98",
+   "published": "2025-04-29",
+   "filed": "released 2025-04-29 before the New York open (the release announces its investor call of the same day, 'A conference call and webcast for investors and analysts will begin today, 29 April 2025, at 11:45 UK time', 06:45 in New York); its 6-K accepted 2025-04-29 12:22 ET",
+   "title": "AstraZeneca Q1 2025 results release (29 April 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425004737/a5242g.htm",
+   "supports": "Q1 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  {
+   "id": "AZ99",
+   "published": "2025-07-29",
+   "filed": "released 2025-07-29, public before the New York open; its 6-K accepted 2025-07-29 07:58 ET",
+   "title": "AstraZeneca Q2 2025 results release (29 July 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
+   "supports": "Q2 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  {
+   "id": "AZ100",
+   "published": "2025-11-06",
+   "filed": "released 2025-11-06, public before the New York open; its 6-K accepted 2025-11-06 07:36 ET",
+   "title": "AstraZeneca Q3 2025 results release (6 November 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495425012630/a4030g.htm",
+   "supports": "Q3 2025 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, guidance"
+  },
+  {
+   "id": "AZ47",
+   "published": "2015-07-27",
+   "filed": "2015-07-27 07:29 ET, before the open",
+   "title": "AstraZeneca confirmation of the change in its ADS ratio (27 July 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815000944/azn201507276k2.htm",
+   "supports": "two American Depositary Shares to one ordinary share from 27 July 2015"
+  },
+  {
+   "id": "AZ74",
+   "published": "2020-09-10",
+   "filed": "2020-09-10 06:28 ET, before the open",
+   "title": "AstraZeneca to list US ADR equity and all US debt securities on Nasdaq (10 September 2020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495420009961/a5949y.htm",
+   "supports": "the ADSs trade on Nasdaq from 25 September 2020 under the same symbol; two ADSs to one ordinary share"
+  },
+  {
+   "id": "W0",
+   "published": "2026-01-02",
+   "title": "Yahoo Finance daily prices, AZN (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AZN/history",
+   "supports": "close $91.57 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY19 ex-FY21 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -52,6 +52,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 ISRG         # the ISRG series (Intuitive Surgical, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ABT          # the ABT series (Abbott Laboratories) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MRK          # the MRK series (Merck & Co., Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 GILD         # the GILD series (Gilead Sciences, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 BSX          # the BSX series (Boston Scientific Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 TMO          # its 2010-2013 dates (cutoffs at each print, vintage and dividend of the range)
     python3 retro/tools/firewall.py 2018-01-01 TMO          # its 2014-2017 dates (cutoffs at each print, vintage and live theme of the range)
@@ -87,13 +88,16 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2013-01-01 META         # the META series (Facebook, Inc., FB) in staging/retrospective (from the 2012 listing)
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
-    python3 retro/tools/firewall.py 2012-02-03 VRTX         # the VRTX gate (no model yet; retro/README.md, "VRTX")
+    python3 retro/tools/firewall.py 2019-02-06 VRTX         # the VRTX gate and models (retro/README.md, "VRTX 2014-2021", "VRTX 2022-2026")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
     python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate, and from 2020-02-28 its models (retro/README.md, "VST", "VST 2020-2023")
     python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
+    python3 retro/tools/firewall.py 2009-01-01 AZN          # the AZN series (AstraZeneca PLC) in staging/retrospective (retro/README.md, "AZN")
+    python3 retro/tools/firewall.py 2022-01-01 AZN          # AZN 2018-2021: also a planted later move of the listing
+    python3 retro/tools/firewall.py 2026-12-19 AZN          # AZN 2022-2026: also a planted Q4 print excluding its year and a later ratio change
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
@@ -128,6 +132,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE"; to 2014-01-01: "IBE 2010-2013"; to 2018-01-01: "IBE 2014-2017"; to 2022-01-01: "IBE 2018-2021"; to 2026-12-12: "IBE 2022-2026")
+    python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
@@ -175,6 +180,10 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
     python3 retro/tools/firewall.py 2010-01-01 PGR          # the PGR series (The Progressive Corporation) in staging/retrospective (retro/README.md, "PGR")
     python3 retro/tools/firewall.py 2026-12-12 PGR          # PGR 2022-2026: also planted GENAI and GLP1 readings
+    python3 retro/tools/firewall.py 2010-01-01 ELV          # the ELV series (WellPoint, Inc., NYSE: WLP) in staging/retrospective (retro/README.md, "ELV")
+    python3 retro/tools/firewall.py 2018-01-01 ELV          # ELV 2014-2017: also a planted later name and symbol, deal states and cloud words
+    python3 retro/tools/firewall.py 2022-01-01 ELV          # ELV 2018-2021: also a planted later withdrawal of every year's revenue guide
+    python3 retro/tools/firewall.py 2026-12-19 ELV          # ELV 2022-2026: also planted words on artificial intelligence in a later 10-K
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
     python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
     python3 retro/tools/firewall.py 2010-01-01 D            # the D series (Dominion Resources, Inc.) in staging/retrospective (retro/README.md, "D")
@@ -405,7 +414,9 @@ CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later g
 range, a planted quote and note, then a still later GAAP and loss range, a later dividend rate, a later vintage excluding a year with
 a planted window start and planted texts, and every fiscal year end whose source is published on or after CUTOFF moved two weeks
 earlier, the ADBE plant; from JNJ 2018-2021 a later revision of every earlier print; from JNJ 2022-2026 a later history
-restatement of every year with absurd figures and a later sales guide stating the operational growth alone); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
+restatement of every year with absurd figures and a later sales guide stating the operational growth alone); AZN: the JNJ plants without its fiscal calendar and restatements (a
+later print and Q4 print with absurd figures, a later target and sales guide for every guided year, then a still later sales guide in
+words, a later year's dividends, a later vintage excluding a year with a planted window start and texts); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
 raw figures are absurd, with absurd full-year actuals for the year after the latest vintage or Q4 print before CUTOFF, a later Q4
 print whose full-year actuals exclude its own year, a later guide for every quarter guided before CUTOFF, as a stated level and in
 words, planted words for every guided quarter, and a later vintage excluding a year with planted texts, figures, kind and window
@@ -465,6 +476,12 @@ before CUTOFF, a later Q4 print whose year is excluded, a later vintage whose te
 excluded years are planted, a later GAAP and specified-items range, words and a still later loss range for every year guided before
 CUTOFF and for the cutoff's year and the next, a later distribution, and the generic dividend, company name and split (in memory; ABT
 2008-2009); from ABT 2010-2013 also the planted print's 2013 cost lines and the later distribution's business line after it;
+GILD: a print whose revenue, U.S. and international antiviral growth, growth ex-exchange, margins, EPS, notes and raw figures are
+absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a later vintage whose texts,
+figures, groups, publication dates, window start and first excluded year are planted, a later guide for the cutoff's year and its
+neighbours, and the generic dividend, company name and split (in memory; GILD 2008-2009; from 2010-2013 the guide in its own encoding and a
+restated year on the planted Q4 actuals; from 2014-2017 the planted guide leaves a product out, and the later vintage has its own closing words;
+from 2018-2021 the planted full year is excluded, the later vintage excludes a year, and the planted guide holds a GAAP EPS range);
 BSX: a print whose net sales, U.S. and international sales, margins, EPS, notes, raw
 figures and next-quarter guide (with a stated constant-currency range) are absurd, absurd full-year actuals on it, a later Q4
 print whose full-year actuals exclude its own year, a later restatement of every print public before CUTOFF, a later vintage
@@ -528,8 +545,11 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "VST": "staging/retrospective/VST",
           "AMGN": "staging/retrospective/AMGN",
           "JNJ": "staging/retrospective/JNJ",
+          "AZN": "staging/retrospective/AZN",
           "ABT": "staging/retrospective/ABT",
           "MRK": "staging/retrospective/MRK",
+          "GILD": "staging/retrospective/GILD",
+          "ELV": "staging/retrospective/ELV",
           "AMD": "staging/retrospective/AMD",
           "WMB": "staging/retrospective/WMB",
           "IBM": "staging/retrospective/IBM",
@@ -563,6 +583,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "ISRG": "staging/retrospective/ISRG",
           "BSX": "staging/retrospective/BSX",
           "IBE": "staging/retrospective/IBE",
+          "NOV": "staging/retrospective/NOV",
+          "SNW": "staging/retrospective/SNW",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -702,6 +724,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               lc_stated_pct=-60.0, cos_excl_amort_m=0.5, cos_excl_amort_prior_m=0.5, amort_m=0.5,
                               amort_prior_m=0.5),   # (ABT 2010-2013) the 2013 cost lines
                      cos_note="PLANTED"),
+         "GILD": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", period_end="PLANTED",
+                      sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_stated=True, lc_note="PLANTED", us_pct=-60.0, intl_pct=-60.0,
+                      geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0, pretax_margin=-50.0, pretax_margin_bp=-999.0,
+                      eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED",
+                      cash_return_text="PLANTED",
+                      raw=dict(rev_m=2, rev_prior_m=198, product_m=1, product_prior_m=99, cos_m=1, cos_prior_m=1, pretax_m=-99,
+                               pretax_prior_m=99, us_m=1, us_prior_m=99, intl_m=1, intl_prior_m=99, fx_m=-99.0, diluted_shares_m=1.0)),
          "MRK": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", period_end="PLANTED",
                      sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_note="PLANTED", us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED",
                      gross_margin=1.0, gross_margin_bp=-999.0, pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
@@ -721,6 +750,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
                      pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
                      next_print="PLANTED", cash_return_text="PLANTED", release_time="PLANTED during the session",
+                     raw=dict(rev_m=2, rev_prior_m=198, ps_m=2, ps_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99,
+                              us_m=1, us_prior_m=99, intl_m=1, intl_prior_m=99, diluted_shares_m=1)),
+         "AZN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_note="PLANTED",
+                     us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
+                     pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
+                     next_print="PLANTED", cash_return_text="PLANTED", release_time="PLANTED before the open",
                      raw=dict(rev_m=2, rev_prior_m=198, ps_m=2, ps_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99,
                               us_m=1, us_prior_m=99, intl_m=1, intl_prior_m=99, diluted_shares_m=1)),
          "KMI": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
@@ -797,6 +832,14 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       note="PLANTED",
                       raw=dict(rev_k=4, rev_prior_k=400, fs_k=1, fs_prior_k=100, mhe_k=1, mhe_prior_k=100, im_k=2, im_prior_k=200,
                                segop_k=-99, segop_prior_k=99, diluted_shares_k=1)),
+         "ELV": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                     sales_pct=-60.0, seq_pct=-60.0, prem_pct=-60.0, fee_pct=-60.0, ber=199.0, ber_bp=9999.0, sgar=99.0, sgar_bp=9999.0,
+                     op_margin=-50.0, op_margin_bp=-9999.0, inv_pct=-60.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
+                     members_m=0.1, sales_note="PLANTED", mix_note="PLANTED", eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED",
+                     note="PLANTED", item_quotes=["PLANTED"],
+                     raw=dict(prem_m=1, prem_prior_m=99, fee_m=1, fee_prior_m=99, rev_m=4, rev_prior_m=400, rev_prev_q_m=400, ben_m=2,
+                              ben_prior_m=1, sga_m=3, sga_prior_m=1, drugs_m=1, drugs_prior_m=1, og_m=-99, og_prior_m=99, pretax_m=-99,
+                              pretax_prior_m=99, inv_m=1, inv_prior_m=99)),
          "UNH": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                      sales_pct=-60.0, seq_pct=-60.0, prem_pct=-60.0, fee_pct=-60.0, mcr=199.0, mcr_bp=9999.0, ocr=99.0, ocr_bp=9999.0,
                      op_margin=-50.0, op_margin_bp=-9999.0, inv_pct=-60.0, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
@@ -958,6 +1001,15 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               mid_m=-99, mid_prior_m=99, eps_q=0.01, eps_q_prior=9.99, eps_gaap_q=0.01, eps_gaap_q_prior=9.99,
                               dil_sh_m=1.0, dividend_q=9.99),
                      eps_measure="PLANTED"),   # (WMB 2010-2013) the print's EPS measure
+         "NOV": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", next_print="PLANTED", op_note="PLANTED reported: PLANTED",
+                     raw={**{f"{k}{s_}": (1.0 if s_ == "_m" else 99.0) for k in ("sales", "gp", "op", "opx", "pbt", "np", "dc", "bio")
+                             for s_ in ("_m", "_prior_m")}, "eps_q": 0.01, "eps_q_prior": 9.99}),   # (NOV 2008-2009) rates derived in the block
+         "SNW": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0,
+                     us_pct=-60.0, eu_pct=-60.0, geo_note="PLANTED", gross_margin=50.0, gross_margin_bp=-4949.5, pretax_margin=-4950.0,
+                     pretax_margin_bp=-500000.0, eps_q=0.01, eps_q_prior=9.99, shares_m=1.0, lc_pct=0.0, lc_note="PLANTED",
+                     next_print="PLANTED",
+                     raw=dict(rev_m=2, rev_prior_m=198, gp_m=1, gp_prior_m=197, pretax_m=-99, pretax_prior_m=99, shares_m=1.0, us_m=1,
+                              eu_m=1, other_m=0, us_stated_pct=-60.0, eu_stated_pct=-60.0, total_stated_pct=-99.0, fx_points=-99.0)),
          "IBE": dict(quarter="Q4 2099", fy=2099, q=4, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-99.0,
                      gm_pct=-99.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, np_pct=-99.0, next_print="PLANTED",
                      derived="PLANTED", raw={f"{k}{s_}": (1.0 if s_ == "_m" else 99.0) for k in ("rev", "gm", "ebit", "pbt", "np")
@@ -1183,6 +1235,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "JNJ": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", note="PLANTED", rev_guide_usd_b=[0.1, 0.2],
                            rev_lc_pct=[-99.0, -98.0], rev_label="PLANTED", rev_quote="PLANTED"),   # (JNJ 2014-2017) the sales guides
                "BSX": dict(eps_adj=[0.1, 0.2], rev_guide_usd_b=[0.1, 0.2], quote="PLANTED"),
+               "AZN": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", adj_measure="PLANTED", note="PLANTED", rev_lc_pct=[-99.0, -98.0],
+                           rev_label="PLANTED", rev_quote="PLANTED"),
                "CTVA": dict(rev_guide_m=[1, 2], rev_guide_note="PLANTED", display="PLANTED", release_time="PLANTED before the open"),
                "NVDA": dict(quarter="Q9 FY99", seq_pct=[-50, -40], base_quarter="PLANTED", base_sales_m=1, level_m=[0.5, 0.6],
                             prior_label="PLANTED", prior_sales_m=1, prior_source="NV1", yoy_pct=[-50, -40], quote="PLANTED",
@@ -1208,6 +1262,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                             eps_guide_amort=[0.01, 0.02], eps_guide_amort_note="PLANTED",   # (SPGI 2014-2017)
                             op_margin_guide=[1, 2], op_margin_base=99.0, op_margin_base_note="PLANTED",   # (SPGI 2018-2021)
                             quotes=["PLANTED"]),
+               "ELV": dict(eps_guide_note="PLANTED", eps_gaap=[0.01, 0.02], rev_guide_usd_b=[0.1, 0.2], rev_label="PLANTED",
+                           quotes=["PLANTED"], note="PLANTED"),
                "UNH": dict(eps_guide_note="PLANTED", eps_gaap=[0.01, 0.02], rev_guide_usd_b=[0.1, 0.2], rev_label="PLANTED",
                            op_margin_guide=[-50.0, -49.0], op_margin_note="PLANTED", quotes=["PLANTED"], note="PLANTED"),
                "CB": dict(eps_guide_note="PLANTED", eps_guide_operating=[0.01, 0.02], eps_guide_operating_note="PLANTED",
@@ -1251,11 +1307,10 @@ if git("status", "--porcelain", "retro/facts", OUTDIR).strip():
 
 later = (dt.date.fromisoformat(cutoff) + dt.timedelta(days=10)).isoformat()
 if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "VRTX"): in memory, a later 10-K vintage and a later Q4 release's
-                       # year (positive with a clean one-off test where the real facts refuse the dates after it, losses where they pass),
-                       # a later interim, listing, no-dividend statement and split, and a later test that clears 2011; every weekly date
-                       # before CUTOFF must keep its exact refusal or pass, and the planted vintage must change the gate's result on every
-                       # date after it until a real later vintage or Q4 release replaces it. Then the built models (the MRNA test): a later
-                       # print with a full year, vintage with model fields, guide and price x10 on disk; every earlier model byte-identical
+                       # year (positive, with a clean one-off test), a later interim, listing, no-dividend statement and split, and a later
+                       # test that clears 2011; every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must
+                       # change the gate's result on every date after it until a real later vintage or Q4 release replaces it. The planted
+                       # years are losses where the real facts pass the dates after the plant ("VRTX 2014-2021"), so that the control sees it
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_vrtx
     with open(FACTS, encoding="utf-8") as fh:
@@ -1266,26 +1321,28 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
     probe = [d for d in sorted(spx) if d >= later][:1]
     sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
-                    "net_income_m": 99.99 * sign, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "source": "PLANTED"}
+                    "net_income_m": 99.99, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "source": "PLANTED"}
     test = lambda y: {"published": later, "source": "PLANTED", "fy": y, "income_m": 99.99, "eps_diluted": 99.99, "lines": [],
                       "one_off_adjustment_m": 0, "income_without_m": 99.99, "distorted": False, "figure_without_published": None}
-    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2011": yr(2011), "2099": yr(2099)}})
+    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2099": yr(2099)}})
     f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2098, "period": yr(2098)})
     f1["one_off_tests"] += [test(2098), test(2099), test(2011)]
     f1["interims"].append({"published": later, "source": "PLANTED", "fy": 2097, "q": 3, "months": 9, "quarter_eps_diluted": 99.99,
                            "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
     for k in ("listings", "no_dividend", "splits"):
         f1[k].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
-    ew = lambda r0, r1: ((build_vrtx.weekly_dates(r0, min(r1, "2012-01-29"), spx) if r0 < build_vrtx.MODEL_FROM else [])
-                         + (build_vrtx.earnings_weeks(max(r0, build_vrtx.MODEL_FROM), r1, sorted(spx), f0["prints"]) if r1 >= build_vrtx.MODEL_FROM else []))
+    ew = lambda r0, r1: build_vrtx.all_weeks(r0, r1, spx, f0["prints"])
     before = ew("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
     nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
-    after = [d for d in ew(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()) if d < nxt]
+    after = [d for d in ew(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat())
+             if d < nxt]
     changed = [d for d in before if g(d, f0) != g(d, f1)]
     moved = [d for d in after if g(d, f0) != g(d, f1)]
     print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
           f"control: {len(moved)} of {len(after)} dates after {later} changed")
     gate_bad = bool(changed) or not after or len(moved) != len(after)
+    # ("VRTX 2014-2021") the built models: on disk, every kind of fact the builder reads planted after the cutoff with absurd values, and
+    # every price of VRTX and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild byte for byte
     built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
     if not built:
         print(f"0 models before {cutoff}: the model test does not apply")
@@ -1296,23 +1353,36 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
         shutil.copy(p, b)
     mchanged = mplanted = ["not run"]
     try:
-        f = copy.deepcopy(f0)
-        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
-        last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q4 2099", fy=2099, q=4, sales_b=0.001,
-                    sales_pct=0.0, other_pct=0.0, rd_pct=0.0, opex_gap_pp=0.0, pretax_margin=100.0, pretax_margin_bp=0.0, next_print="PLANTED",
-                    raw={k: 1.0 for k in last["raw"]}, fy_actual={"fy": 2099, "eps_gaap": 9.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "product_m": 0.5,
-                               "product_prior_m": 0.4, "pretax_m": 0.1, "tax_m": 0.0, "diluted_shares_m": 1.0})
+        f = copy.deepcopy(f1)
+        f["splits"] = f0["splits"]     # main() asserts Yahoo's split record against the sheet: the planted split stays in the test above
+        src = f0["prints"][0]["source"]
+        last = copy.deepcopy(next(p for p in f0["prints"] if "product_pct" in p))
+        last.update(published=later, source=src, release=later, release_time="PLANTED (after the close)", quarter="Q9 2099", fy=2099, q=4,
+                    sales_b=0.001, sales_pct=0.0, product_pct=0.0, rd_pct=0.0, opex_gap_pp=0.0, pretax_margin=100.0, pretax_margin_bp=0.0,
+                    next_print="PLANTED", raw={k: 1.0 for k in last["raw"]},
+                    fy_actual={"fy": 2099, "eps_gaap": 0.01, "revenue_m": 0.01, "product_m": 0.01, "pretax_m": 0.01, "net_income_m": 0.01,
+                               "diluted_shares_m": 1.0, "revenue_usd_b": 0.01, "pretax_margin": 100.0, "sales_growth": 0.0,
+                               "groups": [["PLANTED", 1, -99], ["PLANTED", 1, -99]], "distorted": False, "excluded_note": "PLANTED"})
         f["prints"].append(last)
-        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff and "eps_normalized" in x), key=lambda x: x["published"]))
-        v.update(published=later, fy_label="PLANTED", last_reported=2098, eps_normalized={"2011": 9.99}, revenue_usd_b={"2011": 0.1}, product_usd_b={"2011": 0.1},
-                 diluted_shares_m={"2011": 1.0}, competition_quote="PLANTED", season_quote="PLANTED", no_dividend_quote="PLANTED",
-                 groups=[["PLANTED", 1, -99], ["PLANTED", 1, -99]], groups_basis="PLANTED")
-        f["history_vintages"].append(v)
-        for y in range(2012, 2015):
-            f["guides"].append({"published": later, "source": last["source"], "fy": y, "quote": "PLANTED", "field": True, "kind": "fy", "basis": "revenue",
-                                "usd_b": [0.1, 0.2]})
-        for k in ("listings", "no_dividend"):
-            f[k].append({"published": later, "source": last["source"], "quote": "PLANTED"})
+        # ("VRTX 2008-2013") the 2012-2013 models read their own print and vintage fields: planted too
+        p12 = copy.deepcopy(next(p for p in f0["prints"] if "other_pct" in p))
+        p12.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q8 2099", fy=2099, next_print="PLANTED",
+                   raw={k: 1.0 for k in p12["raw"]}, fy_actual={"fy": 2099, "eps_gaap": 0.01})
+        f["prints"].append(p12)
+        f["history_vintages"].append({**f["history_vintages"][-1], "last_reported": 2098, "competition_quote": "PLANTED", "season_quote": "PLANTED"})
+        f["history_vintages"][-1].update(source=src, history_start=1999, eps_normalized={"2099": 0.01}, eps_excluded={"2098": "PLANTED"},
+                                         revenue_usd_b={"2099": 0.01}, product_usd_b={"2099": 0.01}, diluted_shares_m={"2099": 1.0},
+                                         groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", no_dividend_quote="PLANTED", check_year=2099,
+                                         check_net_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0)
+        # a guide for every fiscal year a model can be in, and a test that distorts every kept year
+        f["guides"] += [{"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": n == 0, "kind": "fy", "basis": "product_sales",
+                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2012, 2028) for n in (0, 1)]
+        f["one_off_tests"] += [{**test(y), "distorted": True} for y in (2011, *range(2017, 2027))]
+        f["events"] += [{"published": later, "source": src, "kind": k, "quote": "PLANTED", "note": "PLANTED"} for k in ("credit", "buyback")]
+        # ("VRTX 2022-2026") the end of every credit agreement, and theme words in the planted vintage
+        f["events"].append({"published": later, "source": src, "kind": "credit_end", "quote": "PLANTED", "note": "PLANTED", "ends_on": "2018-01-01",
+                            "ends": [e["quote"] for e in f0["events"] if e["kind"] == "credit"]})
+        f["history_vintages"][-1]["theme_words"] = {"GENAI": "PLANTED", "GLP1": "PLANTED"}
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
@@ -2173,6 +2243,74 @@ if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retr
             shutil.copy(b, p)
         git("checkout", "--", OUTDIR)
     sys.exit(1 if gate_bad or mchanged or mplanted else 0)
+if TICKER == "SNW":   # (retro/README.md, "SNW") the model test (no gate: every weekly date of the range is built). On disk: a later print
+                      # with absurd figures, growth rates, margins, EPS and notes; a later Q4 print with absurd full-year actuals for the
+                      # year after the latest vintage (or Q4 print) before CUTOFF; a later vintage whose every figure and text is planted;
+                      # a later outlook for every year guided before CUTOFF, the cutoff's year and the next; a later dividend, event,
+                      # company name, split and distribution; and every SAN.PA and S&P 500 price from CUTOFF on times ten. Every model
+                      # before CUTOFF must rebuild byte for byte with no planted text.
+    CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("SAN.PA.json", "_GSPC.json")]
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy2(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        with open(FACTS, encoding="utf-8") as fh:
+            f = json.load(fh)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        last.pop("fy_actual", None)
+        last.update(published=later, **copy.deepcopy(PLANT))
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max({int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"]
+                                                           if p.get("fy_actual") and p["published"] < cutoff}) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=y0)
+        q4["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0,
+                           "pretax_margin": -50.0, "gross_margin": 1.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0,
+                           "us_pct": -60.0, "eu_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED", "normalization_note": "PLANTED"}
+        f["prints"] += [last, q4]
+        v = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        v.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", groups=[["PLANTED", 1, -99]],
+                 prev_fy_pretax_margin=-50.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_us_pct=-60.0,
+                 prev_fy_eu_pct=-60.0, tax_rate=0.99, fcf_b=999.0, cash_b=999.0, dividend_annual=9.99)
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("diluted_shares_m", 1.0)):
+            v[k] = {y: x for y in v0[k]}
+        f["history_vintages"].append(v)
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "adj_growth": "PLANTED",
+                                "adj_quote": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
+        for k in ("events", "company_names", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy2(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if mchanged or mplanted else 0)
 if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every weekly date of the range is built). On disk: a later print
                       # with absurd derived-quarter figures and rates, absurd full-year actuals for the year after the latest vintage (or
                       # Q4 print) before CUTOFF and a planted 'no EPS yet' note; a later vintage whose every figure and text is planted; a
@@ -2266,6 +2404,76 @@ if TICKER == "IBE":   # (retro/README.md, "IBE") the model test (no gate: every 
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
         if f.get("kind_reading_later", {}).get("published", "9999") >= cutoff:
             f["kind_reading_later"] = {"published": later, "source": last["source"], "reading": "PLANTED"}
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if mchanged or mplanted else 0)
+if TICKER == "NOV":   # (retro/README.md, "NOV") the model test on Novo Nordisk (Yahoo NOVO-B.CO; every weekly date of the range is built). On disk:
+                      # a later quarter and a later full-year print with absurd figures (the rates derived from them, as the builder checks them),
+                      # a later vintage whose every figure and text is planted, a later outlook for every guided year, the cutoff's and the
+                      # next, a later dividend, buyback, split, event, company name and listing, and every NOVO-B.CO and S&P 500 price from
+                      # CUTOFF on times ten. Every model before CUTOFF must rebuild byte for byte with no planted text.
+    CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("NOVO-B.CO.json", "_GSPC.json")]
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        with open(FACTS, encoding="utf-8") as fh:
+            f = json.load(fh)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        last.pop("fy_actual", None)
+        last.update(published=later, **copy.deepcopy(PLANT))
+        last.update(sales_b=0.001, sales_pct=-99.0, dc_pct=-99.0, bio_pct=-99.0, gross_margin=100.0, gross_margin_bp=0.0, op_margin=100.0, op_margin_bp=0.0, dc_name="PLANTED", bio_name="PLANTED")   # dc_name: from the Q2 2015 print; bio_name: from Q4 2019
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p_["fy_actual"]["fy"] for p_ in f["prints"] if p_.get("fy_actual") and p_["published"] < cutoff}
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=max(rep_y) + 1,
+                  fy_actual={"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_dkk_b": 0.01, "diluted_shares_m": 1.0,
+                             "sales_growth": -60.0, "net_profit_m": 0.01, "normalization_note": "PLANTED"})
+        f["prints"] += [last, q4]
+        v = copy.deepcopy(v0)
+        v.update(published=later, fy_label="FY99", eps_basis="PLANTED", prev_fy_op_margin=-50.0, op_margin_note="PLANTED", check_pretax_margin=-50.0,
+                 tax_rate=0.99, prev_fy_sales_growth=-60.0, groups=[["PLANTED", 1, -99]], why="PLANTED",
+                 eps_normalized={y: 0.01 for y in v0["eps_normalized"]}, revenue_dkk_b={y: 0.01 for y in v0["revenue_dkk_b"]},
+                 diluted_shares_m={y: 1.0 for y in v0["diluted_shares_m"]}, eps_published={y: later for y in v0["eps_normalized"]},
+                 shares_published={y: later for y in v0["diluted_shares_m"]},
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
+        f["history_vintages"].append(v)
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "sales_lc": [-99.0, -98.0], "sales_dkk": [-99.0, -98.0],
+                                "kind": "range", "quote": "PLANTED", "components": "PLANTED", "note": "PLANTED"})
+        f["dividends"].append({"year": 2099, "annual": 99.99, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["buybacks"].append({"published": later, "source": last["source"], "note": "PLANTED"})
+        f["splits"].append({"effective": later, "ratio": 9.0, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "kind": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
@@ -3210,6 +3418,42 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_adj": [0.5, 0.6], "adj_quote": "PLANTED",
                                 "rev_lc_pct": [-95.0, -94.0], "rev_label": "PLANTED", "rev_quote": "PLANTED", "note": "PLANTED"})
+    if TICKER == "AZN":    # (the JNJ block) absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4
+                           # print) before CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a
+                           # year with a planted window start; a later year's dividends; a later target and sales guide for every guided
+                           # year, then a still later one in words; planted interim dividends and theme readings (AZN 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]}
+        rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
+                             "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(pe_window_start="2098-01-01", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", why="PLANTED",
+                 normalization="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", fcf_b=999.0, fcf_note="PLANTED",
+                 cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", business_line="PLANTED",
+                 theme_reads={k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
+                              for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**last["fy_actual"], "fy": 2098, "fy_label": "FY98"}
+        f["prints"].append(q4)
+        for d in f["dividends"]:
+            d.setdefault("annual", 9.99)               # the generic planted dividend carries the 'quarterly' key only
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        f["first_interim_dividends"].append({"published": later, "first_interim": 9.99})
+        f.setdefault("listings", []).append({"exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
+                                             "note": "PLANTED"})     # (AZN 2018-2021) a later move of the listing
+        gone = copy.deepcopy(q4)               # (AZN 2022-2026) a later Q4 print that excludes its own year, and a later change of ratio
+        gone.update(quarter="Q4 2097", fy=2097)
+        gone["fy_actual"].update(fy=2097, fy_label="FY97", eps_normalized=None, excluded_note="PLANTED")
+        f["prints"].append(gone)
+        f["splits"].append({"effective": later, "ratio": 10.0, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
+            for n, x in ((1, {"rev_lc_pct": [-97.0, -96.0], "rev_label": "PLANTED", "rev_quote": "PLANTED"}), (2, {"rev_withdrawn": "PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", "eps_adj": [0.3, 0.4], "adj_quote": "PLANTED",
+                                    "adj_measure": "PLANTED", "note": "PLANTED", **x})
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
@@ -3840,6 +4084,49 @@ try:
         v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
                                                                                     # (PGR 2014-2017, EV and CRYPTO from 2018-2021, GENAI
                                                                                     # and GLP1 from 2022-2026) the 10-K's theme readings
+    if TICKER == "ELV":    # (the UNH block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
+                           # before CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later guide and a later loss
+                           # range for every guided year, and a later vintage with every text, figure, listing and symbol planted
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "ber": 199.0, "sgar": 99.0, "sales_growth": -99.0, "premium_growth": -99.0,
+              "tax_rate": 0.99, "tax_note": "PLANTED"}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1, 2099}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "eps_guide": [0.3, 0.4], "eps_guide_note": "PLANTED",
+                                "rev_guide_usd_b": [0.3, 0.4], "rev_label": "PLANTED", "quotes": ["PLANTED"]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_guide_note": "PLANTED",
+                                "quotes": ["PLANTED"]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),   # (ELV 2010-2013)
+                                "source": last["source"], "doc": "PLANTED", "eps_bound": "PLANTED", "note": "PLANTED",     # a one-sided bound
+                                "quotes": ["PLANTED"]})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(),   # (ELV 2018-2021)
+                                "source": last["source"], "doc": "PLANTED", "withdrawn": ["rev_guide_usd_b"],              # a withdrawal
+                                "withdrawn_quote": "PLANTED", "quotes": ["PLANTED"]})
+        v["cloud_text"] = "PLANTED"                                                            # and a later 10-K's cloud text
+        v["ai_text"] = "PLANTED"                                                               # and its AI text (ELV 2022-2026)
+        f["dividends"][-1]["annual"] = 9.99                                                    # and a later annual rate (ELV 2010-2013)
+        f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "symbol": "PLANTED", "source": last["source"],
+                                                  "symbol_source": last["source"], "quotes": ["PLANTED"]})      # (ELV 2014-2017) a later
+        for x in {x["deal"] for x in f.get("deals", [])} | {"PLANTED"}:                        # name, a later state of every deal and a
+            f.setdefault("deals", []).append({"deal": x, "published": later, "source": last["source"], "note": "PLANTED",   # new one,
+                                              "quotes": ["PLANTED"]})
+        v["cloud_words"] = "PLANTED"                                                           # and words on cloud in a later 10-K
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(normalization="PLANTED", business_line="PLANTED", why="PLANTED", company="PLANTED", listed_symbol="PLANTED",
+                 listing_quote="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-99.0,
+                 prev_fy_pretax_margin_note="PLANTED", prev_fy_ber=199.0, prev_fy_sgar=99.0, prev_fy_sales_growth=-99.0,
+                 prev_fy_premium_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", cash_inv_b=0.01, cfo_b=-99.0, debt_to_cap=99.0,
+                 dividend_annual=9.99, dividend_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
+                 exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED")
     if TICKER == "UNH":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later restatement of the last print
                            # before CUTOFF (the 'restated' 10-Q field), later guides with a derived margin (from a point and, UNH
@@ -5819,6 +6106,36 @@ try:
         for y in sorted({g["fy"] for g in f["adj_only_guides"]} | {cy, cy + 1}):
             f["adj_only_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                          "adj_range": [0.01, 0.02], "adj_why": "PLANTED"})
+    if TICKER == "GILD":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
+                           # CUTOFF; a later vintage whose every text and figure the models quote is planted (with per-year publication
+                           # dates for the split helper, a window start and a first excluded year); a later guide, dividend and split
+                           # (GILD 2014-2017) the dividend is a quarterly rate that would win over the vintage's
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"]
+                                                          if p.get("fy_actual") and p["published"] < cutoff}
+        last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_gaap": 0.01, "eps_normalized": 0.01, "revenue_usd_b": 0.01,
+                             "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0,
+                             "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0,
+                             "geo_basis": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                             "restates": {str(max(rep_y)): {"eps": 0.01, "note": "PLANTED"}},                    # (GILD 2010-2013)
+                             "excluded": "PLANTED", "one_off_test": {"words": "PLANTED"}}                        # (GILD 2018-2021)
+        v.update(business_line="PLANTED", normalization="PLANTED", why="PLANTED", geo_basis="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", fcf_b=999.0,
+                 fcf_note="PLANTED", cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_pretax_margin=-50.0,
+                 prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_us_pct=-60.0,
+                 prev_fy_intl_pct=-60.0, pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"}, key_tail="PLANTED",
+                 eps_excluded={"2096": "PLANTED"},                                                              # (GILD 2018-2021)
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_published={y: later for y in v["eps_normalized"]},
+                 shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
+        for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "product_sales_guide_m": [1.0, 2.0],
+                                "product_sales_quote": "PLANTED", "gross_margin_words": "PLANTED", "eps_impact": "PLANTED", "prior_fy": y - 1,
+                                "prior_product_sales_m": 999.0, "prior_source": last["source"],         # (GILD 2010-2013) the guide's encoding
+                                "excludes": {"product": "PLANTED", "quote": "PLANTED", "prior_m": 1.0}, "scope_note": "PLANTED",   # (GILD 2014-2017)
+                                "eps_guide": [0.01, 0.02], "eps_quote": "PLANTED", "eps_adj": [0.01, 0.02], "excluded_per_share": 9.99})   # (GILD 2018-2021)
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)

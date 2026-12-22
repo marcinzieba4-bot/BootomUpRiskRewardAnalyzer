@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ELV",
+ "company": "Anthem, Inc.",
+ "as_of": "2021-05-21",
+ "price_date": "2021-05-21",
+ "price": 396.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premium, benefit expense ratio, fee revenue, SG&A expense ratio and operating gain margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the largest health benefits companies in the United States in terms of medical membership, serving approximately 43 million medical members through our affiliated health plans as of December 31, 2020.' 'Our profitability depends in large part on accurately predicting and pricing healthcare costs and on our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs or PBM products or services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names health benefits, and no 10-K names offshore delivery, and the FY20 10-K names cloud only in an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract') and in a vendor's services to the company ('cloud infrastructure and multi-cloud management services')), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are one of the largest health benefits companies in the United States in terms of medical membership, serving approximately 43 million medical members through our affiliated health plans as of December 31, 2020.' 'Our profitability depends in large part on accurately predicting and pricing healthcare costs and on our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs or PBM products or services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names health benefits, and no 10-K names offshore delivery, and the FY20 10-K names cloud only in an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract') and in a vendor's services to the company ('cloud infrastructure and multi-cloud management services')), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +120% to EPP floor; model-vs-market gap -2.46; conservative 2yr -15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 179.8,
+  "epp_gap_pct": 120.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.45,
+  "sca": 0.088,
+  "adj_composite": 1.338,
+  "market_composite": 3.8,
+  "adj_gap": -2.46,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 17.04,
+    "pe": 8.1,
+    "price": 138.02,
+    "desc": "EPS -2.7%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 24.15,
+    "pe": 14.0,
+    "price": 338.1,
+    "desc": "EPS +15.9%/yr (FY21 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 24.15,
+    "pe": 15.8,
+    "price": 381.57,
+    "desc": "EPS +15.9%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 27.7,
+    "pe": 17.4,
+    "price": 481.98,
+    "desc": "EPS +24.1%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 9.21,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.5,
+   "adj_gap": -2.36,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 120.3,
+   "adj_gap": -2.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ANTM (retrospective, 2021-05-21) ✕ AVOID — Ratio B infx (65.2% downside to Bear $138.02 / -3.7% upside to Bull $381.57) | Adj composite 1.34 vs market 3.80: gap -2.46 [OVERVALUED] | +120% above the EPP floor $179.80 (10x FY21E $17.98) | Conservative 2-yr case: -15.2% total (-7.6%/yr) | At 22.0x FY21E the 15% hurdle price $523.82 sits above the BULL case; operating revenue +9.0% YoY in Q1 2021, forward operating revenue +11.8% (FY21 operating revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EL52",
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-20 14:47 ET, during the session",
+   "title": "WellPoint, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603914000003/0001156039-14-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL53",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 13:20 ET, during the session",
+   "title": "Anthem, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603915000003/0001156039-15-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL54",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 10:48 ET, during the session",
+   "title": "Anthem, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603916000018/0001156039-16-000018.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL55",
+   "published": "2017-02-22",
+   "filed": "accepted 2017-02-22 13:09 ET, during the session",
+   "title": "Anthem, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603917000002/0001156039-17-000002.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL91",
+   "published": "2018-02-21",
+   "filed": "accepted 2018-02-21 14:02 ET, during the session",
+   "title": "Anthem, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603918000003/0001156039-18-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL92",
+   "published": "2019-02-20",
+   "filed": "accepted 2019-02-20 14:53 ET, during the session",
+   "title": "Anthem, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603919000004/0001156039-19-000004.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL93",
+   "published": "2020-02-19",
+   "filed": "accepted 2020-02-19 15:14 ET, during the session",
+   "title": "Anthem, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603920000003/0001156039-20-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL94",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-18 16:03 ET, after the close: counts from 2021-02-19",
+   "title": "Anthem, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603921000012/0001156039-21-000012.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL107",
+   "published": "2021-01-27",
+   "filed": "accepted 2021-01-27 06:04 ET, before the open",
+   "title": "Anthem, Inc. Q4 2020 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312521018334/0001193125-21-018334.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL108",
+   "published": "2021-04-21",
+   "filed": "accepted 2021-04-21 06:06 ET, before the open",
+   "title": "Anthem, Inc. Q1 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312521123532/0001193125-21-123532.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL5",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 16:12 ET, after the close: counts from 2006-02-24",
+   "title": "WellPoint, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312506037706/0001193125-06-037706.txt",
+   "supports": "statements of income (rule T); per-share and operating revenue history of the earliest years"
+  },
+  {
+   "id": "EL116",
+   "published": "2021-04-21",
+   "filed": "accepted 2021-04-21 12:55 ET, during the session",
+   "title": "Anthem, Inc. Q1 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603921000041/0001156039-21-000041.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-05-21",
+   "title": "Yahoo Finance daily prices, ELV (the ANTM history) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ELV/history",
+   "supports": "close $396.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-05-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

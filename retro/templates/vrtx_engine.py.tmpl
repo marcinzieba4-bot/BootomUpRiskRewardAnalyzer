@@ -4,15 +4,12 @@
 # FROZEN RULES (retro method r2): scenario inputs are derived from the facts
 # above, never chosen by hand, so no later knowledge can enter through them.
 # VRTX (Vertex Pharmaceuticals Incorporated, Nasdaq: VRTX) engine: the short-history code path of mrna_engine.py.tmpl
-# (rules R1-R5, scoring, robustness, export and the excluded-year and bounds rules the same) with Vertex's own signals and
-# thresholds: rule T on the 2001-2010 changes of Vertex's own 10-Ks (retro/facts/VRTX.json, rule_t). Nothing of another
-# ticker's facts or thresholds is carried here (retro/README.md, "VRTX 2008-2013").
+# (rules R1-R5, scoring, robustness, export and the excluded-year and bounds rules the same). The signals (revenue, net product
+# revenue, research and development, the operating expense gap and the pre-tax margin), their thresholds (rule T on Vertex's own
+# filings, the 2009-2017 changes) and the wording are VRTX's own, and the EPS check runs on the net margin after the noncontrolling
+# interest. Nothing of another ticker's facts or thresholds is carried here (retro/README.md, "VRTX 2014-2021").
 # ═════════════════════════════════════════════════════════════════════════════
 import math
-
-# (BEAR, BASE, BULL, XBULL): BULL the median annual change of 2001-2010, XBULL the best year, BASE the worst, BEAR one median-to-worst step beyond
-SIGNAL_THRESHOLDS = {"revenue": (-91.0, -42.0, 7.0, 57.0), "other_revenue": (-91.0, -42.0, 7.0, 57.0), "rd": (83.0, 53.0, 23.0, -4.0),
-                     "opex_gap": (83.0, 52.0, 21.0, -50.0), "pretax_margin": (-69830.0, -36830.0, -3820.0, 12270.0)}
 
 def _cagr(a, b, years):
     return (b / a) ** (1 / years) - 1
@@ -93,15 +90,17 @@ CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 
 # ── SIGNALS (thresholds frozen; values are the latest reported quarter) ───────
-# (BEAR, BASE, BULL, XBULL) of each signal, from SIGNAL_THRESHOLDS (rule T on VRTX's own annual values)
+# thresholds by rule T (retro/facts/VRTX.json, rule_t): BULL = the median of the annual changes the filings public on 2018-02-02 (the first
+# built date) report for 2009-2017 (net product revenue from 2012), XBULL = the best year, BASE = the worst year, BEAR = one
+# median-to-worst step beyond the worst (mirrored where lower is better); retro/build_vrtx.py checks these numbers against the fact
+# sheet. Each value is against the year-ago quarter as the release shows it.
 _f = lambda v: None if v is None else float(v)
-_t = SIGNAL_THRESHOLDS
 SIGNALS = [
-    ("Revenue growth", "% YoY", *_t["revenue"], _f(LATEST["sales_pct"]), True, "Product sales and collaboration revenue fall"),
-    ("Royalty and collaborative revenue", "% YoY", *_t["other_revenue"], _f(LATEST["other_pct"]), True, "Partners' payments end"),
-    ("R&D expense growth", "% YoY", *_t["rd"], _f(LATEST["rd_pct"]), False, "Pipeline spending outruns revenue"),
-    ("Opex growth less revenue", "pp", *_t["opex_gap"], _f(LATEST["opex_gap_pp"]), False, "R&D and SG&A outgrow revenue"),
-    (MARGIN_SIGNAL_NAME, "bp YoY", *_t["pretax_margin"],
+    ("Revenue growth", "% YoY", -145.0, -52.0, 41.0, 884.0, _f(LATEST["sales_pct"]), True, "Product and collaboration revenue fall"),
+    ("Net product revenue growth", "% YoY", -118.0, -42.0, 34.0, 105.0, _f(LATEST["product_pct"]), True, "A rival or payers cut into sales"),
+    ("R&D expense growth", "% YoY", 39.0, 26.0, 14.0, -3.0, _f(LATEST["rd_pct"]), False, "Pipeline spending outruns revenue"),
+    ("Opex growth less revenue", "pp", 123.0, 52.0, -19.0, -850.0, _f(LATEST["opex_gap_pp"]), False, "R&D and SG&A outgrow revenue"),
+    (MARGIN_SIGNAL_NAME, "bp YoY", -73980.0, -36830.0, 330.0, 53060.0,
      round((FY_MARGIN_BASE - PREV_FY_MARGIN) * 100, 1) if MARGIN_GUIDED else _f(LATEST["pretax_margin_bp"]), True, "The margin falls"),
     (THEME_SIGNAL_NAME, "/4", 1.0, 2.0, 3.0, 4.0, 2.0, True, THEME_SIGNAL_TRIGGER),
 ]
@@ -115,7 +114,7 @@ SEGMENTS = [(n, f"{lc:+.1f}% revenues in {GROUPS_BASIS.split()[0]}" if lc is not
              round(FY_REVENUE_B * v / _basis, 3),
              round(FY_REVENUE_B * v / _basis, 3), round(FY_REVENUE_B * v / _basis * (1 + REV_CAGR_10Y) ** 2, 3))
             for n, v, lc in GROUPS]
-CHECK_MARGIN = {"CUR": CHECK_PRETAX_MARGIN / 100, "BEAR": CHECK_PRETAX_MARGIN / 100, "BULL": CHECK_PRETAX_MARGIN / 100 + 0.004}
+CHECK_MARGIN = {"CUR": CHECK_NET_MARGIN / 100, "BEAR": CHECK_NET_MARGIN / 100, "BULL": CHECK_NET_MARGIN / 100 + 0.004}
 SHARES_FY25_B = SHARES_DIL_B * (1 - BUYBACK) ** 2
 
 # ── SCORING ───────────────────────────────────────────────────────────────────
@@ -275,25 +274,24 @@ print(f"  {'TOTAL':<24}  {CUR}{tot_now:>8.3f}  {CUR}{tot_bear:>6.3f}  {CUR}{tot_
 _fyg = FY_REVENUE_B / REVENUE_HIST[max(REVENUE_HIST)] - 1
 print(f"  {FY_E} = {FY_PREV} ${REVENUE_HIST[max(REVENUE_HIST)]:.3f}B × (1 {'+' if _fyg >= 0 else '−'} {abs(_fyg)*100:.1f}%: {FY_REVENUE_LABEL}); "
       f"split pro rata to {GROUPS_BASIS}")
-print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sales_pct']:+.1f}%; royalty and collaborative "
-      f"{_now(L['other_pct'], '%')};")
+print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sales_pct']:+.1f}%; net product revenue "
+      f"{_now(L['product_pct'], '%')};")
 print(f"  R&D {_now(L['rd_pct'], '%')}; pre-tax margin {L['pretax_margin']:.2f}% "
       f"({L['pretax_margin_bp']:+.1f}bp); EPS {_usd(L['eps_q'])} vs {_usdn(L['eps_q_prior'])}")
 print(f"  {ACTIVITY_TEXT}")
 print(f"  {GUIDE_TEXT}")
 
-# the EPS check runs on the last full year's pre-tax margin (income before income taxes on revenues, the company's operating
-# profit before tax where it publishes one) and its tax rate; display only
-eps_23 = tot_now * CHECK_MARGIN["CUR"] * (1 - TAX_RATE) / SHARES_DIL_B
-eps_bear = tot_bear * CHECK_MARGIN["BEAR"] * (1 - TAX_RATE) / SHARES_FY25_B
-eps_bull = tot_bull * CHECK_MARGIN["BULL"] * (1 - TAX_RATE) / SHARES_FY25_B
-print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% pre-tax × (1−{TAX_RATE*100:.1f}%) ÷ {SHARES_DIL_B:.3f}B"
+# the EPS check runs on the net margin (net income attributable to Vertex on revenues) of the last year in the history; display only
+eps_23 = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
+eps_bear = tot_bear * CHECK_MARGIN["BEAR"] / SHARES_FY25_B
+eps_bull = tot_bull * CHECK_MARGIN["BULL"] / SHARES_FY25_B
+print(f"\n  {FY_E} EPS check:  {CUR}{tot_now:.3f}B × {CHECK_MARGIN['CUR']*100:.1f}% net ÷ {SHARES_DIL_B:.3f}B"
       f"  =  {CUR}{eps_23:.2f}  ({EPS_LABEL})")
 print(f"  {FY_H} BEAR check: {CUR}{tot_bear:.3f}B × {CHECK_MARGIN['BEAR']*100:.1f}% ÷ {SHARES_FY25_B:.3f}B  =  {CUR}{eps_bear:.2f}"
       f"  (scenario {CUR}{SCENARIOS['BEAR'][0]:.2f})")
 print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.1f}% ÷ {SHARES_FY25_B:.3f}B  =  {CUR}{eps_bull:.2f}"
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
-print(f"  Every 1pp of pre-tax margin ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B:.2f} EPS ≈ {CUR}{tot_now*0.01*(1-TAX_RATE)/SHARES_DIL_B*PE_PCTL['median']:.0f}/share at the median P/E")
+print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.2f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.0f}/share at the median P/E")
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<32}  {'BEAR':>7}  {'BASE':>7}  {'BULL':>7}  {'XBULL':>7}  {'NOW':>8}  Score")
@@ -326,7 +324,7 @@ print(f"\n  Bear composite:  {bear_composite:.2f}  →  Bear scenario price: ~{C
 print(f"  Bear probability (proxy model):  {proxy_probs['BEAR']*100:.1f}%")
 print(f"""
   KEY TRIGGER: {_pr_move};
-  the bear case needs royalty and collaborative revenue ({_now(L['other_pct'], '%')} now) and the
+  the bear case needs net product revenue ({_now(L['product_pct'], '%')} now) and the
   pre-tax margin ({L['pretax_margin_bp']:+.0f}bp now) to give way as well. {KEY_TRIGGER_TAIL}""")
 
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")

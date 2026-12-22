@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AZN",
+ "company": "AstraZeneca PLC",
+ "as_of": "2016-02-12",
+ "price_date": "2016-02-12",
+ "price": 29.66,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Expiry or loss of these rights typically leads to the immediate launch of generic copies of the product in the country where the rights have expired or been lost' (FY2014 20-F); 'The risk of competition from generics following loss of patent protection or patent expiry of one of our products or an ‘at risk’ launch by a competitor or the launch of a generic competitor in the same class as one of our products, with the potential adverse effects on sales volumes and prices.' (FY2014 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', speaks of fossil fuels only as its own energy use ('pursuing lower-carbon alternatives to fossil fuels')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Expiry or loss of these rights typically leads to the immediate launch of generic copies of the product in the country where the rights have expired or been lost' (FY2014 20-F); 'The risk of competition from generics following loss of patent protection or patent expiry of one of our products or an ‘at risk’ launch by a competitor or the launch of a generic competitor in the same class as one of our products, with the potential adverse effects on sales volumes and prices.' (FY2014 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2014 20-F, where the company calls itself 'a global, innovation-driven biopharmaceutical business', speaks of fossil fuels only as its own energy use ('pursuing lower-carbon alternatives to fossil fuels'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 21.39x; +142% to EPP floor; model-vs-market gap -1.29; conservative 2yr -47%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 21.39,
+  "ratio_b_fmt": "21.39x",
+  "epp": 12.27,
+  "epp_gap_pct": 141.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.25,
+  "sca": 0.018,
+  "adj_composite": 2.067,
+  "market_composite": 3.36,
+  "adj_gap": -1.29,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -46.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.19,
+    "pe": 6.9,
+    "price": 1,
+    "desc": "EPS -58.7%/yr (worst year FY05-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.22,
+    "pe": 11.7,
+    "price": 14,
+    "desc": "EPS +4.5%/yr (Q4 CER growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.22,
+    "pe": 25.1,
+    "price": 31,
+    "desc": "EPS +4.5%/yr (FY05-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.57,
+    "pe": 32.9,
+    "price": 52,
+    "desc": "EPS +18.5%/yr (best 2-yr run FY05-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 21.39,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 12.25,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 84.29,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -1.36,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 21.39,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 21.39,
+   "epp_gap_pct": 90.0,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 21.39,
+   "epp_gap_pct": 141.8,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -46.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AZN (retrospective, 2016-02-12) ✕ AVOID — Ratio B 21.39x (96.6% downside to Bear $1 / +4.5% upside to Bull $31) | Adj composite 2.07 vs market 3.36: gap -1.29 [OVERVALUED] | +142% above the EPP floor $12 (11x FY16E $1.11) | Conservative 2-yr case: -46.8% total (-23.4%/yr) | At 26.6x FY16E the 15% hurdle price $39 sits above the BULL case; US sales -2.6% in Q4 2015, forward revenues +2% (no FY16 sales guide in numbers, Q4 2015 growth at constant exchange rates); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AZ9",
+   "published": "2008-03-12",
+   "filed": "2008-03-12 11:30 ET, during the session",
+   "title": "AstraZeneca FY2007 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010308000636/dp09021d_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ14",
+   "published": "2009-03-17",
+   "filed": "2009-03-17 13:27 ET, during the session",
+   "title": "AstraZeneca FY2008 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000555/dp12778_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ19",
+   "published": "2010-03-25",
+   "filed": "2010-03-25 14:05 ET, during the session",
+   "title": "AstraZeneca FY2009 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310000863/dp16961_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ24",
+   "published": "2011-04-28",
+   "filed": "2011-04-28 13:12 ET, during the session",
+   "title": "AstraZeneca FY2010 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010311001574/dp21743_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ29",
+   "published": "2012-03-28",
+   "filed": "2012-03-28 14:37 ET, during the session",
+   "title": "AstraZeneca FY2011 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010312001564/dp29467_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ35",
+   "published": "2013-03-26",
+   "filed": "2013-03-25 16:45 ET, after the close",
+   "title": "AstraZeneca FY2012 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010313001915/dp36881_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ40",
+   "published": "2014-03-21",
+   "filed": "2014-03-20 16:47 ET, after the close",
+   "title": "AstraZeneca FY2013 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010314001994/dp44853_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ45",
+   "published": "2015-03-10",
+   "filed": "2015-03-10 13:49 ET, during the session",
+   "title": "AstraZeneca FY2014 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010315001933/dp54209_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ44",
+   "published": "2015-02-05",
+   "filed": "released 2015-02-05 at 07:00 London time, before the New York open ('On Thursday, 5 February 2015, AstraZeneca will release fourth quarter and full year results for 2014 at 07:00GMT'); its 6-K accepted 2015-02-05 06:18 ET, before the open",
+   "title": "AstraZeneca Q4 2014 results release (5 February 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815000137/azn201502056k.htm",
+   "supports": "Q4 2014 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ46",
+   "published": "2015-04-24",
+   "filed": "released 2015-04-24 at 07:00 London time, before the New York open ('Tomorrow, Friday, 24 April 2015, AstraZeneca will release first quarter results for 2015 at 07:00 bst'); its 6-K accepted 2015-04-24 11:58 ET, during the session",
+   "title": "AstraZeneca Q1 2015 results release (24 April 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815000551/azn201504246k2.htm",
+   "supports": "Q1 2015 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ48",
+   "published": "2015-07-30",
+   "filed": "released 2015-07-30 at 07:00 London time, before the New York open ('Tomorrow, Thursday, 30 July 2015, AstraZeneca will release half year results for 2015 at 07:00 bst'); its 6-K accepted 2015-07-30 11:01 ET, during the session",
+   "title": "AstraZeneca Q2 2015 results release (30 July 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815000971/azn201507306k.htm",
+   "supports": "Q2 2015 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ49",
+   "published": "2015-11-05",
+   "filed": "released 2015-11-05 at 07:00 London time, before the New York open ('Tomorrow, Thursday, 5th November 2015, AstraZeneca PLC will release year-to-date and Q3 results for 2015 at 07:00 GMT'); its 6-K accepted 2015-11-05 09:14 ET, before the open",
+   "title": "AstraZeneca Q3 2015 results release (5 November 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815001331/azn201511056k.htm",
+   "supports": "Q3 2015 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ50",
+   "published": "2016-02-04",
+   "filed": "released 2016-02-04 at 07:00 London time, before the New York open ('On Thursday, 4 February 2016, AstraZeneca PLC will release its full-year and Q4 2015 results at 07:00 GMT'); its 6-K accepted 2016-02-04 07:47 ET, before the open",
+   "title": "AstraZeneca Q4 2015 results release (4 February 2016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163816001635/azn201602046k.htm",
+   "supports": "Q4 2015 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ47",
+   "published": "2015-07-27",
+   "filed": "2015-07-27 07:29 ET, before the open",
+   "title": "AstraZeneca confirmation of the change in its ADS ratio (27 July 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000119163815000944/azn201507276k2.htm",
+   "supports": "two American Depositary Shares to one ordinary share from 27 July 2015"
+  },
+  {
+   "id": "W0",
+   "published": "2016-02-12",
+   "title": "Yahoo Finance daily prices, AZN (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AZN/history",
+   "supports": "close $29.66 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

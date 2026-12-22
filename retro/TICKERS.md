@@ -4438,33 +4438,165 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 ## The ELV, VRTX, GILD, SNW, AZN and NOV batch
 
 <!-- ELV notes start -->
-  ELV (WellPoint, Inc., later Anthem and Elevance Health): in progress, no range merged yet.
+  ELV (WellPoint, Inc., NYSE: WLP on these dates; Anthem, Inc. to 2004, later Anthem and Elevance Health; the 107th ticker, in staging):
+  105 weeks, 2008-01-04 to 2009-12-31, none refused. ELV is only the series key. A managed-care insurer on the UNH signal set in its own
+  terms (premiums, benefit expense ratio, fees, SG&A ratio, operating gain margin); revenue is operating revenue, the guided measure. GAAP
+  EPS: the adjusted $5.48 for 2008 also drops realized losses, which recur. FY1999 is distorted, so the history starts with FY2000 (2000-2001 on
+  the listing's shares); the window runs from the 2001-10-30 listing. One split, 2005-06-01. No dividend. The FY2009 guide stays at
+  $5.06-5.12, without the NextRx gain. Merger shares make the buyback term negative (BASE about -10 to -12%/yr). CHEAP 101, RICH 4, BUY on
+  all; FY1999 or the 2000-2001 EPS move 4 classes, the signals at BEAR 25, the adjusted basis none. To extend: a dividend encoding, the
+  change of name and symbol (retro/README.md, "ELV").
+  2010-2013: 209 more weeks to 2013-12-31 (`gen_elv_2010.py`), still WellPoint (WLP). "At least" EPS guides are bounds, no field, so the last
+  year's EPS stands in 2010 and 2013 and to July of 2011 and 2012. FY2009 stays at GAAP $9.88 with the NextRx gain (49.75% of net income, the
+  rule's line 50%): the largest call, 39-80 classes. First dividend 2011-02-24 ($1.00 a year, then $1.15, $1.50). Cost of products joins cost
+  of drugs in operating gain; CLOUD does not apply. CHEAP 154, RICH 28, FAIR 27; BUY 170, ACCUMULATE 39. Bounds as points move 40 classes,
+  the signals 55-64. To extend: check the January-February 2014 filings for restated years; the change of name and symbol.
+  2014-2017: 209 more weeks to 2017-12-29 (`gen_elv_2014.py`); Anthem, Inc. (ANTM) from 2014-12-03 (`company_names`). EPS is from continuing
+  operations from the FY2013 10-K (1-800 CONTACTS discontinued: 2012 $8.17, 2013 $8.67, 2014 $8.96). 17 EPS guides are bounds, no field.
+  `deals` (Cigna among them) are text only; ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD do not apply. RICH 207, FAIR 2; AVOID 175,
+  WATCHLIST 20, ACCUMULATE 14: the ten-year median P/E is 10x, the price 10-21x. The signals move at most 52 classes, any other call at most
+  5; the adjusted basis moves 110 tiers, FY2009 52-66. The share count of FY2005 turns the buyback term (+9%/yr) on 2015-02-27. To extend:
+  test FY2017 for one-off tax-law benefits; EV and CRYPTO need readings. Never run the sensitivities while the firewall runs.
+  2018-2021: 209 more weeks to 2021-12-31 (`gen_elv_2018.py`), still Anthem (ANTM). FY2017 stays at GAAP $14.35 (tax benefit 41% of the income
+  without it). All 16 EPS guides are bounds, so the last year's EPS stands: the largest call, 35 classes and 77 tiers. The FY2020 revenue guide is
+  withdrawn on 2020-04-29 (`withdrawn`). Product revenue (IngenioRx) is in the fee signal, its cost in `drugs_m`. Suits and deals are text only. RICH
+  172, FAIR 30, CHEAP 7 (all but 2020 is RICH); AVOID 160, ACCUMULATE 19, WATCHLIST 17, BUY 13. To extend: the 2022 change of name
+  and symbol, GENAI and GLP1 readings, the FY2021 10-K's missing five-year table, insurance accounting in 2023.
+  2022-2026: 259 more weeks to 2026-12-18 (`gen_elv_2022.py`), the last range; Elevance Health, Inc. (ELV) from 2022-06-29 (`company_names`). 15 of 20 EPS
+  guides are bounds, no field: the largest call, 18 classes and 118 tiers (in 2026 FY25's $25.21 stands above "At least $22.00"). Revenue outlooks are words
+  from FY2024, no field (14 classes). 2021-2022 EPS are restated for insurance accounting from the FY2023 10-K; no 10-K has a five-year table. SG&A is the
+  company's operating expense from 2023. GENAI and GLP1 do not apply (`ai_text`). The CMS notice of 2026 is text only. RICH 185, CHEAP 72 (2024-12-06 to
+  2026-04-17), FAIR 2; AVOID 136, BUY 110, WATCHLIST 9, ACCUMULATE 4. To extend: the week of 2026-12-21, then the Q4 2026 release.
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
   VRTX (Vertex Pharmaceuticals Incorporated, Nasdaq: VRTX, CIK 875320), the hundred-and-eighth ticker, sits in `staging/retrospective/VRTX`:
-  101 dates, 2012-02-03 to 2013-12-31, and 213 earlier ones refused (`GATE.md`; losses only from 1997 to 2010). **The models rest on an exception
+  565 dates, 2012-02-03 to 2013-12-31 (101) and 2018-02-02 to 2026-12-18 (464); 2008 to 2012-01-27 and 2014-01-03 to 2018-01-26 are refused (`GATE.md`).
+  VRTX 2008-2013 (`build_vrtx_2012.py`, its own engine; losses only from 1997 to 2010). **The 101 models rest on an exception
   by the owner (2026-12-22, before any model or outcome): 2011's GAAP $0.14 anchors although the one-off test excludes it** (listed one-offs net to
-  a $201.3M benefit; without them a $171.8M loss). VRTX and 2011 only; every model says "OWNER EXCEPTION"; `build_vrtx.py --rule` shows the
-  rule without it (all 314 refused). Never carry it to another ticker or year.
+  a $201.3M benefit; without them a $171.8M loss). VRTX and 2011 only, to 2013-12-31
+  (`OWNER_KEEPS_THROUGH`; 2014 on is open with the owner); every one says "OWNER EXCEPTION"; `build_vrtx.py --rule` shows the rule without it
+  (all 314 refused). Never carry it to another ticker or year.
   The MRNA short-history path: history and window from FY2011, FY2012 a loss (ex-FY12 from 2013-01-30), BASE on the year's revenue guide (INCIVEK
   sales for 2012, total revenue for 2013), VRTX's own rule T (2001-2010). CHEAP 43, FAIR 7, RICH 51. One EPS year carries every price, so the
-  classes are weak evidence; the INCIVEK guide's base moves 36 of them. Yahoo has one split (2000) and no dividend. To extend:
-  `gen_vrtx_1417.py`, and a one-off test for each new positive year (retro/README.md, "VRTX", "VRTX 2008-2013"). FINDINGS.md is hindsight only.
+  classes are weak evidence; the INCIVEK guide's base moves 36 of them. Yahoo has one split (2000) and no dividend
+  (retro/README.md, "VRTX", "VRTX 2008-2013"; `FINDINGS.md` is hindsight).
+  VRTX 2014-2021 (418 dates): 213 refused to 2018-01-26, 205 built from 2018-02-02. 2011 and 2012 turn positive on continuing operations in the
+  FY2014 10-K, and the one-off test excludes both. 2017's $1.04 is the first anchor (its listed one-offs net to a $73.7M benefit: the deciding
+  call). 2018's $8.09 is distorted by the $1.5B valuation allowance release, so $1.04 also anchors 2019; then 2019 $4.51 and 2020 $10.29. BASE is
+  the fiscal-year product revenue guide. Signals: revenue, product revenue, R&D, opex gap, pre-tax margin (rule T on 2009-2017). CHEAP 135,
+  RICH 50, FAIR 20. BULL and XBULL prices from 2020 on are extreme (growth measured from $1.04). Next: `gen_vrtx_2226.py`; the FY2021 10-K is in
+  millions without Item 6; read the 10-Ks for GENAI and GLP1 first (retro/README.md, "VRTX 2014-2021"; `FINDINGS.md` is hindsight).
+  VRTX 2022-2026 (`gen_vrtx_2226.py`, the last range): 259 dates, 2022-01-07 to 2026-12-18, none refused. EPS 2021 $9.01, 2022 $12.82, 2023 $13.89,
+  2025 $15.32; 2024's $(2.08) (Alpine's in-process R&D) is a loss, so a gap, and 2023 anchors to 2026-02-06. The guide is total revenue from 2025.
+  R&D includes acquired in-process R&D (one line to Q1 2022). GENAI and GLP1 do not apply: the 10-Ks name AI only as a tool or a cyber risk, GLP-1
+  never. CHEAP 140, FAIR 84, RICH 35. The legacy tier is BUY on every date and says nothing (growth from 2017's $1.04). The history's start moves
+  the most classes: 143 without 2017 (retro/README.md, "VRTX 2022-2026"; `FINDINGS.md` is hindsight).
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->
-  GILD (Gilead Sciences, Inc.): in progress, no range merged yet.
+  GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
+  (2008-01-04 to 2021-12-31, 732 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
+  EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
+  GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
+  with 2002. No filing gives an EPS guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency,
+  or a full-year net product sales guide once a filing prints it (Q1 2011, Q1 2013, Q3 2013), read as growth on last year's product sales.
+  Per-share facts are stored as printed and restated by the `splits` records (2001, 2002, 2004, 2007, 2013-01-28). FY2008 is $2.06 from
+  2010-01-27. CLOUD is read as out of scope (`theme_readings`). 2010-2012 are CHEAP on every date; 2013 is 6 CHEAP, 8 FAIR, 39 RICH, as the
+  price outruns FY12's EPS. The builder refuses events, excluded latest years and any live theme without a reading.
+  2014-2017: every release prints a product sales guide. The first two of 2014 exclude Sovaldi ('excludes'), so 2013's base leaves it out too; not
+  using them moves 13 dates. FY13's $1.81 stands to 2015-02-04, so 2014 is 36 RICH and 16 FAIR; January 2015 is 5 FAIR, then all 152 dates are CHEAP. The
+  first dividend ($0.43 a quarter) enters with the FY2014 10-K, the first filing that states it (`dividends`). ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION are read as out of scope. In early 2017 BASE growth (the falling guide) is below BEAR's. For 2018: test FY2017 for one-offs (tax
+  law, Kite) before it joins the history. Anachronism dates of names from 2014 on are still upper bounds.
+  2018-2021 (`gen_gild_2018.py`): FY2017 (Tax Reform) and FY2020 (acquired research) fail the one-off test and are gaps (`eps_excluded`, the NKE rule);
+  FY2019 passes narrowly. FY2016's $9.94 stands for 2018, so 2018 is CHEAP throughout (52 classes rest on it). GAAP EPS ranges exist from the Q4 2019 release:
+  the midpoint is used, except Q2 2020's (`distorted`) and the loss ranges of Q3 2020 and 2021-01-11, when $4.22 stands. From Q2 2018 antiviral sales by region
+  are added up from product lines. 89 CHEAP, 56 FAIR, 64 RICH; variants disagree on 147 dates. EV and CRYPTO are read as out of scope. Build a range in one
+  `--weekly` call (yearly calls add partial-week dates). Next: the Q4 2021 release and the other 8-K of 2022-02-01; GENAI and GLP1 need readings.
+  Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
 <!-- SNW notes start -->
-  SNW (sanofi-aventis, later Sanofi): in progress, no range merged yet.
+  SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
+  `staging/retrospective/SNW` (2008-2021: 732 weekly dates, 2008-01-04 to 2021-12-31, none refused). SNW is the Xetra symbol, the series key
+  only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
+  company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
+  year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
+  call). Releases count from their own dateline, not the later 6-K. Yahoo's closes before 2022-05-06 carry an unlisted factor of 1.005463,
+  corrected in `retro_tool.add_unlisted_factor()` for SAN.PA only; dates from it are refused until encoded. DURABLE, no live theme; CHEAP
+  on all 105 dates of 2008-2009. The SNY profile, reports and root models are 2026 analyses, never inputs (retro/README.md, "SNW").
+  2010-2013 (`gen_snw_2010.py`, 209 dates): business EPS replaces the adjusted EPS and is shown only; Merial enters sales with the 2011 releases
+  and the FY2011 20-F, IAS 19R with the 2013 releases, each date on the figures published by then. The European line is Western Europe from
+  Q2 2010 (`eu_label`), the name Sanofi from 2011-05-09, CLOUD read as out of scope on each 20-F's words. CHEAP 138, FAIR 2, RICH 69 (RICH
+  from 2012-10-26). 2005 kept is again the largest encoding call (69 classes); a three-year P/E window moves 112. To extend: 2004-2005 roll
+  out of the ten years from FY2014, new themes need `theme_reads`, dates from 2022-05-06 stay refused (retro/README.md, "SNW 2010-2013").
+  2014-2017 (`gen_snw_2014.py`, 209 dates): RICH on every date (AVOID 206, WATCHLIST 3); only a shorter P/E window (22 classes) or extreme signals move
+  any. IAS 19R and IFRIC 21 restate 2011-2013 EPS from the 20-F that does so (2012 €3.68). Animal Health leaves sales from the Q4 2015 release
+  (regions from Appendix 1's total without it) but stays in total EPS; VaxServe leaves in 2016. The line is Europe again from Q1 2016. A Q4
+  release's year beyond ten drops the earliest. 2017 growth includes acquired businesses. To extend: FY2017's EPS holds the Animal Health
+  gain (mirror test), new themes EV and CRYPTO need `theme_reads` (retro/README.md, "SNW 2014-2017").
+  2018-2021 (`gen_snw_2018.py`, 209 dates): RICH 161 to 2021-01-29, CHEAP 48 from 2021-02-05, all on FY2020's €9.77, whose Regeneron gain the one-off
+  test (net, after tax) keeps at 1.94 times against a limit of 2; excluded, all 48 are RICH. FY2017 is €2.99, the statement's own diluted EPS without
+  Animal Health (52 classes on the total), and later years use that line too. FY2019 kept at 0.51 (no class). Consumer Healthcare is a third segment
+  from FY2017; the 2020 releases drop Emerging Markets. To extend: test each year net and after tax, FY2021's EPS replaces €9.77 on 2022-02-04, dates
+  from 2022-05-06 stay refused, GENAI and GLP1 need `theme_reads` (retro/README.md, "SNW 2018-2021").
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
-  AZN (AstraZeneca PLC): in progress, no range merged yet.
+  AZN (AstraZeneca PLC, NYSE: AZN, CIK 901832), the hundred-and-eleventh ticker, sits in `staging/retrospective/AZN` (2008-01-04 to 2009-12-31):
+  the US line in dollars, one ADS to one ordinary share (Yahoo's 2015 and 2026 factors come later and cancel; each needs a `splits` record when
+  it comes into range). The JNJ machinery (`build_azn.py`, `azn_engine.py.tmpl`, `retro/generators/azn/`). Results releases count from their own
+  day (07:00 New York), though the monthly 6-K carrying them is filed up to two weeks later. EPS is IFRS diluted as reported, UK GAAP before
+  2003, before exceptional items in 1999-2002 and 2004 (2007 $3.73, 2008 $4.20); Core EPS removes recurring amortization, so it and every target
+  are shown only and the last full year's EPS stands. The P/E window starts on 1999-04-06 (the Astra-Zeneca merger). BASE: the sales guide at
+  constant exchange rates where it is a number (2007 7-8%, 2009 0% until the Q2 release), else the latest quarter's growth. Dividend: the last
+  full year's two payments. DURABLE, no live theme; 31 later product names in the anachronism list. CHEAP and BUY on all 105 dates; no single
+  call moves a class (retro/README.md, "AZN").
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31; `gen_azn_2010.py`, AZ18-AZ38): EPS $5.19, $5.57, $7.30 (2011, the $1.08 Astra Tech gain in, as
+  no published EPS excludes it alone) and $4.98 stand; every target is Core EPS and every sales guide words, so BASE is the latest quarter's growth
+  at constant exchange rates (-18% to +7%). 2013 releases restate 2012 quarters for IAS 19 (changes measured within each release). CLOUD out of
+  scope. CHEAP on every 2010-2012 date, mostly RICH from 2013-02-01, when FY2012's EPS enters; the five-year window would move 57 classes.
+  2014-2017 (209 dates, 2014-01-03 to 2017-12-29; `gen_azn_2014.py`, AZ39-AZ59): EPS $2.04, $0.98, $2.23, $2.76 stand (2014 is just short of the
+  distorted-year test); the FY2013 20-F restates 2009-2012 (IAS 19). Two ADSs to one share from 2015-07-27: the `splits` record halves earlier
+  per-share facts, and later ones are stored per ADS (share counts doubled). Total Revenue from Q1 2015. "In line with" guides are 0% twice.
+  RICH on all 209 dates; the five-year window moves 8, no other call alone but signals at XBULL (5). For 2018 on: README, "AZN 2014-2017".
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31; `gen_azn_2018.py`, AZ60-AZ80): EPS $2.37, $1.70, $1.03, $2.44 per ordinary share, stored per ADS. 2019
+  is excluded as distorted from its 20-F on (2020-03-04), not on its release's own figures. No comparative restated. Guides are Core EPS or words, so
+  BASE is the latest quarter's growth at constant rates, +48% in Q3 2021 with Alexion in it. Nasdaq from 2020-09-25 (`listings`). RICH on 198 dates,
+  FAIR on 4, CHEAP on 7 (from 2021-11-19, resting on that quarter). For 2022 on: README, "AZN 2018-2021".
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18; `gen_azn_2022.py`, AZ81-AZ107): EPS $0.08, $2.11, $3.81, $4.50, $6.54 per ordinary share. 2021 is excluded as
+  distorted from its release on (2022-02-10; the builder wraps `on_basis` for the missing EPS); 2022 is kept, a close call. The ordinary share replaces the ADS on
+  2026-02-02: a second `splits` record (ratio 0.5), per-share facts per ADS before it and per ordinary share from it. Every guide is in words, so BASE is the latest
+  quarter's growth at constant rates, with Alexion and the COVID-19 medicines in it. CHEAP on 97 dates, FAIR on 72, RICH on 90 (2022-11-11 to 2024-02-02 without a
+  break); CHEAP and BUY on the last date. Most calls move dozens of classes. The ticker is complete: README, "AZN 2022-2026".
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->
-  NOV (Novo Nordisk A/S): in progress, no range merged yet.
+  NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
+  `staging/retrospective/NOV` (2008-01-04 to 2026-12-18, 991 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
+  lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
+  `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
+  EPS is diluted EPS as reported (Danish GAAP to 1999, IFRS from 2000; BEAR is the 0% cap); no EPS is guided, so the last full year's stands and the
+  guided operating profit, financial items and tax are shown only. BASE is the outlook's local-currency sales growth. Signals: diabetes care,
+  biopharmaceuticals and total sales growth, gross margin, operating margin without the AERx costs. DURABLE, no live theme. The 2007 split has its
+  record; the 2014 and 2023 ones need theirs. Details and sensitivities: README, "NOV". FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (209 dates, `gen_nov_2010.py`): all outlooks are numeric ranges; every year as reported, FY2010 with the ZymoGenetics gain; CLOUD is out of
+  scope by each vintage's `theme_reads`; the no-volume rows of 2010-04-12 and 2010-05-14 are dropped. RICH 199, FAIR 7, CHEAP 3. Pricing on last year's
+  EPS is the largest call: deriving it from the outlook would move 84 classes, all toward CHEAP. Next range: the factor of 2014-01-02 needs
+  its `splits` record first (README, "NOV 2010-2013").
+  2014-2017 (209 dates, `gen_nov_2014.py`): the 5:1 split of 2014-01-02 has its record. FY2015 EPS is DKK 12.58, without the NNIT gain, as the company publishes it
+  (reported 13.52; no annual report prints it), and Q1 2015's margin leaves the gain out. From Q2 2015 the segment is 'Diabetes and obesity care' (`dc_name`). The
+  Annual Reports 2014-2016 hold stray blanks: `sq()` matches without them. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope by `theme_reads`. RICH
+  157 (all of 2014-2015), CHEAP 50 (from 2016-10-28), FAIR 2. No EPS derived: deriving it would move 22 classes toward CHEAP. Next: EV and CRYPTO (2020) need
+  readings, and Yahoo's 2023 factor its record (README, "NOV 2014-2017").
+  2018-2021 (209 dates, `gen_nov_2018.py`): every year as reported, FY2015 still DKK 12.58; IFRS 9, 15 and 16 restated nothing. The outlook was also raised between results on 2020-10-08 and 2021-10-29
+  (own sources), and Q2 2021 came after the close of 2021-08-04, so it counts from the 5th. Segment names change with Q4 2017, Q4 2018 and Q4 2019 (`dc_name`, `DC_SIGNAL`; `bio_name` 'Biopharm'). Q1 2019's
+  margin leaves out the DKK 510M write-down reversal. EV and CRYPTO are out of scope. RICH 165, CHEAP 43 (2019-02-01 to 2019-10-25, March 2020), FAIR 1. A five-year P/E window would move 24 classes, a derived EPS
+  8, all toward CHEAP. Next: Yahoo's 2023-09-13 factor needs its record, GENAI and GLP1 their readings (README, "NOV 2018-2021").
+  2022-2026 (259 dates, `gen_nov_2022.py`; the last range): the 2:1 split of 2023-09-13 has its record; annual reports now come as exhibit 15.1 of the 20-F. The outlook also changed between results on 2023-04-13, 2023-10-16, 2025-07-29 and 2025-09-10. EPS as reported (FY2025 DKK 23.03; the
+  company's adjusted 26.17 also drops amortisation). The 2026 prints use its adjusted sales, gross and operating profit (no 340B reversals, no major impairments), Q3 2025's margin leaves out about DKK 9 billion of transformation costs. Names: 'Rare disease' (Q1 2022), 'Obesity and Diabetes care' (Q4 2025),
+  'Obesity and Diabetes' and 'Blood & endocrine disorders' (Q3 2026). GENAI and GLP1 are out of scope: Novo Nordisk makes the GLP-1 medicines. RICH 153 (to December 2024), FAIR 5, CHEAP 101 (from 2025-01-31 on every date; the last is CHEAP, BUY at 11.9x). A derived EPS would move 42 classes, a five-year
+  window 13, all toward CHEAP, none on the last dates. CHEAP is against its own ten years: the FY2026 outlook is about flat. FY2026's reported EPS will hold the 340B reversal and needs the one-off test (README, "NOV 2022-2026").
 <!-- NOV notes end -->

@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VRTX",
+ "as_of": "2023-11-17",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (VRTX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-05-17",
+   "price": 445.21,
+   "dividends": 0,
+   "total_return_pct": 27.0,
+   "benchmark_total_return_pct": 18.2,
+   "excess_pct": 8.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-11-15",
+   "price": 465.7,
+   "dividends": 0,
+   "total_return_pct": 32.9,
+   "benchmark_total_return_pct": 31.5,
+   "excess_pct": 1.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-11-17",
+   "price": 434.02,
+   "dividends": 0,
+   "total_return_pct": 23.8,
+   "benchmark_total_return_pct": 50.8,
+   "excess_pct": -27.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-11-17",
+   "price": 534.2,
+   "dividends": 0,
+   "total_return_pct": 52.4,
+   "benchmark_total_return_pct": 67.3,
+   "excess_pct": -14.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-11-08",
+   "price": 516.74
+  },
+  "low": {
+   "date": "2023-11-28",
+   "price": 347.04
+  },
+  "max_drawdown_pct": -29.1,
+  "return_to_avg_price_m12_m24_pct": 26.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Vertex: CF monopoly, pain franchise; Crinetics deal",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

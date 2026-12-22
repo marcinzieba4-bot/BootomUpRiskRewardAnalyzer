@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NOV",
+ "as_of": "2009-03-20",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (NOVO-B.CO in kroner, rows with no volume dropped; benchmark SPY in dollars)",
+ "horizons": {
+  "6m": {
+   "date": "2009-09-18",
+   "price": 328.0,
+   "dividends": 0,
+   "total_return_pct": 30.2,
+   "benchmark_total_return_pct": 40.5,
+   "excess_pct": -10.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-03-19",
+   "price": 427.3,
+   "dividends": 0,
+   "total_return_pct": 69.6,
+   "benchmark_total_return_pct": 53.9,
+   "excess_pct": 15.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-03-18",
+   "price": 655.0,
+   "dividends": 7.5,
+   "total_return_pct": 162.9,
+   "benchmark_total_return_pct": 72.3,
+   "excess_pct": 90.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-03-20",
+   "price": 810.0,
+   "dividends": 17.5,
+   "total_return_pct": 228.4,
+   "benchmark_total_return_pct": 92.3,
+   "excess_pct": 136.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-03-09",
+   "price": 684.0
+  },
+  "low": {
+   "date": "2009-04-15",
+   "price": 234.5
+  },
+  "max_drawdown_pct": -16.8,
+  "return_to_avg_price_m12_m24_pct": 115.8
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

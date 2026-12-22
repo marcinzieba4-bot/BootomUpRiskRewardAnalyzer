@@ -16,7 +16,7 @@ Q3 2013, the revenue guides, rule T's annual figures and the vintages' model fie
     python3 -I retro/tools/verbatim.py <dir>/checklist_vrtx.json
 
 Extending it (2014 on): append the later 10-K vintages, Q4 releases, one-off tests and interims (or, once a date passes the gate, the
-prints, guides and signals) in a gen_vrtx_1417.py that reads this sheet and asserts every earlier fact unchanged (the FANG and MRNA
+prints, guides and signals) in a gen_vrtx_1421.py that reads this sheet and asserts every earlier fact unchanged (the FANG and MRNA
 pattern).
 """
 import argparse
@@ -488,7 +488,8 @@ facts = {
              "from the filings; every value is tied to a source and becomes visible only on or after its 'published' date (EDGAR's acceptance "
              "time in ET: accepted at or after 16:00, the next trading day). Every fiscal year of every ten-year history public to 2013-12-31 is a "
              "loss except 2011 ($0.14 diluted), which the one-off test excludes. The owner keeps 2011 as the anchor (build_vrtx.py, OWNER_KEEPS; "
-             "retro/README.md, \"VRTX 2008-2013\"), so the dates before the Q4 2011 release are refused and those after it are built."),
+             "retro/README.md, \"VRTX 2008-2013\") for the dates to 2013-12-31, so of 2008-2013 the dates before the Q4 2011 release are refused and "
+             "those after it are built. Keys ending in _2012, and the prints and guides to 2013, are read by build_vrtx_2012.py only."),
     "ticker": "VRTX", "company": ISSUER,
     "price_basis": ("Yahoo's VRTX series is Vertex's Nasdaq common stock from 1991-07-24, with one split factor (2:1 on 2000-08-24) and no "
                     "dividend; the closes of 2008-2013 are as traded."),
@@ -496,8 +497,8 @@ facts = {
     "sources": dict(sorted(SOURCES.items(), key=lambda kv: int(kv[0][3:]))),
     "history_vintages": vintages, "q4_actuals": q4_actuals, "one_off_tests": [test], "interims": interims, "before_the_history": [early],
     "listings": listings, "no_dividend": no_dividend, "splits": splits, "company_names": [],
-    "prints": prints, "guides": guides, "dividends": [], "events": [], "history_start": 2011,
-    "rule_t": rule_t, "rule_t_pairs": rule_t_pairs,
+    "prints": prints, "guides": guides, "dividends": [], "events": [], "history_start_2012": 2011,
+    "rule_t_2012": rule_t, "rule_t_2012_pairs": rule_t_pairs,
 }
 out = A.out or os.path.join(REPO, "retro", "facts", "VRTX.json")
 with open(out, "w", encoding="utf-8") as fh:

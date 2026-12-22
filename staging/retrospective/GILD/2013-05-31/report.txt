@@ -1,0 +1,167 @@
+
+════════════════════════════════════════════════════════════════════════
+  GILD  ·  Gilead Sciences, Inc.  ·  $54.48  ·  RETROSPECTIVE as of 2013-05-31
+  Signal: ✕ AVOID   Ratio B: 2.20x   Adj gap: -0.82  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2013-05-31; latest print Q1 2013 (May 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Atripla                   $     3.8  $   3.8  $   6.6      +0.0      +2.8
+    +10.9% revenues in FY12
+  Truvada                   $     3.4  $   3.4  $   5.8      +0.0      +2.4
+    +10.6% revenues in FY12
+  Viread                    $     0.9  $   0.9  $   1.6      +0.0      +0.7
+    +15.0% revenues in FY12
+  Letairis                  $     0.4  $   0.4  $   0.8      +0.0      +0.4
+    +39.7% revenues in FY12
+  Ranexa                    $     0.4  $   0.4  $   0.7      +0.0      +0.3
+    +16.5% revenues in FY12
+  AmBisome                  $     0.4  $   0.4  $   0.6      +0.0      +0.2
+    +5.0% revenues in FY12
+  Complera/Eviplera         $     0.4  $   0.4  $   0.6      +0.0      +0.2
+    +783.2% revenues in FY12
+  Royalty, contract and ot  $     0.3  $   0.3  $   0.6      +0.0      +0.3
+    +7.5% revenues in FY12
+  Emtriva and other produc  $     0.2  $   0.2  $   0.3      +0.0      +0.1
+    +13.5% revenues in FY12
+  Hepsera                   $     0.1  $   0.1  $   0.2      +0.0      +0.1
+    -25.1% revenues in FY12
+  Stribild                  $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    new in FY12 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.4  $  10.4  $  17.9      +0.0      +7.5
+  FY2013E = FY12 $9.70B × (1 + 7.5%: the FY13 product sales guide's midpoint growth, applied to FY12 total revenues); split pro rata to FY12 product sales by product and other revenues (FY2012 10-K)
+  Q1 2013 (May 3): revenues $2.53B +10.9%; U.S. antivirals +6.9%; international antivirals +7.2%; product gross margin 73.49% (-20.0bp);
+  pre-tax margin 37.14% (+783.3bp); EPS $0.43 vs $0.28
+  Product sales by region: U.S. antiviral product sales $1,157.1M +6.9%, Europe and other international $904.0M +7.2% (the release's product sales summary); total revenues +10.9% as reported; 'net foreign currency exchange impact on first quarter 2013 product sales and pre-tax earnings was an unfavorable $7.3 million' against the year-ago quarter, so +11.2% excluding it (stated on product sales only: royalties as reported); GAAP diluted EPS $0.43 against $0.28; the company's non-GAAP $0.48 is shown only (it removes stock-based compensation, which recurs); royalty, contract and other revenues $138.1M against $74.1M a year earlier, in total revenues as published; the release gives every per-share figure and share count after the two-for-one split of January 2013
+  FY13 guide (Q1 2013 release): net product sales $10.0-10.2B (+6.4% to +8.5% on FY12's $9.40B), non-GAAP product gross margin 74% - 76%; no EPS or total revenue figure (only the $0.21 - $0.24 a share of items its non-GAAP figures leave out)
+
+  FY2013E EPS check:  $10.4B × 37.2% pre-tax × (1−28.7%) ÷ 1.665B  =  $1.66  (FY2013E: no EPS guide in any filing (product sales only), FY12's $1.64 stands)
+  FY2015E BEAR check: $10.4B × 37.2% ÷ 1.612B  =  $1.71  (scenario $1.41)
+  FY2015E BULL check: $17.9B × 37.6% ÷ 1.612B  =  $2.98  (scenario $2.69)
+  Every 1pp of pre-tax margin ≈ $0.04 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. antiviral sales growth         -9.0%   ≥20.0%   ≥49.0%  ≥243.0%     +6.9%  ⚠ BEAR  █░░░
+  International antiviral growth     -31.0%    ≥7.0%   ≥46.0%   ≥71.0%     +7.2%  ◦ BASE  ██░░
+  Total revenue growth               -18.0%    ≥8.0%   ≥34.0%  ≥100.0%    +10.9%  ◦ BASE  ██░░
+  Product gross margin change       -420.0bp  ≥-240.0bp  ≥-50.0bp  ≥650.0bp   -20.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -16450.0bp  ≥-7840.0bp  ≥770.0bp  ≥6890.0bp  +783.3bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   2.72 / 4.00  (back-solved from $54 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.90  →  Gap -0.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenues +15.7% (revenues by geography: U.S. +21.3%, international +8.8%), Atripla 37% of revenues; Q1 product gross margin 73.49% (-20.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 33.2x FY13E vs a 22.7x 10-yr median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY13 net product sales guide +6.4-8.5% vs a 31.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY12 year-end cash and marketable securities $2.58B, FY12 free cash flow $2.80B, no cash dividend; repurchases of common stock $667.0M in 2012 (FY2012 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. antiviral sales growth          +6.9%     -9.0%  -15.9%  HIV market share and price in the U.S.
+  International antiviral growth       +7.2%    -31.0%  -38.2%  Launch pace, price cuts, currency abroad
+  Total revenue growth                +10.9%    -18.0%  -28.9%  Royalties fall as product growth slows
+  Product gross margin change        -20.0bp  -420.0bp  -400.0bp  Mix toward products with partner costs
+  Pre-tax margin change             +783.3bp  -16450.0bp  -17233.3bp  Acquired research charges, R&D and SG&A
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$27  (model)  /  $16 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: U.S. antiviral sales growth went from +20.3% (Q4 2012) to +6.9% (Q1 2013);
+  the bear case needs U.S. antiviral losses that international growth (+7.2% now)
+  and the cost base no longer absorb. Its revenues rest on a limited number of HIV products, by the company's own risk
+  factors; the bear needs a lost place in HIV treatment or lower prices to stop that growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.64  (FY2013E: no EPS guide in any filing (product sales only), FY12's $1.64 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2003 35.0x, 2004 27.0x, 2005 18.7x, 2006 21.3x, 2007 19.1x, 2008 18.2x, 2009 14.7x, 2010 9.6x, 2011 10.0x, 2012 12.8x, 2013 22.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $30/share
+  Current $54 vs Updated EPP $30:  +85%  ⚠ far above floor — large drawdown room
+  Bear $16 vs Updated EPP $30:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. antiviral sales growth                 20.0      +13.1   BASE floor (vs +7 now)
+  International antiviral growth               7.0       -0.2   BASE floor (vs +7 now)
+  Total revenue growth                         8.0       -2.9   BASE floor (vs +11 now)
+  Product gross margin change               -240.0     -220.0   BASE floor (vs -20 now)
+  Pre-tax margin change                    -7840.0    -8623.3   BASE floor (vs +783 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.64 × (1+7.0%)² = $1.88
+  At 22x P/E (conservative):  $41/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $41  (▼13 from $54)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  7.0% EPS growth is what is left once the premium multiple (33.2x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2015E EPS of $2.48,
+  i.e. 22.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $24.12  –  $58.06  (at 89th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $39  –  $70  ($54 ± 29%)
+  2-sigma range (1yr):  $23  –  $86
+  ────────────────────────────────────────────────────────────
+  Bear $16 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A biopharmaceutical company with a 1.0 beta: the stock is +125% off its June
+  low while U.S. antiviral sales growth went from +20.3% (Q4 2012) to +6.9% (Q1 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.41  11.3x  $     16    16.3%      5.7%   +10.6pp  EPS -7.3%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        1.95  22.7x  $     44    56.8%     19.8%   +36.9pp  EPS +9.0%/yr (FY13 product sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        2.69  26.9x  $     72    22.7%     62.6%   -40.0pp  EPS +28.0%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.30  34.3x  $    147     4.3%     11.8%    -7.5pp  EPS +62.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $50  /  Market EV: $72  /  Current: $54
+  Conservative EV (2yr, ④): $41 + $0.00 divs = $41 total value
+  Downside (→ Bear $16): 70.6%   Upside (→ Bull $72): 32.2%   Ratio B 2.20x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $54 the market needs $72 in two years —
+  above the BULL case. That is a market composite of 2.72 against a model
+  read of 1.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.20x     +85%    -0.82  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.87x     +85%    -0.39  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     6.06x     +85%    -1.21  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.88x     +85%    -0.73  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.54x     +85%    -0.88  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.20x     +85%    -0.52  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.20x     +58%    -0.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.20x     +85%    -0.63  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2013 print (mid-July) — the next read on U.S. antiviral sales (+6.9% now) and the guide
+  (2) Product gross margin — -20.0bp in Q1 2013: the cost of goods in the product mix, what must hold if U.S. sales do not
+  (3) The FY13 net product sales guide — $10.0-10.2B in the Q1 2013 release
+  (4) Pre-tax margin — 37.14% in Q1 2013 (+783.3bp): where acquired research charges and royalties land
+  (5) Capital return at 33x — no cash dividend; the release states no repurchase amount: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $30  |  ADD below ~$37  |  TRIM above $72
+════════════════════════════════════════════════════════════════════════
+

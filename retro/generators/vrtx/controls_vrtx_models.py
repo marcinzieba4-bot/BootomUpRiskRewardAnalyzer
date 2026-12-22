@@ -60,7 +60,7 @@ for i, p in enumerate(facts0["prints"]):
         C.append((f"{p['quarter']} print, its R&D" + (" and full-year diluted shares" if p.get("fy_actual") else ""), p["published"],
                   lambda f, i=i: rd(f, i)))
 for i, v in enumerate(facts0["history_vintages"]):
-    if "eps_normalized" not in v:
+    if "last_reported" not in v:          # the vintages of 2014 on: controls_vrtx_1421.py
         continue
     for q in ("no_dividend_quote", "competition_quote") if not v["eps_normalized"] else ():
         C.append((f"{v['fy_label']} vintage, its {q}", v["published"], lambda f, i=i, q=q: f["history_vintages"][i].update({q: "CTRL"})))
