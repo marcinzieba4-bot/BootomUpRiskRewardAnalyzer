@@ -77702,7 +77702,7 @@ From 2013 Core EPS is on the wider definition of November 2012.
 
 <!-- end of AZN -->
 
-## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2021
+## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2026
 
 The NOV series is **Novo Nordisk A/S** (NOV is its Xetra symbol and only the series key), not NOV Inc., the oilfield equipment maker on the
 NYSE whose Yahoo symbol is plain "NOV": that symbol is never fetched. The series has its own fact sheet (`retro/facts/NOV.json`,
@@ -78151,6 +78151,114 @@ business is not singled out: it is part of its segment, as the company reports i
 Report 2021. FY2015's 12.58 stays in the history to the FY2024 vintage. The builder refuses every date from Yahoo's next factor (2023-09-13) until its `splits` record is in the sheet. A new name for either
 segment needs `dc_name` or `bio_name`, and the diabetes one an entry in the builder's `DC_SIGNAL`. GENAI (2022-11-30) and GLP1 (2023-08-08) need their readings; GLP1's registered scope is the businesses the medicines hurt, and
 Novo Nordisk is their maker. An outlook can change between results: search every 6-K for 'raises', 'narrows' and 'outlook'.
+
+### NOV 2022-2026: 259 more dates (991 in all), the last range
+
+Every weekly date of 2022-01-07 to 2026-12-18, none refused; the method is still r2, the engine template and its thresholds are unchanged, and the
+732 models of 2008-2021 rebuild byte for byte. The base is `claude/nov-retro-2018-2021` at d948850cd8. NOV's earlier outcomes, SERIES.md and
+FINDINGS.md, and any other ticker's, were not opened before these models, their checks and this section were committed. No model is made for the
+unfinished week of 2026-12-22.
+
+```bash
+python3 retro/tools/edgar.py fetch 353278 DIR --from 2021-10-25 --to 2026-12-22 --forms 6-K 20-F      # after 'index'; by year, three or four at once
+python3 -I retro/generators/nov/gen_nov_2022.py DIR       # extends retro/facts/NOV.json; asserts the 2008-2021 sheet by its hash
+python3 -I retro/tools/verbatim.py DIR/checklist_2022.json                                        # 558/558
+python3 retro/build_nov.py --weekly 2022-01-01 2026-12-18
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/2022-*/ --no-index   # .. 2026, four at once
+python3 retro/generators/nov/controls_nov.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18 --part 0/8    # .. 7/8, four at once
+python3 retro/generators/nov/sens_nov_2022.py SCRATCH
+```
+
+**Filings read.** The 20 results announcements of Q4 2021 to Q3 2026, the five annual reports of FY2021-FY2025, the split notice and the four announcements that
+changed the outlook between results (sources `NN88`-`NN117`). The other 6-Ks of the range (about 370) were searched by script for changes to the outlook. None gives another new
+range: those on ocedurenone (26 June 2024), Catalent (February and December 2024), Akero (9 October 2025), US prices (6 November 2025) and ziltivekimab (31 July 2026) state effects in
+points or words and leave the figures to the next announcement. **Not read:** the 20-Fs beyond their annual reports, the capital markets days, webcasts and presentations, and the annual
+reports beyond the parts named in "NOV" above.
+
+**Dates.** As before, an announcement counts from its printed date when its call is at 13.00. The exceptions:
+- **Annual reports** are no longer filed on Form 6-K from FY2021 but as exhibit 15.1 of the Form 20-F. Each was accepted before the close on the day of the full-year results or, for FY2025, the day
+  they count from: 2022-02-02, 2023-02-01, 2024-01-31, 2025-02-05, 2026-02-04.
+- **Q2 2022** had its call at 19.30, after the 17:00 close: it counts from 2022-08-04, not the 3rd.
+- **Q4 2025 and Q2 2026** name a 13.00 call on their printed day, but their 6-Ks were accepted at 18:47 and 23:23 that evening: they count from 2026-02-04 and 2026-08-05. The outlook releases of the
+  same two evenings hold the same ranges and are not separate sources.
+- **The raised outlook of Friday 13 October 2023** prints no time and calls no investors, and its 6-K came the next Monday: it counts from 2023-10-16, so that week's date does not have it.
+  Those of 13 April 2023, 29 July 2025 and 10 September 2025 have 6-Ks accepted before the close and count from their own day.
+
+**Prices.** Yahoo has no traded row without volume in 2022-2026 (2026-03-23 is an empty row, which every reader skips), so `price_exclusions` gains nothing. Two day-to-day moves pass the 20% line, both real: -20.7% on
+2024-12-20 (the CagriSema trial) and -23.1% on 2025-07-29 (the lowered outlook), each on over five times the usual volume and the day of an announcement. The generator asserts exactly these two. The
+reports' year-end prices agree within 0.5%.
+
+**The 2023 split.** Each B share of DKK 0.20 became two of DKK 0.10 on 13 September 2023 (`splits` record from that day's notice). Models before it show prices, EPS and dividends as they stood; after it every
+per-share figure published before is halved. Yahoo's year-end closes are doubled for the check of 2021 and 2022 only.
+
+**Encodings (the rules of 2008-2021; what was new was decided before any model was built).**
+
+- **EPS as reported**: DKK 20.74 and 24.44 for 2021 and 2022 (10.37 and 12.22 after the split), then 18.62, 22.63 and 23.03. FY2015 stays at 12.58 (6.29) until it leaves the ten years with the FY2025 report. With
+  the 2025 results the company publishes an adjusted diluted EPS (26.17 for 2025), but it also leaves out every amortisation, so it is not the year without its one-offs: the reported figure stands. No year meets a one-off test.
+- **The 2026 prints use the company's adjusted figures (new).** In Q1 2026 a reversal of rebate provisions for the US 340B programme added DKK 26,760M to sales and operating profit. The company publishes sales, gross
+  profit and operating profit without it, and without major impairments (DKK 6,328M in Q2 2026, 8,709M in Q3). That is the rule for a one-off with a company figure, applied for the first time to sales. Both columns are taken as
+  the announcement's own table has them, and each print's note keeps the reported figures. Net profit and EPS stay as reported. The split by segment of the year-ago DKK 2,649M in Q2 2026 is not printed; the growth rates printed beside
+  it leave a range of about DKK 10M, and its middle is used.
+- **Operating margin without a one-off** otherwise only where the announcement adjusts for it and states the amount: Q3 2025 leaves out the 'around DKK 9 billion' of the company-wide transformation (-384bp against -1,584bp
+  reported). Its gross margin stays as reported, because the announcement names DKK 3 billion there but adjusts nothing. The DKK 5.7 billion impairment of Q2 2024 is named without an adjusted figure, so that quarter and its
+  year-ago use in Q2 2025 stay as reported.
+- **Q3 2026's year-ago margin keeps the DKK 9 billion**, because the announcement's own adjusted table does: +847bp. Without them it would be -354bp. This is the widest gap any single reading makes on a signal in this range; it moves no class and no tier.
+- **Outlook.** Every sales outlook is a numeric range at CER: FY2022 6-10%, 10-14%, 12-16%, 14-17%; FY2023 13-19%, 24-30% (13 April), 24-30%, 27-33%, 32-38% (13 October), 32-38%; FY2024 18-26%, 19-27%, 22-28%, 23-27%; FY2025 16-24%,
+  13-21%, 8-14% (29 July), 8-14%, 8-14% (10 September, operating profit only), 8-11%; FY2026 -13% to -5%, -12% to -4%, -6% to 0%, -2% to 2%. FY2026's are for adjusted sales, over a 2025 without USD 400 million; the bridge starts from reported 2025 sales, 0.9% higher.
+- **Negative BASE.** On 39 dates of 2026 (to 2026-10-30) BASE EPS growth is below zero (-7.5% to -1.5%/yr) while BEAR stays at its 0% cap. The rules set no order between them; BASE's price is still above BEAR's on every date, through its multiple.
+- **Names.** 'Biopharm' becomes 'Rare disease' with Q1 2022 and 'Blood & endocrine disorders' with Q3 2026; 'Diabetes and Obesity care' becomes 'Obesity and Diabetes care' with Q4 2025 and 'Obesity and Diabetes' with Q3 2026. The lines are unchanged. The company writes 'Novo' for itself from
+  autumn 2026; the registrant is still Novo Nordisk A/S, so no `company_names` record is needed.
+- **Dividend** 10.40, 12.40 (6.20), 9.40, 11.40 and 11.70, each from its proposal. No new buyback programme came with the 2024 results, and the models of 2025 say so.
+- **GENAI (live 2022-11-30) and GLP1 (2023-08-08) do not apply**, nor do the six earlier themes. For GENAI the annual reports name artificial intelligence only as a research tool (from FY2022); the FY2021 report does not name it. GLP1's registered scope is the businesses the
+  medicines take demand from, and the company makes them ('we remain the global market leader in the GLP-1 segment', Annual Report 2022). That scope names medical devices, so from 2023-08-08 the models say that no theme is live 'for a medicine maker' where they said 'for a health care company'.
+  Competition, compounded copies, lower US prices and patent expiry have no registered theme: they sit in the outlook, the signals and the price, and the Annual Report 2025's own words on competition are quoted in the `why`. Kind DURABLE, risk 2, as before.
+
+**Results.** CHEAP 101, FAIR 5, RICH 153 of 259; tiers BUY 100, ACCUMULATE 5, WATCHLIST 1, AVOID 153. On the last date, 2026-12-18: DKK 272.95, 11.9x, **CHEAP, BUY**.
+
+| Year | Dates | CHEAP / FAIR / RICH | BUY / ACCUMULATE / WATCHLIST / AVOID | P/E on the last full year's EPS |
+|---|---|---|---|---|
+| 2022 | 52 | 0 / 0 / 52 | 0 / 0 / 0 / 52 | 31.6-45.2x |
+| 2023 | 52 | 0 / 0 / 52 | 0 / 0 / 0 / 52 | 37.1-58.6x |
+| 2024 | 52 | 1 / 2 / 49 | 1 / 1 / 1 / 49 | 31.6-59.9x |
+| 2025 | 52 | 49 / 3 / 0 | 48 / 4 / 0 / 0 | 13.5-34.2x |
+| 2026 | 51 | 51 / 0 / 0 | 51 / 0 / 0 / 0 | 9.9-17.7x |
+
+- RICH and AVOID on every date to 2024-12-13 but 2024-11-15 (FAIR). The P/E is at or above the 80th percentile of its own range on all 104 dates of 2022-2023 and 51 of 52 in 2024, against medians of 21.8-24.3x; the price is above the BULL price on 119, the last on 2024-09-13.
+- The class turns on price: CHEAP on 2024-12-20, the day of the 20.7% fall, FAIR or CHEAP to 2025-01-31, and CHEAP on every date from then on. The price is below the BEAR price on 74 dates, the first on 2025-04-25.
+- BASE runs from 10.0% to 36.9%/yr with the outlook from 2022 to 2024, and sets BULL from the first raised outlooks on; in 2026 it is -7.5% to 11.1%. BULL (the EPS CAGR) is 13.3-15.3% in 2026 and XBULL 36.1% (2022-2024), on a decade the outlook no longer resembles. No EPS year fell, so BEAR stays the 0% cap although
+  the 2026 outlook is for lower adjusted profit. The panic floor is 18-20x; the price is below it on 79 dates from 2025-04-11, among them every date from 2025-08-01. **So CHEAP here says that the price is low against the company's own ten years, not that the business still grows as it did in them.**
+
+How far each call moves the classes (`sens_nov_2022.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| current-year EPS derived from the outlook's operating profit, financial and tax figures | 42 (37 RICH to FAIR, 5 FAIR to CHEAP), 2023-04-28 to 2025-01-24 | 57 |
+| a five-year P/E window | 13 (8 RICH to FAIR, 5 FAIR to CHEAP), 2024-10-04 to 2025-01-24 | 16 |
+| BASE on the low / the high end of the outlook | 2 (less favourable) / 1 (more) | 4 / 1 |
+| no net buyback in BASE | 2 (less favourable) | 3 |
+| BASE on the outlook's growth in kroner | 1 (FAIR to RICH) | 2 |
+| FY2015 EPS as reported, with the NNIT gain (13.52) | 1 (FAIR to RICH) | 2 |
+| FY2024 and FY2025 EPS as the company adjusts them (24.77, 26.17) | 0 | 0 |
+| Q3 2026's year-ago margin without the DKK 9 billion | 0 | 0 |
+| Q3 2025's operating margin as reported / its gross margin without DKK 3 billion | 0 / 0 | 0 / 0 |
+| Q2 2024's operating margin without the impairment | 0 | 0 |
+| the 2026 prints as reported, not adjusted | 0 | 0 |
+| the four outlooks between results left for the next announcement | 0 | 0 |
+| every data signal at BEAR / at XBULL | 12 / 4 | 0 / 0 |
+
+**The size of the no-derived-EPS rule.** No EPS is guided, so each date is priced on last year's. EPS grew 15.2%, 17.8%, 52.4% and 21.5% in 2021-2024 and 1.8% in 2025, so in 2023 and 2024 the multiple looks higher than it would on the current year's profit: deriving it moves 42 classes (84 in 2010-2013, 22 in
+2014-2017, 8 in 2018-2021), all toward CHEAP, and none from February 2025 on. No call in the table changes the class or the tier of the last date.
+
+**Validation.** Verbatim 558/558. The generator asserts what the earlier ones did, across the split too, and that every announcement's title is in its filing. `retro_tool run` passes on all 259 (41 calendar-year warnings: next print dates in the filings' own calendars). Controls: 67 in eight parts, none
+changes an earlier date, 6 inert (the five full-year EPS figures, replaced by the annual report of the same day, and the split's note, shown in no model). `forward_refs`: 0. `leak_scan --from 2022-01-01`: 80 hits, all read and false: on the 20 dates from 2023-09-15 to
+2024-01-26 the halved EPS and doubled shares of 2021 and 2022 (10.37, 12.22, 4,606.2, 4,544.6) equal the Annual Report 2023's restated ones; positive control 259 of 259. `selftext`: 9 misses, all method words ("EPS DKK" and "TV"). `firewall.py`, whose NOV
+planting now covers the GENAI and GLP1 readings: at 27 cutoffs, one at a time (2022-01-01, each of the 25 publication dates, 2026-12-19), 0 files changed and 0 models hold planted text (732 models before the first, 991 before the last).
+
+**Judgement calls that could carry hindsight.** The session knew what followed on most of these dates: the rise on the obesity medicines, the falls of December 2024 and July 2025 and the outlook for 2026. Each call follows an existing rule and preceded any outcome: no EPS derived from the outlook (deriving it is
+more favourable: 42 classes); the ten-year window kept (a five-year one is more favourable: 13); the adjusted figures of 2026 and the year-ago margin of Q3 2026 as the announcements print them; Q3 2025's margin without the transformation costs; the October 2023 outlook a trading day after its printed date and three
+prints a day after theirs; GENAI and GLP1 out of scope; DURABLE kept while the market share fell, since no registered theme covers competition from another maker of the same medicines. That last one is the call to weigh: it affects the label only, not the class or the tier.
+
+**This is the last range.** A later one needs the Q4 2026 results (3 February 2027), a new generator on this one, and a reading of FY2026's reported EPS, which will hold the 340B reversal: it must be tested against the one-off rules and the company's figures then.
 
 <!-- end of NOV -->
 

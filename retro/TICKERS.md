@@ -4535,7 +4535,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- NOV notes start -->
   NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
-  `staging/retrospective/NOV` (2008-01-04 to 2021-12-30, 732 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  `staging/retrospective/NOV` (2008-01-04 to 2026-12-18, 991 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
   Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
   lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
   `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
@@ -4556,4 +4556,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (own sources), and Q2 2021 came after the close of 2021-08-04, so it counts from the 5th. Segment names change with Q4 2017, Q4 2018 and Q4 2019 (`dc_name`, `DC_SIGNAL`; `bio_name` 'Biopharm'). Q1 2019's
   margin leaves out the DKK 510M write-down reversal. EV and CRYPTO are out of scope. RICH 165, CHEAP 43 (2019-02-01 to 2019-10-25, March 2020), FAIR 1. A five-year P/E window would move 24 classes, a derived EPS
   8, all toward CHEAP. Next: Yahoo's 2023-09-13 factor needs its record, GENAI and GLP1 their readings (README, "NOV 2018-2021").
+  2022-2026 (259 dates, `gen_nov_2022.py`; the last range): the 2:1 split of 2023-09-13 has its record; annual reports now come as exhibit 15.1 of the 20-F. The outlook also changed between results on 2023-04-13, 2023-10-16, 2025-07-29 and 2025-09-10. EPS as reported (FY2025 DKK 23.03; the
+  company's adjusted 26.17 also drops amortisation). The 2026 prints use its adjusted sales, gross and operating profit (no 340B reversals, no major impairments), Q3 2025's margin leaves out about DKK 9 billion of transformation costs. Names: 'Rare disease' (Q1 2022), 'Obesity and Diabetes care' (Q4 2025),
+  'Obesity and Diabetes' and 'Blood & endocrine disorders' (Q3 2026). GENAI and GLP1 are out of scope: Novo Nordisk makes the GLP-1 medicines. RICH 153 (to December 2024), FAIR 5, CHEAP 101 (from 2025-01-31 on every date; the last is CHEAP, BUY at 11.9x). A derived EPS would move 42 classes, a five-year
+  window 13, all toward CHEAP, none on the last dates. CHEAP is against its own ten years: the FY2026 outlook is about flat. FY2026's reported EPS will hold the 340B reversal and needs the one-off test (README, "NOV 2022-2026").
 <!-- NOV notes end -->
