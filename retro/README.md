@@ -74277,7 +74277,7 @@ Controls and checks (before any outcome):
   and 1 is inert (the slides' FY2026 range of 2026-01-12, superseded by the Q4 2025 release's identical range before FY2026 is current).
 - **Leak scan:** 18 hits in 105,065 (model, later token) pairs, all benign: each Q4 print's "FY21/FY22/FY23/FY24/FY25 operating profit on sales, as reported" on the three or four dates before the 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 259 of 259 models. **Forward references:** 0 in 77 facts (the same rewritten Q4 2021 note). **Self-text scan:** 0 misses in 631 tokens (`--allow TV "The FY"`: "pay-TV" and
   "The FY2021 10-K" in the theme readings and the "why").
-- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): FIREWALL_RESULT.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 37 cutoffs (2022-01-02, every print, vintage, guide, adjusted-only range, quarter guide, Item 2.02 8-K and text-only 8-K date of the range, the distribution's 2023-10-02, GENAI's 2022-11-30, GLP1's 2023-08-08 and 2026-12-19: 732 to 991 dates each, the 2008-2021 models included), 0 files changed and no planted text.
   The DHR plants now include a later adjusted-only EPS range for every such guided year and the cutoff's year and the next, and the
   later vintage's GENAI and GLP1 readings.
 
