@@ -546,7 +546,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "EXC": "staging/retrospective/EXC",
           "ISRG": "staging/retrospective/ISRG",
           "BSX": "staging/retrospective/BSX",
-          "IBE": "staging/retrospective/IBE"}[TICKER]
+          "IBE": "staging/retrospective/IBE",
+          "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -1064,6 +1065,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      diluted_shares_m=1.0, note="PLANTED", organic_note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                      raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
                               dil_sh_m=1.0, growth_pct=-60.0, fx_pct=0.0, acq_pct=0.0)),
+         "DHR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     organic_pct=-60.0, opm=-50.0, opm_bp=-999.0, nm=-50.0, nm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
+                     diluted_shares_m=1.0, note="PLANTED", organic_note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
+                     raw=dict(rev_k=4, rev_prior_k=10, oi_k=-2, oi_prior_k=5, ni_k=-2, ni_prior_k=5, eps_q=0.01, eps_q_prior=9.99,
+                              dil_sh_k=1000, core_stated=-60.0, oi_gaap_k=-3)),
          "ISRG": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                       ia_pct=-60.0, sys_pct=-60.0, gm=1.0, gm_bp=-999.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0,
                       eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED",
@@ -1188,6 +1194,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "TMO": dict(rev_growth=[-50, -40], rev_guide_usd_b=[0.01, 0.02], rev_basis="PLANTED", eps_adj=[0.01, 0.02],
                            adj_note="PLANTED", adj_only_quote="PLANTED", quote="PLANTED",
                            core_organic=[-50, -40]),                     # (TMO 2022-2026) a Core organic growth figure, display
+               "DHR": dict(rev_growth=[-50, -40], eps_adj=[0.01, 0.02], quote="PLANTED"),   # DHR has no guide: refused if public
                "ISRG": dict(rev_growth=[-50, -40], rev_basis="PLANTED", quote="PLANTED", call_note="PLANTED"),
                "SYK": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED",
                            fx_guide=[-50, -40], fx_quote="PLANTED", prelim_quote="PLANTED", rev_note="PLANTED",
@@ -5421,6 +5428,23 @@ try:
                                 **GUIDE_PLANT})
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-0.2, -0.1], **GUIDE_PLANT})
+    if TICKER == "DHR":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, restating
+                           # every year of it, and a later vintage whose every text and figure the models quote is planted (DHR 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        last["fy_actual"] = {"fy": max(int(y) for y in v0["eps_normalized"]) + 1, "fy_label": "FY99", "eps_normalized": 0.01,
+                             "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "op_margin": -50.0, "pretax_margin": -50.0,
+                             "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
+                             "organic_growth": -60.0, "organic_note": "PLANTED", "normalization_note": "PLANTED",
+                             "restates": {y: 0.01 for y in v0["eps_normalized"]}}
+        v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                 prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, prev_fy_organic_note="PLANTED", dividend_annual=9.99,
+                 dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",
+                 eps_adjusted={"2099": "PLANTED"}, kind="DURABLE",
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 shares_published={**v["shares_published"], "2099": later}, eps_published={**v["eps_published"], "2099": later},
+                 eps_sources={**v["eps_sources"], "2099": last["source"]})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)
