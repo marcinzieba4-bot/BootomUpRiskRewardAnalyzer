@@ -6,11 +6,13 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/snw/controls_snw.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its stated U.S. growth lowered 5 points; each Q4 print's
-full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01; each outlook's quote is replaced; each dividend is set to
-9.99; each change of company name is replaced. PART=k/n runs every nth control (independent parts); for 2010-2013, 2014-2017 and 2018-2021:
+full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01; each outlook's quote is replaced (and its net sales guide);
+each dividend is set to 9.99; each change of company name and each distribution's note is replaced. PART=k/n runs every nth control
+(independent parts); for the later ranges:
     PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
     PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2014-01-01 --to 2017-12-31 --start 2013-07-01 --end 2017-12-31
     PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2018-01-01 --to 2021-12-31 --start 2017-07-01 --end 2021-12-31
+    PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2022-01-01 --to 2026-12-18 --start 2021-07-01 --end 2026-12-18
 """
 import argparse
 import contextlib
@@ -78,6 +80,12 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), quote replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(adj_quote="CONTROL", doc="CONTROL")))
+        if set(g) & {"sales_words", "sales_growth"}:
+            cs.append((f"FY{g['fy']} sales guide ({g['doc']}), +25% planted", g["published"],
+                       lambda f, i=i: f["guides"][i].update(sales_growth=[25.0, 25.0], sales_quote="CONTROL")))
+for i, x in enumerate(facts0["distributions"]):
+    if inside(x):
+        cs.append((f"distribution of {x['effective']}, note replaced", x["published"], lambda f, i=i: f["distributions"][i].update(note="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))

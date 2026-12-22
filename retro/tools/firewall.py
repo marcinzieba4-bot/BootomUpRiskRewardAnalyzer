@@ -2246,7 +2246,7 @@ if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retr
 if TICKER == "SNW":   # (retro/README.md, "SNW") the model test (no gate: every weekly date of the range is built). On disk: a later print
                       # with absurd figures, growth rates, margins, EPS and notes; a later Q4 print with absurd full-year actuals for the
                       # year after the latest vintage (or Q4 print) before CUTOFF; a later vintage whose every figure and text is planted;
-                      # a later outlook for every year guided before CUTOFF, the cutoff's year and the next; a later dividend, event,
+                      # a later outlook, with a net sales figure and its withdrawal, for every year guided before CUTOFF, the cutoff's year and the next; a later dividend, event,
                       # company name, split and distribution; and every SAN.PA and S&P 500 price from CUTOFF on times ten. Every model
                       # before CUTOFF must rebuild byte for byte with no planted text.
     CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("SAN.PA.json", "_GSPC.json")]
@@ -2283,7 +2283,8 @@ if TICKER == "SNW":   # (retro/README.md, "SNW") the model test (no gate: every 
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "adj_growth": "PLANTED",
-                                "adj_quote": "PLANTED"})
+                                "adj_quote": "PLANTED", "sales_growth": [-60.0, -60.0], "sales_quote": "PLANTED"})      # (SNW 2022-2026)
+            f["guides"].append({**f["guides"][-1], "sales_growth": None, "sales_words": "PLANTED", "sales_withdrawn": True})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "company_names", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})

@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SNW",
+ "company": "Sanofi",
+ "as_of": "2025-06-13",
+ "price_date": "2025-06-13",
+ "price": 86.8,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of therapeutic solutions.' (FY2024 20-F, Item 4); its words on generics: 'Among our flagship products, Lantus, Lovenox, Plavix, Jevtana and Aubagio already face generic competition on the market' and 'may result in significant competition from generic or biosimilar products and can result in a dramatic reduction in sales of the original branded product'; the FY2024 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2024 20-F names the cloud as part of its own information systems ('largely dependent on our information systems (including cloud-based'); ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2024 20-F nowhere contains the word e-commerce; STREAMING read as out of scope: the FY2024 20-F names television as a channel for marketing medicines to patients only; ENERGY_TRANSITION read as out of scope: the company holds no oil, gas or coal reserves, and the FY2024 20-F names greenhouse gases as an environmental challenge of its own operations ('greenhouse gas emissions and climate disruption') and, in its accounting policies, 'risks related to the effects of climate change and energy transition'; EV read as out of scope: the company makes no vehicles, parts or fuel, and the FY2024 20-F nowhere names electric vehicles or batteries; CRYPTO read as out of scope: the company runs no payments, banking or exchange business, and the FY2024 20-F nowhere names a crypto-asset or blockchain; GENAI read as out of scope: its registered scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, no drug maker; the FY2024 20-F's words are the company's own use of it ('We are increasingly using generative artificial intelligence (AI) to enhance our business processes.') and that use's risks; GLP1 read as out of scope: its registered scope names snacks, beverages and sleep-apnea, diabetes and cardiovascular devices, no drug maker; the FY2024 20-F names GLP-1 only as an ingredient of its own diabetes medicine Soliqua ('a long-acting analog of human insulin, and lixisenatide, a GLP-1 receptor agonist')), so the watch list is empty; the distribution of EUROAPI shares, detached with the €3.33 cash dividend on 2022-05-06: 'an additional dividend in kind in the form of an allocation of EUROAPI shares, at a ratio of one (1) EUROAPI share per twenty-three (23) Sanofi shares held' (SW85); it is not a split, so the closes before that day stay as traded, EUROAPI included, and no per-share fact is restated",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of therapeutic solutions.' (FY2024 20-F, Item 4); its words on generics: 'Among our flagship products, Lantus, Lovenox, Plavix, Jevtana and Aubagio already face generic competition on the market' and 'may result in significant competition from generic or biosimilar products and can result in a dramatic reduction in sales of the original branded product'; the FY2024 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2024 20-F names the cloud as part of its own information systems ('largely dependent on our information systems (including cloud-based'); ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2024 20-F nowhere contains the word e-commerce; STREAMING read as out of scope: the FY2024 20-F names television as a channel for marketing medicines to patients only; ENERGY_TRANSITION read as out of scope: the company holds no oil, gas or coal reserves, and the FY2024 20-F names greenhouse gases as an environmental challenge of its own operations ('greenhouse gas emissions and climate disruption') and, in its accounting policies, 'risks related to the effects of climate change and energy transition'; EV read as out of scope: the company makes no vehicles, parts or fuel, and the FY2024 20-F nowhere names electric vehicles or batteries; CRYPTO read as out of scope: the company runs no payments, banking or exchange business, and the FY2024 20-F nowhere names a crypto-asset or blockchain; GENAI read as out of scope: its registered scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, no drug maker; the FY2024 20-F's words are the company's own use of it ('We are increasingly using generative artificial intelligence (AI) to enhance our business processes.') and that use's risks; GLP1 read as out of scope: its registered scope names snacks, beverages and sleep-apnea, diabetes and cardiovascular devices, no drug maker; the FY2024 20-F names GLP-1 only as an ingredient of its own diabetes medicine Soliqua ('a long-acting analog of human insulin, and lixisenatide, a GLP-1 receptor agonist')), so the watch list is empty; the distribution of EUROAPI shares, detached with the €3.33 cash dividend on 2022-05-06: 'an additional dividend in kind in the form of an allocation of EUROAPI shares, at a ratio of one (1) EUROAPI share per twenty-three (23) Sanofi shares held' (SW85); it is not a split, so the closes before that day stay as traded, EUROAPI included, and no per-share fact is restated. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.68x; +9% to EPP floor; model-vs-market gap +0.38; conservative 2yr +29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.68,
+  "ratio_b_fmt": "1.68x",
+  "epp": 79.74,
+  "epp_gap_pct": 8.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.25,
+  "sca": 0.275,
+  "adj_composite": 2.525,
+  "market_composite": 2.15,
+  "adj_gap": 0.38,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 28.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.14,
+    "pe": 9.7,
+    "price": 11,
+    "desc": "EPS -49.3%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.39,
+    "pe": 20.7,
+    "price": 112,
+    "desc": "EPS +10.3%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.39,
+    "pe": 24.4,
+    "price": 132,
+    "desc": "EPS +10.3%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.57,
+    "pe": 31.1,
+    "price": 391,
+    "desc": "EPS +68.4%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 28.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.82,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 28.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.05,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 28.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 28.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.84,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 28.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 28.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.68,
+   "epp_gap_pct": -6.7,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 28.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 28.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SNW (retrospective, 2025-06-13) ◐ WATCHLIST — Ratio B 1.68x (87.3% downside to Bear €11 / +52.1% upside to Bull €132) | Adj composite 2.52 vs market 2.15: gap +0.38 [MODESTLY UNDERVALUED] | +9% above the EPP floor €80 (18x FY25E €4.43) | Conservative 2-yr case: +28.9% total (+14.5%/yr) | At 19.6x FY25E the 15% hurdle price €115 sits between the BASE and BULL cases; U.S. sales +15.4% in Q1 2025, forward revenues +9.7% (no FY25 sales guide in figures, Q1 2025 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SW73",
+   "published": "2020-03-06",
+   "filed": "accepted 2020-03-05 20:55 Paris time, after the close",
+   "title": "Sanofi FY2019 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140420000006/sanofi20-f2019.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW78",
+   "published": "2021-03-04",
+   "filed": "accepted 2021-03-04 16:22 Paris time, during the session",
+   "title": "Sanofi FY2020 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140421000004/sny-20201231.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW83",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-23 19:00 Paris time, after the close",
+   "title": "Sanofi FY2021 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140422000007/sny-20211231.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW89",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-24 16:25 Paris time, during the session",
+   "title": "Sanofi FY2022 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140423000008/sny-20221231.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW94",
+   "published": "2024-02-23",
+   "filed": "accepted 2024-02-23 17:15 Paris time, during the session",
+   "title": "Sanofi FY2023 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140424000009/sny-20231231.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW99",
+   "published": "2025-02-14",
+   "filed": "accepted 2025-02-13 19:41 Paris time, after the close",
+   "title": "Sanofi FY2024 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140425000010/sny-20241231.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW98",
+   "published": "2025-01-30",
+   "filed": "release dated 2025-01-30, no hour given, so used from the next trading day",
+   "title": "Sanofi Q4 2024 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140425000002/pressreleaseq42024english.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW100",
+   "published": "2025-04-24",
+   "filed": "release dated 2025-04-24, no hour given, so used from the next trading day",
+   "title": "Sanofi Q1 2025 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140425000013/pressreleaseq12025english.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW85",
+   "published": "2022-05-03",
+   "filed": "release dated 2022-05-03, no hour given, so used from the next trading day",
+   "title": "Sanofi release on the annual general meeting of May 3, 2022 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312522144789/d297413dex991.htm",
+   "supports": "the cash dividend and the distribution of EUROAPI shares in kind"
+  },
+  {
+   "id": "W0",
+   "published": "2025-06-13",
+   "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAN.PA/history",
+   "supports": "close €86.80 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

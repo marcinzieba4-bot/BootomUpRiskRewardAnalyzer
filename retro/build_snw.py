@@ -33,10 +33,17 @@ From 2018 (retro/README.md, "SNW 2018-2021"):
   - EPS from FY2017 is the IFRS figure the statements print without the Animal Health line, which then holds only the exchange's gain,
   - Consumer Healthcare is a third segment from the FY2017 20-F, and the releases of 2020 drop the Emerging Markets line.
 
+From 2022 (retro/README.md, "SNW 2022-2026"):
+  - the EUROAPI shares distributed on 2022-05-06 are a 'distributions' record, not a split (the MRK Organon rule): closes stay as traded,
+  - Opella, held for sale from the Q4 2024 release, leaves sales, margins and free cash flow (the Merial reading) and, from FY2025, EPS too:
+    the discontinued line then holds the gain, and the statements print an EPS from continuing operations (the FY2017 rule),
+  - net sales are guided from the Q4 2024 release: words are shown and give no field (the UNP 2016 rule); a figure ('sales_growth') gives
+    BASE until a release replaces it by words ('sales_withdrawn', the MMM 2020 rule).
+
 Output goes to staging/retrospective/SNW until the series is added to the archive (--out archive/retrospective/SNW).
 
 Usage
-  python3 retro/build_snw.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_snw.py --weekly 2008-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SNW/20*/ --no-index
 """
 import argparse
@@ -58,7 +65,7 @@ FACTS = os.path.join(HERE, "facts", "SNW.json")
 ENGINE = os.path.join(HERE, "templates", "snw_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "SNW")
 SYMBOL = "SAN.PA"                     # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
-# the one factor on SAN.PA (retro_tool.add_unlisted_factor); the builder refuses a date on or after it until it is encoded
+# the one factor on SAN.PA (retro_tool.add_unlisted_factor), encoded by the 'distributions' record of its day (SNW 2022-2026)
 YAHOO_FACTORS = {"2022-05-06": 1.005463}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us": (-8, 4, 16, 33), "eu": (-6, 1, 8, 12), "sales": (-4, 4, 12, 87),
@@ -70,6 +77,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "lc_pct", "lc_note", "next_print", "prior_source", "fy_actual", "eu_label"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "adj_growth", "adj_quote"}
 GUIDE_KEYS_2010 = GUIDE_KEYS | {"measure", "excludes"}      # (SNW 2010-2013) the measure an outlook is a growth rate of
+GUIDE_KEYS_2022 = {"sales_words", "sales_growth", "sales_quote", "sales_withdrawn"}      # (SNW 2022-2026) the net sales guide, optional
+DIST_KEYS = {"published", "effective", "yahoo_factor", "source", "kind", "note"}
 # (SNW 2010-2013) the engine's words for the European line, once the company's own line is Western Europe
 EU_WORDS = (('"European sales growth"', '"Western European sales growth"'), ('f"Europe {_now(', 'f"Western Europe {_now('),
             ("that European growth (", "that Western European growth ("))
@@ -135,7 +144,7 @@ def check_price_basis(facts, px):
 def check_price_basis_2010(facts, px, as_of):
     """(SNW 2010-2013) the same for every full year from 2009 that ended before AS_OF, on the 20-Fs already public."""
     none = {"yearly_high_low": {}, "sources": []}
-    pbs = [facts.get(k, none) for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021")]
+    pbs = [facts.get(k, none) for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021", "price_basis_2022_2026")]
     for (y, want), sid in [z for pb in pbs for z in zip(pb["yearly_high_low"].items(), pb["sources"])]:
         if facts["sources"][sid]["published"] <= as_of:
             have = [max(v[0] for d, v in px.items() if d[:4] == y), min(v[1] for d, v in px.items() if d[:4] == y)]
@@ -161,17 +170,24 @@ def build(as_of, facts, raw, spx, engine, out):
     factors = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
                for v in chart.get("events", {}).get("splits", {}).values()}
     assert factors == YAHOO_FACTORS, (as_of, "the price series' factors differ from the encoded ones", factors)
-    if as_of >= min(YAHOO_FACTORS):
-        sys.exit(f"{as_of}: the factor of {min(YAHOO_FACTORS)} needs its encoding first")
+    dists = [x for x in facts["distributions"] if x["effective"] <= as_of]
+    for x in dists:
+        assert set(x) == DIST_KEYS and x["published"] == x["effective"], (x["effective"], "a distribution with no encoding yet")
+        assert round(factors.get(x["effective"], 0), 6) == x["yahoo_factor"], (x["effective"], "the price series' factor of the distribution")
+    unencoded = sorted(set(factors) - {x["effective"] for x in dists})
+    if unencoded and as_of >= unencoded[0]:
+        sys.exit(f"{as_of}: the factor of {unencoded[0]} needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # the close times the later factors: the price as traded
+    for x in dists:                                # (SNW 2022-2026) not a split: undone for the days before it (the MRK rule)
+        px = {d: (tuple(v * factors[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     check_price_basis(facts, px)
     check_price_basis_2010(facts, px, as_of)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "splits", "distributions"):
+    for k in ("events", "splits"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the SNW builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -222,7 +238,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS_2010), (g["doc"], "a guide field with no encoding yet")
+        assert set(g) - GUIDE_KEYS_2022 in (GUIDE_KEYS, GUIDE_KEYS_2010), (g["doc"], "a guide field with no encoding yet")
     # every guide is a growth rate of the company's adjusted EPS, so none gives a field: the last full year's IFRS EPS stands
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]
@@ -239,10 +255,29 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide: {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} sales growth ex-exchange, applied to the year"
+    # (SNW 2022-2026) a net sales guide in numbers for the year gives BASE (method r2) until a later release replaces it by words
+    sg = None
+    for g in guides:
+        sg = g if g.get("sales_growth") else None if g.get("sales_withdrawn") else sg
+    if sg:
+        fwd = list(sg["sales_growth"])
+        g_now = sum(fwd) / 2
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide ex-exchange", f"{fy_now} sales guide", fy_now
+        fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}'"
+        fy_rev_b, fy_rev_label = last_rev * (1 + g_now / 100), f"{fy_now} sales guide ex-exchange"
+    elif [g for g in guides if g.get("sales_words")]:
+        fwd_label = fwd_label.replace("sales guide", "sales guide in figures")
+        fwd_kind = fwd_kind.replace("no sales guide", "no sales guide in figures")
     if business:
         guide_text = (f"{fy_now} outlook ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): growth in {measure} "
                       f"{ga['adj_growth']} ({ga['doc']}: '{ga['adj_quote']}'), shown only: that figure excludes {ga['excludes']}, "
                       "and the amortization recurs; no IFRS EPS or sales guide")
+        said = [g for g in guides if g.get("sales_words") or g.get("sales_growth")]
+        if said:                                   # (SNW 2022-2026) the sales guide in force, a figure or words
+            w = said[-1]
+            guide_text = guide_text.replace("no IFRS EPS or sales guide", "no IFRS EPS guide; net sales: "
+                                            f"'{w.get('sales_quote') or w['sales_words']}' ({w['doc']}), " + ("used for BASE" if sg else "words, no figure"
+                                            + (", in place of the earlier figure" if w.get("sales_withdrawn") else "")))
     elif guides:
         guide_text = (f"{fy_now} outlook ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): growth in adjusted EPS excluding selected "
                       f"items {ga['adj_growth']} ({ga['doc']}: '{ga['adj_quote']}'), shown only: that figure also removes the recurring "
@@ -301,6 +336,8 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + "; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, "
                f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
+    for x in dists:                                # (SNW 2022-2026) the EUROAPI shares
+        why += f"; {x['note']}"
     cat3 = (f"(3) The {fy_now} outlook for {measure}: {ga['adj_growth']} ({ga['doc']})" if ga
             else f"(3) The {fy_now} outlook — none given yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
@@ -323,7 +360,7 @@ def build(as_of, facts, raw, spx, engine, out):
     engine = european(engine, eu_l)
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p["prior_source"])] + [g["source"] for g in guides]
-           + ([dividend_src] if dividend_src else []) + [x["source"] for x in renames[-1:]])
+           + ([dividend_src] if dividend_src else []) + [x["source"] for x in renames[-1:] + dists])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SAN.PA/history",
