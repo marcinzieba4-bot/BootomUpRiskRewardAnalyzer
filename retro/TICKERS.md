@@ -4513,7 +4513,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   no published EPS excludes it alone) and $4.98 stand; every target is Core EPS and every sales guide words, so BASE is the latest quarter's growth
   at constant exchange rates (-18% to +7%). 2013 releases restate 2012 quarters for IAS 19 (changes measured within each release). CLOUD out of
   scope. CHEAP on every 2010-2012 date, mostly RICH from 2013-02-01, when FY2012's EPS enters; the five-year window would move 57 classes.
-  For 2014 on: check the FY2013 20-F for a restated 2012, and encode Yahoo's 2015-07-27 factor (retro/README.md, "AZN 2010-2013").
+  2014-2017 (209 dates, 2014-01-03 to 2017-12-29; `gen_azn_2014.py`, AZ39-AZ59): EPS $2.04, $0.98, $2.23, $2.76 stand (2014 is just short of the
+  distorted-year test); the FY2013 20-F restates 2009-2012 (IAS 19). Two ADSs to one share from 2015-07-27: the `splits` record halves earlier
+  per-share facts, and later ones are stored per ADS (share counts doubled). Total Revenue from Q1 2015. "In line with" guides are 0% twice.
+  RICH on all 209 dates; the five-year window moves 8, no other call alone but signals at XBULL (5). For 2018 on: README, "AZN 2014-2017".
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->
