@@ -46,6 +46,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -126,9 +127,10 @@ def check_print(p):
     r = p["raw"]
     m, m0 = (r["rev_m"] - r["cos_m"]) / r["rev_m"] * 100, (r["rev_prior_m"] - r["cos_prior_m"]) / r["rev_prior_m"] * 100
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
+    gs = p.get("geo_stated", {})     # (BSX 2014-2017) a growth rate the release states where it prints no dollar split
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
-            "us_pct": None if r["us_m"] is None else round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
-            "intl_pct": None if r["intl_m"] is None else round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
+            "us_pct": gs.get("us_pct") if r["us_m"] is None else round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
+            "intl_pct": gs.get("intl_pct") if r["intl_m"] is None else round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": float(r["diluted_shares_m"])}
     for k, v in want.items():
@@ -245,6 +247,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                                                   "and the P/E window start with 2002; ",
                                                                   f"the ten fiscal years to the latest one, so {first - 1} leaves the "
                                                                   "history; "))
+                if "leaves the history; " in h["normalization"]:   # (BSX 2014-2017) a vintage that already names its first year
+                    h["normalization"] = re.sub(r"the ten fiscal years to the latest one, so \d{4} leaves the history; ",
+                                                f"the ten fiscal years to the latest one, so {first - 1} leaves the history; ", h["normalization"])
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -285,8 +290,9 @@ def build(as_of, facts, raw, spx, engine, out):
     qg = latest["q_guide"]
     if qg.get("lc_range"):      # the guide's growth stated on a constant currency basis (method r2's LC guide)
         fwd = [float(x) for x in qg["lc_range"]]
-        fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release), stated as growth on "
-                    f"a constant currency basis excluding divested businesses: '{qg['lc_quote']}'")
+        fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release), " +
+                    qg.get("lc_basis", "stated as growth on a constant currency basis excluding divested businesses") +   # (BSX 2014-2017)
+                    f": '{qg['lc_quote']}'")
     else:                       # a dollar range against the year-ago quarter's net sales as its own release printed them
         fwd = [round((v * 1000 / qg["year_ago_m"] - 1) * 100, 1) for v in qg["rev_usd_b"]]
         fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release) on the year-ago "
@@ -366,7 +372,9 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
         (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
     why = (h["why"] + f"; of the live themes, OFFSHORE is scoped to '{live[0][2]}', which names no medical device maker, so the "
            "watch list is empty")
@@ -376,6 +384,13 @@ def build(as_of, facts, raw, spx, engine, out):
                f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}")
         theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
                          "IT); none has dated evidence")
+    if len(live) > 2:   # (BSX 2014-2017) from ECOMMERCE's 2015-01-01: each later live theme read on the vintage 10-K's own words
+        reads = h.get("theme_reads", {})
+        why += "; " + "; ".join(f"{k}: " + (f"read on the {h['fy_label']} 10-K, {reads[k]}" if k in reads else
+                                                     "no reading in the vintage 10-K") + ", out of scope"
+                                for _, k, _ in live[2:])
+        theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
+                         "IT, the later themes to retail, pay-TV and fossil reserves); none has dated evidence")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
