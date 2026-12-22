@@ -4509,6 +4509,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   constant exchange rates where it is a number (2007 7-8%, 2009 0% until the Q2 release), else the latest quarter's growth. Dividend: the last
   full year's two payments. DURABLE, no live theme; 31 later product names in the anachronism list. CHEAP and BUY on all 105 dates; no single
   call moves a class (retro/README.md, "AZN").
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31; `gen_azn_2010.py`, AZ18-AZ38): EPS $5.19, $5.57, $7.30 (2011, the $1.08 Astra Tech gain in, as
+  no published EPS excludes it alone) and $4.98 stand; every target is Core EPS and every sales guide words, so BASE is the latest quarter's growth
+  at constant exchange rates (-18% to +7%). 2013 releases restate 2012 quarters for IAS 19 (changes measured within each release). CLOUD out of
+  scope. CHEAP on every 2010-2012 date, mostly RICH from 2013-02-01, when FY2012's EPS enters; the five-year window would move 57 classes.
+  For 2014 on: check the FY2013 20-F for a restated 2012, and encode Yahoo's 2015-07-27 factor (retro/README.md, "AZN 2010-2013").
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->
