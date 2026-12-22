@@ -29,14 +29,19 @@ A Q4 print's full-year actuals extend the history from the release until the 10-
 10-K of FY2006-FY2008 contains the word cyclical (the MU, CAT and MMM rule). No disruption theme in taxonomy_eras.json is live for a
 cleaning and sanitizing company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
 declared-dividend record and any other live theme until an encoding is decided. A later range adds its encodings here (the MMM pattern).
+From 2010 (retro/README.md, "ECL 2010-2013"): the FY2010-FY2012 10-Ks print the adjusted EPS of every year on the restated basis, so their
+vintages take it; in 2012 both sales growth rates are against the releases' pro forma 2011 with Nalco (the 2002 encoding: the company's own
+comparable figure where it calls the plain one not meaningful), the margins and EPS as published; a special charge booked in net sales is
+left out of the margins; a dividend declared in its own 8-K after the vintage sets the rate (the OKE rule); the 8-K of 2013-04-26 that
+regroups the segments is a vintage of its own (the MSFT recast rule); from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2009 came on a Friday.
+is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday.
 
 Output goes to staging/retrospective/ECL until the series is added to the archive (--out archive/retrospective/ECL).
 
 Usage
-  python3 retro/build_ecl.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ecl.py --weekly 2008-01-01 2013-12-31
   python3 retro/build_ecl.py 2008-02-13
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ECL/<AS_OF>
 """
@@ -64,7 +69,7 @@ ENGINE_THRESHOLDS = {"fc": (-1, 4, 8, 18), "eps": (-35, -11, 14, 30), "sales": (
 RULE_T_KEYS = {"fc": (1, False), "eps": (1, False), "sales": (1, False), "op_margin": (10, False), "gross_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "fc_pct",
               "op_margin", "op_margin_bp", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
-              "rows", "next_print", "note", "fy_actual"}
+              "rows", "next_print", "note", "fy_actual", "basis", "pf_base"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_words", "q_components"}
 LAST_FACTOR = "2003-06-09"      # Yahoo's last factor for ECL; any later one fails the check below until it is encoded
 
@@ -112,13 +117,16 @@ def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
+    ss, ss0 = r.get("special_sales_m", 0), r.get("special_sales_prior_m", 0)   # (ECL 2010-2013) a special charge booked in net sales
     om = lambda oi, sp, sc, rev: round((oi + sp + sc) / rev * 100, 2)          # before special gains and charges, wherever booked
     gm = lambda cogs, sc, rev: round((rev - cogs + sc) / rev * 100, 2)
-    m, m0 = (om(r["oi_m"], r["special_m"], r["special_cogs_m"], r["rev_m"]),
-             om(r["oi_prior_m"], r["special_prior_m"], r["special_cogs_prior_m"], r["rev_prior_m"]))
-    g, g0 = gm(r["cogs_m"], r["special_cogs_m"], r["rev_m"]), gm(r["cogs_prior_m"], r["special_cogs_prior_m"], r["rev_prior_m"])
+    r = {**r, "oi_m": r["oi_m"] + ss, "oi_prior_m": r["oi_prior_m"] + ss0}
+    n, n0 = r["rev_m"] + ss, r["rev_prior_m"] + ss0
+    m, m0 = (om(r["oi_m"], r["special_m"], r["special_cogs_m"], n),
+             om(r["oi_prior_m"], r["special_prior_m"], r["special_cogs_prior_m"], n0))
+    g, g0 = gm(r["cogs_m"], r["special_cogs_m"], n), gm(r["cogs_prior_m"], r["special_cogs_prior_m"], n0)
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
-    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
+    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r.get("rev_comp_m", r["rev_prior_m"]), r["rev_m"]),
             "fc_pct": pct(r["fc_prior_m"], r["fc_m"]), "op_margin": m, "op_margin_bp": round((m - m0) * 100 + 0.0, 1),
             "gross_margin": g, "gross_margin_bp": round((g - g0) * 100 + 0.0, 1), "eps_q": r["eps_q"],
             "eps_q_prior": r["eps_q_prior"], "eps_pct": pct(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
@@ -148,7 +156,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
-    assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a declared-dividend record needs its encoding first"
+    for d in [d for d in facts["dividends"] if d["published"] <= as_of]:   # (ECL 2010-2013) the OKE encoding: a rate from its 8-K
+        assert set(d) == {"published", "source", "quarterly", "quote", "note"}, (d["source"], "a dividend field with no encoding yet")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
     facts, split_ids = on_basis(facts, as_of)
@@ -180,7 +189,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_op_margin=a["op_margin"],
                      prev_fy_op_margin_note=f'FY{y[2:]} operating income before special gains and charges on net sales ({p["source"]})',
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
-                     prev_fy_sales_growth=a["sales_growth"], prev_fy_fc_growth=a["fc_growth"],
+                     prev_fy_sales_growth=a["sales_growth"], prev_fy_fc_growth=a["fc_growth"], fc_growth_note=a.get("fc_growth_note", ""),
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f', FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -204,7 +213,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        eps_fig = f"${money(lo)}-{money(hi)}"
+        eps_fig = f"${money(lo)}-{money(hi)}" if lo != hi else f"${money(lo)}"
         eps_label = f"{fy_e}: the {ge['doc']}'s {eps_fig} a diluted share ({ge['eps_guide_note']}), midpoint = ${money(eps_now)}"
     else:
         eps_now, eps_fig = eps_hist[last_fy], None
@@ -215,6 +224,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} fixed-currency sales"
     fwd_short, fwd_period = f"{latest['quarter'][:2]} fixed-currency sales", latest["quarter"]
     fy_rev_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} fixed-currency growth, applied to the year"
+    if "basis" in latest:                          # (ECL 2010-2013) what the growth is measured against, or leaves out
+        fwd_label += f" {latest['basis']}"
+        fy_rev_label += f" ({latest['basis']})"
+    pf = latest.get("pf_base")
+    if pf and pf["fy"] == cur_fy - 1:              # growth against a pro forma year applies to that pro forma year (display only)
+        assert facts["sources"][pf["source"]]["published"] <= as_of
+        fy_rev_label += f", on {pf['note']} of ${pf['rev_b']:.2f}B ({pf['source']})"
+        last_rev = pf["rev_b"]
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     if guides:
@@ -228,6 +245,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: the quarterly rate the latest 10-K's table shows for the fourth quarter ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
+    if divs:                                       # (ECL 2010-2013) a rate declared after the vintage, from its own 8-K
+        dividend = round(divs[-1]["quarterly"] * 4, 2)
+        dividend_note = f"{divs[-1]['note']}: '{divs[-1]['quote']}' ({divs[-1]['source']})"
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -259,14 +280,19 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a cleaning and sanitizing company on
     # these dates (OFFSHORE is scoped to IT services) ──
-    live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert live == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for ECL first", live)
+    live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for ECL first", live)
+    trade = h.get("trade", "cleaning and sanitizing")   # (ECL 2010-2013) from the FY2011 10-K, after the Nalco merger
     stage, watch, factors = "none", [], []
-    sig_name, trigger = "Disruption theme: none in scope", "No live theme covers cleaning and sanitizing"
-    theme_summary = "no theme in the registry is live for a cleaning and sanitizing company on this date; none has dated evidence"
-    key_tail = ("Restaurants, hotels, hospitals and\n"
-                "  food plants buy the products every day; the bear needs their activity to fall and raw materials to outrun price.")
+    sig_name, trigger = "Disruption theme: none in scope", f"No live theme covers {trade}"
+    theme_summary = f"no theme in the registry is live for a {trade} company on this date; none has dated evidence"
+    key_tail = (f"{h.get('key_buyers', 'Restaurants, hotels, hospitals and' + chr(10) + '  food plants')} buy the products every day; the bear needs their activity to fall and raw materials to outrun price.")
     why = h["why"]
+    if len(live) > 1:                              # (ECL 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: neither "
+                f"names one), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = f"no theme in the registry is live for a {trade} company on this date (CLOUD and OFFSHORE are scoped to IT)"
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
@@ -287,6 +313,7 @@ def build(as_of, facts, raw, spx, engine, out):
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
+           + [d["source"] for d in divs[-1:]] + ([pf["source"]] if pf and pf["fy"] == cur_fy - 1 else [])
            + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
@@ -365,7 +392,7 @@ TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Op. margin chg (ex special)"
-KIND_TEXT     = {R("A cleaning and sanitizing company")}
+KIND_TEXT     = {R(f"A {trade} company")}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {R(LATEST)}
@@ -383,7 +410,7 @@ SHARES_DIL_B    = {round(latest["diluted_shares_m"] / 1000, 4)!r}   # diluted sh
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, fixed currency {h['prev_fy_fc_growth']:+.1f}%; {franchise_q}")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, fixed currency {h['prev_fy_fc_growth']:+.1f}%{h.get('fc_growth_note', '')}; {franchise_q}")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
