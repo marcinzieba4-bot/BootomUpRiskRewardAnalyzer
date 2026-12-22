@@ -5213,8 +5213,12 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
                  kind="DURABLE" if v["kind"] == "CYCLICAL" else "CYCLICAL", cloud_words="PLANTED")    # cloud_words: FCX 2010-2013
+        if "theme_reads" in v:     # the live themes' readings and the transition quotes, and a later change of name (FCX 2014-2017)
+            v.update(theme_reads={k: "PLANTED" for k in v["theme_reads"]}, reserves_quote="PLANTED", transition_quote="PLANTED")
+        f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
+            {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [
-            {"published": later, "source": last["source"], "status": "PLANTED", "text": "PLANTED"}]                       # (FCX 2010-2013)
+            {"published": later, "source": last["source"], "status": "PLANTED", "label": "PLANTED", "text": "PLANTED"}]   # (FCX 2010-2013)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})

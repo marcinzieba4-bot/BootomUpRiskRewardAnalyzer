@@ -25,9 +25,13 @@ FCX model was built or scored):
   - a Q4 release comes about a month before its 10-K: its full year ('fy_actual') extends the vintage from the print until the 10-K.
 The kind is DURABLE until the FY2008 10-K, which says 'The metals markets are cyclical' (the NEM FY2018 rule). No disruption theme in
 taxonomy_eras.json is live for a miner in 2008-2013: from CLOUD's live date (2012-10-30) the 'why' quotes the live themes' registered
-scopes and what the 10-K says of cloud (the NEM 2010-2013 reading). The builder refuses events, a change of name, a live theme other
-than OFFSHORE and CLOUD, a distribution and an unencoded split until an encoding is decided. The oil and gas acquisitions announced on
-2012-12-05 are text only ('deals') until a print reports them; from Q2 2013 they are in the figures as published (the Phelps Dodge rule).
+scopes and what the 10-K says of cloud (the NEM 2010-2013 reading). From ECOMMERCE's (2015-01-01) every live theme is read on the
+vintage 10-K's own words ('theme_reads'); ENERGY_TRANSITION (2015-12-12) is on the watch list while the 10-K in force counts oil and gas
+reserves, and out of scope from the FY2016 10-K, which says they were sold (the EXC reading; text only). The builder refuses events, any
+other live theme, a distribution and an unencoded split until an encoding is decided. The oil and gas acquisitions announced on
+2012-12-05 are text only ('deals') until a print reports them; from Q2 2013 they are in the figures as published (the Phelps Dodge rule);
+the disposals of 2014-2016 follow the same rule. The change of name of July 2014 ('company_names') applies from its effective date.
+FY2014, FY2015 and FY2016 are losses, excluded like FY2008, so FY2013's EPS stands from 2014 to 2017.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -35,7 +39,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/FCX until the series is added to the archive (--out archive/retrospective/FCX).
 
 Usage
-  python3 retro/build_fcx.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_fcx.py --weekly 2008-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FCX/<AS_OF>
 """
 import argparse
@@ -143,7 +147,7 @@ def on_basis(facts, as_of):
         v["eps_normalized"] = {y: e / k(pub(v["eps_sources"][y])) for y, e in v["eps_normalized"].items()}
         v["diluted_shares_m"] = {y: n * k(pub(v["shares_sources"][y])) for y, n in v["diluted_shares_m"].items()}
         if old:
-            v["normalization"] += f"; {old[0]}-{old[-1]} restated here for {of}, which their filings precede"
+            v["normalization"] += f"; {old[0]}{'' if old[0] == old[-1] else '-' + old[-1]} restated here for {of}, which their filings precede"
     for p in public(f["prints"]):
         r = k(p["published"])
         if r != 1:
@@ -214,8 +218,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for d in ("eps_excluded", "revenue_usd_b", "diluted_shares_m"):
             for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
                 del h[d][k]
-    if [n for n in facts.get("company_names", []) if n["published"] <= as_of]:
-        sys.exit(f"{as_of}: the FCX builder has no encoding for a change of company name; decide one first")
+    names = [n for n in facts.get("company_names", []) if n["published"] <= as_of and n["effective"] <= as_of]   # in effect on AS_OF
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
@@ -243,7 +246,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
-    assert between in ([], [2008]), (as_of, "an excluded year needs its reason in the label")
+    assert all(excluded[y].startswith("a loss: ") for y in between), (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
@@ -264,7 +267,7 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) A {fy_now} outlook — none yet: Freeport-McMoRan guides metal sales volumes, not revenue or EPS"
     deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # announced or completed acquisitions: text only
     if deals:
-        guide_text += f"; acquisitions {deals[-1]['text']}"
+        guide_text += f"; {deals[-1].get('label', 'acquisitions')} {deals[-1]['text']}"
         guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
@@ -317,9 +320,33 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the bear needs prices to stop covering costs, debt and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for a copper miner first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for a copper miner first", live)
     why = h["why"]
-    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEE and NEM 2010-2013)
+    if len(live) > 2:                              # from ECOMMERCE's 2015-01-01: each live theme read on the vintage 10-K's own words (FCX 2014-2017)
+        rd = h["theme_reads"]
+        k10 = vintages[-1]["fy_label"].replace("FY", "FY20")       # the 10-K in force (a Q4 print's extension relabels the history)
+        why += f"; the live themes, each with its registered scope, read on the {k10} 10-K's own words: " + "; ".join(
+            f"{k} ('{sc}'): {rd[k]}" for _, k, sc in live)
+        if live[-1][1] == "ENERGY_TRANSITION" and h.get("reserves_quote"):
+            # scoped to oil, gas and coal reserves and refining: in scope while the 10-K in force counts oil and gas reserves, with its
+            # climate risk factor; company-acknowledged, no market read, no factor pair, the theme signal stays at 2/4 (the EXC encoding)
+            assert rd["ENERGY_TRANSITION"].startswith("in scope") and h["transition_quote"], (as_of, "the watch list's own words")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Freeport-McMoRan's own {k10} 10-K says '{h['reserves_quote']}' and, as a risk factor, '{h['transition_quote']}' "
+                                 f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if "
+                                 "dated evidence shows the market pricing decarbonisation of Freeport-McMoRan's oil and gas reserves specifically.")}]
+            sig_name = "Energy transition: oil and gas reserves"
+            trigger = "Decarbonisation strands oil and gas reserves"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += ("; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for "
+                    "Freeport-McMoRan")
+        else:
+            why += "; no live theme is in scope, so the watch list is empty"
+    elif len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEE and NEM 2010-2013)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += ("; no disruption theme in the registry is live for a copper miner on this date (of the live themes, "
@@ -336,9 +363,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                                                                          "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company = h["company"]
+    company = names[-1]["company"] if names else h["company"]
     ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src] + listing_ids + split_ids)
+           + [dividend_src] + listing_ids + split_ids + ([names[-1]["source"]] if names and h["company"] != company else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/FCX/history",
@@ -356,6 +383,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['cu_note']}; {latest['cost_note']}; {latest['eps_note']}; diluted shares "
                 f"{latest['diluted_shares_m']:,.0f}M" + (f"; shown only: {latest['adj_note']}" if latest.get("adj_note") else ""))
+    fcf_text = f"${h['fcf_b']:.3f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.3f})B"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -435,7 +463,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} copper sold {h['prev_fy_cu_mlb']:,.0f}M pounds ({h['prev_fy_cu_pct']:+.1f}%), unit net cash cost {h['prev_fy_cost']:.0f}¢ a pound ({h['prev_fy_cost_chg']:+.0f}¢) ({h['franchise_source']}); {latest['quarter'].split()[0]} {latest['raw']['cost_c']:.0f}¢ ({latest['cost_chg']:+.0f}¢ YoY)")}
-BALANCE_TEXT    = {R(f"Cash and cash equivalents ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Cash and cash equivalents ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow {fcf_text} ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(div["capital"])}
 THEME_FACTORS   = {R(factors)}
