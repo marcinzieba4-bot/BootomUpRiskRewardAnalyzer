@@ -9,6 +9,9 @@ folder, and require that no model dated before the fact's publication changes an
 (ABBV 2018-2021) also each revenue growth guide (+1 point) and the words that supersede it:
     python3 retro/generators/abbv/controls_abbv.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-31 --window 120
 
+(ABBV 2022-2026) also each adjusted-only guide's reason words and its adjusted range (display):
+    python3 retro/generators/abbv/controls_abbv.py --from 2022-01-01 --to 2026-12-18 --facts-after 2021-12-31 --window 120
+
 (ABBV 2014-2017) also: each 8-K guide revision's range (+0.10), each revenue guide in dollars (+1B), each guide's no-field reason, each
 Q4 release's full year (its EPS +0.10, or its exclusion reason where excluded) and each deal fact's quote.
 
@@ -70,7 +73,12 @@ def main():
         ctl.append((f"{p['quarter']} international growth excl. FX", p["published"],
                     lambda f, i=i: f["prints"][i].update(intl_xc_pct=f["prints"][i]["intl_xc_pct"] + 1)))
         ctl.append((f"{p['quarter']} net sales", p["published"], lambda f, i=i: bump_sales(f["prints"][i])))
-        if p["guide"]["eps"] is None:
+        if p["guide"].get("adjusted_only"):   # (ABBV 2022-2026) an adjusted-only guide: its reason's words and its range (display)
+            ctl.append((f"{p['quarter']} adjusted-only words", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(adjusted_only="CONTROL")))
+            ctl.append((f"{p['quarter']} adjusted EPS guide (display)", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(eps_adjusted=[x + 0.10 for x in f["prints"][i]["guide"]["eps_adjusted"]])))
+        elif p["guide"]["eps"] is None:
             ctl.append((f"{p['quarter']} no-guide words", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(none_given="CONTROL")))
         else:
