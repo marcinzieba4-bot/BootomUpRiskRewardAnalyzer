@@ -5478,6 +5478,24 @@
     "note": "Merck's pulmonary arterial hypertension therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 9 hits by the first year with any, the DEF 14A 0001193125-24-093204); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "CAPVAXIVE",
+    "first_seen": "2024-07-30",
+    "approx": true,
+    "note": "Merck's 21-valent pneumococcal conjugate vaccine (MRK 2022-2026); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (30 hits, all returned, the Q2 2024 release; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "ENFLONSIA",
+    "first_seen": "2025-07-29",
+    "approx": true,
+    "note": "Merck's RSV monoclonal antibody clesrovimab (MRK 2022-2026); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (15 hits, all returned, the Q2 2025 release; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KEYTRUDA QLEX",
+    "first_seen": "2025-10-30",
+    "approx": true,
+    "note": "Merck's subcutaneous pembrolizumab (MRK 2022-2026); the earliest of the 8-Ks and 10-Ks of CIK 310158 fetched for 2022-2026 that names it, the Q3 2025 release (EDGAR full-text search answered an internal server error on 2026-12-22; 10-Qs not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
     "term": "Millipede",
     "first_seen": "2018-02-01",
     "approx": true,

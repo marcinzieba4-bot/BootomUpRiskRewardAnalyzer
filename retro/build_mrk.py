@@ -370,7 +370,7 @@ def build(as_of, facts, raw, spx, engine, out):
                  f"acquired intangibles and the restructuring costs, {ga['doc']})"] if ga and cur_fy >= 2010 else []) + \
                ([f"the GAAP range's one-off test: {ge['one_off_test']}"] if ge and ge.get("one_off_test") else []) + \
                ([f"from the {ga['doc']}: {ga['adj_only']}" + (f"; the {ge['doc']}'s GAAP range stands, as no filing withdraws "
-                 "it (the UNH 2016, MMM 2022 and PCG 2025 reading)" if ge else "")]
+                 "it (the UNH, MMM and PCG reading)" if ge else "")]
                 if ga and ga.get("adj_only") else []) + \
                ([f"the GAAP range's basis: {ge['eps_basis_note']}"] if ge and ge.get("eps_basis_note") else []) + \
                ([rev_bit] if rev_bit else []) + \

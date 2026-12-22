@@ -321,13 +321,15 @@ REL = [  # quarter, accession, source id, next print
     ("Q2 2026", "0001104659-26-090045", "MK111", "Q3 2026 print (late October)"),
     ("Q3 2026", "0001104659-26-119825", "MK112", "Q4 2026 print (early February)"),
 ]
+GAAP_GUIDED = ("Q4 2021", "Q1 2022", "Q2 2022", "Q3 2022", "Q4 2022", "Q1 2023")    # the releases that state a GAAP EPS range
 TENK = {2021: "0000310158-22-000003", 2022: "0001628280-23-005061", 2023: "0001628280-24-006850", 2024: "0001628280-25-007732",
         2025: "0000310158-26-000063"}
 TENK_ID = {2021: "MK89", 2022: "MK94", 2023: "MK99", 2024: "MK104", 2025: "MK109"}
 PREL = {q: source(sid, acc, "eightk", "EX-99.1__*.rows.txt", f"Merck & Co., Inc. {q} earnings release (8-K Item 2.02, exhibit 99.1; "
                   "exhibit 99.2, the sales tables)",
                   "the consolidated statement of income for the quarter (and year), sales by geography, the GAAP to non-GAAP "
-                  "reconciliations, the EPS outlook (GAAP and non-GAAP to Q1 2023, non-GAAP only from Q2 2023) and the revenue outlook")
+                  "reconciliations, " + ("the GAAP and non-GAAP EPS outlook" if q in GAAP_GUIDED else "the non-GAAP EPS outlook")
+                  + " and the revenue outlook")
         for q, acc, sid, _ in REL}
 PEX2 = {q: path("eightk", acc, "EX-99.2__*.rows.txt") for q, acc, _, _ in REL}
 SID = {q: sid for q, _, sid, _ in REL}
@@ -709,7 +711,7 @@ for p in PRINTS:
 #    on its own reconciliation, plus the charges its footnote says it includes, is met at the midpoint), the non-GAAP range beside it
 #    shown only; from the Q2 2023 release the outlook gives non-GAAP EPS only ('has not provided a reconciliation of forward-looking
 #    non-GAAP ... EPS to the most directly comparable GAAP measures'): no field (it removes the recurring acquisition-related costs), so
-#    the last GAAP range in force stands for 2023 (the UNH 2016, MMM 2022 and PCG 2025 reading) and from 2024, with no GAAP range, the
+#    the last GAAP range in force stands for 2023 (the UNH, MMM and PCG reading) and from 2024, with no GAAP range, the
 #    last full year's EPS (the rollover rule; the ABBV and DHR encoding). Revenue: the dollar range read as reported growth on the last
 #    full year's sales, the year's stated sales growth winning where a release states it in numbers (2022, as decided in 2018-2021)
 # ══════════════════════════════════════════════════════════════════════════════════
