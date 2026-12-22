@@ -59,3 +59,99 @@ CHEAP should clear the hurdle or beat the benchmark (SPY), RICH should miss the 
 - **The legacy tier did not discriminate:** BUY on every date, so it says nothing about timing here.
 - **BASE was too low:** the frozen buyback term reads merger shares as dilution (-10% to -12.5% EPS growth a year). It moved 2 classes, and
   the calls rested on the multiple. A hypothesis about acquirers for a future method version, never a rule to fold back.
+
+# 2010-2013 (added 2026-12-22)
+
+209 weekly dates, 2010-01-08 to 2013-12-31, scored only after their build, README part and firewall result were committed and pushed
+(f8704a8148, ee0ad7176c). The same rules apply: labels and hypotheses, never inputs. Every date has its 2- and 3-year horizons (the latest ends
+2016-12-30). Tables from `retro/generators/elv/findings_tables.py 2010,2011,2012,2013`.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2010-01-08 to 2010-01-22) | 3 | +11.8% | +9.4% to +12.2% | 0 | 0 | +6.3% | 3 |
+| class CHEAP, legacy tier BUY (2010-01-28 to 2010-12-31) | 49 | +12.9% | -1.4% to +36.3% | 6 | 8 | +17.1% | 9 |
+| FY09E $5.09 (2010-01-08 to 2010-01-22) | 3 | +11.8% | +9.4% to +12.2% | 0 | 0 | +6.3% | 3 |
+| FY10E $9.88 (2010-01-28 to 2010-12-31) | 49 | +12.9% | -1.4% to +36.3% | 6 | 8 | +17.1% | 9 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-22) | 3 | +11.8% | +9.4% to +12.2% | 0 | 0 | +6.3% | 3 |
+| latest print Q4 2009 (2010-01-28 to 2010-04-23) | 13 | +9.8% | +3.1% to +24.0% | 0 | 1 | +12.0% | 1 |
+| latest print Q1 2010 (2010-04-29 to 2010-07-23) | 13 | +32.0% | +18.3% to +36.3% | 6 | 7 | +29.8% | 8 |
+| latest print Q2 2010 (2010-07-29 to 2010-10-29) | 14 | +12.9% | +2.1% to +18.2% | 0 | 0 | +19.9% | 0 |
+| latest print Q3 2010 (2010-11-04 to 2010-12-31) | 9 | +4.6% | -1.4% to +11.2% | 0 | 0 | +11.5% | 0 |
+3y (52 dates with one): 31 of 52 cleared, 27 beat SPY; range -2.7% to +78.2%
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 39 | +31.9% | -5.9% to +51.9% | 19 | 2 | +4.6% | 19 |
+| class FAIR, legacy tier ACCUMULATE (2011-04-28 to 2011-06-17) | 4 | +6.5% | -1.8% to +7.4% | 0 | 0 | -16.7% | 0 |
+| class RICH, legacy tier ACCUMULATE (2011-05-06 to 2011-07-08) | 7 | +2.2% | -2.8% to +9.6% | 0 | 0 | -19.8% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2011-07-15 to 2011-07-22) | 2 | +20.1% | +17.6% to +20.1% | 0 | 0 | -12.0% | 0 |
+| FY10E $9.88 (2011-01-07 to 2011-01-21) | 3 | +2.4% | +1.6% to +5.6% | 0 | 0 | +2.3% | 0 |
+| FY11E $6.94 (2011-01-27 to 2011-07-22) | 26 | +1.7% | -5.9% to +20.1% | 0 | 0 | -12.0% | 7 |
+| FY11E $7 (2011-07-28 to 2011-10-21) | 13 | +36.0% | +27.5% to +51.9% | 11 | 2 | +8.9% | 11 |
+| FY11E $7.23 (2011-10-27 to 2011-12-30) | 10 | +39.1% | +22.7% to +50.9% | 8 | 0 | +14.4% | 8 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-21) | 3 | +2.4% | +1.6% to +5.6% | 0 | 0 | +2.3% | 0 |
+| latest print Q4 2010 (2011-01-27 to 2011-04-21) | 13 | -1.5% | -5.9% to +6.2% | 0 | 0 | -7.8% | 0 |
+| latest print Q1 2011 (2011-04-28 to 2011-07-22) | 13 | +4.0% | -2.8% to +20.1% | 0 | 0 | -17.4% | 7 |
+| latest print Q2 2011 (2011-07-28 to 2011-10-21) | 13 | +36.0% | +27.5% to +51.9% | 11 | 2 | +8.9% | 11 |
+| latest print Q3 2011 (2011-10-27 to 2011-12-30) | 10 | +39.1% | +22.7% to +50.9% | 8 | 0 | +14.4% | 8 |
+3y (52 dates with one): 27 of 52 cleared, 27 beat SPY; range +29.1% to +106.2%
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2012-01-06 to 2012-06-22) | 11 | +56.5% | +22.8% to +67.5% | 8 | 8 | +30.7% | 3 |
+| class CHEAP, legacy tier BUY (2012-01-26 to 2012-12-28) | 39 | +99.5% | +34.1% to +134.4% | 39 | 35 | +63.0% | 39 |
+| class RICH, legacy tier ACCUMULATE (2012-03-30 to 2012-03-30) | 1 | +38.5% | +38.5% to +38.5% | 1 | 1 | +15.0% | 0 |
+| class FAIR, legacy tier BUY (2012-04-05 to 2012-04-05) | 1 | +38.7% | +38.7% to +38.7% | 1 | 1 | +18.1% | 1 |
+| FY11E $7.23 (2012-01-06 to 2012-01-20) | 3 | +30.0% | +22.8% to +30.0% | 0 | 0 | +11.3% | 3 |
+| FY12E $7.25 (2012-01-26 to 2012-07-20) | 26 | +53.8% | +34.1% to +90.3% | 26 | 22 | +27.9% | 17 |
+| FY12E $7.35 (2012-07-26 to 2012-11-02) | 15 | +101.7% | +91.0% to +118.1% | 15 | 15 | +66.0% | 15 |
+| FY12E $7.42 (2012-11-08 to 2012-12-28) | 8 | +127.2% | +114.0% to +134.4% | 8 | 8 | +84.1% | 8 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-20) | 3 | +30.0% | +22.8% to +30.0% | 0 | 0 | +11.3% | 3 |
+| latest print Q4 2011 (2012-01-26 to 2012-04-20) | 13 | +38.7% | +34.1% to +53.8% | 13 | 9 | +24.1% | 12 |
+| latest print Q1 2012 (2012-04-26 to 2012-07-20) | 13 | +64.4% | +42.5% to +90.3% | 13 | 13 | +33.1% | 5 |
+| latest print Q2 2012 (2012-07-26 to 2012-11-02) | 15 | +101.7% | +91.0% to +118.1% | 15 | 15 | +66.0% | 15 |
+| latest print Q3 2012 (2012-11-08 to 2012-12-28) | 8 | +127.2% | +114.0% to +134.4% | 8 | 8 | +84.1% | 8 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +82.9% to +192.1%
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-06-21) | 25 | +119.2% | +109.6% to +152.8% | 25 | 25 | +75.2% | 25 |
+| class FAIR, legacy tier BUY (2013-06-28 to 2013-09-20) | 3 | +103.6% | +83.2% to +105.8% | 3 | 3 | +65.3% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2013-07-12 to 2013-12-20) | 19 | +73.4% | +58.1% to +91.4% | 19 | 19 | +63.4% | 0 |
+| class RICH, legacy tier ACCUMULATE (2013-11-15 to 2013-12-31) | 6 | +51.6% | +45.4% to +57.2% | 6 | 6 | +60.0% | 0 |
+| FY12E $7.42 (2013-01-04 to 2013-01-18) | 3 | +117.1% | +115.5% to +121.9% | 3 | 3 | +76.6% | 3 |
+| FY13E $8.18 (2013-01-24 to 2013-12-31) | 50 | +91.4% | +45.4% to +152.8% | 50 | 50 | +67.7% | 22 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-18) | 3 | +117.1% | +115.5% to +121.9% | 3 | 3 | +76.6% | 3 |
+| latest print Q4 2012 (2013-01-24 to 2013-04-19) | 13 | +131.6% | +109.6% to +152.8% | 13 | 13 | +81.7% | 13 |
+| latest print Q1 2013 (2013-04-25 to 2013-07-19) | 13 | +112.3% | +87.0% to +122.6% | 13 | 13 | +67.7% | 9 |
+| latest print Q2 2013 (2013-07-25 to 2013-10-18) | 13 | +73.8% | +63.0% to +83.6% | 13 | 13 | +63.3% | 0 |
+| latest print Q3 2013 (2013-10-24 to 2013-12-31) | 11 | +57.2% | +45.4% to +73.4% | 11 | 11 | +62.6% | 0 |
+3y (53 dates with one): 47 of 53 cleared, 53 beat SPY; range +44.9% to +144.5%
+
+## What the 2010-2013 labels suggest (hypotheses only)
+
+- **By class, no discrimination over the whole range:** CHEAP 154 dates, median 2-year total return +35.5%, 89 cleared the hurdle, 70 beat SPY,
+  call held on 92; RICH 28, +40.5%, 15 cleared, 15 beat SPY, held on 13; FAIR 27, +69.6%, 23 cleared, 23 beat SPY, held on 1. The date
+  mattered more than the class: RICH and FAIR dates sit mostly in 2012-2013, when every class rose.
+- **CHEAP on a multiple with a one-time gain in it was weak.** The 52 CHEAP dates of 2010-01-28 to 2011-01-21 rested on FY2009's $9.88: median
+  +12.5%, 6 cleared the hurdle, 8 beat SPY, call held on 9. The rule kept the year by a narrow margin. A hypothesis for a future method
+  version: a gain near half of net income deserves the same treatment as one above it. It must be tested on other tickers.
+- **To July 2011 CHEAP and the other classes were close:** 67 CHEAP dates had a median of +10.9% (6 cleared), and 14 RICH or FAIR dates +5.2%
+  (none cleared).
+- **From the Q2 2011 print on, CHEAP was strong:** 87 dates, median +100.4%, 83 cleared the hurdle, 62 beat SPY, held on 83. The 41 RICH
+  and FAIR dates rose too (median +63.0%, 38 cleared), and those calls held on 4.
+- **The best entries followed the July 2012 guidance cut** ($7.30-7.40 against "at least $7.57"): the 15 dates on that print returned +91% to
+  +118%. That is the reverse of the March 2008 cut. One case each way says nothing about guidance cuts as such.
+- **RICH in early 2012 and late 2013 was wrong:** 9 of the 12 RICH dates of January to June 2012 and all 6 of November and December 2013 cleared
+  the hurdle. In 2012 the price was at 9.1-10.2x against a median of 13.2-13.4x; in late 2013 at 11.0-11.4x against 10.5x.
+- **The legacy tier pointed the wrong way:** ACCUMULATE (39 dates) had a median of +57.2%, BUY (170) +36.1%.
+- **Overlap:** weekly dates share most of their 2-year windows, so 209 dates hold only a few independent observations of one stock in one
+  rising market.
