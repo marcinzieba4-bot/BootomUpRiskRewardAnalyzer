@@ -4492,7 +4492,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- SNW notes start -->
   SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
-  `staging/retrospective/SNW` (2008-2021: 732 weekly dates, 2008-01-04 to 2021-12-31, none refused). SNW is the Xetra symbol, the series key
+  `staging/retrospective/SNW` (2008-2026: 991 weekly dates, 2008-01-04 to 2026-12-18, none refused). SNW is the Xetra symbol, the series key
   only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
   company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
   year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
@@ -4514,6 +4514,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Animal Health (52 classes on the total), and later years use that line too. FY2019 kept at 0.51 (no class). Consumer Healthcare is a third segment
   from FY2017; the 2020 releases drop Emerging Markets. To extend: test each year net and after tax, FY2021's EPS replaces €9.77 on 2022-02-04, dates
   from 2022-05-06 stay refused, GENAI and GLP1 need `theme_reads` (retro/README.md, "SNW 2018-2021").
+  2022-2026 (`gen_snw_2022.py`, 259 dates): CHEAP 91, FAIR 105, RICH 63; RICH/AVOID on 2026-12-18. FY2021's EPS ends the €9.77 anchor on 2022-02-04, but
+  FY2020 stays in history and window (99 classes); business EPS moves 163. EUROAPI (2022-05-06) is a `distributions` record. Opella leaves sales from the
+  Q4 2024 release, and EPS from FY2025 (€4.03 continuing, €6.37 with the gain: 43 classes, the last date too). FY2022 and FY2024 EPS change between
+  release and 20-F. Sales guides in words give no figure; "around 10%" (Q2 2026) gives BASE until words replace it. GENAI and GLP1 out of scope.
+  To extend: start after 2026-12-18, FY2026 at the continuing figure, net and after-tax test (retro/README.md, "SNW 2022-2026").
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
