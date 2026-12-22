@@ -29,10 +29,14 @@ From 2014 (retro/README.md, "SNW 2014-2017"):
   - Europe again from the Q1 2016 release and the FY2016 20-F (Western and Eastern Europe without Russia, Turkey and neighbours),
   - sales leave out Animal Health from the Q4 2015 release; EPS stays the total attributable to equity holders.
 
+From 2018 (retro/README.md, "SNW 2018-2021"):
+  - EPS from FY2017 is the IFRS figure the statements print without the Animal Health line, which then holds only the exchange's gain,
+  - Consumer Healthcare is a third segment from the FY2017 20-F, and the releases of 2020 drop the Emerging Markets line.
+
 Output goes to staging/retrospective/SNW until the series is added to the archive (--out archive/retrospective/SNW).
 
 Usage
-  python3 retro/build_snw.py --weekly 2008-01-01 2017-12-31
+  python3 retro/build_snw.py --weekly 2008-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SNW/20*/ --no-index
 """
 import argparse
@@ -131,7 +135,7 @@ def check_price_basis(facts, px):
 def check_price_basis_2010(facts, px, as_of):
     """(SNW 2010-2013) the same for every full year from 2009 that ended before AS_OF, on the 20-Fs already public."""
     none = {"yearly_high_low": {}, "sources": []}
-    pbs = [facts.get(k, none) for k in ("price_basis_2010_2013", "price_basis_2014_2017")]
+    pbs = [facts.get(k, none) for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021")]
     for (y, want), sid in [z for pb in pbs for z in zip(pb["yearly_high_low"].items(), pb["sources"])]:
         if facts["sources"][sid]["published"] <= as_of:
             have = [max(v[0] for d, v in px.items() if d[:4] == y), min(v[1] for d, v in px.items() if d[:4] == y)]
