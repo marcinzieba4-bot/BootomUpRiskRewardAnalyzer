@@ -48,6 +48,8 @@ The calendar scan flags numbers that look like later years on 72 dates. None is 
 
 When BASE falls below BEAR, the weekly check substitutes BASE in the downside numerator and keeps the original BULL upside. A nonpositive upside still gives an infinite ratio. The report and summary label this separate tier alongside the archived r2 call. Trading levels are omitted during this inversion, when the latest fiscal year is ineligible for historical EPS or while a sale is pending. These display changes leave the scored scenarios, price state and legacy tier unchanged. Since the 2026-12-21 review no EA date has BASE below BEAR. The 52 earlier cases (2018-05-10 to 2021-05-07) all used a margin derived from guided costs.
 
+**Training exports (owner decision 7, 2026-12-22).** The dollar bridge, the bookings comparison and substitution, and the lower-price ratio were added after scoring. Training exports leave them out (marked in the engine; `retro/tools/export_training.py`); the staged reports keep them. The P/E count, the BASE-below-BEAR warning, the omitted trading levels and the reworded labels describe the scored model and stay.
+
 ## Valuation history and risk
 
 FY2001 was a loss in the FY2005 selected data. History starts with FY2002. The fiscal year ended on the final Saturday in March through FY2005 and the Saturday nearest March 31 thereafter. The fiscal labels on the income statements conventionally say March 31. P/E follows the actual Saturday boundary and the current estimate remains in force between year-end and the new Q4 print. The 2003 two-for-one split is already reflected in the per-share history and prices.

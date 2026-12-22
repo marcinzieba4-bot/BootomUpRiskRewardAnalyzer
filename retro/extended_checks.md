@@ -22,6 +22,8 @@ We regenerated all 5,492 reports from the same dated facts and prices. The origi
 
 The seven new sensitivity cases supplement 54 existing cases. Each of the 54 original replays produced identical dated results. Because the second review followed observation of returns, even a successful alternative needs fresh evidence before it could justify a change to the valuation method.
 
+**Training exports (owner decision 7, 2026-12-22).** The downside alternatives and operating comparisons above were chosen after returns were seen. Training exports therefore leave them out: each engine marks them, and `retro/tools/export_training.py` drops the marked blocks and the constants only they read. It then reruns every date and checks that metrics, classes and tiers are unchanged. The staged reports keep the lines. See [the decision](six_ticker_review.md).
+
 ## What changed in the Claude review (2026-12-21)
 
 A review of each series against method r2, the filings and the Claude-built precedents ([summary](six_ticker_review.md)) left the facts unchanged except for VZ dividend timing, two TTWO 10-Ks added for Rule T and quote fields. It fixed the builder deviations below and rewrote the report text. Metrics changed on TTWO 264 dates (16 price states, 0 tiers), VZ 2 (0, 0), T 59 (0, 0) and EA 417 (133 states, 144 tiers). TMUS and DTEGY changed in wording only. The tables in this file that follow from the main case were re-measured where the price data allowed; the EA sensitivity table could not be (see its note).

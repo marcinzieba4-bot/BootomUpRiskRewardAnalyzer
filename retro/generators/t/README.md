@@ -250,4 +250,8 @@ entering or leaving consolidation, other revenue and eliminations). The second s
 income and net nonoperating items, both as reported; financing is one part of the latter.
 
 When BASE is below BEAR, the report shows a second downside-to-upside ratio using the lower price. The published tier, price
-state and scenario prices still use the r2 rules.
+state and scenario prices still use the r2 rules. No current week has BASE below BEAR (owner decision 4).
+
+Both reconciliations and the second ratio were added after scoring. Owner decision 7 (2026-12-22) leaves them out of
+training exports (marked in the engine; `retro/tools/export_training.py`); the staged reports keep them. The warning that
+BASE is below BEAR describes the scored scenarios and stays.

@@ -325,12 +325,17 @@ signal_short, signal_full = legacy_tier(ratio_b)
 # Show the one-input downside check separately. Never change the frozen tier.
 inversion_note = ""
 if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
+    inversion_note = "BASE falls below BEAR."
+# [post-scoring display: start] left out of training exports (owner decision 7)
+if inversion_note:
     low = SCENARIOS["BASE"][2]
     loss = (CURRENT_PRICE - low) / CURRENT_PRICE
     stress_rb = round(loss / ev["up"], 2) if ev["up"] > 0 else float("inf")
     ratio_text = (f"{stress_rb:.2f}x" if ev["up"] > 0 else "∞ because BULL offers no upside")
-    inversion_note = (f"BASE falls below BEAR. Using the lowest price (${low:,.2f}) gives {loss:.1%} downside "
-                      f"and Ratio B of {ratio_text} ({legacy_tier(stress_rb)[0]}). The saved tier uses BEAR.")
+    inversion_note += (f" Using the lowest price (${low:,.2f}) gives {loss:.1%} downside "
+                       f"and Ratio B of {ratio_text} ({legacy_tier(stress_rb)[0]}). The saved tier uses BEAR.")
+# [post-scoring display: end]
+
 L = LATEST
 _rev_move = (f"revenue went from {PREV_SALES[0]:+.1f}% ({PREV_SALES[1]}) to {L['sales_pct']:+.1f}% YoY ({L['quarter']}), "
              f"{L['seq_pct']:+.1f}% on the quarter before")
@@ -364,7 +369,9 @@ print(f"  {L['quarter']} ({L['release']}): revenue ${L['sales_b']:.3f}B {L['sale
 print(f"  R&D ${L['rd_m']:,.0f}M and marketing ${L['marketing_m']:,.0f}M. Operating margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp). "
       f"EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  {REVENUE_TEXT}")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 print(f"  {OPERATING_BRIDGE}")
+# [post-scoring display: end]
 for year, reason in EPS_EXCLUDED.items():
     if reason != 'GAAP loss':
         print(f"  FY{year} excluded. {reason}")
@@ -397,6 +404,7 @@ for name_, unit, bv, bf, blf, xf, cv, hib, narr, s, w in scored:
     bar   = "█" * s + "░" * (4 - s)
     print(f"  {name_:<34}  {bv_s:>8}  {f'{op}{bf:.1f}{u}':>8}  {f'{op}{blf:.1f}{u}':>8}  {f'{op}{xf:.1f}{u}':>8}  {_now(cv, u):>8}  {ICONS[s]}  {bar}")
 
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if L["bookings"]:
     now, prior = L["bookings"]
     growth = round(100 * (now / prior - 1), 1)
@@ -404,6 +412,7 @@ if L["bookings"]:
     booking_proxy = proxy_composite + WEIGHTS[0] * (alternate - scored[0][-2])
     print(f"\n  Net bookings growth of {growth:+.1f}% scores {alternate}/4 on the sales scale. "
           f"Substituting only this signal gives {booking_proxy:.2f}/4. The model scores GAAP revenue.")
+# [post-scoring display: end]
 print(f"\n  Proxy composite:    {proxy_composite:.2f} / 4.00")
 print(f"  Market composite:   {mkt_composite:.2f} / 4.00  (closest grid fit to the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f})")
 print(f"  SCA adjustment:    {sca:+.2f}  ·  EPP-distance adj {epp_adj:+.2f}  →  Adj composite {adj_composite:.2f}  →  Gap {adj_gap:+.2f}  [{_verdict}]")

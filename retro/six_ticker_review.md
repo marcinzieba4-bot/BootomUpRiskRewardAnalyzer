@@ -58,9 +58,8 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 ## Owner decisions
 
 Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2. Decision 5 was decided the same day with no change, and decision 6 the same day as corrections to VZ's and T's builders
-with a new note in r2; decision 7 is open. Each of the open ones needs a
-new method version or a change to a ticker's frozen rule. The counts are class or tier moves
-measured by rebuilding with one change. No returns were consulted.
+with a new note in r2. Decision 7 was decided the same day as an export rule that changes no staged result, so all seven
+are now decided. The counts are class or tier moves measured by rebuilding with one change. No returns were consulted.
 
 1. **BASE for game publishers.** TTWO and EA follow r2: the next-quarter revenue guide feeds BASE even when the same
    release guides the full year. On 2020-06-05 that gives TTWO +44.9%/yr, while its own full-year guide was -13%.
@@ -143,6 +142,31 @@ measured by rebuilding with one change. No returns were consulted.
 7. **The second-review text.** Lines added to report.txt after outcome scoring (stress lines, "Additional
    sensitivity" blocks) are point-in-time facts. But choosing which alternatives to display was done after returns were
    seen. Keep them, as now with disclosure, or strip them from training exports.
+   - **Decided 2026-12-22: strip them from exports.** The staged reports keep the lines. Each engine marks the second
+     review's post-scoring display between `# [post-scoring display: start]` and `# [post-scoring display: end]`.
+     `retro/tools/export_training.py` writes exports without those blocks or the header constants that only they read
+     (retro/README.md, "Exporting as training data").
+   - Marked: whole lines that show an alternative calculation or an unscored operating comparison.
+     - TTWO: the release-timing comparisons (the quarter's share of the annual plan, quarter against year guide, the
+       bookings gap, recurrent spending, the Grand Theft Auto mix), the P/E carry and BULL-loss margin checks, and the
+       lowest-price Ratio B.
+     - TMUS: the revenue-change mix with the service-margin and share lines, the Sprint flat-sales stress and the
+       four-quarter EPS check.
+     - VZ: the wireless line and the "Additional sensitivity" block.
+     - T: the two dollar reconciliations, and the lowest-scenario Ratio B, which prints on no current week.
+     - DTEGY: the sales-mix, cash and year-to-date lines, the group-versus-parent lines, the parent-margin EPS and the
+       stress table.
+     - EA: the dollar bridge with bookings, the bookings substitution, and the lowest-price Ratio B, which prints on
+       no current week.
+   - Kept, a judgement call: text the second review reworded in place, such as EPS-basis labels, factor and catalyst
+     wording (VZ's churn headline, EA's R&D share, TMUS's financing row) and DTEGY's FX factor. Removing them would
+     restore the frozen wording rather than leave a line out. Also kept are lines that describe a scored input: what feeds
+     TTWO's BASE (including r3's line), the BASE-below-BEAR warnings, EA's P/E count and the TMUS summary's note that the
+     year-ago quarter excludes Sprint.
+   - Effect, measured by exporting every date: all 4,849 weeks lose lines, 31,445 in all (TTWO 748 weeks and 8,982
+     lines, TMUS 565 and 4,775, VZ 989 and 2,779, T 989 and 2,862, DTEGY 781 and 8,990, EA 777 and 3,057). Every exported
+     date passes point-in-time validation and reproduces its staged metrics, classes, tiers and robustness rows, and
+     its report and summary only lose words. Dates without markers export unchanged (MSFT and ACN checked).
 
 ## Hindsight disclosure
 
@@ -227,6 +251,15 @@ measured by rebuilding with one change. No returns were consulted.
   FINDINGS tables and their `DIAGNOSTICS.md` were regenerated unread, and the FINDINGS notes name the change.
 - The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
 
+**Training exports (decision 7), 2026-12-22:**
+- The owner chose from the decision text; no outcome was consulted. The lines to mark were read from the second
+  review's engine and builder changes (each series' freeze commit to 130ed64f53) and from the ledgers' lists, never by
+  comparing reports with returns.
+- The staged `model.py` files gained comment lines only: every report reproduced byte for byte, every `analysis.json`
+  apart from its build date, and each builder reproduced the marked model on a sample week. No outcome was re-scored
+  and no hindsight file changed.
+- The export copies each `outcome.json` unread, as the label. The test exports were written outside the repository.
+
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.
 
@@ -249,6 +282,9 @@ justification for each change and the measured counts above, not ignorance.
   The rebuild reused each date's staged market block and asserted that its market inputs were unchanged. Under r4 the
   194 dropped weeks were checked a different way: each raises the cap before any price is read, and the set equals the
   weeks whose committed model carried an anchor over two years old.
+- **Decision 7:** the TTWO goodwill add-back note that the second review added to the builder prints on no current week,
+  so nothing marks it. The export keeps SOURCES whole, so release ids cited only by stripped lines (VZ's earlier wireless
+  quarters) stay in the export's source list.
 - **Price caches:** the ignored price caches were refreshed during the review, so the fingerprints in
   `extended_checks.md` no longer match the local files. Replays rebuilt every unchanged model byte for byte from the
   refreshed files.

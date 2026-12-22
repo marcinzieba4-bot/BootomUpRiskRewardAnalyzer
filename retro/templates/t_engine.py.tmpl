@@ -286,8 +286,10 @@ if REVENUE_TEXT:
     print(f"  {REVENUE_TEXT}")
 if "revised" in L:
     print(f"  {L['revision_note']}")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 for line in OPERATING_BRIDGE:
     print(f"  {line}")
+# [post-scoring display: end]
 print(f"  {GUIDE_TEXT}")
 for note in EPS_NOTES:
     print(f"  {note}")
@@ -425,12 +427,15 @@ print(f"\n  Proxy EV (2yr): {CUR}{proxy_ev:,.2f}  /  Market EV: {CUR}{mkt_ev:,.2
 print(f"  Conservative EV (2yr, ④): {CUR}{cons_price_2yr:,.2f} + {CUR}{cons_div_2yr:.2f} divs = {CUR}{cons_price_2yr + cons_div_2yr:,.2f} total value")
 print(f"  Downside (→ Bear {CUR}{SCENARIOS['BEAR'][2]:.2f}): {ev['down']*100:.1f}%   Upside (→ Bull {CUR}{SCENARIOS['BULL'][2]:.2f}): {ev['up']*100:.1f}%   Ratio B {ratio_b:.2f}x  →  {signal_full}")
 if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
+    print(f"  Warning. BASE falls below BEAR. Projected EPS shrinks {abs(SCENARIO_CAGR['BASE']):.1%} a year in BASE.")
+# [post-scoring display: start] left out of training exports (owner decision 7)
+if SCENARIOS["BASE"][2] < SCENARIOS["BEAR"][2]:
     low = SCENARIOS["BASE"][2]
     loss = (CURRENT_PRICE - low) / CURRENT_PRICE
     alternate = round(loss / ev["up"], 2) if ev["up"] > 0 else math.inf
-    print(f"  Warning. BASE falls below BEAR. Projected EPS shrinks {abs(SCENARIO_CAGR['BASE']):.1%} a year in BASE.")
     print(f"  Using the lowest scenario (${low:.2f}) gives {loss:.1%} downside and Ratio B {alternate:.2f}x "
           f"→ {legacy_tier(alternate)[0]}. The published tier uses BEAR.")
+# [post-scoring display: end]
 print(f"""
   To earn the {REQUIRED_RETURN*100:.0f}%/yr hurdle from {CUR}{CURRENT_PRICE:,.2f} the market needs {CUR}{market_target_ev:,.2f} in two years —
   {_band}. The closest market composite is {mkt_composite:.2f} against a model

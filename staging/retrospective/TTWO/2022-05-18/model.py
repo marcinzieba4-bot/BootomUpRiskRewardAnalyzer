@@ -594,10 +594,11 @@ print(fill(f"Signals use the {' and the '.join(SIGNAL_DOCS)}. Annual history fro
 print(fill(f"{PIT_PROFILE['kind']} (obsolescence risk {PIT_PROFILE['risk']}/5). {PIT_PROFILE['why']}",
            width=100, initial_indent='  ', subsequent_indent='  '))
 
+guide = GUIDE_USD_M
+# [post-scoring display: start] left out of training exports (owner decision 7)
 # Compare the quarter feeding BASE to management's annual sales plan. Keep the
 # operating measures on their own bases and out of the frozen scoring inputs.
 print("\n  RELEASE TIMING AND PLAYER SPENDING")
-guide = GUIDE_USD_M
 quarter_sales = sum(guide['quarter']) / 2
 annual_sales = sum(guide['annual']) / 2
 if 'cut' in guide:
@@ -606,18 +607,24 @@ if 'cut' in guide:
 else:
     print(f"  At the {guide['basis']} midpoints, {guide['next_quarter']} accounts for {quarter_sales/annual_sales:.1%} of the annual plan")
     print(f"  (${quarter_sales:,.1f}M of ${annual_sales:,.1f}M). The other three quarters together account for ${annual_sales-quarter_sales:,.1f}M.")
+# [post-scoring display: end]
 if BASE_FROM_ANNUAL:
     print(f"  The annual change of {FWD_MID:+.1%} feeds each year of BASE earnings growth (the r3 rule).")
+    # [post-scoring display: start] left out of training exports (owner decision 7)
     if 'base' in guide:
         quarter_mid = sum(QUARTER_GUIDE_PCT) / 200
         print(f"  The quarter guide implies {quarter_mid:+.1%}, {(quarter_mid - FWD_MID) * 100:+.1f}pp from the year; "
               "launch timing moves the quarter more than the year.")
+    # [post-scoring display: end]
 elif 'base' in guide:
     print(f"  The quarterly change of {FWD_MID:+.1%} feeds each year of BASE earnings growth. The r3 rule keeps r2's")
     print(f"  quarter input here: {R3_FALLBACK}.")
+    # [post-scoring display: start] left out of training exports (owner decision 7)
     print("  Moving one title across quarters can change this rate even when the annual total holds up.")
+    # [post-scoring display: end]
 else:
     print("  Fiscal dates overlap. BASE uses growth from the last reported quarter for lack of a matching year-ago period.")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if QUARTER_METRIC:
     metric = QUARTER_METRIC
     metric_growth = 100 * (metric['current'] / metric['prior'] - 1)
@@ -636,6 +643,7 @@ if gta_share is not None:
         print("  The annual franchise mix and quarterly recurrent share cover different periods and can overlap.")
 else:
     print(f"  The FY{profile_year} filing excerpt names leading titles. It gives no franchise share for this calculation.")
+# [post-scoring display: end]
 
 # Cross-check uses the last full year's GAAP net income margin, losses included.
 eps_now = tot_now * CHECK_MARGIN["CUR"] / SHARES_DIL_B
@@ -649,6 +657,7 @@ print(f"  {FY_H} BULL check: {CUR}{tot_bull:.3f}B × {CHECK_MARGIN['BULL']*100:.
       f"  (scenario {CUR}{SCENARIOS['BULL'][0]:.2f})")
 print(f"  Net margin uses {FY_PREV}. Share count change adds {-BUYBACK:+.1%} per year to the bridge denominator.")
 print(f"  Every 1pp of net margin ≈ {CUR}{tot_now*0.01/SHARES_DIL_B:.3f} EPS ≈ {CUR}{tot_now*0.01/SHARES_DIL_B*PE_PCTL['median']:.2f}/share at the median P/E")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if ANCHOR_FY != FY_E:
     print(f"  P/E carries ${EPP_TODAY_EPS:.2f} from {ANCHOR_FY} into {FY_E}. At the {guide['basis']} sales midpoint and current")
     print(f"  diluted share count, earning that amount again would require a {EPP_TODAY_EPS*SHARES_DIL_B/tot_now:.2%} net margin.")
@@ -659,6 +668,7 @@ if eps_bull < 0:
     print(f"  Even with 40bp of margin recovery the bridge shows a loss. Matching the BULL earnings on the")
     print(f"  same sales and shares takes {bull_margin:.2%} net margin, {(bull_margin-CHECK_MARGIN['BULL'])*100:+.2f}pp from that check.")
     print("  Any exceptional charges in the prior loss still weigh on this comparison.")
+# [post-scoring display: end]
 
 print(f"\n  ① SIGNAL DASHBOARD")
 print(f"  {'Signal':<34}  {'BEAR':>8}  {'BASE':>8}  {'BULL':>8}  {'XBULL':>8}  {'NOW':>8}  Score")
@@ -752,6 +762,7 @@ if SCENARIOS['BASE'][2] < SCENARIOS['BEAR'][2]:
     print(f"  BASE falls below BEAR. Extrapolating {FWD_GUIDE_LABEL} gives BASE EPS growth of "
           f"{SCENARIO_CAGR['BASE']:+.1%}, below the BEAR rate of {SCENARIO_CAGR['BEAR']:+.1%}.")
     print("  The scenario labels stay fixed. Ratio B uses BEAR and can understate downside in this case.")
+    # [post-scoring display: start] left out of training exports (owner decision 7)
     low_name = min(SCENARIOS, key=lambda k: SCENARIOS[k][2])
     low_price = SCENARIOS[low_name][2]
     low_down = (CURRENT_PRICE-low_price) / CURRENT_PRICE
@@ -760,6 +771,7 @@ if SCENARIOS['BASE'][2] < SCENARIOS['BEAR'][2]:
     print(f"  would give Ratio B of {low_rb:.2f}x and a legacy tier of {legacy_tier(low_rb)[0]}. This is a separate risk check.")
     if low_price == 0:
         print("  EPS rounds to zero before multiplication. A zero BASE price gives no usable entry level.")
+    # [post-scoring display: end]
 
 _band = ("above the BULL case" if market_target_ev > SCENARIOS["BULL"][2] else
          "between the BASE and BULL cases" if market_target_ev > SCENARIOS["BASE"][2] else "at or below the BASE case")

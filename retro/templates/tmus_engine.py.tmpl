@@ -280,16 +280,22 @@ print(f"  {FY_E} = {FY_PREV} ${REVENUE_HIST[max(REVENUE_HIST)]:.3f}B × (1 {'+' 
 print(f"  {L['quarter']} revenue ${L['sales_b']:.3f}B, "
       f"{_now(L['sales_pct'], '%')} YoY and {_now(L['seq_pct'], '%')} QoQ.")
 print(f"  Of this, service revenue was ${L['service_b']:.3f}B ({_now(L['service_pct'], '%')} YoY).")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 print("  Year-over-year revenue change ($M)")
 print(f"    Service {MIX['service']:+,}   Equipment {MIX['equipment']:+,}   Other {MIX['other']:+,}   Total {MIX['sales_change']:+,}")
 if MIX['sales_change'] * MIX['service'] < 0:
     print("  Equipment and other sales outweighed the service change. BASE follows the total.")
+# [post-scoring display: end]
 print(f"  Cost of services was {L['service_cost']:.2f}% of service revenue ({_now(L['cost_bp'], 'bp')} YoY).")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 print(f"  Service revenue less service costs changed by {_musd(MIX['service'] - MIX['service_cost_change'])} YoY before depreciation.")
+# [post-scoring display: end]
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Diluted EPS from continuing operations {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 print(f"  Diluted shares moved from {MIX['prior_shares']:,.1f}M to {MIX['current_shares']:,.1f}M ({MIX['share_change']:+.1f}% YoY). "
       f"Sales per diluted share changed {MIX['sales_per_share']:+.1f}%.")
+# [post-scoring display: end]
 for note in [CHURN_TEXT] + ACCOUNTING_NOTES + [GUIDE_TEXT, FILING_RISK]:
     print(_fill(note, width=W, initial_indent="  ", subsequent_indent="  "))
 if len(_SY) > 1:
@@ -298,6 +304,7 @@ if len(_SY) > 1:
                         width=W, initial_indent="  ", subsequent_indent="  "))
 else:
     print(f"  BASE has no share-count term: the history has one year of diluted shares (FY{_SY[0]}).")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if SCOPE_CHANGE:
     flat_eps = round(EPP_TODAY_EPS * (1 + MARGIN_CONTRIB + BUYBACK)**2, 2)
     print(_fill(
@@ -307,6 +314,7 @@ if SCOPE_CHANGE:
         f"{_usd(flat_eps * SCENARIO_PE['BASE'])} versus BASE at {_usd(SCENARIOS['BASE'][2])}. "
         "This stress test cannot isolate organic growth.",
         width=W, initial_indent="  ", subsequent_indent="  "))
+# [post-scoring display: end]
 for theme in PIT_PROFILE["theme_watch"]:
     print(f"  Watch {theme['theme']} — {theme['reason']}")
 
@@ -378,6 +386,7 @@ print(_fill(
 print(f"\n  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)")
 print("  " + "─" * (W-2))
 print(f"  Today's normalized EPS:          {CUR}{EPP_TODAY_EPS:.2f}  ({EPS_LABEL})")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if QUARTERLY_EPS:
     q_sum = round(sum(value for _, value in QUARTERLY_EPS), 2)
     span = f"{QUARTERLY_EPS[0][0]} through {QUARTERLY_EPS[-1][0]}"
@@ -386,6 +395,7 @@ if QUARTERLY_EPS:
           + (f"  ({CURRENT_PRICE/q_sum:.1f}x at today's price)" if q_sum > 0 else "  (no positive multiple)"))
     print(f"  Gap to annual anchor {q_sum-EPP_TODAY_EPS:+.2f} per share. This check uses each quarter's")
     print("  share count and retains any exceptional items. The annual anchor still sets EPP.")
+# [post-scoring display: end]
 print(f"  Min viable P/E at panic:          {EPP_MIN_PE:.0f}x  [median of calendar-year P/E lows: " +
       ", ".join(f"{y} {pe:.1f}x" for y, pe, _ in YEARLY_MIN_PE) + "]")
 print(f"  {'─'*60}")

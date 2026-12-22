@@ -232,7 +232,7 @@ After scoring, the second review added these display lines to `report.txt`, whic
 - the EPS basis label;
 - the earlier financing text.
 
-Those additions changed no metric, but choosing which stresses to show after seeing outcomes is a possible hindsight channel. Leave them out of training exports, or keep them only if the owner accepts them.
+Those additions changed no metric, but choosing which stresses to show after seeing outcomes is a possible hindsight channel. Owner decision 7 (2026-12-22) leaves the revenue mix (with the service-margin and share lines beside it), the trailing EPS check and the Sprint flat-sales line out of training exports (marked in the engine; `retro/tools/export_training.py`). The EPS basis label and the financing text were reworded in place and stay, as does the summary's note that the year-ago quarter excludes Sprint, which describes the scored growth input.
 
 ## Reproduction
 

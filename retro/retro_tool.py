@@ -259,6 +259,41 @@ def retro_classify(entry, profile, tax):
     return q
 
 
+def build_analysis(g, report, warns, tax):
+    """analysis.json for a model's globals and printed report (run and the training export share it)."""
+    entry = dict(g["RESULT"], report=report)
+    q = retro_classify(entry, g["PIT_PROFILE"], tax)
+    # the classifier re-parses the narrative; it must agree with the model's own numbers
+    r = g["RESULT"]
+    agree = lambda a, b, tol: a == b or abs(a - b) < tol      # Ratio B is inf when the price is above the BULL case
+    assert agree(q["_rb"], r["ratio_b"], 0.01) and agree(q["_adj"], r["adj_gap"], 0.01), (q, r)
+    assert q["_cons"] is not None and abs(q["_cons"] - r["cons_return_2yr"]) < 0.1, (q, r)
+
+    robustness = r.get("robustness") or []
+    for row in robustness:     # same price rules as the live site, one variant at a time
+        row["price_state"] = price_state(row["ratio_b"], row["epp_gap_pct"], row["adj_gap"],
+                                         row.get("cons_return_2yr"), row["verdict"])
+    return {
+        "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. "
+                "Hindsight lives only in outcome.json.",
+        "ticker": g["TICKER"], "company": r.get("company"), "as_of": g["AS_OF"],
+        "price_date": g["PRICE_DATE"], "price": g["CURRENT_PRICE"],
+        "methodology": g.get("METHODOLOGY", ""),
+        "pit_profile": g["PIT_PROFILE"],
+        "classification": {k: v for k, v in q.items() if not k.startswith("_")},
+        "legacy_signal_short": r["signal_short"], "legacy_signal": r["signal"],
+        "metrics": {k: r[k] for k in ("ratio_b", "ratio_b_fmt", "epp", "epp_gap_pct", "epp_adj",
+                                      "proxy_composite", "sca", "adj_composite", "market_composite",
+                                      "adj_gap", "valuation", "cons_return_2yr", "scenarios") if k in r},
+        "robustness": robustness,
+        "robustness_price_states": sorted({row["price_state"] for row in robustness}),
+        "summary": r["summary"],
+        "sources": g["SOURCES"],
+        "warnings": warns,
+        "generated": dt.date.today().isoformat(),
+    }
+
+
 def cmd_run(folder, offline=False):
     tax = load_taxonomy()
     g, report, src = load_model(folder)
@@ -278,37 +313,9 @@ def cmd_run(folder, offline=False):
             print(f"ERROR: {e}")
         sys.exit("point-in-time validation failed — nothing written")
 
-    entry = dict(g["RESULT"], report=report)
-    q = retro_classify(entry, g["PIT_PROFILE"], tax)
-    # the classifier re-parses the narrative; it must agree with the model's own numbers
+    analysis = build_analysis(g, report, warns, tax)
+    q = analysis["classification"]
     r = g["RESULT"]
-    agree = lambda a, b, tol: a == b or abs(a - b) < tol      # Ratio B is inf when the price is above the BULL case
-    assert agree(q["_rb"], r["ratio_b"], 0.01) and agree(q["_adj"], r["adj_gap"], 0.01), (q, r)
-    assert q["_cons"] is not None and abs(q["_cons"] - r["cons_return_2yr"]) < 0.1, (q, r)
-
-    robustness = r.get("robustness") or []
-    for row in robustness:     # same price rules as the live site, one variant at a time
-        row["price_state"] = price_state(row["ratio_b"], row["epp_gap_pct"], row["adj_gap"],
-                                         row.get("cons_return_2yr"), row["verdict"])
-    analysis = {
-        "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. "
-                "Hindsight lives only in outcome.json.",
-        "ticker": g["TICKER"], "company": r.get("company"), "as_of": g["AS_OF"],
-        "price_date": g["PRICE_DATE"], "price": g["CURRENT_PRICE"],
-        "methodology": g.get("METHODOLOGY", ""),
-        "pit_profile": g["PIT_PROFILE"],
-        "classification": {k: v for k, v in q.items() if not k.startswith("_")},
-        "legacy_signal_short": r["signal_short"], "legacy_signal": r["signal"],
-        "metrics": {k: r[k] for k in ("ratio_b", "ratio_b_fmt", "epp", "epp_gap_pct", "epp_adj",
-                                      "proxy_composite", "sca", "adj_composite", "market_composite",
-                                      "adj_gap", "valuation", "cons_return_2yr", "scenarios") if k in r},
-        "robustness": robustness,
-        "robustness_price_states": sorted({row["price_state"] for row in robustness}),
-        "summary": r["summary"],
-        "sources": g["SOURCES"],
-        "warnings": warns,
-        "generated": dt.date.today().isoformat(),
-    }
     with open(os.path.join(folder, "report.txt"), "w", encoding="utf-8") as fh:
         fh.write(report)
     with open(os.path.join(folder, "analysis.json"), "w", encoding="utf-8") as fh:

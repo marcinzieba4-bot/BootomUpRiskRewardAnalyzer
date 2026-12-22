@@ -281,7 +281,9 @@ print(f"  D&A {L['da_pct']:.2f}% of revenue ({_now(L['da_bp'], 'bp')} YoY). "
 print(f"  Operating margin {L['margin']:.2f}% ({_now(L['margin_bp'], 'bp')} YoY). "
       f"Reported diluted EPS {_usd(L['eps_q'])} vs {_usd(L['eps_q_prior'])}.")
 print(f"  {QUARTER_TABLE}")
+# [post-scoring display: start] left out of training exports (owner decision 7)
 print(f"  Wireless operating context (unscored)  ·  {WIRELESS_READ}")
+# [post-scoring display: end]
 print(f"  {REVENUE_TEXT}")
 print(f"  {GUIDE_TEXT}")
 print(f"  {FILING_RISK}")
@@ -461,11 +463,13 @@ for name_, kw in VARIANTS:
                        "cons_return_2yr": round(cons_total_ret, 1)})
     print(f"  {name_:<44}  {r['rb']:>6.2f}x  {r['epp_gap_pct']:>+6.0f}%  {r['gap']:>+7.2f}  {r['verdict']} / {tier}")
 
+# [post-scoring display: start] left out of training exports (owner decision 7)
 if BASIS_CHECK:
     print()
     print("  Additional sensitivity (the first line of prices uses the original assumptions)")
     for comparison in BASIS_CHECK:
         print(f"  {comparison}")
+# [post-scoring display: end]
 
 print()
 print("═" * W)
