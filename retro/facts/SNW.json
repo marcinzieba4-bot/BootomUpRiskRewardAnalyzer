@@ -74,70 +74,70 @@
   },
   "SW11": {
    "published": "2007-08-01",
-   "filed": "release dated 2007-08-01, public by that day's Paris close (the release announces an 8.00 am CET webcast the same day); 6-K accepted 2007-08-02 15:29 Paris time, during the session",
+   "filed": "release dated 2007-08-01, public by that day's Paris close (the release announces an 8.00 am CET webcast the same day)",
    "title": "sanofi-aventis Q2 2007 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312507168954/dex991.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW12": {
    "published": "2007-10-31",
-   "filed": "release dated 2007-10-31, public by that day's Paris close (the release announces an 8.00 am CET webcast); 6-K accepted 2007-10-31 19:46 Paris time, after the close",
+   "filed": "release dated 2007-10-31, public by that day's Paris close (the release announces an 8.00 am CET webcast)",
    "title": "sanofi-aventis Q3 2007 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312507230940/dex991.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW13": {
    "published": "2008-02-12",
-   "filed": "release dated 2008-02-12, no hour given, so used from the next trading day; 6-K accepted 2008-02-12 19:06 Paris time, after the close",
+   "filed": "release dated 2008-02-12, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q4 2007 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508027071/dex991.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW14": {
    "published": "2008-04-30",
-   "filed": "release dated 2008-04-30, no hour given, so used from the next trading day; 6-K accepted 2008-05-06 14:59 Paris time, during the session",
+   "filed": "release dated 2008-04-30, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q1 2008 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508103359/dex992.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW15": {
    "published": "2008-07-31",
-   "filed": "release dated 2008-07-31, no hour given, so used from the next trading day; 6-K accepted 2008-07-31 21:37 Paris time, after the close",
+   "filed": "release dated 2008-07-31, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q2 2008 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508162524/dex994.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW16": {
    "published": "2008-10-31",
-   "filed": "release dated 2008-10-31, public by that day's Paris close (its 6-K was accepted before that day's Paris close); 6-K accepted 2008-10-31 15:44 Paris time, during the session",
+   "filed": "release dated 2008-10-31, public by that day's Paris close (its 6-K was accepted before that day's Paris close)",
    "title": "sanofi-aventis Q3 2008 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312508221072/dex992.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW17": {
    "published": "2009-02-11",
-   "filed": "release dated 2009-02-11, no hour given, so used from the next trading day; 6-K accepted 2009-02-11 19:34 Paris time, after the close",
+   "filed": "release dated 2009-02-11, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q4 2008 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509025204/dex991.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW18": {
    "published": "2009-04-29",
-   "filed": "release dated 2009-04-29, no hour given, so used from the next trading day; 6-K accepted 2009-04-29 19:57 Paris time, after the close",
+   "filed": "release dated 2009-04-29, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q1 2009 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509091665/dex994.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW19": {
    "published": "2009-07-29",
-   "filed": "release dated 2009-07-29, no hour given, so used from the next trading day; 6-K accepted 2009-07-29 21:57 Paris time, after the close",
+   "filed": "release dated 2009-07-29, no hour given, so used from the next trading day",
    "title": "sanofi-aventis Q2 2009 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509158110/dex991.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
   },
   "SW20": {
    "published": "2009-10-30",
-   "filed": "release dated 2009-10-30, public by that day's Paris close (a newswire copy of the release is stamped 8:14 am EDT, 13:14 in Paris, before that day's close); 6-K accepted 2009-11-02 19:27 Paris time, after the close",
+   "filed": "release dated 2009-10-30, public by that day's Paris close (a newswire copy of the release is stamped 8:14 am EDT, 13:14 in Paris, before that day's close)",
    "title": "sanofi-aventis Q3 2009 results release (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312509220134/dex993.htm",
    "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
@@ -396,7 +396,7 @@
    "published": "2007-08-01",
    "source": "SW11",
    "release": "Aug 1",
-   "release_time": "release dated 2007-08-01, public by that day's Paris close (the release announces an 8.00 am CET webcast the same day); 6-K accepted 2007-08-02 15:29 Paris time, during the session",
+   "release_time": "release dated 2007-08-01, public by that day's Paris close (the release announces an 8.00 am CET webcast the same day)",
    "raw": {
     "rev_m": 6939.0,
     "rev_prior_m": 7081.0,
@@ -437,7 +437,7 @@
    "published": "2007-10-31",
    "source": "SW12",
    "release": "Oct 31",
-   "release_time": "release dated 2007-10-31, public by that day's Paris close (the release announces an 8.00 am CET webcast); 6-K accepted 2007-10-31 19:46 Paris time, after the close",
+   "release_time": "release dated 2007-10-31, public by that day's Paris close (the release announces an 8.00 am CET webcast)",
    "raw": {
     "rev_m": 7025.0,
     "rev_prior_m": 6901.0,
@@ -478,7 +478,7 @@
    "published": "2008-02-12",
    "source": "SW13",
    "release": "Feb 12",
-   "release_time": "release dated 2008-02-12, no hour given, so used from the next trading day; 6-K accepted 2008-02-12 19:06 Paris time, after the close",
+   "release_time": "release dated 2008-02-12, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 6911.0,
     "rev_prior_m": 7356.0,
@@ -535,7 +535,7 @@
    "published": "2008-04-30",
    "source": "SW14",
    "release": "Apr 30",
-   "release_time": "release dated 2008-04-30, no hour given, so used from the next trading day; 6-K accepted 2008-05-06 14:59 Paris time, during the session",
+   "release_time": "release dated 2008-04-30, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 6937.0,
     "rev_prior_m": 7177.0,
@@ -576,7 +576,7 @@
    "published": "2008-07-31",
    "source": "SW15",
    "release": "Jul 31",
-   "release_time": "release dated 2008-07-31, no hour given, so used from the next trading day; 6-K accepted 2008-07-31 21:37 Paris time, after the close",
+   "release_time": "release dated 2008-07-31, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 6689.0,
     "rev_prior_m": 6939.0,
@@ -617,7 +617,7 @@
    "published": "2008-10-31",
    "source": "SW16",
    "release": "Oct 31",
-   "release_time": "release dated 2008-10-31, public by that day's Paris close (its 6-K was accepted before that day's Paris close); 6-K accepted 2008-10-31 15:44 Paris time, during the session",
+   "release_time": "release dated 2008-10-31, public by that day's Paris close (its 6-K was accepted before that day's Paris close)",
    "raw": {
     "rev_m": 6853.0,
     "rev_prior_m": 7025.0,
@@ -658,7 +658,7 @@
    "published": "2009-02-11",
    "source": "SW17",
    "release": "Feb 11",
-   "release_time": "release dated 2009-02-11, no hour given, so used from the next trading day; 6-K accepted 2009-02-11 19:34 Paris time, after the close",
+   "release_time": "release dated 2009-02-11, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 7089.0,
     "rev_prior_m": 6911.0,
@@ -715,7 +715,7 @@
    "published": "2009-04-29",
    "source": "SW18",
    "release": "Apr 29",
-   "release_time": "release dated 2009-04-29, no hour given, so used from the next trading day; 6-K accepted 2009-04-29 19:57 Paris time, after the close",
+   "release_time": "release dated 2009-04-29, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 7107.0,
     "rev_prior_m": 6937.0,
@@ -756,7 +756,7 @@
    "published": "2009-07-29",
    "source": "SW19",
    "release": "Jul 29",
-   "release_time": "release dated 2009-07-29, no hour given, so used from the next trading day; 6-K accepted 2009-07-29 21:57 Paris time, after the close",
+   "release_time": "release dated 2009-07-29, no hour given, so used from the next trading day",
    "raw": {
     "rev_m": 7438.0,
     "rev_prior_m": 6689.0,
@@ -797,7 +797,7 @@
    "published": "2009-10-30",
    "source": "SW20",
    "release": "Oct 30",
-   "release_time": "release dated 2009-10-30, public by that day's Paris close (a newswire copy of the release is stamped 8:14 am EDT, 13:14 in Paris, before that day's close); 6-K accepted 2009-11-02 19:27 Paris time, after the close",
+   "release_time": "release dated 2009-10-30, public by that day's Paris close (a newswire copy of the release is stamped 8:14 am EDT, 13:14 in Paris, before that day's close)",
    "raw": {
     "rev_m": 7400.0,
     "rev_prior_m": 6853.0,
@@ -1243,5 +1243,21 @@
    ]
   },
   "note": "Yahoo's SAN.PA prices in this period sit 0.54% under the prices as traded: times 1.005463 every close is a whole cent (half cents from September 2008) and each year's high and low is the 20-F's Bloomberg figure to the cent; Yahoo lists no split or distribution for it"
+ },
+ "sixk_accepted": {
+  "SW7": "accepted 2006-08-02 21:46 Paris time, after the close",
+  "SW8": "accepted 2006-10-31 20:35 Paris time, after the close",
+  "SW9": "accepted 2007-02-13 22:40 Paris time, after the close",
+  "SW10": "accepted 2007-05-03 21:41 Paris time, after the close",
+  "SW11": "accepted 2007-08-02 15:29 Paris time, during the session",
+  "SW12": "accepted 2007-10-31 19:46 Paris time, after the close",
+  "SW13": "accepted 2008-02-12 19:06 Paris time, after the close",
+  "SW14": "accepted 2008-05-06 14:59 Paris time, during the session",
+  "SW15": "accepted 2008-07-31 21:37 Paris time, after the close",
+  "SW16": "accepted 2008-10-31 15:44 Paris time, during the session",
+  "SW17": "accepted 2009-02-11 19:34 Paris time, after the close",
+  "SW18": "accepted 2009-04-29 19:57 Paris time, after the close",
+  "SW19": "accepted 2009-07-29 21:57 Paris time, after the close",
+  "SW20": "accepted 2009-11-02 19:27 Paris time, after the close"
  }
 }

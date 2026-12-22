@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAN  ·  sanofi-aventis  ·  €41.27  ·  RETROSPECTIVE as of 2009-04-03
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +0.46  [MODESTLY UNDERVALUED]
+  Point-in-time: 5 sources, latest published 2009-04-03; latest print Q4 2008 (Feb 11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, EUR bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals           €    25.1  €  25.1  €  34.1      +0.0      +9.0
+    +3.1% revenues in FY08
+  Vaccines                  €     2.9  €   2.9  €   4.0      +0.0      +1.1
+    +9.6% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    28.0  €  28.0  €  38.1      +0.0     +10.1
+  FY2009E = FY08 €27.57B × (1 + 1.5%: Q4 2008 sales growth ex-exchange, applied to the year); split pro rata to FY08 net sales by division, growth on a comparable basis (FY2008 20-F)
+  Q4 2008 (Feb 11): revenues €7.09B +2.6%; U.S. +7.2%; Europe -2.2%; gross margin 77.97% (+189.9bp);
+  pre-tax margin -6.70% (-1989.7bp); EPS €0.14 vs €0.56
+  Net sales by region: U.S. €2,244M +7.2%, Europe €3,006M -2.2%, other countries €1,839M +9.8%, on a comparable basis (exchange rates and structure), as stated; excluding exchange rates +1.5% (net sales +2.6% reported, exchange rates +1.1 points, so +1.5% excluding exchange (as stated on a comparable basis +3.6%))
+  FY09 outlook (Q4 2008 release): growth in adjusted EPS excluding selected items at least +7% (constant exchange rates) (Q4 2008 release: 'growth in adjusted EPS excluding selected items1 of at least 7% at constant exchange rates'), shown only: that figure also removes the recurring amortization of the intangibles acquired with Aventis; no IFRS EPS or sales guide
+
+  FY2009E EPS check:  €28.0B × 15.1% pre-tax × (1−16.4%) ÷ 1.305B  =  €2.71  (FY2009E: the outlook is a growth rate of the company's adjusted EPS only, FY08's IFRS €2.94 stands)
+  FY2011E BEAR check: €28.0B × 15.1% ÷ 1.539B  =  €2.30  (scenario €1.68)
+  FY2011E BULL check: €38.1B × 15.5% ÷ 1.539B  =  €3.21  (scenario €3.42)
+  Every 1pp of pre-tax margin ≈ €0.18 EPS ≈ €4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -8.0%    ≥4.0%   ≥16.0%   ≥33.0%     +7.2%  ◦ BASE  ██░░
+  European sales growth               -6.0%    ≥1.0%    ≥8.0%   ≥12.0%     -2.2%  ⚠ BEAR  █░░░
+  Net sales growth                    -4.0%    ≥4.0%   ≥12.0%   ≥87.0%     +2.6%  ⚠ BEAR  █░░░
+  Gross margin change               -1520.0bp  ≥-720.0bp  ≥80.0bp  ≥490.0bp  +189.9bp  ▲ BULL  ███░
+  Pre-tax margin change             -1230.0bp  ≥-590.0bp  ≥60.0bp  ≥710.0bp  -1989.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.64 / 4.00  (back-solved from €41 + 15% hurdle)
+  SCA adjustment:    +0.25  ·  EPP-distance adj +0.20  →  Adj composite 2.10  →  Gap +0.46  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 sales -1.7% (U.S. +5.4%, Europe -0.6%), Pharmaceuticals 90% of sales; Q4 gross margin 77.97% (+189.9bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.0x FY09E vs a 23.7x 5.3-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY09 sales guide, Q4 2008 sales growth ex-exchange +1.5% vs a 1.4% 4-yr median  (+0.01 × 20%  =  +0.002)
+    +  FY08 year-end cash and cash equivalents €4.23B, FY08 free cash flow €6.92B, dividend €2.20 a year, €1,227M of treasury shares acquired in 2008  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +7.2%     -8.0%  -15.2%  Generic entry as U.S. patents expire
+  European sales growth                -2.2%     -6.0%   -3.8%  Health-care cost controls and generics
+  Net sales growth                     +2.6%     -4.0%   -6.6%  Exclusivity losses outrun new products
+  Gross margin change               +189.9bp  -1520.0bp  -1709.9bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             -1989.7bp  -1230.0bp  +759.7bp  Impairments, restructuring and fallin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€40  (model)  /  €26 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: U.S. sales growth went from +11.5% (Q3 2008) to +7.2% (Q4 2008);
+  the bear case needs U.S. exclusivity losses that European growth (-2.2% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €2.94  (FY2009E: the outlook is a growth rate of the company's adjusted EPS only, FY08's IFRS €2.94 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2004 22.8x, 2005 33.4x, 2006 22.0x, 2007 14.6x, 2008 12.8x, 2009 13.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €53/share
+  Current €41 vs Updated EPP €53:  -22%  ✓ BELOW panic floor — deep-value zone
+  Bear €26 vs Updated EPP €53:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            4.0       -3.2   BASE floor (vs +7 now)
+  European sales growth                        1.0       +3.2   BASE floor (vs -2 now)
+  Net sales growth                             4.0       +1.4   BASE floor (vs +3 now)
+  Gross margin change                       -720.0     -909.9   BASE floor (vs +190 now)
+  Pre-tax margin change                     -590.0    +1399.7   BASE floor (vs -1990 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €2.94 × (1+0.0%)² = €2.94
+  At 23x P/E (conservative):  €68/share
+  + Cumul. dividends (2yr):  +€4.53/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €68  (▲26 from €41)
+  Conservative total return:  +75% over 2yr  = +37%/yr
+
+  At 14.0x the multiple is already near its 23x median, so the conservative
+  case is a growth question: breakeven at 23x needs FY2011E EPS of €1.60,
+  i.e. -26.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €35.86  –  €50.97  (at 36th pct of range)
+  Annual dividend:      €2.20/share  (yield 5.3%)
+  Realized vol (1yr):   43% annualized
+  Beta vs broad market: 0.36
+  1-sigma range (1yr):  €23  –  €59  (€41 ± 43%)
+  2-sigma range (1yr):  €6  –  €77
+  ────────────────────────────────────────────────────────────
+  Bear €26 requires:  ~0.9σ price move  (within normal vol range)
+  A pharmaceutical group with a 0.4 beta: the stock is +9% off its October
+  low while U.S. sales growth went from +11.5% (Q3 2008) to +7.2% (Q4 2008).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.68  15.3x  €     26    40.7%     41.5%    -0.8pp  EPS -24.4%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
+  BASE        2.54  23.7x  €     60    44.2%     43.6%    +0.6pp  EPS -7.1%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 5.3-yr median
+  BULL        3.42  26.3x  €     90    12.7%     12.5%    +0.2pp  EPS +7.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.81  40.4x  €    275     2.4%      2.4%    +0.0pp  EPS +52.2%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €55  /  Market EV: €55  /  Current: €41
+  Conservative EV (2yr, ④): €68 + €4.53 divs = €72 total value
+  Downside (→ Bear €26): 37.0%   Upside (→ Bull €90): 118.1%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €41 the market needs €55 in two years —
+  at or below the BASE case. That is a market composite of 1.64 against a model
+  read of 2.10: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     -22%    +0.46  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.15x     -22%    +0.65  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.41x     -22%    -0.03  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.30x     -22%    +0.50  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.36x     -22%    +0.41  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     -22%    +0.76  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     -33%    +0.46  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     -22%    +0.58  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2009 print (end of April) — the next read on U.S. sales (+7.2% now) and the guide
+  (2) Gross margin — +189.9bp in Q4 2008: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) The FY09 outlook for adjusted EPS excluding selected items: at least +7% (constant exchange rates) (Q4 2008 release)
+  (4) Pre-tax margin — -6.70% in Q4 2008 (-1989.7bp): where impairments and restructuring costs land
+  (5) Capital return at 14x — dividend €2.20 a year; €1,227M of treasury shares acquired in 2008: management's own read of the multiple
+  ◉ BUY  |  EPP floor €53  |  ADD below ~€51  |  TRIM above €90
+════════════════════════════════════════════════════════════════════════
+
