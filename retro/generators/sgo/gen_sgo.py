@@ -148,6 +148,9 @@ quote(H108, "BONNE RESISTANCE DU GROUPE AU 1ER SEMESTRE 2008")
 quote(R07, "Résultats définitifs du 1er semestre 2008 : 24 juillet 2008 après bourse")
 quote(R08, "La plupart des marchés sur lesquels le Groupe est présent sont")
 
+# two files read only for checks: the gazette of 30 July 2008 prints the half's sales, the notice of 2009-03-26 the document's availability
+quote("200807300810882", "Premier trimestre 10 301 379 10 447 239 Deuxième trimestre 11 839 559 11 331 873")
+quote("FCECO010903_20090326", "le 24 mars 2009 (n° de dépôt D.09.0149)")
 # the first-half 2008 release is read from the copy the company filed with the AMF in the update of its document de référence. Its
 # fidelity: the same update also copies the nine-month release, whose original the register holds; sentence by sentence they agree
 flat = lambda s: re.sub(r"[^\w,%+\-]", "", s.replace("ô", "o")).replace("ê", "e")

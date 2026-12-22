@@ -4625,5 +4625,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BAS (in progress)
 <!-- BAS notes end -->
 <!-- SGO notes start -->
-  SGO (in progress)
+  SGO (Compagnie de Saint-Gobain, Euronext Paris: SGO, Yahoo SGO.PA, euros), the hundred-and-eighteenth ticker, sits in `staging/retrospective/SGO` (2008-2009, 105 dates). No SEC filings, and its site is
+  not to be worked around: facts come from three French registers (info-financiere.gouv.fr, the AMF's BDIF, the BALO); `retro/generators/sgo/fetch_sgo.py` lists the URLs. In the first, 40 documents have no
+  `uin_dat_amf`: filter on `informationdeposee_inf_dat_emt`. EPS is the company's recurring EPS (no disposals, write-downs or glass fines) from each document de référence's ten-year table, on year-end
+  shares, years to 2002 divided by 4. Sales are quarterly, results half-yearly: a print carries the latest half published. BASE is the quarter's like-for-like growth where stated, else the reported one. The
+  2009 rights issue (2 for 7 at €14) changes neither Yahoo's prices (as traded, checked to the cent) nor EPS (as published), so P/Es from 2009-02-23 read too low. No objective gives a field. The H1 2008
+  release is read from a copy in the AMF update of February 2009. DURABLE, then CYCLICAL from the 2008 document (label only). CHEAP 94, FAIR 4, RICH 7. EPS as reported would move 56 classes, the new share
+  count 20. Next: the 2009 document may restate EPS for the rights issue; CLOUD needs a reading from 2012-10-30 (README, "SGO").
 <!-- SGO notes end -->
