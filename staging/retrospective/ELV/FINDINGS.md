@@ -250,8 +250,8 @@ Largest drawdown within two years -26.0% to -16.5%.
   call held on 37. The 2 FAIR dates (January 2014) returned +62.9% and +72.9%.
 - **The call held only around the 2015 high:** all 37 dates lie between 2014-08-29 and 2015-10-16. The 65 dates on the Q2 2014 to Q2 2015
   prints had a median of +17.2%, 7 cleared and 28 beat SPY. None of the other 144 dates held.
-- **The window was the mistake, not one input.** The ten-year median of 10x came from 2008-2012, and the multiple went from 10x to 21x. No single
-  encoding tested changes this, a five-year window included. A hypothesis for a future method version: a rule for when a
+- **The window drove it, not one input.** The ten-year median of 10x came from 2008-2012, and the multiple went from 10x to 21x. Of the
+  encodings tested, only every signal at its XBULL value moves more than 5 classes (52); a five-year window moves 2. A hypothesis for a future method version: a rule for when a
   trough decade stops being the reference. It must be tested on other tickers, above all on those whose multiple did not recover.
 - **The price landed nearest BULL on 92 dates, XBULL on 103 and BASE on 14.** It never landed at BEAR, whose -29.8%/yr is the year after the
   NextRx gain. One distorted year set the bear case for four years.
