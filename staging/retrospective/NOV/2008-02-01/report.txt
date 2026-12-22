@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOVO B  ·  Novo Nordisk A/S  ·  DKK 309.00  ·  RETROSPECTIVE as of 2008-02-01
+  Signal: ◎ ACCUMULATE   Ratio B: 0.79x   Adj gap: -0.85  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2008-02-01; latest print Q4 2007 (2008-01-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT SALES BRIDGE  (FY2008E sales, DKK bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes care             DKK   32.043  DKK 32.043  DKK 41.099    +0.000    +9.056
+    +16.1% sales in FY06
+  Biopharmaceuticals        DKK   12.507  DKK 12.507  DKK 16.042    +0.000    +3.535
+    +11.6% sales in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     DKK   44.550  DKK 44.550  DKK 57.141    +0.000    +12.591
+  FY2008E = FY07 DKK 41.831B × (1 + 6.5%: the outlook's sales growth as reported, 6.5%); split pro rata to FY06 sales by segment, DKK bn
+  Q4 2007 (2008-01-31): sales DKK 10.946B +4.4%; diabetes care +5.4%, biopharmaceuticals +1.8%;
+  gross margin 76.24% (+84.9bp), operating margin 22.40% (+230.0bp); EPS DKK 1.55 vs DKK 2.70
+  Q4 2007: diabetes care DKK 7,987M vs DKK 7,580M, biopharmaceuticals DKK 2,959M vs DKK 2,907M, operating profit excluding the costs of discontinuing AERx, as the announcement prints it (reported: DKK 1,127M vs DKK 2,108M) DKK 2,452M vs DKK 2,108M, profit before income taxes DKK 1,347M vs DKK 2,410M
+  FY08 outlook, Financial statement for 2007 (2008-01-31): sales 10% in local currencies, about 6.5% in kroner: 'Novo Nordisk expects slightly more than 10% growth in SALES measured in local currencies for 2008.' ('slightly more than 10%' is read as the point 10%); shown only: 'reported OPERATING PROFIT is expected to increase by at least 25%'; 'a NET FINANCIAL INCOME of DKK 450 million'; 'is expected to be approximately 24%'; 'around 3.5 percentage points lower than the growth rate measured in local currencies'
+
+  FY2008E EPS check:  DKK 44.550B × 23.6% pre-tax × (1−29.6%) ÷ 0.636B  =  DKK 11.66  (FY2008E: no EPS guide (the outlook guides operating profit, financial items and tax), FY07's DKK 13.39 stands)
+  FY2010E BEAR check: DKK 44.550B × 23.6% ÷ 0.615B  =  DKK 12.07  (scenario DKK 13.39)
+  FY2010E BULL check: DKK 57.141B × 24.1% ÷ 0.615B  =  DKK 15.74  (scenario DKK 19.09)
+  Every 1pp of pre-tax margin ≈ DKK 0.49 EPS ≈ DKK 9.46/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Diabetes care sales growth          -2.0%    ≥6.0%   ≥14.0%   ≥24.0%     +5.4%  ⚠ BEAR  █░░░
+  Biopharmaceuticals growth           -4.0%    ≥4.0%   ≥12.0%   ≥34.0%     +1.8%  ⚠ BEAR  █░░░
+  Total sales growth                  -4.0%    ≥5.0%   ≥14.0%   ≥27.0%     +4.4%  ⚠ BEAR  █░░░
+  Gross margin change               -420.0bp  ≥-180.0bp  ≥60.0bp  ≥240.0bp   +84.9bp  ▲ BULL  ███░
+  Operating margin change           -120.0bp  ≥-50.0bp  ≥20.0bp  ≥210.0bp  +230.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   2.57 / 4.00  (back-solved from DKK 309.00 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.72  →  Gap -0.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 sales +8.0%; Q4 diabetes care +5.4%, biopharmaceuticals +1.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.1x FY08E vs a 19.2x 6.8-yr median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY08 local-currency sales outlook +10% vs a 14.2% 9-yr median  (-0.42 × 20%  =  -0.084)
+    +  dividend DKK 4.50 a share for the last full year; the share repurchase programme increased to DKK 16.5 billion (in BASE as net buyback)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Diabetes care sales growth           +5.4%     -2.0%   -7.4%  Insulin competition, prices and currency
+  Biopharmaceuticals growth            +1.8%     -4.0%   -5.8%  NovoSeven and growth hormone sales fall
+  Total sales growth                   +4.4%     -4.0%   -8.4%  Volumes and currency turn together
+  Gross margin change                +84.9bp  -420.0bp  -504.9bp  Mix, prices and currency cut gross ma…
+  Operating margin change           +230.0bp  -120.0bp  -350.0bp  Sales force and R&D costs outrun sales
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~DKK 258.28  (model)  /  DKK 219.60 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: diabetes care sales growth went from +11.3% (Q3 2007) to +5.4% (Q4 2007);
+  the bear case needs biopharmaceuticals (+1.8% now) and the operating margin
+  (+230.0bp now) to give way as well. Diabetes care is about 70% of sales;
+  the bear needs its growth and the margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          DKK 13.39  (FY2008E: no EPS guide (the outlook guides operating profit, financial items and tax), FY07's DKK 13.39 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2001 28.8x, 2002 14.2x, 2003 12.4x, 2004 15.5x, 2005 15.9x, 2006 16.9x, 2007 17.4x, 2008 21.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     DKK 214.24/share
+  Current DKK 309.00 vs Updated EPP DKK 214.24:  +44%  ⚠ far above floor — large drawdown room
+  Bear DKK 219.60 vs Updated EPP DKK 214.24:  +3%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Diabetes care sales growth                   6.0       +0.6   BASE floor (vs +5 now)
+  Biopharmaceuticals growth                    4.0       +2.2   BASE floor (vs +2 now)
+  Total sales growth                           5.0       +0.6   BASE floor (vs +4 now)
+  Gross margin change                       -180.0     -264.9   BASE floor (vs +85 now)
+  Operating margin change                    -50.0     -280.0   BASE floor (vs +230 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   DKK 13.39 × (1+9.7%)² = DKK 16.12
+  At 19x P/E (conservative):  DKK 306.27/share
+  + Cumul. dividends (2yr):  +DKK 9.27/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     DKK 306.27  (▼2.73 from DKK 309.00)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  9.7% EPS growth is what is left once the premium multiple (23.1x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2010E EPS of DKK 15.78,
+  i.e. 8.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        DKK 231.00  –  DKK 349.00  (at 66th pct of range)
+  Annual dividend:      DKK 4.50/share  (yield 1.5%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.40
+  1-sigma range (1yr):  DKK 224.33  –  DKK 393.67  (DKK 309.00 ± 27%)
+  2-sigma range (1yr):  DKK 139.67  –  DKK 478.33
+  ────────────────────────────────────────────────────────────
+  Bear DKK 219.60 requires:  ~1.1σ price move  (within normal vol range)
+  A health care company with a 0.4 beta: the stock is +31% off its March
+  low while diabetes care sales growth went from +11.3% (Q3 2007) to +5.4% (Q4 2007).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       13.39  16.4x  DKK  219.60    23.0%      8.0%   +14.9pp  EPS +0.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE       16.71  19.2x  DKK  320.83    57.5%     28.1%   +29.4pp  EPS +11.7%/yr (FY08 LC sales outlook + margin + buyback); P/E at its 6.8-yr median
+  BULL       19.09  22.1x  DKK  421.89    16.5%     53.7%   -37.3pp  EPS +19.4%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      25.03  29.2x  DKK  730.88     3.1%     10.2%    -7.0pp  EPS +36.7%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): DKK 326.96  /  Market EV: DKK 408.64  /  Current: DKK 309.00
+  Conservative EV (2yr, ④): DKK 306.27 + DKK 9.27 divs = DKK 315.54 total value
+  Downside (→ Bear DKK 219.6): 28.9%   Upside (→ Bull DKK 421.89): 36.5%   Ratio B 0.79x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from DKK 309.00 the market needs DKK 408.65 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.57 against a model
+  read of 1.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.79x     +44%    -0.85  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.30x     +44%    -0.35  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.69x     +44%    -1.39  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.66x     +44%    -0.76  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.96x     +44%    -0.95  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.79x     +44%    -0.55  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.79x     +21%    -0.75  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.79x     +44%    -0.60  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 results: Financial statement for the first three months of 2008, 30 April 2008 — the next read on diabetes care sales (+5.4% now) and the outlook
+  (2) Gross margin — +84.9bp in Q4 2007: production costs and product mix against currency
+  (3) The FY08 outlook — sales 10% in local currencies (2008-01-31); operating profit guided too, no EPS
+  (4) Operating margin — 22.40% in Q4 2007 (+230.0bp): sales force and R&D spending against the gross margin
+  (5) Capital return at 23x — a dividend of DKK 4.50 a share for the last full year; the share repurchase programme increased to DKK 16.5 billion (NN15): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor DKK 214.24  |  ADD below ~DKK 272.71  |  TRIM above DKK 421.89
+════════════════════════════════════════════════════════════════════════
+
