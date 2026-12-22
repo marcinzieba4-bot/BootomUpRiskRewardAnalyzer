@@ -92,7 +92,7 @@ V["rights issue: Euronext's coefficient on EPS and earlier prices, from 2009-02-
     "    eps_now = eps_hist[last_fy] ", f"""    if as_of >= "2009-02-23":
         eps_hist = {{y: e * {c} for y, e in eps_hist.items()}}
         px = {{d: (tuple(v * {c} for v in hlc) if d < "2009-02-23" else hlc) for d, hlc in px.items()}}
-    eps_now = eps_hist[last_fy] """, "check_price_basis(facts, px, as_of)", "pass"))
+    eps_now = eps_hist[last_fy] """))
 V["rights issue: FY08 recurring net income on 490.6M shares, from 2009-02-23"] = (facts0, engine0, variant_module(
     "    eps_now = eps_hist[last_fy] ", """    if as_of >= "2009-02-23":
         eps_hist = {**eps_hist, 2008: round(1914 / 490.6, 4)}
