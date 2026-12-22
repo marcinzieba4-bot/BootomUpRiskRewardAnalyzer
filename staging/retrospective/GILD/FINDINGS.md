@@ -150,3 +150,99 @@ from 2015. The tables come from `retro/generators/gild/findings_tables.py 2010,2
 
 One stock with overlapping windows and one large product launch behind most of the return: these 209 dates are a handful of independent
 observations at best.
+
+# GILD 2014-2017 (hindsight)
+
+The 209 weekly dates from 2014-01-03 to 2017-12-29, scored after their build, validation outputs, README part, controls and firewall result
+were committed and pushed (94459b4844), on 2026-12-22. The same warning applies: **labels and hypotheses**, never inputs. Every date has its
+6-month, 1-, 2- and 3-year horizons; the latest ends in December 2020. Returns include the dividends paid from 2015. In the tables "FY15E
+$7.35" means the EPS the rule used for that year, which is the last full year's. The tables come from
+`retro/generators/gild/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-03 to 2014-07-18) | 29 | +11.7% | -3.0% to +47.7% | 6 | 15 | +31.2% | 14 |
+| class FAIR, legacy tier BUY (2014-07-25 to 2014-12-26) | 6 | -11.4% | -23.0% to +1.0% | 0 | 0 | +3.0% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2014-08-15 to 2014-12-19) | 10 | -24.7% | -28.5% to -17.7% | 0 | 0 | -12.8% | 0 |
+| class RICH, legacy tier ACCUMULATE (2014-08-29 to 2014-10-30) | 7 | -24.9% | -33.0% to -22.9% | 0 | 0 | -14.6% | 7 |
+| FY13E $1.64 (2014-01-03 to 2014-01-31) | 5 | +18.8% | +4.5% to +37.9% | 1 | 4 | +35.8% | 1 |
+| FY14E $1.81 (2014-02-06 to 2014-12-26) | 47 | -1.0% | -33.0% to +47.7% | 5 | 11 | +9.0% | 21 |
+| latest print Q3 2013 (2014-01-03 to 2014-01-31) | 5 | +18.8% | +4.5% to +37.9% | 1 | 4 | +35.8% | 1 |
+| latest print Q4 2013 (2014-02-06 to 2014-04-17) | 11 | +22.8% | +7.4% to +47.7% | 4 | 9 | +38.9% | 2 |
+| latest print Q1 2014 (2014-04-24 to 2014-07-18) | 13 | +5.6% | -3.0% to +39.9% | 1 | 2 | +24.4% | 11 |
+| latest print Q2 2014 (2014-07-25 to 2014-10-24) | 14 | -22.9% | -30.6% to +1.0% | 0 | 0 | -10.9% | 7 |
+| latest print Q3 2014 (2014-10-30 to 2014-12-26) | 9 | -26.9% | -33.0% to -18.1% | 0 | 0 | -17.4% | 1 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -29.4% to +5.5%
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY (2015-01-02 to 2015-01-16) | 2 | -21.3% | -24.3% to -21.3% | 0 | 0 | -11.9% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2015-01-09 to 2015-01-30) | 3 | -28.8% | -30.1% to -22.7% | 0 | 0 | -21.7% | 0 |
+| class CHEAP, legacy tier BUY (2015-02-05 to 2015-12-31) | 48 | -28.9% | -42.8% to -11.1% | 0 | 0 | -30.2% | 0 |
+| FY14E $1.81 (2015-01-02 to 2015-01-30) | 5 | -24.3% | -30.1% to -21.3% | 0 | 0 | -18.7% | 0 |
+| FY15E $7.35 (2015-02-05 to 2015-12-31) | 48 | -28.9% | -42.8% to -11.1% | 0 | 0 | -30.2% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-30) | 5 | -24.3% | -30.1% to -21.3% | 0 | 0 | -18.7% | 0 |
+| latest print Q4 2014 (2015-02-05 to 2015-04-24) | 12 | -28.9% | -32.6% to -24.5% | 0 | 0 | -21.0% | 0 |
+| latest print Q1 2015 (2015-05-01 to 2015-07-24) | 13 | -36.7% | -42.8% to -30.8% | 0 | 0 | -36.0% | 0 |
+| latest print Q2 2015 (2015-07-30 to 2015-10-23) | 13 | -20.0% | -33.8% to -11.1% | 0 | 0 | -33.0% | 0 |
+| latest print Q3 2015 (2015-10-29 to 2015-12-31) | 10 | -25.9% | -30.1% to -20.3% | 0 | 0 | -30.2% | 0 |
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -36.3% to -11.8%
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2016-01-08 to 2016-12-30) | 52 | -5.6% | -23.7% to +11.7% | 0 | 0 | -9.0% | 0 |
+| FY15E $7.35 (2016-01-08 to 2016-01-29) | 4 | -7.1% | -18.8% to +11.7% | 0 | 0 | -21.0% | 0 |
+| FY16E $11.9 (2016-02-04 to 2016-12-30) | 48 | -5.6% | -23.7% to +7.0% | 0 | 0 | -7.2% | 0 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-29) | 4 | -7.1% | -18.8% to +11.7% | 0 | 0 | -21.0% | 0 |
+| latest print Q4 2015 (2016-02-04 to 2016-04-22) | 12 | -6.0% | -23.7% to -1.2% | 0 | 0 | -17.7% | 0 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-22) | 13 | -11.6% | -17.9% to -5.8% | 0 | 0 | -11.3% | 0 |
+| latest print Q2 2016 (2016-07-27 to 2016-10-28) | 14 | +1.5% | -4.8% to +7.0% | 0 | 0 | -4.0% | 0 |
+| latest print Q3 2016 (2016-11-03 to 2016-12-30) | 9 | -1.6% | -9.0% to +5.2% | 0 | 0 | +0.5% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -33.0% to +1.3%
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-12-29) | 52 | -0.8% | -18.7% to +10.6% | 0 | 0 | -1.9% | 0 |
+| FY16E $11.9 (2017-01-06 to 2017-02-03) | 5 | +2.8% | -3.8% to +3.6% | 0 | 0 | +0.6% | 0 |
+| FY17E $9.94 (2017-02-09 to 2017-12-29) | 47 | -1.2% | -18.7% to +10.6% | 0 | 0 | -5.7% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-03) | 5 | +2.8% | -3.8% to +3.6% | 0 | 0 | +0.6% | 0 |
+| latest print Q4 2016 (2017-02-09 to 2017-04-28) | 12 | +2.3% | -0.9% to +9.5% | 0 | 0 | +4.7% | 0 |
+| latest print Q1 2017 (2017-05-04 to 2017-07-21) | 12 | +5.6% | -5.6% to +10.6% | 0 | 0 | +5.8% | 0 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | -14.3% | -18.7% to -3.6% | 0 | 0 | -18.3% | 0 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | -3.7% | -11.8% to -1.2% | 0 | 0 | -10.2% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 7 beat SPY; range -16.4% to +30.8%
+
+## What 2014-2017 shows
+
+- **The CHEAP call failed on every date.** From 2015-02-05 to 2017-12-29 the models said CHEAP and BUY 152 times. None cleared the two-year
+  hurdle and none beat SPY: the two-year return ran from -42.8% to +11.7% (median -7.9%), 10 to 66 points behind the benchmark. At three years none
+  cleared either, and 7 dates of March to May 2017 beat SPY.
+- **Every CHEAP date landed in the BEAR band.** The multiple was low because earnings had peaked: FY15's $11.91 was followed by $9.94, and the guides of
+  2016 and 2017 already pointed down. From February 2016 the models carried that decline into BASE and still read CHEAP, because the median multiple, the ten-year
+  EPS CAGR and the EPP floor all came from the years before.
+- **The RICH call of 2014 did better than it looks.** It held on 21 of 36 dates. The 15 misses are all from January to early May 2014, bought at $66-81
+  before Sovaldi's sales were in the guide. From 2014-05-09 on every RICH date held.
+- **It was right for a reason the model did not have.** RICH came from a multiple on FY13's $1.81, while earnings were quadrupling. A year later
+  the stock was up on most of these dates; two years later much of that was gone.
+- **FAIR was too kind:** 20 of its 21 dates lost money over two years (median -22.8%).
+- **The robustness variants did not warn.** All eight agreed on every CHEAP date.
+- **Over ten years the CHEAP class failed in 2008-2009, worked in 2010-2012 and failed in 2015-2017.** What the good years had and the others
+  lacked was growth that was still to come, which no input of the method sees.
+
+## Hypotheses from 2014-2017 to test on other tickers or periods (not rules)
+
+- A CHEAP reading may carry little information when the company's own guide says that sales will fall. BASE growth below zero together with
+  a multiple at or below its 15th percentile was true of every date from 2016-02-04 on.
+- A BULL case from the ten-year EPS CAGR is misleading after one product has multiplied earnings. Ratio B near zero then says that the history holds a jump.
+- The conservative case floors growth at 0%. For a company guiding down, that floor may hide the risk it is meant to show.
+- The variants do not help to choose: every one leaves the 2015-2017 dates CHEAP. The failure lies in the shared design, not in one encoding.
+
+One stock, one product cycle and overlapping windows: these 209 dates are a handful of independent observations at best.
