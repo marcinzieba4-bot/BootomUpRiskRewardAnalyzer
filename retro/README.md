@@ -76977,7 +76977,7 @@ jump over 25% is left. The reports' year-end prices agree within 0.5% (2009: Yah
   share; the years before keep the last report that gave them. No EPS fell, so BEAR stays the 0% cap.
 - **Operating margin** as reported: the last quarter with an AERx item is Q3 2008, so none is in these quarters or their year-ago ones.
 - **Dividend** 7.50, 10.00, 14.00, 18.00, each from its proposal; buybacks are text.
-- **CLOUD** (live 2012-10-30; the 61 dates from 2012-11-01) **does not apply.** Its registered scope names no health care business and
+- **CLOUD** (live 2012-10-30; the 62 dates from 2012-11-01) **does not apply.** Its registered scope names no health care business and
   no annual report of FY2009-FY2012 contains the word. Each annual report's vintage carries that reading for the reports public by its own date
   (`theme_reads`), and the models' `why` quotes it from 2012-11-01. Kind DURABLE, risk 2, as before; the FY2009 report itself writes of 'the
   non-cyclical nature of the pharmaceutical industry'.
