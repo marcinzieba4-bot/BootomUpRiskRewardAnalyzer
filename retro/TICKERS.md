@@ -4451,6 +4451,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   rule's line 50%): the largest call, 39-80 classes. First dividend 2011-02-24 ($1.00 a year, then $1.15, $1.50). Cost of products joins cost
   of drugs in operating gain; CLOUD does not apply. CHEAP 154, RICH 28, FAIR 27; BUY 170, ACCUMULATE 39. Bounds as points move 40 classes,
   the signals 55-64. To extend: check the January-February 2014 filings for restated years; the change of name and symbol.
+  2014-2017: 209 more weeks to 2017-12-29 (`gen_elv_2014.py`); Anthem, Inc. (ANTM) from 2014-12-03 (`company_names`). EPS is from continuing
+  operations from the FY2013 10-K (1-800 CONTACTS discontinued: 2012 $8.17, 2013 $8.67, 2014 $8.96). 17 EPS guides are bounds, no field.
+  `deals` (Cigna among them) are text only; ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD do not apply. RICH 207, FAIR 2; AVOID 175,
+  WATCHLIST 20, ACCUMULATE 14: the ten-year median P/E is 10x, the price 10-21x. The signals move at most 52 classes, any other call at most
+  5; the adjusted basis moves 110 tiers, FY2009 52-66. The share count of FY2005 turns the buyback term (+9%/yr) on 2015-02-27. To extend:
+  test FY2017 for one-off tax-law benefits; EV and CRYPTO need readings. Never run the sensitivities while the firewall runs.
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
