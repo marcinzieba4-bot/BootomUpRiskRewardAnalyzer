@@ -475,7 +475,7 @@ GILD: a print whose revenue, U.S. and international antiviral growth, growth ex-
 absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a later vintage whose texts,
 figures, groups, publication dates, window start and first excluded year are planted, a later guide for the cutoff's year and its
 neighbours, and the generic dividend, company name and split (in memory; GILD 2008-2009; from 2010-2013 the guide in its own encoding and a
-restated year on the planted Q4 actuals);
+restated year on the planted Q4 actuals; from 2014-2017 the planted guide leaves a product out, and the later vintage has its own closing words);
 BSX: a print whose net sales, U.S. and international sales, margins, EPS, notes, raw
 figures and next-quarter guide (with a stated constant-currency range) are absurd, absurd full-year actuals on it, a later Q4
 print whose full-year actuals exclude its own year, a later restatement of every print public before CUTOFF, a later vintage
@@ -6078,7 +6078,7 @@ try:
     if TICKER == "GILD":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later vintage whose every text and figure the models quote is planted (with per-year publication
                            # dates for the split helper, a window start and a first excluded year); a later guide, dividend and split
-                           # (a dividend has no encoding in GILD 2008-2013: it is refused if it reaches an earlier date)
+                           # (GILD 2014-2017) the dividend is a quarterly rate that would win over the vintage's
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"]
                                                           if p.get("fy_actual") and p["published"] < cutoff}
@@ -6091,14 +6091,15 @@ try:
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", fcf_b=999.0,
                  fcf_note="PLANTED", cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_us_pct=-60.0,
-                 prev_fy_intl_pct=-60.0, pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"},
+                 prev_fy_intl_pct=-60.0, pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"}, key_tail="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]},
                  shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
         for y in (int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "product_sales_guide_m": [1.0, 2.0],
                                 "product_sales_quote": "PLANTED", "gross_margin_words": "PLANTED", "eps_impact": "PLANTED", "prior_fy": y - 1,
-                                "prior_product_sales_m": 999.0, "prior_source": last["source"]})        # (GILD 2010-2013) the guide's encoding
+                                "prior_product_sales_m": 999.0, "prior_source": last["source"],         # (GILD 2010-2013) the guide's encoding
+                                "excludes": {"product": "PLANTED", "quote": "PLANTED", "prior_m": 1.0}, "scope_note": "PLANTED"})   # (GILD 2014-2017)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
