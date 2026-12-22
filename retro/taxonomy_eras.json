@@ -6172,6 +6172,24 @@
     "first_seen": "2025-02-11",
     "approx": true,
     "note": "Vertex's brand name for suzetrigine (VRTX 2022-2026); first in Vertex's Q4 2024 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "Linde plc",
+    "first_seen": "2017-06-01",
+    "approx": true,
+    "note": "the holding company of the later combination (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 425 0001193125-17-191350; not read beyond the search result"
+   },
+   {
+    "term": "Zamalight",
+    "first_seen": "2017-06-01",
+    "approx": true,
+    "note": "the same company's first name (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 425 0000950157-17-000759; not read beyond the search result"
+   },
+   {
+    "term": "NuCO2",
+    "first_seen": "2013-04-24",
+    "approx": true,
+    "note": "a business Praxair bought later (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 10-Q 0000884905-13-000051; not read beyond the search result"
    }
   ]
  }
