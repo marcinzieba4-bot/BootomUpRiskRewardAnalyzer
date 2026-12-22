@@ -2,7 +2,7 @@
 """How far each SNW 2022-2026 judgement call moves the classes: rebuild the 259 dates with one encoding changed (in memory, into a
 scratch folder) and classify offline with retro_tool's own classifier. No outcome is read.
 
-    PART=k/n python3 retro/generators/snw/sens_snw_2022.py <scratch-out>        # every nth variant; the parts are independent
+    PART=k/n python3 retro/generators/snw/sens_snw_2022.py <scratch-out>        # every nth variant (k/21: one variant); the parts are independent
 """
 import contextlib, copy, io, json, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -160,7 +160,8 @@ V = [("FY2020 read as distorted (the Regeneron gain, read gross)", drop("2020"),
      ("a three-year P/E window", facts0, engine0, variant_module("if d > minus_years(as_of, 10)", "if d > minus_years(as_of, 3)")),
      ("a five-year P/E window", facts0, engine0, variant_module("if d > minus_years(as_of, 10)", "if d > minus_years(as_of, 5)")),
      ("Yahoo's EUROAPI factor kept (earlier closes scaled down)", facts0, engine0, variant_module(
-         "        px = {d: (tuple(v * factors[x", "        px = {d: (tuple(v * 1.0 if True else factors[x")),
+         "    check_price_basis_2010(facts, px, as_of)\n    facts = copy", "    check_price_basis_2010(facts, px, as_of)\n    px = "
+         "{d: (tuple(v / 1.005463 for v in hlc) if d < '2022-05-06' <= as_of else hlc) for d, hlc in px.items()}\n    facts = copy")),
      ("the 2026 sales figure not used (each latest quarter's growth)", edit(no_figure), engine0, B),
      ("the 2026 sales figure kept after the Q3 2026 release", edit(keeps), engine0, B),
      ("the sales guides in words as points", edit(words), engine0, B),
