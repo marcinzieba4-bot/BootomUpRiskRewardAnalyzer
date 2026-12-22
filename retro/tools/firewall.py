@@ -2971,7 +2971,8 @@ try:
         # revision of every earlier print and its year (restated); the planted Q4 print restating every year of the vintage; the later
         # vintage citing the planted print in its notes
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            for k, extra in enumerate(({"rev_guide_usd_b": [0.1, 0.2], "rev_quote": "PLANTED", "one_off_test": "PLANTED"},
+            for k, extra in enumerate(({"rev_guide_usd_b": [0.1, 0.2], "rev_quote": "PLANTED", "one_off_test": "PLANTED",
+                                        "rev_basis_note": "PLANTED"},     # (MRK 2014-2017) a planted basis note
                                        {"rev_growth_lc": [-60.0, -50.0], "rev_note": "PLANTED", "rev_quote": "PLANTED"},
                                        {"rev_growth_nominal": [-70.0, -60.0], "rev_fx_points": -9.0, "rev_growth_lc": [-61.0, -51.0],
                                         "rev_note": "PLANTED", "rev_quote": "PLANTED"},
@@ -2995,6 +2996,8 @@ try:
                                                                         "tax_rate": 0.99, "tax_note": "PLANTED"}} if p.get("fy_actual") else {})}]
         last["fy_actual"]["restates"] = {y: {"eps": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
         v["note_sources"] = [last["source"]]
+        # (MRK 2014-2017) the later vintage reading every registered theme with planted words
+        v["theme_reads"] = {k: "PLANTED" for k in json.load(open(os.path.join(ROOT, "retro", "taxonomy_eras.json")))["themes"]}
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)

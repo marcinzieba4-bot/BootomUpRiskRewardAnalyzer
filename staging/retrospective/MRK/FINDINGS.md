@@ -165,3 +165,114 @@ years; "Call held" is `call_check_2y` (CHEAP should clear the hurdle or beat SPY
   calls held.
 - **2013** (FY13E $1.58-2.26 ranges falling through the year, BASE 0% to -3.5%): returns fell from +53% in January to +11-28% from the
   Q2 2013 print, where the RICH calls held on most dates.
+
+# MRK 2014-2017 findings (hindsight)
+
+Patterns seen in `outcome.json` for the 208 MRK weekly dates from 2014-01-10 to 2017-12-29 (Merck & Co., Inc., NYSE: MRK). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its point-in-time
+build, validation outputs, README section and firewall result were committed and pushed (057a098e43, c0270233e8), on 2026-12-22; the
+2008-2013 findings above were first opened then. Every date has its 6-month, 1-, 2- and 3-year horizons (the latest ends 2020-12-29,
+before Yahoo's 2021 factor). Dividends are in the total returns; the 15%/yr hurdle is +32.2% over two years; "Call held" is
+`call_check_2y` (CHEAP should clear the hurdle or beat SPY, RICH should miss the hurdle and lag it). Tables from
+`retro/generators/mrk/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-07-25) | 29 | +3.3% | -5.1% to +9.6% | 0 | 1 | -3.3% | 28 |
+| class CHEAP, legacy tier BUY (2014-07-30 to 2014-12-26) | 22 | +10.8% | +3.9% to +20.6% | 0 | 4 | -5.1% | 4 |
+| FY13E $1.7 (2014-01-10 to 2014-01-31) | 4 | +5.7% | +2.4% to +9.6% | 0 | 1 | +8.2% | 3 |
+| FY14E $2.31 (2014-02-06 to 2014-07-25) | 25 | +3.2% | -5.1% to +7.7% | 0 | 0 | -4.3% | 25 |
+| FY14E $4.61 (2014-07-30 to 2014-10-24) | 13 | +11.5% | +7.2% to +20.6% | 0 | 2 | -7.5% | 2 |
+| FY14E $4.17 (2014-10-28 to 2014-12-26) | 9 | +9.4% | +3.9% to +13.7% | 0 | 2 | -4.4% | 2 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-31) | 4 | +5.7% | +2.4% to +9.6% | 0 | 1 | +8.2% | 3 |
+| latest print Q4 2013 (2014-02-06 to 2014-04-25) | 12 | +1.8% | -5.1% to +5.8% | 0 | 0 | -2.3% | 12 |
+| latest print Q1 2014 (2014-04-30 to 2014-07-25) | 13 | +4.0% | -0.2% to +7.7% | 0 | 0 | -6.9% | 13 |
+| latest print Q2 2014 (2014-07-30 to 2014-10-24) | 13 | +11.5% | +7.2% to +20.6% | 0 | 2 | -7.5% | 2 |
+| latest print Q3 2014 (2014-10-28 to 2014-12-26) | 9 | +9.4% | +3.9% to +13.7% | 0 | 2 | -4.4% | 2 |
+- 3-year (51 dates with one): 0 of 51 cleared, 1 beat SPY; range -0.3% to +31.0%
+- 1-year total return -13.5% to 29.0%; 2-year excess over SPY -14.2 to 3.5 points
+- worst drawdown within two years -23.2% to -23.2%
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2015-01-02 to 2015-01-02) | 1 | +9.3% | +9.3% to +9.3% | 0 | 0 | +0.5% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2015-01-09 to 2015-01-30) | 4 | +4.8% | +3.5% to +8.0% | 0 | 0 | -7.2% | 4 |
+| class RICH, legacy tier AVOID (2015-02-05 to 2015-08-14) | 14 | +14.8% | +10.6% to +18.7% | 0 | 3 | +2.3% | 11 |
+| class RICH, legacy tier WATCHLIST (2015-03-06 to 2015-12-31) | 34 | +16.8% | +6.9% to +38.9% | 4 | 7 | +15.5% | 26 |
+| FY14E $4.17 (2015-01-02 to 2015-01-30) | 5 | +4.8% | +3.5% to +9.3% | 0 | 0 | -7.2% | 4 |
+| FY15E $1.76 (2015-02-05 to 2015-04-24) | 12 | +16.9% | +14.3% to +23.4% | 0 | 5 | +4.9% | 7 |
+| FY15E $1.72 (2015-04-29 to 2015-07-24) | 13 | +14.8% | +10.6% to +19.0% | 0 | 0 | +6.5% | 13 |
+| FY15E $1.61 (2015-07-29 to 2015-10-23) | 13 | +30.3% | +12.1% to +38.9% | 4 | 5 | +20.7% | 7 |
+| FY15E $1.69 (2015-10-28 to 2015-12-31) | 10 | +12.5% | +6.9% to +16.1% | 0 | 0 | +17.8% | 10 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-30) | 5 | +4.8% | +3.5% to +9.3% | 0 | 0 | -7.2% | 4 |
+| latest print Q4 2014 (2015-02-05 to 2015-04-24) | 12 | +16.9% | +14.3% to +23.4% | 0 | 5 | +4.9% | 7 |
+| latest print Q1 2015 (2015-04-29 to 2015-07-24) | 13 | +14.8% | +10.6% to +19.0% | 0 | 0 | +6.5% | 13 |
+| latest print Q2 2015 (2015-07-29 to 2015-10-23) | 13 | +30.3% | +12.1% to +38.9% | 4 | 5 | +20.7% | 7 |
+| latest print Q3 2015 (2015-10-28 to 2015-12-31) | 10 | +12.5% | +6.9% to +16.1% | 0 | 0 | +17.8% | 10 |
+- 3-year (53 dates with one): 7 of 53 cleared, 13 beat SPY; range -0.3% to +57.8%
+- 1-year total return -16.0% to 30.6%; 2-year excess over SPY -22.6 to 5.1 points
+- worst drawdown within two years -23.2% to -12.5%
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2016-01-08 to 2016-01-29) | 3 | +22.0% | +18.2% to +29.0% | 0 | 0 | +21.7% | 3 |
+| class RICH, legacy tier WATCHLIST (2016-01-22 to 2016-01-22) | 1 | +26.6% | +26.6% to +26.6% | 0 | 0 | +21.0% | 1 |
+| class RICH, legacy tier AVOID (2016-02-04 to 2016-12-30) | 48 | +16.8% | +3.2% to +36.0% | 2 | 6 | +3.9% | 42 |
+| FY15E $1.69 (2016-01-08 to 2016-01-29) | 4 | +26.6% | +18.2% to +29.0% | 0 | 0 | +21.7% | 4 |
+| FY16E $2.1 (2016-02-04 to 2016-07-22) | 25 | +13.6% | +3.2% to +28.2% | 0 | 0 | +9.0% | 25 |
+| FY16E $2.03 (2016-07-29 to 2016-10-21) | 13 | +17.5% | +9.2% to +24.4% | 0 | 0 | -4.2% | 13 |
+| FY16E $2.06 (2016-10-26 to 2016-12-30) | 10 | +29.1% | +21.9% to +36.0% | 2 | 6 | +2.5% | 4 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-29) | 4 | +26.6% | +18.2% to +29.0% | 0 | 0 | +21.7% | 4 |
+| latest print Q4 2015 (2016-02-04 to 2016-04-29) | 13 | +11.6% | +3.2% to +28.2% | 0 | 0 | +14.8% | 13 |
+| latest print Q1 2016 (2016-05-06 to 2016-07-22) | 12 | +14.1% | +11.2% to +17.8% | 0 | 0 | +5.7% | 12 |
+| latest print Q2 2016 (2016-07-29 to 2016-10-21) | 13 | +17.5% | +9.2% to +24.4% | 0 | 0 | -4.2% | 13 |
+| latest print Q3 2016 (2016-10-26 to 2016-12-30) | 10 | +29.1% | +21.9% to +36.0% | 2 | 6 | +2.5% | 4 |
+- 3-year (52 dates with one): 28 of 52 cleared, 41 beat SPY; range +39.4% to +71.8%
+- 1-year total return -10.3% to 36.1%; 2-year excess over SPY -32.3 to 19.4 points
+- worst drawdown within two years -20.0% to -18.7%
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 38 | +38.1% | +24.4% to +70.2% | 26 | 38 | +22.0% | 0 |
+| class FAIR, legacy tier AVOID (2017-03-24 to 2017-07-21) | 14 | +34.8% | +24.7% to +41.9% | 9 | 13 | +14.1% | 14 |
+| FY16E $2.06 (2017-01-06 to 2017-01-27) | 4 | +27.5% | +24.4% to +33.0% | 1 | 4 | +5.7% | 0 |
+| FY17E $2.54 (2017-02-03 to 2017-04-28) | 13 | +28.5% | +24.7% to +37.1% | 5 | 12 | +7.0% | 6 |
+| FY17E $2.57 (2017-05-03 to 2017-07-21) | 12 | +33.9% | +27.0% to +41.9% | 7 | 12 | +14.1% | 8 |
+| FY17E $1.66 (2017-07-28 to 2017-10-20) | 13 | +39.5% | +31.1% to +44.9% | 12 | 13 | +23.0% | 0 |
+| FY17E $1.81 (2017-10-27 to 2017-12-29) | 10 | +64.8% | +48.3% to +70.2% | 10 | 10 | +45.3% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +27.5% | +24.4% to +33.0% | 1 | 4 | +5.7% | 0 |
+| latest print Q4 2016 (2017-02-03 to 2017-04-28) | 13 | +28.5% | +24.7% to +37.1% | 5 | 12 | +7.0% | 6 |
+| latest print Q1 2017 (2017-05-03 to 2017-07-21) | 12 | +33.9% | +27.0% to +41.9% | 7 | 12 | +14.1% | 8 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | +39.5% | +31.1% to +44.9% | 12 | 13 | +23.0% | 0 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | +64.8% | +48.3% to +70.2% | 10 | 10 | +45.3% | 0 |
+- 3-year (52 dates with one): 11 of 52 cleared, 27 beat SPY; range +19.2% to +62.2%
+- 1-year total return -15.5% to 45.4%; 2-year excess over SPY -3.3 to 46.1 points
+- worst drawdown within two years -20.0% to -14.2%
+
+## What the labels suggest (hypotheses only)
+
+- **By class:** RICH 167 dates, median 2-year total return +16.8%, 32 cleared the hurdle, 55 beat SPY, the call held on 111; CHEAP 23,
+  median +10.8%, none cleared, 4 beat SPY, the call held on 4; FAIR 18, median +32.4%, 9 cleared, 13 beat SPY. Two-year landings:
+  BULL 122, BASE 82, XBULL 4.
+- **2014-2016 RICH mostly held:** the RICH dates of January-July 2014 (FY13E and FY14E at the GAAP midpoints) returned -5% to +10% over two
+  years and lagged SPY on 28 of 29; the RICH run from the Q4 2014 print to the end of 2016 returned +3% to +39%, rarely clearing the hurdle.
+  It rested on GAAP EPS with the recurring acquisition-related costs in; the sensitivity measured before any outcome showed 163 dates moving
+  RICH to CHEAP on the company's non-GAAP ranges. A hypothesis about GAAP EPS depressed by amortization being the right anchor in a flat
+  stretch, never a rule.
+- **The CHEAP dates of mid-2014 failed:** FY14E at the GAAP ranges with the $11.2 billion Consumer Care gain ($4.44-4.77, $4.06-4.29) made
+  the price look 12-14x; it returned +4% to +21% and beat SPY on 4 of 22. A one-time gain inside a guided year flattered the anchor; the
+  one-off test applies to full years and guides at their reconciliation's apportioned tax, and both passed. A hypothesis about testing guided
+  years' gains more strictly, to be checked on other tickers, never folded back.
+- **2017 RICH failed:** the dates from 2017-07-28 (FY17E $1.66 and $1.81, GAAP ranges with the AstraZeneca collaboration charge) returned
+  +31% to +70% and cleared the hurdle on all 23; the FAIR dates of March-July 2017 returned +25% to +42%. A low GAAP anchor from a one-time
+  collaboration charge read the price as rich just before a strong run.
+- **2014 excluded** (the item-level tax reading, 54 classes before any outcome) would have moved 2016-2017 dates RICH and FAIR to CHEAP:
+  for 2017 that reading would have matched the labels better, for 2016 not. A hypothesis, not a reason to change the frozen encoding.

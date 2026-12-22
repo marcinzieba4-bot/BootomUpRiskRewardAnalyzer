@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $64.11  ·  RETROSPECTIVE as of 2017-07-28
+  Signal: ✕ AVOID   Ratio B: 68.66x   Adj gap: -0.35  [MODESTLY OVERVALUED]
+  Point-in-time: 18 sources, latest published 2017-07-28; latest print Q2 2017 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    35.2  $  35.2  $  32.7      +0.0      -2.5
+    +1.1% revenues in FY16
+  Other segments (as the 1  $     3.9  $   3.9  $   3.6      +0.0      -0.3
+    +5.3% revenues in FY16
+  Other revenues            $     0.8  $   0.8  $   0.7      +0.0      -0.1
+    -24.3% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    39.9  $  39.9  $  37.0      +0.0      -2.9
+  FY2017E = FY16 $39.81B × (1 + 0.2%: FY17 revenue guide midpoint); split pro rata to FY16 sales by segment, the rest as other revenues (FY2016 10-K)
+  Q2 2017 (Jul 28): revenues $9.93B +0.9%; U.S. -4.0%; international +5.0%; gross margin 68.98% (+533.0bp);
+  pre-tax margin 24.56% (+928.4bp); EPS $0.71 vs $0.43
+  U.S. and international sales: U.S. sales $4,308M -4%, international $5,623M +5% (the release's sales table by geography, as stated); sales growth ex-exchange +2.0% (sales +0.9% as the statement of operations reports them; foreign exchange -1 points as the release states it, so +2% excluding exchange (acquisitions and divestitures in, as published) ('Worldwide sales were $9.9 billion for the second quarter of 2017, an increase of 1 percent compared with the second quarter of 2016, including a 1 percent negative impact from foreign exchange.')); GAAP diluted EPS $0.71 against $0.43; the release's headline: 'Second-Quarter 2017 GAAP EPS Was $0.71; Second-Quarter Non-GAAP EPS Was $1.01' (the non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY17 guide (Q4 2016 release, Q1 2017 release, Q2 2017 release): GAAP EPS $1.60-1.72; the company's non-GAAP EPS $3.76-3.88 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q2 2017 release); the GAAP range's one-off test: its reconciliation's one-off items (Restructuring costs 600, Licensing expense relating to AstraZeneca collaboration 2,350 before tax, the recurring acquisition- and divestiture-related costs left out) come to about $0.97 a share after tax against the GAAP range (midpoint $1.660 against about $0.97 of one-offs a share; a negative figure is a net benefit); revenue $39.4-40.4B (-1.0% to +1.5% on FY16's $39.81B): 'Merck has narrowed and raised its full-year 2017 revenue range to be between $39.4 billion and $40.4 billion, including an approximately 1 percent negative impact from foreign exchange at mid-July 2017 exchange rates.'
+
+  FY2017E EPS check:  $39.9B × 11.7% pre-tax × (1−15.4%) ÷ 2.752B  =  $1.43  (FY2017E GAAP EPS, guide midpoint)
+  FY2019E BEAR check: $39.9B × 11.7% ÷ 2.637B  =  $1.50  (scenario $0.24)
+  FY2019E BULL check: $37.0B × 12.1% ÷ 2.637B  =  $1.44  (scenario $1.74)
+  Every 1pp of pre-tax margin ≈ $0.12 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     -4.0%  ◦ BASE  ██░░
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     +5.0%  ▲ BULL  ███░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     +0.9%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp  +533.0bp  ★ XBULL  ████
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  +928.4bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   3.14 / 4.00  (back-solved from $64 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.79  →  Gap -0.35  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 sales +0.8% (U.S. +5.5%, international -3.0%), Pharmaceutical segment 88% of sales; Q2 gross margin 68.98% (+533.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.6x FY17E vs a 30.9x 6.6-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY17 sales guide -1% to +1.5% vs a -4.1% 5-yr median  (+0.43 × 20%  =  +0.086)
+    +  FY16 year-end cash and short-term investments $14.34B, FY16 free cash flow $8.76B, dividend $1.88 a year, dividends $0.47 a quarter; purchases of treasury stock $3,434.0M in 2016 (FY2016 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    -4.0%    -12.0%   -8.0%  Generic entry as U.S. patents expire
+  International sales growth           +5.0%    -12.0%  -17.0%  Price cuts, competition and currency …
+  Net sales growth                     +0.9%    -14.0%  -14.9%  Exclusivity losses outrun new products
+  Gross margin change               +533.0bp  -510.0bp  -1043.0bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +928.4bp  -1000.0bp  -1928.4bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19  (model)  /  $3 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: U.S. sales growth went from -1.0% (Q1 2017) to -4.0% (Q2 2017);
+  the bear case needs U.S. exclusivity losses that international growth (+5.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.66  (FY2017E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2011 14.8x, 2012 18.6x, 2013 27.8x, 2014 12.2x, 2015 31.0x, 2016 34.5x, 2017 36.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $45/share
+  Current $64 vs Updated EPP $45:  +43%  ⚠ far above floor — large drawdown room
+  Bear $3 vs Updated EPP $45:  -93%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0       -1.0   BASE floor (vs -4 now)
+  International sales growth                  -4.0       -9.0   BASE floor (vs +5 now)
+  Net sales growth                            -4.0       -4.9   BASE floor (vs +1 now)
+  Gross margin change                       -310.0     -843.0   BASE floor (vs +533 now)
+  Pre-tax margin change                     -600.0    -1528.4   BASE floor (vs +928 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.66 × (1+0.4%)² = $1.67
+  At 30x P/E (conservative):  $50/share
+  + Cumul. dividends (2yr):  +$3.87/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $50  (▼14 from $64)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.4% EPS growth is what is left once the premium multiple (38.6x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2019E EPS of $2.01,
+  i.e. 10.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.18  –  $66.80  (at 72th pct of range)
+  Annual dividend:      $1.88/share  (yield 2.9%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.95
+  1-sigma range (1yr):  $52  –  $77  ($64 ± 19%)
+  2-sigma range (1yr):  $39  –  $89
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~4.9σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.9 beta: the stock is +11% off its August
+  low while U.S. sales growth went from -1.0% (Q1 2017) to -4.0% (Q2 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.24  14.4x  $      3     5.2%      4.0%    +1.2pp  EPS -61.7%/yr (worst year FY11-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.74  30.9x  $     54    18.0%     13.9%    +4.1pp  EPS +2.4%/yr (FY17 guide + margin + buyback); P/E at its 6.6-yr median
+  BULL        1.74  37.4x  $     65    62.8%     48.5%   +14.3pp  EPS +2.4%/yr (FY11-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.38  39.9x  $    135    14.0%     33.6%   -19.6pp  EPS +42.7%/yr (best 2-yr run FY11-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70  /  Market EV: $85  /  Current: $64
+  Conservative EV (2yr, ④): $50 + $3.87 divs = $54 total value
+  Downside (→ Bear $3): 95.3%   Upside (→ Bull $65): 1.4%   Ratio B 68.66x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $64 the market needs $85 in two years —
+  above the BULL case. That is a market composite of 3.14 against a model
+  read of 2.79: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      68.66x     +43%    -0.35  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    12.29x     +43%    -0.18  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +43%    -0.54  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         20.80x     +43%    -0.31  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +43%    -0.40  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            68.66x     +43%    -0.05  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                68.66x     +29%    -0.25  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   68.66x     +43%    -0.22  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2017 print (late October) — the next read on U.S. sales (-4.0% now) and the guide
+  (2) Gross margin — +533.0bp in Q2 2017: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY17 GAAP EPS guide $1.60-1.72 (Q2 2017 release)
+  (4) Pre-tax margin — 24.56% in Q2 2017 (+928.4bp): where restructuring costs and legal charges land
+  (5) Capital return at 39x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $45  |  ADD below ~$46  |  TRIM above $65
+════════════════════════════════════════════════════════════════════════
+

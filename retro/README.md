@@ -75337,6 +75337,127 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2010-2013 findings"): hypotheses, never inputs.
 
+### MRK 2014-2017: four more vintages, every year kept, the Consumer Care gain in 2014, dollar revenue ranges, the 2016 impairment revision
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at 68ce6ca9fd (106 tickers), as the coordinating session named it;
+nothing else was merged in. The 2008-2013 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were built,
+validated, committed and run through the firewall. PFE's, BMY's, LLY's, VMC's, MNST's, DUK's, XOM's, AMGN's, ADBE's and MA's sections were
+read for method encodings only; no figure, threshold, outcome or finding of another ticker enters an MRK model, and the other tickers of
+this batch (ABBV, DHR, ABT, JNJ, BSX) are separate. The method is still r2. No 2026 analysis was opened.
+
+```bash
+python3 retro/tools/edgar.py fetch 310158 <sgp> --from 2009-10-01 --to 2018-03-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q   # plus the base's
+python3 -I retro/generators/mrk/gen_mrk.py <mrk> <sgp>; python3 -I retro/generators/mrk/gen_mrk_1013.py <mrk> <sgp>   # the 2008-2013 base
+python3 -I retro/generators/mrk/gen_mrk_1417.py <mrk> <sgp>     # appends 2014-2017 (--check compares, cutting the sheet back first)
+python3 -I retro/tools/verbatim.py <sgp>/checklist_mrk_1417.json                      # 445/445
+python3 retro/build_mrk.py --weekly 2008-01-01 2013-12-31                             # regression: the 314 models byte for byte
+python3 retro/build_mrk.py --weekly 2014-01-06 2017-12-31                             # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/generators/mrk/controls_mrk.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/mrk/sens_mrk_1417.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name ("BottomUpRetro research-bot"; the owner's email was not used), and Yahoo's chart API served the prices.
+Every filing of the range is the registrant CIK 310158's. Read, in short scripted excerpts (a first pass printing long passages was stopped
+by a safety classifier and redone in short excerpts): the earnings releases of Q4 2013 to Q3 2017 (8-K Item 2.02, exhibit 99.1: the
+headline bullet, the worldwide sales sentence, the consolidated statement of operations, the GAAP to non-GAAP reconciliations for the
+quarter and year and for the year's guidance, the "Financial Outlook" sentences; the sales table by geography in exhibit 99.1 or 99.2);
+the 8-K of 2017-02-23 (Item 2.06, the uprifosbuvir impairment, revising the 2016 results); Items 1, 1A and 6, the geographic and segment
+sales, cash flow and balance sheet rows and the dividend sentences of the FY2013-FY2016 10-Ks. Every other 8-K of 2014-2017 was listed
+by its items: the Item 7.01 investor briefing of 2014-05-06 (slides, no EPS or revenue figure for a year), the Item 2.01 8-K of 2014-10-02
+(the Consumer Care sale completed on 2014-10-01; its pro forma exhibit unused), the euro note offerings (2014-10-15, 2015-02-10,
+2016-11-02), the debt tender offers of 2017-11-06, officer, by-law and meeting 8-Ks; none gives an EPS or revenue guide. **Not read:** the
+10-Qs, the proxy statements, the conference calls and slides (never filed), the 10-Ks beyond the parts named. Sources `MK44`-`MK64`; each
+date is EDGAR's acceptance time (every release before the open; the FY2013, FY2015 and FY2016 10-Ks and the 2017-02-23 8-K after the
+close, the FY2014 10-K during the session).
+
+Decided on 2026-12-22, before any 2014-2017 model was built or any outcome computed:
+
+- **Four vintages,** the FY2013 (2014-02-28), FY2014 (2015-02-27), FY2015 (2016-02-29) and FY2016 (2017-03-01) 10-Ks, each year from the
+  latest filing that reports it (Item 6's five years; the years before from the FY2012 vintage on their own sources; each 10-K repeats the
+  earlier years as the one before printed them, asserted). The history and the P/E window still start with 2011 (2009 and 2010 took the
+  years before them, as decided in 2010-2013), so the window grows from 3.0 to 7.0 years. Acquisitions (Idenix, Cubist) and divestitures
+  (the Consumer Care business to Bayer, 2014-10-01; the AstraZeneca option exercise) are in the figures as published.
+- **EPS stays GAAP diluted EPS,** as decided in 2008: the company's non-GAAP EPS removes the "acquisition- and divestiture-related costs"
+  (amortization, purchase accounting adjustments to inventories, intangible impairments) and the restructuring costs, which recur; shown only.
+- **The one-off tests, on MRK's frozen encoding** (2010-2013: the reconciliation's items other than the recurring acquisition-related
+  line, with the reconciliation's tax apportioned to them by amount): no year of 2013-2016 is distorted. 2013 ($1.47; $1,817M of
+  one-offs after tax against $4,404M), 2015 ($1.56; $1,684M against $4,442M) and 2016 ($2.04, then $1.41; $1,364M) are far from it.
+  **2014 is the batch's deciding call:** GAAP $4.07 with the $11,209M Consumer Care gain, the AstraZeneca option and ophthalmic gains
+  less restructuring and the debt extinguishment loss: $9,640M of net benefits before tax; the reconciliation's $2,045M of tax on its
+  items, apportioned by amount, leaves $4,303M after tax against $11,920M of net income, so net income is under twice the $7,617M
+  without them and the mirror test is not met. The 10-K states the gain only pre-tax ("The Company recognized a pretax gain from the
+  sale of MCC of $11.2 billion in 2014"), so no item-level after-tax figure is published; read item by item (the gain taxed at its own
+  rate, the amortization's benefit at a lower one), 2014 would sit near or past the mirror line. Kept, as encoded; excluded, 54 classes move.
+- **The 2016 revision.** The 8-K of 2017-02-23 (after the close, so 2017-02-24) records the $2.9 billion uprifosbuvir impairment in 2016
+  and reduces Q4 2016 GAAP EPS from $0.42 to $(0.22) and the year from $2.04 to $1.41: the Q4 2016 print takes those figures from its
+  date (`restated`, the 2013-02-19 encoding); it states no pre-tax income, so the quarter's margins stay as released until the FY2016 10-K.
+  The impairment is of an acquired intangible, inside the recurring acquisition-related line, so the year's one-off test is unchanged (kept).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** from each release's "Financial Outlook" and its own reconciliation,
+  every one passing the one-off test at its midpoint: FY2014 $2.15-2.47, then with the Consumer Care gain $4.44-4.77 and $4.06-4.29;
+  FY2015 $1.62-1.91, $1.58-1.85, $1.52-1.71, $1.64-1.74; FY2016 $1.96-2.23 (twice), $1.98-2.08, $2.02-2.09; FY2017 $2.47-2.62,
+  $2.51-2.63, then with the AstraZeneca collaboration charge (read as a listed one-off, a single collaboration's formation) $1.60-1.72
+  and $1.78-1.84. The non-GAAP ranges ($3.32 to $3.97) are shown only. The Q4 2013 release's FY2014 range is the first of the range, so
+  the January 2014 dates keep the Q3 2013 release's FY2013 midpoint until the Q4 2013 print.
+- **Forward revenue growth.** Every release from Q4 2013 gives the year's revenue range in dollars ($42.4-43.2B for 2014 to $40.0-40.5B
+  for 2017): BASE reads it as growth on the last full year's sales as reported, as the FY2010 range was read, its stated exchange effect
+  and acquisitions and divestitures in (`rev_basis_note`, new in `build_mrk.py`); the 2015 ranges excluding their stated $2.6 and $2.8
+  billion of exchange move no class. Before the Q4 2013 print BASE stays the 2013 updates' converted decline.
+- **The prints.** U.S. and international growth from each release's sales table by geography, GAAP against GAAP, as stated (Q3 2014's
+  row prints no international change: derived from its two figures in whole percent); sales growth excluding exchange is the statement's
+  stated growth less the exchange points the worldwide sales sentence states ("no net impact" read as 0; Q1 2015's sentence runs across a
+  page of footnotes and is quoted in its two parts).
+- **Dividends:** each vintage's rate as its 10-K states it declared in November: $0.44, $0.45, $0.46, $0.47 a quarter.
+- **Live themes,** read on each 10-K's own words (`theme_reads` per vintage, new in `build_mrk.py`): CLOUD (the FY2014-FY2015 10-Ks' one
+  "cloud-based computing" is a risk to Merck's own information systems), ECOMMERCE and STREAMING (no such words), ENERGY_TRANSITION (no
+  reserves or refining; climate change named as a risk to its own operations), all out of scope, the watch list empty. No 10-K calls the
+  business cyclical (asserted): DURABLE. No anachronism added; the KEYTRUDA, GARDASIL 9, ZEPATIER, LYNPARZA and PREVYMIS terms already
+  listed stay out of every model dated before them. The models print Merck & Co., Inc. and NYSE: MRK on every date.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates,** none refused (the week of 2014-01-03 is 2013-12-31's).
+- **Regression:** the 314 models of 2008-2013 rebuild byte for byte with the new builder and sheet; `gen_mrk_1417.py --check` reproduces the
+  sheet from the filings, after `gen_mrk.py` and `gen_mrk_1013.py` reproduce the base.
+- **Controls** (`controls_mrk.py`, in memory): each print's growth ex-exchange and quarter EPS, each print's U.S. growth, each Q4 print's
+  full-year EPS, each vintage's last kept year, each GAAP EPS guide, each revenue range and the 2016 revision: 73 controls, none changes a
+  model dated before its publication, none inert.
+- **Leak scan:** 14 hits in 67,116 (model, later token) pairs, all "39.50" on 2015-10-28 to 2016-01-29: the Q3 2015 revenue range's own
+  midpoint ($39.2-39.8B), which coincides with FY2015 sales of $39,498M (arithmetic, not a leak); positive control 208 of 208.
+  **Forward references:** 0. **Self-text:** 15 misses in 1,291 tokens, each a figure this batch computes (the one-off items after tax)
+  or 2009's carried note, none a word or year.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 25 cutoffs
+  (2010-01-04, 2012-03-01, 2014-01-06, every print, vintage, guide and revision date of the range, and 2018-01-01: 105 to 522 dates each),
+  0 files changed and no planted text. New plants: a later revenue guide's basis note and a later vintage reading every registered theme
+  with planted words. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 167, CHEAP 23, FAIR 18 of 208 dates;** legacy tier AVOID 143, WATCHLIST 35, BUY 23, ACCUMULATE 7; robustness one class on 163.
+- **January to July 2014** (RICH): FY13E and then FY14E at the GAAP midpoints ($1.70, $2.31) at 23-29x against a window median of 21x.
+- **2014-07-30 to 2015-01-02** (CHEAP 23): FY14E with the Consumer Care gain ($4.605, $4.175) at 12-14x against a median of 19x; FAIR on
+  the 4 dates of January 2015 on the same FY14E.
+- **From the Q4 2014 print** (RICH on 138 of 152): the GAAP ranges' midpoints of $1.62-2.57 put the price at 23-39x against a median rising
+  from 19x to 31x as the 2015-2017 days at low GAAP EPS enter the window; FAIR on 14 dates of March-July 2017.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_mrk_1417.py`; no outcome consulted):
+- **the non-GAAP guides as current-year EPS** (history unchanged): 187 classes, 196 tiers (163 RICH to CHEAP) — the largest;
+- **2014 excluded** (the Consumer Care gain's tax read item by item; the history and window from 2015 once 2015 is kept): 54 classes,
+  125 tiers (40 RICH and 14 FAIR to CHEAP, 2016-02-04 to 2017-12-08) — the batch's deciding call;
+- **every data signal at its XBULL value**: 53 classes; **at its BEAR value**: 23 classes;
+- **a five-year P/E window**: 20 classes (all in 2017);
+- **no revenue range read** (BASE the latest quarter): 9 classes; the 2015 ranges ex-exchange: 0; the 2016 revision unread: 0;
+  **BASE on reported sales growth**: 0.
+
+Judgement calls that could carry hindsight:
+- 2014 kept by the frozen apportionment of the reconciliation's tax (the 10-K states the Consumer Care gain only pre-tax; 54 classes);
+- GAAP EPS and GAAP ranges rather than the company's non-GAAP figures (187 classes), the acquisition-related line read as recurring, the
+  2016 uprifosbuvir impairment inside it;
+- the AstraZeneca collaboration charge of 2017 read as a listed one-off (as recurring, the 2017 guides' one-offs only fall: no class);
+- the dollar revenue ranges read as reported growth, their exchange effect in the note;
+- the signals, DURABLE and the 2011 window start as decided earlier; the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2014-2017 findings"): hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
