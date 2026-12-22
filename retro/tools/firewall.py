@@ -95,6 +95,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
+    python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -1169,7 +1170,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "ABT": dict(eps_adj=[0.1, 0.2], eps_quote="PLANTED", eps_adj_quote="PLANTED", adj_why="PLANTED", note="PLANTED"),
                "MRK": dict(eps_adj=[0.1, 0.2], eps_quote="PLANTED", eps_adj_quote="PLANTED"),
                "AMGN": dict(eps_adj=[0.1, 0.2], rev_guide_usd_b=[0.1, 0.2], rev_label="PLANTED", rev_quote="PLANTED", note="PLANTED"),
-               "JNJ": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", note="PLANTED"),
+               "JNJ": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", note="PLANTED", rev_guide_usd_b=[0.1, 0.2],
+                           rev_lc_pct=[-99.0, -98.0], rev_label="PLANTED", rev_quote="PLANTED"),   # (JNJ 2014-2017) the sales guides
                "BSX": dict(eps_adj=[0.1, 0.2], rev_guide_usd_b=[0.1, 0.2], quote="PLANTED"),
                "CTVA": dict(rev_guide_m=[1, 2], rev_guide_note="PLANTED", display="PLANTED", release_time="PLANTED before the open"),
                "NVDA": dict(quarter="Q9 FY99", seq_pct=[-50, -40], base_quarter="PLANTED", base_sales_m=1, level_m=[0.5, 0.6],
@@ -2984,7 +2986,8 @@ try:
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_adj": [0.3, 0.4], "adj_quote": "PLANTED",
-                                "note": "PLANTED"})
+                                "note": "PLANTED", "rev_guide_usd_b": [0.3, 0.4], "rev_lc_pct": [-97.0, -96.0],
+                                "rev_label": "PLANTED", "rev_quote": "PLANTED"})   # (JNJ 2014-2017) with a planted sales guide
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-0.2, -0.1], "eps_adj": [0.1, 0.2],
                                 "adj_quote": "PLANTED", "rev_guide_usd_b": [0.1, 0.2], "rev_label": "PLANTED", "note": "PLANTED"})

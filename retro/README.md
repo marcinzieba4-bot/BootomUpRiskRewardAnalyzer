@@ -71570,6 +71570,171 @@ reading of the guides (GAAP EPS, no guide field; the call every RICH date of 201
 classes); keeping FY2011 at GAAP $3.49 by the AAPL FY2002 test (its listed special items under half its net earnings); the ten-year
 window holding 2000-2004's higher multiples (a five-year window moves 79 classes of 2010-2011); and the CLOUD reading.
 
+### JNJ 2014-2017: 208 dates, 2014-01-10 to 2017-12-29, none refused
+
+The owner asked for 2014-2017 ("same rules as before"); the code is branch `claude/loving-albattani-a2z88z` at 74edf5f19a, the
+coordinating session's merge (105 tickers), and the batch is on branch `claude/jnj-retro-2014-2017`. A full-data batch: on
+2026-12-22 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and Yahoo's chart API answered. Built in a new session without opening JNJ's 2008-2013
+`outcome.json` files, `SERIES.md` or `FINDINGS.md`.
+
+```bash
+python3 retro/tools/edgar.py index 200406 DIR
+python3 retro/tools/edgar.py fetch 200406 DIR --from 2014-01-01 --to 2017-12-31 --forms 8-K 10-Q 10-K 10-K/A 8-K/A
+python3 -I retro/generators/jnj/gen_jnj_1417.py DIR         # appends to retro/facts/JNJ.json (--check: byte for byte)
+python3 -I retro/tools/verbatim.py DIR/checklist_jnj_1417.json      # 362/362
+python3 retro/build_jnj.py --weekly 2014-01-06 2017-12-31    # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/JNJ/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/jnj/controls_jnj.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/jnj/sens_jnj_1417.py SCRATCH       # the calls below
+python3 retro/tools/forward_refs.py JNJ; python3 retro/tools/leak_scan.py JNJ --from 2014-01-01 --to 2017-12-31
+python3 -I retro/tools/selftext.py JNJ --filings DIR --from 2014-01-01 --allow Summary April JJ TV 2008
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c JNJ; done
+```
+
+`gen_jnj_1417.py` reads the committed sheet as its base and asserts every 2008-2013 source (JJ1-JJ51), vintage, print, guide,
+dividend, fiscal year end and the rule-T block unchanged; it only appends (JJ52-JJ76, numbered in order of publication), and the
+314 earlier models rebuild byte for byte. Read, by the session's model directly: the FY2013-FY2016 10-Ks (cover, Item 1's General
+and Patents; the Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note and
+January dividend declaration, in Exhibit 13 for FY2013-FY2014 and in the 10-K itself, Items 6 and 8, from FY2015, when no Exhibit 13
+is filed); the sixteen earnings releases of Q4 2013 to Q3 2017 (Exhibit 99.15's text with its guidance sentences and special items,
+Exhibit 99.20's statement of earnings, 'adjusted' reconciliation and supplementary sales data); the four April 8-Ks that state the
+dividend increases; and every other 8-K of 2014-2017 by its items and a guidance and per-share search of its exhibits (the
+Ortho-Clinical Diagnostics sale, the Cordis, SPLENDA® and NUCYNTA® divestitures, the $5 billion and $10 billion repurchase programs,
+the Medical Devices restructuring of 2016-01-19 and its 7.01 sales recast, the Vogue International, Abbott Medical Optics and
+Actelion acquisitions with the 8-K/A's Actelion statements, the Alios BioPharma acquisition, the Codman sale, the debt offerings and
+the supplemental indenture, the 8-K of 2017-12-21 (a Janssen agreement that reaffirms the FY2017 guide) and the officer, director and
+bylaw 8-Ks). **Not read:** the 10-Qs beyond the FY2016 10-K's recast of Q1 2016 (their dividend sentences come later
+than the 8-Ks), the 10-Ks beyond the passages named (risk factors, legal proceedings, the Exhibit 99 cautionary statement except its
+climate words), the proxy statements, the Actelion tender offer documents and the webcast slides (not filed). Decided before any
+2014-2017 model was classified:
+
+- **Prices as traded, NYSE: JNJ, Johnson & Johnson throughout.** Yahoo books no split or distribution in 2014-2017 (none after
+  2001-06-13); each 10-K's year-end close equals Yahoo's (asserted for 2013-2016).
+- **Fiscal calendar.** FY2013 to FY2016 end 2013-12-29, 2014-12-28, 2016-01-03 and 2017-01-01, each from its own 10-K's cover;
+  fiscal 2015 is a 53-week year (its fourth quarter 14 weeks, as published: the Q4 2016 print's year-ago quarter is that one).
+- **Release timing.** Every earnings 8-K was accepted before the open on its release day, a Tuesday, so each print's week is dated
+  the next trading day (2014-01-22 to 2017-10-18). The FY2013 10-K was accepted during the session of Friday 2014-02-21 (that week's
+  model holds it); the FY2014, FY2015 and FY2016 10-Ks after the close (counting from 2015-02-24, 2016-02-25 and 2017-02-28). A Q4
+  print extends the history from its release to the 10-K: FY2013 on 4 dates, FY2014 on 5, FY2015 on 4 and FY2016 on 5.
+- **History: each year from the latest Summary that reports it,** the ten fiscal years to the latest one: FY13 $4.81, FY14 $5.70,
+  FY15 $5.48, FY16 $5.93 (GAAP diluted; every later Summary reprints the earlier years unchanged, asserted, so no restatement and no
+  seam; FY2015's total assets reclassified, not read).
+- **GAAP EPS; the figures and guides 'excluding special items' or 'adjusted' stay out, as decided in 2008.** The special items are
+  in-process research and development charges and the litigation accruals (listed in every year from 2008), besides the DePuy ASR™ Hip
+  program, the Synthes integration costs, restructuring (2015-2016), the Ortho-Clinical Diagnostics gain and other items; and from
+  2015 the adjusted figures also exclude the after-tax intangible amortization expense ("Beginning in 2015, adjusted earnings excludes
+  after-tax intangible amortization expense in addition to special items.", the Q4 2014 release), a recurring cost (the AVGO, PFE, V,
+  AMGN and TMO rule). So they are shown in each print's EPS note (FY13 $5.52, FY14 $5.97, FY15 $6.20, FY16 $6.73) and in the guide
+  line. **No year is distorted:** each Q4 release's after-tax special items (2013 $2.0 billion, 2014 a net $0.8 billion, 2015 a net
+  $0.9 billion, 2016 $1.3 billion; each quoted) are under half its GAAP net earnings (asserted), and the Summaries' in-process R&D and
+  restructuring lines likewise, so the window runs ten full years.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule), as every fiscal-year EPS guide of 2014-2017
+  excludes special items, then also amortization (`eps_adj`, shown only): FY2014 $5.75-5.85 to $5.92-5.97; FY2015 $6.12-6.27 to
+  $6.15-6.20 (the 8-K of 2016-01-19 confirming it); FY2016 $6.43-6.58 to $6.68-6.73; FY2017 $6.93-7.08 to $7.25-7.30. No GAAP range
+  is published ("Except for guidance measures, reconciliations ..."). So FY12's $3.86 stands to the Q4 2013 print, then FY13's
+  $4.81, FY14's $5.70, FY15's $5.48 and FY16's $5.93.
+- **Forward revenue growth: new, the sales guides in dollars.** From the Q4 2015 release Johnson & Johnson guides full-year sales to
+  customers in dollars (`rev_guide_usd_b`, the first JNJ revenue guide in numbers), and the builder now reads them by method r2's
+  full-year guide fallback (no release guides a quarter): where the release states the operational growth (excluding currency) the
+  range reflects, that growth is the local-currency guide (`rev_lc_pct`; the Q4 2015 release's 2.5% to 3.5% for FY2016, the Q4 2016
+  release's 4.0% to 5.0% for FY2017; the TMO stated-growth reading), and otherwise the dollar range is read as growth on the last full
+  year's sales (the LLY, UNH and HON dollar rule): FY2016 $71.2-71.9 billion "reflecting current foreign currency exchange rates"
+  (+1.6% to +2.6% on FY15's $70.074 billion), then $71.5-72.2 billion (+2.0% to +3.0%); FY2017 $75.4-76.1 billion (+4.9% to +5.9%,
+  Actelion in), $75.8-76.1 billion and $76.2-76.5 billion (+6.0% to +6.4%). The 8-K of 2016-01-19 (Item 2.05, before the open) is the
+  first filing that states the FY2015 range the company gave on October 13, 2015 ($70.0-71.0 billion; the Q3 2015 release states the
+  EPS range only), a guide for the year just ended before its Q4 print (the TMO and UPS rule): -5.8% to -4.5% on FY14's $74.331
+  billion on its one date, 2016-01-22. Before the first sales guide BASE is the latest quarter's worldwide operational growth as
+  before (+6.3% for Q4 2013 to +0.8% for Q3 2015), plus the net buyback throughout. The Q1 2017 guides include the then pending
+  Actelion acquisition ("The Company is now including the estimated impact of the Actelion transaction in its financial guidance.";
+  no range without it is given after it), used as published (the INTC and WMB reading). No margin guide, so no guided step.
+- **Dividends** from each April 8-K's Exhibit 99.1 ("increase in the quarterly dividend rate, from $0.66 per share to $0.70 per
+  share", then $0.75, $0.80, $0.84; dated 2014-04-28, 2015-04-24, 2016-05-03 and 2017-05-01), the first filing that states each rate;
+  each 10-K's January declaration as before. The repurchase programs are text.
+- **Signals and rule T unchanged** (the fiscal 1997-2006 thresholds, frozen); each print's U.S., international and total sales
+  growth, gross margin and pre-tax margin against the year-ago quarter in the same release (every year-ago column equals the
+  year-ago release's own, asserted, but Q1 2016's EPS, which the Q1 2017 release prints at $1.59, recast for ASU 2016-09 as the FY2016
+  10-K states, against its first-published $1.54; display only). Charges and gains stay in, as published: Q3 2014's pre-tax margin
+  rises 1,601bp with the Ortho-Clinical Diagnostics gain, Q3 2015's falls 1,277bp against it.
+- **Acquisitions and divestitures as published:** the Ortho-Clinical Diagnostics business leaves the figures at its 2014-06-30 sale
+  (Medical Devices and Diagnostics renamed Medical Devices from the FY2014 10-K), Cordis (2015), Vogue (2016), Abbott Medical Optics
+  (2017) and Actelion (from 2017-06-16) as each filing states them; pending deals are text, pro forma figures unused.
+- **Durability: DURABLE, risk 2,** as before; the "why" quotes each 10-K's Item 1 (REMICADE® the largest product, 9.2% to 9.7% of
+  revenues; its U.S. patent "expires in September 2018"; biosimilar versions outside, then inside, the United States). Biosimilar
+  entry stays the business's own patent cycle, not a substitution theme.
+- **Live themes:** ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD,
+  each read on the vintage 10-K's own words (`theme_reads` in each of the FY2013-FY2016 vintages, dated with its 10-K), all out of
+  scope: none of the four 10-Ks or their Exhibit 13s contains "cloud", "e-commerce", "online", "streaming", "greenhouse", "climate
+  change", "fossil" or "oil and gas" (asserted); ECOMMERCE's scope names the retailers and distributors a maker of health care products
+  sells through, not the maker (the PG channel reading); a health care company holds no reserves or refinery, and its climate words are
+  "the investment and commercial climate" and, in the FY2016 10-K, the physical risk of "Changes to global climate, extreme weather and
+  natural disasters that could affect demand for the Company's products and services" (quoted). The watch list stays empty.
+- **Adds nothing:** the reaffirmations (the 8-K of 2017-12-21); the deal 8-Ks' adjusted-EPS effects (Vogue, Abbott Medical Optics,
+  Actelion); the 7.01 8-K of 2016-01-19 (the Medical Devices franchise recast of 2014-2015 sales, no field); the repurchase programs.
+- **Anachronism list:** "Auris Health" (2019-02-21), "Abiomed" (2022-11-01) and "Shockwave Medical" (2024-04-16) join
+  `taxonomy_eras.json`, each dated from the earliest hit of EDGAR full-text search under CIK 200406 (every hit returned) by its
+  acceptance time; no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** 105 draw a calendar-year warning, each on 2018: the FY2013 and
+  FY2014 10-Ks' own REMICADE® patent sentence in the "why" ("expires in September 2018"), and 53 of them a false one on the FY2014 tax
+  rate (0.2062) too. The classes equal the offline classification of `sens_jnj_1417.py` on every date.
+- **Generator:** every figure from its own row, each identity asserted (U.S. plus international equals total sales; pre-tax less tax
+  equals net earnings, 2012's noncontrolling interest added back; every year each Summary shares with the base and with each other
+  agrees; the segments add to the worldwide total; each Q4 release's year equals the 10-K that follows; each year-ago column equals
+  the year-ago release's own; the sales guides appear from the Q4 2015 release on, and only there); 362 strings checked word for word
+  against their own filings (362/362).
+- **Controls** (`controls_jnj.py` over 2014-2017, now with a sales-guide control): each print's operational growth and quarter EPS, each Q4 print's
+  full-year EPS, each vintage's last year, each EPS guide, each sales guide (+$1.0 billion, its stated operational growth +1 point),
+  each dividend rate and each fiscal year end: 74 controls, none changes an earlier date; all 54 of this range's print, vintage, guide
+  and dividend controls change the first weekly date on or after their publication, and of the four FY2013-FY2016 year ends two move
+  later dates and two are inert (a three-day shift that moves past no trading day the window reads), as are 10 earlier ones.
+- **Scans:** `forward_refs.py` 0 forward references in 184 facts (a first draft named Actelion's closing date in the Q1 2017
+  guide's note, caught here and corrected, 13 models of 2017-04-19 to 2017-07-14 rebuilt, before any validation of them);
+  `selftext.py` 0 misses in 698 tokens against 67 dated filings (with `--allow Summary April JJ TV 2008`: the scope quote "linear TV
+  networks" in the STREAMING reading, and "from 2008" in the Q4 2013 print's note, a year named in the 2008-2013 releases the earlier
+  batches read); `leak_scan.py` 0 hits in 68,124 (model, later token) pairs, the positive control finding the latest print's own
+  token in 208 of 208.
+- **Regression:** the 314 models of 2008-2013 rebuild byte for byte; the builder's new branches (the sales guides, the 2015 guide
+  wording) are reached only from 2015.
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 30
+  cutoffs (2014-01-10, every print, vintage, dividend and guide date of the range, the live dates of ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION, and 2018-01-01: 314 to 522 dates each). The plants are the 2008-2013 ones plus, new, a planted sales guide (a
+  dollar range and a stated operational growth) on the later guides of every guided year.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all 208 dates.** The price is 18.4-24.6x the last full year's EPS in 2014 (the 71st-100th percentile of the
+  window, median 17.3-17.5x), 16.0-21.8x in 2015 (35th-97th, median 17.0-17.3x), 17.0-22.9x in 2016 and 19.0-24.0x in 2017 (89th-100th,
+  median 17.4-17.7x), against an EPP floor of 14x (16x on the January 2014 dates). BEAR is 2011's -27.0%/yr on every date (FY10 $4.78
+  to FY11 $3.49), which keeps the class RICH even in 2015, when the multiple sits near the window's median.
+- **BULL** is the history's EPS CAGR, or BASE where higher (+4.4% to +9.8%/yr); **XBULL** is 2003-2005's +20.9%/yr to the FY2013
+  10-K, 2011-2013's +17.4%/yr from it (2004 onward), then 2012-2014's +21.5%/yr from the Q4 2014 print.
+- **BASE** follows the operational growth plus the buyback in 2014-2015 (+5.4% to +9.8%/yr in 2014, -0.4% to +6.2%/yr in 2015), the
+  year-just-ended FY2015 sales range on 2016-01-22 (-4.6%/yr), then the sales guides (+1.3% to +3.7%/yr in 2016, +3.1% to +6.7%/yr in
+  2017).
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_jnj_1417.py`):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| the EPS guides excluding special items (adjusted from 2015) as current-year EPS (the 2008 deciding call) | 2 (RICH to FAIR, 2014-01-31 and 2014-02-07) | 10 |
+| EPS excluding special items throughout (the guides, and FY2006-FY2016 at the releases' first-printed figures) | 0 | 48 |
+| BASE on reported sales growth instead of operational growth | 0 | 0 |
+| the sales guides read as dollar growth throughout (the stated operational growth unused) | 0 | 0 |
+| no sales guide read (the latest quarter's operational growth, the 2008-2013 fallback) | 0 | 0 |
+| the 8-K of 2016-01-19's FY2015 range not read | 0 | 0 |
+| a five-year P/E window | 0 | 2 |
+| every data signal at its BEAR value | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight: keeping the 2008 reading of the adjusted measure (in-process R&D and litigation
+recurring) and adding the amortization the 2015 measure removes to it (GAAP EPS, no EPS guide field; the guides as fields move 2
+classes); reading the sales guides (the stated operational growth first, else the dollar range on the last full year) and the
+8-K of 2016-01-19's range for the year just ended (each inert here); using the Q1-Q3 2017 guides with Actelion as published; the
+ten-year window holding 2008-2012's lower multiples and 2011's -27.0% (the BEAR every RICH date rests on); and the theme readings.
+Nothing about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
+
 ## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
 
 The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
