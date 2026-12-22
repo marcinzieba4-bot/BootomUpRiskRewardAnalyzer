@@ -4337,7 +4337,11 @@ touching either directory.
   with the Tax Act, FY18 $3.66 with the Stemcentrx impairment, FY19 $5.28, FY20 $2.72), every year kept by the one-off tests, the history the ten
   fiscal years to the latest one; standalone 2020 guides to the Allergan close, then combined; revenue guides ($32B for 2018, 8.0% for 2020) as BASE,
   the reported growth standing in for the five pro forma "comparable operational" quarters (40 classes); EV and CRYPTO out of scope; CHEAP 171, FAIR
-  30, RICH 8; built in a new session without opening the 2013-2017 outcomes or findings (retro/README.md, "ABBV 2018-2021").
+  30, RICH 8; built in a new session without opening the 2013-2017 outcomes or findings (retro/README.md, "ABBV 2018-2021"). From 2022:
+  259 dates to 2026-12-18, none refused; GAAP EPS still (FY21 $6.45, FY22 $6.63, FY23 $2.72, FY25 $2.36), FY2024 ($2.39) excluded on its
+  after-tax one-offs, the emraclidine impairment above all ("ex-FY24"; kept on their net, 0 classes); only the Q4 2021 release guides GAAP
+  EPS ($9.26-9.46, standing through 2022's adjusted-only updates), later years adjusted only, so the last full year's GAAP EPS stands (the
+  adjusted guides as fields move 237 classes); GENAI and GLP1 out of scope; RICH 207, FAIR 39, CHEAP 13 (retro/README.md, "ABBV 2022-2026").
   ABT (Abbott Laboratories, NYSE: ABT, CIK 1800), the hundred-and-third ticker, sits in `staging/retrospective/ABT` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN and LLY machinery
   (`build_abt.py`, `abt_engine.py.tmpl` with the HON bounds-rule lines, `retro/generators/abt/`); GAAP diluted EPS from continuing
