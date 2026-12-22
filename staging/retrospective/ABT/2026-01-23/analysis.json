@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABT",
+ "company": "Abbott Laboratories",
+ "as_of": "2026-01-23",
+ "price_date": "2026-01-23",
+ "price": 107.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott’s* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of healthcare products.' (FY2024 10-K); 'The expiration of licenses and patent protection can affect the future revenues and operating income of Abbott.' (FY2024 10-K); of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the first seven name no health care business (no Abbott 10-K to this date contains the words cloud, e-commerce, streaming, electric vehicle, crypto or blockchain, and Abbott holds no oil, gas or coal reserves and no refining (the FY2024 10-K's only climate words are its risk factors' 'global climate change, extreme weather and natural disasters')); GENAI's scope names no health care business, and the FY2024 10-K contains no words generative or artificial intelligence: out of scope; GLP1's scope names diabetes and cardio devices, which Abbott sells (FreeStyle Libre, its cardiovascular devices), so it is in scope; the FY2024 10-K names no GLP-1 drug, obesity or weight loss, so no acknowledgement: off the watch list (the PEP, MNST and SYK GLP1 rule); the AB98 words 'In September, Abbott published an analysis showing a complementary relationship between the company's FreeStyle Libre® continuous glucose monitoring system and GLP-1 medications.': Abbott names GLP-1 medications only as complementary to its own FreeStyle Libre, not as a risk to its demand: no acknowledgement, so the theme stays off the watch list (the PEP, SYK and ISRG GLP1 reading); so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott’s* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of healthcare products.' (FY2024 10-K); 'The expiration of licenses and patent protection can affect the future revenues and operating income of Abbott.' (FY2024 10-K); of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': the first seven name no health care business (no Abbott 10-K to this date contains the words cloud, e-commerce, streaming, electric vehicle, crypto or blockchain, and Abbott holds no oil, gas or coal reserves and no refining (the FY2024 10-K's only climate words are its risk factors' 'global climate change, extreme weather and natural disasters')); GENAI's scope names no health care business, and the FY2024 10-K contains no words generative or artificial intelligence: out of scope; GLP1's scope names diabetes and cardio devices, which Abbott sells (FreeStyle Libre, its cardiovascular devices), so it is in scope; the FY2024 10-K names no GLP-1 drug, obesity or weight loss, so no acknowledgement: off the watch list (the PEP, MNST and SYK GLP1 rule); the AB98 words 'In September, Abbott published an analysis showing a complementary relationship between the company's FreeStyle Libre® continuous glucose monitoring system and GLP-1 medications.': Abbott names GLP-1 medications only as complementary to its own FreeStyle Libre, not as a risk to its demand: no acknowledgement, so the theme stays off the watch list (the PEP, SYK and ISRG GLP1 reading); so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.36x; -0% to EPP floor; model-vs-market gap +0.97; conservative 2yr +35%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.36,
+  "ratio_b_fmt": "-0.36x",
+  "epp": 107.88,
+  "epp_gap_pct": -0.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.3,
+  "sca": 0.25,
+  "adj_composite": 2.75,
+  "market_composite": 1.78,
+  "adj_gap": 0.97,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 34.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.72,
+    "pe": 33.2,
+    "price": 124,
+    "desc": "Flat EPS (no EPS change in FY25-FY25 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.26,
+    "pe": 34.9,
+    "price": 149,
+    "desc": "EPS +7.0%/yr (FY organic + margin + buyback); P/E at its 1.1-yr median"
+   },
+   "BULL": {
+    "eps": 4.26,
+    "pe": 35.8,
+    "price": 153,
+    "desc": "EPS +7.0%/yr (no FY25-FY25 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.26,
+    "pe": 36.1,
+    "price": 154,
+    "desc": "EPS +7.0%/yr (no 2-yr run in FY25-FY25: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.4,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 1.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.23,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.39,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.31,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -9.8,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.36,
+   "epp_gap_pct": -0.4,
+   "adj_gap": 1.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ABT (retrospective, 2026-01-23) ◉ BUY — Ratio B -0.36x (-15.4% downside to Bear $124 / +42.4% upside to Bull $153) | Adj composite 2.75 vs market 1.78: gap +0.97 [UNDERVALUED] | -0% above the EPP floor $108 (29x FY26E $3.72) | Conservative 2-yr case: +34.6% total (+17.3%/yr) | At 28.9x FY26E the 15% hurdle price $142 sits at or below the BASE case; U.S. sales +0.9% in Q4 2025, forward revenues +6.5-7.5% (FY26 organic sales growth guide 6.5-7.5% (Q4 2025 release), the year excluding exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AB68",
+   "published": "2021-02-22",
+   "filed": "2021-02-19 16:10 ET, after the close",
+   "title": "Abbott Laboratories FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921025751/abt-20201231x10k.htm",
+   "supports": "history vintage: statement of earnings (no Item 6 table: the statement's three years), statement of earnings, statement of cash flows, segment and geographic notes, Items 1 and 1A"
+  },
+  {
+   "id": "AB86",
+   "published": "2022-02-22",
+   "filed": "2022-02-18 16:02 ET, after the close",
+   "title": "Abbott Laboratories FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465922025141/abt-20211231x10k.htm",
+   "supports": "history vintage: statement of earnings (no selected financial data: the statement's three years), statement of cash flows, segment and geographic notes, Items 1, 1A and 7"
+  },
+  {
+   "id": "AB87",
+   "published": "2023-02-21",
+   "filed": "2023-02-17 16:09 ET, after the close",
+   "title": "Abbott Laboratories FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023004026/abt-20221231.htm",
+   "supports": "history vintage: statement of earnings (no selected financial data: the statement's three years), statement of cash flows, segment and geographic notes, Items 1, 1A and 7"
+  },
+  {
+   "id": "AB88",
+   "published": "2024-02-20",
+   "filed": "2024-02-16 16:15 ET, after the close",
+   "title": "Abbott Laboratories FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828024005348/abt-20231231.htm",
+   "supports": "history vintage: statement of earnings (no selected financial data: the statement's three years), statement of cash flows, segment and geographic notes, Items 1, 1A and 7"
+  },
+  {
+   "id": "AB89",
+   "published": "2025-02-24",
+   "filed": "2025-02-21 16:07 ET, after the close",
+   "title": "Abbott Laboratories FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828025007110/abt-20241231.htm",
+   "supports": "history vintage: statement of earnings (no selected financial data: the statement's three years), statement of cash flows, segment and geographic notes, Items 1, 1A and 7"
+  },
+  {
+   "id": "AB103",
+   "published": "2025-01-22",
+   "filed": "2025-01-22 07:13 ET, before the open",
+   "title": "Abbott Q4 2024 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828025002092/abt-2024q4xexhibitx991.htm",
+   "supports": "Q4 2024: sales summary (total U.S. sales +10.0%, international +5.4%, total +7.2% reported, +8.8% organic), consolidated statement of earnings (net sales $10,974.0M vs $10,241.0M, cost of products sold, earnings before taxes $2,030.0M, GAAP diluted EPS $5.27), the declared dividend; the 2024 specified items (Details of Specified Items), after tax and per share: the one-off test; FY2025 guide: adjusted EPS $5.05-5.25 only (no GAAP figure), organic sales growth 7.5-8.5%"
+  },
+  {
+   "id": "AB104",
+   "published": "2025-04-16",
+   "filed": "2025-04-16 07:36 ET, before the open",
+   "title": "Abbott Q1 2025 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828025017924/abt-2025q1xexhibitx991.htm",
+   "supports": "Q1 2025: sales summary (total U.S. sales +8.4%, international +1.2%, total +4.0% reported, +6.9% organic), consolidated statement of earnings (net sales $10,358.0M vs $9,964.0M, cost of products sold, earnings before taxes $1,778.0M, GAAP diluted EPS $0.76), the declared dividend; FY2025 guide: adjusted EPS $5.05-5.25 only (no GAAP figure), organic sales growth 7.5-8.5%"
+  },
+  {
+   "id": "AB105",
+   "published": "2025-07-17",
+   "filed": "2025-07-17 07:34 ET, before the open",
+   "title": "Abbott Q2 2025 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828025035135/abt-2025q2xexhibitx991.htm",
+   "supports": "Q2 2025: sales summary (total U.S. sales +8.7%, international +6.6%, total +7.4% reported, +6.9% organic), consolidated statement of earnings (net sales $11,142.0M vs $10,377.0M, cost of products sold, earnings before taxes $2,150.0M, GAAP diluted EPS $1.01), the declared dividend; FY2025 guide: adjusted EPS $5.10-5.20 only (no GAAP figure), organic sales growth 6.0-7.0%"
+  },
+  {
+   "id": "AB106",
+   "published": "2025-10-15",
+   "filed": "2025-10-15 07:33 ET, before the open",
+   "title": "Abbott Q3 2025 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828025045049/abt-2025q3xexhibitx991.htm",
+   "supports": "Q3 2025: sales summary (total U.S. sales +2.3%, international +9.9%, total +6.9% reported, +5.5% organic), consolidated statement of earnings (net sales $11,369.0M vs $10,635.0M, cost of products sold, earnings before taxes $2,180.0M, GAAP diluted EPS $0.94), the declared dividend; FY2025 guide: adjusted EPS $5.12-5.18 only (no GAAP figure)"
+  },
+  {
+   "id": "AB107",
+   "published": "2026-01-22",
+   "filed": "2026-01-22 07:35 ET, before the open",
+   "title": "Abbott Q4 2025 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026002982/abt-2025q4xexhibitx991.htm",
+   "supports": "Q4 2025: sales summary (total U.S. sales +0.9%, international +6.7%, total +4.4% reported, +3.0% organic), consolidated statement of earnings (net sales $11,459.0M vs $10,974.0M, cost of products sold, earnings before taxes $2,358.0M, GAAP diluted EPS $1.01), the declared dividend; the 2025 specified items (Details of Specified Items), after tax and per share: the one-off test; FY2026 guide: adjusted EPS $5.55-5.80 only (no GAAP figure), organic sales growth 6.5-7.5%"
+  },
+  {
+   "id": "AB112",
+   "published": "2025-11-20",
+   "filed": "2025-11-20 07:37 ET, before the open",
+   "title": "Abbott 8-K (Items 1.01, 7.01, 8.01): the agreement to acquire Exact Sciences, Exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465925114422/tm2531676d2_ex99-1.htm",
+   "supports": "the Exact Sciences acquisition: agreed"
+  },
+  {
+   "id": "AB98",
+   "published": "2023-10-18",
+   "filed": "2023-10-18 07:37 ET, before the open",
+   "title": "Abbott Q3 2023 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828023034544/abt-2023q3xexhibitx991.htm",
+   "supports": "Q3 2023: sales summary (total U.S. sales -6.8%, international +0.2%, total -2.6% reported, -1.5% organic), consolidated statement of earnings (net sales $10,143.0M vs $10,410.0M, cost of products sold, earnings before taxes $1,671.0M, GAAP diluted EPS $0.82), the declared dividend; FY2023 guide: GAAP EPS $3.14-3.18, excluding specified items $4.42-4.46"
+  },
+  {
+   "id": "W0",
+   "published": "2026-01-23",
+   "title": "Yahoo Finance daily prices, ABT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABT/history",
+   "supports": "close $107.42 as traded on AS_OF, 52-week range, realized vol, beta, the 1.1-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

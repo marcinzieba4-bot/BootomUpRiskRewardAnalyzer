@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABT  ·  Abbott Laboratories  ·  $92.85  ·  RETROSPECTIVE as of 2023-10-27
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: -0.14  [FAIRLY VALUED]
+  Point-in-time: 9 sources, latest published 2023-10-27; latest print Q3 2023 (Oct 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diagnostic Products       $    16.3  $  16.3  $  19.5      +0.0      +3.2
+    +6.0% revenues in FY22
+  Medical Devices           $    14.5  $  14.5  $  17.3      +0.0      +2.8
+    +2.2% revenues in FY22
+  Nutritional Products      $     7.3  $   7.3  $   8.8      +0.0      +1.5
+    -10.1% revenues in FY22
+  Established Pharmaceutic  $     4.8  $   4.8  $   5.8      +0.0      +1.0
+    +4.1% revenues in FY22
+  Other                     $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -78.8% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    42.9  $  42.9  $  51.4      +0.0      +8.5
+  FY2023E = FY22 $43.65B × (1 − 1.5%: Q3 2023 sales growth ex-exchange, applied to the year); split pro rata to FY22 net sales to external customers by reportable segment, the rest as Other (FY2022 10-K, Note on segments)
+  Q3 2023 (Oct 18): revenues $10.14B -2.6%; U.S. -6.8%; international +0.2%; gross margin 49.71% (-104.0bp);
+  pre-tax margin 16.47% (-41.3bp); EPS $0.82 vs $0.81
+  U.S. and international sales: total U.S. sales $3,817M -6.8%, international $6,326M +0.2% (the release's sales summary, reported, as stated); sales growth ex-exchange -1.5% (the release's sales summary: total sales -2.6% reported, exchange -1.4 points, -1.5% organic, the company's growth excluding exchange as stated ('Management believes that measuring sales growth rates on an organic basis, which excludes the impact of foreign exchange, the impact of exiting the pediatric nutrition business in China, and the impact of the acquisition of Cardiovascular Systems, Inc. (CSI), is an appropriate way for investors to best understand the core underlying performance of the business.'); organic excluding COVID-19 tests +13.8% (it leaves out a product line's continuing sales: shown only)); GAAP diluted EPS $0.82 against $0.81; the company's EPS excluding specified items $1.14 against $1.15 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)
+  FY23 guide (Q4 2022 release, Q1 2023 release, Q2 2023 release, Q3 2023 release): GAAP EPS $3.14-3.18; the company's EPS excluding specified items $4.42-4.46 (shown only: it also removes intangible amortization, besides cost reduction and other costs, which recur, Q3 2023 release); 'Abbott continues to project full-year 2023 organic sales growth, excluding COVID-19 testing-related sales1, to be in the low double-digits': words, no field
+
+  FY2023E EPS check:  $42.9B × 19.0% pre-tax × (1−16.5%) ÷ 1.748B  =  $3.90  (FY2023E GAAP EPS, guide midpoint)
+  FY2025E BEAR check: $42.9B × 19.0% ÷ 1.745B  =  $3.91  (scenario $3.11)
+  FY2025E BULL check: $51.4B × 19.4% ÷ 1.745B  =  $4.78  (scenario $5.46)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -20.0%   ≥-6.0%    ≥9.0%   ≥17.0%     -6.8%  ⚠ BEAR  █░░░
+  International sales growth          -6.0%    ≥2.0%   ≥10.0%   ≥21.0%     +0.2%  ⚠ BEAR  █░░░
+  Net sales growth                    -7.0%    ≥1.0%    ≥8.0%   ≥18.0%     -2.6%  ⚠ BEAR  █░░░
+  Gross margin change               -460.0bp  ≥-250.0bp  ≥-40.0bp  ≥400.0bp  -104.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -3260.0bp  ≥-1620.0bp  ≥20.0bp  ≥920.0bp   -41.3bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   1.74 / 4.00  (back-solved from $93 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.60  →  Gap -0.14  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +1.3% (U.S. +9.0%, international -3.5%), Diagnostic Products 38% of net sales; Q3 gross margin 49.71% (-104.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 29.4x FY23E vs a 35.1x 5.8-yr median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY23 sales guide usable as a field, Q3 2023 sales growth ex-exchange -1.5% vs a 6.4% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY22 year-end cash and short-term investments $9.88B, FY22 free cash flow $7.80B, dividend $2.04 a year, dividends $0.510 a quarter; purchases of common shares $3,795M in 2022 (FY2022 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    -6.8%    -20.0%  -13.2%  Generic entry as U.S. patents expire
+  International sales growth           +0.2%     -6.0%   -6.2%  Price cuts, competition and currency …
+  Net sales growth                     -2.6%     -7.0%   -4.4%  Exclusivity losses outrun new products
+  Gross margin change               -104.0bp  -460.0bp  -356.0bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change              -41.3bp  -3260.0bp  -3218.7bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$102  (model)  /  $87 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: U.S. sales growth went from -23.2% (Q2 2023) to -6.8% (Q3 2023);
+  the bear case needs U.S. exclusivity losses that international growth (+0.2% now)
+  and the cost base no longer absorb. Generic competition and pricing pressure on its branded generics drive the decline, by its 10-Ks'
+  risk factors; with AbbVie gone, the bear needs nutritionals, diagnostics and devices to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.16  (FY2023E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2018 43.0x, 2019 32.1x, 2020 25.2x, 2021 26.9x, 2022 24.3x, 2023 28.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $85/share
+  Current $93 vs Updated EPP $85:  +9%  moderate distance to floor
+  Bear $87 vs Updated EPP $85:  +2%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -6.0       +0.8   BASE floor (vs -7 now)
+  International sales growth                   2.0       +1.8   BASE floor (vs +0 now)
+  Net sales growth                             1.0       +3.6   BASE floor (vs -3 now)
+  Gross margin change                       -250.0     -146.0   BASE floor (vs -104 now)
+  Pre-tax margin change                    -1620.0    -1578.7   BASE floor (vs -41 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.16 × (1+0.0%)² = $3.16
+  At 35x P/E (conservative):  $111/share
+  + Cumul. dividends (2yr):  +$4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $111  (▲18 from $93)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  At 29.4x the multiple is already near its 35x median, so the conservative
+  case is a growth question: breakeven at 35x needs FY2025E EPS of $2.53,
+  i.e. -10.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $89.67  –  $115.83  (at 12th pct of range)
+  Annual dividend:      $2.04/share  (yield 2.2%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $73  –  $112  ($93 ± 21%)
+  2-sigma range (1yr):  $54  –  $132
+  ────────────────────────────────────────────────────────────
+  Bear $87 requires:  ~0.3σ price move  (within normal vol range)
+  A diversified health care company with a 0.7 beta: the stock is +3% off its October
+  low while U.S. sales growth went from -23.2% (Q2 2023) to -6.8% (Q3 2023).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.11  28.0x  $     87    57.2%     33.7%   +23.5pp  EPS -0.8%/yr (worst year FY18-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.07  35.1x  $    108    31.9%     49.5%   -17.5pp  EPS -1.4%/yr (Q3 sales ex-FX + margin + buyback); P/E at its 5.8-yr median
+  BULL        5.46  41.6x  $    227     9.1%     14.2%    -5.0pp  EPS +31.4%/yr (FY18-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.04  47.6x  $    288     1.7%      2.7%    -0.9pp  EPS +38.3%/yr (best 2-yr run FY18-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $110  /  Market EV: $123  /  Current: $93
+  Conservative EV (2yr, ④): $111 + $4.20 divs = $115 total value
+  Downside (→ Bear $87): 6.3%   Upside (→ Bull $227): 144.5%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $93 the market needs $123 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.74 against a model
+  read of 1.60: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x      +9%    -0.14  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.01x      +9%    +0.19  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.09x      +9%    -0.52  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.02x      +9%    -0.06  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.07x      +9%    -0.25  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x      +9%    +0.16  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x      -2%    +0.06  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x      +9%    +0.10  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2023 print (late January) — the next read on U.S. sales (-6.8% now) and the guide
+  (2) Gross margin — -104.0bp in Q3 2023: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY23 GAAP EPS guide $3.14-3.18 (Q3 2023 release)
+  (4) Pre-tax margin — 16.47% in Q3 2023 (-41.3bp): where in-process R&D, cost reduction and integration charges land
+  (5) Capital return at 29x — 'On Sept. 21, 2023, the board of directors of Abbott declared the company's quarterly dividend of $0.51 per share': management's own read of the multiple
+  ◉ BUY  |  EPP floor $85  |  ADD below ~$92  |  TRIM above $227
+════════════════════════════════════════════════════════════════════════
+
