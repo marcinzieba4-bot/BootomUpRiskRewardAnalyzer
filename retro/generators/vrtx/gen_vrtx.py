@@ -6,8 +6,8 @@ filing, and a verbatim checklist is written for retro/tools/verbatim.py. Only fi
 sheet holds what decides whether a date can be built under method r2 (the MRNA, CHTR and FANG set-up): the annual history of each 10-K
 vintage (the ten fiscal years to its latest, each year from the latest 10-K that reports it), each Q4 release's year until its 10-K, the
 one-off test of 2011, the interim periods of the Q1-Q3 releases, 1993's profit (before every ten-year history), the listing, no-dividend
-and split records and the price basis. No print, guide or signal is transcribed: no date of 2008-2013 can be built (retro/README.md,
-"VRTX"). Run (the downloads, CIK 875320):
+and split records and the price basis; and, for the dates the owner's keeping of 2011 lets through (from 2012-02-03), the prints of Q3 2011 to
+Q3 2013, the revenue guides, rule T's annual figures and the vintages' model fields (retro/README.md, "VRTX 2008-2013"). Run (the downloads, CIK 875320):
 
     edgar.py index 875320 <dir>
     edgar.py fetch 875320 <dir> --from 1997-01-01 --to 2013-12-31 --forms 10-K 10-K/A 10-K405
@@ -16,13 +16,14 @@ and split records and the price basis. No print, guide or signal is transcribed:
     python3 -I retro/tools/verbatim.py <dir>/checklist_vrtx.json
 
 Extending it (2014 on): append the later 10-K vintages, Q4 releases, one-off tests and interims (or, once a date passes the gate, the
-prints, guides and signals) in a gen_vrtx_1417.py that reads this sheet and asserts every earlier fact unchanged (the FANG and MRNA
+prints, guides and signals) in a gen_vrtx_1421.py that reads this sheet and asserts every earlier fact unchanged (the FANG and MRNA
 pattern).
 """
 import argparse
 import datetime as dt
 import glob
 import json
+import math
 import os
 import re
 import sys
@@ -326,14 +327,169 @@ splits = [{"published": SOURCES["VRT3"]["published"], "source": "VRT3", "effecti
            "quote": quote(p, "In August 2000, the Company effected a two-for-one stock split of all common"),
            "note": "Yahoo's one split factor (2:1 on its effective date); every per-share figure of the vintages is after it"}]
 
+# ── the model's facts (retro/README.md, "VRTX 2008-2013": the owner keeps 2011 as the anchor) ─────────────────────────────────────
+T_REV, T_PROD = ("Total revenues",), ("Product revenues, net",)
+T_RD = ("Research and development", "Research and development expenses", "Research and development expenses (R&D)")
+T_SGA = ("Sales, general and administrative", "Sales, general and administrative expenses", "Sales, general & administrative expenses (SG&A)",
+         "Sales, general and administrative expenses (SG&A)")
+T_TAX = ("Provision for income taxes", "Provision for income taxes (Note 3)", "Provision for (benefit from) income taxes",
+         "Provision for (benefit from) income taxes (Note 3)", "Provision for (benefit from) income taxes (Note 4)",
+         "Provision for (benefit from) income taxes (Note 1)", "Provision for (benefit from) income taxes (Note 2)")
+g2 = lambda a, b: round((b / a - 1) * 100, 2)
+
+
+def pretax_labels(p, s0):
+    """Income before income taxes: its own row, or (2001-2010: no tax in any year) the loss from continuing operations before accounting
+    changes, or the net loss where a filing prints no other line."""
+    firsts = [x.split("|")[0].strip() for x in lines(p)[s0:s0 + 40]]
+    for pre in ("Income (loss) before provision for", "Loss from continuing operations before cumulative effect", "Loss before cumulative effect", "Net loss"):
+        hit = [x for x in firsts if x.startswith(pre) and "per" not in x]
+        if hit:
+            return (hit[0],)
+    raise AssertionError(p)
+
+
+def table_start(p, fy):
+    hdr = " | ".join(str(fy - k) for k in range(5))
+    return next(i for i, x in enumerate(lines(p)) if re.sub(r"\(\d\)", "", x) == hdr)
+
+
+# rule T: the ten annual changes 2001-2010 of the vintage public on the first built date (the FY2010 10-K's decade), each change from the
+# latest 10-K, public by then, whose five-year data report both years (the AMD encoding)
+rule_t_pairs, by_10k = {}, {}
+for fy in range(2004, 2011):
+    sid = item6[fy][0]
+    p = path(SOURCES[sid]["accession"], "10-K__*.rows.txt")
+    s0 = table_start(p, fy)
+    cols = [row(p, lab, s0, 5) for lab in (T_REV, T_RD, T_SGA, pretax_labels(p, s0))]
+    assert not any(x.startswith("Product") and x.count("|") == 5 for x in lines(p)[s0:s0 + 12]), (fy, "a product line: other revenue differs from total")
+    by_10k[fy] = {fy - k: {"revenue_m": round(cols[0][k] / 1e3, 3), "product_m": 0.0, "rd_m": round(cols[1][k] / 1e3, 3),
+                           "sga_m": round(cols[2][k] / 1e3, 3), "pretax_m": round(cols[3][k] / 1e3, 3)} for k in range(5)}
+for y in range(2001, 2011):
+    fy = max(k for k in by_10k if y in by_10k[k] and y - 1 in by_10k[k])
+    rule_t_pairs[str(y)] = {"source": item6[fy][0], "prior": by_10k[fy][y - 1], "year": by_10k[fy][y]}
+UNITS = {"revenue": (1, False, "total revenue growth, %"), "other_revenue": (1, False, "royalty and collaborative revenue growth (total less "
+         "product), %; no product revenue in 2000-2010, so it equals total revenue there"), "rd": (1, True, "research and development expense growth, %"),
+         "opex_gap": (1, True, "growth of R&D plus SG&A less revenue growth, points"), "pretax_margin": (10, False, "pre-tax margin change, bp")}
+vals = {k: {} for k in UNITS}
+for y, q in rule_t_pairs.items():
+    a, b = q["prior"], q["year"]
+    vals["revenue"][y] = g2(a["revenue_m"], b["revenue_m"])
+    vals["other_revenue"][y] = g2(a["revenue_m"] - a["product_m"], b["revenue_m"] - b["product_m"])
+    vals["rd"][y] = g2(a["rd_m"], b["rd_m"])
+    vals["opex_gap"][y] = round(g2(a["rd_m"] + a["sga_m"], b["rd_m"] + b["sga_m"]) - vals["revenue"][y], 2)
+    vals["pretax_margin"][y] = round((b["pretax_m"] / b["revenue_m"] - a["pretax_m"] / a["revenue_m"]) * 1e4, 1)
+rule_t = {}
+for k, (unit, lower, what) in UNITS.items():
+    v = sorted(vals[k].values())
+    med, worst, best = (v[4] + v[5]) / 2, (v[-1] if lower else v[0]), (v[0] if lower else v[-1])
+    r = lambda x: math.floor(x / unit + 0.5) * unit
+    rule_t[k] = {"unit": unit, "lower_is_better": lower, "what": what, "values": vals[k],
+                 "thresholds": {"BEAR": r(worst + (worst - med)), "BASE": r(worst), "BULL": r(med), "XBULL": r(best)}}
+
+# the quarterly prints (Q3 2011 as the print before the first; Q4 2011 to Q3 2013), each from its release's own statement of operations
+NEXT = {1: 2, 2: 3, 3: 4, 4: 1}
+prints = []
+for acc, fy, q in [(a, y, n) for a, y, n, _ in INT if (y, n) >= (2011, 3)] + [(a, y, 4) for _, a, y, _ in Q4 if y >= 2011]:
+    sid = next(k for k, x in SOURCES.items() if x["accession"] == acc)
+    p = path(acc, "EX-99.1__*.rows.txt")
+    cols = 2 if q == 1 else 4
+    st = next(i for i, x in enumerate(lines(p)) if re.match(r"(\d+ )?(Condensed )?Consolidated Statements? of Operations", x, re.I)
+              and any(y.startswith("Product revenues, net |") for y in lines(p)[i:i + 14]))
+    f = lambda labs: row(p, labs, st, cols)
+    pt = next(x.split("|")[0].strip() for x in lines(p)[st:] if x.startswith(("Income (loss) before", "Loss before")) and x.count("|") == cols)
+    rev, prod, rd, sga, pti, tax = f(T_REV), f(T_PROD), f(T_RD), f(T_SGA), f((pt,)), f(T_TAX)
+    _, _, _, eps, sh = release(acc, cols, next(w for a, y, n, w in INT if a == acc) if q != 4 else next(w for _, a, y, w in Q4 if a == acc), sid)
+    cash = next(num(x.split("|")[1]) for x in lines(p) if x.startswith("Cash, cash equivalents and marketable securities |"))
+    cl = next(x for x in lines(p) if x.startswith("Cash, cash equivalents and marketable securities |"))
+    nl = next(x for x in lines(p) if x.startswith("Convertible notes (due 2015)"))
+    CHECK[p] += [cl, nl]
+    m = lambda v: round(v / 1e3, 3)
+    raw = {"rev_m": m(rev[0]), "rev_prior_m": m(rev[1]), "ps_m": m(prod[0]), "ps_prior_m": m(prod[1]), "rd_m": m(rd[0]), "rd_prior_m": m(rd[1]),
+           "sga_m": m(sga[0]), "sga_prior_m": m(sga[1]), "pti_m": m(pti[0]), "pti_prior_m": m(pti[1]), "eps_q": eps[0], "eps_q_prior": eps[1],
+           "dil_sh_m": m(sh[0]), "cash_m": m(cash), "notes_m": m(num(nl.split("|")[1]))}
+    r = raw
+    r1 = lambda x: round(round(x, 2), 1)
+    mg = lambda a, b: a / b * 100
+    pr = {"quarter": f"Q{q} {fy}", "fy": fy, "q": q, "published": SOURCES[sid]["published"], "source": sid, "release": SOURCES[sid]["filed"][:10],
+          "release_time": SOURCES[sid]["filed"], "raw": raw, "sales_b": round(r["rev_m"] / 1e3, 4), "sales_pct": r1((r["rev_m"] / r["rev_prior_m"] - 1) * 100),
+          "other_pct": r1(((r["rev_m"] - r["ps_m"]) / (r["rev_prior_m"] - r["ps_prior_m"]) - 1) * 100), "rd_pct": r1((r["rd_m"] / r["rd_prior_m"] - 1) * 100),
+          "opex_gap_pp": r1(((r["rd_m"] + r["sga_m"]) / (r["rd_prior_m"] + r["sga_prior_m"]) - 1) * 100 - (r["rev_m"] / r["rev_prior_m"] - 1) * 100),
+          "pretax_margin": round(mg(r["pti_m"], r["rev_m"]), 2),
+          "pretax_margin_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
+          "next_print": f"the Q{NEXT[q]} {fy + (q == 4)} release"}
+    if q == 4:
+        a = {"fy": fy, "eps_gaap": eps[2], "revenue_m": m(rev[2]), "revenue_prior_m": m(rev[3]), "product_m": m(prod[2]), "product_prior_m": m(prod[3]),
+             "pretax_m": m(pti[2]), "tax_m": m(tax[2]), "diluted_shares_m": m(sh[2])}
+        pr["fy_actual"] = a
+    prints.append(pr)
+prints.sort(key=lambda x: x["published"])
+assert [x["quarter"] for x in prints] == ["Q3 2011", "Q4 2011", "Q1 2012", "Q2 2012", "Q3 2012", "Q4 2012", "Q1 2013", "Q2 2013", "Q3 2013"]
+
+# the revenue guides in numbers, each on the line it names (the MRNA encoding); Vertex guides no EPS and no margin
+GUIDES = [("VRT17", 2012, "incivek", [1.5, 1.7], "Vertex expects that full-year 2012 INCIVEK net revenues will be in the range of $1.5 billion to $1.7 billion."),
+          ("VRT34", 2012, None, "a reaffirmation in words: the range of the Q4 2011 release stands", "Vertex today reiterated its financial guidance, as provided on February 2, 2012."),
+          ("VRT35", 2012, "incivek", [1.1, 1.25], "The company expects full-year 2012 INCIVEK net revenues to be in the range of $1.1 billion to $1.25 billion."),
+          ("VRT36", 2012, "incivek", [1.1, 1.25], "Vertex is today reiterating its guidance for full-year 2012 INCIVEK net revenues to be in the range of $1.1 billion to $1.25 billion."),
+          ("VRT19", 2013, "revenue", [1.1, 1.25], "Vertex expects full-year 2013 total revenues to be in the range of $1.10 billion to $1.25 billion, including full-year 2013 KALYDECO net revenues of $280 million to $320 million."),
+          ("VRT37", 2013, "revenue", [1.1, 1.25], "The company today reiterated its financial guidance for total 2013 revenues to be in the range of $1.10 billion to $1.25 billion."),
+          ("VRT38", 2013, "revenue", [1.1, 1.2], "The company now expects total 2013 revenues to be in the range of $1.10 billion to $1.2 billion."),
+          ("VRT39", 2013, "revenue", [1.0, 1.05], "The company now expects lower 2013 total net revenues in the range of $1.0 billion to $1.05 billion.")]
+guides = []
+for sid, fy, basis, x, q in GUIDES:
+    p = path(SOURCES[sid]["accession"], "EX-99.1__*.rows.txt")
+    g = {"published": SOURCES[sid]["published"], "source": sid, "fy": fy, "quote": quote(p, q), "field": basis is not None}
+    g.update({"kind": "fy", "basis": basis, "usd_b": x} if basis else {"why": x})
+    guides.append(g)
+quote(path("0001104659-12-006229", "EX-99.1__*.rows.txt"), "2011 INCIVEK net revenues of $950.9 million")   # all of 2011's product revenue
+
+# the vintages' model fields: the history from FY2011 (1997-2010 are losses: the MU, NEM and MRNA cut), a loss year excluded with its own days
+WORDS = {2011: "We believe that sales of INCIVEK will be subject to some seasonal fluctuations as, for example, historically fewer patients have started treatment "
+               "for HCV infection during late November and December than during other periods of the year.",
+         2012: "may be affected by, among other factors, seasonality and the timing of orders from our significant customers."}
+for v in vintages[-3:]:
+    fy = int(v["fy_label"][2:])
+    p = path(SOURCES[v["source"]]["accession"], "10-K__*.rows.txt")
+    ys = [y for y in range(2011, fy + 1)]
+    v["last_reported"] = fy
+    v["eps_normalized"] = {str(y): v["periods"][str(y)]["eps_diluted"] for y in ys if v["periods"][str(y)]["eps_diluted"] > 0}
+    v["eps_excluded"] = {str(y): f"a GAAP loss, $({-v['periods'][str(y)]['eps_diluted']:.2f}) a diluted share, in the {v['fy_label']} 10-K" for y in ys
+                         if v["periods"][str(y)]["eps_diluted"] < 0}
+    v["revenue_usd_b"] = {str(y): round(v["periods"][str(y)]["revenue_m"] / 1e3, 4) for y in ys}
+    v["diluted_shares_m"] = {str(y): v["periods"][str(y)]["diluted_shares_m"] for y in ys}
+    v["competition_quote"] = quote(p, "Our competitors may develop or commercialize more effective, safer or more affordable products than we are able to "
+                                      "develop or commercialize or obtain more effective patent protection")
+    v["no_dividend_quote"] = next(x["quote"] for x in no_dividend if x["source"] == v["source"])
+    if fy in WORDS:
+        v["season_quote"] = quote(p, WORDS[fy])
+    prod = {}
+    if ys:
+        s0 = table_start(p, fy)
+        pv = row(p, T_PROD, s0, 5)
+        prod = {fy - k: m(pv[k]) for k in range(5)}
+        # the last year's pre-tax income and tax: the income statement's own rows (the FY2012 10-K's Item 6 omits them)
+        s1 = next(i for i, x in enumerate(lines(p)) if x.startswith("Income (loss) before provision for") and x.count("|") >= 3)
+        pre = [num(c) for c in lines(p)[s1].split("|")[1:]]
+        k0 = pre.index(next(x for x in pre if m(x) == next(a["fy_actual"] for a in prints if a["fy"] == fy and a["q"] == 4)["pretax_m"]))
+        CHECK[p].append(lines(p)[s1])
+        rv, rv0 = v["periods"][str(fy)]["revenue_m"], v["periods"][str(fy - 1)]["revenue_m"]
+        v["prev_fy_pretax_margin"] = round(m(pre[k0]) / rv * 100, 2)
+        v["prev_fy_sales_growth"] = round((rv / rv0 - 1) * 100, 1)
+        o, o0 = rv - prod[fy], rv0 - prod[fy - 1]
+        v["groups"] = [["Net product revenues", round(prod[fy] / 1e3, 4), round((prod[fy] / prod[fy - 1] - 1) * 100, 1) if prod[fy - 1] else None],
+                       ["Royalty and collaborative", round(o / 1e3, 4), round((o / o0 - 1) * 100, 1)]]
+        v["groups_basis"] = f"FY{fy} revenues (net product revenues; royalty and collaborative revenues)"
+        a11 = next(a["fy_actual"] for a in prints if a["quarter"] == "Q4 2011")
+        v.update(check_year=2011, check_pretax_margin=round(a11["pretax_m"] / a11["revenue_m"] * 100, 2), tax_rate=round(a11["tax_m"] / a11["pretax_m"], 4))
+    v["product_usd_b"] = {str(y): round(prod[y] / 1e3, 4) for y in ys}
+
 facts = {
     "_doc": ("Point-in-time fact sheet for VRTX (Vertex Pharmaceuticals Incorporated, CIK 875320), generated by retro/generators/vrtx/gen_vrtx.py "
              "from the filings; every value is tied to a source and becomes visible only on or after its 'published' date (EDGAR's acceptance "
-             "time in ET: accepted at or after 16:00, the next trading day). It holds what decides whether a date can be built under method r2, "
-             "and nothing else. Every fiscal year of every ten-year history public to 2013-12-31 is a loss except 2011 ($0.14 diluted), which "
-             "the one-off test excludes (net of the listed lines it is a loss), so no date of 2008-2013 has a year to anchor a P/E and none is "
-             "built (retro/README.md, \"VRTX\"). No print, guide, signal or theme event is transcribed, and the builder refuses any date that "
-             "passes the gate until they are."),
+             "time in ET: accepted at or after 16:00, the next trading day). Every fiscal year of every ten-year history public to 2013-12-31 is a "
+             "loss except 2011 ($0.14 diluted), which the one-off test excludes. The owner keeps 2011 as the anchor (build_vrtx.py, OWNER_KEEPS; "
+             "retro/README.md, \"VRTX 2008-2013\") for the dates to 2013-12-31, so of 2008-2013 the dates before the Q4 2011 release are refused and "
+             "those after it are built. Keys ending in _2012, and the prints and guides to 2013, are read by build_vrtx_2012.py only."),
     "ticker": "VRTX", "company": ISSUER,
     "price_basis": ("Yahoo's VRTX series is Vertex's Nasdaq common stock from 1991-07-24, with one split factor (2:1 on 2000-08-24) and no "
                     "dividend; the closes of 2008-2013 are as traded."),
@@ -341,7 +497,8 @@ facts = {
     "sources": dict(sorted(SOURCES.items(), key=lambda kv: int(kv[0][3:]))),
     "history_vintages": vintages, "q4_actuals": q4_actuals, "one_off_tests": [test], "interims": interims, "before_the_history": [early],
     "listings": listings, "no_dividend": no_dividend, "splits": splits, "company_names": [],
-    "prints": [], "guides": [], "dividends": [], "events": [],
+    "prints": prints, "guides": guides, "dividends": [], "events": [], "history_start_2012": 2011,
+    "rule_t_2012": rule_t, "rule_t_2012_pairs": rule_t_pairs,
 }
 out = A.out or os.path.join(REPO, "retro", "facts", "VRTX.json")
 with open(out, "w", encoding="utf-8") as fh:

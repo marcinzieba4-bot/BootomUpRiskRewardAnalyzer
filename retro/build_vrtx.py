@@ -2,12 +2,13 @@
 """
 VRTX (Vertex Pharmaceuticals Incorporated) retrospective builder: the buildability gate (retro/README.md, "VRTX").
 
-    python3 retro/build_vrtx.py --weekly 2008-01-01 2013-12-31        # every date refused, with its reason; nothing written
+    python3 retro/build_vrtx.py --weekly 2008-01-01 2013-12-31        # 213 refused, 101 built by the owner's exception
     python3 retro/build_vrtx.py --gate-md                             # rewrite staging/retrospective/VRTX/GATE.md (every range)
     python3 retro/build_vrtx.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's VRTX test)
-    python3 retro/build_vrtx.py --keep-2011 --weekly START END        # sensitivity only: 2011's GAAP $0.14 kept as an anchor
+    python3 retro/build_vrtx.py --keep-2011 --weekly START END        # sensitivity only: 2011's GAAP EPS kept on every date
     python3 retro/build_vrtx.py --ttm --weekly START END              # sensitivity only: a trailing-twelve-month EPS counted as a year
                                                                       # (both write nothing; neither is the rule)
+    python3 retro/build_vrtx.py --rule --weekly START END             # the rule without the owner's exception (writes nothing)
     python3 retro/build_vrtx.py 2012-02-03                            # one date
 
 The gate. Method r2 needs, on each as-of date, (1) a close of the stock as traded, and (2) the stock's own P/E: at least one full fiscal
@@ -19,11 +20,13 @@ year of positive EPS, among the ten to the latest one, that is not distorted by 
       AAPL FY2002 test and its AVGO FY2018 mirror; CHTR FY2017, a first positive year, the V FY2008 rule for a history it leaves empty).
 Vertex's years are losses from 1994 to 2010 and in 2012. 2011's GAAP $0.14 is net income of $29.574M, in which the one-off lines the Q4
 2011 release lists net to a benefit of $201.330M after tax ($250M and $65M of milestones against a $105.8M impairment, financing costs
-and restructuring): without them the year is a loss, so the mirror test is met and 2011 anchors nothing. So no weekly date of 2008-2013
-passes the gate. A date with no usable anchor is refused, never patched with another measure.
+and restructuring): without them the year is a loss, so the mirror test is met and 2011 anchors nothing. So by the rule no weekly date of
+2008-2013 passes. THE OWNER KEEPS 2011 as the anchor of the dates up to 2013-12-31 (OWNER_KEEPS and OWNER_KEEPS_THROUGH, 2026-12-22, before any
+2012-2013 model or outcome; VRTX only), so 2012-02-03 to 2013-12-31 are built, by build_vrtx_2012.py, and every one of those models says so.
 
 2014-2021 (retro/README.md, "VRTX 2014-2021"). The FY2014 10-K recasts 2011 and 2012 as $0.52 and $0.15 on continuing operations; the same
-test excludes both, and 2013-2016 are losses, so every date to 2018-01-26 is refused. 2017's GAAP $1.04 passes the test, so the first date
+test excludes both, and 2013-2016 are losses, so every date from 2014 to 2018-01-26 is refused
+(the exception has not been applied to them). 2017's GAAP $1.04 passes the test, so the first date
 that can be built is 2018-02-02, the day after the Q4 2017 release counts. From 2018 the weekly dates are the builder's (in an earnings
 week, the first trading day after the release) and each passing date is built: `--weekly 2018-01-01 2021-12-31` writes
 staging/retrospective/VRTX/<date>/model.py (the MRNA 2022-2026 code path; VRTX's own signals and rule-T thresholds).
@@ -45,6 +48,7 @@ sys.path.insert(0, HERE)
 import retro_tool  # noqa: E402
 from build_acn import MONTHS, load_series, minus_years, weekly_dates as earnings_weeks  # noqa: E402
 from build_unp import money  # noqa: E402
+import build_vrtx_2012 as M12  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "VRTX.json")
 ENGINE = os.path.join(HERE, "templates", "vrtx_engine.py.tmpl")
@@ -53,6 +57,12 @@ SYMBOL = "VRTX"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
                ("2022-01-01", "2026-12-18")]
 MODEL_FROM = "2018-01-01"   # from here the weekly dates are the builder's (the earnings-week rule) and a date that passes is built
+# The owner's decision of 2026-12-22, made before any 2012-2013 model was built or outcome computed: 2011's GAAP $0.14 anchors although the
+# one-off test excludes it. It is an exception for VRTX, not a rule, and it covers the dates up to OWNER_KEEPS_THROUGH only: whether it also
+# covers 2014-01-03 to 2018-01-26 is the owner's to say (those dates need their own prints and guides first).
+OWNER_KEEPS = (2011,)
+OWNER_KEEPS_THROUGH = "2013-12-31"
+ENGINE_2012 = os.path.join(HERE, "templates", "vrtx_engine_2012.py.tmpl")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-145, -52, 41, 884), "product": (-118, -42, 34, 105), "rd": (39, 26, 14, -3),
                      "opex_gap": (123, 52, -19, -850), "pretax_margin": (-73980, -36830, 330, 53060)}
@@ -111,8 +121,23 @@ def ttm(as_of, facts, years):
     return round(years[last]["eps_diluted"] + i["ytd_eps_diluted"] - i["prior_ytd_eps_diluted"], 2)
 
 
-def gate(as_of, facts, px, keep=(), ttm_reading=False):
-    """The reasons a date cannot be built (empty: it passes the gate). keep and ttm_reading are the sensitivities, never the rule."""
+def all_weeks(r0, r1, spx, prints):
+    """The builder's weekly dates: the earnings-week rule where models are built (2012-01-30 to 2013-12-31 and from 2018), each ISO week's last
+    trading day where every date is refused."""
+    out = []
+    for a, b, built in (("2008-01-01", "2012-01-29", False), (M12.FROM, M12.THROUGH, True), ("2014-01-01", "2017-12-31", False), (MODEL_FROM, "9999-12-31", True)):
+        a, b = max(a, r0), min(b, r1)
+        if a <= b:
+            out += earnings_weeks(a, b, sorted(spx), prints) if built else weekly_dates(a, b, spx)
+    return out
+
+
+def gate(as_of, facts, px, keep=None, ttm_reading=False):
+    """The reasons a date cannot be built (empty: it passes the gate). keep=None is the rule with the owner's dated exception, keep=() the rule
+    alone; other values of keep, and ttm_reading, are sensitivities."""
+    dated = keep is None
+    if dated:
+        keep = OWNER_KEEPS if as_of <= OWNER_KEEPS_THROUGH else ()
     why = []
     if as_of not in px:
         why.append(f"no {SYMBOL} close on {as_of}")
@@ -146,6 +171,9 @@ def gate(as_of, facts, px, keep=(), ttm_reading=False):
         i = max(ins, key=lambda i: i["published"])
         txt += (f"; latest interim, not a year: {i['months']} months of {i['fy']} {usd(i['ytd_eps_diluted'])} diluted ({i['source']}, "
                 f"{i['published']})")
+    if dated and as_of > OWNER_KEEPS_THROUGH and out & {str(y) for y in OWNER_KEEPS}:
+        txt += (f"; the owner's exception that keeps {', '.join(str(y) for y in OWNER_KEEPS)} has so far been applied to dates up to "
+                f"{OWNER_KEEPS_THROUGH} only")
     return why + [txt]
 
 
@@ -153,11 +181,12 @@ def write_gate_md(secs, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("# VRTX: the buildability gate\n\nGenerated by `retro/build_vrtx.py --gate-md` (retro/README.md, \"VRTX\"). Each weekly date (each ISO "
-                 "week's last trading day; from 2018, in an earnings week, the first trading day after the release) and the reason method r2 cannot "
-                 "build it, or that it passes the gate (its model is in this folder).\n\n```\n")
+                 "week's last trading day; in 2012-2013 and from 2018, in an earnings week, the first trading day after the release) and the reason method r2 cannot "
+                 "build it, or that it passes the gate (its model is in this folder). The dates of 2012-02-03 to 2013-12-31 pass by the owner's "
+                 "exception for 2011.\n\n```\n")
         for sec in secs:
             for d, why in sec:
-                fh.write(f"{d}  " + ("passes the gate (built)" if not why else "not built: " + "; ".join(why)) + "\n")
+                fh.write(f"{d}  " + (("passes the gate by the owner's exception for 2011 (built)" if d <= OWNER_KEEPS_THROUGH else "passes the gate (built)") if not why else "not built: " + "; ".join(why)) + "\n")
             n = sum(1 for _, w in sec if not w)
             fh.write(f"{len(sec)} dates: {n} pass the gate, {len(sec) - n} refused" + ("" if n else "; nothing written") + "\n")
         fh.write("```\n")
@@ -216,12 +245,12 @@ def history(as_of, facts):
     10-K no vintage has a year to keep: the history is then the Q4 2017 release's year alone."""
     v = max((v for v in facts["history_vintages"] if v["published"] <= as_of), key=lambda v: v["published"])
     h = dict(v)
-    if "eps_normalized" not in h:
+    if "history_start" not in h:
         h.update(history_start=2017, eps_normalized={}, eps_excluded={}, revenue_usd_b={}, product_usd_b={}, diluted_shares_m={},
                  no_dividend_quote=[x["quote"] for x in facts["no_dividend"] if x["published"] <= as_of][-1], groups=None)
     h["words_from"] = f"{v['fy_label']} 10-K"
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["eps_excluded"]} | {int(k) for k in v["periods"]}
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    public = [p for p in facts["prints"] if M12.THROUGH < p["published"] <= as_of]     # the 2011-2013 prints are build_vrtx_2012.py's
     for p in public:
         check_print(p)
     first_fy = max(reported(h)) + 1
@@ -282,6 +311,10 @@ def forward(as_of, facts, h, latest, cur_fy):
 
 
 def build(as_of, facts, raw, spx, engine, out):
+    if as_of <= M12.THROUGH:                            # the owner's exception for 2011: its own history, signals and engine
+        assert not gate(as_of, facts, raw), (as_of, "refused by the gate")
+        with open(ENGINE_2012, encoding="utf-8") as fh:
+            return M12.build(as_of, facts, raw, spx, fh.read(), out, rule_t)
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     # Yahoo's one split (2-for-1, 2000-08-24, asserted in main) is before every day a model reads, so the close is the price as traded
@@ -519,6 +552,7 @@ def main():
     ap.add_argument("--check", nargs=2, metavar=("START", "END"))
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--keep-2011", action="store_true", help="sensitivity: 2011's GAAP EPS anchors (writes nothing)")
+    ap.add_argument("--rule", action="store_true", help="the rule without the owner's exception for 2011 (writes nothing)")
     ap.add_argument("--ttm", action="store_true", help="sensitivity: a trailing-twelve-month EPS anchors (writes nothing)")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args()
@@ -531,11 +565,9 @@ def main():
     ev = retro_tool.chart(SYMBOL).get("events", {})
     got = sorted(dt.datetime.fromtimestamp(x["date"], dt.timezone.utc).date().isoformat() for x in ev.get("splits", {}).values())
     assert got == [s["effective"] for s in facts["splits"]] and not ev.get("dividends"), "a split or distribution needs its encoding first"
-    sens = a.keep_2011 or a.ttm
-    g = lambda d: gate(d, facts, {d: 1} if d in vrtx else {}, (2011,) if a.keep_2011 else (), a.ttm)
-    # to 2017 the gate's own ISO-week dates; from 2018 the builder's earnings-week dates
-    wk = lambda r0, r1: ((weekly_dates(r0, min(r1, "2017-12-31"), spx) if r0 < MODEL_FROM else [])
-                         + (earnings_weeks(max(r0, MODEL_FROM), r1, sorted(spx), facts["prints"]) if r1 >= MODEL_FROM else []))
+    sens = a.keep_2011 or a.ttm or a.rule
+    g = lambda d: gate(d, facts, {d: 1} if d in vrtx else {}, (2011,) if a.keep_2011 else () if sens else None, a.ttm)
+    wk = lambda r0, r1: all_weeks(r0, r1, spx, facts["prints"])
     if a.gate_md:
         assert not sens, "GATE.md is the rule's, never a sensitivity's"
         secs = [[(d, g(d)) for d in wk(s, e)] for s, e in GATE_RANGES]
@@ -558,7 +590,7 @@ def main():
         elif sens:
             print(f"{d}  passes the gate")
         else:
-            assert d >= MODEL_FROM, (d, "a date before 2018 passed the gate")
+            assert d >= MODEL_FROM or M12.FROM <= d <= M12.THROUGH, (d, "a date with no prints or guides transcribed passed the gate")
             tag, q, stage = build(d, facts, raw, spx3, engine, os.path.abspath(a.out))
             print(f"{d}  {tag:<44}  latest print {q:<8}  theme evidence: {stage}")
     print(f"{len(dates)} dates: {len(passing)} pass the gate, {len(dates) - len(passing)} refused; {0 if sens else len(passing)} built"

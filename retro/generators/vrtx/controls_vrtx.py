@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Controls for the VRTX gate (no date is built, so controls.py's model rebuild does not apply; retro/README.md, "VRTX"). In memory only.
+"""Controls for the VRTX gate, on the rule without the owner's exception for 2011 (retro/README.md, "VRTX"; the models' controls are
+controls_vrtx_models.py). In memory only.
 
 - Each history vintage and each Q4 release's year: its latest year set to $9.99 with a clean one-off test must let through exactly the
   weekly dates from its publication until the next 10-K vintage (a Q4 release's year: until the 10-K that reports it), and no date before.
@@ -24,9 +25,9 @@ for k in ("history_vintages", "q4_actuals", "one_off_tests", "interims"):     # 
     f0[k] = [x for x in f0[k] if x["published"] <= "2013-12-31"]
 px, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
 dates = build_vrtx.weekly_dates(start, end, spx)
-g = lambda d, f: build_vrtx.gate(d, f, px)
+g = lambda d, f: build_vrtx.gate(d, f, px, keep=())
 base = {d: g(d, f0) for d in dates}
-assert all(base.values()), "a date passes the gate: the models need controls.py too"
+assert all(base.values()), "a date passes the unamended rule"
 bad = n = 0
 
 

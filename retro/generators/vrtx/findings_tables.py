@@ -2,7 +2,7 @@
 """HINDSIGHT. Tables for staging/retrospective/VRTX/FINDINGS.md from outcome.json (labels, never inputs): 2-year returns by
 class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-year and drawdown lines.
 
-    python3 retro/generators/vrtx/findings_tables.py 2018,2019,2020,2021
+    python3 retro/generators/vrtx/findings_tables.py 2012,2013      (also 2018,2019,2020,2021 and 2022,...,2026)
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,
@@ -20,7 +20,7 @@ rows = []
 pending = []
 for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospective", "VRTX", "20*")) if os.path.basename(x)[:4] in sys.argv[1].split(",")):
     a = json.load(open(os.path.join(d, "analysis.json")))
-    if not os.path.exists(os.path.join(d, "outcome.json")):   # no close after AS_OF yet : left out
+    if not os.path.exists(os.path.join(d, "outcome.json")):   # no close after AS_OF yet: left out
         pending.append(a["as_of"])
         continue
     o = json.load(open(os.path.join(d, "outcome.json")))

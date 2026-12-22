@@ -1331,9 +1331,10 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
                            "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
     for k in ("listings", "no_dividend", "splits"):
         f1[k].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
-    before = build_vrtx.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+    ew = lambda r0, r1: build_vrtx.all_weeks(r0, r1, spx, f0["prints"])
+    before = ew("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
     nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
-    after = [d for d in build_vrtx.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+    after = [d for d in ew(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat())
              if d < nxt]
     changed = [d for d in before if g(d, f0) != g(d, f1)]
     moved = [d for d in after if g(d, f0) != g(d, f1)]
@@ -1355,7 +1356,7 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
         f = copy.deepcopy(f1)
         f["splits"] = f0["splits"]     # main() asserts Yahoo's split record against the sheet: the planted split stays in the test above
         src = f0["prints"][0]["source"]
-        last = copy.deepcopy(f0["prints"][0])
+        last = copy.deepcopy(next(p for p in f0["prints"] if "product_pct" in p))
         last.update(published=later, source=src, release=later, release_time="PLANTED (after the close)", quarter="Q9 2099", fy=2099, q=4,
                     sales_b=0.001, sales_pct=0.0, product_pct=0.0, rd_pct=0.0, opex_gap_pp=0.0, pretax_margin=100.0, pretax_margin_bp=0.0,
                     next_print="PLANTED", raw={k: 1.0 for k in last["raw"]},
@@ -1363,14 +1364,20 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
                                "diluted_shares_m": 1.0, "revenue_usd_b": 0.01, "pretax_margin": 100.0, "sales_growth": 0.0,
                                "groups": [["PLANTED", 1, -99], ["PLANTED", 1, -99]], "distorted": False, "excluded_note": "PLANTED"})
         f["prints"].append(last)
+        # ("VRTX 2008-2013") the 2012-2013 models read their own print and vintage fields: planted too
+        p12 = copy.deepcopy(next(p for p in f0["prints"] if "other_pct" in p))
+        p12.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q8 2099", fy=2099, next_print="PLANTED",
+                   raw={k: 1.0 for k in p12["raw"]}, fy_actual={"fy": 2099, "eps_gaap": 0.01})
+        f["prints"].append(p12)
+        f["history_vintages"].append({**f["history_vintages"][-1], "last_reported": 2098, "competition_quote": "PLANTED", "season_quote": "PLANTED"})
         f["history_vintages"][-1].update(source=src, history_start=1999, eps_normalized={"2099": 0.01}, eps_excluded={"2098": "PLANTED"},
                                          revenue_usd_b={"2099": 0.01}, product_usd_b={"2099": 0.01}, diluted_shares_m={"2099": 1.0},
                                          groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", no_dividend_quote="PLANTED", check_year=2099,
                                          check_net_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0)
         # a guide for every fiscal year a model can be in, and a test that distorts every kept year
         f["guides"] += [{"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": n == 0, "kind": "fy", "basis": "product_sales",
-                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2017, 2028) for n in (0, 1)]
-        f["one_off_tests"] += [{**test(y), "distorted": True} for y in range(2017, 2027)]
+                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2012, 2028) for n in (0, 1)]
+        f["one_off_tests"] += [{**test(y), "distorted": True} for y in (2011, *range(2017, 2027))]
         f["events"] += [{"published": later, "source": src, "kind": k, "quote": "PLANTED", "note": "PLANTED"} for k in ("credit", "buyback")]
         # ("VRTX 2022-2026") the end of every credit agreement, and theme words in the planted vintage
         f["events"].append({"published": later, "source": src, "kind": "credit_end", "quote": "PLANTED", "note": "PLANTED", "ends_on": "2018-01-01",

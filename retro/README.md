@@ -76730,42 +76730,65 @@ The hindsight results are in `staging/retrospective/ELV/FINDINGS.md`: hypotheses
 
 <!-- end of ELV -->
 
-## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2018-02-02 to 2026-12-18 (2008 to 2018-01-26: every date refused)
+## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2012-02-03 to 2013-12-31 (by the owner's exception) and from 2018-02-02 to 2026-12-18; the dates before and between are refused
 
-Vertex has its own fact sheet (`retro/facts/VRTX.json`, written by `retro/generators/vrtx/gen_vrtx.py` from the filings), builder
-(`retro/build_vrtx.py`, a gate that writes nothing but `GATE.md` when a date cannot be built) and engine
-(`retro/templates/vrtx_engine.py.tmpl`). The set-up is the one MRNA, CHTR and FANG used for ranges without a usable year. The method is still
-r2. No fact, parameter, outcome or finding of another ticker enters these files, and no 2026 analysis was opened (the VRTX entry in
-`data/business_profiles.json`, `reports/`, `scripts/quality_classify.py`, the signal models in the root).
+Vertex has its own fact sheet (`retro/facts/VRTX.json`, written by three generators in `retro/generators/vrtx/`), builder (`retro/build_vrtx.py`: the
+gate, the models from 2018, and the command line) and engine (`retro/templates/vrtx_engine.py.tmpl`). The 2012-2013 models have their own code and
+engine, `retro/build_vrtx_2012.py` and `retro/templates/vrtx_engine_2012.py.tmpl`, because their history, signals and rule-T years differ. The method
+is r2 **with one exception by the owner**, for 2012-2013 only. No fact, parameter, outcome or finding of another ticker enters these files, and no
+2026 analysis was opened (the VRTX entry in `data/business_profiles.json`, `reports/`, `scripts/quality_classify.py`, the signal models in the root).
+
+| Dates | Number | Result |
+| --- | ---: | --- |
+| 2008-01-04 to 2012-01-27 | 213 | Refused: losses only |
+| 2012-02-03 to 2013-12-31 | 101 | Built on 2011's $0.14 by the owner's exception |
+| 2014-01-03 to 2018-01-26 | 213 | Refused: 2011 is excluded by the one-off test, and the exception has not been applied here |
+| 2018-02-02 to 2026-12-18 | 464 | Built by the rule; 2017 is the first anchor, and 2011 enters none of them |
+
+The code blocks below give each range's commands.
 
 ```bash
 python3 retro/tools/edgar.py index 875320 DIR
 python3 retro/tools/edgar.py fetch 875320 DIR --from 1997-01-01 --to 2013-12-31 --forms 10-K 10-K/A 10-K405
 python3 retro/tools/edgar.py fetch 875320 DIR --from 2007-10-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-Q/A
-python3 -I retro/generators/vrtx/gen_vrtx.py --filings DIR                  # retro/facts/VRTX.json, DIR/checklist_vrtx.json
-python3 -I retro/tools/verbatim.py DIR/checklist_vrtx.json                 # 185/185
-python3 retro/build_vrtx.py --weekly 2008-01-01 2013-12-31                 # 314 dates, every one refused, nothing written
+python3 -I retro/generators/vrtx/gen_vrtx.py --filings DIR                  # writes the base sheet; then run gen_vrtx_1421.py and gen_vrtx_2226.py
+python3 -I retro/tools/verbatim.py DIR/checklist_vrtx.json                 # 339/339
+python3 retro/build_vrtx.py --weekly 2008-01-01 2013-12-31                 # 213 refused, 101 built (2012-02-03 .. 2013-12-31)
 python3 retro/build_vrtx.py --gate-md                                      # staging/retrospective/VRTX/GATE.md
-python3 retro/generators/vrtx/controls_vrtx.py                             # 34 of 34
-python3 retro/generators/vrtx/sens_vrtx.py                                 # the readings below (writes nothing)
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/VRTX/20*/ --no-index   # then outcome, series
+python3 retro/generators/vrtx/controls_vrtx.py                             # the gate, on the rule without the exception: 34 of 34
+python3 retro/generators/vrtx/controls_vrtx_models.py                      # the models: 29 controls
+python3 retro/generators/vrtx/sens_vrtx.py                                 # the readings of 2011 (writes nothing)
+python3 retro/generators/vrtx/sens_vrtx_models.py SCRATCH                   # the models' calls, classified offline
 for c in 2008-02-12 2008-04-22 2009-01-01 2009-02-10 2009-02-17 2009-08-06 2010-01-01 2010-02-05 2010-02-22 2010-10-26 2011-01-28 \
          2011-02-18 2011-10-28 2012-01-13 2012-02-03 2012-02-23 2012-04-27 2012-07-31 2012-11-02 2013-01-10 2013-01-30 2013-03-04 \
-         2013-07-30 2013-10-29 2014-01-01; do python3 retro/tools/firewall.py $c VRTX; done
+         2013-05-01 2013-07-30 2013-10-29 2014-01-01; do python3 retro/tools/firewall.py $c VRTX; done
 ```
 
-### VRTX 2008-2013: requested, no date can be built
+### VRTX 2008-2013: 213 dates refused, 101 built on 2011 by the owner's exception
 
-The coordinating session asked for weekly dates from 2008-01-04 to 2013-12-31 on the existing rules. **All 314 are refused.** Method r2
-needs at least one usable full year of positive EPS among the ten to the latest one, and no Vertex filing public to 2013-12-31 gives one.
-Every date has a closing price; the missing piece is always the P/E.
+**By the rules, no date can be built.** Method r2 needs at least one usable full year of positive EPS among the ten to the latest one. Every
+ten-year history public to 2012-02-02 holds losses only (1997 to 2010), and the one later positive year, 2011, fails the one-off test. The
+first version of this section (commit ecd43729c0) refused all 314 weekly dates.
 
-| Dates | Number | Why each is refused |
+**The owner's exception.** Asked whether 2011 should stay excluded, the owner answered on 2026-12-22: "Use 2011 as anchor". So 2011's GAAP $0.14
+anchors every date from the Q4 2011 release on (`OWNER_KEEPS` in `build_vrtx.py`), up to 2013-12-31 (`OWNER_KEEPS_THROUGH`).
+
+- It was decided before any VRTX model was built or outcome computed, but knowing that it would admit 101 dates.
+- It is for VRTX and for 2011 only. No shared rule changes, and no other ticker is read this way.
+- **Its end date is a limit, not a judgement.** The owner was asked about this range only. Whether it also covers the 213 dates of 2014-01-03 to
+  2018-01-26 is open. They would need prints and guides of 2013-2017 first, and a decision on which 2011 figure to use (the FY2014 10-K
+  recasts it to $0.52 on continuing operations). Their refusals say so.
+- Every model states it in `METHODOLOGY` (so `analysis.json` carries it) and in the EPS line of its report. Filter on "OWNER EXCEPTION" to
+  leave these dates out of a set that must follow r2 strictly.
+- `build_vrtx.py --rule` still shows the rule without it: 314 dates, all refused.
+
+| Dates | Number | Result |
 | --- | ---: | --- |
-| 2008-01-04 to 2012-01-27 | 213 | Every year of the ten-year history is a loss (1997 to 2010, from $(0.35) to $(3.77) a share) |
-| 2012-02-03 to 2013-01-25 | 52 | 2011's $0.14 is the only positive year, and its one-offs distort it |
-| 2013-02-01 to 2013-12-31 | 49 | The same, and 2012 is a loss, $(0.50) |
+| 2008-01-04 to 2012-01-27 | 213 | Refused: every year of the history is a loss (`GATE.md` gives each reason) |
+| 2012-02-03 to 2013-12-31 | 101 | Built on 2011's $0.14 |
 
-**2011 is the deciding call.** GAAP net income attributable to Vertex was $29.6M, $0.14 a diluted share. The Q4 2011 release (accepted
+**What the rule says about 2011.** GAAP net income attributable to Vertex was $29.6M, $0.14 a diluted share. The Q4 2011 release (accepted
 2012-02-02 16:30 ET, so dated 2012-02-03) lists these adjustments, after tax:
 
 | Line in the release | Added back to net income | Read as |
@@ -76783,8 +76806,8 @@ Every date has a closing price; the missing piece is always the P/E.
 - **No published figure replaces it.** The company's non-GAAP $0.08 also removes stock-based compensation and Alios, which recur (the AVGO,
   PFE and V rule). No later release or 10-K to 2013-12-31 prints another figure for 2011, and the FY2012 10-K and Q4 2012 release repeat
   the same amounts.
-- **Nothing is left to anchor.** With 2011 excluded, the history is empty. CHTR FY2017 (a first positive year distorted by a benefit) and V
-  FY2008 (a history left empty) were refused the same way.
+- **Nothing would be left to anchor.** With 2011 excluded, the history is empty. CHTR FY2017 (a first positive year distorted by a benefit)
+  and V FY2008 (a history left empty) were refused, which is why this needs an exception and not a reading.
 
 **Other candidates, each ruled out by an existing rule:**
 
@@ -76792,8 +76815,6 @@ Every date has a closing price; the missing piece is always the P/E.
   every date, so it never enters. The later 10-Ks' "operating losses each year since our inception" does not contradict it: that is about
   operating losses, and 1993 had net income.
 - **Interim profits** are not years (the CTVA 2017 rule): $1.02 in Q3 2011, $0.43 in Q1 2012, $0.12 for the first half of 2012.
-- **Guidance** could not help: Vertex guided INCIVEK revenue and operating expenses for 2012, not EPS, and a guide does not replace a missing
-  history.
 
 **Data.** SEC served every document to `edgar.py`'s generic client name on 2026-12-22. The sheet has 39 sources (`VRT1`-`VRT39`): the
 FY1996, FY1997 and FY2001-FY2012 10-Ks, the six Q4 releases of 2007-2012 and the 19 Q1-Q3 releases of Q3 2007 to Q3 2013. Each figure is read
@@ -76809,48 +76830,93 @@ from its labelled row by the generator.
   FY2001 10-K confirms it. It is before the range, so every 2008-2013 close is as traded. No dividend: "We have never declared or paid any cash
   dividends on our common stock" (each 10-K).
 
-**What is ready for 2014 on.** The next range appends its 10-Ks, Q4 releases, one-off tests and interims in a `gen_vrtx_1417.py` that asserts
-every fact here unchanged, and adds its years to `GATE_RANGES`. The builder stops with an error at the first date that passes, because no
-print, guide, signal or theme event is transcribed yet. That range then chooses VRTX's signals and rule-T thresholds. The engine is the
-short-history code path of `mrna_engine.py.tmpl` with every threshold unset, so it refuses to run and carries no Moderna value; with
-Moderna's thresholds put back in a scratch copy it reproduced MRNA's 2024-06-07 result exactly. The filings of 2014 on were not read, so the
-first date that can be built is not known here. "INCIVEK" and "KALYDECO" join the anachronism list at their first appearance in these
-downloads (approximate).
+**How the 101 models are encoded.** Each choice follows an existing encoding, mostly MRNA 2022-2026.
 
-**Checks.** No model exists, so `retro_tool.py run`, outcomes, the series table and the leak scan have nothing to process.
+- **History.** It starts with FY2011, for EPS, revenue, shares and the P/E window (the losses before it are cut, as for MRNA, MU and NEM). FY2012,
+  $(0.50), is a loss: from the Q4 2012 release (2013-01-30) it is excluded with its own days ("ex-FY12"). So the EPS is $0.14 on every date.
+- **Short-history bounds.** With one EPS year, BEAR is flat EPS and BULL and XBULL take BASE's growth rate. Revenue growth and the net share
+  change exist only from the Q4 2012 release.
+- **BASE.** Vertex guides no EPS and no margin. The input is the year's revenue guide on the line it names (the MRNA encoding):
 
-- Verbatim 185 of 185 strings. Forward references 0 in 89 dated facts. Self-text 0 misses of 186 tokens. No refusal names a later date. The
-  sheet and `GATE.md` regenerate byte for byte.
-- Controls 34 of 34: a clean positive year in any vintage or Q4 release lets through exactly the dates from its publication to the next
-  10-K; 2011 passes only when all its one-offs are zero; a changed interim changes only the refusals that name it. The Q4 2007 control is
-  vacuous (its 10-K came the same day).
-- Firewall: at the 25 cutoffs above, planted later facts change no earlier refusal and change every date of the control window. Three other
-  cutoffs (2011-02-03, 2011-02-04, 2012-01-20) also changed nothing earlier, but their control windows are empty because a real filing
-  replaces the plant, so the tool exits 1 there by design.
+  | Guide from | Range | Read against | Growth |
+  | --- | --- | --- | --- |
+  | Q4 2011 release (2012-02-03) | FY2012 INCIVEK net revenues $1.5-1.7B | 2011's INCIVEK $0.951B | +57.7% to +78.8% |
+  | Q2 2012 release (2012-07-31) | $1.1-1.25B | the same | +15.7% to +31.5% |
+  | Q4 2012 release (2013-01-30) | FY2013 total revenues $1.10-1.25B | 2012's $1.527B | -28.0% to -18.1% |
+  | Q2 2013 release (2013-07-30) | $1.10-1.2B | the same | -28.0% to -21.4% |
+  | Q3 2013 release (2013-10-29) | $1.0-1.05B | the same | -34.5% to -31.2% |
 
-**Sensitivity** (nothing written, no outcome consulted):
+  INCIVEK launched in May 2011, so the 2012 growth compares a full year with a part year. KALYDECO and expense guides are components, not used.
+- **Signals.** The five named in the set-up, before the exception: revenue growth, royalty and collaborative revenue growth, R&D growth, R&D
+  plus SG&A growth less revenue growth (both lower is better) and the pre-tax margin change. Charges and milestones stay in, as published.
+- **Thresholds.** Rule T on the ten annual changes 2001-2010, the decade of the FY2010 10-K (the vintage public on the first date). Each change
+  comes from the latest 10-K that reports both years. Vertex had no product revenue then, so the first two signals share their thresholds.
 
-- **2011 kept at GAAP $0.14:** 101 dates would pass, 2012-02-03 to 2013-12-31. They would rest on a P/E of about 263 on the first of them
-  ($36.78 on $0.14).
-- **How firm the exclusion is:** of the 64 ways to read the six listed lines as one-offs or not, 57 exclude 2011 and 7 keep it. The seven count
-  no large item at all (2), count the $65M milestone but not the $250M ones (4), or count every line, stock-based compensation included (1, a
-  ratio of 1.84 against the test's 2). If the milestones are ordinary revenue, the impairment alone excludes the year.
-- **A trailing-twelve-month EPS as a year:** 52 dates would pass, 2012-02-03 to 2013-01-25. That is a new rule.
+  | Signal | BEAR / BASE / BULL / XBULL |
+  | --- | --- |
+  | Revenue growth; royalty and collaborative revenue growth | -91 / -42 / 7 / 57 % |
+  | R&D growth | 83 / 53 / 23 / -4 % |
+  | R&D plus SG&A growth less revenue growth | 83 / 52 / 21 / -50 pp |
+  | Pre-tax margin change | -69,830 / -36,830 / -3,820 / 12,270 bp |
+- **Durability.** DURABLE, risk 2 (label only, the LLY rule). No 10-K calls the business cyclical; the FY2011 and FY2012 10-Ks call INCIVEK
+  sales seasonal. The live themes are OFFSHORE and, from 2012-10-30, CLOUD, and neither covers a medicines maker. Each "why" quotes the
+  10-K's own sentence on competitors.
+- **Notes.** The $400M of convertible notes due 2015 come from each release's balance sheet. The 8-K of 2013-05-17 calling them for redemption
+  is not shown; it changes no input.
+- **Weekly dates.** ISO weeks to 2012-01-27, then the earnings-week rule.
+
+**Results** (no outcome consulted when this was written): CHEAP 43, FAIR 7, RICH 51; BUY 44, ACCUMULATE 5, WATCHLIST 3, AVOID 49. CHEAP or
+FAIR on 46 of 48 dates in 2012; RICH from 2013-01-31 on. The turn is the FY2013 guide below 2012's revenue, on a P/E of 320 to 632.
+
+**Kept apart from the later models.** The two sets share the sheet, but `rule_t_2012`, `rule_t_2012_pairs`, `history_start_2012` and the prints and
+guides to 2013 are read by the 2012-2013 models only. The later models read nothing of them. "INCIVEK" and "KALYDECO" join the anachronism list
+at their first appearance in these downloads (approximate).
+
+**Checks.**
+
+- Verbatim 339 of 339 strings. Forward references 0 in 106 dated facts. Self-text 0 misses of 227 tokens.
+- `retro_tool.py run`: all 101 dates pass. The only warning is the notes' own year ("due 2015").
+- Leak scan: 52 hits, all read. 44 are a year's figures shown from the Q4 release before the 10-K repeats them; 8 are P/E percentiles (211.9,
+  218.1) that happen to equal a later figure.
+- Gate controls 34 of 34 (one vacuous: the Q4 2007 release and its 10-K share a date). Model controls 29: none changes an earlier date; 28
+  change the first date after publication, and the Q3 2011 print's R&D changes none, as only its revenue is shown.
+- Firewall: at the 26 cutoffs above, planted later facts and prices change no earlier refusal or model.
+- After the merge with the later ranges (2026-12-22):
+  - all 101 models and all 464 later ones rebuild byte for byte, and all 426 refusals stand;
+  - the three generators, run in turn, reproduce every fact of both sides (339, 494 and 392 strings verbatim);
+  - the controls of all three ranges pass (34 and 29; 22 and 53; 71);
+  - the leak scan of all 565 models gives 116 hits, all read: a year's figures shown from a Q4 release before its 10-K, and percentiles or a
+    price that equal a later figure;
+  - the firewall passes at 12 cutoffs from 2009-02-10 to 2026-12-08 (2018-02-01 has an empty control window, so it exits 1 by design).
+
+**Sensitivity** (offline, no outcome consulted):
+
+- **The INCIVEK guide's base is the largest call.** Read against 2011's total revenue instead, 36 classes change (28 CHEAP to RICH). Added to
+  2011's other revenue held flat, 14 change. With no guide, 17 change.
+- Every signal at its BEAR value: 33 classes. At XBULL: 1. No net share change: 0.
+- **2011 at the company's non-GAAP $0.08: 0 classes.** Every P/E and scenario scales with the one anchor, so the exception decides which dates
+  exist, not how they are classed.
+- **The exclusion it overrides:** of the 64 ways to read the six listed lines as one-offs or not, 57 exclude 2011 and 7 keep it. If the
+  milestones are ordinary revenue, the impairment alone excludes the year.
+- A trailing-twelve-month EPS as a year, without the exception: 52 dates would pass, 2012-02-03 to 2013-01-25. That is a new rule.
 
 **Judgement calls that could carry hindsight** (the builder knows how Vertex's stock and earnings developed later):
 
-- reading 2011's milestones and impairment as one-offs, and stock-based compensation and Alios as recurring. This decides 101 dates;
-- no trailing-twelve-month anchor and no use of 1993;
-- the placeholder signal names in the engine, on which no model runs;
+- **the exception itself**, which admits 101 dates on a year the rule excludes;
+- reading the INCIVEK guide against INCIVEK's own 2011 sales, which lifts BASE to +68% a year on the first dates;
+- the signal set and its directions, and the history starting at FY2011;
 - the two anachronism dates.
 
-Building the 101 dates would need a decision by the owner to keep 2011 against the existing test, and then prints, guides and signals for
-2012-2013. No outcome was computed, so there is no `FINDINGS.md`.
+The dates are weak evidence for a P/E model: one $0.14 year carries every price in them.
+
+Outcomes were computed after this section and the firewall result were committed. They are in
+[FINDINGS.md](../staging/retrospective/VRTX/FINDINGS.md), hindsight only.
 
 ### VRTX 2014-2021: refused to 2018-01-26, 2017 the first anchor, 205 models from 2018-02-02, 2018 distorted by its tax benefit
 
 The coordinating session asked for every weekly date from 2014-01-03 to 2021-12-31 on the existing rules. Of the 418 dates, **213 are refused
-(2014-01-03 to 2018-01-26) and 205 are built (2018-02-02 to 2021-12-31)**. All 314 earlier refusals are unchanged.
+(2014-01-03 to 2018-01-26) and 205 are built (2018-02-02 to 2021-12-31)**. All 314 earlier refusals were unchanged by this
+batch (101 of them, 2012-02-03 to 2013-12-31, were later built by the owner's exception: "VRTX 2008-2013").
 
 ```bash
 python3 retro/tools/edgar.py index 875320 DIR
@@ -76993,7 +77059,8 @@ Hindsight outcomes, labelled as such, are in `staging/retrospective/VRTX/FINDING
 ### VRTX 2022-2026: 259 models, none refused, 2024 a loss year, total revenue guided from 2025
 
 The coordinating session asked for every weekly date from the first week of 2022 to 2026-12-18. **All 259 are built (2022-01-07 to
-2026-12-18).** All 527 earlier refusals and all 205 earlier models are unchanged. This is the ticker's last range.
+2026-12-18).** All 527 earlier refusals and all 205 earlier models were unchanged by this batch
+(426 refusals remain since the owner's exception for 2012-2013). This is the ticker's last range.
 
 ```bash
 python3 retro/tools/edgar.py index 875320 DIR

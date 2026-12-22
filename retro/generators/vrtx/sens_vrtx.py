@@ -3,7 +3,7 @@
 
 1. 2011's one-off test on every choice of the listed lines read as one-offs (2^6): which readings keep the year (reported EPS between half
    and double a positive EPS without the lines, the AAPL FY2002 test and its AVGO FY2018 mirror).
-2. The dates that would pass with 2011 kept at GAAP, and with a trailing-twelve-month EPS counted as a year.
+2. The dates that pass with 2011 kept at GAAP (the owner's exception), and with a trailing-twelve-month EPS counted as a year.
 
     python3 retro/generators/vrtx/sens_vrtx.py
 """
@@ -32,6 +32,6 @@ for k in kept:
     print(f"  {', '.join(k[0]) or '(no line is a one-off)'}: net {k[1]:+.1f}M, {k[2]:.1f}M without, ratio {k[3]}")
 px, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
 dates = build_vrtx.weekly_dates("2008-01-01", "2013-12-31", spx)
-for name, kw in (("the rule", {}), ("2011 kept at GAAP", {"keep": (2011,)}), ("a trailing-twelve-month EPS as a year", {"ttm_reading": True})):
+for name, kw in (("the rule without the exception", {"keep": ()}), ("2011 kept at GAAP", {"keep": (2011,)}), ("a trailing-twelve-month EPS as a year", {"keep": (), "ttm_reading": True})):
     ok = [d for d in dates if not build_vrtx.gate(d, facts, px, **kw)]
     print(f"{name}: {len(ok)} of {len(dates)} dates pass" + (f" ({ok[0]}..{ok[-1]})" if ok else ""))
