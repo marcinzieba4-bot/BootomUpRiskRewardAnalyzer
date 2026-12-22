@@ -20,6 +20,7 @@ day. --check compares the output with the committed fact sheet. The later ranges
 import datetime as dt
 import glob
 import json
+import math
 import os
 import re
 import sys
@@ -213,3 +214,200 @@ def geo(fy):
 
 
 GEO = {fy: geo(fy) for fy in (2003, 2004, 2005, 2006, 2007, 2008)}
+
+# ══════════════════════════════════════════════════════════════════
+# 2. Rule T (the vintage public on 2008-01-04 is the FY2006 10-K): each change from the latest 10-K published by then that
+#    reports both years on continuing operations (Medco Health out of every year from the FY2003 annual report): net sales,
+#    the gross margin (sales less materials and production costs) and the pre-tax margin for 1998-2006 (the FY2003 annual
+#    report's seven years start with 1997); U.S. and international sales for 2002-2006 (the geographic notes of the FY2003-FY2006
+#    10-Ks; the earlier 10-Ks' geographic sales include Medco Health's U.S. revenues)
+# ══════════════════════════════════════════════════════════════════
+RT_UNITS = {"us": (1, False), "intl": (1, False), "sales": (1, False), "gross_margin": (10, False), "pretax_margin": (10, False)}
+
+
+def rt_value(k, r):
+    if k == "us":
+        return round((r["us_m"][1] / r["us_m"][0] - 1) * 100, 2)
+    if k == "intl":
+        (u0, u1), (t0, t1) = r["us_m"], r["total_m"]
+        return round(((t1 - u1) / (t0 - u0) - 1) * 100, 2)
+    if k == "sales":
+        return round((r["sales_m"][1] / r["sales_m"][0] - 1) * 100, 2)
+    if k == "gross_margin":
+        (a0, a1), (c0, c1) = r["sales_m"], r["cost_of_sales_m"]
+        return round(((a1 - c1) / a1 - (a0 - c0) / a0) * 10000, 1)
+    (a0, a1), (p0, p1) = r["sales_m"], r["pretax_m"]
+    return round((p1 / a1 - p0 / a0) * 10000, 1)
+
+
+RT = {k: {} for k in RT_UNITS}
+for y in range(1998, 2007):
+    fy = latest_with([y - 1, y], 2006)
+    s = SEL[fy]
+    r = {"sales_m": [s[y - 1]["sales"], s[y]["sales"]], "cost_of_sales_m": [s[y - 1]["cos"], s[y]["cos"]],
+         "pretax_m": [s[y - 1]["pretax"], s[y]["pretax"]], "source": TENK_ID[fy]}
+    for k in ("sales", "gross_margin", "pretax_margin"):
+        RT[k][str(y)] = {**{kk: r[kk] for kk in ("sales_m", "cost_of_sales_m", "pretax_m") if
+                            kk == "sales_m" or (k, kk) in (("gross_margin", "cost_of_sales_m"), ("pretax_margin", "pretax_m"))},
+                         "source": r["source"]}
+for y in range(2002, 2007):
+    fy = max(f for f in GEO if f <= 2006 and y - 1 in GEO[f] and y in GEO[f])
+    g = GEO[fy]
+    for k in ("us", "intl"):
+        RT[k][str(y)] = {"us_m": [g[y - 1][0], g[y][0]], "total_m": [g[y - 1][1], g[y][1]], "source": TENK_ID[fy]}
+
+
+def thresholds(k, values):
+    unit, lower = RT_UNITS[k]
+    v = sorted(values)
+    n = len(v)
+    med = v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+    worst, best = (v[-1], v[0]) if lower else (v[0], v[-1])
+    rnd = lambda x: math.floor(x / unit + 0.5) * unit
+    return dict(zip(("BEAR", "BASE", "BULL", "XBULL"), (rnd(worst + (worst - med)), rnd(worst), rnd(med), rnd(best))))
+
+
+RULE_T = {"_doc": ("Rule T over the changes the filings public on 2008-01-04 report on continuing operations (the FY2006 10-K "
+                   "is the vintage): each change from the latest 10-K published by then that reports both years (Medco Health "
+                   "discontinued from the FY2003 annual report, whose selected data start with 1997): net sales, the gross margin "
+                   "(sales less materials and production costs) and the pre-tax margin (income from continuing operations before "
+                   "taxes over sales) for 1998-2006; U.S. and international sales (the geographic note's revenues by area where "
+                   "derived, international the total less the United States) for 2002-2006, as the 10-Ks before the FY2003 annual "
+                   "report put Medco Health's U.S. revenues in theirs. XBULL is the best change, BULL the median, BASE the worst, "
+                   "BEAR one median-to-worst step beyond the worst; rounded half up to whole percent and to 10 bp. Seams stay in, "
+                   "as published (each 10-K's reclassifications of materials and production costs; 1998's gains on sales of "
+                   "businesses and acquired research in its pre-tax margin)")}
+for k, (unit, lower) in RT_UNITS.items():
+    vals = {y: rt_value(k, r) for y, r in RT[k].items()}
+    RULE_T[k] = {"unit": unit, "lower_is_better": lower, "values": vals, "raw": RT[k],
+                 "thresholds": thresholds(k, list(vals.values()))}
+
+# ══════════════════════════════════════════════════════════════════
+# 3. The earnings releases (8-K Item 2.02, exhibit 99.1 the release, exhibit 99.2 'Other financial disclosures') and the 8-Ks
+#    that guide or change what the models read
+# ══════════════════════════════════════════════════════════════════
+REL = [  # quarter, accession, source id, next print
+    ("Q2 2007", "0000950123-07-010119", "MK7", "Q3 2007 print (late October)"),
+    ("Q3 2007", "0000950123-07-014053", "MK8", "Q4 2007 print (late January)"),
+    ("Q4 2007", "0000950123-08-000919", "MK10", "Q1 2008 print (late April)"),
+    ("Q1 2008", "0001193125-08-085195", "MK11", "Q2 2008 print (late July)"),
+    ("Q2 2008", "0001193125-08-154408", "MK12", "Q3 2008 print (late October)"),
+    ("Q3 2008", "0001193125-08-214001", "MK13", "Q4 2008 print (late January or early February)"),
+    ("Q4 2008", "0001193125-09-016985", "MK15", "Q1 2009 print (late April)"),
+    ("Q1 2009", "0001193125-09-083023", "MK17", "Q2 2009 print (late July)"),
+    ("Q2 2009", "0001193125-09-151892", "MK18", "Q3 2009 print (late October)"),
+    ("Q3 2009", "0001193125-09-211550", "MK19", "Q4 2009 print (February)"),
+]
+OTHER8K = [  # source id, accession, file pattern, title, supports
+    ("MK9", "0000950123-07-016516", "8-K__*.rows.txt", "Merck & Co., Inc. 8-K of 2007-12-11 (Item 7.01: 2007 and 2008 guidance)",
+     "the 2007 and 2008 GAAP and non-GAAP EPS ranges"),
+    ("MK14", "0000950123-08-017190", "8-K__*.rows.txt", "Merck & Co., Inc. 8-K of 2008-12-09 (Item 7.01: 2008 and 2009 guidance)",
+     "the 2008 and 2009 GAAP and non-GAAP EPS ranges"),
+    ("MK16", "0000895345-09-000155", "8-K__*.rows.txt", "Merck & Co., Inc. 8-K of 2009-03-09 (Item 8.01: the Schering-Plough merger agreement)",
+     "the pending merger with Schering-Plough (text only until it closes)"),
+    ("MK20", "0001193125-09-223934", "8-K__*.rows.txt", "Merck & Co., Inc. (now Merck Sharp & Dohme Corp.) 8-K of 2009-11-04 "
+     "(Items 1.01, 3.01, 5.01: the mergers completed)", "each Old Merck share converted into one New Merck share; Old Merck delisted"),
+    ("MK21", "0001193125-09-223917", "8-K__*.rows.txt", "Merck & Co., Inc. (formerly Schering-Plough Corporation, CIK 310158) 8-K of "
+     "2009-11-04 (Items 2.01, 5.03: the mergers completed)", "New Merck the registrant of the listed MRK shares; Schering-Plough renamed "
+     "Merck & Co., Inc."),
+]
+P8K = {}
+for sid, acc, pat, title, sup in OTHER8K:
+    P8K[sid] = source(sid, acc, "eightk", pat, title, sup)
+PREL, PEX2 = {}, {}
+for q, acc, sid, _ in REL:
+    PREL[q] = source(sid, acc, "eightk", "EX-99.1__*.rows.txt", f"Merck & Co., Inc. {q} earnings release (8-K Item 2.02, exhibit 99.1; "
+                     "exhibit 99.2, other financial disclosures)",
+                     "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance")
+    PEX2[q] = path("eightk", acc, "EX-99.2__*.rows.txt")
+    CHECKLIST.setdefault(PEX2[q], [])
+SID = {q: sid for q, _, sid, _ in REL}
+QEND = {1: "03-31", 2: "06-30", 3: "09-30", 4: "12-31"}
+
+
+def results(q, nth):
+    """The nth 'Consolidated Results' block of a release (0: the quarter; 1: the year to date or the year)."""
+    p = PREL[q]
+    lo = line_index(p, r"Consolidated Results", nth)
+    nxt = [i for i, l in enumerate(text(p).split("\n")) if i > lo and "Consolidated Results" in l]
+    hi = min(nxt[0] if nxt else lo + 45, lo + 45)
+    g = lambda rx: row(p, rx, 0, lo, hi)[0][:2]
+    dil = [(i, l) for i, l in rows_in(p, lo, hi, r".*Assuming Dilution.*")]
+    assert len(dil) == 2, (q, nth, dil)
+    for _, l in dil:
+        quote(p, l)
+    shares, eps = cells(dil[0][1])[:2], cells(dil[1][1])[:2]
+    return {"sales": g(r"Sales"), "cos": g(r"Materials and production.*"),
+            "pretax": g(r"(\(Loss\) )?Income( \(Loss\))? Before Taxes.*"),
+            "taxes": g(r"(Taxes on Income|Income Tax .*).*"), "shares": shares, "eps": eps}
+
+
+def vpe(q, nth):
+    """The nth 'TOTAL SALES: VOLUME, PRICE, EXCHANGE' table of exhibit 99.2 (0: the quarter; 1: the year to date or year):
+    total, U.S. and foreign ($ millions, % change) and the exchange effect in points."""
+    p = PEX2[q]
+    lo = line_index(p, r"VOLUME, PRICE, EXCHANGE", nth)
+    t = row(p, r"TOTAL PHARMACEUTICAL SALES.*", 0, lo, lo + 4)[0]
+    u = row(p, r"U\.S\. \(\$ MM\)", 0, lo, lo + 5)[0]
+    f = row(p, r"Foreign \(\$ MM\)", 0, lo, lo + 6)[0]
+    assert len(t) == 5 and len(u) == 4 and len(f) == 5, (q, nth, t, u, f)
+    assert abs(t[1] - (t[2] + t[3] + t[4])) <= 1 and abs(u[0] + f[0] - t[0]) <= 1, (q, nth, "the table adds up")
+    return {"total_m": t[0], "total_pct": t[1], "fx": t[4], "us_m": u[0], "us_pct": u[1], "intl_m": f[0], "intl_pct": f[1]}
+
+
+EXFX = {"Q2 2009": r"Excluding the impact of foreign exchange, total revenue would have increased 3 percent from the second "
+                   r"quarter of 2008\."}
+FY_EXCLUDED = {}      # filled in section 4 (the one-off tests)
+PRINTS = []
+for q, acc, sid, nxt in REL:
+    fy, qn = int(q[3:]), int(q[1])
+    pub, filed = dated(acc)
+    r = results(q, 0)
+    v = vpe(q, 0)
+    assert abs(v["total_m"] - r["sales"][0]) <= 1, (q, "the sales table equals the statement's sales")
+    sales, sales0 = r["sales"]
+    lc_stated = None
+    if q in EXFX:
+        lc_stated = float(re.search(r"increased (\d+) percent", sentence(PREL[q], EXFX[q])).group(1))
+    lc = lc_stated if lc_stated is not None else v["total_pct"] - v["fx"]
+    gm, gm0 = (sales - r["cos"][0]) / sales * 100, (sales0 - r["cos"][1]) / sales0 * 100
+    tm, tm0 = r["pretax"][0] / sales * 100, r["pretax"][1] / sales0 * 100
+    head = next(seg for seg in (re.split(r" (?:WHITEHOUSE|•|- more -)", piece)[0].strip()
+                                for piece in re.split(r"• \| ", norm(text(PREL[q])))[1:]) if "EPS" in seg and len(seg) < 400)
+    head = "• | " + quote(PREL[q], head)
+    p = {"quarter": q, "fy": fy, "q": qn, "published": pub, "source": sid, "release": f"{dt.date.fromisoformat(pub):%b %-d}",
+         "release_time": f"8-K accepted {filed}; public " + ("before the open of " + pub if "before the open" in filed
+                                                               else "from " + pub),
+         "period_end": f"{fy}-{QEND[qn]}",
+         "raw": {"rev_m": sales, "rev_prior_m": sales0, "cos_m": r["cos"][0], "cos_prior_m": r["cos"][1],
+                 "pretax_m": r["pretax"][0], "pretax_prior_m": r["pretax"][1], "diluted_shares_m": r["shares"][0],
+                 "us_m": v["us_m"], "intl_m": v["intl_m"], "us_stated_pct": v["us_pct"], "intl_stated_pct": v["intl_pct"],
+                 "total_stated_pct": v["total_pct"], "fx_points": v["fx"], "lc_stated_pct": lc_stated},
+         "sales_b": round(sales / 1000, 3), "sales_pct": pct(sales, sales0), "us_pct": v["us_pct"], "intl_pct": v["intl_pct"],
+         "geo_note": (f"U.S. sales ${v['us_m']:,.0f}M {v['us_pct']:+.0f}%, foreign ${v['intl_m']:,.0f}M {v['intl_pct']:+.0f}% "
+                      "(exhibit 99.2, total sales by volume, price and exchange, as stated)"),
+         "gross_margin": round(gm, 2), "gross_margin_bp": round((gm - gm0) * 100, 1), "pretax_margin": round(tm, 2),
+         "pretax_margin_bp": round((tm - tm0) * 100, 1), "eps_q": r["eps"][0], "eps_q_prior": r["eps"][1],
+         "diluted_shares_m": r["shares"][0], "lc_pct": lc,
+         "lc_note": (f"sales {v['total_pct']:+.0f}% reported, foreign exchange {v['fx']:+.0f} points (exhibit 99.2)"
+                     + (f"; the release states growth excluding the impact of foreign exchange as {lc_stated:+.0f}%" if lc_stated
+                        is not None else f", so {lc:+.0f}% excluding exchange")),
+         "cash_return_text": "dividends $0.38 a quarter (the 10-K vintage); the release states no new dividend rate",
+         "next_print": nxt,
+         "eps_note": (f"GAAP diluted EPS ${r['eps'][0]:.2f} against ${r['eps'][1]:.2f}" if r["eps"][0] >= 0 else
+                      f"GAAP diluted EPS $({-r['eps'][0]:.2f}) against ${r['eps'][1]:.2f}")
+                     + f"; the release's headline: '{head[4:].strip()}' (the non-GAAP figure is shown only: it removes the "
+                       "restructuring costs booked every year, which recur)"}
+    if qn == 4:
+        a, va = results(q, 1), vpe(q, 1)
+        assert abs(va["total_m"] - a["sales"][0]) <= 1, (q, "full-year sales")
+        s1, s0 = a["sales"]
+        p["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_gaap": a["eps"][0], "revenue_usd_b": round(s1 / 1000, 4),
+                          "revenue_label": "sales", "diluted_shares_m": a["shares"][0],
+                          "pretax_margin": round(a["pretax"][0] / s1 * 100, 2),
+                          "pretax_margin_note": f"FY{fy % 100:02d} income before taxes ${a['pretax'][0]:,.1f}M / sales ${s1:,.1f}M ({q} release)",
+                          "gross_margin": round((s1 - a["cos"][0]) / s1 * 100, 2), "sales_growth": pct(s1, s0),
+                          "us_pct": va["us_pct"], "intl_pct": va["intl_pct"],
+                          "tax_rate": round(a["taxes"][0] / a["pretax"][0], 4),
+                          "tax_note": f"FY{fy % 100:02d} taxes on income ${a['taxes'][0]:,.1f}M / pre-tax ${a['pretax'][0]:,.1f}M"}
+    PRINTS.append(p)
