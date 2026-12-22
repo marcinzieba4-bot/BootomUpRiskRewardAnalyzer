@@ -4478,7 +4478,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- GILD notes start -->
   GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
-  (2008-01-04 to 2017-12-29, 523 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
+  (2008-01-04 to 2021-12-31, 732 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
   EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
   GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
   with 2002. No filing gives an EPS guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency,
@@ -4491,6 +4491,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   first dividend ($0.43 a quarter) enters with the FY2014 10-K, the first filing that states it (`dividends`). ECOMMERCE, STREAMING and
   ENERGY_TRANSITION are read as out of scope. In early 2017 BASE growth (the falling guide) is below BEAR's. For 2018: test FY2017 for one-offs (tax
   law, Kite) before it joins the history. Anachronism dates of names from 2014 on are still upper bounds.
+  2018-2021 (`gen_gild_2018.py`): FY2017 (Tax Reform) and FY2020 (acquired research) fail the one-off test and are gaps (`eps_excluded`, the NKE rule);
+  FY2019 passes narrowly. FY2016's $9.94 stands for 2018, so 2018 is CHEAP throughout (52 classes rest on it). GAAP EPS ranges exist from the Q4 2019 release:
+  the midpoint is used, except Q2 2020's (`distorted`) and the loss ranges of Q3 2020 and 2021-01-11, when $4.22 stands. From Q2 2018 antiviral sales by region
+  are added up from product lines. 89 CHEAP, 56 FAIR, 64 RICH; variants disagree on 147 dates. EV and CRYPTO are read as out of scope. Build a range in one
+  `--weekly` call (yearly calls add partial-week dates). Next: the Q4 2021 release and the other 8-K of 2022-02-01; GENAI and GLP1 need readings.
   Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
