@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PX  ·  Praxair, Inc.  ·  $77.22  ·  RETROSPECTIVE as of 2010-02-19
+  Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: -0.09  [FAIRLY VALUED]
+  Point-in-time: 14 sources, latest published 2010-02-19; latest print Q4 2009 (2010-01-27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $     5.5  $   5.5  $   6.3      +0.0      +0.8
+    +14.5% revenues in 2008
+  Europe                    $     1.4  $   1.4  $   1.6      +0.0      +0.2
+    +11.7% revenues in 2008
+  South America             $     1.7  $   1.7  $   2.0      +0.0      +0.3
+    +17.8% revenues in 2008
+  Asia                      $     0.8  $   0.8  $   0.9      +0.0      +0.1
+    +19.4% revenues in 2008
+  Surface Technologies      $     0.5  $   0.5  $   0.6      +0.0      +0.1
+    +10.2% revenues in 2008
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.9  $   9.9  $  11.4      +0.0      +1.5
+  FY2010E = FY09 $8.96B × (1 + 11.7%: FY10 sales guide); split pro rata to 2008 sales by segment
+  Q4 2009 (2010-01-27): sales $2.41B +0.2%; without currency -5.7%, return on capital 14.1% (-60.0bp);
+  operating margin 21.27% (+84.0bp); EPS $1.09 vs $1.01 (+7.9%), the company's adjusted figures where given
+  Activity: Q4 2009 sales +0.2%, without currency -5.7%; operating profit $512M and diluted EPS $1.09 as reported; the year-ago quarter excluding its cost reduction program and other charges; currency added $142M to sales
+  FY10 guide: EPS $4.43-4.63 (Q4 2009 release; excluding the first quarter's Venezuela currency devaluation charge and any effect of a Rio de Janeiro tax amnesty program); sales $10B (Q4 2009 release), +11.66% on FY09's $8.956B; Q1 2010 EPS $1.05-1.10 (Q4 2009 release; display only)
+
+  FY2010E EPS check:  $9.9B × 16.1% pre-tax × (1−11.7%) ÷ 0.313B  =  $4.50  (FY2010E: the Q4 2009 release's $4.43-4.63 a diluted share (excluding the first quarter's Venezuela currency devaluation charge and any effect of a Rio de Janeiro tax amnesty program), midpoint = $4.53)
+  FY2012E BEAR check: $9.9B × 16.1% ÷ 0.310B  =  $4.54  (scenario $3.13)
+  FY2012E BULL check: $11.4B × 16.5% ÷ 0.310B  =  $5.35  (scenario $5.69)
+  Every 1pp of pre-tax margin ≈ $0.28 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%     -5.7%  ⚠ BEAR  █░░░
+  EPS growth (adjusted)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%     +7.9%  ◦ BASE  ██░░
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%     +0.2%  ◦ BASE  ██░░
+  Op. margin chg (adjusted)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp   +84.0bp  ▲ BULL  ███░
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp   -60.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   2.32 / 4.00  (back-solved from $77 + 15% hurdle)
+  SCA adjustment:    +0.28  ·  EPP-distance adj +0.00  →  Adj composite 2.23  →  Gap -0.09  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY09 sales -17.0%, without currency -12.1%; Q4 ex currency -5.7%, operating margin 21.27% (+84bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.0x FY10E vs a 18.1x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    +  Growth vs own history: FY10 sales guide +11.66% vs a 9.1% 10-yr median  (+0.26 × 20%  =  +0.052)
+    +  FY08 free cash flow $0.43B (operating cash flow $2.038B less capital spending $1.611B), dividend $1.60 a year, On July 23, 2008, the company's board of directors approved a new $1 billion share repurchase program  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency             -5.7%     -3.0%   +2.7%  Volumes fall with industrial output
+  EPS growth (adjusted)                +7.9%    -52.0%  -59.9%  Volume deleverage outruns cost actions
+  Sales growth                         +0.2%    -16.0%  -16.2%  Volumes and a stronger dollar cut sales
+  Op. margin chg (adjusted)          +84.0bp  -340.0bp  -424.0bp  Deleverage and energy costs hit margins
+  After-tax ROC change               -60.0bp  -330.0bp  -270.0bp  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$66  (model)  /  $50 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: Sales growth ex currency went from -14.2% (Q3 2009) to -5.7% (Q4 2009);
+  the bear case needs EPS (+7.9% now) and sales
+  (+0.2% now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.53  (FY2010E: the Q4 2009 release's $4.43-4.63 a diluted share (excluding the first quarter's Venezuela currency devaluation charge and any effect of a Rio de Janeiro tax amnesty program), midpoint = $4.53)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2000 14.0x, 2001 14.1x, 2002 13.7x, 2003 14.3x, 2004 16.5x, 2005 16.4x, 2006 17.0x, 2007 16.3x, 2008 11.4x, 2009 13.5x, 2010 16.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $63/share
+  Current $77 vs Updated EPP $63:  +22%  moderate distance to floor
+  Bear $50 vs Updated EPP $63:  -21%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0       +7.7   BASE floor (vs -6 now)
+  EPS growth (adjusted)                      -17.0      -24.9   BASE floor (vs +8 now)
+  Sales growth                                -4.0       -4.2   BASE floor (vs +0 now)
+  Op. margin chg (adjusted)                 -160.0     -244.0   BASE floor (vs +84 now)
+  After-tax ROC change                      -160.0     -100.0   BASE floor (vs -60 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.53 × (1+10.0%)² = $5.49
+  At 18x P/E (conservative):  $99/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $99  (▲22 from $77)
+  Conservative total return:  +32% over 2yr  = +16%/yr
+
+  At 17.0x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2012E EPS of $4.11,
+  i.e. -4.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $53.35  –  $86.07  (at 73th pct of range)
+  Annual dividend:      $1.60/share  (yield 2.1%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.98
+  1-sigma range (1yr):  $54  –  $100  ($77 ± 30%)
+  2-sigma range (1yr):  $31  –  $123
+  ────────────────────────────────────────────────────────────
+  Bear $50 requires:  ~1.2σ price move  (within normal vol range)
+  An industrial gas company with a 1.0 beta: the stock is +43% off its March
+  low while Sales growth ex currency went from -14.2% (Q3 2009) to -5.7% (Q4 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.13  16.0x  $     50    20.2%     12.6%    +7.6pp  EPS -16.9%/yr (worst year FY99-FY09, capped at 0%); P/E to its 10th pct
+  BASE        5.69  18.1x  $    103    59.6%     43.9%   +15.6pp  EPS +12.0%/yr (FY10 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.69  19.7x  $    112    17.1%     36.6%   -19.5pp  EPS +12.0%/yr (FY99-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.65  21.0x  $    140     3.2%      6.9%    -3.7pp  EPS +21.2%/yr (best 2-yr run FY99-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $95  /  Market EV: $102  /  Current: $77
+  Conservative EV (2yr, ④): $99 + $3.30 divs = $102 total value
+  Downside (→ Bear $50): 35.2%   Upside (→ Bull $112): 45.0%   Ratio B 0.78x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $77 the market needs $102 in two years —
+  at or below the BASE case. That is a market composite of 2.32 against a model
+  read of 2.23: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.78x     +22%    -0.09  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.58x     +22%    +0.31  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.17x     +22%    -0.50  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.67x     +22%    +0.06  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.89x     +22%    -0.23  MODESTLY OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.78x     +22%    +0.21  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.78x      +0%    -0.09  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x     +22%    +0.33  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2010 print — the next read on sales ex currency (-5.7% now) and return on capital (14.1% now)
+  (2) Margins — operating +84.0bp in Q4 2009 (adjusted): volume, price against energy costs, productivity
+  (3) The FY10 outlook — EPS $4.43-4.63 (Q4 2009 release, excluding the first quarter's Venezuela currency devaluation charge and any effect of a Rio de Janeiro tax amnesty program)
+  (4) FY10 sales guide $10B (Q4 2009 release)
+  (5) Capital return at 17x — On July 23, 2008, the company's board of directors approved a new $1 billion share repurchase program: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $63  |  ADD below ~$88  |  TRIM above $112
+════════════════════════════════════════════════════════════════════════
+

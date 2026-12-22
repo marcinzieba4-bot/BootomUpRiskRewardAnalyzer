@@ -6214,6 +6214,7 @@ try:
                  prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0,
                  prev_fy_lc_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0,
                  fcf_label="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", why="PLANTED",
+                 cloud_note="PLANTED",                                 # (LIN 2010-2013) the vintage's CLOUD reading
                  pe_window_start="2099-01-01", fy_label="FY99", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0}, eps_published={y: later for y in v["eps_normalized"]},
                  shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
@@ -6221,6 +6222,7 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "rev_guide_usd_b": [0.01, 0.02],
                                 "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED", "rev_note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED"})   # (LIN 2010-2013)
     if TICKER == "TMO":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, and a later guide for every guided year and the
                            # cutoff's year with only the fields TMO's guides carry (TMO 2008-2009)

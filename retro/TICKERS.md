@@ -4628,6 +4628,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   growth in 2009 ($9B, -16.6%). Signals: sales without currency, EPS, sales, operating margin and return on capital changes, thresholds by rule T over 1997-2006 (six years for the first). DURABLE: the 10-Ks call the
   customers' businesses cyclical, not its own. RICH 76, CHEAP 24 (2008-09-26 to 2009-01-29, 2009-02-20 to 03-20), FAIR 5; a five-year window moves 22 classes. Later ranges append with their own
   generator; 2018's accounts need a basis decision (README, "LIN").
+  LIN 2010-2013 (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_lin_2010.py`, README "LIN 2010-2013"): still Praxair, PX. Adjusted EPS from each Q4 release (2009 $3.99, 2010 $4.74, 2011 $5.43, 2012 $5.57); 2005 stays
+  $2.50, as the FY2009 10-K's $2.42 also deducts option expense. Sales without currency come from the same day's 10-Q from Q1 2012 (whole percent); Q4 2012 has none ("n/r", 13 dates). The return on capital changes method in
+  Q3 2012; each change is within one release. Dollar sales guides are read as growth. CLOUD (2012-10-30) is out of scope: the 10-Ks never use the word. NuCO2 is public from 2013-02-05. CHEAP 100 (2010-2011 mostly), RICH 93
+  (all of 2013), FAIR 16; 2010 at GAAP moves 25 classes, a five-year window 30, last year's EPS for the guide 103.
 <!-- LIN notes end -->
 <!-- PPG notes start -->
   PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2009-12-31, 105 dates), a full-data batch: the JNJ machinery with SHW's
