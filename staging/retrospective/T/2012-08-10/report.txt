@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NYSE: T  ·  AT&T Inc.  ·  $37.49  ·  RETROSPECTIVE as of 2012-08-10
-  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.60  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.02  [OVERVALUED]
   Point-in-time: 19 sources, latest published 2012-08-10; latest print Q2 FY2012 (2012-07-24)
 ════════════════════════════════════════════════════════════════════════
 
@@ -22,12 +22,12 @@
   The rest of the business absorbed 87% of the wireless service gain.
   Profit change, USD M YoY: reported operating income +652, net nonoperating items -172, pre-tax income +480.
   FY2012 outlook (2012-01-26): “expects continued consolidated revenue growth”. No revenue figure, so BASE takes Q2 FY2012 revenue growth (+0.3%).
-  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)) and AT&T published no adjusted figure for it. Its own trading days leave the P/E window; earlier years stay in the history.
 
   FY2012E EPS check:  $127.110B × 15.8% pre-tax × (1−37.7%) ÷ 5.876B  =  $2.13  (model anchor $2.20)
-  FY2014E BEAR check: $127.110B × 15.8% × (1−37.7%) ÷ 6.626B  =  $1.89  (scenario $2.03)
-  FY2014E BULL check: $161.760B × 16.2% × (1−37.7%) ÷ 6.626B  =  $2.47  (scenario $2.34)
-  Every 1pp of pre-tax margin ≈ $0.135 EPS ≈ $1.71/share at the median P/E
+  FY2014E BEAR check: $127.110B × 15.8% × (1−37.7%) ÷ 6.626B  =  $1.89  (scenario $1.41)
+  FY2014E BULL check: $161.760B × 16.2% × (1−37.7%) ÷ 6.626B  =  $2.47  (scenario $2.20)
+  Every 1pp of pre-tax margin ≈ $0.135 EPS ≈ $1.79/share at the median P/E
   Check inputs are FY2011's: company-adjusted operating margin 17.8% plus reported net nonoperating items (-2.0% of revenue), and a 37.7% tax rate.
 
   ① SIGNAL DASHBOARD
@@ -43,12 +43,12 @@
   Costs count twice: the expense gap (-2.5pp) and the margin change (+202bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.30 / 4.00
-  Market composite:   3.77 / 4.00  (closest grid fit to the 15%/yr hurdle from $37.49)
-  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.17  →  Gap -1.60  [OVERVALUED]
+  Market composite:   3.19 / 4.00  (closest grid fit to the 15%/yr hurdle from $37.49)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.17  →  Gap -1.02  [OVERVALUED]
 
   Structural factors:
     +  Franchise: U.S. wireless service $14.765B in Q2 FY2012 (+4.3% YoY), 46.8% of revenue (+1.8pp YoY); 105.2M wireless subscribers (+6.7%)  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 17.0x FY2011 company-adjusted EPS vs a 12.7x 3.6-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 17.0x FY2011 company-adjusted EPS vs a 13.3x 10-yr ex-FY08 median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q2 FY2012 revenue growth +0.3% vs a 2.0% 9-yr median  (-0.17 × 20%  =  -0.034)
     +  Dividend: $1.76 a year, 80.0% of FY2011 EPS ($2.20)  (+0.30 × 15%  =  +0.045)
 
@@ -64,21 +64,21 @@
   Operating margin change             +201.5bp  -1340.0bp  -1541.5bp  Operating expenses outrun revenue
   Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
-  Bear composite:  1.00  →  Bear scenario price: ~$23.82  (model)  /  $22.74 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$18.87  (model)  /  $14.66 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from +1.8% (Q1 FY2012) to +0.3% YoY (Q2 FY2012), -0.8% on the quarter before.
   No operating signal is at BEAR. Closest: U.S. wireless service growth +4.3% (BASE needs ≥2.0%).
-  The bear case needs EPS to fall 3.9% a year, as from FY2010 to FY2011, and the P/E at 11.2x, its 3.6-yr 10th percentile.
+  The bear case needs EPS to fall 20.0% a year, as from FY2002 to FY2003, and the P/E at 10.4x, its 10-yr ex-FY08 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.20  (FY2011 company-adjusted diluted EPS carried forward; reported $0.66)
-  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 10.5x, 2010 10.5x, 2011 12.4x, 2012 13.3x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2002 9.1x, 2003 11.0x, 2004 15.3x, 2005 15.6x, 2006 7.6x, 2007 12.3x, 2009 10.5x, 2010 10.5x, 2011 12.4x, 2012 13.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $24.20/share
   Current $37.49 vs Updated EPP $24.20:  +55%  ⚠ far above floor — large drawdown room
-  Bear $22.74 vs Updated EPP $24.20:  -6%  ← bear scenario falls below the floor
+  Bear $14.66 vs Updated EPP $24.20:  -39%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    -0.10 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -92,13 +92,13 @@
   Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
 
   Conservative 2yr EPS:   $2.20 × (1+0.0%)² = $2.20  (BASE -5.9%/yr less 2pp, floored at 0)
-  At 12x P/E (the 12.7x median, rounded down):  $26.40/share
+  At 13x P/E (the 13.3x median, rounded down):  $28.60/share
   + Cumul. dividends (2yr):  +$3.63/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $26.40  (▼11.09 from $37.49)
-  Conservative total return:  -19.9% over 2yr  = -10.5%/yr CAGR
+  Conservative 2yr price:     $28.60  (▼8.89 from $37.49)
+  Conservative total return:  -14.0% over 2yr  = -7.3%/yr CAGR
 
-  Breakeven at 12x including dividends needs FY2014E EPS of $2.82 (+13.3%/yr).
+  Breakeven at 13x including dividends needs FY2014E EPS of $2.60 (+8.8%/yr).
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -109,37 +109,36 @@
   1-sigma range (1yr):  $31.38  –  $43.60  ($37.49 ± 16%)
   2-sigma range (1yr):  $25.27  –  $49.71
   ────────────────────────────────────────────────────────────
-  Bear $22.74 is -2.4σ from the current price (1-yr volatility scale)
+  Bear $14.66 is -3.7σ from the current price (1-yr volatility scale)
   The stock is 37% above its 52-week closing low in November.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        2.03   11.2x  $  22.74    12.9%      1.2%   +11.7pp  EPS -3.9%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct
-  BASE        1.95   12.7x  $  24.76    45.2%      4.3%   +40.9pp  EPS -5.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 3.6-yr median
-  BULL        2.34   13.6x  $  31.82    35.2%     15.0%   +20.2pp  EPS +3.1%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       2.34   14.4x  $  33.70     6.6%     79.5%   -72.8pp  EPS +3.1%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct
+  BEAR        1.41   10.4x  $  14.66    12.9%      3.8%    +9.2pp  EPS -20.0%/yr (worst year FY02-FY11 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.95   13.3x  $  25.94    45.2%     13.1%   +32.1pp  EPS -5.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        2.20   15.4x  $  33.88    35.2%     45.7%   -10.5pp  EPS +0.0%/yr (FY02-FY11 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.72   17.0x  $  80.24     6.6%     37.4%   -30.8pp  EPS +46.5%/yr (best 2-yr run FY02-FY11 ex-FY08, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $27.58  /  Market EV: $32.90  /  Current: $37.49
-  Conservative EV (2yr, ④): $26.40 + $3.63 divs = $30.03 total value
-  Downside (→ Bear $22.74): 39.3%   Upside (→ Bull $31.82): -15.1%   Ratio B infx  →  ✕ AVOID
+  Proxy EV (2yr): $30.88  /  Market EV: $49.47  /  Current: $37.49
+  Conservative EV (2yr, ④): $28.60 + $3.63 divs = $32.23 total value
+  Downside (→ Bear $14.66): 60.9%   Upside (→ Bull $33.88): -9.6%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $37.49 the market needs $49.58 in two years —
-  above the BULL case. The closest market composite is 3.77 against a model
+  above the BULL case. The closest market composite is 3.19 against a model
   read of 2.17: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by -$16.68 (-33.6%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx     +55%    -1.60  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)      infx     +55%    -1.60  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx     +55%    -1.76  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx     +55%    -1.60  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx     +55%    -1.63  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx     +55%    -1.30  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx     +22%    -1.50  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx     +55%    -1.60  OVERVALUED / AVOID
+  Main case                                        infx     +55%    -1.02  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +55%    -0.90  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +55%    -1.17  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx     +55%    -0.98  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx     +55%    -1.06  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +55%    -0.72  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +22%    -0.92  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +55%    -0.91  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -148,6 +147,6 @@
   (3) Wireless subscribers: 105.2M, +6.7% YoY
   (4) Costs: operating expenses -2.3% against revenue +0.3% (gap -2.5pp); operating margin 21.59%, +202bp YoY
   (5) Dividend: $0.4400 a quarter (declared 2012-06-29), 4.7% yield at $37.49, 80% of FY2011 EPS
-  ✕ AVOID  |  EPP floor $24.20  |  ADD below ~$21.05  |  TRIM above $31.82
+  ✕ AVOID  |  EPP floor $24.20  |  ADD below ~$22.05  |  TRIM above $33.88
 ════════════════════════════════════════════════════════════════════════
 

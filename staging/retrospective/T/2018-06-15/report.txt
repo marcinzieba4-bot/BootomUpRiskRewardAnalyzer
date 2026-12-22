@@ -22,7 +22,7 @@
   Profit change, USD M YoY: reported operating income -155, net nonoperating items +918, pre-tax income +763.
   Operating and pre-tax income moved in opposite directions.
   FY2018 outlook (2018-02-01): “Adjusted EPS in the $3.50 range”. Adjusted targets are on a different basis from reported EPS and are not model inputs. No revenue figure, so BASE takes Q1 FY2018 revenue growth (-3.4%).
-  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)) and AT&T published no adjusted figure for it. Its own trading days leave the P/E window; earlier years stay in the history.
   FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
 
   FY2018E EPS check:  $155.090B × 12.1% pre-tax × (1−32.7%) ÷ 6.180B  =  $2.04  (model anchor $2.10)

@@ -24,7 +24,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.566B in Q1 FY2012. FY2011 10-K (2012-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; +39% to EPP floor; model-vs-market gap -1.45; conservative 2yr -11%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.566B in Q1 FY2012. FY2011 10-K (2012-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; +39% to EPP floor; model-vs-market gap -0.75; conservative 2yr -4%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -36,36 +36,36 @@
   "epp_gap_pct": 38.8,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": -0.004,
-  "adj_composite": 2.296,
-  "market_composite": 3.75,
-  "adj_gap": -1.45,
+  "sca": 0.014,
+  "adj_composite": 2.313,
+  "market_composite": 3.06,
+  "adj_gap": -0.75,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -10.6,
+  "cons_return_2yr": -4.1,
   "scenarios": {
    "BEAR": {
-    "eps": 2.03,
-    "pe": 11.2,
-    "price": 22.74,
-    "desc": "EPS -3.9%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct"
+    "eps": 1.41,
+    "pe": 10.4,
+    "price": 14.66,
+    "desc": "EPS -20.0%/yr (worst year FY02-FY11 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.01,
-    "pe": 12.7,
-    "price": 25.53,
-    "desc": "EPS -4.4%/yr (quarterly revenue YoY + margin + buyback); P/E at its 3.4-yr median"
+    "pe": 13.3,
+    "price": 26.73,
+    "desc": "EPS -4.4%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
-    "eps": 2.34,
-    "pe": 13.3,
-    "price": 31.12,
-    "desc": "EPS +3.1%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.2,
+    "pe": 15.1,
+    "price": 33.22,
+    "desc": "EPS +0.0%/yr (FY02-FY11 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.34,
-    "pe": 14.0,
-    "price": 32.76,
-    "desc": "EPS +3.1%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct"
+    "eps": 4.72,
+    "pe": 16.9,
+    "price": 79.77,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY02-FY11 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -74,87 +74,87 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.45,
+   "adj_gap": -0.75,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": Infinity,
+   "ratio_b": 4.68,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.47,
+   "adj_gap": -0.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.63,
+   "adj_gap": -0.9,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": Infinity,
+   "ratio_b": 29.33,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.47,
+   "adj_gap": -0.71,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.5,
+   "adj_gap": -0.79,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.15,
-   "verdict": "OVERVALUED",
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 9.1,
-   "adj_gap": -1.45,
+   "adj_gap": -0.75,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 38.8,
-   "adj_gap": -1.45,
+   "adj_gap": -0.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -10.6,
+   "cons_return_2yr": -4.1,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2012-05-11) ✕ AVOID — Ratio B infx (32.3% downside to Bear $22.74 / -7.4% upside to Bull $31.12) | Adj composite 2.30 vs market 3.75: gap -1.45 [OVERVALUED] | +39% vs the EPP floor $24.20 (11x FY2011 company-adjusted EPS $2.20) | Conservative 2-yr case: -10.6% total (-5.5%/yr CAGR) | At 15.3x FY2011 company-adjusted EPS the 15% hurdle price $44.42 sits above the BULL case. Closest grid EV $32.08 (-27.8% vs target). The Q1 FY2012 revenue growth of +1.8% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2012-05-11) ✕ AVOID — Ratio B infx (56.4% downside to Bear $14.66 / -1.1% upside to Bull $33.22) | Adj composite 2.31 vs market 3.06: gap -0.75 [OVERVALUED] | +39% vs the EPP floor $24.20 (11x FY2011 company-adjusted EPS $2.20) | Conservative 2-yr case: -4.1% total (-2.1%/yr CAGR) | At 15.3x FY2011 company-adjusted EPS the 15% hurdle price $44.42 sits above the BULL case. The Q1 FY2012 revenue growth of +1.8% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -302,5 +302,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

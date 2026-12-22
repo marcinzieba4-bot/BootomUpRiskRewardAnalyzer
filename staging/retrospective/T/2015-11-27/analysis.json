@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2014 EPS the stock sits at the 45th percentile of its own P/E range; no dated evidence ties that to streaming."
+    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2014 EPS the stock sits at the 47th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -24,74 +24,74 @@
   "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV."
  },
  "classification": {
-  "quality_class": "COMPOUNDER AT LOW PRICE",
-  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
-  "quality_color": "#4ade80",
-  "quality_tone": "green",
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +12% to EPP floor; model-vs-market gap -0.42; conservative 2yr +33%.",
+  "price_state": "FAIR",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.11x; +12% to EPP floor; model-vs-market gap -0.15; conservative 2yr +33%.",
   "theme": null
  },
- "legacy_signal_short": "BUY",
- "legacy_signal": "◉ BUY",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.68,
-  "ratio_b_fmt": "0.68x",
+  "ratio_b": 1.11,
+  "ratio_b_fmt": "1.11x",
   "epp": 30.12,
   "epp_gap_pct": 11.5,
   "epp_adj": 0.0,
   "proxy_composite": 2.0,
-  "sca": 0.245,
-  "adj_composite": 2.245,
-  "market_composite": 2.67,
-  "adj_gap": -0.42,
-  "valuation": "MODESTLY OVERVALUED",
+  "sca": 0.238,
+  "adj_composite": 2.237,
+  "market_composite": 2.39,
+  "adj_gap": -0.15,
+  "valuation": "FAIRLY VALUED",
   "cons_return_2yr": 33.2,
   "scenarios": {
    "BEAR": {
-    "eps": 2.17,
-    "pe": 11.6,
-    "price": 25.17,
-    "desc": "EPS -7.0%/yr (worst year FY09-FY14, capped at 0%); P/E to its 10th pct"
+    "eps": 1.84,
+    "pe": 10.6,
+    "price": 19.5,
+    "desc": "EPS -14.3%/yr (worst year FY05-FY14 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 3.26,
     "pe": 13.5,
     "price": 44.01,
-    "desc": "EPS +13.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 6.9-yr median"
+    "desc": "EPS +13.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
     "eps": 3.26,
-    "pe": 14.1,
-    "price": 45.97,
-    "desc": "EPS +13.9%/yr (FY09-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+    "pe": 14.2,
+    "price": 46.29,
+    "desc": "EPS +13.9%/yr (FY05-FY14 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 3.26,
-    "pe": 14.7,
-    "price": 47.92,
-    "desc": "EPS +13.9%/yr (best 2-yr run FY09-FY14, at least BULL); P/E at its 90th pct"
+    "eps": 4.88,
+    "pe": 14.8,
+    "price": 72.22,
+    "desc": "EPS +39.4%/yr (best 2-yr run FY05-FY14 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.68,
+   "ratio_b": 1.11,
    "epp_gap_pct": 11.5,
-   "adj_gap": -0.42,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.42,
+   "ratio_b": 0.73,
    "epp_gap_pct": 11.5,
-   "adj_gap": 0.02,
+   "adj_gap": 0.17,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 33.2,
@@ -99,70 +99,70 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.89,
+   "ratio_b": 1.72,
    "epp_gap_pct": 11.5,
-   "adj_gap": -1.19,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
-   "price_state": "RICH"
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.55,
+   "ratio_b": 0.95,
    "epp_gap_pct": 11.5,
-   "adj_gap": -0.17,
+   "adj_gap": -0.02,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 33.2,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.83,
+   "ratio_b": 1.29,
    "epp_gap_pct": 11.5,
-   "adj_gap": -0.98,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
-   "price_state": "RICH"
+   "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.68,
+   "ratio_b": 1.11,
    "epp_gap_pct": 11.5,
-   "adj_gap": -0.12,
+   "adj_gap": 0.15,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.68,
+   "ratio_b": 1.11,
    "epp_gap_pct": -10.8,
-   "adj_gap": -0.22,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.68,
+   "ratio_b": 1.11,
    "epp_gap_pct": 11.5,
-   "adj_gap": 0.31,
+   "adj_gap": 0.27,
    "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 33.2,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
   "CHEAP",
-  "RICH"
+  "FAIR"
  ],
- "summary": "T (retrospective, 2015-11-27) ◉ BUY — Ratio B 0.68x (25.0% downside to Bear $25.17 / +36.9% upside to Bull $45.97) | Adj composite 2.25 vs market 2.67: gap -0.42 [MODESTLY OVERVALUED] | +11% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +33.2% total (+15.4%/yr CAGR) | At 13.4x FY2014 company-adjusted EPS the 15% hurdle price $44.40 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2015-11-27) ◐ WATCHLIST — Ratio B 1.11x (41.9% downside to Bear $19.50 / +37.9% upside to Bull $46.29) | Adj composite 2.24 vs market 2.39: gap -0.15 [FAIRLY VALUED] | +11% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +33.2% total (+15.4%/yr CAGR) | At 13.4x FY2014 company-adjusted EPS the 15% hurdle price $44.40 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -382,5 +382,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

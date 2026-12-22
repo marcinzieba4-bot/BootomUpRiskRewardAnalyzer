@@ -24,57 +24,57 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.423B in Q3 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.43x; +16% to EPP floor; model-vs-market gap -1.87; conservative 2yr +4%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.423B in Q3 FY2014. FY2013 10-K (2014-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.58x; +16% to EPP floor; model-vs-market gap -0.92; conservative 2yr +4%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 2.43,
-  "ratio_b_fmt": "2.43x",
+  "ratio_b": 2.58,
+  "ratio_b_fmt": "2.58x",
   "epp": 30.0,
   "epp_gap_pct": 16.4,
   "epp_adj": 0.0,
   "proxy_composite": 1.8,
-  "sca": 0.1,
-  "adj_composite": 1.9,
-  "market_composite": 3.77,
-  "adj_gap": -1.87,
+  "sca": 0.135,
+  "adj_composite": 1.935,
+  "market_composite": 2.85,
+  "adj_gap": -0.92,
   "valuation": "OVERVALUED",
   "cons_return_2yr": 4.0,
   "scenarios": {
    "BEAR": {
-    "eps": 2.16,
-    "pe": 11.5,
-    "price": 24.84,
-    "desc": "EPS -7.0%/yr (worst year FY09-FY13, capped at 0%); P/E to its 10th pct"
+    "eps": 1.84,
+    "pe": 10.6,
+    "price": 19.5,
+    "desc": "EPS -14.3%/yr (worst year FY04-FY13 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.41,
-    "pe": 13.5,
-    "price": 32.54,
-    "desc": "EPS -1.7%/yr (FY guide + margin + buyback); P/E at its 5.8-yr median"
+    "pe": 13.7,
+    "price": 33.02,
+    "desc": "EPS -1.7%/yr (FY guide + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
-    "eps": 2.75,
-    "pe": 14.2,
-    "price": 39.05,
-    "desc": "EPS +4.8%/yr (FY09-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.8,
+    "pe": 14.6,
+    "price": 40.88,
+    "desc": "EPS +5.8%/yr (FY04-FY13 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.93,
-    "pe": 14.8,
-    "price": 43.36,
-    "desc": "EPS +8.3%/yr (best 2-yr run FY09-FY13, at least BULL); P/E at its 90th pct"
+    "eps": 5.37,
+    "pe": 16.6,
+    "price": 89.14,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY04-FY13 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 2.43,
+   "ratio_b": 2.58,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.87,
+   "adj_gap": -0.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -82,19 +82,19 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.37,
+   "ratio_b": 1.04,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.78,
+   "adj_gap": -0.61,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
+   "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 4.0,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 4.95,
+   "ratio_b": 5.59,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.9,
+   "adj_gap": -1.08,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -102,9 +102,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 1.75,
+   "ratio_b": 2.06,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.87,
+   "adj_gap": -0.84,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -112,9 +112,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 3.63,
+   "ratio_b": 3.37,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.85,
+   "adj_gap": -0.98,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -122,9 +122,9 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 2.43,
+   "ratio_b": 2.58,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.57,
+   "adj_gap": -0.62,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -132,9 +132,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 2.43,
+   "ratio_b": 2.58,
    "epp_gap_pct": -6.9,
-   "adj_gap": -1.67,
+   "adj_gap": -0.71,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -142,9 +142,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 2.43,
+   "ratio_b": 2.58,
    "epp_gap_pct": 16.4,
-   "adj_gap": -1.87,
+   "adj_gap": -0.67,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 4.0,
@@ -154,7 +154,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2014-11-07) ✕ AVOID — Ratio B 2.43x (28.8% downside to Bear $24.84 / +11.9% upside to Bull $39.05) | Adj composite 1.90 vs market 3.77: gap -1.87 [OVERVALUED] | +16% vs the EPP floor $30.00 (12x FY2013 company-adjusted EPS $2.50) | Conservative 2-yr case: +4.0% total (+2.0%/yr CAGR) | At 14.0x FY2013 company-adjusted EPS the 15% hurdle price $46.17 sits above the BULL case. Closest grid EV $42.02 (-9.0% vs target). The FY2014 revenue outlook of +3-4% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2014-11-07) ✕ AVOID — Ratio B 2.58x (44.1% downside to Bear $19.50 / +17.1% upside to Bull $40.88) | Adj composite 1.94 vs market 2.85: gap -0.92 [OVERVALUED] | +16% vs the EPP floor $30.00 (12x FY2013 company-adjusted EPS $2.50) | Conservative 2-yr case: +4.0% total (+2.0%/yr CAGR) | At 14.0x FY2013 company-adjusted EPS the 15% hurdle price $46.17 sits above the BULL case. The FY2014 revenue outlook of +3-4% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -342,5 +342,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

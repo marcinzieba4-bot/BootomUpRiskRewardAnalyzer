@@ -373,14 +373,12 @@ def history(records,adj):
                 special[y-1]=(a['adjusted_prior'],a['source'])
         selected = {y:dict(years[y]) for y in range(end-9,end+1)}
         eps, sources, excluded = {}, {}, {}
-        # The pension recast made FY08 a loss when both FY09 and FY10 quarters already existed.
-        # It cuts off the prior window. Distortions first seen in the latest year leave gaps.
+        # The pension recast made FY08 a loss when FY09 was already in the history. Owner decision 4 (2026-12-22):
+        # a distorted year inside the history leaves a gap, as XOM, AVGO and NKE apply r2; earlier years stay as published.
         for y,fields in selected.items():
             raw=fields['eps']
             if y==2008 and raw<0:
-                eps.clear()
-                sources.clear()
-                excluded[y]='Pension recast loss. History begins after this year.'
+                excluded[y]='Pension recast loss with no adjusted figure. Earlier years stay.'
             elif raw<=0:
                 excluded[y]='Loss year with recurring amortization excluded from the reconciliation.'
             elif y==2017:

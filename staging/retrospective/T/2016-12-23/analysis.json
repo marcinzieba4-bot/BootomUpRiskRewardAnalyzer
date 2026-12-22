@@ -31,7 +31,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.963B in Q3 FY2016. FY2015 10-K (2016-02-19) on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price rich; +50% to EPP floor; model-vs-market gap -1.72; conservative 2yr -18%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.963B in Q3 FY2016. FY2015 10-K (2016-02-19) on competition: “an increasing number of non-traditional video providers are developing content and technologies”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price rich; +50% to EPP floor; model-vs-market gap -1.70; conservative 2yr -13%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -45,34 +45,34 @@
   "proxy_composite": 2.1,
   "sca": 0.052,
   "adj_composite": 2.052,
-  "market_composite": 3.77,
-  "adj_gap": -1.72,
+  "market_composite": 3.75,
+  "adj_gap": -1.7,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -18.4,
+  "cons_return_2yr": -12.9,
   "scenarios": {
    "BEAR": {
-    "eps": 2.05,
-    "pe": 11.8,
-    "price": 24.19,
-    "desc": "EPS -7.0%/yr (worst year FY09-FY15, capped at 0%); P/E to its 10th pct"
+    "eps": 1.74,
+    "pe": 11.9,
+    "price": 20.71,
+    "desc": "EPS -14.3%/yr (worst year FY06-FY15 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.4,
-    "pe": 13.9,
-    "price": 33.36,
-    "desc": "EPS +0.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 8.0-yr median"
+    "pe": 14.0,
+    "price": 33.6,
+    "desc": "EPS +0.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
-    "eps": 2.48,
+    "eps": 2.4,
     "pe": 14.6,
-    "price": 36.21,
-    "desc": "EPS +2.3%/yr (FY09-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+    "price": 35.04,
+    "desc": "EPS +0.6%/yr (FY06-FY15 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 2.78,
-    "pe": 16.2,
-    "price": 45.04,
-    "desc": "EPS +8.3%/yr (best 2-yr run FY09-FY15, at least BULL); P/E at its 90th pct"
+    "pe": 16.0,
+    "price": 44.48,
+    "desc": "EPS +8.3%/yr (best 2-yr run FY06-FY15 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
@@ -81,20 +81,20 @@
    "variant": "Main case",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.72,
+   "adj_gap": -1.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.72,
+   "adj_gap": -1.75,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
@@ -104,64 +104,64 @@
    "adj_gap": -1.72,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.72,
+   "adj_gap": -1.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.72,
+   "adj_gap": -1.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.42,
+   "adj_gap": -1.4,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
    "epp_gap_pct": 20.2,
-   "adj_gap": -1.62,
+   "adj_gap": -1.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
    "epp_gap_pct": 50.2,
-   "adj_gap": -1.72,
+   "adj_gap": -1.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -18.4,
+   "cons_return_2yr": -12.9,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2016-12-23) ✕ AVOID — Ratio B infx (43.4% downside to Bear $24.19 / -15.3% upside to Bull $36.21) | Adj composite 2.05 vs market 3.77: gap -1.72 [OVERVALUED] | +50% vs the EPP floor $28.44 (12x FY2015 reported EPS $2.37) | Conservative 2-yr case: -18.4% total (-9.7%/yr CAGR) | At 18.0x FY2015 reported EPS the 15% hurdle price $56.51 sits above the BULL case. Closest grid EV $42.96 (-24.0% vs target). The Q3 FY2016 revenue growth of +4.6% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2016-12-23) ✕ AVOID — Ratio B infx (51.5% downside to Bear $20.71 / -18.0% upside to Bull $35.04) | Adj composite 2.05 vs market 3.75: gap -1.70 [OVERVALUED] | +50% vs the EPP floor $28.44 (12x FY2015 reported EPS $2.37) | Conservative 2-yr case: -12.9% total (-6.7%/yr CAGR) | At 18.0x FY2015 reported EPS the 15% hurdle price $56.51 sits above the BULL case. Closest grid EV $42.30 (-25.1% vs target). The Q3 FY2016 revenue growth of +4.6% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -381,5 +381,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

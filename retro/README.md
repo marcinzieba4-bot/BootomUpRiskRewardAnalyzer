@@ -94,6 +94,12 @@ Fallbacks for facts a company did not publish (decided before any outcome of the
   A loss even on the company's figure (added 2026-11-05 for XOM FY2020; no earlier output changes, so still r2): a year whose
   company-published EPS without its one-offs is itself a loss has no P/E either, so it is excluded like a loss with no adjusted
   figure (as the latest year, in the way above). Example: XOM FY2020, $(5.25) GAAP and $(0.33) excluding identified items.
+  A year inside the history (added 2026-12-22 for T FY2008, owner decision 4; no other series changes, so still r2): when a
+  restatement turns a year that is neither first nor latest into a distorted year, only that year leaves the history, as for a
+  distorted latest year. Its own days leave the P/E window, earlier years stay as published (seams included), and EPS growth is
+  measured only between years in the history. "The P/E window starts after it" governs only a distorted first year. Example: T
+  FY2008, a $(0.44) loss after the pension recast published 2011-01-13, with FY2009 already in the history. T's builder had
+  restarted the history in FY2009; every T week was re-run.
 - **A listing inside the window** (added 2026-11-01 for AVGO; no earlier output changes, so still r2): a stock's own P/E exists
   only from its first trading day, so the window runs from the listing, up to ten years, and its label counts trading days below
   a year ("22-trading-day"). Example: AVGO, listed 2009-08-06.
@@ -7525,7 +7531,7 @@ The [source and sensitivity review](extended_checks.md) covers the filing eviden
 
 **Second review.** The reports identify the earnings used for valuation and add operating checks. They retain the original r2 forecasts. The [two-year comparisons](extended_checks.md#how-much-did-valuation-add) test alternative assumptions against the same outcomes, compare constant calls and rank subsequent returns. Keep the scorecards and findings out of training inputs.
 
-**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md). The owner then moved TTWO and EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). There the full-year revenue guide replaces the next-quarter guide in BASE, moving 159 and 63 price states. Then TTWO, EA and DTEGY moved to [method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age), which drops the 643 weeks whose EPS anchor is over two fiscal years old. Last, DTEGY's Rule T was recalibrated on the ten FY1997–FY2006 changes, with the 2002 seam kept as published (70 price states).
+**Claude review (2026-12-21).** Each series was audited against r2, the filings and the Claude-built precedents, then fixed where the rules allow. The data held up (no wrong value in more than 500 checked). Report text was rewritten, judgement-call lists were added, and builder deviations were corrected in TTWO, VZ, T and EA (EA moves 133 price states). [Summary, open owner decisions and hindsight disclosure](six_ticker_review.md). The owner then moved TTWO and EA to [method r3](#method-r3-frozen-2026-12-21-the-full-year-revenue-guide-for-base). There the full-year revenue guide replaces the next-quarter guide in BASE, moving 159 and 63 price states. Then TTWO, EA and DTEGY moved to [method r4](#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age), which drops the 643 weeks whose EPS anchor is over two fiscal years old. Then DTEGY's Rule T was recalibrated on the ten FY1997–FY2006 changes, with the 2002 seam kept as published (70 price states). On 2026-12-22 T's FY2008 pension-recast loss became a gap instead of a cut, keeping the earlier years as published (owner decision 4, 51 price states).
 
 ### TTWO · Take-Two Interactive Software
 
@@ -7659,8 +7665,11 @@ include several mergers.
 
 **Earnings.** FY2009-14 use AT&T's adjusted EPS, which removes one-off items only. From FY2015 AT&T's adjusted EPS also
 removes recurring amortization (later DIRECTV items), so reported EPS is used. The January 2011 pension recast makes FY2008 a
-loss; the EPS history and the P/E window restart in FY2009. FY2017 (a tax benefit above half its EPS), FY2020 and FY2022
-(losses) leave gaps. The last year in the history anchors EPS.
+loss with no adjusted figure. Since owner decision 4 (2026-12-22) it leaves a gap: its own days leave the P/E window, and
+earlier years stay as published. FY2006 and FY2007 take the FY2010 10-K's recast $3.22 and $2.76 from March 1, 2011; earlier
+years keep the old basis. That seam sets XBULL at +46.5%/yr (FY2004 $1.50 to FY2006 $3.22) until January 2015, then
++39.4%/yr (FY2005 to FY2007) until January 2016. FY2017 (a tax benefit above half its EPS), FY2020 and FY2022 (losses) leave
+gaps. The last year in the history anchors EPS.
 
 **Growth.** A numeric revenue outlook sets BASE growth: FY2014 from January 29, FY2020 until the April 22 withdrawal, and
 FY2021. A lower bound alone (FY2013's "exceeding 2 percent", FY2014's "4 percent or greater") gives no figure, as for UNP

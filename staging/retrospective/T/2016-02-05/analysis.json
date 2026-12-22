@@ -31,57 +31,57 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.815B in Q4 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.22x; +30% to EPP floor; model-vs-market gap -1.10; conservative 2yr +24%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.815B in Q4 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.71x; +30% to EPP floor; model-vs-market gap -1.23; conservative 2yr +24%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
  "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 1.22,
-  "ratio_b_fmt": "1.22x",
+  "ratio_b": 1.71,
+  "ratio_b_fmt": "1.71x",
   "epp": 28.44,
   "epp_gap_pct": 29.7,
   "epp_adj": 0.0,
   "proxy_composite": 2.6,
   "sca": 0.1,
   "adj_composite": 2.7,
-  "market_composite": 3.8,
-  "adj_gap": -1.1,
+  "market_composite": 3.93,
+  "adj_gap": -1.23,
   "valuation": "OVERVALUED",
   "cons_return_2yr": 23.7,
   "scenarios": {
    "BEAR": {
-    "eps": 2.05,
-    "pe": 11.7,
-    "price": 23.98,
-    "desc": "EPS -7.0%/yr (worst year FY09-FY15, capped at 0%); P/E to its 10th pct"
+    "eps": 1.74,
+    "pe": 10.8,
+    "price": 18.79,
+    "desc": "EPS -14.3%/yr (worst year FY06-FY15 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 3.32,
     "pe": 13.7,
     "price": 45.48,
-    "desc": "EPS +18.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 7.1-yr median"
+    "desc": "EPS +18.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
     "eps": 3.32,
     "pe": 14.3,
     "price": 47.48,
-    "desc": "EPS +18.3%/yr (FY09-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+    "desc": "EPS +18.3%/yr (FY06-FY15 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 3.32,
     "pe": 14.8,
     "price": 49.14,
-    "desc": "EPS +18.3%/yr (best 2-yr run FY09-FY15, at least BULL); P/E at its 90th pct"
+    "desc": "EPS +18.3%/yr (best 2-yr run FY06-FY15 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.22,
+   "ratio_b": 1.71,
    "epp_gap_pct": 29.7,
-   "adj_gap": -1.1,
+   "adj_gap": -1.23,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
@@ -89,49 +89,49 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.87,
+   "ratio_b": 1.25,
    "epp_gap_pct": 29.7,
-   "adj_gap": -0.18,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "ACCUMULATE",
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.62,
+   "ratio_b": 2.51,
    "epp_gap_pct": 29.7,
-   "adj_gap": -1.1,
+   "adj_gap": -1.23,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
+   "legacy_tier": "AVOID",
    "cons_return_2yr": 23.7,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 1.01,
+   "ratio_b": 1.46,
    "epp_gap_pct": 29.7,
-   "adj_gap": -0.63,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 23.7,
-   "price_state": "RICH"
-  },
-  {
-   "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 1.48,
-   "epp_gap_pct": 29.7,
-   "adj_gap": -1.07,
+   "adj_gap": -0.68,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
    "price_state": "RICH"
   },
   {
-   "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.22,
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 2.03,
    "epp_gap_pct": 29.7,
-   "adj_gap": -0.8,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 23.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.71,
+   "epp_gap_pct": 29.7,
+   "adj_gap": -0.93,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
@@ -139,9 +139,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.22,
+   "ratio_b": 1.71,
    "epp_gap_pct": 3.7,
-   "adj_gap": -1.1,
+   "adj_gap": -1.23,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
@@ -149,10 +149,10 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.22,
+   "ratio_b": 1.71,
    "epp_gap_pct": 29.7,
-   "adj_gap": 0.23,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 23.7,
    "price_state": "FAIR"
@@ -162,7 +162,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "T (retrospective, 2016-02-05) ◐ WATCHLIST — Ratio B 1.22x (35.0% downside to Bear $23.98 / +28.7% upside to Bull $47.48) | Adj composite 2.70 vs market 3.80: gap -1.10 [OVERVALUED] | +30% vs the EPP floor $28.44 (12x FY2015 reported EPS $2.37) | Conservative 2-yr case: +23.7% total (+11.2%/yr CAGR) | At 15.6x FY2015 reported EPS the 15% hurdle price $48.77 sits above the BULL case. The Q4 FY2015 revenue growth of +22.3% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2016-02-05) ◐ WATCHLIST — Ratio B 1.71x (49.1% downside to Bear $18.79 / +28.7% upside to Bull $47.48) | Adj composite 2.70 vs market 3.93: gap -1.23 [OVERVALUED] | +30% vs the EPP floor $28.44 (12x FY2015 reported EPS $2.37) | Conservative 2-yr case: +23.7% total (+11.2%/yr CAGR) | At 15.6x FY2015 reported EPS the 15% hurdle price $48.77 sits above the BULL case. The Q4 FY2015 revenue growth of +22.3% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -374,5 +374,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

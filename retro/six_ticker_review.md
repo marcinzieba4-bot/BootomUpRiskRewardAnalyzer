@@ -57,7 +57,7 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 
 ## Owner decisions
 
-Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, and decision 3 as a correction to DTEGY's builder; the others are open. Each of the open ones needs a
+Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2; the others are open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -102,6 +102,13 @@ measured by rebuilding with one change. No returns were consulted.
 4. **T's P/E window after the 2011 pension recast.** The recast made FY2008 a loss, and the builder starts the window
    after it, as r2's wording says. That leaves 2 to 8 years of P/E history on 411 dates. Dropping only that year's own
    days, as XOM, AVGO and NKE do, would move 51 classes and 98 tiers.
+   **Implemented (2026-12-22): FY2008 is a gap, and earlier years stay as published.** r2 gains a note, "A year inside the
+   history", and T stays on r2. Every week was re-run ([details](generators/t/README.md#decision-4-fy2008-as-a-gap-2026-12-22)).
+   - The P/E window is ten years without FY2008's days on 2011-01-14 to 2018-01-26. Metrics change on 368 weeks, with 51
+     price states and 98 tiers, exactly as measured in the review.
+   - The seam the review noted is kept, as the owner ruled for DTEGY: from 2011-03-01 FY2006-07 are on the recast basis
+     and FY2001-05 on the old one. XBULL is +46.5%/yr (FY2004 to FY2006) to 2015-01-23 and +39.4%/yr to 2016-01-22.
+     Starting at FY2006 instead would move 44 states and 50 tiers; r2 has no rule for it.
 5. **Merger years:**
    - TMUS BASE includes Sprint in 2020-21: +60% to +73%/yr on 51 dates, and flat sales would change all 51.
    - TMUS FY2021-22 at GAAP with the merger costs: the published per-share costs would move 81 classes, against the ACN
@@ -174,6 +181,18 @@ measured by rebuilding with one change. No returns were consulted.
   tables and its `DIAGNOSTICS.md` were regenerated unread. The FINDINGS note names the recalibration.
 - The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
 
+**T's FY2008 gap (decision 4), 2026-12-22:**
+- The decision text named the alternative and its measured counts. The seam it brings was in T's judgement-call list. The
+  owner approved "Implement decision 4" with the decision-3 ruling (keep seams as published) already given.
+- The implementation reproduced the review's 51 states and 98 tiers before anything was written. The FY2006-start
+  alternative was measured afterwards on class and tier only, as a disclosure.
+- Slip: while finding T's rows in `extended_checks.md`, a search printed the opening words of two lines in "How much did
+  valuation add?". One names which tickers exceeded constant labels, the other describes the scorecard method. The rule
+  was already built and measured, and nothing was changed because of it.
+- The outcome files of the 368 changed weeks were re-scored unread. The index, T's series table, its FINDINGS tables and
+  its `DIAGNOSTICS.md` were regenerated unread, and the FINDINGS note names the change.
+- The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
+
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.
 
@@ -185,6 +204,9 @@ justification for each change and the measured counts above, not ignorance.
   - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
 - **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
   the same layout, and its 10 new quotes were checked word for word.
+- **T:** for decision 4, `gen_t.py` was re-run on a fresh SEC download without its dividend step, because AT&T's
+  investor-relations dividend page now answers 403. Every fact outside the dividend records matched, apart from the
+  intended FY2008 fields; the dividend records were carried over unchanged.
 - **r3 and r4 on the other series:** only TTWO and EA use r3's rule, and only TTWO, EA and DTEGY use r4. Re-running
   the others is an owner decision.
 - **EA under r3 and r4:** EA's replay, sensitivity and diagnostics were not re-run, because the recent prices answer 403.

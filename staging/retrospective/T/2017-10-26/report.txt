@@ -21,11 +21,11 @@
   Revenue change, USD M YoY: U.S. wireless service -423, all other -799, total -1,222.
   Profit change, USD M YoY: reported operating income -5, net nonoperating items -214, pre-tax income -219.
   FY2017 outlook withdrawn (2017-04-26). No revenue figure, so BASE takes Q3 FY2017 revenue growth (-3.0%).
-  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)), so the history restarts in FY2009.
+  FY2008 is out of the EPS history: the pension recast published 2011-01-13 turned it into a loss ($(0.44)) and AT&T published no adjusted figure for it. Its own trading days leave the P/E window; earlier years stay in the history.
 
   FY2017E EPS check:  $158.870B × 12.1% pre-tax × (1−32.7%) ÷ 6.182B  =  $2.09  (model anchor $2.10)
   FY2019E BEAR check: $158.870B × 12.1% × (1−32.7%) ÷ 6.186B  =  $2.09  (scenario $1.65)
-  FY2019E BULL check: $170.780B × 12.5% × (1−32.7%) ÷ 6.186B  =  $2.32  (scenario $2.11)
+  FY2019E BULL check: $170.780B × 12.5% × (1−32.7%) ÷ 6.186B  =  $2.32  (scenario $1.98)
   Every 1pp of pre-tax margin ≈ $0.173 EPS ≈ $2.44/share at the median P/E
   Check inputs are FY2016's reported pre-tax margin and tax rate.
 
@@ -47,7 +47,7 @@
 
   Structural factors:
     +  Franchise: U.S. wireless service $14.541B in Q3 FY2017 (-2.8% YoY), 36.7% of revenue (+0.1pp YoY); 138.8M wireless subscribers (+4.1%)  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 16.0x FY2016 reported EPS vs a 14.1x 8.8-yr median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    -  Multiple: 16.0x FY2016 reported EPS vs a 14.1x 10-yr ex-FY08 median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
     -  Growth vs own history: Q3 FY2017 revenue growth -3% vs a 2.0% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Dividend: $1.96 a year, 93.3% of FY2016 EPS ($2.10)  (+0.30 × 15%  =  +0.045)
 
@@ -64,21 +64,21 @@
   Operating margin change              +47.0bp  -1340.0bp  -1387.0bp  Operating expenses outrun revenue
   Streaming                             +2.0/4    +1.0/4  -1.0/4  Subscribers leave pay TV
 
-  Bear composite:  1.00  →  Bear scenario price: ~$22.35  (model)  /  $19.63 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$22.22  (model)  /  $19.63 (defined)
   Bear probability (proxy model):  16.3%
 
   KEY TRIGGER: revenue went from -1.7% (Q2 FY2017) to -3.0% YoY (Q3 FY2017), -0.4% on the quarter before.
   At BEAR now: U.S. wireless service growth -2.8% (BASE needs ≥2.0%).
-  The bear case needs EPS to fall 11.4% a year, as from FY2015 to FY2016, and the P/E at 11.9x, its 8.8-yr 10th percentile.
+  The bear case needs EPS to fall 11.4% a year, as from FY2015 to FY2016, and the P/E at 11.9x, its 10-yr ex-FY08 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.10  (FY2016 reported diluted EPS carried forward)
-  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2009 10.5x, 2010 10.5x, 2011 12.8x, 2012 12.6x, 2013 13.2x, 2014 12.7x, 2015 13.4x, 2016 16.0x, 2017 15.9x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 13.2x, 2009 10.5x, 2010 10.5x, 2011 12.8x, 2012 12.6x, 2013 13.2x, 2014 12.7x, 2015 13.4x, 2016 16.0x, 2017 15.9x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $25.20/share
-  Current $33.68 vs Updated EPP $25.20:  +34%  moderate distance to floor
-  Bear $19.63 vs Updated EPP $25.20:  -22%  ← bear scenario falls below the floor
+  UPDATED EPP:                     $27.30/share
+  Current $33.68 vs Updated EPP $27.30:  +23%  moderate distance to floor
+  Bear $19.63 vs Updated EPP $27.30:  -28%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -115,31 +115,31 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.65   11.9x  $  19.63    16.3%      1.2%   +15.0pp  EPS -11.4%/yr (worst year FY09-FY16, capped at 0%); P/E to its 10th pct
-  BASE        1.97   14.1x  $  27.78    56.8%      4.3%   +52.5pp  EPS -3.0%/yr (quarterly revenue YoY + margin + buyback); P/E at its 8.8-yr median
-  BULL        2.11   15.2x  $  32.07    22.7%     15.0%    +7.7pp  EPS +0.2%/yr (FY09-FY16 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       2.46   18.6x  $  45.76     4.3%     79.5%   -75.2pp  EPS +8.3%/yr (best 2-yr run FY09-FY16, at least BULL); P/E at its 90th pct
+  BEAR        1.65   11.9x  $  19.63    16.3%      1.2%   +15.0pp  EPS -11.4%/yr (worst year FY07-FY16 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.97   14.1x  $  27.78    56.8%      4.3%   +52.5pp  EPS -3.0%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        1.98   15.1x  $  29.90    22.7%     15.0%    +7.7pp  EPS -3.0%/yr (FY07-FY16 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.46   18.6x  $  45.76     4.3%     79.5%   -75.2pp  EPS +8.3%/yr (best 2-yr run FY07-FY16 ex-FY08, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $28.20  /  Market EV: $42.61  /  Current: $33.68
+  Proxy EV (2yr): $27.71  /  Market EV: $42.28  /  Current: $33.68
   Conservative EV (2yr, ④): $29.40 + $4.04 divs = $33.44 total value
-  Downside (→ Bear $19.63): 41.7%   Upside (→ Bull $32.07): -4.8%   Ratio B infx  →  ✕ AVOID
+  Downside (→ Bear $19.63): 41.7%   Upside (→ Bull $29.90): -11.2%   Ratio B infx  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $33.68 the market needs $44.54 in two years —
   above the BULL case. The closest market composite is 3.77 against a model
   read of 2.01: the price asks for more than the numbers support.
-  Implied EV differs from the hurdle target by -$1.93 (-4.3%) at the closest available probability mix.
+  Implied EV differs from the hurdle target by -$2.26 (-5.1%) at the closest available probability mix.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                        infx     +34%    -1.76  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     2.17x     +34%    -1.41  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx     +34%    -1.76  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                            infx     +34%    -1.76  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                            infx     +34%    -1.79  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)              infx     +34%    -1.46  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                  infx      +7%    -1.76  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                     infx     +34%    -1.55  OVERVALUED / AVOID
+  Main case                                        infx     +23%    -1.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.83x     +23%    -1.47  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +23%    -1.76  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                            infx     +23%    -1.76  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx     +23%    -1.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +23%    -1.46  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx      +0%    -1.76  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +23%    -1.59  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -148,6 +148,6 @@
   (3) Wireless subscribers: 138.8M, +4.1% YoY
   (4) Costs: operating expenses -3.5% against revenue -3.0% (gap -0.5pp); operating margin 16.14%, +47bp YoY
   (5) Dividend: $0.4900 a quarter (declared 2017-09-29), 5.8% yield at $33.68, 93% of FY2016 EPS
-  ✕ AVOID  |  EPP floor $25.20  |  ADD below ~$23.61  |  TRIM above $32.07
+  ✕ AVOID  |  EPP floor $27.30  |  ADD below ~$23.61  |  TRIM above $29.90
 ════════════════════════════════════════════════════════════════════════
 

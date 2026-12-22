@@ -17,144 +17,146 @@
   "why": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.157B in Q2 FY2011. FY2010 10-K (2011-03-01) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”."
  },
  "classification": {
-  "quality_class": "QUALITY, PRICED FOR PERFECTION",
-  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
-  "quality_color": "#f87171",
-  "quality_tone": "red",
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.157B in Q2 FY2011. FY2010 10-K (2011-03-01) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.53x; +26% to EPP floor; model-vs-market gap -1.57; conservative 2yr +7%.",
+  "price_state": "FAIR",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.157B in Q2 FY2011. FY2010 10-K (2011-03-01) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.46x; +15% to EPP floor; model-vs-market gap -0.08; conservative 2yr +15%.",
   "theme": null
  },
- "legacy_signal_short": "BUY",
- "legacy_signal": "◉ BUY",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.53,
-  "ratio_b_fmt": "0.53x",
-  "epp": 22.9,
-  "epp_gap_pct": 26.4,
+  "ratio_b": 1.46,
+  "ratio_b_fmt": "1.46x",
+  "epp": 25.19,
+  "epp_gap_pct": 14.9,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": 0.059,
-  "adj_composite": 2.358,
-  "market_composite": 3.93,
-  "adj_gap": -1.57,
-  "valuation": "OVERVALUED",
-  "cons_return_2yr": 7.2,
+  "sca": 0.184,
+  "adj_composite": 2.483,
+  "market_composite": 2.56,
+  "adj_gap": -0.08,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 15.1,
   "scenarios": {
    "BEAR": {
-    "eps": 2.29,
-    "pe": 11.1,
-    "price": 25.42,
-    "desc": "EPS +0.0%/yr (worst year FY09-FY10, capped at 0%); P/E to its 10th pct"
+    "eps": 1.47,
+    "pe": 10.4,
+    "price": 15.29,
+    "desc": "EPS -20.0%/yr (worst year FY01-FY10 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.12,
-    "pe": 12.3,
-    "price": 26.08,
-    "desc": "EPS -3.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 2.7-yr median"
+    "pe": 13.3,
+    "price": 28.2,
+    "desc": "EPS -3.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
-    "eps": 2.8,
-    "pe": 12.7,
-    "price": 35.56,
-    "desc": "EPS +10.6%/yr (FY09-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.35,
+    "pe": 16.3,
+    "price": 38.3,
+    "desc": "EPS +1.3%/yr (FY01-FY10 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.8,
-    "pe": 13.4,
-    "price": 37.52,
-    "desc": "EPS +10.6%/yr (no 2-yr run in FY09-FY10: BULL's rate); P/E at its 90th pct"
+    "eps": 4.92,
+    "pe": 17.3,
+    "price": 85.12,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY01-FY10 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.53,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.57,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.46,
+   "epp_gap_pct": 14.9,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.28,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.25,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 0.98,
+   "epp_gap_pct": 14.9,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.72,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.44,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
+   "ratio_b": 7.09,
+   "epp_gap_pct": 14.9,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.1,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.36,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.41,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.25,
+   "epp_gap_pct": 14.9,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.77,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.44,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.72,
+   "epp_gap_pct": 14.9,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.53,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -1.27,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.46,
+   "epp_gap_pct": 14.9,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.53,
-   "epp_gap_pct": -2.8,
-   "adj_gap": -1.37,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.46,
+   "epp_gap_pct": -9.7,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.53,
-   "epp_gap_pct": 26.4,
-   "adj_gap": -0.92,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 7.2,
-   "price_state": "RICH"
+   "ratio_b": 1.46,
+   "epp_gap_pct": 14.9,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.1,
+   "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
   "RICH"
  ],
- "summary": "T (retrospective, 2011-09-16) ◉ BUY — Ratio B 0.53x (12.2% downside to Bear $25.42 / +22.9% upside to Bull $35.56) | Adj composite 2.36 vs market 3.93: gap -1.57 [OVERVALUED] | +26% vs the EPP floor $22.90 (10x FY2010 company-adjusted EPS $2.29) | Conservative 2-yr case: +7.2% total (+3.5%/yr CAGR) | At 12.6x FY2010 company-adjusted EPS the 15% hurdle price $38.27 sits above the BULL case. Closest grid EV $36.58 (-4.4% vs target). The Q2 FY2011 revenue growth of +2.2% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2011-09-16) ◐ WATCHLIST — Ratio B 1.46x (47.2% downside to Bear $15.29 / +32.3% upside to Bull $38.30) | Adj composite 2.48 vs market 2.56: gap -0.08 [FAIRLY VALUED] | +15% vs the EPP floor $25.19 (11x FY2010 company-adjusted EPS $2.29) | Conservative 2-yr case: +15.1% total (+7.3%/yr CAGR) | At 12.6x FY2010 company-adjusted EPS the 15% hurdle price $38.27 sits between the BASE and BULL cases. The Q2 FY2011 revenue growth of +2.2% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -294,5 +296,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

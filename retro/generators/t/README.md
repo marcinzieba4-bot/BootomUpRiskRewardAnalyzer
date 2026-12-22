@@ -48,7 +48,9 @@ Each item says what the model does and since when. Dates are publication dates.
   $2.50; FY2014 $2.51. The FY2015 release restates FY2014 adjusted EPS to $2.56, but that figure also removes $0.02 of
   amortization, so $2.51 stays (the AVGO rule; deriving a one-offs-only figure is not allowed, the NKE 2008 rule).
 - **FY2008.** The pension recast published 2011-01-13 turns FY2008 into a loss of $(0.44), and AT&T published no adjusted
-  FY2008 figure. FY2008 leaves the history, and the history and P/E window restart in FY2009. See judgement call 1.
+  FY2008 figure. FY2008 leaves the history as a gap: its own trading days leave the P/E window ("10-yr ex-FY08") and
+  earlier years stay as published (owner decision 4, 2026-12-22; see judgement call 1). FY2006 and FY2007 take the FY2010
+  10-K's recast $3.22 and $2.76 from 2011-03-01; FY2001-FY2005 keep the old basis.
 - **EPS from FY2015.** AT&T's adjusted EPS now removes recurring intangible amortization (later the DIRECTV share of it, and
   in FY2025 DIRECTV equity income). It stays out (the AVGO rule), so reported diluted EPS is used, from continuing operations
   when supplied. FY2017 fails the r2 benefit test: its $3.16 tax-reform benefit exceeds half of its $4.76 EPS. FY2020 and
@@ -108,23 +110,28 @@ that pair. No EPS is synthesized from the standalone pro forma.
 
 ## Judgement calls that could carry hindsight
 
-These calls were made by the builder (Codex) and reviewed in the Claude review of 2026-12-21. None was changed: each would
-need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and tier only, never returns.
+These calls were made by the builder (Codex) and reviewed in the Claude review of 2026-12-21. Call 1 was changed by owner
+decision 4 the next day; the others would each need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and
+tier only, never returns.
 
-1. **FY2008 cuts the history (2011-01-13 to 2018-11).** r2 says a distorted year with no adjusted figure is excluded "and the
-   P/E window starts after it" (retro/README.md, ACN FY02). T applies that literally to a year that was neither first nor
-   latest when the recast made it a loss, so 411 dates use a P/E window of 2 to 8 years. The Claude builders read the clause
-   as "the excluded year's own days leave the window" for a year that is not the first (build_xom.py, build_avgo.py,
-   build_nke.py) and keep earlier years. Under that reading (pre-2008 years on the old basis, then the FY2010 10-K's recast
-   FY2006 $3.22 and FY2007 $2.76 from 2011-03-01), 51 price states (RICH to FAIR 40, CHEAP to FAIR 8, RICH to CHEAP 3; 31
-   in 2011) and 98 tiers change on 421 dates. The recast earlier years carry actuarial gains, so that alternative imports a
-   seam. Owner proposal: state in r2 which reading governs a mid-history recast.
+1. **FY2008 as a gap, not a cut (owner decision 4, 2026-12-22).** The builder applied r2's "the P/E window starts after it"
+   (retro/README.md, ACN FY02) literally to a year that was neither first nor latest when the recast made it a loss, so 411
+   dates used a P/E window of 2 to 8 years. The owner chose the reading of the Claude builders (build_xom.py, build_avgo.py,
+   build_nke.py), now stated in r2 ("A year inside the history"): only FY2008 leaves the history, its own days leave the P/E
+   window, and earlier years stay as published. T stays on r2.
+   - **Effect** against the earlier build: see "Decision 4" below.
+   - **What remains a judgement.** Earlier years are kept as published, as the owner ruled for DTEGY's 2002 seam the same
+     week. From 2011-03-01 FY2006 and FY2007 are on the recast basis, which carries actuarial gains, while FY2001-FY2005 keep
+     the old basis and FY2009-FY2014 are AT&T's adjusted figures. Two seams result: XBULL's best two-year run is FY2004
+     $1.50 to FY2006 $3.22 (+46.5%/yr), then FY2005 to FY2007 (+39.4%/yr), and BEAR's worst step includes FY2006 to FY2007
+     (-14.3%). Starting the history at FY2006, the first recast year, would change 44 price states (FAIR to RICH 41, CHEAP to
+     RICH 3) and 50 tiers against the new build; r2 has no rule for that, so it is not applied.
 2. **Reported EPS from FY2015.** Follows the AVGO rule. Its effect: BEAR is -33.7% a year on 359 dates (2020-01-30 to
    2026-12-11), the FY2018 $2.85 to FY2019 $1.89 step, of which $0.94 is the pension actuarial swing ($0.38 gain in FY2018,
    $0.56 loss in FY2019). Anchors include one-offs: FY2021 continuing $3.02 (a $0.43 actuarial gain, $0.56 impairments),
    FY2024 $1.49 ($0.72 restructuring and impairments), FY2025 $3.04 ($0.80 DIRECTV gain). None meets the r2 distortion
-   test. The existing sensitivities measure the alternatives: issuer-adjusted EPS 226 states and 333 tiers; positive GAAP
-   EPS 329 and 355. Owner question: whether r2 should treat mark-to-market pension charges separately.
+   test. The existing sensitivities measure the alternatives (re-measured after decision 4): issuer-adjusted EPS 226 states
+   and 303 tiers; positive GAAP EPS 319 and 369. Owner question: whether r2 should treat mark-to-market pension charges separately.
 3. **Mixed perimeter after the separation.** Reversing the 1.324 factor for every pre-April-11 day keeps the price that
    traded, but from 2022-04-18 the 2021 and early-2022 readings divide it by continuing EPS. No r2 rule or Claude precedent
    covers a spin-off. Using the adjusted price only for days whose EPS is on the continuing basis changes 6 price states
@@ -162,6 +169,36 @@ conversion and no per-date results, and no change below touches dividends.
   and the year behind the BEAR rate; five catalysts from the fact sheet (the next release with the prior year's date, the
   outlook, service revenue, subscribers, costs, dividend and the pending DIRECTV sale); exclusion notes with their figures;
   no "-0.0", "$-2.87" or "(1 -0.6%" forms; fewer repeated sentences. The "BASE falls below BEAR" lines are unchanged.
+
+## Decision 4: FY2008 as a gap (2026-12-22)
+
+Decided from the r2 text and the XOM, AVGO and NKE precedents. No outcome.json, SERIES.md, FINDINGS.md or DIAGNOSTICS.md
+was opened, and no return was computed.
+
+- **Rule.** r2 now states the reading for a year that a restatement makes distorted inside the history ("A year inside
+  the history", retro/README.md): only that year leaves. `gen_t.py` no longer clears FY2000-FY2007 when the recast turns
+  FY2008 into a loss, and the report's note says that FY2008's own days leave the P/E window. T stays on r2.
+- **What the weeks use** (model constants, 2011-01-14 to 2018-01-26):
+  - The P/E window is ten years without FY2008's days ("10-yr ex-FY08"; 9.0-9.1 years in January 2018, when FY2008's days
+    open the range). Before, it ran from FY2009 and was 2.0 to 9.1 years long.
+  - XBULL: +16.9%/yr (FY2005-FY2007, old basis) to 2011-02-25; +46.5%/yr (FY2004 old basis to FY2006 recast) from
+    2011-03-04 to 2015-01-23; +39.4%/yr (FY2005 to FY2007) to 2016-01-22; then +8.3%/yr (FY2011-FY2013), as before.
+  - BEAR: -20.0%/yr (FY2002-FY2003) to 2013-01-18; -14.8% (FY2003-FY2004) to 2014-01-24; -14.3% (FY2006-FY2007, both
+    recast) to 2017-01-20.
+  - From 2018-02-02 the ten-year range starts after FY2008, so nothing differs.
+- **Effect against the earlier build** (price state and tier only, never returns):
+  - Metrics change on 368 weeks (2011-01-14 to 2018-01-26); 52 later weeks, to 2019-01-25, change only the FY2008 note.
+  - 51 price states: RICH to FAIR 40, CHEAP to FAIR 8, RICH to CHEAP 3 (31 in 2011, 7 in 2014, 10 in 2015, 3 in 2016).
+  - 98 tiers: WATCHLIST to AVOID 40, BUY to WATCHLIST 31, BUY to ACCUMULATE 7, ACCUMULATE to AVOID 8, ACCUMULATE to
+    WATCHLIST 8, AVOID to WATCHLIST 2, BUY to AVOID 2.
+  - These equal the review's measurement of the alternative.
+- **Not applied:** starting the history at FY2006, the first recast year (judgement call 1). It would change 44 price states
+  and 50 tiers against this build.
+- **Regeneration.** The SEC filings were downloaded afresh and `gen_t.py` was re-run. AT&T's investor-relations dividend page
+  now answers 403, so `download.py` stops at that step and the generator was run without its dividend step. Every other part
+  of the fact sheet matched the committed one except the 16 changed history vintages, and those changed only in the FY2008
+  rule's fields (`eps_normalized`, `eps_sources`, the exclusion note). The dividend records and their sources are carried
+  over unchanged; the change does not touch them.
 
 ## Independent tests
 

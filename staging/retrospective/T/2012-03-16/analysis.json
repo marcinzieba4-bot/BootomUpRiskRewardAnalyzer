@@ -24,137 +24,137 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.347B in Q4 FY2011. FY2011 10-K (2012-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; +30% to EPP floor; model-vs-market gap -1.89; conservative 2yr -5%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $14.347B in Q4 FY2011. FY2011 10-K (2012-02-24) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 9.15x; +30% to EPP floor; model-vs-market gap -1.02; conservative 2yr +2%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": Infinity,
-  "ratio_b_fmt": "infx",
+  "ratio_b": 9.15,
+  "ratio_b_fmt": "9.15x",
   "epp": 24.2,
   "epp_gap_pct": 30.5,
   "epp_adj": 0.0,
   "proxy_composite": 1.85,
-  "sca": 0.032,
-  "adj_composite": 1.882,
-  "market_composite": 3.77,
-  "adj_gap": -1.89,
+  "sca": 0.087,
+  "adj_composite": 1.937,
+  "market_composite": 2.96,
+  "adj_gap": -1.02,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -5.0,
+  "cons_return_2yr": 2.0,
   "scenarios": {
    "BEAR": {
-    "eps": 2.03,
-    "pe": 11.1,
-    "price": 22.53,
-    "desc": "EPS -3.9%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct"
+    "eps": 1.41,
+    "pe": 10.4,
+    "price": 14.66,
+    "desc": "EPS -20.0%/yr (worst year FY02-FY11 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.09,
-    "pe": 12.6,
-    "price": 26.33,
-    "desc": "EPS -2.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 3.2-yr median"
+    "pe": 13.3,
+    "price": 27.8,
+    "desc": "EPS -2.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
-    "eps": 2.34,
-    "pe": 13.2,
-    "price": 30.89,
-    "desc": "EPS +3.1%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+    "eps": 2.2,
+    "pe": 15.2,
+    "price": 33.44,
+    "desc": "EPS +0.0%/yr (FY02-FY11 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 2.34,
-    "pe": 13.8,
-    "price": 32.29,
-    "desc": "EPS +3.1%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct"
+    "eps": 4.72,
+    "pe": 17.0,
+    "price": 80.24,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY02-FY11 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": Infinity,
+   "ratio_b": 9.15,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.89,
+   "adj_gap": -1.02,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 10.91,
+   "ratio_b": 2.55,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.87,
+   "adj_gap": -0.84,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.87,
+   "adj_gap": -1.19,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 36.43,
+   "ratio_b": 5.76,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.92,
+   "adj_gap": -0.97,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": Infinity,
+   "ratio_b": 20.42,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.89,
+   "adj_gap": -1.06,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": Infinity,
+   "ratio_b": 9.15,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.59,
+   "adj_gap": -0.72,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": Infinity,
+   "ratio_b": 9.15,
    "epp_gap_pct": 2.6,
-   "adj_gap": -1.89,
+   "adj_gap": -1.02,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": Infinity,
+   "ratio_b": 9.15,
    "epp_gap_pct": 30.5,
-   "adj_gap": -1.89,
+   "adj_gap": -0.87,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -5.0,
+   "cons_return_2yr": 2.0,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2012-03-16) ✕ AVOID — Ratio B infx (28.7% downside to Bear $22.53 / -2.2% upside to Bull $30.89) | Adj composite 1.88 vs market 3.77: gap -1.89 [OVERVALUED] | +31% vs the EPP floor $24.20 (11x FY2011 company-adjusted EPS $2.20) | Conservative 2-yr case: -5.0% total (-2.5%/yr CAGR) | At 14.4x FY2011 company-adjusted EPS the 15% hurdle price $41.78 sits above the BULL case. Closest grid EV $31.70 (-24.1% vs target). The Q4 FY2011 revenue growth of +3.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2012-03-16) ✕ AVOID — Ratio B 9.15x (53.6% downside to Bear $14.66 / +5.9% upside to Bull $33.44) | Adj composite 1.94 vs market 2.96: gap -1.02 [OVERVALUED] | +31% vs the EPP floor $24.20 (11x FY2011 company-adjusted EPS $2.20) | Conservative 2-yr case: +2.0% total (+1.0%/yr CAGR) | At 14.4x FY2011 company-adjusted EPS the 15% hurdle price $41.78 sits above the BULL case. The Q4 FY2011 revenue growth of +3.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -302,5 +302,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

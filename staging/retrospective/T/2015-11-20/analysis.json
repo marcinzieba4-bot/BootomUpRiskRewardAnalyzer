@@ -13,7 +13,7 @@
    {
     "theme": "STREAMING",
     "status": "Industry exposure",
-    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2014 EPS the stock sits at the 46th percentile of its own P/E range; no dated evidence ties that to streaming."
+    "reason": "Direct exposure through pay TV: streaming can divert video subscriptions and programming revenue. At 13.4x FY2014 EPS the stock sits at the 48th percentile of its own P/E range; no dated evidence ties that to streaming."
    }
   ],
   "evidence": [
@@ -31,67 +31,67 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.69x; +12% to EPP floor; model-vs-market gap -0.45; conservative 2yr +33%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.095B in Q3 FY2015. FY2014 10-K (2015-02-23) on competition: “We continue to lose access lines due to competitors (e.g., wireless, cable and VoIP providers)”. AT&T expands its video business by acquiring DIRECTV. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.12x; +12% to EPP floor; model-vs-market gap -0.17; conservative 2yr +33%.",
   "theme": null
  },
- "legacy_signal_short": "BUY",
- "legacy_signal": "◉ BUY",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 0.69,
-  "ratio_b_fmt": "0.69x",
+  "ratio_b": 1.12,
+  "ratio_b_fmt": "1.12x",
   "epp": 30.12,
   "epp_gap_pct": 11.8,
   "epp_adj": 0.0,
   "proxy_composite": 2.0,
-  "sca": 0.243,
-  "adj_composite": 2.243,
-  "market_composite": 2.69,
-  "adj_gap": -0.45,
-  "valuation": "MODESTLY OVERVALUED",
+  "sca": 0.233,
+  "adj_composite": 2.232,
+  "market_composite": 2.4,
+  "adj_gap": -0.17,
+  "valuation": "FAIRLY VALUED",
   "cons_return_2yr": 32.8,
   "scenarios": {
    "BEAR": {
-    "eps": 2.17,
-    "pe": 11.6,
-    "price": 25.17,
-    "desc": "EPS -7.0%/yr (worst year FY09-FY14, capped at 0%); P/E to its 10th pct"
+    "eps": 1.84,
+    "pe": 10.6,
+    "price": 19.5,
+    "desc": "EPS -14.3%/yr (worst year FY05-FY14 ex-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 3.26,
     "pe": 13.5,
     "price": 44.01,
-    "desc": "EPS +13.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 6.9-yr median"
+    "desc": "EPS +13.9%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
    },
    "BULL": {
     "eps": 3.26,
-    "pe": 14.1,
-    "price": 45.97,
-    "desc": "EPS +13.9%/yr (FY09-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+    "pe": 14.2,
+    "price": 46.29,
+    "desc": "EPS +13.9%/yr (FY05-FY14 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 3.26,
-    "pe": 14.7,
-    "price": 47.92,
-    "desc": "EPS +13.9%/yr (best 2-yr run FY09-FY14, at least BULL); P/E at its 90th pct"
+    "eps": 4.88,
+    "pe": 14.8,
+    "price": 72.22,
+    "desc": "EPS +39.4%/yr (best 2-yr run FY05-FY14 ex-FY08, at least BULL); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.69,
+   "ratio_b": 1.12,
    "epp_gap_pct": 11.8,
-   "adj_gap": -0.45,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.43,
+   "ratio_b": 0.74,
    "epp_gap_pct": 11.8,
-   "adj_gap": -0.01,
+   "adj_gap": 0.15,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 32.8,
@@ -99,71 +99,70 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.9,
+   "ratio_b": 1.74,
    "epp_gap_pct": 11.8,
-   "adj_gap": -1.23,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
-   "price_state": "RICH"
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.56,
+   "ratio_b": 0.97,
    "epp_gap_pct": 11.8,
-   "adj_gap": -0.19,
+   "adj_gap": -0.04,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 32.8,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.84,
+   "ratio_b": 1.31,
    "epp_gap_pct": 11.8,
-   "adj_gap": -1.02,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
-   "price_state": "RICH"
+   "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.69,
+   "ratio_b": 1.12,
    "epp_gap_pct": 11.8,
-   "adj_gap": -0.15,
+   "adj_gap": 0.13,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.69,
+   "ratio_b": 1.12,
    "epp_gap_pct": -10.6,
-   "adj_gap": -0.25,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "BUY",
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.69,
+   "ratio_b": 1.12,
    "epp_gap_pct": 11.8,
-   "adj_gap": 0.28,
+   "adj_gap": 0.25,
    "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 32.8,
-   "price_state": "CHEAP"
+   "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
   "CHEAP",
-  "FAIR",
-  "RICH"
+  "FAIR"
  ],
- "summary": "T (retrospective, 2015-11-20) ◉ BUY — Ratio B 0.69x (25.2% downside to Bear $25.17 / +36.6% upside to Bull $45.97) | Adj composite 2.24 vs market 2.69: gap -0.45 [MODESTLY OVERVALUED] | +12% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +32.8% total (+15.3%/yr CAGR) | At 13.4x FY2014 company-adjusted EPS the 15% hurdle price $44.52 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2015-11-20) ◐ WATCHLIST — Ratio B 1.12x (42.1% downside to Bear $19.50 / +37.5% upside to Bull $46.29) | Adj composite 2.23 vs market 2.40: gap -0.17 [FAIRLY VALUED] | +12% vs the EPP floor $30.12 (12x FY2014 company-adjusted EPS $2.51) | Conservative 2-yr case: +32.8% total (+15.3%/yr CAGR) | At 13.4x FY2014 company-adjusted EPS the 15% hurdle price $44.52 sits between the BASE and BULL cases. The Q3 FY2015 revenue growth of +18.6% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -383,5 +382,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

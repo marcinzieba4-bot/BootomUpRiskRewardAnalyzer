@@ -116,7 +116,8 @@ def exclusion_note(year, why, years, facts, as_of):
     if why.startswith("Pension recast"):
         recast = min(v["published"] for v in facts["history_vintages"] if str(year) in v["excluded"])
         return (f"FY{year} is out of the EPS history: the pension recast published {recast} turned it into a loss "
-                f"({usd(reported)}), so the history restarts in FY{year + 1}.")
+                f"({usd(reported)}) and AT&T published no adjusted figure for it. Its own trading days leave the "
+                "P/E window; earlier years stay in the history.")
     if why.startswith("Tax reform"):
         evidence = next(a for a in facts["adjustments"] if a["fy"] == year and a["published"] <= as_of)
         row = next(r for r in evidence["rows"] if r.startswith("Tax reform"))

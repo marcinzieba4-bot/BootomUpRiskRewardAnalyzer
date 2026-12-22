@@ -16,7 +16,7 @@ The six series use the same r2 rules and return definitions as the other weekly 
 
 We regenerated all 5,492 reports from the same dated facts and prices. The original r2 scores, classifications, scenario prices, tiers and outcomes are unchanged. Where the model carries a past profit into the open year, the report identifies its basis. Verizon and T-Mobile include additional earlier filing references for the wireless and quarterly comparisons.
 
-**Downside checks.** The model measures downside to BEAR even when a shrinking revenue base makes BASE lower. All affected reports show an alternative using the lower price: 144 in the second review, 92 after the Claude review's fixes (TTWO 78, T 14; EA's 52 all came from margin steps derived from guided costs, which that review removed) and 54 since TTWO moved to method r3 (TTWO 40, T 14). The alternative changes the trading tier for [AT&T twice](../staging/retrospective/T/DIAGNOSTICS.md#when-base-was-below-bear). Under r2, Take-Two's 2014-08-07 report also suppressed the implied add level because rounding brought BASE to zero; no r3 date does. A lower scenario remains a model estimate with no guarantee of a floor.
+**Downside checks.** The model measures downside to BEAR even when a shrinking revenue base makes BASE lower. All affected reports show an alternative using the lower price: 144 in the second review, 92 after the Claude review's fixes (TTWO 78, T 14; EA's 52 all came from margin steps derived from guided costs, which that review removed), 54 since TTWO moved to method r3 (TTWO 40, T 14) and 40 since T's FY2008 gap (owner decision 4): T's 14 weeks, 2011-10-21 to 2012-01-20, had BEAR capped at 0%, and the FY2002–FY2003 step now restored to the history sets it at −20.0%. Before that change, the alternative moved AT&T's trading tier twice. Under r2, Take-Two's 2014-08-07 report also suppressed the implied add level because rounding brought BASE to zero; no r3 date does. A lower scenario remains a model estimate with no guarantee of a floor.
 
 **Operating evidence.** The weekly comparisons keep service revenue separate from equipment sales, distinguish churn definitions and isolate profit attributable to Deutsche Telekom shareholders. The publishers explain the different timing of reported revenue and bookings. Take-Two’s [recognition test](generators/ttwo/recognition.py) uses the subsequent release only in the hindsight analysis. Revenue guidance got the direction of the next quarter’s growth right in 31 of 36 pairs, compared with 23 for each of bookings and contemporaneous reported growth.
 
@@ -31,6 +31,8 @@ A review of each series against method r2, the filings and the Claude-built prec
 **Method r4 (same day, owner decision).** The owner then capped the age of the EPS anchor: a week is built only if its anchor is the current year's guide, the latest full year, or a year carried across one excluded year ([rule](README.md#method-r4-frozen-2026-12-21-a-two-year-cap-on-the-eps-anchors-age)). TTWO, EA and DTEGY move to r4. It drops 241 TTWO weeks, 194 EA weeks and 208 DTEGY weeks, and the remaining weeks' numbers are unchanged. VZ, T and TMUS never carry an anchor that old. The TTWO and DTEGY tables in this file were re-measured on the r4 series.
 
 **DTEGY Rule T (same day, owner decision).** The owner approved the ten-year calibration of DTEGY's signal bands, FY1997–FY2006 with the German GAAP years from Deutsche Telekom's 2002–2004 annual reports, keeping the 2002 write-down seam as published ([details](generators/dtegy/README.md#decade-rule-t-owner-decision-3-2026-12-21)). It is r2's own Rule T, so DTEGY stays on r4. Against the r4 series, the proxy changes on 702 of 781 weeks and the price state on 70, with no tier moves. The DTEGY rows in this file were re-measured.
+
+**T's FY2008 gap (2026-12-22, owner decision 4).** The pension recast that made FY2008 a loss no longer restarts T's history in FY2009: FY2008 is a gap, its own days leave the P/E window, and earlier years stay as published, the reading XOM, AVGO and NKE apply, now stated in r2 ([details](generators/t/README.md#decision-4-fy2008-as-a-gap-2026-12-22)). T stays on r2. Metrics change on 368 weeks from 2011-01-14 to 2018-01-26, with 51 price states and 98 tiers. The restored years bring a basis seam (recast FY2006–07 against old-basis FY2001–05) that sets XBULL at +46.5%/yr to January 2015. The T rows in this file were re-measured.
 
 ## Validation before scoring
 
@@ -132,15 +134,17 @@ Measured on the method r4 series (2026-12-21): r3's full-year rule, with the 241
 
 ### [T](generators/t/sensitivity.py) · 989 starts
 
+Measured after T's FY2008 gap (owner decision 4, 2026-12-22).
+
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 53 | 53 | 9 | 26 | 54 | 195 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 2 | 58 | 58 | 15 | 10 | 143 | 0 | 989 | 0 | 0 |
-| Flat shares | 12 | 2 | 16 | 5 | 0 | 35 | 83 | 0 | 950 | 0 |
+| BEAR cutoffs | 53 | 84 | 21 | 26 | 54 | 238 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 2 | 30 | 41 | 15 | 10 | 98 | 0 | 989 | 0 | 0 |
+| Flat shares | 12 | 13 | 14 | 5 | 0 | 44 | 103 | 0 | 950 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 11 | 8 | 5 | 12 | 67 | 103 | 186 | 0 | 832 | 583 |
-| Positive GAAP EPS | 0 | 52 | 125 | 123 | 29 | 329 | 355 | 0 | 829 | 809 |
-| Issuer-adjusted EPS | 0 | 0 | 23 | 148 | 55 | 226 | 333 | 0 | 568 | 568 |
+| Five-year P/E | 11 | 34 | 20 | 12 | 67 | 144 | 206 | 0 | 989 | 632 |
+| Positive GAAP EPS | 0 | 49 | 118 | 123 | 29 | 319 | 369 | 0 | 829 | 761 |
+| Issuer-adjusted EPS | 0 | 0 | 23 | 148 | 55 | 226 | 303 | 0 | 568 | 568 |
 | Yahoo P/E after separation | 0 | 0 | 0 | 0 | 64 | 64 | 73 | 0 | 244 | 244 |
 | Quarterly growth only | 0 | 0 | 0 | 2 | 0 | 2 | 2 | 0 | 110 | 0 |
 | Skip one-sided revenue floors | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
@@ -185,7 +189,7 @@ When the market-implied score reaches a flat end of the house valuation curve, s
 
 ## How much did valuation add?
 
-> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4 or DTEGY's decade Rule T: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T or T's FY2008 gap (2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
 
@@ -204,7 +208,7 @@ The [scorecard calculation](tools/extended_scorecard.py) also compares rank corr
 
 ## Hindsight checks
 
-> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4 or DTEGY's decade Rule T: the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T or T's FY2008 gap (2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The medians below use completed two-year entries. “Held” counts starts meeting the price-state test. The linked report for each stock explains the timing, repeated starts and changes in the reported business. These descriptive results do not determine the parameters above.
 

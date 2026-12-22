@@ -20,7 +20,7 @@ def variants(builder, facts, inputs, prices, spx):
     if any(v != inputs[k] for k,v in valuation(eps).items()):
         raise ValueError(f"{day} unreconciled T valuation")
     yield "Five-year P/E", valuation(eps, 5)
-    # Keep the pension-loss cutoff. Include FY17's tax benefit in the positive GAAP alternative.
+    # Start where the history starts (FY2008's recast loss stays out). Include FY17's tax benefit in the positive GAAP alternative.
     gaap = {int(y):v["eps"] for y,v in vintage["years"].items() if int(y) >= min(eps) and v["eps"] > 0}
     yield "Positive GAAP EPS", valuation(gaap) if gaap != eps else {}
 
