@@ -5584,6 +5584,60 @@
     "first_seen": "2026-05-18",
     "approx": true,
     "note": "the transcatheter valve company Boston Scientific invested in in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "AUBAGIO",
+    "first_seen": "2011-07-28",
+    "approx": true,
+    "note": "Sanofi's teriflunomide (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 150 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "TOUJEO",
+    "first_seen": "2014-04-29",
+    "approx": true,
+    "note": "Sanofi's insulin glargine 300 U/mL (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 113 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "PRALUENT",
+    "first_seen": "2014-11-20",
+    "approx": true,
+    "note": "Sanofi and Regeneron's alirocumab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 256 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KEVZARA",
+    "first_seen": "2017-02-01",
+    "approx": true,
+    "note": "Sanofi and Regeneron's sarilumab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 94 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Zynquista",
+    "first_seen": "2018-07-31",
+    "approx": true,
+    "note": "Sanofi's and Lexicon's sotagliflozin (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 12 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Sarclisa",
+    "first_seen": "2019-12-09",
+    "approx": true,
+    "note": "Sanofi's isatuximab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 117 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "EUROAPI",
+    "first_seen": "2021-01-19",
+    "approx": true,
+    "note": "The ingredients business Sanofi distributed in 2022 (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 46 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Opella",
+    "first_seen": "2022-02-23",
+    "approx": true,
+    "note": "Sanofi's consumer healthcare business (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 49 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Beyfortus",
+    "first_seen": "2022-09-22",
+    "approx": true,
+    "note": "Sanofi and AstraZeneca's nirsevimab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 59 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
