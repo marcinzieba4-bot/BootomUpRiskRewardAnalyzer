@@ -2871,6 +2871,14 @@ try:
                                     "source": last["source"], "doc": "PLANTED", **extra})
         f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "PLANTED", "note": "PLANTED",
                                    "business_line_after": "PLANTED", "business_after_quote": "PLANTED"})   # (ABT 2010-2013)
+        # (ABT 2014-2017) the planted print restates every year of the vintage (one excluded), the later Q4 print excludes its own
+        # year, the later vintage reads the themes in planted words, and the planted print states a comparable operational growth
+        last["fy_actual"]["restates"] = {y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "note": "PLANTED",
+                                             **({"excluded": "PLANTED"} if k == 0 else {})}
+                                         for k, y in enumerate(sorted(v0["revenue_usd_b"]))}
+        last["raw"]["comparable_op_pct"] = 99.9
+        f["prints"][-1]["fy_actual"]["excluded"] = "PLANTED"
+        v.update(theme_note="PLANTED")
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)

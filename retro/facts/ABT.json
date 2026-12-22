@@ -345,7 +345,7 @@
    "filed": "2014-01-22 08:20 ET, before the open",
    "title": "Abbott Q4 2013 earnings release (8-K Item 2.02, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465914003455/a14-3954_1ex99d1.htm",
-   "supports": "Q4 2013: sales summary (total U.S. sales -0.8%, international +0.9%, total +0.4% reported, +3.3% operational), consolidated statement of earnings (net sales $5,655.0M vs $5,632.0M, cost of products sold, earnings before taxes $737.0M, GAAP diluted EPS $0.37), the declared dividend; 2012 restated from continuing operations without AbbVie ($0.36), the one-off test; FY2014 guide: GAAP EPS $1.13-1.23, excluding specified items $2.16-2.26"
+   "supports": "Q4 2013: sales summary (total U.S. sales -0.8%, international +0.9%, total +0.4% reported, +3.3% operational), consolidated statement of earnings (net sales $5,655.0M vs $5,632.0M, cost of products sold, earnings before taxes $737.0M, GAAP diluted EPS $0.37), the declared dividend; the 2013 specified items, after tax and per share: the one-off test; 2012 restated from continuing operations without AbbVie ($0.36), the one-off test; FY2014 guide: GAAP EPS $1.13-1.23, excluding specified items $2.16-2.26"
   },
   "AB50": {
    "published": "2014-04-16",
@@ -1337,7 +1337,7 @@
    "company": "Abbott Laboratories",
    "exchange": "NYSE",
    "fy_label": "FY13",
-   "business_line": "diversified health care: nutritionals, diagnostics, medical devices and branded generic pharmaceuticals",
+   "business_line": "health care products by the FY2013 10-K's segments: established pharmaceuticals, nutritionals, diagnostics and vascular",
    "fiscal_year_ends": {
     "2009": "2009-12-31",
     "2010": "2010-12-31",
@@ -1423,7 +1423,7 @@
     "2012": "a distorted year on the restated basis: diluted EPS from continuing operations $0.36 and earnings from continuing operations $579M (FY2013 10-K, Item 6, AbbVie discontinued), against the loss on extinguishment of debt the Q4 2012 release lists ('2012 Net Earnings Excluding Specified Items excludes after-tax charges of $858 million, or $0.54 per share, for loss on extinguishment of debt'), which stays in continuing operations: the listed one-off exceeds the year's income on the latest filing that reports it (the AAPL FY2002 test, the OKE FY2001 and ABT 2001 reading); no figure excluding only it is published on this basis; not the latest year, it takes the years before it, so the history and the P/E window start with 2013 (the ACN FY02 and PFE 2003 rule)"
    },
    "theme_note": "no Abbott 10-K to this date contains the words cloud, e-commerce or streaming, and Abbott holds no oil, gas or coal reserves and no refining",
-   "normalization": "diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6, restated without AbbVie from the FY2013 10-K); the company's EPS 'excluding specified items' also removes intangible amortization, cost reduction and other costs, which recur, so it is shown only (the PFE, BMY and LLY rule); 2012 fails the one-off test on the restated basis (the debt extinguishment loss exceeds its continuing income), so the history starts with 2013; 2013 $1.26 against the company's $1.64: listed items $0.38 a share net, intangible amortization included (Q4 2014 release) (each reported EPS over half the year's EPS without every listed item, amortization included)"
+   "normalization": "diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6, restated without AbbVie from the FY2013 10-K); the company's EPS 'excluding specified items' also removes intangible amortization, cost reduction and other costs, which recur, so it is shown only (the PFE, BMY and LLY rule); 2012 fails the one-off test on the restated basis (the debt extinguishment loss exceeds its continuing income), so the history starts with 2013; 2013 $1.50 against the company's $2.01: listed items $0.51 a share net, intangible amortization included (Q4 2013 release) (each reported EPS over half the year's EPS without every listed item, amortization included)"
   },
   {
    "published": "2015-02-27",
@@ -1433,7 +1433,7 @@
    "company": "Abbott Laboratories",
    "exchange": "NYSE",
    "fy_label": "FY14",
-   "business_line": "diversified health care: nutritionals, diagnostics, medical devices and branded generic pharmaceuticals",
+   "business_line": "health care products by the FY2014 10-K's segments: established pharmaceuticals, nutritionals, diagnostics and vascular",
    "fiscal_year_ends": {
     "2009": "2009-12-31",
     "2010": "2010-12-31",
@@ -1537,7 +1537,7 @@
    "company": "Abbott Laboratories",
    "exchange": "NYSE",
    "fy_label": "FY15",
-   "business_line": "diversified health care: nutritionals, diagnostics, medical devices and branded generic pharmaceuticals",
+   "business_line": "health care products by the FY2015 10-K's segments: established pharmaceuticals, nutritionals, diagnostics and vascular",
    "fiscal_year_ends": {
     "2009": "2009-12-31",
     "2010": "2010-12-31",
@@ -1650,7 +1650,7 @@
    "company": "Abbott Laboratories",
    "exchange": "NYSE",
    "fy_label": "FY16",
-   "business_line": "diversified health care: nutritionals, diagnostics, medical devices and branded generic pharmaceuticals",
+   "business_line": "health care products by the FY2016 10-K's segments: established pharmaceuticals, nutritionals, diagnostics and vascular",
    "fiscal_year_ends": {
     "2009": "2009-12-31",
     "2010": "2010-12-31",
@@ -1759,7 +1759,7 @@
    },
    "theme_note": "no Abbott 10-K to this date contains the words cloud, e-commerce or streaming, and Abbott holds no oil, gas or coal reserves and no refining (the FY2016 10-K's only climate words are its risk factors' 'global climate, extreme weather and natural disasters')",
    "eps_excluded": {
-    "2016": "a distorted year: GAAP diluted EPS from continuing operations $0.71, earnings from continuing operations $1,063M (Q4 2016 release; FY2016 10-K, Item 6), while the release lists ('2016 Net Earnings from Continuing Operations, excluding Specified Items, excludes net after-tax charges of $2.218 billion, or $1.49 per share, for intangible amortization expense, the foreign exchange loss related to Venezuela, an adjustment to the equity investment in Mylan, expenses associated with acquisitions, including bridge facility fees, other charges related to cost reduction initiatives and other expenses and the recognition of deferred taxes associated with the pending sale of AMO, partially offset by the favorable impact of a net tax benefit as a result of the resolution of various tax positions from prior years.') net after-tax charges of $2,218M; less intangible amortization (recurring) at its whole pre-tax $550M, more than $1,668M of the listed items (the foreign exchange loss related to Venezuela, the Mylan equity investment adjustment, acquisition expenses and the deferred taxes on the pending AMO sale among them) exceed the year's income, so reported EPS is under half the year's EPS without them (the AAPL FY2002 test); the company's $2.20 also removes the recurring amortization, so no figure excluding only one-offs is published; as the latest year it is excluded and its own days leave the P/E window (the NKE FY2018 rule)"
+    "2016": "a distorted year: GAAP diluted EPS from continuing operations $0.71, earnings from continuing operations $1,063M (Q4 2016 release; FY2016 10-K, Item 6), while the release lists ('2016 Net Earnings from Continuing Operations, excluding Specified Items, excludes net after-tax charges of $2.218 billion, or $1.49 per share, for intangible amortization expense, the foreign exchange loss related to Venezuela, an adjustment to the equity investment in Mylan, expenses associated with acquisitions, including bridge facility fees, other charges related to cost reduction initiatives and other expenses and the recognition of deferred taxes associated with the pending sale of AMO, partially offset by the favorable impact of a net tax benefit as a result of the resolution of various tax positions from prior years.') net after-tax charges of $2,218M; less intangible amortization (recurring) at its whole pre-tax $550M, the rest of the listed items (the foreign exchange loss related to Venezuela, the Mylan equity investment adjustment, acquisition expenses and the deferred taxes on the pending AMO sale among them) exceed the year's income, so reported EPS is under half the year's EPS without them (the AAPL FY2002 test); the company's $2.20 also removes the recurring amortization, so no figure excluding only one-offs is published; as the latest year it is excluded and its own days leave the P/E window (the NKE FY2018 rule)"
    },
    "normalization": "diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6, restated without AbbVie from the FY2013 10-K and without the developed markets branded generics and animal health businesses from the FY2014 10-K); the company's EPS 'excluding specified items' also removes intangible amortization, cost reduction and other costs, which recur, so it is shown only (the PFE, BMY and LLY rule); 2012 fails the one-off test on the restated basis (the debt extinguishment loss exceeds its continuing income), so the history starts with 2013; 2013 $1.26 against the company's $1.64: listed items $0.38 a share net, intangible amortization included (Q4 2014 release); 2014 $1.12 against the company's $1.98: listed items $0.86 a share net, intangible amortization included (Q4 2014 release); 2015 $1.72 against the company's $2.15: listed items $0.43 a share net, intangible amortization included (Q4 2015 release) (each reported EPS over half the year's EPS without every listed item, amortization included); 2016 fails it (below)"
   }
@@ -3212,7 +3212,7 @@
    "eps_q_prior": 0.41,
    "diluted_shares_m": 1520.0,
    "lc_pct": 6.7,
-   "lc_note": "the release's sales summary: total sales +5.8% reported, +6.7% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +5.8% reported, +6.7% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from this release; the year-ago quarter as the release restates it)",
    "cash_return_text": "'The board of directors also declared the company’s quarterly dividend of $0.22 per share'",
    "next_print": "Q4 2014 print (late January)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.29 against $0.41; the company's EPS excluding specified items $0.54 against $0.44 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3260,7 +3260,7 @@
    "eps_q_prior": 0.31,
    "diluted_shares_m": 1522.0,
    "lc_pct": 10.2,
-   "lc_note": "the release's sales summary: total sales +5.6% reported, +10.2% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +5.6% reported, +10.2% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Dec. 12, 2014, the board of directors of Abbott increased the company’s quarterly dividend to $0.24 per share'",
    "next_print": "Q1 2015 print (mid-April)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.41 against $0.31; the company's EPS excluding specified items $0.62 against $0.48 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3333,7 +3333,7 @@
    "eps_q_prior": 0.14,
    "diluted_shares_m": 1516.0,
    "lc_pct": 10.0,
-   "lc_note": "the release's sales summary: total sales +3.0% reported, +10.0% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +3.0% reported, +10.0% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Feb. 20, 2015, the board of directors of Abbott declared the company’s quarterly dividend of $0.24 per share'",
    "next_print": "Q2 2015 print (mid-July)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.35 against $0.14; the company's EPS excluding specified items $0.47 against $0.34 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3381,7 +3381,7 @@
    "eps_q_prior": 0.28,
    "diluted_shares_m": 1504.0,
    "lc_pct": 10.8,
-   "lc_note": "the release's sales summary: total sales +2.2% reported, +10.8% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +2.2% reported, +10.8% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On June 12, 2015, the board of directors of Abbott declared the company’s quarterly dividend of $0.24 per share'",
    "next_print": "Q3 2015 print (mid-October)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.52 against $0.28; the company's EPS excluding specified items $0.52 against $0.49 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3429,7 +3429,7 @@
    "eps_q_prior": 0.29,
    "diluted_shares_m": 1505.0,
    "lc_pct": 10.9,
-   "lc_note": "the release's sales summary: total sales +1.4% reported, +10.9% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +1.4% reported, +10.9% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On September 17, 2015, the board of directors of Abbott declared the company’s quarterly dividend of $0.24 per share'",
    "next_print": "Q4 2015 print (late January)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.39 against $0.29; the company's EPS excluding specified items $0.54 against $0.54 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3477,7 +3477,7 @@
    "eps_q_prior": 0.41,
    "diluted_shares_m": 1498.0,
    "lc_pct": 4.9,
-   "lc_note": "the release's sales summary: total sales -3.1% reported, +4.9% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales -3.1% reported, +4.9% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Dec. 11, 2015, the board of directors of Abbott increased the company’s quarterly dividend to $0.26 per share'",
    "next_print": "Q1 2016 print (mid-April)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.46 against $0.41; the company's EPS excluding specified items $0.62 against $0.62 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3542,7 +3542,7 @@
    "eps_q_prior": 0.35,
    "diluted_shares_m": 1484.0,
    "lc_pct": 5.1,
-   "lc_note": "the release's sales summary: total sales -0.2% reported, +5.1% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales -0.2% reported, +5.1% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Feb. 19, 2016, the board of directors of Abbott declared the company’s quarterly dividend of $0.26 per share'",
    "next_print": "Q2 2016 print (mid-July)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.04 against $0.35; the company's EPS excluding specified items $0.41 against $0.47 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3590,7 +3590,7 @@
    "eps_q_prior": 0.52,
    "diluted_shares_m": 1480.0,
    "lc_pct": 6.4,
-   "lc_note": "the release's sales summary: total sales +3.2% reported, +6.4% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +3.2% reported, +6.4% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On June 10, 2016, the board of directors of Abbott declared the company’s quarterly dividend of $0.26 per share'",
    "next_print": "Q3 2016 print (mid-October)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.40 against $0.52; the company's EPS excluding specified items $0.55 against $0.52 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3638,7 +3638,7 @@
    "eps_q_prior": 0.39,
    "diluted_shares_m": 1476.0,
    "lc_pct": 4.0,
-   "lc_note": "the release's sales summary: total sales +2.9% reported, +4.0% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +2.9% reported, +4.0% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Sept. 15, 2016, the board of directors of Abbott declared the company’s quarterly dividend of $0.26 per share'",
    "next_print": "Q4 2016 print (late January)",
    "eps_note": "GAAP diluted EPS from continuing operations $-0.24 against $0.39; the company's EPS excluding specified items $0.59 against $0.54 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3686,7 +3686,7 @@
    "eps_q_prior": 0.46,
    "diluted_shares_m": 1483.0,
    "lc_pct": 3.8,
-   "lc_note": "the release's sales summary: total sales +2.8% reported, +3.8% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +2.8% reported, +3.8% operational (the exchange effect is the difference); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Dec. 9, 2016, the board of directors of Abbott increased the company’s quarterly dividend to $0.265 per share'",
    "next_print": "Q1 2017 print (mid-April)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.51 against $0.46; the company's EPS excluding specified items $0.65 against $0.62 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3707,7 +3707,7 @@
     "intl_pct": 1.6,
     "tax_rate": 0.2477,
     "tax_note": "FY16 taxes on earnings $350M / pre-tax $1,413M",
-    "excluded": "a distorted year: GAAP diluted EPS from continuing operations $0.71, earnings from continuing operations $1,063M (Q4 2016 release), while the release lists ('2016 Net Earnings from Continuing Operations, excluding Specified Items, excludes net after-tax charges of $2.218 billion, or $1.49 per share, for intangible amortization expense, the foreign exchange loss related to Venezuela, an adjustment to the equity investment in Mylan, expenses associated with acquisitions, including bridge facility fees, other charges related to cost reduction initiatives and other expenses and the recognition of deferred taxes associated with the pending sale of AMO, partially offset by the favorable impact of a net tax benefit as a result of the resolution of various tax positions from prior years.') net after-tax charges of $2,218M; less intangible amortization (recurring) at its whole pre-tax $550M, more than $1,668M of the listed items (the foreign exchange loss related to Venezuela, the Mylan equity investment adjustment, acquisition expenses and the deferred taxes on the pending AMO sale among them) exceed the year's income, so reported EPS is under half the year's EPS without them (the AAPL FY2002 test); the company's $2.20 also removes the recurring amortization, so no figure excluding only one-offs is published; as the latest year it is excluded and its own days leave the P/E window (the NKE FY2018 rule)"
+    "excluded": "a distorted year: GAAP diluted EPS from continuing operations $0.71, earnings from continuing operations $1,063M (Q4 2016 release), while the release lists ('2016 Net Earnings from Continuing Operations, excluding Specified Items, excludes net after-tax charges of $2.218 billion, or $1.49 per share, for intangible amortization expense, the foreign exchange loss related to Venezuela, an adjustment to the equity investment in Mylan, expenses associated with acquisitions, including bridge facility fees, other charges related to cost reduction initiatives and other expenses and the recognition of deferred taxes associated with the pending sale of AMO, partially offset by the favorable impact of a net tax benefit as a result of the resolution of various tax positions from prior years.') net after-tax charges of $2,218M; less intangible amortization (recurring) at its whole pre-tax $550M, the rest of the listed items (the foreign exchange loss related to Venezuela, the Mylan equity investment adjustment, acquisition expenses and the deferred taxes on the pending AMO sale among them) exceed the year's income, so reported EPS is under half the year's EPS without them (the AAPL FY2002 test); the company's $2.20 also removes the recurring amortization, so no figure excluding only one-offs is published; as the latest year it is excluded and its own days leave the P/E window (the NKE FY2018 rule)"
    }
   },
   {
@@ -3753,7 +3753,7 @@
    "eps_q_prior": 0.04,
    "diluted_shares_m": 1735.0,
    "lc_pct": 29.7,
-   "lc_note": "the release's sales summary: total sales +29.7% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +3.2% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +29.7% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +3.2% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Feb. 17, 2017, the board of directors of Abbott declared the company’s quarterly dividend of $0.265 per share'",
    "next_print": "Q2 2017 print (mid-July)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.22 against $0.04; the company's EPS excluding specified items $0.48 against $0.41 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3802,7 +3802,7 @@
    "eps_q_prior": 0.4,
    "diluted_shares_m": 1749.0,
    "lc_pct": 24.4,
-   "lc_note": "the release's sales summary: total sales +24.4% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +2.9% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +24.4% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +2.9% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On June 9, 2017, the board of directors of Abbott declared the company’s quarterly dividend of $0.265 per share'",
    "next_print": "Q3 2017 print (mid-October)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.15 against $0.40; the company's EPS excluding specified items $0.62 against $0.55 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",
@@ -3851,7 +3851,7 @@
    "eps_q_prior": -0.24,
    "diluted_shares_m": 1754.0,
    "lc_pct": 28.8,
-   "lc_note": "the release's sales summary: total sales +28.8% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +5.6% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)",
+   "lc_note": "the release's sales summary: total sales +28.8% reported, St. Jude Medical (acquired 2017-01-04) in as published; the release states no growth excluding exchange on that basis, so the reported growth is used as stated; its 'comparable operational' +5.6% adds St. Jude Medical's prior-year sales and leaves out AMO (a pro forma basis, shown only); both quarters from continuing operations as the release states them (the developed markets branded generics and animal health businesses discontinued; the year-ago quarter as the release restates it)",
    "cash_return_text": "'On Sept. 14, 2017, the board of directors of Abbott declared the company’s quarterly dividend of $0.265 per share'",
    "next_print": "Q4 2017 print (late January)",
    "eps_note": "GAAP diluted EPS from continuing operations $0.32 against $-0.24; the company's EPS excluding specified items $0.66 against $0.59 (shown only: it also removes recurring intangible amortization, cost reduction and other costs)",

@@ -310,7 +310,7 @@ def vintage(fy):
         "published": SOURCES[TENK_ID[fy]]["published"],
         "sources": sorted({*eps_src.values(), *sh_src.values()}, key=lambda s: int(s[2:])),
         "company": "Abbott Laboratories", "exchange": "NYSE", "fy_label": f"FY{fy % 100:02d}",
-        "business_line": "diversified health care: nutritionals, diagnostics, medical devices and branded generic pharmaceuticals",
+        "business_line": f"health care products by the FY{fy} 10-K's segments: established pharmaceuticals, nutritionals, diagnostics and vascular",
         "fiscal_year_ends": {y: f"{y}-12-31" for y in srt(gaap)},
         "eps_gaap": srt(gaap),
         "eps_normalized": srt(eps), "eps_sources": srt(eps_src),
@@ -466,9 +466,12 @@ for q, acc, sid, nxt in REL:
                    f"published; the release states no growth excluding exchange on that basis, so the reported growth is used as "
                    f"stated; its 'comparable operational' {comp:+.1f}% adds St. Jude Medical's prior-year sales and leaves out AMO (a "
                    f"pro forma basis, shown only)")
-    if (fy, qn) >= (2014, 3):
+    if (fy, qn) == (2014, 3):
         lc_note += ("; both quarters from continuing operations as the release states them (the developed markets branded generics "
-                    "business discontinued from Q3 2014, animal health from Q4 2014; the year-ago quarter as the release restates it)")
+                    "business discontinued from this release; the year-ago quarter as the release restates it)")
+    elif (fy, qn) >= (2014, 4):
+        lc_note += ("; both quarters from continuing operations as the release states them (the developed markets branded generics "
+                    "and animal health businesses discontinued; the year-ago quarter as the release restates it)")
     sales, cos, pre = st["sales"], st["cos"], st["pretax"]
     assert abs(tot_m - sales[0]) <= 1.0 and abs(us_m + it_m - tot_m) <= 1.0, (q, tot_m, us_m, it_m, sales)
     assert abs(pct(sales[0], sales[1]) - tot_pct) <= 0.15, (q, "the stated growth matches the statement")
@@ -572,6 +575,8 @@ for q, y in (("Q4 2013", 2012), ("Q4 2014", 2013)):
 #    amortization counted as a one-off; 2016 fails even with it left out at its whole pre-tax amount (an upper bound on its
 #    after-tax amount), so the year is distorted (the AAPL FY2002 test) and, as the latest year, it leaves with its own days ──
 OFF = {
+    "2013a": ("Q4 2013", r"2013 Net Earnings from Continuing Operations, excluding Specified Items, excludes net after-tax charges of \$806 "
+                         r"million, or \$0\.51 per share, .*? as discussed in note 5\."),
     2013: ("Q4 2014", r"2013 Net Earnings from Continuing Operations, excluding Specified Items, excludes after-tax charges of \$609 "
                       r"million, or \$0\.38 per share, for intangible amortization expense, expenses associated with cost reduction "
                       r"initiatives, a philanthropic contribution to the Abbott Fund, and other costs, including integration and "
@@ -589,11 +594,11 @@ for y, (q, rx) in OFF.items():
     s_ = sentence(p, rx)
     per = float(re.search(r"or \$(\d\.\d\d) per share", s_).group(1))
     fs = FULL[int(q[-4:])]
-    k = 0 if y == int(q[-4:]) else 1
+    k = 0 if str(y)[:4] == q[-4:] else 1
     gaap, adj = fs["eps"][k], fs["adj"][k]
     assert round(gaap + per, 2) == adj, (y, gaap, per, adj)
     ONE_OFF[y] = (q, gaap, adj, per, s_)
-assert all(ONE_OFF[y][1] >= ONE_OFF[y][2] / 2 for y in (2013, 2014, 2015))
+assert all(ONE_OFF[y][1] >= ONE_OFF[y][2] / 2 for y in ("2013a", 2013, 2014, 2015))
 q16 = "Q4 2016"
 amort16 = FULL[2016]["am"][0]
 items16 = float(re.search(r"\$(\d\.\d+) billion", ONE_OFF[2016][4]).group(1)) * 1000
@@ -602,7 +607,7 @@ cont16 = cont16[0]
 assert items16 - amort16 > cont16, ("2016 passes: decide again", items16, amort16, cont16)
 EXCL_2016 = (f"a distorted year: GAAP diluted EPS from continuing operations ${ONE_OFF[2016][1]:.2f}, earnings from continuing operations "
              f"${cont16:,.0f}M ({q16} release), while the release lists ('{ONE_OFF[2016][4]}') net after-tax charges of ${items16:,.0f}M; "
-             f"less intangible amortization (recurring) at its whole pre-tax ${amort16:,.0f}M, more than ${items16 - amort16:,.0f}M of the "
+             f"less intangible amortization (recurring) at its whole pre-tax ${amort16:,.0f}M, the rest of the "
              f"listed items (the foreign exchange loss related to Venezuela, the Mylan equity investment adjustment, acquisition "
              f"expenses and the deferred taxes on the pending AMO sale among them) exceed the year's income, so reported EPS is under "
              f"half the year's EPS without them (the AAPL FY2002 test); the company's ${ONE_OFF[2016][2]:.2f} also removes the recurring "
@@ -616,7 +621,7 @@ del VINTAGES[2016]["eps_normalized"]["2016"], VINTAGES[2016]["eps_sources"]["201
 
 def oneoff_text(y):
     q, g, a, per, _ = ONE_OFF[y]
-    return f"{y} ${g:.2f} against the company's ${a:.2f}: listed items ${per:.2f} a share net, intangible amortization included ({q} release)"
+    return f"{str(y)[:4]} ${g:.2f} against the company's ${a:.2f}: listed items ${per:.2f} a share net, intangible amortization included ({q} release)"
 
 
 for fy, v in VINTAGES.items():
@@ -627,12 +632,12 @@ for fy, v in VINTAGES.items():
         "); the company's EPS 'excluding specified items' also removes intangible amortization, cost reduction and other costs, which "
         "recur, so it is shown only (the PFE, BMY and LLY rule); 2012 fails the one-off test on the restated basis (the debt "
         "extinguishment loss exceeds its continuing income), so the history starts with 2013; "
-        + "; ".join(oneoff_text(y) for y in range(2013, min(fy, 2015) + 1))
+        + "; ".join(oneoff_text(y) for y in (["2013a"] if fy == 2013 else list(range(2013, min(fy, 2015) + 1))))
         + " (each reported EPS over half the year's EPS without every listed item, amortization included)"
         + ("; 2016 fails it (below)" if fy == 2016 else ""))
-for y in (2013, 2014, 2015, 2016):
-    SOURCES[{"Q4 2014": "AB53", "Q4 2015": "AB57", "Q4 2016": "AB61"}[ONE_OFF[y][0]]]["supports"] += \
-        f"; the {y} specified items, after tax and per share: the one-off test"
+for y in ("2013a", 2013, 2014, 2015, 2016):
+    SOURCES[{"Q4 2013": "AB49", "Q4 2014": "AB53", "Q4 2015": "AB57", "Q4 2016": "AB61"}[ONE_OFF[y][0]]]["supports"] += \
+        f"; the {str(y)[:4]} specified items, after tax and per share: the one-off test"
 SOURCES["AB49"]["supports"] += "; 2012 restated from continuing operations without AbbVie ($0.36), the one-off test"
 SOURCES["AB53"]["supports"] += "; 2013 restated without the discontinued businesses ($1.26)"
 
