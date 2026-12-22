@@ -4358,7 +4358,11 @@ touching either directory.
   209 dates to 2017-12-29, none refused; the FY2013-FY2016 10-Ks restate earlier years without AbbVie, then the Mylan and Zoetis
   businesses (Q4 2013 and Q4 2014 prints `restates`); 2012 re-tested on that basis is distorted by its debt extinguishment loss, so the
   history and window start with 2013 (kept: 147 classes); GAAP still; 2016 ($0.71) distorted, excluded ("ex-FY16"); 2017 BASE the
-  reported growth with St. Jude Medical (comparable growth pro forma, shown only); RICH 136, CHEAP 54, FAIR 19 (retro/README.md, "ABT 2014-2017").
+  reported growth with St. Jude Medical (comparable growth pro forma, shown only); RICH 136, CHEAP 54, FAIR 19 (retro/README.md, "ABT 2014-2017"). From 2018:
+  209 dates to 2021-12-31, none refused; GAAP still (FY18 $1.31, FY19 $2.06, FY20 $2.49); 2017 ($0.20, the tax reform charge) is distorted,
+  excluded with 2016 left a gap ("would leave neither", the MU reading), then from the Q4 2018 print it takes the years before it, so the
+  history and window start with 2018 (gaps only: 91 classes); the Q1 2020 suspension voids the FY2020 guides, "at least" figures are bounds;
+  the fiscal-year organic sales guides and else the quarter's organic growth are BASE; CHEAP 130, RICH 64, FAIR 15 (retro/README.md, "ABT 2018-2021").
   BSX (Boston Scientific Corporation, NYSE: BSX, CIK 885725), the hundred-and-sixth ticker, sits in `staging/retrospective/BSX` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN machinery (`build_bsx.py`,
   `bsx_engine.py.tmpl`, `retro/generators/bsx/`); EPS 2002-2005 at the company's EPS excluding net special charges ($0.50, $0.62, $1.63,
