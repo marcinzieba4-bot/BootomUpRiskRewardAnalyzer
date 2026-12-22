@@ -86,18 +86,19 @@ The B shares went from DKK 340 (2010-01-08) to 994 (2013-12-30), as traded, with
 ## Observations (hypotheses)
 
 1. **RICH was wrong 199 times out of 199.** It is the clearest failure of the series. The price was high against its own history on last year's EPS, and
-   EPS then grew 22-38% a year. At two years 208 of 209 dates landed nearest XBULL, one nearest BULL. As the dates overlap, this is one long
+   EPS then grew 38%, 22% and 30% in 2010-2012. At two years 208 of 209 dates landed nearest XBULL, one nearest BULL. As the dates overlap, this is one long
    episode, not 199 independent errors.
 2. **Stale EPS is the prime suspect, and it was the largest call before any outcome was seen.** Without an EPS guide the current P/E uses last year's EPS while
    the window's past years use their own. To test elsewhere: for a company that guides operating profit, financial items and tax, does an EPS built
    from them classify better? It would have moved 84 dates toward CHEAP or FAIR here. One ticker with one outcome cannot justify the change.
-3. **The tier ordered returns inside each year although the class did not.** Median two-year return, BUY / ACCUMULATE / WATCHLIST / AVOID: 2010 (RICH
-   dates) +110 / +101 / +95 / +80%; 2011 +82 / +81 / +61 / +54% (RICH); 2013 +114 / +106 / +101 / +46% (RICH). Pullbacks in a compounder labelled RICH
+3. **The tier ordered returns inside each year although the class did not.** Median two-year return, BUY / ACCUMULATE / WATCHLIST / AVOID: (RICH dates only)
+   2010 +103 / +100 / +94 / +80%; 2011 +81 / +79 / +61 / +53%; 2013 +114 / +105 / +101 / +46%; 2012 is AVOID on 51 of 52. Some groups hold one or two dates. Pullbacks in a compounder labelled RICH
    were the better entries. The level was wrong, the ranking was useful.
 4. **BASE has no margin term.** The operating margin went from 29.2% (2009) to 37.8% (2012), and buybacks took 2% of the shares a year. BASE stayed at
-   9.6-14.4%, BULL at 16.5-21.0%. A company that grows profit faster than sales every year for a decade is read as if it will stop.
-5. **The weakest entries were the ones before the regulator's letter.** The AVOID dates of January to March 2013 returned a median +45.8%, those after
-   the fall about +100%. The letter was public only after the last of the former group's weekly closes up to 2013-02-08; the model has no field for a pending approval.
+   9.6-14.4%, BULL at 16.5-21.0%. A company whose profit grows faster than its sales is read as growing only with sales.
+5. **The weakest entries were the ones before the regulator's letter.** The six dates of
+   2013-01-04 to 2013-02-08 returned +34.3% to +48.2%; those after the fall of 11 February +53.4% on 2013-02-15, rising past +100% by 2013-03-27. The model
+   has no field for a pending approval.
 6. **The earlier hypotheses, checked on new dates.** RICH penalizing a steady compounder (2008-2009, no. 2) is repeated, far more strongly.
    CHEAP held again, on 3 dates only. The scenario band was too low again (no. 5).
 
