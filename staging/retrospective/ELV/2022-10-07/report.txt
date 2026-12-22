@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ELV  ·  Elevance Health, Inc.  ·  $467.06  ·  RETROSPECTIVE as of 2022-10-07
+  Signal: ✕ AVOID   Ratio B: 3.86x   Adj gap: -1.83  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2022-10-07; latest print Q2 2022 (Jul 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E operating revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial & Specialty Busin  $ 43.08  $43.08  $51.65    +0.00    +8.57
+    +5.7% operating revenue in FY21
+  Government Business           $ 92.04  $92.04  $110.35    +0.00   +18.31
+    +15.9% operating revenue in FY21
+  IngenioRx                     $ 14.05  $14.05  $16.84    +0.00    +2.79
+    +21.9% operating revenue in FY21
+  Other                         $  2.84  $ 2.84  $ 3.41    +0.00    +0.57
+    +18.9% operating revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $152.01  $152.01  $182.25    +0.00   +30.24
+  FY2022E = FY21 $136.943B × (1 + 11.0%: FY22 operating revenue guide (Q4 2021 release)); split pro rata to FY21 operating revenue (FY21 growth)
+  Q2 2022 (Jul 20): operating revenue $38.482B +15.6% YoY (+1.6% QoQ); premiums +15.9%; administrative fees and other revenue +13.9%;
+  benefit expense ratio 87.00% (+21.5bp); SG&A expense ratio 11.09% (-38.8bp); operating gain margin 6.15% (-10.2bp); EPS $6.79 vs $7.25
+  Operating revenue $38,482M vs $33,279M a year earlier, $37,886M the quarter before (premiums, fees, product and other revenue); premiums $33,076M (+15.9%), product revenue $3,568M, administrative fees and other revenue $1,838M (+13.9% together); net investment income $381M (-4.7%), outside operating revenue; diluted EPS $6.79 vs $7.25 a year earlier (GAAP net income per share; 'Second quarter GAAP net income was $6.79 per share, including net negative adjustment items of $1.25 per share'); diluted shares 243.4M vs 247.4M a year earlier; medical members 47.1M at the quarter's end; the cost of products sold ($3,069M vs $2,614M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,653M, after noncontrolling interests
+  FY22 guide (Q4 2021 release, Q1 2022 release, Q2 2022 release): no EPS range in numbers (Q2 2022 release: 'greater than $25.28 per share', a one-sided bound); operating revenue about $152.0B (+11% on FY21's $136.94B; Q4 2021 release); no operating margin guide in numbers; beside it, not used: adjusted net income per share 'Greater than $28.70'; the Blue Cross Blue Shield antitrust suit: a settlement with the subscribers, 'subject to final approval by the Court' (FY2021 10-K)
+
+  FY2022E EPS check:  $152.010B × 5.8% pre-tax × (1−23.1%) ÷ 0.243B  =  $27.81  (FY2022E: no numeric EPS guide: the Q2 2022 release's 'greater than $25.28 per share' is a one-sided bound, no field (the CAT rule), FY21's $24.73 stands)
+  FY2024E BEAR check: $152.010B × 5.8% ÷ 0.229B  =  $29.62  (scenario $23.44)
+  FY2024E BULL check: $182.250B × 6.2% ÷ 0.229B  =  $37.96  (scenario $32.19)
+  Every 1pp of pre-tax margin ≈ $4.803 EPS ≈ $71.57/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%    +15.9%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   +21.5bp  ◦ BASE  ██░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%    +13.9%  ◦ BASE  ██░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp   -38.8bp  ◦ BASE  ██░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   -10.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.45 / 4.00  (back-solved from $467.06 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.62  →  Gap -1.83  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 operating revenue +13.4%, premiums +12.7%, benefit expense ratio 87.45%; Q2 benefit expense ratio 87.00% (+22bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.9x FY22E vs a 14.9x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY22 operating revenue guide +11% vs a 7.4% 9-yr median  (+0.36 × 20%  =  +0.072)
+    +  FY21 cash and investments $33.66B, cash flows from operations $8.36B, debt-to-total-capital 38.9%, dividend $5.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                        +15.9%    +11.0%   -4.9%  Fully insured membership and premium …
+  Benefit expense ratio                +21.5bp  +250.0bp  +228.5bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)        +13.9%     -7.0%  -20.9%  Self-funded clients and services shrink
+  SG&A expense ratio                   -38.8bp   +20.0bp  +58.8bp  Administrative costs outgrow revenue
+  Operating gain margin change         -10.2bp  -120.0bp  -109.8bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$306.11  (model)  /  $232.06 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: operating revenue went from +18.0% (Q1 2022) to +15.6% YoY (Q2 2022), +1.6% on the quarter before;
+  the bear case needs the benefit expense ratio (+21.5bp YoY now) rising further
+  and premium growth (+15.9% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $24.73  (FY2022E: no numeric EPS guide: the Q2 2022 release's 'greater than $25.28 per share' is a one-sided bound, no field (the CAT rule), FY21's $24.73 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2012 6.6x, 2013 6.8x, 2014 9.4x, 2015 13.1x, 2016 12.7x, 2017 10.0x, 2018 15.2x, 2019 12.7x, 2020 9.7x, 2021 11.6x, 2022 17.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $272.03/share
+  Current $467.06 vs Updated EPP $272.03:  +72%  ⚠ far above floor — large drawdown room
+  Bear $232.06 vs Updated EPP $272.03:  -15%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0       +3.1   BASE floor (vs +16 now)
+  Benefit expense ratio                        120.0      +98.5   BASE floor (vs +22 now)
+  Fee revenue (admin fees+other)                 9.0       -4.9   BASE floor (vs +14 now)
+  SG&A expense ratio                           -30.0       +8.8   BASE floor (vs -39 now)
+  Operating gain margin change                 -10.0       +0.2   BASE floor (vs -10 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $24.73 × (1+12.1%)² = $31.08
+  At 14x P/E (conservative):  $435.06/share
+  + Cumul. dividends (2yr):  +$10.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $435.06  (▼32.00 from $467.06)
+  Conservative total return:  -5% over 2yr  = -2%/yr
+
+  12.1% EPS growth is what is left once the premium multiple (18.9x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2024E EPS of $32.61,
+  i.e. 14.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $370.00  –  $533.68  (at 59th pct of range)
+  Annual dividend:      $5.12/share  (yield 1.1%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.65
+  1-sigma range (1yr):  $337.68  –  $596.44  ($467.06 ± 28%)
+  2-sigma range (1yr):  $208.31  –  $725.81
+  ────────────────────────────────────────────────────────────
+  Bear $232.06 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +24% off its October
+  low (52 weeks) while operating revenue went from +18.0% (Q1 2022) to +15.6% YoY (Q2 2022), +1.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       23.44    9.9x  $ 232.06    40.7%      2.5%   +38.2pp  EPS -2.7%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       32.19   14.9x  $ 479.63    44.2%      8.6%   +35.6pp  EPS +14.1%/yr (FY22 guide + margin + buyback); P/E at its 10-yr median
+  BULL       32.19   16.4x  $ 527.92    12.7%     30.2%   -17.5pp  EPS +14.1%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      38.10   18.4x  $ 701.04     2.4%     58.7%   -56.3pp  EPS +24.1%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $390.29  /  Market EV: $618.10  /  Current: $467.06
+  Conservative EV (2yr, ④): $435.06 + $10.55 divs = $445.61 total value
+  Downside (→ Bear $232.06): 50.3%   Upside (→ Bull $527.92): 13.0%   Ratio B 3.86x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $467.06 the market needs $617.69 in two years —
+  above the BULL case. That is a market composite of 3.45 against a model
+  read of 1.62: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.86x     +72%    -1.83  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.33x     +72%    -1.35  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    22.42x     +72%    -2.31  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.97x     +72%    -1.72  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.36x     +72%    -1.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.86x     +72%    -1.53  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.86x     +35%    -1.73  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.86x     +72%    -1.50  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (the quarter ends in Sep) — operating revenue against the FY22 operating revenue guide: +11% YoY
+  (2) Medical costs — the benefit expense ratio was 87.00% in Q2 2022 (+21.5bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY22 EPS guide — 'greater than $25.28 per share' (Q2 2022 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 11.09% in Q2 2022 (-38.8bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 19x — dividend $5.12 a year: 'On January 25, 2022, our Audit Committee declared a quarterly cash dividend to shareholders of $1.28 per share' (FY21 10-K); diluted shares 243.4M vs 247.4M a year earlier
+  ✕ AVOID  |  EPP floor $272.03  |  ADD below ~$407.69  |  TRIM above $527.92
+════════════════════════════════════════════════════════════════════════
+

@@ -4462,6 +4462,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   withdrawn on 2020-04-29 (`withdrawn`). Product revenue (IngenioRx) is in the fee signal, its cost in `drugs_m`. Suits and deals are text only. RICH
   172, FAIR 30, CHEAP 7 (all but 2020 is RICH); AVOID 160, ACCUMULATE 19, WATCHLIST 17, BUY 13. To extend: the 2022 change of name
   and symbol, GENAI and GLP1 readings, the FY2021 10-K's missing five-year table, insurance accounting in 2023.
+  2022-2026: 259 more weeks to 2026-12-18 (`gen_elv_2022.py`), the last range; Elevance Health, Inc. (ELV) from 2022-06-29 (`company_names`). 15 of 20 EPS
+  guides are bounds, no field: the largest call, 18 classes and 118 tiers (in 2026 FY25's $25.21 stands above "At least $22.00"). Revenue outlooks are words
+  from FY2024, no field (14 classes). 2021-2022 EPS are restated for insurance accounting from the FY2023 10-K; no 10-K has a five-year table. SG&A is the
+  company's operating expense from 2023. GENAI and GLP1 do not apply (`ai_text`). The CMS notice of 2026 is text only. RICH 185, CHEAP 72 (2024-12-06 to
+  2026-04-17), FAIR 2; AVOID 136, BUY 110, WATCHLIST 9, ACCUMULATE 4. To extend: the week of 2026-12-21, then the Q4 2026 release.
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->

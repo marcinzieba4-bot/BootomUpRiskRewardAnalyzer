@@ -182,6 +182,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 ELV          # the ELV series (WellPoint, Inc., NYSE: WLP) in staging/retrospective (retro/README.md, "ELV")
     python3 retro/tools/firewall.py 2018-01-01 ELV          # ELV 2014-2017: also a planted later name and symbol, deal states and cloud words
     python3 retro/tools/firewall.py 2022-01-01 ELV          # ELV 2018-2021: also a planted later withdrawal of every year's revenue guide
+    python3 retro/tools/firewall.py 2026-12-19 ELV          # ELV 2022-2026: also planted words on artificial intelligence in a later 10-K
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
     python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
     python3 retro/tools/firewall.py 2010-01-01 D            # the D series (Dominion Resources, Inc.) in staging/retrospective (retro/README.md, "D")
@@ -4098,6 +4099,7 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "withdrawn": ["rev_guide_usd_b"],              # a withdrawal
                                 "withdrawn_quote": "PLANTED", "quotes": ["PLANTED"]})
         v["cloud_text"] = "PLANTED"                                                            # and a later 10-K's cloud text
+        v["ai_text"] = "PLANTED"                                                               # and its AI text (ELV 2022-2026)
         f["dividends"][-1]["annual"] = 9.99                                                    # and a later annual rate (ELV 2010-2013)
         f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "symbol": "PLANTED", "source": last["source"],
                                                   "symbol_source": last["source"], "quotes": ["PLANTED"]})      # (ELV 2014-2017) a later
