@@ -15,13 +15,15 @@ The method r2 inputs map as follows (retro/README.md, "BAS"):
   - current-FY EPS: no outlook gives one, so the last full year's stands (the rollover rule),
   - forward revenue growth: the 2007 sales figure of the Q3 2007 outlook ('close to €58 billion') until the year is reported; every other outlook is
     words, so the latest quarter's sales growth less the currency points its report states (as reported where it states none),
+  - (BAS 2010-2013) the 2010 sales figure of the Q3 2010 outlook ('around €63 billion') is read the same way; the 2012 figures BASF restated in
+    March 2013 are a vintage of their own; CLOUD, live from 2012-10-30, is read on the annual report in force (the vintage's theme_reads),
   - guided margin step: none,
   - the two-for-one split of 2008-06-27: per-share figures published before it are divided by two, share counts doubled.
 
 Output goes to staging/retrospective/BAS until the series is added to the archive (--out archive/retrospective/BAS).
 
 Usage
-  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAS/20*/ --no-index
 """
 import argparse
@@ -50,7 +52,7 @@ RULE_T_KEYS = {"oil_gas": 1, "chemicals": 1, "sales": 1, "ebit_margin": 10, "pre
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "og_pct", "ch_pct",
               "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "shares_m", "shares_basis",
               "lc_pct", "lc_note", "factors_note", "next_print", "fy_actual"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word"}
 
 
 def fiscal_year(day):
@@ -199,7 +201,7 @@ def build(as_of, facts, raw, spx, engine, out):
         g_now = sg["sales_growth"]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales outlook", f"{fy_now} sales outlook", fy_now
         fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{last_fy % 100:02d}'s €{last_rev:.2f}B"
-        fy_rev_label = f"{fy_now} sales outlook of close to €{sg['sales_b']:.0f}B"
+        fy_rev_label = f"{fy_now} sales outlook of {sg.get('sales_word', 'close to')} €{sg['sales_b']:.0f}B"
     else:
         g_now = latest["lc_pct"]
         how = "ex-currency" if latest["raw"]["fx_points"] is not None else "as reported"
@@ -251,11 +253,17 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("BASF's own reports describe its industry as cyclical;\n"
                 "  the bear needs the less cyclical businesses to stop covering for it.")
     theme_summary = "no disruption theme has dated evidence"
-    live = sorted(((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    if [k for _, k in live] != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: read the live themes {[k for _, k in live]} on BASF's own reports first")
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    reads = h.get("theme_reads", {})                                # (BAS 2010-2013) by theme, on the words of the annual report in force
+    unread = [k for _, k, _ in live if k != "OFFSHORE" and k not in reads]
+    if unread:
+        sys.exit(f"{as_of}: read the live themes {unread} on BASF's own reports first")
     why = (h["why"] + "; no disruption theme in the registry is live for a chemicals company on this date (OFFSHORE is scoped to IT "
            "services), so the watch list is empty")
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + f"; no disruption theme in the registry is live for a chemicals company on this date (of the live themes, {scopes}: "
+               + "; ".join(f"{k} {reads[k]}" for _, k, _ in live if k in reads) + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring costs and interest land")
