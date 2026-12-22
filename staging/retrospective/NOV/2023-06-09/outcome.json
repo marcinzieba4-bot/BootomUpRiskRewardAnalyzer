@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NOV",
+ "as_of": "2023-06-09",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (NOVO-B.CO in kroner, rows with no volume dropped; benchmark SPY in dollars)",
+ "horizons": {
+  "6m": {
+   "date": "2023-12-08",
+   "price": 1337.2,
+   "dividends": 6.0,
+   "total_return_pct": 23.0,
+   "benchmark_total_return_pct": 7.8,
+   "excess_pct": 15.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-06-07",
+   "price": 1968.0,
+   "dividends": 18.8,
+   "total_return_pct": 82.0,
+   "benchmark_total_return_pct": 25.8,
+   "excess_pct": 56.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-06-06",
+   "price": 980.7,
+   "dividends": 41.6,
+   "total_return_pct": -6.3,
+   "benchmark_total_return_pct": 42.7,
+   "excess_pct": -49.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-06-09",
+   "price": 539.0,
+   "dividends": 65.0,
+   "total_return_pct": -44.7,
+   "benchmark_total_return_pct": 76.4,
+   "excess_pct": -121.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-06-25",
+   "price": 2056.0
+  },
+  "low": {
+   "date": "2025-04-22",
+   "price": 780.0
+  },
+  "max_drawdown_pct": -62.1,
+  "return_to_avg_price_m12_m24_pct": 30.8
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}

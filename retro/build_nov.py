@@ -22,11 +22,12 @@ The method r2 inputs map as follows (decided before any NOV model was built or s
     (without the costs of discontinuing AERx, where the announcement prints it so), the quarter against the year-ago quarter;
   - dividend: the last full year's dividend per share, proposed with the full-year results.
 Kind DURABLE. OFFSHORE, the one live theme in 2008-2009, is scoped to IT services. CLOUD (live 2012-10-30), and ECOMMERCE, STREAMING and
-ENERGY_TRANSITION (2015), EV and CRYPTO (2020) are out of scope by the reading each annual report's vintage carries ('theme_reads', from
+ENERGY_TRANSITION (2015), EV and CRYPTO (2020), GENAI (2022) and GLP1 (2023) are out of scope by the reading each annual report's vintage carries ('theme_reads', from
 FY2009): any other live theme, event or change of name is refused until its encoding is decided.
 A one-off with a company-published figure without it (the NNIT gain of Q1 2015) follows that figure in EPS and the operating margin. From the
 first print that uses it the diabetes segment carries its new name ('dc_name': Q2 2015, Q4 2017, Q4 2018 and Q4 2019), and biopharmaceuticals
-its own ('bio_name': 'Biopharm' from Q4 2019); the lines themselves are unchanged.
+its own ('bio_name': 'Biopharm' from Q4 2019, 'Rare disease' from Q1 2022); the lines themselves are unchanged. The prints of 2026 carry the
+company's adjusted sales, gross profit and operating profit (no 340B provision reversals, no major impairments); their note keeps the reported ones.
 
 Weekly dates (--weekly START END): one per ISO week on the Copenhagen trading days, the week's last, except in a week with a print, where it
 is the first trading day after its 'published' date.
@@ -36,6 +37,7 @@ Usage
   python3 retro/build_nov.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_nov.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_nov.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_nov.py --weekly 2022-01-01 2026-12-18
   python3 retro/build_nov.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/20*/ --no-index
 """
@@ -66,7 +68,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "gross_margin_bp", "op_margin", "op_margin_bp", "op_note", "next_print", "fy_actual", "dc_name", "bio_name"}
 # the signal's name (32 columns) under each name the diabetes segment has carried; a name not listed is refused
 DC_SIGNAL = {"Diabetes and obesity care": "Diabetes & obesity care growth", "Diabetes care and obesity": "Diabetes care & obesity growth",
-             "Diabetes and obesity": "Diabetes & obesity growth", "Diabetes and Obesity care": "Diabetes & Obesity care growth"}
+             "Diabetes and obesity": "Diabetes & obesity growth", "Diabetes and Obesity care": "Diabetes & Obesity care growth",
+             "Obesity and Diabetes care": "Obesity & Diabetes care growth", "Obesity and Diabetes": "Obesity & Diabetes growth"}
+BIO_SIGNAL = {"Blood & endocrine disorders": "Blood & endocrine growth"}          # the second segment's, only where '<name> growth' is over 32 columns
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_dkk_b", "diluted_shares_m", "sales_growth", "net_profit_m", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "sales_lc", "sales_dkk", "kind", "quote", "components", "note"}      # 'sens_components' is not read here
 
@@ -278,7 +282,8 @@ def build(as_of, facts, raw, spx, engine, out):
     reads = h.get("theme_reads", {})
     assert live[0][1] == "OFFSHORE" and all(k in reads for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Novo Nordisk's own filings first", live)
     scopes = "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:])
-    why = (f"{h['why']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for a health care company on this "
+    sector = "a medicine maker" if "GLP1" in {k for _, k, _ in live} else "a health care company"          # GLP1's scope names medical devices
+    why = (f"{h['why']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for {sector} on this "
            f"date (OFFSHORE is scoped to '{live[0][2]}'{scopes}), so the watch list is empty")
     dc_share = round(h["groups"][0][1] / sum(v for _, v, _ in h["groups"]) * 100, -1)
     r_ = latest["raw"]
@@ -304,6 +309,7 @@ def build(as_of, facts, raw, spx, engine, out):
     bio_low = "biopharmaceuticals"
     if "bio_name" in latest:
         bio_low = latest["bio_name"]
+        engine = engine.replace("Biopharmaceuticals growth", BIO_SIGNAL.get(bio_low, f"{bio_low} growth"))
         engine = engine.replace("Biopharmaceuticals", bio_low).replace("biopharmaceuticals", bio_low)
 
     company = facts["company"]
@@ -412,8 +418,8 @@ ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(f"a dividend of DKK {dividend:.2f} a share for the last full year; {bb['note']} ({bb['source']})")}
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
-THEME_SIGNAL_TRIGGER = "No live disruption theme covers health care"
-THEME_SUMMARY        = "no theme in the registry is live for a health care company on this date; none has dated evidence"
+THEME_SIGNAL_TRIGGER = "No live disruption theme covers {sector if "medicine" in sector else "health care"}"
+THEME_SUMMARY        = "no theme in the registry is live for {sector} on this date; none has dated evidence"
 KEY_TRIGGER_TAIL     = "{dc_cap} is about {dc_share:.0f}% of sales;\\n  the bear needs its growth and the margin to give way together."
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
