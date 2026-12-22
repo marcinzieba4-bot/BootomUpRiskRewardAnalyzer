@@ -4624,6 +4624,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $2.50, as the FY2009 10-K's $2.42 also deducts option expense. Sales without currency come from the same day's 10-Q from Q1 2012 (whole percent); Q4 2012 has none ("n/r", 13 dates). The return on capital changes method in
   Q3 2012; each change is within one release. Dollar sales guides are read as growth. CLOUD (2012-10-30) is out of scope: the 10-Ks never use the word. NuCO2 is public from 2013-02-05. CHEAP 100 (2010-2011 mostly), RICH 93
   (all of 2013), FAIR 16; 2010 at GAAP moves 25 classes, a five-year window 30, last year's EPS for the guide 103.
+  LIN 2014-2017 (2014-01-03 to 2017-12-29, 209 dates, none refused; `gen_lin_2014.py`, README "LIN 2014-2017"): still Praxair, PX. Adjusted EPS 2013 $5.93, 2014 $6.27, 2015 $5.80, 2016 $5.48. The combination with Linde AG
+  is text only (`pending_deals`) from Praxair's own 8-Ks: 2016-12-20, 2017-06-02, 2017-09-28, and the Q3 2017 release; no filing read mentions the ended talks of 2016. No sales outlook after April 2015: that guide stands to 2016-01-22, then
+  BASE takes the latest quarter's sales growth without currency. Q4 2016 has none ("n/r", 13 dates; BASE uses Q3 2016's). Q4 2013 and Q4 2014 state the growth itself (`lc_stated`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as
+  out of scope (`theme_reads`): the 10-Ks name no reserves or refinery of its own. All 209 dates RICH; GAAP EPS moves 23 classes, sales guides without currency 9, a five-year window 8. The Q4 2017 release (2018-01-25) opens the next range.
 <!-- LIN notes end -->
 <!-- PPG notes start -->
   PPG (in progress)
