@@ -5,6 +5,7 @@ ABBV (AbbVie Inc.) retrospective builder: the buildability gate, then the models
     python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31      # 271 refused (2008-01-04 .. 2013-03-08), 43 built (2013-03-15 .. 2013-12-31)
     python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31      # ABBV 2014-2017: every weekly date built
     python3 retro/build_abbv.py --weekly 2018-01-01 2021-12-31      # ABBV 2018-2021: every weekly date built
+    python3 retro/build_abbv.py --weekly 2022-01-01 2026-12-18      # ABBV 2022-2026: every weekly date built
     python3 retro/build_abbv.py --gate-md                           # rewrite staging/retrospective/ABBV/GATE.md (every range)
     python3 retro/build_abbv.py --check START END --json            # the dates that pass the gate as JSON (firewall.py's ABBV gate test)
     python3 retro/build_abbv.py 2013-03-15                          # one date
@@ -60,8 +61,8 @@ FACTS = os.path.join(HERE, "facts", "ABBV.json")
 ENGINE = os.path.join(HERE, "templates", "abbv_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "ABBV")
 SYMBOL = "ABBV"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"   # the facts were read to the end of 2021 (ABBV 2018-2021): later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
+LAST_BUILT = "2026-12-18"   # the facts were read to 2026-12-18 (ABBV 2022-2026): later dates need the next batch's facts first
 PRE_LISTING_END = "2012-12-30"   # the last Sunday before the listing week (2012-12-31 .. 2013-01-04)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us_sales": (7, 7, 8, 11), "intl_sales": (6, 8, 10, 12), "revenue": (-7, 0, 8, 12),
@@ -74,10 +75,12 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "next_print", "guide", "eps_adjusted", "eps_adjusted_why", "restated", "guide_words", "fy_actual", *DERIVED, *STATED}
 GUIDE_KEYS = {"fy", "eps", "basis", "quotes", "none_given", "eps_adjusted", "adj_quote", "adj_why", "note",
               "rev_quote", "rev_guide_usd_b", "no_field", "one_off_estimate",   # these four from ABBV 2014-2017
-              "rev_guide_pct", "rev_superseded"}                                  # these two from ABBV 2018-2021
+              "rev_guide_pct", "rev_superseded",                                  # these two from ABBV 2018-2021
+              "adjusted_only"}                                                    # this one from ABBV 2022-2026
 # the themes read for ABBV on these dates (every theme live by 2017-12-31; CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION on each
 # 10-K's words; OFFSHORE names IT services)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO from ABBV 2018-2021
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",   # EV and CRYPTO from ABBV 2018-2021
+             "GENAI", "GLP1"}                                                                      # these two from ABBV 2022-2026
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -260,7 +263,23 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: the latest GAAP EPS guide's midpoint; none given, the last full year's EPS stands (the rollover rule) ──
     _d = lambda v: f"${v[0]:.2f}" if v[0] == v[1] else f"${v[0]:.2f}-{v[1]:.2f}"
     no_field = g["eps"] is None or bool(g.get("no_field"))
-    if g["eps"] is None:
+    # (ABBV 2022-2026) a release that guides adjusted EPS only: an earlier print's GAAP range for the same year that no filing withdrew
+    # or revised stands (the UNH, MMM and PCG reading); with none, the last full year's GAAP EPS (the rollover rule)
+    stand = None
+    if g["eps"] is None and g.get("adjusted_only"):
+        prior = [p for p in public if p["guide"]["fy"] == cur_fy and p["guide"]["eps"] is not None and not p["guide"].get("no_field")
+                 and p["published"] <= latest["published"]]
+        stand = prior[-1] if prior else None
+    if stand:
+        eps_now = round(sum(stand["guide"]["eps"]) / 2, 4)
+        no_field = False
+        eps_label = (f"{fy_e}: GAAP diluted EPS guide {_d(stand['guide']['eps'])} ({stand['quarter']} release), midpoint "
+                     f"${money(eps_now)}, standing: the {src_doc} guides adjusted diluted EPS only")
+    elif g["eps"] is None and g.get("adjusted_only"):
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: no GAAP diluted EPS guide in a filing ({src_doc}: adjusted diluted EPS only), so FY{last_fy % 100:02d}'s "
+                     f"GAAP ${money(eps_now)} stands (the rollover rule)")
+    elif g["eps"] is None:
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: no GAAP EPS guide in a filing ({src_doc}: no 2013 earnings per share figure), so FY{last_fy % 100:02d}'s "
                      f"GAAP ${money(eps_now)} stands (the rollover rule)")
@@ -296,7 +315,13 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_short = f"{fy_now} revenue guide"
         fwd_comment = (f"the {fy_now} revenue guide in dollars, read as growth on FY{base_y % 100:02d} (the UNH, LLY and HON rule), as "
                        f"published: '{rev_g['guide']['rev_quote']}'")
-    if latest["quarter"] == "FY2012" or latest["published"] < "2014-01-01":
+    if g.get("adjusted_only"):   # (ABBV 2022-2026)
+        guide_text = (f"{fy_now} outlook ({g_src}): no GAAP diluted EPS range ({g['adjusted_only']})"
+                      + (f"; the {stand['quarter']} release's GAAP range {_d(stand['guide']['eps'])} stands ('{stand['guide']['quotes'][0]}')"
+                         if stand else "")
+                      + f"; adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': {g['adj_why']})"
+                      + "; no revenue or margin guide in numbers")
+    elif latest["quarter"] == "FY2012" or latest["published"] < "2014-01-01":
         guide_text = (f"{fy_now} outlook ({src_doc}): "
                       + (f"GAAP diluted EPS none in numbers ({g['none_given']})" if no_field else
                          f"GAAP diluted EPS {_d(g['eps'])} ('{g['quotes'][0]}'); adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': "
@@ -375,7 +400,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if as_of >= "2014-01-01":
         key_tail = ("Loss of exclusivity and biosimilars are the company's own named risks; the bear needs\n"
                     "  a HUMIRA biosimilar to take share, not one quarter's currency.")
-    cat3 = f"(3) The {fy_now} outlook — GAAP diluted EPS " + ("none in numbers in a filing" if g["eps"] is None else
+    if as_of >= "2023-02-17":   # (ABBV 2022-2026) the FY2022 10-K: U.S. biosimilar competition for Humira beginning in 2023
+        key_tail = ("Loss of exclusivity and biosimilars are the company's own named risks; with Humira facing\n"
+                    "  U.S. biosimilars from 2023, the bear needs the rest of the portfolio to stall, not one quarter's currency.")
+    cat3 = f"(3) The {fy_now} outlook — GAAP diluted EPS " + (f"{_d(stand['guide']['eps'])} ({stand['quarter']} release, standing)" if stand else
+                                                             "none in numbers in a filing" if g["eps"] is None else
                                                              f"{_d(g['eps'])}, no field (fails the one-off test)" if no_field else
                                                              _d(g["eps"]))
     cat4 = f"(4) Free cash flow — {h['fcf_label']} ${h['fcf_b']:.2f}B: operating cash flow less capital expenditures"

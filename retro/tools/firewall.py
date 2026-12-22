@@ -106,6 +106,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
     python3 retro/tools/firewall.py 2013-03-01 ABBV         # the ABBV gate, and from 2013-03-15 its models (AbbVie Inc.; retro/README.md, "ABBV")
     python3 retro/tools/firewall.py 2020-05-11 ABBV         # ABBV 2018-2021: the same, with a growth guide, its supersession and a closed deal planted
+    python3 retro/tools/firewall.py 2025-02-01 ABBV         # ABBV 2022-2026: also GENAI and GLP1 readings and an adjusted-only guide planted
     python3 retro/tools/firewall.py 2015-02-01 ABBV         # ABBV 2014-2017: also a planted full year, revenue guide and deal (retro/README.md, "ABBV 2014-2017")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
@@ -1645,6 +1646,14 @@ if TICKER == "ABBV":   # (retro/README.md, "ABBV") the gate's test (the DOW and 
         f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
         for th in ("EV", "CRYPTO"):   # (ABBV 2018-2021) the readings of the themes live from 2020
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        for th in ("GENAI", "GLP1"):   # (ABBV 2022-2026) the readings of the themes live from 2022-2023, and an adjusted-only print
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        adj = copy.deepcopy(last)
+        adj.update(published=later, release=later, quarter="Q1 2100", fy=2100, q=1,
+                   guide={"fy": 2100, "eps": None, "basis": "diluted", "quotes": [], "eps_adjusted": [0.05, 0.06], "adj_quote": "PLANTED",
+                          "adj_why": "PLANTED", "adjusted_only": "PLANTED", "none_given": "PLANTED"})
+        adj.pop("fy_actual", None)
+        f["prints"].append(adj)
         f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "closed", "quote": "PLANTED"})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})

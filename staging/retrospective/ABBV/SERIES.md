@@ -465,3 +465,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $129.53 | AbbVie Inc. 8-K | 2.80 | +0.41 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.8% | +23.0pp | +14.5% | ✗ |
 | 2021-12-23 | $133.09 | AbbVie Inc. 8-K | 2.80 | +0.24 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.1% | +21.7pp | +11.3% | ✗ |
 | 2021-12-31 | $135.40 | AbbVie Inc. 8-K | 2.80 | +0.20 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.0% | +20.2pp | +9.3% | ✗ |
+| 2022-01-07 | $134.88 | AbbVie Inc. 8-K | 2.80 | +0.32 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.8% | +25.6pp | +9.7% | ✗ |
+| 2022-01-14 | $135.87 | AbbVie Inc. 8-K | 2.80 | +0.28 | 1.94x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.1% | +22.8pp | +9.0% | ✗ |
+| 2022-01-21 | $131.98 | AbbVie Inc. 8-K | 2.80 | +0.36 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.7% | +20.6pp | +12.4% | ✗ |
+| 2022-01-28 | $137.92 | AbbVie Inc. 8-K | 2.80 | +0.23 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.7% | +14.5pp | +7.8% | ✗ |
+| 2022-02-03 | $140.73 | AbbVie Inc. 8-K | 2.45 | +0.65 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.2% | +14.6pp | +5.9% | ✓ |
+| 2022-02-11 | $142.01 | AbbVie Inc. 8-K | 2.45 | +0.64 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.8% | +14.1pp | +5.3% | ✓ |
+| 2022-02-18 | $144.03 | AbbVie Inc. 8-K | 2.45 | +0.60 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.4% | +13.3pp | +4.2% | ✓ |
+| 2022-02-25 | $149.54 | AbbVie Inc. 8-K | 2.45 | +0.51 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +26.9% | +7.9pp | +0.6% | ✓ |
+| 2022-03-04 | $150.56 | AbbVie Inc. 8-K | 2.45 | +0.50 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.4% | +3.8pp | +0.3% | ✓ |
+| 2022-03-11 | $149.06 | AbbVie Inc. 8-K | 2.45 | +0.52 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.4% | +3.6pp | +1.7% | ✓ |
+| 2022-03-18 | $159.20 | AbbVie Inc. 8-K | 2.45 | +0.34 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +19.5% | +1.1pp | -4.5% | ✓ |
+| 2022-03-25 | $161.33 | AbbVie Inc. 8-K | 2.45 | +0.29 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.9% | +0.2pp | -5.4% | ✓ |
+| 2022-04-01 | $162.68 | AbbVie Inc. 8-K | 2.45 | +0.27 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.3% | +0.1pp | -6.0% | ✓ |
+| 2022-04-08 | $174.96 | AbbVie Inc. 8-K | 2.45 | +0.07 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.7% | -15.1pp | -12.5% | ✗ |
+| 2022-04-14 | $162.31 | AbbVie Inc. 8-K | 2.45 | +0.28 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +7.3% | -12.4pp | -5.6% | ✓ |
+| 2022-04-22 | $154.99 | AbbVie Inc. 8-K | 2.45 | +0.42 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +16.0% | -4.4pp | -1.1% | ✓ |
+| 2022-04-29 | $146.88 | AbbVie Inc. 8-K | 2.05 | +0.09 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.0% | -9.0pp | +4.5% | ✓ |
+| 2022-05-06 | $152.83 | AbbVie Inc. 8-K | 2.05 | +0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.2% | -14.6pp | +0.6% | ✓ |
+| 2022-05-13 | $153.50 | AbbVie Inc. 8-K | 2.05 | +0.00 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | -20.2pp | +0.3% | ✗ |
+| 2022-05-20 | $151.01 | AbbVie Inc. 8-K | 2.05 | +0.03 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.8% | -22.6pp | +2.2% | ✗ |
+| 2022-05-27 | $150.00 | AbbVie Inc. 8-K | 2.05 | +0.04 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.6% | -18.1pp | +3.2% | ✗ |
+| 2022-06-03 | $147.17 | AbbVie Inc. 8-K | 2.05 | +0.08 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.9% | -14.9pp | +5.4% | ✓ |
+| 2022-06-10 | $143.20 | AbbVie Inc. 8-K | 2.05 | +0.13 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +27.3% | -13.5pp | +8.7% | ✗ |
+| 2022-06-17 | $138.28 | AbbVie Inc. 8-K | 2.05 | +0.41 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.3% | -21.4pp | +13.0% | ✗ |
+| 2022-06-24 | $152.34 | AbbVie Inc. 8-K | 2.05 | +0.00 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.2% | -21.4pp | +3.0% | ✗ |
+| 2022-07-01 | $153.80 | AbbVie Inc. 8-K | 2.05 | -0.02 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.5% | -28.1pp | +2.5% | ✗ |
+| 2022-07-08 | $152.85 | AbbVie Inc. 8-K | 2.05 | -0.01 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | -29.6pp | +3.4% | ✗ |
+| 2022-07-15 | $153.62 | AbbVie Inc. 8-K | 2.05 | -0.02 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.2% | -32.1pp | +3.3% | ✗ |
+| 2022-07-22 | $148.47 | AbbVie Inc. 8-K | 2.05 | +0.05 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.0% | -18.8pp | +7.4% | ✗ |
+| 2022-07-29 | $143.51 | AbbVie Inc. 8-K | 1.90 | -0.02 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +35.1% | -0.3pp | +11.5% | ✓ |
+| 2022-08-05 | $138.04 | AbbVie Inc. 8-K | 1.90 | +0.26 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.2% | +13.9pp | +16.5% | ✓ |
+| 2022-08-12 | $142.60 | AbbVie Inc. 8-K | 1.90 | -0.01 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +41.8% | +13.8pp | +13.3% | ✓ |
+| 2022-08-19 | $141.85 | AbbVie Inc. 8-K | 1.90 | +0.00 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +47.2% | +11.5pp | +14.5% | ✓ |
+| 2022-08-26 | $136.35 | AbbVie Inc. 8-K | 1.90 | +0.28 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.6% | +11.9pp | +19.9% | ✓ |
+| 2022-09-02 | $136.28 | AbbVie Inc. 8-K | 1.90 | +0.28 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.8% | +5.7pp | +20.5% | ✓ |
+| 2022-09-09 | $141.42 | AbbVie Inc. 8-K | 1.90 | +0.01 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +47.4% | +9.7pp | +16.8% | ✓ |
+| 2022-09-16 | $144.06 | AbbVie Inc. 8-K | 1.90 | -0.03 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +44.2% | -4.8pp | +15.2% | ✓ |
+| 2022-09-23 | $143.06 | AbbVie Inc. 8-K | 1.90 | -0.03 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +43.9% | -14.6pp | +16.6% | ✓ |
+| 2022-09-30 | $134.21 | AbbVie Inc. 8-K | 1.90 | +0.30 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.1% | -8.4pp | +24.9% | ✓ |
+| 2022-10-07 | $138.76 | AbbVie Inc. 8-K | 1.90 | +0.23 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.2% | -12.1pp | +21.5% | ✓ |
+| 2022-10-14 | $142.94 | AbbVie Inc. 8-K | 1.90 | -0.03 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +44.3% | -22.9pp | +18.6% | ✗ |
+| 2022-10-21 | $147.06 | AbbVie Inc. 8-K | 1.90 | -0.09 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.1% | -24.5pp | +15.8% | ✗ |
+| 2022-10-28 | $147.61 | AbbVie Inc. 8-K | 1.80 | -0.21 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.7% | -16.1pp | +16.0% | ✗ |
+| 2022-11-04 | $145.28 | AbbVie Inc. 8-K | 1.80 | -0.18 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.3% | -8.7pp | +18.6% | ✓ |
+| 2022-11-11 | $150.16 | AbbVie Inc. 8-K | 1.80 | -0.26 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.2% | -29.4pp | +15.5% | ✗ |
+| 2022-11-18 | $154.98 | AbbVie Inc. 8-K | 1.80 | -0.34 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.1% | -36.8pp | +12.3% | ✗ |
+| 2022-11-25 | $159.62 | AbbVie Inc. 8-K | 1.80 | -0.44 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.5% | -33.4pp | +9.4% | ✗ |
+| 2022-12-02 | $163.66 | AbbVie Inc. 8-K | 1.80 | -0.52 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +18.5% | -33.2pp | +7.2% | ✓ |
+| 2022-12-09 | $163.06 | AbbVie Inc. 8-K | 1.80 | -0.51 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +15.7% | -41.5pp | +7.9% | ✓ |
+| 2022-12-16 | $160.48 | AbbVie Inc. 8-K | 1.80 | -0.46 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +14.5% | -46.9pp | +9.9% | ✗ |
+| 2022-12-23 | $163.10 | AbbVie Inc. 8-K | 1.80 | -0.52 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +16.8% | -42.1pp | +8.4% | ✓ |
+| 2022-12-30 | $161.61 | AbbVie Inc. 8-K | 1.80 | -0.49 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.5% | -40.9pp | +9.7% | ✗ |
+| 2023-01-06 | $166.55 | AbbVie Inc. 8-K | 1.80 | -0.58 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +15.4% | -41.5pp | +6.6% | ✓ |
+| 2023-01-13 | $153.60 | AbbVie Inc. 8-K | 1.80 | -0.33 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.0% | -27.3pp | +15.8% | ✗ |
+| 2023-01-20 | $149.59 | AbbVie Inc. 8-K | 1.80 | -0.26 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.9% | -31.5pp | +19.0% | ✗ |
+| 2023-01-27 | $146.28 | AbbVie Inc. 8-K | 1.80 | -0.22 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.3% | -21.8pp | +21.8% | ✗ |
+| 2023-02-03 | $145.20 | AbbVie Inc. 8-K | 1.80 | -0.20 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.4% | -8.9pp | +22.9% | ✓ |
+| 2023-02-10 | $152.05 | AbbVie Inc. 8-K | 1.90 | -0.74 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.3% | -18.3pp | +17.5% | ✗ |
+| 2023-02-17 | $151.31 | AbbVie Inc. 8-K | 1.90 | -0.73 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.6% | -17.5pp | +18.3% | ✗ |
+| 2023-02-24 | $152.71 | AbbVie Inc. 8-K | 1.90 | -0.75 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.7% | -12.4pp | +17.5% | ✗ |
+| 2023-03-03 | $156.06 | AbbVie Inc. 8-K | 1.90 | -0.81 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.4% | -4.4pp | +15.4% | ✗ |
+| 2023-03-10 | $149.71 | AbbVie Inc. 8-K | 1.90 | -0.70 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.9% | +4.1pp | +20.7% | ✗ |
+| 2023-03-17 | $154.22 | AbbVie Inc. 8-K | 1.90 | -0.78 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.0% | -1.5pp | +17.6% | ✗ |
+| 2023-03-24 | $158.02 | AbbVie Inc. 8-K | 1.90 | -0.93 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.1% | -8.4pp | +15.2% | ✗ |
+| 2023-03-31 | $159.37 | AbbVie Inc. 8-K | 1.90 | -0.95 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | -2.6pp | +14.5% | ✗ |
+| 2023-04-06 | $161.55 | AbbVie Inc. 8-K | 1.90 | -0.99 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | -3.5pp | +13.2% | ✓ |
+| 2023-04-14 | $161.59 | AbbVie Inc. 8-K | 1.90 | -0.99 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.5% | -16.6pp | +13.3% | ✓ |
+| 2023-04-21 | $162.41 | AbbVie Inc. 8-K | 1.90 | -1.00 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | -15.6pp | +12.9% | ✓ |
+| 2023-04-28 | $151.12 | AbbVie Inc. 8-K | 1.15 | -1.54 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | -0.3pp | +21.5% | ✗ |
+| 2023-05-05 | $148.03 | AbbVie Inc. 8-K | 1.15 | -1.49 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | +0.9pp | +24.5% | ✗ |
+| 2023-05-12 | $147.15 | AbbVie Inc. 8-K | 1.15 | -1.47 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | -7.4pp | +25.6% | ✗ |
+| 2023-05-19 | $145.11 | AbbVie Inc. 8-K | 1.15 | -1.44 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | -8.9pp | +27.7% | ✗ |
+| 2023-05-26 | $137.56 | AbbVie Inc. 8-K | 1.15 | -1.33 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | +1.1pp | +35.0% | ✗ |
+| 2023-06-02 | $136.87 | AbbVie Inc. 8-K | 1.15 | -1.32 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +4.0pp | +36.0% | ✗ |
+| 2023-06-09 | $138.18 | AbbVie Inc. 8-K | 1.15 | -1.34 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.9% | +3.2pp | +35.1% | ✗ |
+| 2023-06-16 | $138.64 | AbbVie Inc. 8-K | 1.15 | -1.34 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.6% | +6.7pp | +34.9% | ✗ |
+| 2023-06-23 | $135.92 | AbbVie Inc. 8-K | 1.15 | -1.30 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.3% | +2.6pp | +37.8% | ✗ |
+| 2023-06-30 | $134.73 | AbbVie Inc. 8-K | 1.15 | -1.29 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +4.5pp | +39.2% | ✗ |
+| 2023-07-07 | $135.50 | AbbVie Inc. 8-K | 1.15 | -1.30 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.7% | +2.9pp | +38.7% | ✗ |
+| 2023-07-14 | $136.01 | AbbVie Inc. 8-K | 1.15 | -1.30 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.9% | +6.7pp | +38.5% | ✗ |
+| 2023-07-21 | $143.74 | AbbVie Inc. 8-K | 1.15 | -1.42 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.4% | -4.8pp | +31.3% | ✗ |
+| 2023-07-28 | $150.85 | AbbVie Inc. 8-K | 1.45 | -1.20 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | -9.1pp | +25.3% | ✗ |
+| 2023-08-04 | $147.73 | AbbVie Inc. 8-K | 1.45 | -1.15 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.0% | -2.4pp | +28.0% | ✗ |
+| 2023-08-11 | $152.18 | AbbVie Inc. 8-K | 1.45 | -1.23 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | -7.0pp | +24.4% | ✗ |
+| 2023-08-18 | $150.14 | AbbVie Inc. 8-K | 1.45 | -1.20 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | -4.6pp | +26.2% | ✗ |
+| 2023-08-25 | $146.69 | AbbVie Inc. 8-K | 1.45 | -1.14 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.1% | +0.9pp | +29.4% | ✗ |
+| 2023-09-01 | $148.20 | AbbVie Inc. 8-K | 1.45 | -1.16 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.5% | +4.4pp | +28.2% | ✗ |
+| 2023-09-08 | $149.02 | AbbVie Inc. 8-K | 1.45 | -1.18 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.2% | +0.5pp | +27.7% | ✗ |
+| 2023-09-15 | $152.12 | AbbVie Inc. 8-K | 1.45 | -1.23 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | -0.5pp | +25.4% | ✗ |
+| 2023-09-22 | $152.74 | AbbVie Inc. 8-K | 1.45 | -1.23 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | -4.3pp | +25.2% | ✗ |
+| 2023-09-29 | $149.06 | AbbVie Inc. 8-K | 1.45 | -1.17 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.2% | -0.4pp | +28.7% | ✗ |
+| 2023-10-06 | $148.24 | AbbVie Inc. 8-K | 1.45 | -1.15 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.8% | +4.1pp | +29.9% | ✗ |
+| 2023-10-13 | $147.96 | AbbVie Inc. 8-K | 1.45 | -1.15 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.2% | +6.2pp | +30.7% | ✗ |
+| 2023-10-20 | $146.23 | AbbVie Inc. 8-K | 1.45 | -1.12 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.4% | +4.7pp | +32.7% | ✗ |
+| 2023-10-27 | $138.93 | AbbVie Inc. 8-K | 1.15 | -1.31 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +73.3% | +3.0pp | +40.3% | ✗ |
+| 2023-11-03 | $141.42 | AbbVie Inc. 8-K | 1.15 | -1.35 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.9% | -1.6pp | +38.2% | ✗ |
+| 2023-11-10 | $138.59 | AbbVie Inc. 8-K | 1.15 | -1.31 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.0% | +9.1pp | +41.2% | ✗ |
+| 2023-11-17 | $138.30 | AbbVie Inc. 8-K | 1.15 | -1.30 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.4% | +27.6pp | +42.4% | ✗ |
+| 2023-11-24 | $138.67 | AbbVie Inc. 8-K | 1.15 | -1.30 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.7% | +24.7pp | +42.9% | ✗ |
+| 2023-12-01 | $143.41 | AbbVie Inc. 8-K | 1.15 | -1.38 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.9% | +14.6pp | +38.7% | ✗ |
+| 2023-12-08 | $149.28 | AbbVie Inc. 8-K | 1.15 | -1.48 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.0% | +6.4pp | +33.9% | ✗ |
+| 2023-12-15 | $154.04 | AbbVie Inc. 8-K | 1.15 | -1.56 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.9% | +8.3pp | +30.4% | ✗ |
+| 2023-12-22 | $154.94 | AbbVie Inc. 8-K | 1.15 | -1.57 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.3% | +7.7pp | +30.3% | ✗ |
+| 2023-12-29 | $154.97 | AbbVie Inc. 8-K | 1.15 | -1.57 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.2% | +9.5pp | +30.9% | ✗ |
+| 2024-01-05 | $162.14 | AbbVie Inc. 8-K | 1.15 | -1.69 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | -6.4pp | +25.5% | ✗ |
+| 2024-01-12 | $162.40 | AbbVie Inc. 8-K | 1.15 | -1.69 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.4% | -6.4pp | +25.8% | ✗ |
+| 2024-01-19 | $164.77 | AbbVie Inc. 8-K | 1.15 | -1.72 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | -8.4pp | +24.5% | ✗ |
+| 2024-01-26 | $164.40 | AbbVie Inc. 8-K | 1.15 | -1.71 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | -2.9pp | +25.3% | ✗ |
+| 2024-02-02 | $168.67 | AbbVie Inc. 8-K | 1.35 | -2.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | -2.1pp | +22.7% | ✗ |
+| 2024-02-09 | $174.08 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | -5.6pp | +19.2% | ✗ |
+| 2024-02-16 | $177.49 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | -1.6pp | +17.2% | ✗ |
+| 2024-02-23 | $178.09 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | -1.1pp | +17.2% | ✗ |
+| 2024-03-01 | $178.91 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +0.4pp | +16.8% | ✗ |
+| 2024-03-08 | $178.85 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +1.7pp | +17.1% | ✗ |
+| 2024-03-15 | $177.88 | AbbVie Inc. 8-K | 1.35 | -2.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -1.6pp | +17.9% | ✓ |
+| 2024-03-22 | $178.45 | AbbVie Inc. 8-K | 1.35 | -2.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | -5.1pp | +17.5% | ✓ |
+| 2024-03-28 | $182.10 | AbbVie Inc. 8-K | 1.35 | -2.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -1.9pp | +15.2% | ✓ |
+| 2024-04-05 | $170.00 | AbbVie Inc. 8-K | 1.35 | -2.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +1.1pp | +23.5% | ✗ |
+| 2024-04-12 | $162.28 | AbbVie Inc. 8-K | 1.35 | -2.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | -0.7pp | +29.8% | ✗ |
+| 2024-04-19 | $166.41 | AbbVie Inc. 8-K | 1.35 | -2.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | -13.2pp | +26.9% | ✗ |
+| 2024-04-26 | $159.62 | AbbVie Inc. 8-K | 2.00 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | -10.6pp | +32.6% | ✗ |
+| 2024-05-03 | $163.79 | AbbVie Inc. 8-K | 2.00 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -9.6pp | +29.3% | ✗ |
+| 2024-05-10 | $160.75 | AbbVie Inc. 8-K | 2.00 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | -10.9pp | +32.0% | ✗ |
+| 2024-05-17 | $166.42 | AbbVie Inc. 8-K | 2.00 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | -8.1pp | +27.8% | ✗ |
+| 2024-05-24 | $157.06 | AbbVie Inc. 8-K | 2.00 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +2.1pp | +35.7% | ✗ |
+| 2024-05-31 | $161.24 | AbbVie Inc. 8-K | 2.00 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | -3.0pp | +32.5% | ✗ |
+| 2024-06-07 | $169.42 | AbbVie Inc. 8-K | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.9% | +1.0pp | +26.5% | ✗ |
+| 2024-06-14 | $168.59 | AbbVie Inc. 8-K | 2.00 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +3.5pp | +27.5% | ✗ |
+| 2024-06-21 | $170.39 | AbbVie Inc. 8-K | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -5.1pp | +26.5% | ✗ |
+| 2024-06-28 | $171.52 | AbbVie Inc. 8-K | 2.00 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.4% | +18.7pp | +26.3% | ✗ |
+| 2024-07-05 | $167.25 | AbbVie Inc. 8-K | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.9% | +27.0pp | +30.2% | ✗ |
+| 2024-07-12 | $170.28 | AbbVie Inc. 8-K | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +16.0pp | +28.6% | ✗ |
+| 2024-07-19 | $172.32 | AbbVie Inc. 8-K | 2.00 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.4% | +17.3pp | +27.7% | ✗ |
+| 2024-07-26 | $185.16 | AbbVie Inc. 8-K | 2.35 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +8.8pp | +19.6% | ✗ |
+| 2024-08-02 | $189.29 | AbbVie Inc. 8-K | 2.35 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | -3.3pp | +17.7% | ✗ |
+| 2024-08-09 | $189.93 | AbbVie Inc. 8-K | 2.35 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | -11.3pp | +17.8% | ✗ |
+| 2024-08-16 | $193.90 | AbbVie Inc. 8-K | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | -7.2pp | +15.9% | ✗ |
+| 2024-08-23 | $197.55 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | +2.0pp | +14.3% | ✗ |
+| 2024-08-30 | $196.31 | AbbVie Inc. 8-K | 2.35 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | -2.2pp | +15.5% | ✗ |
+| 2024-09-06 | $193.40 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | -5.8pp | +17.7% | ✗ |
+| 2024-09-13 | $194.21 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | +0.6pp | +17.6% | ✗ |
+| 2024-09-20 | $193.47 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.3% | +6.7pp | +18.5% | ✗ |
+| 2024-09-27 | $194.79 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | +5.0pp | +18.1% | ✗ |
+| 2024-10-04 | $194.29 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.1% | +5.2pp | +18.7% | ✗ |
+| 2024-10-11 | $194.19 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.2% | +12.3pp | +19.2% | ✗ |
+| 2024-10-18 | $188.86 | AbbVie Inc. 8-K | 2.35 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +25.2pp | +23.1% | ✗ |
+| 2024-10-25 | $187.85 | AbbVie Inc. 8-K | 2.35 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.2% | +25.4pp | +24.4% | ✗ |
+| 2024-10-31 | $203.87 | AbbVie Inc. 8-K | 2.65 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | +15.7pp | +15.2% | ✗ |
+| 2024-11-08 | $199.50 | AbbVie Inc. 8-K | 2.65 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.8% | +27.4pp | +18.5% | ✗ |
+| 2024-11-15 | $164.99 | AbbVie Inc. 8-K | 2.65 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.0% | +55.7pp | +44.1% | ✗ |
+| 2024-11-22 | $176.95 | AbbVie Inc. 8-K | 2.65 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.4% | +51.0pp | +34.9% | ✗ |
+| 2024-11-29 | $182.93 | AbbVie Inc. 8-K | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.9% | +43.6pp | +31.1% | ✗ |
+| 2024-12-06 | $176.19 | AbbVie Inc. 8-K | 2.65 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.0% | +49.8pp | +36.8% | ✗ |
+| 2024-12-13 | $173.37 | AbbVie Inc. 8-K | 2.65 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.5% | +56.3pp | +39.8% | ✗ |
+| 2024-12-20 | $175.58 | AbbVie Inc. 8-K | 2.65 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +38.7% | - |
+| 2024-12-27 | $178.01 | AbbVie Inc. 8-K | 2.65 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +37.0% | - |
+| 2025-01-03 | $181.22 | AbbVie Inc. 8-K | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.7% | - |
+| 2025-01-10 | $175.17 | AbbVie Inc. 8-K | 2.65 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.6% | - |
+| 2025-01-17 | $171.56 | AbbVie Inc. 8-K | 2.65 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +42.8% | - |
+| 2025-01-24 | $170.30 | AbbVie Inc. 8-K | 2.65 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +44.2% | - |
+| 2025-01-31 | $183.90 | AbbVie Inc. 8-K | 1.75 | -2.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.8% | - |
+| 2025-02-07 | $190.60 | AbbVie Inc. 8-K | 1.75 | -2.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.4% | - |
+| 2025-02-14 | $192.87 | AbbVie Inc. 8-K | 1.75 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +28.1% | - |
+| 2025-02-21 | $202.08 | AbbVie Inc. 8-K | 1.75 | -2.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-02-28 | $209.03 | AbbVie Inc. 8-K | 1.75 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.6% | - |
+| 2025-03-07 | $214.29 | AbbVie Inc. 8-K | 1.75 | -2.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.9% | - |
+| 2025-03-14 | $211.77 | AbbVie Inc. 8-K | 1.75 | -2.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +17.5% | - |
+| 2025-03-21 | $210.01 | AbbVie Inc. 8-K | 1.75 | -2.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.0% | - |
+| 2025-03-28 | $205.29 | AbbVie Inc. 8-K | 1.75 | -2.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.3% | - |
+| 2025-04-04 | $186.96 | AbbVie Inc. 8-K | 1.75 | -2.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.7% | - |
+| 2025-04-11 | $175.05 | AbbVie Inc. 8-K | 1.75 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +44.6% | - |
+| 2025-04-17 | $172.99 | AbbVie Inc. 8-K | 1.75 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +47.0% | - |
+| 2025-04-25 | $186.06 | AbbVie Inc. 8-K | 2.80 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +37.6% | - |
+| 2025-05-02 | $198.47 | AbbVie Inc. 8-K | 2.80 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.8% | - |
+| 2025-05-09 | $184.60 | AbbVie Inc. 8-K | 2.80 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +40.5% | - |
+| 2025-05-16 | $184.02 | AbbVie Inc. 8-K | 2.80 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.8% | - |
+| 2025-05-23 | $183.26 | AbbVie Inc. 8-K | 2.80 | -0.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.3% | - |
+| 2025-05-30 | $186.11 | AbbVie Inc. 8-K | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.9% | - |
+| 2025-06-06 | $189.83 | AbbVie Inc. 8-K | 2.80 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.9% | - |
+| 2025-06-13 | $191.08 | AbbVie Inc. 8-K | 2.80 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.8% | - |
+| 2025-06-20 | $185.30 | AbbVie Inc. 8-K | 2.80 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +45.0% | - |
+| 2025-06-27 | $182.31 | AbbVie Inc. 8-K | 2.80 | -0.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +48.0% | - |
+| 2025-07-03 | $189.28 | AbbVie Inc. 8-K | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +42.8% | - |
+| 2025-07-11 | $192.45 | AbbVie Inc. 8-K | 2.80 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +40.9% | - |
+| 2025-07-18 | $189.26 | AbbVie Inc. 8-K | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.8% | - |
+| 2025-07-25 | $190.28 | AbbVie Inc. 8-K | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.5% | - |
+| 2025-08-01 | $195.22 | AbbVie Inc. 8-K | 1.80 | -2.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +40.2% | - |
+| 2025-08-08 | $198.05 | AbbVie Inc. 8-K | 1.80 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.0% | - |
+| 2025-08-15 | $206.69 | AbbVie Inc. 8-K | 1.80 | -2.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.9% | - |
+| 2025-08-22 | $210.60 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.9% | - |
+| 2025-08-29 | $210.40 | AbbVie Inc. 8-K | 1.80 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.5% | - |
+| 2025-09-05 | $212.56 | AbbVie Inc. 8-K | 1.80 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.8% | - |
+| 2025-09-12 | $218.34 | AbbVie Inc. 8-K | 1.80 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.0% | - |
+| 2025-09-19 | $222.47 | AbbVie Inc. 8-K | 1.80 | -2.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.3% | - |
+| 2025-09-26 | $220.61 | AbbVie Inc. 8-K | 1.80 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.1% | - |
+| 2025-10-03 | $233.91 | AbbVie Inc. 8-K | 1.80 | -2.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.6% | - |
+| 2025-10-10 | $230.50 | AbbVie Inc. 8-K | 1.80 | -2.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.1% | - |
+| 2025-10-17 | $229.57 | AbbVie Inc. 8-K | 1.80 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.0% | - |
+| 2025-10-24 | $227.99 | AbbVie Inc. 8-K | 1.80 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.1% | - |
+| 2025-10-31 | $218.04 | AbbVie Inc. 8-K | 2.05 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.9% | - |
+| 2025-11-07 | $219.16 | AbbVie Inc. 8-K | 2.05 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.2% | - |
+| 2025-11-14 | $232.36 | AbbVie Inc. 8-K | 2.05 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.3% | - |
+| 2025-11-21 | $236.28 | AbbVie Inc. 8-K | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.3% | - |
+| 2025-11-28 | $227.70 | AbbVie Inc. 8-K | 2.05 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.3% | - |
+| 2025-12-05 | $226.08 | AbbVie Inc. 8-K | 2.05 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.3% | - |
+| 2025-12-12 | $223.32 | AbbVie Inc. 8-K | 2.05 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.3% | - |
+| 2025-12-19 | $226.82 | AbbVie Inc. 8-K | 2.05 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-12-26 | $229.98 | AbbVie Inc. 8-K | 2.05 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $229.31 | AbbVie Inc. 8-K | 2.05 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $220.08 | AbbVie Inc. 8-K | 2.05 | -1.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $214.35 | AbbVie Inc. 8-K | 2.05 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $219.26 | AbbVie Inc. 8-K | 2.05 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $223.01 | AbbVie Inc. 8-K | 2.05 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-05 | $219.02 | AbbVie Inc. 8-K | 3.00 | -0.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $231.50 | AbbVie Inc. 8-K | 3.00 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $224.81 | AbbVie Inc. 8-K | 3.00 | -0.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $232.08 | AbbVie Inc. 8-K | 3.00 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $230.11 | AbbVie Inc. 8-K | 3.00 | -0.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $219.68 | AbbVie Inc. 8-K | 3.00 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $205.07 | AbbVie Inc. 8-K | 3.00 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $209.40 | AbbVie Inc. 8-K | 3.00 | -0.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $208.84 | AbbVie Inc. 8-K | 3.00 | -0.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $207.94 | AbbVie Inc. 8-K | 3.00 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $208.38 | AbbVie Inc. 8-K | 3.00 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $198.71 | AbbVie Inc. 8-K | 3.00 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-30 | $211.32 | AbbVie Inc. 8-K | 3.00 | -0.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $201.55 | AbbVie Inc. 8-K | 3.00 | -0.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $210.39 | AbbVie Inc. 8-K | 3.00 | -0.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $215.70 | AbbVie Inc. 8-K | 3.00 | -0.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $217.72 | AbbVie Inc. 8-K | 3.00 | -0.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $227.23 | AbbVie Inc. 8-K | 3.00 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $227.73 | AbbVie Inc. 8-K | 3.00 | -0.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $216.49 | AbbVie Inc. 8-K | 3.00 | -0.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $253.35 | AbbVie Inc. 8-K | 3.00 | -0.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $261.07 | AbbVie Inc. 8-K | 3.00 | -0.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $248.08 | AbbVie Inc. 8-K | 3.00 | -0.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $254.49 | AbbVie Inc. 8-K | 3.00 | -0.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $259.36 | AbbVie Inc. 8-K | 3.00 | -0.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $250.94 | AbbVie Inc. 8-K | 3.00 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $246.04 | AbbVie Inc. 8-K | 3.00 | -0.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $249.46 | AbbVie Inc. 8-K | 3.00 | -0.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $264.96 | AbbVie Inc. 8-K | 3.00 | -0.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $255.48 | AbbVie Inc. 8-K | 3.00 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $256.46 | AbbVie Inc. 8-K | 3.00 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $257.12 | AbbVie Inc. 8-K | 3.00 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $263.96 | AbbVie Inc. 8-K | 3.00 | -0.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $264.34 | AbbVie Inc. 8-K | 3.00 | -0.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $262.82 | AbbVie Inc. 8-K | 3.00 | -0.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $276.47 | AbbVie Inc. 8-K | 3.00 | -0.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $285.42 | AbbVie Inc. 8-K | 3.00 | -0.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $285.64 | AbbVie Inc. 8-K | 3.00 | -0.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $294.89 | AbbVie Inc. 8-K | 3.15 | -0.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $291.31 | AbbVie Inc. 8-K | 3.15 | -0.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $295.03 | AbbVie Inc. 8-K | 3.15 | -0.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $286.20 | AbbVie Inc. 8-K | 3.15 | -0.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $291.88 | AbbVie Inc. 8-K | 3.15 | -0.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $289.55 | AbbVie Inc. 8-K | 3.15 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $290.78 | AbbVie Inc. 8-K | 3.15 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $285.17 | AbbVie Inc. 8-K | 3.15 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

@@ -72290,6 +72290,177 @@ FY2021 10-K, appended by a `gen_abbv_2226.py` that asserts this sheet unchanged 
 
 The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
+### ABBV 2022-2026: GAAP guides end with the Q4 2021 release, Humira's biosimilars, FY2024 excluded on the emraclidine impairment
+
+```bash
+python3 retro/tools/edgar.py fetch 1551152 <dir> --from 2012-06-01 --to 2026-12-21 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-1 S-1/A
+python3 -I retro/generators/abbv/gen_abbv_1821.py --filings <dir> --check   # the 2008-2021 sheet, byte for byte (also 1417 --check)
+python3 -I retro/generators/abbv/gen_abbv_2226.py --filings <dir>           # appends 2022-2026 (--check: reproduce the committed sheet)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abbv_2226.json          # 409/409
+python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31                 # the regression: the 43 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31                 # the regression: the 209 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2018-01-01 2021-12-31                 # the regression: the 209 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2022-01-01 2026-12-18                 # 259 built, none refused
+python3 retro/build_abbv.py --gate-md                                      # GATE.md: 991 dates, 271 refused (all before 2013-03-15)
+python3 retro/generators/abbv/controls_abbv.py --from 2022-01-01 --to 2026-12-18 --facts-after 2021-12-31 --window 120
+python3 retro/generators/abbv/sens_abbv_2226.py <scratch>
+for c in 2022-02-03 2022-04-29 2023-02-09 2023-08-08 2023-11-30 2024-02-02 2024-08-07 2025-01-31 2025-02-14 2026-02-04 \
+         2026-06-22 2026-10-30 2026-12-19; do python3 retro/tools/firewall.py $c ABBV; done
+```
+
+**What was built.** The coordinating session asked, for the owner, for the weekly dates from the week after 2021-12-31 to the last
+complete week with prices on the same rules, in a new session that did not open ABBV's earlier outcomes, SERIES.md or FINDINGS.md before
+this range's models were built and committed. **All 259 weekly dates, 2022-01-07 to 2026-12-18, pass the gate and are built** (the last
+complete week before the 2026-12-22 build; Yahoo's series runs to 2026-12-21); none is refused. Yahoo still records no split or
+distribution for ABBV (its chart events hold dividends only), so the close is the price as traded; AbbVie Inc. and NYSE: ABBV on every
+date. The 2008-2021 models rebuild byte for byte with the extended builder (461 of 461), and the fact sheet's 2008-2021 part is asserted
+unchanged by the new generator (`gen_abbv_1417.py --check` and `gen_abbv_1821.py --check` still reproduce theirs).
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-22 (no contact address; the owner's email was not used). Read by the session's model directly: the twenty
+earnings releases from Q4 2021 to Q3 2026 (each key product revenue table's total row and header, statement of earnings, reconciliation
+of specified items and full-year outlook paragraph; for the Q4 releases the twelve-month reconciliation), the FY2021-FY2025 10-Ks (the
+statements of earnings and cash flows, the MD&A's U.S. and international net revenues, the business, Humira and patent sentences, the
+risk-factor sentences and the words each live theme names), the 10-Qs (by their dividend and repurchase sentences; the one of
+2024-08-07 for the Cerevel completion) and every other 8-K of the range by its item text and exhibits. `gen_abbv_2226.py` reads each
+figure from its labelled row, computes every rate, margin and test, asserts every identity (each release's key product total against its
+statement and its reported growth, its reconciliation's GAAP EPS against the statement's and its specified items against the adjusted
+total, each 10-K's U.S. and international revenues against the total, each guide's stated exclusion against its two ranges, no earlier
+year's EPS, revenue or share count restated) and quotes 409 strings verbatim (409/409). Sources `ABBV60`-`ABBV90`. Decided on
+2026-12-22, before any outcome of this range was computed:
+
+- **Release timing.** Every release of the range was filed before the open (07:36-07:55 ET), so each print is public on its release
+  day; eleven came on a Friday (their own week's date), five on a Thursday and four on a Wednesday (2022-02-02, 2024-10-30, 2026-02-04,
+  2026-04-29), the week's date then the first trading day after the release. Every 10-K was filed during a session (2022-02-18,
+  2023-02-17, 2024-02-20, 2025-02-14, 2026-02-20), so it counts from its own day. The Q1 2022 release was furnished a second time at
+  09:00 ET the same morning, two bracketed sentences of its "Recent Events" edited; every table row is the first filing's (asserted),
+  which is the print.
+- **A Q4 release's year extends the history until its 10-K** (`fy_actual`, as decided in 2014-2017): 2 weekly dates for FY2021, 1 for FY2022,
+  3 for FY2023, 2 for FY2024 and 2 for FY2025.
+- **EPS: GAAP diluted EPS attributable to AbbVie Inc., each year from the latest 10-K that reports it**, as decided in 2013 (FY21 $6.45,
+  FY22 $6.63, FY23 $2.72, FY25 $2.36). The FY2021-FY2025 10-Ks print no selected data (Item 6 is reserved), so each vintage takes its
+  statement of earnings' three years and carries the rest with their own sources (`carried_from`); no year is restated (asserted); each
+  vintage holds the ten fiscal years to the latest one, FY2014's exclusion (the Shire costs) leaving with the FY2024 10-K together with its
+  one-off test. **The adjusted EPS is shown only**: from Q1 2022 it keeps acquired IPR&D and milestones (the 8-K of 2022-04-21) but still
+  removes intangible asset amortization ($3.50-3.76 a share a year) and the change in fair value of contingent consideration ($1.50-3.56),
+  which recur (the AVGO, PFE, V, LLY and AMGN rule; the LLY 2022 reading).
+- **The one-off tests, after tax on each Q4 release's twelve-month reconciliation**, as decided in 2014-2017 (charges and benefits each
+  against net earnings; amortization and contingent consideration left out as recurring; impairments, acquisition and integration costs,
+  litigation, the Pylera divestiture, income tax items and "Other" read as one-offs, the Reata and tax-settlement readings):
+  - FY2021: $568M of charges and $265M of benefits against $11,542M; FY2022: $3,713M (the opioid litigation $2,028M among them) and $152M
+    against $11,836M; FY2023: $3,599M (the Imbruvica and CoolSculpting impairments $3,455M) and $381M against $4,863M; FY2025: $1,028M
+    against $4,226M: kept;
+  - **FY2024 is excluded as distorted** (the batch's deciding EPS call): GAAP $2.39 against $4,278M of net earnings, with $5,408M of
+    charges after tax (the emraclidine impairment $3,512M, acquisition and integration costs $978M for ImmunoGen and Cerevel, litigation
+    $721M, other $197M) and $1,819M of income tax benefits. No filing publishes the year excluding only them (the adjusted $10.12 also
+    removes the recurring items), so from the Q4 2024 print FY2024 is excluded as the latest year and then a gap ("ex-FY24"; the FY2014
+    encoding): its days leave the P/E window and FY23's $2.72 stands for FY2025. Read on the net of its listed items ($3,589M) it passes;
+    the sensitivity below moves no class either way.
+- **Current-FY EPS: the latest fiscal-year GAAP range's midpoint**, as decided in 2013. **Only the Q4 2021 release gives one** ("AbbVie is
+  issuing its GAAP diluted EPS guidance for the full-year 2022 of $9.26 to $9.46.", its $4.74 exclusion under the midpoint, so it passes
+  the one-off test as published). From Q1 2022 every release guides adjusted diluted EPS only (asserted: no GAAP guidance sentence in
+  any). New (`adjusted_only`): **an adjusted-only update leaves an earlier GAAP range for the same year standing** when no filing withdraws
+  or revises it (the UNH, MMM and PCG reading), so FY22E is $9.36 through the Q1-Q3 2022 prints; **a year guided on an adjusted basis
+  only takes the last full year's GAAP EPS** (the rollover rule; the BMY and LLY encoding): FY22's $6.63 for FY2023, FY23's $2.72 for
+  FY2024 and, FY2024 excluded, for FY2025, FY25's $2.36 for FY2026. Each print carries its adjusted range as display text with its reason.
+  The quarterly 8-Ks of the acquired IPR&D and milestones expense (after the close at the start of each quarter from April 2022, "Results
+  for the quarter ended ... have not been finalized") give an expense component and the year's adjusted range only: no print, no field.
+- **BASE.** No filing guides revenue or a margin in numbers for a year (the Skyrizi and Rinvoq 2025 and 2027 targets, the Ubrelvy and
+  Qulipta peak and the aesthetics growth rate are multi-year words), so BASE is the latest quarter's net revenue growth excluding exchange
+  ("operational", every release of the range states it) plus the net share change (Q4 2021 +7.5%, then -8.3% to -4.2% on the Q1 to Q4 2023 prints as Humira
+  meets U.S. biosimilars, +1.6% to +10.5% from the Q1 2024 print). No margin step.
+- **Signals and thresholds unchanged** (rule T as frozen on 2013-03-15), each print against its year-ago quarter as the release shows it,
+  the key product table in its "Reported | Operational" layout throughout; the GAAP margins carry the impairments, the contingent
+  consideration charges and acquired IPR&D as published (Q4 2024 an operating loss, -3,221bp; Q4 2025 +3,721bp against it).
+- **Deals** (`deals`): ImmunoGen (agreed 2023-11-30, the 8-K before the open; completed 2024-02-12), Cerevel Therapeutics (agreed
+  2023-12-06, the 8-K after the close dated 2023-12-07; completed 2024-08-01, first stated by the 10-Q of 2024-08-07) and Apogee
+  Therapeutics (agreed 2026-06-22; completed 2026-09-03): text only while pending, in the figures as published from their close, pro forma
+  unused. The adjusted guides with the pending deals' dilution are display only anyway.
+- **Dividends**, each rate from the first filing that states it as declared: $1.41 stands (Q3 2021), then $1.48 (Q3 2022 release), $1.55
+  (Q3 2023), $1.64 (Q3 2024), $1.73 (Q3 2025), $1.82 (Q3 2026, payable February 2027). The $5.0 billion increase to the repurchase
+  authorization of 2023-02-16 is text (`buyback_programs`, from the FY2022 10-K).
+- **Durability and themes.** DURABLE, risk 2: no 10-K of the range contains "cyclical" (asserted). The "why" quotes each 10-K's business
+  sentence, its Humira share ("approximately 37%" of total net revenues in 2021 and 2022, 27% in 2023; then "Skyrizi, Humira and Rinvoq
+  each represented greater than 10%") and its Humira sentence (the expired compound patents; "facing competition from biosimilar
+  products in the United States beginning in 2023"; "has faced"; "faces direct biosimilar competition globally"), and the patent and
+  biosimilar risk sentences. From the FY2022 10-K's date the key-trigger text names Humira's U.S. biosimilars. GENAI (2022-11-30) and
+  GLP1 (2023-08-08) join the live themes; all nine but OFFSHORE are read on each 10-K's own words (`theme_reads`, text only) and none is in
+  scope: cloud services only among the systems AbbVie relies on (FY2023 on), e-commerce only as a channel for counterfeit medicines
+  (FY2022 on), climate change only as a natural disaster, artificial intelligence only as a technology AbbVie adopts (FY2024 on: "AbbVie
+  utilizes artificial intelligence (AI) and other emerging technologies in select applications to support its operations."; before it the
+  10-Ks' only "generative" is in "regenerative"), and obesity only as a market AbbVie's own pipeline enters (the FY2025 10-K's amylin
+  analog licence: the LLY and AMGN reading); no 10-K names GLP-1, streaming, electric vehicles or crypto (asserted). No registry theme
+  covers patent expiries or biosimilars, so the watch list stays empty.
+- **Adds nothing:** the eighteen acquired IPR&D and milestones 8-Ks (above), the 8-K of 2022-04-21 (the non-GAAP and statement
+  presentation change, with Q1 2022's expected $0.08), the J.P. Morgan conference presentation of 2023-01-10 (multi-year words), the
+  impairment 8-K of 2025-01-10 (Item 2.06; the charge is in the Q4 2024 release's figures), the upadacitinib patent settlement 8-K of
+  2025-09-11, the notes, credit agreement, officer, by-law and annual-meeting 8-Ks, and the 10-Qs beyond their dividend sentences.
+- **Names:** none added (the AbbVie names the models print were listed before).
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_abbv.py`, extended for the adjusted-only guides: each one's reason words and its adjusted range): 186 controls,
+  0 failed; 4 inert (the three completions' quotes, which the models name by status only, and the FY2021 10-K's GLP1 reading, superseded
+  before that theme went live).
+- **Leak scans:** `leak_scan.py` 10 hits, all a Q4 release's full-year revenue printed before the 10-K that repeats it (the Q4
+  extension); positive control 259 of 259. `forward_refs.py` 3, all years the filings state themselves in adds-nothing reasons (the
+  2023-01-10 presentation's 2025 and 2027 sales words, the 2025-09-11 settlement's April 2037). `selftext.py` 0 misses ("MD&A" and the
+  theme key "ENERGY" allowed). A first draft's two precedent labels with later years in them ("the PCG 2025 reading", "the LLY FY2026
+  encoding") were caught by `retro_tool run`'s calendar-year warning and reworded before any outcome.
+- **Years after the as-of date:** 62 models carry a calendar-year warning, 47 a dividend's payable date (February of the next year) and
+  15 a trading-day count in the P/E window's comment; `retro_tool run` passes on all 259.
+- **Firewall** (after the validation outputs were committed, before any outcome): passes at the 13 cutoffs above (now with GENAI and GLP1
+  readings and an adjusted-only print planted). The gate test changes no refusal or pass before any cutoff (736 to 990 weekly dates); the
+  model test rebuilds the 465 to 720 models dated before each cutoff with every kind of fact planted after it and every price times 10
+  from it: 0 files changed, 0 models contain planted text. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 207, FAIR 39, CHEAP 13 of 259 dates** (2022: FAIR 35, CHEAP 13, RICH 4; 2023: RICH 48, FAIR 4; 2024, 2025 and 2026: RICH on
+  all 155); legacy tier AVOID 200, ACCUMULATE 39, WATCHLIST 20; robustness one class across all eight variants on 200 of 259.
+- **The multiple.** The window is the stock's own ten years (9.0 years from the listing on 2022-01-07, ten from 2022-12-02), less FY2014's
+  days and, from the Q4 2024 print, FY2024's; its median runs 18.0-18.7x in 2022, 18-21x in 2023 and 21-27x after, its 10th percentile
+  15-16x. In 2022 the prices ($132-175) on the standing FY22E $9.36 are 14-19x, CHEAP or FAIR (RICH on 2022-01-28, on the Q3 2021 range's
+  FY21E $6.31, and on three dates of December 2022 near the top of the range); from the Q4 2022 print the same prices on FY22's GAAP
+  $6.63 are 20-25x, RICH; from the Q4 2023 print the GAAP years that carry the Allergan amortization, the impairments and the contingent
+  consideration charges stand (FY23's $2.72 for 2024 and 2025, FY25's $2.36 for 2026) against prices of $157-295, 25-125x and at the
+  75th-100th percentile of the window: RICH on every date.
+- **BASE** follows the operational growth: +7.5% (Q4 2021), +5.4% to +6.1% on the 2022 prints, -8.3% to -4.2% on the 2023 prints (Humira's
+  U.S. biosimilars), +1.6% to +6.1% on the 2024 prints and +8.4% to +10.5% on those of 2025-2026, with a small net share change.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_abbv_2226.py`):
+- **the adjusted EPS guides as each year's field** (they also remove the recurring amortization and contingent consideration): 237 classes
+  (RICH to CHEAP 157, RICH to FAIR 44, FAIR to CHEAP 36), 254 tiers, 2022-03-18 to 2026-12-18: the batch's largest call, as in every
+  ABBV range;
+- **every signal at its BEAR value:** 46 classes (FAIR to RICH 39, CHEAP to RICH 5, CHEAP to FAIR 2), 0 tiers; **at its XBULL value:** 49
+  classes (FAIR to CHEAP 32, RICH to FAIR 17), 0 tiers;
+- **the Q4 2021 GAAP range for 2022 unused** (FY21's $6.45 instead, on its own dates and after the adjusted-only updates): 49 classes
+  (FAIR to RICH 36, CHEAP to RICH 13), 53 tiers, 2022-02-03 to 2023-02-03;
+- **FY2024 kept** (the one-off test on the net of its listed items): no class, no tier (the prices are at the top of the window either way);
+- **BASE on reported growth** (exchange in): 3 classes, 0 tiers; **no net share change in BASE:** 2 classes, 1 tier.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS and GAAP guides, the adjusted figures read as removing recurring amortization and contingent consideration (237 classes): the
+  2013 decision, unchanged, which here meets a company that stopped guiding GAAP EPS after the Q4 2021 release;
+- the Q4 2021 release's GAAP range left standing through the 2022 adjusted-only updates (49 classes against FY21's EPS), and the
+  rollover rule for 2023-2026 rather than any reading of the adjusted guides;
+- FY2024 excluded by the one-off test on its gross after-tax charges, the emraclidine impairment, the deal costs and litigation read as
+  one-offs and the income tax items as a benefit (no class either way); FY2022's opioid litigation charge and FY2023's Imbruvica and
+  CoolSculpting impairments read as one-offs, under the test;
+- the quarterly acquired IPR&D 8-Ks read as expense components and adjusted-only revisions (no print, no field);
+- DURABLE with Humira's U.S. biosimilar erosion in the range, no registry theme covering biosimilars; GENAI and GLP1 read as out of scope
+  (AI a technology AbbVie adopts, obesity a market its own pipeline enters);
+- the signals and rule-T thresholds frozen in 2013 by a builder who knew 2013, unchanged here;
+- this batch was decided in a session that had read the 2008-2021 README sections (their method decisions), not their outcomes or
+  findings.
+
+**Ready to extend.** The sheet's lists stay in date order; the builder refuses a print or guide field, a restatement, guide words, an
+event, a change of name, a split or distribution and a live theme it has no encoding for, and any date after 2026-12-18 (`LAST_BUILT`). A
+later batch starts with the Q4 2026 release of early 2027 (FY2026 GAAP EPS and its one-off test, the 2027 guidance) and the FY2026 10-K,
+appended by its own generator that asserts this sheet unchanged.
+
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
 ## ABT (Abbott Laboratories): the hundred-and-third ticker, in staging, 2008-2009
 
 The ABT series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
