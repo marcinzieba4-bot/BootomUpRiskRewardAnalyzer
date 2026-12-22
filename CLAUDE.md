@@ -4344,7 +4344,11 @@ touching either directory.
   midpoints from 2009-04-21; the 2007-2008 full-year guides were call-only); BASE the next quarter's net sales guide against the year-ago
   quarter, less the Guidant share dilution; the 8-Ks of 2009-02-26 and 2009-11-06 restate prints; DURABLE, no live theme; CHEAP 96, RICH 8,
   FAIR 1 of 105 dates; any BSX profile in `data/business_profiles.json`, `reports/*` and `scripts/quality_classify.py` is a 2026 analysis,
-  never an input; ABBV, DHR, ABT, MRK and JNJ are separate (retro/README.md, "BSX").
+  never an input; ABBV, DHR, ABT, MRK and JNJ are separate (retro/README.md, "BSX"). From 2010 (`gen_bsx_1013.py`): 209 dates to 2013-12-31,
+  none refused; FY2009, FY2010 and FY2012 losses excluded, FY2011 kept at GAAP $0.29 (its listed one-offs summed; on its charges alone 52
+  classes of 2013 move, the batch's call); the GAAP guide midpoints, a loss guide leaving FY05's $1.82 (40 dates of 2010) or FY11's $0.29;
+  three 10-Q restatements; U.S. and international n/r from Q1 2013; CLOUD out of scope; CHEAP 137, RICH 71, FAIR 1; built in a new
+  session without opening the 2008-2009 outcomes or findings (retro/README.md, "BSX 2010-2013").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
