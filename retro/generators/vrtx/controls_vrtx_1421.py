@@ -126,6 +126,7 @@ if __name__ == "__main__":
     C = [("prints", i, "its R&D") for i in range(len(F0["prints"]))]
     C += [("history_vintages", i, w) for i, v in enumerate(F0["history_vintages"]) if "eps_normalized" in v for w in ("EPS", "revenue", "no-dividend words")]
     C += [("guides", i, "its range" if x["field"] else "its words") for i, x in enumerate(F0["guides"])] + [("events", i, "its words") for i in range(len(F0["events"]))]
+    C = [c for c in C if F0[c[0]][c[1]]["published"] <= "2021-12-31"]        # the later facts have controls_vrtx_2226.py
     bad = first = inert = 0
     with Pool(4) as pool:
         for (key, i, what), ch in pool.imap(one, C):

@@ -76247,7 +76247,7 @@ The hindsight results are in `staging/retrospective/ELV/FINDINGS.md`: hypotheses
 
 <!-- end of ELV -->
 
-## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2018-02-02 (to 2021-12-31 so far; 2008 to 2018-01-26: every date refused)
+## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2018-02-02 to 2026-12-18 (2008 to 2018-01-26: every date refused)
 
 Vertex has its own fact sheet (`retro/facts/VRTX.json`, written by `retro/generators/vrtx/gen_vrtx.py` from the filings), builder
 (`retro/build_vrtx.py`, a gate that writes nothing but `GATE.md` when a date cannot be built) and engine
@@ -76504,6 +76504,131 @@ earlier facts must not change, and the accession numbers identify the filings.
 
 **For 2022 on.** A `gen_vrtx_2226.py` appends to this sheet, and `GATE_RANGES` grows. The FY2021 10-K reports in millions and has no Item 6
 table. GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) stop the builder until the 10-Ks are read for them. Rule T stays as set here.
+
+Hindsight outcomes, labelled as such, are in `staging/retrospective/VRTX/FINDINGS.md`: hypotheses, never inputs.
+
+### VRTX 2022-2026: 259 models, none refused, 2024 a loss year, total revenue guided from 2025
+
+The coordinating session asked for every weekly date from the first week of 2022 to 2026-12-18. **All 259 are built (2022-01-07 to
+2026-12-18).** All 527 earlier refusals and all 205 earlier models are unchanged. This is the ticker's last range.
+
+```bash
+python3 retro/tools/edgar.py index 875320 DIR
+python3 retro/tools/edgar.py fetch 875320 DIR --from 2022-01-01 --to 2026-12-22 --forms 10-K 8-K 8-K/A 10-Q
+python3 -I retro/generators/vrtx/gen_vrtx_2226.py --filings DIR            # extends the sheet that gen_vrtx_1421.py writes
+python3 -I retro/tools/verbatim.py DIR/checklist_vrtx_2226.json            # 392/392
+python3 retro/build_vrtx.py --weekly 2022-01-01 2026-12-18                 # 259 built
+python3 retro/build_vrtx.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/VRTX/202[2-6]-*/ --no-index
+for k in 1 2 3; do python3 retro/generators/vrtx/controls_vrtx_2226.py $k/3 & done; wait      # 71 of 71
+python3 retro/generators/vrtx/sens_vrtx_2226.py                            # the sensitivity below (writes nothing)
+```
+
+**The new years,** with the lines of each year's own Q4 release (the encoding of 2011 to 2020: every line except stock-based compensation
+and intangible amortization, which recur; the tax line whole):
+
+| Year | Diluted EPS | One-offs, net after tax | EPS without them | Result |
+| --- | ---: | --- | ---: | --- |
+| 2021 | $9.01 | charge of $600.6M ($1,112.3M of collaboration payments before tax) | $11.32 | kept |
+| 2022 | $12.82 | charge of $41.7M | $12.98 | kept |
+| 2023 | $13.89 | benefit of $234.4M | $13.00 | kept |
+| 2024 | $(2.08) | a loss needs no test | | excluded |
+| 2025 | $15.32 | charge of $85.1M ($379.0M impairment of VX-264 before tax) | $15.65 | kept |
+
+No kept year is close to the test's limit. The Q4 2022 release restates the company's non-GAAP 2021 from $13.02 to $9.67, because it stops
+removing in-process research payments. GAAP does not change, and either reading keeps 2021.
+
+- **2024 is the deciding call.** The $4.4B of acquired in-process R&D from the Alpine purchase makes the year a loss. The company calls it
+  "one-time", but its non-GAAP $0.42 keeps the charge and removes stock-based compensation, so no filing publishes a figure excluding only the
+  one-off. The loss rule then excludes the year: first as the latest year, then as a gap (the MU and NEM encoding, as FY2018 here). So 2023's
+  $13.89 anchors every date from 2024-02-07 to 2026-02-06, and the window is "ex-FY18 ex-FY24" from the Q4 2024 print.
+- **During 2024** nothing changes the EPS used when the Alpine loss is announced: no EPS guide exists, so the last full year stands.
+
+**Guides.** Every print has a numeric guide for the fiscal year:
+
+| Year | Guide, in $ billion, in order | Read on |
+| --- | --- | --- |
+| 2022 | 8.4-8.6, 8.6-8.8 (Q2), 8.8-8.9 (Q3) | 2021 product revenue |
+| 2023 | 9.55-9.7, 9.7-9.8 (Q2), about 9.85 (Q3); CF product revenue | 2022 product revenue, all of it CF |
+| 2024 | 10.55-10.75, 10.65-10.85 (Q2), 10.8-10.9 (Q3) | 2023 product revenue |
+| 2025 | 11.75-12.0, 11.85-12.0 (Q1), 11.9-12.0 (Q3); **total revenue** | 2024 total revenue |
+| 2026 | 12.95-13.1, 13.1-13.2 (Q2), 13.15-13.25 (Q3); total revenue | 2025 total revenue |
+
+The 2026 guide from Q3 includes $40-50 million from Crinetics, bought on 2026-09-01. The range is kept as published.
+
+**R&D includes acquired in-process R&D.** One line held both until the Q1 2022 release; from Q2 2022 there are two. The prints add them, so the
+measure stays the one rule T was set on. Q2 2024 R&D growth is therefore +504%, a BEAR score, and Q2 2025's is -82%, an XBULL score. Rule T
+stays as set on 2009-2017.
+
+**Themes.** GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) are live. Neither applies, on Vertex's own words:
+
+- The FY2021 and FY2022 10-Ks do not contain "artificial intelligence". The FY2023 and FY2024 10-Ks name it as a risk of employees using
+  "new artificial intelligence tools, such as ChatGPT". The FY2025 10-K names Vertex's own use, cyber threats, and a competitive risk "if we do not
+  implement" it. None describes AI replacing its medicines, which is what the theme's scope covers.
+- No 10-K or 10-Q of 2022-2026 contains "GLP-1" or "obesity", and the theme's scope is snacks, beverages and devices.
+
+No 10-K contains "cyclical", so the kind stays DURABLE.
+
+**Other encodings.** The FY2021 to FY2025 10-Ks give three years in millions; older years are carried from earlier vintages, and no year is
+restated beyond rounding. Statements without a total (Q1 2023 to the FY2024 10-K) have product revenue only. Credit agreements that ended leave
+the balance text on the later of the end and its publication. The $4.5B term loan for Crinetics is text only. The wording "nearly all of product
+revenue" for CF still holds: CF was 95% of product revenue in Q3 2026. CASGEVY, ALYFTREK and JOURNAVX join the anachronism list at
+their first appearance in these downloads (approximate).
+
+**Results (no outcome consulted).** CHEAP 140, FAIR 84, RICH 35.
+
+| Year | CHEAP | FAIR | RICH | EPS used |
+| --- | ---: | ---: | ---: | --- |
+| 2022 | 52 | 0 | 0 | 2020's $10.29 to 2022-01-21, then 2021's $9.01 |
+| 2023 | 51 | 1 | 0 | 2022's $12.82 from the Q4 2022 print |
+| 2024 | 6 | 33 | 13 | 2023's $13.89 from the Q4 2023 print |
+| 2025 | 15 | 21 | 16 | 2023's $13.89 |
+| 2026 | 16 | 29 | 6 | 2025's $15.32 from the Q4 2025 print |
+
+**The legacy tier is BUY on all 259 dates and carries no information.** BULL and XBULL still measure growth from 2017's $1.04 and use 2017's
+P/Es of 72x and more. On 2026-12-18 they give about $1,100 and $5,800 against a $524.96 close. These are the rules' own results, not targets. The
+class depends on the price, so it still varies.
+
+**Checks.**
+
+- Verbatim 392 of 392. The fact sheet regenerates byte for byte from the 2014-2021 one.
+- `retro_tool.py run` passes on all 259 dates.
+- Controls: 71 of 71 change no earlier model, and 70 change the first date on or after publication. The other is the 2020 credit
+  agreement's end, printed in February 2022 for September 2022, which changes models from 2022-09-23.
+- Leak scan: 4 hits, all read: net margins (30.92, 36.68, 32.94) computed from a Q4 release before its 10-K gives the same figure.
+- Forward references: 1, that same maturity date, which the 10-K states itself. Self-text: 5 misses of 352 tokens, all the $1,363.1M that the
+  2018 one-off test sums, repeated in each vintage's note.
+- Firewall, one cutoff at a time: 40 cutoffs from 2009-01-01 to 2026-12-08, each kind of filing among them. No refusal and no model dated
+  before any cutoff changes, and none holds planted text. 39 exit 0. 2022-01-27 exits 1 by design: the FY2021 10-K comes within days, so no
+  weekly date is left in the control window. The planted guides, tests and theme words now reach the fiscal years to 2027.
+- The 2008-2013 and 2014-2021 controls still give 34 of 34, 22 of 22 and 53 of 53.
+
+**Sensitivity** (`sens_vrtx_2226.py`; no outcome consulted):
+
+| One change | Classes changed | Main moves |
+| --- | ---: | --- |
+| History from 2019 (2017 excluded) | 143 of 259 | FAIR to RICH 66, CHEAP to FAIR 58, CHEAP to RICH 19 |
+| Every signal at its BEAR value | 121 of 259 | FAIR to RICH 83, CHEAP to FAIR 29 |
+| The company's non-GAAP EPS every year | 104 of 259 | FAIR to CHEAP 51, FAIR to RICH 24 |
+| No guide used | 55 of 259 | FAIR to CHEAP 20, RICH to FAIR 18 |
+| 2024 kept at $14.90, the Alpine charge added back | 54 of 97 | FAIR to CHEAP 32, RICH to FAIR 22 |
+| 2018 kept at GAAP $8.09 | 52 of 259 | CHEAP to FAIR 29, FAIR to RICH 23 |
+| 2024 takes the years before it (history from 2025) | 39 of 45 | FAIR to RICH 23, CHEAP to RICH 16 |
+| Every signal at its XBULL value | 35 of 259 | RICH to FAIR 35 |
+| No net share change in BASE | 11 of 259 | RICH to FAIR 6, FAIR to CHEAP 5 |
+| R&D without acquired in-process R&D | 10 of 259 | FAIR to RICH 10 |
+
+**Judgement calls that could carry hindsight** (the builder knows how Vertex's earnings and stock developed, to 2026):
+
+- 2017 kept as the first year (decided in "VRTX 2014-2021"). It moves the most classes here;
+- 2024 excluded although the company called the Alpine charge one-time, and treated as a gap instead of taking the earlier years with it;
+- 2018 still a gap;
+- in-process R&D added to R&D;
+- AI and GLP-1 read as outside the business from the absence of words in the 10-Ks.
+
+**Data and limits.** SEC and Yahoo answered `edgar.py`'s generic client name on 2026-12-22. The 10-Qs were searched for theme words and read
+for the 2026 credit agreements only. The bands of rule T come from 2009-2017, when Vertex had few or no products, so the revenue and margin signals
+seldom leave BASE.
 
 Hindsight outcomes, labelled as such, are in `staging/retrospective/VRTX/FINDINGS.md`: hypotheses, never inputs.
 
