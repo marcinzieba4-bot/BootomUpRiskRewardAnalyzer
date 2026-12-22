@@ -75620,6 +75620,135 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2014-2017 findings"): hypotheses, never inputs.
 
+### MRK 2018-2021: four more vintages, 2017 distorted (the tax reform charge), the window from 2018, the Organon & Co. distribution, stated sales growth
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at 976fac1833 (106 tickers), as the coordinating session named it;
+nothing else was merged in. The 2008-2017 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were built,
+validated, committed and run through the firewall. PFE's, BMY's, LLY's, VMC's, MNST's, DUK's, XOM's, AMGN's, ADBE's and MA's sections, and
+the DHR, DTE and IBM distribution records, were read for method encodings only; no figure, threshold, outcome or finding of another ticker
+enters an MRK model, and the other tickers of this batch (ABBV, DHR, ABT, JNJ, BSX) are separate. The method is still r2. No 2026 analysis
+was opened.
+
+```bash
+python3 retro/tools/edgar.py fetch 310158 <sgp> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/mrk/gen_mrk_1821.py <mrk> <sgp>     # appends 2018-2021 to the 2008-2017 sheet (--check compares)
+python3 -I retro/tools/verbatim.py <sgp>/checklist_mrk_1821.json                      # 477/477
+python3 retro/build_mrk.py --weekly 2008-01-01 2013-12-31; python3 retro/build_mrk.py --weekly 2014-01-06 2017-12-31   # regression
+python3 retro/build_mrk.py --weekly 2018-01-01 2021-12-31                             # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/mrk/controls_mrk.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/mrk/sens_mrk_1821.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name ("BottomUpRetro research-bot"; the owner's email was not used), and Yahoo's chart API served the prices. Every
+filing is the registrant CIK 310158's. Read, in short scripted excerpts (an earlier step of this session that printed longer passages was
+stopped by a safety classifier; the work was committed and continued in short excerpts): the earnings releases of Q4 2017 to Q3 2021 (8-K
+Item 2.02, exhibits 99.1 and 99.2: the consolidated statement of income, the quarterly and geographic sales tables, the full-year GAAP to
+non-GAAP reconciliation, the "Financial Outlook" sentences and the guidance reconciliation); Item 6 of the FY2017-FY2019 10-Ks and the
+FY2020 10-K's statement of income and earnings per share note; their geographic and segment sales, cash flow, balance sheet, Item 1
+opening, patent and generic-competition risk factors and dividend sentences; the FY2017 10-K's condensed interim data; the 8-K of
+2020-02-05 (exhibit 99.3, the planned spin-off), the 8-K of 2021-06-03 (Item 2.01, the Organon distribution completed) and the Item 7.01
+8-K of 2021-06-21. Every other 8-K of the range was listed by its items (officer changes, meeting votes, the 2019, 2020 and 2021 note
+offerings, the 2021-03-24 Item 7.01 notice of a website presentation, the 2021-05-05 Item 5.04 blackout notice, the 8-K/A of 2019-02-01
+refurnishing exhibit 99.2 for a typographical error in one product's full-year sales, not a figure the models read); none gives an EPS or
+revenue guide. **Not read:** the 10-Qs, the proxy statements, the conference calls and slides (never filed), the 10-Ks beyond the parts
+named. Sources `MK65`-`MK87`; each date is EDGAR's acceptance time (every release before the open; each 10-K after the close).
+
+Decided on 2026-12-22, before any 2018-2021 model was built or any outcome computed:
+
+- **Four vintages,** the FY2017 (2018-02-28), FY2018 (2019-02-28), FY2019 (2020-02-27) and FY2020 (2021-02-26) 10-Ks, the ten fiscal years
+  to the latest one, each year from the latest filing that reports it. The FY2020 10-K prints no selected data, so its statement of
+  income's three years (diluted shares from the earnings per share note), the earlier years carried from the FY2019 and FY2016 vintages on
+  their own sources (the ACN FY21, UNH and LLY rule). Each 10-K repeats the earlier years (asserted) but for two published revisions: the
+  FY2017 10-K's 2017 ($0.87 against the Q4 2017 release's $0.93, the $226 million verubecestat impairment recorded in 2017) and the FY2018
+  10-K's cost of sales for 2014-2017 (ASU 2017-07). The FY2017 10-K's condensed interim data revise the Q4 2017 print from its date
+  (`restated`: income before taxes $1,879M, diluted EPS $(0.39)). Acquisitions (Peloton, Antelliq, ArQule, VelosBio, Pandion) are in the
+  figures as published.
+- **EPS stays GAAP diluted EPS,** as decided in 2008; the company's non-GAAP EPS removes the acquisition- and divestiture-related costs and
+  the restructuring costs, which recur, and from 2021 the equity securities' gains and losses: shown only.
+- **The one-off tests, on MRK's frozen encoding** (the reconciliation's items other than the recurring acquisition- and divestiture-related
+  line, the reconciliation's tax apportioned to them by amount). **2017 is distorted:** GAAP $0.93 (then $0.87); the restructuring costs
+  ($927M), the $2,350M AstraZeneca collaboration charge and other items leave $3,261M before tax, $4,014M after the table's tax line
+  apportioned, a line that holds the $2.6 billion provisional tax reform charge (read whole, with only the rest apportioned: $5,367M), more
+  than the year's $2,568M of net income ($2,394M in the 10-K): the AAPL FY2002 test, either reading, and no figure excluding only one-offs
+  is published. As the latest year it is excluded with its own days ("ex-FY17", 2018-02-02 to 2019-01-25); from the Q4 2018 print, once
+  2018 is kept, it takes the years before it, so the history and the P/E window start with 2018 (MRK's 2007 and 2010 rule, applied by the
+  builder unchanged): a 1.1- to 4.0-year window. 2018 ($2.32; $2,590M of one-offs after tax against $6,220M), 2019 ($3.81; $1,539M) and 2020
+  ($2.78; $4,742M against $7,067M, the VelosBio, OncoImmune, COVID-19 programme and collaboration charges) are kept. From the Q4 2020 release
+  the recurring line is printed in two parts (intangible impairments and the other costs) with a total row, read as their sum.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** every range passing the one-off test on its own reconciliation (one figure
+  per item from 2018; the Q3 2019 table's two labels printed in one row read as two items): FY2018 $2.97-3.12 to $2.41-2.47 (the Eisai
+  collaboration charge in), FY2019 $3.97-4.12 to $3.75-3.80 (the Peloton charge in), FY2020 $4.57-4.72, $4.12-4.32 (lowered with COVID-19,
+  not withdrawn), $4.58-4.73, $4.55-4.65, FY2021 $5.52-5.72 and $5.05-5.25 with Organon, then $4.24-4.34 and $4.71-4.76 from continuing
+  operations ("Financial information presented in this release reflects Merck's results on a continuing operations basis"), the Pandion
+  charge in. '(Income) loss from investments in equity securities' (2021) is read as a recurring mark, left out of the one-off items with
+  the acquisition line (decided here; no verdict moves). The January 2018 dates keep the Q3 2017 release's FY2017 midpoint.
+- **Forward revenue growth.** The dollar revenue ranges ($41.2-42.7B for 2018 to $47.4-47.9B for 2021) are read as growth on the last full
+  year's sales, as before; new for MRK, where a release states the year's sales growth in numbers (2021: "8% to 12%", then from continuing
+  operations "12% to 14%" and "14% to 15%") that figure wins (`rev_growth_stated`, the TMO stated-growth reading): after the distribution
+  the dollar range is continuing operations while the history's FY2020 sales hold Organon, and the stated growth is the company's own figure
+  on one basis. The Q1 2021 release's second range, "assuming the completion of the Organon spinoff", is not used (the pending-deal rule).
+- **The prints.** Growth ex-exchange is the sales table's own "Ex-Exch %" for the quarter (the worldwide-sales sentence changes form from
+  2019); U.S. and international growth from the sales table by geography, as stated; from Q2 2021 the statement of income from continuing
+  operations and its diluted EPS from continuing operations, the year-ago quarter as the release recasts it.
+- **The Organon & Co. distribution** (one-tenth of an Organon share per Merck share, completed 2021-06-02; the 8-K of 2021-06-03, before the
+  open): Yahoo books it as a 1048:1000 split on 2021-06-03; it is a `distributions` record (the SO, OKE, HON, WMB, IBM, DTE and DHR reading),
+  so from that date the factor is undone for the days before it and prices stay as traded (the window's earlier days with Organon).
+  Per-share facts are not restated; the history keeps Organon (no 10-K of the range restates it), and the 8-K of 2021-06-21's unaudited
+  continuing-operations recast, furnished "for informational purposes only", is text from its date, not a vintage (the IBM Kyndryl
+  reading). The planned spin-off is text from the 8-K of 2020-02-05 until the distribution (a pending deal closed by the distribution
+  record, new in `build_mrk.py`).
+- **Dividends:** each vintage's rate as its 10-K states it: $0.48, $0.55 (the October 2018 increase), $0.61, $0.65 a quarter.
+- **Live themes,** read on each 10-K's own words: CLOUD (the FY2018-FY2020 10-Ks' cloud words are Merck's own information systems and an
+  accounting standard), ECOMMERCE, STREAMING, EV and CRYPTO (no such words), ENERGY_TRANSITION (no reserves or refining; climate change a
+  risk to its own operations), all out of scope, the watch list empty. No 10-K calls the business cyclical (asserted): DURABLE. No
+  anachronism added. The models print Merck & Co., Inc. and NYSE: MRK on every date.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none refused, no warning.
+- **Regression:** the 522 models of 2008-2017 rebuild byte for byte with the new builder and sheet; `gen_mrk_1821.py --check` reproduces
+  the sheet from the filings (the earlier generators were not re-run against refetched 2007-2017 filings; their sheet is asserted unchanged).
+- **Controls** (`controls_mrk.py`, in memory, extended for the stated growth and the distribution's texts): each print's growth ex-exchange, quarter EPS and U.S. growth, each Q4 print's full-year EPS, each vintage's last kept
+  year, each GAAP EPS and revenue guide, each stated growth, the Q4 2017 revision, the pending deal and the distribution's completion and
+  later note: 79 controls, none changes a model dated before its publication; 1 inert (Q4 2017's full-year EPS: the year is excluded).
+- **Leak scan:** 45 hits in 75,447 (model, later token) pairs: 42 are "3619" from 2018-09-28 on (a 2015 source URL's file name,
+  `a15-3619_1ex99d1.htm`, against Q3 2018's cost of sales of $3,619M; arithmetic, not a leak) and 3 a close equal to a later gross margin
+  (70.94, 72.27); positive control 209 of 209. Reviewing the hits found a parsing error in a first build (Q3 and Q4 2018's year-ago cost of
+  sales read from a reconciliation table): fixed and rebuilt before any outcome (27 models changed). **Forward references:** 0 (a first
+  draft's pending-deal record named its closing date; it now refers to the distribution record). **Self-text:** 70 misses in 1,769 tokens,
+  each a carried note of 2007-2010 or a figure this batch computes (the one-off items after tax), none a word or year.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 26 cutoffs (2010-01-04, 2014-01-06, 2018-01-01, every print, vintage, guide, revision and distribution date of the range, the
+  pending deal's and the recast's dates, and 2022-01-01: 105 to 731 dates each), 0 files changed and no planted text. New plants: later
+  stated sales growth and GAAP basis notes, a later note on every distribution, a later distribution and a later pending deal it would
+  close. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 170, RICH 23, FAIR 16 of 209 dates;** legacy tier BUY 162, AVOID 28, WATCHLIST 15, ACCUMULATE 4.
+- **January 2018** (RICH 4): FY17E at the Q3 2017 midpoint against a 2011-2017 window.
+- **2018-02-02 to 2019-01-25** ("ex-FY17"): CHEAP 17, FAIR 16, RICH 19 on the FY2018 GAAP midpoints ($2.41-3.12, 18-30x).
+- **From the Q4 2018 print** (CHEAP on all 153): the window holds only 2018 onward, whose 2018 days sit at about 23x and more on FY2018's $2.32 (a median of 23-27x), while the
+  FY2019-FY2021 GAAP midpoints ($3.78-5.62) put the price at 14-24x, under the window's median.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_mrk_1821.py`; no outcome):
+- **every data signal at its BEAR value**: 60 classes (CHEAP to RICH 41); at XBULL: 0;
+- **the non-GAAP guides as current-year EPS**: 35 classes, all in 2018 (the later dates are CHEAP either way);
+- **a five-year P/E window**: 24 classes (2018);
+- **2017 kept at GAAP** (not excluded; the window stays from 2011): 17 classes, 64 tiers (2018) — the batch's deciding call moves less than
+  its size suggests, as the 2011-2017 window's low-EPS years and the 2018-only window both leave the 2019-2021 dates CHEAP;
+- **no revenue guide read**: 8 classes; the 2021 dollar ranges instead of the stated growth: 0; the distribution read as a split: 0; BASE
+  on reported sales growth: 0.
+
+Judgement calls that could carry hindsight:
+- 2017 distorted by the frozen apportionment (robust to reading the tax charge whole), and the frozen rule that a distorted year takes the
+  years before it, which leaves a 1.1- to 4.0-year window from 2019 (17 classes for keeping 2017, 24 for a five-year window);
+- GAAP EPS and GAAP ranges rather than the company's non-GAAP figures (35 classes), the acquisition-related line and the 2021 equity marks
+  read as recurring, the in-process R&D acquisition charges (Viralytics, Peloton, VelosBio, OncoImmune, Pandion) read as listed one-offs;
+- the 2021 stated sales growth over the dollar range, and the history keeping Organon until a 10-K restates it;
+- the signals, DURABLE and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2018-2021 findings"): hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

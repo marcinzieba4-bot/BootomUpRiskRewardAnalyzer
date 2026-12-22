@@ -290,8 +290,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in guides:
         assert set(g) <= {"fy", "published", "source", "doc", "eps_guide", "eps_quote", "eps_adj", "eps_adj_quote", "distorted",
                           "withdrawn", "extra_sources", "one_off_test", "rev_quote", "rev_guide_usd_b", "rev_growth_lc", "rev_note",
-                          "rev_growth_nominal", "rev_fx_points", "rev_words", "rev_basis_note"}, \
-            (g["doc"], "a guide field with no encoding yet")            # (MRK 2014-2017) rev_basis_note
+                          "rev_growth_nominal", "rev_fx_points", "rev_words", "rev_basis_note", "rev_growth_stated",
+                          "rev_growth_note", "eps_basis_note"}, \
+            (g["doc"], "a guide field with no encoding yet")            # (MRK 2014-2017) rev_basis_note; (MRK 2018-2021) the rest
     wd = [g for g in guides if "withdrawn" in g]
     live = [g for g in guides if not wd or g["published"] > wd[-1]["published"]]     # a withdrawal voids the earlier fields
     stated = lambda k: next((g for g in reversed(live) if k in g), None)
@@ -324,7 +325,16 @@ def build(as_of, facts, raw, spx, engine, out):
     # their stated exchange points (the V rule); FY2011 in words, no field (the latest quarter stands)
     gr = next((g for g in reversed(live) if "rev_guide_usd_b" in g or "rev_growth_lc" in g or "rev_words" in g), None)
     rev_bit = None
-    if gr and "rev_guide_usd_b" in gr:
+    if gr and "rev_growth_stated" in gr:
+        # (MRK 2018-2021) the year's sales growth as the release states it in numbers wins over its dollar range (2021: after the
+        # Organon distribution the range is continuing operations while the history's FY2020 sales hold Organon)
+        fwd = list(gr["rev_growth_stated"])
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales growth guide", f"{fy_now} guide", fy_now
+        fwd_kind = f"fiscal-year sales growth as stated, {fwd[0]:+.0f}% to {fwd[1]:+.0f}%: {gr['rev_growth_note']} ({gr['doc']})"
+        fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} revenue guide midpoint"
+        rev_bit = (f"sales growth {fwd[0]:+.0f}% to {fwd[1]:+.0f}% as stated ({gr['rev_growth_note']}), revenue "
+                   f"${gr['rev_guide_usd_b'][0]:.1f}-{gr['rev_guide_usd_b'][1]:.1f}B: '{gr['rev_quote']}'")
+    elif gr and "rev_guide_usd_b" in gr:
         assert max(rev) == cur_fy - 1, (as_of, "a dollar revenue guide needs the last full year's sales")
         fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide", f"{fy_now} guide", fy_now
@@ -349,6 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
                ([f"the company's non-GAAP EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes the recurring amortization of "
                  f"acquired intangibles and the restructuring costs, {ga['doc']})"] if ga and cur_fy >= 2010 else []) + \
                ([f"the GAAP range's one-off test: {ge['one_off_test']}"] if ge and ge.get("one_off_test") else []) + \
+               ([f"the GAAP range's basis: {ge['eps_basis_note']}"] if ge and ge.get("eps_basis_note") else []) + \
                ([rev_bit] if rev_bit else []) + \
                ([f"GAAP range not used: {ge['distorted']}"] if bad_guide else []) + \
                ([f"withdrawn by the {wd[-1]['doc']}: {wd[-1]['withdrawn']}"] if wd else [])
@@ -413,13 +424,23 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
     deal_src = []
     for d in [d for d in facts.get("pending_deals", []) if d["published"] <= as_of]:
-        if not [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:   # pending until its completion is filed
+        if d.get("closed_by_distribution"):       # (MRK 2018-2021) the Organon spin-off: pending until its distribution's filing
+            if not [x for x in dists if x["effective"] <= as_of]:
+                why += f"; pending (text only until it closes): '{d['quote']}' ({facts['sources'][d['source']]['title'].split(' (')[0]})"
+                deal_src.append(d["source"])
+        elif not [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:   # pending until its completion is filed
             why += f"; pending (text only until it closes): '{d['quote']}' ({facts['sources'][d['source']]['title'].split(' (')[0]})"
             deal_src.append(d["source"])
     for x in [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:
         why += (f"; the listed MRK shares are the successor registrant's from {x['effective']}: '{x['quotes'][0]}' '{x['quotes'][1]}' "
                 f"'{x['quotes'][2]}' ({x['reading']})")
         deal_src += x["sources"]
+    for x in [x for x in dists if x["effective"] <= as_of]:    # (MRK 2018-2021) the Organon & Co. distribution
+        why += f"; {x['note']}; {x['completed_note']}"
+        deal_src.append(x["source"])
+        for n in [n for n in x.get("later_notes", []) if n["published"] <= as_of]:
+            why += f"; {n['note']}"
+            deal_src.append(n["source"])
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})"
             + (": a loss, no P/E" if loss_guide else ": fails the one-off test, not used" if bad_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none in force")

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $74.67  ·  RETROSPECTIVE as of 2018-11-23
+  Signal: ✕ AVOID   Ratio B: 2.99x   Adj gap: +0.07  [FAIRLY VALUED]
+  Point-in-time: 20 sources, latest published 2018-11-23; latest print Q3 2018 (Oct 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    37.4  $  37.4  $  35.2      +0.0      -2.2
+    +0.7% revenues in FY17
+  Other segments (as the 1  $     4.5  $   4.5  $   4.3      +0.0      -0.2
+    +10.6% revenues in FY17
+  Other revenues            $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    -42.1% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    42.4  $  42.4  $  40.0      +0.0      -2.4
+  FY2018E = FY17 $40.12B × (1 + 5.7%: FY18 revenue guide midpoint); split pro rata to FY17 sales by segment, the rest as other revenues (FY2017 10-K)
+  Q3 2018 (Oct 25): revenues $10.79B +4.5%; U.S. +9.0%; international +1.0%; gross margin 66.47% (-149.9bp);
+  pre-tax margin 24.69% (+2275.3bp); EPS $0.73 vs $-0.02
+  U.S. and international sales: U.S. sales $5,030M +9%, international $5,764M +1% (the release's sales table by geography, as stated); sales growth ex-exchange +6.0% (sales +4.5% as the statement of income reports them; +6% excluding exchange as exhibit 99.2's sales table states it (acquisitions and divestitures in, as published) ('1Q | 2Q | 3Q | Sep YTD | 1Q | 2Q | 3Q | Sep YTD | 4Q | Full Year | Nom % | Ex-Exch % | Nom % | Ex-Exch % / TOTAL SALES (1) | 10,037 | 10,465 | 10,794 | 31,296 | 9,434 | 9,930 | 10,325 | 29,689 | 10,433 | 40,122 | 5 | 6 | 5 | 5')); GAAP diluted EPS $0.73 against $(0.02) (the company's non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY18 guide (Q4 2017 release, Q1 2018 release, Q2 2018 release, Q3 2018 release): GAAP EPS $2.41-2.47; the company's non-GAAP EPS $4.30-4.36 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q3 2018 release); the GAAP range's one-off test: its reconciliation's one-off items (Restructuring costs 550, Charge related to the formation of a collaboration with Eisai 1,400, Charge related to the termination of a collaboration agreement with Samsung 420, Charge for Viralytics acquisition 344 before tax, the recurring acquisition- and divestiture-related costs left out) come to about $0.93 a share after tax against the GAAP range (midpoint $2.440; a negative figure is a net benefit); revenue $42.1-42.7B (+4.9% to +6.4% on FY17's $40.12B): '11 Net Income GAAP net income (loss)1 | $1,950 | $(56) Difference | 1,228 | 3,110 Non-GAAP net income that excludes items listed below1,2 | $3,178 | $3,054 Decrease (Increase) in Net Income Due to Excluded Items: Acquisition- and divestiture-related costs4 | $677 | $1,032 Restructuring costs | 169 | 180 Charge related to the termination of a collaboration agreement with Samsung | 420 | — Charge related to the formation of a collaboration with AstraZeneca | — | 2,350 Net decrease (increase) in income before taxes | 1,266 | 3,562 Income tax (benefit) expense7 | (38) | (452) Decrease (increase) in net income | $1,228 | $3,110 Financial Outlook Merck narrowed its full-year 2018 revenue range to be between $42.1 billion and $42.7 billion, including a minimal impact from foreign exchange at current exchange rates.'
+
+  FY2018E EPS check:  $42.4B × 16.2% pre-tax × (1−62.9%) ÷ 2.678B  =  $0.95  (FY2018E GAAP EPS, guide midpoint)
+  FY2020E BEAR check: $42.4B × 16.2% ÷ 2.572B  =  $0.99  (scenario $0.36)
+  FY2020E BULL check: $40.0B × 16.7% ÷ 2.572B  =  $0.96  (scenario $2.83)
+  Every 1pp of pre-tax margin ≈ $0.06 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     +9.0%  ★ XBULL  ████
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     +1.0%  ◦ BASE  ██░░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     +4.5%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp  -149.9bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  +2275.3bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   2.71 / 4.00  (back-solved from $75 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj -0.10  →  Adj composite 2.78  →  Gap +0.07  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY17 sales +0.8% (U.S. -5.7%, international +6.4%), Pharmaceutical segment 88% of sales; Q3 gross margin 66.47% (-149.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.6x FY18E vs a 25.3x 7.9-yr ex-FY17 median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
+    +  Growth vs own history: FY18 sales guide +4.9-6.4% vs a -2.9% 6-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY17 year-end cash and short-term investments $8.50B, FY17 free cash flow $4.56B, dividend $1.92 a year, dividends $0.48 a quarter; purchases of treasury stock $4,014.0M in 2017 (FY2017 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +9.0%    -12.0%  -21.0%  Generic entry as U.S. patents expire
+  International sales growth           +1.0%    -12.0%  -13.0%  Price cuts, competition and currency …
+  Net sales growth                     +4.5%    -14.0%  -18.5%  Exclusivity losses outrun new products
+  Gross margin change               -149.9bp  -510.0bp  -360.1bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +2275.3bp  -1000.0bp  -3275.3bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$27  (model)  /  $5 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: U.S. sales growth went from -2.0% (Q2 2018) to +9.0% (Q3 2018);
+  the bear case needs U.S. exclusivity losses that international growth (+1.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.44  (FY2018E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2011 14.8x, 2012 18.6x, 2013 27.8x, 2014 12.2x, 2015 31.0x, 2016 34.5x, 2018 21.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $51/share
+  Current $75 vs Updated EPP $51:  +46%  ⚠ far above floor — large drawdown room
+  Bear $5 vs Updated EPP $51:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0      -14.0   BASE floor (vs +9 now)
+  International sales growth                  -4.0       -5.0   BASE floor (vs +1 now)
+  Net sales growth                            -4.0       -8.5   BASE floor (vs +4 now)
+  Gross margin change                       -310.0     -160.1   BASE floor (vs -150 now)
+  Pre-tax margin change                     -600.0    -2875.3   BASE floor (vs +2275 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.44 × (1+5.6%)² = $2.72
+  At 25x P/E (conservative):  $68/share
+  + Cumul. dividends (2yr):  +$3.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $68  (▼7 from $75)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  5.6% EPS growth is what is left once the premium multiple (30.6x)
+  mean-reverts to 25x. Breakeven at 25x needs FY2020E EPS of $2.83,
+  i.e. 7.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $52.83  –  $76.61  (at 92th pct of range)
+  Annual dividend:      $1.92/share  (yield 2.6%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $60  –  $89  ($75 ± 19%)
+  2-sigma range (1yr):  $46  –  $103
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~4.9σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.7 beta: the stock is +40% off its April
+  low while U.S. sales growth went from -2.0% (Q2 2018) to +9.0% (Q3 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.36  14.4x  $      5     6.0%      5.8%    +0.1pp  EPS -61.7%/yr (worst year FY11-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.83  25.3x  $     72    20.8%     20.3%    +0.5pp  EPS +7.6%/yr (FY18 guide + margin + buyback); P/E at its 7.9-yr ex-FY17 median
+  BULL        2.83  34.5x  $     98    61.6%     62.1%    -0.5pp  EPS +7.6%/yr (FY11-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.97  39.6x  $    197    11.6%     11.7%    -0.1pp  EPS +42.7%/yr (best 2-yr run FY11-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $99  /  Market EV: $99  /  Current: $75
+  Conservative EV (2yr, ④): $68 + $3.96 divs = $72 total value
+  Downside (→ Bear $5): 93.3%   Upside (→ Bull $98): 31.2%   Ratio B 2.99x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $75 the market needs $99 in two years —
+  above the BULL case. That is a market composite of 2.71 against a model
+  read of 2.78: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.99x     +46%    +0.07  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.84x     +46%    +0.50  UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +46%    -0.35  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.65x     +46%    +0.15  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.43x     +46%    -0.01  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.99x     +46%    +0.37  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.99x     +28%    +0.17  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.99x     +46%    +0.28  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2018 print (early February) — the next read on U.S. sales (+9.0% now) and the guide
+  (2) Gross margin — -149.9bp in Q3 2018: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY18 GAAP EPS guide $2.41-2.47 (Q3 2018 release)
+  (4) Pre-tax margin — 24.69% in Q3 2018 (+2275.3bp): where restructuring costs and legal charges land
+  (5) Capital return at 31x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $51  |  ADD below ~$61  |  TRIM above $98
+════════════════════════════════════════════════════════════════════════
+
