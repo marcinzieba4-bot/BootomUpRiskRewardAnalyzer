@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  JNJ  ·  Johnson & Johnson  ·  $128.35  ·  RETROSPECTIVE as of 2019-10-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.38  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2019-10-25; latest print Q3 2019 (Oct 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical            $    41.0  $  41.0  $  43.6      +0.0      +2.6
+    +12.4% revenues in FY18
+  Medical Devices           $    27.1  $  27.1  $  28.9      +0.0      +1.8
+    +1.5% revenues in FY18
+  Consumer                  $    13.9  $  13.9  $  14.8      +0.0      +0.9
+    +1.8% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    82.0  $  82.0  $  87.3      +0.0      +5.3
+  FY2019E = FY18 $81.58B × (1 + 0.6%: FY19 sales guide midpoint); split pro rata to FY18 sales to customers by segment (FY2018 10-K, segment note)
+  Q3 2019 (Oct 15): sales $20.73B +1.9%; U.S. sales +1.2%; international +2.6%; gross margin 66.87% (-74.6bp);
+  pre-tax margin 7.95% (-1379.1bp); EPS $0.66 vs $1.44
+  U.S. and international sales: U.S. sales $10,791M against $10,664M (+1.2% as stated), international $9,938M against $9,684M (+2.6% as stated: +5.4% operational, -2.8% currency; the release's supplementary sales data); worldwide operational growth +3.2% ('operational growth of 3.2%' (the supplementary sales data's worldwide operations column: +3.2%)); GAAP diluted EPS $0.66 against $1.44 (as revised); the company's adjusted EPS $2.12 against $2.05 (shown only, unchanged by the revision); revised by the 8-K of 2019-10-24 (after the close on October 23): 'On October 23, 2019, Johnson & Johnson issued the attached earnings schedules for the third quarter ended September 29, 2019. These schedules have been amended to reflect the information referenced in Item 7.01.' 'The Company would contribute $4 billion, subject to various conditions and an agreement being finalized.' (Item 7.01); pre-tax earnings $5,647M to $1,647M and GAAP diluted EPS $1.81 to $0.66, sales and cost of products sold unchanged
+  FY19 guide (Q4 2018 release, Q1 2019 release, Q2 2019 release, Q3 2019 release): no GAAP EPS range; EPS $8.62-8.67 excluding special items ('Adjusted EPS (Diluted) $8.62 to $8.675.4% - 6.0% (October 2019; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings''; shown only: the company's special items include in-process research and development charges, the litigation and product liability items and the after-tax intangible amortization expense, which recur); estimated reported sales $81.8-82.3B (operational growth +2.5-3% as stated, 'Operational Sales $83.7 to $84.22.5% - 3.0%; Estimated Reported Sales $81.8 to $82.30.2% - 0.7% (October 2019, the guidance table)', Q3 2019 release)
+
+  FY2019E EPS check:  $82.0B × 22.1% pre-tax × (1−15.0%) ÷ 2.670B  =  $5.76  (FY2019E: every FY19 EPS guide excludes special items, among them in-process R&D charges, litigation items and the after-tax intangible amortization expense, which recur (shown only), FY18's $5.61 stands)
+  FY2021E BEAR check: $82.0B × 22.1% ÷ 2.657B  =  $5.79  (scenario $2.99)
+  FY2021E BULL check: $87.3B × 22.5% ÷ 2.657B  =  $6.27  (scenario $5.95)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -6.0%    ≥2.0%   ≥11.0%   ≥20.0%     +1.2%  ⚠ BEAR  █░░░
+  International sales growth          -7.0%    ≥0.0%    ≥7.0%   ≥20.0%     +2.6%  ◦ BASE  ██░░
+  Total sales growth                  +2.0%    ≥5.0%    ≥9.0%   ≥15.0%     +1.9%  ⚠ BEAR  █░░░
+  Gross margin change               -170.0bp  ≥-50.0bp  ≥70.0bp  ≥110.0bp   -74.6bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -350.0bp  ≥-130.0bp  ≥80.0bp  ≥310.0bp  -1379.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $128 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.22  →  Gap -2.38  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 sales +6.7% (U.S. sales +5.1%, international +8.5%), Pharmaceutical 50% of sales; Q3 gross margin 66.87% (-74.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.9x FY19E vs a 18.3x 10-yr ex-FY17 median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY19 sales guide, operational growth +2.5-3% vs a 4.2% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  FY18 year-end cash and short-term investments $19.69B, FY18 free cash flow $18.53B, dividend $3.80 a year, repurchase of common stock $5,868M in FY18 (FY2018 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +1.2%     -6.0%   -7.2%  Generic entry and market declines cut…
+  International sales growth           +2.6%     -7.0%   -9.6%  Price cuts, competition and currency …
+  Total sales growth                   +1.9%     +2.0%   +0.1%  Franchise declines outrun new products
+  Gross margin change                -74.6bp  -170.0bp  -95.4bp  Mix, write-downs and costs raise cost…
+  Pre-tax margin change             -1379.1bp  -350.0bp  +1029.1bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$61  (model)  /  $41 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: U.S. sales growth went from -2.2% (Q2 2019) to +1.2% (Q3 2019);
+  the bear case needs U.S. demand losses that international growth (+2.6% now)
+  and the cost base no longer absorb. Generic entry after the patent expiries the 10-Ks name and market declines drive the
+  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.61  (FY2019E: every FY19 EPS guide excludes special items, among them in-process R&D charges, litigation items and the after-tax intangible amortization expense, which recur (shown only), FY18's $5.61 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2009 13.4x, 2010 11.9x, 2011 16.5x, 2012 14.6x, 2013 14.7x, 2014 15.2x, 2015 16.6x, 2016 16.1x, 2018 21.3x, 2019 22.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $84/share
+  Current $128 vs Updated EPP $84:  +53%  ⚠ far above floor — large drawdown room
+  Bear $41 vs Updated EPP $84:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            2.0       +0.8   BASE floor (vs +1 now)
+  International sales growth                   0.0       -2.6   BASE floor (vs +3 now)
+  Total sales growth                           5.0       +3.1   BASE floor (vs +2 now)
+  Gross margin change                        -50.0      +24.6   BASE floor (vs -75 now)
+  Pre-tax margin change                     -130.0    +1249.1   BASE floor (vs -1379 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.61 × (1+1.0%)² = $5.72
+  At 18x P/E (conservative):  $103/share
+  + Cumul. dividends (2yr):  +$7.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $103  (▼25 from $128)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  1.0% EPS growth is what is left once the premium multiple (22.9x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2021E EPS of $6.70,
+  i.e. 9.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $121.00  –  $148.99  (at 26th pct of range)
+  Annual dividend:      $3.80/share  (yield 3.0%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.59
+  1-sigma range (1yr):  $102  –  $155  ($128 ± 21%)
+  2-sigma range (1yr):  $75  –  $182
+  ────────────────────────────────────────────────────────────
+  Bear $41 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.6 beta: the stock is +4% off its December
+  low while U.S. sales growth went from -2.2% (Q2 2019) to +1.2% (Q3 2019).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.99  13.6x  $     41    65.1%      1.8%   +63.3pp  EPS -27.0%/yr (worst year FY09-FY18 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        5.95  18.3x  $    109    26.0%      6.3%   +19.8pp  EPS +3.0%/yr (FY19 guide + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL        5.95  19.6x  $    117     7.5%     21.8%   -14.4pp  EPS +3.0%/yr (FY09-FY18 ex-FY17 CAGR); P/E holds its 75th pct
+  XBULL       8.28  23.6x  $    195     1.4%     70.1%   -68.7pp  EPS +21.5%/yr (best 2-yr run FY09-FY18 ex-FY17); P/E at its 90th pct
+
+  Proxy EV (2yr): $67  /  Market EV: $170  /  Current: $128
+  Conservative EV (2yr, ④): $103 + $7.83 divs = $111 total value
+  Downside (→ Bear $41): 68.1%   Upside (→ Bull $117): -8.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $128 the market needs $170 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 1.22: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +53%    -2.38  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.64x     +53%    -2.06  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +53%    -2.58  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +53%    -2.30  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +53%    -2.46  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +53%    -2.08  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +27%    -2.28  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +53%    -2.16  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2019 print (late January) — the next read on U.S. sales (+1.2% now) and the guide
+  (2) Gross margin — -74.6bp in Q3 2019: cost of products sold against mix and write-downs, what must hold if U.S. sales do not
+  (3) FY19 EPS guide excluding special items $8.62-8.67 (Q3 2019 release; shown only)
+  (4) Pre-tax margin — 7.95% in Q3 2019 (-1379.1bp): where in-process R&D, restructuring and impairment charges land
+  (5) Capital return at 23x — the release reports no share repurchases: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $84  |  ADD below ~$93  |  TRIM above $117
+════════════════════════════════════════════════════════════════════════
+
