@@ -267,7 +267,7 @@
     "2005": "PX13",
     "2006": "PX10"
    },
-   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY97 $2.57 before special charges (the FY1997 10-K; $2.53 with them); FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing prints EPS without only those)",
+   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY97 $2.57 before special charges (the FY1997 10-K; $2.53 with them); FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing public by this 10-K prints EPS without only those)",
    "revenue_usd_b": {
     "1997": 4.735,
     "1998": 4.833,
@@ -411,7 +411,7 @@
     "2006": "PX11",
     "2007": "PX11"
    },
-   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing prints EPS without only those)",
+   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing public by this 10-K prints EPS without only those)",
    "revenue_usd_b": {
     "1998": 4.833,
     "1999": 4.639,
@@ -556,7 +556,7 @@
     "2007": "PX12",
     "2008": "PX22"
    },
-   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); FY08 $4.20 excluding the fourth quarter's cost reduction program and other charges ($0.37) and the first quarter's pension settlement charge ($0.03) (the Q4 2008 release; $3.80 with them); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing prints EPS without only those)",
+   "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only one-offs where a filing prints it: FY05 $2.50 without the third quarter's income tax charge (the Q4 2005 release; $2.22 with it); FY08 $4.20 excluding the fourth quarter's cost reduction program and other charges ($0.37) and the first quarter's pension settlement charge ($0.03) (the Q4 2008 release; $3.80 with them); the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of restructuring and other actions, before the split: no filing public by this 10-K prints EPS without only those)",
    "revenue_usd_b": {
     "1999": 4.639,
     "2000": 5.043,

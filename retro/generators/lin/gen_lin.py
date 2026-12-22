@@ -439,6 +439,9 @@ for y in (2006, 2007, 2008):
     a = P[f"Q4 {y}"]["fy_actual"]
     rate, dq = DIV[y]
     used = [k for k in sorted(eps) if k in EPS_CO]
+    # the 'why' speaks for this 10-K alone: every 'cyclical' in its body and annual report is said of its customers' businesses
+    said = {t_[m.start() - 60:m.end()] for t_ in {text(K[y]), text(p)} for m in re.finditer(r"(?i)cyclical", t_)}
+    assert said and all("customers are in businesses that are cyclical" in x for x in said), (y, said)
     VINT.append({
         "published": PUB(sid), "sources": [sid] + sorted({s for d_ in (es, rs, ss) for s in d_.values() if s != sid},
                                                          key=lambda s: int(s[2:])),
@@ -451,7 +454,7 @@ for y in (2006, 2007, 2008):
         "normalization": "diluted EPS before the cumulative effects of accounting changes, at the company's figure excluding only "
                          "one-offs where a filing prints it: " + "; ".join(f"FY{k % 100:02d} {EPS_CO[k][2]}" for k in used) +
                          "; the other years as reported (FY00 with $0.73 a share of repositioning and special charges, FY01 with $0.35 of "
-                         "restructuring and other actions, before the split: no filing prints EPS without only those)",
+                         "restructuring and other actions, before the split: no filing public by this 10-K prints EPS without only those)",
         "revenue_usd_b": {str(k): round(v / 1000, 3) for k, v in rev.items()},
         "diluted_shares_m": {str(k): v for k, v in sh.items()}, "shares_published": {str(k): PUB(ss[k]) for k in sh},
         "fy_label": f"FY{y % 100:02d}", "prev_fy_op_margin": a["op_margin"],
