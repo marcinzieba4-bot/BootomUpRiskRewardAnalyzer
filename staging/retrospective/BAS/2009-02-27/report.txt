@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAS  ·  BASF SE  ·  €21.96  ·  RETROSPECTIVE as of 2009-02-27
+  Signal: ◉ BUY   Ratio B: 0.16x   Adj gap: +0.49  [MODESTLY UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2009-02-27; latest print Q4 2008 (released 2009-02-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, EUR bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Chemicals                 €    14.8  €  14.8  €  17.5      +0.0      +2.7
+    +22.4% revenues in FY07
+  Plastics                  €    14.1  €  14.1  €  16.7      +0.0      +2.6
+    +5.6% revenues in FY07
+  Performance Products      €    12.2  €  12.2  €  14.5      +0.0      +2.3
+    +15.4% revenues in FY07
+  Oil & Gas                 €    11.0  €  11.0  €  13.0      +0.0      +2.0
+    -1.6% revenues in FY07
+  Agricultural Products &   €     5.2  €   5.2  €   6.2      +0.0      +1.0
+    +1.1% revenues in FY07
+  Other                     €     3.2  €   3.2  €   3.8      +0.0      +0.6
+    +23.2% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    60.5  €  60.5  €  71.7      +0.0     +11.2
+  FY2009E = FY08 €62.30B × (1 − 2.7%: Q4 2008 sales growth as reported, applied to the year); split pro rata to FY07 sales by segment (BASF Report 2007)
+  Q4 2008 (released 2009-02-26): sales €14.31B -2.7%; EBIT: Oil & Gas +19.2%, Chemicals -73.0%; EBIT margin 2.04% (-891.1bp);
+  pre-tax margin 0.03% (-1012.9bp); EPS €-0.34 vs €0.83
+  Factors influencing sales: volumes, prices and currencies stated for the year only
+  FY09 outlook (BASF Annual Press Conference Report 2009): 'we expect a decline in sales compared with 2008 and an even greater decline in income from operations.' — words, no figure
+
+  FY2009E EPS check:  €60.5B × 9.6% pre-tax × (1−44.7%) ÷ 0.918B  =  €3.49  (FY2009E: no EPS outlook, FY08's €3.13 stands)
+  FY2011E BEAR check: €60.5B × 9.6% ÷ 0.857B  =  €3.74  (scenario €1.22)
+  FY2011E BULL check: €71.7B × 10.0% ÷ 0.857B  =  €4.62  (scenario €4.03)
+  Every 1pp of pre-tax margin ≈ €0.36 EPS ≈ €5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil & Gas EBIT growth             -103.0%  ≥-42.0%   ≥20.0%  ≥168.0%    +19.2%  ◦ BASE  ██░░
+  Chemicals EBIT growth              -84.0%  ≥-43.0%   ≥-3.0%  ≥216.0%    -73.0%  ⚠ BEAR  █░░░
+  Sales growth                       -26.0%  ≥-10.0%    ≥7.0%   ≥23.0%     -2.7%  ◦ BASE  ██░░
+  EBIT margin change                -940.0bp  ≥-480.0bp  ≥-20.0bp  ≥500.0bp  -891.1bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1100.0bp  ≥-600.0bp  ≥-100.0bp  ≥630.0bp  -1012.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   1.36 / 4.00  (back-solved from €22 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.85  →  Gap +0.49  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 sales +7.5% (EBIT: Oil & Gas +26.8%, Chemicals -27.7%), Chemicals 24% of FY07 sales; Q4 EBIT margin 2.04% (-891.1bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.0x FY09E vs a 13.4x 10-yr ex-FY01 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY09 sales figure, Q4 2008 sales growth as reported -2.7% vs a 10.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY07 year-end cash and cash equivalents €0.77B, FY07 free cash flow €3.25B, dividend €1.95 a year, BASF bought back 21.5 million of its shares for €1.9 billion in 2007 (share counts before the split)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil & Gas EBIT growth               +19.2%   -103.0%  -122.2%  Oil price falls, gas trading margins …
+  Chemicals EBIT growth               -73.0%    -84.0%  -11.0%  Cracker margins and volumes fall
+  Sales growth                         -2.7%    -26.0%  -23.3%  Demand and selling prices fall together
+  EBIT margin change                -891.1bp  -940.0bp  -48.9bp  Fixed costs on idle plants
+  Pre-tax margin change             -1012.9bp  -1100.0bp  -87.1bp  Restructuring, interest and falling EBIT
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€25  (model)  /  €12 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: Oil & Gas EBIT growth went from +31.4% (Q3 2008) to +19.2% (Q4 2008);
+  the bear case needs Chemicals EBIT (-73.0% now) and the other segments to fall
+  with it. BASF's own reports describe its industry as cyclical;
+  the bear needs the less cyclical businesses to stop covering for it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.13  (FY2009E: no EPS outlook, FY08's €3.13 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 15.4x, 2000 19.5x, 2002 12.7x, 2003 17.5x, 2004 11.1x, 2005 8.7x, 2006 9.3x, 2007 8.6x, 2008 6.4x, 2009 6.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €31/share
+  Current €22 vs Updated EPP €31:  -30%  ✓ BELOW panic floor — deep-value zone
+  Bear €12 vs Updated EPP €31:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil & Gas EBIT growth                      -42.0      -61.2   BASE floor (vs +19 now)
+  Chemicals EBIT growth                      -43.0      +30.0   BASE floor (vs -73 now)
+  Sales growth                               -10.0       -7.3   BASE floor (vs -3 now)
+  EBIT margin change                        -480.0     +411.1   BASE floor (vs -891 now)
+  Pre-tax margin change                     -600.0     +412.9   BASE floor (vs -1013 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.13 × (1+0.0%)² = €3.13
+  At 13x P/E (conservative):  €41/share
+  + Cumul. dividends (2yr):  +€4.02/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €41  (▲19 from €22)
+  Conservative total return:  +104% over 2yr  = +52%/yr
+
+  At 7.0x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2011E EPS of €1.38,
+  i.e. -33.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €17.85  –  €48.56  (at 13th pct of range)
+  Annual dividend:      €1.95/share  (yield 8.9%)
+  Realized vol (1yr):   53% annualized
+  Beta vs broad market: 0.57
+  1-sigma range (1yr):  €10  –  €34  (€22 ± 53%)
+  2-sigma range (1yr):  €-1  –  €45
+  ────────────────────────────────────────────────────────────
+  Bear €12 requires:  ~0.9σ price move  (within normal vol range)
+  A chemicals group with a 0.6 beta: the stock is +10% off its October
+  low while Oil & Gas EBIT growth went from +31.4% (Q3 2008) to +19.2% (Q4 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.22   9.5x  €     12    53.1%     64.3%   -11.3pp  EPS -37.7%/yr (worst year FY99-FY08 ex-FY01, capped at 0%); P/E to its 10th pct
+  BASE        3.17  13.4x  €     42    35.0%     26.6%    +8.4pp  EPS +0.7%/yr (Q4 sales growth + margin + buyback); P/E at its 10-yr ex-FY01 median
+  BULL        4.03  20.8x  €     84    10.0%      7.6%    +2.4pp  EPS +13.5%/yr (FY99-FY08 ex-FY01 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.07  23.5x  €    260     1.9%      1.4%    +0.5pp  EPS +88.1%/yr (best 2-yr run FY99-FY08 ex-FY01, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €34  /  Market EV: €29  /  Current: €22
+  Conservative EV (2yr, ④): €41 + €4.02 divs = €45 total value
+  Downside (→ Bear €12): 45.4%   Upside (→ Bull €84): 282.5%   Ratio B 0.16x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €22 the market needs €29 in two years —
+  at or below the BASE case. That is a market composite of 1.36 against a model
+  read of 1.85: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.16x     -30%    +0.49  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x     -30%    +0.63  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.34x     -30%    +0.28  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.16x     -30%    +0.51  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     -30%    +0.46  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.16x     -30%    +0.79  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.16x     -46%    +0.49  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.16x     -30%    +0.56  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2009 print (April 30, 2009) — the next read on Oil & Gas EBIT (+19.2% now) and the outlook
+  (2) EBIT margin — -891.1bp in Q4 2008: selling prices against raw material costs and plant utilization
+  (3) The FY09 outlook in words: 'we expect a decline in sales compared with 2008 and an even greater decline in income from operations.' (BASF Annual Press Conference Report 2009)
+  (4) Pre-tax margin — 0.03% in Q4 2008 (-1012.9bp): where restructuring costs and interest land
+  (5) Capital return at 7x — dividend €1.95 a year; BASF bought back 21.5 million of its shares for €1.9 billion in 2007 (share counts before the split): management's own read of the multiple
+  ◉ BUY  |  EPP floor €31  |  ADD below ~€36  |  TRIM above €84
+════════════════════════════════════════════════════════════════════════
+
