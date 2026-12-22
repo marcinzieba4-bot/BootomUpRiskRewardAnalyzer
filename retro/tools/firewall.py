@@ -452,7 +452,7 @@ margins, EPS, notes and raw figures are absurd, with absurd full-year actuals fo
 before CUTOFF, a later Q4 print whose year is excluded, a later vintage whose texts, figures, groups, window start, excluded and first
 excluded years are planted, a later GAAP and specified-items range, words and a still later loss range for every year guided before
 CUTOFF and for the cutoff's year and the next, a later distribution, and the generic dividend, company name and split (in memory; ABT
-2008-2009). Run
+2008-2009); from ABT 2010-2013 also the planted print's 2013 cost lines and the later distribution's business line after it. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -674,7 +674,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED",
                      raw=dict(rev_m=2, rev_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99, diluted_shares_m=1.0,
                               us_m=1, us_stated_pct=-60.0, intl_m=1, intl_stated_pct=-60.0, total_stated_pct=-99.0, fx_points=-99.0,
-                              lc_stated_pct=-60.0)),
+                              lc_stated_pct=-60.0, cos_excl_amort_m=0.5, cos_excl_amort_prior_m=0.5, amort_m=0.5,
+                              amort_prior_m=0.5),   # (ABT 2010-2013) the 2013 cost lines
+                     cos_note="PLANTED"),
          "AMGN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_note="PLANTED",
                       ps_pct=-60.0,   # (AMGN 2010-2013) total product sales growth as reported
                       us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
@@ -2833,7 +2835,8 @@ try:
                                        {"note": "PLANTED"}, {"eps_guide": [-0.2, -0.1], "note": "PLANTED"})):
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1 + k)).isoformat(),
                                     "source": last["source"], "doc": "PLANTED", **extra})
-        f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "PLANTED", "note": "PLANTED",
+                                   "business_line_after": "PLANTED", "business_after_quote": "PLANTED"})   # (ABT 2010-2013)
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)
