@@ -1,0 +1,494 @@
+#!/usr/bin/env python3
+"""
+Build BSX retrospective models from the dated fact sheet (retro/facts/BSX.json).
+
+The BSX sibling of build_amgn.py (itself the LLY builder): the same frozen rules (retro method r2), the same weekly dates and the
+same market statistics, with medical device signals (retro/templates/bsx_engine.py.tmpl, the BSX engine with Boston Scientific's
+own rule-T thresholds). For each as-of date the builder
+  1. selects only the history vintage, prints, guides and restatements whose 'published' date is <= AS_OF,
+  2. computes every market statistic from daily prices truncated at AS_OF, as traded (Yahoo's last split is 2003-11-06, the split
+     record; every per-share fact was published after it, so it restates none and the close is the price as traded),
+  3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
+
+Boston Scientific's fiscal year is the calendar year. EPS (retro/README.md, "BSX"):
+  - 2002-2005 at the company's net income per share excluding net special charges (the ACN and SYK rule: the special charges the
+    releases list, litigation, purchased research and development, retirement and business optimization costs, are one-offs),
+    each from the latest Q4 release that prints the year on that basis;
+  - 2001 is a loss with no figure excluding only one-offs, so it takes the years before it: the history and the P/E window start
+    with 2002 (the MU, NEM, HON and BSX rule);
+  - 2006, 2007 and 2008 are GAAP losses (the company's adjusted EPS from 2006 also removes amortization expense, which recurs, and
+    stock compensation to the Q2 2007 release), each excluded as the latest year and then a gap: its own days leave the window
+    (the NKE FY2018, BMY FY2015, MU and AMD rule).
+The method r2 inputs map as follows:
+  - current-FY EPS: the fiscal-year GAAP EPS guide midpoint (first filed for FY2009 in the Q1 2009 release; the FY2007 and FY2008
+    full-year guides were given on the conference calls only, never filed); with no fiscal-year guide in a filing the last full
+    year's EPS stands (the rollover rule: FY05's $1.82); a range whose midpoint is a loss has no P/E (the LLY rule),
+  - forward revenue growth: every release guides the next quarter's net sales in dollars, read against the year-ago quarter's net
+    sales as its own release printed them (the NVDA, INTC, CRM and ADBE level rule); where the release states the guide's growth on
+    a constant currency basis (the Q1 2009 release's Q2 2009 guide, 3-9% excluding divested businesses) that stated local-currency
+    range is used (method r2's LC guide); the fiscal-year net sales range in dollars (FY2009) sets the segment bridge only,
+  - guided margin step: none (no margin guide in numbers); the margin signal takes the latest quarter's pre-tax margin change.
+A later 8-K that updates a print's results before its 10-Q or 10-K ('restated': the 8-Ks of 2009-02-26 and 2009-11-06) replaces the
+print's pre-tax income and EPS from its own date.
+
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
+is the first trading day after it. Releases accepted before the open are dated their own day (Q2 and Q3 2007, Q4 2008); the others
+came after the close and are dated the next trading day.
+
+Output goes to staging/retrospective/BSX until the series is added to the archive (--out archive/retrospective/BSX).
+
+Usage
+  python3 retro/build_bsx.py --weekly 2008-01-01 2009-12-31
+Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BSX/<AS_OF>
+"""
+import argparse
+import datetime as dt
+import json
+import math
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE)
+import retro_tool  # noqa: E402
+from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
+from build_unp import money, on_basis, pct_range  # noqa: E402
+
+FACTS = os.path.join(HERE, "facts", "BSX.json")
+ENGINE = os.path.join(HERE, "templates", "bsx_engine.py.tmpl")
+OUT = os.path.join(ROOT, "staging", "retrospective", "BSX")
+# rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
+ENGINE_THRESHOLDS = {"us": (-29, -9, 10, 82), "intl": (-17, -1, 15, 37), "sales": (-31, -6, 19, 62),
+                     "gross_margin": (-1190, -620, -40, 470), "pretax_margin": (-11470, -5940, -410, 3210)}
+RULE_T_KEYS = {"us": (1, False), "intl": (1, False), "sales": (1, False), "gross_margin": (10, False),
+               "pretax_margin": (10, False)}           # (rounding unit, lower is better)
+
+
+def fiscal_year_end(n):
+    """Boston Scientific's fiscal year n is the calendar year n."""
+    return dt.date(n, 12, 31)
+
+
+def fiscal_year(day):
+    return dt.date.fromisoformat(day).year
+
+
+def eps_rng(lo, hi):
+    """an EPS range: '3.80-3.95'; a loss in parentheses: '(2.06)-(1.56)'"""
+    m = lambda v: f"({money(-v)})" if v < 0 else money(v)
+    return m(lo) if lo == hi else f"{m(lo)}-{m(hi)}"
+
+
+def usd_rng(lo, hi):
+    """a dollar revenue guide in billions: '$21.8-22.8B' (the BMY form)"""
+    b = lambda v: f"{v:.1f}" if round(v, 1) == v else f"{v:.2f}"
+    return f"about ${b(lo)}B" if lo == hi else f"${b(lo)}-{b(hi)}B"
+
+
+def rule_t_value(k, r):
+    """One annual rule-T value from its raw figures ($ millions)."""
+    if k == "us":
+        return round((r["us_m"][1] / r["us_m"][0] - 1) * 100, 2)
+    if k == "intl":
+        return round((r["intl_m"][1] / r["intl_m"][0] - 1) * 100, 2)
+    if k == "sales":
+        return round((r["net_sales_m"][1] / r["net_sales_m"][0] - 1) * 100, 2)
+    (a0, a1) = r["net_sales_m"]
+    if k == "gross_margin":
+        (c0, c1) = r["cost_m"]                     # the gross margin on net sales
+        return round(((a1 - c1) / a1 - (a0 - c0) / a0) * 10000, 1)
+    (p0, p1) = r["pretax_m"]
+    return round((p1 / a1 - p0 / a0) * 10000, 1)
+
+
+def rule_t(rt):
+    """Rule T thresholds from the annual values (re-derived from the raw figures): XBULL best, BULL median, BASE worst, BEAR one
+    median-to-worst step beyond the worst; rounded half up to whole percent and to 10 bp."""
+    out = {}
+    for k, (unit, lower) in RULE_T_KEYS.items():
+        assert (rt[k]["unit"], rt[k]["lower_is_better"]) == (unit, lower), (k, "the fact sheet's unit or direction differs")
+        for y, r in rt[k]["raw"].items():
+            assert rule_t_value(k, r) == rt[k]["values"][y], (k, y, "a rule-T value differs from its raw figures")
+        v = sorted(rt[k]["values"].values())
+        assert len(v) >= 2, (k, "rule T needs at least two annual values")
+        n = len(v)
+        med = v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+        worst, best = (v[-1], v[0]) if lower else (v[0], v[-1])
+        r = lambda x: math.floor(x / unit + 0.5) * unit
+        out[k] = (r(worst + (worst - med)), r(worst), r(med), r(best))
+        assert tuple(rt[k]["thresholds"][s] for s in ("BEAR", "BASE", "BULL", "XBULL")) == out[k], (k, "stored thresholds differ")
+    return out
+
+
+def check_print(p):
+    """Re-derive a print's growth and margins from its raw published figures (they must match)."""
+    r = p["raw"]
+    m, m0 = (r["rev_m"] - r["cos_m"]) / r["rev_m"] * 100, (r["rev_prior_m"] - r["cos_prior_m"]) / r["rev_prior_m"] * 100
+    t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
+    want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
+            "us_pct": round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
+            "intl_pct": round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
+            "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
+            "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": float(r["diluted_shares_m"])}
+    for k, v in want.items():
+        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    # U.S. plus international (plus divested businesses) add to the quarter's net sales, this year and the year before
+    assert abs(r["us_m"] + r["intl_m"] + r["divested_m"] - r["rev_m"]) < 1.5, (p["quarter"], "U.S. + international")
+    assert abs(r["us_prior_m"] + r["intl_prior_m"] + r["divested_prior_m"] - r["rev_prior_m"]) < 1.5, (p["quarter"], "year-ago")
+
+
+def restate(p, as_of):
+    """A print updated by a later 8-K before its 10-Q or 10-K (the 8-Ks of 2009-02-26 and 2009-11-06): from that 8-K's date the
+    print takes its pre-tax income, margin and EPS (the JPM and SCHW 'restated' encoding)."""
+    p = json.loads(json.dumps(p))
+    for r in p.get("restated", []):
+        if r["published"] <= as_of:
+            p["raw"]["pretax_m"] = r["pretax_m"]
+            p.update(eps_q=r["eps_q"], pretax_margin=r["pretax_margin"], pretax_margin_bp=r["pretax_margin_bp"],
+                     restated_note=r["note"], restated_source=r["source"])
+    return p
+
+
+def geo(p, as_of):
+    """A print's U.S. and international net sales growth (each release's worldwide sales table states both)."""
+    return p["us_pct"], p["intl_pct"], p["geo_note"], None
+
+
+def build(as_of, facts, raw, spx, engine, out):
+    if as_of not in raw:
+        sys.exit(f"{as_of} is not a trading day")
+    # every price of the window on the AS_OF share basis: Yahoo's split-adjusted series times its factors after AS_OF (none after 2003)
+    chart = retro_tool.chart("BSX")
+    fx = retro_tool.split_factor(chart, as_of)
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    # a split record must sit on a split date of the price data; on_basis applies it only to facts published before it (none here)
+    yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+                    for v in chart.get("events", {}).get("splits", {}).values()}
+    assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
+    assert {s_ for s_ in yahoo_splits if s_ > "2002-01-01"} <= {s["effective"] for s in facts["splits"]}, \
+        "a Yahoo split inside a P/E window needs its split record first"
+    assert not chart.get("events", {}).get("dividends"), "a Yahoo dividend: decide its encoding first (BSX pays none to 2009)"
+    assert not facts.get("distributions"), "a distribution needs the 'distributions' encoding first (the BMY and MAR rule)"
+    for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
+        for y, end in v.get("fiscal_year_ends", {}).items():
+            assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
+        for y, pub in v.get("eps_published", {}).items():     # every per-share fact was published after the 2003 split
+            assert all(pub >= s["effective"] for s in facts["splits"]), (y, pub)
+    assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    facts = {**facts, "prints": [restate(p, as_of) for p in facts["prints"]]}
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
+        check_print(p)
+    # on_basis (the shared split helper) divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it
+    # there and None comes back after (the NKE, XOM, PFE, BMY, LLY and AMGN encoding)
+    held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
+    facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p
+                                 for p in facts["prints"]]}
+    facts, split_ids = on_basis(facts, as_of)
+    for p in facts["prints"]:
+        if p["quarter"] in held:
+            p["fy_actual"]["eps_normalized"] = None
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    if not vintages:
+        sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
+    h = vintages[-1]                                   # latest annual history public on AS_OF
+    # a year excluded from the EPS history ('eps_excluded': a loss with no published figure excluding only one-offs) is still
+    # reported (the NKE FY2018, XOM FY2020, BMY 2015, LLY 2008 and MU rule)
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
+    # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
+    # scope after the 10-K that follows it)
+    first_fy = max(reported(h)) + 1
+    guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
+    prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
+    # no disruption theme in taxonomy_eras.json is live for a medical device maker in 2008-2009 (OFFSHORE is scoped to IT services;
+    # the others are not live yet); the builder refuses events until a theme encoding is decided
+    events = [e for e in facts["events"] if e["published"] <= as_of]
+    if events:
+        sys.exit(f"{as_of}: the BSX builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    for k in ("company_names", "dividends", "listings"):
+        if [c for c in facts.get(k, []) if c["published"] <= as_of]:
+            sys.exit(f"{as_of}: the BSX builder has no encoding for '{k}'; decide one first")
+    if not prints:
+        sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
+    h = {**h, "extended": ""}
+    for p in prints:
+        a = p.get("fy_actual")
+        if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
+            y = str(a["fy"])
+            assert a["eps_normalized"] is None, (as_of, "every Q4 print of 2007-2008 reports a loss year")
+            h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]},
+                     fy_label=a["fy_label"],
+                     revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
+                     diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
+                     normalization=f'{h["normalization"]} {a["normalization_note"]}',
+                     prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
+                     prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
+                     prev_fy_us_pct=a["us_pct"], prev_fy_intl_pct=a["intl_pct"],
+                     tax_rate=a["tax_rate"], tax_note=a["tax_note"],
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    latest = prints[-1]
+    # the previous quarter is the print published just before the latest one (in or out of the history's scope)
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    i = public.index(latest)
+    assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
+    us_now, intl_now, geo_note, geo_src = geo(latest, as_of)
+    prev = (geo(public[i - 1], as_of)[0], public[i - 1]["quarter"])
+    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    cur_fy = max(reported(h)) + 1
+    last_fy = max(eps_hist)        # the last full year in the history: FY05, as FY06-FY08 are excluded
+    fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
+    rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
+    last_rev = rev[max(rev)]
+
+    # ── guides for the current fiscal year, each field from the latest guide that states it ──
+    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    for g in guides:              # a guide dated AS_OF meets AS_OF's close only if it was public before it
+        assert g["published"] < as_of or "before the open" in facts["sources"][g["source"]]["filed"], (as_of, g["source"])
+    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    ge, ga, gr = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b")
+    loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
+    if ge and not loss_guide:
+        eps_now = round(sum(ge["eps_guide"]) / 2, 3)
+        eps_label = f"{fy_e} GAAP EPS, guide midpoint"
+    else:   # no fiscal-year GAAP EPS guide in a filing, or a guided loss: the last full year's EPS stands (rollover rule)
+        eps_now = eps_hist[last_fy]
+        why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
+               else "no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter)")
+        eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} excluding net special charges stands" +
+                     (f" (FY{last_fy % 100 + 1:02d}" + (f"-FY{(cur_fy - 1) % 100:02d}" if cur_fy - 1 > last_fy + 1 else "") +
+                      " excluded: GAAP losses with no figure excluding only one-offs)" if cur_fy - 1 > last_fy else ""))
+    fy_prev_s = f"FY{max(rev) % 100:02d}"
+    # forward revenue growth: the latest print's next-quarter net sales guide (every release of the range gives one)
+    qg = latest["q_guide"]
+    if qg.get("lc_range"):      # the guide's growth stated on a constant currency basis (method r2's LC guide)
+        fwd = [float(x) for x in qg["lc_range"]]
+        fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release), stated as growth on "
+                    f"a constant currency basis excluding divested businesses: '{qg['lc_quote']}'")
+    else:                       # a dollar range against the year-ago quarter's net sales as its own release printed them
+        fwd = [round((v * 1000 / qg["year_ago_m"] - 1) * 100, 1) for v in qg["rev_usd_b"]]
+        fwd_kind = (f"{qg['quarter']} net sales guide {usd_rng(*qg['rev_usd_b'])} ({latest['quarter']} release) on the year-ago "
+                    f"quarter's ${qg['year_ago_m']:,.0f}M ({qg['year_ago_source']}), as reported")
+    fwd_label, fwd_short, fwd_period = f"{qg['quarter']} net sales guide", f"{qg['quarter']} guide", qg["quarter"]
+    if gr:      # the fiscal-year net sales range in dollars sets the segment bridge (BASE stays the next-quarter guide)
+        fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} net sales guide midpoint ({gr['doc']})"
+    else:
+        fy_rev_b = last_rev * (1 + sum(fwd) / 200)
+        fy_rev_label = f"no {fy_now} net sales guide in a filing: the {qg['quarter']} guide's growth applied to the year"
+    qe = qg["eps_gaap"]
+    bits = [f"{qg['quarter']} net sales {usd_rng(*qg['rev_usd_b'])} ({pct_range(*fwd)}), GAAP EPS ${eps_rng(*qe)} (a quarter: no "
+            "fiscal-year field)"]
+    if guides:
+        bits += ([f"{fy_now} GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
+                 if ge else []) + \
+                ([f"the company's adjusted EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes amortization expense, "
+                  "which recurs)"] if ga else []) + \
+                ([f"{fy_now} net sales {usd_rng(*gr['rev_guide_usd_b'])} (the segment bridge)"] if gr else [])
+        guide_text = (f"Guides ({latest['quarter']} release" + "".join(f", {g['doc']}" for g in guides if g["doc"] != f"{latest['quarter']} release")
+                      + "): " + "; ".join(bits))
+    else:
+        fyw = latest.get("fy_guide_words") or next((p.get("fy_guide_words") for p in reversed(prints) if p.get("fy_guide_words")), None)
+        bits.append(f"no {fy_now} guide in a filing" + (f" ('{fyw}': the call was not filed)" if fyw else
+                                                        f" ('{facts['fy07_guide_words']['quote']}', {facts['fy07_guide_words']['source']})"
+                                                        if cur_fy == 2007 else ""))
+        guide_text = f"Guides ({latest['quarter']} release): " + "; ".join(bits)
+    margin_guided = False                          # no margin guide in numbers: no guided step
+    fy_margin_base = h["prev_fy_pretax_margin"]
+
+    # ── dividend: none (each 10-K: no cash dividend) ──
+    dividend, dividend_note, dividend_src = h["dividend_annual"], h["dividend_note"], None
+
+    # ── market statistics, prices truncated at AS_OF ──
+    days = sorted(d for d in px if d <= as_of)
+    close = px[as_of][2]
+    yr = [d for d in days if d > minus_years(as_of, 1)]
+    low52, high52 = min(px[d][1] for d in yr), max(px[d][0] for d in yr)
+    common = [d for d in yr if d in spx]
+    ra = [math.log(px[common[i]][2] / px[common[i - 1]][2]) for i in range(1, len(common))]
+    rm = [math.log(spx[common[i]][2] / spx[common[i - 1]][2]) for i in range(1, len(common))]
+    ma, mm = sum(ra) / len(ra), sum(rm) / len(rm)
+    vol = (sum((x - ma) ** 2 for x in ra) / len(ra)) ** 0.5 * 252 ** 0.5
+    beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
+    eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
+    fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
+    window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    # an excluded year's own days leave the window (the r2 rule's "the window starts after it", for a year that is not the first)
+    gone = sorted({fy(d) for d in window} & set(excluded))
+    window = [d for d in window if fy(d) not in excluded]
+    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
+    pe = {d: px[d][2] / eps[fy(d)] for d in window}
+    srt = sorted(pe.values())
+    qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
+    pctl = {"p5": qtl(.05), "p10": qtl(.10), "p25": qtl(.25), "median": qtl(.5), "p75": qtl(.75), "p90": qtl(.9), "max": round(srt[-1], 1)}
+    pe_now_pctl = round(sum(v <= close / eps_now for v in srt) / len(srt) * 100)
+    yearly = []
+    for y in sorted({d[:4] for d in window}):
+        dd = min((d for d in window if d.startswith(y)), key=lambda d: pe[d])
+        yearly.append((y, round(pe[dd], 1), dd))
+    ref = min(yr, key=lambda d: px[d][2])
+
+    # ── era-dependent text, from facts only: no disruption theme has dated evidence on AS_OF ──
+    stage, watch, factors = "none", [], []
+    sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
+    key_tail = ("Stent and defibrillator market swings drive the decline, by the company's own account\n"
+                "  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.")
+    theme_summary = "no disruption theme has dated evidence"
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
+    why = (h["why"] + f"; of the live themes, OFFSHORE is scoped to '{live[0][2]}', which names no medical device maker, so the "
+           "watch list is empty")
+    cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
+            if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
+    cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
+            "where litigation, purchased R&D, restructuring and impairment charges land")
+
+    after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
+    tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
+    # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
+    # (a release accepted before the open is dated its own day; the weekly date is the next trading day after it)
+    same_day = [p for p in prints if p["published"] == as_of]
+    if same_day:
+        rt = same_day[-1].get("release_time", "")
+        assert "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
+        tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
+
+    company, exchange = h["company"], h["exchange"]
+    groups = [tuple(g) for g in h["groups"]]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+           + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
+           + [latest["q_guide"]["year_ago_source"]] + ([latest["restated_source"]] if latest.get("restated_source") else [])
+           + [r["source"] for p in prints for r in p.get("restated", []) if r["published"] <= as_of])
+    sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
+    sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+                    "url": "https://finance.yahoo.com/quote/BSX/history",
+                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
+    for s in sources:
+        assert s["published"] <= as_of, (as_of, s["id"])
+
+    latest_keys = ("quarter", "release", "sales_b", "sales_pct", "lc_pct", "us_pct", "intl_pct", "gross_margin", "gross_margin_bp",
+                   "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior")
+    latest_view = {**latest, "us_pct": us_now, "intl_pct": intl_now}
+    shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
+    pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
+    volumes = (f"U.S. and international net sales: {geo_note}; {latest['lc_note']}"
+               + (f"; {latest['eps_note']}" if latest.get("eps_note") else "")
+               + (f"; {latest['restated_note']}" if latest.get("restated_note") else ""))
+    lead_name, lead_v = groups[0][0], groups[0][1]       # the largest division: Cardiovascular
+    sw, gw_basis = "net sales", "net sales"
+    lead = lead_v / sum(v for _, v, _ in groups) * 100
+    R = repr
+    head = f'''#!/usr/bin/env python3
+"""
+BSX Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
+──────────────────────────────────────────────────────────────────────
+{company} ({exchange}: BSX)  ·  {h["business_line"]}
+Generated by retro/build_bsx.py from retro/facts/BSX.json: the constants below are the facts public on
+AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
+
+Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
+        conservative growth → volatility context → probability → robustness
+"""
+
+# ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
+TICKER      = "BSX"
+COMPANY     = {R(company)}
+AS_OF       = "{as_of}"
+PRICE_DATE  = "{as_of}"
+METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
+               "derived from dated facts by frozen rules (retro/README.md); medical device signals")
+SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
+
+# Durability as judged on AS_OF from the dated facts above.
+PIT_PROFILE = {{
+    "kind": "DURABLE",
+    "risk": 2,
+    "why": {R(why)},
+    "theme_watch": {R(watch)},
+    "evidence": [],
+}}
+
+# ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded (Yahoo's adjusted close x{fx:g})
+REQUIRED_RETURN = 0.15
+HORIZON_YEARS   = 2
+PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
+PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF
+YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
+VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
+VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500
+VOL_52W_LOW     = {low52:.2f}
+VOL_52W_HIGH    = {high52:.2f}
+REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
+REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
+
+# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, USD bn
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
+FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
+PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pre-tax margin, {h["prev_fy_pretax_margin_note"]}
+CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # the same, for the EPS check
+TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
+CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
+VOL_DIVIDEND  = CONS_DIVIDEND
+MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+
+# ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
+LATEST          = {R({k: latest_view.get(k) for k in latest_keys})}
+PREV_US         = {R(prev)}
+EPP_TODAY_EPS   = {eps_now}   # {eps_label}
+EPS_LABEL       = {R(eps_label)}
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
+FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
+GUIDE_TEXT      = {R(guide_text)}
+MARGIN_GUIDED   = {margin_guided}   # False: no pre-tax margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+FY_MARGIN_BASE  = {fy_margin_base}
+FY_REVENUE_B    = {fy_rev_b:.2f}
+FY_REVENUE_LABEL = {R(fy_rev_label)}
+SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
+GROUPS          = {R(groups)}
+GROUPS_BASIS    = {R(h["groups_basis"])}
+NEXT_PRINT      = {R(latest["next_print"])}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (U.S. net sales {pv(h['prev_fy_us_pct'])}, international {pv(h['prev_fy_intl_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+VOLUMES_TEXT    = {R(volumes)}
+CAPITAL_RETURN  = {R(h["cash_return_text"])}
+THEME_FACTORS   = {R(factors)}
+THEME_SIGNAL_NAME    = {R(sig_name)}
+THEME_SIGNAL_TRIGGER = {R(trigger)}
+THEME_SUMMARY        = {R(theme_summary)}
+KEY_TRIGGER_TAIL     = {R(key_tail)}
+CATALYST_3      = {R(cat3)}
+CATALYST_4      = {R(cat4)}
+'''
+    os.makedirs(os.path.join(out, as_of), exist_ok=True)
+    with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
+        fh.write(head + engine)
+    return tag, latest["quarter"], stage
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("dates", nargs="*")
+    ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
+    ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/BSX)")
+    a = ap.parse_args()
+    with open(FACTS, encoding="utf-8") as fh:
+        facts = json.load(fh)
+    with open(ENGINE, encoding="utf-8") as fh:
+        engine = fh.read()
+    raw, spx = load_series("BSX"), load_series("^GSPC")
+    dates = list(a.dates)
+    if a.weekly:
+        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
+    for d in sorted(set(dates)):
+        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
+        print(f"{d}  {tag:<34}  latest print {q:<8}  theme evidence: {stage}")
+
+
+if __name__ == "__main__":
+    main()
