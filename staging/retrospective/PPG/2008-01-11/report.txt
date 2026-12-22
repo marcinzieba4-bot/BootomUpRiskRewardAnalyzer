@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $63.20  ·  RETROSPECTIVE as of 2008-01-11
+  Signal: ◐ WATCHLIST   Ratio B: 1.42x   Adj gap: +0.69  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2008-01-11; latest print Q3 2007 (Oct 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenues, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2007E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Industrial Coatings       $     3.5  $   3.5  $   3.7      +0.0      +0.2
+    no FY06 change (no prior-year figure in that filing)
+  Performance and Applied   $     3.4  $   3.4  $   3.6      +0.0      +0.2
+    no FY06 change (no prior-year figure in that filing)
+  Commodity Chemicals       $     1.6  $   1.6  $   1.7      +0.0      +0.1
+    no FY06 change (no prior-year figure in that filing)
+  Glass                     $     1.3  $   1.3  $   1.3      +0.0      +0.0
+    no FY06 change (no prior-year figure in that filing)
+  Optical and Specialty Ma  $     1.0  $   1.0  $   1.0      +0.0      +0.0
+    no FY06 change (no prior-year figure in that filing)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    10.8  $  10.8  $  11.3      +0.0      +0.5
+  FY2007E = FY06 $9.86B × (1 + 8.7%: Q3 2007 net sales growth less currency, applied to the year); split pro rata to FY06 net sales by reportable segment (8-K of 2007-11-02, recast)
+  Q3 2007 (Oct 18): sales $2.82B +12.7%; coatings +15.7%; chemicals and optical +9.3%; gross margin 37.58% (+48.3bp);
+  pre-tax margin 11.87% (+783.3bp); EPS $1.29 vs $0.42
+  Segments: coatings segments $1,864M against $1,611M, optical and specialty materials with commodity chemicals $657M against $601M, glass $302M against $292M (the release's segment table); GAAP diluted EPS from continuing operations $1.29 against $0.42; the company's adjusted $1.34 against $1.16 (shown only)
+  FY07: no fiscal-year EPS or sales guide in numbers
+
+  FY2007E EPS check:  $10.8B × 9.8% pre-tax × (1−25.1%) ÷ 0.166B  =  $4.76  (FY2007E: no fiscal-year EPS range, FY06's $3.92 stands)
+  FY2009E BEAR check: $10.8B × 9.8% ÷ 0.163B  =  $4.85  (scenario $2.00)
+  FY2009E BULL check: $11.3B × 10.2% ÷ 0.163B  =  $5.28  (scenario $4.71)
+  Every 1pp of pre-tax margin ≈ $0.49 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%    +15.7%  ▲ BULL  ███░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp   +48.3bp  ▲ BULL  ███░
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%    +12.7%  ★ XBULL  ████
+  Chemicals & optical sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%     +9.3%  ▲ BULL  ███░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  +783.3bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   2.60 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    +0.29  ·  EPP-distance adj +0.00  →  Adj composite 3.29  →  Gap +0.69  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 net sales +8.2% (coatings +13.2%, chemicals and optical +3.6%), Industrial Coatings 33% of sales; Q3 gross margin 37.58% (+48.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.1x FY07E vs a 16.9x 10-yr median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
+    +  Growth vs own history: no FY07 sales guide in numbers, Q3 2007 net sales growth less currency +8.7% vs a 3.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY06 year-end cash and cash equivalents $0.46B, FY06 free cash flow $0.76B, dividend $2.08 a year, purchase of treasury stock $153M in FY06 (FY2006 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth               +15.7%    -19.0%  -34.7%  Automotive, industrial and paint volu…
+  Gross margin change                +48.3bp  -220.0bp  -268.3bp  Raw materials and energy outrun prices
+  Net sales growth                    +12.7%    -16.0%  -28.7%  Volumes and currency fall together
+  Chemicals & optical sales growth     +9.3%    -18.0%  -27.3%  Caustic soda and chlorine prices fall
+  Pre-tax margin change             +783.3bp  -1620.0bp  -2403.3bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43  (model)  /  $28 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: Coatings sales growth went from +20.9% (Q2 2007) to +15.7% (Q3 2007);
+  the bear case needs coatings demand losses that chemicals and optical sales (+9.3% now)
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.92  (FY2007E: no fiscal-year EPS range, FY06's $3.92 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 12.2x, 1999 13.1x, 2000 9.5x, 2001 15.0x, 2002 14.8x, 2003 14.6x, 2004 14.0x, 2005 16.0x, 2006 14.5x, 2007 16.4x, 2008 16.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55/share
+  Current $63 vs Updated EPP $55:  +15%  moderate distance to floor
+  Bear $28 vs Updated EPP $55:  -49%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0      -20.7   BASE floor (vs +16 now)
+  Gross margin change                       -110.0     -158.3   BASE floor (vs +48 now)
+  Net sales growth                            -5.0      -17.7   BASE floor (vs +13 now)
+  Chemicals & optical sales growth            -7.0      -16.3   BASE floor (vs +9 now)
+  Pre-tax margin change                     -850.0    -1633.3   BASE floor (vs +783 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.92 × (1+7.7%)² = $4.54
+  At 16x P/E (conservative):  $73/share
+  + Cumul. dividends (2yr):  +$4.28/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $73  (▲10 from $63)
+  Conservative total return:  +22% over 2yr  = +11%/yr
+
+  At 16.1x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2009E EPS of $3.68,
+  i.e. -3.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $63.12  –  $82.42  (at 0th pct of range)
+  Annual dividend:      $2.08/share  (yield 3.3%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.04
+  1-sigma range (1yr):  $48  –  $78  ($63 ± 24%)
+  2-sigma range (1yr):  $33  –  $93
+  ────────────────────────────────────────────────────────────
+  Bear $28 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A coatings, chemicals and glass company with a 1.0 beta: the stock is +0% off its January
+  low while coatings sales growth went from +20.9% (Q2 2007) to +15.7% (Q3 2007).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.00  13.8x  $     28     4.6%      7.5%    -3.0pp  EPS -28.5%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        4.71  16.9x  $     80    15.9%     26.3%   -10.4pp  EPS +9.7%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        4.71  18.7x  $     88    55.5%     55.7%    -0.2pp  EPS +9.7%/yr (FY97-FY06 CAGR); P/E holds its 75th pct
+  XBULL       5.53  19.8x  $    109    24.1%     10.5%   +13.6pp  EPS +18.8%/yr (best 2-yr run FY97-FY06); P/E at its 90th pct
+
+  Proxy EV (2yr): $89  /  Market EV: $84  /  Current: $63
+  Conservative EV (2yr, ④): $73 + $4.28 divs = $77 total value
+  Downside (→ Bear $28): 55.7%   Upside (→ Bull $88): 39.2%   Ratio B 1.42x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $63 the market needs $84 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.60 against a model
+  read of 3.29: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.42x     +15%    +0.69  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.08x     +15%    +1.05  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.33x     +15%    +0.19  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.27x     +15%    +0.83  UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.66x     +15%    +0.48  MODESTLY UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.42x     +15%    +0.99  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.42x      -5%    +0.89  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.42x     +15%    +1.08  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 print (mid-January) — the next read on coatings sales (+15.7% now) and demand
+  (2) Gross margin — +48.3bp in Q3 2007: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) A numeric FY07 EPS guide — none yet
+  (4) Pre-tax margin — 11.87% in Q3 2007 (+783.3bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 16x — purchase of treasury stock $153M in FY06 (FY2006 10-K, statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $55  |  ADD below ~$68  |  TRIM above $88
+════════════════════════════════════════════════════════════════════════
+
