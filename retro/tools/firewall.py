@@ -464,7 +464,8 @@ figures and next-quarter guide (with a stated constant-currency range) are absur
 print whose full-year actuals exclude its own year, a later restatement of every print public before CUTOFF, a later vintage
 whose every text and figure the models quote is planted (an excluded year and a window start), a later fiscal-year GAAP EPS guide
 and net sales range for every guided year and the cutoff's year, and the generic dividend, company name and listing (in memory;
-BSX 2008-2009). Run
+BSX 2008-2009); from BSX 2014-2017 also a later print with stated U.S. and international growth only and a stated operational basis, a
+later Q4 print whose year is distorted, and the later vintage's theme readings. Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -5505,6 +5506,19 @@ try:
         q4k.update(quarter="Q4 2097", fy=2097, published=later)
         q4k["fy_actual"] = {**fa, "fy": 2097, "fy_label": "FY97", "eps_normalized": 0.01, "eps_basis": "PLANTED"}
         f["prints"].append(q4k)
+        # (BSX 2014-2017) a later print with only a stated U.S. and international growth and a stated operational basis on its guide,
+        # a later Q4 print whose year is distorted (its one-off test planted) and the later vintage's theme readings
+        gq = copy.deepcopy(last)
+        gq.update(quarter="Q2 2099", fy=2099, q=2, published=later, us_pct=-77.0, intl_pct=-77.0,
+                  geo_stated={"us_pct": -77.0, "intl_pct": -77.0})
+        gq["raw"] = {**gq["raw"], "us_m": None, "us_prior_m": None, "intl_m": None, "intl_prior_m": None}
+        gq["q_guide"] = {**gq["q_guide"], "lc_basis": "PLANTED"}
+        f["prints"].append(gq)
+        q4d = copy.deepcopy(q4)
+        q4d.update(quarter="Q4 2096", fy=2096, published=later)
+        q4d["fy_actual"] = {**fa, "fy": 2096, "fy_label": "FY96", "one_off_test": {"reading": "PLANTED"}}
+        f["prints"].append(q4d)
+        v.update(theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, geo_basis="PLANTED")
         f["buyback_programs"] = [b for b in f.get("buyback_programs", []) if b["published"] < cutoff] + \
             [{"published": later, "source": last["source"], "text": "PLANTED"}]
         f["adds_nothing"] = {**f.get("adds_nothing", {}),

@@ -73101,6 +73101,155 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
 
+### BSX 2014-2017: four more vintages, FY2014 and FY2016 excluded as distorted, the GAAP guide midpoints, the operational next-quarter ranges from 2016, the stated U.S. and international growth, one EPS year from 2016 (the bounds rule)
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for BSX, 2014-2017. same rules as before"); the code is the
+branch `claude/loving-albattani-a2z88z` at b0b1825ed0 (105 tickers), as the coordinating session named it; nothing else was merged in.
+ABBV, DHR, ABT, MRK and JNJ were extended in other sessions at the same time; this section touches none of them. Built in a new session
+without opening BSX's 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md` before this range's models were built, validated, committed and
+pushed. The 2026 analyses (any BSX profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py`, any root signal
+model) were not opened.
+
+```bash
+python3 retro/tools/edgar.py index 885725 <dir>
+python3 retro/tools/edgar.py fetch 885725 <dir> --from 2013-12-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+(plus the fetches of the 2008-2009 and 2010-2013 sections, for the base)
+python3 -I retro/generators/bsx/gen_bsx_1013.py <dir> --check           # the base, byte for byte (before the append)
+python3 -I retro/generators/bsx/gen_bsx_1417.py <dir>                   # appends 2014-2017 (--check: byte for byte)
+python3 -I retro/tools/verbatim.py <dir>/checklist_bsx_1417.json        # 394/394
+python3 retro/build_bsx.py --weekly 2014-01-01 2017-12-31               # 209 dates, 2014-01-03 .. 2017-12-29, none refused
+python3 retro/generators/bsx/controls_bsx_1417.py; python3 retro/generators/bsx/sens_bsx_1417.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), `efts.sec.gov`
+answered the same client for the anachronism dates, and Yahoo's chart API served BSX's series (no split, distribution or dividend after
+2003). Read by the session's model directly: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item 2.02, exhibit 99.1: the text,
+the guidance paragraphs, the three- and twelve-month statements of operations, the worldwide and regional sales tables, the non-GAAP
+reconciliations); Items 1, 5, 6 and 7, the statements of operations and cash flows, the segment note's net sales by geography and the
+quarterly results of the FY2013-FY2016 10-Ks (each searched whole for "cyclical", "cloud", "e-commerce", "streaming", "climate change" and
+"greenhouse gas"); the statements of operations of the twelve 10-Qs of 2014-2017 (each equal to its release on net sales, income before
+income taxes and EPS, asserted); every other 8-K of December 2013 to December 2017 by its items and exhibits (officers and directors, the
+annual meetings, credit agreements and notes, the Mirowski judgment of 2014-09-24, the Lotus recall of 2017-02-23; the guidance and deal
+8-Ks below), and the 10-K/A of 2017-03-17 (the auditor's consent only, no vintage). The 8-K of 2018-01-09 (Item 2.02), the Q4 2017
+release and the FY2017 10-K are after the range and were listed only. **Not read:** the 10-Qs beyond their statements of operations, the
+proxy statements, the investor day slides beyond their guidance and correction pages, and the conference calls and website material the
+releases point to (never filed). Source ids `BX71`-`BX102`. Decided on 2026-12-22, before any 2014-2017 model was built or any outcome
+computed:
+
+- **Release timing.** Every earnings release of the range was accepted before the open (06:32-07:10 ET, the call "today at 8:00 a.m.")
+  and is dated its own day; a weekly date is the first trading day after it. The FY2013-FY2016 10-Ks were accepted after the close and
+  count from 2014-02-27, 2015-02-26, 2016-02-25 and 2017-02-24 (the last that week's Friday, public before its open).
+- **Four more vintages,** each the latest 10-K's Item 6 (five years of net sales, income before income taxes and diluted EPS; no share
+  count there, so the statement of operations' three years), the years it no longer prints carried from the latest earlier vintage, the
+  ten fiscal years to the latest one (2003 leaves with the Q4 2013 print, 2004 with the Q4 2014 print, 2005 with the Q4 2015 print, 2006
+  with the Q4 2016 print). The FY2014 10-K restates 2013's division sales for a product-line realignment and the FY2016 10-K 2014-2015's U.S.
+  sales in its geography note, as published (display only); no year's net sales or EPS is restated (asserted).
+- **EPS as decided in 2008:** the company's figures excluding net special charges for 2002-2005, GAAP from 2006, every adjusted figure of
+  the range still removing amortization expense, which recurs. **FY2013** ($(0.09)) and **FY2015** ($(0.18)) are losses, excluded. **FY2014
+  and FY2016 are positive but distorted:** the AAPL FY2002 test on each Q4 release's twelve-month reconciliation, every line but the
+  amortization expense summed after tax (the reading decided for FY2011 in 2010-2013): FY2014's GAAP $0.20 against $477M of listed one-offs
+  (litigation $273M, intangible impairments $165M, restructuring $90M, acquisition credits $(34)M, discrete tax $(17)M) and $267M of net
+  income; FY2016's $0.25 against $709M (litigation $512M, the transvaginal mesh claims above all; acquisition $126M, restructuring $61M,
+  impairments $10M) and $347M. No filing publishes either year excluding only one-offs, so each is excluded as the latest year and then a
+  gap (`fy_actual.one_off_test`, the reason in each model). FY2014 then turns a loss in its 10-K ($(0.09), the approximately $600 million
+  Johnson & Johnson settlement recorded in the fourth quarter as a recognized subsequent event, the 8-K of 2015-02-17). That is **the
+  batch's deciding call**: kept at GAAP, FY2016's $0.25 joins the history from 2017-02-03 and 48 classes of 2017 move (below).
+- **One EPS year from 2016.** With the ten-year cut, the history holds 2004-2005 at the company's figures and FY11's $0.29 in 2014, 2005
+  and $0.29 in 2015, and FY11's $0.29 alone from the Q4 2015 print (2016-02-05; 100 dates): no EPS change, no CAGR and no two-year run can
+  be measured, so the bounds rule of method r2 stands (BEAR the 0% cap, BULL BASE's rate, XBULL BULL's). The frozen engine divides by a zero
+  span there, so those dates run `templates/bsx2_engine.py.tmpl`, which must equal `one_year_engine(bsx_engine.py.tmpl)` in
+  `build_bsx.py` (BULL's CAGR -inf, then the "at least BASE" floor; the span reads "FY11"): the HON 2010-2013 bounds-rule copy, every other
+  line r2's. The P/E window keeps only the kept years' days and the current year's (from 2016 "5.1-yr" to "7.0-yr" from 2011-01-03).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** every release giving one, all positive (FY2014 $0.35-0.40 to $0.22-0.24;
+  FY2015 $0.42-0.48 to $0.02-0.05; FY2016 $0.62-0.67 to $0.32-0.34; FY2017 $0.86-0.91 to $0.71-0.75), used as published with their one-offs
+  in (the BSX 2011 reading; the Q3 2015 range's $0.035 midpoint after the mesh litigation charges prices FY2015 at 300-500x), plus **the 8-K
+  of 2016-06-08** (Items 2.05 and 7.01, after the close, from 2016-06-09: the 2016 restructuring program and "full year income ... in a range
+  of $0.59 to $0.65 per share", revenue reaffirmed), a guide of its own. The first five dates of 2014 keep FY11's $0.29 (the Q3 2013
+  release's FY2013 range is a loss). The adjusted ranges ($0.75-0.80 to $1.24-1.27) remove amortization and are shown only; the fiscal-year
+  revenue ranges ($7.30-9.015B) set the segment bridge.
+- **Words and deals add nothing:** the acquisition 8-Ks give adjusted dilution words only (Bayer Interventional, AMS and its closing,
+  EndoChoice, Symetis, Apama), the 8-K/A of 2015-05-06 corrects the investor day's slides (multi-year goals, the 2015 guidance midpoint),
+  the 8-K of 2015-05-12 names a debt charge outside the guide, the 8-K of 2016-07-20 the IRS settlement ("does not expect to recognize any
+  additional charges"), and the 8-K of 2017-11-29's "not expected to have a material financial impact to Boston Scientific fourth quarter
+  or full year 2017 guidance" is words on the FY2017 guide (`guide_fy`, quoted by the builder; the last range stands). The 8-K of
+  2015-02-17 (the J&J settlement, Item 2.02) gives the charge in words and no per-share figure, so the FY2014 10-K's figures restate the
+  Q4 2014 print from 2015-02-26 (`restated`: income before income taxes $46M to $(554)M, the 10-K's year less the release's nine months;
+  EPS $0.06 to $(0.23), the 10-K's quarterly results); the other Q4 prints equal their 10-K's quarterly results (asserted).
+- **Forward revenue growth as decided in 2008:** each release's next-quarter net sales range against the year-ago quarter as its own
+  release printed it (the level rule) to the Q4 2015 release and for the Q4 2016 release; from the Q1 2016 release the next-quarter guide
+  states its growth "on an operational basis" (the releases' constant currency excluding divested businesses), and that stated range is
+  method r2's local-currency guide (the 2009 rule: Q2 2016 11-13%, Q3 8-10%, Q4 7-9%, Q2-Q4 2017 5-6%, the 2017 ones including EndoChoice and
+  Symetis as stated); organic ranges unused. No margin guide in numbers. The net buyback term is the decade rate of the diluted shares (a
+  small dilution: 2015-2016 had no repurchases).
+- **Signals unchanged** (the frozen rule-T thresholds of 2008). No filing splits the quarter's net sales into U.S. and international
+  dollars, but the releases' tables state one of them as reported: "International Net Sales as compared to" for Q1 2014 to Q1 2015 and the
+  regional table's U.S. column from Q3 2015 (Q4 2015 and Q4 2016 "Regional Revenue Growth"); that stated rate is the signal (`geo_stated`,
+  checked by `check_print`), the other n/r and scored BASE (the 2013 encoding); Q4 2013 and Q2 2015 state neither. Q3 2017's rates are to a
+  tenth, kept as published. Constant-currency growth (display) is the worldwide row's. Q1 2015's EPS and the year-ago quarters of the Q3
+  2014 and Q1 2016 releases print "(0.00)", stored as 0.00 with the note.
+- **AMS (closed per the 8-K of 2015-08-04), EndoChoice and Symetis** are in the figures as published; pending deals are text. No dividend ("currently
+  do not intend to pay cash dividends", each 10-K) and no new repurchase program in the range (the 2013 program's remaining $535 million in
+  each 10-K's text).
+- **Themes.** DURABLE, risk 2 (no FY2013-FY2016 10-K contains "cyclical"). From ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04 and
+  ENERGY_TRANSITION's 2015-12-12 each live theme is read on the vintage 10-K's own words (`theme_reads`): no e-commerce or streaming words;
+  no reserves or refining of its own, the 10-Ks' one greenhouse gas sentence about its own operations quoted; all out of scope, the watch
+  list empty. The FY2015 and FY2016 10-Ks contain "cloud" only in ASU 2015-05's title and paragraph (a customer's fees in a cloud computing
+  arrangement), quoted in the cloud reading.
+- **Anachronism list:** Millipede (2018-02-01), SpaceOAR and Augmenix (2018-09-11), Vertiflex (2019-05-09) and Baylis (2021-10-06) join
+  `taxonomy_eras.json`, each the earliest file date in EDGAR full-text search results under CIK 885725 (all hits returned); no model of
+  any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning;** the 314 earlier models rebuild byte for byte.
+- **Controls** (`controls_bsx_1417.py`, in memory): each print's quarter EPS and constant-currency growth, its next-quarter guide (and
+  stated operational range), its stated U.S. or international growth, each Q4 print's full-year net sales, the Q4 2014 restatement's EPS,
+  each vintage's last-year net sales and last kept EPS year, each fiscal-year GAAP EPS guide and revenue range (the 8-K of 2016-06-08's
+  included) and the 2017 guide words: 90 controls in the range, all change the first weekly date on or after their publication, none an
+  earlier date (3 earlier facts, inert here).
+- **Leak scan:** 0 hits in 51,267 (model, later token) pairs; positive control in 209 of 209 models. **Forward references:** 0 in 70
+  facts. **Self-text scan:** 0 misses in 784 tokens (`--allow BX`).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at 28 cutoffs
+  (2014-01-01, every print, vintage, guide, restatement and guide-words date of the range, ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04,
+  ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 314 to 523 dates each), 0 files changed and no planted text. Both price caches
+  parse after the runs. New plants:
+  a later print with only a stated U.S. and international growth and a stated operational basis, a later Q4 print whose year is
+  distorted, and the later vintage's theme readings.
+
+Seen in the build (method behaviour, not tuned). The window holds 2004-2005's multiples on the company's EPS excluding special charges
+(to 2015), 2011's days at $0.29 and each date's own year at its GAAP guide midpoint:
+- **RICH and AVOID on all 209 dates** (the current-year P/E at the 61st to 100th percentile of its window: 26-58x the FY2014-FY2017 guide
+  midpoints and FY11's $0.29, 64-75x the Q3 2014 range's $0.23 and the 2016 ranges after the mesh charges, 498-537x the Q3 2015 range's
+  $0.035 on its 14 dates); the eight robustness variants agree on all 209.
+- BEAR is the 0% cap throughout (no two consecutive years in the history); from 2016 BULL and XBULL are BASE's rate (one EPS year).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_bsx_1417.py`; no outcome
+consulted):
+- **FY2014 and FY2016 kept at GAAP** (the AAPL FY2002 test not applied): 48 classes (45 RICH to CHEAP, 3 to FAIR, 2017-02-03 to
+  2017-12-29), 51 tiers: **the batch's deciding call**;
+- **the company's adjusted EPS throughout** (amortization read as a one-off: 2013-2016 at $0.73, $0.84, $0.93, $1.11 and the adjusted
+  guides): 3 classes (2014-02-05 to 2014-02-21), 3 tiers;
+- **a five-year P/E window:** no class, 38 tiers; **BASE on the latest quarter's constant-currency growth** and **the operational ranges
+  unused:** no class, 1 tier each;
+- **GAAP guides under half the adjusted read as no field** (a proxy of the AAPL test on a guide), **the stated U.S. and international
+  growth unused**, **the Q4 2014 restatement unused**, **the 8-K of 2016-06-08's range unused**, **no net buyback term** and **every data
+  signal at its BEAR or XBULL value:** no class.
+
+Judgement calls that could carry hindsight:
+- FY2014 and FY2016 excluded as distorted on their listed one-offs summed (the 2011 reading; FY2016 kept moves 48 classes of 2017);
+- the GAAP guide midpoints used as published with their one-offs in (the Q3 2015 range's $0.035 and the 2016 ranges after the mesh
+  charges), as in 2010-2013; no class moves on the proxy test;
+- the stated U.S. or international growth read as the frozen signals where a release states one (no class either way);
+- the decisions carried from 2008 (2002-2005 excluding special charges, amortization read as recurring, the loss years excluded, the
+  signals and their frozen thresholds), which this batch did not revisit, and the one-EPS-year history they leave from 2016;
+- the parts of the filings listed as not read.
+
+Text quirk: on the dates between a Q4 print and its 10-K that cut a year from the ten (2014-02-05 to 2014-02-21, 2015-02-05 to
+2015-02-20, 2016-02-05 to 2016-02-19), the history comment still names the dropped year's adjusted figure, as the 2013 batch's cut did; the EPS history itself is
+cut (display only).
+
+The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
+
 ## DHR (Danaher Corporation): the hundred-and-second ticker, in staging, 2008-2009
 
 The DHR series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
