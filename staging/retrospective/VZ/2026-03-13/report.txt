@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $51.38  ·  RETROSPECTIVE as of 2026-03-13
-  Signal: ✕ AVOID   Ratio B: 3.05x   Adj gap: -0.55  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: 39.74x   Adj gap: -1.33  [OVERVALUED]
   Point-in-time: 55 sources, latest published 2026-03-13; latest print Q4 FY2025 (2026-01-30)
 ════════════════════════════════════════════════════════════════════════
 
@@ -30,10 +30,9 @@
 
   Display check: FY2025 EPS × diluted shares ÷ revenue = 12.43% net margin (BULL +40 bp).
   FY2026E EPS check:  $140.950B × 12.43% net ÷ 4.2360B  ≈  $4.14
-  FY2028E BEAR check: $140.950B × 12.43% net ÷ 4.2688B  ≈  $4.10  (scenario $1.45)
-  FY2028E BULL check: $143.890B × 12.83% net ÷ 4.2688B  ≈  $4.32  (scenario $5.09)
-  Every 1pp of net margin ≈ $0.333 EPS ≈ $3.76/share at the median P/E
-  The check is -16% from the $4.93 anchor: FY2025 EPS $4.06 is -18% from it, FY2026E revenue +2.0% on FY2025 and Q4 FY2025 diluted shares +0.1% on FY2025.
+  FY2028E BEAR check: $140.950B × 12.43% net ÷ 4.2688B  ≈  $4.10  (scenario $1.20)
+  FY2028E BULL check: $143.890B × 12.83% net ÷ 4.2688B  ≈  $4.32  (scenario $4.19)
+  Every 1pp of net margin ≈ $0.333 EPS ≈ $3.79/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -46,12 +45,12 @@
   Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.20 / 4.00
-  Market composite:   2.97 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.42  →  Gap -0.55  [OVERVALUED]
+  Market composite:   3.46 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.13  →  Gap -1.33  [OVERVALUED]
 
   Structural factors:
     +  Franchise: Postpaid phone net additions 616,000 in Q4 FY2025; FY2025 revenue $138.2bn, +2.5% on FY2024  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 10.4x FY2026 adjusted guidance vs a 11.3x 10-yr median (32nd percentile of its own range)  (+0.30 × 25%  =  +0.075)
+    -  Multiple: 12.7x FY2025 reported EPS carried forward vs a 11.4x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
     +  Growth vs own history: Q4 FY2025 reported growth +2% vs a 0.8% 9-yr median  (+0.12 × 20%  =  +0.024)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2025 interest $1,759m, 4.8% of revenue (+22.7bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2025 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
@@ -67,7 +66,7 @@
   Operating margin change             -704.4bp  -660.0bp  +44.4bp  Operating costs absorb more revenue
   Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
 
-  Bear composite:  1.00  →  Bear scenario price: ~$26.94  (model)  /  $14.06 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$22.31  (model)  /  $11.64 (defined)
   Bear probability (proxy model):  14.7%
 
   KEY TRIGGER: operating revenue went from +1.5% (Q3 FY2025) to +2.0% YoY (Q4 FY2025), +7.6% QoQ;
@@ -76,13 +75,13 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          $4.93  (FY2026 adjusted EPS guidance $4.90–$4.95, midpoint)
-  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2016 11.9x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 11.2x, 2024 9.2x, 2025 9.3x, 2026 7.9x]
+  Today's normalized EPS:          $4.06  (FY2026 EPS guide excludes acquisition amortization, which the history keeps, so it gives no value; FY2025 EPS reported carried forward)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2016 11.9x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.2x, 2021 9.2x, 2022 7.0x, 2023 11.2x, 2024 9.2x, 2025 9.3x, 2026 9.6x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $44.33/share
-  Current $51.38 vs Updated EPP $44.33:  +16%  moderate distance to floor
-  Bear $14.06 vs Updated EPP $44.33:  -68%  ← bear sits below the floor
-  EPP-distance adjustment (v2):    +0.00 on the composite
+  UPDATED EPP:                     $36.54/share
+  Current $51.38 vs Updated EPP $36.54:  +41%  ⚠ far above floor — large drawdown room
+  Bear $11.64 vs Updated EPP $36.54:  -68%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
@@ -94,16 +93,16 @@
   Operating margin change                     -340.0     +364.4   BASE floor (vs -704.4bp now)
   Watch bundled video                            2.0       +0.0   BASE floor (vs +2.0/4 now)
 
-  Conservative 2yr EPS:   $4.93 × (1+0.0%)² = $4.93
-  At 11x P/E (conservative):  $54.18/share
+  Conservative 2yr EPS:   $4.06 × (1+0.0%)² = $4.06
+  At 11x P/E (conservative):  $44.66/share
   + Cumul. dividends (2yr):  +$5.83/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $54.18  (▲2.80 from $51.38)
-  Conservative total return:  +16.8% over 2yr  = +8.1%/yr CAGR
+  Conservative 2yr price:     $44.66  (▼6.72 from $51.38)
+  Conservative total return:  -1.7% over 2yr  = -0.9%/yr CAGR
 
-  At 10.4x today, the conservative case assumes an exit at 11x.
-  Breakeven at that multiple needs FY2028E EPS of $4.14,
-  or -8.3%/yr from the normalized EPS base.
+  0.0% EPS growth is what is left once the premium multiple (12.7x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2028E EPS of $4.14,
+  i.e. 1.0%/yr — a lower exit multiple raises the earnings needed to break even.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -114,42 +113,42 @@
   1-sigma range (1yr):  $39.67  –  $63.09  ($51.38 ± 23%)
   2-sigma range (1yr):  $27.95  –  $74.81
   ────────────────────────────────────────────────────────────
-  Bear $14.06 is -3.2σ from the current price (1-yr volatility scale)
+  Bear $11.64 is -3.4σ from the current price (1-yr volatility scale)
   The stock is +34% above its 52-week low in October.
   Latest print: operating revenue went from +1.5% (Q3 FY2025) to +2.0% YoY (Q4 FY2025), +7.6% QoQ.
-  The current multiple is 10.4x against a 10-yr median of 11.3x.
+  The current multiple is 12.7x against a 10-yr median of 11.4x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.45    9.7x  $  14.06    14.7%      4.7%   +10.0pp  EPS -45.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
-  BASE        5.09   11.3x  $  57.52    51.3%     16.3%   +35.0pp  EPS +1.6%/yr (Q4 FY2025 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        5.09   12.5x  $  63.62    28.6%     56.8%   -28.1pp  EPS +1.6%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       7.27   13.5x  $  98.14     5.4%     22.3%   -16.9pp  EPS +21.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+  BEAR        1.20    9.7x  $  11.64    14.7%      2.4%   +12.3pp  EPS -45.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        4.19   11.4x  $  47.77    51.3%      8.5%   +42.8pp  EPS +1.6%/yr (Q4 FY2025 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        4.19   12.5x  $  52.38    28.6%     29.6%    -0.9pp  EPS +1.6%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.99   13.5x  $  80.87     5.4%     59.5%   -54.1pp  EPS +21.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $55.08  /  Market EV: $68.02  /  Current: $51.38
-  Conservative EV (2yr, ④): $54.18 + $5.83 divs = $60.00 total value
-  Return to Bear $14.06 is -72.6%. Return to Bull $63.62 is +23.8%. Ratio B 3.05x  →  ✕ AVOID
+  Proxy EV (2yr): $45.57  /  Market EV: $67.96  /  Current: $51.38
+  Conservative EV (2yr, ④): $44.66 + $5.83 divs = $50.49 total value
+  Return to Bear $11.64 is -77.3%. Return to Bull $52.38 is +1.9%. Ratio B 39.74x  →  ✕ AVOID
   The 15%/yr hurdle requires $67.95 in two years, above the BULL case.
-  The closest market composite is 2.97 against a model reading of 2.42.
+  The closest market composite is 3.46 against a model reading of 2.13.
   At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       3.05x     +16%    -0.55  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     2.11x     +16%    -0.19  FAIRLY VALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)     6.24x     +16%    -0.78  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           2.60x     +16%    -0.45  MODESTLY OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           3.65x     +16%    -0.63  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             3.05x     +16%    -0.25  MODESTLY OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 3.05x     -13%    -0.35  MODESTLY OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    3.05x     +16%    -0.20  FAIRLY VALUED / AVOID
+  Main case                                      39.74x     +41%    -1.33  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.54x     +41%    -1.08  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +41%    -1.58  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                          15.27x     +41%    -1.25  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                            infx     +41%    -1.41  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            39.74x     +41%    -1.03  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                39.74x      +5%    -1.23  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   39.74x     +41%    -1.11  OVERVALUED / AVOID
 
   Additional sensitivity (the first line of prices uses the original assumptions)
-  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.
-  Guidance $4.93  ·  P/E 10.4x, EPP $44.33, BASE $57.52, RICH / AVOID
+  Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The EPS history retains it, so the guidance gives no EPS value.
   FY2025 EPS $4.06 carried forward  ·  P/E 12.7x, EPP $36.54, BASE $47.77, RICH / AVOID
+  Guidance $4.93  ·  P/E 10.4x, EPP $44.33, BASE $57.52, RICH / AVOID
   This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.
 
 ════════════════════════════════════════════════════════════════════════
@@ -158,7 +157,7 @@
   (2) Operating margin 13.8% in Q4 FY2025 (-704.4bp YoY, as reported)
   (3) Postpaid phone net additions 616,000 in Q4 FY2025: separate new lines from disconnects before inferring retention.
   (4) FY2025 10-K risk — track additional mobile lines and fiber subscriptions against promotional costs.
-  (5) Capital return at 10x — quarterly dividend $0.7075 declared 2026-01-30, $2.83 a year
-  ✕ AVOID  |  EPP floor $44.33  |  ADD below ~$48.89  |  TRIM above $63.62
+  (5) Capital return at 13x — quarterly dividend $0.7075 declared 2026-01-30, $2.83 a year
+  ✕ AVOID  |  EPP floor $36.54  |  ADD below ~$40.60  |  TRIM above $52.38
 ════════════════════════════════════════════════════════════════════════
 

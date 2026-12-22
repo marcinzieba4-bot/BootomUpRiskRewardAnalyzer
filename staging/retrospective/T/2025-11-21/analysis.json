@@ -30,14 +30,14 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.926B in Q3 FY2025. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price rich; Ratio B 102.25x; +45% to EPP floor; model-vs-market gap -0.75; conservative 2yr -16%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.926B in Q3 FY2025. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price rich; Ratio B 105.90x; +45% to EPP floor; model-vs-market gap -0.75; conservative 2yr -16%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 102.25,
-  "ratio_b_fmt": "102.25x",
+  "ratio_b": 105.9,
+  "ratio_b_fmt": "105.90x",
   "epp": 17.88,
   "epp_gap_pct": 45.0,
   "epp_adj": -0.1,
@@ -51,8 +51,8 @@
   "scenarios": {
    "BEAR": {
     "eps": 0.66,
-    "pe": 8.3,
-    "price": 5.48,
+    "pe": 7.2,
+    "price": 4.75,
     "desc": "EPS -33.7%/yr (worst year FY15-FY24 ex-FY17 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -78,7 +78,7 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 102.25,
+   "ratio_b": 105.9,
    "epp_gap_pct": 45.0,
    "adj_gap": -0.75,
    "verdict": "OVERVALUED",
@@ -88,7 +88,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 8.12,
+   "ratio_b": 8.26,
    "epp_gap_pct": 45.0,
    "adj_gap": -0.56,
    "verdict": "OVERVALUED",
@@ -108,9 +108,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 20.49,
+   "ratio_b": 21.24,
    "epp_gap_pct": 45.0,
-   "adj_gap": -0.69,
+   "adj_gap": -0.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -16.5,
@@ -128,7 +128,7 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 102.25,
+   "ratio_b": 105.9,
    "epp_gap_pct": 45.0,
    "adj_gap": -0.45,
    "verdict": "MODESTLY OVERVALUED",
@@ -138,7 +138,7 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 102.25,
+   "ratio_b": 105.9,
    "epp_gap_pct": 16.0,
    "adj_gap": -0.65,
    "verdict": "OVERVALUED",
@@ -148,7 +148,7 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 102.25,
+   "ratio_b": 105.9,
    "epp_gap_pct": 45.0,
    "adj_gap": -0.59,
    "verdict": "OVERVALUED",
@@ -160,7 +160,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2025-11-21) ✕ AVOID — Ratio B 102.25x (78.9% downside to Bear $5.48 / +0.8% upside to Bull $26.13) | Adj composite 2.57 vs market 3.32: gap -0.75 [OVERVALUED] | +45% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -16.5% total (-8.6%/yr CAGR) | At 17.4x FY2024 reported EPS the 15% hurdle price $34.29 sits above the BULL case. The Q3 FY2025 revenue growth of +1.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2025-11-21) ✕ AVOID — Ratio B 105.90x (81.7% downside to Bear $4.75 / +0.8% upside to Bull $26.13) | Adj composite 2.57 vs market 3.32: gap -0.75 [OVERVALUED] | +45% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -16.5% total (-8.6%/yr CAGR) | At 17.4x FY2024 reported EPS the 15% hurdle price $34.29 sits above the BULL case. The Q3 FY2025 revenue growth of +1.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -395,5 +395,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

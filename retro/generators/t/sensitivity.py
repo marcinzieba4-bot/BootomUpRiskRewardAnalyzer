@@ -7,11 +7,13 @@ def variants(builder, facts, inputs, prices, spx):
     vintage = max((v for v in facts["history_vintages"] if v["published"] <= day), key=lambda v: v["published"])
     factor, actions = builder.scales(day, facts)
 
-    def valuation(series, years=10, adjustments=actions):
+    def valuation(series, years=10, adjustments=actions, post=None):
         cutoff = builder.minus_years(day, years)
         quotes = {d: row for d,row in prices.items() if cutoff < d <= day}
         anchor = series[max(series)]
-        market = builder.market(day, quotes, spx, series, anchor, vintage["year"]+1, factor, adjustments)
+        # One perimeter for each P/E reading (owner decision 6), unless a case states its own.
+        post = builder.perimeter(vintage, facts, adjustments) if post is None else post
+        market = builder.market(day, quotes, spx, series, anchor, vintage["year"]+1, factor, adjustments, post)
         if market["CURRENT_PRICE"] != inputs["CURRENT_PRICE"]:
             raise ValueError(f"{day} current quote basis changed")
         return dict(EPS_NORM=series, EPP_TODAY_EPS=anchor,
@@ -39,6 +41,9 @@ def variants(builder, facts, inputs, prices, spx):
                 adjusted[year] = record[key]
     yield "Issuer-adjusted EPS", valuation(adjusted) if adjusted != eps else {}
     yield "Yahoo P/E after separation", valuation(eps, adjustments=[]) if actions else {}
+    # The rule before owner decision 6: every pre-distribution day at the price as traded, whatever its EPS perimeter.
+    mixed = valuation(eps, post=frozenset()) if builder.perimeter(vintage, facts, actions) else {}
+    yield "Price as traded before separation", mixed
     yield "Quarterly growth only", {"FWD_GUIDE": (inputs["LATEST"]["sales_pct"],)*2}
     guides = sorted((g for g in facts["guidance"]
                      if g["fy"] == vintage["year"] + 1 and g["published"] <= day),

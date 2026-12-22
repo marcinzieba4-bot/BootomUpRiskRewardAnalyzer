@@ -30,14 +30,14 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.853B in Q2 FY2025. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price rich; Ratio B 30.23x; +47% to EPP floor; model-vs-market gap -1.03; conservative 2yr -18%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.853B in Q2 FY2025. FY2024 10-K (2025-02-13) on competition: “We continue to lose legacy voice and data subscribers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price rich; Ratio B 31.29x; +47% to EPP floor; model-vs-market gap -1.03; conservative 2yr -18%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 30.23,
-  "ratio_b_fmt": "30.23x",
+  "ratio_b": 31.29,
+  "ratio_b_fmt": "31.29x",
   "epp": 17.88,
   "epp_gap_pct": 47.3,
   "epp_adj": -0.1,
@@ -51,8 +51,8 @@
   "scenarios": {
    "BEAR": {
     "eps": 0.66,
-    "pe": 8.3,
-    "price": 5.48,
+    "pe": 7.2,
+    "price": 4.75,
     "desc": "EPS -33.7%/yr (worst year FY15-FY24 ex-FY17 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -78,7 +78,7 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 30.23,
+   "ratio_b": 31.29,
    "epp_gap_pct": 47.3,
    "adj_gap": -1.03,
    "verdict": "OVERVALUED",
@@ -88,7 +88,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 6.72,
+   "ratio_b": 6.83,
    "epp_gap_pct": 47.3,
    "adj_gap": -0.83,
    "verdict": "OVERVALUED",
@@ -108,7 +108,7 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 13.71,
+   "ratio_b": 14.2,
    "epp_gap_pct": 47.3,
    "adj_gap": -0.97,
    "verdict": "OVERVALUED",
@@ -128,7 +128,7 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 30.23,
+   "ratio_b": 31.29,
    "epp_gap_pct": 47.3,
    "adj_gap": -0.73,
    "verdict": "OVERVALUED",
@@ -138,7 +138,7 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 30.23,
+   "ratio_b": 31.29,
    "epp_gap_pct": 17.9,
    "adj_gap": -0.93,
    "verdict": "OVERVALUED",
@@ -148,7 +148,7 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 30.23,
+   "ratio_b": 31.29,
    "epp_gap_pct": 47.3,
    "adj_gap": -0.86,
    "verdict": "OVERVALUED",
@@ -160,7 +160,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2025-10-17) ✕ AVOID — Ratio B 30.23x (79.2% downside to Bear $5.48 / +2.6% upside to Bull $27.03) | Adj composite 2.30 vs market 3.33: gap -1.03 [OVERVALUED] | +47% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -17.8% total (-9.3%/yr CAGR) | At 17.7x FY2024 reported EPS the 15% hurdle price $34.83 sits above the BULL case. The Q2 FY2025 revenue growth of +3.5% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2025-10-17) ✕ AVOID — Ratio B 31.29x (82.0% downside to Bear $4.75 / +2.6% upside to Bull $27.03) | Adj composite 2.30 vs market 3.33: gap -1.03 [OVERVALUED] | +47% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -17.8% total (-9.3%/yr CAGR) | At 17.7x FY2024 reported EPS the 15% hurdle price $34.83 sits above the BULL case. The Q2 FY2025 revenue growth of +3.5% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -395,5 +395,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

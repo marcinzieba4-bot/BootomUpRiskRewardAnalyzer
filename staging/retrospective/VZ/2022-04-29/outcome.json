@@ -2,7 +2,7 @@
  "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
  "ticker": "VZ",
  "as_of": "2022-04-29",
- "computed": "2026-12-21",
+ "computed": "2026-12-22",
  "data_source": "Yahoo Finance daily closes + dividends (VZ, benchmark SPY)",
  "horizons": {
   "6m": {

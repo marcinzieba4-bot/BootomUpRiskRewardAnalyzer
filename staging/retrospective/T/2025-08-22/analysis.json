@@ -51,8 +51,8 @@
   "scenarios": {
    "BEAR": {
     "eps": 0.66,
-    "pe": 8.3,
-    "price": 5.48,
+    "pe": 7.2,
+    "price": 4.75,
     "desc": "EPS -33.7%/yr (worst year FY15-FY24 ex-FY17 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -88,7 +88,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 101.09,
+   "ratio_b": 102.59,
    "epp_gap_pct": 60.9,
    "adj_gap": -1.05,
    "verdict": "OVERVALUED",
@@ -160,7 +160,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "T (retrospective, 2025-08-22) ✕ AVOID — Ratio B infx (81.0% downside to Bear $5.48 / -7.1% upside to Bull $26.73) | Adj composite 2.27 vs market 3.53: gap -1.26 [OVERVALUED] | +61% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -24.7% total (-13.2%/yr CAGR) | At 19.3x FY2024 reported EPS the 15% hurdle price $38.05 sits above the BULL case. The Q2 FY2025 revenue growth of +3.5% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2025-08-22) ✕ AVOID — Ratio B infx (83.5% downside to Bear $4.75 / -7.1% upside to Bull $26.73) | Adj composite 2.27 vs market 3.53: gap -1.26 [OVERVALUED] | +61% vs the EPP floor $17.88 (12x FY2024 reported EPS $1.49) | Conservative 2-yr case: -24.7% total (-13.2%/yr CAGR) | At 19.3x FY2024 reported EPS the 15% hurdle price $38.05 sits above the BULL case. The Q2 FY2025 revenue growth of +3.5% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -395,5 +395,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

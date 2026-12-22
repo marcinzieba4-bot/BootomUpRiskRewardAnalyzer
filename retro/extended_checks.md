@@ -34,6 +34,8 @@ A review of each series against method r2, the filings and the Claude-built prec
 
 **T's FY2008 gap (2026-12-22, owner decision 4).** The pension recast that made FY2008 a loss no longer restarts T's history in FY2009: FY2008 is a gap, its own days leave the P/E window, and earlier years stay as published, the reading XOM, AVGO and NKE apply, now stated in r2 ([details](generators/t/README.md#decision-4-fy2008-as-a-gap-2026-12-22)). T stays on r2. Metrics change on 368 weeks from 2011-01-14 to 2018-01-26, with 51 price states and 98 tiers. The restored years bring a basis seam (recast FY2006–07 against old-basis FY2001–05) that sets XBULL at +46.5%/yr to January 2015. The T rows in this file were re-measured.
 
+**VZ's anchor and T's perimeter (2026-12-22, owner decision 6).** VZ's EPS outlooks from January 25, 2022 exclude acquisition amortization, which its history keeps, so they now give no EPS value and the last full year carries forward (the PEP 2008 core rule and the AVGO rule; [details](generators/vz/README.md#decision-6-one-eps-basis-from-2022-2026-12-22)). 255 weeks change, with 87 price states and 82 tiers. T's P/E readings now use one perimeter after the WarnerMedia spin-off: pre-April-11 days whose EPS is on the continuing basis use the distribution-adjusted price, a new r2 note ([details](generators/t/README.md#decision-6-one-perimeter-after-the-separation-2026-12-22)). 243 weeks change, with 6 price states and 21 tiers. VZ's BEAR seams and T's pension marks stay as published. The same perimeter rule would move 16 VZ price states (Idearc and Frontier); it is not applied, pending the owner. Both stay on r2. The VZ and T rows in this file were re-measured.
+
 ## Validation before scoring
 
 1. Reconstruct as-of prices, run the standard point-in-time validator and compare the engine, printed report, classification and exported metrics. Check the original publication clock independently of the quarter end. The weekly rule uses the first session strictly after a newly eligible release when one exists that week. Otherwise it takes the week's last session.
@@ -118,34 +120,37 @@ Measured on the method r4 series (2026-12-21): r3's full-year rule, with the 241
 
 ### [VZ](generators/vz/sensitivity.py) · 989 starts
 
+Measured after owner decision 6 (2026-12-22). “Amortization-excluding guidance” restores the pre-decision anchor, the numeric outlook, on the 255 weeks from 2022-01-26; it replaces the “Comparable annual EPS” row, which measured the same switch from the other side. “Exclude amortization” uses the issuer's adjusted figures on both sides.
+
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 47 | 18 | 86 | 151 | 102 | 404 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 27 | 21 | 47 | 33 | 26 | 154 | 0 | 989 | 0 | 0 |
-| Flat shares | 2 | 1 | 14 | 10 | 3 | 30 | 13 | 0 | 950 | 0 |
+| BEAR cutoffs | 47 | 18 | 86 | 151 | 15 | 317 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 27 | 21 | 47 | 33 | 2 | 130 | 0 | 989 | 0 | 0 |
+| Flat shares | 2 | 1 | 14 | 10 | 1 | 28 | 10 | 0 | 950 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 24 | 2 | 32 | 118 | 76 | 252 | 214 | 0 | 989 | 567 |
-| Reported earnings | 42 | 127 | 133 | 45 | 57 | 404 | 427 | 0 | 989 | 817 |
-| Comparable annual EPS | 0 | 0 | 0 | 0 | 87 | 87 | 82 | 0 | 255 | 255 |
+| Five-year P/E | 24 | 2 | 32 | 118 | 3 | 179 | 149 | 0 | 989 | 563 |
+| Reported earnings | 42 | 127 | 133 | 45 | 12 | 359 | 372 | 0 | 989 | 817 |
+| Amortization-excluding guidance | 0 | 0 | 0 | 0 | 87 | 87 | 82 | 0 | 255 | 255 |
 | Quarter growth for sales floors | 0 | 0 | 8 | 0 | 0 | 8 | 0 | 0 | 52 | 0 |
-| Remove guidance | 0 | 0 | 8 | 4 | 87 | 99 | 89 | 0 | 538 | 439 |
+| Remove guidance | 0 | 0 | 8 | 4 | 0 | 12 | 7 | 0 | 283 | 184 |
 | Vendor P/E basis | 9 | 3 | 34 | 7 | 0 | 53 | 80 | 0 | 646 | 296 |
-| Exclude amortization | 0 | 0 | 0 | 0 | 48 | 48 | 151 | 0 | 203 | 52 |
+| Exclude amortization | 0 | 0 | 0 | 0 | 129 | 129 | 151 | 0 | 203 | 203 |
 
 ### [T](generators/t/sensitivity.py) · 989 starts
 
-Measured after T's FY2008 gap (owner decision 4, 2026-12-22).
+Measured after owner decision 6 (2026-12-22), which gave T's P/E readings one perimeter after the WarnerMedia spin-off. “Price as traded before separation” restores the earlier mixed perimeter on the 243 weeks from 2022-04-22; “Yahoo P/E after separation” applies the adjusted price to every pre-distribution day.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 53 | 84 | 21 | 26 | 54 | 238 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 2 | 30 | 41 | 15 | 10 | 98 | 0 | 989 | 0 | 0 |
-| Flat shares | 12 | 13 | 14 | 5 | 0 | 44 | 103 | 0 | 950 | 0 |
+| BEAR cutoffs | 53 | 84 | 21 | 26 | 53 | 237 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 2 | 30 | 41 | 15 | 14 | 102 | 0 | 989 | 0 | 0 |
+| Flat shares | 12 | 13 | 14 | 5 | 3 | 47 | 110 | 0 | 950 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 11 | 34 | 20 | 12 | 67 | 144 | 206 | 0 | 989 | 632 |
-| Positive GAAP EPS | 0 | 49 | 118 | 123 | 29 | 319 | 369 | 0 | 829 | 761 |
-| Issuer-adjusted EPS | 0 | 0 | 23 | 148 | 55 | 226 | 303 | 0 | 568 | 568 |
-| Yahoo P/E after separation | 0 | 0 | 0 | 0 | 64 | 64 | 73 | 0 | 244 | 244 |
+| Five-year P/E | 11 | 34 | 20 | 12 | 64 | 141 | 203 | 0 | 989 | 632 |
+| Positive GAAP EPS | 0 | 49 | 118 | 123 | 34 | 324 | 383 | 0 | 829 | 761 |
+| Issuer-adjusted EPS | 0 | 0 | 23 | 148 | 53 | 224 | 311 | 0 | 568 | 568 |
+| Yahoo P/E after separation | 0 | 0 | 0 | 0 | 58 | 58 | 68 | 0 | 244 | 244 |
+| Price as traded before separation | 0 | 0 | 0 | 0 | 6 | 6 | 21 | 0 | 241 | 0 |
 | Quarterly growth only | 0 | 0 | 0 | 2 | 0 | 2 | 2 | 0 | 110 | 0 |
 | Skip one-sided revenue floors | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
 
@@ -189,7 +194,7 @@ When the market-implied score reaches a flat end of the house valuation curve, s
 
 ## How much did valuation add?
 
-> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T or T's FY2008 gap (2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T, T's FY2008 gap or decision 6 (VZ's anchor and T's perimeter, 2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The linked scorecards compare each model with three simple controls, then change the P/E history from up to ten years to five. Only starts with two-year outcomes enter this table. CHEAP, FAIR and RICH show passes from assigning that label on every date. Each has a different return test. “Net” is the change in passes from the shorter valuation history. The final two columns keep only the first entry of each original price-state run.
 
@@ -208,7 +213,7 @@ The [scorecard calculation](tools/extended_scorecard.py) also compares rank corr
 
 ## Hindsight checks
 
-> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T or T's FY2008 gap (2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
+> **Note (2026-12-21).** Not recomputed after the Claude review, the moves to methods r3 and r4, DTEGY's decade Rule T, T's FY2008 gap or decision 6 (VZ's anchor and T's perimeter, 2026-12-22): the TTWO, VZ, T, DTEGY and EA rows describe the earlier series. The per-ticker FINDINGS tables are current; EA's DIAGNOSTICS is not ([summary](six_ticker_review.md)).
 
 The medians below use completed two-year entries. “Held” counts starts meeting the price-state test. The linked report for each stock explains the timing, repeated starts and changes in the reported business. These descriptive results do not determine the parameters above.
 

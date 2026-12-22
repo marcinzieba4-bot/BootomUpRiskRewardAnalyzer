@@ -23,11 +23,13 @@ def variants(builder, facts, inputs, prices, spx):
     yield 'pe_5y', valuation(eps, holding, 5)
     # Retain guidance where numerical. Use reported fiscal EPS if the anchor is a rollover.
     gaap = {y: r['diluted_eps'] for y, r in history.items() if r['diluted_eps'] > 0}
-    has_eps = bool({'eps_growth', 'eps_range'} & guide.keys())
+    has_eps = builder.usable_eps_guide(facts, day, guide)
     yield 'reported_eps', valuation(gaap, holding if has_eps else gaap[max(gaap)])
-    # Keep the sales inputs untouched while comparing guidance with the last eligible annual EPS.
-    changed_basis = has_eps and builder.amortization_source(facts, day)
-    yield 'Comparable annual EPS', valuation(eps, eps[prior]) if changed_basis else {}
+    # Since owner decision 6 an outlook that excludes acquisition amortization gives no EPS value. Keep the sales inputs
+    # untouched while anchoring on that outlook instead of the last eligible annual EPS (the rule before the decision).
+    guided = builder.guide_eps(guide)
+    changed_basis = guided is not None and builder.amortization_source(facts, day)
+    yield 'Amortization-excluding guidance', valuation(eps, guided) if changed_basis else {}
     yield 'Quarter growth for sales floors', builder.quarter_sales(inputs) if builder.sales_floor(guide) else {}
     # Forego both forms of management guidance. Continue using the latest published normalization.
     overrides = {}
@@ -42,4 +44,4 @@ def variants(builder, facts, inputs, prices, spx):
     for yr, row in history.items():
         if 'eps_ex_amortization' in row:
             alt[yr] = row['eps_ex_amortization']
-    yield 'exclude_amortization', valuation(alt, holding if has_eps else alt[prior]) if alt != eps else {}
+    yield 'exclude_amortization', valuation(alt, guided if guided is not None else alt[prior]) if alt != eps else {}

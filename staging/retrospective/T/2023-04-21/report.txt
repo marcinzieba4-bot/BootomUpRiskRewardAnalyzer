@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   NYSE: T  ·  AT&T Inc.  ·  $18.22  ·  RETROSPECTIVE as of 2023-04-21
-  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +1.35  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.27x   Adj gap: +1.28  [UNDERVALUED]
   Point-in-time: 28 sources, latest published 2023-04-21; latest print Q1 FY2023 (2023-04-20)
 ════════════════════════════════════════════════════════════════════════
 
@@ -26,7 +26,7 @@
   FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
   FY2020 is out of the EPS history: a reported loss of $(0.45) per share, and AT&T's adjusted EPS removes recurring amortization.
   FY2022 is out of the EPS history: a reported loss of $(1.10) per share, and AT&T's adjusted EPS removes recurring amortization.
-  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia; the EPS history is now continuing operations, so those readings mix business scopes. Range and volatility use distribution-adjusted prices.
+  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia, except where that year's EPS already excludes it (FY2021 on): those use the distribution-adjusted price, so each reading keeps one business scope. Range and volatility use distribution-adjusted prices.
 
   FY2023E EPS check:  $122.440B × 21.8% pre-tax × (1−18.5%) ÷ 7.474B  =  $2.91  (model anchor $3.02)
   FY2025E BEAR check: $122.440B × 21.8% × (1−18.5%) ÷ 8.043B  =  $2.70  (scenario $1.33)
@@ -47,17 +47,17 @@
   Costs count twice: the expense gap (-1.6pp) and the margin change (+128bp) carry 15% each, 30% of the proxy.
 
   Proxy composite:    2.30 / 4.00
-  Market composite:   1.37 / 4.00  (closest grid fit to the 15%/yr hurdle from $18.22)
-  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.72  →  Gap +1.35  [UNDERVALUED]
+  Market composite:   1.44 / 4.00  (closest grid fit to the 15%/yr hurdle from $18.22)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.72  →  Gap +1.28  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: U.S. wireless service $15.483B in Q1 FY2023 (+5.2% YoY), 51.4% of revenue (+1.8pp YoY); 222.8M wireless subscribers (+13.3%)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 6.0x FY2021 reported EPS vs a 14.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 6.0x FY2021 reported EPS vs a 14.0x 10-yr ex-FY17 ex-FY20 ex-FY22 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q1 FY2023 revenue growth +1.4% vs a 2.9% 9-yr median  (-0.15 × 20%  =  -0.030)
     +  Dividend: $1.11 a year, 36.8% of FY2021 EPS ($3.02)  (+0.30 × 15%  =  +0.045)
 
   DURABLE · risk 2. Network subscriptions support recurring sales: U.S. wireless service brought in $15.483B in Q1 FY2023. FY2022 10-K (2023-02-14) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV.
-  On watch. Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 6.0x FY2021 EPS the stock sits at the 0th percentile of its own P/E range; no dated evidence ties that to streaming.
+  On watch. Equity exposure via DIRECTV: streaming can divert video subscriptions and programming revenue. At 6.0x FY2021 EPS the stock sits at the 1st percentile of its own P/E range; no dated evidence ties that to streaming.
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
   ──────────────────────────────────────────────────────────────────────
@@ -69,21 +69,21 @@
   Operating margin change             +127.9bp  -1340.0bp  -1467.9bp  Operating expenses outrun revenue
   Streaming                             +2.0/4    +1.0/4  -1.0/4  Subscribers leave pay TV
 
-  Bear composite:  1.00  →  Bear scenario price: ~$21.28  (model)  /  $12.24 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$19.16  (model)  /  $9.31 (defined)
   Bear probability (proxy model):  12.9%
 
   KEY TRIGGER: revenue went from +0.8% (Q4 FY2022) to +1.4% YoY (Q1 FY2023), -3.8% on the quarter before.
   No operating signal is at BEAR. Closest: U.S. wireless service growth +5.2% (BASE needs ≥2.0%).
-  The bear case needs EPS to fall 33.7% a year, as from FY2018 to FY2019, and the P/E at 9.2x, its 10-yr ex-FY17 ex-FY20 ex-FY22 10th percentile.
+  The bear case needs EPS to fall 33.7% a year, as from FY2018 to FY2019, and the P/E at 7.0x, its 10-yr ex-FY17 ex-FY20 ex-FY22 10th percentile.
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.02  (FY2021 reported diluted EPS carried forward)
-  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2013 13.2x, 2014 12.7x, 2015 13.4x, 2016 16.0x, 2018 9.6x, 2019 15.5x, 2021 7.3x, 2023 5.8x]
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2013 13.2x, 2014 12.7x, 2015 13.4x, 2016 16.0x, 2018 9.6x, 2019 15.5x, 2021 5.5x, 2023 5.8x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $36.24/share
   Current $18.22 vs Updated EPP $36.24:  -50%  ✓ BELOW panic floor — deep-value zone
-  Bear $12.24 vs Updated EPP $36.24:  -66%  ← bear scenario falls below the floor
+  Bear $9.31 vs Updated EPP $36.24:  -74%  ← bear scenario falls below the floor
   EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -114,36 +114,36 @@
   1-sigma range (1yr):  $13.32  –  $23.12  ($18.22 ± 27%)
   2-sigma range (1yr):  $8.42  –  $28.02
   ────────────────────────────────────────────────────────────
-  Bear $12.24 is -1.2σ from the current price (1-yr volatility scale)
+  Bear $9.31 is -1.8σ from the current price (1-yr volatility scale)
   The stock is 25% above its 52-week closing low in October.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.33    9.2x  $  12.24    12.9%     63.6%   -50.6pp  EPS -33.7%/yr (worst year FY13-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct
-  BASE        2.88   14.0x  $  40.32    45.2%     27.2%   +18.0pp  EPS -2.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY20 ex-FY22 median
-  BULL        3.17   16.3x  $  51.67    35.2%      7.8%   +27.4pp  EPS +2.4%/yr (FY13-FY21 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       4.83   19.0x  $  91.77     6.6%      1.5%    +5.2pp  EPS +26.4%/yr (best 2-yr run FY13-FY21 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct
+  BEAR        1.33    7.0x  $   9.31    12.9%     58.0%   -45.1pp  EPS -33.7%/yr (worst year FY13-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        2.88   14.0x  $  40.32    45.2%     31.3%   +13.9pp  EPS -2.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY20 ex-FY22 median
+  BULL        3.17   16.3x  $  51.67    35.2%      9.0%   +26.2pp  EPS +2.4%/yr (FY13-FY21 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.83   19.0x  $  91.77     6.6%      1.7%    +5.0pp  EPS +26.4%/yr (best 2-yr run FY13-FY21 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $44.10  /  Market EV: $24.11  /  Current: $18.22
+  Proxy EV (2yr): $43.72  /  Market EV: $24.22  /  Current: $18.22
   Conservative EV (2yr, ④): $42.28 + $2.29 divs = $44.57 total value
-  Downside (→ Bear $12.24): 32.8%   Upside (→ Bull $51.67): 183.6%   Ratio B 0.18x  →  ◉ BUY
+  Downside (→ Bear $9.31): 48.9%   Upside (→ Bull $51.67): 183.6%   Ratio B 0.27x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $18.22 the market needs $24.10 in two years —
-  at or below the BASE case. The closest market composite is 1.37 against a model
+  at or below the BASE case. The closest market composite is 1.44 against a model
   read of 2.72: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.18x     -50%    +1.35  UNDERVALUED / BUY
+  Main case                                       0.27x     -50%    +1.28  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.07x     -50%    +1.62  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.29x     -50%    +1.17  UNDERVALUED / BUY
-  Scenario EPS × 1.015²                           0.16x     -50%    +1.38  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.20x     -50%    +1.32  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.18x     -50%    +1.65  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.18x     -60%    +1.35  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.18x     -50%    +1.44  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.37x     -50%    +1.13  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.25x     -50%    +1.31  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.29x     -50%    +1.26  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.27x     -50%    +1.58  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.27x     -60%    +1.28  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.27x     -50%    +1.36  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

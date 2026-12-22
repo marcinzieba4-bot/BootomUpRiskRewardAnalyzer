@@ -32,47 +32,47 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2025 revenue $138.2bn; Consumer 77%, Business 21%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2025 10-K, 2026-02-17: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2025 10-K (2026-02-17): “If we are unable to successfully differentiate our services and products from our competitors”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.89x; +6% to EPP floor; model-vs-market gap +0.01; conservative 2yr +29%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2025 revenue $138.2bn; Consumer 77%, Business 21%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2025 10-K, 2026-02-17: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2025 10-K (2026-02-17): “If we are unable to successfully differentiate our services and products from our competitors”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.23x; +29% to EPP floor; model-vs-market gap -0.80; conservative 2yr +8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 1.89,
-  "ratio_b_fmt": "1.89x",
-  "epp": 44.73,
-  "epp_gap_pct": 5.6,
+  "ratio_b": 6.23,
+  "ratio_b_fmt": "6.23x",
+  "epp": 36.54,
+  "epp_gap_pct": 29.3,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": 0.292,
-  "adj_composite": 2.592,
-  "market_composite": 2.58,
-  "adj_gap": 0.01,
-  "valuation": "FAIRLY VALUED",
-  "cons_return_2yr": 29.3,
+  "sca": 0.147,
+  "adj_composite": 2.447,
+  "market_composite": 3.25,
+  "adj_gap": -0.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 7.9,
   "scenarios": {
    "BEAR": {
-    "eps": 1.47,
-    "pe": 9.6,
-    "price": 14.11,
+    "eps": 1.2,
+    "pe": 9.7,
+    "price": 11.64,
     "desc": "EPS -45.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 5.22,
-    "pe": 11.2,
-    "price": 58.46,
+    "eps": 4.27,
+    "pe": 11.4,
+    "price": 48.68,
     "desc": "EPS +2.5%/yr (Q1 FY2026 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
-    "eps": 5.22,
+    "eps": 4.27,
     "pe": 12.4,
-    "price": 64.73,
+    "price": 52.95,
     "desc": "EPS +2.5%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 7.34,
+    "eps": 5.99,
     "pe": 13.4,
-    "price": 98.36,
+    "price": 80.27,
     "desc": "EPS +21.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
    }
   }
@@ -80,91 +80,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.89,
-   "epp_gap_pct": 5.6,
-   "adj_gap": 0.01,
-   "verdict": "FAIRLY VALUED",
+   "ratio_b": 6.23,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
+   "cons_return_2yr": 7.9,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.42,
-   "epp_gap_pct": 5.6,
-   "adj_gap": 0.33,
-   "verdict": "MODESTLY UNDERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 29.3,
-   "price_state": "FAIR"
+   "ratio_b": 3.51,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.9,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 3.03,
-   "epp_gap_pct": 5.6,
-   "adj_gap": -0.37,
-   "verdict": "MODESTLY OVERVALUED",
+   "ratio_b": 24.97,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
+   "cons_return_2yr": 7.9,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 1.68,
-   "epp_gap_pct": 5.6,
-   "adj_gap": 0.12,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 29.3,
-   "price_state": "FAIR"
+   "ratio_b": 4.82,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.9,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 2.16,
-   "epp_gap_pct": 5.6,
-   "adj_gap": -0.12,
-   "verdict": "FAIRLY VALUED",
+   "ratio_b": 8.7,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
+   "cons_return_2yr": 7.9,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.89,
-   "epp_gap_pct": 5.6,
-   "adj_gap": 0.31,
-   "verdict": "MODESTLY UNDERVALUED",
+   "ratio_b": 6.23,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
-   "price_state": "FAIR"
+   "cons_return_2yr": 7.9,
+   "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.89,
-   "epp_gap_pct": -20.8,
-   "adj_gap": 0.21,
-   "verdict": "MODESTLY UNDERVALUED",
+   "ratio_b": 6.23,
+   "epp_gap_pct": -3.0,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
-   "price_state": "CHEAP"
+   "cons_return_2yr": 7.9,
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.89,
-   "epp_gap_pct": 5.6,
-   "adj_gap": 0.31,
-   "verdict": "MODESTLY UNDERVALUED",
+   "ratio_b": 6.23,
+   "epp_gap_pct": 29.3,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 29.3,
-   "price_state": "FAIR"
+   "cons_return_2yr": 7.9,
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "CHEAP",
-  "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2026-04-28) ✕ AVOID — Ratio B 1.89x (70.1% downside to Bear $14.11 / +37.0% upside to Bull $64.73) | Adj composite 2.59 vs market 2.58: gap +0.01 [FAIRLY VALUED] | +6% vs the EPP floor $44.73 (9x FY2026 adjusted guidance $4.97) | Conservative 2-yr case: +29.3% total (+13.7%/yr CAGR) | At 9.5x on FY2026 adjusted guidance, the 15% hurdle price $62.47 sits between the BASE and BULL cases; revenue +2.9% YoY in Q1 FY2026, forward revenues +2.9% (Q1 FY2026 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2026-04-28) ✕ AVOID — Ratio B 6.23x (75.4% downside to Bear $11.64 / +12.1% upside to Bull $52.95) | Adj composite 2.45 vs market 3.25: gap -0.80 [OVERVALUED] | +29% vs the EPP floor $36.54 (9x FY2025 reported EPS carried forward $4.06) | Conservative 2-yr case: +7.9% total (+3.9%/yr CAGR) | At 11.6x on FY2025 reported EPS carried forward, the 15% hurdle price $62.47 sits above the BULL case; revenue +2.9% YoY in Q1 FY2026, forward revenues +2.9% (Q1 FY2026 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -600,5 +598,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

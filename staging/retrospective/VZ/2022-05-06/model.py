@@ -13,10 +13,10 @@ FILING_RISK = 'Risk factor, FY2021 10-K (2022-02-11): “Cyber attacks against c
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 48.27
-PE_PCTL = {'p5': 9.8, 'p10': 10.3, 'p25': 11.4, 'median': 12.3, 'p75': 14.2, 'p90': 17.6, 'max': 21.1}
+PE_PCTL = {'p5': 9.9, 'p10': 10.3, 'p25': 11.4, 'median': 12.3, 'p75': 14.2, 'p90': 17.6, 'max': 21.1}
 PE_NOW_PCTL = 0
 WINDOW_LABEL = '10-yr'
-YEARLY_MIN_PE = [('2012', 18.0, '2012-05-09'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 10.7, '2015-10-02'), ('2016', 11.4, '2016-01-13'), ('2017', 11.5, '2017-07-11'), ('2018', 9.8, '2018-03-23'), ('2019', 11.1, '2019-01-29'), ('2020', 10.2, '2020-03-25'), ('2021', 9.2, '2021-12-01'), ('2022', 8.4, '2022-05-02')]
+YEARLY_MIN_PE = [('2012', 18.0, '2012-05-09'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 10.7, '2015-10-02'), ('2016', 11.4, '2016-01-13'), ('2017', 11.5, '2017-07-11'), ('2018', 9.8, '2018-03-23'), ('2019', 11.1, '2019-01-29'), ('2020', 10.2, '2020-03-25'), ('2021', 9.2, '2021-12-01'), ('2022', 8.6, '2022-05-02')]
 VOL_ANNUAL_PCT = 0.165
 VOL_BETA = 0.3
 VOL_52W_LOW = 45.55
@@ -41,9 +41,9 @@ VOL_DIVIDEND = 2.56
 RULE_T = {'sales_pct': (-4, 1, 6, 27), 'da_bp': (410, 200, -20, -310), 'interest_bp': (220, 90, -40, -80), 'dilution_pct': (8, 4, 1, -1), 'margin_bp': (-660, -340, -10, 680)}
 LATEST = {'sales_pct': 2.0902424924696517, 'da_bp': -7.52420624536061, 'interest_bp': -100.73719074986317, 'dilution_pct': 1.4485755673587564, 'margin_bp': -40.654420237495614, 'margin': 23.234189664421528, 'da_pct': 12.624426297907851, 'interest_pct': 2.3424926983370087, 'quarter': 'Q1 FY2022', 'release': '2022-04-22', 'sales_b': 33.554, 'eps_q': 1.09, 'eps_q_prior': 1.27, 'seq_pct': -1.5058561070831034}
 PREV_SALES = (-1.8015680848610605, 'Q4 FY2021')
-EPP_TODAY_EPS = 5.475
-EPS_LABEL = 'FY2022 adjusted EPS guidance $5.40–$5.55, midpoint'
-MULTIPLE_BASIS = 'FY2022 adjusted guidance'
+EPP_TODAY_EPS = 5.39
+EPS_LABEL = 'FY2022 EPS guide excludes acquisition amortization, which the history keeps, so it gives no value; FY2021 EPS before special items carried forward'
+MULTIPLE_BASIS = 'FY2021 before special items EPS carried forward'
 FWD_GUIDE = (2.1, 2.1)
 FWD_PERIOD = 'Q1 FY2022'
 FWD_GUIDE_LABEL = 'Q1 FY2022 reported growth'
@@ -73,7 +73,7 @@ THEME_SIGNAL_TRIGGER = 'Loss of paid video subscribers'
 THEME_SUMMARY = 'bundled video on watch without a market read'
 CATALYST_3 = '(3) Retail postpaid churn 1.04% in Q1 FY2022 (+7 bp YoY): check whether retention improves as equipment sales and prices change.'
 CATALYST_4 = '(4) FY2021 10-K risk — watch operational disruption and the cost of restoring service.'
-BASIS_CHECK = ['Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.', 'Guidance $5.47  ·  P/E 8.8x, EPP $60.22, BASE $64.70, CHEAP / BUY', 'FY2021 EPS $5.39 carried forward  ·  P/E 9.0x, EPP $59.29, BASE $63.71, CHEAP / BUY', 'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.']
+BASIS_CHECK = ['Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The EPS history retains it, so the guidance gives no EPS value.', 'FY2021 EPS $5.39 carried forward  ·  P/E 9.0x, EPP $59.29, BASE $63.71, CHEAP / BUY', 'Guidance $5.47  ·  P/E 8.8x, EPP $60.22, BASE $64.70, CHEAP / BUY', 'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.']
 
 
 # ═════════════════════════════════════════════════════════════════════════════

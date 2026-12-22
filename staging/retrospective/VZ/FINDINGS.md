@@ -2,6 +2,8 @@
 
 > **Note (Claude review, 2026-12-21).** The tables below were recomputed after that review changed metrics on some dates ([summary](../../../retro/six_ticker_review.md)). The prose was written for the earlier series and may quote figures that no longer match the tables.
 
+> **Note (Claude review, 2026-12-22).** The tables below were recomputed after owner decision 6 put the EPS anchor on reported EPS from 2022-01-26 (an outlook that excludes acquisition amortization gives no EPS value), which changed metrics on 255 weeks to 2026-12-11 ([summary](../../../retro/six_ticker_review.md)). The prose was written for the earlier series and may quote figures that no longer match the tables.
+
 **Hindsight only.** Verizon's lowest modeled price was above the stock on [October 8, 2021](2021-10-08/analysis.json). Even BEAR projected $53.46 against a $53.24 close. Two years later the stock closed at $30.85, a [32.3% loss including dividends](2021-10-08/outcome.json). That exit was itself a [weekly valuation on October 6, 2023](2023-10-06/analysis.json). Again every scenario was above the stock. This time the gain was [49.6%](2023-10-06/outcome.json). Both dates read CHEAP under every sensitivity test below. Even when those assumptions led to the same call, the outcome depended on how much investors would pay for a dollar of Verizon earnings.
 
 Of 93 completed CHEAP starts in 2008–10, 87 met the house test and 59 beat SPY. Of 200 in 2019–22, three met the test and none beat SPY. Across the whole record, RICH had the higher median two-year total return, +21.1% against +14.2% for CHEAP. The long stretches spent in each state make that difference sensitive to which years and weeks count.
@@ -28,20 +30,20 @@ The [weekly series](SERIES.md) covers all 989 eligible weeks from January 4, 200
 | 2010–2013 | 209 | 209 | +33.6 | -3.4 to +84.4 | -8.0 | +20.6 | -14.8 | 111 | 89 | 125 |
 | 2014–2017 | 208 | 208 | +17.2 | -4.9 to +43.7 | -3.0 | +4.1 | -18.3 | 24 | 89 | 52 |
 | 2018–2021 | 209 | 209 | -0.6 | -32.3 to +31.5 | -33.4 | -5.0 | -19.5 | 0 | 27 | 48 |
-| 2022–2026 | 258 | 154 | +24.6 | -17.8 to +50.0 | -20.6 | +7.1 | -19.0 | 41 | 13 | 53 |
-| All | 989 | 885 | +18.3 | -32.3 to +84.4 | -12.7 | +5.2 | -19.4 | 228 | 278 | 364 |
-| CHEAP | 523 | 469 | +14.2 | -32.3 to +84.4 | -24.8 | +3.3 | -21.0 | 124 | 90 | 151 |
-| FAIR | 61 | 58 | +4.2 | -29.7 to +62.2 | +1.5 | -9.3 | -24.5 | 3 | 32 | 40 |
-| RICH | 405 | 358 | +21.1 | -19.2 to +64.6 | -1.8 | +8.6 | -15.4 | 101 | 156 | 173 |
+| 2022–2026 | 258 | 155 | +24.6 | -17.8 to +50.0 | -20.6 | +7.1 | -19.0 | 42 | 14 | 54 |
+| All | 989 | 886 | +18.3 | -32.3 to +84.4 | -12.6 | +5.2 | -19.4 | 229 | 279 | 365 |
+| CHEAP | 440 | 437 | +11.7 | -32.3 to +84.4 | -26.8 | +1.4 | -21.5 | 110 | 84 | 136 |
+| FAIR | 57 | 57 | +2.9 | -29.7 to +62.2 | +1.7 | -9.4 | -24.7 | 3 | 31 | 39 |
+| RICH | 492 | 392 | +22.0 | -19.2 to +64.6 | -3.2 | +8.3 | -15.7 | 116 | 164 | 190 |
 
 ### What counted as a success
 
 | State | 2y | Both | Hurdle only | SPY only | Neither | TR < 0 | M12–24 < 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 469 | 63 | 61 | 27 | 318 | 142 | 202 |
-| FAIR | 58 | 3 | 0 | 29 | 26 | 22 | 38 |
-| RICH | 358 | 75 | 26 | 81 | 176 | 21 | 82 |
-| All | 885 | 141 | 87 | 137 | 520 | 185 | 322 |
+| CHEAP | 437 | 58 | 52 | 26 | 301 | 142 | 202 |
+| FAIR | 57 | 3 | 0 | 28 | 26 | 22 | 38 |
+| RICH | 392 | 81 | 35 | 83 | 193 | 21 | 82 |
+| All | 886 | 142 | 87 | 137 | 520 | 185 | 322 |
 
 Of 151 CHEAP successes, only 63 passed both tests. Of 176 RICH starts that achieved neither, three tied SPY to one decimal place and therefore missed the strict lag test. The ties were [January 31](2014-01-31/outcome.json) and [September 19, 2014](2014-09-19/outcome.json) and [December 23, 2016](2016-12-23/outcome.json).
 
@@ -59,8 +61,8 @@ A landing is the closest projected price to the terminal close. Outside closes a
 | 2010–2013 | 209 | 0 | 15 | 115 | 79 | 0 | 37 | 34 | 2/175 |
 | 2014–2017 | 208 | 6 | 125 | 77 | 0 | 0 | 0 | 50 | 55/158 |
 | 2018–2021 | 209 | 103 | 98 | 8 | 0 | 92 | 0 | 34 | 119/175 |
-| 2022–2026 | 154 | 95 | 59 | 0 | 0 | 59 | 0 | 154 | 0/0 |
-| All | 885 | 232 | 374 | 200 | 79 | 151 | 37 | 331 | 222/554 |
+| 2022–2026 | 155 | 105 | 2 | 4 | 44 | 68 | 2 | 107 | 0/48 |
+| All | 886 | 242 | 317 | 204 | 123 | 160 | 39 | 284 | 222/602 |
 
 All 38 upside misses began in 2011–12. All 151 downside misses began in 2020–23. Only three of the latter passed their state check. On 97 starts even BEAR exceeded the entry price, making the downside in the legacy ratio negative before rounding. All 97 were CHEAP. Of those, 61 ended below the entire range and 31 lost money after cash. EPP has a related limitation. All 154 completed starts from 2022 onward were already below it. The 0/0 leaves no test of a fresh crossing.
 
@@ -276,23 +278,17 @@ The [October 6 valuation](2023-10-06/report.txt) that opened this review also ex
 
 | State and legacy tier | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2022–2026 | 258 | 154 | +24.6 | -17.8 to +50.0 | -20.6 | +7.1 | -19.0 | 41 | 13 | 53 |
-| CHEAP | 193 | 139 | +25.6 | -17.8 to +50.0 | -23.2 | +7.2 | -19.0 | 40 | 9 | 42 |
-| FAIR | 4 | 1 | +30.2 | — | +0.8 | +3.0 | -17.4 | 0 | 1 | 1 |
-| RICH | 61 | 14 | +20.8 | +9.7 to +33.1 | -12.9 | +5.7 | -19.0 | 1 | 3 | 10 |
+| 2022–2026 | 258 | 155 | +24.6 | -17.8 to +50.0 | -20.6 | +7.1 | -19.0 | 42 | 14 | 54 |
+| CHEAP | 110 | 107 | +21.9 | -17.8 to +50.0 | -28.6 | +6.1 | -26.7 | 26 | 3 | 27 |
+| RICH | 148 | 48 | +28.1 | +8.9 to +43.8 | -9.9 | +7.3 | -18.3 | 16 | 11 | 27 |
 | 2022 · CHEAP · BUY | 52 | 52 | -5.8 | -17.8 to +38.6 | -33.2 | -23.6 | -40.2 | 3 | 0 | 3 |
 | 2023 · CHEAP · BUY | 52 | 52 | +30.2 | +3.8 to +50.0 | -11.7 | +14.6 | -17.8 | 23 | 3 | 24 |
 | 2024 · CHEAP · BUY | 3 | 3 | +13.5 | +12.7 to +17.4 | -33.6 | +7.4 | -17.4 | 0 | 0 | 0 |
-| 2024 · CHEAP · WATCHLIST | 34 | 32 | +30.0 | +8.9 to +43.8 | -9.9 | +8.3 | -17.4 | 14 | 6 | 15 |
-| 2024 · FAIR · WATCHLIST | 1 | 1 | +30.2 | — | +0.8 | +3.0 | -17.4 | 0 | 1 | 1 |
-| 2024 · RICH · AVOID | 14 | 14 | +20.8 | +9.7 to +33.1 | -12.9 | +5.7 | -19.0 | 1 | 3 | 10 |
-| 2025 · CHEAP · WATCHLIST | 35 | 0 | — | — | — | — | — | — | — | — |
-| 2025 · CHEAP · AVOID | 7 | 0 | — | — | — | — | — | — | — | — |
-| 2025 · RICH · AVOID | 9 | 0 | — | — | — | — | — | — | — | — |
-| 2025 · CHEAP · ACCUMULATE | 1 | 0 | — | — | — | — | — | — | — | — |
-| 2026 · CHEAP · WATCHLIST | 9 | 0 | — | — | — | — | — | — | — | — |
-| 2026 · FAIR · WATCHLIST | 3 | 0 | — | — | — | — | — | — | — | — |
-| 2026 · RICH · AVOID | 38 | 0 | — | — | — | — | — | — | — | — |
+| 2024 · RICH · AVOID | 49 | 48 | +28.1 | +8.9 to +43.8 | -9.9 | +7.3 | -18.3 | 16 | 11 | 27 |
+| 2025 · RICH · AVOID | 49 | 0 | — | — | — | — | — | — | — | — |
+| 2025 · CHEAP · WATCHLIST | 2 | 0 | — | — | — | — | — | — | — | — |
+| 2025 · CHEAP · AVOID | 1 | 0 | — | — | — | — | — | — | — | — |
+| 2026 · RICH · AVOID | 50 | 0 | — | — | — | — | — | — | — | — |
 
 **The 2024 change in downside estimates dwarfed the change in guidance.** From [January 19](2024-01-19/report.txt) to [January 24](2024-01-24/report.txt) the adjusted outlook moved from $4.70 for FY2023 to $4.60 for FY2024. The historical series keeps reported EPS from FY2022 because Verizon's adjustments also exclude recurring acquisition amortization. FY2023's Business goodwill impairment therefore entered history. The drop from $5.06 to $2.75 set a new worst annual change of −45.7%. Applied twice to $4.60 it left $1.36, bringing BEAR down from $33.53 to $13.74. At the same time the annual share history began in FY2014 instead of FY2013. The drag on BASE growth shrank from 4.1 to 0.6 points as the old pre-purchase share count left the window.
 
@@ -305,26 +301,26 @@ The [January 30, 2026 report](2026-01-30/report.txt) includes Frontier from clos
 | First start · quarter · EPS | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [2022-01-07](2022-01-07/analysis.json) · Q3 FY2021 · FY2021 $5.38 | 3 | 3 | -17.5 | -17.8 to -16.2 | -23.2 | -31.9 | -44.3 | 0 | 0 | 0 |
-| [2022-01-26](2022-01-26/analysis.json) · Q4 FY2021 · FY2022 $5.47 | 12 | 12 | -14.0 | -17.4 to -6.7 | -32.3 | -31.6 | -44.2 | 0 | 0 | 0 |
-| [2022-04-22](2022-04-22/analysis.json) · Q1 FY2022 · FY2022 $5.47 | 13 | 13 | -8.9 | -15.5 to -2.1 | -47.8 | -26.2 | -41.1 | 0 | 0 | 0 |
-| [2022-07-22](2022-07-22/analysis.json) · Q2 FY2022 · FY2022 $5.17 | 13 | 13 | +13.6 | -1.9 to +33.3 | -32.3 | -8.2 | -28.3 | 2 | 0 | 2 |
-| [2022-10-21](2022-10-21/analysis.json) · Q3 FY2022 · FY2022 $5.17 | 14 | 14 | +23.9 | +3.8 to +38.6 | -32.4 | +6.5 | -27.3 | 1 | 0 | 1 |
-| [2023-01-25](2023-01-25/analysis.json) · Q4 FY2022 · FY2023 $4.70 | 13 | 13 | +26.6 | +9.1 to +41.3 | -18.8 | +6.1 | -23.5 | 2 | 1 | 3 |
-| [2023-04-26](2023-04-26/analysis.json) · Q1 FY2023 · FY2023 $4.70 | 13 | 13 | +34.3 | +28.0 to +43.0 | -7.7 | +17.7 | -18.2 | 8 | 1 | 8 |
-| [2023-07-26](2023-07-26/analysis.json) · Q2 FY2023 · FY2023 $4.70 | 13 | 13 | +46.3 | +41.1 to +50.0 | -3.8 | +28.1 | -16.4 | 13 | 1 | 13 |
-| [2023-10-25](2023-10-25/analysis.json) · Q3 FY2023 · FY2023 $4.70 | 13 | 13 | +21.9 | +12.7 to +31.2 | -31.2 | +12.5 | -17.4 | 0 | 0 | 0 |
-| [2024-01-24](2024-01-24/analysis.json) · Q4 FY2023 · FY2024 $4.60 | 13 | 13 | +32.8 | +8.9 to +43.8 | -1.7 | +6.4 | -17.4 | 7 | 6 | 8 |
-| [2024-04-23](2024-04-23/analysis.json) · Q1 FY2024 · FY2024 $4.60 | 13 | 13 | +29.4 | +15.0 to +37.8 | -13.5 | +8.3 | -17.4 | 4 | 0 | 4 |
-| [2024-07-23](2024-07-23/analysis.json) · Q2 FY2024 · FY2024 $4.60 | 13 | 13 | +26.8 | +9.7 to +35.2 | -15.2 | +7.1 | -18.3 | 4 | 0 | 9 |
-| [2024-10-23](2024-10-23/analysis.json) · Q3 FY2024 · FY2024 $4.60 | 13 | 8 | +23.1 | +17.1 to +27.4 | -1.2 | +9.2 | -19.0 | 0 | 4 | 5 |
-| [2025-01-24](2025-01-24/analysis.json) · Q4 FY2024 · FY2025 $4.66 | 13 | 0 | — | — | — | — | — | — | — | — |
-| [2025-04-23](2025-04-23/analysis.json) · Q1 FY2025 · FY2025 $4.66 | 13 | 0 | — | — | — | — | — | — | — | — |
-| [2025-07-22](2025-07-22/analysis.json) · Q2 FY2025 · FY2025 $4.68 | 14 | 0 | — | — | — | — | — | — | — | — |
-| [2025-10-30](2025-10-30/analysis.json) · Q3 FY2025 · FY2025 $4.68 | 13 | 0 | — | — | — | — | — | — | — | — |
-| [2026-01-30](2026-01-30/analysis.json) · Q4 FY2025 · FY2026 $4.93 | 13 | 0 | — | — | — | — | — | — | — | — |
-| [2026-04-28](2026-04-28/analysis.json) · Q1 FY2026 · FY2026 $4.97 | 12 | 0 | — | — | — | — | — | — | — | — |
-| [2026-07-24](2026-07-24/analysis.json) · Q2 FY2026 · FY2026 $5.02 | 14 | 0 | — | — | — | — | — | — | — | — |
-| [2026-10-27](2026-10-27/analysis.json) · Q3 FY2026 · FY2026 $5.05 | 7 | 0 | — | — | — | — | — | — | — | — |
+| [2022-01-26](2022-01-26/analysis.json) · Q4 FY2021 · FY2022 $5.39 | 12 | 12 | -14.0 | -17.4 to -6.7 | -32.3 | -31.6 | -44.2 | 0 | 0 | 0 |
+| [2022-04-22](2022-04-22/analysis.json) · Q1 FY2022 · FY2022 $5.39 | 13 | 13 | -8.9 | -15.5 to -2.1 | -47.8 | -26.2 | -41.1 | 0 | 0 | 0 |
+| [2022-07-22](2022-07-22/analysis.json) · Q2 FY2022 · FY2022 $5.39 | 13 | 13 | +13.6 | -1.9 to +33.3 | -32.3 | -8.2 | -28.3 | 2 | 0 | 2 |
+| [2022-10-21](2022-10-21/analysis.json) · Q3 FY2022 · FY2022 $5.39 | 14 | 14 | +23.9 | +3.8 to +38.6 | -32.4 | +6.5 | -27.3 | 1 | 0 | 1 |
+| [2023-01-25](2023-01-25/analysis.json) · Q4 FY2022 · FY2023 $5.06 | 13 | 13 | +26.6 | +9.1 to +41.3 | -18.8 | +6.1 | -23.5 | 2 | 1 | 3 |
+| [2023-04-26](2023-04-26/analysis.json) · Q1 FY2023 · FY2023 $5.06 | 13 | 13 | +34.3 | +28.0 to +43.0 | -7.7 | +17.7 | -18.2 | 8 | 1 | 8 |
+| [2023-07-26](2023-07-26/analysis.json) · Q2 FY2023 · FY2023 $5.06 | 13 | 13 | +46.3 | +41.1 to +50.0 | -3.8 | +28.1 | -16.4 | 13 | 1 | 13 |
+| [2023-10-25](2023-10-25/analysis.json) · Q3 FY2023 · FY2023 $5.06 | 13 | 13 | +21.9 | +12.7 to +31.2 | -31.2 | +12.5 | -17.4 | 0 | 0 | 0 |
+| [2024-01-24](2024-01-24/analysis.json) · Q4 FY2023 · FY2024 $2.75 | 13 | 13 | +32.8 | +8.9 to +43.8 | -1.7 | +6.4 | -17.4 | 7 | 6 | 5 |
+| [2024-04-23](2024-04-23/analysis.json) · Q1 FY2024 · FY2024 $2.75 | 13 | 13 | +29.4 | +15.0 to +37.8 | -13.5 | +8.3 | -17.4 | 4 | 0 | 9 |
+| [2024-07-23](2024-07-23/analysis.json) · Q2 FY2024 · FY2024 $2.75 | 13 | 13 | +26.8 | +9.7 to +35.2 | -15.2 | +7.1 | -18.3 | 4 | 0 | 9 |
+| [2024-10-23](2024-10-23/analysis.json) · Q3 FY2024 · FY2024 $2.75 | 13 | 9 | +24.6 | +17.1 to +39.4 | +1.2 | +9.5 | -19.0 | 1 | 5 | 4 |
+| [2025-01-24](2025-01-24/analysis.json) · Q4 FY2024 · FY2025 $4.14 | 13 | 0 | — | — | — | — | — | — | — | — |
+| [2025-04-23](2025-04-23/analysis.json) · Q1 FY2025 · FY2025 $4.14 | 13 | 0 | — | — | — | — | — | — | — | — |
+| [2025-07-22](2025-07-22/analysis.json) · Q2 FY2025 · FY2025 $4.14 | 14 | 0 | — | — | — | — | — | — | — | — |
+| [2025-10-30](2025-10-30/analysis.json) · Q3 FY2025 · FY2025 $4.14 | 13 | 0 | — | — | — | — | — | — | — | — |
+| [2026-01-30](2026-01-30/analysis.json) · Q4 FY2025 · FY2026 $4.06 | 13 | 0 | — | — | — | — | — | — | — | — |
+| [2026-04-28](2026-04-28/analysis.json) · Q1 FY2026 · FY2026 $4.06 | 12 | 0 | — | — | — | — | — | — | — | — |
+| [2026-07-24](2026-07-24/analysis.json) · Q2 FY2026 · FY2026 $4.06 | 14 | 0 | — | — | — | — | — | — | — | — |
+| [2026-10-27](2026-10-27/analysis.json) · Q3 FY2026 · FY2026 $4.06 | 7 | 0 | — | — | — | — | — | — | — | — |
 
 ## How much depends on the date?
 
@@ -333,21 +329,18 @@ The last market session used for labels is December 18, 2026. Target days are ca
 | Horizon | First start | Last start | N | TR % | vs SPY pp | Clear | Beat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 6m | 2008-01-04 | 2026-06-18 | 964 | +2.8 | -3.3 | 338 | 373 |
-| 1y | 2008-01-04 | 2025-12-12 | 937 | +7.8 | -6.9 | 304 | 359 |
-| 2y | 2008-01-04 | 2024-12-13 | 885 | +18.3 | -12.7 | 228 | 278 |
-| 3y | 2008-01-04 | 2023-12-15 | 833 | +24.4 | -20.8 | 150 | 181 |
+| 1y | 2008-01-04 | 2025-12-19 | 938 | +7.8 | -6.8 | 305 | 360 |
+| 2y | 2008-01-04 | 2024-12-20 | 886 | +18.3 | -12.6 | 229 | 279 |
+| 3y | 2008-01-04 | 2023-12-22 | 834 | +24.4 | -20.8 | 151 | 181 |
 
 Longer windows have fewer observations. Restricting every horizon to the 833 with three years leaves median excess of −3.7, −7.1, −12.9 and −20.8 points in order. All 52 starts in 2021 and all 52 in 2022 still lagged SPY after three years. Of the 2021 group, 49 still lost money including cash. The 2022 median had recovered to +6.6%.
 
 | Longest horizon · state | First start | Last start | N | TR % | vs SPY pp | Clear | Beat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1y · CHEAP | 2024-12-20 | 2025-12-12 | 43 | +17.4 | -3.2 | 29 | 18 |
-| 1y · RICH | 2025-03-07 | 2025-07-03 | 9 | +15.1 | -13.9 | 5 | 1 |
-| 6m · CHEAP | 2025-12-19 | 2026-01-23 | 6 | +15.4 | +7.0 | 6 | 4 |
-| 6m · FAIR | 2026-01-30 | 2026-06-18 | 3 | +9.9 | +10.7 | 2 | 2 |
-| 6m · RICH | 2026-02-06 | 2026-06-12 | 18 | +0.3 | -10.2 | 0 | 4 |
-| None · CHEAP | 2026-07-02 | 2026-10-27 | 5 | — | — | — | — |
-| None · RICH | 2026-06-26 | 2026-12-11 | 20 | — | — | — | — |
+| 1y · CHEAP | 2025-10-10 | 2025-10-24 | 3 | +17.4 | +1.4 | 2 | 2 |
+| 1y · RICH | 2024-12-27 | 2025-12-19 | 49 | +17.0 | -4.6 | 33 | 18 |
+| 6m · RICH | 2025-12-26 | 2026-06-18 | 26 | +1.9 | -4.2 | 7 | 9 |
+| None · RICH | 2026-06-26 | 2026-12-11 | 25 | — | — | — | — |
 
 The 104 pending starts divide into 52 with one year, 27 with six months and 25 with neither. None contributes to Held. A partial price path can exist before the first horizon matures.
 
@@ -357,26 +350,26 @@ Within each chain, take the earliest weekly observation strictly after the prior
 
 | First year | Entry dates | N | TR % | vs SPY pp | M12–24 % | Held |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2008 | 2008-01-04, 2010-01-08, 2012-01-13, 2014-01-17, 2016-01-22, 2018-01-24, 2020-01-31, 2022-02-04, 2024-02-09 | 9 | +20.1 | -9.3 | +2.5 | 3 |
+| 2008 | 2008-01-04, 2010-01-08, 2012-01-13, 2014-01-17, 2016-01-22, 2018-01-24, 2020-01-31, 2022-02-04, 2024-02-09 | 9 | +20.1 | -9.3 | +2.5 | 4 |
 | 2009 | 2009-01-02, 2011-01-07, 2013-01-11, 2015-01-16, 2017-01-20, 2019-01-25, 2021-01-27, 2023-02-03 | 8 | +17.5 | -22.4 | +0.8 | 3 |
 
 Only three checks held in each chain. These small samples tend to enter near earnings season early in the year. Keeping one observation per reported quarter instead gives each release a single start, including the opening quarter already public in January 2008.
 
 | First start per print | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 42 | 37 | +11.2 | -31.1 to +72.4 | -26.8 | +3.4 | -20.2 | 10 | 5 | 11 |
-| FAIR | 3 | 2 | +13.3 | +1.3 to +25.3 | +12.1 | +2.0 | -24.8 | 0 | 2 | 2 |
-| RICH | 32 | 30 | +20.1 | -14.2 to +52.5 | +0.3 | +6.7 | -15.6 | 8 | 16 | 12 |
-| All | 77 | 69 | +20.1 | -31.1 to +72.4 | -11.3 | +4.8 | -19.4 | 18 | 23 | 25 |
+| CHEAP | 34 | 34 | +10.8 | -31.1 to +72.4 | -27.5 | +3.0 | -21.2 | 9 | 5 | 10 |
+| FAIR | 2 | 2 | +13.3 | +1.3 to +25.3 | +12.1 | +2.0 | -24.8 | 0 | 2 | 2 |
+| RICH | 41 | 33 | +20.1 | -14.2 to +52.5 | -2.5 | +7.4 | -15.7 | 9 | 16 | 14 |
+| All | 77 | 69 | +20.1 | -31.1 to +72.4 | -11.3 | +4.8 | -19.4 | 18 | 23 | 26 |
 
 The first start in each uninterrupted price state ignores changes in EPS, quarter and tier. A return to a previous state starts a new run.
 
 | First start per state run | All | 2y | TR % | TR range % | vs SPY pp | M12–24 % | DD % | Clear | Beat | Held |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CHEAP | 30 | 22 | +13.3 | -29.6 to +35.2 | -16.6 | +2.1 | -21.4 | 1 | 5 | 6 |
-| FAIR | 31 | 28 | +11.1 | -29.7 to +62.2 | -6.6 | -2.2 | -21.5 | 2 | 11 | 15 |
-| RICH | 28 | 18 | +10.8 | -18.9 to +64.6 | -2.2 | +2.6 | -18.8 | 4 | 7 | 9 |
-| All | 89 | 68 | +11.7 | -29.7 to +64.6 | -7.1 | -0.6 | -21.4 | 7 | 23 | 30 |
+| CHEAP | 20 | 19 | +11.7 | -29.6 to +31.2 | -21.4 | -2.7 | -21.5 | 0 | 4 | 4 |
+| FAIR | 27 | 27 | +10.5 | -29.7 to +62.2 | -7.4 | -3.9 | -21.5 | 2 | 10 | 14 |
+| RICH | 17 | 16 | +8.3 | -18.9 to +64.6 | -0.1 | +0.8 | -19.1 | 3 | 7 | 8 |
+| All | 64 | 62 | +10.5 | -29.7 to +64.6 | -9.4 | -2.2 | -21.5 | 5 | 21 | 26 |
 
 The distinction matters most for CHEAP. The 82-start run beginning [January 9, 2009](2009-01-09/outcome.json) missed on its first start and held on all 81 that followed. The 173-start run beginning [December 11, 2020](2020-12-11/outcome.json) also missed first, then held only 34 times. Just one of the 22 completed CHEAP run openings cleared the hurdle. These smaller selections still overlap, and the difference between weekly CHEAP and RICH median returns reverses at run openings.
 

@@ -13,10 +13,10 @@ FILING_RISK = 'Risk factor, FY2025 10-K (2026-02-17): “If we are unable to suc
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 47.24
-PE_PCTL = {'p5': 9.0, 'p10': 9.6, 'p25': 10.2, 'median': 11.2, 'p75': 12.4, 'p90': 13.4, 'max': 15.3}
-PE_NOW_PCTL = 8
+PE_PCTL = {'p5': 9.4, 'p10': 9.7, 'p25': 10.2, 'median': 11.4, 'p75': 12.4, 'p90': 13.4, 'max': 15.3}
+PE_NOW_PCTL = 55
 WINDOW_LABEL = '10-yr'
-YEARLY_MIN_PE = [('2016', 11.9, '2016-11-14'), ('2017', 11.5, '2017-07-11'), ('2018', 9.8, '2018-03-23'), ('2019', 11.1, '2019-01-29'), ('2020', 10.2, '2020-03-25'), ('2021', 9.2, '2021-12-01'), ('2022', 7.0, '2022-10-21'), ('2023', 11.2, '2023-10-13'), ('2024', 9.2, '2024-01-11'), ('2025', 9.3, '2025-01-10'), ('2026', 7.8, '2026-01-16')]
+YEARLY_MIN_PE = [('2016', 11.9, '2016-11-14'), ('2017', 11.5, '2017-07-11'), ('2018', 9.8, '2018-03-23'), ('2019', 11.1, '2019-01-29'), ('2020', 10.2, '2020-03-25'), ('2021', 9.2, '2021-12-01'), ('2022', 7.0, '2022-10-21'), ('2023', 11.2, '2023-10-13'), ('2024', 9.2, '2024-01-11'), ('2025', 9.3, '2025-01-10'), ('2026', 9.6, '2026-01-16')]
 VOL_ANNUAL_PCT = 0.224
 VOL_BETA = -0.15
 VOL_52W_LOW = 38.39
@@ -41,9 +41,9 @@ VOL_DIVIDEND = 2.83
 RULE_T = {'sales_pct': (-4, 1, 6, 27), 'da_bp': (410, 200, -20, -310), 'interest_bp': (220, 90, -40, -80), 'dilution_pct': (8, 4, 1, -1), 'margin_bp': (-660, -340, -10, 680)}
 LATEST = {'sales_pct': 2.8520232940122403, 'da_bp': 53.56065442307223, 'interest_bp': 75.9160800934147, 'dilution_pct': -0.3786086133459543, 'margin_bp': 10.588147968555006, 'margin': 23.931475029036005, 'da_pct': 14.204413472706158, 'interest_pct': 5.6329849012775846, 'quarter': 'Q1 FY2026', 'release': '2026-04-27', 'sales_b': 34.44, 'eps_q': 1.2, 'eps_q_prior': 1.15, 'seq_pct': -5.335202440834497}
 PREV_SALES = (1.9618284240912498, 'Q4 FY2025')
-EPP_TODAY_EPS = 4.970000000000001
-EPS_LABEL = 'FY2026 adjusted EPS guidance $4.95–$4.99, midpoint'
-MULTIPLE_BASIS = 'FY2026 adjusted guidance'
+EPP_TODAY_EPS = 4.06
+EPS_LABEL = 'FY2026 EPS guide excludes acquisition amortization, which the history keeps, so it gives no value; FY2025 EPS reported carried forward'
+MULTIPLE_BASIS = 'FY2025 reported EPS carried forward'
 FWD_GUIDE = (2.9, 2.9)
 FWD_PERIOD = 'Q1 FY2026'
 FWD_GUIDE_LABEL = 'Q1 FY2026 reported growth'
@@ -73,7 +73,7 @@ THEME_SIGNAL_TRIGGER = 'Loss of paid video subscribers'
 THEME_SUMMARY = 'bundled video on watch without a market read'
 CATALYST_3 = '(3) Postpaid phone net additions 55,000 in Q1 FY2026: separate new lines from disconnects before inferring retention.'
 CATALYST_4 = '(4) FY2025 10-K risk — track additional mobile lines and fiber subscriptions against promotional costs.'
-BASIS_CHECK = ['Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The last annual EPS retains it.', 'Guidance $4.97  ·  P/E 9.5x, EPP $44.73, BASE $58.46, RICH / AVOID', 'FY2025 EPS $4.06 carried forward  ·  P/E 11.6x, EPP $36.54, BASE $48.68, RICH / AVOID', 'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.']
+BASIS_CHECK = ['Adjusted guidance excludes acquisition amortization (Q4 FY2021 release, 2022-01-25). The EPS history retains it, so the guidance gives no EPS value.', 'FY2025 EPS $4.06 carried forward  ·  P/E 11.6x, EPP $36.54, BASE $48.68, RICH / AVOID', 'Guidance $4.97  ·  P/E 9.5x, EPP $44.73, BASE $58.46, RICH / AVOID', 'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.']
 
 
 # ═════════════════════════════════════════════════════════════════════════════

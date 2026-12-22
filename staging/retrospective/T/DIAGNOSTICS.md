@@ -2,7 +2,7 @@
 
 **Hindsight only.** [Findings](FINDINGS.md) · [Sensitivity definitions](../../../retro/generators/t/sensitivity.py) · [Audit](../../../retro/extended_checks.md) · [Calculation](../../../retro/tools/extended_scorecard.py)
 
-Of 989 starts, **885** from 2008-01-04 through 2024-12-13 have two-year outcomes. The remaining 104 have no verdict. Every alternative faces the same realized prices, cash payments and SPY returns. The original forecasts and labels remain fixed.
+Of 989 starts, **886** from 2008-01-04 through 2024-12-20 have two-year outcomes. The remaining 103 have no verdict. Every alternative faces the same realized prices, cash payments and SPY returns. The original forecasts and labels remain fixed.
 
 ## Which inputs ranked subsequent returns?
 
@@ -10,13 +10,13 @@ Each number is a Spearman rank correlation with the stock’s two-year total ret
 
 | Starts | N | Entry price | Proxy | Ratio B | Conservative |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 885 | -0.605 | +0.063 | -0.542 | +0.464 |
-| First week of each run | 38 | -0.441 | -0.383 | -0.090 | -0.067 |
+| All weeks | 886 | -0.604 | +0.062 | -0.537 | +0.464 |
+| First week of each run | 37 | -0.491 | -0.448 | -0.042 | -0.094 |
 | 2008–09 | 105 | -0.971 | -0.779 | -0.307 | +0.315 |
 | 2010–13 | 209 | -0.927 | +0.332 | -0.853 | +0.889 |
 | 2014–17 | 208 | -0.866 | -0.176 | -0.552 | +0.299 |
 | 2018–21 | 209 | -0.094 | +0.224 | -0.076 | +0.179 |
-| 2022–26 | 154 | -0.885 | +0.295 | -0.529 | +0.559 |
+| 2022–26 | 155 | -0.885 | +0.299 | -0.577 | +0.562 |
 
 A run starts when the archived CHEAP, FAIR or RICH label changes, including the first observation. Each run contributes its first week even if a different rule would move the start. This limits repetition. Nearby runs can still share much of their return path. Price levels and business mix drift over time, so inspect the periods alongside the pooled figures.
 
@@ -30,13 +30,13 @@ Each comparison column shows the number of passes if every entry had received th
 
 | Starts | N | Original | Always CHEAP | Always FAIR | Always RICH |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 885 | 610 | 317 | 370 | 568 |
-| First week of each run | 38 | 17 | 16 | 17 | 22 |
+| All weeks | 886 | 613 | 317 | 371 | 569 |
+| First week of each run | 37 | 17 | 16 | 17 | 21 |
 | 2008–09 | 105 | 56 | 50 | 78 | 55 |
 | 2010–13 | 209 | 179 | 85 | 82 | 124 |
 | 2014–17 | 208 | 122 | 83 | 83 | 125 |
 | 2018–21 | 209 | 150 | 8 | 66 | 201 |
-| 2022–26 | 154 | 103 | 91 | 61 | 63 |
+| 2022–26 | 155 | 106 | 91 | 62 | 64 |
 
 ### Reading the alternative tests
 
@@ -46,33 +46,35 @@ Original and Test count passes. Moved counts changed states. Gained and Lost cou
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 885 | 610 | 582 | 215 | 74 | 102 | -28 |
-| XBULL cutoffs | 885 | 610 | 613 | 92 | 23 | 20 | +3 |
-| Flat shares | 885 | 610 | 614 | 44 | 16 | 12 | +4 |
-| Zero forecast dividend | 885 | 610 | 610 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 885 | 610 | 592 | 106 | 21 | 39 | -18 |
-| Positive GAAP EPS | 885 | 610 | 525 | 298 | 85 | 170 | -85 |
-| Issuer-adjusted EPS | 885 | 610 | 461 | 180 | 8 | 157 | -149 |
-| Yahoo P/E after separation | 885 | 610 | 595 | 39 | 11 | 26 | -15 |
-| Quarterly growth only | 885 | 610 | 608 | 2 | 0 | 2 | -2 |
-| Skip one-sided revenue floors | 885 | 610 | 610 | 0 | 0 | 0 | 0 |
-| Combined growth in FY07 | 885 | 610 | 626 | 16 | 16 | 0 | +16 |
+| BEAR cutoffs | 886 | 613 | 581 | 213 | 72 | 104 | -32 |
+| XBULL cutoffs | 886 | 613 | 615 | 94 | 23 | 21 | +2 |
+| Flat shares | 886 | 613 | 615 | 47 | 16 | 14 | +2 |
+| Zero forecast dividend | 886 | 613 | 613 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 886 | 613 | 591 | 105 | 19 | 41 | -22 |
+| Positive GAAP EPS | 886 | 613 | 526 | 302 | 85 | 172 | -87 |
+| Issuer-adjusted EPS | 886 | 613 | 462 | 178 | 7 | 158 | -151 |
+| Yahoo P/E after separation | 886 | 613 | 596 | 36 | 9 | 26 | -17 |
+| Price as traded before separation | 886 | 613 | 611 | 3 | 0 | 2 | -2 |
+| Quarterly growth only | 886 | 613 | 611 | 2 | 0 | 2 | -2 |
+| Skip one-sided revenue floors | 886 | 613 | 613 | 0 | 0 | 0 | 0 |
+| Combined growth in FY07 | 886 | 613 | 629 | 16 | 16 | 0 | +16 |
 
 ### First weeks of original runs
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 38 | 17 | 21 | 27 | 13 | 9 | +4 |
-| XBULL cutoffs | 38 | 17 | 20 | 16 | 7 | 4 | +3 |
-| Flat shares | 38 | 17 | 21 | 8 | 5 | 1 | +4 |
-| Zero forecast dividend | 38 | 17 | 17 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 38 | 17 | 14 | 18 | 4 | 7 | -3 |
-| Positive GAAP EPS | 38 | 17 | 18 | 18 | 5 | 4 | +1 |
-| Issuer-adjusted EPS | 38 | 17 | 17 | 10 | 2 | 2 | 0 |
-| Yahoo P/E after separation | 38 | 17 | 19 | 3 | 2 | 0 | +2 |
-| Quarterly growth only | 38 | 17 | 16 | 1 | 0 | 1 | -1 |
-| Skip one-sided revenue floors | 38 | 17 | 17 | 0 | 0 | 0 | 0 |
-| Combined growth in FY07 | 38 | 17 | 18 | 1 | 1 | 0 | +1 |
+| BEAR cutoffs | 37 | 17 | 20 | 25 | 12 | 9 | +3 |
+| XBULL cutoffs | 37 | 17 | 20 | 17 | 7 | 4 | +3 |
+| Flat shares | 37 | 17 | 20 | 10 | 5 | 2 | +3 |
+| Zero forecast dividend | 37 | 17 | 17 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 37 | 17 | 13 | 16 | 3 | 7 | -4 |
+| Positive GAAP EPS | 37 | 17 | 17 | 20 | 5 | 5 | 0 |
+| Issuer-adjusted EPS | 37 | 17 | 17 | 8 | 2 | 2 | 0 |
+| Yahoo P/E after separation | 37 | 17 | 18 | 1 | 1 | 0 | +1 |
+| Price as traded before separation | 37 | 17 | 16 | 2 | 0 | 1 | -1 |
+| Quarterly growth only | 37 | 17 | 16 | 1 | 0 | 1 | -1 |
+| Skip one-sided revenue floors | 37 | 17 | 17 | 0 | 0 | 0 | 0 |
+| Combined growth in FY07 | 37 | 17 | 18 | 1 | 1 | 0 | +1 |
 
 ## Did the result persist across entry periods?
 
@@ -86,7 +88,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 124 | 84 | 6 | 61 | -55 |
 | 2014–17 | 208 | 122 | 125 | 21 | 5 | 2 | +3 |
 | 2018–21 | 209 | 150 | 170 | 26 | 22 | 2 | +20 |
-| 2022–26 | 154 | 103 | 119 | 31 | 22 | 6 | +16 |
+| 2022–26 | 155 | 106 | 118 | 29 | 20 | 8 | +12 |
 
 ### XBULL cutoffs
 
@@ -96,7 +98,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 191 | 30 | 14 | 2 | +12 |
 | 2014–17 | 208 | 122 | 116 | 41 | 6 | 12 | -6 |
 | 2018–21 | 209 | 150 | 149 | 15 | 1 | 2 | -1 |
-| 2022–26 | 154 | 103 | 99 | 4 | 0 | 4 | -4 |
+| 2022–26 | 155 | 106 | 101 | 6 | 0 | 5 | -5 |
 
 ### Flat shares
 
@@ -106,7 +108,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 186 | 13 | 7 | 0 | +7 |
 | 2014–17 | 208 | 122 | 111 | 14 | 0 | 11 | -11 |
 | 2018–21 | 209 | 150 | 151 | 5 | 2 | 1 | +1 |
-| 2022–26 | 154 | 103 | 103 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 104 | 3 | 0 | 2 | -2 |
 
 ### Zero forecast dividend
 
@@ -116,7 +118,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 150 | 150 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 103 | 103 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 106 | 0 | 0 | 0 | 0 |
 
 ### Five-year P/E
 
@@ -126,7 +128,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 178 | 34 | 8 | 9 | -1 |
 | 2014–17 | 208 | 122 | 113 | 20 | 1 | 10 | -9 |
 | 2018–21 | 209 | 150 | 150 | 12 | 0 | 0 | 0 |
-| 2022–26 | 154 | 103 | 97 | 29 | 11 | 17 | -6 |
+| 2022–26 | 155 | 106 | 96 | 28 | 9 | 19 | -10 |
 
 ### Positive GAAP EPS
 
@@ -136,7 +138,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 183 | 49 | 20 | 16 | +4 |
 | 2014–17 | 208 | 122 | 130 | 118 | 57 | 49 | +8 |
 | 2018–21 | 209 | 150 | 53 | 123 | 6 | 103 | -97 |
-| 2022–26 | 154 | 103 | 103 | 8 | 2 | 2 | 0 |
+| 2022–26 | 155 | 106 | 104 | 12 | 2 | 4 | -2 |
 
 ### Issuer-adjusted EPS
 
@@ -146,7 +148,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 99 | 23 | 0 | 23 | -23 |
 | 2018–21 | 209 | 150 | 23 | 148 | 4 | 131 | -127 |
-| 2022–26 | 154 | 103 | 104 | 9 | 4 | 3 | +1 |
+| 2022–26 | 155 | 106 | 105 | 7 | 3 | 4 | -1 |
 
 ### Yahoo P/E after separation
 
@@ -156,7 +158,17 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 150 | 150 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 103 | 88 | 39 | 11 | 26 | -15 |
+| 2022–26 | 155 | 106 | 89 | 36 | 9 | 26 | -17 |
+
+### Price as traded before separation
+
+| Period | N | Original | Test | Moved | Gained | Lost | Net |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2008–09 | 105 | 56 | 56 | 0 | 0 | 0 | 0 |
+| 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
+| 2018–21 | 209 | 150 | 150 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 104 | 3 | 0 | 2 | -2 |
 
 ### Quarterly growth only
 
@@ -166,7 +178,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 150 | 148 | 2 | 0 | 2 | -2 |
-| 2022–26 | 154 | 103 | 103 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 106 | 0 | 0 | 0 | 0 |
 
 ### Skip one-sided revenue floors
 
@@ -176,7 +188,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 150 | 150 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 103 | 103 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 106 | 0 | 0 | 0 | 0 |
 
 ### Combined growth in FY07
 
@@ -186,4 +198,4 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | 2010–13 | 209 | 179 | 179 | 0 | 0 | 0 | 0 |
 | 2014–17 | 208 | 122 | 122 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 150 | 150 | 0 | 0 | 0 | 0 |
-| 2022–26 | 154 | 103 | 103 | 0 | 0 | 0 | 0 |
+| 2022–26 | 155 | 106 | 106 | 0 | 0 | 0 | 0 |

@@ -2,7 +2,7 @@
  "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
  "ticker": "VZ",
  "as_of": "2023-10-06",
- "computed": "2026-12-21",
+ "computed": "2026-12-22",
  "data_source": "Yahoo Finance daily closes + dividends (VZ, benchmark SPY)",
  "horizons": {
   "6m": {
@@ -54,7 +54,7 @@
   "max_drawdown_pct": -16.4,
   "return_to_avg_price_m12_m24_pct": 38.0
  },
- "scenario_landing_2y": "BASE",
+ "scenario_landing_2y": "BEAR",
  "call_check_2y": {
   "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
   "hit": true

@@ -102,16 +102,19 @@ original release supports April 11. April 14 is the first affected weekly model.
 
 Yahoo applies a 1324:1000 adjustment on April 11. It does not change AT&T's diluted shares or EPS. Before the event, each
 snapshot undoes Yahoo's future adjustment. After it, P/E readings before April 11 use the price as traded (with
-WarnerMedia); volatility, beta and the trading range stay on the adjusted basis. The first post-distribution week still uses
-the consolidated FY2021 EPS ($2.76). From 2022-04-18 the supplemental comparison gives continuing FY2021 EPS of $3.05 (later
-$3.02 in the Q4 FY2022 release), so 2021 P/E readings divide a price with WarnerMedia by EPS without it. See judgement call 3.
+WarnerMedia) while their year's EPS includes WarnerMedia; volatility, beta and the trading range stay on the adjusted basis.
+The first post-distribution week still uses the consolidated FY2021 EPS ($2.76). From 2022-04-18 the supplemental comparison
+gives continuing FY2021 EPS of $3.05 (later $3.02 in the Q4 FY2022 release). Since owner decision 6 the 2021 and early-2022
+readings then use the distribution-adjusted price, so neither side includes WarnerMedia; FY2019 and earlier keep the price
+as traded. See judgement call 3 and "Decision 6".
 On April 21 the Q1 release reports $38.105B revenue; the continuing table gives $29.713B against $35.878B, and the model uses
 that pair. No EPS is synthesized from the standalone pro forma.
 
 ## Judgement calls that could carry hindsight
 
 These calls were made by the builder (Codex) and reviewed in the Claude review of 2026-12-21. Call 1 was changed by owner
-decision 4 the next day, and call 5 was kept by owner decision 5; the others would each need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and
+decision 4 the next day, call 5 was kept by owner decision 5, and owner decision 6 kept call 2 and changed call 3; the others
+would each need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and
 tier only, never returns.
 
 1. **FY2008 as a gap, not a cut (owner decision 4, 2026-12-22).** The builder applied r2's "the P/E window starts after it"
@@ -130,13 +133,17 @@ tier only, never returns.
    2026-12-11), the FY2018 $2.85 to FY2019 $1.89 step, of which $0.94 is the pension actuarial swing ($0.38 gain in FY2018,
    $0.56 loss in FY2019). Anchors include one-offs: FY2021 continuing $3.02 (a $0.43 actuarial gain, $0.56 impairments),
    FY2024 $1.49 ($0.72 restructuring and impairments), FY2025 $3.04 ($0.80 DIRECTV gain). None meets the r2 distortion
-   test. The existing sensitivities measure the alternatives (re-measured after decision 4): issuer-adjusted EPS 226 states
-   and 303 tiers; positive GAAP EPS 319 and 369. Owner question: whether r2 should treat mark-to-market pension charges separately.
-3. **Mixed perimeter after the separation.** Reversing the 1.324 factor for every pre-April-11 day keeps the price that
-   traded, but from 2022-04-18 the 2021 and early-2022 readings divide it by continuing EPS. No r2 rule or Claude precedent
-   covers a spin-off. Using the adjusted price only for days whose EPS is on the continuing basis changes 6 price states
-   and 21 tiers of 243 dates (2022-04-22 on). The existing "Yahoo P/E after separation" sensitivity (no reversal at all)
-   changes 64 and 73. Owner proposal: one perimeter for each P/E reading.
+   test. The existing sensitivities measure the alternatives (re-measured after decision 6): issuer-adjusted EPS 224 states
+   and 311 tiers; positive GAAP EPS 324 and 383. Owner question: whether r2 should treat mark-to-market pension charges separately.
+   **Owner decision 6 (2026-12-22): kept reported.** Pension marks stay in GAAP EPS, as the AVGO rule and the other seam
+   rulings keep company figures as published.
+3. **One perimeter after the separation (owner decision 6, 2026-12-22).** Reversing the 1.324 factor for every
+   pre-April-11 day kept the price that traded, but from 2022-04-18 the 2021 and early-2022 readings divided it by
+   continuing EPS. The owner adopted one perimeter for each P/E reading, now an r2 note ("A distribution of a business"):
+   a pre-distribution day whose EPS already excludes WarnerMedia uses the distribution-adjusted price. See "Decision 6"
+   below. What remains a judgement: which figures exclude the business is read from the source date (every AT&T figure
+   published from April 11, 2022 is on the continuing basis), and the price adjustment is Yahoo's 1.324, not a value
+   derived from WBD's first trade. The "Yahoo P/E after separation" sensitivity (no reversal at all) measures the other end.
 4. **Mergers in growth.** Reported growth stays (r2; AVGO and PEP keep acquisitions in). BASE is +84% to +91% on 16 dates
    (2008-01-04 to 2008-04-18), below -15% on 26 dates after the separation (2022-04-22 to 2022-10-14) and 12-30% on 106
    dates (DIRECTV, Time Warner). The "combined growth in FY07" sensitivity changes 16 states and 16 tiers.
@@ -201,11 +208,36 @@ was opened, and no return was computed.
   rule's fields (`eps_normalized`, `eps_sources`, the exclusion note). The dividend records and their sources are carried
   over unchanged; the change does not touch them.
 
+## Decision 6: one perimeter after the separation (2026-12-22)
+
+Decided from the r2 text and the measured counts. No outcome.json, SERIES.md, FINDINGS.md or DIAGNOSTICS.md was opened, and
+no return was computed.
+
+- **Rule.** A new r2 note ("A distribution of a business", retro/README.md): each P/E reading uses one perimeter. A day
+  before a distribution keeps the price as traded while its year's EPS includes the distributed business, and uses the
+  distribution-adjusted price once that EPS excludes it. In `build_t.py`, `perimeter()` lists the fiscal years whose EPS in
+  force comes from a filing published on or after April 11, 2022 (FY2021 from the 2022-04-18 supplemental comparison);
+  days in the current year use the anchor's year. T stays on r2: no earlier T output and no other ticker's output changes,
+  except VZ, which is not yet applied (below).
+- **What the weeks use.** From 2022-04-22, readings from 2021 and from 2022 before April 11 divide the adjusted price by
+  continuing EPS. Example, 2022-04-22: P/E 10th percentile 7.0x (9.3x before), 5th 6.3x (8.3x); the median is unchanged.
+- **Effect against the earlier build** (price state and tier only, never returns):
+  - All 243 weeks from 2022-04-22 change their metrics.
+  - 6 price states: FAIR to RICH 3, CHEAP to FAIR 3.
+  - 21 tiers: BUY to ACCUMULATE 12, ACCUMULATE to WATCHLIST 5, WATCHLIST to AVOID 4.
+  - These equal the review's measurement of the alternative.
+- **Kept by the same decision:** reported EPS with pension marks (judgement call 2).
+- **VZ, measured only.** VZ's three Yahoo factors (Idearc 2006, FairPoint 2008, Frontier 2010) would also move under the
+  rule: 16 price states and 13 tiers. The owner decides separately (retro/generators/vz/README.md, "Decision 6").
+- **Regeneration.** No fact changed, so `gen_t.py` was not re-run. All 989 models were rebuilt; the 243 changed outcome files
+  were re-scored unread, and the index, SERIES.md, the FINDINGS tables and DIAGNOSTICS.md were regenerated unread.
+
 ## Independent tests
 
 [The sensitivity helper](sensitivity.py) matches the staged P/E calculation before each intervention. It tests a five-year P/E
 window, positive GAAP EPS including the FY2017 gain, company-adjusted EPS even where recurring items are removed, Yahoo's
-multiples without reversing the distribution, quarterly growth without full-year guidance, the combined FY2007 growth rates,
+multiples without reversing the distribution, the price as traded on every pre-distribution day (the rule before decision
+6), quarterly growth without full-year guidance, the combined FY2007 growth rates,
 and "Skip one-sided revenue floors". Since the review the base model already skips them, so that last case now differs from
 the base only on 2014-04-24 to 2014-05-30, where it keeps the January 2014 range. The shared harness tests shares, dividends
 and signal extremes.

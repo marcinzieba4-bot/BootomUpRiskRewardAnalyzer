@@ -57,7 +57,8 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 
 ## Owner decisions
 
-Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2. Decision 5 was decided the same day with no change; the others are open. Each of the open ones needs a
+Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2. Decision 5 was decided the same day with no change, and decision 6 the same day as corrections to VZ's and T's builders
+with a new note in r2 (VZ's own spin-offs remain open); decision 7 is open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -126,6 +127,18 @@ measured by rebuilding with one change. No returns were consulted.
 6. **VZ and T EPS-basis seams.** VZ's BEAR step crosses a change of EPS basis on 682 dates (26 states and 133 tiers if
    excluded). From 2022 VZ uses an adjusted anchor against a reported P/E history (87 states). T's GAAP BEAR is driven
    by pension marks, and its pre-spin prices include WarnerMedia (6 classes, 21 tiers).
+   **Decided (2026-12-22).** Two changes, two kept; VZ and T stay on r2:
+   - VZ's anchor is reported on both sides from 2022-01-26: an EPS outlook that excludes acquisition amortization gives no
+     EPS value (the PEP 2008 core rule and the AVGO rule), so the last full year carries forward. 255 dates change, 87
+     price states (CHEAP to RICH 83, FAIR to RICH 4) and 82 tiers, exactly as measured. From 2024-01-24 to 2025-01-17 the
+     anchor is FY2023's reported $2.75, which keeps the goodwill impairment; the year does not meet r2's distortion test.
+   - T's P/E readings use one perimeter (new r2 note, "A distribution of a business"): pre-April-11, 2022 days whose EPS
+     is on the continuing basis use the distribution-adjusted price. 243 weeks change, 6 price states and 21 tiers, exactly
+     as measured.
+   - VZ's BEAR steps across a change of basis and T's pension marks stay as published.
+   - VZ, measured only: its Idearc (FY2005-06) and Frontier (FY2010) figures exclude the distributed businesses, so the
+     same rule would change 652 VZ models and move 16 price states and 13 tiers (2008-11-28 to 2019-04-05). FairPoint was
+     never recast. No other ticker carries a distribution factor. Applying it to VZ is an open owner decision.
 7. **The second-review text.** Lines added to report.txt after outcome scoring (stress lines, "Additional
    sensitivity" blocks) are point-in-time facts. But choosing which alternatives to display was done after returns were
    seen. Keep them, as now with disclosure, or strip them from training exports.
@@ -201,6 +214,16 @@ measured by rebuilding with one change. No returns were consulted.
   its `DIAGNOSTICS.md` were regenerated unread, and the FINDINGS note names the change.
 - The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
 
+**VZ's anchor and T's perimeter (decision 6), 2026-12-22:**
+- The owner chose from the class and tier counts in the decision text and the ledgers; no outcome was consulted. Both
+  changes reproduced the review's measurements (87 states and 82 tiers; 6 states and 21 tiers) before anything else was
+  written.
+- The VZ spin-off counts were measured afterwards on class and tier only, as a disclosure; nothing was applied to VZ.
+- `extended_checks.md` was read only through a filter that hides its hindsight sections.
+- The outcome files of VZ's 255 and T's 243 changed weeks were re-scored unread. The index, both series tables, their
+  FINDINGS tables and their `DIAGNOSTICS.md` were regenerated unread, and the FINDINGS notes name the change.
+- The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
+
 **Residual risk:** every reviewer is a model that knows what happened after 2008. The protection is the rule-based
 justification for each change and the measured counts above, not ignorance.
 
@@ -211,7 +234,8 @@ justification for each change and the measured counts above, not ignorance.
     answered 403, and the section says so.
   - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
 - **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
-  the same layout, and its 10 new quotes were checked word for word.
+  the same layout, and its 10 new quotes were checked word for word. Decision 6 changed only the builder, so no fact was
+  regenerated. The spin-off perimeter rule is not applied to VZ (an open owner decision).
 - **T:** for decision 4, `gen_t.py` was re-run on a fresh SEC download without its dividend step, because AT&T's
   investor-relations dividend page now answers 403. Every fact outside the dividend records matched, apart from the
   intended FY2008 fields; the dividend records were carried over unchanged.

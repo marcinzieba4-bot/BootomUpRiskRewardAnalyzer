@@ -30,35 +30,35 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $17.764B in Q3 FY2026. FY2025 10-K (2026-02-10) on competition: “We continue to lose legacy voice and data customers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.60x; -8% to EPP floor; model-vs-market gap +0.60; conservative 2yr +37%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $17.764B in Q3 FY2026. FY2025 10-K (2026-02-10) on competition: “We continue to lose legacy voice and data customers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.64x; -8% to EPP floor; model-vs-market gap +0.56; conservative 2yr +37%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.6,
-  "ratio_b_fmt": "0.60x",
+  "ratio_b": 0.64,
+  "ratio_b_fmt": "0.64x",
   "epp": 24.32,
   "epp_gap_pct": -8.3,
   "epp_adj": 0.2,
   "proxy_composite": 1.9,
   "sca": 0.35,
   "adj_composite": 2.45,
-  "market_composite": 1.85,
-  "adj_gap": 0.6,
+  "market_composite": 1.89,
+  "adj_gap": 0.56,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 37.0,
   "scenarios": {
    "BEAR": {
     "eps": 1.34,
-    "pe": 7.7,
-    "price": 10.32,
+    "pe": 7.2,
+    "price": 9.65,
     "desc": "EPS -33.7%/yr (worst year FY16-FY25 ex-FY17 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 3.27,
-    "pe": 9.8,
-    "price": 32.05,
+    "pe": 9.5,
+    "price": 31.07,
     "desc": "EPS +3.7%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY20 ex-FY22 median"
    },
    "BULL": {
@@ -78,9 +78,9 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.6,
+   "ratio_b": 0.64,
    "epp_gap_pct": -8.3,
-   "adj_gap": 0.6,
+   "adj_gap": 0.56,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 37.0,
@@ -88,47 +88,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.32,
-   "epp_gap_pct": -8.3,
-   "adj_gap": 0.91,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 37.0,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.24,
-   "epp_gap_pct": -8.3,
-   "adj_gap": 0.14,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 37.0,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.55,
-   "epp_gap_pct": -8.3,
-   "adj_gap": 0.65,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 37.0,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.66,
-   "epp_gap_pct": -8.3,
-   "adj_gap": 0.54,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 37.0,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.6,
+   "ratio_b": 0.35,
    "epp_gap_pct": -8.3,
    "adj_gap": 0.9,
    "verdict": "UNDERVALUED",
@@ -137,10 +97,50 @@
    "price_state": "CHEAP"
   },
   {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.44,
+   "epp_gap_pct": -8.3,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 1.015²",
+   "ratio_b": 0.58,
+   "epp_gap_pct": -8.3,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.69,
+   "epp_gap_pct": -8.3,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -8.3,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.6,
+   "ratio_b": 0.64,
    "epp_gap_pct": -33.3,
-   "adj_gap": 0.6,
+   "adj_gap": 0.56,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 37.0,
@@ -148,9 +148,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.6,
+   "ratio_b": 0.64,
    "epp_gap_pct": -8.3,
-   "adj_gap": 0.74,
+   "adj_gap": 0.7,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 37.0,
@@ -160,7 +160,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "T (retrospective, 2026-11-20) ◉ BUY — Ratio B 0.60x (53.7% downside to Bear $10.32 / +89.3% upside to Bull $42.24) | Adj composite 2.45 vs market 1.85: gap +0.60 [UNDERVALUED] | -8% vs the EPP floor $24.32 (8x FY2025 reported EPS $3.04) | Conservative 2-yr case: +37.0% total (+17.0%/yr CAGR) | At 7.3x FY2025 reported EPS the 15% hurdle price $29.50 sits at or below the BASE case. The Q3 FY2026 revenue growth of +5.3% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2026-11-20) ◉ BUY — Ratio B 0.64x (56.7% downside to Bear $9.65 / +89.3% upside to Bull $42.24) | Adj composite 2.45 vs market 1.89: gap +0.56 [UNDERVALUED] | -8% vs the EPP floor $24.32 (8x FY2025 reported EPS $3.04) | Conservative 2-yr case: +37.0% total (+17.0%/yr CAGR) | At 7.3x FY2025 reported EPS the 15% hurdle price $29.50 sits at or below the BASE case. The Q3 FY2026 revenue growth of +5.3% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -395,5 +395,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

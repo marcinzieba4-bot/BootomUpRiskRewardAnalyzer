@@ -366,6 +366,22 @@ def amortization_source(facts, day):
                  if g['published'] <= day and g['source'] == 'G20220125'), None)
 
 
+def guide_eps(guide):
+    """The EPS an outlook states: a range midpoint, or a growth range applied to its named base."""
+    if 'eps_range' in guide:
+        return sum(guide['eps_range']) / 2
+    if 'eps_growth' in guide:
+        return guide['eps_base'] * (1 + sum(guide['eps_growth']) / 200)
+    return None
+
+
+def usable_eps_guide(facts, day, guide):
+    """Owner decision 6 (2026-12-22): from the FY2022 outlook, adjusted EPS excludes acquisition amortization, which the
+    EPS history keeps (the PEP 2008 core rule and the AVGO rule). Such an outlook gives no EPS value, so the anchor and
+    the P/E history stay on one basis."""
+    return guide_eps(guide) is not None and not amortization_source(facts, day)
+
+
 def quarter_sales(inputs):
     growth = round(inputs['LATEST']['sales_pct'], 1)
     sales = inputs['REVENUE_HIST'][max(inputs['REVENUE_HIST'])]
@@ -392,21 +408,20 @@ def read_case(engine, inputs):
             f"BASE ${case['SCENARIOS']['BASE'][2]:.2f}, {state} / {case['signal_short']}")
 
 
-def basis_check(engine, inputs, prices, spx, amortization, floor, facts):
+def basis_check(engine, inputs, prices, spx, amortization, floor, facts, guided_eps=None):
     """These supplemental comparisons never feed the weekly classification."""
     if not (amortization or floor):
         return []
     label, main = read_case(engine, inputs)
     if amortization:
         series = inputs['EPS_NORM']
-        anchor = series[max(series)]
-        market = price_fields(inputs['AS_OF'], prices, spx, series, anchor)
-        alt_eps, alt = read_case(engine, dict(inputs, **market, EPP_TODAY_EPS=anchor))
+        market = price_fields(inputs['AS_OF'], prices, spx, series, guided_eps)
+        alt_eps, alt = read_case(engine, dict(inputs, **market, EPP_TODAY_EPS=guided_eps))
         return [
             f'Adjusted guidance excludes acquisition amortization ({cite(facts, amortization)}). '
-            'The last annual EPS retains it.',
-            f'Guidance ${label}  ·  {main}',
-            f'{inputs["FY_PREV"]} EPS ${alt_eps} carried forward  ·  {alt}',
+            'The EPS history retains it, so the guidance gives no EPS value.',
+            f'{inputs["FY_PREV"]} EPS ${label} carried forward  ·  {main}',
+            f'Guidance ${alt_eps}  ·  {alt}',
             'This changes both the earnings period and the treatment of adjustments. It does not isolate amortization.',
         ]
     change = quarter_sales(inputs)
@@ -446,15 +461,19 @@ def guidance(facts, day, fy, previous, latest, eps_year, eps_row, excluded):
     basis = 'before special items' if 'adjusted_eps' in eps_row else 'reported'
     gap = ''.join(f', FY{y} excluded as distorted' for y in sorted(excluded))
     eps_label = f'No FY{fy} EPS guide; FY{eps_year} EPS {basis} carried forward{gap}'
-    if 'eps_range' in guide:
+    guided = usable_eps_guide(facts, day, guide)
+    if guided and 'eps_range' in guide:
         low, high = guide['eps_range']
         eps = (low + high) / 2
         eps_label = f'FY{fy} adjusted EPS guidance ${low:.2f}–${high:.2f}, midpoint'
-    if 'eps_growth' in guide:
+    if guided and 'eps_growth' in guide:
         low, high = guide['eps_growth']
         base = guide['eps_base']
         eps = base * (1 + (low + high) / 200)
         eps_label = f'FY{fy} adjusted EPS growth {low:+g}% to {high:+g}% on ${base:.2f}'
+    if guide_eps(guide) is not None and not guided:
+        eps_label = (f'FY{fy} EPS guide excludes acquisition amortization, which the history keeps, so it gives no value; '
+                     f'FY{eps_year} EPS {basis} carried forward{gap}')
     growth = tuple(guide.get('revenue_growth', []))
     if growth:
         period = f'FY{fy}'
@@ -477,8 +496,7 @@ def guidance(facts, day, fy, previous, latest, eps_year, eps_row, excluded):
     return dict(
         EPP_TODAY_EPS=eps,
         EPS_LABEL=eps_label,
-        MULTIPLE_BASIS=(f'FY{fy} adjusted guidance' if 'eps_range' in guide or 'eps_growth' in guide
-                        else f'FY{eps_year} {basis} EPS carried forward'),
+        MULTIPLE_BASIS=(f'FY{fy} adjusted guidance' if guided else f'FY{eps_year} {basis} EPS carried forward'),
         FWD_GUIDE=growth,
         FWD_PERIOD=period,
         FWD_GUIDE_LABEL=label,
@@ -727,7 +745,7 @@ def build(as_of, facts, raw, spx, engine, out):
         'CATALYST_4': f'(4) FY{filing["fy"]} 10-K risk — {monitor[:1].lower()}{monitor[1:]}',
     }
     constants['BASIS_CHECK'] = basis_check(engine, constants, prices, spx, amortization,
-                                           sales_floor(ref or {}), facts)
+                                           sales_floor(ref or {}), facts, guide_eps(ref or {}))
     head = f'#!/usr/bin/env python3\n# Generated from dated Verizon facts, as of {as_of}.\n\n'
     head += ''.join(f'{key} = {value!r}\n' for key, value in constants.items())
     folder = Path(out) / as_of

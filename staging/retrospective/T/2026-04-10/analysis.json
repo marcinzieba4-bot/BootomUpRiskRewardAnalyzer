@@ -30,29 +30,29 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.954B in Q4 FY2025. FY2025 10-K (2026-02-10) on competition: “We continue to lose legacy voice and data customers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.62x; +9% to EPP floor; model-vs-market gap +0.50; conservative 2yr +35%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $16.954B in Q4 FY2025. FY2025 10-K (2026-02-10) on competition: “We continue to lose legacy voice and data customers due to industry-wide secular declines and competitors”. AT&T reports the sale of its remaining DIRECTV interest. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.66x; +9% to EPP floor; model-vs-market gap +0.45; conservative 2yr +35%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.62,
-  "ratio_b_fmt": "0.62x",
+  "ratio_b": 0.66,
+  "ratio_b_fmt": "0.66x",
   "epp": 24.32,
   "epp_gap_pct": 8.8,
   "epp_adj": 0.0,
   "proxy_composite": 2.15,
-  "sca": 0.324,
-  "adj_composite": 2.474,
-  "market_composite": 1.97,
-  "adj_gap": 0.5,
-  "valuation": "UNDERVALUED",
+  "sca": 0.279,
+  "adj_composite": 2.429,
+  "market_composite": 1.98,
+  "adj_gap": 0.45,
+  "valuation": "MODESTLY UNDERVALUED",
   "cons_return_2yr": 35.0,
   "scenarios": {
    "BEAR": {
     "eps": 1.34,
-    "pe": 8.0,
-    "price": 10.72,
+    "pe": 7.2,
+    "price": 9.65,
     "desc": "EPS -33.7%/yr (worst year FY16-FY25 ex-FY17 ex-FY20 ex-FY22, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -78,19 +78,19 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.62,
+   "ratio_b": 0.66,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.5,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.4,
+   "ratio_b": 0.43,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.88,
+   "adj_gap": 0.83,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -98,19 +98,19 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.65,
+   "ratio_b": 1.75,
    "epp_gap_pct": 8.8,
-   "adj_gap": -0.03,
+   "adj_gap": -0.12,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "WATCHLIST",
+   "legacy_tier": "AVOID",
    "cons_return_2yr": 35.0,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.57,
+   "ratio_b": 0.61,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.56,
+   "adj_gap": 0.51,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -118,9 +118,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.67,
+   "ratio_b": 0.72,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.43,
+   "adj_gap": 0.38,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -128,9 +128,9 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.62,
+   "ratio_b": 0.66,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.8,
+   "adj_gap": 0.75,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -138,9 +138,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.62,
+   "ratio_b": 0.66,
    "epp_gap_pct": -20.9,
-   "adj_gap": 0.7,
+   "adj_gap": 0.65,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -148,9 +148,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.62,
+   "ratio_b": 0.66,
    "epp_gap_pct": 8.8,
-   "adj_gap": 0.66,
+   "adj_gap": 0.61,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 35.0,
@@ -159,9 +159,9 @@
  ],
  "robustness_price_states": [
   "CHEAP",
-  "FAIR"
+  "RICH"
  ],
- "summary": "T (retrospective, 2026-04-10) ◉ BUY — Ratio B 0.62x (59.5% downside to Bear $10.72 / +95.8% upside to Bull $51.81) | Adj composite 2.47 vs market 1.97: gap +0.50 [UNDERVALUED] | +9% vs the EPP floor $24.32 (8x FY2025 reported EPS $3.04) | Conservative 2-yr case: +35.0% total (+16.2%/yr CAGR) | At 8.7x FY2025 reported EPS the 15% hurdle price $34.99 sits between the BASE and BULL cases. The Q4 FY2025 revenue growth of +3.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
+ "summary": "T (retrospective, 2026-04-10) ◉ BUY — Ratio B 0.66x (63.5% downside to Bear $9.65 / +95.8% upside to Bull $51.81) | Adj composite 2.43 vs market 1.98: gap +0.45 [MODESTLY UNDERVALUED] | +9% vs the EPP floor $24.32 (8x FY2025 reported EPS $3.04) | Conservative 2-yr case: +35.0% total (+16.2%/yr CAGR) | At 8.7x FY2025 reported EPS the 15% hurdle price $34.99 sits between the BASE and BULL cases. The Q4 FY2025 revenue growth of +3.6% feeds BASE. Legacy line losses and wireless competition remain operating risks.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -396,5 +396,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

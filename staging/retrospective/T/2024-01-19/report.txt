@@ -25,7 +25,7 @@
   FY2017 is out of the EPS history: its $3.16 tax-reform benefit is more than half of its $4.76 reported EPS, and AT&T's adjusted EPS also removes amortization.
   FY2020 is out of the EPS history: a reported loss of $(0.45) per share, and AT&T's adjusted EPS removes recurring amortization.
   FY2022 is out of the EPS history: a reported loss of $(1.10) per share, and AT&T's adjusted EPS removes recurring amortization.
-  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia; the EPS history is now continuing operations, so those readings mix business scopes. Range and volatility use distribution-adjusted prices.
+  P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia, except where that year's EPS already excludes it (FY2021 on): those use the distribution-adjusted price, so each reading keeps one business scope. Range and volatility use distribution-adjusted prices.
 
   FY2023E EPS check:  $121.950B × 21.8% pre-tax × (1−18.5%) ÷ 7.185B  =  $3.01  (model anchor $3.02)
   FY2025E BEAR check: $121.950B × 21.8% × (1−18.5%) ÷ 7.732B  =  $2.80  (scenario $1.33)
@@ -78,7 +78,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.02  (FY2021 reported diluted EPS carried forward)
-  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2014 12.7x, 2015 13.4x, 2016 16.0x, 2018 9.6x, 2019 15.5x, 2021 7.3x, 2023 4.5x, 2024 5.4x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2014 12.7x, 2015 13.4x, 2016 16.0x, 2018 9.6x, 2019 15.5x, 2021 5.5x, 2023 4.5x, 2024 5.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $33.22/share
   Current $16.67 vs Updated EPP $33.22:  -50%  ✓ BELOW panic floor — deep-value zone
@@ -136,8 +136,8 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.26x     -50%    +1.00  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.09x     -50%    +1.41  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.36x     -50%    +0.78  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x     -50%    +1.14  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.36x     -50%    +0.60  UNDERVALUED / BUY
   Scenario EPS × 1.015²                           0.24x     -50%    +1.02  UNDERVALUED / BUY
   Scenario EPS × 0.985²                           0.28x     -50%    +0.98  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.26x     -50%    +1.30  UNDERVALUED / BUY

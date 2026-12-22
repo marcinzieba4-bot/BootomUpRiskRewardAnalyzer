@@ -219,7 +219,16 @@ def scales(as_of, facts):
     return factor, actions
 
 
-def market(as_of, prices, spx, eps, eps_now, current_fy, factor, actions):
+def perimeter(annual, facts, actions):
+    """Owner decision 6 (2026-12-22), one perimeter for each P/E reading: the fiscal years whose EPS figure was first
+    published on or after a distribution. AT&T reports WarnerMedia as discontinued from then on, so those figures
+    exclude the distributed business, and a pre-distribution day that uses one keeps the distribution-adjusted price."""
+    published = {y: facts["sources"][s]["published"] for y, s in annual["eps_sources"].items()}
+    return frozenset((event["effective"], int(y)) for event in actions for y, day in published.items()
+                     if day >= event["effective"])
+
+
+def market(as_of, prices, spx, eps, eps_now, current_fy, factor, actions, post=frozenset()):
     days = sorted(day for day in prices if day <= as_of)
     close = prices[as_of][2] * factor
     year = [day for day in days if day > minus_years(as_of, 1)]
@@ -235,12 +244,16 @@ def market(as_of, prices, spx, eps, eps_now, current_fy, factor, actions):
 
     window = {}
     cutoff = minus_years(as_of, 10)
+    anchor_year = max(eps)
     for day in days:
-        year_eps = history.get(min(int(day[:4]), current_fy))
+        fy = min(int(day[:4]), current_fy)
+        year_eps = history.get(fy)
         if day > cutoff and year_eps:
             basis = factor
             for event in actions:
-                if day < event["effective"]:
+                # A pre-distribution price includes the distributed business: restore it to as traded unless that
+                # day's EPS already excludes the business (the current year uses the anchor year's figure).
+                if day < event["effective"] and (event["effective"], anchor_year if fy == current_fy else fy) not in post:
                     basis *= event["yahoo_factor"]
             window[day] = prices[day][2] * basis / year_eps
     ranked = sorted(window.values())
@@ -413,11 +426,13 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         check_margin = check_row["pretax"] / check_row["revenue"] * 100
         check_note = f"Check inputs are FY{anchor_year}'s reported pre-tax margin and tax rate."
+    post = perimeter(annual, facts, actions)
     if actions:
-        continuing = annual["published"] >= actions[0]["effective"]
-        eps_notes.append("P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia; " +
-                         ("the EPS history is now continuing operations, so those readings mix business scopes. "
-                          if continuing else "the EPS history still includes WarnerMedia. ") +
+        moved = sorted({year for _, year in post})
+        eps_notes.append("P/E readings before 2022-04-11 use the price as traded, which included WarnerMedia" +
+                         (f", except where that year's EPS already excludes it (FY{moved[0]} on): those use the "
+                          "distribution-adjusted price, so each reading keeps one business scope. " if moved
+                          else "; the EPS history still includes WarnerMedia. ") +
                          "Range and volatility use distribution-adjusted prices.")
     sources = [dict(id=key, **facts["sources"][key]) for key in sorted(set(ids))]
     if any(s["published"] > as_of for s in sources):
@@ -439,7 +454,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if "revised" in latest:
         latest_metrics.update(revised=latest["revised"], revision_source=latest["revision_source"],
                               revision_note=latest["revision_note"])
-    mkt = market(as_of, raw, spx, eps, eps[anchor_year], fy, factor, actions)
+    mkt = market(as_of, raw, spx, eps, eps[anchor_year], fy, factor, actions, post)
     payout = annual_div / eps[anchor_year]
     for item in watch:
         item["reason"] += (f" At {mkt['CURRENT_PRICE'] / eps[anchor_year]:.1f}x FY{anchor_year} EPS the stock sits at the "

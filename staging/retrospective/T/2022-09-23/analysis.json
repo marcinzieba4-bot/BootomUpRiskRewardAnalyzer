@@ -34,29 +34,29 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.004B in Q2 FY2022. FY2021 10-K (2022-02-16) on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.14x; -60% to EPP floor; model-vs-market gap +0.71; conservative 2yr +181%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.004B in Q2 FY2022. FY2021 10-K (2022-02-16) on competition: “increased competition from streaming services”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.20x; -60% to EPP floor; model-vs-market gap +0.65; conservative 2yr +181%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.14,
-  "ratio_b_fmt": "0.14x",
+  "ratio_b": 0.2,
+  "ratio_b_fmt": "0.20x",
   "epp": 39.65,
   "epp_gap_pct": -59.6,
   "epp_adj": 0.2,
   "proxy_composite": 1.8,
   "sca": 0.15,
   "adj_composite": 2.15,
-  "market_composite": 1.44,
-  "adj_gap": 0.71,
+  "market_composite": 1.5,
+  "adj_gap": 0.65,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 181.0,
   "scenarios": {
    "BEAR": {
     "eps": 1.34,
-    "pe": 8.2,
-    "price": 10.99,
+    "pe": 6.6,
+    "price": 8.84,
     "desc": "EPS -33.7%/yr (worst year FY12-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -82,9 +82,9 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.14,
+   "ratio_b": 0.2,
    "epp_gap_pct": -59.6,
-   "adj_gap": 0.71,
+   "adj_gap": 0.65,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 181.0,
@@ -102,27 +102,17 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.23,
+   "ratio_b": 0.27,
    "epp_gap_pct": -59.6,
-   "adj_gap": 0.5,
-   "verdict": "UNDERVALUED",
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 181.0,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.13,
-   "epp_gap_pct": -59.6,
-   "adj_gap": 0.74,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 181.0,
-   "price_state": "CHEAP"
-  },
-  {
-   "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.16,
+   "ratio_b": 0.19,
    "epp_gap_pct": -59.6,
    "adj_gap": 0.68,
    "verdict": "UNDERVALUED",
@@ -131,10 +121,20 @@
    "price_state": "CHEAP"
   },
   {
-   "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.14,
+   "variant": "Scenario EPS × 0.985²",
+   "ratio_b": 0.22,
    "epp_gap_pct": -59.6,
-   "adj_gap": 1.01,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 181.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -59.6,
+   "adj_gap": 0.95,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 181.0,
@@ -142,9 +142,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.14,
+   "ratio_b": 0.2,
    "epp_gap_pct": -67.2,
-   "adj_gap": 0.71,
+   "adj_gap": 0.65,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 181.0,
@@ -152,9 +152,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.14,
+   "ratio_b": 0.2,
    "epp_gap_pct": -59.6,
-   "adj_gap": 0.81,
+   "adj_gap": 0.74,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 181.0,
@@ -164,7 +164,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "T (retrospective, 2022-09-23) ◉ BUY — Ratio B 0.14x (31.4% downside to Bear $10.99 / +219.7% upside to Bull $51.19) | Adj composite 2.15 vs market 1.44: gap +0.71 [UNDERVALUED] | -60% vs the EPP floor $39.65 (13x FY2021 reported EPS $3.05) | Conservative 2-yr case: +181.0% total (+67.6%/yr CAGR) | At 5.2x FY2021 reported EPS the 15% hurdle price $21.17 sits at or below the BASE case. The Q2 FY2022 revenue growth of -17.1% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2022-09-23) ◉ BUY — Ratio B 0.20x (44.8% downside to Bear $8.84 / +219.7% upside to Bull $51.19) | Adj composite 2.15 vs market 1.50: gap +0.65 [UNDERVALUED] | -60% vs the EPP floor $39.65 (13x FY2021 reported EPS $3.05) | Conservative 2-yr case: +181.0% total (+67.6%/yr CAGR) | At 5.2x FY2021 reported EPS the 15% hurdle price $21.17 sits at or below the BASE case. The Q2 FY2022 revenue growth of -17.1% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -407,5 +407,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

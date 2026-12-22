@@ -34,29 +34,29 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.745B in Q2 FY2023. FY2022 10-K (2023-02-14) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.08x; -61% to EPP floor; model-vs-market gap +1.61; conservative 2yr +197%.",
+  "quality_note": "Network subscriptions support recurring sales: U.S. wireless service brought in $15.745B in Q2 FY2023. FY2022 10-K (2023-02-14) on competition: “We continue to lose legacy voice and data subscribers due to competitors”. WarnerMedia has separated. AT&T retains an interest in DIRECTV. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.15x; -61% to EPP floor; model-vs-market gap +1.69; conservative 2yr +197%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.08,
-  "ratio_b_fmt": "0.08x",
+  "ratio_b": 0.15,
+  "ratio_b_fmt": "0.15x",
   "epp": 36.24,
   "epp_gap_pct": -61.4,
   "epp_adj": 0.2,
   "proxy_composite": 2.3,
   "sca": 0.21,
   "adj_composite": 2.71,
-  "market_composite": 1.1,
-  "adj_gap": 1.61,
+  "market_composite": 1.02,
+  "adj_gap": 1.69,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 196.8,
   "scenarios": {
    "BEAR": {
     "eps": 1.33,
-    "pe": 8.2,
-    "price": 10.91,
+    "pe": 6.4,
+    "price": 8.51,
     "desc": "EPS -33.7%/yr (worst year FY13-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
@@ -82,9 +82,9 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.08,
+   "ratio_b": 0.15,
    "epp_gap_pct": -61.4,
-   "adj_gap": 1.61,
+   "adj_gap": 1.69,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 196.8,
@@ -102,7 +102,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.19,
+   "ratio_b": 0.2,
    "epp_gap_pct": -61.4,
    "adj_gap": 1.32,
    "verdict": "UNDERVALUED",
@@ -112,7 +112,7 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.07,
+   "ratio_b": 0.13,
    "epp_gap_pct": -61.4,
    "adj_gap": 1.71,
    "verdict": "UNDERVALUED",
@@ -122,9 +122,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.09,
+   "ratio_b": 0.16,
    "epp_gap_pct": -61.4,
-   "adj_gap": 1.49,
+   "adj_gap": 1.43,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 196.8,
@@ -132,9 +132,9 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.08,
+   "ratio_b": 0.15,
    "epp_gap_pct": -61.4,
-   "adj_gap": 1.91,
+   "adj_gap": 1.99,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 196.8,
@@ -142,9 +142,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.08,
+   "ratio_b": 0.15,
    "epp_gap_pct": -69.1,
-   "adj_gap": 1.61,
+   "adj_gap": 1.69,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 196.8,
@@ -152,9 +152,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.08,
+   "ratio_b": 0.15,
    "epp_gap_pct": -61.4,
-   "adj_gap": 1.61,
+   "adj_gap": 1.71,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 196.8,
@@ -164,7 +164,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "T (retrospective, 2023-08-04) ◉ BUY — Ratio B 0.08x (22.1% downside to Bear $10.91 / +269.1% upside to Bull $51.67) | Adj composite 2.71 vs market 1.10: gap +1.61 [UNDERVALUED] | -61% vs the EPP floor $36.24 (12x FY2021 reported EPS $3.02) | Conservative 2-yr case: +196.8% total (+72.3%/yr CAGR) | At 4.6x FY2021 reported EPS the 15% hurdle price $18.51 sits at or below the BASE case. Closest grid EV $20.18 (+9.0% vs target). The Q2 FY2023 revenue growth of +0.9% feeds BASE. Streaming competition is on watch.",
+ "summary": "T (retrospective, 2023-08-04) ◉ BUY — Ratio B 0.15x (39.2% downside to Bear $8.51 / +269.1% upside to Bull $51.67) | Adj composite 2.71 vs market 1.02: gap +1.69 [UNDERVALUED] | -61% vs the EPP floor $36.24 (12x FY2021 reported EPS $3.02) | Conservative 2-yr case: +196.8% total (+72.3%/yr CAGR) | At 4.6x FY2021 reported EPS the 15% hurdle price $18.51 sits at or below the BASE case. The Q2 FY2023 revenue growth of +0.9% feeds BASE. Streaming competition is on watch.",
  "sources": [
   {
    "id": "0000732717-01-000019/exh13.htm",
@@ -391,5 +391,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

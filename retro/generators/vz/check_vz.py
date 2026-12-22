@@ -90,20 +90,25 @@ def weekly(facts, g):
     if guide:
         require(guide['source'] in ids, f'{d} outlook')
     anchor = g['EPS_NORM'][max(g['EPS_NORM'])]
-    if 'eps_range' in guide:
+    has_eps = 'eps_range' in guide or 'eps_growth' in guide
+    # Owner decision 6: from the FY2022 outlook adjusted EPS excludes acquisition amortization, which the history keeps,
+    # so such an outlook gives no EPS value and the last annual EPS is carried forward.
+    ex_amortization = any(x['source'] == 'G20220125' for x in known('guides'))
+    guided = has_eps and not ex_amortization
+    if guided and 'eps_range' in guide:
         anchor = sum(guide['eps_range']) / 2
-    if 'eps_growth' in guide:
+    if guided and 'eps_growth' in guide:
         anchor = guide['eps_base'] * (1 + sum(guide['eps_growth']) / 200)
     equal(g['EPP_TODAY_EPS'], anchor, 'EPS anchor')
-    guided = 'eps_range' in guide or 'eps_growth' in guide
     fiscal = f'FY{last + 1} ' if guided else f'FY{max(g["EPS_NORM"])} '
     require(g['MULTIPLE_BASIS'].startswith(fiscal), f'{d} wrong P/E year')
     require(('carried forward' in g['MULTIPLE_BASIS']) == (not guided), f'{d} P/E basis')
     check = g['BASIS_CHECK']
-    if guided and last >= 2021:
+    if has_eps and ex_amortization:
         require('G20220125' in ids and len(check) == 4 and 'amortization' in check[0], f'{d} basis change')
-        require(check[2].startswith(f'FY{last} EPS ${g["EPS_NORM"][last]:.2f} carried forward'),
+        require(check[1].startswith(f'FY{last} EPS ${g["EPS_NORM"][last]:.2f} carried forward'),
                 f'{d} annual EPS comparison')
+        require(check[2].startswith('Guidance $'), f'{d} guidance alternative')
     elif last == 2014:
         require(len(check) == 3 and 'minimum' in check[0], f'{d} missing sales floor')
         require(check[2].startswith(f'Latest reported quarter {round(latest["sales_pct"], 1):+g}% YoY'),
@@ -150,10 +155,12 @@ def main():
         '2014-04-25': ('SHARES_DIL_B', 3.430),
         '2018-01-19': (2016, 3.21),
         '2018-01-24': (2016, 3.87),
-        '2022-07-15': ('EPP_TODAY_EPS', 5.475),
-        '2022-07-22': ('EPP_TODAY_EPS', 5.175),
+        # Owner decision 6: the FY2021 outlook sets the anchor; outlooks that exclude acquisition amortization do not.
+        '2022-01-21': ('EPP_TODAY_EPS', 5.375),
+        '2022-01-26': ('EPP_TODAY_EPS', 5.39),
+        '2022-07-22': ('EPP_TODAY_EPS', 5.39),
         '2023-01-25': (2022, 5.06),
-        '2026-12-11': ('EPP_TODAY_EPS', 5.05),
+        '2026-12-11': ('EPP_TODAY_EPS', 4.06),
     }
     examples = {
         '2015-02-06': ('BASIS_CHECK', ('BASE $53.92, RICH', 'BASE $56.96, FAIR')),
@@ -170,8 +177,8 @@ def main():
         require(d == g['AS_OF'], f'{d} wrong model')
         weekly(facts, g)
         if d == '2024-01-24':
-            require('EPP $46.00' in g['BASIS_CHECK'][1] and 'CHEAP / WATCHLIST' in g['BASIS_CHECK'][1]
-                    and 'EPP $30.25' in g['BASIS_CHECK'][2] and 'RICH / AVOID' in g['BASIS_CHECK'][2],
+            require('EPP $30.25' in g['BASIS_CHECK'][1] and 'RICH / AVOID' in g['BASIS_CHECK'][1]
+                    and 'EPP $46.00' in g['BASIS_CHECK'][2] and 'CHEAP / WATCHLIST' in g['BASIS_CHECK'][2],
                     'FY2023 impairment check')
         if d in examples:
             name, tokens = examples.pop(d)
