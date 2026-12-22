@@ -4388,7 +4388,11 @@ touching either directory.
   restructuring costs booked every year; 2007 ($1.49, the Vioxx settlement) fails the AAPL FY2002 test, so from the Q4 2008 print the
   history and window start with 2008 (59 classes if kept, the largest call); GAAP EPS ranges as current-FY EPS, the 12-11-2007 range
   failing the test, the Q2 2008 words and the merger's close read as withdrawals; DURABLE, no live theme; CHEAP 50, RICH 47, FAIR 8 of 105
-  dates; any MRK profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "MRK").
+  dates; any MRK profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "MRK"). From 2010: 209 dates
+  to 2013-12-31, none refused; GAAP still (the non-GAAP also removes recurring purchase accounting, left out of the one-off tests: the
+  call), so 2009 (the mirror test: the partnership and Merial gains) and 2010 (the AAPL test) are distorted, gaps until 2011 is kept, then
+  the history and window start with 2011; GAAP range midpoints, FY2010's dollar revenue range and "at or near" flat as BASE; RICH 160,
+  CHEAP 28, FAIR 21; 2010 kept moves 152 classes (retro/README.md, "MRK 2010-2013").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
