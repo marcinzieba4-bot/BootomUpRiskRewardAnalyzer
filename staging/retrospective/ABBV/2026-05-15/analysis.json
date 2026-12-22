@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABBV",
+ "company": "AbbVie Inc.",
+ "as_of": "2026-05-15",
+ "price_date": "2026-05-15",
+ "price": 210.39,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); research-based pharmaceuticals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY25 10-K (ABBV84): 'AbbVie is a global, diversified research-based biopharmaceutical company positioned for success with a comprehensive product portfolio that has leadership positions across immunology, neuroscience, oncology and aesthetics.' 'Specifically, Skyrizi and Rinvoq each represented greater than 10% of AbbVie's total net revenues and, in aggregate, these products accounted for approximately 42% of total net revenues in 2025.' 'Humira faces direct biosimilar competition globally and AbbVie will continue to face competitive pressure from these biologics and from orally administered products.' Risk factors: 'The expiration or loss of patent protection and licenses, including the loss of exclusivity for any of our products and increased competition from generics and biosimilars, may adversely affect AbbVie's revenues and operating earnings.' 'As competitors obtain marketing approval for biosimilars referencing AbbVie’s biologic products, AbbVie’s products may become subject to competition from such biosimilars, with the attendant competitive pressure and consequences.' The kind is DURABLE: no AbbVie filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a pharmaceutical business, and no theme in the registry covers patent expiries, generic entry or biosimilars, the risks the 10-K names, so the watch list is empty; CLOUD read on the filings (ABBV84, 2026-02-20): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing; the FY2025 10-K names cloud services only among the systems AbbVie itself relies on: 'AbbVie relies on sophisticated software applications and complex information technology systems (including cloud services) to operate its business, which are inherently vulnerable to malicious intrusion, random attack, loss of data privacy, disruption, degradation or breakdown.'; CRYPTO read on the filings (ABBV84, 2026-02-20): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2025 10-K contains no word 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; ECOMMERCE read on the filings (ABBV84, 2026-02-20): out of scope: its scope names physical retail, malls, grocery and distribution; the FY2025 10-K's one 'e-commerce' is a channel for counterfeit medicines: 'The prevalence of counterfeit/diverted medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce, greatly enhancing consumers' ability to obtain prescriptions and other medical treatments via the internet in lieu of traditional brick and mortar pharmacies.'; ENERGY_TRANSITION read on the filings (ABBV84, 2026-02-20): out of scope: its scope names oil, gas and coal reserves and refining, AbbVie holds neither, and the FY2025 10-K names climate change only as a natural disaster that could interrupt its business ('business interruptions stemming from natural disasters, such as climate change'); EV read on the filings (ABBV84, 2026-02-20): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2025 10-K contains no words 'electric vehicle' or 'battery'; GENAI read on the filings (ABBV84, 2026-02-20): out of scope: its scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, and the FY2025 10-K names artificial intelligence only as a technology AbbVie adopts: 'Additionally, AbbVie utilizes AI and other emerging technologies in select applications to support its operations.'; GLP1 read on the filings (ABBV84, 2026-02-20): out of scope: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, and the FY2025 10-K names obesity only as a market AbbVie's own pipeline enters (the LLY and AMGN reading): 'The company’s pipeline is focused on such important therapeutic areas as immunology, neuroscience, oncology and aesthetics and other specialties, including obesity.'; STREAMING read on the filings (ABBV84, 2026-02-20): out of scope: its scope names linear TV networks and pay-TV bundles, and the FY2025 10-K contains no word 'streaming'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY25 10-K (ABBV84): 'AbbVie is a global, diversified research-based biopharmaceutical company positioned for success with a comprehensive product portfolio that has leadership positions across immunology, neuroscience, oncology and aesthetics.' 'Specifically, Skyrizi and Rinvoq each represented greater than 10% of AbbVie's total net revenues and, in aggregate, these products accounted for approximately 42% of total net revenues in 2025.' 'Humira faces direct biosimilar competition globally and AbbVie will continue to face competitive pressure from these biologics and from orally administered products.' Risk factors: 'The expiration or loss of patent protection and licenses, including the loss of exclusivity for any of our products and increased competition from generics and biosimilars, may adversely affect AbbVie's revenues and operating earnings.' 'As competitors obtain marketing approval for biosimilars referencing AbbVie’s biologic products, AbbVie’s products may become subject to competition from such biosimilars, with the attendant competitive pressure and consequences.' The kind is DURABLE: no AbbVie filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a pharmaceutical business, and no theme in the registry covers patent expiries, generic entry or biosimilars, the risks the 10-K names, so the watch list is empty; CLOUD read on the filings (ABBV84, 2026-02-20): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing; the FY2025 10-K names cloud services only among the systems AbbVie itself relies on: 'AbbVie relies on sophisticated software applications and complex information technology systems (including cloud services) to operate its business, which are inherently vulnerable to malicious intrusion, random attack, loss of data privacy, disruption, degradation or breakdown.'; CRYPTO read on the filings (ABBV84, 2026-02-20): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2025 10-K contains no word 'crypto', 'blockchain', 'bitcoin' or 'digital currency'; ECOMMERCE read on the filings (ABBV84, 2026-02-20): out of scope: its scope names physical retail, malls, grocery and distribution; the FY2025 10-K's one 'e-commerce' is a channel for counterfeit medicines: 'The prevalence of counterfeit/diverted medicines is an industry-wide issue due to a variety of factors, including the adoption of e-commerce, greatly enhancing consumers' ability to obtain prescriptions and other medical treatments via the internet in lieu of traditional brick and mortar pharmacies.'; ENERGY_TRANSITION read on the filings (ABBV84, 2026-02-20): out of scope: its scope names oil, gas and coal reserves and refining, AbbVie holds neither, and the FY2025 10-K names climate change only as a natural disaster that could interrupt its business ('business interruptions stemming from natural disasters, such as climate change'); EV read on the filings (ABBV84, 2026-02-20): out of scope: its scope names ICE powertrains, auto parts suppliers and fuel retail, and the FY2025 10-K contains no words 'electric vehicle' or 'battery'; GENAI read on the filings (ABBV84, 2026-02-20): out of scope: its scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, and the FY2025 10-K names artificial intelligence only as a technology AbbVie adopts: 'Additionally, AbbVie utilizes AI and other emerging technologies in select applications to support its operations.'; GLP1 read on the filings (ABBV84, 2026-02-20): out of scope: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, and the FY2025 10-K names obesity only as a market AbbVie's own pipeline enters (the LLY and AMGN reading): 'The company’s pipeline is focused on such important therapeutic areas as immunology, neuroscience, oncology and aesthetics and other specialties, including obesity.'; STREAMING read on the filings (ABBV84, 2026-02-20): out of scope: its scope names linear TV networks and pay-TV bundles, and the FY2025 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price rich; +346% to EPP floor; model-vs-market gap -0.54; conservative 2yr -62%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 47.2,
+  "epp_gap_pct": 345.7,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.0,
+  "sca": 0.034,
+  "adj_composite": 2.734,
+  "market_composite": 3.27,
+  "adj_gap": -0.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -62.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.4,
+    "pe": 16.2,
+    "price": 6,
+    "desc": "EPS -59.0%/yr (worst year FY16-FY25 ex-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.82,
+    "pe": 24.8,
+    "price": 70,
+    "desc": "EPS +9.4%/yr (Q1 growth (excl. FX) + margin + buyback); P/E at its 10-yr ex-FY24 median"
+   },
+   "BULL": {
+    "eps": 2.82,
+    "pe": 50.6,
+    "price": 143,
+    "desc": "EPS +9.4%/yr (FY16-FY25 ex-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.75,
+    "pe": 83.6,
+    "price": 481,
+    "desc": "EPS +56.1%/yr (best 2-yr run FY16-FY25 ex-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 7.94,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 287.6,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 345.7,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -62.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ABBV (retrospective, 2026-05-15) ✕ AVOID — Ratio B infx (97.1% downside to Bear $6 / +-32.0% upside to Bull $143) | Adj composite 2.73 vs market 3.27: gap -0.54 [OVERVALUED] | +346% above the EPP floor $47 (20x FY26E $2.36) | Conservative 2-yr case: -62.2% total (-31.1%/yr) | At 89.1x FY26E the 15% hurdle price $278 sits above the BULL case; U.S. net sales +9.9% and net sales +10.3% excluding exchange in Q1 2026, forward revenues +10.3% (Q1 2026 net sales growth excluding exchange (as the Q1 2026 release states it)); no theme in the registry is live for a research-based pharmaceutical company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "ABBV84",
+   "published": "2026-02-20",
+   "filed": "2026-02-20 14:38 ET (during the session)",
+   "title": "AbbVie Inc. Form 10-K for fiscal 2025 (Item 1, Item 1A, Item 7 MD&A, Item 8 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm"
+  },
+  {
+   "id": "ABBV76",
+   "published": "2026-02-04",
+   "filed": "2026-02-04 07:54 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q4 2025 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000004/abbv-20251231xexhibit991.htm"
+  },
+  {
+   "id": "ABBV77",
+   "published": "2026-04-29",
+   "filed": "2026-04-29 07:50 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q1 2026 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000013/abbv-20260331xexhibit991.htm"
+  },
+  {
+   "id": "ABBV1",
+   "published": "2012-12-03",
+   "filed": "2012-11-30 17:23 ET (after the close)",
+   "title": "AbbVie Inc. Form 10, Amendment No. 6, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000104746912010903/a2209760zex-99_1.htm"
+  },
+  {
+   "id": "ABBV81",
+   "published": "2023-02-17",
+   "filed": "2023-02-17 12:54 ET (during the session)",
+   "title": "AbbVie Inc. Form 10-K for fiscal 2022 (Item 1, Item 1A, Item 7 MD&A, Item 8 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000011/abbv-20221231.htm"
+  },
+  {
+   "id": "ABBV3",
+   "published": "2013-03-15",
+   "filed": "2013-03-15 15:05 ET (during the session)",
+   "title": "AbbVie Inc. Form 10-K for fiscal 2012 (Item 6 Selected Financial Data, Item 7 MD&A, Item 8 statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000104746913002827/a2213529z10-k.htm"
+  },
+  {
+   "id": "ABBV75",
+   "published": "2025-10-31",
+   "filed": "2025-10-31 07:51 ET (before the open)",
+   "title": "AbbVie Inc. 8-K (Items 2.02, 9.01), exhibit 99.1: Q3 2025 results press release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115225000047/abbv-20250930xexhibit991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-05-15",
+   "title": "Yahoo Finance daily prices, AbbVie Inc. common stock (NYSE: ABBV) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABBV/history",
+   "supports": "close $210.39 as traded on AS_OF, the 52-week range, realized vol, beta, the 10-yr ex-FY24 P/E distribution from the listing (2013-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
