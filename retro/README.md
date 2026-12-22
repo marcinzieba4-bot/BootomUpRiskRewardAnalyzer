@@ -71850,14 +71850,21 @@ Controls and checks (before any outcome):
   the FY2019 Summary's; the segments add to the worldwide total; each Q4 release's year equals the 10-K that follows; each year-ago
   column equals the year-ago release's own or its revision; the revision's sales, costs and shares equal the release's); 413 strings
   checked word for word against their own filings (413/413).
-- **Controls** (`controls_jnj.py` over 2018-2021, now with a control on the excluded year's revenue and on the revision): CONTROLS_RESULT
+- **Controls** (`controls_jnj.py` over 2018-2021, now with a control on the excluded year's revenue and on the revision): each print's operational growth and quarter EPS, each Q4 print's full-year EPS (FY2017's revenue, its EPS being
+  excluded), the Q3 2019 revision's EPS, each vintage's last year, each EPS guide, each sales guide, each dividend rate and each fiscal
+  year end: 85 controls, none changes an earlier date; all 61 of this range's print, revision, vintage, guide and dividend controls
+  change the first weekly date on or after their publication, and of the 24 fiscal year ends 9 move later dates and 15 are inert (a
+  three-day shift that moves past no trading day the window reads).
 - **Scans:** `forward_refs.py` 0 forward references in 65 facts; `selftext.py` 0 misses in 919 tokens against 62 dated filings (with the
   earlier batches' allow list plus "2002", the method's AAPL FY2002 test, "$5,386M" and "$5,823M", the 2017 releases' first-published
   costs of products sold the 2018 notes cite, and "$4,347M" and "$4,271M", the generator's own sums of the reconciliations' lines);
   `leak_scan.py` 0 hits in 72,105 (model, later token) pairs, the positive control finding the latest print's own token in 209 of 209.
 - **Regression:** the 522 models of 2008-2017 rebuild byte for byte; the builder's new branch (a print's revision) is reached only
   from 2019-10-24.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 28
+  cutoffs (2018-01-05, every print, revision, vintage, dividend and guide date of the range, the live dates of EV and CRYPTO, and
+  2022-01-01: 522 to 731 dates each). The plants are the 2008-2017 ones plus, new, a later revision (`restated`) of every print
+  published before the cutoff, with absurd pre-tax earnings and EPS.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH and AVOID on all 209 dates.** The price is 20.4-24.8x the last full year's EPS in 2018 (the 92nd-100th percentile of the
