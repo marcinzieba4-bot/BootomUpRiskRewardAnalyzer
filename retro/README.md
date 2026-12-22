@@ -79571,6 +79571,8 @@ calendar); controls 40, 39 change dates on or after their publication, 1 inert (
 scan 0 hits (positive control 105 of 105); forward references 0; self-text scan 5 misses, all read and harmless (the words "BF" and "Annual Press Conference
 Report" of the sheet's own titles; the name source has no file to scan). **Firewall:** 0 files changed and no planted text at all 13 cutoffs with models before them:
 2008-01-15, 02-22, 03-13, 04-25, 06-27, 08-01 and 10-31, 2009-02-27, 03-13, 05-04, 07-31 and 10-30, and 2010-01-01 (2 to 105 models); 2008-01-01 has none.
+Every sentence that spans years was also read for statements about reports not yet public (the leak scan cannot see them): one engine comment said the ten-year summaries
+"always" hold enough years. It now speaks for the summary in force only; the change is text, no class or report moved, and validation, leak scan and firewall were repeated.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed 2008. Each call follows an existing rule and was made before any outcome:
 - the ten-year history across the accounting seam rather than IFRS years only (19 classes), and 2001 excluded (11);
