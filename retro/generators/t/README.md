@@ -111,7 +111,7 @@ that pair. No EPS is synthesized from the standalone pro forma.
 ## Judgement calls that could carry hindsight
 
 These calls were made by the builder (Codex) and reviewed in the Claude review of 2026-12-21. Call 1 was changed by owner
-decision 4 the next day; the others would each need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and
+decision 4 the next day, and call 5 was kept by owner decision 5; the others would each need an owner decision. Counts compare price state (CHEAP/FAIR/RICH) and
 tier only, never returns.
 
 1. **FY2008 as a gap, not a cut (owner decision 4, 2026-12-22).** The builder applied r2's "the P/E window starts after it"
@@ -144,6 +144,7 @@ tier only, never returns.
    2000), AT&T Wireless (+104.5% in 2004, service +74% in 2005) and AT&T Corp (revenue +44% in 2006). Over 989 dates the
    subscriber signal is BASE 943 times and BEAR 46, never BULL; service is never XBULL; revenue reaches XBULL only on the 16
    merger dates. r2 takes the filed values; an alternative calibration was not measured.
+   **Owner decision 5 (2026-12-22): kept as is.** The filed values stand, merger years included, as XOM's do.
 6. **One-sided outlook in April-May 2014.** After the one-sided-bound fix below, the "4 percent or greater" statement gives no figure and BASE
    takes Q1 FY2014 growth. Keeping the superseded January "2 to 3 percent" range instead (what the existing sensitivity does)
    changes no state or tier.

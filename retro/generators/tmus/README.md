@@ -146,14 +146,17 @@ Each EPS test recomputes both the anchor and the multiples. The last two tests m
 None of these changes a metric. Each was measured by Claude on 2026-12-21 with patched copies of the staged models. Only classes and tiers were compared; no returns were computed.
 
 1. **FY2015 start (reverse acquisition).** The predecessor EPS of FY2009–10 is left out. Under the AVGO pre-listing precedent, 104 more weekly dates (2014-02-28 to 2016-02-12) could be built on FY2010's $2.53. The series was not extended; that is an owner decision.
+   - **Owner decision 5 (2026-12-22): kept as is.** The predecessor EPS is stale (pre-MetroPCS, a different share count), so the series still starts on 2016-02-18.
 2. **BASE across the Sprint closing.** On the 51 dates from 2020-08-07 to 2021-07-23, the latest-quarter fallback (UNP rule) carries growth of +61% to +78%, which includes Sprint, against a standalone year-ago quarter. BASE is +59.7% to +73.0%/yr.
    - Flat sales would change the class on all 51 dates: CHEAP→RICH 18, CHEAP→FAIR 8 and FAIR→RICH 25.
    - Service growth as BASE would change 24 of them, all FAIR→RICH.
    - This follows AVGO, which kept acquisition-swollen guides as published (+112% to +123% BASE on 44 dates), and the LOW rule. A scope-change rule would need a new method version.
+   - **Owner decision 5 (2026-12-22): kept as is.** BASE keeps the quarter as published.
 3. **GAAP FY2020 and FY2021, with FY2022 excluded.** These merger-depressed years put the P/E at 31–63x in 2021 and 43–67x in 2022–23. Every date in 2022–2023 (104) is RICH. BEAR is −41.0%/yr (FY2019 $4.02 to FY2020 $2.37) on the 306 dates from 2021-02-05.
    - The alternative would add the published per-share merger costs: FY2021 at $2.41 + $1.86 = $4.27, and FY2022 kept at $2.06 + $2.97 = $5.03 ([Q4 2022 release](https://www.sec.gov/Archives/edgar/data/1283699/000128369923000007/tmus12312022ex991.htm)).
    - That would change 81 classes: RICH→FAIR 47, RICH→CHEAP 29, FAIR→CHEAP 4 and CHEAP→FAIR 1. By year: 2022 25, 2023 48, 2024 3, 2025 4, 2026 1.
    - It departs from the ACN FY22 precedent and XOM's "nothing is derived", so it would need an r2 change for every ticker.
+   - **Owner decision 5 (2026-12-22): kept as is.** FY2020-21 stay at GAAP and FY2022 stays excluded.
 4. **The FY2015 trough as the base of BULL and XBULL.** BULL, the decade EPS CAGR, is 106%/yr in 2017, 67% in 2018, 60% in 2019, 49% in 2020 and 30–31% in 2024–25.
    - BULL is above 30%/yr on 339 dates, and XBULL is above 50%/yr on 513.
    - The tier is BUY on 203 of the 209 dates in 2017–2020, with a median Ratio B of 0.09.

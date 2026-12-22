@@ -57,7 +57,7 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 
 ## Owner decisions
 
-Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2; the others are open. Each of the open ones needs a
+Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2. Decision 5 was decided the same day with no change; the others are open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -115,6 +115,14 @@ measured by rebuilding with one change. No returns were consulted.
      FY22 precedent.
    - The TMUS start could move back 104 weeks on FY2010's predecessor EPS. Not recommended.
    - T and VZ have Rule T bands set by merger years.
+   **Decided (2026-12-22): no change.** The owner kept all four as they are, each on its existing rule, so no model was
+   rebuilt and no metric moved:
+   - TMUS BASE keeps the Sprint-swollen quarter as published (the AVGO and LOW rule).
+   - TMUS FY2020-21 stay at GAAP, and FY2022 stays excluded: a per-share cost is not an adjusted EPS (the ACN FY22
+     precedent; XOM's "nothing is derived").
+   - TMUS keeps its 2016-02-18 start; the predecessor FY2010 EPS stays out.
+   - T and VZ keep the filed FY1997-2006 changes, merger years included, as XOM does and as the owner ruled for DTEGY.
+   The owner chose from the counts above, which compare classes and tiers only. No outcome was consulted.
 6. **VZ and T EPS-basis seams.** VZ's BEAR step crosses a change of EPS basis on 682 dates (26 states and 133 tiers if
    excluded). From 2022 VZ uses an adjusted anchor against a reported P/E history (87 states). T's GAAP BEAR is driven
    by pension marks, and its pre-spin prices include WarnerMedia (6 classes, 21 tiers).
