@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The TMO controls' design (build_dhr.py's check that every print matches its raw figures refuses a bare eps_q change): each print's
 sales are raised 10% with every derived field re-derived, a Q4 print's full-year revenue and EPS are raised, each vintage's last-year
 EPS and revenue are raised. DHR has no guide or dividend fact in 2008-2009; from 2012 each fiscal-year EPS range is raised $0.10
-(DHR 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31).
+(DHR 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31); from 2014 each core revenue growth range
+is raised 5 points (DHR 2014-2017: --from 2013-12-20 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31).
 """
 import argparse
 import contextlib
@@ -87,6 +88,10 @@ for i, g in enumerate(facts0["guides"]):
     for j, qg in enumerate(g.get("q_rev_guide", [])):   # (TMO 2018-2021) each next-quarter organic growth range, +5 points
         cs.append((f"{qg['quarter']} q_rev_guide of {g['published']} ({g['doc']}), +5", g["published"],
                    lambda f, i=i, j=j: f["guides"][i]["q_rev_guide"][j].update(pct=[x + 5 for x in f["guides"][i]["q_rev_guide"][j]["pct"]])))
+for i, g in enumerate(facts0.get("rev_guides", [])):   # (DHR 2014-2017) each fiscal-year core revenue growth range, +5 points
+    if inside(g):
+        cs.append((f"FY{g['fy']} core_range of {g['published']} ({g['doc']}), +5", g["published"],
+                   lambda f, i=i: f["rev_guides"][i].update(core_range=[x + 5 for x in f["rev_guides"][i]["core_range"]])))
 for i, d in enumerate(facts0["dividends"]):      # (TMO 2010-2013) each dividend rate, +$0.05 a quarter
     if inside(d):
         cs.append((f"dividend of {d['published']}, +$0.05 a quarter", d["published"],
