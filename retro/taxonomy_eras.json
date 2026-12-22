@@ -5542,6 +5542,30 @@
     "first_seen": "2025-02-05",
     "approx": true,
     "note": "the intravascular lithotripsy company Boston Scientific acquired in 2025 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 17 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "FARAPOINT",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the focal pulsed field ablation catheter Boston Scientific first named in 2023 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Nalu Medical",
+    "first_seen": "2025-10-22",
+    "approx": true,
+    "note": "the peripheral nerve stimulation company Boston Scientific agreed to acquire in 2025 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 10 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "SEISMIQ",
+    "first_seen": "2026-02-04",
+    "approx": true,
+    "note": "the intravascular lithotripsy system Boston Scientific launched in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "MiRus",
+    "first_seen": "2026-05-18",
+    "approx": true,
+    "note": "the transcatheter valve company Boston Scientific invested in in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }

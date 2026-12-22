@@ -31,6 +31,14 @@ The method r2 inputs map as follows:
 A later 8-K that updates a print's results before its 10-Q or 10-K ('restated': the 8-Ks of 2009-02-26 and 2009-11-06) replaces the
 print's pre-tax income and EPS from its own date.
 
+(BSX 2022-2026) The same rules from 2022: the FY2021-FY2025 10-Ks reserve Item 6, so each vintage takes its statement of operations'
+three years and carries the rest; FY2022 is excluded as distorted by its listed one-offs (the AAPL FY2002 test on the summed lines,
+as for FY2011); every next-quarter guide is reported growth, a decline included (Q4 2026); a filing that does not reaffirm the year's
+GAAP EPS guide (the 8-K of 2025-05-28) voids that field only ('withdrawn' with 'scope' "eps"); the 2026 guides give adjusted EPS only
+('adj_only': no field, the last full year's GAAP EPS stands); the 8-K of 2026-09-08 ('unlikely to meet' the Q3 and full year 2026
+guidance, no new figure) is a withdrawal; GENAI and GLP1 are read on each vintage 10-K (GLP1 in scope by its cardio-device words, off
+the watch list as no filing names GLP-1 or other weight-loss drugs).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Releases accepted before the open are dated their own day (Q2 and Q3 2007, Q4 2008); the others
 came after the close and are dated the next trading day.
@@ -264,12 +272,16 @@ def build(as_of, facts, raw, spx, engine, out):
             first = a["fy"] - 9
             if a["fy"] >= 2012 and min(int(k) for k in h["revenue_usd_b"]) < first:
                 cut = lambda d: {k: v for k, v in d.items() if int(k) >= first}
+                eps_dropped = {int(k): v for k, v in h["eps_normalized"].items() if int(k) < first}
                 h.update(eps_normalized=cut(h["eps_normalized"]), eps_excluded=cut(h.get("eps_excluded", {})),
                          revenue_usd_b=cut(h["revenue_usd_b"]), diluted_shares_m=cut(h["diluted_shares_m"]),
                          normalization=h["normalization"].replace("2001 is a loss with no figure excluding only one-offs, so the history "
                                                                   "and the P/E window start with 2002; ",
                                                                   f"the ten fiscal years to the latest one, so {first - 1} leaves the "
                                                                   "history; "))
+                if a["fy"] >= 2021:   # (BSX 2022-2026) a kept year that leaves the ten years (FY11 at the Q4 2021 print) leaves the list
+                    for y_, v_ in eps_dropped.items():
+                        h["normalization"] = h["normalization"].replace(f"FY{y_ % 100:02d} ${v_:.2f}, ", "")
                 if "leaves the history; " in h["normalization"]:   # (BSX 2014-2017) a vintage that already names its first year
                     h["normalization"] = re.sub(r"the ten fiscal years to the latest one, so \d{4} leaves the history; ",
                                                 f"the ten fiscal years to the latest one, so {first - 1} leaves the history; ", h["normalization"])
@@ -294,11 +306,17 @@ def build(as_of, facts, raw, spx, engine, out):
         filed = facts["sources"][g["source"]]["filed"]   # (BSX 2010-2013) accepted after the previous day's close: public before the open
         assert g["published"] < as_of or "before the open" in filed or filed[:10] < as_of, (as_of, g["source"])
     # (BSX 2018-2021) a withdrawal (the 8-K of 2020-03-30) voids every earlier guide of the year (the SPGI, UNH and MMM encoding)
-    wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)
+    wd = next((g for g in reversed(guides) if g.get("withdrawn") and g.get("scope") != "eps"), None)
     live_g = guides[guides.index(wd) + 1:] if wd else guides
-    stated = lambda k: next((g for g in reversed(live_g) if k in g), None)
-    ge, ga, gr = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b")
+    # (BSX 2022-2026) a filing that does not reaffirm the year's GAAP EPS guide (the 8-K of 2025-05-28, scope "eps") voids the EPS
+    # fields before it only; the sales guide it reaffirms stands
+    wde = next((g for g in reversed(live_g) if g.get("withdrawn") and g.get("scope") == "eps"), None)
+    live_e = live_g[live_g.index(wde) + 1:] if wde else live_g
+    stated = lambda k, gs=None: next((g for g in reversed(live_g if gs is None else gs) if k in g), None)
+    ge, ga, gr = stated("eps_guide", live_e), stated("eps_adj", live_e), stated("rev_guide_usd_b")
     gp = stated("rev_guide_pct")       # (BSX 2018-2021) the fiscal-year revenue guide stated as growth on a reported basis
+    wd_e = wde if wde and not ge else None
+    adj_only = bool(ga) and ga.get("adj_only") and not ge    # (BSX 2022-2026) the 2026 guides: adjusted EPS only
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
     if ge and not loss_guide:
         eps_now = round(sum(ge["eps_guide"]) / 2, 3)
@@ -307,6 +325,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
                else f"the {fy_now} guidance was withdrawn ({wd['doc']}: {wd['quote']}) and no later guide is in a filing" if wd
+               else f"the {fy_now} GAAP EPS guide was not reaffirmed ({wd_e['doc']}: {wd_e['quote']}) and no later GAAP EPS guide is "
+                    "in a filing" if wd_e
+               else f"the {fy_now} EPS guide is the company's adjusted EPS only (${eps_rng(*ga['eps_adj'])}, {ga['doc']}), which also "
+                    "removes amortization expense, which recurs; no GAAP EPS guide is in a filing" if adj_only
                else "no fiscal-year GAAP EPS guide in a filing (the releases guide the next quarter)")
         basis = h.get("eps_basis", {}).get(str(last_fy), "excluding net special charges")   # (BSX 2010-2013) FY11 is GAAP
         basis = "at GAAP" if basis == "GAAP" else basis
@@ -369,16 +391,19 @@ def build(as_of, facts, raw, spx, engine, out):
         qe = qg["eps_gaap"]
         qs = (usd_rng(*qg["rev_usd_b"]) + f" ({pct_range(*fwd)})" if qg.get("rev_usd_b") else
               f"{pct_range(*qg['rep_range'])} reported")
-        bits = [f"{qg['quarter']} net sales {qs}, GAAP EPS ${eps_rng(*qe)} (a quarter: no fiscal-year field)"]
+        bits = [f"{qg['quarter']} net sales {qs}, " + (f"GAAP EPS ${eps_rng(*qe)}" if qe else       # (BSX 2022-2026) adjusted only
+                f"adjusted EPS ${eps_rng(*qg['eps_adj'])} only, no GAAP figure") + " (a quarter: no fiscal-year field)"]
     bits += [f"{x['doc']}: " + ("withdrawn" if x["kind"] == "withdrawn" else f"{nq} estimate {pct_range(*fwd)}") for x in upd]
     if guides:
         bits += ([f"{fy_now} GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                  if ge else []) + \
+                ([f"the GAAP EPS guide not reaffirmed ({wde['doc']}: {wde['quote']})"] if wde else []) + \
                 ([f"the company's adjusted EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes amortization expense, "
                   "which recurs)"] if ga else []) + \
                 ([f"{fy_now} net sales {usd_rng(*gr['rev_guide_usd_b'])} (the segment bridge)"] if gr and not gp else []) + \
                 ([f"{fy_now} net sales growth {pct_range(*gp['rev_guide_pct'])} reported (the segment bridge)"] if gp else []) + \
-                ([f"the {fy_now} guidance withdrawn ({wd['doc']}: {wd['quote']})"] if wd else [])
+                ([f"the {fy_now} guidance withdrawn ({wd['doc']}: {wd['quote']})" + (f"; guided again in the {live_g[0]['doc']}"
+                                                                                       if live_g else "")] if wd else [])
         # (BSX 2010-2013) words on the year's guide since its last numeric range (the 8-Ks of 2010-03-15 and 2010-04-15): the range stands
         words = [w for w in facts.get("adds_nothing", {}).values()
                  if w.get("guide_fy") == cur_fy and guides[-1]["published"] <= w["published"] <= as_of]
@@ -443,29 +468,49 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (BSX 2018-2021)
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for Boston Scientific first", live)
     why = (h["why"] + f"; of the live themes, OFFSHORE is scoped to '{live[0][2]}', which names no medical device maker, so the "
            "watch list is empty")
     if len(live) > 1:   # (BSX 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + f"; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, "
-               f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}")
+               f"{scopes}: none names medical devices" + (" but GLP1, read below" if len(live) > 8 else "") +   # (BSX 2022-2026)
+               f"), so the watch list is empty; {h['cloud_note']}")
         theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
                          "IT); none has dated evidence")
     if len(live) > 2:   # (BSX 2014-2017) from ECOMMERCE's 2015-01-01: each later live theme read on the vintage 10-K's own words
         reads = h.get("theme_reads", {})
+        # (BSX 2022-2026) GLP1 (live from 2023-08-08) names cardio devices in its scope, so it is read as in scope for a maker of
+        # cardiovascular devices; it joins the watch list only from a Boston Scientific filing that names GLP-1 or other weight-loss
+        # drugs (the PEP and SYK GLP1 rule): none does, so it stays off
+        scope_end = lambda k: (", in scope (its registered scope names cardio devices, which Boston Scientific makes) but off the "
+                               "watch list, as no Boston Scientific filing names GLP-1 or other weight-loss drugs (the PEP and SYK "
+                               "GLP1 rule)" if k == "GLP1" else ", out of scope")
+        for _, k, _ in live[7:]:
+            assert k in reads, (as_of, k, "a theme live from 2022 needs the vintage's reading")
         why += "; " + "; ".join(f"{k}: " + (f"read on the {h['fy_label']} 10-K, {reads[k]}" if k in reads else
-                                                     "no reading in the vintage 10-K") + ", out of scope"
+                                                     "no reading in the vintage 10-K") + scope_end(k)
                                 for _, k, _ in live[2:])
         theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to "
                          "IT, the later themes to retail, pay-TV and fossil reserves); none has dated evidence")
         if len(live) > 5:   # (BSX 2018-2021) EV from 2020-01-01, CRYPTO from 2020-10-21
             theme_summary = ("no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped "
                              "to IT, the later themes to retail, pay-TV, fossil reserves, combustion vehicles"
-                             + (" and payments networks" if len(live) > 6 else "") + "); none has dated evidence")
+                             + (" and payments networks" if len(live) == 7 else ", payments networks and software seats"
+                                if len(live) == 8 else "") + "); none has dated evidence")
+        if len(live) > 8:   # (BSX 2022-2026) GLP1 from 2023-08-08: in scope, no company acknowledgement, off the watch list
+            theme_summary = ("of the themes in the registry only GLP1 is in scope for a medical device maker (its scope names cardio "
+                             "devices); no Boston Scientific filing names GLP-1 or other weight-loss drugs, so the watch list is empty "
+                             "(CLOUD and OFFSHORE are scoped to IT, the others to retail, pay-TV, fossil reserves, combustion vehicles, "
+                             "payments networks and software seats)")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A {fy_now} GAAP EPS guide in a filing — withdrawn ({wd['doc']}), none since" if wd
+            else f"(3) A {fy_now} GAAP EPS guide in a filing — not reaffirmed ({wd_e['doc']}), none since" if wd_e
+            else f"(3) A {fy_now} GAAP EPS guide in a filing — none (adjusted EPS only, {ga['doc']})" if adj_only
             else f"(3) A {fy_now} GAAP EPS guide in a filing — none yet (the releases guide the next quarter)")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where litigation, purchased R&D, restructuring and impairment charges land")
