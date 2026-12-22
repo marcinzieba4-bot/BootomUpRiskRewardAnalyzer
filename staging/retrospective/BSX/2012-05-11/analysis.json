@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BSX",
+ "company": "Boston Scientific Corporation",
+ "as_of": "2012-05-11",
+ "price_date": "2012-05-11",
+ "price": 6.31,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2011 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2011 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2011 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2011 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.49x; +11% to EPP floor; model-vs-market gap +0.01; conservative 2yr +20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.49,
+  "ratio_b_fmt": "0.49x",
+  "epp": 5.67,
+  "epp_gap_pct": 11.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.1,
+  "adj_composite": 2.1,
+  "market_composite": 2.09,
+  "adj_gap": 0.01,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 19.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.32,
+    "pe": 15.6,
+    "price": 5,
+    "desc": "Flat EPS (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.25,
+    "pe": 24.1,
+    "price": 6,
+    "desc": "EPS +-10.3%/yr (Q2 2012 guide + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 median"
+   },
+   "BULL": {
+    "eps": 0.28,
+    "pe": 32.0,
+    "price": 9,
+    "desc": "EPS +-5.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.03,
+    "pe": 48.2,
+    "price": 50,
+    "desc": "EPS +80.6%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 11.3,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.49,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "BSX (retrospective, 2012-05-11) ◉ BUY — Ratio B 0.49x (20.8% downside to Bear $5 / +42.6% upside to Bull $9) | Adj composite 2.10 vs market 2.09: gap +0.01 [FAIRLY VALUED] | +11% above the EPP floor $6 (18x FY12E $0.32) | Conservative 2-yr case: +19.8% total (+9.9%/yr) | At 20.0x FY12E the 15% hurdle price $8 sits between the BASE and BULL cases; U.S. net sales -4.4% in Q1 2012, forward revenues -6.3% to -1.3% (Q2 2012 net sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BX9",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 17:03 ET, after the close",
+   "title": "Boston Scientific FY2006 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261307000570/form10-k_14949.htm",
+   "supports": "rule T and history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX10",
+   "published": "2008-02-28",
+   "filed": "2008-02-27 20:47 ET, after the close",
+   "title": "Boston Scientific FY2007 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261308000584/form10-k_15759.htm",
+   "supports": "rule T and history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX11",
+   "published": "2009-03-02",
+   "filed": "2009-02-27 16:05 ET, after the close",
+   "title": "Boston Scientific FY2008 10-K (the 10-K document)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261309000419/form10-k_16329.htm",
+   "supports": "rule T and history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX12",
+   "published": "2004-02-02",
+   "filed": "2004-02-02 08:36 ET, before the open",
+   "title": "Boston Scientific Q4 2003 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261304000153/exh99-1_12454.txt",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX13",
+   "published": "2005-02-01",
+   "filed": "2005-02-01 08:23 ET, before the open",
+   "title": "Boston Scientific Q4 2004 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261305000172/exh99-1_13231.txt",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX14",
+   "published": "2006-02-07",
+   "filed": "2006-02-07 08:58 ET, before the open",
+   "title": "Boston Scientific Q4 2005 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261306000245/exh99-1_14137.htm",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX32",
+   "published": "2010-02-26",
+   "filed": "2010-02-25 19:40 ET, after the close",
+   "title": "Boston Scientific FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012310017254/b78158e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX33",
+   "published": "2011-02-17",
+   "filed": "2011-02-17 14:39 ET, during the session",
+   "title": "Boston Scientific FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012311015112/b83548e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX34",
+   "published": "2012-02-21",
+   "filed": "2012-02-17 16:40 ET, after the close",
+   "title": "Boston Scientific FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000006/a2011form10k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX44",
+   "published": "2012-02-02",
+   "filed": "2012-02-02 07:03 ET, before the open",
+   "title": "Boston Scientific Q4 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000003/earningsrelease-q42011.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX45",
+   "published": "2012-04-19",
+   "filed": "2012-04-19 07:04 ET, before the open",
+   "title": "Boston Scientific Q1 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000012/earningsrelease-q12012.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX6",
+   "published": "2004-03-15",
+   "filed": "2004-03-15 15:39 ET, during the session",
+   "title": "Boston Scientific FY2003 10-K (annual report exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095013504001301/b48996bsexv13w1.txt",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "BX42",
+   "published": "2011-07-28",
+   "filed": "2011-07-28 07:06 ET, before the open",
+   "title": "Boston Scientific Q2 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000037/earningsrelease-q22011.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2012-05-11",
+   "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BSX/history",
+   "supports": "close $6.31 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
