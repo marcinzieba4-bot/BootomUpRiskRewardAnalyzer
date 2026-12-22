@@ -2897,6 +2897,15 @@ try:
         last["raw"]["comparable_op_pct"] = 99.9
         f["prints"][-1]["fy_actual"]["excluded"] = "PLANTED"
         v.update(theme_note="PLANTED")
+        # (ABT 2018-2021) later organic sales guides, a later suspension and later 'at least' bounds for every guided year and the
+        # cutoff's year and the next; the planted print's organic U.S. and international growth
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for k, extra in enumerate(({"eps_guide": [0.3, 0.4], "rev_guide": [-99.0, -98.0], "rev_quote": "PLANTED"},
+                                       {"withdrawn": True, "withdrawn_quote": "PLANTED"},
+                                       {"eps_bound": "PLANTED", "eps_adj_bound": "PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=5 + k)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", **extra})
+        last["raw"].update(organic_us_pct=-99.0, organic_intl_pct=-99.0)
     if TICKER == "MRK":    # (the ABT block) absurd full-year actuals on the planted print, for the year after the latest vintage (or
                            # Q4 print) before CUTOFF; a later Q4 print whose year is excluded; a later vintage with planted texts, figures,
                            # groups, window start, excluded and first excluded years; later guides (GAAP, non-GAAP, a distorted range, a

@@ -11,7 +11,9 @@ stated figure); each Q4 print's full-year EPS is raised by $0.10; each vintage's
 fiscal-year GAAP EPS guide by $0.10; each dividend rate set to $0.99 a quarter; (2010-2013) the AbbVie distribution's business
 line after it. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31. For 2014-2017 (a 2017
 print's reported growth is checked against its statement, so only its EPS moves; each Q4 print's restated prior year is raised, or
-kept at an absurd EPS where it is excluded): --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31.
+kept at an absurd EPS where it is excluded): --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31. For 2018-2021
+(each organic sales guide lowered by a point, the 2020 suspension dropped, each 'at least' bound's text replaced): --from 2018-01-01
+--to 2021-12-31 --start 2017-10-01 --end 2021-12-31.
 """
 import argparse
 import contextlib
@@ -99,6 +101,16 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("eps_guide") is not None:
         cs.append((f"FY{g['fy']} GAAP EPS guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.10, 2) for x in f["guides"][i]["eps_guide"]])))
+for i, g in enumerate(facts0["guides"]):          # (ABT 2018-2021) organic sales guides, the 2020 suspension, 'at least' bounds
+    if inside(g) and g.get("rev_guide") is not None:
+        cs.append((f"FY{g['fy']} organic sales growth guide of {g['published']} ({g['doc']}), -1 point", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_guide=[round(x - 1, 1) for x in f["guides"][i]["rev_guide"]])))
+    if inside(g) and g.get("withdrawn"):
+        cs.append((f"FY{g['fy']} guide suspension of {g['published']} ({g['doc']}), not read", g["published"],
+                   lambda f, i=i: f["guides"][i].pop("withdrawn")))
+    if inside(g) and g.get("eps_bound"):
+        cs.append((f"FY{g['fy']} GAAP EPS bound of {g['published']} ({g['doc']}), text CONTROL", g["published"],
+                   lambda f, i=i: f["guides"][i].update(eps_bound="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"],

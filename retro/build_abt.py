@@ -165,6 +165,8 @@ def _src_of_note(facts, h):
         out.append("AB40")
     if "2016" in h.get("eps_excluded", {}):
         out.append("AB61")
+    if "2017" in h.get("eps_excluded", {}) or "2017" in h.get("eps_first_excluded", {}):   # (ABT 2018-2021) the tax reform year
+        out.append("AB69")
     return out
 
 
@@ -254,6 +256,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ABT FY2006 vintage from the Q4 2007 print)
     for y in sorted(int(k) for k in h.get("eps_excluded", {})):
         if y < max(reported(h)):
+            # (ABT 2018-2021) when every later year is excluded too, starting after it would leave neither, so it leaves only
+            # itself (the MU FY2006 reading): 2016 at the Q4 2017 print and in the FY2017 vintage, with 2017 excluded
+            if not [k for k in h["eps_normalized"] if int(k) > y]:
+                continue
             note = h["eps_excluded"].pop(str(y))
             cut = lambda d: {k: v for k, v in d.items() if int(k) > y}
             h.update(eps_normalized=cut(h["eps_normalized"]), revenue_usd_b=cut(h["revenue_usd_b"]),
@@ -280,6 +286,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    # (ABT 2018-2021) a suspended guide voids every earlier field of the year (the SPGI, UNH and MMM 'withdrawn' rule)
+    wd = [i for i, g in enumerate(guides) if g.get("withdrawn")]
+    void, guides = (guides[:wd[-1] + 1], guides[wd[-1] + 1:]) if wd else ([], guides)
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, ga = stated("eps_guide"), stated("eps_adj")
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
@@ -289,6 +298,8 @@ def build(as_of, facts, raw, spx, engine, out):
     else:   # no numeric GAAP EPS guide, or a guided loss (no P/E, the r2 loss rule): the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
+               else f"the {fy_now} guide was suspended ({void[-1]['doc']}) and no numeric GAAP EPS range follows" if void
+               else "the GAAP EPS guide is a one-sided bound ('at least'), no field" if stated("eps_bound")
                else "no numeric GAAP EPS guide yet")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
                      "".join(f" (FY{y % 100:02d} is excluded: a distorted year)" for y in range(last_fy + 1, cur_fy)))
@@ -304,14 +315,28 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide in numbers (the outlook is words): {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} sales growth ex-exchange, applied to the year"
+    gr = stated("rev_guide")
+    if gr:   # (ABT 2018-2021) a fiscal-year organic sales growth guide in numbers: BASE's input (r2: no next-quarter guide)
+        lo, hi = gr["rev_guide"]
+        fwd, g_now = [lo, hi], (lo + hi) / 2
+        fwd_label = f"{fy_now} organic sales growth guide {lo:.1f}-{hi:.1f}% ({gr['doc']}), the year excluding exchange"
+        fwd_short, fwd_period = "FY organic", fy_now
+        fwd_kind = f"the fiscal-year organic sales growth guide, no next-quarter guide: '{gr['rev_quote']}' ({gr['doc']})"
+        fy_rev_b = last_rev * (1 + g_now / 100)
+        fy_rev_label = f"{fy_now} organic sales growth guide midpoint applied to {h['fy_label']} net sales"
     if guides:
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range in numbers"]) + \
                ([f"the company's EPS excluding specified items ${eps_rng(*ga['eps_adj'])} (shown only: " +
                  ga.get("adj_why", "it also removes acquired in-process R&D, cost reduction and integration costs, which recur")
                  + f", {ga['doc']})"] if ga else []) + \
-               [g["note"] for g in guides if g.get("note") and g["published"] >= (ge or guides[0])["published"]][-1:]
+               [g["note"] for g in guides if g.get("note") and g["published"] >= (ge or guides[0])["published"]][-1:] + \
+               ([f"organic sales growth {gr['rev_guide'][0]:.1f}-{gr['rev_guide'][1]:.1f}% ({gr['doc']})"] if gr else []) + \
+               [g["eps_bound"] + (f"; {g['eps_adj_bound']}" if g.get("eps_adj_bound") else "") for g in guides[-1:] if g.get("eps_bound")] + \
+               ([f"the earlier {fy_now} guide suspended ({void[-1]['doc']})"] if void else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
+    elif void:
+        guide_text = f"{fy_now} guide suspended ({void[-1]['doc']}: '{void[-1]['withdrawn_quote']}'); no numeric guide since"
     else:
         guide_text = f"{fy_now}: no guide yet"
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
@@ -368,8 +393,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # live theme's scope (the AMGN, LLY and NEM wording)
     # (ABT 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on each 10-K's
     # words too (the vintage's 'theme_note', gen_abt_1417.py asserts the words are absent): all out of scope
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
-    assert [k for _, k, _ in live] == known[:len(live)] and len(live) <= 5 and \
+    # (ABT 2018-2021) EV (2020-01-01) and CRYPTO (2020-10-21) too: no FY2017-FY2020 10-K contains their words (gen_abt_1821.py
+    # asserts it) and neither scope names a health care business: out of scope
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    assert [k for _, k, _ in live] == known[:len(live)] and len(live) <= 7 and \
         (len(live) <= 2 or "theme_note" in h), (as_of, "a live theme needs its scope reading for Abbott first", live)
     why = h["why"]
     if [k for _, k, _ in live] != ["OFFSHORE"]:
