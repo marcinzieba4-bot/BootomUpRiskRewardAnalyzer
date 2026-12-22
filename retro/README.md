@@ -79491,14 +79491,14 @@ LIN outcome computed:
   a year-over-year range as published: about 12%; 10-14% ("no significant changes in currency exchange rates" assumed), 13-16%, 16-20%,
   "about $11 billion ... about 17%". 2009's is in dollars, read as growth on 2008's $10.796B (the UNH, LLY and HON rule): $9.5-10B (-9.7%),
   then $9B (-16.6%) three times. The Q1 2009 release puts the currency and pass-through assumptions in that figure at about 9% and 3%; the
-  published total stands and the parts go in the note. The 8-K of 2008-12-10 gives no sales figure, so the 17% guide stood on five dates
-  after demand fell. No margin guide, so no guided step.
+  published total stands and the parts go in the note. The 8-K of 2008-12-10 gives no sales figure, so the 17% guide stood on seven dates
+  after that warning. No margin guide, so no guided step.
 - **Dividends:** the quarterly rate each 10-K states as declared in January ($0.30, $0.375, $0.40), from the 10-K's date.
 - **Signals,** with MMM's weights, each against the year-ago quarter in the same release: sales growth without currency (0.20; reported
   sales less the currency effect in dollars the statement's note gives), EPS growth (0.20), sales growth (0.15), the operating margin change
   (0.15) and the change in after-tax return on capital, the company's own headline measure (0.15); the theme slot at 2/4. EPS and the
   operating margin take the company's adjusted figures in Q1 2008, Q4 2008 and Q3 2009 (and as the year-ago base). Every year-ago column
-  from Q1 2008 on equals the year-ago release's own (asserted). The 10-Qs' and 10-Ks' price and volume contributions start in 2007, too late
+  from Q1 2008 on equals the year-ago release's own (asserted). Price and volume contributions are tabulated only from the FY2007 10-K, too late
   for rule T, so there is no price signal.
 - **Thresholds by rule T over 1997-2006,** each change from the latest filing published by 2008-01-04 that tabulates both years. The
   operating margin is the company's percentage without special items for 1997-2001 and operating profit on sales after that (2002 against
@@ -79537,8 +79537,8 @@ Seen in the build (method behaviour, not tuned). The window's median multiple is
 - **RICH 76, CHEAP 24, FAIR 5 of 105 dates;** legacy tier AVOID 48, BUY 26, WATCHLIST 17, ACCUMULATE 14. 2008: RICH 33, CHEAP 14, FAIR 5; 2009:
   RICH 43, CHEAP 10. The eight robustness variants agree on 75 dates.
 - **January to September 2008:** 18.9-24.0x the year's EPS, the 71st-99th percentile: RICH but for 2008-01-24, 08-15 and 09-05 to 09-19 (FAIR).
-- **CHEAP from 2008-09-26 to 2009-01-29** (19 dates), with BASE at +17% to +18%/yr on the 2008 sales guide, and again from 2009-02-20 to 03-20
-  (5 dates) at 13.8-16.0x with BASE at -9%/yr.
+- **CHEAP from 2008-09-26 to 2009-01-29** (19 dates), all but the last with BASE at +17% to +18%/yr on the 2008 sales guide, and from 2009-02-20
+  to 03-20 (5 dates) at 13.8-16.0x with BASE at -9%/yr; the two dates between them are RICH.
 - **RICH from 2009-03-27 to the end** at 17.1-21.3x: the $9B sales guide sets BASE at -16.4%/yr, close to the BEAR rate, and the growth factor
   at its floor.
 - **BEAR** is 2000's -16.9%/yr throughout; BULL is the history's CAGR (12-13%) or BASE when that is higher; XBULL is 2000-2002's +21.2%.
