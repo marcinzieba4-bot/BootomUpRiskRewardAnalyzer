@@ -26,7 +26,7 @@ and restructuring): without them the year is a loss, so the mirror test is met a
 
 2014-2021 (retro/README.md, "VRTX 2014-2021"). The FY2014 10-K recasts 2011 and 2012 as $0.52 and $0.15 on continuing operations; the same
 test excludes both, and 2013-2016 are losses, so every date from 2014 to 2018-01-26 is refused
-(the exception has not been applied to them). 2017's GAAP $1.04 passes the test, so the first date
+(the owner keeps the exception to 2013). 2017's GAAP $1.04 passes the test, so the first date
 that can be built is 2018-02-02, the day after the Q4 2017 release counts. From 2018 the weekly dates are the builder's (in an earnings
 week, the first trading day after the release) and each passing date is built: `--weekly 2018-01-01 2021-12-31` writes
 staging/retrospective/VRTX/<date>/model.py (the MRNA 2022-2026 code path; VRTX's own signals and rule-T thresholds).
@@ -58,8 +58,8 @@ GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("201
                ("2022-01-01", "2026-12-18")]
 MODEL_FROM = "2018-01-01"   # from here the weekly dates are the builder's (the earnings-week rule) and a date that passes is built
 # The owner's decision of 2026-12-22, made before any 2012-2013 model was built or outcome computed: 2011's GAAP $0.14 anchors although the
-# one-off test excludes it. It is an exception for VRTX, not a rule, and it covers the dates up to OWNER_KEEPS_THROUGH only: whether it also
-# covers 2014-01-03 to 2018-01-26 is the owner's to say (those dates need their own prints and guides first).
+# one-off test excludes it. It is an exception for VRTX, not a rule, and it covers the dates up to OWNER_KEEPS_THROUGH only: asked
+# whether it should also cover 2014-01-03 to 2018-01-26, the owner answered "Stop at 2013", so those dates stay refused.
 OWNER_KEEPS = (2011,)
 OWNER_KEEPS_THROUGH = "2013-12-31"
 ENGINE_2012 = os.path.join(HERE, "templates", "vrtx_engine_2012.py.tmpl")
@@ -172,7 +172,7 @@ def gate(as_of, facts, px, keep=None, ttm_reading=False):
         txt += (f"; latest interim, not a year: {i['months']} months of {i['fy']} {usd(i['ytd_eps_diluted'])} diluted ({i['source']}, "
                 f"{i['published']})")
     if dated and as_of > OWNER_KEEPS_THROUGH and out & {str(y) for y in OWNER_KEEPS}:
-        txt += (f"; the owner's exception that keeps {', '.join(str(y) for y in OWNER_KEEPS)} has so far been applied to dates up to "
+        txt += (f"; the owner's exception that keeps {', '.join(str(y) for y in OWNER_KEEPS)} covers dates up to "
                 f"{OWNER_KEEPS_THROUGH} only")
     return why + [txt]
 

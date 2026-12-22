@@ -4475,7 +4475,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   VRTX 2008-2013 (`build_vrtx_2012.py`, its own engine; losses only from 1997 to 2010). **The 101 models rest on an exception
   by the owner (2026-12-22, before any model or outcome): 2011's GAAP $0.14 anchors although the one-off test excludes it** (listed one-offs net to
   a $201.3M benefit; without them a $171.8M loss). VRTX and 2011 only, to 2013-12-31
-  (`OWNER_KEEPS_THROUGH`; 2014 on is open with the owner); every one says "OWNER EXCEPTION"; `build_vrtx.py --rule` shows the rule without it
+  (`OWNER_KEEPS_THROUGH`; the owner: "Stop at 2013"); every one says "OWNER EXCEPTION"; `build_vrtx.py --rule` shows the rule without it
   (all 314 refused). Never carry it to another ticker or year.
   The MRNA short-history path: history and window from FY2011, FY2012 a loss (ex-FY12 from 2013-01-30), BASE on the year's revenue guide (INCIVEK
   sales for 2012, total revenue for 2013), VRTX's own rule T (2001-2010). CHEAP 43, FAIR 7, RICH 51. One EPS year carries every price, so the

@@ -76742,7 +76742,7 @@ is r2 **with one exception by the owner**, for 2012-2013 only. No fact, paramete
 | --- | ---: | --- |
 | 2008-01-04 to 2012-01-27 | 213 | Refused: losses only |
 | 2012-02-03 to 2013-12-31 | 101 | Built on 2011's $0.14 by the owner's exception |
-| 2014-01-03 to 2018-01-26 | 213 | Refused: 2011 is excluded by the one-off test, and the exception has not been applied here |
+| 2014-01-03 to 2018-01-26 | 213 | Refused: 2011 is excluded by the one-off test, and the owner keeps the exception to 2013 |
 | 2018-02-02 to 2026-12-18 | 464 | Built by the rule; 2017 is the first anchor, and 2011 enters none of them |
 
 The code blocks below give each range's commands.
@@ -76776,9 +76776,9 @@ anchors every date from the Q4 2011 release on (`OWNER_KEEPS` in `build_vrtx.py`
 
 - It was decided before any VRTX model was built or outcome computed, but knowing that it would admit 101 dates.
 - It is for VRTX and for 2011 only. No shared rule changes, and no other ticker is read this way.
-- **Its end date is a limit, not a judgement.** The owner was asked about this range only. Whether it also covers the 213 dates of 2014-01-03 to
-  2018-01-26 is open. They would need prints and guides of 2013-2017 first, and a decision on which 2011 figure to use (the FY2014 10-K
-  recasts it to $0.52 on continuing operations). Their refusals say so.
+- **It ends at 2013-12-31, also by the owner's decision.** Asked whether it should cover the 213 dates of 2014-01-03 to 2018-01-26 too, the owner
+  answered: "Stop at 2013". The 2012-2013 outcomes were known by then, and the recommendation to stop cited them. Those dates stay refused, as
+  the rule has them, and their refusals say so.
 - Every model states it in `METHODOLOGY` (so `analysis.json` carries it) and in the EPS line of its report. Filter on "OWNER EXCEPTION" to
   leave these dates out of a set that must follow r2 strictly.
 - `build_vrtx.py --rule` still shows the rule without it: 314 dates, all refused.
