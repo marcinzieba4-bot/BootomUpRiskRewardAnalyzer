@@ -4306,7 +4306,7 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
-  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2021-12-31 so far),
+  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2026-12-18 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-21): the AMGN
   machinery (`build_jnj.py`, `jnj_engine.py.tmpl`, `retro/generators/jnj/`) with a dated fiscal calendar (the Sunday nearest December 31,
   each end from its own 10-K); prices as traded (Yahoo's last split 2001-06-13, before every per-share fact, one basis); EPS is GAAP diluted
@@ -4328,6 +4328,11 @@ touching either directory.
   by the AAPL test ("ex-FY17"; kept, 0 classes), FY18-FY20 GAAP; the guides are tables from Q1 2019, operational sales growth as BASE, the
   2021 guides with the COVID-19 vaccine; the 8-K of 2019-10-23 revises the Q3 2019 print (`restated`, new in the builder); EV and CRYPTO
   out of scope; RICH and AVOID on all 209; the adjusted guides as fields move 73 classes (retro/README.md, "JNJ 2018-2021").
+  From 2022: 259 dates to 2026-12-18, none refused (`gen_jnj_2226.py`); GAAP EPS still, from continuing operations once Kenvue is
+  discontinued (Q3 2023; the exchange offer books no Yahoo factor: no distribution), FY2022 recast by the 8-K of 2023-08-30 from its date
+  (`history_restatements`, new); every year kept by the one-off tests (FY2023's talc charges 77% of net); the adjusted guides shown only,
+  the operational sales guides BASE; GENAI out of scope, GLP1 in scope off the watch list; RICH 206, FAIR 36, CHEAP 17; the adjusted
+  guides as fields move 219 classes, total EPS 100 (retro/README.md, "JNJ 2022-2026").
   ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2026-12-18; 2008-01-04 to 2013-03-08 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the PM machinery (`build_abbv.py`
   with its gate, `abbv_engine.py.tmpl`, `retro/generators/abbv/`); Abbott distributed AbbVie on 2013-01-01 and the stock traded regular way

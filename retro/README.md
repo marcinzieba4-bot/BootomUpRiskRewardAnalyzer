@@ -71897,6 +71897,192 @@ growth as the local-currency guide and using the July and October 2021 guides wi
 revision read from its date; the ten-year window holding 2011's -27.0% and 2008-2012's lower multiples; and the theme readings. Nothing
 about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
 
+### JNJ 2022-2026: 259 dates, 2022-01-07 to 2026-12-18, none refused
+
+The owner asked for 2022-2026 ("same rules as before"); the code is branch `claude/loving-albattani-a2z88z` at 2e6a12cd0b, the
+coordinating session's merge (106 tickers), and the batch is on branch `claude/jnj-retro-2022-2026b` (a first session on
+`claude/jnj-retro-2022-2026` was stopped before committing anything and left nothing to build on). A full-data batch: on 2026-12-22
+`www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"); prices are the
+Yahoo series already cached (to 2026-12-21). The last date is 2026-12-18, the last complete week with prices when the batch was built
+(the other 2022-2026 batches of this group end the same way). Built in a new session without opening JNJ's 2008-2021 `outcome.json`
+files, `SERIES.md` or `FINDINGS.md`. The filings were read in short, targeted excerpts (a grep for the line wanted), and the generator
+extracts and asserts every figure.
+
+```bash
+python3 retro/tools/edgar.py index 200406 DIR
+python3 retro/tools/edgar.py fetch 200406 DIR --from 2022-01-01 --to 2026-12-21 --forms 8-K 10-Q 10-K 10-K/A 8-K/A
+python3 -I retro/generators/jnj/gen_jnj_2226.py DIR         # appends to retro/facts/JNJ.json (--check: byte for byte)
+python3 -I retro/tools/verbatim.py DIR/checklist_jnj_2226.json      # 586/586
+python3 retro/build_jnj.py --weekly 2022-01-03 2026-12-18    # 259 dates, 2022-01-07 .. 2026-12-18
+for d in staging/retrospective/JNJ/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/jnj/controls_jnj.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18
+python3 retro/generators/jnj/sens_jnj_2226.py SCRATCH       # the calls below
+python3 retro/tools/forward_refs.py JNJ --from 2022-01-01; python3 retro/tools/leak_scan.py JNJ --from 2022-01-01 --to 2026-12-31
+python3 -I retro/tools/selftext.py JNJ --filings DIR --from 2022-01-01 --allow Summary April JJ TV 2008 2002 'BSX GLP' 'DTE DT Midstream' 'IBM Kyndryl' '$10,217M' '$6,467M' '$1,011M' '$4,002M' '$1,300M'
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c JNJ; done
+```
+
+`gen_jnj_2226.py` reads the committed sheet as its base and asserts every 2008-2021 source (JJ1-JJ100), vintage, print, guide,
+dividend, fiscal year end and the rule-T block unchanged; it only appends (JJ101-JJ131, numbered in order of publication) and adds
+one top-level list, `history_restatements`; the 731 earlier models rebuild byte for byte. Read, by the session's model directly: the
+FY2021-FY2025 10-Ks (cover; Item 1's General, segment and largest-product sentences; the statements of earnings and cash flows,
+balance sheet, segment note and January dividend declaration; the theme words named below); the twenty earnings releases of Q4 2021
+to Q3 2026 (Exhibit 99.1's guidance table and dividend sentence, Exhibit 99.2's statement of earnings, reconciliation of net
+earnings to adjusted net earnings and supplementary sales data); the 8-K of 2023-08-30 (updated financials and 2023 guidance after
+the Kenvue separation); the 8-K of 2024-05-01 (the Q1 2024 schedules amended); the guidance 8-Ks of 2023-12-05 (the Enterprise
+Business Review), 2026-07-29 (Firefly Bio and Sail Biomedicines) and 2026-12-01 (Ollin Biosciences); the Q1 2022 10-Q's dividend
+sentence; and every other 8-K of 2022-2026 by its items and a guidance and per-share search of its exhibits (the $5 billion
+repurchase program of 2022-09-14, the Abiomed agreement and completion, the talc 8-Ks of 2023-04-04, 2024-09-20, 2025-04-03 and
+2026-07-28, the Kenvue preliminary-results 8-K of 2023-07-24 and the exchange-offer completion of 2023-08-25, the Laminar
+acquisition, the debt offerings, the officer, director, bylaw and vote 8-Ks, the 8-K/As of 2023-02-14, 2024-04-16 and 2025-01-22,
+and the Enterprise Business Review of 2026-12-08). **Not read:** the 10-Qs beyond the Q1 2022 dividend sentence, the 10-Ks beyond
+the passages named (risk factors but the theme words, legal proceedings), the proxy statements and the webcast slides (not filed).
+Decided before any 2022-2026 model was classified:
+
+- **Prices as traded, NYSE: JNJ, Johnson & Johnson throughout.** Yahoo books no split or distribution in 2022-2026 (its last split
+  factor is 2001-06-13; asserted by the builder). The Kenvue separation was an initial public offering (May 2023, Johnson & Johnson
+  keeping the majority and consolidating it) and then an exchange offer of Kenvue shares for Johnson & Johnson shares (completed
+  2023-08-23): an exchange offer that books no factor is no distribution (the PG Folgers and Duracell readings), so nothing is
+  encoded and the price is as traded; the shares retired reach BASE through the diluted share count (2,661.3M in Q3 2022 to 2,549.7M
+  in Q3 2023). The planned separation of the Orthopaedics business (the Q3 2025 release's Exhibit 99.3) and the acquisitions pending at a date are
+  text.
+- **Fiscal calendar.** FY2021 to FY2025 end 2022-01-02, 2023-01-01, 2023-12-31, 2024-12-29 and 2025-12-28, each from its own 10-K's
+  cover.
+- **Release timing.** Every earnings 8-K was accepted before the open on its release day (11:00-13:00 UTC), so each print's week is
+  dated the next trading day. Every 10-K was accepted after the close (counting from 2022-02-18, 2023-02-17, 2024-02-20, 2025-02-14
+  and 2026-02-12), so each Q4 print extends the history on three or four dates.
+- **History: each year from the latest filing that reports it,** the ten fiscal years to the latest one. Every 10-K of the range
+  reserves Item 6 ("Item 6. [Reserved]"), so each vintage takes its statement of earnings' three years and carries the earlier years
+  from the latest earlier vintage (the FY2021 10-K's 2019 and 2020 asserted equal to the FY2020 vintage's). FY21 $7.81, FY22 $6.73
+  (GAAP diluted, Consumer Health in).
+- **Kenvue: continuing operations, as published.** From the Q3 2023 release Consumer Health (Kenvue Inc.) is a discontinued
+  operation, so EPS is GAAP diluted EPS from continuing operations (the IBM Kyndryl and DTE DT Midstream reading): FY23 $5.20 (the
+  total $13.72 carries the $21.0 billion exchange-offer gain in discontinued operations), FY24 $5.79, FY25 $11.03 (no discontinued
+  operations in 2024-2025). Each year from the latest filing that reports it: the 8-K of 2023-08-30 recasts FY2022 for continuing
+  operations ($6.14, sales $79,990M, read from its date as a `history_restatements` entry: new in `build_jnj.py`, the AMGN
+  `restates_eps` and JNJ 2019 revision reading; the batch's own call, 3 classes if not read), the Q4 2023 release prints FY2022 the
+  same way (`restates_eps`), and the FY2023 10-K restates 2021-2023 (FY21 $6.66); 2020 and earlier keep Consumer Health as first
+  reported, a seam as published. The same 8-K recasts the Q2 2023 print (`restated`, from 2023-08-30: sales $21,519M against
+  $20,215M, EPS $2.05 against $1.60) and the 2022 quarters, which the Q3 2023 to Q2 2024 releases' year-ago columns equal (asserted).
+- **GAAP EPS; the adjusted figures and guides stay out, as decided in 2008** (they remove in-process research and development, the
+  litigation items listed in every year from 2008 and the after-tax intangible amortization expense). Shown in each print's EPS note
+  and in the guide line; every guidance table says "Johnson & Johnson does not provide GAAP financial measures on a forward-looking
+  basis ..." (quoted). So the last full year's GAAP EPS stands on every date (the rollover rule): FY21's $7.81 (2022), FY22's $6.73
+  (2023-01-25 on), $6.14 (2023-08-30 on), FY23's $5.20 (2024), FY24's $5.79 (2025) and FY25's $11.03 (2026). The adjusted EPS guides run
+  $10.40-10.60 to $10.02-10.07 (FY2022), $10.45-10.65 to $10.07-10.13 (FY2023, $10.00-10.10 after the separation), $10.55-10.75 to
+  $9.88-9.98 (FY2024), $10.50-10.70 to $10.80-10.90 (FY2025) and $11.43-11.63 to $10.15-10.25 (FY2026, after the Firefly Bio, Sail
+  Biomedicines and Ollin Biosciences in-process research and development).
+- **The one-off tests, every year kept.** Each Q4 release's reconciliation lists the year's items before tax; besides the recurring
+  intangible amortization, the charges summed are 19% (FY2021), 33% (FY2022), 77% (FY2023: $7,152M of litigation, the $6.9 billion talc
+  charge above all, with $10,217M in all, against $13,326M of continuing net earnings, the closest test), 55% (FY2024) and 4% (FY2025)
+  of the year's GAAP net earnings, under them (the AAPL FY2002 test), and FY2025's benefits ($6,040M of talc reserve reversal and
+  $427M of gains on securities, $6,467M) are under half of them, so its mirror is not met either. Before tax, so an upper bound on the
+  after-tax items.
+- **Forward revenue growth: the sales guides, as in 2016-2021.** Every release's guidance table gives operational sales (the
+  operational growth, method r2's local-currency guide, `rev_lc_pct`) and estimated reported sales (the dollar range, the bridge),
+  read in the column of the release's own month. The January 2022 table gives the base business, the COVID-19 vaccine and the total;
+  the total, the vaccine included, is used as in 2021 (7.0-8.5%; 0 classes the other way). From April 2022 the company "suspended
+  guidance on its COVID-19 Vaccine sales" and every table to 2025 excludes it ("5 Excludes COVID-19 Vaccine"): those guides are used as
+  published, the vaccine's sales left in the figures (decided here). The 8-K of 2023-08-30's guide excludes Consumer Health ("August
+  2023(excl. Consumer Health)", 7.5-8.5%), as the figures do from then. The Enterprise Business Review 8-K of 2023-12-05 guides 2024
+  operational sales growth of 5-6% with no dollar range (the builder now reads a growth-only guide, its bridge on the last full
+  year's sales); it is inert, as FY2024 becomes the current year only at the Q4 2023 print, whose own guide replaces it. The 8-Ks of
+  2026-07-29 and 2026-12-01 maintain the sales guide and lower the adjusted EPS guide (shown only). No release guides a quarter and
+  none withdraws a guide; no margin guide, so no guided step.
+- **A print revised: the 8-K of 2024-05-01** (Items 2.02 and 7.01, before the open) amends the Q1 2024 schedules for the proposed
+  talc plan of reorganization: pre-tax earnings $6,440M to $3,714M and GAAP EPS $2.20 to $1.34, sales and cost of products sold
+  unchanged; a `restated` entry on that print from its date (the 2019 encoding), and the Q1 2025 release's year-ago column equals it
+  (asserted). The 8-K/As of 2024-04-16 and 2025-01-22 correct a typographical midpoint and a sales line's format in text no model
+  reads (no figure changes).
+- **Year-ago columns:** each equals the year-ago release's own, its revision or the 8-K of 2023-08-30's recast (asserted).
+- **Dividends** from the first filing that states each rate: $1.13 (the Q1 2022 10-Q, from 2022-05-02; the Q1 2022 release states
+  none), $1.19, $1.24, $1.30 and $1.34 (each Q1 release, 2023-2026); each 10-K's January declaration ($1.06 to $1.30). Repurchases are
+  text.
+- **Acquisitions and divestitures as published:** Abiomed (completed 2022-12-22), Shockwave Medical, Proteologix, V-Wave, Intra-Cellular
+  Therapies and the later 2025-2026 acquisitions are in the figures as each filing states them; pro forma figures unused.
+- **Signals and rule T unchanged** (the fiscal 1997-2006 thresholds, frozen). Charges stay in, as published: Q1 2023's pre-tax loss
+  (the $6.9 billion talc charge) and Q3 2026's $34M of pre-tax earnings (the talc resolution of 2026-07-27) against year-ago quarters as
+  published.
+- **Durability: DURABLE, risk 2,** as before; the "why" quotes each 10-K's Item 1 (the healthcare field, the segments: three to the
+  FY2022 10-K, Innovative Medicine and MedTech from the FY2023 10-K; the largest products: STELARA® 9.7%, 10.2% and 12.8% of revenues
+  in 2021-2023, then DARZALEX® 13.1% and 15.0%, STELARA® falling to 6.5% in 2025 as biosimilars entered).
+- **Live themes:** GENAI (live 2022-11-30) and GLP1 (2023-08-08) join CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO,
+  each read on the vintage 10-K's own words (`theme_reads`, each word present or absent asserted). GENAI is out of scope: the FY2021
+  and FY2022 10-Ks contain no AI words (their one "generative" is in "neurodegenerative"), and the FY2023-FY2025 10-Ks' "Artificial
+  Intelligence (AI) technologies such as generative AI" sentence is a regulatory and technology risk the company bears (quoted). GLP1
+  is in scope (its scope names cardio devices, and MedTech sells cardiovascular devices) but off the watch list: no 10-K contains
+  "GLP-1", "obesity", "weight loss" or "bariatric", so no filing acknowledges it (the PEP, MNST, ABT and BSX rule; the builder now
+  allows an in-scope theme that is not acknowledged, with no watch entry). The others stay out of scope as in 2018-2021 (the FY2021
+  and FY2022 10-Ks' "sold online (eCommerce)" is Johnson & Johnson's own Consumer Health channel; the climate words a risk to its own
+  operations). The watch list stays empty.
+- **Adds nothing:** the reaffirmations; the deal and talc 8-Ks; the repurchase program; the Enterprise Business Review of 2026-12-08
+  (2029 and long-term outlooks, never the current year); the 8-K of 2023-07-24's preliminary results for a quarter already reported.
+- **No anachronism added:** Kenvue, Abiomed, Shockwave Medical, CARVYKTI®, TECVAYLI®, TALVEY® and the other names the models quote
+  are on the list with earlier dates.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates,** with no warning.
+- **Generator:** every figure from its own row, each identity asserted (U.S. plus international equals total sales; pre-tax less tax
+  equals net earnings; the years two 10-Ks on the same basis share agree; the segments add to the worldwide total; each Q4 release's
+  year equals the 10-K that follows; each year-ago column equals the year-ago release's own, its revision or the recast; the
+  revision's sales, costs and shares equal the release's; the 2026 guidance 8-Ks' sales ranges equal the release before); 586 strings
+  checked word for word against their own filings (586/586).
+- **Controls** (`controls_jnj.py` over 2022-2026, now with a control on the history restatement and on a growth-only sales guide):
+  each print's operational growth and quarter EPS, each Q4 print's full-year EPS, the two revisions' EPS (the Q2 2023 recast and the
+  Q1 2024 revision), the history restatement's EPS, each vintage's last year, each EPS guide, each sales guide, each dividend rate and
+  each fiscal year end: 115 controls, none changes an earlier date; 84 of this range's 86 print, revision, restatement, vintage, guide
+  and dividend controls change the first weekly date on or after their publication, the other 2 being the 8-K of 2023-12-05's FY2024
+  guide (inert, as said), and of the 29 fiscal year ends 10 move later dates and 19 are inert.
+- **Scans:** `forward_refs.py` 0 forward references in 88 facts (a first draft's note on the Q1 2023 print named Kenvue's later
+  listing date; it was caught here and the note moved to the Q2 2023 print, quoting that release, before any validation output);
+  `selftext.py` 0 misses in 1,365 tokens against 85 dated filings (with the earlier batches' allow list plus the method's precedent
+  names 'BSX GLP', 'DTE DT Midstream' and 'IBM Kyndryl', the generator's own sums of the reconciliations' lines, '$10,217M', '$6,467M',
+  '$4,002M' and '$1,011M', and '$1,300M', FY2017's net earnings in the carried exclusion note); `leak_scan.py` 13 hits in 123,309 (model, later token) pairs, all one coincidence (the April 2026 sales
+  guide's $100.80B midpoint, which the July 2026 guide's range starts at), the positive control finding the latest print's own token
+  in 259 of 259.
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte; the builder's new branches (a history restatement, a growth-only
+  sales guide, an in-scope theme off the watch list) are reached only from 2023-08-30, 2023-12-05 and 2023-08-08.
+- **Firewall:** FIREWALL_LINE
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 206, FAIR 36, CHEAP 17 of 259 dates** (legacy tiers AVOID 162, WATCHLIST 50, ACCUMULATE 35, BUY 12). 2022: RICH 41, FAIR
+  10, CHEAP 1 (the price 20.5-31.6x the last full year's EPS against a window median of 19.5-21.0x; FAIR and the one CHEAP date,
+  2022-02-18, from the Q4 2021 print's FY21 $7.81 and the vaccine-inclusive 7.0-8.5% guide). 2023-2025: RICH on all 156 dates (21.6-36.5x
+  against a median of 21.0-26.0x, the 56th-100th percentile, on FY22's $6.73 and $6.14, FY23's $5.20 and FY24's $5.79, each carrying
+  the year's talc and other charges). 2026: RICH 9, FAIR 26, CHEAP 16 (on FY25's $11.03, which carries the talc reserve reversal, the
+  price 19.8-25.9x after the Q4 2025 print against a median of 25.1-26.1x; RICH before it, on FY24's $5.79, and on 2026-10-30 to
+  2026-12-04).
+- **BEAR** is 2015's -3.9%/yr in 2022, 2022's -13.8%/yr from the Q4 2022 print (FY21 $7.81 to FY22 $6.73), -21.4%/yr from 2023-08-30
+  (FY21 $7.81 with Consumer Health to the recast FY22 $6.14 without it: the seam, until the FY2023 10-K), then 2023's -15.3%/yr
+  (FY22 $6.14 to FY23 $5.20) from the FY2023 10-K to the last date. **XBULL** is 2012-2014's +21.5%/yr to the FY2022 10-K, then
+  2013-2015's +17.8%/yr, 2015-2016's +8.8%/yr from the FY2023 10-K and 2023-2025's +45.6%/yr from the Q4 2025 print (FY23 $5.20 to
+  FY25 $11.03).
+- **BASE** follows the operational sales guides plus the net buyback: +7.5% to +13.1%/yr in 2022, +5.5% to +9.6%/yr in 2023 (the
+  share count falling after the exchange offer), +6.7% to +9.6%/yr in 2024, +4.6% to +7.8%/yr in 2025 and +6.7% to +8.4%/yr in 2026.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_jnj_2226.py`):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| the adjusted EPS guides as current-year EPS (the 2008 deciding call) | 219 (200 RICH to CHEAP, 17 FAIR to CHEAP, 2 FAIR to RICH; 2022-01-07 to 2026-12-18) | 223 |
+| total EPS instead of continuing operations (Kenvue's results and the exchange gain in, from the FY2023 vintage) | 100 (52 RICH to CHEAP, 26 FAIR to RICH, 15 CHEAP to RICH, 6 RICH to FAIR, 1 CHEAP to FAIR; 2023-09-29 to 2026-12-18) | 113 |
+| FY2023 excluded (a test: it passes the one-off test) | 24 (19 FAIR to RICH, 5 FAIR to CHEAP; 2026-02-13 to 2026-12-18) | 24 |
+| the 8-K of 2023-08-30's recast not read (the IBM Kyndryl reading) | 3 (RICH to FAIR, 2023-10-27 to 2023-11-17) | 14 |
+| the January 2022 guide without the vaccine | 0 | 0 |
+| no sales guide read (the latest quarter's operational growth) | 13 (10 FAIR to CHEAP, 2 FAIR to RICH, 1 RICH to FAIR; 2022-01-26 to 2026-10-23) | 21 |
+| a five-year P/E window | 38 (16 FAIR to CHEAP, 12 RICH to CHEAP, 9 RICH to FAIR, 1 CHEAP to FAIR; 2022-01-26 to 2026-12-04) | 109 |
+| every data signal at its BEAR value | 51 (36 FAIR to RICH, 9 CHEAP to RICH, 6 CHEAP to FAIR) | 0 |
+| every data signal at its XBULL value | 76 (34 RICH to FAIR, 23 FAIR to CHEAP, 19 RICH to CHEAP) | 0 |
+
+Judgement calls that could carry hindsight: keeping the 2008 reading of the adjusted measure (GAAP EPS, no EPS guide field; the guides
+as fields move 219 classes, the call every RICH date rests on); EPS from continuing operations once Kenvue is discontinued (total EPS
+moves 100 classes); the 8-K of 2023-08-30 read as restating FY2022 and the Q2 2023 print from its date (3 classes); keeping FY2023,
+whose listed charges are 77% of its continuing net earnings (24 classes if excluded); using the guides that exclude the COVID-19
+vaccine and the January 2022 total (inert); the ten-year window holding 2017's exclusion, 2011-2015's lower multiples and, from
+2023-09-29, the seam between the years with and without Consumer Health; and the theme readings (GLP1 in scope, off the watch list).
+Nothing about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
+
 ## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
 
 The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
