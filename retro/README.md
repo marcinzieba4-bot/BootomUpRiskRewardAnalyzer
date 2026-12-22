@@ -72945,6 +72945,8 @@ Judgement calls that could carry hindsight:
 - DURABLE rather than another kind (label only);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md`: hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
