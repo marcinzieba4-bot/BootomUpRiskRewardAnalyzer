@@ -5596,6 +5596,30 @@
     "first_seen": "2011-10-27",
     "approx": true,
     "note": "Vertex's brand name for ivacaftor (VRTX 2008-2013); first in Vertex's Q3 2011 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "ORKAMBI",
+    "first_seen": "2015-04-30",
+    "approx": true,
+    "note": "Vertex's brand name for lumacaftor with ivacaftor (VRTX 2014-2021); first in Vertex's Q1 2015 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "SYMDEKO",
+    "first_seen": "2018-02-13",
+    "approx": true,
+    "note": "Vertex's brand name for tezacaftor with ivacaftor (VRTX 2014-2021); first in Vertex's 8-K of 2018-02-12 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "TRIKAFTA",
+    "first_seen": "2019-10-22",
+    "approx": true,
+    "note": "Vertex's brand name for elexacaftor, tezacaftor and ivacaftor (VRTX 2014-2021); first in Vertex's 8-K of 2019-10-21 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "KAFTRIO",
+    "first_seen": "2020-07-31",
+    "approx": true,
+    "note": "Vertex's brand name for the same triple combination in Europe (VRTX 2014-2021); first in Vertex's Q2 2020 release among the filings downloaded for that batch, so approx"
    }
   ]
  }
