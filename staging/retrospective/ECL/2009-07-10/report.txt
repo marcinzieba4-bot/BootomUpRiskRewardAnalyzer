@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $37.31  ·  RETROSPECTIVE as of 2009-07-10
+  Signal: ◉ BUY   Ratio B: 0.01x   Adj gap: -0.12  [FAIRLY VALUED]
+  Point-in-time: 9 sources, latest published 2009-07-10; latest print Q1 2009 (2009-04-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Cleaning & Sanitizi  $     2.6  $   2.6  $   3.4      +0.0      +0.8
+    +13.2% revenues in 2008
+  U.S. Other Services       $     0.5  $   0.5  $   0.6      +0.0      +0.1
+    +4.2% revenues in 2008
+  International             $     3.0  $   3.0  $   3.8      +0.0      +0.8
+    +6.5% revenues in 2008
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     6.1  $   6.1  $   7.8      +0.0      +1.7
+  FY2009E = FY08 $6.14B × (1 − 1.3%: no FY09 sales guide in numbers, Q1 2009 fixed-currency growth, applied to the year); split pro rata to 2008 net sales by reportable segment at management's fixed currency rates
+  Q1 2009 (2009-04-28): net sales $1.35B -7.5%; fixed currency -1.3%;
+  gross margin 48.09% (-127.0bp), operating margin 9.79% (-136.0bp);
+  EPS $0.33 vs $0.39 (-15.4%), all before special gains and charges
+  Activity: Q1 2009 fixed-currency sales -1.3%, net sales -7.5%; special gains and charges a $34.5M net charge (a year ago a $1.9M net charge); diluted EPS $0.24 as reported ($0.41 a year ago); the release: 'excluding the impact of a change in distributor incentive programs, fixed currency sales were flat to the prior year'
+  FY09 guide (8-K of 2009-01-20, Q4 2008 release, Q1 2009 release): EPS $1.95-2.05 (excluding special gains and charges and discrete tax items); no sales guide in numbers; in words (Q1 2009 release): 'Ecolab expects modest sales growth in fixed currencies in the second quarter 2009 over the second quarter 2008; currency translation is expected to have an unfavorable effect on reported sales.'; Q2 2009 gross margin and SG&A ratio: 'Gross Margins | 48% - 49%', 'SG&A % of Sales | 36% - 37%' (components of the margin: display only)
+
+  FY2009E EPS check:  $6.1B × 10.6% pre-tax × (1−31.2%) ÷ 0.238B  =  $1.87  (FY2009E: the Q1 2009 release's $1.95-2.05 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $2.00)
+  FY2011E BEAR check: $6.1B × 10.6% ÷ 0.234B  =  $1.90  (scenario $1.60)
+  FY2011E BULL check: $7.8B × 11.0% ÷ 0.234B  =  $2.53  (scenario $2.54)
+  Every 1pp of pre-tax margin ≈ $0.18 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%     -1.3%  ⚠ BEAR  █░░░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%    -15.4%  ⚠ BEAR  █░░░
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%     -7.5%  ⚠ BEAR  █░░░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp  -136.0bp  ⚠ BEAR  █░░░
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp  -127.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   1.62 / 4.00  (back-solved from $37 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.50  →  Gap -0.12  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY08 net sales +12.2%, fixed currency +9.1%; Q1 fixed currency -1.3%, operating margin 9.79% (-136bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.7x FY09E vs a 26.6x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY09 sales guide in numbers, Q1 2009 fixed-currency sales -1.3% vs a 10.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY08 free cash flow $0.43B (operating cash flow $0.753B less capital spending $0.327B), dividend $0.56 a year, As of December 31, 2008, approximately 3.9 million shares remain to be purchased under this authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth          -1.3%     -1.0%   +0.3%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)       -15.4%    -35.0%  -19.6%  Lost volume outruns the cost savings
+  Sales growth                         -7.5%     -1.0%   +6.5%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)       -136.0bp  -210.0bp  -74.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)     -127.0bp  -190.0bp  -63.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers cleaning and san…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43  (model)  /  $37 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: Fixed-currency sales growth went from +7.2% (Q4 2008) to -1.3% (Q1 2009);
+  the bear case needs EPS (-15.4% now) and sales
+  (-7.5% now) to give way as well. Restaurants, hotels, hospitals and
+  food plants buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.00  (FY2009E: the Q1 2009 release's $1.95-2.05 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $2.00)
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 1999 25.5x, 2000 18.6x, 2001 22.8x, 2002 24.2x, 2003 23.6x, 2004 24.1x, 2005 25.3x, 2006 23.7x, 2007 24.2x, 2008 16.5x, 2009 14.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46/share
+  Current $37 vs Updated EPP $46:  -19%  ✓ BELOW panic floor — deep-value zone
+  Bear $37 vs Updated EPP $46:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0       +5.3   BASE floor (vs -1 now)
+  EPS growth (ex special items)              -11.0       +4.4   BASE floor (vs -15 now)
+  Sales growth                                 4.0      +11.5   BASE floor (vs -8 now)
+  Op. margin chg (ex special)               -100.0      +36.0   BASE floor (vs -136 now)
+  Gross margin chg (ex special)             -100.0      +27.0   BASE floor (vs -127 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.00 × (1+0.0%)² = $2.00
+  At 26x P/E (conservative):  $52/share
+  + Cumul. dividends (2yr):  +$1.15/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $52  (▲15 from $37)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 18.7x the multiple is already near its 26x median, so the conservative
+  case is a growth question: breakeven at 26x needs FY2011E EPS of $1.39,
+  i.e. -16.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $29.27  –  $52.16  (at 35th pct of range)
+  Annual dividend:      $0.56/share  (yield 1.5%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 0.83
+  1-sigma range (1yr):  $20  –  $55  ($37 ± 46%)
+  2-sigma range (1yr):  $3  –  $72
+  ────────────────────────────────────────────────────────────
+  Bear $37 requires:  ~0.0σ price move  (within normal vol range)
+  A cleaning and sanitizing company with a 0.8 beta: the stock is +25% off its March
+  low while Fixed-currency sales growth went from +7.2% (Q4 2008) to -1.3% (Q1 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.60  23.3x  $     37    72.2%     43.1%   +29.1pp  EPS -10.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.98  26.6x  $     53    20.7%     42.4%   -21.7pp  EPS -0.5%/yr (Q1 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        2.54  28.7x  $     73     5.9%     12.2%    -6.2pp  EPS +12.8%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.91  30.9x  $     90     1.1%      2.3%    -1.2pp  EPS +20.7%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $43  /  Market EV: $49  /  Current: $37
+  Conservative EV (2yr, ④): $52 + $1.15 divs = $53 total value
+  Downside (→ Bear $37): 0.8%   Upside (→ Bull $73): 95.7%   Ratio B 0.01x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $37 the market needs $49 in two years —
+  at or below the BASE case. That is a market composite of 1.62 against a model
+  read of 1.50: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.01x     -19%    -0.12  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.07x     -19%    +0.08  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.24x     -19%    -0.39  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x     -19%    -0.05  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.04x     -19%    -0.21  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.01x     -19%    +0.18  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.01x     -28%    -0.12  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.01x     -19%    +0.12  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2009 print — the next read on fixed-currency sales (-1.3% now) and the gross margin (-127.0bp now)
+  (2) Margins — operating -136.0bp in Q1 2009 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY09 outlook — EPS $1.95-2.05 (Q1 2009 release, excluding special gains and charges and discrete tax items)
+  (4) Q2 2009 sales against the release's words
+  (5) Capital return at 19x — As of December 31, 2008, approximately 3.9 million shares remain to be purchased under this authorization: management's own read of the multiple
+  ◉ BUY  |  EPP floor $46  |  ADD below ~$45  |  TRIM above $73
+════════════════════════════════════════════════════════════════════════
+

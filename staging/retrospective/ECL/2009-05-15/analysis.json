@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ECL",
+ "company": "Ecolab Inc.",
+ "as_of": "2009-05-15",
+ "price_date": "2009-05-15",
+ "price": 36.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cleaning and sanitizing signals with Ecolab's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Ecolab develops and markets premium products and services for the hospitality, foodservice, health care and industrial markets.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous national, regional and local competitors.' No Ecolab 10-K of FY2006-FY2008 calls the business cyclical",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Ecolab develops and markets premium products and services for the hospitality, foodservice, health care and industrial markets.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous national, regional and local competitors.' No Ecolab 10-K of FY2006-FY2008 calls the business cyclical. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.05x; -21% to EPP floor; model-vs-market gap -0.01; conservative 2yr +47%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.05,
+  "ratio_b_fmt": "-0.05x",
+  "epp": 46.0,
+  "epp_gap_pct": -21.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.15,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.51,
+  "adj_gap": -0.01,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 46.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.6,
+    "pe": 23.6,
+    "price": 38,
+    "desc": "EPS -10.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.98,
+    "pe": 26.6,
+    "price": 53,
+    "desc": "EPS -0.5%/yr (Q1 fixed-currency sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.54,
+    "pe": 28.9,
+    "price": 73,
+    "desc": "EPS +12.8%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.91,
+    "pe": 31.1,
+    "price": 91,
+    "desc": "EPS +20.7%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.05,
+   "epp_gap_pct": -21.2,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -21.2,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -21.2,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -21.2,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -21.2,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.05,
+   "epp_gap_pct": -21.2,
+   "adj_gap": 0.29,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.05,
+   "epp_gap_pct": -30.3,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.05,
+   "epp_gap_pct": -21.2,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ECL (retrospective, 2009-05-15) ◉ BUY — Ratio B -0.05x (-4.8% downside to Bear $38 / +101.3% upside to Bull $73) | Adj composite 1.50 vs market 1.51: gap -0.01 [FAIRLY VALUED] | -21% above the EPP floor $46 (23x FY09E $2.00) | Conservative 2-yr case: +46.6% total (+23.3%/yr) | At 18.1x FY09E the 15% hurdle price $48 sits at or below the BASE case; fixed-currency sales -1.3% and EPS -15.4% (excluding special items) in Q1 2009, forward revenues -1.3% (no FY09 sales guide in numbers, Q1 2009 fixed-currency sales); no theme in the registry is live for a cleaning and sanitizing company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EC11",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:10 ET, after the close: counts from 2009-03-02",
+   "title": "Ecolab Inc. FY2008 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465909013091/0001104659-09-013091.txt",
+   "supports": "history vintage FY2008"
+  },
+  {
+   "id": "EC15",
+   "published": "2008-02-12",
+   "filed": "accepted 2008-02-12 09:20 ET, before the open",
+   "title": "Ecolab Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465908009191/0001104659-08-009191.txt",
+   "supports": "the Q4 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC19",
+   "published": "2009-02-12",
+   "filed": "accepted 2009-02-12 09:23 ET, before the open",
+   "title": "Ecolab Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465909008592/0001104659-09-008592.txt",
+   "supports": "the Q4 2008 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC20",
+   "published": "2009-04-28",
+   "filed": "accepted 2009-04-28 09:19 ET, before the open",
+   "title": "Ecolab Q1 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465909026564/0001104659-09-026564.txt",
+   "supports": "the Q1 2009 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC23",
+   "published": "2009-01-20",
+   "filed": "accepted 2009-01-20 06:01 ET, before the open",
+   "title": "Ecolab 8-K of 2009-01-20 (Items 2.02 and 2.05, exhibit 99: the restructuring and the outlook)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465909002946/0001104659-09-002946.txt",
+   "supports": "EPS ranges in numbers for 2008 and 2009"
+  },
+  {
+   "id": "EC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:28 ET, after the close: counts from 2007-03-01",
+   "title": "Ecolab Inc. FY2006 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907015053/0001104659-07-015053.txt",
+   "supports": "history vintage FY2006 (1997-2006, restated for SFAS No. 123R); rule T"
+  },
+  {
+   "id": "EC6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 14:19 ET, during the session",
+   "title": "Ecolab Inc. FY2003 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465904006565/0001104659-04-006565.txt",
+   "supports": "rule T: 2002's sales growth excluding Europe; the 2003 split"
+  },
+  {
+   "id": "EC14",
+   "published": "2007-10-22",
+   "filed": "accepted 2007-10-22 09:26 ET, before the open",
+   "title": "Ecolab Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907076005/0001104659-07-076005.txt",
+   "supports": "the Q3 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-05-15",
+   "title": "Yahoo Finance daily prices, Ecolab Inc. common stock (NYSE: ECL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ECL/history",
+   "supports": "close $36.26 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-05-17"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
