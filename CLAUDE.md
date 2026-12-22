@@ -4386,6 +4386,11 @@ touching either directory.
   leaves FY18's $1.19 for 2020; reported-growth quarter guides and the preliminary sales 8-Ks (the TMO rule) as BASE; U.S. and
   international dollars again; EV and CRYPTO out of scope; RICH 200, FAIR 8, CHEAP 1; FY2017 kept moves 188 classes; built in a new
   session without opening the 2008-2017 outcomes (retro/README.md, "BSX 2018-2021").
+  From 2022 (`gen_bsx_2226.py`; BSX's last range): 259 dates to 2026-12-18, none refused; Item 6 reserved, so three statement years per
+  vintage; FY2022 ($0.45) excluded by the AAPL test on its summed one-offs (kept, 61 classes), FY2021 and FY2023-FY2025 kept at GAAP; the 8-K
+  of 2025-05-28's GAAP EPS "not reaffirming" voids that field only (`scope` "eps"), the 2026 guides are adjusted only (`adj_only`, FY25's $1.94
+  stands), the 8-K of 2026-09-08 is a withdrawal; GLP1 in scope, off the watch list; RICH 115, CHEAP 87, FAIR 57; built in a new session
+  without opening the 2008-2021 outcomes (retro/README.md, "BSX 2022-2026").
   DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
