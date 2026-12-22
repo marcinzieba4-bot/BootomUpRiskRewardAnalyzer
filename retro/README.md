@@ -73499,7 +73499,11 @@ Controls and checks (before any outcome):
   209 of 209 models. **Forward references:** 0 in 67 facts (a first draft's FY2021 core guide note named the Q3 2021 release's later bound; moved
   to `text_only` before any validation output). **Self-text scan:** 0 misses in 659 tokens (a first draft's Q4 2018 print note said
   "Tax Act", which that release does not; rewritten).
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 27 cutoffs (2018-01-02, every print, vintage, quarter guide, withdrawal and Item 2.02 estimate date of the range, EV's 2020-01-01,
+  CRYPTO's 2020-10-21 and 2022-01-01: 523 to 732 dates each, the 2008-2017 models included), 0 files changed and no planted text. The
+  DHR plants now include a later core growth guide for every guided quarter and the cutoff's quarters, a later withdrawal of every guided
+  year and the cutoff's year and the next, and the later vintage's EV and CRYPTO readings.
 
 Seen in the build (method behaviour, not tuned). The window's median rises from 25.6x to 32.4x as the 2008-2011 days give way to the
 later ones (the prices before 2016-07-05 and 2019-12-18 as traded with Fortive and the Dental business):
