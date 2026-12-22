@@ -4457,6 +4457,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   WATCHLIST 20, ACCUMULATE 14: the ten-year median P/E is 10x, the price 10-21x. The signals move at most 52 classes, any other call at most
   5; the adjusted basis moves 110 tiers, FY2009 52-66. The share count of FY2005 turns the buyback term (+9%/yr) on 2015-02-27. To extend:
   test FY2017 for one-off tax-law benefits; EV and CRYPTO need readings. Never run the sensitivities while the firewall runs.
+  2018-2021: 209 more weeks to 2021-12-31 (`gen_elv_2018.py`), still Anthem (ANTM). FY2017 stays at GAAP $14.35 (tax benefit 41% of the income
+  without it). All 16 EPS guides are bounds, so the last year's EPS stands: the largest call, 35 classes and 77 tiers. The FY2020 revenue guide is
+  withdrawn on 2020-04-29 (`withdrawn`). Product revenue (IngenioRx) is in the fee signal, its cost in `drugs_m`. Suits and deals are text only. RICH
+  172, FAIR 30, CHEAP 7 (all but 2020 is RICH); AVOID 160, ACCUMULATE 19, WATCHLIST 17, BUY 13. To extend: the 2022 change of name
+  and symbol, GENAI and GLP1 readings, the FY2021 10-K's missing five-year table, insurance accounting in 2023.
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
