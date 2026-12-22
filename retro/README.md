@@ -72625,6 +72625,137 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2010-2013 section): hypotheses, never inputs.
 
+### ABT 2014-2017: four more vintages, 2012 re-tested without AbbVie, 2016 distorted, St. Jude Medical as published
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at e171af86e3 (105 tickers), as the coordinating session named
+it; nothing else was merged in. The 2008-2013 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were
+built, validated, committed and run through the firewall. PFE's, BMY's, LLY's, TMO's, SYK's, ISRG's, PG's, AMGN's, ADBE's and MA's
+sections were read for method encodings only; the other tickers of this batch (ABBV, DHR, MRK, JNJ, BSX) are separate, and AbbVie's,
+Mylan's, St. Jude Medical's and Alere's own facts and prices enter no ABT model. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 1800 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1800 <dir> --from 2013-01-23 --to 2013-01-23 --forms 8-K     # the Q4 2012 release (the 2012 test)
+python3 -I retro/generators/abt/gen_abt_1417.py <dir>    # appends 2014-2017 to the 2008-2013 sheet (--check compares, cutting it back)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abt_1417.json                     # 361/361
+python3 retro/build_abt.py --weekly 2008-01-01 2013-12-31                            # regression: the 314 models byte for byte
+python3 retro/build_abt.py --weekly 2014-01-01 2017-12-31                            # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/abt/controls_abt.py --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31
+python3 retro/generators/abt/sens_abt_1417.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name (the owner's email was not used), and Yahoo's chart API served the prices. Read: the earnings releases of
+Q4 2013 to Q3 2017 (8-K Item 2.02, exhibit 99.1: the sales summary's company 'Total' row and its header, the consolidated statements
+of earnings for the quarter and the year to date or full year, the specified-items footnotes, the outlook paragraphs and the dividend
+sentences); Items 1, 1A, 5 and 6, the statements of earnings and cash flows and the segment and geographic notes of the FY2013-FY2016
+10-Ks; the Q4 2012 release's debt extinguishment sentence (for the 2012 test); and every other 8-K of 2014-2017 by its items and a
+guidance search of its exhibits: the non-GAAP baseline 8-K of 2015-01-27 (quarters recast for the discontinued businesses, no year and
+no guide: unused), the three Item 2.02 8-Ks of St. Jude Medical's comparable sales (2017-01-24, 2017-01-25, 2017-04-17: pro forma,
+unused), the CFR, Veropharm, Mylan, Zoetis, Alere, St. Jude Medical and AMO agreement and completion 8-Ks (their accretion and sales
+statements are a deal's effect or words, text only), the 8-K/As with acquired companies' statements and pro forma figures (unused),
+and the officer, by-law, auditor, debt and meeting 8-Ks: none states a guided EPS or sales number for a year beyond the releases'
+ranges. **Not read:** the 10-Qs beyond their listing, the proxy statements, the conference calls and slides (never filed), and the
+10-Ks beyond the parts named. Sources `AB45`-`AB64`; each source's date is EDGAR's acceptance time.
+
+Decided on 2026-12-22, before any 2014-2017 model was built or any outcome computed:
+
+- **Four vintages,** the FY2013 (after the close of 2014-02-21, so 2014-02-24), FY2014 (during the session, 2015-02-27), FY2015
+  (2016-02-19) and FY2016 (after the close of 2017-02-17, so 2017-02-21, the Monday a holiday) 10-Ks, each year from the latest filing
+  that reports it: Item 6's net sales and diluted EPS from continuing operations, diluted shares from the statements of earnings (from
+  these 10-Ks in millions), gross margin on cost of products sold excluding amortization plus the amortization (the 2013 definition).
+  The FY2013 10-K restates 2009-2012 without AbbVie (2012 $0.36), the FY2014 10-K 2010-2014 without the developed markets branded
+  generics pharmaceuticals business (sold to Mylan, closed 2015-02-27) and the animal health business (sold to Zoetis, 2015-02-10)
+  too (2013 $1.26, 2012 $0.15). Each Q4 print extends the history to its 10-K (FY2013 on 5 dates, FY2014 on 4, FY2015 on 3, FY2016 on
+  4); the Q4 2013 and Q4 2014 releases' twelve-month statements print the prior year on the new basis, which replaces the vintage's
+  figure from the release's date until the next 10-K (`fy_actual.restates`, new in `build_abt.py`; the FISV, CB and AMGN reading).
+- **2012 re-tested on the restated basis: distorted** (the batch's deciding call). The loss on extinguishment of debt the Q4 2012
+  release lists ($858 million after tax, $0.54) stays in continuing operations and exceeds 2012's earnings from continuing operations
+  as every filing from the Q4 2013 release restates them ($579 million, then $237 million): the AAPL FY2002 test on the latest filing
+  that reports the year (the OKE FY2001 and ABT 2001 reading). No figure excluding only it is published on that basis. Not the latest
+  year, it takes the years before it (the ACN FY02 and PFE 2003 rule), so from the Q4 2013 print (2014-01-23) the history and the P/E
+  window start with 2013 (one to four years of EPS: the bounds rule, through the engine's HON lines). One consequence, not a reason: the
+  window's days now begin on 2013-01-02, after the AbbVie separation, so no day of it pairs a price with AbbVie against EPS without it.
+- **EPS stays GAAP diluted EPS from continuing operations,** as decided in 2008: the releases' adjusted EPS removes intangible
+  amortization, cost reduction and other costs, which recur; it is shown only. **The one-off tests:** each Q4 release gives only the
+  year's net after-tax total of specified items, amortization among them. 2013 ($1.50 against the company's $2.01, then $1.26 against
+  $1.64), 2014 ($1.12 against $1.98) and 2015 ($1.72 against $2.15) pass even with the amortization counted as a one-off. 2016 fails
+  even with it left out: $2,218 million of listed after-tax charges, less the amortization at its whole pre-tax $550 million (an upper
+  bound on its after-tax amount), still exceed the year's $1,063 million of earnings from continuing operations (the Venezuela
+  exchange loss, the Mylan equity investment adjustment, acquisition costs and the deferred taxes on the pending AMO sale), so 2016
+  ($0.71) is distorted and, as the latest year, excluded with its own days ("ex-FY16"; `fy_actual.excluded`, new) from the Q4 2016
+  print; the FY2016 vintage states it.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** charges in, as published: FY2014 $1.13-1.23, $1.16-1.26 (Q2 2014,
+  stated before the developed markets business was reclassified) and $1.22-1.24 (Q3 2014, "including results from both continuing and
+  discontinued operations": the same businesses as the FY2013 vintage's continuing operations, so used as published, decided here);
+  FY2015 $1.33-1.43 to $1.59-1.61; FY2016 $1.55-1.65, $1.36-1.46, $1.26-1.36 and $0.59-0.61 (Q3 2016, with the Mylan adjustment);
+  FY2017 $0.92-1.02 (St. Jude Medical's amortization and integration in), $1.03-1.13, $0.97-0.99. The adjusted ranges ($2.16-2.26 to
+  $2.48-2.50) and the quarter guides are shown only.
+- **Forward revenue growth.** No sales guide in numbers in any filing, so BASE stays the latest quarter's operational sales growth as
+  the sales summary states it, its column order read from the header (reported before operational from Q2 2016). The 2017 releases
+  state only reported growth (St. Jude Medical, acquired 2017-01-04, in it; AMO, sold in the first quarter, out of the current quarter)
+  and a 'comparable operational' growth that adds St. Jude Medical's prior-year sales: pro forma, so shown only
+  (`comparable_op_pct`); with no growth excluding exchange stated on the reported basis, the reported growth is BASE (+29.7%, +24.4%,
+  +28.8%; the TMO, CB and SCHW acquisitions-as-published rule) and the U.S. and international signals read the reported columns.
+  Still no margin guide in numbers, so no guided step.
+- **Dividends,** each quarterly rate from the first filing that states it: $0.24 (the Q4 2014 release, declared 2014-12-12), $0.26
+  (Q4 2015) and $0.265 (Q4 2016); no 8-K states a rate earlier.
+- **Live themes.** ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD, each
+  read on the vintage 10-K's words (`theme_note`): no FY2013-FY2016 10-K contains cloud, e-commerce or streaming (asserted), Abbott
+  holds no reserves and no refining, and the FY2015-FY2016 10-Ks' only climate words are the risk factors' "global climate, extreme
+  weather and natural disasters" (quoted): all out of scope, the watch list empty. No 10-K calls the business cyclical (asserted):
+  DURABLE. Yahoo books no factor in the range. No anachronism added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none refused.
+- **Regression:** the 314 models of 2008-2013 rebuild byte for byte with the new builder and sheet.
+- **Controls** (`controls_abt.py`, in memory, 222 dates from 2013-10-01): each print's growth and quarter EPS (a 2017 print's EPS
+  only), U.S. growth, each Q4 print's full-year EPS and restated prior year (2012 kept at an absurd EPS), each vintage's last kept
+  year, each GAAP EPS guide and each dividend rate: 61 controls, none changes an earlier date, 60 change the first weekly date on or
+  after their publication, 1 inert (the Q4 2016 print's full-year EPS, excluded by design).
+- **Leak scan:** 0 hits in 68,871 pairs; positive control 209 of 209 (its first run flagged the vintages' business line, which
+  repeated the AbbVie distribution's words: now the 10-K's own segments). **Forward references:** 0 in 59 facts (the first run caught
+  the FY2013 vintage citing the Q4 2014 release's 2013 test and the Q3 2014 print's note naming the later animal health
+  reclassification; both fixed before any validation output). **Self-text scan:** 3 misses in 853 tokens against 66 filings, all
+  method words or a next-print label ("2001" and "2002" of the AAPL FY2002 and ABT 2001 rule names, "July" of "mid-July"); its first run
+  also caught a derived "$1,668M" in the 2016 note, now the filed figures.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): 0 files changed and no
+  planted text at all 22 cutoffs (2014-01-01, every print, vintage and dividend date, and 2018-01-01: 314 to 523 dates each); the
+  plants now include a print restating every year of the vintage (one excluded), a later Q4 print excluding its own year, a
+  vintage's planted theme reading and a planted comparable growth. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 136, CHEAP 54, FAIR 19 of 209 dates;** legacy tier AVOID 109, BUY 50, WATCHLIST 29, ACCUMULATE 21.
+- **RICH on every date of 2014-01-03 to 2015-01-23** (the 2013 days at 22-25x FY13's $1.50 against 31-33x FY14E $1.18), mixed
+  February-July 2015, **CHEAP on every date of 2015-08-07 to 2016-04-15 and most of May-September 2016** (26-28x the FY15E and FY16E
+  guides, at the 0th-40th percentile of a window whose 2013-2014 days sit at 28-41x on the restated $1.26 and $1.12, with BASE +5% to
+  +11% on operational growth), **RICH from the Q3
+  2016 print** (FY16E $0.60), FAIR from the Q1 2017 print to 2017-06-02 on the St. Jude Medical quarters' reported growth, RICH again
+  from 2017-06-09 (40-60x FY17E $0.97-1.08).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_abt_1417.py`; no outcome
+consulted):
+- **2012 kept on the restated basis** (the history from each 10-K's first restated year, 2009 or later; the added years' revenue held at
+  the vintage's earliest figure): 147 classes (106 RICH and 19 FAIR to CHEAP, 22 RICH to FAIR), the batch's largest call;
+- **the adjusted basis** (history and guides): 100 classes; **the adjusted ranges alone as current-year EPS:** 137 classes;
+- **2016 kept at GAAP $0.71:** 29 classes (24 RICH to FAIR, 5 FAIR to CHEAP, all from 2017-04-20);
+- **BASE on reported sales growth** (exchange in, 2014-2016): 34 classes; **2017 BASE on comparable operational growth:** 8 classes
+  (FAIR to RICH, 2017-04-20 to 2017-08-11);
+- **the Q3 2014 total-company range unused:** 0; **a five-year P/E window:** 0 (the window starts in 2013 anyway);
+- **every data signal at its BEAR value:** 53 classes; **at its XBULL value:** 45.
+
+Judgement calls that could carry hindsight:
+- 2012 re-tested on the restated continuing basis and read as distorted by its debt extinguishment loss, which starts the history and
+  the window with 2013 (147 classes if kept);
+- GAAP EPS rather than the adjusted figure (as decided in 2008; 100-137 classes);
+- 2016 read as distorted with the amortization bounded at its pre-tax amount (29 classes if kept);
+- the 2017 reported growth, with St. Jude Medical in, as BASE (8 classes on comparable growth);
+- the Q3 2014 total-company GAAP range used as published (0 classes);
+- the frozen signals and rule-T thresholds of 2008, chosen by a builder who knows the later years;
+- DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
+
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
 The BSX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
