@@ -4535,7 +4535,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- NOV notes start -->
   NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
-  `staging/retrospective/NOV` (2008-01-04 to 2017-12-29, 523 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  `staging/retrospective/NOV` (2008-01-04 to 2021-12-30, 732 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
   Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
   lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
   `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
@@ -4552,4 +4552,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Annual Reports 2014-2016 hold stray blanks: `sq()` matches without them. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope by `theme_reads`. RICH
   157 (all of 2014-2015), CHEAP 50 (from 2016-10-28), FAIR 2. No EPS derived: deriving it would move 22 classes toward CHEAP. Next: EV and CRYPTO (2020) need
   readings, and Yahoo's 2023 factor its record (README, "NOV 2014-2017").
+  2018-2021 (209 dates, `gen_nov_2018.py`): every year as reported, FY2015 still DKK 12.58; IFRS 9, 15 and 16 restated nothing. The outlook was also raised between results on 2020-10-08 and 2021-10-29
+  (own sources), and Q2 2021 came after the close of 2021-08-04, so it counts from the 5th. Segment names change with Q4 2017, Q4 2018 and Q4 2019 (`dc_name`, `DC_SIGNAL`; `bio_name` 'Biopharm'). Q1 2019's
+  margin leaves out the DKK 510M write-down reversal. EV and CRYPTO are out of scope. RICH 165, CHEAP 43 (2019-02-01 to 2019-10-25, March 2020), FAIR 1. A five-year P/E window would move 24 classes, a derived EPS
+  8, all toward CHEAP. Next: Yahoo's 2023-09-13 factor needs its record, GENAI and GLP1 their readings (README, "NOV 2018-2021").
 <!-- NOV notes end -->

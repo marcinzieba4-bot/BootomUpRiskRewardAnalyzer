@@ -77702,7 +77702,7 @@ From 2013 Core EPS is on the wider definition of November 2012.
 
 <!-- end of AZN -->
 
-## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2017
+## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2021
 
 The NOV series is **Novo Nordisk A/S** (NOV is its Xetra symbol and only the series key), not NOV Inc., the oilfield equipment maker on the
 NYSE whose Yahoo symbol is plain "NOV": that symbol is never fetched. The series has its own fact sheet (`retro/facts/NOV.json`,
@@ -78051,6 +78051,106 @@ US pricing pressure left to the signals, the outlook and the price, since no reg
 come first, then the Annual Report 2017. FY2015's 12.58 must stay: no annual report prints it, so the generator carries it from `NN56`. New accounting
 standards (IFRS 9 and 15 in 2018, IFRS 16 in 2019) may restate a year-ago quarter; the assertion that each equals its own announcement
 will say so. EV (2020-01-01), CRYPTO (2020-10-21) and later themes need their entries in `theme_reads`, in the vintage then in force.
+
+### NOV 2018-2021: 209 more dates (732 in all)
+
+Every weekly date of 2018-01-05 to 2021-12-30, none refused; the method is still r2, the engine template and its thresholds are unchanged, and the
+523 models of 2008-2017 rebuild byte for byte. The base is `claude/optimistic-newton-fk4979` at 1962ec94c4. NOV's earlier outcomes, SERIES.md and
+FINDINGS.md, and any other ticker's, were not opened before these models, their checks and this section were committed.
+
+```bash
+python3 retro/tools/edgar.py fetch 353278 DIR --from 2017-10-15 --to 2021-12-31 --forms 6-K      # after 'index'; about 13 minutes
+python3 -I retro/generators/nov/gen_nov_2018.py DIR       # extends retro/facts/NOV.json; asserts the 2008-2017 sheet by its hash
+python3 -I retro/tools/verbatim.py DIR/checklist_2018.json                                        # 398/398
+python3 retro/build_nov.py --weekly 2018-01-01 2021-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/2018-*/ --no-index   # .. 2021, four at once
+python3 retro/generators/nov/controls_nov.py --from 2017-12-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --part 0/4    # .. 3/4, at once
+python3 retro/generators/nov/sens_nov_2018.py SCRATCH --part 0/4                                  # .. 3/4, at once
+```
+
+**Filings read.** The 16 results announcements of Q4 2017 to Q3 2021, the four annual reports of FY2017-FY2020 and the two announcements that
+raised the outlook between results (8 October 2020, 29 October 2021), all on Form 6-K (sources `NN66`-`NN87`). The other 6-Ks of the range (about 340)
+were searched by script for changes to the outlook: that of 26 March 2020 maintains it, and none gives another new number. **Not read:** the
+20-Fs, the webcasts and presentations, the annual reports beyond the parts named in "NOV" above. From Q1 2018 some filings are page text with
+the cells run together, and the Annual Report 2018 has blanks inside figures: the generator matches without blanks and cell bars, and the
+checklist holds the filing's own characters.
+
+**Dates.** As before, an announcement counts from its printed date when its call is at 13.00. Two do not:
+- **Q2 2021** is dated 4 August 2021, a day before the calendar's 5 August, and its call was at 19.00 CEST, after the 17:00 close (6-K accepted 18:36). It counts from 2021-08-05.
+- **The raised outlook of 8 October 2020** prints no time and calls investors for 08.30 the next morning (6-K accepted 21:23). It counts from 2020-10-09. That of 29 October 2021 has a 6-K accepted at 15:41, before the close, so it counts from its own day.
+
+The Q3 2020 print came on Friday 2020-10-30, so that week's date is the print's own day. The annual reports count from their 6-Ks: 2018-02-08, 2019-02-05 and 2021-02-04
+(both accepted after the close the day before) and 2020-02-05, the day of the Q4 2019 print.
+
+**Prices.** Yahoo has no row without volume in 2018-2021, so `price_exclusions` gains nothing; no day-to-day jump over 25% and no gap over six days is
+left, and the reports' year-end prices agree within 0.5%.
+
+**Encodings (the rules of 2008-2017; what was new was decided before any model was built).**
+
+- **EPS as reported**: DKK 15.39, 15.93, 16.38 and 18.01 for 2017-2020. No year is adjusted or excluded. FY2015 stays at 12.58, carried from `NN56` (the reports' summaries print 13.52).
+- **New accounting standards moved nothing.** IFRS 9 and 15 (2018) and IFRS 16 (2019) were adopted without restated comparatives; every earlier quarter shown in every announcement equals its own announcement.
+- **Operating margin without a one-off** only where the announcement adjusts for it and states the amount. That is one case: Q1 2019 leaves out the DKK 510M
+  reversal of write-downs on prelaunch inventory (+65bp against +239bp reported). The severance cost of Q3 2018, the priority review voucher of Q4 2018
+  and the COVID-19 stocking of Q1 2020 are adjusted for in growth rates only, with no amount, so those quarters stay as reported. No class depends on this.
+- **Outlook.** Every sales outlook is a numeric range: FY2018 2-5%, 3-5%, 3-5%, 4-5%; FY2019 2-5%, 2-5%, 4-6%, 5-6%; FY2020 3-6%, 3-6%, 3-6%, 5-8% (8 October), 5-8%;
+  FY2021 5-9%, 6-10%, 10-13%, 12-15% (29 October), 12-15%. From Q1 2019 the company writes 'at CER' (constant exchange rates) for 'in local currencies', the
+  same measure; the models keep their own words and quote the company's. The two October announcements give no kroner effect, so the last one stated stands.
+- **Names.** The diabetes and obesity segment is 'Diabetes care and obesity' from Q4 2017, 'Diabetes and obesity' from Q4 2018 and 'Diabetes and Obesity care' from Q4 2019, when
+  biopharmaceuticals become 'Biopharm' (`dc_name`, `bio_name`), each from the first print that uses it. The lines are unchanged.
+- **Dividend** 7.85, 8.15, 8.35 and 9.10, each from its proposal; interim dividends change nothing when announced.
+- **EV (live 2020-01-01) and CRYPTO (2020-10-21) do not apply**, nor do the four earlier themes. The Annual Reports 2018 and 2019 name electric vehicles only for the
+  company's own cars; none of the four contains 'crypto', 'blockchain', 'cloud', 'e-commerce' or 'Amazon'. Each vintage in force carries its reading. Kind DURABLE, risk 2, as before.
+
+**Results.** CHEAP 43, FAIR 1, RICH 165 of 209; tiers BUY 104, ACCUMULATE 19, WATCHLIST 37, AVOID 49.
+
+| Year | Dates | CHEAP / FAIR / RICH | BUY / ACCUMULATE / WATCHLIST / AVOID | P/E on the last full year's EPS |
+|---|---|---|---|---|
+| 2018 | 52 | 2 / 1 / 49 | 52 / 0 / 0 / 0 | 17.8-23.4x |
+| 2019 | 52 | 39 / 0 / 13 | 48 / 4 / 0 / 0 | 19.7-24.6x |
+| 2020 | 53 | 2 / 0 / 51 | 4 / 8 / 26 / 15 | 21.9-27.7x |
+| 2021 | 52 | 0 / 0 / 52 | 0 / 7 / 11 / 34 | 23.5-42.5x |
+
+- **2018 is RICH on weak signals, not on price.** The P/E is below the 80th percentile of its own range on all 52 dates, and every date is BUY by tier, but sales in kroner fell
+  4-5% in the first three prints. The tier follows ratio B, the class the gap between the composites: 60 dates are RICH and BUY (49, 9 and 2 in 2018, 2019 and 2020).
+- CHEAP on 2018-10-12 and 2018-10-26, then on every date from 2019-02-01 (the Q4 2018 print) to 2019-10-25, and on 2020-03-13 and 2020-03-20.
+- RICH from 2020-03-27 on; the price is above the BULL price on 24 dates, all in 2021.
+- BASE is 5.1-8.8%/yr to 2020 and rises to 15.7% in 2021 with the outlook. BULL (the EPS CAGR) falls from 21.1% to 13.0%; from late 2021 BASE sets it. The panic floor is 17-18x. No EPS year fell, so BEAR stays the 0% cap.
+
+How far each call moves the classes (`sens_nov_2018.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| a five-year P/E window | 24 (16 RICH to CHEAP, 7 RICH to FAIR, 1 FAIR to CHEAP) | 24 |
+| current-year EPS derived from the outlook's operating profit, financial and tax figures | 8 (5 RICH to CHEAP, 2 RICH to FAIR, 1 FAIR to CHEAP) | 64 |
+| FY2010 EPS without the ZymoGenetics gain | 5 (more favourable) | 16 |
+| no net buyback in BASE | 5 (less favourable) | 0 |
+| BASE on the high / the low end of the outlook | 5 (more favourable) / 4 (less) | 0 / 0 |
+| BASE on the outlook's growth in kroner | 4 (3 less favourable, 1 more) | 0 |
+| FY2015 EPS as reported, with the NNIT gain (13.52) | 0 | 1 |
+| Q1 2019's operating margin as reported / Q1 2020's year-ago quarter without the reversal | 0 / 0 | 0 / 0 |
+| the two October outlooks left for the next announcement | 0 | 0 |
+| Yahoo's rows with nothing excluded | 0 | 0 |
+| every data signal at BEAR / at XBULL | 44 / 124 | 0 / 0 |
+
+**The size of the no-derived-EPS rule.** No EPS is guided, so each date is priced on last year's. EPS grew only 2.9%, 3.5% and 2.8% in 2017-2019, then 10.0% in 2020, so deriving it
+from the outlook moves 8 classes here (84 in 2010-2013, 22 in 2014-2017), all toward CHEAP, and 64 tiers. For the first time another call, the length of the P/E window, moves more.
+
+**Validation.** Verbatim 398/398. `retro_tool run` passes on all 209 (37 calendar-year warnings: next print dates in the filings' own calendars). Controls: 53
+(14, 13, 13 and 13), none changes an earlier date, 2 inert (the full-year EPS in the Q4 2019 and Q4 2020 prints: the annual report, public by the first weekly date after, replaces it).
+`forward_refs`: 0. `leak_scan --from 2018-01-01`: 1 hit, false: 'Diabetes care & obesity' on 2018-02-02 is the signal's name from the print of the day before, and the group's from
+the Annual Report 2017 a week later; positive control 209 of 209. `selftext`: 8 misses, all method words ("EPS DKK" and "TV"). `firewall.py`, whose NOV planting now covers the EV
+and CRYPTO readings and `bio_name`: at 23 cutoffs, one at a time (2018-01-01, each of the 21 publication dates, 2022-01-01), 0 files
+changed and 0 models hold planted text (523 models before the first, 732 before the last)
+
+**Judgement calls that could carry hindsight.** The session knew what followed, above all the success of the GLP-1 medicines. Each call follows an existing rule and preceded any outcome: no EPS derived
+from the outlook (deriving it is more favourable: 8 classes, 64 tiers); the ten-year window, kept through a changed growth rate (a five-year one is more favourable: 24 classes); Q1 2019's margin without
+the reversal and the three one-offs without an amount left in; the Q2 2021 print and the October 2020 outlook a day after their printed dates; EV and CRYPTO read as out of scope. The obesity
+business is not singled out: it is part of its segment, as the company reports it.
+
+**Extending to 2022 and later.** Write the next generator on this one (a new `BASE_SHA`, a later `RANGE_END`), `price_exclusions` first. The Q4 2021 results of 2 February 2022 come first, then the Annual
+Report 2021. FY2015's 12.58 stays in the history to the FY2024 vintage. The builder refuses every date from Yahoo's next factor (2023-09-13) until its `splits` record is in the sheet. A new name for either
+segment needs `dc_name` or `bio_name`, and the diabetes one an entry in the builder's `DC_SIGNAL`. GENAI (2022-11-30) and GLP1 (2023-08-08) need their readings; GLP1's registered scope is the businesses the medicines hurt, and
+Novo Nordisk is their maker. An outlook can change between results: search every 6-K for 'raises', 'narrows' and 'outlook'.
 
 <!-- end of NOV -->
 
