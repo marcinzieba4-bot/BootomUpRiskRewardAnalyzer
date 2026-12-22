@@ -4438,7 +4438,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 ## The ELV, VRTX, GILD, SNW, AZN and NOV batch
 
 <!-- ELV notes start -->
-  ELV (WellPoint, Inc., later Anthem and Elevance Health): in progress, no range merged yet.
+  ELV (WellPoint, Inc., NYSE: WLP on these dates; Anthem, Inc. to 2004, later Anthem and Elevance Health; the 107th ticker, in staging):
+  105 weeks, 2008-01-04 to 2009-12-31, none refused. ELV is only the series key. A managed-care insurer on the UNH signal set in its own
+  terms (premiums, benefit expense ratio, fees, SG&A ratio, operating gain margin); revenue is operating revenue, the guided measure. GAAP
+  EPS: the adjusted $5.48 for 2008 also drops realized losses, which recur. FY1999 is distorted, so the history starts with FY2000 (2000-2001 on
+  the listing's shares); the window runs from the 2001-10-30 listing. One split, 2005-06-01. No dividend. The FY2009 guide stays at
+  $5.06-5.12, without the NextRx gain. Merger shares make the buyback term negative (BASE about -10 to -12%/yr). CHEAP 101, RICH 4, BUY on
+  all; FY1999 or the 2000-2001 EPS move 4 classes, the signals at BEAR 25, the adjusted basis none. To extend: a dividend encoding, the
+  change of name and symbol (retro/README.md, "ELV").
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
