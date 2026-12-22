@@ -813,6 +813,265 @@
    "title": "Anthem, Inc. Q1 2021 10-Q",
    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603921000041/0001156039-21-000041.txt",
    "supports": "the states of the deals and of the litigation text"
+  },
+  "EL117": {
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-16 16:01 ET, after the close: counts from 2022-02-17",
+   "title": "Anthem, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603922000009/0001156039-22-000009.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL118": {
+   "published": "2023-02-16",
+   "filed": "accepted 2023-02-15 16:44 ET, after the close: counts from 2023-02-16",
+   "title": "Elevance Health, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603923000007/0001156039-23-000007.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL119": {
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-21 16:30 ET, after the close: counts from 2024-02-22",
+   "title": "Elevance Health, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000015/0001156039-24-000015.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL120": {
+   "published": "2025-02-20",
+   "filed": "accepted 2025-02-20 15:58 ET, during the session",
+   "title": "Elevance Health, Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000010/0001156039-25-000010.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL121": {
+   "published": "2026-02-06",
+   "filed": "accepted 2026-02-06 14:57 ET, during the session",
+   "title": "Elevance Health, Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/0001156039-26-000013.txt",
+   "supports": "statements of income and balance sheets, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL122": {
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 06:08 ET, before the open",
+   "title": "Anthem, Inc. Q4 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312522017585/0001193125-22-017585.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL123": {
+   "published": "2022-04-20",
+   "filed": "accepted 2022-04-20 06:05 ET, before the open",
+   "title": "Anthem, Inc. Q1 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312522110122/0001193125-22-110122.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL124": {
+   "published": "2022-07-20",
+   "filed": "accepted 2022-07-20 06:06 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312522197362/0001193125-22-197362.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL125": {
+   "published": "2022-10-19",
+   "filed": "accepted 2022-10-19 06:04 ET, before the open",
+   "title": "Elevance Health, Inc. Q3 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312522264838/0001193125-22-264838.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL126": {
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-25 06:04 ET, before the open",
+   "title": "Elevance Health, Inc. Q4 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312523014676/0001193125-23-014676.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL127": {
+   "published": "2023-04-19",
+   "filed": "accepted 2023-04-19 06:05 ET, before the open",
+   "title": "Elevance Health, Inc. Q1 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312523105591/0001193125-23-105591.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL128": {
+   "published": "2023-07-19",
+   "filed": "accepted 2023-07-19 06:04 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312523189147/0001193125-23-189147.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL129": {
+   "published": "2023-10-18",
+   "filed": "accepted 2023-10-18 06:05 ET, before the open",
+   "title": "Elevance Health, Inc. Q3 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312523258013/0001193125-23-258013.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL130": {
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 06:04 ET, before the open",
+   "title": "Elevance Health, Inc. Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312524013498/0001193125-24-013498.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL131": {
+   "published": "2024-04-18",
+   "filed": "accepted 2024-04-18 06:07 ET, before the open",
+   "title": "Elevance Health, Inc. Q1 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312524099824/0001193125-24-099824.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL132": {
+   "published": "2024-07-17",
+   "filed": "accepted 2024-07-17 06:09 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000101/0001156039-24-000101.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL133": {
+   "published": "2024-10-17",
+   "filed": "accepted 2024-10-17 06:02 ET, before the open",
+   "title": "Elevance Health, Inc. Q3 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000119/0001156039-24-000119.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL134": {
+   "published": "2025-01-23",
+   "filed": "accepted 2025-01-23 06:03 ET, before the open",
+   "title": "Elevance Health, Inc. Q4 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000007/0001156039-25-000007.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL135": {
+   "published": "2025-04-22",
+   "filed": "accepted 2025-04-22 06:05 ET, before the open",
+   "title": "Elevance Health, Inc. Q1 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000056/0001156039-25-000056.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL136": {
+   "published": "2025-07-17",
+   "filed": "accepted 2025-07-17 06:03 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000111/0001156039-25-000111.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL137": {
+   "published": "2025-10-21",
+   "filed": "accepted 2025-10-21 06:01 ET, before the open",
+   "title": "Elevance Health, Inc. Q3 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312525244191/0001193125-25-244191.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL138": {
+   "published": "2026-01-28",
+   "filed": "accepted 2026-01-28 06:03 ET, before the open",
+   "title": "Elevance Health, Inc. Q4 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000006/0001156039-26-000006.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL139": {
+   "published": "2026-04-22",
+   "filed": "accepted 2026-04-22 06:02 ET, before the open",
+   "title": "Elevance Health, Inc. Q1 2026 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000039/0001156039-26-000039.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL140": {
+   "published": "2026-07-15",
+   "filed": "accepted 2026-07-15 06:01 ET, before the open",
+   "title": "Elevance Health, Inc. Q2 2026 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000058/0001156039-26-000058.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL141": {
+   "published": "2026-10-21",
+   "filed": "accepted 2026-10-21 06:01 ET, before the open",
+   "title": "Elevance Health, Inc. Q3 2026 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000068/0001156039-26-000068.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL142": {
+   "published": "2022-06-29",
+   "filed": "accepted 2022-06-28 16:31 ET, after the close: counts from 2022-06-29",
+   "title": "Anthem, Inc. 8-K of 2022-06-28 (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312522183957/0001193125-22-183957.txt",
+   "supports": "the change of name to Elevance Health, Inc. and the symbol ELV"
+  },
+  "EL143": {
+   "published": "2022-04-04",
+   "filed": "accepted 2022-04-01 16:31 ET, after the close: counts from 2022-04-04",
+   "title": "Anthem, Inc. 2022 proxy statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603922000047/0001156039-22-000047.txt",
+   "supports": "the symbol the new name takes"
+  },
+  "EL144": {
+   "published": "2022-10-19",
+   "filed": "accepted 2022-10-19 12:38 ET, during the session",
+   "title": "Elevance Health, Inc. Q3 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603922000084/0001156039-22-000084.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL145": {
+   "published": "2024-07-17",
+   "filed": "accepted 2024-07-17 15:01 ET, during the session",
+   "title": "Elevance Health, Inc. Q2 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000104/0001156039-24-000104.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL146": {
+   "published": "2024-10-18",
+   "filed": "accepted 2024-10-17 17:01 ET, after the close: counts from 2024-10-18",
+   "title": "Elevance Health, Inc. Q3 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000122/0001156039-24-000122.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL147": {
+   "published": "2025-10-21",
+   "filed": "accepted 2025-10-21 11:11 ET, during the session",
+   "title": "Elevance Health, Inc. Q3 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000136/0001156039-25-000136.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL148": {
+   "published": "2022-07-20",
+   "filed": "accepted 2022-07-20 14:44 ET, during the session",
+   "title": "Elevance Health, Inc. Q2 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603922000081/0001156039-22-000081.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL149": {
+   "published": "2023-04-20",
+   "filed": "accepted 2023-04-19 16:18 ET, after the close: counts from 2023-04-20",
+   "title": "Elevance Health, Inc. Q1 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603923000054/0001156039-23-000054.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL150": {
+   "published": "2024-04-18",
+   "filed": "accepted 2024-04-18 14:16 ET, during the session",
+   "title": "Elevance Health, Inc. Q1 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603924000066/0001156039-24-000066.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL151": {
+   "published": "2026-03-02",
+   "filed": "accepted 2026-03-02 06:03 ET, before the open",
+   "title": "Elevance Health, Inc. 8-K of 2026-03-02 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000022/0001156039-26-000022.txt",
+   "supports": "the notice from CMS"
+  },
+  "EL152": {
+   "published": "2026-04-22",
+   "filed": "accepted 2026-04-22 10:09 ET, during the session",
+   "title": "Elevance Health, Inc. Q1 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000043/0001156039-26-000043.txt",
+   "supports": "the states of the deals and of the litigation text"
+  },
+  "EL153": {
+   "published": "2026-07-15",
+   "filed": "accepted 2026-07-15 11:27 ET, during the session",
+   "title": "Elevance Health, Inc. Q2 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000060/0001156039-26-000060.txt",
+   "supports": "the states of the deals and of the litigation text"
   }
  },
  "history_vintages": [
@@ -3132,6 +3391,839 @@
    "debt_to_cap": 38.7,
    "cloud_words": "Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract",
    "cloud_text": "names cloud only in an accounting standard ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract') and in a vendor's services to the company ('cloud infrastructure and multi-cloud management services')"
+  },
+  {
+   "published": "2022-02-17",
+   "sources": [
+    "EL53",
+    "EL54",
+    "EL55",
+    "EL91",
+    "EL92",
+    "EL93",
+    "EL94",
+    "EL117"
+   ],
+   "fy_label": "FY21",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in the United States in terms of medical membership, serving greater than 45 million medical members through our affiliated health plans as of December 31, 2021.' 'Our profitability depends in large part on accurately predicting and pricing healthcare costs and on our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs or PBM products or services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'",
+   "eps_normalized": {
+    "2012": 8.17,
+    "2013": 8.67,
+    "2014": 8.96,
+    "2015": 9.38,
+    "2016": 9.21,
+    "2017": 14.35,
+    "2018": 14.19,
+    "2019": 18.47,
+    "2020": 17.98,
+    "2021": 24.73
+   },
+   "eps_sources": {
+    "2012": "EL55",
+    "2013": "EL91",
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL117",
+    "2021": "EL117"
+   },
+   "eps_published": {
+    "2012": "2017-02-22",
+    "2013": "2018-02-21",
+    "2014": "2019-02-20",
+    "2015": "2020-02-19",
+    "2016": "2021-02-19",
+    "2017": "2021-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2022-02-17",
+    "2021": "2022-02-17"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2012": 60.514,
+    "2013": 70.1914,
+    "2014": 73.022,
+    "2015": 78.405,
+    "2016": 84.194,
+    "2017": 89.061,
+    "2018": 91.341,
+    "2019": 103.141,
+    "2020": 120.808,
+    "2021": 136.943
+   },
+   "revenue_sources": {
+    "2012": "EL55",
+    "2013": "EL91",
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL117",
+    "2021": "EL117"
+   },
+   "diluted_shares_m": {
+    "2012": 324.8,
+    "2013": 303.8,
+    "2014": 285.9,
+    "2015": 272.9,
+    "2016": 268.1,
+    "2017": 267.8,
+    "2018": 264.2,
+    "2019": 260.3,
+    "2020": 254.3,
+    "2021": 246.8
+   },
+   "shares_sources": {
+    "2012": "EL53",
+    "2013": "EL54",
+    "2014": "EL55",
+    "2015": "EL91",
+    "2016": "EL92",
+    "2017": "EL93",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL117",
+    "2021": "EL117"
+   },
+   "shares_published": {
+    "2012": "2015-02-24",
+    "2013": "2016-02-19",
+    "2014": "2017-02-22",
+    "2015": "2018-02-21",
+    "2016": "2019-02-20",
+    "2017": "2020-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2022-02-17",
+    "2021": "2022-02-17"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2012 $8.18, 2013 $8.20, 2014 $8.99); 2017 is GAAP, with a one-time tax-law benefit of $1,108.3M in its $3,842.8M of net income, under the income without it, so the year stays; the company's adjusted $12.04 also leaves out investment results and amortization",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 5.12,
+   "dividend_note": "$5.12 a year: 'On January 25, 2022, our Audit Committee declared a quarterly cash dividend to shareholders of $1.28 per share' (FY21 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, IngenioRx, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     38.809,
+     5.7
+    ],
+    [
+     "Government Business",
+     82.919,
+     15.9
+    ],
+    [
+     "IngenioRx",
+     12.655,
+     21.9
+    ],
+    [
+     "Other",
+     2.56,
+     18.9
+    ]
+   ],
+   "groups_basis": "FY21 operating revenue (FY21 growth)",
+   "company": "Anthem, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ANTM",
+   "listing_quote": "under the symbol “ANTM",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 5.47,
+   "prev_fy_op_margin_note": "operating gain $7,489M / operating revenue $136,943M (FY2021 10-K)",
+   "prev_fy_pretax_margin": 5.79,
+   "prev_fy_pretax_margin_note": "income before income taxes $7,925M / operating revenue $136,943M (FY2021 10-K)",
+   "prev_fy_ber": 87.45,
+   "prev_fy_sgar": 11.62,
+   "prev_fy_sales_growth": 13.4,
+   "prev_fy_premium_growth": 12.7,
+   "tax_rate": 0.2309,
+   "tax_note": "tax $1,830M on pre-tax $7,925M (FY2021 10-K)",
+   "cash_inv_b": 33.66,
+   "cfo_b": 8.364,
+   "debt_to_cap": 38.9,
+   "cloud_words": "certain cloud infrastructure and multi-cloud management services",
+   "cloud_text": "names cloud only in vendors' services to the company ('certain cloud infrastructure and multi-cloud management services')"
+  },
+  {
+   "published": "2023-02-16",
+   "sources": [
+    "EL54",
+    "EL55",
+    "EL91",
+    "EL92",
+    "EL93",
+    "EL94",
+    "EL117",
+    "EL118"
+   ],
+   "fy_label": "FY22",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 47.5 million medical members through our affiliated health plans as of December 31, 2022.' 'Our profitability depends on accurately predicting and pricing healthcare costs and our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs or PBM products or services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'",
+   "eps_normalized": {
+    "2013": 8.67,
+    "2014": 8.96,
+    "2015": 9.38,
+    "2016": 9.21,
+    "2017": 14.35,
+    "2018": 14.19,
+    "2019": 18.47,
+    "2020": 17.98,
+    "2021": 24.73,
+    "2022": 24.81
+   },
+   "eps_sources": {
+    "2013": "EL91",
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL118",
+    "2022": "EL118"
+   },
+   "eps_published": {
+    "2013": "2018-02-21",
+    "2014": "2019-02-20",
+    "2015": "2020-02-19",
+    "2016": "2021-02-19",
+    "2017": "2021-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2023-02-16",
+    "2022": "2023-02-16"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2013": 70.1914,
+    "2014": 73.022,
+    "2015": 78.405,
+    "2016": 84.194,
+    "2017": 89.061,
+    "2018": 91.341,
+    "2019": 103.141,
+    "2020": 120.808,
+    "2021": 136.943,
+    "2022": 155.66
+   },
+   "revenue_sources": {
+    "2013": "EL91",
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL118",
+    "2022": "EL118"
+   },
+   "diluted_shares_m": {
+    "2013": 303.8,
+    "2014": 285.9,
+    "2015": 272.9,
+    "2016": 268.1,
+    "2017": 267.8,
+    "2018": 264.2,
+    "2019": 260.3,
+    "2020": 254.3,
+    "2021": 246.8,
+    "2022": 242.8
+   },
+   "shares_sources": {
+    "2013": "EL54",
+    "2014": "EL55",
+    "2015": "EL91",
+    "2016": "EL92",
+    "2017": "EL93",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL118",
+    "2022": "EL118"
+   },
+   "shares_published": {
+    "2013": "2016-02-19",
+    "2014": "2017-02-22",
+    "2015": "2018-02-21",
+    "2016": "2019-02-20",
+    "2017": "2020-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2023-02-16",
+    "2022": "2023-02-16"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2013 $8.20, 2014 $8.99); 2017 is GAAP, with a one-time tax-law benefit of $1,108.3M in its $3,842.8M of net income, under the income without it, so the year stays; the company's adjusted $12.04 also leaves out investment results and amortization",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 5.92,
+   "dividend_note": "$5.92 a year: 'On January 24, 2023, our Audit Committee declared a quarterly cash dividend to shareholders of $1.48 per share' (FY22 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, CarelonRx, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     41.674,
+     7.4
+    ],
+    [
+     "Government Business",
+     96.81,
+     16.8
+    ],
+    [
+     "CarelonRx",
+     14.974,
+     18.3
+    ],
+    [
+     "Other",
+     2.202,
+     -14.0
+    ]
+   ],
+   "groups_basis": "FY22 operating revenue (FY22 growth)",
+   "company": "Elevance Health, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ELV",
+   "listing_quote": "under the symbol “ELV",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 5.43,
+   "prev_fy_op_margin_note": "operating gain $8,452M / operating revenue $155,660M (FY2022 10-K)",
+   "prev_fy_pretax_margin": 4.99,
+   "prev_fy_pretax_margin_note": "income before income taxes $7,769M / operating revenue $155,660M (FY2022 10-K)",
+   "prev_fy_ber": 87.43,
+   "prev_fy_sgar": 11.36,
+   "prev_fy_sales_growth": 13.7,
+   "prev_fy_premium_growth": 13.5,
+   "tax_rate": 0.2253,
+   "tax_note": "tax $1,750M on pre-tax $7,769M (FY2022 10-K)",
+   "cash_inv_b": 35.044,
+   "cfo_b": 8.399,
+   "debt_to_cap": 39.9,
+   "cloud_words": "multi-cloud management services",
+   "cloud_text": "names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)')"
+  },
+  {
+   "published": "2024-02-22",
+   "sources": [
+    "EL55",
+    "EL91",
+    "EL92",
+    "EL93",
+    "EL94",
+    "EL117",
+    "EL118",
+    "EL119"
+   ],
+   "fy_label": "FY23",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 47 million medical members through our affiliated health plans as of December 31, 2023.' 'Our profitability depends on accurately predicting and pricing healthcare costs and our ability to manage future healthcare costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs, pharmacy services or diversified products and services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'",
+   "eps_normalized": {
+    "2014": 8.96,
+    "2015": 9.38,
+    "2016": 9.21,
+    "2017": 14.35,
+    "2018": 14.19,
+    "2019": 18.47,
+    "2020": 17.98,
+    "2021": 24.95,
+    "2022": 24.28,
+    "2023": 25.22
+   },
+   "eps_sources": {
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL119",
+    "2023": "EL119"
+   },
+   "eps_published": {
+    "2014": "2019-02-20",
+    "2015": "2020-02-19",
+    "2016": "2021-02-19",
+    "2017": "2021-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2024-02-22",
+    "2023": "2024-02-22"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2014": 73.022,
+    "2015": 78.405,
+    "2016": 84.194,
+    "2017": 89.061,
+    "2018": 91.341,
+    "2019": 103.141,
+    "2020": 120.808,
+    "2021": 136.943,
+    "2022": 155.66,
+    "2023": 170.209
+   },
+   "revenue_sources": {
+    "2014": "EL92",
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL119",
+    "2023": "EL119"
+   },
+   "diluted_shares_m": {
+    "2014": 285.9,
+    "2015": 272.9,
+    "2016": 268.1,
+    "2017": 267.8,
+    "2018": 264.2,
+    "2019": 260.3,
+    "2020": 254.3,
+    "2021": 246.8,
+    "2022": 242.8,
+    "2023": 237.4
+   },
+   "shares_sources": {
+    "2014": "EL55",
+    "2015": "EL91",
+    "2016": "EL92",
+    "2017": "EL93",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL119",
+    "2023": "EL119"
+   },
+   "shares_published": {
+    "2014": "2017-02-22",
+    "2015": "2018-02-21",
+    "2016": "2019-02-20",
+    "2017": "2020-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2024-02-22",
+    "2023": "2024-02-22"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2014 $8.99); 2021 and 2022 as restated in the FY2023 10-K for new insurance accounting ($24.95 and $24.28, first published as $24.73 and $24.81); 2017 is GAAP, with a one-time tax-law benefit of $1,108.3M in its $3,842.8M of net income, under the income without it, so the year stays; the company's adjusted $12.04 also leaves out investment results and amortization",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 6.52,
+   "dividend_note": "$6.52 a year: 'On January 23, 2024, our Audit Committee declared a quarterly cash dividend to shareholders of $1.63 per share' (FY23 10-K)",
+   "business_line": "health benefits: Health Benefits, CarelonRx, Carelon Services, Corporate & Other",
+   "groups": [
+    [
+     "Health Benefits",
+     148.571,
+     7.3
+    ],
+    [
+     "CarelonRx",
+     19.458,
+     29.9
+    ],
+    [
+     "Carelon Services",
+     2.492,
+     4.4
+    ],
+    [
+     "Corporate & Other",
+     0.028,
+     -36.4
+    ],
+    [
+     "Eliminations",
+     -0.34,
+     0.0
+    ]
+   ],
+   "groups_basis": "FY23 operating revenue (FY23 growth)",
+   "company": "Elevance Health, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ELV",
+   "listing_quote": "under the symbol “ELV",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 4.99,
+   "prev_fy_op_margin_note": "operating gain $8,499M / operating revenue $170,209M (FY2023 10-K)",
+   "prev_fy_pretax_margin": 4.53,
+   "prev_fy_pretax_margin_note": "income before income taxes $7,715M / operating revenue $170,209M (FY2023 10-K)",
+   "prev_fy_ber": 87.03,
+   "prev_fy_sgar": 11.8,
+   "prev_fy_sales_growth": 9.3,
+   "prev_fy_premium_growth": 7.2,
+   "tax_rate": 0.2235,
+   "tax_note": "tax $1,724M on pre-tax $7,715M (FY2023 10-K)",
+   "cash_inv_b": 37.245,
+   "cfo_b": 8.061,
+   "debt_to_cap": 38.9,
+   "cloud_words": "multi-cloud management services",
+   "cloud_text": "names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)')",
+   "ai_text": "names artificial intelligence only as a risk of technology in general ('artificial intelligence and business processes supported by large language models that are used by businesses and consumers may not operate as expected')"
+  },
+  {
+   "published": "2025-02-20",
+   "sources": [
+    "EL91",
+    "EL92",
+    "EL93",
+    "EL94",
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120"
+   ],
+   "fy_label": "FY24",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 45.7 million medical members through our affiliated health plans as of December 31, 2024.' 'Our profitability depends on accurately predicting and pricing for healthcare costs.' 'A significant reduction in the enrollment in our health benefits programs, pharmacy services or diversified products and services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'",
+   "eps_normalized": {
+    "2015": 9.38,
+    "2016": 9.21,
+    "2017": 14.35,
+    "2018": 14.19,
+    "2019": 18.47,
+    "2020": 17.98,
+    "2021": 24.95,
+    "2022": 24.28,
+    "2023": 25.22,
+    "2024": 25.68
+   },
+   "eps_sources": {
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL120",
+    "2024": "EL120"
+   },
+   "eps_published": {
+    "2015": "2020-02-19",
+    "2016": "2021-02-19",
+    "2017": "2021-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2025-02-20",
+    "2023": "2025-02-20",
+    "2024": "2025-02-20"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2015": 78.405,
+    "2016": 84.194,
+    "2017": 89.061,
+    "2018": 91.341,
+    "2019": 103.141,
+    "2020": 120.808,
+    "2021": 136.943,
+    "2022": 155.66,
+    "2023": 170.209,
+    "2024": 175.204
+   },
+   "revenue_sources": {
+    "2015": "EL93",
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL120",
+    "2024": "EL120"
+   },
+   "diluted_shares_m": {
+    "2015": 272.9,
+    "2016": 268.1,
+    "2017": 267.8,
+    "2018": 264.2,
+    "2019": 260.3,
+    "2020": 254.3,
+    "2021": 246.8,
+    "2022": 242.8,
+    "2023": 237.4,
+    "2024": 232.9
+   },
+   "shares_sources": {
+    "2015": "EL91",
+    "2016": "EL92",
+    "2017": "EL93",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL120",
+    "2024": "EL120"
+   },
+   "shares_published": {
+    "2015": "2018-02-21",
+    "2016": "2019-02-20",
+    "2017": "2020-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2025-02-20",
+    "2023": "2025-02-20",
+    "2024": "2025-02-20"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it; 2021 and 2022 as restated in the FY2023 10-K for new insurance accounting ($24.95 and $24.28, first published as $24.73 and $24.81); 2017 is GAAP, with a one-time tax-law benefit of $1,108.3M in its $3,842.8M of net income, under the income without it, so the year stays; the company's adjusted $12.04 also leaves out investment results and amortization",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 6.84,
+   "dividend_note": "$6.84 a year: 'On January 22, 2025, our Audit Committee declared a quarterly cash dividend to shareholders of $1.71 per share' (FY24 10-K)",
+   "business_line": "health benefits: Health Benefits, CarelonRx, Carelon Services, Corporate & Other",
+   "groups": [
+    [
+     "Health Benefits",
+     150.275,
+     1.1
+    ],
+    [
+     "CarelonRx",
+     22.635,
+     16.3
+    ],
+    [
+     "Carelon Services",
+     3.42,
+     37.2
+    ],
+    [
+     "Corporate & Other",
+     0.006,
+     -78.6
+    ],
+    [
+     "Eliminations",
+     -1.132,
+     0.0
+    ]
+   ],
+   "groups_basis": "FY24 operating revenue (FY24 growth)",
+   "company": "Elevance Health, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ELV",
+   "listing_quote": "under the symbol “ELV",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 4.49,
+   "prev_fy_op_margin_note": "operating gain $7,862M / operating revenue $175,204M (FY2024 10-K)",
+   "prev_fy_pretax_margin": 4.51,
+   "prev_fy_pretax_margin_note": "income before income taxes $7,904M / operating revenue $175,204M (FY2024 10-K)",
+   "prev_fy_ber": 88.49,
+   "prev_fy_sgar": 11.43,
+   "prev_fy_sales_growth": 2.9,
+   "prev_fy_premium_growth": 0.9,
+   "tax_rate": 0.2446,
+   "tax_note": "tax $1,933M on pre-tax $7,904M (FY2024 10-K)",
+   "cash_inv_b": 35.716,
+   "cfo_b": 5.808,
+   "debt_to_cap": 43.0,
+   "cloud_words": "multi-cloud management services",
+   "cloud_text": "names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)', 'third-party systems, hardware, infrastructure and cloud technologies')",
+   "ai_text": "names artificial intelligence only in its own systems and their risks ('We anticipate that fast-evolving AI technologies will play an increasingly significant role in our information systems and technology products.')"
+  },
+  {
+   "published": "2026-02-06",
+   "sources": [
+    "EL92",
+    "EL93",
+    "EL94",
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ],
+   "fy_label": "FY25",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health insurers in the United States in terms of medical membership, serving approximately 45.2 million medical members through our affiliated health plans as of December 31, 2025.' 'Our profitability depends on our ability to appropriately predict and price for healthcare costs.' 'A significant reduction in the enrollment in our health benefits programs, pharmacy services or diversified products and services, particularly in states where we have large regional concentrations, could have an adverse effect on our business, cash flows, financial condition and results of operations.'",
+   "eps_normalized": {
+    "2016": 9.21,
+    "2017": 14.35,
+    "2018": 14.19,
+    "2019": 18.47,
+    "2020": 17.98,
+    "2021": 24.95,
+    "2022": 24.28,
+    "2023": 25.22,
+    "2024": 25.68,
+    "2025": 25.21
+   },
+   "eps_sources": {
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL121",
+    "2024": "EL121",
+    "2025": "EL121"
+   },
+   "eps_published": {
+    "2016": "2021-02-19",
+    "2017": "2021-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2025-02-20",
+    "2023": "2026-02-06",
+    "2024": "2026-02-06",
+    "2025": "2026-02-06"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2016": 84.194,
+    "2017": 89.061,
+    "2018": 91.341,
+    "2019": 103.141,
+    "2020": 120.808,
+    "2021": 136.943,
+    "2022": 155.66,
+    "2023": 170.209,
+    "2024": 175.204,
+    "2025": 197.584
+   },
+   "revenue_sources": {
+    "2016": "EL94",
+    "2017": "EL94",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL121",
+    "2024": "EL121",
+    "2025": "EL121"
+   },
+   "diluted_shares_m": {
+    "2016": 268.1,
+    "2017": 267.8,
+    "2018": 264.2,
+    "2019": 260.3,
+    "2020": 254.3,
+    "2021": 246.8,
+    "2022": 242.8,
+    "2023": 237.4,
+    "2024": 232.9,
+    "2025": 224.6
+   },
+   "shares_sources": {
+    "2016": "EL92",
+    "2017": "EL93",
+    "2018": "EL94",
+    "2019": "EL117",
+    "2020": "EL118",
+    "2021": "EL119",
+    "2022": "EL120",
+    "2023": "EL121",
+    "2024": "EL121",
+    "2025": "EL121"
+   },
+   "shares_published": {
+    "2016": "2019-02-20",
+    "2017": "2020-02-19",
+    "2018": "2021-02-19",
+    "2019": "2022-02-17",
+    "2020": "2023-02-16",
+    "2021": "2024-02-22",
+    "2022": "2025-02-20",
+    "2023": "2026-02-06",
+    "2024": "2026-02-06",
+    "2025": "2026-02-06"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it; 2021 and 2022 as restated in the FY2023 10-K for new insurance accounting ($24.95 and $24.28, first published as $24.73 and $24.81); 2017 is GAAP, with a one-time tax-law benefit of $1,108.3M in its $3,842.8M of net income, under the income without it, so the year stays; the company's adjusted $12.04 also leaves out investment results and amortization",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 6.88,
+   "dividend_note": "$6.88 a year: 'On January 27, 2026, our Audit Committee declared a quarterly cash dividend to shareholders of $1.72 per share' (FY25 10-K)",
+   "business_line": "health benefits: Health Benefits, CarelonRx, Carelon Services",
+   "groups": [
+    [
+     "Health Benefits",
+     167.094,
+     11.2
+    ],
+    [
+     "CarelonRx",
+     24.483,
+     8.2
+    ],
+    [
+     "Carelon Services",
+     7.141,
+     108.8
+    ],
+    [
+     "Eliminations",
+     -1.134,
+     0.0
+    ]
+   ],
+   "groups_basis": "FY25 operating revenue (FY25 growth)",
+   "company": "Elevance Health, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ELV",
+   "listing_quote": "under the symbol “ELV",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 3.64,
+   "prev_fy_op_margin_note": "operating gain $7,199M / operating revenue $197,584M (FY2025 10-K)",
+   "prev_fy_pretax_margin": 3.4,
+   "prev_fy_pretax_margin_note": "income before income taxes $6,710M / operating revenue $197,584M (FY2025 10-K)",
+   "prev_fy_ber": 90.03,
+   "prev_fy_sgar": 10.62,
+   "prev_fy_sales_growth": 12.8,
+   "prev_fy_premium_growth": 14.2,
+   "tax_rate": 0.1563,
+   "tax_note": "tax $1,049M on pre-tax $6,710M (FY2025 10-K)",
+   "cash_inv_b": 37.236,
+   "cfo_b": 4.29,
+   "debt_to_cap": 42.1,
+   "cloud_words": "multi-cloud management services",
+   "cloud_text": "names cloud only in vendors' services to the company ('multi-cloud management services', 'third parties (including cloud service providers)', 'third-party systems, hardware, infrastructure and cloud technologies')",
+   "ai_text": "names artificial intelligence only in its own systems and their risks ('We anticipate that fast-evolving AI technologies will play an increasingly significant role in our information systems and technology products.')"
   }
  ],
  "prints": [
@@ -6688,6 +7780,1216 @@
     "Third quarter GAAP net income was $6.13 per share, including net negative adjustment items of $0.66 per share"
    ],
    "next_print": "Q4 2021 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-26",
+   "source": "EL122",
+   "release": "Jan 26",
+   "release_time": "8-K accepted 2022-01-26 06:08 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2021-12-31",
+   "raw": {
+    "prem_m": 30769.0,
+    "prem_prior_m": 27108.0,
+    "fee_m": 5249.0,
+    "fee_prior_m": 4425.0,
+    "rev_m": 36018.0,
+    "rev_prior_m": 31533.0,
+    "ben_m": 27538.0,
+    "ben_prior_m": 24088.0,
+    "sga_m": 4222.0,
+    "sga_prior_m": 4318.0,
+    "og_m": 1188.0,
+    "og_prior_m": 605.0,
+    "pretax_m": 1400.0,
+    "pretax_prior_m": 611.0,
+    "inv_m": 352.0,
+    "inv_prior_m": 286.0,
+    "drugs_m": 3070.0,
+    "drugs_prior_m": 2522.0,
+    "rev_prev_q_m": 35548.0
+   },
+   "sales_b": 36.018,
+   "sales_pct": 14.2,
+   "seq_pct": 1.3,
+   "prem_pct": 13.5,
+   "fee_pct": 18.6,
+   "ber": 89.5,
+   "ber_bp": 64.0,
+   "sgar": 11.72,
+   "sgar_bp": -197.2,
+   "op_margin": 3.3,
+   "op_margin_bp": 138.0,
+   "inv_pct": 23.1,
+   "eps_q": 4.63,
+   "eps_q_prior": 2.19,
+   "diluted_shares_m": 245.5,
+   "members_m": 45.4,
+   "sales_note": "operating revenue $36,018M vs $31,533M a year earlier, $35,548M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $30,769M (+13.5%), product revenue $3,525M, administrative fees and other revenue $1,724M (+18.6% together); net investment income $352M (+23.1%), outside operating revenue",
+   "eps_note": "diluted EPS $4.63 vs $2.19 a year earlier (GAAP net income per share; 'Fourth quarter GAAP net income was $4.63 per share, including net negative adjustment items of $0.51 per share')",
+   "shares_note": "diluted shares 245.5M vs 251.1M a year earlier",
+   "note": "medical members 45.4M at the quarter's end; the cost of products sold ($3,070M vs $2,522M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,137M, after noncontrolling interests",
+   "item_quotes": [
+    "Fourth quarter GAAP net income was $4.63 per share, including net negative adjustment items of $0.51 per share"
+   ],
+   "next_print": "Q1 2022 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 24.73,
+    "revenue_usd_b": 136.943,
+    "diluted_shares_m": 246.8,
+    "normalization_note": "FY21 $24.73 (GAAP, Q4 2021 release)",
+    "op_margin": 5.47,
+    "op_margin_note": "operating revenue less benefit, product and SG&A costs / operating revenue $136,943M (Q4 2021 release)",
+    "pretax_margin": 5.79,
+    "pretax_margin_note": "income before income taxes $7,925M / operating revenue $136,943M (Q4 2021 release)",
+    "ber": 87.45,
+    "sgar": 11.62,
+    "sales_growth": 13.4,
+    "premium_growth": 12.7,
+    "tax_rate": 0.2309,
+    "tax_note": "tax $1,830M on pre-tax $7,925M (Q4 2021 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-20",
+   "source": "EL123",
+   "release": "Apr 20",
+   "release_time": "8-K accepted 2022-04-20 06:05 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2022-03-31",
+   "raw": {
+    "prem_m": 32785.0,
+    "prem_prior_m": 27676.0,
+    "fee_m": 5101.0,
+    "fee_prior_m": 4422.0,
+    "rev_m": 37886.0,
+    "rev_prior_m": 32098.0,
+    "ben_m": 28215.0,
+    "ben_prior_m": 23699.0,
+    "sga_m": 4341.0,
+    "sga_prior_m": 3925.0,
+    "og_m": 2447.0,
+    "og_prior_m": 2161.0,
+    "pretax_m": 2326.0,
+    "pretax_prior_m": 2176.0,
+    "inv_m": 360.0,
+    "inv_prior_m": 291.0,
+    "drugs_m": 2883.0,
+    "drugs_prior_m": 2313.0,
+    "rev_prev_q_m": 36018.0
+   },
+   "sales_b": 37.886,
+   "sales_pct": 18.0,
+   "seq_pct": 5.2,
+   "prem_pct": 18.5,
+   "fee_pct": 15.4,
+   "ber": 86.06,
+   "ber_bp": 43.1,
+   "sgar": 11.46,
+   "sgar_bp": -77.0,
+   "op_margin": 6.46,
+   "op_margin_bp": -27.4,
+   "inv_pct": 23.7,
+   "eps_q": 7.39,
+   "eps_q_prior": 6.71,
+   "diluted_shares_m": 244.4,
+   "members_m": 46.8,
+   "sales_note": "operating revenue $37,886M vs $32,098M a year earlier, $36,018M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $32,785M (+18.5%), product revenue $3,301M, administrative fees and other revenue $1,800M (+15.4% together); net investment income $360M (+23.7%), outside operating revenue",
+   "eps_note": "diluted EPS $7.39 vs $6.71 a year earlier (GAAP net income per share; 'First quarter GAAP net income was $7.39 per share, including net negative adjustment items of $0.86 per share')",
+   "shares_note": "diluted shares 244.4M vs 248.2M a year earlier",
+   "note": "medical members 46.8M at the quarter's end; the cost of products sold ($2,883M vs $2,313M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,805M, after noncontrolling interests",
+   "item_quotes": [
+    "First quarter GAAP net income was $7.39 per share, including net negative adjustment items of $0.86 per share"
+   ],
+   "next_print": "Q2 2022 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-20",
+   "source": "EL124",
+   "release": "Jul 20",
+   "release_time": "8-K accepted 2022-07-20 06:06 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2022-06-30",
+   "raw": {
+    "prem_m": 33076.0,
+    "prem_prior_m": 28533.0,
+    "fee_m": 5406.0,
+    "fee_prior_m": 4746.0,
+    "rev_m": 38482.0,
+    "rev_prior_m": 33279.0,
+    "ben_m": 28777.0,
+    "ben_prior_m": 24763.0,
+    "sga_m": 4269.0,
+    "sga_prior_m": 3821.0,
+    "og_m": 2367.0,
+    "og_prior_m": 2081.0,
+    "pretax_m": 2143.0,
+    "pretax_prior_m": 2353.0,
+    "inv_m": 381.0,
+    "inv_prior_m": 400.0,
+    "drugs_m": 3069.0,
+    "drugs_prior_m": 2614.0,
+    "rev_prev_q_m": 37886.0
+   },
+   "sales_b": 38.482,
+   "sales_pct": 15.6,
+   "seq_pct": 1.6,
+   "prem_pct": 15.9,
+   "fee_pct": 13.9,
+   "ber": 87.0,
+   "ber_bp": 21.5,
+   "sgar": 11.09,
+   "sgar_bp": -38.8,
+   "op_margin": 6.15,
+   "op_margin_bp": -10.2,
+   "inv_pct": -4.7,
+   "eps_q": 6.79,
+   "eps_q_prior": 7.25,
+   "diluted_shares_m": 243.4,
+   "members_m": 47.1,
+   "sales_note": "operating revenue $38,482M vs $33,279M a year earlier, $37,886M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $33,076M (+15.9%), product revenue $3,568M, administrative fees and other revenue $1,838M (+13.9% together); net investment income $381M (-4.7%), outside operating revenue",
+   "eps_note": "diluted EPS $6.79 vs $7.25 a year earlier (GAAP net income per share; 'Second quarter GAAP net income was $6.79 per share, including net negative adjustment items of $1.25 per share')",
+   "shares_note": "diluted shares 243.4M vs 247.4M a year earlier",
+   "note": "medical members 47.1M at the quarter's end; the cost of products sold ($3,069M vs $2,614M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,653M, after noncontrolling interests",
+   "item_quotes": [
+    "Second quarter GAAP net income was $6.79 per share, including net negative adjustment items of $1.25 per share"
+   ],
+   "next_print": "Q3 2022 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-19",
+   "source": "EL125",
+   "release": "Oct 19",
+   "release_time": "8-K accepted 2022-10-19 06:04 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2022-09-30",
+   "raw": {
+    "prem_m": 33722.0,
+    "prem_prior_m": 30395.0,
+    "fee_m": 5903.0,
+    "fee_prior_m": 5153.0,
+    "rev_m": 39625.0,
+    "rev_prior_m": 35548.0,
+    "ben_m": 29404.0,
+    "ben_prior_m": 26645.0,
+    "sga_m": 4514.0,
+    "sga_prior_m": 3946.0,
+    "og_m": 2270.0,
+    "og_prior_m": 2059.0,
+    "pretax_m": 2146.0,
+    "pretax_prior_m": 1996.0,
+    "inv_m": 371.0,
+    "inv_prior_m": 335.0,
+    "drugs_m": 3437.0,
+    "drugs_prior_m": 2898.0,
+    "rev_prev_q_m": 38482.0
+   },
+   "sales_b": 39.625,
+   "sales_pct": 11.5,
+   "seq_pct": 3.0,
+   "prem_pct": 10.9,
+   "fee_pct": 14.6,
+   "ber": 87.2,
+   "ber_bp": -46.7,
+   "sgar": 11.39,
+   "sgar_bp": 29.1,
+   "op_margin": 5.73,
+   "op_margin_bp": -6.3,
+   "inv_pct": 10.7,
+   "eps_q": 6.68,
+   "eps_q_prior": 6.13,
+   "diluted_shares_m": 242.2,
+   "members_m": 47.3,
+   "sales_note": "operating revenue $39,625M vs $35,548M a year earlier, $38,482M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $33,722M (+10.9%), product revenue $3,972M, administrative fees and other revenue $1,931M (+14.6% together); net investment income $371M (+10.7%), outside operating revenue",
+   "eps_note": "diluted EPS $6.68 vs $6.13 a year earlier (GAAP net income per share; 'Third quarter GAAP net income was $6.68 per share, including net negative adjustment items of $0.85 per share')",
+   "shares_note": "diluted shares 242.2M vs 246.0M a year earlier",
+   "note": "medical members 47.3M at the quarter's end; the cost of products sold ($3,437M vs $2,898M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,618M, after noncontrolling interests",
+   "item_quotes": [
+    "Third quarter GAAP net income was $6.68 per share, including net negative adjustment items of $0.85 per share"
+   ],
+   "next_print": "Q4 2022 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-25",
+   "source": "EL126",
+   "release": "Jan 25",
+   "release_time": "8-K accepted 2023-01-25 06:04 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2022-12-31",
+   "raw": {
+    "prem_m": 33646.0,
+    "prem_prior_m": 30769.0,
+    "fee_m": 6021.0,
+    "fee_prior_m": 5249.0,
+    "rev_m": 39667.0,
+    "rev_prior_m": 36018.0,
+    "ben_m": 30091.0,
+    "ben_prior_m": 27538.0,
+    "sga_m": 4562.0,
+    "sga_prior_m": 4222.0,
+    "og_m": 1368.0,
+    "og_prior_m": 1188.0,
+    "pretax_m": 1154.0,
+    "pretax_prior_m": 1400.0,
+    "inv_m": 373.0,
+    "inv_prior_m": 352.0,
+    "drugs_m": 3646.0,
+    "drugs_prior_m": 3070.0,
+    "rev_prev_q_m": 39625.0
+   },
+   "sales_b": 39.667,
+   "sales_pct": 10.1,
+   "seq_pct": 0.1,
+   "prem_pct": 9.4,
+   "fee_pct": 14.7,
+   "ber": 89.43,
+   "ber_bp": -6.5,
+   "sgar": 11.5,
+   "sgar_bp": -22.1,
+   "op_margin": 3.45,
+   "op_margin_bp": 15.0,
+   "inv_pct": 6.0,
+   "eps_q": 3.93,
+   "eps_q_prior": 4.63,
+   "diluted_shares_m": 241.2,
+   "members_m": 47.5,
+   "sales_note": "operating revenue $39,667M vs $36,018M a year earlier, $39,625M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $33,646M (+9.4%), product revenue $4,137M, administrative fees and other revenue $1,884M (+14.7% together); net investment income $373M (+6.0%), outside operating revenue",
+   "eps_note": "diluted EPS $3.93 vs $4.63 a year earlier (GAAP net income per share; 'GAAP net income was $3.93 per share in the fourth quarter, including net negative adjustment items of $1.30 per share')",
+   "shares_note": "diluted shares 241.2M vs 245.5M a year earlier",
+   "note": "medical members 47.5M at the quarter's end; the cost of products sold ($3,646M vs $3,070M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $949M, after noncontrolling interests",
+   "item_quotes": [
+    "GAAP net income was $3.93 per share in the fourth quarter, including net negative adjustment items of $1.30 per share"
+   ],
+   "next_print": "Q1 2023 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 24.81,
+    "revenue_usd_b": 155.66,
+    "diluted_shares_m": 242.8,
+    "normalization_note": "FY22 $24.81 (GAAP, Q4 2022 release)",
+    "op_margin": 5.43,
+    "op_margin_note": "operating revenue less benefit, product and SG&A costs / operating revenue $155,660M (Q4 2022 release)",
+    "pretax_margin": 4.99,
+    "pretax_margin_note": "income before income taxes $7,769M / operating revenue $155,660M (Q4 2022 release)",
+    "ber": 87.43,
+    "sgar": 11.36,
+    "sales_growth": 13.7,
+    "premium_growth": 13.5,
+    "tax_rate": 0.2253,
+    "tax_note": "tax $1,750M on pre-tax $7,769M (Q4 2022 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-19",
+   "source": "EL127",
+   "release": "Apr 19",
+   "release_time": "8-K accepted 2023-04-19 06:05 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2023-03-31",
+   "raw": {
+    "prem_m": 35868.0,
+    "prem_prior_m": 32785.0,
+    "fee_m": 6030.0,
+    "fee_prior_m": 5101.0,
+    "rev_m": 41898.0,
+    "rev_prior_m": 37886.0,
+    "ben_m": 30786.0,
+    "ben_prior_m": 28231.0,
+    "sga_m": 4800.0,
+    "sga_prior_m": 4345.0,
+    "og_m": 2831.0,
+    "og_prior_m": 2427.0,
+    "pretax_m": 2619.0,
+    "pretax_prior_m": 2306.0,
+    "inv_m": 387.0,
+    "inv_prior_m": 360.0,
+    "drugs_m": 3481.0,
+    "drugs_prior_m": 2883.0,
+    "rev_prev_q_m": 39667.0
+   },
+   "sales_b": 41.898,
+   "sales_pct": 10.6,
+   "seq_pct": 5.6,
+   "prem_pct": 9.4,
+   "fee_pct": 18.2,
+   "ber": 85.83,
+   "ber_bp": -27.8,
+   "sgar": 11.46,
+   "sgar_bp": -1.2,
+   "op_margin": 6.76,
+   "op_margin_bp": 35.1,
+   "inv_pct": 7.5,
+   "eps_q": 8.3,
+   "eps_q_prior": 7.32,
+   "diluted_shares_m": 239.7,
+   "members_m": 48.1,
+   "sales_note": "operating revenue $41,898M vs $37,886M a year earlier, $39,667M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $35,868M (+9.4%), product revenue $4,022M, service fees $2,008M (+18.2% together); net investment income $387M (+7.5%), outside operating revenue",
+   "eps_note": "diluted EPS $8.30 vs $7.32 a year earlier (GAAP net income per share; 'First quarter GAAP net income was $8.30 per share, including net negative adjustment items of $1.16 per share')",
+   "shares_note": "diluted shares 239.7M vs 244.4M a year earlier",
+   "note": "medical members 48.1M at the quarter's end; the cost of products sold ($3,481M vs $2,883M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,989M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; the year-ago quarter is restated for new insurance accounting (EPS $7.32, first published as $7.39), so both quarters are on one basis",
+   "item_quotes": [
+    "First quarter GAAP net income was $8.30 per share, including net negative adjustment items of $1.16 per share"
+   ],
+   "next_print": "Q2 2023 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-19",
+   "source": "EL128",
+   "release": "Jul 19",
+   "release_time": "8-K accepted 2023-07-19 06:04 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2023-06-30",
+   "raw": {
+    "prem_m": 36589.0,
+    "prem_prior_m": 33076.0,
+    "fee_m": 6788.0,
+    "fee_prior_m": 5406.0,
+    "rev_m": 43377.0,
+    "rev_prior_m": 38482.0,
+    "ben_m": 31604.0,
+    "ben_prior_m": 28795.0,
+    "sga_m": 4818.0,
+    "sga_prior_m": 4272.0,
+    "og_m": 2628.0,
+    "og_prior_m": 2346.0,
+    "pretax_m": 2441.0,
+    "pretax_prior_m": 2122.0,
+    "inv_m": 416.0,
+    "inv_prior_m": 381.0,
+    "drugs_m": 4327.0,
+    "drugs_prior_m": 3069.0,
+    "rev_prev_q_m": 41898.0
+   },
+   "sales_b": 43.377,
+   "sales_pct": 12.7,
+   "seq_pct": 3.5,
+   "prem_pct": 10.6,
+   "fee_pct": 25.6,
+   "ber": 86.38,
+   "ber_bp": -68.1,
+   "sgar": 11.11,
+   "sgar_bp": 0.6,
+   "op_margin": 6.06,
+   "op_margin_bp": -3.8,
+   "inv_pct": 9.2,
+   "eps_q": 7.79,
+   "eps_q_prior": 6.73,
+   "diluted_shares_m": 237.8,
+   "members_m": 48.0,
+   "sales_note": "operating revenue $43,377M vs $38,482M a year earlier, $41,898M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $36,589M (+10.6%), product revenue $4,859M, service fees $1,929M (+25.6% together); net investment income $416M (+9.2%), outside operating revenue",
+   "eps_note": "diluted EPS $7.79 vs $6.73 a year earlier (GAAP net income per share; 'Second quarter GAAP net income was $7.79 per share, including net negative adjustment items of $1.25 per share')",
+   "shares_note": "diluted shares 237.8M vs 243.4M a year earlier",
+   "note": "medical members 48.0M at the quarter's end; the cost of products sold ($4,327M vs $3,069M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,853M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; the year-ago quarter is restated for new insurance accounting (EPS $6.73, first published as $6.79), so both quarters are on one basis",
+   "item_quotes": [
+    "Second quarter GAAP net income was $7.79 per share, including net negative adjustment items of $1.25 per share"
+   ],
+   "next_print": "Q3 2023 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-18",
+   "source": "EL129",
+   "release": "Oct 18",
+   "release_time": "8-K accepted 2023-10-18 06:05 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2023-09-30",
+   "raw": {
+    "prem_m": 35259.0,
+    "prem_prior_m": 33722.0,
+    "fee_m": 7221.0,
+    "fee_prior_m": 5903.0,
+    "rev_m": 42480.0,
+    "rev_prior_m": 39625.0,
+    "ben_m": 30606.0,
+    "ben_prior_m": 29421.0,
+    "sga_m": 5470.0,
+    "sga_prior_m": 4516.0,
+    "og_m": 1756.0,
+    "og_prior_m": 2251.0,
+    "pretax_m": 1654.0,
+    "pretax_prior_m": 2127.0,
+    "inv_m": 493.0,
+    "inv_prior_m": 371.0,
+    "drugs_m": 4648.0,
+    "drugs_prior_m": 3437.0,
+    "rev_prev_q_m": 43377.0
+   },
+   "sales_b": 42.48,
+   "sales_pct": 7.2,
+   "seq_pct": -2.1,
+   "prem_pct": 4.6,
+   "fee_pct": 22.3,
+   "ber": 86.8,
+   "ber_bp": -44.2,
+   "sgar": 12.88,
+   "sgar_bp": 148.0,
+   "op_margin": 4.13,
+   "op_margin_bp": -154.7,
+   "inv_pct": 32.9,
+   "eps_q": 5.45,
+   "eps_q_prior": 6.62,
+   "diluted_shares_m": 236.5,
+   "members_m": 47.3,
+   "sales_note": "operating revenue $42,480M vs $39,625M a year earlier, $43,377M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $35,259M (+4.6%), product revenue $5,177M, service fees $2,044M (+22.3% together); net investment income $493M (+32.9%), outside operating revenue",
+   "eps_note": "diluted EPS $5.45 vs $6.62 a year earlier (GAAP net income per share; 'Third quarter GAAP net income was $5.45 per share, including net negative adjustment items of $3.54 per share')",
+   "shares_note": "diluted shares 236.5M vs 242.2M a year earlier",
+   "note": "medical members 47.3M at the quarter's end; the cost of products sold ($4,648M vs $3,437M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,289M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; the year-ago quarter is restated for new insurance accounting (EPS $6.62, first published as $6.68), so both quarters are on one basis; operating expense holds $697M of business optimization charges",
+   "item_quotes": [
+    "Third quarter GAAP net income was $5.45 per share, including net negative adjustment items of $3.54 per share"
+   ],
+   "next_print": "Q4 2023 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-24",
+   "source": "EL130",
+   "release": "Jan 24",
+   "release_time": "8-K accepted 2024-01-24 06:04 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2023-12-31",
+   "raw": {
+    "prem_m": 35138.0,
+    "prem_prior_m": 33646.0,
+    "fee_m": 7316.0,
+    "fee_prior_m": 6021.0,
+    "rev_m": 42454.0,
+    "rev_prior_m": 39667.0,
+    "ben_m": 31334.0,
+    "ben_prior_m": 30195.0,
+    "sga_m": 4999.0,
+    "sga_prior_m": 4567.0,
+    "og_m": 1284.0,
+    "og_prior_m": 1259.0,
+    "pretax_m": 1001.0,
+    "pretax_prior_m": 1045.0,
+    "inv_m": 529.0,
+    "inv_prior_m": 373.0,
+    "drugs_m": 4837.0,
+    "drugs_prior_m": 3646.0,
+    "rev_prev_q_m": 42480.0
+   },
+   "sales_b": 42.454,
+   "sales_pct": 7.0,
+   "seq_pct": -0.1,
+   "prem_pct": 4.4,
+   "fee_pct": 21.5,
+   "ber": 89.17,
+   "ber_bp": -56.9,
+   "sgar": 11.78,
+   "sgar_bp": 26.2,
+   "op_margin": 3.02,
+   "op_margin_bp": -14.9,
+   "inv_pct": 41.8,
+   "eps_q": 3.63,
+   "eps_q_prior": 3.59,
+   "diluted_shares_m": 235.8,
+   "members_m": 47.0,
+   "sales_note": "operating revenue $42,454M vs $39,667M a year earlier, $42,480M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $35,138M (+4.4%), product revenue $5,394M, service fees $1,922M (+21.5% together); net investment income $529M (+41.8%), outside operating revenue",
+   "eps_note": "diluted EPS $3.63 vs $3.59 a year earlier (GAAP net income per share; '4Q 2023 GAAP diluted EPS1 of $3.63')",
+   "shares_note": "diluted shares 235.8M vs 241.2M a year earlier",
+   "note": "medical members 47.0M at the quarter's end; the cost of products sold ($4,837M vs $3,646M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $856M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; the year-ago quarter is restated for new insurance accounting (EPS $3.59, first published as $3.93), so both quarters are on one basis",
+   "item_quotes": [
+    "4Q 2023 GAAP diluted EPS1 of $3.63"
+   ],
+   "next_print": "Q1 2024 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 25.22,
+    "revenue_usd_b": 170.209,
+    "diluted_shares_m": 237.4,
+    "normalization_note": "FY23 $25.22 (GAAP, Q4 2023 release)",
+    "op_margin": 4.99,
+    "op_margin_note": "operating revenue less benefit, product and SG&A costs / operating revenue $170,209M (Q4 2023 release)",
+    "pretax_margin": 4.53,
+    "pretax_margin_note": "income before income taxes $7,715M / operating revenue $170,209M (Q4 2023 release)",
+    "ber": 87.03,
+    "sgar": 11.8,
+    "sales_growth": 9.3,
+    "premium_growth": 7.2,
+    "tax_rate": 0.2235,
+    "tax_note": "tax $1,724M on pre-tax $7,715M (Q4 2023 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-18",
+   "source": "EL131",
+   "release": "Apr 18",
+   "release_time": "8-K accepted 2024-04-18 06:07 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2024-03-31",
+   "raw": {
+    "prem_m": 35696.0,
+    "prem_prior_m": 35868.0,
+    "fee_m": 6577.0,
+    "fee_prior_m": 6030.0,
+    "rev_m": 42273.0,
+    "rev_prior_m": 41898.0,
+    "ben_m": 30546.0,
+    "ben_prior_m": 30786.0,
+    "sga_m": 4886.0,
+    "sga_prior_m": 4800.0,
+    "og_m": 3016.0,
+    "og_prior_m": 2831.0,
+    "pretax_m": 2939.0,
+    "pretax_prior_m": 2619.0,
+    "inv_m": 465.0,
+    "inv_prior_m": 387.0,
+    "drugs_m": 3825.0,
+    "drugs_prior_m": 3481.0,
+    "rev_prev_q_m": 42454.0
+   },
+   "sales_b": 42.273,
+   "sales_pct": 0.9,
+   "seq_pct": -0.4,
+   "prem_pct": -0.5,
+   "fee_pct": 9.1,
+   "ber": 85.57,
+   "ber_bp": -25.9,
+   "sgar": 11.56,
+   "sgar_bp": 10.2,
+   "op_margin": 7.13,
+   "op_margin_bp": 37.8,
+   "inv_pct": 20.2,
+   "eps_q": 9.59,
+   "eps_q_prior": 8.3,
+   "diluted_shares_m": 234.2,
+   "members_m": 46.2,
+   "sales_note": "operating revenue $42,273M vs $41,898M a year earlier, $42,454M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $35,696M (-0.5%), product revenue $4,499M, service fees $2,078M (+9.1% together); net investment income $465M (+20.2%), outside operating revenue",
+   "eps_note": "diluted EPS $9.59 vs $8.30 a year earlier (GAAP net income per share; '1Q 2024 diluted EPS1 of $9.59')",
+   "shares_note": "diluted shares 234.2M vs 239.7M a year earlier",
+   "note": "medical members 46.2M at the quarter's end; the cost of products sold ($3,825M vs $3,481M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $2,246M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "1Q 2024 diluted EPS1 of $9.59"
+   ],
+   "next_print": "Q2 2024 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-17",
+   "source": "EL132",
+   "release": "Jul 17",
+   "release_time": "8-K accepted 2024-07-17 06:09 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2024-06-30",
+   "raw": {
+    "prem_m": 35416.0,
+    "prem_prior_m": 36589.0,
+    "fee_m": 7807.0,
+    "fee_prior_m": 6788.0,
+    "rev_m": 43223.0,
+    "rev_prior_m": 43377.0,
+    "ben_m": 30572.0,
+    "ben_prior_m": 31604.0,
+    "sga_m": 5066.0,
+    "sga_prior_m": 4818.0,
+    "og_m": 2765.0,
+    "og_prior_m": 2628.0,
+    "pretax_m": 2986.0,
+    "pretax_prior_m": 2441.0,
+    "inv_m": 508.0,
+    "inv_prior_m": 416.0,
+    "drugs_m": 4820.0,
+    "drugs_prior_m": 4327.0,
+    "rev_prev_q_m": 42273.0
+   },
+   "sales_b": 43.223,
+   "sales_pct": -0.4,
+   "seq_pct": 2.2,
+   "prem_pct": -3.2,
+   "fee_pct": 15.0,
+   "ber": 86.32,
+   "ber_bp": -5.3,
+   "sgar": 11.72,
+   "sgar_bp": 61.3,
+   "op_margin": 6.4,
+   "op_margin_bp": 33.9,
+   "inv_pct": 22.1,
+   "eps_q": 9.85,
+   "eps_q_prior": 7.79,
+   "diluted_shares_m": 233.4,
+   "members_m": 45.8,
+   "sales_note": "operating revenue $43,223M vs $43,377M a year earlier, $42,273M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $35,416M (-3.2%), product revenue $5,530M, service fees $2,277M (+15.0% together); net investment income $508M (+22.1%), outside operating revenue",
+   "eps_note": "diluted EPS $9.85 vs $7.79 a year earlier (GAAP net income per share; '2Q 2024 diluted EPS2 of $9.85')",
+   "shares_note": "diluted shares 233.4M vs 237.8M a year earlier",
+   "note": "medical members 45.8M at the quarter's end; the cost of products sold ($4,820M vs $4,327M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $2,300M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "2Q 2024 diluted EPS2 of $9.85"
+   ],
+   "next_print": "Q3 2024 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-17",
+   "source": "EL133",
+   "release": "Oct 17",
+   "release_time": "8-K accepted 2024-10-17 06:02 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2024-09-30",
+   "raw": {
+    "prem_m": 36809.0,
+    "prem_prior_m": 35259.0,
+    "fee_m": 7910.0,
+    "fee_prior_m": 7221.0,
+    "rev_m": 44719.0,
+    "rev_prior_m": 42480.0,
+    "ben_m": 32949.0,
+    "ben_prior_m": 30606.0,
+    "sga_m": 5269.0,
+    "sga_prior_m": 5470.0,
+    "og_m": 1408.0,
+    "og_prior_m": 1756.0,
+    "pretax_m": 1373.0,
+    "pretax_prior_m": 1654.0,
+    "inv_m": 551.0,
+    "inv_prior_m": 493.0,
+    "drugs_m": 5093.0,
+    "drugs_prior_m": 4648.0,
+    "rev_prev_q_m": 43223.0
+   },
+   "sales_b": 44.719,
+   "sales_pct": 5.3,
+   "seq_pct": 3.5,
+   "prem_pct": 4.4,
+   "fee_pct": 9.5,
+   "ber": 89.51,
+   "ber_bp": 271.0,
+   "sgar": 11.78,
+   "sgar_bp": -109.4,
+   "op_margin": 3.15,
+   "op_margin_bp": -98.5,
+   "inv_pct": 11.8,
+   "eps_q": 4.36,
+   "eps_q_prior": 5.45,
+   "diluted_shares_m": 233.1,
+   "members_m": 45.8,
+   "sales_note": "operating revenue $44,719M vs $42,480M a year earlier, $43,223M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $36,809M (+4.4%), product revenue $5,887M, service fees $2,023M (+9.5% together); net investment income $551M (+11.8%), outside operating revenue",
+   "eps_note": "diluted EPS $4.36 vs $5.45 a year earlier (GAAP net income per share; '3Q 2024 diluted EPS2 of $4.36')",
+   "shares_note": "diluted shares 233.1M vs 236.5M a year earlier",
+   "note": "medical members 45.8M at the quarter's end; the cost of products sold ($5,093M vs $4,648M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,016M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; operating expense holds $669M of litigation and settlement expenses, and $268M of business optimization charges",
+   "item_quotes": [
+    "3Q 2024 diluted EPS2 of $4.36"
+   ],
+   "next_print": "Q4 2024 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-23",
+   "source": "EL134",
+   "release": "Jan 23",
+   "release_time": "8-K accepted 2025-01-23 06:03 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2024-12-31",
+   "raw": {
+    "prem_m": 36245.0,
+    "prem_prior_m": 35138.0,
+    "fee_m": 8744.0,
+    "fee_prior_m": 7316.0,
+    "rev_m": 44989.0,
+    "rev_prior_m": 42454.0,
+    "ben_m": 33500.0,
+    "ben_prior_m": 31334.0,
+    "sga_m": 4804.0,
+    "sga_prior_m": 4999.0,
+    "og_m": 673.0,
+    "og_prior_m": 1284.0,
+    "pretax_m": 606.0,
+    "pretax_prior_m": 1001.0,
+    "inv_m": 527.0,
+    "inv_prior_m": 529.0,
+    "drugs_m": 6012.0,
+    "drugs_prior_m": 4837.0,
+    "rev_prev_q_m": 44719.0
+   },
+   "sales_b": 44.989,
+   "sales_pct": 6.0,
+   "seq_pct": 0.6,
+   "prem_pct": 3.2,
+   "fee_pct": 19.5,
+   "ber": 92.43,
+   "ber_bp": 325.2,
+   "sgar": 10.68,
+   "sgar_bp": -109.7,
+   "op_margin": 1.5,
+   "op_margin_bp": -152.9,
+   "inv_pct": -0.4,
+   "eps_q": 1.81,
+   "eps_q_prior": 3.63,
+   "diluted_shares_m": 231.1,
+   "members_m": 45.7,
+   "sales_note": "operating revenue $44,989M vs $42,454M a year earlier, $44,719M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $36,245M (+3.2%), product revenue $6,714M, service fees $2,030M (+19.5% together); net investment income $527M (-0.4%), outside operating revenue",
+   "eps_note": "diluted EPS $1.81 vs $3.63 a year earlier (GAAP net income per share; '4Q 2024 diluted EPS1 of $1.81')",
+   "shares_note": "diluted shares 231.1M vs 235.8M a year earlier",
+   "note": "medical members 45.7M at the quarter's end; the cost of products sold ($6,012M vs $4,837M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $418M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "4Q 2024 diluted EPS1 of $1.81"
+   ],
+   "next_print": "Q1 2025 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 25.68,
+    "revenue_usd_b": 175.204,
+    "diluted_shares_m": 232.9,
+    "normalization_note": "FY24 $25.68 (GAAP, Q4 2024 release)",
+    "op_margin": 4.49,
+    "op_margin_note": "operating revenue less benefit, product and SG&A costs / operating revenue $175,204M (Q4 2024 release)",
+    "pretax_margin": 4.51,
+    "pretax_margin_note": "income before income taxes $7,904M / operating revenue $175,204M (Q4 2024 release)",
+    "ber": 88.49,
+    "sgar": 11.43,
+    "sales_growth": 2.9,
+    "premium_growth": 0.9,
+    "tax_rate": 0.2446,
+    "tax_note": "tax $1,933M on pre-tax $7,904M (Q4 2024 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-22",
+   "source": "EL135",
+   "release": "Apr 22",
+   "release_time": "8-K accepted 2025-04-22 06:05 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2025-03-31",
+   "raw": {
+    "prem_m": 40887.0,
+    "prem_prior_m": 35696.0,
+    "fee_m": 7878.0,
+    "fee_prior_m": 6577.0,
+    "rev_m": 48765.0,
+    "rev_prior_m": 42273.0,
+    "ben_m": 35312.0,
+    "ben_prior_m": 30546.0,
+    "sga_m": 5300.0,
+    "sga_prior_m": 4886.0,
+    "og_m": 3170.0,
+    "og_prior_m": 3016.0,
+    "pretax_m": 2797.0,
+    "pretax_prior_m": 2939.0,
+    "inv_m": 590.0,
+    "inv_prior_m": 465.0,
+    "drugs_m": 4983.0,
+    "drugs_prior_m": 3825.0,
+    "rev_prev_q_m": 44989.0
+   },
+   "sales_b": 48.765,
+   "sales_pct": 15.4,
+   "seq_pct": 8.4,
+   "prem_pct": 14.5,
+   "fee_pct": 19.8,
+   "ber": 86.36,
+   "ber_bp": 79.2,
+   "sgar": 10.87,
+   "sgar_bp": -69.0,
+   "op_margin": 6.5,
+   "op_margin_bp": -63.4,
+   "inv_pct": 26.9,
+   "eps_q": 9.61,
+   "eps_q_prior": 9.59,
+   "diluted_shares_m": 227.2,
+   "members_m": 45.8,
+   "sales_note": "operating revenue $48,765M vs $42,273M a year earlier, $44,989M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $40,887M (+14.5%), product revenue $5,809M, service fees $2,069M (+19.8% together); net investment income $590M (+26.9%), outside operating revenue",
+   "eps_note": "diluted EPS $9.61 vs $9.59 a year earlier (GAAP net income per share; '1Q 2025 diluted EPS2 of $9.61')",
+   "shares_note": "diluted shares 227.2M vs 234.2M a year earlier",
+   "note": "medical members 45.8M at the quarter's end; the cost of products sold ($4,983M vs $3,825M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $2,183M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "1Q 2025 diluted EPS2 of $9.61"
+   ],
+   "next_print": "Q2 2025 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-17",
+   "source": "EL136",
+   "release": "Jul 17",
+   "release_time": "8-K accepted 2025-07-17 06:03 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2025-06-30",
+   "raw": {
+    "prem_m": 41271.0,
+    "prem_prior_m": 35416.0,
+    "fee_m": 8150.0,
+    "fee_prior_m": 7807.0,
+    "rev_m": 49421.0,
+    "rev_prior_m": 43223.0,
+    "ben_m": 36706.0,
+    "ben_prior_m": 30572.0,
+    "sga_m": 4997.0,
+    "sga_prior_m": 5066.0,
+    "og_m": 2425.0,
+    "og_prior_m": 2765.0,
+    "pretax_m": 2292.0,
+    "pretax_prior_m": 2986.0,
+    "inv_m": 486.0,
+    "inv_prior_m": 508.0,
+    "drugs_m": 5293.0,
+    "drugs_prior_m": 4820.0,
+    "rev_prev_q_m": 48765.0
+   },
+   "sales_b": 49.421,
+   "sales_pct": 14.3,
+   "seq_pct": 1.3,
+   "prem_pct": 16.5,
+   "fee_pct": 4.4,
+   "ber": 88.94,
+   "ber_bp": 261.6,
+   "sgar": 10.11,
+   "sgar_bp": -161.0,
+   "op_margin": 4.91,
+   "op_margin_bp": -149.0,
+   "inv_pct": -4.3,
+   "eps_q": 7.72,
+   "eps_q_prior": 9.85,
+   "diluted_shares_m": 225.8,
+   "members_m": 45.6,
+   "sales_note": "operating revenue $49,421M vs $43,223M a year earlier, $48,765M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $41,271M (+16.5%), product revenue $6,042M, service fees $2,108M (+4.4% together); net investment income $486M (-4.3%), outside operating revenue",
+   "eps_note": "diluted EPS $7.72 vs $9.85 a year earlier (GAAP net income per share; '2Q 2025 diluted EPS1 of $7.72')",
+   "shares_note": "diluted shares 225.8M vs 233.4M a year earlier",
+   "note": "medical members 45.6M at the quarter's end; the cost of products sold ($5,293M vs $4,820M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,743M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "2Q 2025 diluted EPS1 of $7.72"
+   ],
+   "next_print": "Q3 2025 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-21",
+   "source": "EL137",
+   "release": "Oct 21",
+   "release_time": "8-K accepted 2025-10-21 06:01 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2025-09-30",
+   "raw": {
+    "prem_m": 41791.0,
+    "prem_prior_m": 36809.0,
+    "fee_m": 8296.0,
+    "fee_prior_m": 7910.0,
+    "rev_m": 50087.0,
+    "rev_prior_m": 44719.0,
+    "ben_m": 38140.0,
+    "ben_prior_m": 32949.0,
+    "sga_m": 5272.0,
+    "sga_prior_m": 5269.0,
+    "og_m": 1295.0,
+    "og_prior_m": 1408.0,
+    "pretax_m": 1406.0,
+    "pretax_prior_m": 1373.0,
+    "inv_m": 625.0,
+    "inv_prior_m": 551.0,
+    "drugs_m": 5380.0,
+    "drugs_prior_m": 5093.0,
+    "rev_prev_q_m": 49421.0
+   },
+   "sales_b": 50.087,
+   "sales_pct": 12.0,
+   "seq_pct": 1.3,
+   "prem_pct": 13.5,
+   "fee_pct": 4.9,
+   "ber": 91.26,
+   "ber_bp": 175.0,
+   "sgar": 10.53,
+   "sgar_bp": -125.7,
+   "op_margin": 2.59,
+   "op_margin_bp": -56.3,
+   "inv_pct": 13.4,
+   "eps_q": 5.32,
+   "eps_q_prior": 4.36,
+   "diluted_shares_m": 223.7,
+   "members_m": 45.4,
+   "sales_note": "operating revenue $50,087M vs $44,719M a year earlier, $49,421M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $41,791M (+13.5%), product revenue $6,159M, service fees $2,137M (+4.9% together); net investment income $625M (+13.4%), outside operating revenue",
+   "eps_note": "diluted EPS $5.32 vs $4.36 a year earlier (GAAP net income per share; '3Q 2025 diluted EPS1 of $5.32')",
+   "shares_note": "diluted shares 223.7M vs 233.1M a year earlier",
+   "note": "medical members 45.4M at the quarter's end; the cost of products sold ($5,380M vs $5,093M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,189M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "3Q 2025 diluted EPS1 of $5.32"
+   ],
+   "next_print": "Q4 2025 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-28",
+   "source": "EL138",
+   "release": "Jan 28",
+   "release_time": "8-K accepted 2026-01-28 06:03 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2025-12-31",
+   "raw": {
+    "prem_m": 40690.0,
+    "prem_prior_m": 36245.0,
+    "fee_m": 8621.0,
+    "fee_prior_m": 8744.0,
+    "rev_m": 49311.0,
+    "rev_prior_m": 44989.0,
+    "ben_m": 38065.0,
+    "ben_prior_m": 33500.0,
+    "sga_m": 5415.0,
+    "sga_prior_m": 4804.0,
+    "og_m": 309.0,
+    "og_prior_m": 673.0,
+    "pretax_m": 215.0,
+    "pretax_prior_m": 606.0,
+    "inv_m": 493.0,
+    "inv_prior_m": 527.0,
+    "drugs_m": 5522.0,
+    "drugs_prior_m": 6012.0,
+    "rev_prev_q_m": 50087.0
+   },
+   "sales_b": 49.311,
+   "sales_pct": 9.6,
+   "seq_pct": -1.5,
+   "prem_pct": 12.3,
+   "fee_pct": -1.4,
+   "ber": 93.55,
+   "ber_bp": 112.2,
+   "sgar": 10.98,
+   "sgar_bp": 30.3,
+   "op_margin": 0.63,
+   "op_margin_bp": -86.9,
+   "inv_pct": -6.5,
+   "eps_q": 2.47,
+   "eps_q_prior": 1.81,
+   "diluted_shares_m": 221.8,
+   "members_m": 45.2,
+   "sales_note": "operating revenue $49,311M vs $44,989M a year earlier, $50,087M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $40,690M (+12.3%), product revenue $6,460M, service fees $2,161M (-1.4% together); net investment income $493M (-6.5%), outside operating revenue",
+   "eps_note": "diluted EPS $2.47 vs $1.81 a year earlier (GAAP net income per share; '4Q 2025 diluted EPS1 of $2.47')",
+   "shares_note": "diluted shares 221.8M vs 231.1M a year earlier",
+   "note": "medical members 45.2M at the quarter's end; the cost of products sold ($5,522M vs $6,012M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $547M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "4Q 2025 diluted EPS1 of $2.47"
+   ],
+   "next_print": "Q1 2026 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 25.21,
+    "revenue_usd_b": 197.584,
+    "diluted_shares_m": 224.6,
+    "normalization_note": "FY25 $25.21 (GAAP, Q4 2025 release)",
+    "op_margin": 3.64,
+    "op_margin_note": "operating revenue less benefit, product and SG&A costs / operating revenue $197,584M (Q4 2025 release)",
+    "pretax_margin": 3.4,
+    "pretax_margin_note": "income before income taxes $6,710M / operating revenue $197,584M (Q4 2025 release)",
+    "ber": 90.03,
+    "sgar": 10.62,
+    "sales_growth": 12.8,
+    "premium_growth": 14.2,
+    "tax_rate": 0.1563,
+    "tax_note": "tax $1,049M on pre-tax $6,710M (Q4 2025 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-22",
+   "source": "EL139",
+   "release": "Apr 22",
+   "release_time": "8-K accepted 2026-04-22 06:02 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2026-03-31",
+   "raw": {
+    "prem_m": 41024.0,
+    "prem_prior_m": 40887.0,
+    "fee_m": 8470.0,
+    "fee_prior_m": 7878.0,
+    "rev_m": 49494.0,
+    "rev_prior_m": 48765.0,
+    "ben_m": 35615.0,
+    "ben_prior_m": 35312.0,
+    "sga_m": 6330.0,
+    "sga_prior_m": 5300.0,
+    "og_m": 2086.0,
+    "og_prior_m": 3170.0,
+    "pretax_m": 2304.0,
+    "pretax_prior_m": 2797.0,
+    "inv_m": 765.0,
+    "inv_prior_m": 590.0,
+    "drugs_m": 5463.0,
+    "drugs_prior_m": 4983.0,
+    "rev_prev_q_m": 49311.0
+   },
+   "sales_b": 49.494,
+   "sales_pct": 1.5,
+   "seq_pct": 0.4,
+   "prem_pct": 0.3,
+   "fee_pct": 7.5,
+   "ber": 86.82,
+   "ber_bp": 45.0,
+   "sgar": 12.79,
+   "sgar_bp": 192.1,
+   "op_margin": 4.21,
+   "op_margin_bp": -228.6,
+   "inv_pct": 29.7,
+   "eps_q": 8.0,
+   "eps_q_prior": 9.61,
+   "diluted_shares_m": 220.4,
+   "members_m": 45.4,
+   "sales_note": "operating revenue $49,494M vs $48,765M a year earlier, $49,311M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $41,024M (+0.3%), product revenue $6,225M, service fees $2,245M (+7.5% together); net investment income $765M (+29.7%), outside operating revenue",
+   "eps_note": "diluted EPS $8.00 vs $9.61 a year earlier (GAAP net income per share; '1Q 2026 diluted EPS1 of $8.00')",
+   "shares_note": "diluted shares 220.4M vs 227.2M a year earlier",
+   "note": "medical members 45.4M at the quarter's end; the cost of products sold ($5,463M vs $4,983M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,764M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; operating expense holds a $935M accrual related to the CMS notice",
+   "item_quotes": [
+    "1Q 2026 diluted EPS1 of $8.00"
+   ],
+   "next_print": "Q2 2026 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-15",
+   "source": "EL140",
+   "release": "Jul 15",
+   "release_time": "8-K accepted 2026-07-15 06:01 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2026-06-30",
+   "raw": {
+    "prem_m": 41279.0,
+    "prem_prior_m": 41271.0,
+    "fee_m": 8547.0,
+    "fee_prior_m": 8150.0,
+    "rev_m": 49826.0,
+    "rev_prior_m": 49421.0,
+    "ben_m": 37024.0,
+    "ben_prior_m": 36706.0,
+    "sga_m": 5547.0,
+    "sga_prior_m": 4997.0,
+    "og_m": 1763.0,
+    "og_prior_m": 2425.0,
+    "pretax_m": 1937.0,
+    "pretax_prior_m": 2292.0,
+    "inv_m": 704.0,
+    "inv_prior_m": 486.0,
+    "drugs_m": 5492.0,
+    "drugs_prior_m": 5293.0,
+    "rev_prev_q_m": 49494.0
+   },
+   "sales_b": 49.826,
+   "sales_pct": 0.8,
+   "seq_pct": 0.7,
+   "prem_pct": 0.0,
+   "fee_pct": 4.9,
+   "ber": 89.69,
+   "ber_bp": 75.3,
+   "sgar": 11.13,
+   "sgar_bp": 102.2,
+   "op_margin": 3.54,
+   "op_margin_bp": -136.9,
+   "inv_pct": 44.9,
+   "eps_q": 6.71,
+   "eps_q_prior": 7.72,
+   "diluted_shares_m": 217.9,
+   "members_m": 44.9,
+   "sales_note": "operating revenue $49,826M vs $49,421M a year earlier, $49,494M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $41,279M (+0.0%), product revenue $6,264M, service fees $2,283M (+4.9% together); net investment income $704M (+44.9%), outside operating revenue",
+   "eps_note": "diluted EPS $6.71 vs $7.72 a year earlier (GAAP net income per share; '2Q 2026 diluted EPS1 of $6.71')",
+   "shares_note": "diluted shares 217.9M vs 225.8M a year earlier",
+   "note": "medical members 44.9M at the quarter's end; the cost of products sold ($5,492M vs $5,293M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,463M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "2Q 2026 diluted EPS1 of $6.71"
+   ],
+   "next_print": "Q3 2026 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-21",
+   "source": "EL141",
+   "release": "Oct 21",
+   "release_time": "8-K accepted 2026-10-21 06:01 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2026-09-30",
+   "raw": {
+    "prem_m": 41704.0,
+    "prem_prior_m": 41791.0,
+    "fee_m": 8736.0,
+    "fee_prior_m": 8296.0,
+    "rev_m": 50440.0,
+    "rev_prior_m": 50087.0,
+    "ben_m": 37779.0,
+    "ben_prior_m": 38140.0,
+    "sga_m": 5752.0,
+    "sga_prior_m": 5272.0,
+    "og_m": 1269.0,
+    "og_prior_m": 1295.0,
+    "pretax_m": 1794.0,
+    "pretax_prior_m": 1406.0,
+    "inv_m": 1037.0,
+    "inv_prior_m": 625.0,
+    "drugs_m": 5640.0,
+    "drugs_prior_m": 5380.0,
+    "rev_prev_q_m": 49826.0
+   },
+   "sales_b": 50.44,
+   "sales_pct": 0.7,
+   "seq_pct": 1.2,
+   "prem_pct": -0.2,
+   "fee_pct": 5.3,
+   "ber": 90.59,
+   "ber_bp": -67.5,
+   "sgar": 11.4,
+   "sgar_bp": 87.8,
+   "op_margin": 2.52,
+   "op_margin_bp": -7.0,
+   "inv_pct": 65.9,
+   "eps_q": 6.27,
+   "eps_q_prior": 5.32,
+   "diluted_shares_m": 217.6,
+   "members_m": 44.9,
+   "sales_note": "operating revenue $50,440M vs $50,087M a year earlier, $49,826M the quarter before (premiums, fees, product and other revenue)",
+   "mix_note": "premiums $41,704M (-0.2%), product revenue $6,454M, service fees $2,282M (+5.3% together); net investment income $1,037M (+65.9%), outside operating revenue",
+   "eps_note": "diluted EPS $6.27 vs $5.32 a year earlier (GAAP net income per share; '3Q 2026 diluted EPS1 of $6.27')",
+   "shares_note": "diluted shares 217.6M vs 223.7M a year earlier",
+   "note": "medical members 44.9M at the quarter's end; the cost of products sold ($5,640M vs $5,380M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,365M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release",
+   "item_quotes": [
+    "3Q 2026 diluted EPS1 of $6.27"
+   ],
+   "next_print": "Q4 2026 print (the quarter ends in Dec)"
   }
  ],
  "guides": [
@@ -8006,6 +10308,281 @@
    ],
    "eps_bound": "greater than $24.70 per share",
    "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be greater than $25.85'; this release states no operating revenue guide and withdraws none, so the last number stands"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-01-26",
+   "source": "EL122",
+   "doc": "Q4 2021 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $26.75",
+    "Operating revenue is expected to be approximately $152 billion",
+    "Adjusted shareholders’ net income per diluted share | Greater than $28.25"
+   ],
+   "eps_bound": "greater than $26.75 per share",
+   "rev_guide_usd_b": [
+    152.0,
+    152.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: adjusted net income per share 'Greater than $28.25'"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-20",
+   "source": "EL123",
+   "doc": "Q1 2022 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $ | 26.43",
+    "Adjusted shareholders’ net income per diluted share | Greater than $ | 28.40"
+   ],
+   "eps_bound": "greater than $26.43 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater than $28.40'"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-20",
+   "source": "EL124",
+   "doc": "Q2 2022 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $25.28",
+    "Adjusted shareholders’ net income per diluted share | Greater than $28.70"
+   ],
+   "eps_bound": "greater than $25.28 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater than $28.70'"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-19",
+   "source": "EL125",
+   "doc": "Q3 2022 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $25.33",
+    "Adjusted shareholders’ net income per diluted share | Greater than $28.95"
+   ],
+   "eps_bound": "greater than $25.33 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater than $28.95'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-01-25",
+   "source": "EL126",
+   "doc": "Q4 2022 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $29.80",
+    "Operating Revenue | $155.7 billion | $164 billion",
+    "Adjusted shareholders’ net income per diluted share | Greater than $32.60"
+   ],
+   "eps_bound": "greater than $29.80 per share",
+   "rev_guide_usd_b": [
+    164.0,
+    164.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: adjusted net income per share 'Greater than $32.60'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-19",
+   "source": "EL127",
+   "doc": "Q1 2023 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $29.50",
+    "Adjusted shareholders’ net income per diluted share | Greater Than $32.70"
+   ],
+   "eps_bound": "greater than $29.50 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater Than $32.70'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-19",
+   "source": "EL128",
+   "doc": "Q2 2023 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than | 29.09",
+    "Adjusted shareholders’ net income per diluted share | Greater Than | 32.85"
+   ],
+   "eps_bound": "greater than $29.09 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater Than $32.85'"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-18",
+   "source": "EL129",
+   "doc": "Q3 2023 release",
+   "quotes": [
+    "Shareholders’ net income per diluted share | Greater than $ | 26.40",
+    "Adjusted shareholders’ net income per diluted share | Greater Than $ | 33.00"
+   ],
+   "eps_bound": "greater than $26.40 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater Than $33.00'"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-24",
+   "source": "EL130",
+   "doc": "Q4 2023 release",
+   "quotes": [
+    "Shareholders’ earnings per diluted share | Greater than $34.29",
+    "Total Operating Revenue | $170.2 billion | Flat to low-single digit growth",
+    "Adjusted shareholders’ earnings per diluted share | Greater Than $37.10"
+   ],
+   "eps_bound": "greater than $34.29 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater Than $37.10'; operating revenue is guided in words only ('Flat to low-single digit growth', this release), which give no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-18",
+   "source": "EL131",
+   "doc": "Q1 2024 release",
+   "quotes": [
+    "Shareholders’ earnings per diluted share | Greater than $34.05",
+    "Adjusted shareholders’ earnings per diluted share | Greater Than $37.20"
+   ],
+   "eps_bound": "greater than $34.05 per share",
+   "note": "beside it, not used: adjusted net income per share 'Greater Than $37.20'; operating revenue is guided in words only ('Flat to low-single digit growth', the Q4 2023 release), which give no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-17",
+   "source": "EL132",
+   "doc": "Q2 2024 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | At least $34.05",
+    "Adjusted shareholders' earnings per diluted share | At least $37.20"
+   ],
+   "eps_bound": "at least $34.05 per share",
+   "note": "beside it, not used: adjusted net income per share 'At least $37.20'; operating revenue is guided in words only ('Flat to low-single digit growth', the Q4 2023 release), which give no field"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-17",
+   "source": "EL133",
+   "doc": "Q3 2024 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | Approximately $26.50",
+    "Adjusted shareholders' earnings per diluted share | Approximately $33.00"
+   ],
+   "eps_guide": [
+    26.5,
+    26.5
+   ],
+   "eps_guide_note": "'approximately', net income per share, GAAP",
+   "note": "beside it, not used: adjusted net income per share 'Approximately $33.00'; operating revenue is guided in words only ('Flat to low-single digit growth', the Q4 2023 release), which give no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-23",
+   "source": "EL134",
+   "doc": "Q4 2024 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | $30.40 to $31.10",
+    "Total Operating Revenue | $175.2 billion | High single to low double digit growth",
+    "Adjusted shareholders' earnings per diluted share | $34.15 to $34.85"
+   ],
+   "eps_guide": [
+    30.4,
+    31.1
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "note": "beside it, not used: adjusted net income per share '$34.15 to $34.85'; operating revenue is guided in words only ('High single to low double digit growth', this release), which give no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-22",
+   "source": "EL135",
+   "doc": "Q1 2025 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | $28.30 to $29.00",
+    "Adjusted shareholders' earnings per diluted share | $34.15 to $34.85"
+   ],
+   "eps_guide": [
+    28.3,
+    29.0
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "note": "beside it, not used: adjusted net income per share '$34.15 to $34.85'; operating revenue is guided in words only ('High single to low double digit growth', the Q4 2024 release), which give no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-17",
+   "source": "EL136",
+   "doc": "Q2 2025 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | Approximately $24.10",
+    "Adjusted shareholders' earnings per diluted share | Approximately $30.00"
+   ],
+   "eps_guide": [
+    24.1,
+    24.1
+   ],
+   "eps_guide_note": "'approximately', net income per share, GAAP",
+   "note": "beside it, not used: adjusted net income per share 'Approximately $30.00'; operating revenue is guided in words only ('High single to low double digit growth', the Q4 2024 release), which give no field"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-21",
+   "source": "EL137",
+   "doc": "Q3 2025 release",
+   "quotes": [
+    "Shareholders’ earnings per diluted share | Approximately $24.70",
+    "Adjusted shareholders’ earnings per diluted share | Approximately $30.00"
+   ],
+   "eps_guide": [
+    24.7,
+    24.7
+   ],
+   "eps_guide_note": "'approximately', net income per share, GAAP",
+   "note": "beside it, not used: adjusted net income per share 'Approximately $30.00'; operating revenue is guided in words only ('High single to low double digit growth', the Q4 2024 release), which give no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-28",
+   "source": "EL138",
+   "doc": "Q4 2025 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | At least $22.30",
+    "Total Operating Revenue | $197.6 billion | Low single digit decline",
+    "Adjusted shareholders' earnings per diluted share | At least $25.50"
+   ],
+   "eps_bound": "at least $22.30 per share",
+   "note": "beside it, not used: adjusted net income per share 'At least $25.50'; operating revenue is guided in words only ('Low single digit decline', this release), which give no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-22",
+   "source": "EL139",
+   "doc": "Q1 2026 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | At least $19.85",
+    "Adjusted shareholders' earnings per diluted share | At least $26.75"
+   ],
+   "eps_bound": "at least $19.85 per share",
+   "note": "beside it, not used: adjusted net income per share 'At least $26.75'; operating revenue is guided in words only ('Low single digit decline', the Q4 2025 release), which give no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-15",
+   "source": "EL140",
+   "doc": "Q2 2026 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | At least $20.10",
+    "Adjusted shareholders' earnings per diluted share | At least $27.00"
+   ],
+   "eps_bound": "at least $20.10 per share",
+   "note": "beside it, not used: adjusted net income per share 'At least $27.00'; operating revenue is guided in words only ('Low single digit decline', the Q4 2025 release), which give no field"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-21",
+   "source": "EL141",
+   "doc": "Q3 2026 release",
+   "quotes": [
+    "Shareholders' earnings per diluted share | At least $22.00",
+    "Adjusted shareholders' earnings per diluted share | At least $29.00"
+   ],
+   "eps_bound": "at least $22.00 per share",
+   "note": "beside it, not used: adjusted net income per share 'At least $29.00'; operating revenue is guided in words only ('Low single digit decline', the Q4 2025 release), which give no field"
   }
  ],
  "dividends": [
@@ -8080,6 +10657,46 @@
    "source": "EL107",
    "quote": "the Audit Committee declared a first quarter 2021 dividend to shareholders of $1.13 per share. On an annualized basis, this equates to a dividend of $4.52 per share",
    "note": "$4.52 a year (a quarterly $1.13; 'On an annualized basis, this equates to a dividend of $4.52 per share', Q4 2020 release)"
+  },
+  {
+   "published": "2022-01-26",
+   "annual": 5.12,
+   "quarterly": 1.28,
+   "source": "EL122",
+   "quote": "On an annualized basis, the new quarterly dividend equates to $5.12 per share",
+   "note": "$5.12 a year (a quarterly $1.28; 'On an annualized basis, the new quarterly dividend equates to $5.12 per share', Q4 2021 release)"
+  },
+  {
+   "published": "2023-01-25",
+   "annual": 5.92,
+   "quarterly": 1.48,
+   "source": "EL126",
+   "quote": "On an annualized basis, the new quarterly dividend equates to $5.92 per share",
+   "note": "$5.92 a year (a quarterly $1.48; 'On an annualized basis, the new quarterly dividend equates to $5.92 per share', Q4 2022 release)"
+  },
+  {
+   "published": "2024-01-24",
+   "annual": 6.52,
+   "quarterly": 1.63,
+   "source": "EL130",
+   "quote": "Quarterly dividend increased by 10.1% to $1.63 per share",
+   "note": "$6.52 a year (a quarterly $1.63; 'Quarterly dividend increased by 10.1% to $1.63 per share', Q4 2023 release)"
+  },
+  {
+   "published": "2025-01-23",
+   "annual": 6.84,
+   "quarterly": 1.71,
+   "source": "EL134",
+   "quote": "Quarterly dividend increased by 5% to $1.71 per share",
+   "note": "$6.84 a year (a quarterly $1.71; 'Quarterly dividend increased by 5% to $1.71 per share', Q4 2024 release)"
+  },
+  {
+   "published": "2026-01-28",
+   "annual": 6.88,
+   "quarterly": 1.72,
+   "source": "EL138",
+   "quote": "declared a first quarter 2026 dividend to shareholders of $1.72 per share",
+   "note": "$6.88 a year (a quarterly $1.72; 'declared a first quarter 2026 dividend to shareholders of $1.72 per share', Q4 2025 release)"
   }
  ],
  "events": [],
@@ -9420,6 +12037,110 @@
     "EL93",
     "EL94"
    ]
+  },
+  {
+   "theme": "CLOUD",
+   "live_from": "2012-10-30",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is on-premise hardware, storage, legacy databases and data-center outsourcing; the 10-Ks name cloud only in vendors' services to the company ('multi-cloud management services')",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "ECOMMERCE",
+   "live_from": "2015-01-01",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is physical retail, malls, grocery and distribution; no FY2021-FY2025 10-K of the company names e-commerce or Amazon (asserted by the generator)",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "STREAMING",
+   "live_from": "2015-08-04",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is linear TV networks and pay-TV bundles; no FY2021-FY2025 10-K of the company names streaming (asserted by the generator)",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "live_from": "2015-12-12",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is oil, gas and coal reserves and refining; the 10-Ks name climate change only as a cause of natural disasters ('climate change could result in certain types of natural disasters occurring more frequently or with more intense effects'), not a substitute for the product",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "EV",
+   "live_from": "2020-01-01",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is combustion powertrains, auto parts and fuel retail; no FY2021-FY2025 10-K of the company names electric vehicles (asserted by the generator)",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "CRYPTO",
+   "live_from": "2020-10-21",
+   "applies": false,
+   "basis": "read again for 2022-2026: its registered scope is payments networks, banks, exchanges and remittance; no FY2021-FY2025 10-K of the company names cryptocurrency, digital currency or blockchain (asserted by the generator)",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "GENAI",
+   "live_from": "2022-11-30",
+   "applies": false,
+   "basis": "its registered scope is AI that substitutes software seats, IT services and BPO hours, professional information, search, education content and mobility; the FY2021 and FY2022 10-Ks do not name artificial intelligence, the FY2023 one names it as a risk of technology in general ('artificial intelligence and business processes supported by large language models that are used by businesses and consumers may not operate as expected'), and the FY2024 and FY2025 ones only in the company's own systems ('We anticipate that fast-evolving AI technologies will play an increasingly significant role in our information systems and technology products.'); none calls it a substitute for health benefits",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
+  },
+  {
+   "theme": "GLP1",
+   "live_from": "2023-08-08",
+   "applies": false,
+   "basis": "its registered scope is snacks, beverages and sleep-apnea, diabetes and cardio devices, whose demand the drugs reduce; for a health insurer they are a drug cost. no FY2021-FY2025 10-K of the company names GLP-1 drugs or obesity (asserted by the generator); weight loss is named only in 'wellness initiatives like weight-loss programs and smoking cessation treatments'",
+   "sources": [
+    "EL117",
+    "EL118",
+    "EL119",
+    "EL120",
+    "EL121"
+   ]
   }
  ],
  "_doc_2010_2013": "2010-2013 appended by retro/generators/elv/gen_elv_2010.py (sources EL25 on); every 2008-2009 fact is unchanged. 'eps_bound' is a one-sided EPS guide, no field; 'dividends' are annual rates; 'drugs_m' is cost of drugs to 2009, nothing in 2010 and 2011, and cost of products from Q2 2012.",
@@ -9434,6 +12155,19 @@
     "The amendment to the Articles was effective on December 2, 2014",
     "to amend the name of the Company to Anthem, Inc.",
     "We expect that our common stock will begin trading under a new NYSE symbol, “ANTM,” which we have already reserved, at the time we effect our name change."
+   ]
+  },
+  {
+   "published": "2022-06-29",
+   "name": "Elevance Health, Inc.",
+   "symbol": "ELV",
+   "source": "EL142",
+   "symbol_source": "EL143",
+   "quotes": [
+    "to change the name of the Company to Elevance Health, Inc.",
+    "The amended Articles were effective on June 27, 2022",
+    "Common Stock | ELV | NYSE",
+    "We expect that our common stock will begin trading under a new NYSE symbol, “ELV”, which we have already reserved, at the time we effect our name change."
    ]
   }
  ],
@@ -9709,8 +12443,223 @@
    "quotes": [
     "On April 28, 2021, we completed our acquisition of myNEXUS, Inc. (“myNEXUS”) from WindRose Health Investors"
    ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2022-02-17",
+   "source": "EL117",
+   "note": "the Blue Cross Blue Shield antitrust suit: a settlement with the subscribers, 'subject to final approval by the Court' (FY2021 10-K)",
+   "quotes": [
+    "In November 2020, the Court issued an order preliminarily approving the Subscriber Settlement Agreement",
+    "All terms of the Subscriber Settlement Agreement are subject to final approval by the Court."
+   ]
+  },
+  {
+   "deal": "Integra Managed Care",
+   "published": "2022-02-17",
+   "source": "EL117",
+   "note": "a pending purchase: 'On November 10, 2021, we announced our entrance into an agreement with Personal Touch Holding Corporation to acquire Integra Managed Care (“Integra”)' (FY2021 10-K)",
+   "quotes": [
+    "On November 10, 2021, we announced our entrance into an agreement with Personal Touch Holding Corporation to acquire Integra Managed Care (“Integra”)."
+   ]
+  },
+  {
+   "deal": "Integra Managed Care",
+   "published": "2022-07-20",
+   "source": "EL148",
+   "note": null,
+   "quotes": [
+    "On May 5, 2022, we completed our acquisition of Integra Managed Care (“Integra”)"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2022-10-19",
+   "source": "EL144",
+   "note": "the Blue Cross Blue Shield antitrust suit: 'In August 2022, the Court issued a final approval order for the Subscriber Settlement Agreement', 'for an aggregate settlement payment by the Company of $596' (in $ millions), with appeals still possible (Q3 2022 10-Q)",
+   "quotes": [
+    "In August 2022, the Court issued a final approval order for the Subscriber Settlement Agreement.",
+    "for an aggregate settlement payment by the Company of $596"
+   ]
+  },
+  {
+   "deal": "Blue Cross and Blue Shield of Louisiana",
+   "published": "2023-02-16",
+   "source": "EL118",
+   "note": "a pending purchase: 'On January 23, 2023, we announced our entrance into an agreement to acquire Louisiana Health Service & Indemnity Company, d/b/a Blue Cross and Blue Shield of Louisiana' (FY2022 10-K)",
+   "quotes": [
+    "On January 23, 2023, we announced our entrance into an agreement to acquire Louisiana Health Service & Indemnity Company, d/b/a Blue Cross and Blue Shield of Louisiana"
+   ]
+  },
+  {
+   "deal": "Life and disability businesses",
+   "published": "2023-04-20",
+   "source": "EL149",
+   "note": "a pending sale: 'On March 28, 2023, we announced our entrance into an agreement to sell our life and disability businesses to StanCorp Financial Group, Inc. (“The Standard”)' (Q1 2023 10-Q)",
+   "quotes": [
+    "On March 28, 2023, we announced our entrance into an agreement to sell our life and disability businesses to StanCorp Financial Group, Inc. (“The Standard”)"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2024-02-22",
+   "source": "EL119",
+   "note": "the Blue Cross Blue Shield antitrust suit: the subscriber settlement was affirmed on appeal and 'Petitions for rehearing filed by certain appellants in November 2023 and December 2023 remain pending' (FY2023 10-K)",
+   "quotes": [
+    "In October 2023, the Eleventh Circuit affirmed the Final Approval Order.",
+    "Petitions for rehearing filed by certain appellants in November 2023 and December 2023 remain pending."
+   ]
+  },
+  {
+   "deal": "Paragon Healthcare",
+   "published": "2024-02-22",
+   "source": "EL119",
+   "note": "a pending purchase: 'On January 4, 2024, we announced our entrance into an agreement to acquire Paragon Healthcare, Inc.' (FY2023 10-K)",
+   "quotes": [
+    "On January 4, 2024, we announced our entrance into an agreement to acquire Paragon Healthcare, Inc."
+   ]
+  },
+  {
+   "deal": "Centers Plan for Healthy Living",
+   "published": "2024-02-22",
+   "source": "EL119",
+   "note": "a pending purchase: 'On December 31, 2023, we entered into an agreement to acquire Centers Plan for Healthy Living LLC and Centers for Specialty Care Group IPA, LLC (“Centers”)' (FY2023 10-K)",
+   "quotes": [
+    "On December 31, 2023, we entered into an agreement to acquire Centers Plan for Healthy Living LLC and Centers for Specialty Care Group IPA, LLC (“Centers”)."
+   ]
+  },
+  {
+   "deal": "Life and disability businesses",
+   "published": "2024-04-18",
+   "source": "EL150",
+   "note": null,
+   "quotes": [
+    "On April 1, 2024, we completed the sale of our life and disability businesses to StanCorp Financial Group, Inc. (“The Standard”)"
+   ]
+  },
+  {
+   "deal": "Paragon Healthcare",
+   "published": "2024-04-18",
+   "source": "EL150",
+   "note": null,
+   "quotes": [
+    "On March 11, 2024, we completed our acquisition of Paragon Healthcare, Inc. (“Paragon”)."
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2024-07-17",
+   "source": "EL145",
+   "note": "the Blue Cross Blue Shield antitrust suit: 'The Subscriber Settlement Agreement became effective on June 24, 2024'; the providers' class is not settled (Q2 2024 10-Q)",
+   "quotes": [
+    "The Subscriber Settlement Agreement became effective on June 24, 2024"
+   ]
+  },
+  {
+   "deal": "Blue Cross and Blue Shield of Louisiana",
+   "published": "2024-07-17",
+   "source": "EL145",
+   "note": null,
+   "quotes": [
+    "Pending Acquisitions and Divestitures On December 31, 2023, we entered into an agreement to acquire Centers Plan for Healthy Living LLC"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2024-10-18",
+   "source": "EL146",
+   "note": "the Blue Cross Blue Shield antitrust suit: a settlement with the providers awaits the court; 'the Provider Settlement Agreement will require the defendants to make a monetary settlement payment, our portion of which is estimated to be $666' (in $ millions; Q3 2024 10-Q)",
+   "quotes": [
+    "the Provider Settlement Agreement will require the defendants to make a monetary settlement payment, our portion of which is estimated to be $666"
+   ]
+  },
+  {
+   "deal": "CareBridge",
+   "published": "2024-10-18",
+   "source": "EL146",
+   "note": "a pending purchase: 'On October 15, 2024, we entered into an agreement to acquire RSV QOZB LTSS, Inc. and certain affiliated entities (d/b/a CareBridge)' (Q3 2024 10-Q)",
+   "quotes": [
+    "On October 15, 2024, we entered into an agreement to acquire RSV QOZB LTSS, Inc. and certain affiliated entities (d/b/a CareBridge)"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2025-02-20",
+   "source": "EL120",
+   "note": "the Blue Cross Blue Shield antitrust suit: 'The Court granted preliminary approval of the provider settlement on December 4, 2024', the company's portion 'estimated to be $666' (in $ millions; FY2024 10-K)",
+   "quotes": [
+    "The Court granted preliminary approval of the provider settlement on December 4, 2024.",
+    "the Provider Settlement Agreement will require the defendants to make a monetary settlement payment, our portion of which is estimated to be $666"
+   ]
+  },
+  {
+   "deal": "Centers Plan for Healthy Living",
+   "published": "2025-02-20",
+   "source": "EL120",
+   "note": null,
+   "quotes": [
+    "On December 31, 2024, we completed our acquisition of Centers Plan for Healthy Living LLC and Centers for Specialty Care Group IPA, LLC (“Centers”)."
+   ]
+  },
+  {
+   "deal": "CareBridge",
+   "published": "2025-02-20",
+   "source": "EL120",
+   "note": null,
+   "quotes": [
+    "On December 10, 2024, we completed our acquisition of RSV QOZB LTSS, Inc. and certain affiliated entities (d/b/a CareBridge)"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2025-10-21",
+   "source": "EL147",
+   "note": "the Blue Cross Blue Shield antitrust suit: the provider settlement was approved in August 2025, 'our portion of which was $666 and was paid on September 19, 2025' (in $ millions; Q3 2025 10-Q)",
+   "quotes": [
+    "a Final Order of Approval was issued in August 2025",
+    "our portion of which was $666 and was paid on September 19, 2025"
+   ]
+  },
+  {
+   "deal": "Blue Cross Blue Shield antitrust suit",
+   "published": "2026-02-06",
+   "source": "EL121",
+   "note": null,
+   "quotes": [
+    "The effective date of the Provider Settlement Agreement was September 19, 2025."
+   ]
+  },
+  {
+   "deal": "CMS notice",
+   "published": "2026-03-02",
+   "source": "EL151",
+   "note": "the notice from the Centers for Medicare & Medicaid Services: 'its intent to impose intermediate sanctions suspending enrollment of Medicare beneficiaries into the Company’s Medicare Advantage-Prescription Drug (“MA-PD”) plans' from March 31, 2026 unless the issues are addressed (8-K of 2026-03-02)",
+   "quotes": [
+    "its intent to impose intermediate sanctions suspending enrollment of Medicare beneficiaries into the Company’s Medicare Advantage-Prescription Drug (“MA-PD”) plans",
+    "The sanctions are scheduled to take effect on March 31, 2026"
+   ]
+  },
+  {
+   "deal": "CMS notice",
+   "published": "2026-04-22",
+   "source": "EL152",
+   "note": "the notice from the Centers for Medicare & Medicaid Services: 'the Company recorded an accrual of approximately $935 representing its current best estimate of the identified potential exposure' (in $ millions; Q1 2026 10-Q)",
+   "quotes": [
+    "the Company recorded an accrual of approximately $935 representing its current best estimate of the identified potential exposure"
+   ]
+  },
+  {
+   "deal": "CMS notice",
+   "published": "2026-07-15",
+   "source": "EL153",
+   "note": "the notice from the Centers for Medicare & Medicaid Services: 'sanctions will not be imposed and the enforcement process for this matter has been closed', with $593M of the $935M accrual still unpaid (Q2 2026 10-Q)",
+   "quotes": [
+    "sanctions will not be imposed and the enforcement process for this matter has been closed",
+    "On May 27, 2026 we paid CMS $342, leaving an accrual balance of $593 as of June 30, 2026."
+   ]
   }
  ],
  "_doc_2014_2017": "2014-2017 appended by retro/generators/elv/gen_elv_2014.py (sources EL52 on); every earlier fact is unchanged. EPS is from continuing operations from the FY2013 10-K vintage; 'company_names' carries the new name and symbol, 'deals' the published states of each announced deal (text only; no note once closed), 'cloud_words' the only place a 10-K names cloud; 'drugs_m' is 0 (no such line).",
- "_doc_2018_2021": "2018-2021 appended by retro/generators/elv/gen_elv_2018.py (sources EL91 on); every earlier fact is unchanged. Every EPS guide is a bound; the Q1 2020 guide's 'withdrawn' voids the FY2020 revenue guide; 'fee_m' is operating revenue other than premiums (product revenue in it from 2019) and 'drugs_m' the cost of products sold; 'deals' also carries the states of the Cigna and Blue Cross Blue Shield litigation (text only); 'cloud_text' says where a 10-K names cloud when 'cloud_words' alone does not."
+ "_doc_2018_2021": "2018-2021 appended by retro/generators/elv/gen_elv_2018.py (sources EL91 on); every earlier fact is unchanged. Every EPS guide is a bound; the Q1 2020 guide's 'withdrawn' voids the FY2020 revenue guide; 'fee_m' is operating revenue other than premiums (product revenue in it from 2019) and 'drugs_m' the cost of products sold; 'deals' also carries the states of the Cigna and Blue Cross Blue Shield litigation (text only); 'cloud_text' says where a 10-K names cloud when 'cloud_words' alone does not.",
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/elv/gen_elv_2022.py (sources EL117 on); every earlier fact is unchanged. The company takes the name Elevance Health, Inc. and the symbol ELV on 2022-06-29 ('company_names'). 'sga_m' is the line the company calls operating expense from the Q1 2023 release. Each 2023 print's year-ago figures are the release's own restated ones. 'deals' also carries the notice from CMS (text only); 'ai_text' says where a 10-K names artificial intelligence."
 }

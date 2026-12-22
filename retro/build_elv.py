@@ -33,23 +33,28 @@ How the method r2 inputs map (retro/README.md, "ELV"; decided before any ELV mod
     bound; the LOW, SHW and WMT rule): they are void in every earlier guide for that year, and the no-guide rules apply;
   - (2018-2021) 'fee_m' is operating revenue other than premiums, so product revenue (from 2019) is in it, and 'drugs_m' the cost of
     products sold; 'deals' also carries the Cigna and Blue Cross Blue Shield litigation, text only; 'cloud_text' (FY2018 and FY2020
-    10-Ks) says where a 10-K names cloud when one accounting standard is not all of it.
-The kind is DURABLE: no FY2006-FY2020 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
-benefits company in 2008-2021: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
+    10-Ks) says where a 10-K names cloud when one accounting standard is not all of it;
+  - (2022-2026) the second 'company_names' entry (Elevance Health, Inc., ELV, from 2022-06-29); revenue outlooks in words give no field (the
+    UNP rule); the 2023 prints compare with the restated year-ago quarter of their own release; 'ai_text' (from the FY2023 10-K) says
+    where a 10-K names artificial intelligence; 'deals' also carries the notice from CMS, text only.
+The kind is DURABLE: no FY2006-FY2025 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
+benefits company in 2008-2026: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
 and data-center outsourcing, ECOMMERCE, STREAMING and ENERGY_TRANSITION (2015) to retail, television and fossil fuels, EV and
-CRYPTO (2020) to combustion vehicles and to payments, banks and exchanges, and no 10-K names one
+CRYPTO (2020) to combustion vehicles and to payments, banks and exchanges, GENAI (2022) to software, services, information and
+education, GLP1 (2023) to food and medical devices, and no 10-K names one
 of them as a threat ('theme_readings' in the fact sheet; the FY2015 and FY2016 10-Ks name cloud only in an accounting standard,
 'cloud_words'). The builder refuses, until an encoding is decided: events, a distribution, any other live theme, a split after 2005, and
 a guide or name field it does not know.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2021 was accepted before the open on its release day.
+is the first trading day after it. Every earnings 8-K of 2007-2026 was accepted before the open on its release day.
 
 Usage
   python3 retro/build_elv.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_elv.py --weekly 2010-01-04 2013-12-31      # 209 dates
   python3 retro/build_elv.py --weekly 2014-01-01 2017-12-31      # 209 dates
   python3 retro/build_elv.py --weekly 2018-01-01 2021-12-31      # 209 dates
+  python3 retro/build_elv.py --weekly 2022-01-01 2026-12-18      # the last complete week
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ELV/20*/ --no-index
 """
 import argparse
@@ -333,6 +338,8 @@ def build(as_of, facts, raw, spx, engine, out):
             f"no 10-K names offshore delivery, and the {h['fy_label']} 10-K names cloud only in an accounting standard ('{h['cloud_words']}')")
     if h.get("cloud_text"):    # (2018-2021) more than one accounting standard, or a vendor's services
         tenk = f"no 10-K names offshore delivery, and the {h['fy_label']} 10-K {h['cloud_text']}"
+    if h.get("ai_text"):       # (2022-2026) where a 10-K names artificial intelligence, from the FY2023 one
+        tenk += f"; it {h['ai_text']}"
     if len(live) > 1:          # from CLOUD's 2012-10-30: every live theme with its registered scope (the CB and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live "
