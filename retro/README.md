@@ -73374,6 +73374,176 @@ Judgement calls that could carry hindsight:
 The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
 `staging/retrospective/DHR/FINDINGS.md`.
 
+### DHR 2018-2021: four vintages, Envista split off and Cytiva acquired as published, the 2020 withdrawal, quarter core growth guides, EV and CRYPTO read on the filings
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for DHR, 2018-2021. same rules as before"); the code is the
+coordinator's branch `claude/loving-albattani-a2z88z` (a609ca9c82, the DHR 2014-2017 merge), worked on as `claude/dhr-retro-2018-2021`;
+nothing else was merged in. ABBV, ABT, MRK, JNJ and BSX were being built by other sessions at the same time and are separate. Built in a
+new session without opening the 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md`; TMO, HON, MMM, SYK, ISRG, AMGN, ADBE and MA (and, for the
+withdrawal and quarter-guide encodings, SPGI, UNH, ADBE, TMO and AMD) were read for method encodings only, and no 2026 analysis of
+Danaher was opened.
+
+```bash
+python3 retro/tools/edgar.py index 313616 <dir>
+python3 retro/tools/edgar.py fetch 313616 <dir> --from 2017-12-20 --to 2022-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/dhr/gen_dhr_1821.py --filings <dir> --facts-in <2008-2017 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_dhr_1821.json                               # 276/276
+python3 retro/build_dhr.py --weekly 2008-01-01 2017-12-31                                       # the 523 earlier models, byte-identical
+python3 retro/build_dhr.py --weekly 2018-01-01 2021-12-31                                       # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/DHR/201[89]-*/ staging/retrospective/DHR/202[01]-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/dhr/controls_dhr.py --from 2017-12-20 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/dhr/sens_dhr_1821.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c DHR; done
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), and `efts.sec.gov`
+answered the same client for the anachronism date. Yahoo's chart API served DHR and the S&P 500 (the cached series).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item
+2.02, exhibit 99.1: the opening paragraphs with the guidance sentences, the reconciliations of adjusted EPS, the forecast tables to Q4
+2019, the core revenue growth tables and the statements of earnings); Items 1, 1A, 5, 6, 7 and 8 of the FY2017-FY2020 10-Ks (the FY2020
+10-K's Item 6 "Not Applicable"); the Item 2.02 8-Ks without a release (2018-01-08, 2019-01-07, 2020-01-13: words; 2020-04-13, 2021-01-13
+with conference slides, and the Item 9.01 8-K of 2021-04-13: estimates for the quarter just ended, the first also withdrawing the 2020
+guidance); the GE Biopharma agreement (2019-02-25) and completion (2020-04-01) 8-Ks, the mandatory convertible preferred 8-Ks
+(2019-03-01, 2020-05-12), the Envista separation and IPO (2019-09-20) and split-off (2019-12-18) 8-Ks. Every other 8-K of 2017-12-20 to
+2021-12-31 was read by its items and exhibits: officers, meetings and by-laws (5.02, 5.03, 5.04, 5.07), notes, credit facilities and
+underwriting (1.01, 1.02, 2.03, 8.01), and the press release of 2021-07-26 (8.01); none states a guided number. The Q4 2021 release
+(2022-01-27) and the 8-K of 2022-01-11 are after the range and were listed only. **Not read:** the 10-Qs beyond their listing (the
+releases carry every figure the models use), the proxy statements, the 10-K exhibits, the 8-K/A of 2020-05-21 and the 8-K of 2019-12-18's
+exhibit (pro forma statements, unused), and the calls, slides and earnings presentations the releases point to on the website (not
+filed). The source ids are `DH78`-`DH108`, each dated by EDGAR's acceptance time (the `<ACCEPTANCE-DATETIME>` of each filing's header).
+Decided on 2026-12-22, before any 2018-2021 model was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Danaher Corporation, NYSE: DHR on every date; no change of name, listing or issuer. Four
+  segments to the FY2018 10-K (Life Sciences, Diagnostics, Dental, Environmental & Applied Solutions), three from the FY2019 10-K (Dental
+  out; display only).
+- **Envista (the Dental business)** listed on 2019-09-18 with Danaher keeping 80.6% (consolidated with a noncontrolling interest, as
+  published) and was split off on 2019-12-18 by an exchange offer (22,921,984 Danaher shares for 127,868,000 Envista shares): an
+  exchange, not a pro rata distribution, so Yahoo records no factor (the PG Folgers and DHR 2015 Communications rule) and the shares
+  reach the models through the diluted counts; a discontinued operation from the Q4 2019 release. **GE Biopharma (Cytiva)**, agreed
+  2019-02-25, is text until its 2020-03-31 completion, then in the figures as published (pro forma unused); its financing, the 4.75%
+  Series A (2019) and 5.00% Series B (2020) mandatory convertible preferred stock and the concurrent common offerings, reaches the models
+  through EPS per common share (after the preferred dividends) and the diluted shares. IDT (2018) and Aldevron (2021) as published.
+  Yahoo records no split or distribution factor in the range (the builder asserts every factor and still refuses a date on or after the
+  2023-10-02 Veralto factor).
+- **Release timing.** Every earnings release was accepted after the close (17:51-19:16 ET) but Q3 2019, Q4 2019 and Q2 2020 (06:15-06:24
+  ET, before the open); the Q1 2020 release came on 2020-05-06 at 16:30 ET (dated 2020-05-07), after the 8-K of 2020-04-13. The Q1 2019
+  release (2019-04-17 after the close) counts from Thursday 2019-04-18, the day before Good Friday, so that day is the week's model. The
+  FY2019 10-K was accepted before the open (2020-02-21), the FY2017, FY2018 and FY2020 10-Ks after the close.
+- **Four more history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2017
+  10-K (2018-02-21; 2013-2017 from Item 6, 2008-2011 still with Fortive's businesses, the FY2016 vintage's seam), the FY2018 10-K
+  (2019-02-21), the FY2019 10-K (2020-02-21; 2015-2019 from continuing operations without Envista, **2010-2014 carried with the Dental
+  business in, a seam as published**: FY14 $2.29 beside FY15 $2.02) and the FY2020 10-K (2021-02-25; Item 6 "Not Applicable", so
+  2018-2020 from its statement of earnings in whole millions, the rounded figures replacing the exact ones, 2011-2017 carried). Each Q4
+  print precedes its 10-K by three to four weeks and its full year extends the history until then; the Q4 2019 release's FY2018 from
+  continuing operations without Envista ($3.39) restates the vintage's $3.74 from 2020-01-31 (`fy_actual.restates`, the 2008 encoding).
+- **EPS: GAAP diluted EPS (per common share from 2019) from continuing operations, as decided in 2014-2017:** every release's adjusted
+  EPS also removes the amortization of acquisition-related intangible assets, which recurs ("intangible asset amortization related to
+  past acquisitions will recur in future periods", the releases' own statement; the AVGO, PFE, V, TMO, SYK and AMGN rule). FY17 $3.50,
+  FY18 $3.74 (then $3.39 without Envista), FY19 $3.26, FY20 $4.89. **The one-off test** on each year's items other than amortization,
+  net after tax ((adjusted less GAAP EPS) times the diluted shares less the release's after-tax amortization): 2017 $149M of benefits
+  (the Tax Act's remeasurement gain and transition tax net $1M), 2018 $9M of benefits, 2019 $338M of charges (the GE Biopharma costs and
+  $215M of discrete tax charges), 2020 $106M of charges (the Cytiva acquisition charges against the product-line and investment gains),
+  against $2.3-3.8 billion: no year is excluded.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** (as decided in 2010-2017). Each release from Q4 2017 to Q4 2019 gives a
+  forecast table with the GAAP range beside the company's adjusted range (which also removes amortization), so **the GAAP range is the
+  year's guide** (`adj_range` shown only): FY2018 $3.50-3.60, $3.62-3.69, $3.64-3.71, $3.72-3.75; FY2019 $3.85-3.95, then $3.34-3.42
+  ("This updated guidance reflects the dilution related to our recent equity offerings to fund the GE Biopharma acquisition"; used as
+  published), $3.38-3.43, $3.38-3.41 (with Envista's noncontrolling interest); FY2020 $3.96-4.06 without the pending GE Biopharma
+  acquisition (the pending-deal rule). **The 8-K of 2020-04-13 withdraws the 2020 guidance** ("Due to the evolving and uncertain impact
+  of the COVID-19 pandemic, Danaher also announced that it is withdrawing its previously communicated 2020 financial guidance";
+  `withdrawals`, new in `build_dhr.py`, the SPGI, UNH, MMM and ADBE `withdrawn` encoding: every earlier EPS and revenue guide of the year
+  void from that date), and no filing to 2021-12-31 states an EPS range again (the releases give core revenue growth outlooks only), so
+  FY19's $3.26 stands for FY2020 from 2020-04-17 and FY20's $4.89 for FY2021 (the rollover rule).
+- **Forward revenue growth: a quarter's core growth guide first (`q_rev_guides`, new in `build_dhr.py`), then the fiscal year's, then
+  the latest quarter's core growth as stated.** The quarter guides are the Q1 2020 release's next-quarter range ("approximately flat to
+  down 10%", including Cytiva: -10% to 0%) and three estimates for a quarter just ended, read as its guide (the TMO and AMD rule): Q1 2020
+  ~4.5% (8-K of 2020-04-13), Q4 2020 ~15.0% (8-K of 2021-01-13), Q1 2021 ~29.0% (8-K of 2021-04-13); the other next-quarter outlooks are
+  words ("mid- to high-single digit", "low-double digit", "mid to high-teens", "mid-20 percent", "low-to-mid teens"): no field. The
+  fiscal-year guides are the Q4 2019 release's 2020 assumption ("approximately 5.0%", a point, withdrawn on 2020-04-13) and the Q2 2021
+  release's 2021 "approximately 20%" (a point; the Q1 2021 "high-teens percent range" is words, and the Q3 2021 "more than 20%" a
+  one-sided bound that gives no field and does not withdraw the point). Core growth includes Cytiva from Q2 2020, as the releases state
+  it. **No guided margin step** (no margin guide in any filing).
+- **Prints:** the GAAP figures from each release's statements (continuing operations once a business is discontinued; net earnings
+  before the preferred dividends and, in Q3 2019, before Envista's noncontrolling interest, for the net margin), EPS GAAP per common share
+  from continuing operations (the adjusted figures remove amortization), each against its own year-ago column (the Q4 2019 release's
+  restated without Envista).
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged (the 2019-2020 common offerings and the Envista
+  exchange in the counts as published).
+- **Dividends:** each vintage's dividends declared per common share as Item 6 states them ($0.56, $0.64, $0.68); the FY2020 10-K has no
+  Item 6, so its stated quarterly rate times four ($0.72; "The Company declared a regular quarterly dividend of $0.18 per share of
+  Company common stock"; the SYK reading); no release states a rate.
+- **Themes and kind.** CYCLICAL still (each 10-K: "Our growth could (can) suffer if the markets into which we sell our products and
+  services decline, do not grow as anticipated or experience cyclicality." and "Certain of our businesses operate in industries that may
+  experience periodic, cyclical downturns."; label only). Every live theme is read on the vintage's own 10-K (`theme_reads`), all out of
+  scope, so the watch list stays empty: CLOUD and STREAMING (no word), ECOMMERCE (the water quality business's own sales channel),
+  ENERGY_TRANSITION (no reserves or refinery; petroleum-based products an input it buys), **EV** (live 2020-01-01; the FY2017-FY2018
+  10-Ks name an electric vehicle only in the footnote on a product line sold in 2014, the FY2019-FY2020 10-Ks not at all; Danaher makes
+  no powertrains or auto parts and its fuel-station business left with Fortive) and **CRYPTO** (live 2020-10-21; no word). The batch's
+  theme call is EV out of scope.
+- **Anachronism list:** "Cytiva" (2020-02-21, the earliest hit of EDGAR full-text search under CIK 313616, the FY2019 10-K) joins
+  `taxonomy_eras.json`; IDT and Aldevron were existing companies.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none with a warning.
+- **Regression:** the 523 2008-2017 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_dhr.py`, in memory): each print's sales +10%, each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue, each EPS range +$0.10, each core revenue growth guide (fiscal-year and quarter) +5 points and the 2020 withdrawal
+  removed: 40 controls, none changes a model dated before its publication, and all 40 change the first weekly date on or after it (none
+  inert).
+- **Leak scan:** 13 hits in 80,152 (model, later token) pairs, all benign: each Q4 print's "FY17/FY18/FY19/FY20 operating profit on
+  sales, as reported" on the three or four dates before the 10-K, which the 10-K repeats. Positive control: the latest print's tokens in
+  209 of 209 models. **Forward references:** 0 in 67 facts (a first draft's FY2021 core guide note named the Q3 2021 release's later bound; moved
+  to `text_only` before any validation output). **Self-text scan:** 0 misses in 659 tokens (a first draft's Q4 2018 print note said
+  "Tax Act", which that release does not; rewritten).
+- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+
+Seen in the build (method behaviour, not tuned). The window's median rises from 25.6x to 32.4x as the 2008-2011 days give way to the
+later ones (the prices before 2016-07-05 and 2019-12-18 as traded with Fortive and the Dental business):
+- **RICH 208, FAIR 1 of 209 dates;** legacy tier AVOID on all 209.
+- **FY17E ($3.25, the Q3 2017 range)** on the 4 dates of January 2018: 29.1-31.9x against 25.6x.
+- **FY18E ($3.55 to $3.735)** (2018-01-31 to 2019-01-25, 52 dates): 26.0-29.6x against 24.9-26.2x.
+- **FY19E ($3.90, then $3.38-3.405 after the equity offerings)** (2019-01-30 to 2020-01-24, 52 dates): 28.0-33.9x, then 37.5-48.0x against
+  26.2-26.9x.
+- **FY20E $4.01** (2020-01-31 to 2020-04-09, 11 dates): 30.9-41.4x against 27.7-29.5x; then **FY19's $3.26 after the withdrawal**
+  (2020-04-17 to 2021-01-22, 41 dates): 48.0-75.3x against 29.6-30.4x.
+- **FY21E: FY20's $4.89** (2021-01-29 to 2021-12-31, 49 dates): 43.9-68.0x against 30.3-32.4x; RICH but for 2021-06-04 (FAIR).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_dhr_1821.py`; no outcome consulted):
+- **a five-year P/E window:** 63 classes (RICH to FAIR 60, RICH to CHEAP 3), 62 tiers: the largest;
+- **the company's adjusted ranges (amortization out) as the guides:** 62 classes (RICH to FAIR), 68 tiers, 2018-01-31 to 2021-06-18;
+  **the adjusted EPS as history and guides from 2017** (FY17 $4.03, FY18 $4.52, then $4.05 without Envista, FY19 $4.42, FY20 $6.31): the
+  same 62 classes;
+- **BASE on the latest quarter's reported sales growth:** 24 classes (RICH to CHEAP 15, RICH to FAIR 8, FAIR to CHEAP 1), all
+  2021-01-29 to 2021-07-16 (Cytiva's acquisition growth);
+- **no net buyback term:** 1 class; **every data signal at its BEAR value:** 1 (the FAIR date to RICH); **at XBULL:** none;
+- **the 2020 withdrawal unread, no quarter guide, no FY2020-FY2021 core guide, the Q3 2021 bound read as ending the FY2021 point, the
+  FY2019 vintage's 2015-2018 with Envista:** no class.
+The RICH calls rest on the GAAP ranges and history (amortization in) against a window whose earlier EPS was the company's adjusted
+figures to 2014 and whose pre-2016 and pre-2019 prices carry Fortive and the Dental business, and from 2020-04-17 on FY19's $3.26 standing
+while the price rises.
+
+Judgement calls that could carry hindsight:
+- the GAAP forecast-table ranges and GAAP history as decided in 2014-2017, the company's adjusted figures removing recurring amortization
+  (62 classes the other way);
+- the 2020 withdrawal read as voiding the year's EPS range and core assumption, and FY19's $3.26 then FY20's $4.89 standing with no range
+  filed (0 classes either way);
+- the estimates for a quarter just ended read as its guide (0 classes), and the FY2021 "approximately 20%" standing past the "more than
+  20%" bound (0);
+- the FY2019 10-K's seam (2010-2014 with the Dental business, 2015 on without) and the window's prices as traded with Fortive and Envista
+  (0 classes on the tested alternative);
+- the signals and their frozen 1997-2006 thresholds (1 and 0 classes at BEAR and XBULL), chosen by a builder who knows 2008-2021;
+- the ten-year window as written (63 classes on five years);
+- CYCLICAL from the 10-Ks' own words (label only) and every live theme, EV above all, read as out of scope;
+- the parts of the filings listed as not read.
+
+The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
+`staging/retrospective/DHR/FINDINGS.md`.
+
 ## MRK (Merck & Co., Inc.): the hundred-and-fourth ticker, in staging, 2008-2009
 
 The MRK series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

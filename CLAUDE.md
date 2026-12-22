@@ -4382,7 +4382,11 @@ touching either directory.
   none refused; the Fortive spin-off (Yahoo's 1319:1000 factor of 2016-07-05) is a `distributions` record, prices as traded, the history
   keeping Fortive until the Q4 2016 release and FY2016 10-K restate it (a seam); from the 2015 guidance the adjusted EPS also removes
   amortization, so the GAAP forecast-table ranges are the guides and the history GAAP from FY2015 (FY13 $3.42, FY14 $3.68 adjusted); the
-  FY2014-FY2015 core revenue ranges are BASE; RICH 199, FAIR 7, CHEAP 3; the adjusted guides move 45 classes (retro/README.md, "DHR 2014-2017").
+  FY2014-FY2015 core revenue ranges are BASE; RICH 199, FAIR 7, CHEAP 3; the adjusted guides move 45 classes (retro/README.md, "DHR 2014-2017"). From 2018: 209 dates
+  to 2021-12-31, none refused; GAAP EPS still (FY17 $3.50 to FY20 $4.89), the GAAP forecast-table ranges the guides; Envista split off by an
+  exchange (no factor, discontinued from Q4 2019, the FY2019 10-K a seam) and Cytiva in as published; the 8-K of 2020-04-13 withdraws the 2020
+  guidance (`withdrawals`), so FY19's $3.26 and FY20's $4.89 stand; quarter core growth guides first (`q_rev_guides`); EV and CRYPTO out of
+  scope; RICH 208, FAIR 1; a five-year window moves 63 classes, the adjusted guides 62 (retro/README.md, "DHR 2018-2021").
   MRK (Merck & Co., Inc., NYSE: MRK, CIK 64978; from the 2009-11-03 Schering-Plough merger the successor registrant CIK 310158), the hundred-and-fourth ticker, sits in `staging/retrospective/MRK` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-22): the ABT
   machinery (`build_mrk.py`, `mrk_engine.py.tmpl`, `retro/generators/mrk/`); the reverse merger's New Merck (formerly Schering-Plough)
