@@ -2,7 +2,7 @@
 """HINDSIGHT. Tables for staging/retrospective/ABT/FINDINGS.md from outcome.json (labels, never inputs): 2-year returns by
 class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-year and drawdown lines.
 
-    python3 retro/generators/abt/findings_tables.py 2008,2009          # and 2010,2011,2012,2013 for the 2010-2013 section
+    python3 retro/generators/abt/findings_tables.py 2008,2009          # and 2010,2011,2012,2013 (2010-2013), 2014,2015,2016,2017 (2014-2017)
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,

@@ -72410,6 +72410,8 @@ Judgement calls that could carry hindsight:
 - the frozen signals and rule-T thresholds of 2008, chosen by a builder who knows the later years;
 - DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
+
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
 The BSX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
