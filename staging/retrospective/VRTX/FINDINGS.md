@@ -105,3 +105,86 @@ These dates are overlapping two-year windows on one stock, so they are far fewer
 - Three years (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +76.8% to +166.4%
 - One-year return, lowest and highest (%): -6.4 72.0; two-year excess over SPY (points): 17.5 104.5
 - Two-year maximum drawdown, deepest and shallowest (%): -26.6 -19.2
+
+# VRTX 2022-2026: hindsight findings (labels, never inputs)
+
+**HINDSIGHT.** The same labels for the 259 models of "VRTX 2022-2026" (retro/README.md), computed after the build, validation, README part and
+firewall result were committed and pushed. 155 dates have a two-year horizon (to 2024-12-20) and 103 have three years; 2025 and 2026 have none.
+Prices to 2026-12-22. Tables from `retro/generators/vrtx/findings_tables.py 2022,2023,2024,2025,2026`.
+
+## Summary, 2022-2026
+
+| Class | Dates with 2 years | Median 2-year return | Cleared 15%/yr | Beat SPY | Dates with 1 year | Median 1-year return | Beat SPY |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| CHEAP | 108 | +48.4% | 75 | 54 | 124 | +27.9% | 95 |
+| FAIR | 34 | +10.4% | 0 | 0 | 54 | +1.8% | 13 |
+| RICH | 13 | +9.2% | 0 | 0 | 29 | -11.8% | 0 |
+
+- **CHEAP worked in 2022 and faded in 2023.** All 52 dates of 2022 cleared the 15% a year hurdle. In 2023 it was 23 of 51, nearly all before August.
+- **Above CHEAP, nothing cleared.** None of the 34 FAIR and 13 RICH dates with two years cleared the hurdle or beat SPY.
+- **Over one year the classes are in order,** CHEAP above FAIR above RICH, and no RICH date beat SPY.
+- **The legacy tier said BUY on every date,** so it separated nothing.
+- **Scenario landing after two years:** BASE on all 155.
+
+The dates are overlapping windows on one stock: a handful of independent observations, not 259. The years also differ in class mix, so part of the
+class effect is a year effect.
+
+**Hypotheses only**, to test on other tickers or later dates, never to fold back:
+
+- once a history that starts from a tiny first profit has several normal years, the class (a P/E and price measure) informs while the tier
+  (which uses BULL's growth) does not;
+- FAIR and RICH dates of a maturing growth company miss a 15% hurdle more often than its CHEAP ones.
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 52 | +65.2% | +37.7% to +90.7% | 52 | 39 | +44.9% | 52 |
+| FY21E $10.29 (FY20's) (2022-01-07 to 2022-01-21) | 3 | +87.7% | +85.2% to +90.7% | 3 | 3 | +51.6% | 3 |
+| FY22E $9.01 (FY21's) (2022-01-28 to 2022-12-30) | 49 | +63.8% | +37.7% to +89.6% | 49 | 36 | +44.5% | 49 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | +87.7% | +85.2% to +90.7% | 3 | 3 | +51.6% | 3 |
+| latest print Q4 2021 (2022-01-28 to 2022-04-29) | 14 | +75.3% | +37.7% to +86.8% | 14 | 14 | +44.9% | 14 |
+| latest print Q1 2022 (2022-05-06 to 2022-07-29) | 13 | +72.4% | +58.5% to +89.6% | 13 | 13 | +43.3% | 13 |
+| latest print Q2 2022 (2022-08-05 to 2022-10-21) | 12 | +63.2% | +51.9% to +76.4% | 12 | 8 | +45.8% | 12 |
+| latest print Q3 2022 (2022-10-28 to 2022-12-30) | 10 | +51.8% | +38.3% to +65.4% | 10 | 1 | +43.7% | 10 |
+
+- Three years: 32 of 52 dates cleared, 25 beat SPY; range +30.2% to +108.6%
+- One-year return, lowest and highest (%): 9.3 40.9; two-year excess over SPY (points): -19.1 84.6
+- Two-year maximum drawdown, deepest and shallowest (%): -23.2 -11.9
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 51 | +29.6% | +7.0% to +74.1% | 23 | 14 | +34.7% | 23 |
+| class FAIR, legacy tier BUY (2023-12-15 to 2023-12-15) | 1 | +11.0% | +11.0% to +11.0% | 0 | 0 | +7.6% | 0 |
+| FY22E $9.01 (FY21's) (2023-01-06 to 2023-02-03) | 5 | +38.1% | +36.2% to +56.3% | 5 | 1 | +49.7% | 5 |
+| FY23E $12.82 (FY22's) (2023-02-09 to 2023-12-29) | 47 | +26.5% | +7.0% to +74.1% | 18 | 13 | +33.2% | 18 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-03) | 5 | +38.1% | +36.2% to +56.3% | 5 | 1 | +49.7% | 5 |
+| latest print Q4 2022 (2023-02-09 to 2023-04-28) | 12 | +60.9% | +44.2% to +74.1% | 12 | 12 | +54.1% | 12 |
+| latest print Q1 2023 (2023-05-03 to 2023-07-28) | 13 | +30.2% | +26.5% to +44.7% | 5 | 1 | +35.3% | 5 |
+| latest print Q2 2023 (2023-08-03 to 2023-11-03) | 14 | +13.1% | +7.0% to +32.9% | 1 | 0 | +30.5% | 1 |
+| latest print Q3 2023 (2023-11-08 to 2023-12-29) | 8 | +20.1% | +8.6% to +26.2% | 0 | 0 | +25.5% | 0 |
+
+- Three years: 16 of 51 dates cleared, 0 beat SPY; range +22.4% to +73.8%
+- One-year return, lowest and highest (%): -2.0 49.7; two-year excess over SPY (points): -52.1 25.3
+- Two-year maximum drawdown, deepest and shallowest (%): -29.1 -23.2
+
+### 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY (2024-01-05 to 2024-12-13) | 33 | +9.2% | -7.5% to +18.6% | 0 | 0 | +2.7% | 4 |
+| class CHEAP, legacy tier BUY (2024-04-12 to 2024-12-20) | 5 | +10.0% | +5.7% to +32.1% | 0 | 1 | +11.5% | 1 |
+| class RICH, legacy tier BUY (2024-08-02 to 2024-11-06) | 13 | +9.2% | -3.5% to +16.7% | 0 | 0 | -3.9% | 13 |
+| FY23E $12.82 (FY22's) (2024-01-05 to 2024-02-02) | 5 | +7.8% | +1.5% to +11.1% | 0 | 0 | +3.7% | 0 |
+| FY24E $13.89 (FY23's) (2024-02-07 to 2024-12-20) | 46 | +9.3% | -7.5% to +32.1% | 0 | 1 | -0.2% | 18 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-02) | 5 | +7.8% | +1.5% to +11.1% | 0 | 0 | +3.7% | 0 |
+| latest print Q4 2023 (2024-02-07 to 2024-05-03) | 13 | +10.4% | +3.6% to +16.4% | 0 | 0 | +7.9% | 0 |
+| latest print Q1 2024 (2024-05-08 to 2024-07-26) | 12 | -1.7% | -7.5% to +11.3% | 0 | 0 | -6.5% | 0 |
+| latest print Q2 2024 (2024-08-02 to 2024-11-01) | 14 | +9.3% | -3.5% to +18.6% | 0 | 0 | -3.1% | 12 |
+| latest print Q3 2024 (2024-11-06 to 2024-12-20) | 7 | +14.2% | +10.8% to +32.1% | 0 | 1 | +4.4% | 6 |
+
+- Three years: none yet
+- One-year return, lowest and highest (%): -21.8 25.0; two-year excess over SPY (points): -48.5 6.5
+- Two-year maximum drawdown, deepest and shallowest (%): -29.1 -28.7

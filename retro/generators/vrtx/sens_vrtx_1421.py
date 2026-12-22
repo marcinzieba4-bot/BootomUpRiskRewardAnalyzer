@@ -23,6 +23,9 @@ import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 
 F0 = json.load(open(B.FACTS, encoding="utf-8"))
+for _k, _v in F0.items():        # the facts of 2022 on have sens_vrtx_2226.py
+    if isinstance(_v, list) and _v and isinstance(_v[0], dict) and "published" in _v[0]:
+        F0[_k] = [x for x in _v if x["published"] <= "2021-12-31"]
 E0 = open(B.ENGINE, encoding="utf-8").read()
 RAW, SPX, PX = load_series("VRTX"), load_series("^GSPC"), B.trading_days("VRTX")
 DATES = [d for d in weekly_dates("2018-01-01", "2021-12-31", sorted(SPX), F0["prints"]) if not B.gate(d, F0, PX)]

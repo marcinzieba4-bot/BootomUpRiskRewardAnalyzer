@@ -6142,6 +6142,24 @@
     "first_seen": "2020-07-31",
     "approx": true,
     "note": "Vertex's brand name for the same triple combination in Europe (VRTX 2014-2021); first in Vertex's Q2 2020 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "CASGEVY",
+    "first_seen": "2023-12-08",
+    "approx": true,
+    "note": "Vertex's brand name for exagamglogene autotemcel (VRTX 2022-2026); first in Vertex's 8-K of 2023-12-08 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "ALYFTREK",
+    "first_seen": "2024-12-20",
+    "approx": true,
+    "note": "Vertex's brand name for vanzacaftor, tezacaftor and deutivacaftor (VRTX 2022-2026); first in Vertex's 8-K of 2024-12-20 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "JOURNAVX",
+    "first_seen": "2025-02-11",
+    "approx": true,
+    "note": "Vertex's brand name for suzetrigine (VRTX 2022-2026); first in Vertex's Q4 2024 release among the filings downloaded for that batch, so approx"
    }
   ]
  }

@@ -4469,6 +4469,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the fiscal-year product revenue guide. Signals: revenue, product revenue, R&D, opex gap, pre-tax margin (rule T on 2009-2017). CHEAP 135,
   RICH 50, FAIR 20. BULL and XBULL prices from 2020 on are extreme (growth measured from $1.04). Next: `gen_vrtx_2226.py`; the FY2021 10-K is in
   millions without Item 6; read the 10-Ks for GENAI and GLP1 first (retro/README.md, "VRTX 2014-2021"; `FINDINGS.md` is hindsight).
+  VRTX 2022-2026 (`gen_vrtx_2226.py`, the last range): 259 dates, 2022-01-07 to 2026-12-18, none refused. EPS 2021 $9.01, 2022 $12.82, 2023 $13.89,
+  2025 $15.32; 2024's $(2.08) (Alpine's in-process R&D) is a loss, so a gap, and 2023 anchors to 2026-02-06. The guide is total revenue from 2025.
+  R&D includes acquired in-process R&D (one line to Q1 2022). GENAI and GLP1 do not apply: the 10-Ks name AI only as a tool or a cyber risk, GLP-1
+  never. CHEAP 140, FAIR 84, RICH 35. The legacy tier is BUY on every date and says nothing (growth from 2017's $1.04). The history's start moves
+  the most classes: 143 without 2017 (retro/README.md, "VRTX 2022-2026"; `FINDINGS.md` is hindsight).
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->
