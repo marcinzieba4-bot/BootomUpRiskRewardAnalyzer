@@ -29,6 +29,8 @@ From 2018 (retro/README.md, "GILD 2018-2021"): FY2017 and FY2020 fail the one-of
 out of the P/E window, and stays a gap after (the NKE FY2018 rule). A GAAP diluted EPS range, in the releases from Q4 2019 on, gives the
 current year's EPS at its midpoint, unless the midpoint is a loss or the range fails the one-off test ('distorted'): then the last full
 year in the history stands.
+From 2022 (retro/README.md, "GILD 2022-2026"): the same encodings. FY2024 fails the one-off test like FY2017 and FY2020, so do the EPS
+ranges of April to November 2024, and those of May to October 2026 have a loss at their midpoint.
 
 Output goes to staging/retrospective/GILD until the series is added to the archive (--out archive/retrospective/GILD).
 
@@ -157,9 +159,9 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biopharmaceutical company in 2008-2017 (OFFSHORE is scoped to IT services;
-    # CLOUD, from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION, from 2015, to other businesses: the fact sheet's theme_readings; the
-    # others are not live yet); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biopharmaceutical company in 2008-2026 (OFFSHORE is scoped to IT services;
+    # CLOUD, from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION, from 2015, EV and CRYPTO, from 2020, GENAI, from 2022-11-30, and
+    # GLP1, from 2023-08-08, to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the GILD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -266,7 +268,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 fate = f"it {bad}" + (f": {g['distorted']}" if mid > 0 else "") + f", so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
             a_lo, a_hi = g["eps_adj"]
             guide_text = guide_text[:guide_text.index("; no EPS or total revenue figure")] + \
-                (f"; GAAP diluted EPS {rng}: {fate}; the non-GAAP range ${a_lo:.2f} to ${a_hi:.2f} leaves out {g['eps_impact']} a share and is shown only; "
+                (f"; GAAP diluted EPS {rng}: {fate}; the non-GAAP range {usd(a_lo)} to {usd(a_hi)} leaves out {g['eps_impact']} a share and is shown only; "
                  "no total revenue figure")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]

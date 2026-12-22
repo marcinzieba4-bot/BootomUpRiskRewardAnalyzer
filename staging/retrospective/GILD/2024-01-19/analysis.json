@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GILD",
+ "company": "Gilead Sciences, Inc.",
+ "as_of": "2024-01-19",
+ "price_date": "2024-01-19",
+ "price": 87.29,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biopharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Gilead Sciences, Inc. (“Gilead,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2022 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biopharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biopharmaceutical business in its scope, and the FY2014 10-K puts climate change down as a cost: 'we believe that our primary risk related to climate change is increased energy costs.'; EV names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2018 contains the words 'electric vehicle'; CRYPTO names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2019 contains 'crypto', 'bitcoin' or 'blockchain'; GENAI names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2021 contains the words 'artificial intelligence'; GLP1 names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2022 contains 'GLP-1' or 'semaglutide'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Gilead Sciences, Inc. (“Gilead,” “we,” “our” or “us”) is a biopharmaceutical company that has pursued and achieved breakthroughs in medicine for more than three decades, with the goal of creating a healthier world for all people.' (FY2022 10-K, Item 1); its risk factors: 'We receive a substantial portion of our revenue from sales of our products for the treatment and prevention of HIV infection.' and 'New branded or generic products entering major markets affects our ability to maintain pricing and market share.'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biopharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biopharmaceutical business in its scope, and the FY2014 10-K puts climate change down as a cost: 'we believe that our primary risk related to climate change is increased energy costs.'; EV names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2018 contains the words 'electric vehicle'; CRYPTO names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2019 contains 'crypto', 'bitcoin' or 'blockchain'; GENAI names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2021 contains the words 'artificial intelligence'; GLP1 names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2022 contains 'GLP-1' or 'semaglutide'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 13.86x; +34% to EPP floor; model-vs-market gap -1.01; conservative 2yr -17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 13.86,
+  "ratio_b_fmt": "13.86x",
+  "epp": 65.1,
+  "epp_gap_pct": 34.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": -0.042,
+  "adj_composite": 1.408,
+  "market_composite": 2.42,
+  "adj_gap": -1.01,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -17.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.53,
+    "pe": 8.5,
+    "price": 22,
+    "desc": "EPS -26.2%/yr (worst year FY13-FY22 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.9,
+    "pe": 14.9,
+    "price": 73,
+    "desc": "EPS +2.7%/yr (FY23 product sales guide + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 5.43,
+    "pe": 16.9,
+    "price": 92,
+    "desc": "EPS +8.1%/yr (FY13-FY22 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.6,
+    "pe": 18.1,
+    "price": 554,
+    "desc": "EPS +156.5%/yr (best 2-yr run FY13-FY22 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 13.86,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 5.82,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 8.47,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 38.77,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 13.86,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 13.86,
+   "epp_gap_pct": 10.4,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 13.86,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GILD (retrospective, 2024-01-19) ✕ AVOID — Ratio B 13.86x (74.8% downside to Bear $22 / +5.4% upside to Bull $92) | Adj composite 1.41 vs market 2.42: gap -1.01 [OVERVALUED] | +34% above the EPP floor $65 (14x FY23E $4.65) | Conservative 2-yr case: -17.3% total (-8.7%/yr) | At 18.8x FY23E the 15% hurdle price $115 sits above the BULL case; U.S. antiviral sales +0.7% in Q3 2023, forward revenues -1% to -0.3% (FY23 net product sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GD67",
+   "published": "2018-02-27",
+   "filed": "2018-02-26 17:57 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209518000008/a2017form10-k.htm",
+   "supports": "statements of income, revenues by product and region, selected financial data, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD68",
+   "published": "2019-02-26",
+   "filed": "2019-02-25 20:02 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209519000006/a2018form10-k.htm",
+   "supports": "statements of income, revenues by product and region, selected financial data, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD69",
+   "published": "2020-02-25",
+   "filed": "2020-02-24 17:38 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209520000006/a2019form10-k.htm",
+   "supports": "statements of income, revenues by product and region, selected financial data, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD70",
+   "published": "2021-02-26",
+   "filed": "2021-02-25 16:15 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209521000008/gild-20201231.htm",
+   "supports": "statements of income, revenues by product and region, selected financial data, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD88",
+   "published": "2022-02-24",
+   "filed": "2022-02-23 16:55 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000007/gild-20211231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD89",
+   "published": "2023-02-23",
+   "filed": "2023-02-22 16:18 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000007/gild-20221231.htm",
+   "supports": "statements of income, revenues by product and region, cash flows, risk factors, the dividend program"
+  },
+  {
+   "id": "GD71",
+   "published": "2018-02-07",
+   "filed": "2018-02-06 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209518000005/gildq42017exh991.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD75",
+   "published": "2019-02-05",
+   "filed": "2019-02-04 16:04 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2018 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209519000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD79",
+   "published": "2020-02-05",
+   "filed": "2020-02-04 16:06 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2019 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209520000003/exhibit991earningspres.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD84",
+   "published": "2021-02-05",
+   "filed": "2021-02-04 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2020 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209521000005/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD93",
+   "published": "2022-02-02",
+   "filed": "2022-02-01 16:07 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209522000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD97",
+   "published": "2023-02-03",
+   "filed": "2023-02-02 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000003/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD98",
+   "published": "2023-04-28",
+   "filed": "2023-04-27 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000014/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD99",
+   "published": "2023-08-04",
+   "filed": "2023-08-03 16:07 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000022/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "GD100",
+   "published": "2023-11-08",
+   "filed": "2023-11-07 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209523000029/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2024-01-19",
+   "title": "Yahoo Finance daily prices, GILD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GILD/history",
+   "supports": "close $87.29 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
