@@ -96,6 +96,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AZN          # the AZN series (AstraZeneca PLC) in staging/retrospective (retro/README.md, "AZN")
+    python3 retro/tools/firewall.py 2022-01-01 AZN          # AZN 2018-2021: also a planted later move of the listing
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
@@ -3431,6 +3432,8 @@ try:
             d.setdefault("annual", 9.99)               # the generic planted dividend carries the 'quarterly' key only
         f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
         f["first_interim_dividends"].append({"published": later, "first_interim": 9.99})
+        f.setdefault("listings", []).append({"exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
+                                             "note": "PLANTED"})     # (AZN 2018-2021) a later move of the listing
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             for n, x in ((1, {"rev_lc_pct": [-97.0, -96.0], "rev_label": "PLANTED", "rev_quote": "PLANTED"}), (2, {"rev_withdrawn": "PLANTED"})):
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),

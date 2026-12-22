@@ -15,8 +15,8 @@ the builder
 The fiscal year is the calendar year. EPS is IFRS diluted EPS as reported (one ADS is one ordinary share to 2015-07-26, half of one from
 2015-07-27); UK GAAP before 2003; the
 company's figure before exceptional items where it lists any (1999-2002, 2004). Core EPS, which also removes recurring amortization,
-is shown and never used. The method r2 inputs map as follows (retro/README.md, "AZN"):
-  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; words only from 2013), shown only, so the last full year's
+is shown and never used. 2019 leaves the history from the FY2019 20-F on (2020-03-04), a distorted year by that report's figures. The method r2 inputs map as follows (retro/README.md, "AZN"):
+  - current-FY EPS: every target excludes restructuring costs (2007) or is Core EPS (2008-2012; words only for 2013-2017 and 2020; numbers for 2018, 2019 and 2021), shown only, so the last full year's
     EPS stands (the rollover rule),
   - forward revenue growth: the fiscal-year sales guide at constant exchange rates where it is a number (2007: 7 to 8 percent; 2009: 'in
     line with 2008 levels', read as 0%; none in 2010-2013; 2014 and 2015: 'in line with' the year before, 0%), until a later release replaces it by words; else the latest quarter's sales growth at constant
@@ -28,8 +28,9 @@ refuses a later live theme until its reading for AstraZeneca is decided ('theme_
 headline line: sales to Q4 2014, total revenue (product sales and externalisation revenue) from Q1 2015; the gross margin stays on product sales.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
-the first trading day after it. Every release came out before the New York open, on a Thursday but for 2015-04-24 and 2016-04-29: those
-two Fridays are their week's last trading day, so the week's date is the release day itself.
+the first trading day after it. Every release came out before the New York open, most on a Thursday. Eight came on a Friday (2015-04-24,
+2016-04-29, 2018-02-02, 2018-05-18, 2019-04-26, 2020-02-14, 2021-04-30, 2021-11-12), their week's last trading day, so the week's date is
+the release day itself; that of 2020-04-29, a Wednesday, dates its week the Thursday.
 
 Output goes to staging/retrospective/AZN until the series is added to the archive (--out archive/retrospective/AZN).
 
@@ -37,6 +38,7 @@ Usage
   python3 retro/build_azn.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_azn.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_azn.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_azn.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AZN/20*/ --no-index
 """
 import argparse
@@ -161,15 +163,15 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in AZN 2008-2017)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; in AZN 2019, from the FY2019 20-F)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2017 (OFFSHORE is scoped to IT services, CLOUD, live
-    # from 2012-10-30, to on-premise IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, name no health care business: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is in scope for AstraZeneca in 2008-2021 (OFFSHORE is scoped to IT services, CLOUD, live
+    # from 2012-10-30, to on-premise IT; ECOMMERCE, STREAMING and ENERGY_TRANSITION, live in 2015, EV and CRYPTO, live in 2020, name no health care business: each vintage's 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the AZN builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -259,7 +261,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if guides:
         bits = ["no statutory EPS range"] + \
                ([f"EPS ${eps_rng(*ga['eps_adj'])} {'excluding restructuring costs' if ga['adj_measure'] != 'Core EPS' else 'on the Core measure'} "
-                 f"('{ga['adj_quote']}'; shown only: it excludes {why_adj})"] if ga else []) + \
+                 f"('{ga['adj_quote']}'{', per ordinary share' if in_effect else ''}; shown only: it excludes {why_adj})"] if ga else []) + \
                ([f"{gr['rev_label']} {pct_range(*fwd)} ('{gr['rev_quote']}', {gr['doc']})"] if gr else ["no sales guide in numbers"]) + \
                ([f"the sales guide is now in words ('{gx['rev_withdrawn']}', {gx['doc']})"] if withdrawn else []) + \
                list(dict.fromkeys(g["note"] for g in guides if g.get("note")))
@@ -336,7 +338,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release came out before the open; two came on a Friday, 2015-04-24 and 2016-04-29, so that day is the week's date)
+    # (every release came out before the open; eight came on a Friday, 2015-04-24 to 2021-11-12, so that day is the week's date)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
@@ -344,10 +346,14 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
+    # the listing on AS_OF (display only): Nasdaq from 2020-09-25, the FY2019 20-F's NYSE before it (the PEP and HON 'listings' encoding)
+    listing = [x for x in facts.get("listings", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    if listing:
+        exchange = listing[-1]["exchange"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p.get("restated_source")) if x]
            + [g["source"] for g in guides]
-           + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids)
+           + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids + [x["source"] for x in listing[-1:]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, AZN (New York) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/AZN/history",

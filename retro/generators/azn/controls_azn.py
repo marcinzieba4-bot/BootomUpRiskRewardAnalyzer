@@ -88,6 +88,14 @@ for i, sp in enumerate(facts0["splits"]):
     if inside(sp):                                                 # the ratio's own source renamed: only dates on or after it may show it
         cs.append((f"ADS ratio change of {sp['published']}, its source shown under another id", sp["published"],
                    lambda f, i=i: (f["sources"].update(AZ999=f["sources"][f["splits"][i]["source"]]), f["splits"][i].update(source="AZ999"))))
+for i, l in enumerate(facts0.get("listings", [])):                 # shown from the first day on the new exchange, after its announcement
+    if inside(l):
+        cs.append((f"listing on {l['exchange']} announced {l['published']}, renamed", l["effective"],
+                   lambda f, i=i: f["listings"][i].update(exchange="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):                 # an excluded year put back into the vintage's history
+    if inside(v) and v.get("eps_excluded"):
+        cs.append((f"{v['fy_label']} vintage, its excluded {', '.join(v['eps_excluded'])} put back", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(eps_normalized=dict(f["history_vintages"][i]["eps_statutory"]), eps_excluded={})))
 K, N = (int(x) for x in a.share.split("/"))
 cs = cs[K::N]
 try:
