@@ -72927,6 +72927,132 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
 
+### ABT 2018-2021: four more vintages, 2017 distorted and the window from 2018, organic sales guides, the 2020 suspension
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at 710c45a912 (106 tickers), as the coordinating session named
+it; nothing else was merged in. The 2008-2017 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were
+built, validated, committed and run through the firewall. PFE's, BMY's, LLY's, TMO's, SYK's, ISRG's, PG's, AMGN's, ADBE's and MA's
+sections were read for method encodings only; the other tickers of this batch (ABBV, DHR, MRK, JNJ, BSX) are separate, and Alere's and
+St. Jude Medical's own facts and prices enter no ABT model. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 1800 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/abt/gen_abt_1821.py <dir>    # appends 2018-2021 to the 2008-2017 sheet (--check compares, cutting it back)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abt_1821.json                     # 402/402
+python3 retro/build_abt.py --weekly 2008-01-01 2017-12-31; python3 retro/build_abt.py 2013-12-31   # regression: 523 models byte for byte
+python3 retro/build_abt.py --weekly 2018-01-01 2021-12-31                            # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/abt/controls_abt.py --from 2018-01-01 --to 2021-12-31 --start 2017-10-01 --end 2021-12-31
+python3 retro/generators/abt/sens_abt_1821.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name (the owner's email was not used), and Yahoo's chart API served the prices. Read: the earnings releases of
+Q4 2017 to Q3 2021 (8-K Item 2.02, exhibit 99.1: the sales summary's company 'Total' row and its two header lines, the organic growth
+definition, the consolidated statements of earnings for the quarter and the year to date or full year, the specified-items footnotes,
+the guidance paragraphs and the dividend sentences); Items 1, 1A, 5 and 6, the statements of earnings and cash flows and the segment and
+geographic notes of the FY2017-FY2020 10-Ks; the 8-K of 2021-06-03 ('Abbott Issues Updated 2021 Outlook', exhibit 99.1); and every
+other 8-K of 2018-2021 by its items and a guidance search of its exhibits (the debt offerings and indentures of 2018-2020, the 7.01 of
+2018-09-19 announcing a notes offering, the repurchase authorization 8.01 of 2019-10-15, the officer, by-law, meeting and credit
+agreement 8-Ks): none states a guided EPS or sales number. **Not read:** the 10-Qs beyond their listing, the proxy statements, the
+conference calls and slides (never filed), and the 10-Ks beyond the parts named. Sources `AB65`-`AB85`; each source's date is EDGAR's
+acceptance time.
+
+Decided on 2026-12-22, before any 2018-2021 model was built or any outcome computed:
+
+- **Four vintages,** the FY2017 (after the close of 2018-02-16, so 2018-02-20, the Monday a holiday), FY2018 (2019-02-25), FY2019
+  (2020-02-24) and FY2020 (2021-02-22) 10-Ks, each year from the latest filing that reports it: Item 6's net sales, earnings and diluted
+  EPS from continuing operations (FY2017-FY2019), diluted shares from the statements of earnings, gross margin on cost of products sold
+  excluding amortization plus the amortization (the 2013 definition). The FY2020 10-K prints no Item 6 table, so its vintage takes the
+  statement of earnings' three years (the ACN FY21 rule). No year is restated (asserted across every filing and the FY2016 vintage). Each
+  10-K came weeks after its Q4 release, so each Q4 print extends the history to its 10-K (FY2017 on 4 dates, FY2018 on 5, FY2019 on
+  5, FY2020 on 4). The zero-width cells of the 2019-2021 filings' tables are dropped when a row's label is
+  read (`label`), the row quoted as filed.
+- **EPS stays GAAP diluted EPS from continuing operations,** as decided in 2008: the releases' adjusted EPS removes intangible
+  amortization, restructuring and cost reduction and other costs, which recur; it is shown only.
+- **2017 is distorted** (the batch's deciding call). The Q4 2017 release lists $4,047 million of net after-tax charges for the year; less
+  intangible amortization (recurring) at its whole pre-tax $1,975 million, the rest exceed the year's $353 million of earnings from
+  continuing operations, the provisional $1.46 billion tax reform charge alone among them, so reported EPS ($0.20) is under half the
+  year's EPS without them (the AAPL FY2002 test), and the company's $2.50 also removes the amortization: no figure excluding only one-offs.
+  From the Q4 2017 print it is excluded as the latest year with its own days ("ex-FY17"; `fy_actual.excluded`). **2016 then leaves only
+  itself:** no longer the latest year, it would take the years before it, but the only later year is excluded too, which would leave
+  neither, so it stays a gap (the MU FY2006 reading, the r2 "would leave neither" note applied to a year that is not the latest; a builder
+  change that moves no earlier model): from 2018-01-25 to 2019-01-18 the history is 2013-2015 and the window 2013-2017 less 2016's and
+  2017's days ("ex-FY16 ex-FY17"). **From the Q4 2018 print** (2019-01-24), 2018 kept, 2017 is no longer the latest year and takes the
+  years before it (2016 with them), so the history and the P/E window start with 2018 (the ACN FY02 and PFE 2003 rule, as for ABT's 2006
+  and 2012): one year of EPS, then two and three, the bounds rule through the engine's HON lines. 2018 ($1.31; $2,797 million of listed
+  items, $2,178 million of them amortization, against $2,334 million), 2019 ($2.06) and 2020 ($2.49) pass the test with the amortization
+  left out (2018 would fail only if the recurring amortization were counted as a one-off).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** charges in, as published: FY2018 $1.22-1.32, $1.23-1.33, $1.34-1.40,
+  $1.33-1.35; FY2019 $1.80-1.90, $1.95-2.05, $2.06-2.12, $2.06-2.08; FY2020 $2.35-2.45 (the Q4 2019 release), then the Q1 2020 release
+  "is suspending its previously announced annual guidance for 2020" (`withdrawn`, new in `build_abt.py`: every earlier field of the year
+  void, the SPGI, UNH and MMM rule), and the Q2 and Q3 2020 releases' "at least $2.00" and "at least $2.35" are one-sided bounds with no
+  field (`eps_bound`, text only; the UNH, AXP, SYK and MMM reading), so FY19's $2.06 stands to the Q4 2020 print; FY2021 "at least $3.74"
+  (Q4 2020, Q1 2021, bounds), so FY20's $2.49 stands to the 8-K of 2021-06-03 (accepted after the close, so 2021-06-04), whose $2.75-2.95
+  (lower COVID-19 testing demand) is the first FY2021 field, then $3.55-3.65 (Q3 2021). The adjusted ranges are shown only.
+- **Forward revenue growth.** From Q1 2018 the sales summary states reported and organic growth ("Organic sales growth ... Excludes the
+  impact of foreign exchange", in 2018 also the divested AMO and vascular closure businesses and Alere's Rapid Diagnostics, in 2019 a
+  discontinued U.S. Adult Nutrition business, from 2020 only exchange, each release's definition quoted). The fiscal-year organic sales
+  growth guides in numbers (FY2019 6.5-7.5% from the Q4 2018 release, then 7.0-8.0% from Q2 2019; FY2020 7.0-8.0% from the Q4 2019
+  release, void from the suspension) are BASE (`rev_guide`, new: r2's full-year guide excluding exchange where no next-quarter guide is
+  given; the MMM and SYK organic rule); otherwise BASE is the latest quarter's organic growth as stated, the company's growth excluding
+  exchange (decided here; it leaves Alere out of both 2018 quarters rather than adding it in, so it is not pro forma). The Q4 2017 print
+  keeps the 2017 reading (reported growth with St. Jude Medical and Alere, +42.3%, on 9 dates; its comparable operational +7.7% pro
+  forma, shown only). Still no margin guide in numbers, so no guided step. The U.S. and international signals stay the reported columns.
+- **Dividends,** each quarterly rate from the first filing that states it: $0.28 (Q4 2017 release), $0.32 (Q4 2018), $0.36 (Q4 2019),
+  $0.45 (Q4 2020). The FY2018-FY2020 10-Ks state only each year's declared total, so their vintages carry the Q4 release's rate
+  (asserted: three quarters at the old rate and the fourth at the new one equal the total).
+- **Live themes.** EV (2020-01-01) and CRYPTO (2020-10-21) join OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION, each read on
+  the vintage 10-K's words (`theme_note`): no FY2017-FY2020 10-K contains cloud, e-commerce, streaming, electric vehicle, crypto,
+  blockchain, bitcoin or digital currency (asserted), Abbott holds no reserves and no refining, and the only climate words are the risk
+  factors' "global climate, extreme weather and natural disasters" (quoted): all out of scope, the watch list empty. No 10-K calls the
+  business cyclical (asserted): DURABLE. Yahoo books no factor in the range. No anachronism added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none refused.
+- **Regression:** the 523 models of 2008-2017 rebuild byte for byte with the new builder and sheet.
+- **Controls** (`controls_abt.py`, in memory, from 2017-10-01): each print's organic growth and quarter EPS (the Q4 2017 print's EPS only),
+  U.S. growth, each Q4 print's full-year EPS, each vintage's last kept year, each GAAP EPS guide, each organic sales guide, the 2020
+  suspension (dropped), each 'at least' bound's text and each dividend rate: 64 controls, none changes an earlier date, 63 change the
+  first weekly date on or after their publication, 1 inert (the Q4 2017 print's full-year EPS, excluded by design).
+- **Leak scan:** 0 hits in 69,437 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 62 facts. **Self-text scan:** 2 misses in 859 tokens against 52 filings, both
+  method words ("2002" of the AAPL FY2002 test's name, "April" of "mid-April").
+- **Firewall:** (run after the build and validation outputs were committed and pushed, before any outcome): 0 files changed and no
+  planted text at all 24 cutoffs (2018-01-01, every print, vintage and guide date, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01:
+  523 to 732 dates each); the plants now include later organic sales guides, a later suspension and later 'at least' bounds for every
+  guided year. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 130, RICH 64, FAIR 15 of 209 dates;** legacy tier BUY 154, AVOID 43, WATCHLIST 9, ACCUMULATE 3.
+- **RICH on the 3 dates of January 2018** (FY17E $0.98 at 60x), **FAIR and CHEAP to 2018-04-13** (FY18E $1.27 at 47-50x against a window
+  of 2013-2015's days at 25-50x), **RICH from the Q1 2018 print to 2019-01-18** (40 dates, BASE on 2018's 7-8% organic growth), **CHEAP
+  on most dates from the Q4 2018 print** (the window now 2018-on alone: 38-42x the FY19E and FY20E guides at its 0th-30th percentile),
+  FAIR and CHEAP mixed after the 2020 suspension (FY19's $2.06 at 41-47x), **RICH from the Q2 2020 print to 2020-10-16** (BASE on Q2's
+  -5.4% organic), and **CHEAP on every date from 2020-11-13** (BASE on the COVID-19 testing quarters' +28% to +35% organic growth).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_abt_1821.py`; no outcome
+consulted):
+- **the adjusted basis** (history from 2013 at the company's figures, 2016 and 2017 kept, and the adjusted ranges): 117 classes (90
+  CHEAP to RICH), the largest; **the adjusted ranges alone as current-year EPS:** 56;
+- **2016 and 2017 as gaps only** (the history keeps 2013-2015 and the window runs from 2013 less their days: the SYK and NEM reading): 91
+  classes (67 CHEAP to RICH, 2019-01-24 to 2021-04-16), the batch's deciding call;
+- **2017 kept at GAAP $0.20** (2016 then takes the years before it, the history from 2017): 76 classes;
+- **the 2020 suspension not read:** 15; **the organic sales guides unused:** 2; **BASE on reported growth in the quarters:** 2; **the
+  'at least' bounds read as points:** 1; **a five-year P/E window:** 0 (the window starts in 2013 or 2018 anyway);
+- **every data signal at its BEAR value:** 94 classes; **at its XBULL value:** 31.
+
+Judgement calls that could carry hindsight:
+- 2017 read as distorted, then taking the years before it, so the window runs from 2018 (91 classes against gaps only, 76 against 2017
+  kept), and 2016 left as a gap only while 2017 is the latest year (the "would leave neither" reading);
+- GAAP EPS rather than the adjusted figure (as decided in 2008; 56-117 classes);
+- the 2020 suspension read as voiding the year's guides (15 classes), the 'at least' figures as bounds (1);
+- the organic growth (its 2018 scope leaving Alere out) as BASE's quarterly input, and the fiscal-year organic guides as BASE (2 each);
+- the Q4 2017 print's reported +42.3% as BASE, the 2017 reading kept;
+- the 8-K of 2021-06-03 dated from its acceptance (the release is dated June 1);
+- the frozen signals and rule-T thresholds of 2008, chosen by a builder who knows the later years;
+- DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
+
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
 The BSX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

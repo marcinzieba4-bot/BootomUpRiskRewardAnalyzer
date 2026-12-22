@@ -269,3 +269,110 @@ hurdle is +32.2% over two years. "Call held" is `call_check_2y`. `profile_drift`
 - **The 2017 FAIR dates** (BASE on the St. Jude Medical quarters' reported growth, +24-30%) returned +68.6% to +85.3%; the comparable
   (pro forma) growth would have made them RICH, which would have missed too.
 - 3-year horizons: 0 of 52 cleared the hurdle for 2014 dates, 18 of 53 for 2015, all 52 for 2016 and all 52 for 2017.
+
+# ABT 2018-2021 (hindsight)
+
+Patterns seen in `outcome.json` for the 209 ABT weekly dates of 2018-01-05 to 2021-12-31, all Abbott Laboratories (NYSE: ABT). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The range was scored only after its point-in-time
+set-up, build, validation outputs, index, README section and firewall result were committed and pushed (b1aa7774f4, e018f8c5cf,
+aa9fe4216f), on 2026-12-22; the 2008-2017 outcomes, `SERIES.md` and this file's earlier sections were first opened after that. Every
+date has its 6-month, 1-, 2- and 3-year horizons. Yahoo books no ABT factor in any horizon. Dividends are in the total returns. The
+15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`.
+
+## ABT 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 40 | +57.3% | +46.0% to +69.7% | 40 | 40 | +35.4% | 0 |
+| class FAIR, legacy tier WATCHLIST (2018-01-25 to 2018-03-29) | 9 | +41.4% | +9.7% to +53.1% | 5 | 9 | +37.4% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2018-02-09 to 2018-04-13) | 3 | +50.5% | +48.0% to +58.0% | 3 | 3 | +43.7% | 3 |
+| FY17E $0.98 (2018-01-05 to 2018-01-19) | 3 | +49.7% | +48.7% to +54.2% | 3 | 3 | +37.3% | 0 |
+| FY18E $1.27 (2018-01-25 to 2018-04-13) | 12 | +46.9% | +9.7% to +58.0% | 8 | 12 | +38.8% | 3 |
+| FY18E $1.28 (2018-04-19 to 2018-07-13) | 13 | +51.2% | +46.4% to +64.6% | 13 | 13 | +37.3% | 0 |
+| FY18E $1.37 (2018-07-19 to 2018-10-12) | 13 | +58.4% | +46.0% to +69.7% | 13 | 13 | +32.3% | 0 |
+| FY18E $1.34 (2018-10-18 to 2018-12-28) | 11 | +57.1% | +49.8% to +66.8% | 11 | 11 | +34.5% | 0 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-19) | 3 | +49.7% | +48.7% to +54.2% | 3 | 3 | +37.3% | 0 |
+| latest print Q4 2017 (2018-01-25 to 2018-04-13) | 12 | +46.9% | +9.7% to +58.0% | 8 | 12 | +38.8% | 3 |
+| latest print Q1 2018 (2018-04-19 to 2018-07-13) | 13 | +51.2% | +46.4% to +64.6% | 13 | 13 | +37.3% | 0 |
+| latest print Q2 2018 (2018-07-19 to 2018-10-12) | 13 | +58.4% | +46.0% to +69.7% | 13 | 13 | +32.3% | 0 |
+| latest print Q3 2018 (2018-10-18 to 2018-12-28) | 11 | +57.1% | +49.8% to +66.8% | 11 | 11 | +34.5% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +67.8% to +125.9%
+1y range 13.2 39.9 excess 2y 0.7 53.9
+drawdown -31.6 -11.7
+
+## ABT 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-01-18) | 3 | +63.8% | +59.8% to +64.2% | 3 | 3 | +39.5% | 0 |
+| class CHEAP, legacy tier BUY (2019-01-24 to 2019-12-06) | 44 | +55.3% | +37.4% to +74.2% | 44 | 26 | +36.1% | 44 |
+| class RICH, legacy tier BUY (2019-06-21 to 2019-12-27) | 5 | +59.5% | +34.6% to +65.6% | 5 | 3 | +38.5% | 0 |
+| FY18E $1.34 (2019-01-04 to 2019-01-18) | 3 | +63.8% | +59.8% to +64.2% | 3 | 3 | +39.5% | 0 |
+| FY19E $1.85 (2019-01-24 to 2019-04-12) | 12 | +59.4% | +51.5% to +74.2% | 12 | 12 | +32.7% | 12 |
+| FY19E $2 (2019-04-18 to 2019-07-12) | 13 | +55.7% | +34.6% to +72.3% | 13 | 7 | +36.1% | 11 |
+| FY19E $2.09 (2019-07-18 to 2019-10-11) | 13 | +50.7% | +37.4% to +57.4% | 13 | 2 | +34.6% | 13 |
+| FY19E $2.07 (2019-10-17 to 2019-12-27) | 11 | +58.8% | +46.6% to +65.6% | 11 | 8 | +39.7% | 8 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-18) | 3 | +63.8% | +59.8% to +64.2% | 3 | 3 | +39.5% | 0 |
+| latest print Q4 2018 (2019-01-24 to 2019-04-12) | 12 | +59.4% | +51.5% to +74.2% | 12 | 12 | +32.7% | 12 |
+| latest print Q1 2019 (2019-04-18 to 2019-07-12) | 13 | +55.7% | +34.6% to +72.3% | 13 | 7 | +36.1% | 11 |
+| latest print Q2 2019 (2019-07-18 to 2019-10-11) | 13 | +50.7% | +37.4% to +57.4% | 13 | 2 | +34.6% | 13 |
+| latest print Q3 2019 (2019-10-17 to 2019-12-27) | 11 | +58.8% | +46.6% to +65.6% | 11 | 8 | +39.7% | 8 |
+3y (52 dates with one): 20 of 52 cleared, 23 beat SPY; range +25.1% to +106.0%
+1y range -11.1 39.1 excess 2y -12.9 29.8
+drawdown -31.6 -31.6
+
+## ABT 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2020-01-03 to 2020-10-16) | 16 | +11.0% | -5.8% to +65.7% | 2 | 2 | +17.7% | 14 |
+| class CHEAP, legacy tier BUY (2020-01-10 to 2020-12-31) | 31 | +27.6% | -9.8% to +85.0% | 14 | 9 | +36.2% | 14 |
+| class FAIR, legacy tier BUY (2020-04-17 to 2020-11-06) | 6 | +26.2% | -11.1% to +30.9% | 0 | 0 | +30.5% | 2 |
+| FY19E $2.07 (2020-01-03 to 2020-01-17) | 3 | +62.3% | +47.8% to +65.7% | 3 | 3 | +41.6% | 1 |
+| FY20E $2.4 (2020-01-23 to 2020-04-09) | 12 | +49.5% | +37.4% to +85.0% | 12 | 7 | +50.3% | 12 |
+| FY20E $2.06 (2020-04-17 to 2020-12-31) | 38 | +11.0% | -11.1% to +33.6% | 1 | 1 | +17.7% | 17 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-17) | 3 | +62.3% | +47.8% to +65.7% | 3 | 3 | +41.6% | 1 |
+| latest print Q4 2019 (2020-01-23 to 2020-04-09) | 12 | +49.5% | +37.4% to +85.0% | 12 | 7 | +50.3% | 12 |
+| latest print Q1 2020 (2020-04-17 to 2020-07-10) | 13 | +26.6% | +16.9% to +33.6% | 1 | 1 | +33.7% | 3 |
+| latest print Q2 2020 (2020-07-17 to 2020-10-16) | 14 | +7.0% | -5.8% to +15.1% | 0 | 0 | +14.9% | 14 |
+| latest print Q3 2020 (2020-10-22 to 2020-12-31) | 11 | +1.5% | -11.1% to +3.9% | 0 | 0 | +3.8% | 0 |
+3y (53 dates with one): 0 of 53 cleared, 6 beat SPY; range -12.0% to +51.7%
+1y range 8.8 79.1 excess 2y -33.6 15.8
+drawdown -32.8 -19.4
+
+## ABT 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2021-01-08 to 2021-12-31) | 52 | -11.7% | -24.9% to +5.3% | 0 | 0 | -11.6% | 0 |
+| FY20E $2.06 (2021-01-08 to 2021-01-22) | 3 | +3.9% | +3.3% to +5.3% | 0 | 0 | -0.3% | 0 |
+| FY21E $2.49 (2021-01-28 to 2021-05-28) | 18 | -8.6% | -16.6% to -3.3% | 0 | 0 | -10.2% | 0 |
+| FY21E $2.85 (2021-06-04 to 2021-10-15) | 20 | -8.7% | -19.3% to -0.3% | 0 | 0 | -11.9% | 0 |
+| FY21E $3.6 (2021-10-21 to 2021-12-31) | 11 | -19.0% | -24.9% to -15.2% | 0 | 0 | -18.7% | 0 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-22) | 3 | +3.9% | +3.3% to +5.3% | 0 | 0 | -0.3% | 0 |
+| latest print Q4 2020 (2021-01-28 to 2021-04-16) | 12 | -11.7% | -16.6% to -5.6% | 0 | 0 | -10.1% | 0 |
+| latest print Q1 2021 (2021-04-21 to 2021-07-16) | 13 | -4.0% | -8.6% to -0.3% | 0 | 0 | -10.2% | 0 |
+| latest print Q2 2021 (2021-07-23 to 2021-10-15) | 13 | -14.8% | -19.3% to -2.2% | 0 | 0 | -14.2% | 0 |
+| latest print Q3 2021 (2021-10-21 to 2021-12-31) | 11 | -19.0% | -24.9% to -15.2% | 0 | 0 | -18.7% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -15.5% to +8.5%
+1y range -22.5 23.1 excess 2y -23.8 -1.0
+drawdown -36.2 -32.8
+
+## What the 2018-2021 labels suggest (hypotheses only)
+
+- **Calls held: CHEAP 61 of 130, RICH 14 of 64, FAIR 2 of 15.** Scenario landings at two years: XBULL 78, BASE 58, BEAR 49, BULL 24.
+- **2018's 40 RICH dates all missed** (+46% to +70% over two years, every one beating SPY), the same pattern as the 2016-2017 RICH dates
+  of the section above: GAAP guides carrying the St. Jude Medical and Alere amortization (FY17E $0.98, then FY18E $1.27-1.37) put the price at 45-60x
+  against a window of 2013-2015's days. The pre-outcome sensitivities had already shown these dates are the ones the EPS-basis readings
+  move (2017 kept at GAAP: 53 RICH to CHEAP; the adjusted ranges as current-year EPS: 47). A hypothesis for the live model only, as
+  before: a GAAP figure depressed by recurring acquisition amortization may read a compounding device maker as RICH; never a rule to
+  fold back into this archive.
+- **2019's 44 CHEAP dates all held** (+37% to +74%), on the window that starts with 2018 after the 2017 reading: the short window put
+  the price at its own low percentiles. The "gaps only" sensitivity (91 classes, 67 CHEAP to RICH, 2019-01-24 to 2021-04-16) moved exactly
+  these dates, so the 2017 reading did the work; it cannot be told whether that is method or luck.
+- **2020 split at the suspension.** The CHEAP dates to 2020-04-09 (FY20E $2.40) returned +37% to +85%; from the suspension, FY19's $2.06
+  stood and the classes moved with BASE on each quarter's organic growth, and returns fell to -11% to +34% (1 of 38 cleared the hurdle).
+- **All 52 CHEAP dates of 2021 missed** (median -11.7% over two years, none beating SPY): BASE took the COVID-19 testing quarters'
+  +28% to +35% organic growth as forward growth. A hypothesis for the live model only: a quarter's organic growth inflated by a
+  temporary product (testing) is a poor proxy for forward growth where no fiscal-year sales guide is given.
+- 3-year horizons: all 52 of 2018 cleared the hurdle, 20 of 52 for 2019, none of 2020's 53 or 2021's 52.
