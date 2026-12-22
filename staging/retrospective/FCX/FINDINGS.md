@@ -52,3 +52,52 @@ recovery), not 50 independent observations.
 4. **An anchor two years old hid the earnings collapse.** FY2007's $7.41 stood through a year in which a quarter earned $0.11. It happened to
    resemble later earnings; with a slower recovery the same rule would have kept saying CHEAP.
 5. **The bull scenarios were unusable** (over $400 against a price of $28-85 in 2009), so Ratio B stayed below 0.32 and gave no ranking.
+
+# FCX 2010-2013: findings (HINDSIGHT)
+
+**Everything here uses prices from after the as-of dates:** labels and hypotheses, never inputs to a fact sheet, a builder, a threshold or
+another ticker's models. Nothing in the build was changed after they were computed (2026-12-22). Tables:
+`retro/generators/fcx/findings_tables.py 2010,2011,2012,2013`; per date: `SERIES.md`.
+
+The 209 dates (2010-01-08 to 2013-12-31) were 187 CHEAP and 22 FAIR. **The call held on 3 of them.** The model said CHEAP through most of a
+four-year decline.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 |
+|---|---|---|---|---|---|---|
+| all | 209 | -15.7% | -77.5% to +46.2% | 2 | 3 | -13.3% |
+| 2010 | 52 | +3.5% | -40.3% to +46.2% | 2 | 3 | +7.7% |
+| 2011 | 52 | -28.9% | -43.6% to +20.8% | 0 | 0 | -27.9% |
+| 2012 | 52 | -5.9% | -24.9% to +28.0% | 0 | 0 | -11.7% |
+| 2013 | 53 | -36.4% | -77.5% to -12.6% | 0 | 0 | -12.1% |
+| CHEAP | 187 | -14.1% | -77.5% to +46.2% | 2 | 3 | -11.7% |
+| FAIR | 22 | -35.2% | -64.4% to -3.8% | 0 | 0 | -32.9% |
+
+145 dates lost money over two years. Over three years none cleared the hurdle or beat SPY. The largest drawdown within two years was -84.3%
+(2013 dates) and -31.2% at best. The two-year price landed at the BEAR scenario on 134 dates and at BASE on 75, never at BULL. The three
+dates that beat SPY are 2010-01-29, 2010-02-05 and 2010-02-12; only the first two cleared the hurdle.
+
+## By distance to the EPP floor, and by robustness
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| under 10% above the floor, or below it | 12 | +16.2% | -6.2% to +46.2% | 2 | 2 |
+| 10-30% above | 59 | +8.6% | -31.5% to +29.1% | 0 | 1 |
+| 30-50% above | 63 | -13.3% | -40.4% to +12.6% | 0 | 0 |
+| more than 50% above | 75 | -36.1% | -77.5% to -3.8% | 0 | 0 |
+| one class in all eight variants | 132 | -2.0% | -43.6% to +46.2% | 2 | 3 |
+| class changes in a variant | 77 | -30.1% | -77.5% to 0.0% | 0 | 0 |
+
+The returns overlap by up to two years, so the 209 dates are a handful of independent episodes, not 209.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A low multiple of cyclical earnings kept saying CHEAP while the earnings fell.** EPS went from $4.78 (FY11) to $3.19 (FY12), and the anchor followed
+   a year late each time. It repeats hypothesis 1 of 2008-2009.
+2. **The distance to the floor ranked the returns again, and the class did not.** The median falls in every step from +16.2% to -36.1%. In
+   2008-2009 only prices at least 30% under the floor cleared the hurdle; here the price was never more than 3% under it, and 2 of 209 cleared.
+3. **A CHEAP that fails one robustness variant was weaker** (median -30.1% against -2.0%). It overlaps with hypothesis 2 and with 2013.
+4. **Growth bought with debt and shares read as growth.** Q3 2013's +39.6% revenue growth, mostly the oil and gas business, moved the class from FAIR back
+   to CHEAP on 2013-10-23, and those 11 dates have the worst median (-71.7%).
+5. **Bull scenarios built from a $0.26-1.07 base** held Ratio B under 0.7 until 2013 and signalled BUY on 184 dates, so Ratio B gave no warning.

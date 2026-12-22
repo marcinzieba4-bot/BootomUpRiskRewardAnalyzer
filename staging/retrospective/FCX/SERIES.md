@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $76.54 | Freeport-McMoRan Q3 2009 results | 2.70 | +1.59 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.1% | -11.7pp | +25.7% | ✗ |
 | 2009-12-24 | $81.81 | Freeport-McMoRan Q3 2009 results | 2.70 | +1.55 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.3% | -17.0pp | +16.7% | ✗ |
 | 2009-12-31 | $80.29 | Freeport-McMoRan Q3 2009 results | 2.70 | +1.56 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | -19.2pp | +18.0% | ✗ |
+| 2010-01-08 | $88.10 | Freeport-McMoRan Q3 2009 results | 2.70 | +1.29 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.2% | -21.9pp | +6.6% | ✗ |
+| 2010-01-15 | $84.30 | Freeport-McMoRan Q3 2009 results | 2.70 | +1.32 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.9% | -11.8pp | +10.5% | ✗ |
+| 2010-01-22 | $74.23 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.20 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.2% | -2.1pp | +25.0% | ✗ |
+| 2010-01-29 | $66.69 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.44 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.2% | +19.0pp | +38.6% | ✓ |
+| 2010-02-05 | $70.23 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.43 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.8% | +9.2pp | +31.0% | ✓ |
+| 2010-02-12 | $73.68 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.32 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.1% | +0.3pp | +24.4% | ✓ |
+| 2010-02-19 | $77.16 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.19 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.4% | -8.7pp | +18.2% | ✗ |
+| 2010-02-26 | $75.16 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.32 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | -4.2pp | +21.1% | ✗ |
+| 2010-03-05 | $80.71 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.40 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.7% | -17.2pp | +12.2% | ✗ |
+| 2010-03-12 | $80.53 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.18 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.5% | -21.8pp | +12.0% | ✗ |
+| 2010-03-19 | $78.51 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.41 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.4% | -19.4pp | +14.2% | ✗ |
+| 2010-03-26 | $79.17 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.41 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.9% | -20.9pp | +12.5% | ✗ |
+| 2010-04-01 | $86.28 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.39 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.7% | -29.5pp | +2.5% | ✗ |
+| 2010-04-09 | $85.67 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.17 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.3% | -26.1pp | +2.4% | ✗ |
+| 2010-04-16 | $81.18 | Freeport-McMoRan Q4 2009 results | 3.15 | +2.40 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.0% | -21.0pp | +7.3% | ✗ |
+| 2010-04-22 | $80.50 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.64 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.5% | -17.6pp | +7.6% | ✗ |
+| 2010-04-30 | $75.53 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.65 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.0% | -12.9pp | +13.7% | ✗ |
+| 2010-05-07 | $67.59 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.66 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.2% | -11.5pp | +26.2% | ✗ |
+| 2010-05-14 | $69.72 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.71 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.6% | -15.5pp | +21.5% | ✗ |
+| 2010-05-21 | $67.01 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.67 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.7% | -19.8pp | +25.5% | ✗ |
+| 2010-05-28 | $70.05 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.88 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.7% | -24.6pp | +19.2% | ✗ |
+| 2010-06-04 | $62.81 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.88 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.1% | -12.5pp | +31.9% | ✗ |
+| 2010-06-11 | $64.93 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.89 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.3% | -14.0pp | +26.6% | ✗ |
+| 2010-06-18 | $65.90 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.67 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.7% | -12.2pp | +23.9% | ✗ |
+| 2010-06-25 | $66.57 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.89 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.5% | -23.0pp | +21.8% | ✗ |
+| 2010-07-02 | $58.54 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.89 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.5% | -13.1pp | +37.2% | ✗ |
+| 2010-07-09 | $65.98 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.88 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.3% | -16.8pp | +20.8% | ✗ |
+| 2010-07-16 | $60.08 | Freeport-McMoRan Q1 2010 results | 2.60 | +1.91 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.2% | -12.6pp | +31.2% | ✗ |
+| 2010-07-23 | $71.08 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.49 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.3% | -26.7pp | +9.7% | ✗ |
+| 2010-07-30 | $71.54 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.49 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.5% | -26.9pp | +7.7% | ✗ |
+| 2010-08-06 | $74.61 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.44 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.2% | -28.6pp | +2.5% | ✗ |
+| 2010-08-13 | $70.07 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.50 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.9% | -24.8pp | +8.6% | ✗ |
+| 2010-08-20 | $71.37 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.48 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.6% | -29.4pp | +6.1% | ✗ |
+| 2010-08-27 | $71.20 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.48 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.6% | -28.6pp | +6.0% | ✗ |
+| 2010-09-03 | $78.55 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.39 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.4% | -32.3pp | -4.5% | ✗ |
+| 2010-09-10 | $79.31 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.37 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.8% | -25.6pp | -5.7% | ✗ |
+| 2010-09-17 | $81.72 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.33 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.8% | -25.7pp | -8.5% | ✗ |
+| 2010-09-24 | $86.61 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.17 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.0% | -31.5pp | -13.4% | ✗ |
+| 2010-10-01 | $89.13 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.13 | 0.33x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -3.8% | -34.4pp | -15.5% | ✗ |
+| 2010-10-08 | $95.51 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.04 | 0.38x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -8.3% | -37.9pp | -20.9% | ✗ |
+| 2010-10-15 | $98.05 | Freeport-McMoRan Q2 2010 results | 1.80 | +0.01 | 0.41x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -11.3% | -38.2pp | -22.7% | ✗ |
+| 2010-10-22 | $94.05 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.16 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | -32.6pp | -19.2% | ✗ |
+| 2010-10-29 | $94.79 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.15 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.8% | -34.6pp | -19.9% | ✗ |
+| 2010-11-05 | $104.84 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.03 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -18.6% | -38.6pp | -27.6% | ✗ |
+| 2010-11-12 | $103.92 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.04 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.5% | -38.9pp | -27.0% | ✗ |
+| 2010-11-19 | $101.80 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.07 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.5% | -38.6pp | -25.5% | ✗ |
+| 2010-11-26 | $97.92 | Freeport-McMoRan Q3 2010 results | 2.65 | +1.11 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.2% | -37.4pp | -22.4% | ✗ |
+| 2010-12-03 | $108.95 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.98 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -23.7% | -43.1pp | -30.3% | ✗ |
+| 2010-12-10 | $112.87 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.94 | 0.57x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -37.6% | -56.3pp | -32.9% | ✗ |
+| 2010-12-17 | $113.71 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.92 | 0.58x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -36.1% | -55.5pp | -33.6% | ✗ |
+| 2010-12-23 | $118.17 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.77 | 0.63x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -38.6% | -56.8pp | -36.2% | ✗ |
+| 2010-12-31 | $120.09 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.74 | 0.66x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -40.3% | -56.2pp | -37.3% | ✗ |
+| 2011-01-07 | $117.47 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.78 | 0.63x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -35.2% | -54.5pp | -36.0% | ✗ |
+| 2011-01-14 | $118.35 | Freeport-McMoRan Q3 2010 results | 2.65 | +0.77 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -36.7% | -54.7pp | -36.7% | ✗ |
+| 2011-01-21 | $108.40 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.48 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.9% | -52.8pp | -31.2% | ✗ |
+| 2011-01-28 | $106.17 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.50 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -29.7% | -51.6pp | -30.1% | ✗ |
+| 2011-02-04 | $56.76 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.43 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.9% | -51.2pp | -35.0% | ✗ |
+| 2011-02-11 | $53.52 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.49 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.8% | -47.1pp | -31.5% | ✗ |
+| 2011-02-18 | $52.95 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.49 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.6% | -45.9pp | -31.1% | ✗ |
+| 2011-02-25 | $52.45 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.41 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -34.7% | -51.6pp | -30.8% | ✗ |
+| 2011-03-04 | $51.71 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.42 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -34.0% | -53.7pp | -30.2% | ✗ |
+| 2011-03-11 | $49.48 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.55 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.1% | -50.7pp | -27.3% | ✗ |
+| 2011-03-18 | $51.78 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.41 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -29.9% | -55.8pp | -30.8% | ✗ |
+| 2011-03-25 | $54.55 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.35 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -35.2% | -57.7pp | -34.5% | ✗ |
+| 2011-04-01 | $55.08 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.34 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -36.2% | -57.8pp | -35.3% | ✗ |
+| 2011-04-08 | $57.23 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.30 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -38.5% | -60.5pp | -37.9% | ✗ |
+| 2011-04-15 | $51.17 | Freeport-McMoRan Q4 2010 results | 2.65 | +1.51 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -37.3% | -59.2pp | -30.8% | ✗ |
+| 2011-04-21 | $54.84 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.38 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -43.4% | -63.9pp | -35.7% | ✗ |
+| 2011-04-29 | $55.02 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.36 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -40.5% | -61.6pp | -36.2% | ✗ |
+| 2011-05-06 | $50.17 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.56 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -31.7% | -56.6pp | -30.4% | ✗ |
+| 2011-05-13 | $48.27 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -29.0% | -55.3pp | -27.7% | ✗ |
+| 2011-05-20 | $48.38 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.3% | -56.5pp | -27.9% | ✗ |
+| 2011-05-27 | $51.73 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.42 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -36.8% | -64.9pp | -32.6% | ✗ |
+| 2011-06-03 | $49.93 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.56 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.3% | -62.8pp | -30.3% | ✗ |
+| 2011-06-10 | $48.93 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.58 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -32.2% | -65.9pp | -28.9% | ✗ |
+| 2011-06-17 | $47.93 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -30.5% | -64.1pp | -27.6% | ✗ |
+| 2011-06-24 | $48.43 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.58 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -37.1% | -65.7pp | -28.6% | ✗ |
+| 2011-07-01 | $53.50 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.38 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -40.4% | -65.4pp | -35.5% | ✗ |
+| 2011-07-08 | $55.12 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.35 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -43.6% | -70.1pp | -37.6% | ✗ |
+| 2011-07-15 | $55.34 | Freeport-McMoRan Q1 2011 results | 2.65 | +1.35 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -42.5% | -74.8pp | -38.1% | ✗ |
+| 2011-07-22 | $55.67 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.61 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -41.0% | -71.4pp | -38.6% | ✗ |
+| 2011-07-29 | $52.96 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.66 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -39.1% | -74.1pp | -35.6% | ✗ |
+| 2011-08-05 | $45.99 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.90 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.9% | -76.1pp | -26.1% | ✗ |
+| 2011-08-12 | $45.40 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.91 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.7% | -70.0pp | -25.3% | ✗ |
+| 2011-08-19 | $41.94 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.93 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.5% | -69.1pp | -19.3% | ✗ |
+| 2011-08-26 | $44.53 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.91 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.9% | -66.8pp | -24.3% | ✗ |
+| 2011-09-02 | $44.94 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.91 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.5% | -68.5pp | -25.1% | ✗ |
+| 2011-09-09 | $41.99 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.93 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.4% | -65.2pp | -20.1% | ✗ |
+| 2011-09-16 | $41.59 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.94 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.2% | -55.8pp | -19.7% | ✗ |
+| 2011-09-23 | $32.37 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.98 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.7% | -39.5pp | +2.7% | ✗ |
+| 2011-09-30 | $30.45 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.98 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.8% | -33.2pp | +8.8% | ✗ |
+| 2011-10-07 | $34.01 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.98 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.2% | -40.9pp | -3.0% | ✗ |
+| 2011-10-14 | $36.77 | Freeport-McMoRan Q2 2011 results | 2.85 | +1.98 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.3% | -42.2pp | -10.7% | ✗ |
+| 2011-10-21 | $36.58 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.98 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.1% | -39.7pp | -10.6% | ✗ |
+| 2011-10-28 | $42.80 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.67 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.1% | -46.0pp | -23.7% | ✗ |
+| 2011-11-04 | $40.32 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.74 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.1% | -43.8pp | -19.0% | ✗ |
+| 2011-11-11 | $39.86 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.76 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.9% | -44.0pp | -18.2% | ✗ |
+| 2011-11-18 | $36.94 | Freeport-McMoRan Q3 2011 results | 2.05 | +1.04 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.9% | -43.3pp | -11.8% | ✗ |
+| 2011-11-25 | $33.82 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.98 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.9% | -43.7pp | -3.7% | ✗ |
+| 2011-12-02 | $39.30 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.78 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.3% | -52.9pp | -17.4% | ✗ |
+| 2011-12-09 | $39.73 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.76 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.4% | -52.3pp | -18.3% | ✗ |
+| 2011-12-16 | $36.99 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.94 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.7% | -48.2pp | -12.1% | ✗ |
+| 2011-12-23 | $38.32 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.91 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.0% | -46.5pp | -15.1% | ✗ |
+| 2011-12-30 | $36.79 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.94 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.6% | -39.0pp | -11.4% | ✗ |
+| 2012-01-06 | $38.87 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.78 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.9% | -42.9pp | -16.0% | ✗ |
+| 2012-01-13 | $42.00 | Freeport-McMoRan Q3 2011 results | 2.05 | +0.68 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.1% | -52.1pp | -22.2% | ✗ |
+| 2012-01-20 | $43.10 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.11 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -7.2% | -51.2pp | -24.2% | ✗ |
+| 2012-01-27 | $46.13 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.20 | 0.25x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -21.5% | -61.4pp | -29.2% | ✗ |
+| 2012-02-03 | $46.48 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.21 | 0.25x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -24.9% | -59.2pp | -29.8% | ✗ |
+| 2012-02-10 | $44.94 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.17 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -19.8% | -58.6pp | -27.6% | ✗ |
+| 2012-02-17 | $43.04 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.11 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -12.7% | -52.3pp | -24.5% | ✗ |
+| 2012-02-24 | $43.91 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.14 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -15.7% | -55.4pp | -26.0% | ✗ |
+| 2012-03-02 | $42.03 | Freeport-McMoRan Q4 2011 results | 1.35 | -0.07 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -13.3% | -53.7pp | -22.6% | ✗ |
+| 2012-03-09 | $38.78 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.14 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.2% | -48.7pp | -16.1% | ✗ |
+| 2012-03-16 | $38.56 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.14 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -9.6% | -45.3pp | -15.7% | ✗ |
+| 2012-03-23 | $38.48 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.14 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -6.1% | -44.2pp | -15.7% | ✗ |
+| 2012-03-30 | $38.04 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.15 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.6% | -40.0pp | -14.7% | ✗ |
+| 2012-04-05 | $37.80 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.16 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.8% | -39.9pp | -14.1% | ✗ |
+| 2012-04-13 | $36.94 | Freeport-McMoRan Q4 2011 results | 1.35 | +0.17 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.5% | -38.7pp | -12.1% | ✗ |
+| 2012-04-20 | $37.57 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.53 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.0% | -41.9pp | -13.3% | ✗ |
+| 2012-04-27 | $38.13 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.51 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.8% | -38.2pp | -14.4% | ✗ |
+| 2012-05-04 | $36.40 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.55 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.8% | -36.4pp | -10.1% | ✗ |
+| 2012-05-11 | $34.74 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.59 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.6% | -34.9pp | -5.7% | ✗ |
+| 2012-05-18 | $31.81 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.63 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.0% | -28.1pp | +3.2% | ✗ |
+| 2012-05-25 | $32.41 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.63 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.0% | -31.1pp | +1.5% | ✗ |
+| 2012-06-01 | $32.07 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.68 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.1% | -37.5pp | +2.7% | ✗ |
+| 2012-06-08 | $33.83 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.63 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.5% | -37.3pp | -2.5% | ✗ |
+| 2012-06-15 | $34.34 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.59 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.0% | -39.1pp | -3.7% | ✗ |
+| 2012-06-22 | $32.30 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.63 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.7% | -32.3pp | +2.8% | ✗ |
+| 2012-06-29 | $34.07 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.59 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -31.9pp | -2.1% | ✗ |
+| 2012-07-06 | $35.01 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.57 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.9% | -30.5pp | -4.3% | ✗ |
+| 2012-07-13 | $33.23 | Freeport-McMoRan Q1 2012 results | 1.70 | +0.63 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.0% | -21.9pp | +1.5% | ✗ |
+| 2012-07-20 | $33.77 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.39 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.9% | -25.1pp | +0.5% | ✗ |
+| 2012-07-27 | $33.47 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.63 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.9% | -22.6pp | +2.0% | ✗ |
+| 2012-08-03 | $33.50 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.39 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.2% | -21.9pp | +2.4% | ✗ |
+| 2012-08-10 | $36.31 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.32 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.0% | -31.1pp | -5.2% | ✗ |
+| 2012-08-17 | $35.34 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.34 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.0% | -29.6pp | -2.3% | ✗ |
+| 2012-08-24 | $36.13 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.32 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.4% | -34.2pp | -4.1% | ✗ |
+| 2012-08-31 | $36.11 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.32 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.3% | -35.8pp | -3.8% | ✗ |
+| 2012-09-07 | $39.43 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.22 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.5% | -45.6pp | -11.7% | ✗ |
+| 2012-09-14 | $42.64 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.00 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -10.7% | -50.7pp | -18.2% | ✗ |
+| 2012-09-21 | $40.65 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.07 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -6.8% | -49.3pp | -14.2% | ✗ |
+| 2012-09-28 | $39.58 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.21 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.3% | -49.7pp | -11.9% | ✗ |
+| 2012-10-05 | $40.51 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.07 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -10.8% | -50.1pp | -14.0% | ✗ |
+| 2012-10-12 | $40.14 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.19 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.1% | -52.4pp | -13.3% | ✗ |
+| 2012-10-19 | $41.18 | Freeport-McMoRan Q2 2012 results | 1.50 | +0.04 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.1% | -53.4pp | -15.7% | ✗ |
+| 2012-10-23 | $38.98 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.25 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.8% | -53.6pp | -11.1% | ✗ |
+| 2012-11-02 | $39.26 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.24 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.7% | -65.1pp | -12.2% | ✗ |
+| 2012-11-09 | $38.35 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.27 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.1% | -68.4pp | -10.6% | ✗ |
+| 2012-11-16 | $36.79 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.32 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.7% | -67.7pp | -7.3% | ✗ |
+| 2012-11-23 | $38.88 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.25 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.1% | -65.3pp | -12.7% | ✗ |
+| 2012-11-30 | $39.01 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.24 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.4% | -72.1pp | -13.2% | ✗ |
+| 2012-12-07 | $31.70 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.48 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.9% | -56.9pp | +6.3% | ✗ |
+| 2012-12-14 | $33.78 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.39 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.2% | -70.6pp | -0.9% | ✗ |
+| 2012-12-21 | $33.58 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.39 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.9% | -68.6pp | -1.1% | ✗ |
+| 2012-12-28 | $33.14 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.43 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.5% | -71.5pp | -0.4% | ✗ |
+| 2013-01-04 | $35.49 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.34 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.9% | -68.1pp | -7.6% | ✗ |
+| 2013-01-11 | $35.00 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.35 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.0% | -66.8pp | -7.1% | ✗ |
+| 2013-01-18 | $33.64 | Freeport-McMoRan Q3 2012 results | 1.50 | +0.39 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -31.5% | -72.2pp | -4.3% | ✗ |
+| 2013-01-23 | $35.02 | Freeport-McMoRan Q4 2012 results | 2.55 | +0.95 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -34.2% | -76.2pp | -8.7% | ✗ |
+| 2013-02-01 | $35.73 | Freeport-McMoRan Q4 2012 results | 2.55 | +0.91 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -42.3% | -78.9pp | -11.4% | ✗ |
+| 2013-02-08 | $35.64 | Freeport-McMoRan Q4 2012 results | 2.55 | +0.91 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -36.4% | -76.5pp | -11.9% | ✗ |
+| 2013-02-15 | $35.04 | Freeport-McMoRan Q4 2012 results | 2.55 | +0.94 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -31.2% | -73.8pp | -11.1% | ✗ |
+| 2013-02-22 | $32.45 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.04 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -22.7% | -66.5pp | -4.7% | ✗ |
+| 2013-03-01 | $31.49 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.08 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.2% | -62.4pp | -2.5% | ✗ |
+| 2013-03-08 | $33.28 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.01 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -30.1% | -68.2pp | -8.5% | ✗ |
+| 2013-03-15 | $33.80 | Freeport-McMoRan Q4 2012 results | 2.55 | +0.98 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -35.0% | -71.3pp | -10.6% | ✗ |
+| 2013-03-22 | $33.00 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.01 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -32.6% | -72.6pp | -9.3% | ✗ |
+| 2013-03-28 | $33.10 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.01 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -31.7% | -67.7pp | -10.3% | ✗ |
+| 2013-04-05 | $32.10 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.05 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -28.9% | -66.8pp | -8.3% | ✗ |
+| 2013-04-12 | $31.92 | Freeport-McMoRan Q4 2012 results | 2.55 | +1.05 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -31.7% | -68.6pp | -8.7% | ✗ |
+| 2013-04-19 | $28.24 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.74 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.2% | -52.7pp | +2.3% | ✗ |
+| 2013-04-26 | $29.42 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.69 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.2% | -55.6pp | -2.6% | ✗ |
+| 2013-05-03 | $31.13 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.62 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -12.6% | -47.8pp | -8.7% | ✗ |
+| 2013-05-10 | $32.55 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.56 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.5% | -51.6pp | -13.4% | ✗ |
+| 2013-05-17 | $32.68 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.55 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.3% | -51.0pp | -14.5% | ✗ |
+| 2013-05-24 | $30.40 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.65 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.3% | -52.6pp | -8.9% | ✗ |
+| 2013-05-31 | $31.05 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.62 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.3% | -59.0pp | -11.5% | ✗ |
+| 2013-06-07 | $30.92 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.62 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.0% | -56.7pp | -12.1% | ✗ |
+| 2013-06-14 | $29.57 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.68 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.4% | -58.7pp | -9.1% | ✗ |
+| 2013-06-21 | $28.16 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.74 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.8% | -59.1pp | -5.5% | ✗ |
+| 2013-06-28 | $27.61 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.76 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.7% | -55.2pp | -4.8% | ✗ |
+| 2013-07-05 | $27.34 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.78 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -24.5% | -56.3pp | -4.9% | ✗ |
+| 2013-07-12 | $28.05 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.75 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -33.4% | -61.9pp | -8.9% | ✗ |
+| 2013-07-19 | $28.56 | Freeport-McMoRan Q1 2013 results | 2.20 | +0.71 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -37.1% | -67.2pp | -12.1% | ✗ |
+| 2013-07-24 | $28.88 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.54 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -50.2% | -78.2pp | -14.5% | ✗ |
+| 2013-08-02 | $29.20 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.52 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -52.6% | -80.2pp | -17.4% | ✗ |
+| 2013-08-09 | $31.61 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.41 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -60.1% | -87.4pp | -25.3% | ✗ |
+| 2013-08-16 | $31.54 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.41 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -61.6% | -92.5pp | -26.8% | ✗ |
+| 2013-08-23 | $31.79 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.41 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -63.3% | -86.6pp | -29.0% | ✗ |
+| 2013-08-30 | $30.22 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.47 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -58.3% | -84.8pp | -27.1% | ✗ |
+| 2013-09-06 | $31.18 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.43 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -62.2% | -82.7pp | -30.8% | ✗ |
+| 2013-09-13 | $33.04 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.34 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -59.2% | -79.9pp | -36.0% | ✗ |
+| 2013-09-20 | $33.87 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.31 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -61.7% | -80.8pp | -38.9% | ✗ |
+| 2013-09-27 | $33.42 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.33 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -64.4% | -83.2pp | -39.5% | ✗ |
+| 2013-10-04 | $33.78 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.31 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -62.4% | -82.5pp | -41.4% | ✗ |
+| 2013-10-11 | $33.44 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.33 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -54.3% | -77.2pp | -42.0% | ✗ |
+| 2013-10-18 | $34.89 | Freeport-McMoRan Q2 2013 results | 2.05 | +0.26 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -59.1% | -80.2pp | -45.4% | ✗ |
+| 2013-10-23 | $36.63 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.11 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -61.9% | -85.2pp | -48.9% | ✗ |
+| 2013-11-01 | $36.78 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.11 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -63.0% | -85.5pp | -50.2% | ✗ |
+| 2013-11-08 | $36.58 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.11 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -65.6% | -88.5pp | -50.8% | ✗ |
+| 2013-11-15 | $36.83 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.11 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -71.5% | -88.3pp | -52.1% | ✗ |
+| 2013-11-22 | $36.10 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.13 | 0.93x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -72.1% | -92.2pp | -52.2% | ✗ |
+| 2013-11-29 | $34.69 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.18 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -71.4% | -91.5pp | -51.2% | ✗ |
+| 2013-12-06 | $34.25 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.19 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -71.7% | -91.9pp | -51.7% | ✗ |
+| 2013-12-13 | $34.34 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.18 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -74.6% | -92.3pp | -52.8% | ✗ |
+| 2013-12-20 | $35.69 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.13 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -77.5% | -92.1pp | -55.4% | ✗ |
+| 2013-12-27 | $37.50 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.06 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -74.9% | -91.2pp | -58.3% | ✗ |
+| 2013-12-31 | $37.74 | Freeport-McMoRan Q3 2013 results | 2.55 | +1.06 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -77.2% | -93.1pp | -59.0% | ✗ |
