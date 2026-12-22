@@ -72375,7 +72375,10 @@ Controls and checks (before any outcome):
   reclassification; both fixed before any validation output). **Self-text scan:** 3 misses in 853 tokens against 66 filings, all
   method words or a next-print label ("2001" and "2002" of the AAPL FY2002 and ABT 2001 rule names, "July" of "mid-July"); its first run
   also caught a derived "$1,668M" in the 2016 note, now the filed figures.
-- **Firewall:** see below.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): 0 files changed and no
+  planted text at all 22 cutoffs (2014-01-01, every print, vintage and dividend date, and 2018-01-01: 314 to 523 dates each); the
+  plants now include a print restating every year of the vintage (one excluded), a later Q4 print excluding its own year, a
+  vintage's planted theme reading and a planted comparable growth. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 136, CHEAP 54, FAIR 19 of 209 dates;** legacy tier AVOID 109, BUY 50, WATCHLIST 29, ACCUMULATE 21.
