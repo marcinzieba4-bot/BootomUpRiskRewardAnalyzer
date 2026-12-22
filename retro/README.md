@@ -76792,7 +76792,7 @@ AZN facts, builder and models were committed; nothing in them changed afterwards
 
 <!-- end of AZN -->
 
-## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2009
+## NOV (Novo Nordisk A/S): the hundred-and-twelfth ticker, in staging, 2008-2013
 
 The NOV series is **Novo Nordisk A/S** (NOV is its Xetra symbol and only the series key), not NOV Inc., the oilfield equipment maker on the
 NYSE whose Yahoo symbol is plain "NOV": that symbol is never fetched. The series has its own fact sheet (`retro/facts/NOV.json`,
@@ -76930,6 +76930,107 @@ the two segments rather than products or regions as signals; the window start an
 **Extending to 2010 and later.** Append to `SRC`, `PRINTS`, `GUIDES` and the vintages and move `RANGE_END`. From Q2 2009 the quarterly table in euros is Appendix
 8. 'More than', 'at least' and preliminary plans need their readings; CLOUD goes live on 2012-10-30; the 2014-01-02 split needs its record; GLP1 (2023) concerns
 the company as the maker, not the disrupted.
+
+### NOV 2010-2013: 209 more dates (314 in all)
+
+Every weekly date of 2010-01-08 to 2013-12-30, none refused; the method is still r2, the engine and its thresholds are unchanged, and the 105
+models of 2008-2009 rebuild byte for byte. The base is `claude/optimistic-newton-fk4979` at 0d25590890. NOV's earlier outcomes, SERIES.md and
+FINDINGS.md, and any other ticker's, were not opened before these models, their checks and this section were committed.
+
+```bash
+python3 retro/tools/edgar.py fetch 353278 DIR --from 2010-01-01 --to 2013-12-31 --forms 6-K      # after 'index'
+python3 -I retro/generators/nov/gen_nov_2010.py DIR       # extends retro/facts/NOV.json; asserts the 2008-2009 sheet by its hash
+python3 -I retro/tools/verbatim.py DIR/checklist_2010.json                                        # 369/369
+python3 retro/build_nov.py --weekly 2010-01-01 2013-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/201[0-3]-*/ --no-index
+python3 retro/generators/nov/controls_nov.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --part 0/4    # .. 3/4, at once
+python3 retro/generators/nov/sens_nov_2010.py SCRATCH
+```
+
+**Filings read.** The 16 results announcements of Q4 2009 to Q3 2013 and the four annual reports of FY2009-FY2012, all on Form 6-K (sources
+`NN25`-`NN44`). The other 6-Ks of 2010-2013 (about 300) were searched by script for changes to the outlook. None gives a new number. The
+ZymoGenetics notices of September and October 2010 defer to the next announcement (Q3 2010, which carries the change), the settlement of 10 June
+2011 says the outlook is not affected, and that of 10 February 2013 (the US regulator's Complete Response Letter on Tresiba and
+Ryzodeg) that it is not expected to be significantly affected: under the rule for a filing that changes no guided number they add
+nothing, and the price carries them. **Not read:** the 20-Fs, the webcasts and presentations, the annual reports beyond the parts named in
+"NOV" above.
+
+**Dates.** Unchanged: an announcement counts from its printed date, because each calls investors for that afternoon, before the 17:00 close
+(13.00; 14.00 on 2012-02-02; 14.30 on 2013-01-31). The full-year 2009 announcement of 2 February 2010 is on EDGAR only from 23 March 2010; the
+printed date stands. Q1 2012 came on Friday 2012-04-27, so that week's date is the print's own day. The annual reports count from their
+6-Ks: 2010-02-11, 2011-02-14, 2012-02-09 (accepted 17:20 Copenhagen time the day before, after the close) and 2013-02-06.
+
+**Prices.** `price_exclusions` gains the rows of 2010-01-01 to 2013-12-31 with no volume, by the same rule and from the price file alone:
+2010-04-12 (the last close repeated) and 2010-05-14 (the doubled close; that week's date is the 12th). The generator asserts that no day-to-day
+jump over 25% is left. The reports' year-end prices agree within 0.5% (2009: Yahoo 331.00, the report 332).
+
+**Encodings (the rules of 2008-2009; what was new was decided before any model was built).**
+
+- **Outlook.** Every sales outlook of these years is a numeric range in local currencies, so no wording had to be read for BASE: FY2010 6-10%,
+  7-10%, 9-10%, 11-12%; FY2011 8-10%, 8-10%, 9-11%, 10-11%; FY2012 7-11%, 8-11%, 9-12%, 10-12%; FY2013 8-11%, 9-11%, 11-13%, 11-13%.
+  'More than' and 'at least' occur only in the operating profit outlook, which is shown and never used. The Q3 announcements' remarks on
+  the next year give no number. The bridge's kroner growth is the range plus the points the outlook states ('around 4 percentage points higher').
+- **No year adjusted or excluded.** FY2010 holds a tax-free gain of about DKK 1.1 billion (ZymoGenetics) in a net profit of DKK 14,403M: far
+  from the one-off tests, and the company states no EPS without it, so 24.60 stands (the rule applied to FY2007).
+- **History.** From FY2009 all ten years are under IFRS: the Danish GAAP seam has left it. EPS 17.82, 24.60, 29.99 and 38.85 for 2009-2012. The
+  annual reports drop the diluted share count from their five-year summary, so the latest three years come from the note on earnings per
+  share; the years before keep the last report that gave them. No EPS fell, so BEAR stays the 0% cap.
+- **Operating margin** as reported: the last quarter with an AERx item is Q3 2008, so none is in these quarters or their year-ago ones.
+- **Dividend** 7.50, 10.00, 14.00, 18.00, each from its proposal; buybacks are text.
+- **CLOUD** (live 2012-10-30; the 61 dates from 2012-11-01) **does not apply.** Its registered scope names no health care business and
+  no annual report of FY2009-FY2012 contains the word. Each annual report's vintage carries that reading for the reports public by its own date
+  (`theme_reads`), and the models' `why` quotes it from 2012-11-01. Kind DURABLE, risk 2, as before; the FY2009 report itself writes of 'the
+  non-cyclical nature of the pharmaceutical industry'.
+- **One builder text** follows the facts: "Diabetes care is about 70% of sales" is now the latest annual report's share to the nearest ten (80% from FY2010).
+
+**Results.** CHEAP 3, FAIR 7, RICH 199 of 209; tiers BUY 13, ACCUMULATE 32, WATCHLIST 35, AVOID 129.
+
+| Year | Dates | CHEAP / FAIR / RICH | BUY / ACCUMULATE / WATCHLIST / AVOID | P/E on the last full year's EPS |
+|---|---|---|---|---|
+| 2010 | 52 | 3 / 0 / 49 | 5 / 4 / 4 / 39 | 21.4-35.5x |
+| 2011 | 52 | 0 / 1 / 51 | 6 / 6 / 8 / 32 | 21.0-36.7x |
+| 2012 | 52 | 0 / 0 / 52 | 0 / 0 / 1 / 51 | 24.4-32.4x |
+| 2013 | 53 | 0 / 6 / 47 | 2 / 22 / 22 / 7 | 22.5-33.9x |
+
+- CHEAP only on 2010-01-08 to 2010-01-22, before the Q4 2009 print brought sales growth in kroner to +3.8% and the operating margin down 217bp.
+- The P/E is at or above the 80th percentile of its own range on 201 dates, against medians of 18.9-20.1x. The price is above the BULL price on 35.
+- The FAIR dates are 2011-02-03 and six of 2013-03-22 to 2013-06-21, after the fall of 2013-02-11 and FY2012's EPS.
+- BASE is 9.6-14.4%/yr, BULL (the EPS CAGR) 16.5-21.0%, XBULL 24.7-36.7%; the panic floor 15-16x.
+
+How far each call moves the classes (`sens_nov_2010.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| current-year EPS derived from the outlook's operating profit, financial and tax figures | 84 (43 RICH to FAIR, 35 RICH to CHEAP, 6 FAIR to CHEAP) | 175 |
+| a five-year P/E window | 9 (8 RICH to FAIR, 1 FAIR to RICH) | 27 |
+| BASE on the outlook's growth in kroner | 4 (FAIR to RICH) | 0 |
+| BASE on the low / the high end of the outlook | 3 (FAIR to RICH) / 1 (RICH to FAIR) | 0 / 0 |
+| FY2010 EPS at 22.75 (no ZymoGenetics gain; implied by the 42.8% adjusted payout ratio) | 2 | 25 |
+| no net buyback in BASE | 2 (FAIR to RICH) | 0 |
+| FY2007 EPS at 12.67 | 1 (RICH to FAIR) | 7 |
+| Yahoo's rows with nothing excluded | 1 (RICH to FAIR) | 10 |
+| every data signal at BEAR / at XBULL | 10 / 76 | 0 / 0 |
+
+**The first line is the one to know.** The company guides no EPS, so by the rollover rule each date is priced on last year's, while EPS grew
+14.7%, 38.0%, 21.9% and 29.5% in 2009-2012. The past years in the P/E window are on their own year's EPS, the current one is not, so in a
+fast-growing year today's multiple looks high against its history: RICH here partly measures the rule. The AAPL and MSFT rule forbids deriving
+an EPS from several guided figures; it is kept, and its size is disclosed.
+
+**Validation.** Verbatim 369/369. `retro_tool run` passes on all 209 (39 calendar-year warnings: next print dates in the filings' own calendars).
+Controls: 51 (13, 13, 13 and 12), none changes an earlier date, none inert. `forward_refs`: 0. `leak_scan` over 314 models: 56 hits, all read and
+false: the 18 share counts of early 2008 described above, and 38 where a net financials guide of 1,100 (in `sens_components`, which no model
+reads) equals the 52-week high of DKK 1,100.00; positive control 314 of 314. `selftext`: 4 misses, all "EPS DKK". `firewall.py`, whose NOV
+planting now covers `theme_reads`: at 22 cutoffs, one at a time (2010-01-01, each of the 20 publication dates, 2014-01-01), 0 files changed and 0 models
+hold planted text (105 models before the first, 314 before the last).
+
+**Judgement calls that could carry hindsight.** The session knew what followed. Each call repeats a 2008-2009 rule and preceded any outcome: no
+EPS derived from the outlook (deriving it is more favourable: 84 classes); FY2010's EPS with the ZymoGenetics gain; the February 2013 letter
+left to the price; CLOUD out of scope; the printed date for the late-filed full-year 2009 announcement; the two no-volume rows.
+
+**Extending to 2014 and later.** Write the next generator on this one (a new `BASE_SHA`, a later `RANGE_END`) and extend `price_exclusions` first.
+Yahoo's next factor has the effective date 2014-01-02: the builder refuses every date from it until its `splits` record is in the sheet (the
+company's notice is the 6-K 0001208646-13-000339). The builder's split note prints the first record's ratio only and must be read again with two. ECOMMERCE
+(2015-01-01) and later themes need their entry in `theme_reads`.
 
 <!-- end of NOV -->
 
