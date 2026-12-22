@@ -4306,7 +4306,7 @@ touching either directory.
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
-  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2009-12-31 so far),
+  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-21): the AMGN
   machinery (`build_jnj.py`, `jnj_engine.py.tmpl`, `retro/generators/jnj/`) with a dated fiscal calendar (the Sunday nearest December 31,
   each end from its own 10-K); prices as traded (Yahoo's last split 2001-06-13, before every per-share fact, one basis); EPS is GAAP diluted
@@ -4315,7 +4315,11 @@ touching either directory.
   stands; BASE the latest quarter's worldwide operational growth plus the buyback; signals U.S., international and total sales growth and
   the gross and pre-tax margin changes, rule T over the FY2006 10-K's 1996-2006 Summary; DURABLE, no live theme; 20 later JNJ product names
   join the anachronism list; CHEAP and BUY on all 105 dates; a five-year window moves 14 classes, the signals at BEAR 13, the guides as
-  fields 0; any JNJ profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "JNJ").
+  fields 0; any JNJ profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "JNJ"). From 2010: 209
+  dates to 2013-12-31, none refused (`gen_jnj_1013.py` appends to the sheet); GAAP EPS still (FY09 $4.40 to FY12 $3.86), the guides
+  'excluding special items' shown only, as they remove in-process R&D and the litigation items listed every year; Synthes as published;
+  dividends from the April 8-Ks; CLOUD out of scope (`theme_reads`, per vintage); CHEAP 107 to 2012-01-20, RICH 102 from the Q4 2011
+  print (FY11 $3.49, BEAR -27.0%/yr); the guides as fields move 88 classes (retro/README.md, "JNJ 2010-2013").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

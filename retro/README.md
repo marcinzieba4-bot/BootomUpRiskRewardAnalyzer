@@ -71433,6 +71433,143 @@ restructuring only (each inert here); the ten-year window that holds 1998-2001's
 five-year window moves 14 classes); the choice of signals (the LLY and AMGN geographic set rather than the three segments' sales);
 and the 2001 split read as one basis with Yahoo's adjusted closes before it.
 
+### JNJ 2010-2013: 209 dates, 2010-01-08 to 2013-12-31, none refused
+
+The owner asked for 2010-2013 ("same rules as before"); the code is branch `claude/loving-albattani-a2z88z` at fde5b56c6c, the
+coordinating session's merge (101 tickers), and the batch is on branch `claude/jnj-retro-2010-2013`. A full-data batch: on
+2026-12-21 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"), and
+Yahoo's chart API answered. Built in a new session without opening JNJ's 2008-2009 `outcome.json` files, `SERIES.md` or
+`FINDINGS.md` (they are read, if at all, only after this range's models, validation and firewall are committed).
+
+```bash
+python3 retro/tools/edgar.py index 200406 DIR
+python3 retro/tools/edgar.py fetch 200406 DIR --from 2010-01-01 --to 2013-12-31 --forms 8-K 10-Q 10-K 10-K/A
+python3 -I retro/generators/jnj/gen_jnj_1013.py DIR         # appends to retro/facts/JNJ.json (--check: byte for byte)
+python3 -I retro/tools/verbatim.py DIR/checklist_jnj_1013.json      # 360/360
+python3 retro/build_jnj.py --weekly 2010-01-04 2013-12-31    # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/JNJ/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/jnj/controls_jnj.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
+python3 retro/generators/jnj/sens_jnj_1013.py SCRATCH       # the calls below
+python3 retro/tools/forward_refs.py JNJ; python3 -I retro/tools/selftext.py JNJ --filings DIR --from 2010-01-01 --allow Summary April JJ
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c JNJ; done
+```
+
+`gen_jnj_1013.py` reads the committed sheet as its base and asserts every 2008-2009 source (JJ1-JJ27), vintage, print, guide,
+dividend, fiscal year end and the rule-T block unchanged; it only appends (JJ28-JJ51, numbered in order of publication), and the
+105 earlier models rebuild byte for byte. Read, by the session's model directly: the FY2009-FY2012 10-Ks (cover, Item 1's General,
+Patents and Trademarks; Exhibit 13's Summary of Operations and Statistical Data, statements of cash flows, balance sheet, segment
+note and January dividend declaration); the sixteen earnings releases of Q4 2009 to Q3 2013 (Exhibit 99.15's text with its guidance
+sentences and special items, Exhibit 99.20's statement of earnings, 'as adjusted' reconciliation and supplementary sales data); the
+four April 8-Ks that state the dividend increases; and every other 8-K of 2010-2013 by its items and a guidance and per-share search
+of its exhibits (the acquisitions of Acclarent, Crucell, Micrus and Synthes, the McNeil consent decree, the FCPA and Merck arbitration
+8-Ks, the Cordis restructuring, the special charge of 2012-06-08, the bapineuzumab IV charge, the Ortho-Clinical Diagnostics review of
+2013-01-22, the Venezuela devaluation of 2013-02-25, the ASR settlement of 2013-11-19, the debt offerings and the officer, director
+and bylaw 8-Ks). **Not read:** the 10-Qs (their dividend sentences come later than the 8-Ks), the 10-Ks beyond the passages named
+(risk factors, the Exhibit 99 cautionary statement), the proxy statements, the S-4 and other Synthes documents, and the webcast
+slides (not filed). Decided before any 2010-2013 model was classified:
+
+- **Prices as traded, NYSE: JNJ, Johnson & Johnson throughout.** Yahoo books no split or distribution in 2010-2013 (none after
+  2001-06-13); each 10-K's year-end close equals Yahoo's (asserted for 2009-2012).
+- **Fiscal calendar.** FY2009 to FY2012 end 2010-01-03, 2011-01-02, 2012-01-01 and 2012-12-30, each from its own 10-K's cover;
+  fiscal 2009 is a 53-week year (its fourth quarter 14 weeks, as published: Q4 2010's sales growth of -5.5% is against it).
+- **Release timing.** Every earnings 8-K was accepted before the open or during the session on its release day, a Tuesday, so each
+  print's week is dated the next trading day (2010-01-27 to 2013-10-16). The 10-Ks count from 2010-03-02, 2011-02-25, 2012-02-24
+  and 2013-02-22 (each accepted after the close); a Q4 print extends the history from its release to the 10-K: FY2009 on 5 dates
+  (2010-01-27 to 2010-02-26), FY2010, FY2011 and FY2012 on 4 each.
+- **History: each year from the latest Summary that reports it,** the ten fiscal years to the latest one: FY09 $4.40, FY10 $4.78,
+  FY11 $3.49, FY12 $3.86 (attributable to Johnson & Johnson, the first year with a noncontrolling interest); every later Summary
+  reprints the earlier years unchanged (asserted), so there is no restatement and no seam.
+- **GAAP EPS; the figures and guides 'excluding special items' stay out, as decided in 2008.** The releases' special items are
+  in-process research and development charges, the net impact of litigation and product liability (listed in every year from 2008:
+  2008, 2009, 2010, 2011, 2012), restructuring (2009, the 2011 Cordis restructuring), the DePuy ASR® Hip recall costs (from 2010) and
+  the Synthes transaction and integration costs (2011-2012); the Q4 2009 release's own definition names "after-tax restructuring
+  charges, the net impact of litigation gains and in-process research and development charges". A figure that removes recurring items
+  does not exclude only one-offs, so it is shown in each print's EPS note (FY09 $4.63, FY10 $4.76, FY11 $5.00, FY12 $5.10 excluding
+  special items). **No year is distorted:** each Q4 release's listed special items, after tax, are under half its GAAP net earnings
+  (2009 a net $640M, 2010 a net $55M gain, 2011 $4.2 billion against $9,672M, 2012 $3.5 billion against $10,853M; asserted), and the
+  Summaries' in-process R&D and restructuring lines likewise, so the window runs ten full years.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule), as every fiscal-year guide of 2010-2013 is an
+  EPS range excluding special items (`eps_adj`, shown in the guide line only): FY2010 $4.85-4.95, $4.80-4.90, $4.65-4.75 (the McNeil
+  recalls), $4.70-4.80; FY2011 $4.80-4.90, $4.90-5.00 (maintained), $4.95-5.00; FY2012 $5.05-5.15, $5.07-5.17, $5.00-5.07 (Synthes in),
+  $5.05-5.10; FY2013 $5.35-5.45 (confirmed), $5.40-5.47, $5.44-5.49. No GAAP range is published. So FY09's $4.40 stands for FY2010E
+  (from the Q4 2009 print), FY10's $4.78 for FY2011E, FY11's $3.49 for FY2012E and FY12's $3.86 for FY2013E. The Q4 2011 release's
+  "This guidance reflects operational growth of approximately 3.5% to 5.5% partially offset by an estimated negative impact of
+  currency of approximately 2.5%." is the EPS guide's own growth (words, recorded in the guide's note), not a sales guide.
+- **Forward revenue growth: the latest quarter's worldwide operational growth** (the supplementary sales data's operations column,
+  each equal to the release's "Operational growth was / results increased / results declined / sales declined X%"), plus the net
+  buyback, as no release guides sales in numbers: +4.5% (Q4 2009), -0.1%, +0.1%, +0.1%, -5.1% (Q4 2010, against the 14-week quarter),
+  +1.8%, +2.6%, +2.6%, +4.0%, +1.0%, +3.5%, +10.8% (Synthes), +9.3%, +9.8%, +10.0%, +4.7% (Q3 2013). Synthes, Inc. (acquired 2012-06-14
+  for cash and shares) is in the figures as published from the Q2 2012 print, its share issuance in the diluted count; the pending
+  deal was text until it closed. No margin guide, so no guided step.
+- **Dividends** from each April 8-K's Exhibit 99.1 ("increase in the quarterly dividend rate, from $0.49 per share to $0.54 per
+  share", then $0.57, $0.61, $0.66; dated 2010-04-27, 2011-04-29, 2012-04-30 and 2013-04-29), the first filing that states each
+  rate (the 2008-2009 batch took them from the Q1 10-Qs, which in 2010-2013 come later); each 10-K's January declaration as before.
+- **Signals and rule T unchanged** (the fiscal 1997-2006 thresholds, frozen); each print's U.S., international and total sales
+  growth, gross margin and pre-tax margin against the year-ago quarter in the same release (every year-ago column equals the year-ago
+  release's own, asserted, the Q4 2008-Q3 2009 base prints included). Charges stay in, as published: Q4 2011's pre-tax margin of
+  1.96% (litigation, ASR, Synthes and other items) makes its change -1,229bp and Q4 2012's +1,570bp.
+- **Durability: DURABLE, risk 2,** as before; the "why" quotes each 10-K's Item 1 (REMICADE® the largest product, 7% to 9.1% of
+  revenues; the RISPERDAL® oral and TOPAMAX® generic losses; LEVAQUIN®'s exclusivity ending in June 2011 and its U.S. sales down about
+  94% in 2012). Patent expiry stays the business's own cycle, not a substitution theme.
+- **Live themes:** CLOUD (live 2012-10-30, scoped to on-premise hardware, storage, legacy databases and data-center outsourcing) is
+  read as out of scope: no health care products business is in its scope, and no FY2009-FY2012 10-K or Exhibit 13 contains the word
+  "cloud" (asserted). The reading sits in each vintage (`theme_reads`, dated with its 10-K), and from 2012-11-02 the "why" quotes every
+  live theme's scope and reading (OFFSHORE and CLOUD); the watch list stays empty. The builder refuses a later live theme
+  (ECOMMERCE from 2015-01-01) until a vintage carries its reading.
+- **Adds nothing:** the reaffirmations; the acquisition 8-Ks' adjusted-EPS effects (Acclarent, Crucell, Synthes: "accretive to 2012
+  adjusted earnings per share"); the special-charge, bapineuzumab and Venezuela 8-Ks (special items, guidance unchanged); the 7.01 8-K
+  of 2013-01-22 (the Ortho-Clinical Diagnostics review); the settlements and consent decree. No anachronism added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** No date draws a warning. The classes equal the offline
+  classification of `sens_jnj_1013.py` on every date; every robustness variant gives the same class on 176 of 209 dates.
+- **Generator:** every figure from its own row, each identity asserted (U.S. plus international equals total sales; pre-tax less tax
+  equals net earnings, the 2012 noncontrolling interest added back; every year each Summary shares with the base and with each other
+  agrees; segments add to the worldwide total; each Q4 release's year equals the 10-K that follows; each year-ago column equals the
+  year-ago release's own); 360 strings checked word for word against their own filings (360/360).
+- **Controls** (`controls_jnj.py` over 2010-2013): each print's operational growth and quarter EPS, each Q4 print's
+  full-year EPS, each vintage's last year, each EPS guide, each dividend rate and each fiscal year end: 60 controls, none changes an
+  earlier date; all 44 of this range's facts change dates on or after their publication, and the 16 year ends are 9 live and 7 inert
+  (a three-day shift that moves past no trading day the window reads).
+- **Scans:** `forward_refs.py` 0 forward references in 118 facts; `selftext.py` 0 misses in 611 tokens against 75 dated filings (with
+  `--allow Summary April JJ`: the FY2008 Summary named in the FY2009 notes, the next-print label and the source ids; a first run caught
+  "DePuy ASR Hip" written without the filings' ®, corrected); `leak_scan.py` 0 hits in 64,795 (model, later token) pairs, the positive control finding the latest print's own token in 209 of 209. A first draft quoted the CLOUD reading from a fact-sheet
+  field naming the FY2012 10-K for models dated from 2012-11-02 (a forward reference, caught before any model was validated): the
+  reading was moved into each vintage, and each vintage's normalization note names only the special items its own Q4 release lists.
+- **Regression:** the 105 2008-2009 models rebuild byte for byte; the builder's guide wording names the items that recur from 2010
+  only.
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 27
+  cutoffs (2010-01-08, every print, vintage and dividend date of the range, CLOUD's live date 2012-10-30, and 2014-01-01: 105 to 314
+  dates each). The plants are the 2008-2009 ones plus, new, a planted reading of every live theme in the later vintage
+  (`theme_reads`).
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on the 107 dates to 2012-01-20; RICH and AVOID on the 102 from the Q4 2011 print (2012-01-25).** In 2010-2011 the
+  price is 12.3-14.9x the last full year's EPS against a ten-year median of 19.8x falling to 17.2x (the 3rd-29th percentile), under
+  the EPP floor (15-17x). The Q4 2011 print brings FY11's GAAP $3.49 (27.0% under FY10's $4.78, with the year's $4.2 billion of
+  special items in): the price is 17.7-24.7x it (the 23rd-100th percentile of a window whose median is 17.1-18.0x), and BEAR becomes 2011's -27.0%/yr on every later date, so the class is RICH to the
+  last date, though FY12's $3.86 lifts the EPS from 2013-01-23.
+- **BEAR** is 2007's -2.7%/yr, then 2009's -3.7%/yr (from the Q4 2009 print), then 2011's -27.0%/yr. **BULL** is the history's EPS
+  CAGR (+14.6% falling to +6.0%/yr), **XBULL** 2003-2005's +20.9%/yr on every date.
+- **BASE** follows the operational growth plus the buyback: -1.8% to +5.5%/yr in 2010-2011, then +5.1% to +10.1%/yr with Synthes.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_jnj_1013.py`):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| the EPS guides excluding special items as current-year EPS (the 2008 deciding call) | 88 (60 RICH to CHEAP, 28 to FAIR; 2012-01-25 to 2013-10-11) | 89 |
+| EPS excluding special items throughout (the guides, and FY2006-FY2012 at the releases' figures) | 85 (72 RICH to CHEAP, 13 to FAIR) | 102 |
+| BASE on reported sales growth instead of operational growth | 0 | 0 |
+| a five-year P/E window | 79 (78 CHEAP to RICH, 1 to FAIR; 2010-01-08 to 2012-01-20) | 0 |
+| every data signal at its BEAR value | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight: reading the litigation and product liability items as recurring and keeping the 2008
+reading of the guides (GAAP EPS, no guide field; the call every RICH date of 2012-2013 rests on: the guides as fields move 88
+classes); keeping FY2011 at GAAP $3.49 by the AAPL FY2002 test (its listed special items under half its net earnings); the ten-year
+window holding 2000-2004's higher multiples (a five-year window moves 79 classes of 2010-2011); and the CLOUD reading.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
