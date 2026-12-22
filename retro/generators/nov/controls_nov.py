@@ -3,6 +3,7 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/nov/controls_nov.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    ... --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 [--part 0/4]     # 2010-2013, one quarter of the controls per call
 
 A print's control raises its diabetes care and total sales 10% (the rates re-derived, as the builder checks them); full-year actuals raise
 EPS DKK 0.10; each vintage's last-year EPS and sales are raised; each outlook's range moves up 5 points; each dividend becomes DKK 9.99;
@@ -27,6 +28,7 @@ ap.add_argument("--from", dest="frm", default="2007-01-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", default="0/1", help="i/n: every n-th control from the i-th, to run n parts at once")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -76,6 +78,8 @@ for k, name, fn in (("prints", lambda x: f"{x['quarter']} print, diabetes care s
 for i, x in enumerate(facts0["prints"]):
     if a.frm <= x["published"] <= a.to and "fy_actual" in x:
         add("prints", i, f"{x['quarter']} full-year EPS +0.10", lambda p: p["fy_actual"].update(eps_normalized=p["fy_actual"]["eps_normalized"] + 0.1))
+_i, _n = map(int, a.part.split("/"))
+cs = cs[_i::_n]
 base = build_all(facts0)
 bad = inert = 0
 for name, published, fn in cs:

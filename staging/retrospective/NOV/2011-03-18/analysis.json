@@ -1,0 +1,239 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOV",
+ "company": "Novo Nordisk A/S",
+ "as_of": "2011-03-18",
+ "price_date": "2011-03-18",
+ "price": 655.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals with Novo Nordisk's rule-T thresholds, from the company announcements and annual reports it filed on Form 6-K",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the Annual Report 2010: 'Novo Nordisk is a focused healthcare company specialising in therapeutic proteins, providing life-saving treatments for people with diabetes and rare bleeding disorders.'; 'Novo Nordisk is a world leader in diabetes care and has a leading position in haemophilia treatment.'; 'The market for therapeutic proteins is becoming more attractive to biosimilar producers'; diabetes care 75% of 2010 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the Annual Report 2010: 'Novo Nordisk is a focused healthcare company specialising in therapeutic proteins, providing life-saving treatments for people with diabetes and rare bleeding disorders.'; 'Novo Nordisk is a world leader in diabetes care and has a leading position in haemophilia treatment.'; 'The market for therapeutic proteins is becoming more attractive to biosimilar producers'; diabetes care 75% of 2010 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.73x; +78% to EPP floor; model-vs-market gap -0.56; conservative 2yr -12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.73,
+  "ratio_b_fmt": "2.73x",
+  "epp": 369.0,
+  "epp_gap_pct": 77.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.0,
+  "sca": -0.04,
+  "adj_composite": 2.86,
+  "market_composite": 3.42,
+  "adj_gap": -0.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -12.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 24.6,
+    "pe": 16.1,
+    "price": 396.06,
+    "desc": "EPS +0.0%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 30.25,
+    "pe": 19.1,
+    "price": 577.78,
+    "desc": "EPS +10.9%/yr (FY11 LC sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 34.71,
+    "pe": 21.6,
+    "price": 749.74,
+    "desc": "EPS +18.8%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 38.94,
+    "pe": 25.7,
+    "price": 1000.76,
+    "desc": "EPS +25.8%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 77.5,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -12.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 35.0,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.1,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.74,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 47.9,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 77.5,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -12.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "NOVO B (retrospective, 2011-03-18) ✕ AVOID — Ratio B 2.73x (39.5% downside to Bear DKK 396.06 / +14.5% upside to Bull DKK 749.74) | Adj composite 2.86 vs market 3.42: gap -0.56 [OVERVALUED] | +78% above the EPP floor DKK 369.00 (15x FY11E DKK 24.60) | Conservative 2-yr case: -12.2% total (-6.1%/yr) | At 26.6x FY11E the 15% hurdle price DKK 866.24 sits above the BULL case; diabetes care sales +28.0% and operating margin +229.7bp in Q4 2010, forward sales +8-10% (FY11 local-currency sales outlook); no theme in the registry is live for a health care company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "NN8",
+   "published": "2006-02-07",
+   "release_time": "its 6-K accepted 2006-02-06 20:26 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "title": "Novo Nordisk A/S, Annual Report 2005 (6-K, accession 0001208646-06-000090)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864606000090/c93471.htm",
+   "supports": "the summary 2001-2005: sales, the segments, operating profit, diluted EPS and shares of 2001; rule T's 2002 changes"
+  },
+  {
+   "id": "NN10",
+   "published": "2007-02-09",
+   "release_time": "its 6-K accepted 2007-02-09 16:16 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2006 (6-K, accession 0001208646-07-000097)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864607000097/c95764.htm",
+   "supports": "the FY2006 history vintage: the summary 2002-2006 (sales, the segments, operating profit, profit before income taxes, diluted EPS and shares); rule T's 2003-2006 changes; the business and patent sentences"
+  },
+  {
+   "id": "NN16",
+   "published": "2008-02-11",
+   "release_time": "its 6-K accepted 2008-02-11 12:30 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2007 (6-K, accession 0001208646-08-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864608000040/c97940.htm",
+   "supports": "the FY2007 history vintage: the summary 2003-2007 on the split basis; the business and patent sentences"
+  },
+  {
+   "id": "NN21",
+   "published": "2009-02-10",
+   "release_time": "its 6-K accepted 2009-02-09 17:46 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "title": "Novo Nordisk A/S, Annual Report 2008 (6-K, accession 0001208646-09-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864609000021/c99944.htm",
+   "supports": "the FY2008 history vintage: the summary 2004-2008; the business and patent sentences"
+  },
+  {
+   "id": "NN26",
+   "published": "2010-02-11",
+   "release_time": "its 6-K accepted 2010-02-11 15:27 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2009 (6-K, accession 0001208646-10-000074)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864610000074/c102184.htm",
+   "supports": "the FY2009 history vintage: the summary 2005-2009; the business and competition sentences"
+  },
+  {
+   "id": "NN31",
+   "published": "2011-02-14",
+   "release_time": "its 6-K accepted 2011-02-14 13:58 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2010 (6-K, accession 0001208646-11-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864611000054/c104208.htm",
+   "supports": "the FY2010 history vintage: the summary 2006-2010; the business and competition sentences"
+  },
+  {
+   "id": "NN30",
+   "published": "2011-02-02",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial statement for 2010 (6-K, accession 0001208646-11-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864611000028/c104168.htm",
+   "supports": "the Q4 2010 print, the 2010 figures, the 2011 outlook, the proposed dividend of DKK 10.00"
+  },
+  {
+   "id": "NN29",
+   "published": "2010-10-27",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Interim financial report for the first nine months of 2010 (6-K, accession 0001208646-10-000303)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864610000303/c103676.htm",
+   "supports": "the Q3 2010 print and the 2010 outlook"
+  },
+  {
+   "id": "NN13",
+   "published": "2007-11-26",
+   "release_time": "its 6-K accepted 2007-11-26 12:28 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Novo Nordisk stock split information (6-K, accession 0001208646-07-000555)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864607000555/c97594.txt",
+   "supports": "the split of each B share of DKK 2 into two of DKK 1 on 3 December 2007"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-03-18",
+   "title": "Yahoo Finance daily prices, Novo Nordisk A/S B shares (Copenhagen: NOVO B, NOVO-B.CO, Danish kroner) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOVO-B.CO/history",
+   "supports": "close DKK 655.00 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 10-yr P/E distribution from 2001-04-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

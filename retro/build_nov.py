@@ -21,14 +21,16 @@ The method r2 inputs map as follows (decided before any NOV model was built or s
   - signals: diabetes care, biopharmaceuticals and total sales growth in kroner, the gross margin change and the operating margin change
     (without the costs of discontinuing AERx, where the announcement prints it so), the quarter against the year-ago quarter;
   - dividend: the last full year's dividend per share, proposed with the full-year results.
-Kind DURABLE. OFFSHORE, the one live theme in 2008-2009, is scoped to IT services; any other live theme, event or change of name is refused
-until its encoding is decided.
+Kind DURABLE. OFFSHORE, the one live theme in 2008-2009, is scoped to IT services. CLOUD (live 2012-10-30) is out of scope by the
+reading each annual report's vintage carries ('theme_reads', from FY2009): any other live theme, event or change of name is refused until
+its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week on the Copenhagen trading days, the week's last, except in a week with a print, where it
 is the first trading day after its 'published' date.
 
 Usage
   python3 retro/build_nov.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_nov.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_nov.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/20*/ --no-index
 """
@@ -259,9 +261,12 @@ def build(as_of, facts, raw, spx, engine, out):
     ref = min(yr, key=lambda d: px[d][2])
 
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its reading of Novo Nordisk's own filings first", live)
+    reads = h.get("theme_reads", {})
+    assert live[0][1] == "OFFSHORE" and all(k in reads for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Novo Nordisk's own filings first", live)
+    scopes = "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:])
     why = (f"{h['why']}. The kind is DURABLE: {facts['kind_reading']}; no disruption theme in the registry is live for a health care company on this "
-           f"date (OFFSHORE is scoped to '{live[0][2]}'), so the watch list is empty")
+           f"date (OFFSHORE is scoped to '{live[0][2]}'{scopes}), so the watch list is empty")
+    dc_share = round(h["groups"][0][1] / sum(v for _, v, _ in h["groups"]) * 100, -1)
     r_ = latest["raw"]
     eps_r = ratio(latest["published"])
     cat3 = f"(3) The {fy_now} outlook — sales {rng(g['sales_lc'])} in local currencies ({g['published']}); operating profit guided too, no EPS"
@@ -381,7 +386,7 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live disruption theme covers health care"
 THEME_SUMMARY        = "no theme in the registry is live for a health care company on this date; none has dated evidence"
-KEY_TRIGGER_TAIL     = "Diabetes care is about 70% of sales;\\n  the bear needs its growth and the margin to give way together."
+KEY_TRIGGER_TAIL     = "Diabetes care is about {dc_share:.0f}% of sales;\\n  the bear needs its growth and the margin to give way together."
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''

@@ -4508,7 +4508,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- NOV notes start -->
   NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
-  `staging/retrospective/NOV` (2008-01-04 to 2009-12-30, 105 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  `staging/retrospective/NOV` (2008-01-04 to 2013-12-30, 314 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
   Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
   lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
   `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
@@ -4516,4 +4516,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   guided operating profit, financial items and tax are shown only. BASE is the outlook's local-currency sales growth. Signals: diabetes care,
   biopharmaceuticals and total sales growth, gross margin, operating margin without the AERx costs. DURABLE, no live theme. The 2007 split has its
   record; the 2014 and 2023 ones need theirs. Details and sensitivities: README, "NOV". FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (209 dates, `gen_nov_2010.py`): all outlooks are numeric ranges; every year as reported, FY2010 with the ZymoGenetics gain; CLOUD is out of
+  scope by each vintage's `theme_reads`; the no-volume rows of 2010-04-12 and 2010-05-14 are dropped. RICH 199, FAIR 7, CHEAP 3. Pricing on last year's
+  EPS is the largest call: deriving it from the outlook would move 84 classes, all toward CHEAP. Next range: the factor of 2014-01-02 needs
+  its `splits` record first (README, "NOV 2010-2013").
 <!-- NOV notes end -->

@@ -2444,7 +2444,8 @@ if TICKER == "NOV":   # (retro/README.md, "NOV") the model test on Novo Nordisk 
                  tax_rate=0.99, prev_fy_sales_growth=-60.0, groups=[["PLANTED", 1, -99]], why="PLANTED",
                  eps_normalized={y: 0.01 for y in v0["eps_normalized"]}, revenue_dkk_b={y: 0.01 for y in v0["revenue_dkk_b"]},
                  diluted_shares_m={y: 1.0 for y in v0["diluted_shares_m"]}, eps_published={y: later for y in v0["eps_normalized"]},
-                 shares_published={y: later for y in v0["diluted_shares_m"]})
+                 shares_published={y: later for y in v0["diluted_shares_m"]},
+                 theme_reads={"CLOUD": "PLANTED"})
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "sales_lc": [-99.0, -98.0], "sales_dkk": [-99.0, -98.0],
