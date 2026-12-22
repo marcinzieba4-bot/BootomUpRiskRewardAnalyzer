@@ -88,7 +88,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2013-01-01 META         # the META series (Facebook, Inc., FB) in staging/retrospective (from the 2012 listing)
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
-    python3 retro/tools/firewall.py 2019-02-06 VRTX         # the VRTX gate and models (retro/README.md, "VRTX 2014-2021")
+    python3 retro/tools/firewall.py 2019-02-06 VRTX         # the VRTX gate and models (retro/README.md, "VRTX 2014-2021", "VRTX 2022-2026")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
@@ -1362,9 +1362,13 @@ if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "V
                                          check_net_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_sales_growth=-99.0)
         # a guide for every fiscal year a model can be in, and a test that distorts every kept year
         f["guides"] += [{"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": n == 0, "kind": "fy", "basis": "product_sales",
-                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2017, 2024) for n in (0, 1)]
-        f["one_off_tests"] += [{**test(y), "distorted": True} for y in range(2017, 2022)]
+                         "usd_b": [0.1, 0.2], "why": "PLANTED"} for y in range(2017, 2028) for n in (0, 1)]
+        f["one_off_tests"] += [{**test(y), "distorted": True} for y in range(2017, 2027)]
         f["events"] += [{"published": later, "source": src, "kind": k, "quote": "PLANTED", "note": "PLANTED"} for k in ("credit", "buyback")]
+        # ("VRTX 2022-2026") the end of every credit agreement, and theme words in the planted vintage
+        f["events"].append({"published": later, "source": src, "kind": "credit_end", "quote": "PLANTED", "note": "PLANTED", "ends_on": "2018-01-01",
+                            "ends": [e["quote"] for e in f0["events"] if e["kind"] == "credit"]})
+        f["history_vintages"][-1]["theme_words"] = {"GENAI": "PLANTED", "GLP1": "PLANTED"}
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

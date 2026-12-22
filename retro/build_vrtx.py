@@ -28,8 +28,9 @@ that can be built is 2018-02-02, the day after the Q4 2017 release counts. From 
 week, the first trading day after the release) and each passing date is built: `--weekly 2018-01-01 2021-12-31` writes
 staging/retrospective/VRTX/<date>/model.py (the MRNA 2022-2026 code path; VRTX's own signals and rule-T thresholds).
 
-To extend (2022 on): append the later facts in a gen_vrtx_2226.py and add the range to GATE_RANGES; the FY2021 10-K has no Item 6 table, and
-themes that go live after 2021 (GENAI, GLP1) need the 10-Ks read for them first (build() stops until then).
+2022-2026 (retro/README.md, "VRTX 2022-2026"): `--weekly 2022-01-01 2026-12-18`, every date passes. FY2024 is a loss, excluded as the latest
+year and then a gap; the guide is product revenue to 2024 and total revenue from 2025; R&D includes acquired in-process R&D, one line until the
+Q2 2022 release; GENAI and GLP1 are live and the 10-Ks were read for them. A theme that goes live later stops build() until they are read for it.
 """
 import argparse
 import datetime as dt
@@ -49,7 +50,8 @@ FACTS = os.path.join(HERE, "facts", "VRTX.json")
 ENGINE = os.path.join(HERE, "templates", "vrtx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "VRTX")
 SYMBOL = "VRTX"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
+               ("2022-01-01", "2026-12-18")]
 MODEL_FROM = "2018-01-01"   # from here the weekly dates are the builder's (the earnings-week rule) and a date that passes is built
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-145, -52, 41, 884), "product": (-118, -42, 34, 105), "rd": (39, 26, 14, -3),
@@ -229,10 +231,17 @@ def history(as_of, facts):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            t = max((t for t in facts["one_off_tests"] if t["fy"] == a["fy"] and t["published"] <= as_of), key=lambda t: t["published"])
-            check_test(t)
-            assert t["distorted"] == a["distorted"] and t["eps_diluted"] == a["eps_gaap"], (p["quarter"], "the print and its test disagree")
-            if not a["distorted"]:
+            if a.get("loss"):                         # a loss has no P/E and needs no one-off test (the loss rule; "VRTX 2022-2026")
+                assert a["eps_gaap"] < 0 and a["distorted"], (p["quarter"], "a loss marked on a year with income")
+                h["eps_excluded"] = {**h["eps_excluded"], y: a["excluded_note"]}
+                t = None
+            else:
+                t = max((t for t in facts["one_off_tests"] if t["fy"] == a["fy"] and t["published"] <= as_of), key=lambda t: t["published"])
+                check_test(t)
+                assert t["distorted"] == a["distorted"] and t["eps_diluted"] == a["eps_gaap"], (p["quarter"], "the print and its test disagree")
+            if t is None:
+                pass
+            elif not a["distorted"]:
                 h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_gaap"]}
                 h["check_year"] = a["fy"]
                 h["check_net_margin"] = round(a["net_income_m"] / a["revenue_m"] * 100, 2)
@@ -242,7 +251,7 @@ def history(as_of, facts):
             h["product_usd_b"] = {**h["product_usd_b"], y: round(a["product_m"] / 1000, 3)}
             h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
             h["prev_fy_pretax_margin"], h["prev_fy_sales_growth"], h["groups"] = a["pretax_margin"], a["sales_growth"], a["groups"]
-            h["groups_basis"] = f"FY{a['fy']} revenues (the {p['quarter']} release's product, and collaborative and royalty, revenues)"
+            h["groups_basis"] = f"FY{a['fy']} revenues (the {p['quarter']} release's {a.get('groups_words', 'product, and collaborative and royalty, revenues')})"
             h["fy_label"] = f"FY{a['fy']}"
             h["extended"] += f", FY{y[2:]} from {p['source']} ({p['published']})"
     assert h["eps_normalized"], (as_of, "the gate passed with no year in the history")
@@ -257,10 +266,12 @@ def forward(as_of, facts, h, latest, cur_fy):
     fy_now = f"FY{cur_fy % 100:02d}"
     if fg:
         g = fg[-1]
-        assert (g["kind"], g["basis"]) == ("fy", "product_sales"), (g["source"], "a guide with no encoding yet")
-        base_b = h["product_usd_b"][str(cur_fy - 1)]
+        assert g["kind"] == "fy" and g["basis"] in ("product_sales", "revenue"), (g["source"], "a guide with no encoding yet")
+        total = g["basis"] == "revenue"               # total revenue is guided from 2025, read on the last full year's total revenues
+        base_b = h["revenue_usd_b" if total else "product_usd_b"][str(cur_fy - 1)]
         lo, hi = (round((x / base_b - 1) * 100, 1) for x in g["usd_b"])
-        label = f"{fy_now} product revenue guide ${g['usd_b'][0]:g}-{g['usd_b'][1]:g}B vs FY{(cur_fy - 1) % 100:02d}'s ${base_b:.3f}B ({g['source']})"
+        rng = f"{g['usd_b'][0]:g}" + (f"-{g['usd_b'][1]:g}" if g["usd_b"][1] != g["usd_b"][0] else "")
+        label = f"{fy_now} {'total' if total else 'product'} revenue guide ${rng}B vs FY{(cur_fy - 1) % 100:02d}'s ${base_b:.3f}B ({g['source']})"
         return lo, hi, label, f"{fy_now} guide", fy_now, (
             f"{fy_now}: '{g['quote']}' ({g['source']}, {g['published']}); no EPS or margin guide (the combined R&D and SG&A expense and tax rate "
             "outlooks are components, display only)")
@@ -337,10 +348,18 @@ def build(as_of, facts, raw, spx, engine, out):
     why = (f"{src}: it does not call the business cyclical, so the kind is DURABLE (label only; the rule for a drug maker)")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert set(live_k) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, \
+    assert set(live_k) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}, \
         (as_of, "a live theme the VRTX 10-Ks were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
     why += f"; of the live disruption themes, {scopes}: none names a maker of cystic fibrosis medicines"
+    # ("VRTX 2022-2026") the 10-Ks name artificial intelligence only as a tool Vertex or its employees use, and never GLP-1 drugs or obesity
+    words = h.get("theme_words") or {}
+    if "GENAI" in live_k:
+        why += ("; the 10-K does not name artificial intelligence" if words["GENAI"] is None else
+                f"; the 10-K names artificial intelligence as a tool it uses, not as a rival to its medicines: '{words['GENAI']}'")
+    if "GLP1" in live_k:
+        assert words["GLP1"] is None, (as_of, "GLP-1 words in the 10-K need their encoding")
+        why += "; the 10-K names neither GLP-1 drugs nor obesity"
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a maker of CF medicines"
     theme_summary = "no theme in the registry is live for a cystic fibrosis medicines maker on this date; none has dated evidence"
@@ -358,7 +377,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = facts["company"]
     cash = latest
-    credit = [e for e in facts["events"] if e["kind"] == "credit" and e["published"] <= as_of]
+    ended = {q for e in facts["events"] if e["kind"] == "credit_end" and max(e["published"], e["ends_on"]) <= as_of for q in e["ends"]}
+    credit = [e for e in facts["events"] if e["kind"] == "credit" and e["published"] <= as_of and e["quote"] not in ended]
     buyb = [e for e in facts["events"] if e["kind"] == "buyback" and e["published"] <= as_of]
     debt_txt = ("; credit: " + "; ".join(f"'{e['quote']}' ({e['source']})" for e in credit)) if credit else ""
     div_line = f"CONS_DIVIDEND = 0.00   # no dividend: '{h['no_dividend_quote']}' ({src})"
@@ -386,8 +406,9 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     r_ = latest["raw"]
     mm = lambda v: f"${v:,.0f}M" if v >= 0 else f"$({-v:,.0f})M"     # a loss in parentheses, as the releases print it
+    aip = (f" (acquired in-process R&D {mm(r_['aiprd_m'])} vs {mm(r_['aiprd_prior_m'])} included)" if "aiprd_m" in r_ else "")
     activity = (f"Activity: total revenue {mm(r_['rev_m'])} vs {mm(r_['rev_prior_m'])} (net product revenues {mm(r_['ps_m'])} vs "
-                f"{mm(r_['ps_prior_m'])}); R&D {mm(r_['rd_m'])} vs {mm(r_['rd_prior_m'])}, SG&A {mm(r_['sga_m'])} vs "
+                f"{mm(r_['ps_prior_m'])}); R&D {mm(r_['rd_m'])} vs {mm(r_['rd_prior_m'])}{aip}, SG&A {mm(r_['sga_m'])} vs "
                 f"{mm(r_['sga_prior_m'])}; income (loss) before income taxes {mm(r_['pti_m'])} vs {mm(r_['pti_prior_m'])}; "
                 "EPS GAAP, diluted")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
@@ -396,6 +417,7 @@ def build(as_of, facts, raw, spx, engine, out):
     R = repr
     norm_note = ("GAAP diluted EPS from FY2017, each year from the latest filing that reports it; a year its one-off test calls distorted is "
                  "excluded, as the latest year and then a gap; 2013-2016 are losses, before the history") + (
+                     "; FY2024 is a loss, excluded the same way" if excluded.get(2024, "").startswith("a loss") else "") + (
                      f"; extended{h['extended']}" if h["extended"] else "")
     head = f'''#!/usr/bin/env python3
 """
@@ -460,7 +482,7 @@ LATEST          = {R(LATEST)}
 PREV_SEG        = {R(prev_seg)}
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # BASE's revenue input (the fiscal-year product revenue guide, else the latest quarter)
+FWD_GUIDE       = {R(tuple(fwd))}   # BASE's revenue input (the fiscal-year {"total" if " total revenue guide " in fwd_label else "product"} revenue guide, else the latest quarter)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the latest quarter's change
