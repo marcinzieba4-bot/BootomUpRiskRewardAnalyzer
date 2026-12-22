@@ -42,6 +42,16 @@ excludes only the Apex gain and the retroactive tax items it lists; the ACN rule
 guide in any filing, so BASE stays the latest quarter's core growth; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope
 and the vintage's own cloud reading (no Danaher 10-K names cloud computing).
 
+2014-2017 (retro/README.md, "DHR 2014-2017"): the Fortive spin-off (one Fortive share for every two Danaher shares, 2016-07-02) is
+the 'distributions' record: Yahoo books it as a 1319:1000 split on 2016-07-05, so from that date its factor is undone for the days before
+it and every price stays as traded (the SO, OKE, HON, WMB, IBM and DTE rule); per-share facts are not restated, and the history keeps
+Fortive until a filing restates it; the builder refuses a date on or after the 2023-10-02 factor until it is encoded. Five more vintages
+(the FY2013-FY2016 10-Ks and the 8-K of 2015-11-24 recasting the FY2014 10-K for the Communications business); from the 2015 guidance
+the company's adjusted EPS also removes the amortization of acquisition-related intangible assets, which recurs, so each guide is the
+GAAP range of the release's forecast table (adj_range shown only) and the history GAAP from continuing operations from 2015; the Q4 2013
+and Q4 2014 releases' fiscal-year core revenue growth ranges are BASE's fiscal-year revenue guide (rev_guides); from ECOMMERCE's
+2015-01-01 each vintage's own 10-K words are read for every live theme (theme_reads).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (each release's date is the day it became public before the open: an 8-K accepted after the close
 counts from the next trading day).
@@ -79,7 +89,10 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "opm", "opm_bp", "nm", "nm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "organic_note", "note", "fy_actual"}
 LATER_FACTORS = {"2010-06-14": 2.0, "2016-07-05": 1.319, "2023-10-02": 1.128}   # Yahoo's factors after 2009: a split, two distributions
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "basis", "gaap_range", "gaap_row", "q_eps_note", "note"}   # (DHR
+ENCODED_DISTS = {"2016-07-05"}    # (DHR 2014-2017) Yahoo factors encoded as distributions: the Fortive spin-off
+REV_GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "core_range", "note"}   # (DHR 2014-2017) a fiscal-year core growth range
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "basis", "gaap_range", "gaap_row", "q_eps_note", "note",
+              "adj_range", "adj_row", "adj_why"}   # (DHR 2014-2017) the adjusted range, which also removes amortization, shown only   # (DHR
 # 2010-2013) a fiscal-year EPS range, GAAP or the company's adjusted range (one-offs out), with the GAAP range and the quarter's range shown
 
 
@@ -142,12 +155,25 @@ def build(as_of, facts, raw, spx, engine, out):
     # every factor Yahoo records from 1997 to AS_OF is a split record with its ratio (the 1998 and 2004 two-for-one splits); every
     # factor after AS_OF is one of the later factors this builder undoes, and a date on or after one of them is refused
     encoded = {s["effective"]: s["ratio"] for s in facts["splits"] if s["effective"] <= as_of}
-    assert {d: round(f, 4) for d, f in yahoo.items() if "1996-12-31" < d <= as_of} == encoded, (as_of, "a Yahoo factor with no encoding")
+    dists = facts.get("distributions", [])
+    dist_days = {x["effective"] for x in dists}
+    assert dist_days <= ENCODED_DISTS, "a distribution with no encoding"
+    assert {d: round(f, 4) for d, f in yahoo.items() if "1996-12-31" < d <= as_of and d not in dist_days} == encoded, \
+        (as_of, "a Yahoo factor with no encoding")
     assert {d: round(f, 4) for d, f in yahoo.items() if d > as_of} == {d: f for d, f in LATER_FACTORS.items() if d > as_of}, \
         (as_of, "a later factor needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the AS_OF share basis
-    assert not facts.get("distributions"), "a distribution needs its encoding first"
+    # (DHR 2014-2017) a distribution (the Fortive spin-off, one Fortive share for every two Danaher shares) is not a split: Yahoo books it
+    # as a 1319:1000 split on 2016-07-05, so from that date its factor is undone for the days before it and every price stays as traded;
+    # per-share facts are not restated, and the history keeps Fortive until a filing restates it
+    dist_now = [x for x in dists if x["effective"] <= as_of]
+    for x in dist_now:
+        assert x["kind"] == "spin-off" and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "Yahoo's factor")
+        assert facts["sources"][x["source"]]["published"] <= x["effective"], (x["effective"], "a distribution before its filing")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
+    for g in [g for g in facts.get("rev_guides", []) if g["published"] <= as_of]:
+        assert set(g) == REV_GUIDE_KEYS and len(g["core_range"]) == 2, (g["doc"], "a revenue guide field with no encoding")
     for v in facts["history_vintages"]:            # calendar fiscal years
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert end == f"{y}-12-31", (y, end)
@@ -229,7 +255,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if ge:
         eps_now = round((ge["eps_guide"][0] + ge["eps_guide"][1]) / 2, 4)
         eps_label = (f"{fy_e}: midpoint of the {ge['doc']}'s {ge['basis']} EPS range {_rng(ge['eps_guide'])}"
-                     + (f" (GAAP {_rng(ge['gaap_range'])} with the listed one-offs it excludes)" if ge.get("gaap_range") else ""))
+                     + (f" (GAAP {_rng(ge['gaap_range'])} with the listed one-offs it excludes)" if ge.get("gaap_range") else "")
+                     + (f" (the adjusted {_rng(ge['adj_range'])} shown only: {ge['adj_why']})" if ge.get("adj_range") else ""))
     else:
         eps_now = eps_hist[last_fy]
         eps_label = (f"{fy_e}: no EPS guide in any filing (the outlook is given on the calls), so FY{last_fy % 100:02d}'s "
@@ -239,14 +266,23 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"no {fy_now} revenue guide, {latest['quarter']} core growth"
     fwd_short, fwd_period = f"{latest['quarter'][:2]} core growth", latest["quarter"]
     fy_rev_label = f"no {fy_now} revenue guide, {latest['quarter']} core growth, applied to the year"
+    rgs = [g for g in facts.get("rev_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    rg = rgs[-1] if rgs else None                       # (DHR 2014-2017) the fiscal year's core revenue growth range
+    if rg:
+        fwd = list(rg["core_range"])
+        fwd_kind = f"{fy_now} core revenue growth range, the {rg['doc']}: '{rg['quote']}'"
+        fwd_label = f"{fy_now} core revenue guide ({rg['doc']})"
+        fwd_short, fwd_period = f"{fy_now} core guide", fy_now
+        fy_rev_label = f"{fy_now} core revenue growth guide ({rg['doc']}), applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     guide_text = (f"{fy_now}: no guide in any filing (no EPS, revenue or margin figure for a period ahead in a release, 10-K or other "
                   f"8-K; the outlook is given on the calls and in the full earnings report on the website, neither filed)")
     if ge:                                              # (DHR 2010-2013)
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): EPS {_rng(ge['eps_guide'])} "
-                      f"({ge['basis']}; '{ge['quote']}'; {ge['note']}); the next quarter: '{ge['q_eps_note']}' (display only); no "
-                      f"revenue or margin guide in numbers")
+                      f"({ge['basis']}; '{ge['quote']}'; {ge['note']}); the next quarter: '{ge['q_eps_note']}' (display only); "
+                      + (f"core revenue growth {rg['core_range'][0]:g}% to {rg['core_range'][1]:g}% ({rg['doc']}; {rg['note']}); no margin "
+                         f"guide in numbers" if rg else "no revenue or margin guide in numbers"))
 
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
 
@@ -281,14 +317,26 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified manufacturer on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for DHR first", live)
+    assert h.get("theme_reads") or [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
+        (as_of, "a live theme needs its scope reading for DHR first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified manufacturer"
     theme_summary = ("no theme in the registry is live for a diversified manufacturer on this date (OFFSHORE is scoped to IT "
                      "services); none has dated evidence")
     key_tail = h.get("key_tail", "Four segments, instruments and medical equipment beside industrial\n"
                                  "  products and hand tools; the bear needs all to fall.")
-    if len(live) == 1:
+    if h.get("theme_reads"):  # (DHR 2014-2017) every live theme with its registered scope and the vintage's own 10-K reading
+        assert [k for _, k, _ in live] in (["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                           ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), (as_of, live)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        readings = "; ".join(f"{k}: {h['theme_reads'][k]}" for _, k, _ in live if k != "OFFSHORE")
+        why = (h["why"] + f"; no disruption theme in the registry is live for a diversified manufacturer on this date (of the live "
+               f"themes, {scopes}: none names a maker of instruments, medical, industrial and commercial products), so the watch list is "
+               f"empty; each live theme read on the vintage's own 10-K: {readings}")
+        theme_summary = (f"no theme in the registry is live for a diversified manufacturer on this date ({', '.join(k for _, k, _ in live)} "
+                         "are read as out of scope on the vintage's own 10-K); none has dated evidence")
+    elif len(live) == 1:
         why = h["why"] + f"; OFFSHORE, the one live theme, is scoped to '{live[0][2]}', not a manufacturer, so the watch list is empty"
     else:               # (DHR 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the TMO and MMM wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
@@ -317,14 +365,16 @@ def build(as_of, facts, raw, spx, engine, out):
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides] + split_ids
-           + [listing[-1]["source"]])
+           + [listing[-1]["source"]] + ([rg["source"]] if rg else []) + [x["source"] for x in dist_now])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF (Yahoo's close x{fx:g}: the factors Yahoo records after "
                                 f"AS_OF undone), 52-week range, realized vol, beta, the {window_label} P/E distribution "
-                                f"from {window[0]}"})
+                                f"from {window[0]}" + "".join(f"; the {x['kind']} of {x['effective']} undone for the days before it "
+                                                             f"(x{x['yahoo_factor']:g}), so those prices are as traded, with the "
+                                                             f"distributed business" for x in dist_now)})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 

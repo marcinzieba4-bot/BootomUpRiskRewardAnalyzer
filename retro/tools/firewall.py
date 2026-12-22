@@ -2676,7 +2676,8 @@ try:
                       for v in r.get("events", {}).get("splits", {}).values())
         if TICKER in ("NEE", "DHR"):   # (NEE 2018-2021; DHR 2010-2013, the 2010-06-14 split) plant only on a later split date
                                        # without a record
-            days = [d for d in days if d not in {s["effective"] for s in f["splits"]}]
+            days = [d for d in days if d not in {s["effective"] for s in f["splits"]}
+                    | ({x["effective"] for x in f.get("distributions", [])} if TICKER == "DHR" else set())]   # (DHR 2014-2017)
         f["splits"] += [{"published": later, "source": last["source"], "effective": d, "ratio": 10, "note": "PLANTED"}
                         for d in days if d > later][:1]
     if TICKER == "MSFT":   # a later range for every quarter guided in the fact sheet, with absurd values (the latest guide for a quarter
@@ -5527,7 +5528,15 @@ try:
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):   # year, the cutoff's and the next
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                 "eps_guide": [0.01, 0.02], "basis": "GAAP", "gaap_range": [0.03, 0.04], "gaap_row": "PLANTED",
-                                "q_eps_note": "PLANTED", "note": "PLANTED"})
+                                "q_eps_note": "PLANTED", "note": "PLANTED",
+                                "adj_range": [0.05, 0.06], "adj_row": "PLANTED", "adj_why": "PLANTED"})   # (DHR 2014-2017) shown only
+        # (DHR 2014-2017) a later core revenue growth range for every guided year and the cutoff's year and the next, and the later
+        # vintage's theme readings
+        f["rev_guides"] = [g for g in f.get("rev_guides", []) if g["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["rev_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                    "core_range": [-50.0, -40.0], "note": "PLANTED"})
+        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)
