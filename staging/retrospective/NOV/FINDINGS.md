@@ -412,3 +412,100 @@ drawdown -21.0 -20.7
 3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +76.0% to +329.3%
 1y range 9.6 90.7 excess 2y 69.2 159.1
 drawdown -21.0 -17.2
+
+# NOV 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight**, written after the 259 models were built, validated, firewalled, committed and pushed (retro/README.md, "NOV
+2022-2026"). These are hypotheses for the live model; none may feed the fact sheet, the builder, the engine or any rule. Outcomes and tables as above
+(`findings_tables.py 2022,2023,2024,2025,2026`); returns are in kroner with dividends against SPY in dollars. Prices are as traded: on the DKK 0.20 share to 2023-09-08, on the DKK 0.10 share after.
+
+**Not finished:** 155 dates (to 2024-12-20) have a two-year horizon. The 104 later ones, which hold all but one of the CHEAP calls, do not, so the main call of this range is still open.
+
+## What happened
+
+On the weekly dates the B shares rose from DKK 663.90 (2022-01-07; 331.95 on today's share) to 1,005.60 (2024-06-28), then fell to 228.50 (2026-03-27) and stood at 272.95 on 2026-12-18. The two-year returns turn with
+the starting date: +36.7% to +166.7% for 2022, -56.9% to +37.8% for 2023, -71.5% to -42.8% for 2024. Calls held on 98 of 155.
+
+| Class | Dates with two years | Held | Median 2-yr return | Median excess over SPY | Cleared the hurdle | Beat SPY |
+|---|---|---|---|---|---|---|
+| RICH | 153 | 98 | -20.2% | -58.4pp | 55 | 50 |
+| FAIR | 1 | 0 | -57.6% | -88.9pp | 0 | 0 |
+| CHEAP | 1 | 0 | -49.7% | -75.3pp | 0 | 0 |
+
+The tiers match the classes one for one on these dates (RICH is AVOID).
+
+| CHEAP dates, shorter horizons | Dates | Median return | Range | Beat SPY |
+|---|---|---|---|---|
+| 2025-01-17 to 2025-07-25, one year | 27 | -36.5% | -61.3% to -17.6% | 0 |
+| 2025-08-01 to 2025-12-19, one year | 21 | -11.3% | -31.3% to +3.0% | 0 |
+| 2026-01-02 to 2026-06-19, six months | 25 | +1.1% | -18.2% to +29.0% | 7 |
+
+## Observations (hypotheses)
+
+1. **RICH was wrong for all of 2022 and right from 2023.** It failed on 52 of 52 dates in 2022 and held on 49 of 52 in 2023 and 49 of 49 in 2024. With 2018-2021 that is 216 misses in five years before it paid. The class never named the turn: it read RICH at DKK 332 and at
+   DKK 1,006 on today's share alike.
+2. **CHEAP came early and has lost money so far.** The first one, on the day of the 20.7% fall of December 2024, lost 49.7% over two years. None of the 48 CHEAP dates of 2025 with a full year beat SPY, and 2 of them made money. The medians say the later start lost less.
+3. **The direction of the outlook does not separate the calls here.** The 2018-2021 findings asked whether RICH fails while the outlook is raised and holds when it is cut. The outlook was raised all through 2023 and most of 2024, and RICH held on 98 of 101 of those dates. The question
+   gets a "no" from this range of the same ticker.
+4. **CHEAP came with a falling outlook.** The sales outlook was cut in May, July and November 2025 and turned negative for 2026, while the model compared the price with a ten-year P/E median (22-24x) and a ten-year EPS CAGR (13-15%/yr) earned under other growth. Hypothesis for the live model: a CHEAP call that rests on the
+   multiple alone, with BASE growth far below the decade's, needs a lower size or a later entry. The rules do not say this today.
+5. **A price above the BULL scenario marked the losses this time.** All 67 such dates of 2023-2024 lost money or trailed SPY over two years; the 52 of 2022 did not. In 2021 it marked nothing. It is still not a timing signal.
+6. **The scenarios missed on both sides.** All 52 dates of 2022 landed nearest XBULL and 50 of 51 in 2024 nearest BEAR, whose price was still too high for many: BEAR assumes flat EPS and a tenth-percentile multiple, and the multiple went below anything in its ten years.
+7. **The largest input call would not have helped.** Deriving the current-year EPS moves 37 dates from RICH to FAIR and 5 from FAIR to CHEAP, all between April 2023 and January 2025, just before or during the fall. The rule against deriving it gave the better reading here, and the worse one in 2010-2013.
+
+What to take from it for the live model, as a question to test on other tickers: does a CHEAP call do better when it waits for the outlook to stop falling? The first raised range after the cuts came on 2026-05-06. This series cannot test it: the idea comes from its own outcomes, and those dates have no full horizon yet.
+
+No profile drift is recorded for these dates.
+
+## Tables
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 52 | +133.1% | +36.7% to +166.7% | 52 | 50 | +88.7% | 0 |
+| FY21E DKK 18 (2022-01-07 to 2022-01-28) | 4 | +136.0% | +122.5% to +136.4% | 4 | 4 | +89.7% | 0 |
+| FY22E DKK 20.7 (2022-02-03 to 2022-12-30) | 48 | +132.5% | +36.7% to +166.7% | 48 | 46 | +88.5% | 0 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-28) | 4 | +136.0% | +122.5% to +136.4% | 4 | 4 | +89.7% | 0 |
+| latest print Q4 2021 (2022-02-03 to 2022-04-22) | 12 | +153.7% | +115.1% to +162.1% | 12 | 12 | +82.1% | 0 |
+| latest print Q1 2022 (2022-04-29 to 2022-07-29) | 14 | +141.4% | +110.7% to +166.7% | 14 | 14 | +85.3% | 0 |
+| latest print Q2 2022 (2022-08-05 to 2022-10-28) | 13 | +126.1% | +94.0% to +150.6% | 13 | 13 | +109.5% | 0 |
+| latest print Q3 2022 (2022-11-03 to 2022-12-30) | 9 | +76.8% | +36.7% to +97.4% | 9 | 7 | +88.7% | 0 |
+3y (52 dates with one): 11 of 52 cleared, 13 beat SPY; range -28.9% to +102.0%
+1y range 25.2 81.1 excess 2y -22.0 143.0
+drawdown -42.7 -14.2
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 52 | -21.4% | -56.9% to +37.8% | 3 | 0 | +25.2% | 49 |
+| FY22E DKK 20.7 (2023-01-06 to 2023-01-27) | 4 | +34.5% | +17.7% to +34.9% | 2 | 0 | +77.8% | 2 |
+| FY23E DKK 24.4 (2023-02-02 to 2023-09-08) | 32 | -13.4% | -45.6% to +37.8% | 1 | 0 | +30.8% | 31 |
+| FY23E DKK 12.2 (2023-09-15 to 2023-12-29) | 16 | -49.1% | -56.9% to -36.8% | 0 | 0 | -26.9% | 16 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-27) | 4 | +34.5% | +17.7% to +34.9% | 2 | 0 | +77.8% | 2 |
+| latest print Q4 2022 (2023-02-02 to 2023-04-28) | 13 | +13.3% | -24.1% to +37.8% | 1 | 0 | +62.8% | 12 |
+| latest print Q1 2023 (2023-05-04 to 2023-08-04) | 14 | -13.4% | -37.1% to -6.0% | 0 | 0 | +27.6% | 14 |
+| latest print Q2 2023 (2023-08-11 to 2023-10-27) | 12 | -42.1% | -45.6% to -36.8% | 0 | 0 | -15.2% | 12 |
+| latest print Q3 2023 (2023-11-03 to 2023-12-29) | 9 | -51.9% | -56.9% to -49.1% | 0 | 0 | -32.8% | 9 |
+3y (51 dates with one): 0 of 52 cleared, 0 beat SPY; range -59.5% to -10.8%
+1y range -13.8 86.4 excess 2y -115.6 -9.9
+drawdown -72.1 -42.7
+
+### 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-13) | 49 | -64.6% | -71.5% to -42.8% | 0 | 0 | -61.8% | 49 |
+| class FAIR, legacy tier WATCHLIST (2024-11-15 to 2024-11-15) | 1 | -57.6% | -57.6% to -57.6% | 0 | 0 | -58.9% | 0 |
+| class CHEAP, legacy tier BUY (2024-12-20 to 2024-12-20) | 1 | -49.7% | -49.7% to -49.7% | 0 | 0 | -50.9% | 0 |
+| FY23E DKK 12.2 (2024-01-05 to 2024-01-26) | 4 | -44.8% | -49.3% to -42.8% | 0 | 0 | -41.2% | 4 |
+| FY24E DKK 18.6 (2024-02-01 to 2024-12-20) | 47 | -64.8% | -71.5% to -49.7% | 0 | 0 | -61.8% | 45 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-26) | 4 | -44.8% | -49.3% to -42.8% | 0 | 0 | -41.2% | 4 |
+| latest print Q4 2023 (2024-02-01 to 2024-04-26) | 13 | -69.5% | -71.5% to -50.3% | 0 | 0 | -58.4% | 13 |
+| latest print Q1 2024 (2024-05-03 to 2024-08-02) | 14 | -64.6% | -68.8% to -60.7% | 0 | 0 | -64.1% | 14 |
+| latest print Q2 2024 (2024-08-08 to 2024-11-01) | 13 | -64.9% | -67.4% to -62.0% | 0 | 0 | -63.7% | 13 |
+| latest print Q3 2024 (2024-11-07 to 2024-12-20) | 7 | -59.9% | -61.7% to -49.7% | 0 | 0 | -61.2% | 5 |
+3y: none yet
+1y range -63.3 -10.8 excess 2y -113.6 -75.3
+drawdown -77.8 -65.2

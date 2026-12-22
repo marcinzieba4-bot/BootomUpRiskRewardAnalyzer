@@ -1,0 +1,20 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NOV",
+ "as_of": "2026-12-18",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (NOVO-B.CO in kroner, rows with no volume dropped; benchmark SPY in dollars)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-12-22",
+   "price": 273.45
+  },
+  "low": {
+   "date": "2026-12-21",
+   "price": 269.6
+  },
+  "max_drawdown_pct": -1.2,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
