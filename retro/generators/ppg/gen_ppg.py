@@ -602,6 +602,7 @@ for sid, acc, q, fy, n, nxt in REL:
     assert seg["TOTAL"][:2] == s[:2], q
     coat, chem = [sum(seg[k][j] for k in COAT if k in seg) for j in (0, 1)], [sum(seg[k][j] for k in CHEM) for j in (0, 1)]
     assert all(coat[j] + chem[j] + seg["Glass"][j] == s[j] for j in (0, 1)), q
+    parts = lambda names, j: " + ".join(f"${seg[k][j]:,.0f}M" for k in names if k in seg and seg[k][j])
     gm, gm0 = (s[0] - c[0]) / s[0] * 100, (s[1] - c[1]) / s[1] * 100
     pm, pm0 = t[0] / s[0] * 100, t[1] / s[1] * 100
     adj, adj0 = adjusted(p, q)
@@ -612,9 +613,9 @@ for sid, acc, q, fy, n, nxt in REL:
                  "diluted_shares_m": sh[0], "coat_m": coat[0], "coat_prior_m": coat[1], "chem_m": chem[0], "chem_prior_m": chem[1],
                  "glass_m": seg["Glass"][0], "glass_prior_m": seg["Glass"][1]},
          "sales_b": round(s[0] / 1000, 3), "sales_pct": g(s), "coat_pct": g(coat), "chem_pct": g(chem),
-         "seg_note": f"coatings segments ${coat[0]:,.0f}M against ${coat[1]:,.0f}M, optical and specialty materials with commodity chemicals "
-                     f"${chem[0]:,.0f}M against ${chem[1]:,.0f}M, glass ${seg['Glass'][0]:,.0f}M against ${seg['Glass'][1]:,.0f}M (the "
-                     "release's segment table)",
+         "seg_note": f"coatings segments {parts(COAT, 0)} against {parts(COAT, 1)}, optical and specialty materials with commodity chemicals "
+                     f"{parts(CHEM, 0)} against {parts(CHEM, 1)}, glass {parts(('Glass',), 0)} against {parts(('Glass',), 1)} (the release's "
+                     "segment table)",
          "gross_margin": round(gm, 2), "gross_margin_bp": round((gm - gm0) * 100, 1), "pretax_margin": round(pm, 2),
          "pretax_margin_bp": round((pm - pm0) * 100, 1), "eps_q": e[0], "eps_q_prior": e[1], "diluted_shares_m": sh[0], "next_print": nxt,
          "eps_note": f"GAAP diluted EPS{' from continuing operations' if q != 'Q2 2007' and fy < 2009 else ''} "
