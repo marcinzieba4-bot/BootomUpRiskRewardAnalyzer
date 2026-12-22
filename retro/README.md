@@ -72480,6 +72480,152 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
 
+### BSX 2010-2013: four more vintages, FY2011 kept at GAAP, the GAAP guide midpoints with the loss guides read as no guide, three 10-Q restatements, U.S. and international n/r from 2013, CLOUD read on the filings
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for BSX, 2010-2013. same rules as before"); the code is the
+branch `claude/loving-albattani-a2z88z` at 2c9df6d7e8 (104 tickers), as the coordinating session named it; nothing else was merged in.
+ABBV, DHR, ABT, MRK and JNJ were extended in other sessions at the same time; this section touches none of them. Built in a new session
+without opening BSX's 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md` before this range's models were built, validated, committed and
+pushed. The 2026 analyses (any BSX profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py`, any root signal
+model) were not opened.
+
+```bash
+python3 retro/tools/edgar.py index 885725 <dir>
+python3 retro/tools/edgar.py fetch 885725 <dir> --from 2009-12-01 --to 2014-02-28 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+(plus the three fetches of the 2008-2009 section, for the base)
+python3 -I retro/generators/bsx/gen_bsx.py <dir> --check           # the base, byte for byte (before the append)
+python3 -I retro/generators/bsx/gen_bsx_1013.py <dir>              # appends 2010-2013 (--check: byte for byte)
+python3 -I retro/tools/verbatim.py <dir>/checklist_bsx_1013.json   # 397/397
+python3 retro/build_bsx.py --weekly 2010-01-04 2013-12-31          # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/bsx/controls_bsx_1013.py; python3 retro/generators/bsx/sens_bsx_1013.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), `efts.sec.gov`
+answered the same client for the anachronism dates, and Yahoo's chart API served BSX's series (no split, distribution or dividend after
+2003). Read by the session's model directly: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02, exhibit 99.1: the text,
+the guidance paragraphs, the three- and twelve-month statements of operations, the worldwide sales tables, the non-GAAP reconciliations);
+Items 1, 5, 6 and 7 and the statements of operations and cash flows of the FY2009-FY2012 10-Ks (each searched whole for "cyclical" and
+"cloud": neither occurs); the statements of operations of the twelve 10-Qs of 2010-2013 (each compared with its release: three differ,
+below); every other 8-K of December 2009 to December 2013 by its items and exhibits (officers, credit agreements, notes, acquisitions,
+the 2.05 and 2.06 items), and the 10-K/A of 2013-02-26 (the auditor's consent only, no vintage). The Q4 2013 release (2014-02-04) and the
+FY2013 10-K (2014-02-26) are after the range and are left for the next one. **Not read:** the 10-Qs beyond their statements of
+operations, the proxy statements and the conference calls and website material the releases point to (never filed). Source ids `BX32`-
+`BX70`. Decided on 2026-12-22, before any 2010-2013 model was built or any outcome computed:
+
+- **Release timing.** The 2010 and Q1 2011 releases were accepted after the close (16:09-17:19 ET) and count from the next trading day;
+  from Q2 2011 every release was accepted before the open (07:03-07:09 ET, the call "today at 8:00 a.m.") and is dated its own day. A
+  weekly date is the first trading day after a print's date; the Q1 2011 release (2011-04-20 after the close, dated 2011-04-21) falls in
+  Good Friday's week, so that week's date is its own Thursday, 2011-04-21, when it was public before the open (the builder's same-day
+  guide check now accepts a filing accepted after the previous day's close). The FY2009 10-K counts from 2010-02-26, the FY2010 10-K
+  (during the session) from 2011-02-17, the FY2011 10-K from 2012-02-21 and the FY2012 10-K from 2013-02-25.
+- **Four more vintages,** each the latest 10-K's Item 6 (five years of net sales and diluted EPS; diluted shares from Item 6 in the FY2009
+  10-K, from the statement of operations' three years after), the years it no longer prints carried from the latest earlier vintage, and
+  the ten fiscal years to the latest one: 2002 leaves with the FY2012 10-K, and a Q4 print's year now drops the earliest year beyond ten
+  (the HON, UPS, WM and TMO rule; met once, the Q4 2012 print of 2013-01-29, which drops 2002 four weeks before the 10-K; no class either
+  way). No year's net sales or EPS is restated by a later 10-K; Item 6's and the statements' net sales agree (asserted). The 8-K of
+  2009-12-10 (the FY2008 10-K's segments recast for the 2009 international reorganization; in the earlier range, read here) and the 8-K of
+  2013-05-29 (the FY2012 10-K's segments recast for the three global business units; its own words quoted) change segment disclosures
+  only, so neither is a vintage (the TMO rule; no earlier model changes).
+- **EPS as decided in 2008:** the company's figures excluding net special charges for 2002-2005, GAAP from 2006, a loss excluded as the
+  latest year and then a gap. FY2009 ($(0.68), the $1,725M Johnson & Johnson settlement among $2,022M of litigation charges), FY2010
+  ($(0.70), the $1,817M goodwill impairment) and FY2012 ($(2.89), $4,492M of goodwill and intangible impairments) are losses, and the
+  adjusted EPS of every release still removes amortization expense, which recurs, so no filing publishes them excluding only one-offs:
+  each is excluded ("ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12"). **FY2011 is kept at GAAP $0.29** (the Q4 2011 release, then the
+  FY2011 and FY2012 10-Ks): the AAPL FY2002 test and its mirror run on the Q4 2011 reconciliation's listed lines, every line summed but
+  amortization (the AMD FY2011 and NEM reading): the $697M goodwill impairment, $16M of intangible impairments, $90M of restructuring and
+  $30M of litigation charges against the $542M Neurovascular divestiture gain, $27M of acquisition credits and $27M of discrete tax items
+  net to a $237M charge, under the year's $441M of net income (`fy_actual.one_off_test`). That is **the batch's deciding call**: read on
+  the charges alone ($833M) the year is distorted and excluded, and 52 classes of 2013 move (below). The basis of each year in the history
+  is now recorded (`eps_basis`) and named in the rollover label ("FY11's $0.29 at GAAP stands").
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** every release of the range giving one (16 ranges), and **a range whose
+  midpoint is a loss has no P/E, so the last full year in the history stands** (the LLY 2008 rule, already the builder's): FY2010 $0.37-0.49
+  (Q4 2009 release), then $(1.00)-(0.88), $(0.91)-(0.81) and $(0.81)-(0.77) (the ICD ship hold and the goodwill impairment), so FY05's
+  $1.82 stands from 2010-04-28 to 2011-01-28 (40 dates); FY2011 $0.53-0.68, $0.15-0.27, $0.22-0.30, $0.27-0.33; FY2012 $0.25-0.38 twice,
+  then $(2.16)-(2.09) and $(2.89)-(2.86) (the EMEA goodwill impairment), so FY11's $0.29 stands from 2012-07-27; FY2013 $0.29-0.37, then
+  $(0.06)-$0.01 (midpoint a loss), $(0.07)-$(0.01) and $(0.13)-$(0.09), so FY11's $0.29 stands from 2013-04-26. The adjusted ranges
+  ($0.50-0.72 to $0.69-0.71) remove amortization and are shown only; the fiscal-year net sales ranges ($6.95-8.5B) set the segment bridge.
+- **Words on a guide keep the last range:** the 8-Ks of 2010-03-15 and 2010-04-15 (the ICD and CRT-D ship hold) say the actions "could"
+  and "may have a material impact on our previously issued guidance" and give no number and no withdrawal, so the $0.37-0.49 range stands
+  to the Q1 2010 release and the models quote both sentences (`adds_nothing` with `guide_fy`; read as a withdrawal, FY05's $1.82 would
+  stand on those six dates: no class either way). The other 8-Ks add nothing to a guided number: the acquisition and divestiture 8-Ks
+  give per-share dilution deltas only (Asthmatx, Neurovascular, Sadra, Atritech, Cameron Health, Rhythmia, the Bard electrophysiology
+  business), the 8-Ks of 2011-01-03, 2011-01-10 (Item 2.02, the Medinol gain "not included in previous guidance") and 2011-11-23 name items
+  outside the guides, the Item 2.06 8-K of 2012-07-26 gives the EMEA impairment's range after the release that already guides it, and the
+  Item 2.05 8-K of 2013-10-23 gives restructuring costs.
+- **Forward revenue growth as decided in 2008:** each release's next-quarter net sales range in dollars against the year-ago quarter as
+  its own release printed it (the level rule; divested businesses in both, as published; Q1 2011 to Q4 2011 against quarters with the
+  Neurovascular business sold on 2011-01-03): from -12.0% to -7.2% (the Q2 2010 guide) to -0.5% to +4.5% (Q1 2010); no release states a guide's
+  growth on a constant currency basis. No margin guide in numbers. The net buyback term is the decade rate of the diluted shares (the 2011
+  and 2012 repurchases of 82 and 105 million shares in it).
+- **Three 10-Q restatements:** the Q1 2011 10-Q (income before income taxes $247M to $273M, EPS $0.01 to $0.03), the Q2 2012 10-Q
+  ($(3,443)M to $(3,618)M, $(2.39) to $(2.51)) and the Q3 2012 10-Q ($(724)M to $(663)M, $(0.52) to $(0.48)) differ from their releases
+  (net sales unchanged; no explanation in either filing); each replaces the print's pre-tax income, margin and EPS from the 10-Q's date
+  (`restated`, the JPM and SCHW encoding the 2008-2009 batch used for 8-Ks). The other nine 10-Qs equal their releases on net sales and
+  pre-tax income (asserted), and the 10-Ks' quarterly EPS equal the Q4 releases' (checked by hand). Unused: no class either way.
+- **Signals unchanged** (the frozen rule-T thresholds of 2008). From the Q1 2013 release the worldwide sales table is by global business
+  unit and no filing splits net sales into U.S. and international (the 10-Qs' U.S. and international tables cover CRM products and
+  coronary stents only), so those two signals are n/r on the Q1-Q3 2013 prints and score BASE (the engine's existing None handling; no
+  engine change). The Q3 2013 release prints EPS "(0.00)": stored as 0.00 with the note (display only).
+- **The share repurchase program** of 2011-07-28 ($1.0 billion, exhibit 99.2) is text from its date (`buyback_programs`, new in
+  `build_bsx.py`), each 10-K's repurchase and dividend sentences in the vintage's text; no dividend ("We currently do not intend to pay
+  dividends", the FY2011 and FY2012 10-Ks).
+- **Themes.** DURABLE, risk 2 (no FY2009-FY2012 10-K contains "cyclical"). From CLOUD's 2012-10-30 the "why" quotes both live themes'
+  scopes (OFFSHORE and CLOUD, each scoped to IT, none naming medical devices) and the vintage's cloud reading ("no Boston Scientific 10-K
+  of FY2009-FY2012 contains the word cloud"), the watch list empty (the SYK and MMM wording).
+- **Anachronism list:** Asthmatx (2010-09-20), Rhythmia (2012-10-09), Vessix (2012-11-19) and Promus PREMIER (2013-02-22) join
+  `taxonomy_eras.json`, each the earliest file date in EDGAR full-text search results under CIK 885725 (all hits returned); no model of
+  any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning;** the 105 earlier models rebuild byte for byte.
+- **Controls** (`controls_bsx_1013.py`, in memory): each print's quarter EPS and constant-currency growth, its next-quarter guide, each
+  Q4 print's full-year net sales (and FY2011's EPS), each 10-Q restatement's EPS, each vintage's last-year net sales and FY05 EPS, each
+  fiscal-year GAAP EPS guide and net sales range, the two ship-hold 8-Ks' words and the repurchase program's text: 79 controls, all change
+  the first weekly date on or after their publication, none an earlier date.
+- **Leak scan:** 0 hits in 54,528 (model, later token) pairs; positive control in 209 of 209 models. **Forward references:** 0 in 79
+  facts. **Self-text scan:** 0 misses in 920 tokens (`--allow BX`).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at 28 cutoffs
+  (2010-01-04, every print, vintage, guide, 10-Q restatement, ship-hold 8-K and the repurchase program's date, CLOUD's 2012-10-30 and
+  2014-01-01: 105 to 314 dates each), 0 files changed and no planted text. New plants: the later vintage's per-year EPS basis and cloud
+  reading, a later Q4 print whose year is kept, a later repurchase program and later words on the cutoff year's guide. Both price caches
+  parse after the runs.
+
+Seen in the build (method behaviour, not tuned). The window holds Boston Scientific's own 2002-2005 multiples on its EPS excluding special
+charges and, once kept, 2011's days at $0.29 (a median of 22-28x), with each date's own year at its current-FY EPS:
+- **CHEAP 137, RICH 71, FAIR 1 of 209 dates;** legacy tier BUY 156, ACCUMULATE 1, AVOID 52.
+- **RICH on the 5 dates of January 2010** at 35x the FY2009 guide's $0.255 midpoint (the 8-K of 2009-11-06, the DOJ agreement charge).
+- **CHEAP on the 62 dates of 2010-02-12 to 2011-04-15:** 16-18x the FY2010 guide's $0.43 (20th-22nd percentile), then 2.9-4.2x FY05's $1.82
+  once the FY2010 guides are losses (0th-16th percentile), then 11.5-12.4x the FY2011 guide's $0.605.
+- **RICH on the 14 dates of 2011-04-21 to 2011-07-22** at 32-34x the $0.21 midpoint (the goodwill impairment in the Q1 2011 guide); FAIR on
+  2011-07-29 (27.5x $0.26).
+- **CHEAP on the 75 dates of 2011-08-05 to 2013-01-04,** at 18-25x the FY2011 and FY2012 guides and FY11's $0.29 (18th-42nd percentile).
+- **RICH and AVOID on the 52 dates of 2013** (2013-01-11 to 2013-12-31), at 21.9x and more FY11's $0.29 and the FY2013 guide's $0.33 as
+  the price rises (the model-vs-market gap negative; the next-quarter guides -6.8% to +0.5%).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_bsx_1013.py`; no outcome
+consulted):
+- **a five-year P/E window:** 87 classes (48 CHEAP to RICH, 22 CHEAP to FAIR, 13 RICH to CHEAP; 16 tiers), the largest;
+- **FY2011 excluded on its listed charges alone** (the AAPL FY2002 test read gross): 52 classes (49 RICH to CHEAP, 3 to FAIR, all of
+  2013), 53 tiers: **the batch's deciding call**;
+- **every data signal at its BEAR value:** 50 classes (48 CHEAP to RICH, 2011-07-29 to 2013-01-04); **at its XBULL value:** 19 (RICH to
+  FAIR, 2010-2011);
+- **the company's adjusted EPS throughout** (amortization read as a one-off: 2006-2012 at $1.12, $0.77, $0.81, $0.78, $0.69, $0.67,
+  $0.66 and the adjusted guides): 39 classes, 27 tiers;
+- **no net buyback term:** 1 class; **the 2010 ship-hold words read as a withdrawal**, **the 10-Q restatements unused**, **BASE on the
+  latest quarter's constant-currency growth** and **no ten-year cut at a Q4 print:** no class.
+
+Judgement calls that could carry hindsight:
+- FY2011 kept at GAAP on its listed one-offs summed (its $833M of charges alone exceed its $441M net income; 52 classes of 2013);
+- the loss guides read as no guide, so FY05's $1.82 anchors 40 dates of 2010 (2.9-4.2x) and FY11's $0.29 most of 2012-2013 (the LLY 2008
+  rule, decided in the earlier batches' builder);
+- the decisions carried from 2008 (2002-2005 excluding special charges, amortization read as recurring, the loss years excluded,
+  the signals and their frozen thresholds), which this batch did not revisit;
+- the 2010 ship-hold words read as words (no class either way); the 10-Q restatements used from their dates (no class);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
+
 ## DHR (Danaher Corporation): the hundred-and-second ticker, in staging, 2008-2009
 
 The DHR series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

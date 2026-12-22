@@ -5438,6 +5438,18 @@ try:
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2098-01-01",
                  fy_label="FY99", eps_first_excluded={"2097": "PLANTED"}, eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        # (BSX 2010-2013) the later vintage's per-year EPS basis and cloud reading, a later Q4 print whose year is kept, a later
+        # share repurchase program and later words on the cutoff year's guide
+        v.update(eps_basis={k: "PLANTED" for k in v["eps_normalized"]}, cloud_note="PLANTED")
+        q4k = copy.deepcopy(q4)
+        q4k.update(quarter="Q4 2097", fy=2097, published=later)
+        q4k["fy_actual"] = {**fa, "fy": 2097, "fy_label": "FY97", "eps_normalized": 0.01, "eps_basis": "PLANTED"}
+        f["prints"].append(q4k)
+        f["buyback_programs"] = [b for b in f.get("buyback_programs", []) if b["published"] < cutoff] + \
+            [{"published": later, "source": last["source"], "text": "PLANTED"}]
+        f["adds_nothing"] = {**f.get("adds_nothing", {}),
+                             "BX999": {"source": last["source"], "quote": "PLANTED", "guide_fy": int(cutoff[:4]), "published": later,
+                                       "doc": "PLANTED"}}
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]          # the generic plant's guide carries fields BSX's lack
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],

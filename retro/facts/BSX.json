@@ -218,6 +218,279 @@
    "title": "Boston Scientific Q3 2006 earnings release (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261306002126/exh99-1_14658.htm",
    "supports": ""
+  },
+  "BX32": {
+   "published": "2010-02-26",
+   "filed": "2010-02-25 19:40 ET, after the close",
+   "title": "Boston Scientific FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012310017254/b78158e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  "BX33": {
+   "published": "2011-02-17",
+   "filed": "2011-02-17 14:39 ET, during the session",
+   "title": "Boston Scientific FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012311015112/b83548e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  "BX34": {
+   "published": "2012-02-21",
+   "filed": "2012-02-17 16:40 ET, after the close",
+   "title": "Boston Scientific FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000006/a2011form10k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  "BX35": {
+   "published": "2013-02-25",
+   "filed": "2013-02-22 16:02 ET, after the close",
+   "title": "Boston Scientific FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000007/a2012form10k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  "BX36": {
+   "published": "2010-02-11",
+   "filed": "2010-02-10 17:19 ET, after the close",
+   "title": "Boston Scientific Q4 2009 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000165/exhibit99-1_16717.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX37": {
+   "published": "2010-04-27",
+   "filed": "2010-04-26 17:03 ET, after the close",
+   "title": "Boston Scientific Q1 2010 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000492/exhibit99-1_16791.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX38": {
+   "published": "2010-07-21",
+   "filed": "2010-07-20 17:01 ET, after the close",
+   "title": "Boston Scientific Q2 2010 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000695/exh99-1_16864.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX39": {
+   "published": "2010-10-20",
+   "filed": "2010-10-19 16:09 ET, after the close",
+   "title": "Boston Scientific Q3 2010 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000935/exhibit99-1_16932.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX40": {
+   "published": "2011-02-02",
+   "filed": "2011-02-01 17:03 ET, after the close",
+   "title": "Boston Scientific Q4 2010 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000013/pressrelease.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX41": {
+   "published": "2011-04-21",
+   "filed": "2011-04-20 17:04 ET, after the close",
+   "title": "Boston Scientific Q1 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000019/earningsrelease.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX42": {
+   "published": "2011-07-28",
+   "filed": "2011-07-28 07:06 ET, before the open",
+   "title": "Boston Scientific Q2 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000037/earningsrelease-q22011.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX43": {
+   "published": "2011-10-20",
+   "filed": "2011-10-20 07:06 ET, before the open",
+   "title": "Boston Scientific Q3 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000051/earningsrelease-q32011.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX44": {
+   "published": "2012-02-02",
+   "filed": "2012-02-02 07:03 ET, before the open",
+   "title": "Boston Scientific Q4 2011 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000003/earningsrelease-q42011.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX45": {
+   "published": "2012-04-19",
+   "filed": "2012-04-19 07:04 ET, before the open",
+   "title": "Boston Scientific Q1 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000012/earningsrelease-q12012.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX46": {
+   "published": "2012-07-26",
+   "filed": "2012-07-26 07:09 ET, before the open",
+   "title": "Boston Scientific Q2 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000025/earningsrelease-q22012.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX47": {
+   "published": "2012-10-18",
+   "filed": "2012-10-18 07:03 ET, before the open",
+   "title": "Boston Scientific Q3 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000037/pressreleaseq32012.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX48": {
+   "published": "2013-01-29",
+   "filed": "2013-01-29 07:06 ET, before the open",
+   "title": "Boston Scientific Q4 2012 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000004/pressreleaseq42012.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX49": {
+   "published": "2013-04-25",
+   "filed": "2013-04-25 07:05 ET, before the open",
+   "title": "Boston Scientific Q1 2013 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000011/pressreleaseq12013.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX50": {
+   "published": "2013-07-25",
+   "filed": "2013-07-25 07:05 ET, before the open",
+   "title": "Boston Scientific Q2 2013 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000034/pressreleaseq22013.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX51": {
+   "published": "2013-10-24",
+   "filed": "2013-10-24 07:07 ET, before the open",
+   "title": "Boston Scientific Q3 2013 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000043/pressreleaseq32013.htm",
+   "supports": "the quarter's statement of operations and worldwide sales table, the next quarter's and the fiscal year's guidance"
+  },
+  "BX52": {
+   "published": "2011-05-06",
+   "filed": "2011-05-05 16:11 ET, after the close",
+   "title": "Boston Scientific Q1 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012311045648/b85473e10vq.htm",
+   "supports": "the quarter's statement of operations, which differs from the release's"
+  },
+  "BX53": {
+   "published": "2012-08-08",
+   "filed": "2012-08-07 17:31 ET, after the close",
+   "title": "Boston Scientific Q2 2012 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000029/q22012form10q.htm",
+   "supports": "the quarter's statement of operations, which differs from the release's"
+  },
+  "BX54": {
+   "published": "2012-11-07",
+   "filed": "2012-11-06 17:09 ET, after the close",
+   "title": "Boston Scientific Q3 2012 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000043/q32012form10q.htm",
+   "supports": "the quarter's statement of operations, which differs from the release's"
+  },
+  "BX55": {
+   "published": "2010-03-15",
+   "filed": "2010-03-15 14:30 ET, during the session",
+   "title": "Boston Scientific 8-K of 2010-03-15 (ICD and CRT-D ship hold)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000129993310001066/htm_36733.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX56": {
+   "published": "2010-04-16",
+   "filed": "2010-04-15 16:06 ET, after the close",
+   "title": "Boston Scientific 8-K of 2010-04-15 (FDA clearance of the manufacturing changes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000456/exhibit99-1_16793.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX57": {
+   "published": "2011-01-03",
+   "filed": "2011-01-03 11:45 ET, during the session",
+   "title": "Boston Scientific 8-K of 2011-01-03 (Neurovascular sale completed; notes prepaid)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000002/exhibit991pressreleasenvcl.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX58": {
+   "published": "2011-01-10",
+   "filed": "2011-01-10 09:20 ET, before the open",
+   "title": "Boston Scientific 8-K of 2011-01-10 (Item 2.02: the Medinol settlement gain)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000004/form8kmedinolsettlement.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX59": {
+   "published": "2011-11-23",
+   "filed": "2011-11-23 11:52 ET, during the session",
+   "title": "Boston Scientific 8-K of 2011-11-23 (PROMUS Element Plus approval; an inventory charge)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000057/pressrelease_promuselement.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX60": {
+   "published": "2010-09-20",
+   "filed": "2010-09-20 08:36 ET, before the open",
+   "title": "Boston Scientific 8-K of 2010-09-20 (the Asthmatx agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000895/exh99-1_16917.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX61": {
+   "published": "2010-10-28",
+   "filed": "2010-10-28 08:20 ET, before the open",
+   "title": "Boston Scientific 8-K of 2010-10-28 (the Neurovascular sale agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310000939/exhibit99-1_16933.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX62": {
+   "published": "2010-11-19",
+   "filed": "2010-11-19 12:40 ET, during the session",
+   "title": "Boston Scientific 8-K of 2010-11-19 (the Sadra agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261310001014/exh99-1_16969.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX63": {
+   "published": "2011-01-19",
+   "filed": "2011-01-19 09:03 ET, before the open",
+   "title": "Boston Scientific 8-K of 2011-01-19 (the Atritech agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000008/pressreleaseatritech.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX64": {
+   "published": "2012-03-09",
+   "filed": "2012-03-08 17:04 ET, after the close",
+   "title": "Boston Scientific 8-K of 2012-03-08 (the Cameron Health option exercise)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000010/pressrelease_cameronhealth.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX65": {
+   "published": "2012-10-10",
+   "filed": "2012-10-09 16:35 ET, after the close",
+   "title": "Boston Scientific 8-K of 2012-10-09 (the Rhythmia agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000033/pressrelease_rhythmiamedic.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX66": {
+   "published": "2013-06-28",
+   "filed": "2013-06-28 08:52 ET, before the open",
+   "title": "Boston Scientific 8-K of 2013-06-28 (the Bard electrophysiology agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000025/a991pressrelease-bravo.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX67": {
+   "published": "2012-07-27",
+   "filed": "2012-07-26 16:25 ET, after the close",
+   "title": "Boston Scientific 8-K of 2012-07-26 (Item 2.06: the EMEA goodwill impairment)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000027/q22012goodwillimpairmentch.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX68": {
+   "published": "2013-10-24",
+   "filed": "2013-10-23 16:46 ET, after the close",
+   "title": "Boston Scientific 8-K of 2013-10-23 (Item 2.05: the 2014 restructuring program)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000041/a2014restructuringprogram.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX69": {
+   "published": "2011-07-28",
+   "filed": "2011-07-28 07:06 ET, before the open",
+   "title": "Boston Scientific share repurchase program (8-K of 2011-07-28, Exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572511000037/sharerepurchasepr.htm",
+   "supports": "the $1.0 billion share repurchase program"
+  },
+  "BX70": {
+   "published": "2013-05-29",
+   "filed": "2013-05-29 09:27 ET, before the open",
+   "title": "Boston Scientific 8-K of 2013-05-29 (the FY2012 10-K's segment information recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000019/a8-ksegmentrestatement.htm",
+   "supports": "words only: no guided number changes"
   }
  },
  "history_vintages": [
@@ -648,6 +921,799 @@
    ],
    "groups_basis": "FY08 net sales by division (FY2008 10-K, MD&A)",
    "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including interventional cardiology, cardiac rhythm management, peripheral interventions, electrophysiology, neurovascular intervention, endoscopy, urology, gynecology and neuromodulation.' (FY2008 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2008 calls the business cyclical"
+  },
+  {
+   "published": "2010-02-26",
+   "sources": [
+    "BX9",
+    "BX10",
+    "BX11",
+    "BX12",
+    "BX13",
+    "BX14",
+    "BX32"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY09",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2006": "2006-12-31",
+    "2005": "2005-12-31",
+    "2004": "2004-12-31",
+    "2003": "2003-12-31",
+    "2002": "2002-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2009": "2009-12-31"
+   },
+   "eps_gaap": {
+    "2006": -2.81,
+    "2005": 0.75,
+    "2004": 1.24,
+    "2003": 0.56,
+    "2002": 0.45,
+    "2007": -0.33,
+    "2008": -1.36,
+    "2009": -0.68
+   },
+   "eps_normalized": {
+    "2002": 0.5,
+    "2003": 0.62,
+    "2005": 1.82,
+    "2004": 1.63
+   },
+   "eps_basis": {
+    "2002": "excluding net special charges",
+    "2003": "excluding net special charges",
+    "2005": "excluding net special charges",
+    "2004": "excluding net special charges"
+   },
+   "eps_sources": {
+    "2006": "BX32",
+    "2005": "BX14",
+    "2004": "BX14",
+    "2003": "BX13",
+    "2002": "BX12",
+    "2007": "BX32",
+    "2008": "BX32",
+    "2009": "BX32"
+   },
+   "eps_published": {
+    "2002": "2004-02-02",
+    "2003": "2005-02-01",
+    "2005": "2006-02-07",
+    "2004": "2006-02-07"
+   },
+   "eps_excluded": {
+    "2006": "a loss: $(2.81) a diluted share (the FY2006 10-K, Item 6); the Q4 2006 release states the year's special charges per share only ('Reported results for 2006 included net special charges (after-tax) of approximately $4.5 billion, or approximately $3.55 per share, which consisted primarily of:' $3.55), and its adjusted figure removes amortization and stock compensation expense, which recur ('Adjusted net income for the year, excluding net special charges and amortization and stock compensation expense, was $1.4 billion, or $1.12 per share.'), so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)",
+    "2007": "a loss: $(0.33) a diluted share (the Q4 2007 release, then the FY2007 10-K); from the Q3 2007 release the company's adjusted EPS excludes acquisition-related charges and amortization expense ('In the past, the reconciliation between GAAP and adjusted EPS has excluded net special charges, amortization and stock compensation expense. Beginning in the third quarter, the Company will exclude only acquisition-related charges and amortization expense.'), and from the Q4 2007 release 'acquisition, divestiture, litigation and restructuring-related charges, and amortization expense': amortization recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2008": "a loss: $(1.38) a diluted share in the Q4 2008 release, $(1.36) in the FY2008 10-K (after the 8-K of 2009-02-26's goodwill impairment finalization and litigation settlement); the adjusted figure still removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2006": 7.821,
+    "2005": 6.283,
+    "2004": 5.624,
+    "2003": 3.476,
+    "2002": 2.919,
+    "2007": 8.357,
+    "2008": 8.05,
+    "2009": 8.188
+   },
+   "revenue_sources": {
+    "2006": "BX32",
+    "2005": "BX32",
+    "2004": "BX11",
+    "2003": "BX10",
+    "2002": "BX9",
+    "2007": "BX32",
+    "2008": "BX32",
+    "2009": "BX32"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2006": 1273.7,
+    "2005": 837.6,
+    "2004": 857.7,
+    "2003": 845.4,
+    "2002": 830.0,
+    "2007": 1486.9,
+    "2008": 1498.5,
+    "2009": 1507.9
+   },
+   "shares_sources": {
+    "2006": "BX32",
+    "2005": "BX32",
+    "2004": "BX9",
+    "2003": "BX9",
+    "2002": "BX9",
+    "2007": "BX32",
+    "2008": "BX32",
+    "2009": "BX32"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (Item 6, else the statement of operations)",
+   "pe_window_start": "2002-01-01",
+   "eps_first_excluded": {
+    "2001": "a loss: $(0.07) a diluted share (the FY2005 10-K, Item 6, the latest filing published by the first vintage that reports the year, after the two-for-one split of 2003), after $282M of purchased research and development; no earnings release of 2001-2002 is filed on EDGAR and no 10-K read publishes the year's EPS excluding only its one-offs, so 2001 is excluded and the years before it with it (the MU, NEM, HON and AMGN rule): the history and the P/E window start with 2002"
+   },
+   "normalization": "diluted EPS at the company's net income per share excluding net special charges for 2002-2005 (2002 $0.50; 2003 $0.62; 2004 $1.63; 2005 $1.82; the releases' special charges are one-offs, the ACN and SYK rule), GAAP from 2006; 2001 is a loss with no figure excluding only one-offs, so the history and the P/E window start with 2002; FY06 is excluded (a loss with no figure excluding only one-offs). FY07 is excluded (a loss with no figure excluding only one-offs). FY08 is excluded (a loss with no figure excluding only one-offs). FY09 is excluded (a loss with no figure excluding only one-offs).",
+   "adj_quotes": {
+    "2002": "Net income for the year, excluding net special charges, increased 26 percent to $521 million, or $0.62 per share, as compared to $413 million, excluding net special charges, or $0.50 per share for the year ended December 31, 2002.",
+    "2003": "Net income for the year, excluding net special charges, increased 168 percent to $1.394 billion, or $1.63 per share, as compared to $521 million, excluding net special charges, or $0.62 per share for the year ended December 31, 2003.",
+    "2005": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent.",
+    "2004": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent."
+   },
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -15.97,
+   "prev_fy_pretax_margin_note": "FY09 loss before income taxes $-1,308M / net sales $8,188M (FY2009 10-K)",
+   "prev_fy_gross_margin": 68.54,
+   "prev_fy_sales_growth": 1.7,
+   "prev_fy_us_pct": 4.2,
+   "prev_fy_intl_pct": 0.2,
+   "tax_rate": 0.2164,
+   "tax_note": "FY09 income tax $-283M on a pre-tax loss of $1,308M (FY2009 10-K, as reported)",
+   "fcf_label": "FY09",
+   "fcf_b": 0.52,
+   "fcf_note": "cash provided by operating activities $835M less purchases of property, plant and equipment $312M",
+   "cash_b": 0.86,
+   "cash_note": "cash and cash equivalents $864M at December 31",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend ('We did not pay a cash dividend in 2009, 2008 or 2007.', FY2009 10-K)",
+   "cash_return_text": "no dividend; 'We did not repurchase any of our common stock during 2009, 2008 or 2007.' 'We currently do not anticipate material repurchases in 2010.' (FY2009 10-K)",
+   "groups": [
+    [
+     "Cardiovascular Group",
+     3.52,
+     -1.2
+    ],
+    [
+     "Cardiac Rhythm Management Group",
+     2.562,
+     5.0
+    ],
+    [
+     "Endosurgery Group",
+     1.462,
+     6.4
+    ],
+    [
+     "Neurovascular",
+     0.348,
+     -3.3
+    ],
+    [
+     "Neuromodulation",
+     0.285,
+     16.3
+    ],
+    [
+     "Divested businesses",
+     0.011,
+     -84.1
+    ]
+   ],
+   "groups_basis": "FY09 net sales by division (FY2009 10-K, MD&A)",
+   "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including cardiac rhythm management, electrophysiology, interventional cardiology, peripheral interventions, neurovascular, endoscopy, urology, women’s health and neuromodulation.' (FY2009 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2009 calls the business cyclical",
+   "cloud_note": "no Boston Scientific 10-K of FY2009-FY2009 contains the word cloud (the FY2009 10-K read whole)"
+  },
+  {
+   "published": "2011-02-17",
+   "sources": [
+    "BX9",
+    "BX10",
+    "BX11",
+    "BX12",
+    "BX13",
+    "BX14",
+    "BX32",
+    "BX33"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY10",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2006": "2006-12-31",
+    "2005": "2005-12-31",
+    "2004": "2004-12-31",
+    "2003": "2003-12-31",
+    "2002": "2002-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2009": "2009-12-31",
+    "2010": "2010-12-31"
+   },
+   "eps_gaap": {
+    "2006": -2.81,
+    "2005": 0.75,
+    "2004": 1.24,
+    "2003": 0.56,
+    "2002": 0.45,
+    "2007": -0.33,
+    "2008": -1.36,
+    "2009": -0.68,
+    "2010": -0.7
+   },
+   "eps_normalized": {
+    "2002": 0.5,
+    "2003": 0.62,
+    "2005": 1.82,
+    "2004": 1.63
+   },
+   "eps_basis": {
+    "2002": "excluding net special charges",
+    "2003": "excluding net special charges",
+    "2005": "excluding net special charges",
+    "2004": "excluding net special charges"
+   },
+   "eps_sources": {
+    "2006": "BX33",
+    "2005": "BX14",
+    "2004": "BX14",
+    "2003": "BX13",
+    "2002": "BX12",
+    "2007": "BX33",
+    "2008": "BX33",
+    "2009": "BX33",
+    "2010": "BX33"
+   },
+   "eps_published": {
+    "2002": "2004-02-02",
+    "2003": "2005-02-01",
+    "2005": "2006-02-07",
+    "2004": "2006-02-07"
+   },
+   "eps_excluded": {
+    "2006": "a loss: $(2.81) a diluted share (the FY2006 10-K, Item 6); the Q4 2006 release states the year's special charges per share only ('Reported results for 2006 included net special charges (after-tax) of approximately $4.5 billion, or approximately $3.55 per share, which consisted primarily of:' $3.55), and its adjusted figure removes amortization and stock compensation expense, which recur ('Adjusted net income for the year, excluding net special charges and amortization and stock compensation expense, was $1.4 billion, or $1.12 per share.'), so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)",
+    "2007": "a loss: $(0.33) a diluted share (the Q4 2007 release, then the FY2007 10-K); from the Q3 2007 release the company's adjusted EPS excludes acquisition-related charges and amortization expense ('In the past, the reconciliation between GAAP and adjusted EPS has excluded net special charges, amortization and stock compensation expense. Beginning in the third quarter, the Company will exclude only acquisition-related charges and amortization expense.'), and from the Q4 2007 release 'acquisition, divestiture, litigation and restructuring-related charges, and amortization expense': amortization recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2008": "a loss: $(1.38) a diluted share in the Q4 2008 release, $(1.36) in the FY2008 10-K (after the 8-K of 2009-02-26's goodwill impairment finalization and litigation settlement); the adjusted figure still removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2006": 7.821,
+    "2005": 6.283,
+    "2004": 5.624,
+    "2003": 3.476,
+    "2002": 2.919,
+    "2007": 8.357,
+    "2008": 8.05,
+    "2009": 8.188,
+    "2010": 7.806
+   },
+   "revenue_sources": {
+    "2006": "BX33",
+    "2005": "BX32",
+    "2004": "BX11",
+    "2003": "BX10",
+    "2002": "BX9",
+    "2007": "BX33",
+    "2008": "BX33",
+    "2009": "BX33",
+    "2010": "BX33"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2006": 1273.7,
+    "2005": 837.6,
+    "2004": 857.7,
+    "2003": 845.4,
+    "2002": 830.0,
+    "2007": 1486.9,
+    "2008": 1498.5,
+    "2009": 1507.9,
+    "2010": 1517.8
+   },
+   "shares_sources": {
+    "2006": "BX32",
+    "2005": "BX32",
+    "2004": "BX9",
+    "2003": "BX9",
+    "2002": "BX9",
+    "2007": "BX32",
+    "2008": "BX33",
+    "2009": "BX33",
+    "2010": "BX33"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (Item 6, else the statement of operations)",
+   "pe_window_start": "2002-01-01",
+   "eps_first_excluded": {
+    "2001": "a loss: $(0.07) a diluted share (the FY2005 10-K, Item 6, the latest filing published by the first vintage that reports the year, after the two-for-one split of 2003), after $282M of purchased research and development; no earnings release of 2001-2002 is filed on EDGAR and no 10-K read publishes the year's EPS excluding only its one-offs, so 2001 is excluded and the years before it with it (the MU, NEM, HON and AMGN rule): the history and the P/E window start with 2002"
+   },
+   "normalization": "diluted EPS at the company's net income per share excluding net special charges for 2002-2005 (2002 $0.50; 2003 $0.62; 2004 $1.63; 2005 $1.82; the releases' special charges are one-offs, the ACN and SYK rule), GAAP from 2006; 2001 is a loss with no figure excluding only one-offs, so the history and the P/E window start with 2002; FY06 is excluded (a loss with no figure excluding only one-offs). FY07 is excluded (a loss with no figure excluding only one-offs). FY08 is excluded (a loss with no figure excluding only one-offs). FY09 is excluded (a loss with no figure excluding only one-offs). FY10 is excluded (a loss with no figure excluding only one-offs).",
+   "adj_quotes": {
+    "2002": "Net income for the year, excluding net special charges, increased 26 percent to $521 million, or $0.62 per share, as compared to $413 million, excluding net special charges, or $0.50 per share for the year ended December 31, 2002.",
+    "2003": "Net income for the year, excluding net special charges, increased 168 percent to $1.394 billion, or $1.63 per share, as compared to $521 million, excluding net special charges, or $0.62 per share for the year ended December 31, 2003.",
+    "2005": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent.",
+    "2004": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent."
+   },
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -13.62,
+   "prev_fy_pretax_margin_note": "FY10 loss before income taxes $-1,063M / net sales $7,806M (FY2010 10-K)",
+   "prev_fy_gross_margin": 66.71,
+   "prev_fy_sales_growth": -4.7,
+   "prev_fy_us_pct": -7.3,
+   "prev_fy_intl_pct": -1.0,
+   "tax_rate": -0.0019,
+   "tax_note": "FY10 income tax $2M on a pre-tax loss of $1,063M (FY2010 10-K, as reported)",
+   "fcf_label": "FY10",
+   "fcf_b": 0.05,
+   "fcf_note": "cash provided by operating activities $325M less purchases of property, plant and equipment $272M",
+   "cash_b": 0.21,
+   "cash_note": "cash and cash equivalents $213M at December 31",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend ('We did not pay a cash dividend in 2010 or 2009.', FY2010 10-K)",
+   "cash_return_text": "no dividend; 'We did not repurchase any shares of our common stock during 2010, 2009 or 2008.' 'There are approximately 37 million shares remaining under previous share repurchase authorizations, which do not expire.' (FY2010 10-K)",
+   "groups": [
+    [
+     "Cardiovascular Group",
+     3.271,
+     -7.1
+    ],
+    [
+     "Cardiac Rhythm Management",
+     2.18,
+     -9.7
+    ],
+    [
+     "Endoscopy",
+     1.079,
+     7.3
+    ],
+    [
+     "Urology/Women’s Health",
+     0.481,
+     5.5
+    ],
+    [
+     "Neurovascular",
+     0.34,
+     -2.3
+    ],
+    [
+     "Neuromodulation",
+     0.304,
+     6.7
+    ],
+    [
+     "Electrophysiology",
+     0.147,
+     -1.3
+    ],
+    [
+     "Divested Businesses",
+     0.004,
+     -63.6
+    ]
+   ],
+   "groups_basis": "FY10 net sales by division (FY2010 10-K, MD&A)",
+   "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2010 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2010 calls the business cyclical",
+   "cloud_note": "no Boston Scientific 10-K of FY2009-FY2010 contains the word cloud (the FY2010 10-K read whole)"
+  },
+  {
+   "published": "2012-02-21",
+   "sources": [
+    "BX9",
+    "BX10",
+    "BX11",
+    "BX12",
+    "BX13",
+    "BX14",
+    "BX32",
+    "BX33",
+    "BX34"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY11",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2006": "2006-12-31",
+    "2005": "2005-12-31",
+    "2004": "2004-12-31",
+    "2003": "2003-12-31",
+    "2002": "2002-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2009": "2009-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31"
+   },
+   "eps_gaap": {
+    "2006": -2.81,
+    "2005": 0.75,
+    "2004": 1.24,
+    "2003": 0.56,
+    "2002": 0.45,
+    "2007": -0.33,
+    "2008": -1.36,
+    "2009": -0.68,
+    "2010": -0.7,
+    "2011": 0.29
+   },
+   "eps_normalized": {
+    "2002": 0.5,
+    "2003": 0.62,
+    "2005": 1.82,
+    "2004": 1.63,
+    "2011": 0.29
+   },
+   "eps_basis": {
+    "2002": "excluding net special charges",
+    "2003": "excluding net special charges",
+    "2005": "excluding net special charges",
+    "2004": "excluding net special charges",
+    "2011": "GAAP"
+   },
+   "eps_sources": {
+    "2006": "BX33",
+    "2005": "BX14",
+    "2004": "BX14",
+    "2003": "BX13",
+    "2002": "BX12",
+    "2007": "BX34",
+    "2008": "BX34",
+    "2009": "BX34",
+    "2010": "BX34",
+    "2011": "BX34"
+   },
+   "eps_published": {
+    "2002": "2004-02-02",
+    "2003": "2005-02-01",
+    "2005": "2006-02-07",
+    "2004": "2006-02-07",
+    "2011": "2012-02-21"
+   },
+   "eps_excluded": {
+    "2006": "a loss: $(2.81) a diluted share (the FY2006 10-K, Item 6); the Q4 2006 release states the year's special charges per share only ('Reported results for 2006 included net special charges (after-tax) of approximately $4.5 billion, or approximately $3.55 per share, which consisted primarily of:' $3.55), and its adjusted figure removes amortization and stock compensation expense, which recur ('Adjusted net income for the year, excluding net special charges and amortization and stock compensation expense, was $1.4 billion, or $1.12 per share.'), so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)",
+    "2007": "a loss: $(0.33) a diluted share (the Q4 2007 release, then the FY2007 10-K); from the Q3 2007 release the company's adjusted EPS excludes acquisition-related charges and amortization expense ('In the past, the reconciliation between GAAP and adjusted EPS has excluded net special charges, amortization and stock compensation expense. Beginning in the third quarter, the Company will exclude only acquisition-related charges and amortization expense.'), and from the Q4 2007 release 'acquisition, divestiture, litigation and restructuring-related charges, and amortization expense': amortization recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2008": "a loss: $(1.38) a diluted share in the Q4 2008 release, $(1.36) in the FY2008 10-K (after the 8-K of 2009-02-26's goodwill impairment finalization and litigation settlement); the adjusted figure still removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2006": 7.821,
+    "2005": 6.283,
+    "2004": 5.624,
+    "2003": 3.476,
+    "2002": 2.919,
+    "2007": 8.357,
+    "2008": 8.05,
+    "2009": 8.188,
+    "2010": 7.806,
+    "2011": 7.622
+   },
+   "revenue_sources": {
+    "2006": "BX33",
+    "2005": "BX32",
+    "2004": "BX11",
+    "2003": "BX10",
+    "2002": "BX9",
+    "2007": "BX34",
+    "2008": "BX34",
+    "2009": "BX34",
+    "2010": "BX34",
+    "2011": "BX34"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2006": 1273.7,
+    "2005": 837.6,
+    "2004": 857.7,
+    "2003": 845.4,
+    "2002": 830.0,
+    "2007": 1486.9,
+    "2008": 1498.5,
+    "2009": 1507.9,
+    "2010": 1517.8,
+    "2011": 1519.0
+   },
+   "shares_sources": {
+    "2006": "BX32",
+    "2005": "BX32",
+    "2004": "BX9",
+    "2003": "BX9",
+    "2002": "BX9",
+    "2007": "BX32",
+    "2008": "BX33",
+    "2009": "BX34",
+    "2010": "BX34",
+    "2011": "BX34"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (Item 6, else the statement of operations)",
+   "pe_window_start": "2002-01-01",
+   "eps_first_excluded": {
+    "2001": "a loss: $(0.07) a diluted share (the FY2005 10-K, Item 6, the latest filing published by the first vintage that reports the year, after the two-for-one split of 2003), after $282M of purchased research and development; no earnings release of 2001-2002 is filed on EDGAR and no 10-K read publishes the year's EPS excluding only its one-offs, so 2001 is excluded and the years before it with it (the MU, NEM, HON and AMGN rule): the history and the P/E window start with 2002"
+   },
+   "normalization": "diluted EPS at the company's net income per share excluding net special charges for 2002-2005 (2002 $0.50; 2003 $0.62; 2004 $1.63; 2005 $1.82; the releases' special charges are one-offs, the ACN and SYK rule), GAAP from 2006, FY11 $0.29 kept (its listed one-offs, summed, are a net charge smaller than its net income); 2001 is a loss with no figure excluding only one-offs, so the history and the P/E window start with 2002; FY06 is excluded (a loss with no figure excluding only one-offs). FY07 is excluded (a loss with no figure excluding only one-offs). FY08 is excluded (a loss with no figure excluding only one-offs). FY09 is excluded (a loss with no figure excluding only one-offs). FY10 is excluded (a loss with no figure excluding only one-offs).",
+   "adj_quotes": {
+    "2002": "Net income for the year, excluding net special charges, increased 26 percent to $521 million, or $0.62 per share, as compared to $413 million, excluding net special charges, or $0.50 per share for the year ended December 31, 2002.",
+    "2003": "Net income for the year, excluding net special charges, increased 168 percent to $1.394 billion, or $1.63 per share, as compared to $521 million, excluding net special charges, or $0.62 per share for the year ended December 31, 2003.",
+    "2005": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent.",
+    "2004": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent."
+   },
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 8.42,
+   "prev_fy_pretax_margin_note": "FY11 income before income taxes $642M / net sales $7,622M (FY2011 10-K)",
+   "prev_fy_gross_margin": 65.11,
+   "prev_fy_sales_growth": -2.4,
+   "prev_fy_us_pct": -4.9,
+   "prev_fy_intl_pct": 6.9,
+   "tax_rate": 0.3131,
+   "tax_note": "FY11 income tax $201M on pre-tax income of $642M (FY2011 10-K, as reported)",
+   "fcf_label": "FY11",
+   "fcf_b": 0.7,
+   "fcf_note": "cash provided by operating activities $1,008M less purchases of property, plant and equipment $304M",
+   "cash_b": 0.27,
+   "cash_note": "cash and cash equivalents $267M at December 31",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend ('We currently do not intend to pay dividends, and intend to retain all of our earnings to invest in the continued growth of our business and return value to shareholders by buying back shares of our common stock pursuant to our share repurchase authorizations.', FY2011 10-K)",
+   "cash_return_text": "no dividend; 'During 2011, we repurchased 82 million shares of our common stock for approximately $492 million, pursuant to our share repurchase authorizations.' 'As of December 31, 2011, we had $508 million remaining authorization under our 2011 share repurchase program and 37 million shares authorized under our previous share repurchase programs.' (FY2011 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.495,
+     -4.1
+    ],
+    [
+     "Cardiac Rhythm Management",
+     2.087,
+     -4.3
+    ],
+    [
+     "Endoscopy",
+     1.187,
+     10.0
+    ],
+    [
+     "Peripheral Interventions",
+     0.731,
+     9.3
+    ],
+    [
+     "Urology/Women’s Health",
+     0.498,
+     3.5
+    ],
+    [
+     "Neuromodulation",
+     0.336,
+     10.5
+    ],
+    [
+     "Electrophysiology",
+     0.147,
+     0.0
+    ],
+    [
+     "Divested Businesses",
+     0.141,
+     -59.0
+    ]
+   ],
+   "groups_basis": "FY11 net sales by division (FY2011 10-K, MD&A)",
+   "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2011 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2011 calls the business cyclical",
+   "cloud_note": "no Boston Scientific 10-K of FY2009-FY2011 contains the word cloud (the FY2011 10-K read whole)"
+  },
+  {
+   "published": "2013-02-25",
+   "sources": [
+    "BX9",
+    "BX10",
+    "BX11",
+    "BX13",
+    "BX14",
+    "BX32",
+    "BX33",
+    "BX34",
+    "BX35"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY12",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2006": "2006-12-31",
+    "2005": "2005-12-31",
+    "2004": "2004-12-31",
+    "2003": "2003-12-31",
+    "2007": "2007-12-31",
+    "2008": "2008-12-31",
+    "2009": "2009-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31"
+   },
+   "eps_gaap": {
+    "2006": -2.81,
+    "2005": 0.75,
+    "2004": 1.24,
+    "2003": 0.56,
+    "2007": -0.33,
+    "2008": -1.36,
+    "2009": -0.68,
+    "2010": -0.7,
+    "2011": 0.29,
+    "2012": -2.89
+   },
+   "eps_normalized": {
+    "2003": 0.62,
+    "2005": 1.82,
+    "2004": 1.63,
+    "2011": 0.29
+   },
+   "eps_basis": {
+    "2003": "excluding net special charges",
+    "2005": "excluding net special charges",
+    "2004": "excluding net special charges",
+    "2011": "GAAP"
+   },
+   "eps_sources": {
+    "2006": "BX33",
+    "2005": "BX14",
+    "2004": "BX14",
+    "2003": "BX13",
+    "2007": "BX34",
+    "2008": "BX35",
+    "2009": "BX35",
+    "2010": "BX35",
+    "2011": "BX34",
+    "2012": "BX35"
+   },
+   "eps_published": {
+    "2003": "2005-02-01",
+    "2005": "2006-02-07",
+    "2004": "2006-02-07",
+    "2011": "2012-02-21"
+   },
+   "eps_excluded": {
+    "2006": "a loss: $(2.81) a diluted share (the FY2006 10-K, Item 6); the Q4 2006 release states the year's special charges per share only ('Reported results for 2006 included net special charges (after-tax) of approximately $4.5 billion, or approximately $3.55 per share, which consisted primarily of:' $3.55), and its adjusted figure removes amortization and stock compensation expense, which recur ('Adjusted net income for the year, excluding net special charges and amortization and stock compensation expense, was $1.4 billion, or $1.12 per share.'), so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)",
+    "2007": "a loss: $(0.33) a diluted share (the Q4 2007 release, then the FY2007 10-K); from the Q3 2007 release the company's adjusted EPS excludes acquisition-related charges and amortization expense ('In the past, the reconciliation between GAAP and adjusted EPS has excluded net special charges, amortization and stock compensation expense. Beginning in the third quarter, the Company will exclude only acquisition-related charges and amortization expense.'), and from the Q4 2007 release 'acquisition, divestiture, litigation and restructuring-related charges, and amortization expense': amortization recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2008": "a loss: $(1.38) a diluted share in the Q4 2008 release, $(1.36) in the FY2008 10-K (after the 8-K of 2009-02-26's goodwill impairment finalization and litigation settlement); the adjusted figure still removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2012": "a loss: $(2.89) a diluted share (the Q4 2012 release, then the FY2012 10-K, after $4,492M of goodwill and other intangible asset impairment charges); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2006": 7.821,
+    "2005": 6.283,
+    "2004": 5.624,
+    "2003": 3.476,
+    "2007": 8.357,
+    "2008": 8.05,
+    "2009": 8.188,
+    "2010": 7.806,
+    "2011": 7.622,
+    "2012": 7.249
+   },
+   "revenue_sources": {
+    "2006": "BX33",
+    "2005": "BX32",
+    "2004": "BX11",
+    "2003": "BX10",
+    "2007": "BX34",
+    "2008": "BX35",
+    "2009": "BX35",
+    "2010": "BX35",
+    "2011": "BX35",
+    "2012": "BX35"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2006": 1273.7,
+    "2005": 837.6,
+    "2004": 857.7,
+    "2003": 845.4,
+    "2007": 1486.9,
+    "2008": 1498.5,
+    "2009": 1507.9,
+    "2010": 1517.8,
+    "2011": 1519.0,
+    "2012": 1406.7
+   },
+   "shares_sources": {
+    "2006": "BX32",
+    "2005": "BX32",
+    "2004": "BX9",
+    "2003": "BX9",
+    "2007": "BX32",
+    "2008": "BX33",
+    "2009": "BX34",
+    "2010": "BX35",
+    "2011": "BX35",
+    "2012": "BX35"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (Item 6, else the statement of operations)",
+   "pe_window_start": "2003-01-01",
+   "normalization": "diluted EPS at the company's net income per share excluding net special charges for 2003-2005 (2003 $0.62; 2004 $1.63; 2005 $1.82; the releases' special charges are one-offs, the ACN and SYK rule), GAAP from 2006, FY11 $0.29 kept (its listed one-offs, summed, are a net charge smaller than its net income); the ten fiscal years to the latest one, so 2002 leaves the history; FY06 is excluded (a loss with no figure excluding only one-offs). FY07 is excluded (a loss with no figure excluding only one-offs). FY08 is excluded (a loss with no figure excluding only one-offs). FY09 is excluded (a loss with no figure excluding only one-offs). FY10 is excluded (a loss with no figure excluding only one-offs). FY12 is excluded (a loss with no figure excluding only one-offs).",
+   "adj_quotes": {
+    "2003": "Net income for the year, excluding net special charges, increased 168 percent to $1.394 billion, or $1.63 per share, as compared to $521 million, excluding net special charges, or $0.62 per share for the year ended December 31, 2003.",
+    "2005": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent.",
+    "2004": "Net income, excluding net special charges, of $1.522 billion, or $1.82 per share, as compared to $1.394 billion, or $1.63 per share for 2004, an increase per share of 12 percent."
+   },
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -56.66,
+   "prev_fy_pretax_margin_note": "FY12 loss before income taxes $-4,107M / net sales $7,249M (FY2012 10-K)",
+   "prev_fy_gross_margin": 67.6,
+   "prev_fy_sales_growth": -4.9,
+   "prev_fy_us_pct": -6.3,
+   "prev_fy_intl_pct": -2.9,
+   "tax_rate": 0.0095,
+   "tax_note": "FY12 income tax $-39M on a pre-tax loss of $4,107M (FY2012 10-K, as reported)",
+   "fcf_label": "FY12",
+   "fcf_b": 1.03,
+   "fcf_note": "cash provided by operating activities $1,260M less purchases of property, plant and equipment $226M",
+   "cash_b": 0.21,
+   "cash_note": "cash and cash equivalents $207M at December 31",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend ('We currently do not intend to pay dividends, and intend to retain all of our earnings to invest in the continued growth of our business and return value to shareholders by buying back shares of our common stock pursuant to our share repurchase authorizations.', FY2012 10-K)",
+   "cash_return_text": "no dividend; 'During 2012, we repurchased 105 million shares of our common stock for approximately $600 million, pursuant to our share repurchase authorizations.' 'As of December 31, 2012, we had completed our share repurchase program authorized in 2011 and had remaining 21 million shares authorized under our previous share repurchase programs.' (FY2012 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.179,
+     -12.7
+    ],
+    [
+     "Cardiac Rhythm Management",
+     1.908,
+     -8.6
+    ],
+    [
+     "Endoscopy",
+     1.252,
+     5.5
+    ],
+    [
+     "Peripheral Interventions",
+     0.774,
+     5.9
+    ],
+    [
+     "Urology/Women’s Health",
+     0.5,
+     0.4
+    ],
+    [
+     "Neuromodulation",
+     0.367,
+     9.2
+    ],
+    [
+     "Electrophysiology",
+     0.147,
+     0.0
+    ],
+    [
+     "Divested Businesses",
+     0.122,
+     -13.5
+    ]
+   ],
+   "groups_basis": "FY12 net sales by division (FY2012 10-K, MD&A)",
+   "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2012 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2012 calls the business cyclical",
+   "cloud_note": "no Boston Scientific 10-K of FY2009-FY2012 contains the word cloud (the FY2012 10-K read whole)"
   }
  ],
  "prints": [
@@ -1279,6 +2345,1025 @@
      "note": "updated by the 8-K of 2009-11-06: 'Accordingly, the Company has updated its financial results for the third quarter and nine months ended September 30, 2009, recording a third quarter charge of $294 million, on both a pre-tax and after-tax basis.' (income before income taxes $250M to $(44)M, GAAP EPS $0.13 to $(0.06))"
     }
    ]
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-11",
+   "source": "BX36",
+   "release": "Feb 10",
+   "release_time": "8-K accepted 2010-02-10 17:19 ET, after the close; the release states its conference call at '8:00 a.m. (ET) Thursday, February 11', so it is public before the open of the next trading day 2010-02-11",
+   "period_end": "2009-12-31",
+   "raw": {
+    "rev_m": 2079.0,
+    "rev_prior_m": 2002.0,
+    "cos_m": 710.0,
+    "cos_prior_m": 630.0,
+    "pretax_m": -1347.0,
+    "pretax_prior_m": -2526.0,
+    "us_m": 1145.0,
+    "us_prior_m": 1156.0,
+    "intl_m": 932.0,
+    "intl_prior_m": 839.0,
+    "divested_m": 2.0,
+    "divested_prior_m": 7.0,
+    "diluted_shares_m": 1510.6
+   },
+   "sales_b": 2.079,
+   "sales_pct": 3.8,
+   "us_pct": -1.0,
+   "intl_pct": 11.1,
+   "geo_note": "U.S. net sales $1,145M against $1,156M, international $932M against $839M, divested businesses $2M against $7M outside both (the release's worldwide sales table)",
+   "gross_margin": 65.85,
+   "gross_margin_bp": -268.3,
+   "pretax_margin": -64.79,
+   "pretax_margin_bp": 6138.3,
+   "eps_q": -0.71,
+   "eps_q_prior": -1.59,
+   "diluted_shares_m": 1510.6,
+   "lc_pct": 0.0,
+   "lc_note": "worldwide net sales +4% as reported, +0% on a constant currency basis (the worldwide sales table: 'Worldwide | 2,079 | 2,002 | 4% | 0%')",
+   "next_print": "Q1 2010 print",
+   "q_guide": {
+    "quarter": "Q1 2010",
+    "rev_usd_b": [
+     2.0,
+     2.1
+    ],
+    "eps_gaap": [
+     0.15,
+     0.2
+    ],
+    "quote": "The Company estimates net sales for the first quarter of 2010 of between $2.000 billion and $2.100 billion.",
+    "eps_quote": "The Company estimates net income on a GAAP basis of between $0.15 and $0.20 per share.",
+    "year_ago_m": 2010.0,
+    "year_ago_source": "BX24"
+   },
+   "eps_note": "GAAP diluted EPS $(0.71) against $(1.59)",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_gaap": -0.68,
+    "revenue_usd_b": 8.188,
+    "diluted_shares_m": 1507.9,
+    "pretax_margin": -15.97,
+    "pretax_margin_note": "FY09 loss before income taxes $-1,308M / net sales $8,188M (BX36)",
+    "gross_margin": 68.54,
+    "sales_growth": 1.7,
+    "tax_rate": 0.2164,
+    "tax_note": "FY09 income tax $-283M on a pre-tax loss of $1,308M (as reported)",
+    "us_pct": 4.2,
+    "intl_pct": 0.2,
+    "eps_normalized": null,
+    "normalization_note": "FY09 is excluded (a loss: $(0.68) a diluted share in the Q4 2009 release).",
+    "excluded_note": "a loss: $(0.68) a diluted share for the year in the Q4 2009 release (BX36); its adjusted figure also removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-27",
+   "source": "BX37",
+   "release": "Apr 26",
+   "release_time": "8-K accepted 2010-04-26 17:03 ET, after the close; the release states its conference call at '8:00 a.m. (ET) Tuesday, April 27', so it is public before the open of the next trading day 2010-04-27",
+   "period_end": "2010-03-31",
+   "raw": {
+    "rev_m": 1960.0,
+    "rev_prior_m": 2010.0,
+    "cos_m": 663.0,
+    "cos_prior_m": 607.0,
+    "pretax_m": -1575.0,
+    "pretax_prior_m": -97.0,
+    "us_m": 1066.0,
+    "us_prior_m": 1170.0,
+    "intl_m": 892.0,
+    "intl_prior_m": 836.0,
+    "divested_m": 2.0,
+    "divested_prior_m": 4.0,
+    "diluted_shares_m": 1514.5
+   },
+   "sales_b": 1.96,
+   "sales_pct": -2.5,
+   "us_pct": -8.9,
+   "intl_pct": 6.7,
+   "geo_note": "U.S. net sales $1,066M against $1,170M, international $892M against $836M, divested businesses $2M against $4M outside both (the release's worldwide sales table)",
+   "gross_margin": 66.17,
+   "gross_margin_bp": -362.8,
+   "pretax_margin": -80.36,
+   "pretax_margin_bp": -7553.1,
+   "eps_q": -1.05,
+   "eps_q_prior": -0.01,
+   "diluted_shares_m": 1514.5,
+   "lc_pct": -6.0,
+   "lc_note": "worldwide net sales -3% as reported, -6% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,960 | 2,010 | (3 | )% | (6 | )%')",
+   "next_print": "Q2 2010 print",
+   "q_guide": {
+    "quarter": "Q2 2010",
+    "rev_usd_b": [
+     1.825,
+     1.925
+    ],
+    "eps_gaap": [
+     -0.03,
+     0.02
+    ],
+    "quote": "The Company estimates net sales for the second quarter of 2010 of between $1.825 billion and $1.925 billion.",
+    "eps_quote": "The Company estimates results on a GAAP basis of between a loss of $0.03 and income of $0.02 per share.",
+    "year_ago_m": 2074.0,
+    "year_ago_source": "BX25"
+   },
+   "eps_note": "GAAP diluted EPS $(1.05) against $(0.01)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-21",
+   "source": "BX38",
+   "release": "Jul 20",
+   "release_time": "8-K accepted 2010-07-20 17:01 ET, after the close; the release states its conference call at '8:00 a.m. (ET) Wednesday, July 21', so it is public before the open of the next trading day 2010-07-21",
+   "period_end": "2010-06-30",
+   "raw": {
+    "rev_m": 1928.0,
+    "rev_prior_m": 2074.0,
+    "cos_m": 654.0,
+    "cos_prior_m": 630.0,
+    "pretax_m": 119.0,
+    "pretax_prior_m": 180.0,
+    "us_m": 1076.0,
+    "us_prior_m": 1194.0,
+    "intl_m": 850.0,
+    "intl_prior_m": 878.0,
+    "divested_m": 2.0,
+    "divested_prior_m": 2.0,
+    "diluted_shares_m": 1525.3
+   },
+   "sales_b": 1.928,
+   "sales_pct": -7.0,
+   "us_pct": -9.9,
+   "intl_pct": -3.2,
+   "geo_note": "U.S. net sales $1,076M against $1,194M, international $850M against $878M, divested businesses $2M against $2M outside both (the release's worldwide sales table)",
+   "gross_margin": 66.08,
+   "gross_margin_bp": -354.5,
+   "pretax_margin": 6.17,
+   "pretax_margin_bp": -250.7,
+   "eps_q": 0.06,
+   "eps_q_prior": 0.1,
+   "diluted_shares_m": 1525.3,
+   "lc_pct": -7.0,
+   "lc_note": "worldwide net sales -7% as reported, -7% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,928 | 2,074 | (7 | ) % | (7 | ) %')",
+   "next_print": "Q3 2010 print",
+   "q_guide": {
+    "quarter": "Q3 2010",
+    "rev_usd_b": [
+     1.85,
+     1.925
+    ],
+    "eps_gaap": [
+     0.01,
+     0.05
+    ],
+    "quote": "The Company estimates net sales for the third quarter of 2010 of between $1.850 billion and $1.925 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis of between $0.01 and $0.05 per share.",
+    "year_ago_m": 2025.0,
+    "year_ago_source": "BX26"
+   },
+   "eps_note": "GAAP diluted EPS $0.06 against $0.10"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-20",
+   "source": "BX39",
+   "release": "Oct 19",
+   "release_time": "8-K accepted 2010-10-19 16:09 ET, after the close; the release states its conference call at '5:30 p.m. (ET) Tuesday, October 19', so it is public before the open of the next trading day 2010-10-20",
+   "period_end": "2010-09-30",
+   "raw": {
+    "rev_m": 1916.0,
+    "rev_prior_m": 2025.0,
+    "cos_m": 623.0,
+    "cos_prior_m": 629.0,
+    "pretax_m": 163.0,
+    "pretax_prior_m": -44.0,
+    "us_m": 1102.0,
+    "us_prior_m": 1167.0,
+    "intl_m": 814.0,
+    "intl_prior_m": 856.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 2.0,
+    "diluted_shares_m": 1529.3
+   },
+   "sales_b": 1.916,
+   "sales_pct": -5.4,
+   "us_pct": -5.6,
+   "intl_pct": -4.9,
+   "geo_note": "U.S. net sales $1,102M against $1,167M, international $814M against $856M, divested businesses $0M against $2M outside both (the release's worldwide sales table)",
+   "gross_margin": 67.48,
+   "gross_margin_bp": -145.4,
+   "pretax_margin": 8.51,
+   "pretax_margin_bp": 1068.0,
+   "eps_q": 0.12,
+   "eps_q_prior": -0.06,
+   "diluted_shares_m": 1529.3,
+   "lc_pct": -5.0,
+   "lc_note": "worldwide net sales -5% as reported, -5% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,916 | 2,025 | (5 | ) % | (5 | ) %')",
+   "next_print": "Q4 2010 print",
+   "q_guide": {
+    "quarter": "Q4 2010",
+    "rev_usd_b": [
+     1.925,
+     2.0
+    ],
+    "eps_gaap": [
+     0.05,
+     0.09
+    ],
+    "quote": "The Company estimates net sales for the fourth quarter of 2010 of between $1.925 billion and $2.000 billion, as compared to net sales of $2.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis of between $0.05 and $0.09 per share, as compared to a net loss of $0.71 per share in the fourth quarter of 2009.",
+    "year_ago_m": 2079.0,
+    "year_ago_source": "BX36"
+   },
+   "eps_note": "GAAP diluted EPS $0.12 against $(0.06)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-02",
+   "source": "BX40",
+   "release": "Feb 1",
+   "release_time": "8-K accepted 2011-02-01 17:03 ET, after the close; the release states its conference call at '8:00 a.m. (ET) Wednesday, February 2', so it is public before the open of the next trading day 2011-02-02",
+   "period_end": "2010-12-31",
+   "raw": {
+    "rev_m": 2002.0,
+    "rev_prior_m": 2079.0,
+    "cos_m": 660.0,
+    "cos_prior_m": 710.0,
+    "pretax_m": 229.0,
+    "pretax_prior_m": -1347.0,
+    "us_m": 1091.0,
+    "us_prior_m": 1145.0,
+    "intl_m": 911.0,
+    "intl_prior_m": 932.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 2.0,
+    "diluted_shares_m": 1532.4
+   },
+   "sales_b": 2.002,
+   "sales_pct": -3.7,
+   "us_pct": -4.7,
+   "intl_pct": -2.3,
+   "geo_note": "U.S. net sales $1,091M against $1,145M, international $911M against $932M, divested businesses $0M against $2M outside both (the release's worldwide sales table)",
+   "gross_margin": 67.03,
+   "gross_margin_bp": 118.4,
+   "pretax_margin": 11.44,
+   "pretax_margin_bp": 7622.9,
+   "eps_q": 0.15,
+   "eps_q_prior": -0.71,
+   "diluted_shares_m": 1532.4,
+   "lc_pct": -4.0,
+   "lc_note": "worldwide net sales -4% as reported, -4% on a constant currency basis (the worldwide sales table: 'Worldwide | 2,002 | 2,079 | (4)% | (4)%')",
+   "next_print": "Q1 2011 print",
+   "q_guide": {
+    "quarter": "Q1 2011",
+    "rev_usd_b": [
+     1.825,
+     1.925
+    ],
+    "eps_gaap": [
+     0.3,
+     0.38
+    ],
+    "quote": "The Compa ny estimates net sales for the first quarter of 2011 in a range of $1.825 to $1.925 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis in a range of $0.30 to $0.38 per share.",
+    "year_ago_m": 1960.0,
+    "year_ago_source": "BX37"
+   },
+   "eps_note": "GAAP diluted EPS $0.15 against $(0.71)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_gaap": -0.7,
+    "revenue_usd_b": 7.806,
+    "diluted_shares_m": 1517.8,
+    "pretax_margin": -13.62,
+    "pretax_margin_note": "FY10 loss before income taxes $-1,063M / net sales $7,806M (BX40)",
+    "gross_margin": 66.71,
+    "sales_growth": -4.7,
+    "tax_rate": -0.0019,
+    "tax_note": "FY10 income tax $2M on a pre-tax loss of $1,063M (as reported)",
+    "us_pct": -7.3,
+    "intl_pct": -1.0,
+    "eps_normalized": null,
+    "normalization_note": "FY10 is excluded (a loss: $(0.70) a diluted share in the Q4 2010 release).",
+    "excluded_note": "a loss: $(0.70) a diluted share for the year in the Q4 2010 release (BX40); its adjusted figure also removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-21",
+   "source": "BX41",
+   "release": "Apr 20",
+   "release_time": "8-K accepted 2011-04-20 17:04 ET, after the close; the release states its conference call at '8:00 a.m. (ET) Thursday, April 21', so it is public before the open of the next trading day 2011-04-21",
+   "period_end": "2011-03-31",
+   "raw": {
+    "rev_m": 1925.0,
+    "rev_prior_m": 1960.0,
+    "cos_m": 631.0,
+    "cos_prior_m": 663.0,
+    "pretax_m": 247.0,
+    "pretax_prior_m": -1575.0,
+    "us_m": 1023.0,
+    "us_prior_m": 1036.0,
+    "intl_m": 868.0,
+    "intl_prior_m": 835.0,
+    "divested_m": 34.0,
+    "divested_prior_m": 89.0,
+    "diluted_shares_m": 1536.3
+   },
+   "sales_b": 1.925,
+   "sales_pct": -1.8,
+   "us_pct": -1.3,
+   "intl_pct": 4.0,
+   "geo_note": "U.S. net sales $1,023M against $1,036M, international $868M against $835M, divested businesses $34M against $89M outside both (the release's worldwide sales table)",
+   "gross_margin": 67.22,
+   "gross_margin_bp": 104.7,
+   "pretax_margin": 12.83,
+   "pretax_margin_bp": 9318.8,
+   "eps_q": 0.01,
+   "eps_q_prior": -1.05,
+   "diluted_shares_m": 1536.3,
+   "lc_pct": -3.0,
+   "lc_note": "worldwide net sales -2% as reported, -3% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,925 | 1,960 | (2)% | (3)%')",
+   "next_print": "Q2 2011 print",
+   "q_guide": {
+    "quarter": "Q2 2011",
+    "rev_usd_b": [
+     1.92,
+     2.0
+    ],
+    "eps_gaap": [
+     0.05,
+     0.08
+    ],
+    "quote": "The Company estimates net sales for the second quarter of 2011 in a range of $1.92 to $2.0 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis in a range of $0.05 to $0.08 per share.",
+    "year_ago_m": 1928.0,
+    "year_ago_source": "BX38"
+   },
+   "eps_note": "GAAP diluted EPS $0.01 against $(1.05)",
+   "restated": [
+    {
+     "published": "2011-05-06",
+     "source": "BX52",
+     "pretax_m": 273.0,
+     "eps_q": 0.03,
+     "pretax_margin": 14.18,
+     "pretax_margin_bp": 9453.9,
+     "note": "restated by the Q1 2011 10-Q's statement of operations (income before income taxes $247M to $273M, GAAP EPS $0.01 to $0.03; net sales unchanged)"
+    }
+   ]
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-28",
+   "source": "BX42",
+   "release": "Jul 28",
+   "release_time": "8-K accepted 2011-07-28 07:06 ET, before the open; the release states its conference call at '8:00 a.m. (ET) today', so it is public before the open of 2011-07-28",
+   "period_end": "2011-06-30",
+   "raw": {
+    "rev_m": 1975.0,
+    "rev_prior_m": 1928.0,
+    "cos_m": 688.0,
+    "cos_prior_m": 654.0,
+    "pretax_m": 158.0,
+    "pretax_prior_m": 119.0,
+    "us_m": 1040.0,
+    "us_prior_m": 1046.0,
+    "intl_m": 892.0,
+    "intl_prior_m": 798.0,
+    "divested_m": 43.0,
+    "divested_prior_m": 84.0,
+    "diluted_shares_m": 1535.8
+   },
+   "sales_b": 1.975,
+   "sales_pct": 2.4,
+   "us_pct": -0.6,
+   "intl_pct": 11.8,
+   "geo_note": "U.S. net sales $1,040M against $1,046M, international $892M against $798M, divested businesses $43M against $84M outside both (the release's worldwide sales table)",
+   "gross_margin": 65.16,
+   "gross_margin_bp": -91.4,
+   "pretax_margin": 8.0,
+   "pretax_margin_bp": 182.8,
+   "eps_q": 0.1,
+   "eps_q_prior": 0.06,
+   "diluted_shares_m": 1535.8,
+   "lc_pct": -2.0,
+   "lc_note": "worldwide net sales +2% as reported, -2% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,975 | 1,928 | 2% | (2)%')",
+   "next_print": "Q3 2011 print",
+   "q_guide": {
+    "quarter": "Q3 2011",
+    "rev_usd_b": [
+     1.87,
+     1.97
+    ],
+    "eps_gaap": [
+     0.03,
+     0.08
+    ],
+    "quote": "The Company estimates net sales for the third quarter of 2011 in a range of $1.870 billion to $1.970 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis in a range of $0.03 to $0.08 per share.",
+    "year_ago_m": 1916.0,
+    "year_ago_source": "BX39"
+   },
+   "eps_note": "GAAP diluted EPS $0.10 against $0.06"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-20",
+   "source": "BX43",
+   "release": "Oct 20",
+   "release_time": "8-K accepted 2011-10-20 07:06 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2011-10-20",
+   "period_end": "2011-09-30",
+   "raw": {
+    "rev_m": 1874.0,
+    "rev_prior_m": 1916.0,
+    "cos_m": 680.0,
+    "cos_prior_m": 623.0,
+    "pretax_m": 111.0,
+    "pretax_prior_m": 163.0,
+    "us_m": 990.0,
+    "us_prior_m": 1077.0,
+    "intl_m": 850.0,
+    "intl_prior_m": 760.0,
+    "divested_m": 34.0,
+    "divested_prior_m": 79.0,
+    "diluted_shares_m": 1524.0
+   },
+   "sales_b": 1.874,
+   "sales_pct": -2.2,
+   "us_pct": -8.1,
+   "intl_pct": 11.8,
+   "geo_note": "U.S. net sales $990M against $1,077M, international $850M against $760M, divested businesses $34M against $79M outside both (the release's worldwide sales table)",
+   "gross_margin": 63.71,
+   "gross_margin_bp": -377.0,
+   "pretax_margin": 5.92,
+   "pretax_margin_bp": -258.4,
+   "eps_q": 0.09,
+   "eps_q_prior": 0.12,
+   "diluted_shares_m": 1524.0,
+   "lc_pct": -6.0,
+   "lc_note": "worldwide net sales -2% as reported, -6% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,874 | 1,916 | (2)% | (6)%')",
+   "next_print": "Q4 2011 print",
+   "q_guide": {
+    "quarter": "Q4 2011",
+    "rev_usd_b": [
+     1.85,
+     1.95
+    ],
+    "eps_gaap": [
+     0.05,
+     0.11
+    ],
+    "quote": "The Company estimates sales for the fourth quarter of 2011 in a range of $1.850 to $1.950 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis in a range of $0.05 to $0.11 per share.",
+    "year_ago_m": 2002.0,
+    "year_ago_source": "BX40"
+   },
+   "eps_note": "GAAP diluted EPS $0.09 against $0.12"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-02",
+   "source": "BX44",
+   "release": "Feb 2",
+   "release_time": "8-K accepted 2012-02-02 07:03 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2012-02-02",
+   "period_end": "2011-12-31",
+   "raw": {
+    "rev_m": 1848.0,
+    "rev_prior_m": 2002.0,
+    "cos_m": 660.0,
+    "cos_prior_m": 660.0,
+    "pretax_m": 100.0,
+    "pretax_prior_m": 229.0,
+    "us_m": 957.0,
+    "us_prior_m": 1057.0,
+    "intl_m": 861.0,
+    "intl_prior_m": 853.0,
+    "divested_m": 30.0,
+    "divested_prior_m": 92.0,
+    "diluted_shares_m": 1479.9
+   },
+   "sales_b": 1.848,
+   "sales_pct": -7.7,
+   "us_pct": -9.5,
+   "intl_pct": 0.9,
+   "geo_note": "U.S. net sales $957M against $1,057M, international $861M against $853M, divested businesses $30M against $92M outside both (the release's worldwide sales table)",
+   "gross_margin": 64.29,
+   "gross_margin_bp": -274.7,
+   "pretax_margin": 5.41,
+   "pretax_margin_bp": -602.7,
+   "eps_q": 0.07,
+   "eps_q_prior": 0.15,
+   "diluted_shares_m": 1479.9,
+   "lc_pct": -8.0,
+   "lc_note": "worldwide net sales -8% as reported, -8% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,848 | 2,002 | (8)% | (8)%')",
+   "next_print": "Q1 2012 print",
+   "q_guide": {
+    "quarter": "Q1 2012",
+    "rev_usd_b": [
+     1.825,
+     1.9
+    ],
+    "eps_gaap": [
+     0.02,
+     0.05
+    ],
+    "quote": "The Company estimates sales for the first quarter of 2012 in a range of $1.825 to $1.900 billion.",
+    "eps_quote": "The Company estimates earnings on a GAAP basis in a range of $0.02 to $0.05 per share.",
+    "year_ago_m": 1925.0,
+    "year_ago_source": "BX41"
+   },
+   "eps_note": "GAAP diluted EPS $0.07 against $0.15",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_gaap": 0.29,
+    "revenue_usd_b": 7.622,
+    "diluted_shares_m": 1519.0,
+    "pretax_margin": 8.42,
+    "pretax_margin_note": "FY11 income before income taxes $642M / net sales $7,622M (BX44)",
+    "gross_margin": 65.11,
+    "sales_growth": -2.4,
+    "tax_rate": 0.3131,
+    "tax_note": "FY11 income tax $201M on pre-tax income of $642M (as reported)",
+    "us_pct": -4.9,
+    "intl_pct": 6.9,
+    "eps_normalized": 0.29,
+    "eps_basis": "GAAP",
+    "normalization_note": "FY11 at GAAP $0.29 (the Q4 2011 release): its listed one-offs, every reconciliation line but the amortization expense, net $237M against $441M of net income, so it passes the AAPL FY2002 test and its mirror; the adjusted $0.67 also removes amortization expense, which recurs.",
+    "one_off_test": {
+     "net_income_m": 441.0,
+     "items_m": {
+      "Goodwill impairment charges": 697.0,
+      "Intangible asset impairment charges": 16.0,
+      "Acquisition-related net credits": -27.0,
+      "Divestiture-related net (credits) charges": -542.0,
+      "Restructuring-related charges": 90.0,
+      "Litigation-related charges (credits)": 30.0,
+      "Discrete tax items": -27.0
+     },
+     "net_items_m": 237.0,
+     "amortization_m": 340.0,
+     "adjusted": 0.67,
+     "charges_m": 833.0,
+     "benefits_m": 596.0,
+     "reading": "summed: the one-off lines net to a charge smaller than the year's net income (kept); read on the charges alone they exceed it, so the year would be excluded (a sensitivity)"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-19",
+   "source": "BX45",
+   "release": "Apr 19",
+   "release_time": "8-K accepted 2012-04-19 07:04 ET, before the open; the release states its conference call at '8:00 a.m. (EDT)', so it is public before the open of 2012-04-19",
+   "period_end": "2012-03-31",
+   "raw": {
+    "rev_m": 1866.0,
+    "rev_prior_m": 1925.0,
+    "cos_m": 631.0,
+    "cos_prior_m": 631.0,
+    "pretax_m": 123.0,
+    "pretax_prior_m": 273.0,
+    "us_m": 978.0,
+    "us_prior_m": 1023.0,
+    "intl_m": 859.0,
+    "intl_prior_m": 868.0,
+    "divested_m": 29.0,
+    "divested_prior_m": 34.0,
+    "diluted_shares_m": 1454.1
+   },
+   "sales_b": 1.866,
+   "sales_pct": -3.1,
+   "us_pct": -4.4,
+   "intl_pct": -1.0,
+   "geo_note": "U.S. net sales $978M against $1,023M, international $859M against $868M, divested businesses $29M against $34M outside both (the release's worldwide sales table)",
+   "gross_margin": 66.18,
+   "gross_margin_bp": -103.6,
+   "pretax_margin": 6.59,
+   "pretax_margin_bp": -759.0,
+   "eps_q": 0.08,
+   "eps_q_prior": 0.03,
+   "diluted_shares_m": 1454.1,
+   "lc_pct": -3.0,
+   "lc_note": "worldwide net sales -3% as reported, -3% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,866 | 1,925 | (3)% | (3)%')",
+   "next_print": "Q2 2012 print",
+   "q_guide": {
+    "quarter": "Q2 2012",
+    "rev_usd_b": [
+     1.85,
+     1.95
+    ],
+    "eps_gaap": [
+     0.06,
+     0.09
+    ],
+    "quote": "The company estimates sales for the second quarter of 2012 in a range of $1.850 billion to $1.950 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.06 to $0.09 per share.",
+    "year_ago_m": 1975.0,
+    "year_ago_source": "BX42"
+   },
+   "eps_note": "GAAP diluted EPS $0.08 against $0.03"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-26",
+   "source": "BX46",
+   "release": "Jul 26",
+   "release_time": "8-K accepted 2012-07-26 07:09 ET, before the open; the release states its conference call at '8:00 a.m. (EDT)', so it is public before the open of 2012-07-26",
+   "period_end": "2012-06-30",
+   "raw": {
+    "rev_m": 1828.0,
+    "rev_prior_m": 1975.0,
+    "cos_m": 578.0,
+    "cos_prior_m": 688.0,
+    "pretax_m": -3443.0,
+    "pretax_prior_m": 158.0,
+    "us_m": 947.0,
+    "us_prior_m": 1040.0,
+    "intl_m": 851.0,
+    "intl_prior_m": 892.0,
+    "divested_m": 30.0,
+    "divested_prior_m": 43.0,
+    "diluted_shares_m": 1423.2
+   },
+   "sales_b": 1.828,
+   "sales_pct": -7.4,
+   "us_pct": -8.9,
+   "intl_pct": -4.6,
+   "geo_note": "U.S. net sales $947M against $1,040M, international $851M against $892M, divested businesses $30M against $43M outside both (the release's worldwide sales table)",
+   "gross_margin": 68.38,
+   "gross_margin_bp": 321.6,
+   "pretax_margin": -188.35,
+   "pretax_margin_bp": -19634.8,
+   "eps_q": -2.39,
+   "eps_q_prior": 0.1,
+   "diluted_shares_m": 1423.2,
+   "lc_pct": -5.0,
+   "lc_note": "worldwide net sales -7% as reported, -5% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,828 | 1,975 | (7)% | (5)%')",
+   "next_print": "Q3 2012 print",
+   "q_guide": {
+    "quarter": "Q3 2012",
+    "rev_usd_b": [
+     1.725,
+     1.825
+    ],
+    "eps_gaap": [
+     0.06,
+     0.09
+    ],
+    "quote": "The company estimates sales for the third quarter of 2012 in a range of $1.725 billion to $1.825 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.06 to $0.09 per share.",
+    "year_ago_m": 1874.0,
+    "year_ago_source": "BX43"
+   },
+   "eps_note": "GAAP diluted EPS $(2.39) against $0.10",
+   "restated": [
+    {
+     "published": "2012-08-08",
+     "source": "BX53",
+     "pretax_m": -3618.0,
+     "eps_q": -2.51,
+     "pretax_margin": -197.92,
+     "pretax_margin_bp": -20592.1,
+     "note": "restated by the Q2 2012 10-Q's statement of operations (income before income taxes $(3,443)M to $(3,618)M, GAAP EPS $(2.39) to $(2.51); net sales unchanged)"
+    }
+   ]
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-18",
+   "source": "BX47",
+   "release": "Oct 18",
+   "release_time": "8-K accepted 2012-10-18 07:03 ET, before the open; the release states its conference call at '8:00 a.m. (EDT)', so it is public before the open of 2012-10-18",
+   "period_end": "2012-09-30",
+   "raw": {
+    "rev_m": 1735.0,
+    "rev_prior_m": 1874.0,
+    "cos_m": 558.0,
+    "cos_prior_m": 680.0,
+    "pretax_m": -724.0,
+    "pretax_prior_m": 111.0,
+    "us_m": 907.0,
+    "us_prior_m": 990.0,
+    "intl_m": 796.0,
+    "intl_prior_m": 850.0,
+    "divested_m": 32.0,
+    "divested_prior_m": 34.0,
+    "diluted_shares_m": 1392.5
+   },
+   "sales_b": 1.735,
+   "sales_pct": -7.4,
+   "us_pct": -8.4,
+   "intl_pct": -6.4,
+   "geo_note": "U.S. net sales $907M against $990M, international $796M against $850M, divested businesses $32M against $34M outside both (the release's worldwide sales table)",
+   "gross_margin": 67.84,
+   "gross_margin_bp": 412.5,
+   "pretax_margin": -41.73,
+   "pretax_margin_bp": -4765.2,
+   "eps_q": -0.52,
+   "eps_q_prior": 0.09,
+   "diluted_shares_m": 1392.5,
+   "lc_pct": -5.0,
+   "lc_note": "worldwide net sales -7% as reported, -5% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,735 | 1,874 | (7)% | (5)%')",
+   "next_print": "Q4 2012 print",
+   "q_guide": {
+    "quarter": "Q4 2012",
+    "rev_usd_b": [
+     1.74,
+     1.815
+    ],
+    "eps_gaap": [
+     0.06,
+     0.09
+    ],
+    "quote": "The company estimates sales for the fourth quarter of 2012 in a range of $1.740 billion to $1.815 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.06 to $0.09 per share.",
+    "year_ago_m": 1848.0,
+    "year_ago_source": "BX44"
+   },
+   "eps_note": "GAAP diluted EPS $(0.52) against $0.09",
+   "restated": [
+    {
+     "published": "2012-11-07",
+     "source": "BX54",
+     "pretax_m": -663.0,
+     "eps_q": -0.48,
+     "pretax_margin": -38.21,
+     "pretax_margin_bp": -4413.6,
+     "note": "restated by the Q3 2012 10-Q's statement of operations (income before income taxes $(724)M to $(663)M, GAAP EPS $(0.52) to $(0.48); net sales unchanged)"
+    }
+   ]
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-01-29",
+   "source": "BX48",
+   "release": "Jan 29",
+   "release_time": "8-K accepted 2013-01-29 07:06 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2013-01-29",
+   "period_end": "2012-12-31",
+   "raw": {
+    "rev_m": 1821.0,
+    "rev_prior_m": 1848.0,
+    "cos_m": 583.0,
+    "cos_prior_m": 660.0,
+    "pretax_m": 50.0,
+    "pretax_prior_m": 100.0,
+    "us_m": 924.0,
+    "us_prior_m": 957.0,
+    "intl_m": 867.0,
+    "intl_prior_m": 861.0,
+    "divested_m": 30.0,
+    "divested_prior_m": 30.0,
+    "diluted_shares_m": 1375.0
+   },
+   "sales_b": 1.821,
+   "sales_pct": -1.5,
+   "us_pct": -3.4,
+   "intl_pct": 0.7,
+   "geo_note": "U.S. net sales $924M against $957M, international $867M against $861M, divested businesses $30M against $30M outside both (the release's worldwide sales table)",
+   "gross_margin": 67.98,
+   "gross_margin_bp": 369.9,
+   "pretax_margin": 2.75,
+   "pretax_margin_bp": -266.6,
+   "eps_q": 0.04,
+   "eps_q_prior": 0.07,
+   "diluted_shares_m": 1375.0,
+   "lc_pct": 0.0,
+   "lc_note": "worldwide net sales -1% as reported, +0% on a constant currency basis (the worldwide sales table: 'Worldwide | 1,821 | 1,848 | (1)% | —%')",
+   "next_print": "Q1 2013 print",
+   "q_guide": {
+    "quarter": "Q1 2013",
+    "rev_usd_b": [
+     1.74,
+     1.815
+    ],
+    "eps_gaap": [
+     0.04,
+     0.07
+    ],
+    "quote": "The company estimates sales for the first quarter of 2013 in a range of $1.740 to $1.815 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.04 to $0.07 per share.",
+    "year_ago_m": 1866.0,
+    "year_ago_source": "BX45"
+   },
+   "eps_note": "GAAP diluted EPS $0.04 against $0.07",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_gaap": -2.89,
+    "revenue_usd_b": 7.249,
+    "diluted_shares_m": 1406.7,
+    "pretax_margin": -56.66,
+    "pretax_margin_note": "FY12 loss before income taxes $-4,107M / net sales $7,249M (BX48)",
+    "gross_margin": 67.6,
+    "sales_growth": -4.9,
+    "tax_rate": 0.0095,
+    "tax_note": "FY12 income tax $-39M on a pre-tax loss of $4,107M (as reported)",
+    "us_pct": -6.3,
+    "intl_pct": -2.9,
+    "eps_normalized": null,
+    "normalization_note": "FY12 is excluded (a loss: $(2.89) a diluted share in the Q4 2012 release).",
+    "excluded_note": "a loss: $(2.89) a diluted share for the year in the Q4 2012 release (BX48); its adjusted figure also removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-25",
+   "source": "BX49",
+   "release": "Apr 25",
+   "release_time": "8-K accepted 2013-04-25 07:05 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2013-04-25",
+   "period_end": "2013-03-31",
+   "raw": {
+    "rev_m": 1761.0,
+    "rev_prior_m": 1866.0,
+    "cos_m": 578.0,
+    "cos_prior_m": 631.0,
+    "pretax_m": -394.0,
+    "pretax_prior_m": 123.0,
+    "us_m": null,
+    "us_prior_m": null,
+    "intl_m": null,
+    "intl_prior_m": null,
+    "divested_m": null,
+    "divested_prior_m": null,
+    "diluted_shares_m": 1351.9
+   },
+   "sales_b": 1.761,
+   "sales_pct": -5.6,
+   "us_pct": null,
+   "intl_pct": null,
+   "geo_note": "not reported: from the Q1 2013 release the worldwide sales table is by business unit (the company's global business units from 2013-01-01), and no filing public on AS_OF splits the quarter's net sales into U.S. and international (the U.S. and international tables cover CRM products and coronary stents only)",
+   "gross_margin": 67.18,
+   "gross_margin_bp": 99.3,
+   "pretax_margin": -22.37,
+   "pretax_margin_bp": -2896.5,
+   "eps_q": -0.26,
+   "eps_q_prior": 0.08,
+   "diluted_shares_m": 1351.9,
+   "lc_pct": -4.0,
+   "lc_note": "worldwide net sales -6% as reported, -4% on a constant currency basis (the worldwide sales table: 'Worldwide Net Sales | 1,761 | 1,866 | (6)% | (35) | (2)% | (4)%')",
+   "next_print": "Q2 2013 print",
+   "q_guide": {
+    "quarter": "Q2 2013",
+    "rev_usd_b": [
+     1.74,
+     1.8
+    ],
+    "eps_gaap": [
+     0.07,
+     0.1
+    ],
+    "quote": "The company estimates sales for the second quarter of 2013 in a range of $1.740 to $1.800 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.07 to $0.10 per share.",
+    "year_ago_m": 1828.0,
+    "year_ago_source": "BX46"
+   },
+   "eps_note": "GAAP diluted EPS $(0.26) against $0.08"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-25",
+   "source": "BX50",
+   "release": "Jul 25",
+   "release_time": "8-K accepted 2013-07-25 07:05 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2013-07-25",
+   "period_end": "2013-06-30",
+   "raw": {
+    "rev_m": 1809.0,
+    "rev_prior_m": 1828.0,
+    "cos_m": 530.0,
+    "cos_prior_m": 578.0,
+    "pretax_m": 152.0,
+    "pretax_prior_m": -3618.0,
+    "us_m": null,
+    "us_prior_m": null,
+    "intl_m": null,
+    "intl_prior_m": null,
+    "divested_m": null,
+    "divested_prior_m": null,
+    "diluted_shares_m": 1358.6
+   },
+   "sales_b": 1.809,
+   "sales_pct": -1.0,
+   "us_pct": null,
+   "intl_pct": null,
+   "geo_note": "not reported: from the Q1 2013 release the worldwide sales table is by business unit (the company's global business units from 2013-01-01), and no filing public on AS_OF splits the quarter's net sales into U.S. and international (the U.S. and international tables cover CRM products and coronary stents only)",
+   "gross_margin": 70.7,
+   "gross_margin_bp": 232.1,
+   "pretax_margin": 8.4,
+   "pretax_margin_bp": 20632.4,
+   "eps_q": 0.1,
+   "eps_q_prior": -2.51,
+   "diluted_shares_m": 1358.6,
+   "lc_pct": 1.0,
+   "lc_note": "worldwide net sales -1% as reported, +1% on a constant currency basis (the worldwide sales table: 'Worldwide Net Sales | 1,809 | 1,828 | (1)% | (38) | (2)% | 1%')",
+   "next_print": "Q3 2013 print",
+   "q_guide": {
+    "quarter": "Q3 2013",
+    "rev_usd_b": [
+     1.7,
+     1.76
+    ],
+    "eps_gaap": [
+     0.03,
+     0.05
+    ],
+    "quote": "The company estimates sales for the third quarter of 2013 in a range of $1.700 to $1.760 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.03 to $0.05 per share.",
+    "year_ago_m": 1735.0,
+    "year_ago_source": "BX47"
+   },
+   "eps_note": "GAAP diluted EPS $0.10 against $(2.51)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-24",
+   "source": "BX51",
+   "release": "Oct 24",
+   "release_time": "8-K accepted 2013-10-24 07:07 ET, before the open; the release states its conference call at '8:00 a.m. (ET)', so it is public before the open of 2013-10-24",
+   "period_end": "2013-09-30",
+   "raw": {
+    "rev_m": 1735.0,
+    "rev_prior_m": 1735.0,
+    "cos_m": 510.0,
+    "cos_prior_m": 558.0,
+    "pretax_m": -40.0,
+    "pretax_prior_m": -663.0,
+    "us_m": null,
+    "us_prior_m": null,
+    "intl_m": null,
+    "intl_prior_m": null,
+    "divested_m": null,
+    "divested_prior_m": null,
+    "diluted_shares_m": 1340.3
+   },
+   "sales_b": 1.735,
+   "sales_pct": 0.0,
+   "us_pct": null,
+   "intl_pct": null,
+   "geo_note": "not reported: from the Q1 2013 release the worldwide sales table is by business unit (the company's global business units from 2013-01-01), and no filing public on AS_OF splits the quarter's net sales into U.S. and international (the U.S. and international tables cover CRM products and coronary stents only)",
+   "gross_margin": 70.61,
+   "gross_margin_bp": 276.7,
+   "pretax_margin": -2.31,
+   "pretax_margin_bp": 3590.8,
+   "eps_q": 0.0,
+   "eps_q_prior": -0.48,
+   "diluted_shares_m": 1340.3,
+   "lc_pct": 2.0,
+   "lc_note": "worldwide net sales +0% as reported, +2% on a constant currency basis (the worldwide sales table: 'Worldwide Net Sales | 1,735 | 1,735 | 0% | (43) | (2)% | 2%')",
+   "next_print": "Q4 2013 print",
+   "q_guide": {
+    "quarter": "Q4 2013",
+    "rev_usd_b": [
+     1.78,
+     1.83
+    ],
+    "eps_gaap": [
+     0.04,
+     0.08
+    ],
+    "quote": "The company estimates sales for the fourth quarter of 2013 in a range of $1.780 to $1.830 billion.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.04 to $0.08 per share.",
+    "year_ago_m": 1821.0,
+    "year_ago_source": "BX48"
+   },
+   "eps_note": "GAAP diluted EPS $(0.00) against $(0.48) (printed '(0.00)': a loss under half a cent)"
   }
  ],
  "guides": [
@@ -1353,6 +3438,310 @@
     0.79
    ],
    "quote": "'The Company now expects net income on a GAAP basis of $0.23 to $0.28 per share for the full year ending December 31, 2009.'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-11",
+   "source": "BX36",
+   "doc": "Q4 2009 release",
+   "eps_guide": [
+    0.37,
+    0.49
+   ],
+   "eps_adj": [
+    0.62,
+    0.72
+   ],
+   "rev_guide_usd_b": [
+    8.1,
+    8.5
+   ],
+   "quote": "'The Company estimates net sales for the full year 2010 of between $8.100 billion and $8.500 billion.'; 'The Company estimates net income on a GAAP basis of between $0.37 and $0.49 per share.'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-27",
+   "source": "BX37",
+   "doc": "Q1 2010 release",
+   "eps_guide": [
+    -1.0,
+    -0.88
+   ],
+   "eps_adj": [
+    0.5,
+    0.6
+   ],
+   "rev_guide_usd_b": [
+    7.6,
+    8.0
+   ],
+   "quote": "'The Company now estimates net sales for the full year 2010 of between $7.6 billion and $8.0 billion.'; 'The Company now estimates a net loss on a GAAP basis of between $1.00 and $0.88 per share.'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-21",
+   "source": "BX38",
+   "doc": "Q2 2010 release",
+   "eps_guide": [
+    -0.91,
+    -0.81
+   ],
+   "eps_adj": [
+    0.54,
+    0.62
+   ],
+   "rev_guide_usd_b": [
+    7.6,
+    7.9
+   ],
+   "quote": "'The Company now estimates net sales for the full year 2010 of between $7.6 billion and $7.9 billion.'; 'The Company now estimates a net loss on a GAAP basis of between $(0.91) and $(0.81) per share.'"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-20",
+   "source": "BX39",
+   "doc": "Q3 2010 release",
+   "eps_guide": [
+    -0.81,
+    -0.77
+   ],
+   "eps_adj": [
+    0.63,
+    0.66
+   ],
+   "rev_guide_usd_b": [
+    7.729,
+    7.804
+   ],
+   "quote": "'The Company now estimates net sales for the full year 2010 of between $7.729 billion and $7.804 billion, as compared to net sales of $8.'; 'The Company estimates a net loss on a GAAP basis of between $0.81 and $0.77 per share, as compared to a net loss of $0.68 per share for the full year 2009.'"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-02",
+   "source": "BX40",
+   "doc": "Q4 2010 release",
+   "eps_guide": [
+    0.53,
+    0.68
+   ],
+   "eps_adj": [
+    0.5,
+    0.6
+   ],
+   "rev_guide_usd_b": [
+    7.5,
+    7.9
+   ],
+   "quote": "'The Company estimates net sales for the full year 2011 in a range of $7.5 to $7.9 billion.'; 'The Company estimates earnings on a GAAP basis in a range of $0.53 to $0.68 per share.'"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-21",
+   "source": "BX41",
+   "doc": "Q1 2011 release",
+   "eps_guide": [
+    0.15,
+    0.27
+   ],
+   "eps_adj": [
+    0.58,
+    0.68
+   ],
+   "rev_guide_usd_b": [
+    7.6,
+    7.9
+   ],
+   "quote": "'The Company now estimates net sales for the full year 2011 in a range of $7.6 to $7.9 billion.'; 'The Company now estimates earnings on a GAAP basis in a range of $0.15 to $0.27 per share.'"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-28",
+   "source": "BX42",
+   "doc": "Q2 2011 release",
+   "eps_guide": [
+    0.22,
+    0.3
+   ],
+   "eps_adj": [
+    0.64,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    7.675,
+    7.875
+   ],
+   "quote": "'The Company now estimates net sales for the full year 2011 in a range of $7.675 billion to $7.875 billion.'; 'The Company now estimates earnings on a GAAP basis in a range of $0.22 to $0.30 per share for the full year 2011.'"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-20",
+   "source": "BX43",
+   "doc": "Q3 2011 release",
+   "eps_guide": [
+    0.27,
+    0.33
+   ],
+   "eps_adj": [
+    0.67,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    7.624,
+    7.724
+   ],
+   "quote": "'The Company now estimates sales for the full year 2011 in a range of $7.624 to $7.724 billion.'; 'The Company now estimates earnings on a GAAP basis in a range of $0.27 to $0.33 per share.'"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-02",
+   "source": "BX44",
+   "doc": "Q4 2011 release",
+   "eps_guide": [
+    0.25,
+    0.38
+   ],
+   "eps_adj": [
+    0.6,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    7.3,
+    7.7
+   ],
+   "quote": "'The Company estimates sales for the full year 2012 in a range of $7.300 to $7.700 billion.'; 'The Company estimates earnings on a GAAP basis in a range of $0.25 to $0.38 per share.'"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-19",
+   "source": "BX45",
+   "doc": "Q1 2012 release",
+   "eps_guide": [
+    0.25,
+    0.38
+   ],
+   "eps_adj": [
+    0.6,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    7.35,
+    7.65
+   ],
+   "quote": "'The company estimates sales for the full year 2012 in a range of $7.350 billion to $7.650 billion.'; 'The company estimates earnings on a GAAP basis in a range of $0.25 to $0.38 per share.'"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-26",
+   "source": "BX46",
+   "doc": "Q2 2012 release",
+   "eps_guide": [
+    -2.16,
+    -2.09
+   ],
+   "eps_adj": [
+    0.62,
+    0.68
+   ],
+   "rev_guide_usd_b": [
+    7.2,
+    7.4
+   ],
+   "quote": "'The company estimates sales for the full year 2012 in a range of $7.2 billion to $7.4 billion.'; 'The company estimates losses on a GAAP basis in a range of $2.16 to $2.09 per share.'"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-18",
+   "source": "BX47",
+   "doc": "Q3 2012 release",
+   "eps_guide": [
+    -2.89,
+    -2.86
+   ],
+   "eps_adj": [
+    0.63,
+    0.66
+   ],
+   "rev_guide_usd_b": [
+    7.168,
+    7.243
+   ],
+   "quote": "'The company estimates sales for the full year 2012 in a range of $7.168 billion to $7.243 billion.'; 'The company estimates losses on a GAAP basis in a range of $2.89 to $2.86 per share.'"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-01-29",
+   "source": "BX48",
+   "doc": "Q4 2012 release",
+   "eps_guide": [
+    0.29,
+    0.37
+   ],
+   "eps_adj": [
+    0.64,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    7.05,
+    7.35
+   ],
+   "quote": "'The company estimates sales for the full year 2013 in a range of $7.050 to $7.350 billion.'; 'The company estimates earnings on a GAAP basis in a range of $0.29 to $0.37 per share.'"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-25",
+   "source": "BX49",
+   "doc": "Q1 2013 release",
+   "eps_guide": [
+    -0.06,
+    0.01
+   ],
+   "eps_adj": [
+    0.65,
+    0.7
+   ],
+   "rev_guide_usd_b": [
+    6.95,
+    7.15
+   ],
+   "quote": "'The company estimates sales for the full year 2013 in a range of $6.950 to $7.150 billion.'; 'The company estimates (losses) earnings on a GAAP basis in a range of ($0.06) to $0.01 per share.'"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-25",
+   "source": "BX50",
+   "doc": "Q2 2013 release",
+   "eps_guide": [
+    -0.07,
+    -0.01
+   ],
+   "eps_adj": [
+    0.67,
+    0.71
+   ],
+   "rev_guide_usd_b": [
+    7.05,
+    7.17
+   ],
+   "quote": "'The company estimates sales for the full year 2013 in a range of $7.050 to $7.170 billion.'; 'The company estimates losses on a GAAP basis in a range of ($0.07) to ($0.01) per share.'"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-24",
+   "source": "BX51",
+   "doc": "Q3 2013 release",
+   "eps_guide": [
+    -0.13,
+    -0.09
+   ],
+   "eps_adj": [
+    0.69,
+    0.71
+   ],
+   "rev_guide_usd_b": [
+    7.085,
+    7.135
+   ],
+   "quote": "'The company estimates sales for the full year 2013 in a range of $7.085 to $7.135 billion.'; 'The company estimates losses on a GAAP basis in a range of ($0.13) to ($0.09) per share.'"
   }
  ],
  "dividends": [],
@@ -1379,6 +3768,72 @@
   "BX29": {
    "source": "BX29",
    "quote": "These charges are in line with those included in the Company's first quarter GAAP earnings per share guidance."
+  },
+  "BX55": {
+   "source": "BX55",
+   "quote": "Given the financial uncertainty involved, these actions could have a material impact on our previously issued guidance, including revenue, operating profit and cash flows for the first quarter and full year of 2010.",
+   "guide_fy": 2010,
+   "published": "2010-03-15",
+   "doc": "8-K of 2010-03-15"
+  },
+  "BX56": {
+   "source": "BX56",
+   "quote": "These recent actions may have a material impact on the Company's previously issued guidance, including revenue, operating profit and cash flows for the first quarter and full year of 2010.",
+   "guide_fy": 2010,
+   "published": "2010-04-16",
+   "doc": "8-K of 2010-04-15"
+  },
+  "BX57": {
+   "source": "BX57",
+   "quote": "Boston Scientific expects 2011 earnings per share, excluding the impact of the gain on the sale, to be diluted by approximately four to six cents on both a GAAP and adjusted basis."
+  },
+  "BX58": {
+   "source": "BX58",
+   "quote": "Boston Scientific Corporation expects to record a pre-tax gain, not included in previous guidance, of approximately $104 million ($77 million after-tax, or $0.05 per share) during the fourth quarter of 2010 associated with a settlement agreement entered into with Medinol Ltd."
+  },
+  "BX59": {
+   "source": "BX59",
+   "quote": "This charge was not included in the Company's previously issued financial guidance for the fourth quarter."
+  },
+  "BX60": {
+   "source": "BX60",
+   "quote": "Boston Scientific expects the transaction to be approximately two cents dilutive to GAAP earnings per share (EPS) in each of 2011 and 2012 (inclusive of approximately one cent per share of amortization expense), break-even in 2013 and accretive thereafter."
+  },
+  "BX61": {
+   "source": "BX61",
+   "quote": "As a result of the divestiture, the Company expects 2011 earnings per share to be diluted by approximately four to six cents on both a GAAP and adjusted basis."
+  },
+  "BX62": {
+   "source": "BX62",
+   "quote": "Boston Scientific expects the transaction to be approximately one to two cents dilutive to GAAP and adjusted earnings per share in 2011, 2012 and 2013, and accretive thereafter."
+  },
+  "BX63": {
+   "source": "BX63",
+   "quote": "Boston Scientific expects the transact ion to be approximately one to two cents dilutive to earnings per share (EPS) on a GAAP basis in 2011, 2012 and 2013, and accretive thereafter; on an adjusted basis, the transaction is expected to be approximately one cent dilutive to EPS in 2011 and 2012, and accretive thereafter."
+  },
+  "BX64": {
+   "source": "BX64",
+   "quote": " The Company currently expects the transaction to be approximately $0.01 dilutive in 2012 and approximately break-even in 2013 to earnings per share on an adjusted basis and more dilutive in both years on a GAAP basis as a result of acquisition-related net charges and amortization, which will be determined following closing of the transaction."
+  },
+  "BX65": {
+   "source": "BX65",
+   "quote": "Boston Scientific currently expects the net impact of this transaction on adjusted earnings per share to be immaterial for years 2013 and 2014 and break-even to accretive thereafter, and more dilutive on a GAAP basis as a result of acquisition-related net charges and amortization, which will be determined during the fourth quarter."
+  },
+  "BX66": {
+   "source": "BX66",
+   "quote": "Boston Scientific currently expects the net impact of this transaction on adjusted earnings per share to be immaterial for 2013 and approximately one cent accretive in 2014, and dilutive on a GAAP basis in both years as a result of acquisition-related net charges and amortization, which will be determined following the closing."
+  },
+  "BX67": {
+   "source": "BX67",
+   "quote": "The amount of the goodwill impairment charge is subject to finalization and is expected to be in a range of $3.1 billion to $3.7 billion."
+  },
+  "BX68": {
+   "source": "BX68",
+   "quote": "The Company estimates that the implementation of the Program will result in total pre-tax charges of approximately $175 million to $225 million, of which approximately $160 million to $210 million is expected to result in future cash outlays."
+  },
+  "BX70": {
+   "source": "BX70",
+   "quote": "This Current Report on Form 8-K does not reflect events or developments that occurred after February 22, 2013, and does not modify or update the disclosures in any way other than as required to reflect the effect of the change in the Company’s reportable segments described below."
   }
  },
  "adjusted_definitions": {
@@ -1922,5 +4377,13 @@
    }
   }
  },
- "price_basis": "Yahoo's BSX series is adjusted for the two-for-one splits of 1998-12-01 and 2003-11-06 and books no later split, distribution or dividend; every P/E window here starts on 2002-01-01, and every per-share fact in this file comes from a filing published after the 2003 split (the split record restates none), so Yahoo's close is the price as traded on each built date and the window's 2002-2003 closes are on the post-split basis of the EPS they divide."
+ "price_basis": "Yahoo's BSX series is adjusted for the two-for-one splits of 1998-12-01 and 2003-11-06 and books no later split, distribution or dividend; every P/E window here starts on 2002-01-01, and every per-share fact in this file comes from a filing published after the 2003 split (the split record restates none), so Yahoo's close is the price as traded on each built date and the window's 2002-2003 closes are on the post-split basis of the EPS they divide.",
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/bsx/gen_bsx_1013.py from the FY2009-FY2012 10-Ks, the Q4 2009 to Q3 2013 earnings releases, three 10-Qs that restate their release and the 8-Ks of the range (retro/README.md, 'BSX 2010-2013').",
+ "buyback_programs": [
+  {
+   "published": "2011-07-28",
+   "source": "BX69",
+   "text": "the $1.0 billion share repurchase program of 2011-07-28 ('Natick, MA (July 28, 2011) -- Boston Scientific Corporation's (NYSE: BSX) Board of Directors has approved a new program authorizing the repurchase of up to $1.0 billion of its common stock and re-approving the approximately 37 million shares remaining under an existing share repurchase program.')"
+  }
+ ]
 }
