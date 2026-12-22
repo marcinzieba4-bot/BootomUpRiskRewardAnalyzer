@@ -1196,6 +1196,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                            adj_note="PLANTED", adj_only_quote="PLANTED", quote="PLANTED",
                            core_organic=[-50, -40]),                     # (TMO 2022-2026) a Core organic growth figure, display
                "DHR": dict(rev_growth=[-50, -40], eps_adj=[0.01, 0.02], quote="PLANTED"),   # DHR has no guide: refused if public
+               # (DHR 2010-2013: the fiscal-year EPS ranges are encoded; the DHR block below plants them in that encoding)
                "ISRG": dict(rev_growth=[-50, -40], rev_basis="PLANTED", quote="PLANTED", call_note="PLANTED"),
                "SYK": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED",
                            fx_guide=[-50, -40], fx_quote="PLANTED", prelim_quote="PLANTED", rev_note="PLANTED",
@@ -2655,7 +2656,8 @@ try:
         off = r["meta"]["gmtoffset"]
         days = sorted(dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                       for v in r.get("events", {}).get("splits", {}).values())
-        if TICKER == "NEE":    # (NEE 2018-2021) the 2020-10-27 split is encoded: plant only on a later split date without a record
+        if TICKER in ("NEE", "DHR"):   # (NEE 2018-2021; DHR 2010-2013, the 2010-06-14 split) plant only on a later split date
+                                       # without a record
             days = [d for d in days if d not in {s["effective"] for s in f["splits"]}]
         f["splits"] += [{"published": later, "source": last["source"], "effective": d, "ratio": 10, "note": "PLANTED"}
                         for d in days if d > later][:1]
@@ -5452,6 +5454,13 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  shares_published={**v["shares_published"], "2099": later}, eps_published={**v["eps_published"], "2099": later},
                  eps_sources={**v["eps_sources"], "2099": last["source"]})
+        last["fy_actual"].update(basis="GAAP", restates_label="PLANTED")        # (DHR 2010-2013) the full year's basis and restate label
+        v.update(cloud_note="PLANTED", key_tail="PLANTED\n  PLANTED")         # (DHR 2010-2013) the vintage's cloud reading and key text
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]       # (DHR 2010-2013) a later EPS range for every guided
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):   # year, the cutoff's and the next
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                "eps_guide": [0.01, 0.02], "basis": "GAAP", "gaap_range": [0.03, 0.04], "gaap_row": "PLANTED",
+                                "q_eps_note": "PLANTED", "note": "PLANTED"})
     if TICKER == "ISRG":   # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, a later revenue guide and next-quarter estimate
                            # for every guided year and the cutoff's year and the next, and a later repurchase program (ISRG 2008-2009)
