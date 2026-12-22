@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAN  ·  Sanofi  ·  €103.36  ·  RETROSPECTIVE as of 2025-02-07
+  Signal: ✕ AVOID   Ratio B: 2.12x   Adj gap: +0.11  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2025-02-07; latest print Q4 2024 (Jan 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, EUR bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Biopharma                 €    39.9  €  39.9  €  41.6      +0.0      +1.7
+    +5.1% revenues in FY23
+  Consumer Healthcare       €     5.4  €   5.4  €   5.7      +0.0      +0.3
+    +6.3% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    45.3  €  45.3  €  47.3      +0.0      +2.0
+  FY2025E = FY24 €41.08B × (1 + 10.3%: Q4 2024 sales growth ex-exchange, applied to the year); split pro rata to FY23 net sales by segment, growth at constant exchange rates (FY2023 20-F)
+  Q4 2024 (Jan 30): revenues €10.56B +9.1%; U.S. +13.3%; Europe +6.0%; gross margin 74.25% (-254.1bp);
+  pre-tax margin 10.04% (+1081.8bp); EPS €0.54 vs €-0.44
+  Net sales by region: U.S. €5,151M +13.3%, Europe €2,433M +6.0%, rest of the world €2,980M +8.8%, at constant exchange rates, as stated; excluding exchange rates +10.3% (net sales +10.3% at constant exchange rates, as stated (+9.1% reported; the year-ago quarter as this release restates it (Opella out of the figures, as a discontinued operation); IFRS EPS €0.54 includes -€185M from the discontinued Opella business; the year-ago IFRS EPS -€0.44 includes -€439M from the discontinued Opella business; sales and margins without Opella))
+  FY25 outlook (Q4 2024 release): growth in business EPS low double digit, before share buybacks (constant exchange rates) (Q4 2024 release: 'strong rebound in business EPS with growth at a low double-digit percentage at CER (before share buyback)'), shown only: that figure excludes amortization and impairment of intangible assets and restructuring costs, and the amortization recurs; no IFRS EPS guide; net sales: 'In 2025, sales are anticipated to grow by a mid-to-high single-digit percentage at CER' (Q4 2024 release), words, no figure
+
+  FY2025E EPS check:  €45.3B × 16.9% pre-tax × (1−18.1%) ÷ 1.254B  =  €5.00  (FY2025E: the outlook is a growth rate of the company's business EPS only, FY24's IFRS €4.59 stands)
+  FY2027E BEAR check: €45.3B × 16.9% ÷ 1.239B  =  €5.06  (scenario €1.18)
+  FY2027E BULL check: €47.3B × 17.3% ÷ 1.239B  =  €5.40  (scenario €5.65)
+  Every 1pp of pre-tax margin ≈ €0.30 EPS ≈ €6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -8.0%    ≥4.0%   ≥16.0%   ≥33.0%    +13.3%  ◦ BASE  ██░░
+  European sales growth               -6.0%    ≥1.0%    ≥8.0%   ≥12.0%     +6.0%  ◦ BASE  ██░░
+  Net sales growth                    -4.0%    ≥4.0%   ≥12.0%   ≥87.0%     +9.1%  ◦ BASE  ██░░
+  Gross margin change               -1520.0bp  ≥-720.0bp  ≥80.0bp  ≥490.0bp  -254.1bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1230.0bp  ≥-590.0bp  ≥60.0bp  ≥710.0bp  +1081.8bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.35 / 4.00  (back-solved from €103 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.46  →  Gap +0.11  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY24 sales +8.6% (U.S. +16.2%, Europe +2.3%), Biopharma 88% of sales; Q4 gross margin 74.25% (-254.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.5x FY25E vs a 20.6x 10-yr median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    +  Growth vs own history: no FY25 sales guide in figures, Q4 2024 sales growth ex-exchange +10.3% vs a 0.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 year-end cash and cash equivalents €8.71B, FY23 free cash flow €7.23B, dividend €3.92 a year, €593M of treasury shares acquired in 2023  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                   +13.3%     -8.0%  -21.3%  Generic entry as U.S. patents expire
+  European sales growth                +6.0%     -6.0%  -12.0%  Health-care cost controls and generics
+  Net sales growth                     +9.1%     -4.0%  -13.1%  Exclusivity losses outrun new products
+  Gross margin change               -254.1bp  -1520.0bp  -1265.9bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +1081.8bp  -1230.0bp  -2311.8bp  Impairments, restructuring and fallin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€45  (model)  /  €11 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: U.S. sales growth went from +23.6% (Q3 2024) to +13.3% (Q4 2024);
+  the bear case needs U.S. exclusivity losses that European growth (+6.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €4.59  (FY2025E: the outlook is a growth rate of the company's business EPS only, FY24's IFRS €4.59 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2015 23.0x, 2016 18.5x, 2017 24.1x, 2018 18.4x, 2019 31.8x, 2020 7.4x, 2021 15.2x, 2022 11.6x, 2023 18.9x, 2024 18.6x, 2025 20.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €83/share
+  Current €103 vs Updated EPP €83:  +25%  moderate distance to floor
+  Bear €11 vs Updated EPP €83:  -87%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            4.0       -9.3   BASE floor (vs +13 now)
+  European sales growth                        1.0       -5.0   BASE floor (vs +6 now)
+  Net sales growth                             4.0       -5.1   BASE floor (vs +9 now)
+  Gross margin change                       -720.0     -465.9   BASE floor (vs -254 now)
+  Pre-tax margin change                     -590.0    -1671.8   BASE floor (vs +1082 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €4.59 × (1+8.9%)² = €5.44
+  At 20x P/E (conservative):  €109/share
+  + Cumul. dividends (2yr):  +€8.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €109  (▲6 from €103)
+  Conservative total return:  +13% over 2yr  = +7%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (22.5x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2027E EPS of €4.76,
+  i.e. 1.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €84.93  –  €106.14  (at 87th pct of range)
+  Annual dividend:      €3.92/share  (yield 3.8%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.00
+  1-sigma range (1yr):  €85  –  €121  (€103 ± 17%)
+  2-sigma range (1yr):  €67  –  €139
+  ────────────────────────────────────────────────────────────
+  Bear €11 requires:  ~5.1σ price move  (unusual — requires fundamental break)
+  A pharmaceutical group with a 0.0 beta: the stock is +21% off its April
+  low while U.S. sales growth went from +23.6% (Q3 2024) to +13.3% (Q4 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.18   9.7x  €     11    12.9%     12.0%    +0.9pp  EPS -49.3%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        5.65  20.6x  €    116    45.2%     42.0%    +3.2pp  EPS +10.9%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 10-yr median
+  BULL        5.65  26.1x  €    147    35.2%     38.7%    -3.5pp  EPS +10.9%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.02  31.1x  €    405     6.6%      7.3%    -0.7pp  EPS +68.4%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €133  /  Market EV: €136  /  Current: €103
+  Conservative EV (2yr, ④): €109 + €8.08 divs = €117 total value
+  Downside (→ Bear €11): 89.4%   Upside (→ Bull €147): 42.2%   Ratio B 2.12x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €103 the market needs €137 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.35 against a model
+  read of 2.46: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.12x     +25%    +0.11  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.15x     +25%    +0.53  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     7.31x     +25%    -0.32  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.88x     +25%    +0.16  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.33x     +25%    +0.06  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.12x     +25%    +0.41  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.12x      +7%    +0.11  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.12x     +25%    +0.26  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2025 print (end of April) — the next read on U.S. sales (+13.3% now) and the guide
+  (2) Gross margin — -254.1bp in Q4 2024: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) The FY25 outlook for business EPS: low double digit, before share buybacks (constant exchange rates) (Q4 2024 release)
+  (4) Pre-tax margin — 10.04% in Q4 2024 (+1081.8bp): where impairments and restructuring costs land
+  (5) Capital return at 23x — dividend €3.92 a year; €593M of treasury shares acquired in 2023: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €83  |  ADD below ~€99  |  TRIM above €147
+════════════════════════════════════════════════════════════════════════
+

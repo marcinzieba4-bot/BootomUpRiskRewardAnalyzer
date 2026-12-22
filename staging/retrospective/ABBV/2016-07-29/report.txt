@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABBV  ·  AbbVie Inc.  ·  $66.23  ·  RETROSPECTIVE as of 2016-07-29
+  Signal: ◎ ACCUMULATE   Ratio B: 0.90x   Adj gap: +1.19  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2016-07-29; latest print Q2 2016 (2016-07-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $  16.002  $16.002  $18.341    +0.000    +2.339
+    +25.0% revenues in 2015
+  International             $  10.972  $10.972  $12.576    +0.000    +1.604
+    +2.0% revenues in 2015
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  26.974  $26.974  $30.917    +0.000    +3.943
+  FY2016E = FY15 $22.859B × (1 + 18.0%: no FY16 revenue guide in numbers: the Q2 2016 growth excluding exchange (+18.0%) on FY15 (display)); split pro rata to 2015 net revenues by region (the FY2015 10-K's MD&A)
+  Q2 2016 (2016-07-29): net sales $6.452B +17.8% (+18.0% excl. FX); U.S. +21.7%, international +12.1% excl. FX;
+  gross margin 78.22% (-504.6bp); operating margin 37.00% (+317.0bp); EPS $0.98 vs $0.83
+  Activity: U.S. net sales $4,100M, international $2,332M (+10.8% reported, +12.1% excluding exchange); EPS GAAP, diluted; adjusted EPS $1.26 shown only (the adjusted figure excludes intangible asset amortization and acquired IPR&D and collaboration payments, which recur: unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013))
+  FY16 outlook (Q2 2016 release): GAAP diluted EPS $3.82-3.92 ('AbbVie is issuing GAAP diluted EPS guidance for the full-year 2016 of $3.82 to $3.92.'); adjusted $4.73-4.83 shown only ('The company’s 2016 adjusted diluted EPS guidance excludes $0.91 per share of intangible asset amortization expense, acquisition related costs and accounting impacts, the impact of the Venezuelan currency devaluation, and other specified items.': the adjusted figure excludes intangible asset amortization and acquired IPR&D and collaboration payments, which recur: unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013)); no revenue guide in numbers; no margin guide in numbers
+
+  FY2016E EPS check:  $26.974B × 29.1% pre-tax × (1−22.6%) ÷ 1.632B  =  $3.72  (FY2016E: GAAP diluted EPS guide $3.82-3.92 (Q2 2016 release), midpoint $3.87)
+  FY2018E BEAR check: $26.974B × 29.1% ÷ 1.665B  =  $3.65  (scenario $2.26)
+  FY2018E BULL check: $30.917B × 29.5% ÷ 1.665B  =  $4.24  (scenario $5.30)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth               +7.0%    ≥7.0%    ≥8.0%   ≥11.0%    +21.7%  ★ XBULL  ████
+  International sales growth (excl. FX)    +6.0%    ≥8.0%   ≥10.0%   ≥12.0%    +12.1%  ★ XBULL  ████
+  Revenue growth                      -7.0%    ≥0.0%    ≥8.0%   ≥12.0%    +17.8%  ★ XBULL  ████
+  Gross margin change               +60.0bp  ≥90.0bp  ≥110.0bp  ≥210.0bp  -504.6bp  ⚠ BEAR  █░░░
+  Operating margin change           -1430.0bp  ≥-940.0bp  ≥-450.0bp  ≥1090.0bp  +317.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.10 / 4.00
+  Market composite:   2.17 / 4.00  (back-solved from $66 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 3.36  →  Gap +1.19  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net sales +14.5%; Q2 U.S. net sales +21.7%, net sales +18.0% excluding exchange  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.1x FY16E vs a 17.6x 3.6-yr ex-FY14 median (42nd percentile of its own range)  (+0.13 × 25%  =  +0.033)
+    +  Growth vs own history: Q2 2016 net sales growth excluding exchange (as the Q2 2016 release states it) +18% vs a 6.2% 7-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY15 free cash flow $7.00B, dividend $2.28 a year; net share change in BASE; the Stemcentrx transaction closed (ABBV37, 2016-06-01): in the figures as published from its close  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth               +21.7%     +7.0%  -14.7%  Generic entry and U.S. pricing outrun…
+  International sales growth (excl. FX)    +12.1%     +6.0%   -6.1%  Austerity pricing and competition sta…
+  Revenue growth                      +17.8%     -7.0%  -24.8%  Net sales shrink: loss of exclusivity…
+  Gross margin change               -504.6bp   +60.0bp  +564.6bp  Mix, rebates and generic erosion sque…
+  Operating margin change           +317.0bp  -1430.0bp  -1747.0bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a res…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$50  (model)  /  $33 (defined)
+  Bear probability (proxy model):  4.2%
+
+  KEY TRIGGER: U.S. net sales growth went from +31.9% (Q1 2016) to +21.7% (Q2 2016);
+  the bear case needs net sales (revenues +18.0% excluding exchange now) and the
+  gross margin (-504.6bp now) to give way as well. Loss of exclusivity and biosimilars are the company's own named risks; the bear needs
+  a HUMIRA biosimilar to take share, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.87  (FY2016E: GAAP diluted EPS guide $3.82-3.92 (Q2 2016 release), midpoint $3.87)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2013 13.2x, 2015 15.4x, 2016 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $50/share
+  Current $66 vs Updated EPP $50:  +32%  moderate distance to floor
+  Bear $33 vs Updated EPP $50:  -34%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                        7.0      -14.7   BASE floor (vs +22 now)
+  International sales growth (excl. FX)             8.0       -4.1   BASE floor (vs +12 now)
+  Revenue growth                               0.0      -17.8   BASE floor (vs +18 now)
+  Gross margin change                         90.0     +594.6   BASE floor (vs -505 now)
+  Operating margin change                   -940.0    -1257.0   BASE floor (vs +317 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.87 × (1+15.0%)² = $5.12
+  At 17x P/E (conservative):  $87/share
+  + Cumul. dividends (2yr):  +$4.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $87  (▲21 from $66)
+  Conservative total return:  +38% over 2yr  = +19%/yr
+
+  At 17.1x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2018E EPS of $3.62,
+  i.e. -3.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $45.45  –  $70.88  (at 82th pct of range)
+  Annual dividend:      $2.28/share  (yield 3.4%)
+  Realized vol:         34% annualized (52-week, 252 daily returns)
+  Beta vs broad market: 0.95
+  1-sigma range (1yr):  $44  –  $89  ($66 ± 34%)
+  2-sigma range (1yr):  $22  –  $111
+  ────────────────────────────────────────────────────────────
+  Bear $33 requires:  ~1.5σ price move  (within normal vol range)
+  A research-based pharmaceutical company with a 0.9 beta: the stock is +37% off its October
+  low while U.S. net sales growth went from +31.9% (Q1 2016) to +21.7% (Q2 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.26  14.5x  $     33     4.2%     15.2%   -11.0pp  EPS -23.6%/yr (worst year FY08-FY15 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        5.30  17.6x  $     93    14.5%     53.0%   -38.5pp  EPS +17.0%/yr (Q2 growth (excl. FX) + margin + buyback); P/E at its 3.6-yr ex-FY14 median
+  BULL        5.30  19.4x  $    103    50.6%     26.8%   +23.9pp  EPS +17.0%/yr (FY08-FY15 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.30  21.1x  $    112    30.7%      5.1%   +25.7pp  EPS +17.0%/yr (best 2-yr run FY08-FY15 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $101  /  Market EV: $88  /  Current: $66
+  Conservative EV (2yr, ④): $87 + $4.70 divs = $92 total value
+  Downside (→ Bear $33): 50.2%   Upside (→ Bull $103): 55.5%   Ratio B 0.90x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $66 the market needs $88 in two years —
+  at or below the BASE case. That is a market composite of 2.17 against a model
+  read of 3.36: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.90x     +32%    +1.19  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.66x     +32%    +1.51  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.28x     +32%    +0.73  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.81x     +32%    +1.35  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.01x     +32%    +1.07  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.90x     +32%    +1.49  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.90x      +7%    +1.19  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.90x     +32%    +1.49  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2016 results (the release date was not yet public) — the next read on U.S. sales (+21.7% now) and HUMIRA-led growth (+18.0% net sales excl. FX now)
+  (2) Currency — revenues +17.8% as reported against +18.0% excluding currency in Q2 2016: the dollar moves EPS
+  (3) The FY16 outlook — GAAP diluted EPS $3.82-3.92
+  (4) Free cash flow — FY15 $7.00B: operating cash flow less capital expenditures
+  (5) Capital return at 17x — a dividend of $2.28 a year ($0.57 a quarter) and a $3.8 billion accelerated share repurchase agreement of 2016-06-01 (ABBV31, 2016-06-02): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $50  |  ADD below ~$79  |  TRIM above $103
+════════════════════════════════════════════════════════════════════════
+

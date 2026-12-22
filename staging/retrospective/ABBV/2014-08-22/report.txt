@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABBV  ·  AbbVie Inc.  ·  $55.20  ·  RETROSPECTIVE as of 2014-08-22
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.03  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2014-08-22; latest print Q2 2014 (2014-07-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $  10.295  $10.295  $11.522    +0.000    +1.227
+    -2.4% revenues in 2013
+  International             $   8.705  $ 8.705  $ 9.743    +0.000    +1.038
+    +8.4% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  19.000  $19.000  $21.265    +0.000    +2.265
+  FY2014E = FY13 $18.790B × (1 + 1.1%: the FY14 net revenue guide, about $19B (Q1 2014 release)); split pro rata to 2013 net revenues by region (the FY2013 10-K's MD&A)
+  Q2 2014 (2014-07-25): net sales $4.926B +5.0% (+4.8% excl. FX); U.S. +0.9%, international +9.7% excl. FX;
+  gross margin 77.41% (-13.1bp); operating margin 30.76% (-21.2bp); EPS $0.68 vs $0.66
+  Activity: U.S. net sales $2,646M, international $2,280M (+10.2% reported, +9.7% excluding exchange); EPS GAAP, diluted; adjusted EPS $0.82 shown only (the adjusted figure excludes intangible asset amortization and acquired IPR&D and collaboration payments, which recur: unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013): 'Intangible asset amortization reflects costs recognized as a result of licensing and acquisition activities.')
+  FY14 outlook (Q2 2014 release): GAAP diluted EPS $2.69-2.79 ('Excluding the potential impact of the transaction with Shire, AbbVie is confirming its recently-increased diluted earnings-per-share guidance for the full-year 2014 of $3.06 to $3.16 on an adjusted basis, or $2.69 to $2.79 on a GAAP basis.'); adjusted $3.06-3.16 shown only ('The company’s 2014 adjusted diluted earnings-per-share guidance excludes $0.37 per share of intangible asset amortization expense and other specified items primarily associated with certain separation-related costs and ongoing restructuring activities.': the adjusted figure excludes intangible asset amortization and acquired IPR&D and collaboration payments, which recur: unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013)); revenue about $19B ('AbbVie continues to expect 2014 revenue of approximately $19 billion, excluding any potential revenue from the expected 2014 U.S. launch of its HCV therapy.'); no margin guide in numbers
+
+  FY2014E EPS check:  $19.000B × 28.4% pre-tax × (1−22.6%) ÷ 1.608B  =  $2.60  (FY2014E: GAAP diluted EPS guide $2.69-2.79 (Q2 2014 release), midpoint $2.74)
+  FY2016E BEAR check: $19.000B × 28.4% ÷ 1.608B  =  $2.60  (scenario $1.60)
+  FY2016E BULL check: $21.265B × 28.8% ÷ 1.608B  =  $2.95  (scenario $2.80)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth               +7.0%    ≥7.0%    ≥8.0%   ≥11.0%     +0.9%  ⚠ BEAR  █░░░
+  International sales growth (excl. FX)    +6.0%    ≥8.0%   ≥10.0%   ≥12.0%     +9.7%  ◦ BASE  ██░░
+  Revenue growth                      -7.0%    ≥0.0%    ≥8.0%   ≥12.0%     +5.0%  ◦ BASE  ██░░
+  Gross margin change               +60.0bp  ≥90.0bp  ≥110.0bp  ≥210.0bp   -13.1bp  ⚠ BEAR  █░░░
+  Operating margin change           -1430.0bp  ≥-940.0bp  ≥-450.0bp  ≥1090.0bp   -21.2bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $55 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj +0.00  →  Adj composite 1.72  →  Gap -2.03  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +2.2%; Q2 U.S. net sales +0.9%, net sales +4.8% excluding exchange  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.1x FY14E vs a 18.0x 1.6-yr median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: the FY14 net revenue guide of about $19B (Q1 2014 release) on FY13's $18.790B +1.12% vs a 5.4% 5-yr median  (-0.42 × 20%  =  -0.084)
+    +  FY13 free cash flow $5.78B, dividend $1.68 a year; no AbbVie share count over two years yet: no net buyback; pending, text only: the Shire agreement (ABBV32, 2014-07-18: 'On July 18, 2014, AbbVie issued the Rule 2.7 Announcement disclosing that the boards of directors of AbbVie and Shire had agreed on the terms of the Combination.')  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                +0.9%     +7.0%   +6.1%  Generic entry and U.S. pricing outrun…
+  International sales growth (excl. FX)     +9.7%     +6.0%   -3.7%  Austerity pricing and competition sta…
+  Revenue growth                       +5.0%     -7.0%  -12.0%  Net sales shrink: loss of exclusivity…
+  Gross margin change                -13.1bp   +60.0bp  +73.1bp  Mix, rebates and generic erosion sque…
+  Operating margin change            -21.2bp  -1430.0bp  -1408.8bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a res…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$32  (model)  /  $24 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: U.S. net sales growth went from +4.9% (Q1 2014) to +0.9% (Q2 2014);
+  the bear case needs net sales (revenues +4.8% excluding exchange now) and the
+  gross margin (-13.1bp now) to give way as well. Loss of exclusivity and biosimilars are the company's own named risks; the bear needs
+  a HUMIRA biosimilar to take share, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.74  (FY2014E: GAAP diluted EPS guide $2.69-2.79 (Q2 2014 release), midpoint $2.74)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2013 13.2x, 2014 17.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $41/share
+  Current $55 vs Updated EPP $41:  +34%  moderate distance to floor
+  Bear $24 vs Updated EPP $41:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                        7.0       +6.1   BASE floor (vs +1 now)
+  International sales growth (excl. FX)             8.0       -1.7   BASE floor (vs +10 now)
+  Revenue growth                               0.0       -5.0   BASE floor (vs +5 now)
+  Gross margin change                         90.0     +103.1   BASE floor (vs -13 now)
+  Operating margin change                   -940.0     -918.8   BASE floor (vs -21 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.74 × (1+0.0%)² = $2.74
+  At 18x P/E (conservative):  $49/share
+  + Cumul. dividends (2yr):  +$3.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49  (▼6 from $55)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (20.1x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2016E EPS of $2.87,
+  i.e. 2.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $42.26  –  $58.27  (at 81th pct of range)
+  Annual dividend:      $1.68/share  (yield 3.0%)
+  Realized vol:         23% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 1.35
+  1-sigma range (1yr):  $42  –  $68  ($55 ± 23%)
+  2-sigma range (1yr):  $30  –  $81
+  ────────────────────────────────────────────────────────────
+  Bear $24 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A research-based pharmaceutical company with a 1.4 beta: the stock is +30% off its August
+  low while U.S. net sales growth went from +4.9% (Q1 2014) to +0.9% (Q2 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.60  14.7x  $     24    29.4%      1.2%   +28.2pp  EPS -23.6%/yr (worst year FY08-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.80  18.0x  $     50    52.7%      4.3%   +48.4pp  EPS +1.1%/yr (FY14 revenue guide + margin + buyback); P/E at its 1.6-yr median
+  BULL        2.80  19.1x  $     53    15.1%     15.0%    +0.1pp  EPS +1.1%/yr (FY08-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.46  19.8x  $     69     2.9%     79.5%   -76.6pp  EPS +12.4%/yr (best 2-yr run FY08-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $43  /  Market EV: $65  /  Current: $55
+  Conservative EV (2yr, ④): $49 + $3.46 divs = $53 total value
+  Downside (→ Bear $24): 56.5%   Upside (→ Bull $53): -4.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $55 the market needs $73 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +34%    -2.03  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +34%    -2.05  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +34%    -2.21  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +34%    -2.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +34%    -2.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +34%    -1.73  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +12%    -2.03  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +34%    -2.03  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2014 results (the release date was not yet public) — the next read on U.S. sales (+0.9% now) and HUMIRA-led growth (+4.8% net sales excl. FX now)
+  (2) Currency — revenues +5.0% as reported against +4.8% excluding currency in Q2 2014: the dollar moves EPS
+  (3) The FY14 outlook — GAAP diluted EPS $2.69-2.79
+  (4) Free cash flow — FY13 $5.78B: operating cash flow less capital expenditures
+  (5) Capital return at 20x — a dividend of $1.68 a year ($0.42 a quarter) and a $1.5 billion stock repurchase program announced on 2013-02-15 (no repurchase in the first quarter of 2013) (ABBV3, 2013-03-15): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $41  |  ADD below ~$42  |  TRIM above $53
+════════════════════════════════════════════════════════════════════════
+

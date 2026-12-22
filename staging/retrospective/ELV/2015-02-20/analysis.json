@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ELV",
+ "company": "Anthem, Inc.",
+ "as_of": "2015-02-20",
+ "price_date": "2015-02-20",
+ "price": 144.59,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premium, benefit expense ratio, fee revenue, SG&A expense ratio and operating gain margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 35.7 million medical members through our affiliated health plans and more than 67.8 million individuals through all subsidiaries as of December 31, 2013.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names health benefits, and no 10-K names cloud or offshore delivery), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 35.7 million medical members through our affiliated health plans and more than 67.8 million individuals through all subsidiaries as of December 31, 2013.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names health benefits, and no 10-K names cloud or offshore delivery), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.40x; +130% to EPP floor; model-vs-market gap -1.03; conservative 2yr -26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 6.4,
+  "ratio_b_fmt": "6.40x",
+  "epp": 62.93,
+  "epp_gap_pct": 129.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.066,
+  "adj_composite": 2.216,
+  "market_composite": 3.25,
+  "adj_gap": -1.03,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -26.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.44,
+    "pe": 6.1,
+    "price": 27.08,
+    "desc": "EPS -29.8%/yr (worst year FY04-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.51,
+    "pe": 10.0,
+    "price": 105.1,
+    "desc": "EPS +8.1%/yr (FY15 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.16,
+    "pe": 14.6,
+    "price": 162.94,
+    "desc": "EPS +11.4%/yr (FY04-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.98,
+    "pe": 16.1,
+    "price": 257.28,
+    "desc": "EPS +33.3%/yr (best 2-yr run FY04-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 6.4,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.11,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 5.01,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.77,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 6.4,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 6.4,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 6.4,
+   "epp_gap_pct": 129.8,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ANTM (retrospective, 2015-02-20) ✕ AVOID — Ratio B 6.40x (81.3% downside to Bear $27.08 / +12.7% upside to Bull $162.94) | Adj composite 2.22 vs market 3.25: gap -1.03 [OVERVALUED] | +130% above the EPP floor $62.93 (7x FY15E $8.99) | Conservative 2-yr case: -26.4% total (-13.2%/yr) | At 16.1x FY15E the 15% hurdle price $191.22 sits above the BULL case; operating revenue +6.4% YoY in Q4 2014, forward operating revenue +6.8-7.5% (FY15 operating revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EL6",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-26 17:15 ET, after the close: counts from 2007-02-27",
+   "title": "WellPoint, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312507039867/0001193125-07-039867.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL7",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 16:59 ET, after the close: counts from 2008-02-22",
+   "title": "WellPoint, Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312508035367/0001193125-08-035367.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL8",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 15:37 ET, during the session",
+   "title": "WellPoint, Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312509033022/0001193125-09-033022.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL25",
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-18 15:30 ET, during the session",
+   "title": "WellPoint, Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510034180/0001193125-10-034180.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL26",
+   "published": "2011-02-18",
+   "filed": "accepted 2011-02-17 16:42 ET, after the close: counts from 2011-02-18",
+   "title": "WellPoint, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312511039172/0001193125-11-039172.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL27",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-22 16:09 ET, after the close: counts from 2012-02-23",
+   "title": "WellPoint, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312512072739/0001193125-12-072739.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL28",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 13:56 ET, during the session",
+   "title": "WellPoint, Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513071165/0001193125-13-071165.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL52",
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-20 14:47 ET, during the session",
+   "title": "WellPoint, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603914000003/0001156039-14-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL56",
+   "published": "2014-01-29",
+   "filed": "accepted 2014-01-29 06:15 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514025245/0001193125-14-025245.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL57",
+   "published": "2014-04-30",
+   "filed": "accepted 2014-04-30 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514168859/0001193125-14-168859.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL58",
+   "published": "2014-07-30",
+   "filed": "accepted 2014-07-30 06:09 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514285569/0001193125-14-285569.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL59",
+   "published": "2014-10-29",
+   "filed": "accepted 2014-10-29 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514385958/0001193125-14-385958.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL60",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 06:13 ET, before the open",
+   "title": "Anthem, Inc. Q4 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515022519/0001193125-15-022519.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL5",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 16:12 ET, after the close: counts from 2006-02-24",
+   "title": "WellPoint, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312506037706/0001193125-06-037706.txt",
+   "supports": "statements of income (rule T); per-share and operating revenue history of the earliest years"
+  },
+  {
+   "id": "EL80",
+   "published": "2014-12-03",
+   "filed": "accepted 2014-12-02 16:17 ET, after the close: counts from 2014-12-03",
+   "title": "Anthem, Inc. 8-K on the change of name to Anthem, Inc. (Items 5.02 and 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514430982/0001193125-14-430982.txt",
+   "supports": "the new name, effective 2014-12-02"
+  },
+  {
+   "id": "EL81",
+   "published": "2014-09-23",
+   "filed": "accepted 2014-09-23 07:30 ET, before the open",
+   "title": "WellPoint, Inc. 2014 special meeting proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514349184/0001193125-14-349184.txt",
+   "supports": "the new NYSE symbol, at the change of name"
+  },
+  {
+   "id": "EL82",
+   "published": "2014-12-22",
+   "filed": "accepted 2014-12-22 06:08 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the Simply Healthcare agreement (Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514449428/0001193125-14-449428.txt",
+   "supports": "the Simply Healthcare deal"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-02-20",
+   "title": "Yahoo Finance daily prices, ELV (the ANTM history) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ELV/history",
+   "supports": "close $144.59 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-02-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

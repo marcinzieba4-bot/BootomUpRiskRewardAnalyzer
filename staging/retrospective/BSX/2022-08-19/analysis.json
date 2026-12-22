@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BSX",
+ "company": "Boston Scientific Corporation",
+ "as_of": "2022-08-19",
+ "price_date": "2022-08-19",
+ "price": 42.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2021 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2021 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names medical devices), so the watch list is empty; the FY2021 10-K contains no cloud words; ECOMMERCE: read on the FY21 10-K, no e-commerce words, out of scope; STREAMING: read on the FY21 10-K, no streaming words, out of scope; ENERGY_TRANSITION: read on the FY21 10-K, no oil, gas or coal reserves or refining of its own; 'The effects of global climate change present risks to our business.' (the company's own operations and supply chain, not reserves), out of scope; EV: read on the FY21 10-K, no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel, out of scope; CRYPTO: read on the FY21 10-K, no crypto, digital currency or blockchain words, out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2021 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2021 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names medical devices), so the watch list is empty; the FY2021 10-K contains no cloud words; ECOMMERCE: read on the FY21 10-K, no e-commerce words, out of scope; STREAMING: read on the FY21 10-K, no streaming words, out of scope; ENERGY_TRANSITION: read on the FY21 10-K, no oil, gas or coal reserves or refining of its own; 'The effects of global climate change present risks to our business.' (the company's own operations and supply chain, not reserves), out of scope; EV: read on the FY21 10-K, no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel, out of scope; CRYPTO: read on the FY21 10-K, no crypto, digital currency or blockchain words, out of scope. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.79x; +21% to EPP floor; model-vs-market gap -1.56; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.79,
+  "ratio_b_fmt": "2.79x",
+  "epp": 34.8,
+  "epp_gap_pct": 20.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.062,
+  "adj_composite": 2.212,
+  "market_composite": 3.77,
+  "adj_gap": -1.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.72,
+    "pe": 23.8,
+    "price": 17,
+    "desc": "Flat EPS (no EPS change in FY18-FY21 ex-FY19 ex-FY20 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.83,
+    "pe": 55.3,
+    "price": 46,
+    "desc": "EPS +6.8%/yr (Q3 2022 guide + margin + buyback); P/E at its 4.6-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 0.83,
+    "pe": 60.9,
+    "price": 51,
+    "desc": "EPS +6.8%/yr (FY18-FY21 ex-FY19 ex-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.83,
+    "pe": 63.2,
+    "price": 52,
+    "desc": "EPS +6.8%/yr (no 2-yr run in FY18-FY21 ex-FY19 ex-FY20: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.79,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.11,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.29,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.58,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.79,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.79,
+   "epp_gap_pct": 13.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.79,
+   "epp_gap_pct": 20.7,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BSX (retrospective, 2022-08-19) ✕ AVOID — Ratio B 2.79x (59.5% downside to Bear $17 / +21.4% upside to Bull $51) | Adj composite 2.21 vs market 3.77: gap -1.56 [OVERVALUED] | +21% above the EPP floor $35 (48x FY22E $0.72) | Conservative 2-yr case: +4.2% total (+2.1%/yr) | At 58.0x FY22E the 15% hurdle price $56 sits above the BULL case; U.S. net sales +7.4% in Q2 2022, forward revenues +6-8% (Q3 2022 net sales guide); no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to IT, the later themes to retail, pay-TV, fossil reserves, combustion vehicles and payments networks); none has dated evidence.",
+ "sources": [
+  {
+   "id": "BX72",
+   "published": "2015-02-26",
+   "filed": "2015-02-25 16:11 ET, after the close",
+   "title": "Boston Scientific FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572515000006/a2014form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX73",
+   "published": "2016-02-25",
+   "filed": "2016-02-24 16:10 ET, after the close",
+   "title": "Boston Scientific FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572516000028/a2015form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX74",
+   "published": "2017-02-24",
+   "filed": "2017-02-23 16:07 ET, after the close",
+   "title": "Boston Scientific FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572517000006/a2016form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX103",
+   "published": "2018-02-20",
+   "filed": "2018-02-20 06:20 ET, before the open",
+   "title": "Boston Scientific FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000010/a2017form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX104",
+   "published": "2019-02-20",
+   "filed": "2019-02-19 17:21 ET, after the close",
+   "title": "Boston Scientific FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000011/a2018form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX105",
+   "published": "2020-02-26",
+   "filed": "2020-02-25 16:58 ET, after the close",
+   "title": "Boston Scientific FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000012/a2019form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX106",
+   "published": "2021-02-24",
+   "filed": "2021-02-23 16:21 ET, after the close",
+   "title": "Boston Scientific FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000008/bsx-20201231.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX145",
+   "published": "2022-02-24",
+   "filed": "2022-02-23 16:34 ET, after the close",
+   "title": "Boston Scientific FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000006/bsx-20211231.htm",
+   "supports": "history vintage: statement of operations (Item 6 reserved: three years), net sales by business and by region, balance sheet, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX150",
+   "published": "2022-02-02",
+   "filed": "2022-02-02 06:35 ET, before the open",
+   "title": "Boston Scientific Q4 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000002/q42021earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX151",
+   "published": "2022-04-27",
+   "filed": "2022-04-27 06:35 ET, before the open",
+   "title": "Boston Scientific Q1 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000011/q12022earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX152",
+   "published": "2022-07-27",
+   "filed": "2022-07-27 06:33 ET, before the open",
+   "title": "Boston Scientific Q2 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572522000020/q22022earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX6",
+   "published": "2004-03-15",
+   "filed": "2004-03-15 15:39 ET, during the session",
+   "title": "Boston Scientific FY2003 10-K (annual report exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095013504001301/b48996bsexv13w1.txt",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "BX122",
+   "published": "2021-10-27",
+   "filed": "2021-10-27 06:44 ET, before the open",
+   "title": "Boston Scientific Q3 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000049/q32021earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2022-08-19",
+   "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BSX/history",
+   "supports": "close $42.02 as traded on AS_OF, 52-week range, realized vol, beta, the 4.6-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

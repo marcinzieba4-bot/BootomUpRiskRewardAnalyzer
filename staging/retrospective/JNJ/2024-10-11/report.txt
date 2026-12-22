@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  JNJ  ·  Johnson & Johnson  ·  $161.46  ·  RETROSPECTIVE as of 2024-10-11
+  Signal: ✕ AVOID   Ratio B: 12.26x   Adj gap: -2.22  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2024-10-11; latest print Q2 2024 (Jul 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Innovative Medicine       $    56.7  $  56.7  $  58.5      +0.0      +1.8
+    +4.2% revenues in FY23
+  MedTech                   $    31.5  $  31.5  $  32.5      +0.0      +1.0
+    +10.8% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    88.2  $  88.2  $  91.0      +0.0      +2.8
+  FY2024E = FY23 $85.16B × (1 + 3.6%: FY24 sales guide midpoint); split pro rata to FY23 sales to customers by segment (FY2023 10-K, segment note)
+  Q2 2024 (Jul 17): sales $22.45B +4.3%; U.S. sales +7.8%; international +0.2%; gross margin 69.40% (-57.2bp);
+  pre-tax margin 25.61% (-369.7bp); EPS $1.93 vs $2.05
+  U.S. and international sales: U.S. sales $12,569M against $11,657M (+7.8% as stated), international $9,878M against $9,862M (+0.2% as stated: +5.1% operational, -4.9% currency; the supplementary sales data); worldwide operational growth +6.6% ('operational growth of 6.6%' (the supplementary sales data's worldwide operations column: +6.6%)); GAAP diluted EPS from continuing operations $1.93 against $2.05; the company's adjusted EPS $2.82 against $2.56 (shown only); the year-ago quarter is from continuing operations, as the 8-K of 2023-08-30 recast it (Consumer Health, Kenvue, discontinued)
+  FY24 guide (8-K of 2023-12-05, Q4 2023 release, Q1 2024 release, Q2 2024 release): no GAAP EPS range; EPS $9.97-10.07 excluding special items ('Adjusted EPS (Diluted) $9.97 – $10.07 / $10.020.5% – 1.5% / 1.0% (July 2024; the guidance table, which excludes intangible amortization expense and special items); 'Johnson & Johnson does not provide GAAP financial measures on a forward-looking basis because the company is unable to predict with reasonable certainty the ultimate outcome of legal proceedings''; shown only: the company's special items include in-process research and development charges, the litigation and product liability items and the after-tax intangible amortization expense, which recur); estimated reported sales $88.0-88.4B (operational growth +6.1-6.6% as stated, 'Operational Sales $89.2B – $89.6B / $89.4B6.1% – 6.6% / 6.4%; Estimated Reported Sales $88.0B – $88.4B / $88.2B4.7% – 5.2% / 5.0% (July 2024, the guidance table)', Q2 2024 release); the table excludes COVID-19 Vaccine sales ('5 Excludes COVID-19 Vaccine', the table's footnote); the guide is used as published, the vaccine's sales left in the figures (decided here: from April 2022 the company 'suspended guidance on its COVID-19 Vaccine sales')
+
+  FY2024E EPS check:  $88.2B × 17.7% pre-tax × (1−11.5%) ÷ 2.422B  =  $5.70  (FY2024E: every FY24 EPS guide excludes special items, among them in-process R&D charges, litigation items and the after-tax intangible amortization expense, which recur (shown only), FY23's $5.20 stands)
+  FY2026E BEAR check: $88.2B × 17.7% ÷ 2.362B  =  $5.84  (scenario $3.73)
+  FY2026E BULL check: $91.0B × 18.1% ÷ 2.362B  =  $6.17  (scenario $6.02)
+  Every 1pp of pre-tax margin ≈ $0.32 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -6.0%    ≥2.0%   ≥11.0%   ≥20.0%     +7.8%  ◦ BASE  ██░░
+  International sales growth          -7.0%    ≥0.0%    ≥7.0%   ≥20.0%     +0.2%  ◦ BASE  ██░░
+  Total sales growth                  +2.0%    ≥5.0%    ≥9.0%   ≥15.0%     +4.3%  ⚠ BEAR  █░░░
+  Gross margin change               -170.0bp  ≥-50.0bp  ≥70.0bp  ≥110.0bp   -57.2bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -350.0bp  ≥-130.0bp  ≥80.0bp  ≥310.0bp  -369.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $161 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.55  →  Gap -2.22  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 sales +6.5% (U.S. sales +10.6%, international +1.9%), Innovative Medicine 64% of sales; Q2 gross margin 69.40% (-57.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.1x FY24E vs a 24.9x 10-yr ex-FY17 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 sales guide, operational growth +6.1-6.6% vs a 1.6% 9-yr median  (+0.48 × 20%  =  +0.096)
+    +  FY23 year-end cash and short-term investments $22.93B, FY23 free cash flow $18.25B, dividend $4.96 a year, repurchase of common stock $5,054M in FY23 (FY2023 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +7.8%     -6.0%  -13.8%  Generic entry and market declines cut…
+  International sales growth           +0.2%     -7.0%   -7.2%  Price cuts, competition and currency …
+  Total sales growth                   +4.3%     +2.0%   -2.3%  Franchise declines outrun new products
+  Gross margin change                -57.2bp  -170.0bp  -112.8bp  Mix, write-downs and costs raise cost…
+  Pre-tax margin change             -369.7bp  -350.0bp  +19.7bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$93  (model)  /  $69 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: U.S. sales growth went from +7.8% (Q1 2024) to +7.8% (Q2 2024);
+  the bear case needs U.S. demand losses that international growth (+0.2% now)
+  and the cost base no longer absorb. Generic entry after the patent expiries the 10-Ks name and market declines drive the
+  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.20  (FY2024E: every FY24 EPS guide excludes special items, among them in-process R&D charges, litigation items and the after-tax intangible amortization expense, which recur (shown only), FY23's $5.20 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2014 17.0x, 2015 16.6x, 2016 16.1x, 2018 21.3x, 2019 22.3x, 2020 20.2x, 2021 23.0x, 2022 25.8x, 2023 28.0x, 2024 27.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $109/share
+  Current $161 vs Updated EPP $109:  +48%  ⚠ far above floor — large drawdown room
+  Bear $69 vs Updated EPP $109:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            2.0       -5.8   BASE floor (vs +8 now)
+  International sales growth                   0.0       -0.2   BASE floor (vs +0 now)
+  Total sales growth                           5.0       +0.7   BASE floor (vs +4 now)
+  Gross margin change                        -50.0       +7.2   BASE floor (vs -57 now)
+  Pre-tax margin change                     -130.0     +239.7   BASE floor (vs -370 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.20 × (1+5.6%)² = $5.80
+  At 24x P/E (conservative):  $139/share
+  + Cumul. dividends (2yr):  +$10.22/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $139  (▼22 from $161)
+  Conservative total return:  -7% over 2yr  = -4%/yr
+
+  5.6% EPS growth is what is left once the premium multiple (31.1x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2026E EPS of $6.30,
+  i.e. 10.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $143.13  –  $168.85  (at 71th pct of range)
+  Annual dividend:      $4.96/share  (yield 3.1%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.07
+  1-sigma range (1yr):  $137  –  $186  ($161 ± 15%)
+  2-sigma range (1yr):  $112  –  $211
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~3.7σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.1 beta: the stock is +12% off its May
+  low while U.S. sales growth went from +7.8% (Q1 2024) to +7.8% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.73  18.4x  $     69    48.9%      1.2%   +47.7pp  EPS -15.3%/yr (worst year FY14-FY23 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        6.02  24.9x  $    150    38.1%      4.3%   +33.8pp  EPS +7.6%/yr (FY24 guide + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL        6.02  28.1x  $    169    10.9%     15.0%    -4.1pp  EPS +7.6%/yr (FY14-FY23 ex-FY17 CAGR); P/E holds its 75th pct
+  XBULL       6.15  30.5x  $    188     2.1%     79.5%   -77.4pp  EPS +8.8%/yr (best 2-yr run FY14-FY23 ex-FY17); P/E at its 90th pct
+
+  Proxy EV (2yr): $113  /  Market EV: $182  /  Current: $161
+  Conservative EV (2yr, ④): $139 + $10.22 divs = $149 total value
+  Downside (→ Bear $69): 57.3%   Upside (→ Bull $169): 4.7%   Ratio B 12.26x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $161 the market needs $214 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      12.26x     +48%    -2.22  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.57x     +48%    -2.22  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +48%    -2.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.21x     +48%    -2.20  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         37.19x     +48%    -2.20  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            12.26x     +48%    -1.92  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                12.26x     +29%    -2.12  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   12.26x     +48%    -2.22  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print (mid-October) — the next read on U.S. sales (+7.8% now) and the guide
+  (2) Gross margin — -57.2bp in Q2 2024: cost of products sold against mix and write-downs, what must hold if U.S. sales do not
+  (3) FY24 EPS guide excluding special items $9.97-10.07 (Q2 2024 release; shown only)
+  (4) Pre-tax margin — 25.61% in Q2 2024 (-369.7bp): where in-process R&D, restructuring and impairment charges land
+  (5) Capital return at 31x — the release reports no share repurchases: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $109  |  ADD below ~$128  |  TRIM above $169
+════════════════════════════════════════════════════════════════════════
+

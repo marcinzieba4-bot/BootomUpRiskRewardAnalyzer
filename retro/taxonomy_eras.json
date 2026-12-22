@@ -5136,6 +5136,1042 @@
     "first_seen": "2019-08-12",
     "approx": true,
     "note": "ScottishPower's offshore wind farm: the earliest title naming it in the CNMV's register of Iberdrola's relevant-fact notices (read 2026-12-17, 1660 notices to 2020-02-07; IBE 2008-2009); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Nucynta",
+    "first_seen": "2009-02-23",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 10-K 0000950123-09-003187, accepted 2009-02-20 16:18 ET (after the close: counts from 2009-02-23); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Stelara",
+    "first_seen": "2009-04-14",
+    "approx": true,
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-09-000063, accepted 2009-04-14 09:34 ET (during the session); earliest hit of EDGAR full-text search (the search returned 100 hits after a server error on a later page, so the earliest may be missed; an upper bound, so approx); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Simponi",
+    "first_seen": "2009-05-06",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 10-Q 0000200406-09-000064, accepted 2009-05-05 17:03 ET (after the close: counts from 2009-05-06); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Zytiga",
+    "first_seen": "2011-07-19",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-11-000091, accepted 2011-07-19 08:41 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Xarelto",
+    "first_seen": "2011-07-19",
+    "approx": true,
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-11-000091, accepted 2011-07-19 08:41 ET (before the open); earliest hit of EDGAR full-text search (the search returned 100 hits after a server error on a later page, so the earliest may be missed; an upper bound, so approx); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Edurant",
+    "first_seen": "2011-07-19",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-11-000091, accepted 2011-07-19 08:41 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Sirturo",
+    "first_seen": "2013-01-22",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-13-000011, accepted 2013-01-22 08:16 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Invokana",
+    "first_seen": "2013-04-16",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-13-000050, accepted 2013-04-16 08:35 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Imbruvica",
+    "first_seen": "2014-01-21",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-14-000010, accepted 2014-01-21 08:31 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Olysio",
+    "first_seen": "2014-01-21",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-14-000010, accepted 2014-01-21 08:31 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Darzalex",
+    "first_seen": "2016-01-26",
+    "approx": true,
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-16-000067, accepted 2016-01-26 08:13 ET (before the open); earliest hit of EDGAR full-text search (the search returned 100 hits after a server error on a later page, so the earliest may be missed; an upper bound, so approx); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Tremfya",
+    "first_seen": "2017-07-18",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-17-000040, accepted 2017-07-18 08:11 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Erleada",
+    "first_seen": "2018-04-17",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-18-000015, accepted 2018-04-17 08:02 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Spravato",
+    "first_seen": "2019-04-16",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-19-000025, accepted 2019-04-16 07:52 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Rybrevant",
+    "first_seen": "2021-07-21",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-21-000053, accepted 2021-07-21 08:00 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Carvykti",
+    "first_seen": "2022-04-19",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-22-000038, accepted 2022-04-19 07:56 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Kenvue",
+    "first_seen": "2022-10-18",
+    "note": "Johnson & Johnson's consumer health company; first in a filing under CIK 200406 in the 8-K 0000200406-22-000081, accepted 2022-10-18 07:54 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Tecvayli",
+    "first_seen": "2022-10-18",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-22-000081, accepted 2022-10-18 07:54 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Talvey",
+    "first_seen": "2023-10-17",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-23-000094, accepted 2023-10-17 07:33 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Lazcluze",
+    "first_seen": "2024-10-15",
+    "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-24-000088, accepted 2024-10-15 07:37 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
+   },
+   {
+    "term": "Auris Health",
+    "first_seen": "2019-02-21",
+    "note": "the robotics company Johnson & Johnson agreed to acquire in 2019; first in a filing under CIK 200406 in the FY2018 10-K 0000200406-19-000009, accepted 2019-02-20 16:40 ET (after the close, so the next trading day); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K, 54 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
+    "term": "Abiomed",
+    "first_seen": "2022-11-01",
+    "note": "the heart-pump maker Johnson & Johnson agreed to acquire in 2022; first in a filing under CIK 200406 in the 8-K 0001193125-22-274491, accepted 2022-11-01 07:30 ET (before the open); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K, 60 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
+    "term": "Shockwave Medical",
+    "first_seen": "2024-04-16",
+    "note": "the intravascular lithotripsy company Johnson & Johnson agreed to acquire in 2024; first in a filing under CIK 200406 in the 8-K/A 0000200406-24-000036, accepted 2024-04-16 12:16 ET (during the session); earliest hit of EDGAR full-text search (10-K, 10-Q, 8-K and amendments, 19 hits, all returned); not read beyond the search result; no model of any ticker contains it (JNJ 2014-2017)"
+   },
+   {
+    "term": "Viekira",
+    "first_seen": "2015-01-30",
+    "approx": true,
+    "note": "an AbbVie hepatitis C regimen (Viekira Pak) (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-15-005518; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Venclexta",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "an AbbVie oncology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-16-114898; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Stemcentrx",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "a company AbbVie acquired (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001104659-16-114898; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Mavyret",
+    "first_seen": "2017-08-07",
+    "approx": true,
+    "note": "an AbbVie hepatitis C medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-17-000025; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Orilissa",
+    "first_seen": "2018-07-27",
+    "approx": true,
+    "note": "an AbbVie women's health medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-18-000029; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Skyrizi",
+    "first_seen": "2019-04-25",
+    "approx": true,
+    "note": "an AbbVie immunology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001551152-19-000012; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Rinvoq",
+    "first_seen": "2019-09-16",
+    "approx": true,
+    "note": "an AbbVie immunology medicine (ABBV 2008-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1551152 (from 2001): the filing 0001047469-19-005237; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "AbbVie",
+    "first_seen": "2012-04-18",
+    "approx": true,
+    "note": "the research-based pharmaceutical company Abbott separated on 2013-01-01: the earliest filing date among EDGAR full-text search results under CIK 1800 (85 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "MitraClip",
+    "first_seen": "2010-01-27",
+    "approx": true,
+    "note": "Abbott's mitral valve repair device (from the Evalve acquisition, completed in 2009-11): the earliest filing date among EDGAR full-text search results under CIK 1800 (92 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "FreeStyle Libre",
+    "first_seen": "2014-07-16",
+    "approx": true,
+    "note": "Abbott's continuous glucose monitoring system: the earliest filing date among EDGAR full-text search results under CIK 1800 (82 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Alinity",
+    "first_seen": "2016-10-19",
+    "approx": true,
+    "note": "Abbott's diagnostics instrument family: the earliest filing date among EDGAR full-text search results under CIK 1800 (63 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "CardioMEMS",
+    "first_seen": "2016-04-28",
+    "approx": true,
+    "note": "the heart failure monitor of St. Jude Medical, acquired by Abbott in 2017: the earliest filing date among EDGAR full-text search results under CIK 1800 (34 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "BinaxNOW",
+    "first_seen": "2020-10-21",
+    "approx": true,
+    "note": "Abbott's rapid antigen test: the earliest filing date among EDGAR full-text search results under CIK 1800 (19 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Navitor",
+    "first_seen": "2021-08-04",
+    "approx": true,
+    "note": "Abbott's transcatheter aortic valve: the earliest filing date among EDGAR full-text search results under CIK 1800 (30 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Similac 360",
+    "first_seen": "2022-02-18",
+    "approx": true,
+    "note": "Abbott's infant formula line: the earliest filing date among EDGAR full-text search results under CIK 1800 (7 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Ensure Max Protein",
+    "first_seen": "2019-02-22",
+    "approx": true,
+    "note": "an Abbott adult nutrition product: the earliest filing date among EDGAR full-text search results under CIK 1800 (8 hits, all returned; searched 2026-12-21 from 2001; ABT 2008-2009); a filing date, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "WATCHMAN",
+    "first_seen": "2011-01-19",
+    "approx": true,
+    "note": "Boston Scientific's left atrial appendage closure device, from the 2011 Atritech acquisition (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 138 hits, up to 100 returned, so the earliest may be missed); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Precision Spectra",
+    "first_seen": "2013-02-22",
+    "approx": true,
+    "note": "Boston Scientific's spinal cord stimulator system (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 38 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Eluvia",
+    "first_seen": "2015-04-28",
+    "approx": true,
+    "note": "Boston Scientific's drug-eluting peripheral stent (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 43 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "LOTUS Edge",
+    "first_seen": "2016-02-24",
+    "approx": true,
+    "note": "Boston Scientific's transcatheter aortic valve system (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 47 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "FARAPULSE",
+    "first_seen": "2020-10-28",
+    "approx": true,
+    "note": "Boston Scientific's pulsed field ablation system, from the 2021 Farapulse acquisition (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 60 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Fortive",
+    "first_seen": "2016-01-26",
+    "approx": true,
+    "note": "the industrial businesses Danaher separated in 2016 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 74 hits): the 8-K 0000313616-16-000132 filed 2016-01-26; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Envista",
+    "first_seen": "2019-07-18",
+    "approx": true,
+    "note": "the dental business Danaher separated in 2019 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 42 hits): the 10-Q 0000313616-19-000127 filed 2019-07-18; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Veralto",
+    "first_seen": "2023-04-25",
+    "approx": true,
+    "note": "the environmental and applied solutions business Danaher separated in 2023 (DHR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 41 hits): the 10-Q 0000313616-23-000125 filed 2023-04-25; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Cytiva",
+    "first_seen": "2020-02-21",
+    "approx": true,
+    "note": "the name of the GE Biopharma business Danaher acquired in 2020 (DHR 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 313616, 2019-2021, 22 hits): the FY2019 10-K 0000313616-20-000041 filed 2020-02-21; no model dated before it contains the word"
+   },
+   {
+    "term": "Asthmatx",
+    "first_seen": "2010-09-20",
+    "approx": true,
+    "note": "the bronchial thermoplasty company Boston Scientific agreed to acquire in 2010 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 36 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Rhythmia",
+    "first_seen": "2012-10-09",
+    "approx": true,
+    "note": "the electrophysiology mapping company Boston Scientific agreed to acquire in 2012 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 57 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vessix",
+    "first_seen": "2012-11-19",
+    "approx": true,
+    "note": "the renal denervation company Boston Scientific acquired in 2012 (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 25 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Promus PREMIER",
+    "first_seen": "2013-02-22",
+    "approx": true,
+    "note": "Boston Scientific's drug-eluting coronary stent (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 35 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KEYTRUDA",
+    "first_seen": "2014-10-27",
+    "approx": true,
+    "note": "Merck's anti-PD-1 therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 2 hits by the first year with any, the 8-K 0001104659-14-073810); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "GARDASIL 9",
+    "first_seen": "2015-01-13",
+    "approx": true,
+    "note": "Merck's nine-valent HPV vaccine (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 13 hits by the first year with any, the SC TO-T/A 0001193125-15-008748); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "ZEPATIER",
+    "first_seen": "2016-02-03",
+    "approx": true,
+    "note": "Merck's hepatitis C therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 12 hits by the first year with any, the 8-K 0001104659-16-093377); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "BELSOMRA",
+    "first_seen": "2014-10-27",
+    "approx": true,
+    "note": "Merck's insomnia therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 2 hits by the first year with any, the 8-K 0001104659-14-073810); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "LYNPARZA",
+    "first_seen": "2017-07-28",
+    "approx": true,
+    "note": "the PARP inhibitor Merck co-develops with AstraZeneca (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 4 hits by the first year with any, the 8-K 0001104659-17-047544); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "PREVYMIS",
+    "first_seen": "2017-11-07",
+    "approx": true,
+    "note": "Merck's CMV prophylaxis (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 1 hits by the first year with any, the 10-Q 0000310158-17-000045); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "LAGEVRIO",
+    "first_seen": "2021-11-05",
+    "approx": true,
+    "note": "Merck's COVID-19 antiviral (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 1 hits by the first year with any, the 10-Q 0000310158-21-000032); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "WINREVAIR",
+    "first_seen": "2024-04-11",
+    "approx": true,
+    "note": "Merck's pulmonary arterial hypertension therapy (MRK 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (from 2001; 9 hits by the first year with any, the DEF 14A 0001193125-24-093204); an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "CAPVAXIVE",
+    "first_seen": "2024-07-30",
+    "approx": true,
+    "note": "Merck's 21-valent pneumococcal conjugate vaccine (MRK 2022-2026); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (30 hits, all returned, the Q2 2024 release; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "ENFLONSIA",
+    "first_seen": "2025-07-29",
+    "approx": true,
+    "note": "Merck's RSV monoclonal antibody clesrovimab (MRK 2022-2026); the earliest file date of EDGAR full-text search results for filings under CIK 310158 (15 hits, all returned, the Q2 2025 release; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KEYTRUDA QLEX",
+    "first_seen": "2025-10-30",
+    "approx": true,
+    "note": "Merck's subcutaneous pembrolizumab (MRK 2022-2026); the earliest of the 8-Ks and 10-Ks of CIK 310158 fetched for 2022-2026 that names it, the Q3 2025 release (EDGAR full-text search answered an internal server error on 2026-12-22; 10-Qs not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Millipede",
+    "first_seen": "2018-02-01",
+    "approx": true,
+    "note": "the mitral annuloplasty company Boston Scientific invested in and later acquired (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 26 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "SpaceOAR",
+    "first_seen": "2018-09-11",
+    "approx": true,
+    "note": "the hydrogel spacer of Augmenix, which Boston Scientific acquired in 2018 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 28 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Augmenix",
+    "first_seen": "2018-09-11",
+    "approx": true,
+    "note": "the SpaceOAR maker Boston Scientific acquired in 2018 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 20 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vertiflex",
+    "first_seen": "2019-05-09",
+    "approx": true,
+    "note": "the spinal stenosis company Boston Scientific acquired in 2019 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 30 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Baylis",
+    "first_seen": "2021-10-06",
+    "approx": true,
+    "note": "Baylis Medical, the transseptal access company Boston Scientific acquired in 2021 (BSX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 29 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Apollo Endosurgery",
+    "first_seen": "2023-02-01",
+    "approx": true,
+    "note": "the endoluminal surgery company Boston Scientific acquired in 2023 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 25 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Acotec",
+    "first_seen": "2023-02-01",
+    "approx": true,
+    "note": "the Chinese drug-coated balloon maker Boston Scientific bought a majority of in 2023 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 36 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Relievant",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the basivertebral nerve ablation company Boston Scientific acquired in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Axonics",
+    "first_seen": "2024-01-08",
+    "approx": true,
+    "note": "the sacral neuromodulation company Boston Scientific agreed to acquire in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 43 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Silk Road Medical",
+    "first_seen": "2024-07-24",
+    "approx": true,
+    "note": "the carotid stenting company Boston Scientific acquired in 2024 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Bolt Medical",
+    "first_seen": "2025-02-05",
+    "approx": true,
+    "note": "the intravascular lithotripsy company Boston Scientific acquired in 2025 (BSX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 17 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "FARAPOINT",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the focal pulsed field ablation catheter Boston Scientific first named in 2023 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Nalu Medical",
+    "first_seen": "2025-10-22",
+    "approx": true,
+    "note": "the peripheral nerve stimulation company Boston Scientific agreed to acquire in 2025 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 10 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "SEISMIQ",
+    "first_seen": "2026-02-04",
+    "approx": true,
+    "note": "the intravascular lithotripsy system Boston Scientific launched in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "MiRus",
+    "first_seen": "2026-05-18",
+    "approx": true,
+    "note": "the transcatheter valve company Boston Scientific invested in in 2026 (BSX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 5 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "INCIVEK",
+    "first_seen": "2011-05-03",
+    "approx": true,
+    "note": "Vertex's brand name for telaprevir (VRTX 2008-2013); first in Vertex's Q1 2011 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "KALYDECO",
+    "first_seen": "2011-10-27",
+    "approx": true,
+    "note": "Vertex's brand name for ivacaftor (VRTX 2008-2013); first in Vertex's Q3 2011 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "Cayston",
+    "first_seen": "2006-07-20",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2010-03-02 by GILD 2010-2013); the 8-K 0001299933-06-004793 of 2006-07-20, which names it as a Corus product candidate (EDGAR full-text search, 2026-12-22: the earliest filing of any company); an upper bound"
+   },
+   {
+    "term": "Complera",
+    "first_seen": "2011-08-31",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2011-10-28 by GILD 2010-2013); approved by the FDA in August 2011 (the FY2011 10-K 0001193125-12-075335), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "Eviplera",
+    "first_seen": "2011-09-30",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2011-10-28 by GILD 2010-2013); the CHMP opinion Gilead announced in September 2011 (the Q3 2011 10-Q 0001193125-11-297580), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "Stribild",
+    "first_seen": "2012-08-31",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2012-10-24 by GILD 2010-2013); approved by the FDA in August 2012 (the Q3 2012 10-Q 0000882095-12-000029), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "sofosbuvir",
+    "first_seen": "2012-11-13",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2013-02-05 by GILD 2010-2013); the 8-K 0000882095-12-000031 of 2012-11-13 (EDGAR full-text search, 2026-12-22: the earliest filing of any company); an upper bound"
+   },
+   {
+    "term": "Tybost",
+    "first_seen": "2013-09-30",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2013-10-30 by GILD 2010-2013); approved in Europe in September 2013 (the FY2013 10-K 0000882095-14-000013), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "Vitekta",
+    "first_seen": "2013-11-30",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2014-02-05 by GILD 2010-2013); approved in Europe in November 2013 (the FY2013 10-K 0000882095-14-000013), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "Sovaldi",
+    "first_seen": "2013-12-31",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2014-02-05 by GILD 2010-2013); approved by the FDA in December 2013 (the FY2013 10-K 0000882095-14-000013), so public by the end of that month; an upper bound"
+   },
+   {
+    "term": "Zydelig",
+    "first_seen": "2014-07-24",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-14-000035 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Harvoni",
+    "first_seen": "2014-10-29",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-14-000047 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Genvoya",
+    "first_seen": "2016-02-03",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-16-000036 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Odefsey",
+    "first_seen": "2016-04-29",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-16-000043 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Descovy",
+    "first_seen": "2016-04-29",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-16-000043 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Epclusa",
+    "first_seen": "2016-07-26",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-16-000049 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vemlidy",
+    "first_seen": "2017-02-08",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-17-000003 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Vosevi",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-17-000016 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Yescarta",
+    "first_seen": "2017-10-27",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-17-000023 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Biktarvy",
+    "first_seen": "2018-02-27",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2018-05-02 by GILD 2018-2021); the FY2017 10-K 0000882095-18-000008, accepted 2018-02-26 after the close, names it (the earliest of the Gilead filings downloaded); an upper bound"
+   },
+   {
+    "term": "remdesivir",
+    "first_seen": "2019-02-26",
+    "approx": true,
+    "note": "the antiviral later sold as Veklury (GILD 2008-2009, tightened from 2020-05-01 by GILD 2018-2021); the FY2018 10-K 0000882095-19-000006, accepted 2019-02-25 after the close, names it (the earliest of the Gilead filings downloaded); an upper bound"
+   },
+   {
+    "term": "lenacapavir",
+    "first_seen": "2020-05-01",
+    "approx": true,
+    "note": "the HIV capsid inhibitor later sold as Sunlenca and Yeztugo (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-20-000009 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Tecartus",
+    "first_seen": "2020-07-31",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-20-000016 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Veklury",
+    "first_seen": "2020-07-31",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-20-000016 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Trodelvy",
+    "first_seen": "2020-09-14",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009, tightened from 2020-10-29 by GILD 2018-2021); the 8-K 0000950103-20-017822 of 2020-09-14 (the Immunomedics merger agreement) names it (the earliest of the Gilead filings downloaded); an upper bound"
+   },
+   {
+    "term": "Hepcludex",
+    "first_seen": "2021-02-05",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-21-000005 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Sunlenca",
+    "first_seen": "2022-10-28",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-22-000022 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Livdelzi",
+    "first_seen": "2024-11-07",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-24-000025 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Yeztugo",
+    "first_seen": "2025-08-08",
+    "approx": true,
+    "note": "a Gilead product name (GILD 2008-2009); the earliest of CIK 882095's earnings 8-Ks of 2010-2026 and its FY2009 10-K that names it, the earnings 8-K 0000882095-25-000030 (EDGAR full-text search answered 'Forbidden' to the generic client name on 2026-12-22; other filings not searched); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Elevance Health",
+    "first_seen": "2022-03-11",
+    "approx": true,
+    "note": "the name Anthem, Inc. (WellPoint, Inc. in 2008-2009) proposed and took in 2022 (ELV 2008-2009); the earliest file date in EDGAR full-text search results under CIK 1156039 (the PRE 14A 0001156039-22-000039; years 2009-2023 searched 2026-12-22; an upper bound, so approx); only ELV's models from 2022-07-01 on contain it (its name from 2022-06-29)"
+   },
+   {
+    "term": "Carelon",
+    "first_seen": "2022-07-20",
+    "approx": true,
+    "note": "the services business of Elevance Health, Inc. (ELV 2008-2009); the earliest file date in EDGAR full-text search results under CIK 1156039 (the 10-Q 0001156039-22-000081; years 2009-2023 searched 2026-12-22; an upper bound, so approx); only ELV's models from 2023-02-17 on contain it (the FY2022 10-K's segment CarelonRx)"
+   },
+   {
+    "term": "IngenioRx",
+    "first_seen": "2017-10-25",
+    "approx": true,
+    "note": "Anthem, Inc.'s pharmacy benefit manager (ELV 2008-2009); the earliest file date in EDGAR full-text search results under CIK 1156039 (the 10-Q 0001156039-17-000013; years 2009-2023 searched 2026-12-22; an upper bound, so approx); only ELV's models from 2021-02-19 to 2023-02-10 contain it (the FY2020 and FY2021 10-Ks' segment)"
+   },
+   {
+    "term": "Victoza",
+    "first_seen": "2008-09-26",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 147 hits, 100 returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Tresiba",
+    "first_seen": "2012-04-30",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 115 hits, 100 returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Ryzodeg",
+    "first_seen": "2012-04-30",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 96 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "NovoThirteen",
+    "first_seen": "2012-10-31",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 69 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Fiasp",
+    "first_seen": "2013-02-01",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 67 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "NovoEight",
+    "first_seen": "2013-11-01",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 75 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Xultophy",
+    "first_seen": "2014-05-02",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 82 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Saxenda",
+    "first_seen": "2014-09-09",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 80 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Refixia",
+    "first_seen": "2017-03-24",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 56 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Rebinyn",
+    "first_seen": "2017-06-01",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Ozempic",
+    "first_seen": "2017-12-08",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 82 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Esperoct",
+    "first_seen": "2019-02-20",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 46 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Rybelsus",
+    "first_seen": "2019-09-23",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 55 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Sogroya",
+    "first_seen": "2020-10-30",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 32 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Wegovy",
+    "first_seen": "2021-06-07",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 61 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "CagriSema",
+    "first_seen": "2022-02-02",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 33 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Alhemo",
+    "first_seen": "2023-11-02",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 16 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Awiqli",
+    "first_seen": "2024-03-22",
+    "approx": true,
+    "note": "a Novo Nordisk brand name (NOV 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 353278 (from 2001; 18 hits, all returned; searched 2026-12-22); an upper bound, so approx"
+   },
+   {
+    "term": "Brilinta",
+    "first_seen": "2009-02-06",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-09-000234; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Vimovo",
+    "first_seen": "2009-08-12",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-09-001974; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Brilique",
+    "first_seen": "2010-02-05",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-10-000282; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Kombiglyze",
+    "first_seen": "2010-12-03",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-10-003601; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Caprelsa",
+    "first_seen": "2011-08-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-11-003129; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Forxiga",
+    "first_seen": "2012-05-10",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0000950103-12-002508; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Epanova",
+    "first_seen": "2013-05-28",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-13-000690; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Xigduo",
+    "first_seen": "2013-11-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-13-001477; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Movantik",
+    "first_seen": "2014-06-13",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-14-000915; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Duaklir",
+    "first_seen": "2014-11-03",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-14-001412; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Tagrisso",
+    "first_seen": "2015-11-13",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-15-001360; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Zurampic",
+    "first_seen": "2015-12-23",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-15-001505; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Bevespi",
+    "first_seen": "2016-04-26",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001191638-16-001981; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Imfinzi",
+    "first_seen": "2017-05-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-003907; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Calquence",
+    "first_seen": "2017-10-31",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-009831; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Fasenra",
+    "first_seen": "2017-11-15",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-17-010682; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Lokelma",
+    "first_seen": "2018-03-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-18-002916; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Lumoxiti",
+    "first_seen": "2018-09-14",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-18-010171; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Breztri",
+    "first_seen": "2019-06-19",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-19-007455; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Enhertu",
+    "first_seen": "2019-12-23",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-19-014166; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Koselugo",
+    "first_seen": "2020-04-14",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-20-004015; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Trixeo",
+    "first_seen": "2020-10-19",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-20-011247; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Vaxzevria",
+    "first_seen": "2021-04-30",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001104659-21-059065; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Saphnelo",
+    "first_seen": "2021-08-02",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-21-008378; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Evusheld",
+    "first_seen": "2021-12-09",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-21-012962; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Beyfortus",
+    "first_seen": "2022-09-16",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-22-012612; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "DUPIXENT",
+    "first_seen": "2016-10-05",
+    "approx": true,
+    "note": "Sanofi and Regeneron's dupilumab (SNW 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 335 hits, the search up to 2016-10-04 returns none; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "ALTUVIIIO",
+    "first_seen": "2022-10-28",
+    "approx": true,
+    "note": "Sanofi's efanesoctocog alfa (SNW 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 49 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Imjudo",
+    "first_seen": "2022-10-24",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-22-014037; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Airsupra",
+    "first_seen": "2023-01-11",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-000275; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Truqap",
+    "first_seen": "2023-11-17",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-014510; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Wainua",
+    "first_seen": "2023-12-22",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-23-015901; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Datroway",
+    "first_seen": "2025-01-21",
+    "approx": true,
+    "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-25-000565; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "AUBAGIO",
+    "first_seen": "2011-07-28",
+    "approx": true,
+    "note": "Sanofi's teriflunomide (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 150 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "TOUJEO",
+    "first_seen": "2014-04-29",
+    "approx": true,
+    "note": "Sanofi's insulin glargine 300 U/mL (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 113 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "PRALUENT",
+    "first_seen": "2014-11-20",
+    "approx": true,
+    "note": "Sanofi and Regeneron's alirocumab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 256 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "KEVZARA",
+    "first_seen": "2017-02-01",
+    "approx": true,
+    "note": "Sanofi and Regeneron's sarilumab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 94 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Zynquista",
+    "first_seen": "2018-07-31",
+    "approx": true,
+    "note": "Sanofi's and Lexicon's sotagliflozin (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 12 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Sarclisa",
+    "first_seen": "2019-12-09",
+    "approx": true,
+    "note": "Sanofi's isatuximab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 117 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "EUROAPI",
+    "first_seen": "2021-01-19",
+    "approx": true,
+    "note": "The ingredients business Sanofi distributed in 2022 (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 46 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Opella",
+    "first_seen": "2022-02-23",
+    "approx": true,
+    "note": "Sanofi's consumer healthcare business (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 49 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "ORKAMBI",
+    "first_seen": "2015-04-30",
+    "approx": true,
+    "note": "Vertex's brand name for lumacaftor with ivacaftor (VRTX 2014-2021); first in Vertex's Q1 2015 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "SYMDEKO",
+    "first_seen": "2018-02-13",
+    "approx": true,
+    "note": "Vertex's brand name for tezacaftor with ivacaftor (VRTX 2014-2021); first in Vertex's 8-K of 2018-02-12 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "TRIKAFTA",
+    "first_seen": "2019-10-22",
+    "approx": true,
+    "note": "Vertex's brand name for elexacaftor, tezacaftor and ivacaftor (VRTX 2014-2021); first in Vertex's 8-K of 2019-10-21 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "KAFTRIO",
+    "first_seen": "2020-07-31",
+    "approx": true,
+    "note": "Vertex's brand name for the same triple combination in Europe (VRTX 2014-2021); first in Vertex's Q2 2020 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "CASGEVY",
+    "first_seen": "2023-12-08",
+    "approx": true,
+    "note": "Vertex's brand name for exagamglogene autotemcel (VRTX 2022-2026); first in Vertex's 8-K of 2023-12-08 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "ALYFTREK",
+    "first_seen": "2024-12-20",
+    "approx": true,
+    "note": "Vertex's brand name for vanzacaftor, tezacaftor and deutivacaftor (VRTX 2022-2026); first in Vertex's 8-K of 2024-12-20 among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "JOURNAVX",
+    "first_seen": "2025-02-11",
+    "approx": true,
+    "note": "Vertex's brand name for suzetrigine (VRTX 2022-2026); first in Vertex's Q4 2024 release among the filings downloaded for that batch, so approx"
    }
   ]
  }

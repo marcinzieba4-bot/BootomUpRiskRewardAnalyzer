@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  AZN  ·  AstraZeneca PLC  ·  $45.18  ·  RETROSPECTIVE as of 2019-09-20
+  Signal: ✕ AVOID   Ratio B: 9.17x   Adj gap: -0.27  [MODESTLY OVERVALUED]
+  Point-in-time: 13 sources, latest published 2019-09-20; latest print Q2 2019 (Jul 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cardiovascular, Renal &   $     8.3  $   8.3  $   7.6      +0.0      -0.7
+    -7.7% revenues in FY18
+  Oncology                  $     7.5  $   7.5  $   6.8      +0.0      -0.7
+    +49.8% revenues in FY18
+  Respiratory               $     6.1  $   6.1  $   5.6      +0.0      -0.5
+    +4.4% revenues in FY18
+  Other Disease Areas       $     4.2  $   4.2  $   3.9      +0.0      -0.3
+    -18.2% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    26.1  $  26.1  $  23.9      +0.0      -2.2
+  FY2019E = FY18 $22.09B × (1 + 18.0%: Q2 2019 growth at constant exchange rates, applied to the year); split pro rata to FY18 product sales by therapy area (FY2018 20-F)
+  Q2 2019 (Jul 25): sales $5.82B +13.0%; US sales +16.2%; rest of the world +12.5%; gross margin 81.41% (+152.9bp);
+  pre-tax margin 2.42% (-557.1bp); EPS $0.05 vs $0.14
+  US and rest-of-world sales: US product sales $1,877M against $1,615M, the rest of the world (the total less the US) $3,841M against $3,415M (as reported in dollars; the release's product sales by region); sales growth at constant exchange rates +18% (total revenue: +18% at constant exchange rates, +13% actual; product sales alone +19%); diluted EPS $0.10 against $0.27 per ordinary share; the company's Core EPS $0.73 per ordinary share (shown only); total revenue is product sales $5,718M and collaboration revenue $105M, the income statement's headline from Q1 2015; the gross margin is on product sales
+  FY19 guide (Q4 2018 release, Q1 2019 release, Q2 2019 release): no statutory EPS range; EPS $1.75-1.85 on the Core measure ('AstraZeneca reiterates its Core EPS guidance of $3.50 to $3.70 over the full year', per ordinary share; shown only: it excludes restructuring costs and the amortization of acquired intangibles, which recur); no sales guide in numbers; sales at constant exchange rates in words: 'Product Sales: a high single-digit percentage increase' (Q4 2018 release); sales at constant exchange rates in words: 'Product Sales: a high single-digit percentage increase' (Q1 2019 release); sales at constant exchange rates in words: 'Product Sales in FY 2019 are now expected to increase by a low double-digit percentage' (Q2 2019 release)
+
+  FY2019E EPS check:  $26.1B × 9.0% pre-tax × (1−-2.9%) ÷ 2.624B  =  $0.92  (FY2019E: every FY19 EPS target excludes restructuring costs and the amortization of acquired intangibles, which recur (shown only), FY18's $0.85 stands)
+  FY2021E BEAR check: $26.1B × 9.0% ÷ 2.545B  =  $0.95  (scenario $0.14)
+  FY2021E BULL check: $23.9B × 9.4% ÷ 2.545B  =  $0.91  (scenario $1.21)
+  Every 1pp of pre-tax margin ≈ $0.10 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  US sales growth                    -23.0%   ≥-6.0%   ≥10.0%   ≥16.0%    +16.2%  ★ XBULL  ████
+  Rest-of-world sales growth          +1.0%    ≥6.0%   ≥12.0%   ≥19.0%    +12.5%  ▲ BULL  ███░
+  Total sales growth                  +1.0%    ≥6.0%   ≥11.0%   ≥14.0%    +13.0%  ▲ BULL  ███░
+  Gross margin change               -250.0bp  ≥-60.0bp  ≥140.0bp  ≥190.0bp  +152.9bp  ▲ BULL  ███░
+  Pre-tax margin change             -600.0bp  ≥-250.0bp  ≥100.0bp  ≥520.0bp  -557.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   2.92 / 4.00  (back-solved from $45 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.65  →  Gap -0.27  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 sales -1.7% (US sales +11.5%, rest of the world +1.4%), Cardiovascular, Renal & Metabolism 32% of sales; Q2 gross margin 81.41% (+152.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 53.2x FY19E vs a 24.9x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 sales guide in numbers, Q2 2019 growth at constant exchange rates +18% vs a -2.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY18 year-end cash and cash equivalents $4.83B, FY18 free cash flow $1.57B, dividend $1.40 a year, 'Net cash distributions to shareholders were $3,450 million (2017: $3,476 million), including dividends of $3,484 million (2017: $3,519 million).' (FY2018 20-F)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  US sales growth                     +16.2%    -23.0%  -39.2%  Generic entry and price pressure cut …
+  Rest-of-world sales growth          +12.5%     +1.0%  -11.5%  Price cuts, competition and currency …
+  Total sales growth                  +13.0%     +1.0%  -12.0%  Franchise declines outrun new products
+  Gross margin change               +152.9bp  -250.0bp  -402.9bp  Mix, write-downs and costs raise cost…
+  Pre-tax margin change             -557.1bp  -600.0bp  -42.9bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$11  (model)  /  $1 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: US sales growth went from +20.1% (Q1 2019) to +16.2% (Q2 2019);
+  the bear case needs US demand losses that growth elsewhere (+12.5% now)
+  and the cost base no longer absorb. Generic entry after the patent expiries the annual reports name and price pressure drive the
+  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.85  (FY2019E: every FY19 EPS target excludes restructuring costs and the amortization of acquired intangibles, which recur (shown only), FY18's $0.85 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2009 8.5x, 2010 7.4x, 2011 5.6x, 2012 8.1x, 2013 21.9x, 2014 59.7x, 2015 27.2x, 2016 18.7x, 2017 22.5x, 2018 38.8x, 2019 41.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18/share
+  Current $45 vs Updated EPP $18:  +153%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $18:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  US sales growth                             -6.0      -22.2   BASE floor (vs +16 now)
+  Rest-of-world sales growth                   6.0       -6.5   BASE floor (vs +12 now)
+  Total sales growth                           6.0       -7.0   BASE floor (vs +13 now)
+  Gross margin change                        -60.0     -212.9   BASE floor (vs +153 now)
+  Pre-tax margin change                     -250.0     +307.1   BASE floor (vs -557 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.85 × (1+17.5%)² = $1.17
+  At 24x P/E (conservative):  $28/share
+  + Cumul. dividends (2yr):  +$2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $28  (▼17 from $45)
+  Conservative total return:  -31% over 2yr  = -16%/yr
+
+  17.5% EPS growth is what is left once the premium multiple (53.2x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2021E EPS of $1.76,
+  i.e. 44.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $35.30  –  $45.69  (at 95th pct of range)
+  Annual dividend:      $1.40/share  (yield 3.1%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.43
+  1-sigma range (1yr):  $35  –  $56  ($45 ± 23%)
+  2-sigma range (1yr):  $24  –  $66
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~4.3σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.4 beta: the stock is +27% off its January
+  low while US sales growth went from +20.1% (Q1 2019) to +16.2% (Q2 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.14   7.2x  $      1     5.3%      4.8%    +0.4pp  EPS -58.7%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        1.21  24.9x  $     30    18.4%     16.8%    +1.6pp  EPS +19.5%/yr (Q2 CER growth + margin + buyback); P/E at its 10-yr median
+  BULL        1.21  41.4x  $     50    64.2%     58.8%    +5.4pp  EPS +19.5%/yr (FY09-FY18 CAGR); P/E holds its 75th pct
+  XBULL       2.39  53.4x  $    128    12.1%     19.6%    -7.4pp  EPS +67.8%/yr (best 2-yr run FY09-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $53  /  Market EV: $60  /  Current: $45
+  Conservative EV (2yr, ④): $28 + $2.88 divs = $31 total value
+  Downside (→ Bear $1): 97.8%   Upside (→ Bull $50): 10.7%   Ratio B 9.17x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $45 the market needs $60 in two years —
+  above the BULL case. That is a market composite of 2.92 against a model
+  read of 2.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       9.17x    +153%    -0.27  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.23x    +153%    +0.32  MODESTLY UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +153%    -0.66  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.48x    +153%    -0.23  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         11.57x    +153%    -0.31  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             9.17x    +153%    +0.03  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 9.17x    +121%    -0.27  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    9.17x    +153%    -0.15  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2019 print (late October) — the next read on US sales (+16.2% now) and the guide
+  (2) Gross margin — +152.9bp in Q2 2019: cost of sales against mix and write-downs, what must hold if US sales do not
+  (3) FY19 EPS target on the Core measure $1.75-1.85 (Q2 2019 release; shown only)
+  (4) Pre-tax margin — 2.42% in Q2 2019 (-557.1bp): where restructuring, amortization and impairment charges land
+  (5) Capital return at 53x — dividends paid $2,432M in the year to date, against $2,363M (Q2 2019 release, cash flow statement): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $18  |  ADD below ~$26  |  TRIM above $50
+════════════════════════════════════════════════════════════════════════
+

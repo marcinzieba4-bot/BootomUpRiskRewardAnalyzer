@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOV",
+ "company": "Novo Nordisk A/S",
+ "as_of": "2008-09-26",
+ "price_date": "2008-09-26",
+ "price": 285.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals with Novo Nordisk's rule-T thresholds, from the company announcements and annual reports it filed on Form 6-K",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the Annual Report 2007: 'Novo Nordisk is a focused healthcare company headquartered in Denmark.'; 'Novo Nordisk is a world leader in diabetes care.'; 'Novo Nordisk has a generally low short-term exposure to patent expiration, but, like other branded products, is exposed to competition.'; diabetes care 73% of 2007 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the Annual Report 2007: 'Novo Nordisk is a focused healthcare company headquartered in Denmark.'; 'Novo Nordisk is a world leader in diabetes care.'; 'Novo Nordisk has a generally low short-term exposure to patent expiration, but, like other branded products, is exposed to competition.'; diabetes care 73% of 2007 sales. The kind is DURABLE: no annual report read for these dates calls the business cyclical; no disruption theme in the registry is live for a health care company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.43x; +33% to EPP floor; model-vs-market gap -0.30; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.43,
+  "ratio_b_fmt": "0.43x",
+  "epp": 214.24,
+  "epp_gap_pct": 33.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.031,
+  "adj_composite": 1.981,
+  "market_composite": 2.28,
+  "adj_gap": -0.3,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 14.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.39,
+    "pe": 16.5,
+    "price": 220.94,
+    "desc": "EPS +0.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 17.32,
+    "pe": 19.6,
+    "price": 339.47,
+    "desc": "EPS +13.7%/yr (FY08 LC sales outlook + margin + buyback); P/E at its 7.5-yr median"
+   },
+   "BULL": {
+    "eps": 19.09,
+    "pe": 22.7,
+    "price": 433.34,
+    "desc": "EPS +19.4%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.03,
+    "pe": 27.0,
+    "price": 675.81,
+    "desc": "EPS +36.7%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 33.0,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 33.0,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 33.0,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 14.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 33.0,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 33.0,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 33.0,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 12.0,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 33.0,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "NOVO B (retrospective, 2008-09-26) ◉ BUY — Ratio B 0.43x (22.5% downside to Bear DKK 220.94 / +52.0% upside to Bull DKK 433.34) | Adj composite 1.98 vs market 2.28: gap -0.30 [MODESTLY OVERVALUED] | +33% above the EPP floor DKK 214.24 (16x FY08E DKK 13.39) | Conservative 2-yr case: +14.7% total (+7.3%/yr) | At 21.3x FY08E the 15% hurdle price DKK 376.91 sits between the BASE and BULL cases; diabetes care sales +4.6% and operating margin +43.8bp in Q2 2008, forward sales +11-13% (FY08 local-currency sales outlook); no theme in the registry is live for a health care company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "NN2",
+   "published": "2003-02-20",
+   "release_time": "its 6-K accepted 2003-02-20 16:28 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Financial Report 2002 (6-K, accession 0001156973-03-000290)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000115697303000290/u45853e6vk.htm",
+   "supports": "the summary 1997-2002: turnover, the therapy areas, operating profit, diluted EPS and shares of 1997 and 1998; rule T's 1998 and 1999 changes"
+  },
+  {
+   "id": "NN4",
+   "published": "2004-02-25",
+   "release_time": "its 6-K accepted 2004-02-25 13:58 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Financial Report 2003 (6-K, accession 0001156973-04-000211)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000115697304000211/u47159e6vk.htm",
+   "supports": "the summary 1999-2003: turnover, the segments, operating profit, diluted EPS and shares of 1999; rule T's 2000 changes"
+  },
+  {
+   "id": "NN6",
+   "published": "2005-02-22",
+   "release_time": "its 6-K accepted 2005-02-22 13:58 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2004 (6-K, accession 0001208646-05-000095)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864605000095/c91352_6k.htm",
+   "supports": "the summary 2000-2004 under IFRS: sales, the segments, operating profit, diluted EPS and shares of 2000; rule T's 2001 changes"
+  },
+  {
+   "id": "NN8",
+   "published": "2006-02-07",
+   "release_time": "its 6-K accepted 2006-02-06 20:26 Copenhagen time, after the 17:00 close: counted from the next trading day",
+   "title": "Novo Nordisk A/S, Annual Report 2005 (6-K, accession 0001208646-06-000090)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864606000090/c93471.htm",
+   "supports": "the summary 2001-2005: sales, the segments, operating profit, diluted EPS and shares of 2001; rule T's 2002 changes"
+  },
+  {
+   "id": "NN10",
+   "published": "2007-02-09",
+   "release_time": "its 6-K accepted 2007-02-09 16:16 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2006 (6-K, accession 0001208646-07-000097)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864607000097/c95764.htm",
+   "supports": "the FY2006 history vintage: the summary 2002-2006 (sales, the segments, operating profit, profit before income taxes, diluted EPS and shares); rule T's 2003-2006 changes; the business and patent sentences"
+  },
+  {
+   "id": "NN16",
+   "published": "2008-02-11",
+   "release_time": "its 6-K accepted 2008-02-11 12:30 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Annual Report 2007 (6-K, accession 0001208646-08-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864608000040/c97940.htm",
+   "supports": "the FY2007 history vintage: the summary 2003-2007 on the split basis; the business and patent sentences"
+  },
+  {
+   "id": "NN15",
+   "published": "2008-01-31",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial statement for 2007 (6-K, accession 0001208646-08-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864608000031/c97926.txt",
+   "supports": "the Q4 2007 print, the 2007 figures, the 2008 outlook, the proposed dividend of DKK 4.50"
+  },
+  {
+   "id": "NN17",
+   "published": "2008-04-30",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial statement for the first three months of 2008 (6-K, accession 0001208646-08-000113)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864608000113/c98404.htm",
+   "supports": "the Q1 2008 print and the 2008 outlook"
+  },
+  {
+   "id": "NN18",
+   "published": "2008-08-07",
+   "release_time": "the announcement's investor conference call is at 13.00 CET the same day, so it was public before the 17:00 Copenhagen close",
+   "title": "Novo Nordisk A/S, Financial statement for the first six months of 2008 (6-K, accession 0001208646-08-000218)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864608000218/c99004.htm",
+   "supports": "the Q2 2008 print and the 2008 outlook"
+  },
+  {
+   "id": "NN13",
+   "published": "2007-11-26",
+   "release_time": "its 6-K accepted 2007-11-26 12:28 Copenhagen time, before the 17:00 close",
+   "title": "Novo Nordisk A/S, Novo Nordisk stock split information (6-K, accession 0001208646-07-000555)",
+   "url": "https://www.sec.gov/Archives/edgar/data/353278/000120864607000555/c97594.txt",
+   "supports": "the split of each B share of DKK 2 into two of DKK 1 on 3 December 2007"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-09-26",
+   "title": "Yahoo Finance daily prices, Novo Nordisk A/S B shares (Copenhagen: NOVO B, NOVO-B.CO, Danish kroner) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOVO-B.CO/history",
+   "supports": "close DKK 285.00 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 7.5-yr P/E distribution from 2001-04-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

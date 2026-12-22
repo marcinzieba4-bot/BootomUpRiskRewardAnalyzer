@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRK  ·  Merck & Co., Inc.  ·  $61.87  ·  RETROSPECTIVE as of 2016-11-18
+  Signal: ✕ AVOID   Ratio B: 7.12x   Adj gap: -0.05  [FAIRLY VALUED]
+  Point-in-time: 17 sources, latest published 2016-11-18; latest print Q3 2016 (Oct 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceutical segment    $    35.2  $  35.2  $  31.9      +0.0      -3.3
+    -3.5% revenues in FY15
+  Other segments (as the 1  $     3.7  $   3.7  $   3.4      +0.0      -0.3
+    -36.5% revenues in FY15
+  Other revenues            $     1.1  $   1.1  $   1.0      +0.0      -0.1
+    +141.9% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    40.0  $  40.0  $  36.3      +0.0      -3.7
+  FY2016E = FY15 $39.50B × (1 + 1.1%: FY16 revenue guide midpoint); split pro rata to FY15 sales by segment, the rest as other revenues (FY2015 10-K)
+  Q3 2016 (Oct 25): revenues $10.54B +4.6%; U.S. +7.0%; international +3.0%; gross margin 67.64% (+498.2bp);
+  pre-tax margin 27.40% (+360.5bp); EPS $0.78 vs $0.64
+  U.S. and international sales: U.S. sales $5,063M +7%, international $5,474M +3% (the release's sales table by geography, as stated); sales growth ex-exchange +6.0% (sales +4.6% as the statement of operations reports them; foreign exchange -1 points as the release states it, so +6% excluding exchange (acquisitions and divestitures in, as published) ('Worldwide sales were $10.5 billion for the third quarter of 2016, an increase of 5 percent compared with the third quarter of 2015, including a 1 percent negative impact from foreign exchange.')); GAAP diluted EPS $0.78 against $0.64; the release's headline: 'Third-Quarter 2016 GAAP EPS Was $0.78; Third-Quarter Non-GAAP EPS Was $1.07' (the non-GAAP figure is shown only: it removes the amortization of acquired intangibles and the restructuring costs, which recur)
+  FY16 guide (Q4 2015 release, Q1 2016 release, Q2 2016 release, Q3 2016 release): GAAP EPS $2.02-2.09; the company's non-GAAP EPS $3.71-3.78 (shown only: it also removes the recurring amortization of acquired intangibles and the restructuring costs, Q3 2016 release); the GAAP range's one-off test: its reconciliation's one-off items (Restructuring costs 900 before tax, the recurring acquisition- and divestiture-related costs left out) come to about $0.27 a share after tax against the GAAP range (midpoint $2.055 against about $0.27 of one-offs a share; a negative figure is a net benefit); revenue $39.7-40.2B (+0.5% to +1.8% on FY15's $39.50B): 'Merck has narrowed and raised its full-year 2016 revenue range to be between $39.7 billion and $40.2 billion, including an approximately 2 percent negative impact from foreign exchange at mid-October exchange rates.'
+
+  FY2016E EPS check:  $40.0B × 13.7% pre-tax × (1−17.4%) ÷ 2.786B  =  $1.62  (FY2016E GAAP EPS, guide midpoint)
+  FY2018E BEAR check: $40.0B × 13.7% ÷ 2.667B  =  $1.69  (scenario $0.30)
+  FY2018E BULL check: $36.3B × 14.1% ÷ 2.667B  =  $1.58  (scenario $2.19)
+  Every 1pp of pre-tax margin ≈ $0.12 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                  -12.0%   ≥-5.0%    ≥1.0%    ≥8.0%     +7.0%  ▲ BULL  ███░
+  International sales growth         -12.0%   ≥-4.0%    ≥3.0%   ≥11.0%     +3.0%  ▲ BULL  ███░
+  Net sales growth                   -14.0%   ≥-4.0%    ≥5.0%   ≥16.0%     +4.6%  ◦ BASE  ██░░
+  Gross margin change               -510.0bp  ≥-310.0bp  ≥-110.0bp  ≥190.0bp  +498.2bp  ★ XBULL  ████
+  Pre-tax margin change             -1000.0bp  ≥-600.0bp  ≥-190.0bp  ≥760.0bp  +360.5bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   2.96 / 4.00  (back-solved from $62 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj -0.10  →  Adj composite 2.91  →  Gap -0.05  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY15 sales -6.5% (U.S. +2.6%, international -12.7%), Pharmaceutical segment 88% of sales; Q3 gross margin 67.64% (+498.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.1x FY16E vs a 23.0x 5.9-yr median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  Growth vs own history: FY16 sales guide +0.5-1.8% vs a -5.3% 4-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY15 year-end cash and short-term investments $13.43B, FY15 free cash flow $11.14B, dividend $1.84 a year, dividends $0.46 a quarter; purchases of treasury stock $4,186.0M in 2015 (FY2015 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +7.0%    -12.0%  -19.0%  Generic entry as U.S. patents expire
+  International sales growth           +3.0%    -12.0%  -15.0%  Price cuts, competition and currency …
+  Net sales growth                     +4.6%    -14.0%  -18.6%  Exclusivity losses outrun new products
+  Gross margin change               +498.2bp  -510.0bp  -1008.2bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +360.5bp  -1000.0bp  -1360.5bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19  (model)  /  $4 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: U.S. sales growth went from +6.0% (Q2 2016) to +7.0% (Q3 2016);
+  the bear case needs U.S. exclusivity losses that international growth (+3.0% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.06  (FY2016E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2011 14.8x, 2012 18.6x, 2013 27.8x, 2014 12.2x, 2015 31.0x, 2016 23.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43/share
+  Current $62 vs Updated EPP $43:  +43%  ⚠ far above floor — large drawdown room
+  Bear $4 vs Updated EPP $43:  -91%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                           -5.0      -12.0   BASE floor (vs +7 now)
+  International sales growth                  -4.0       -7.0   BASE floor (vs +3 now)
+  Net sales growth                            -4.0       -8.6   BASE floor (vs +5 now)
+  Gross margin change                       -310.0     -808.2   BASE floor (vs +498 now)
+  Pre-tax margin change                     -600.0     -960.5   BASE floor (vs +360 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.06 × (1+1.3%)² = $2.11
+  At 23x P/E (conservative):  $49/share
+  + Cumul. dividends (2yr):  +$3.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $49  (▼13 from $62)
+  Conservative total return:  -15% over 2yr  = -8%/yr
+
+  1.3% EPS growth is what is left once the premium multiple (30.1x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2018E EPS of $2.53,
+  i.e. 10.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.97  –  $65.46  (at 79th pct of range)
+  Annual dividend:      $1.84/share  (yield 3.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $49  –  $75  ($62 ± 22%)
+  2-sigma range (1yr):  $35  –  $88
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  A diversified health care company with a 0.9 beta: the stock is +27% off its February
+  low while U.S. sales growth went from +6.0% (Q2 2016) to +7.0% (Q3 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.30  14.3x  $      4     5.0%      4.7%    +0.3pp  EPS -61.7%/yr (worst year FY11-FY15, capped at 0%); P/E to its 10th pct
+  BASE        2.19  23.0x  $     50    17.6%     16.4%    +1.2pp  EPS +3.3%/yr (FY16 guide + margin + buyback); P/E at its 5.9-yr median
+  BULL        2.19  32.1x  $     70    61.3%     57.2%    +4.1pp  EPS +3.3%/yr (FY11-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.18  36.5x  $    153    16.1%     21.7%    -5.6pp  EPS +42.7%/yr (best 2-yr run FY11-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $77  /  Market EV: $82  /  Current: $62
+  Conservative EV (2yr, ④): $49 + $3.79 divs = $52 total value
+  Downside (→ Bear $4): 93.5%   Upside (→ Bull $70): 13.1%   Ratio B 7.12x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $62 the market needs $82 in two years —
+  above the BULL case. That is a market composite of 2.96 against a model
+  read of 2.91: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.12x     +43%    -0.05  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.14x     +43%    +0.28  MODESTLY UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +43%    -0.33  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.71x     +43%    -0.01  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.44x     +43%    -0.10  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.12x     +43%    +0.25  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.12x     +25%    +0.05  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.12x     +43%    +0.10  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2016 print (early February) — the next read on U.S. sales (+7.0% now) and the guide
+  (2) Gross margin — +498.2bp in Q3 2016: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) FY16 GAAP EPS guide $2.02-2.09 (Q3 2016 release)
+  (4) Pre-tax margin — 27.40% in Q3 2016 (+360.5bp): where restructuring costs and legal charges land
+  (5) Capital return at 30x — dividends as the latest 10-K states them; the release states no new dividend rate: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $43  |  ADD below ~$42  |  TRIM above $70
+════════════════════════════════════════════════════════════════════════
+

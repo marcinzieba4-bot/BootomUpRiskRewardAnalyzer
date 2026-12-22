@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  WLP  ·  WellPoint, Inc.  ·  $76.68  ·  RETROSPECTIVE as of 2011-06-03
+  Signal: ◎ ACCUMULATE   Ratio B: 0.84x   Adj gap: -0.48  [MODESTLY OVERVALUED]
+  Point-in-time: 12 sources, latest published 2011-06-03; latest print Q1 2011 (Apr 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E operating revenue, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2011E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial                    $ 35.89  $35.89  $52.86    +0.00   +16.97
+    -7.2% operating revenue in FY10
+  Consumer                      $ 16.66  $16.66  $24.54    +0.00    +7.88
+    -0.3% operating revenue in FY10
+  Other                         $  7.34  $ 7.34  $10.81    +0.00    +3.47
+    -3.2% operating revenue in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 59.89  $59.89  $88.21    +0.00   +28.32
+  FY2011E = FY10 $57.844B × (1 + 3.6%: FY11 operating revenue guide (Q1 2011 release)); split pro rata to FY10 operating revenue from external customers (FY10 growth)
+  Q1 2011 (Apr 27): operating revenue $14.655B -1.3% YoY (+1.7% QoQ); premiums -1.6%; administrative fees and other revenue +4.0%;
+  benefit expense ratio 82.05% (+22.3bp); SG&A expense ratio 14.17% (-47.8bp); operating gain margin 9.21% (+54.5bp); EPS $2.44 vs $1.96
+  Operating revenue $14,654.8M vs $14,843.1M a year earlier, $14,416.2M the quarter before (premiums, administrative fees and other revenue); premiums $13,684.1M (-1.6%), administrative fees $962.0M and other revenue $8.7M (+4.0% together); net investment income $184.8M (-8.1%), outside operating revenue; diluted EPS $2.44 vs $1.96 a year earlier (GAAP; 'Net income was $2.44 per share, including net investment gains of $0.09 per share'); diluted shares 379.3M vs 446.6M a year earlier; medical members 34.2M at the quarter's end
+  FY11 guide (Q4 2010 release, 8-K of 2011-02-23, Q1 2011 release): no EPS range in numbers (Q1 2011 release: 'at least $6.70 per share', a one-sided bound); operating revenue about $59.9B (+3.6% on FY10's $57.84B; Q1 2011 release); no operating margin guide in numbers
+
+  FY2011E EPS check:  $59.890B × 7.5% pre-tax × (1−33.7%) ÷ 0.379B  =  $7.88  (FY2011E: no numeric EPS guide: the Q1 2011 release's 'at least $6.70 per share' is a one-sided bound, no field (the CAT rule), FY10's $6.94 stands)
+  FY2013E BEAR check: $59.890B × 7.5% ÷ 0.438B  =  $6.83  (scenario $3.42)
+  FY2013E BULL check: $88.210B × 7.9% ÷ 0.438B  =  $10.60  (scenario $9.55)
+  Every 1pp of pre-tax margin ≈ $1.047 EPS ≈ $14.34/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     -1.6%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   +22.3bp  ◦ BASE  ██░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%     +4.0%  ⚠ BEAR  █░░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp   -47.8bp  ◦ BASE  ██░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   +54.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.22 / 4.00  (back-solved from $76.68 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.74  →  Gap -0.48  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 operating revenue -4.9%, premiums -4.3%, benefit expense ratio 83.24%; Q1 benefit expense ratio 82.05% (+22bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.0x FY11E vs a 13.7x 9.6-yr median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
+    -  Growth vs own history: FY11 operating revenue guide +3.6% vs a 23.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY10 cash and investments $20.24B, cash flows from operations $1.42B, debt-to-total-capital 27.3%, dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         -1.6%    +11.0%  +12.6%  Fully insured membership and premium …
+  Benefit expense ratio                +22.3bp  +250.0bp  +227.7bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)         +4.0%     -7.0%  -11.0%  Self-funded clients and services shrink
+  SG&A expense ratio                   -47.8bp   +20.0bp  +67.8bp  Administrative costs outgrow revenue
+  Operating gain margin change         +54.5bp  -120.0bp  -174.5bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43.59  (model)  /  $20.18 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: operating revenue went from -4.3% (Q4 2010) to -1.3% YoY (Q1 2011), +1.7% on the quarter before;
+  the bear case needs the benefit expense ratio (+22.3bp YoY now) rising further
+  and premium growth (-1.6% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.94  (FY2011E: no numeric EPS guide: the Q1 2011 release's 'at least $6.70 per share' is a one-sided bound, no field (the CAT rule), FY10's $6.94 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2001 12.4x, 2002 10.4x, 2003 9.9x, 2004 12.0x, 2005 14.1x, 2006 14.0x, 2007 13.4x, 2008 6.2x, 2009 3.0x, 2010 6.8x, 2011 8.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $69.40/share
+  Current $76.68 vs Updated EPP $69.40:  +10%  moderate distance to floor
+  Bear $20.18 vs Updated EPP $69.40:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0      +20.6   BASE floor (vs -2 now)
+  Benefit expense ratio                        120.0      +97.7   BASE floor (vs +22 now)
+  Fee revenue (admin fees+other)                 9.0       +5.0   BASE floor (vs +4 now)
+  SG&A expense ratio                           -30.0      +17.8   BASE floor (vs -48 now)
+  Operating gain margin change                 -10.0      -64.5   BASE floor (vs +54 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.94 × (1+0.0%)² = $6.94
+  At 13x P/E (conservative):  $90.22/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $90.22  (▲13.54 from $76.68)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 11.0x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2013E EPS of $5.74,
+  i.e. -9.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $46.52  –  $81.92  (at 85th pct of range)
+  Annual dividend:      $1.00/share  (yield 1.3%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $58.05  –  $95.31  ($76.68 ± 24%)
+  2-sigma range (1yr):  $39.41  –  $113.95
+  ────────────────────────────────────────────────────────────
+  Bear $20.18 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +62% off its July
+  low (52 weeks) while operating revenue went from -4.3% (Q4 2010) to -1.3% YoY (Q1 2011), +1.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.42    5.9x  $  20.18    40.7%     14.4%   +26.3pp  EPS -29.8%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        6.42   13.7x  $  87.95    44.2%     50.1%    -5.9pp  EPS -3.8%/yr (FY11 guide + margin + buyback); P/E at its 9.6-yr median
+  BULL        9.55   15.1x  $ 144.21    12.7%     29.9%   -17.2pp  EPS +17.3%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.33   16.3x  $ 200.98     2.4%      5.6%    -3.3pp  EPS +33.3%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70.20  /  Market EV: $101.42  /  Current: $76.68
+  Conservative EV (2yr, ④): $90.22 + $2.06 divs = $92.28 total value
+  Downside (→ Bear $20.18): 73.7%   Upside (→ Bull $144.21): 88.1%   Ratio B 0.84x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $76.68 the market needs $101.41 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.22 against a model
+  read of 1.74: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.84x     +10%    -0.48  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.56x     +10%    -0.26  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.12x     +10%    -0.74  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.78x     +10%    -0.43  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.90x     +10%    -0.53  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.84x     +10%    -0.18  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.84x     -15%    -0.28  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.84x     +10%    -0.32  MODESTLY OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2011 print (the quarter ends in Jun) — operating revenue against the FY11 operating revenue guide: +3.6% YoY
+  (2) Medical costs — the benefit expense ratio was 82.05% in Q1 2011 (+22.3bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY11 EPS guide — 'at least $6.70 per share' (Q1 2011 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 14.17% in Q1 2011 (-47.8bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 11x — dividend $1.00 a year ('declared a quarterly dividend to shareholders in the first quarter of 2011 of $0.25 per share', the first; 8-K of 2011-02-23); diluted shares 379.3M vs 446.6M a year earlier
+  ◎ ACCUMULATE  |  EPP floor $69.40  |  ADD below ~$74.76  |  TRIM above $144.21
+════════════════════════════════════════════════════════════════════════
+

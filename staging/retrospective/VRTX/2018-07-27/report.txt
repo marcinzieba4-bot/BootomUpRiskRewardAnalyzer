@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VRTX  ·  Vertex Pharmaceuticals Incorporated  ·  $172.10  ·  RETROSPECTIVE as of 2018-07-27
+  Signal: ◉ BUY   Ratio B: 0.69x   Adj gap: +0.58  [UNDERVALUED]
+  Point-in-time: 5 sources, latest published 2018-07-27; latest print Q2 2018 (2018-07-25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Product revenues, net     $   2.951  $ 2.951  $ 2.951    +0.000    +0.000
+    +28.6% revenues in FY2017
+  Collaborative and royalt  $   0.440  $ 0.440  $ 0.440    +0.000    +0.000
+    +1642.6% revenues in FY2017
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   3.391  $ 3.391  $ 3.391    +0.000    +0.000
+  FY2018E = FY2017 $2.489B × (1 + 36.3%: FY18 product revenue guide $2.9-3B vs FY17's $2.165B (VRT58), applied to the year); split pro rata to FY2017 revenues (the 10-K's product, and collaborative and royalty, revenues)
+  Q2 2018 (2018-07-25): revenue $0.752B +38.2%; net product revenue +45.9%;
+  R&D +16.6%; pre-tax margin 28.80% (+2227.1bp); EPS $0.80 vs $0.07
+  Activity: total revenue $752M vs $544M (net product revenues $750M vs $514M); R&D $338M vs $289M, SG&A $137M vs $127M; income (loss) before income taxes $217M vs $36M; EPS GAAP, diluted
+  FY18: 'TOTAL CF product revenues | 2.9 - 3.0 billion | 2.65 - 2.80 billion' (VRT58, 2018-07-26); no EPS or margin guide (the combined R&D and SG&A expense and tax rate outlooks are components, display only)
+
+  FY2018E EPS check:  $3.391B × 10.6% net ÷ 0.259B  =  $1.39  (FY2018E: no EPS guide, FY17's GAAP $1.04 stands)
+  FY2020E BEAR check: $3.391B × 10.6% ÷ 0.259B  =  $1.39  (scenario $1.04)
+  FY2020E BULL check: $3.391B × 11.0% ÷ 0.259B  =  $1.44  (scenario $1.93)
+  Every 1pp of net margin ≈ $0.13 EPS ≈ $19/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                    -145.0%  ≥-52.0%   ≥41.0%  ≥884.0%    +38.2%  ◦ BASE  ██░░
+  Net product revenue growth        -118.0%  ≥-42.0%   ≥34.0%  ≥105.0%    +45.9%  ▲ BULL  ███░
+  R&D expense growth                 +39.0%   ≤26.0%   ≤14.0%   ≤-3.0%    +16.6%  ◦ BASE  ██░░
+  Opex growth less revenue          +123.0pp  ≤52.0pp  ≤-19.0pp  ≤-850.0pp   -24.3pp  ▲ BULL  ███░
+  Pre-tax margin change             -73980.0bp  ≥-36830.0bp  ≥330.0bp  ≥53060.0bp  +2227.1bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   1.82 / 4.00  (back-solved from $172 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.40  →  Gap +0.58  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY2017 revenue +46.2%; Q2 revenue +38.2%, pre-tax margin 28.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 165.5x FY18E vs a 144.2x 1.6-yr median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: FY18 product revenue guide $2.9-3B vs FY17's $2.165B (VRT58) +33.9-38.6%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash, cash equivalents and marketable securities $2.8B (Q2 2018 release), no dividend; share repurchases ('its Board of Directors has authorized a share repurchase program of up to $500 million of common stock through December 31, 2019' (VRT56)) reach BASE through the diluted share count  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                      +38.2%   -145.0%  -183.2%  Product and collaboration revenue fall
+  Net product revenue growth          +45.9%   -118.0%  -163.9%  A rival or payers cut into sales
+  R&D expense growth                  +16.6%    +39.0%  +22.4%  Pipeline spending outruns revenue
+  Opex growth less revenue           -24.3pp  +123.0pp  +147.3pp  R&D and SG&A outgrow revenue
+  Pre-tax margin change             +2227.1bp  -73980.0bp  -76207.1bp  The margin falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mak…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$143  (model)  /  $90 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue growth went from -10.3% (Q1 2018) to +38.2% (Q2 2018);
+  the bear case needs net product revenue (+45.9% now) and the
+  pre-tax margin (+2227bp now) to give way as well. Cystic fibrosis medicines are
+  nearly all of product revenue: one franchise carries the numbers.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.04  (FY2018E: no EPS guide, FY17's GAAP $1.04 stands)
+  Min viable P/E at panic:          106x  [median of calendar-year P/E lows: 2017 72.0x, 2018 140.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $110/share
+  Current $172 vs Updated EPP $110:  +56%  ⚠ far above floor — large drawdown room
+  Bear $90 vs Updated EPP $110:  -18%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                             -52.0      -90.2   BASE floor (vs +38 now)
+  Net product revenue growth                 -42.0      -87.9   BASE floor (vs +46 now)
+  R&D expense growth                          26.0       +9.4   BASE floor (vs +17 now)
+  Opex growth less revenue                    52.0      +76.3   BASE floor (vs -24 now)
+  Pre-tax margin change                   -36830.0   -39057.1   BASE floor (vs +2227 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.04 × (1+34.2%)² = $1.87
+  At 144x P/E (conservative):  $270/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $270  (▲98 from $172)
+  Conservative total return:  +57% over 2yr  = +28%/yr
+
+  34.2% EPS growth is what is left once the premium multiple (165.5x)
+  mean-reverts to 144x. Breakeven at 144x needs FY2020E EPS of $1.20,
+  i.e. 7.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $136.50  –  $183.39  (at 76th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.35
+  1-sigma range (1yr):  $120  –  $224  ($172 ± 30%)
+  2-sigma range (1yr):  $67  –  $277
+  ────────────────────────────────────────────────────────────
+  Bear $90 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A cystic fibrosis medicines company with a 1.4 beta: the stock is +25% off its December
+  low while revenue growth went from -10.3% (Q1 2018) to +38.2% (Q2 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.04  86.1x  $     90     9.3%     28.0%   -18.8pp  Flat EPS (no EPS change in FY17-FY17 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.93  144.2x  $    278    32.4%     53.7%   -21.3pp  EPS +36.2%/yr (FY18 guide + margin + buyback); P/E at its 1.6-yr median
+  BULL        1.93  151.0x  $    291    49.1%     15.4%   +33.7pp  EPS +36.2%/yr (no FY17-FY17 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       1.93  160.2x  $    309     9.3%      2.9%    +6.4pp  EPS +36.2%/yr (no 2-yr run in FY17-FY17: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $270  /  Market EV: $228  /  Current: $172
+  Conservative EV (2yr, ④): $270 + $0.00 divs = $270 total value
+  Downside (→ Bear $90): 47.7%   Upside (→ Bull $291): 69.1%   Ratio B 0.69x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $172 the market needs $228 in two years —
+  at or below the BASE case. That is a market composite of 1.82 against a model
+  read of 2.40: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.69x     +56%    +0.58  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.39x     +56%    +0.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.81x     +56%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.63x     +56%    +0.64  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.77x     +56%    +0.53  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.69x     +56%    +0.88  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.69x     +52%    +0.58  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.69x     +56%    +0.72  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2018 release — the next read on revenue (+38.2% now) and R&D (+16.6% now)
+  (2) Pre-tax margin — +2227.1bp in Q2 2018: sales against research, selling and manufacturing costs
+  (3) The FY18 outlook — FY18 product revenue guide $2.9-3B vs FY17's $2.165B (VRT58)
+  (4) Spending — R&D +16.6% and R&D plus SG&A against revenue -24.3pp in Q2 2018: the cost of the pipeline against the sales that fund it
+  (5) Capital return at 165x — no dividend; 1 share repurchase authorization since the Q4 2017 results; the share count's net change is in BASE: management's own read of the multiple
+  ◉ BUY  |  EPP floor $110  |  ADD below ~$236  |  TRIM above $291
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ANTM  ·  Anthem, Inc.  ·  $164.99  ·  RETROSPECTIVE as of 2017-04-13
+  Signal: ✕ AVOID   Ratio B: 119.39x   Adj gap: -1.93  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2017-04-13; latest print Q4 2016 (Feb 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E operating revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial & Specialty Busin  $ 39.98  $39.98  $43.09    +0.00    +3.11
+    +3.0% operating revenue in FY16
+  Government Business           $ 46.99  $46.99  $50.65    +0.00    +3.66
+    +11.4% operating revenue in FY16
+  Other                         $  0.03  $ 0.03  $ 0.03    +0.00    +0.00
+    +15.2% operating revenue in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 87.00  $87.00  $93.77    +0.00    +6.77
+  FY2017E = FY16 $84.194B × (1 + 3.3%: FY17 operating revenue guide (Q4 2016 release)); split pro rata to FY16 operating revenue (FY16 growth)
+  Q4 2016 (Feb 1): operating revenue $21.485B +7.3% YoY (+1.7% QoQ); premiums +7.4%; administrative fees and other revenue +5.4%;
+  benefit expense ratio 87.24% (+20.4bp); SG&A expense ratio 15.19% (-113.1bp); operating gain margin 3.04% (+84.3bp); EPS $1.37 vs $0.68
+  Operating revenue $21,484.9M vs $20,023.7M a year earlier, $21,125.2M the quarter before (premiums, administrative fees and other revenue); premiums $20,137.1M (+7.4%), administrative fees $1,342.0M and other revenue $5.8M (+5.4% together); net investment income $212.6M (+31.2%), outside operating revenue; diluted EPS $1.37 vs $0.68 a year earlier (GAAP net income per share; 'fourth quarter 2016 net income was $368.4 million, or $1.37 per share. These results included net negative adjustment items of $0.39 per share'); diluted shares 268.7M vs 268.0M a year earlier; medical members 39.9M at the quarter's end
+  FY17 guide (Q4 2016 release): no EPS range in numbers (Q4 2016 release: 'greater than $11.11 per share', a one-sided bound); operating revenue $86.5-87.5B (+2.7-3.9% on FY16's $84.19B; Q4 2016 release); no operating margin guide in numbers; beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $11.50'; a blocked merger under appeal: Anthem sued Cigna, 'seeking a temporary restraining order to enjoin Cigna from terminating, and taking any action contrary to the terms of, that certain Agreement and Plan of Merger' (8-K of 2017-02-15); the guide leaves out its benefits and the costs still to come
+
+  FY2017E EPS check:  $87.000B × 5.4% pre-tax × (1−45.8%) ÷ 0.269B  =  $9.50  (FY2017E: no numeric EPS guide: the Q4 2016 release's 'greater than $11.11 per share' is a one-sided bound, no field (the CAT rule), FY16's $9.21 stands)
+  FY2019E BEAR check: $87.000B × 5.4% ÷ 0.221B  =  $11.57  (scenario $4.54)
+  FY2019E BULL check: $93.770B × 5.8% ÷ 0.221B  =  $13.39  (scenario $11.70)
+  Every 1pp of pre-tax margin ≈ $1.756 EPS ≈ $17.56/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     +7.4%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   +20.4bp  ◦ BASE  ██░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%     +5.4%  ⚠ BEAR  █░░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp  -113.1bp  ▲ BULL  ███░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   +84.3bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.52 / 4.00  (back-solved from $164.99 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.20  →  Adj composite 1.59  →  Gap -1.93  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 operating revenue +7.4%, premiums +7.5%, benefit expense ratio 84.75%; Q4 benefit expense ratio 87.24% (+20bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.9x FY17E vs a 10.0x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY17 operating revenue guide +2.7-3.9% vs a 3.7% 9-yr median  (-0.04 × 20%  =  -0.008)
+    +  FY16 cash and investments $25.52B, cash flows from operations $3.20B, debt-to-total-capital 38.5%, dividend $2.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         +7.4%    +11.0%   +3.6%  Fully insured membership and premium …
+  Benefit expense ratio                +20.4bp  +250.0bp  +229.6bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)         +5.4%     -7.0%  -12.4%  Self-funded clients and services shrink
+  SG&A expense ratio                  -113.1bp   +20.0bp  +133.1bp  Administrative costs outgrow revenue
+  Operating gain margin change         +84.3bp  -120.0bp  -204.3bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$56.96  (model)  /  $27.69 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: operating revenue went from +6.8% (Q3 2016) to +7.3% YoY (Q4 2016), +1.7% on the quarter before;
+  the bear case needs the benefit expense ratio (+20.4bp YoY now) rising further
+  and premium growth (+7.4% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.21  (FY2017E: no numeric EPS guide: the Q4 2016 release's 'greater than $11.11 per share' is a one-sided bound, no field (the CAT rule), FY16's $9.21 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2007 13.4x, 2008 6.2x, 2009 3.0x, 2010 6.8x, 2011 7.9x, 2012 6.5x, 2013 6.8x, 2014 9.4x, 2015 13.1x, 2016 12.7x, 2017 15.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $64.47/share
+  Current $164.99 vs Updated EPP $64.47:  +156%  ⚠ far above floor — large drawdown room
+  Bear $27.69 vs Updated EPP $64.47:  -57%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0      +11.6   BASE floor (vs +7 now)
+  Benefit expense ratio                        120.0      +99.6   BASE floor (vs +20 now)
+  Fee revenue (admin fees+other)                 9.0       +3.6   BASE floor (vs +5 now)
+  SG&A expense ratio                           -30.0      +83.1   BASE floor (vs -113 now)
+  Operating gain margin change                 -10.0      -94.3   BASE floor (vs +84 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.21 × (1+10.7%)² = $11.29
+  At 10x P/E (conservative):  $112.87/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $112.87  (▼52.12 from $164.99)
+  Conservative total return:  -28% over 2yr  = -14%/yr
+
+  10.7% EPS growth is what is left once the premium multiple (17.9x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2019E EPS of $15.96,
+  i.e. 31.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $114.85  –  $170.79  (at 90th pct of range)
+  Annual dividend:      $2.60/share  (yield 1.6%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.98
+  1-sigma range (1yr):  $129.19  –  $200.79  ($164.99 ± 22%)
+  2-sigma range (1yr):  $93.38  –  $236.60
+  ────────────────────────────────────────────────────────────
+  Bear $27.69 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +41% off its November
+  low (52 weeks) while operating revenue went from +6.8% (Q3 2016) to +7.3% YoY (Q4 2016), +1.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.54    6.1x  $  27.69    29.4%      2.1%   +27.2pp  EPS -29.8%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE       11.70   10.0x  $ 117.00    52.7%      7.5%   +45.2pp  EPS +12.7%/yr (FY17 guide + margin + buyback); P/E at its 10-yr median
+  BULL       11.70   14.2x  $ 166.14    15.1%     26.1%   -11.0pp  EPS +12.7%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.37   15.7x  $ 257.01     2.9%     64.2%   -61.4pp  EPS +33.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $102.16  /  Market EV: $217.88  /  Current: $164.99
+  Conservative EV (2yr, ④): $112.87 + $5.36 divs = $118.23 total value
+  Downside (→ Bear $27.69): 83.2%   Upside (→ Bull $166.14): 0.7%   Ratio B 119.39x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $164.99 the market needs $218.20 in two years —
+  above the BULL case. That is a market composite of 3.52 against a model
+  read of 1.59: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                     119.39x    +156%    -1.93  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.88x    +156%    -1.56  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +156%    -2.18  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         22.12x    +156%    -1.86  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +156%    -2.02  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)           119.39x    +156%    -1.63  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)               119.39x     +79%    -1.83  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                  119.39x    +156%    -1.73  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2017 print (the quarter ends in Mar) — operating revenue against the FY17 operating revenue guide: +2.7-3.9% YoY
+  (2) Medical costs — the benefit expense ratio was 87.24% in Q4 2016 (+20.4bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY17 EPS guide — 'greater than $11.11 per share' (Q4 2016 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 15.19% in Q4 2016 (-113.1bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 18x — dividend $2.60 a year: 'On February 22, 2017, our Board of Directors declared a quarterly cash dividend to shareholders of $0.6500 per share.' (FY16 10-K); diluted shares 268.7M vs 268.0M a year earlier
+  ✕ AVOID  |  EPP floor $64.47  |  ADD below ~$99.45  |  TRIM above $166.14
+════════════════════════════════════════════════════════════════════════
+

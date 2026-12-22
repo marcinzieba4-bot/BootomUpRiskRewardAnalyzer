@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ANTM  ·  Anthem, Inc.  ·  $282.21  ·  RETROSPECTIVE as of 2019-06-28
+  Signal: ✕ AVOID   Ratio B: 23.27x   Adj gap: -2.58  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2019-06-28; latest print Q1 2019 (Apr 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E operating revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial & Specialty Busin  $ 39.17  $39.17  $42.89    +0.00    +3.72
+    -11.3% operating revenue in FY18
+  Government Business           $ 60.83  $60.83  $66.61    +0.00    +5.78
+    +14.1% operating revenue in FY18
+  Other                         $ -0.01  $-0.01  $-0.01    +0.00    +0.00
+    +0.0% operating revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 99.99  $99.99  $109.49    +0.00    +9.50
+  FY2019E = FY18 $91.341B × (1 + 9.5%: FY19 operating revenue guide (Q1 2019 release)); split pro rata to FY18 operating revenue (FY18 growth)
+  Q1 2019 (Apr 24): operating revenue $24.388B +9.2% YoY (+4.7% QoQ); premiums +9.3%; administrative fees and other revenue +7.4%;
+  benefit expense ratio 84.41% (+286.3bp); SG&A expense ratio 12.98% (-236.2bp); operating gain margin 7.95% (-40.6bp); EPS $5.91 vs $4.99
+  Operating revenue $24,388M vs $22,342M a year earlier, $23,304M the quarter before (premiums, fees, product and other revenue); premiums $22,843M (+9.3%), administrative fees and other revenue $1,545M (+7.4% together); net investment income $210M (-8.3%), outside operating revenue; diluted EPS $5.91 vs $4.99 a year earlier (GAAP net income per share; 'First quarter net income was $5.91 per share, including net negative adjustment items of $0.12 per share'); diluted shares 262.3M vs 262.8M a year earlier; medical members 40.8M at the quarter's end
+  FY19 guide (Q4 2018 release, Q1 2019 release): no EPS range in numbers (Q1 2019 release: 'greater than $18.27 per share', a one-sided bound); operating revenue about $100.0B (+9.5% on FY18's $91.34B; Q1 2019 release); no operating margin guide in numbers; beside it, not used: 'Excluding these items, adjusted net income is now expected to be greater than $19.20'; a terminated merger, in court: Cigna claims a $1,850M termination fee; 'In the Delaware Court litigation, trial commenced in late February 2019 and concluded in March 2019' (Q1 2019 10-Q)
+
+  FY2019E EPS check:  $99.990B × 5.5% pre-tax × (1−26.0%) ÷ 0.262B  =  $15.65  (FY2019E: no numeric EPS guide: the Q1 2019 release's 'greater than $18.27 per share' is a one-sided bound, no field (the CAT rule), FY18's $14.19 stands)
+  FY2021E BEAR check: $99.990B × 5.5% ÷ 0.227B  =  $18.05  (scenario $7.00)
+  FY2021E BULL check: $109.490B × 5.9% ÷ 0.227B  =  $21.19  (scenario $19.22)
+  Every 1pp of pre-tax margin ≈ $2.821 EPS ≈ $32.15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     +9.3%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp  +286.3bp  ⚠ BEAR  █░░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%     +7.4%  ⚠ BEAR  █░░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp  -236.2bp  ▲ BULL  ███░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   -40.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $282.21 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.35  →  Gap -2.58  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 operating revenue +2.6%, premiums +2.1%, benefit expense ratio 84.17%; Q1 benefit expense ratio 84.41% (+286bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.9x FY19E vs a 11.4x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY19 operating revenue guide +9.5% vs a 4.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY18 cash and investments $22.64B, cash flows from operations $3.83B, debt-to-total-capital 40.2%, dividend $3.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         +9.3%    +11.0%   +1.7%  Fully insured membership and premium …
+  Benefit expense ratio               +286.3bp  +250.0bp  -36.3bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)         +7.4%     -7.0%  -14.4%  Self-funded clients and services shrink
+  SG&A expense ratio                  -236.2bp   +20.0bp  +256.2bp  Administrative costs outgrow revenue
+  Operating gain margin change         -40.6bp  -120.0bp  -79.4bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$103.89  (model)  /  $51.10 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: operating revenue went from +3.8% (Q4 2018) to +9.2% YoY (Q1 2019), +4.7% on the quarter before;
+  the bear case needs the benefit expense ratio (+286.3bp YoY now) rising further
+  and premium growth (+9.3% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.19  (FY2019E: no numeric EPS guide: the Q1 2019 release's 'greater than $18.27 per share' is a one-sided bound, no field (the CAT rule), FY18's $14.19 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2009 4.5x, 2010 6.8x, 2011 7.9x, 2012 6.5x, 2013 6.8x, 2014 9.4x, 2015 13.1x, 2016 12.7x, 2017 10.0x, 2018 15.2x, 2019 16.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $127.71/share
+  Current $282.21 vs Updated EPP $127.71:  +121%  ⚠ far above floor — large drawdown room
+  Bear $51.10 vs Updated EPP $127.71:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0       +9.7   BASE floor (vs +9 now)
+  Benefit expense ratio                        120.0     -166.3   BASE floor (vs +286 now)
+  Fee revenue (admin fees+other)                 9.0       +1.6   BASE floor (vs +7 now)
+  SG&A expense ratio                           -30.0     +206.2   BASE floor (vs -236 now)
+  Operating gain margin change                 -10.0      +30.6   BASE floor (vs -41 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.19 × (1+14.4%)² = $18.56
+  At 11x P/E (conservative):  $204.18/share
+  + Cumul. dividends (2yr):  +$6.59/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $204.18  (▼78.03 from $282.21)
+  Conservative total return:  -25% over 2yr  = -13%/yr
+
+  14.4% EPS growth is what is left once the premium multiple (19.9x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2021E EPS of $25.06,
+  i.e. 32.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $227.16  –  $317.99  (at 61th pct of range)
+  Annual dividend:      $3.20/share  (yield 1.1%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $204.04  –  $360.38  ($282.21 ± 28%)
+  2-sigma range (1yr):  $125.87  –  $438.55
+  ────────────────────────────────────────────────────────────
+  Bear $51.10 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +19% off its April
+  low (52 weeks) while operating revenue went from +3.8% (Q4 2018) to +9.2% YoY (Q1 2019), +4.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.00    7.3x  $  51.10    57.2%      1.2%   +56.0pp  EPS -29.8%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE       19.22   11.4x  $ 219.11    31.9%      4.3%   +27.6pp  EPS +16.4%/yr (FY19 guide + margin + buyback); P/E at its 10-yr median
+  BULL       19.22   15.2x  $ 292.14     9.1%     15.0%    -5.9pp  EPS +16.4%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.86   17.5x  $ 382.55     1.7%     79.5%   -77.7pp  EPS +24.1%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $132.50  /  Market EV: $357.87  /  Current: $282.21
+  Conservative EV (2yr, ④): $204.18 + $6.59 divs = $210.77 total value
+  Downside (→ Bear $51.10): 81.9%   Upside (→ Bull $292.14): 3.5%   Ratio B 23.27x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $282.21 the market needs $373.22 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 1.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      23.27x    +121%    -2.58  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.11x    +121%    -1.81  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +121%    -2.40  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         12.24x    +121%    -2.40  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                        187.60x    +121%    -2.42  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            23.27x    +121%    -2.28  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                23.27x     +66%    -2.48  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   23.27x    +121%    -2.19  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (the quarter ends in Jun) — operating revenue against the FY19 operating revenue guide: +9.5% YoY
+  (2) Medical costs — the benefit expense ratio was 84.41% in Q1 2019 (+286.3bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY19 EPS guide — 'greater than $18.27 per share' (Q1 2019 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 12.98% in Q1 2019 (-236.2bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 20x — dividend $3.20 a year: 'On January 29, 2019, our Audit Committee declared a quarterly cash dividend to shareholders of $0.80 per share' (FY18 10-K); diluted shares 262.3M vs 262.8M a year earlier
+  ✕ AVOID  |  EPP floor $127.71  |  ADD below ~$186.24  |  TRIM above $292.14
+════════════════════════════════════════════════════════════════════════
+

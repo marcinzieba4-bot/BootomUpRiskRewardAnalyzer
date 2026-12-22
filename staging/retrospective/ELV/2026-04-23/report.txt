@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ELV  ·  Elevance Health, Inc.  ·  $346.29  ·  RETROSPECTIVE as of 2026-04-23
+  Signal: ◉ BUY   Ratio B: 0.17x   Adj gap: -0.60  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2026-04-23; latest print Q1 2026 (Apr 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E operating revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Health Benefits               $169.60  $169.60  $205.00    +0.00   +35.40
+    +11.2% operating revenue in FY25
+  CarelonRx                     $ 24.85  $24.85  $30.04    +0.00    +5.19
+    +8.2% operating revenue in FY25
+  Carelon Services              $  7.25  $ 7.25  $ 8.76    +0.00    +1.51
+    +108.8% operating revenue in FY25
+  Eliminations                  $ -1.15  $-1.15  $-1.39    +0.00    -0.24
+    +0.0% operating revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $200.55  $200.55  $242.41    +0.00   +41.86
+  FY2026E = FY25 $197.584B × (1 + 1.5%: the Q1 2026 operating revenue growth (no FY26 guide), applied to the year); split pro rata to FY25 operating revenue (FY25 growth)
+  Q1 2026 (Apr 22): operating revenue $49.494B +1.5% YoY (+0.4% QoQ); premiums +0.3%; administrative fees and other revenue +7.5%;
+  benefit expense ratio 86.82% (+45.0bp); SG&A expense ratio 12.79% (+192.1bp); operating gain margin 4.21% (-228.6bp); EPS $8.00 vs $9.61
+  Operating revenue $49,494M vs $48,765M a year earlier, $49,311M the quarter before (premiums, fees, product and other revenue); premiums $41,024M (+0.3%), product revenue $6,225M, service fees $2,245M (+7.5% together); net investment income $765M (+29.7%), outside operating revenue; diluted EPS $8.00 vs $9.61 a year earlier (GAAP net income per share; '1Q 2026 diluted EPS1 of $8.00'); diluted shares 220.4M vs 227.2M a year earlier; medical members 45.4M at the quarter's end; the cost of products sold ($5,463M vs $4,983M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $1,764M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; operating expense holds a $935M accrual related to the CMS notice
+  FY26 guide (Q4 2025 release, Q1 2026 release): no EPS range in numbers (Q1 2026 release: 'at least $19.85 per share', a one-sided bound); no operating revenue guide in numbers; no operating margin guide in numbers; beside it, not used: adjusted net income per share 'At least $26.75'; operating revenue is guided in words only ('Low single digit decline', the Q4 2025 release), which give no field; the notice from the Centers for Medicare & Medicaid Services: 'the Company recorded an accrual of approximately $935 representing its current best estimate of the identified potential exposure' (in $ millions; Q1 2026 10-Q)
+
+  FY2026E EPS check:  $200.550B × 3.4% pre-tax × (1−15.6%) ÷ 0.220B  =  $26.10  (FY2026E: no numeric EPS guide: the Q1 2026 release's 'at least $19.85 per share' is a one-sided bound, no field (the CAT rule), FY25's $25.21 stands)
+  FY2028E BEAR check: $200.550B × 3.4% ÷ 0.212B  =  $27.17  (scenario $23.87)
+  FY2028E BULL check: $242.410B × 3.8% ÷ 0.212B  =  $36.71  (scenario $31.53)
+  Every 1pp of pre-tax margin ≈ $7.677 EPS ≈ $121.30/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     +0.3%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   +45.0bp  ◦ BASE  ██░░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%     +7.5%  ⚠ BEAR  █░░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp  +192.1bp  ⚠ BEAR  █░░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp  -228.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   2.10 / 4.00  (back-solved from $346.29 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.50  →  Gap -0.60  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 operating revenue +12.8%, premiums +14.2%, benefit expense ratio 90.03%; Q1 benefit expense ratio 86.82% (+45bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.7x FY26E vs a 15.8x 10-yr median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    -  Growth vs own history: Q1 2026 operating revenue growth (no FY26 guide) +1.5% vs a 12.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 cash and investments $37.24B, cash flows from operations $4.29B, debt-to-total-capital 42.1%, dividend $6.88 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         +0.3%    +11.0%  +10.7%  Fully insured membership and premium …
+  Benefit expense ratio                +45.0bp  +250.0bp  +205.0bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)         +7.5%     -7.0%  -14.5%  Self-funded clients and services shrink
+  SG&A expense ratio                  +192.1bp   +20.0bp  -172.1bp  Administrative costs outgrow revenue
+  Operating gain margin change        -228.6bp  -120.0bp  +108.6bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$352.31  (model)  /  $305.54 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: operating revenue went from +9.6% (Q4 2025) to +1.5% YoY (Q1 2026), +0.4% on the quarter before;
+  the bear case needs the benefit expense ratio (+45.0bp YoY now) rising further
+  and premium growth (+0.3% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $25.21  (FY2026E: no numeric EPS guide: the Q1 2026 release's 'at least $19.85 per share' is a one-sided bound, no field (the CAT rule), FY25's $25.21 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2016 12.7x, 2017 10.0x, 2018 15.2x, 2019 12.7x, 2020 9.7x, 2021 11.5x, 2022 17.6x, 2023 16.4x, 2024 14.3x, 2025 10.9x, 2026 11.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $302.52/share
+  Current $346.29 vs Updated EPP $302.52:  +14%  moderate distance to floor
+  Bear $305.54 vs Updated EPP $302.52:  +1%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0      +18.7   BASE floor (vs +0 now)
+  Benefit expense ratio                        120.0      +75.0   BASE floor (vs +45 now)
+  Fee revenue (admin fees+other)                 9.0       +1.5   BASE floor (vs +8 now)
+  SG&A expense ratio                           -30.0     -222.1   BASE floor (vs +192 now)
+  Operating gain margin change                 -10.0     +218.6   BASE floor (vs -229 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $25.21 × (1+1.5%)² = $25.97
+  At 15x P/E (conservative):  $389.48/share
+  + Cumul. dividends (2yr):  +$14.17/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $389.48  (▲43.19 from $346.29)
+  Conservative total return:  +17% over 2yr  = +8%/yr
+
+  At 13.7x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2028E EPS of $22.14,
+  i.e. -6.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $273.71  –  $429.25  (at 47th pct of range)
+  Annual dividend:      $6.88/share  (yield 2.0%)
+  Realized vol:         41% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.44
+  1-sigma range (1yr):  $203.96  –  $488.62  ($346.29 ± 41%)
+  2-sigma range (1yr):  $61.64  –  $630.94
+  ────────────────────────────────────────────────────────────
+  Bear $305.54 requires:  ~0.3σ price move  (within normal vol range)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +26% off its August
+  low (52 weeks) while operating revenue went from +9.6% (Q4 2025) to +1.5% YoY (Q1 2026), +0.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       23.87   12.8x  $ 305.54    65.1%     16.3%   +48.8pp  EPS -2.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       27.00   15.8x  $ 426.60    26.0%     56.8%   -30.7pp  EPS +3.5%/yr (Q1 operating revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       31.53   18.5x  $ 583.31     7.5%     22.7%   -15.2pp  EPS +11.8%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      38.84   19.9x  $ 772.92     1.4%      4.3%    -2.9pp  EPS +24.1%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $364.35  /  Market EV: $457.32  /  Current: $346.29
+  Conservative EV (2yr, ④): $389.48 + $14.17 divs = $403.65 total value
+  Downside (→ Bear $305.54): 11.8%   Upside (→ Bull $583.31): 68.4%   Ratio B 0.17x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $346.29 the market needs $457.97 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.10 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.17x     +14%    -0.60  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.03x     +14%    -0.14  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.44x     +14%    -0.98  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.12x     +14%    -0.50  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.23x     +14%    -0.71  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.17x     +14%    -0.30  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.17x      -8%    -0.41  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.17x     +14%    -0.25  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2026 print (the quarter ends in Jun) — operating revenue against the Q1 2026 operating revenue growth (no FY26 guide): +1.5% YoY
+  (2) Medical costs — the benefit expense ratio was 86.82% in Q1 2026 (+45.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY26 EPS guide — 'at least $19.85 per share' (Q1 2026 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 12.79% in Q1 2026 (+192.1bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 14x — dividend $6.88 a year: 'On January 27, 2026, our Audit Committee declared a quarterly cash dividend to shareholders of $1.72 per share' (FY25 10-K); diluted shares 220.4M vs 227.2M a year earlier
+  ◉ BUY  |  EPP floor $302.52  |  ADD below ~$362.61  |  TRIM above $583.31
+════════════════════════════════════════════════════════════════════════
+

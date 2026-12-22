@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AZN",
+ "company": "AstraZeneca PLC",
+ "as_of": "2010-12-23",
+ "price_date": "2010-12-23",
+ "price": 46.03,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'generic drug manufacturers are seeking to market generic versions of many of our more important products prior to the expiry of our patents and Regulatory Exclusivity periods.' (FY2009 20-F); 'The risk of generic competition following loss of patent protection or patent expiry or an ‘at risk’ launch by a competitor, with the potential adverse effects on sales volumes and prices, for example, the launch of generic competition to both Ethyol and Pulmicort Respules in 2008.' (FY2009 20-F)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'generic drug manufacturers are seeking to market generic versions of many of our more important products prior to the expiry of our patents and Regulatory Exclusivity periods.' (FY2009 20-F); 'The risk of generic competition following loss of patent protection or patent expiry or an ‘at risk’ launch by a competitor, with the potential adverse effects on sales volumes and prices, for example, the launch of generic competition to both Ethyol and Pulmicort Respules in 2008.' (FY2009 20-F). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; -19% to EPP floor; model-vs-market gap +0.20; conservative 2yr +79%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.04,
+  "ratio_b_fmt": "0.04x",
+  "epp": 57.09,
+  "epp_gap_pct": -19.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.15,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.3,
+  "adj_gap": 0.2,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 79.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.8,
+    "pe": 8.7,
+    "price": 42,
+    "desc": "EPS -3.8%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.21,
+    "pe": 15.0,
+    "price": 78,
+    "desc": "EPS +0.2%/yr (Q3 CER growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.72,
+    "pe": 23.0,
+    "price": 155,
+    "desc": "EPS +13.8%/yr (FY00-FY09 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.94,
+    "pe": 26.4,
+    "price": 262,
+    "desc": "EPS +38.4%/yr (best 2-yr run FY00-FY09); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -19.4,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -36.7,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -19.4,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AZN (retrospective, 2010-12-23) ◉ BUY — Ratio B 0.04x (8.8% downside to Bear $42 / +236.7% upside to Bull $155) | Adj composite 1.50 vs market 1.30: gap +0.20 [FAIRLY VALUED] | -19% above the EPP floor $57 (11x FY10E $5.19) | Conservative 2-yr case: +79.4% total (+39.7%/yr) | At 8.9x FY10E the 15% hurdle price $61 sits at or below the BASE case; US sales -13.1% in Q3 2010, forward revenues -2% (no FY10 sales guide in numbers, Q3 2010 growth at constant exchange rates); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AZ1",
+   "published": "2003-03-25",
+   "filed": "2003-03-25 13:55 ET, during the session",
+   "title": "AstraZeneca FY2002 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010303000761/mar1303_ex1001.htm",
+   "supports": "diluted average shares 2000"
+  },
+  {
+   "id": "AZ2",
+   "published": "2004-03-15",
+   "filed": "2004-03-12 16:59 ET, after the close",
+   "title": "AstraZeneca FY2003 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010304000383/mar0904_ex14-1.htm",
+   "supports": "Group Financial Record 1999-2003 (UK GAAP): 1999; geographic sales 2001-2002"
+  },
+  {
+   "id": "AZ3",
+   "published": "2005-03-21",
+   "filed": "2005-03-21 14:42 ET, during the session",
+   "title": "AstraZeneca FY2004 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010305000478/ex1401.htm",
+   "supports": "Group Financial Record 2000-2004 (UK GAAP): 2000-2002; geographic sales 2002-2004"
+  },
+  {
+   "id": "AZ4",
+   "published": "2006-03-23",
+   "filed": "2006-03-23 14:52 ET, during the session",
+   "title": "AstraZeneca FY2005 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010306000565/dp02288_ex15-1.htm",
+   "supports": "diluted average shares 2003"
+  },
+  {
+   "id": "AZ5",
+   "published": "2007-03-27",
+   "filed": "2007-03-27 14:10 ET, during the session",
+   "title": "AstraZeneca FY2006 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010307000768/dp04982_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ9",
+   "published": "2008-03-12",
+   "filed": "2008-03-12 11:30 ET, during the session",
+   "title": "AstraZeneca FY2007 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010308000636/dp09021d_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ14",
+   "published": "2009-03-17",
+   "filed": "2009-03-17 13:27 ET, during the session",
+   "title": "AstraZeneca FY2008 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010309000555/dp12778_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ19",
+   "published": "2010-03-25",
+   "filed": "2010-03-25 14:05 ET, during the session",
+   "title": "AstraZeneca FY2009 20-F (annual report as an exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310000863/dp16961_ex1501.htm",
+   "supports": "Group Financial Record, income and cash flow statements, balance sheet, sales by therapy area and by geography, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "AZ18",
+   "published": "2010-01-28",
+   "filed": "released 2010-01-28 at 11:00 London time, before the New York open ('On Thursday, 28 January 2010, AstraZeneca will release fourth quarter and full year results for 2009 at 11:00GMT'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q4 2009 results release (28 January 2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310000282/dp16350_6k.htm",
+   "supports": "Q4 2009 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ20",
+   "published": "2010-04-29",
+   "filed": "released 2010-04-29 at 11:00 London time, before the New York open ('Tomorrow, Thursday, 29 April 2010, AstraZeneca will release First Quarter Results 2010 at 11:00BST'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q1 2010 results release (29 April 2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310001341/dp17479_6k.htm",
+   "supports": "Q1 2010 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ21",
+   "published": "2010-07-29",
+   "filed": "released 2010-07-29 at 07:00 London time, before the New York open ('Tomorrow, Thursday, 29 July 2010, AstraZeneca will release second quarter and half year results 2010 at 07:00BST'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q2 2010 results release (29 July 2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310002348/dp18740_6k.htm",
+   "supports": "Q2 2010 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "AZ22",
+   "published": "2010-10-28",
+   "filed": "released 2010-10-28 at 07:00 London time, before the New York open ('Tomorrow, Thursday, 28 October, AstraZeneca will be announcing third quarter and nine months results for 2010 at 07:00(BST)'); the text is read in the company's monthly 6-K",
+   "title": "AstraZeneca Q3 2010 results release (28 October 2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/901832/000095010310003213/dp19766_6k.htm",
+   "supports": "Q3 2010 sales, US sales, cost of sales, profit before tax, earnings per share, growth at constant exchange rates, prospects"
+  },
+  {
+   "id": "W0",
+   "published": "2010-12-23",
+   "title": "Yahoo Finance daily prices, AZN (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AZN/history",
+   "supports": "close $46.03 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,206 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABT",
+ "company": "Abbott Laboratories",
+ "as_of": "2011-05-20",
+ "price_date": "2011-05-20",
+ "price": 53.51,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott's* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2010 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott's future revenues and operating income.' (FY2010 10-K); 'Abbott faces increasing competition from lower-cost generic products.' (FY2010 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott's* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2010 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott's future revenues and operating income.' (FY2010 10-K); 'Abbott faces increasing competition from lower-cost generic products.' (FY2010 10-K). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.53x; -5% to EPP floor; model-vs-market gap +1.45; conservative 2yr +63%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.53,
+  "ratio_b_fmt": "0.53x",
+  "epp": 56.25,
+  "epp_gap_pct": -4.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.7,
+  "sca": 0.269,
+  "adj_composite": 3.169,
+  "market_composite": 1.72,
+  "adj_gap": 1.45,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 62.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.41,
+    "pe": 12.5,
+    "price": 30,
+    "desc": "EPS -19.8%/yr (worst year FY07-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.06,
+    "pe": 17.5,
+    "price": 89,
+    "desc": "EPS +16.2%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 4.4-yr median"
+   },
+   "BULL": {
+    "eps": 5.06,
+    "pe": 19.4,
+    "price": 98,
+    "desc": "EPS +16.2%/yr (FY07-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.99,
+    "pe": 23.5,
+    "price": 141,
+    "desc": "EPS +26.4%/yr (best 2-yr run FY07-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.49,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.59,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -20.7,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -4.9,
+   "adj_gap": 1.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ABT (retrospective, 2011-05-20) ◉ BUY — Ratio B 0.53x (43.9% downside to Bear $30 / +83.1% upside to Bull $98) | Adj composite 3.17 vs market 1.72: gap +1.45 [UNDERVALUED] | -5% above the EPP floor $56 (15x FY11E $3.75) | Conservative 2-yr case: +62.7% total (+31.4%/yr) | At 14.3x FY11E the 15% hurdle price $71 sits at or below the BASE case; U.S. sales +8.1% in Q1 2011, forward revenues +16.1% (no FY11 sales guide in numbers, Q1 2011 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AB24",
+   "published": "2010-02-22",
+   "filed": "2010-02-19 16:05 ET, after the close",
+   "title": "Abbott Laboratories FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746910001018/a2196380z10-k.htm",
+   "supports": "history vintage: selected financial data (Item 6), statement of earnings, statement of cash flows, segment and geographic notes, Items 1 and 1A"
+  },
+  {
+   "id": "AB25",
+   "published": "2011-02-18",
+   "filed": "2011-02-18 15:03 ET, during the session",
+   "title": "Abbott Laboratories FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000104746911001056/a2201962z10-k.htm",
+   "supports": "history vintage: selected financial data (Item 6), statement of earnings, statement of cash flows, segment and geographic notes, Items 1 and 1A"
+  },
+  {
+   "id": "AB32",
+   "published": "2011-01-26",
+   "filed": "2011-01-26 08:16 ET, before the open",
+   "title": "Abbott Q4 2010 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465911003003/a11-4325_1ex99d1.htm",
+   "supports": "Q4 2010: sales summary (total U.S. sales +6.3%, international +19.4%, operational growth +13.8%), consolidated statement of earnings (net sales $9,968.0M vs $8,790.0M, cost of products sold, earnings before taxes $1,768.0M, GAAP diluted EPS $0.92), the declared dividend; the 2010 specified items, after tax and per share: the one-off test; FY2011 guide: GAAP EPS $3.76-3.86, excluding specified items $4.54-4.64"
+  },
+  {
+   "id": "AB33",
+   "published": "2011-04-20",
+   "filed": "2011-04-20 08:07 ET, before the open",
+   "title": "Abbott Q1 2011 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465911021036/a11-10478_1ex99d1.htm",
+   "supports": "Q1 2011: sales summary (total U.S. sales +8.1%, international +24.3%, operational growth +16.1%), consolidated statement of earnings (net sales $9,041.0M vs $7,698.0M, cost of products sold, earnings before taxes $1,069.0M, GAAP diluted EPS $0.55), the declared dividend; FY2011 guide: GAAP EPS $3.70-3.80, excluding specified items $4.54-4.64"
+  },
+  {
+   "id": "AB12",
+   "published": "2007-01-24",
+   "filed": "2007-01-24 08:58 ET, before the open",
+   "title": "Abbott Q4 2006 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465907004094/a07-2249_2ex99d1.htm",
+   "supports": "the 2006 specified items, after tax and per share (statement of earnings footnote): the one-off test"
+  },
+  {
+   "id": "W0",
+   "published": "2011-05-20",
+   "title": "Yahoo Finance daily prices, ABT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABT/history",
+   "supports": "close $53.51 as traded on AS_OF, 52-week range, realized vol, beta, the 4.4-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

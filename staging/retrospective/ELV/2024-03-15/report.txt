@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ELV  ·  Elevance Health, Inc.  ·  $513.08  ·  RETROSPECTIVE as of 2024-03-15
+  Signal: ✕ AVOID   Ratio B: 4.04x   Adj gap: -2.00  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2024-03-15; latest print Q4 2023 (Jan 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E operating revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Health Benefits               $158.97  $158.97  $191.86    +0.00   +32.89
+    +7.3% operating revenue in FY23
+  CarelonRx                     $ 20.82  $20.82  $25.13    +0.00    +4.31
+    +29.9% operating revenue in FY23
+  Carelon Services              $  2.67  $ 2.67  $ 3.22    +0.00    +0.55
+    +4.4% operating revenue in FY23
+  Corporate & Other             $  0.03  $ 0.03  $ 0.04    +0.00    +0.01
+    -36.4% operating revenue in FY23
+  Eliminations                  $ -0.36  $-0.36  $-0.44    +0.00    -0.08
+    +0.0% operating revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $182.13  $182.13  $219.81    +0.00   +37.68
+  FY2024E = FY23 $170.209B × (1 + 7.0%: the Q4 2023 operating revenue growth (no FY24 guide), applied to the year); split pro rata to FY23 operating revenue (FY23 growth)
+  Q4 2023 (Jan 24): operating revenue $42.454B +7.0% YoY (-0.1% QoQ); premiums +4.4%; administrative fees and other revenue +21.5%;
+  benefit expense ratio 89.17% (-56.9bp); SG&A expense ratio 11.78% (+26.2bp); operating gain margin 3.02% (-14.9bp); EPS $3.63 vs $3.59
+  Operating revenue $42,454M vs $39,667M a year earlier, $42,480M the quarter before (premiums, fees, product and other revenue); premiums $35,138M (+4.4%), product revenue $5,394M, service fees $1,922M (+21.5% together); net investment income $529M (+41.8%), outside operating revenue; diluted EPS $3.63 vs $3.59 a year earlier (GAAP net income per share; '4Q 2023 GAAP diluted EPS1 of $3.63'); diluted shares 235.8M vs 241.2M a year earlier; medical members 47.0M at the quarter's end; the cost of products sold ($4,837M vs $3,646M) is subtracted in operating gain, as the company defines it; EPS is on shareholders' net income of $856M, after noncontrolling interests; the SG&A expense ratio is the company's operating expense ratio, the same line under the name it uses from the Q1 2023 release; the year-ago quarter is restated for new insurance accounting (EPS $3.59, first published as $3.93), so both quarters are on one basis
+  FY24 guide (Q4 2023 release): no EPS range in numbers (Q4 2023 release: 'greater than $34.29 per share', a one-sided bound); no operating revenue guide in numbers; no operating margin guide in numbers; beside it, not used: adjusted net income per share 'Greater Than $37.10'; operating revenue is guided in words only ('Flat to low-single digit growth', this release), which give no field; the Blue Cross Blue Shield antitrust suit: the subscriber settlement was affirmed on appeal and 'Petitions for rehearing filed by certain appellants in November 2023 and December 2023 remain pending' (FY2023 10-K); a pending purchase: 'On January 23, 2023, we announced our entrance into an agreement to acquire Louisiana Health Service & Indemnity Company, d/b/a Blue Cross and Blue Shield of Louisiana' (FY2022 10-K); a pending sale: 'On March 28, 2023, we announced our entrance into an agreement to sell our life and disability businesses to StanCorp Financial Group, Inc. (“The Standard”)' (Q1 2023 10-Q); a pending purchase: 'On January 4, 2024, we announced our entrance into an agreement to acquire Paragon Healthcare, Inc.' (FY2023 10-K); a pending purchase: 'On December 31, 2023, we entered into an agreement to acquire Centers Plan for Healthy Living LLC and Centers for Specialty Care Group IPA, LLC (“Centers”)' (FY2023 10-K)
+
+  FY2024E EPS check:  $182.130B × 4.5% pre-tax × (1−22.4%) ÷ 0.236B  =  $27.17  (FY2024E: no numeric EPS guide: the Q4 2023 release's 'greater than $34.29 per share' is a one-sided bound, no field (the CAT rule), FY23's $25.22 stands)
+  FY2026E BEAR check: $182.130B × 4.5% ÷ 0.226B  =  $28.34  (scenario $23.88)
+  FY2026E BULL check: $219.810B × 4.9% ÷ 0.226B  =  $37.22  (scenario $31.74)
+  Every 1pp of pre-tax margin ≈ $5.998 EPS ≈ $93.56/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%     +4.4%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   -56.9bp  ▲ BULL  ███░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%    +21.5%  ◦ BASE  ██░░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp   +26.2bp  ⚠ BEAR  █░░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp   -14.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   3.55 / 4.00  (back-solved from $513.08 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj -0.10  →  Adj composite 1.55  →  Gap -2.00  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 operating revenue +9.3%, premiums +7.2%, benefit expense ratio 87.03%; Q4 benefit expense ratio 89.17% (-57bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.3x FY24E vs a 15.6x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2023 operating revenue growth (no FY24 guide) +7% vs a 9.3% 9-yr median  (-0.23 × 20%  =  -0.046)
+    +  FY23 cash and investments $37.24B, cash flows from operations $8.06B, debt-to-total-capital 38.9%, dividend $6.52 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                         +4.4%    +11.0%   +6.6%  Fully insured membership and premium …
+  Benefit expense ratio                -56.9bp  +250.0bp  +306.9bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)        +21.5%     -7.0%  -28.5%  Self-funded clients and services shrink
+  SG&A expense ratio                   +26.2bp   +20.0bp  -6.2bp  Administrative costs outgrow revenue
+  Operating gain margin change         -14.9bp  -120.0bp  -105.1bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$357.98  (model)  /  $303.28 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: operating revenue went from +7.2% (Q3 2023) to +7.0% YoY (Q4 2023), -0.1% on the quarter before;
+  the bear case needs the benefit expense ratio (-56.9bp YoY now) rising further
+  and premium growth (+4.4% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $25.22  (FY2024E: no numeric EPS guide: the Q4 2023 release's 'greater than $34.29 per share' is a one-sided bound, no field (the CAT rule), FY23's $25.22 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2014 10.3x, 2015 13.1x, 2016 12.7x, 2017 10.0x, 2018 15.2x, 2019 12.7x, 2020 9.7x, 2021 11.5x, 2022 17.6x, 2023 16.4x, 2024 18.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $302.64/share
+  Current $513.08 vs Updated EPP $302.64:  +70%  ⚠ far above floor — large drawdown room
+  Bear $303.28 vs Updated EPP $302.64:  +0%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0      +14.6   BASE floor (vs +4 now)
+  Benefit expense ratio                        120.0     +176.9   BASE floor (vs -57 now)
+  Fee revenue (admin fees+other)                 9.0      -12.5   BASE floor (vs +22 now)
+  SG&A expense ratio                           -30.0      -56.2   BASE floor (vs +26 now)
+  Operating gain margin change                 -10.0       +4.9   BASE floor (vs -15 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $25.22 × (1+7.1%)² = $28.92
+  At 15x P/E (conservative):  $433.82/share
+  + Cumul. dividends (2yr):  +$13.43/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $433.82  (▼79.26 from $513.08)
+  Conservative total return:  -13% over 2yr  = -6%/yr
+
+  7.1% EPS growth is what is left once the premium multiple (20.3x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2026E EPS of $33.31,
+  i.e. 14.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $412.00  –  $516.61  (at 97th pct of range)
+  Annual dividend:      $6.52/share  (yield 1.3%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.44
+  1-sigma range (1yr):  $398.15  –  $628.01  ($513.08 ± 22%)
+  2-sigma range (1yr):  $283.22  –  $742.94
+  ────────────────────────────────────────────────────────────
+  Bear $303.28 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +24% off its July
+  low (52 weeks) while operating revenue went from +7.2% (Q3 2023) to +7.0% YoY (Q4 2023), -0.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       23.88   12.7x  $ 303.28    36.7%      2.0%   +34.7pp  EPS -2.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       30.01   15.6x  $ 468.16    47.2%      7.0%   +40.2pp  EPS +9.1%/yr (Q4 operating revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       31.74   17.8x  $ 564.97    13.5%     24.5%   -11.0pp  EPS +12.2%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      38.86   19.4x  $ 753.88     2.6%     66.5%   -64.0pp  EPS +24.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $427.96  /  Market EV: $678.58  /  Current: $513.08
+  Conservative EV (2yr, ④): $433.82 + $13.43 divs = $447.25 total value
+  Downside (→ Bear $303.28): 40.9%   Upside (→ Bull $564.97): 10.1%   Ratio B 4.04x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $513.08 the market needs $678.55 in two years —
+  above the BULL case. That is a market composite of 3.55 against a model
+  read of 1.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.04x     +70%    -2.00  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.72x     +70%    -1.58  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +70%    -2.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.91x     +70%    -1.89  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.24x     +70%    -2.14  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.04x     +70%    -1.70  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.04x     +36%    -1.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.04x     +70%    -1.68  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2024 print (the quarter ends in Mar) — operating revenue against the Q4 2023 operating revenue growth (no FY24 guide): +7% YoY
+  (2) Medical costs — the benefit expense ratio was 89.17% in Q4 2023 (-56.9bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY24 EPS guide — 'greater than $34.29 per share' (Q4 2023 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 11.78% in Q4 2023 (+26.2bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 20x — dividend $6.52 a year: 'On January 23, 2024, our Audit Committee declared a quarterly cash dividend to shareholders of $1.63 per share' (FY23 10-K); diluted shares 235.8M vs 241.2M a year earlier
+  ✕ AVOID  |  EPP floor $302.64  |  ADD below ~$397.94  |  TRIM above $564.97
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GILD",
+ "company": "Gilead Sciences, Inc.",
+ "as_of": "2016-11-18",
+ "price_date": "2016-11-18",
+ "price": 74.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biopharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Gilead Sciences, Inc. (Gilead, we or us), incorporated in Delaware on June 22, 1987, is a research-based biopharmaceutical company that discovers, develops and commercializes innovative medicines in areas of unmet medical need.' (FY2015 10-K, Item 1); its risk factors: 'A substantial portion of our revenues is derived from sales of products to treat HCV and HIV.' and 'As new HCV or new or generic HIV products are introduced into major markets, our ability to maintain pricing and market share may be affected.'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biopharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biopharmaceutical business in its scope, and the FY2014 10-K puts climate change down as a cost: 'we believe that our primary risk related to climate change is increased energy costs.'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Gilead Sciences, Inc. (Gilead, we or us), incorporated in Delaware on June 22, 1987, is a research-based biopharmaceutical company that discovers, develops and commercializes innovative medicines in areas of unmet medical need.' (FY2015 10-K, Item 1); its risk factors: 'A substantial portion of our revenues is derived from sales of products to treat HCV and HIV.' and 'As new HCV or new or generic HIV products are introduced into major markets, our ability to maintain pricing and market share may be affected.'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biopharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biopharmaceutical business in its scope, and no Gilead 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biopharmaceutical business in its scope, and the FY2014 10-K puts climate change down as a cost: 'we believe that our primary risk related to climate change is increased energy costs.'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.03x; -48% to EPP floor; model-vs-market gap +0.80; conservative 2yr +129%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.03,
+  "ratio_b_fmt": "-0.03x",
+  "epp": 142.92,
+  "epp_gap_pct": -47.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.45,
+  "sca": 0.15,
+  "adj_composite": 1.8,
+  "market_composite": 1.0,
+  "adj_gap": 0.8,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 128.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.22,
+    "pe": 8.4,
+    "price": 86,
+    "desc": "EPS -7.3%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.96,
+    "pe": 14.6,
+    "price": 160,
+    "desc": "EPS -4.1%/yr (FY16 product sales guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 22.89,
+    "pe": 22.6,
+    "price": 517,
+    "desc": "EPS +38.6%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 78.37,
+    "pe": 26.6,
+    "price": 2085,
+    "desc": "EPS +156.5%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -58.2,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -47.8,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 128.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "GILD (retrospective, 2016-11-18) ◉ BUY — Ratio B -0.03x (-15.3% downside to Bear $86 / +592.8% upside to Bull $517) | Adj composite 1.80 vs market 1.00: gap +0.80 [UNDERVALUED] | -48% above the EPP floor $143 (12x FY16E $11.91) | Conservative 2-yr case: +128.6% total (+64.3%/yr) | At 6.3x FY16E the 15% hurdle price $99 sits at or below the BASE case; U.S. antiviral sales -11.0% in Q3 2016, forward revenues -8.2% to -5.1% (FY16 net product sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GD14",
+   "published": "2007-02-01",
+   "filed": "2007-01-31 16:11 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2006 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000119312507017366/dex991.htm",
+   "supports": "full-year non-GAAP net income and EPS excluding only the year's one-off items, with the diluted share count"
+  },
+  {
+   "id": "GD27",
+   "published": "2011-03-01",
+   "filed": "2011-02-28 16:40 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000119312511050041/d10k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors"
+  },
+  {
+   "id": "GD28",
+   "published": "2012-02-24",
+   "filed": "2012-02-23 16:18 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000119312512075335/d260199d10k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors"
+  },
+  {
+   "id": "GD29",
+   "published": "2013-02-28",
+   "filed": "2013-02-27 16:36 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209513000015/a2012form10-k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors"
+  },
+  {
+   "id": "GD47",
+   "published": "2014-02-26",
+   "filed": "2014-02-25 16:10 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209514000013/a2013form10-k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors"
+  },
+  {
+   "id": "GD48",
+   "published": "2015-02-26",
+   "filed": "2015-02-25 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209515000008/a2014form10-k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors, the dividend program"
+  },
+  {
+   "id": "GD49",
+   "published": "2016-02-25",
+   "filed": "2016-02-24 17:01 ET, after the close",
+   "title": "Gilead Sciences, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000039/a2015form10-k.htm",
+   "supports": "statements of income, revenues by geographic region, selected financial data, cash flows, product sales, risk factors, the dividend program"
+  },
+  {
+   "id": "GD59",
+   "published": "2016-02-03",
+   "filed": "2016-02-02 16:03 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000036/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year product sales guide"
+  },
+  {
+   "id": "GD60",
+   "published": "2016-04-29",
+   "filed": "2016-04-28 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q1 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000043/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year product sales guide"
+  },
+  {
+   "id": "GD61",
+   "published": "2016-07-26",
+   "filed": "2016-07-25 16:14 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q2 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000049/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year product sales guide"
+  },
+  {
+   "id": "GD62",
+   "published": "2016-11-02",
+   "filed": "2016-11-01 16:05 ET, after the close",
+   "title": "Gilead Sciences, Inc. Q3 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209516000057/exhibit991earningspressrel.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product sales by region, the full-year product sales guide"
+  },
+  {
+   "id": "GD15",
+   "published": "2007-05-14",
+   "filed": "2007-05-11 16:43 ET, after the close",
+   "title": "Gilead Sciences, Inc. 8-K of 2007-05-11 (Item 8.01: the two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000119312507111856/d8k.htm",
+   "supports": "the 2-for-1 split distributed on or about 2007-06-22"
+  },
+  {
+   "id": "GD46",
+   "published": "2012-12-11",
+   "filed": "2012-12-10 16:27 ET, after the close",
+   "title": "Gilead Sciences, Inc. 8-K of 2012-12-10 (Item 8.01: the two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209512000034/gild201212108-k.htm",
+   "supports": "the 2-for-1 split distributed on or about 2013-01-25"
+  },
+  {
+   "id": "W0",
+   "published": "2016-11-18",
+   "title": "Yahoo Finance daily prices, GILD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GILD/history",
+   "supports": "close $74.62 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

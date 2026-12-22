@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BSX",
+ "company": "Boston Scientific Corporation",
+ "as_of": "2015-09-11",
+ "price_date": "2015-09-11",
+ "price": 16.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2014 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2014 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names medical devices), so the watch list is empty; no Boston Scientific 10-K of FY2009-FY2014 contains the word cloud (the FY2014 10-K read whole); ECOMMERCE: read on the FY14 10-K, no e-commerce words, out of scope; STREAMING: read on the FY14 10-K, no streaming words, out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2014 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2014 calls the business cyclical; no disruption theme in the registry is live for a medical device maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names medical devices), so the watch list is empty; no Boston Scientific 10-K of FY2009-FY2014 contains the word cloud (the FY2014 10-K read whole); ECOMMERCE: read on the FY14 10-K, no e-commerce words, out of scope; STREAMING: read on the FY14 10-K, no streaming words, out of scope. durable franchise (obsolescence risk 2/5); price rich; +220% to EPP floor; model-vs-market gap -1.76; conservative 2yr -56%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 5.27,
+  "epp_gap_pct": 220.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.3,
+  "sca": 0.009,
+  "adj_composite": 2.009,
+  "market_composite": 3.77,
+  "adj_gap": -1.76,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -56.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.31,
+    "pe": 14.0,
+    "price": 4,
+    "desc": "Flat EPS (no EPS change in FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.27,
+    "pe": 24.4,
+    "price": 7,
+    "desc": "EPS +-6.6%/yr (Q3 2015 guide + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 0.27,
+    "pe": 53.6,
+    "price": 14,
+    "desc": "EPS +-6.6%/yr (FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.27,
+    "pe": 57.4,
+    "price": 15,
+    "desc": "EPS +-6.6%/yr (no 2-yr run in FY05-FY11 ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 172.4,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 220.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -56.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BSX (retrospective, 2015-09-11) ✕ AVOID — Ratio B infx (76.3% downside to Bear $4 / +-17.1% upside to Bull $14) | Adj composite 2.01 vs market 3.77: gap -1.76 [OVERVALUED] | +220% above the EPP floor $5 (17x FY15E $0.31) | Conservative 2-yr case: -56.0% total (-28.0%/yr) | At 54.5x FY15E the 15% hurdle price $22 sits above the BULL case; U.S. net sales n/r in Q2 2015, forward revenues -3% to -0.3% (Q3 2015 net sales guide); no theme in the registry is live for a medical device maker on this date (CLOUD and OFFSHORE are scoped to IT, the later themes to retail, pay-TV and fossil reserves); none has dated evidence.",
+ "sources": [
+  {
+   "id": "BX14",
+   "published": "2006-02-07",
+   "filed": "2006-02-07 08:58 ET, before the open",
+   "title": "Boston Scientific Q4 2005 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000107261306000245/exh99-1_14137.htm",
+   "supports": "the company's net income per share excluding net special charges for the year and the year before"
+  },
+  {
+   "id": "BX32",
+   "published": "2010-02-26",
+   "filed": "2010-02-25 19:40 ET, after the close",
+   "title": "Boston Scientific FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012310017254/b78158e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX33",
+   "published": "2011-02-17",
+   "filed": "2011-02-17 14:39 ET, during the session",
+   "title": "Boston Scientific FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095012311015112/b83548e10vk.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX34",
+   "published": "2012-02-21",
+   "filed": "2012-02-17 16:40 ET, after the close",
+   "title": "Boston Scientific FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572512000006/a2011form10k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX35",
+   "published": "2013-02-25",
+   "filed": "2013-02-22 16:02 ET, after the close",
+   "title": "Boston Scientific FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572513000007/a2012form10k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by region and division, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX71",
+   "published": "2014-02-27",
+   "filed": "2014-02-26 16:47 ET, after the close",
+   "title": "Boston Scientific FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572514000005/a2013form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX72",
+   "published": "2015-02-26",
+   "filed": "2015-02-25 16:11 ET, after the close",
+   "title": "Boston Scientific FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572515000006/a2014form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by division and by geography, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  {
+   "id": "BX79",
+   "published": "2015-02-04",
+   "filed": "2015-02-04 07:07 ET, before the open",
+   "title": "Boston Scientific Q4 2014 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572515000002/pressreleaseq42014.htm",
+   "supports": "the quarter's statement of operations, worldwide sales and regional tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX80",
+   "published": "2015-04-28",
+   "filed": "2015-04-28 07:07 ET, before the open",
+   "title": "Boston Scientific Q1 2015 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572515000010/pressreleaseq12015.htm",
+   "supports": "the quarter's statement of operations, worldwide sales and regional tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX81",
+   "published": "2015-07-23",
+   "filed": "2015-07-23 07:09 ET, before the open",
+   "title": "Boston Scientific Q2 2015 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572515000018/pressreleaseq22015.htm",
+   "supports": "the quarter's statement of operations, worldwide sales and regional tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "BX6",
+   "published": "2004-03-15",
+   "filed": "2004-03-15 15:39 ET, during the session",
+   "title": "Boston Scientific FY2003 10-K (annual report exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000095013504001301/b48996bsexv13w1.txt",
+   "supports": "rule T: statement of operations and the MD&A's U.S. and international net sales"
+  },
+  {
+   "id": "BX78",
+   "published": "2014-10-22",
+   "filed": "2014-10-22 07:04 ET, before the open",
+   "title": "Boston Scientific Q3 2014 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572514000028/pressreleaseq32014.htm",
+   "supports": "the quarter's statement of operations, worldwide sales and regional tables, the next quarter's and the fiscal year's guidance"
+  },
+  {
+   "id": "W0",
+   "published": "2015-09-11",
+   "title": "Yahoo Finance daily prices, BSX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BSX/history",
+   "supports": "close $16.89 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

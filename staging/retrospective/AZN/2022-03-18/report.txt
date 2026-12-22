@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  AZN  ·  AstraZeneca PLC  ·  $63.23  ·  RETROSPECTIVE as of 2022-03-18
+  Signal: ◎ ACCUMULATE   Ratio B: 0.76x   Adj gap: +0.93  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2022-03-18; latest print Q4 2021 (Feb 10)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oncology                  $    21.8  $  21.8  $  23.2      +0.0      +1.4
+    +20.3% revenues in FY21
+  Cardiovascular, Renal &   $    13.4  $  13.4  $  14.2      +0.0      +0.8
+    +13.0% revenues in FY21
+  Other medicines and COVI  $    10.6  $  10.6  $  11.3      +0.0      +0.7
+    +146.2% revenues in FY21
+  Respiratory & Immunology  $    10.1  $  10.1  $  10.7      +0.0      +0.6
+    +12.6% revenues in FY21
+  Rare Disease              $     5.1  $   5.1  $   5.4      +0.0      +0.3
+    new in FY21 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    61.0  $  61.0  $  64.8      +0.0      +3.8
+  FY2022E = FY21 $37.42B × (1 + 63.0%: Q4 2021 growth at constant exchange rates, applied to the year); split pro rata to FY21 product sales by therapy area (FY2021 20-F)
+  Q4 2021 (Feb 10): sales $12.01B +62.1%; US sales +64.9%; rest of the world +63.5%; gross margin 59.78% (-1847.3bp);
+  pre-tax margin -5.30% (-2104.4bp); EPS $-0.11 vs $0.39
+  US and rest-of-world sales: US product sales $3,859M against $2,340M, the rest of the world (the total less the US) $7,639M against $4,671M (as reported in dollars; the release's product sales by region); sales growth at constant exchange rates +63% (total revenue: +63% at constant exchange rates, +62% actual; product sales alone +65%); diluted EPS -$0.22 against $0.78 per ordinary share; the company's Core EPS $1.67 per ordinary share (shown only); total revenue is product sales $11,498M and collaboration revenue $513M, the income statement's headline from Q1 2015; the gross margin is on product sales; the figures hold Alexion, bought on 21 July 2021 ('the contribution from Alexion from 21 July 2021'), and the year-ago column does not
+  FY22 guide (Q4 2021 release): no statutory EPS range; no sales guide in numbers; sales and Core EPS at constant exchange rates in words: 'Total Revenue is expected to increase by a high teens percentage', 'Core EPS is expected to increase by a mid-to-high twenties percentage' (Q4 2021 release)
+
+  FY2022E EPS check:  $61.0B × -0.7% pre-tax × (1−19.7%) ÷ 3.094B  =  $-0.11  (FY2022E: no numeric EPS guide yet, FY20's $1.22 stands (FY21 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone))
+  FY2024E BEAR check: $61.0B × -0.7% ÷ 3.177B  =  $-0.11  (scenario $0.21)
+  FY2024E BULL check: $64.8B × -0.3% ÷ 3.177B  =  $-0.05  (scenario $3.19)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  US sales growth                    -23.0%   ≥-6.0%   ≥10.0%   ≥16.0%    +64.9%  ★ XBULL  ████
+  Rest-of-world sales growth          +1.0%    ≥6.0%   ≥12.0%   ≥19.0%    +63.5%  ★ XBULL  ████
+  Total sales growth                  +1.0%    ≥6.0%   ≥11.0%   ≥14.0%    +62.1%  ★ XBULL  ████
+  Gross margin change               -250.0bp  ≥-60.0bp  ≥140.0bp  ≥190.0bp  -1847.3bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -600.0bp  ≥-250.0bp  ≥100.0bp  ≥520.0bp  -2104.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.87 / 4.00  (back-solved from $63 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.80  →  Gap +0.93  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 sales +40.6% (US sales +38.9%, rest of the world +42.3%), Oncology 36% of sales; Q4 gross margin 59.78% (-1847.3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 51.8x FY22E vs a 29.4x 10-yr ex-FY19 ex-FY21 median (87th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY22 sales guide in numbers, Q4 2021 growth at constant exchange rates +63% vs a -1.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end cash and cash equivalents $6.33B, FY21 free cash flow $4.87B, dividend $1.44 a year, 'Net cash distributions to shareholders were $3,827 million (2020: $3,542 million), including proceeds from the issue of share capital of $29 million (2020: $30 million) less dividends paid of $3,856 million (2020: $3,572 million).' (FY2021 20-F)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  US sales growth                     +64.9%    -23.0%  -87.9%  Generic entry and price pressure cut …
+  Rest-of-world sales growth          +63.5%     +1.0%  -62.5%  Price cuts, competition and currency …
+  Total sales growth                  +62.1%     +1.0%  -61.1%  Franchise declines outrun new products
+  Gross margin change               -1847.3bp  -250.0bp  +1597.3bp  Mix, write-downs and costs raise cost…
+  Pre-tax margin change             -2104.4bp  -600.0bp  +1504.4bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$33  (model)  /  $4 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: US sales growth went from +53.4% (Q3 2021) to +64.9% (Q4 2021);
+  the bear case needs US demand losses that growth elsewhere (+63.5% now)
+  and the cost base no longer absorb. Generic entry after the patent expiries the annual reports name and price pressure drive the
+  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.22  (FY2022E: no numeric EPS guide yet, FY20's $1.22 stands (FY21 is excluded: a distorted year (the AAPL FY2002 test): the one-offs the FY2021 20-F lists (intangible impairments of $2,067 million, the unwind of the fair-value uplift of Alexion's inventories with the deal's costs, $1.34 a share, and other items, $0.23) come to about $2.74 an ordinary share after tax against the $0.08 reported, and no published EPS excludes them alone))
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2012 8.1x, 2013 21.9x, 2014 59.7x, 2015 27.2x, 2016 18.7x, 2017 22.5x, 2018 38.8x, 2020 31.0x, 2022 45.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $63 vs Updated EPP $33:  +92%  ⚠ far above floor — large drawdown room
+  Bear $4 vs Updated EPP $33:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  US sales growth                             -6.0      -70.9   BASE floor (vs +65 now)
+  Rest-of-world sales growth                   6.0      -57.5   BASE floor (vs +64 now)
+  Total sales growth                           6.0      -56.1   BASE floor (vs +62 now)
+  Gross margin change                        -60.0    +1787.3   BASE floor (vs -1847 now)
+  Pre-tax margin change                     -250.0    +1854.4   BASE floor (vs -2104 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.22 × (1+59.7%)² = $3.11
+  At 29x P/E (conservative):  $90/share
+  + Cumul. dividends (2yr):  +$2.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $90  (▲27 from $63)
+  Conservative total return:  +47% over 2yr  = +24%/yr
+
+  59.7% EPS growth is what is left once the premium multiple (51.8x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2024E EPS of $2.08,
+  i.e. 30.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.26  –  $64.21  (at 94th pct of range)
+  Annual dividend:      $1.44/share  (yield 2.3%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.26
+  1-sigma range (1yr):  $48  –  $79  ($63 ± 25%)
+  2-sigma range (1yr):  $32  –  $94
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.3 beta: the stock is +31% off its April
+  low while US sales growth went from +53.4% (Q3 2021) to +64.9% (Q4 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.21  18.8x  $      4     5.2%     24.8%   -19.6pp  EPS -58.7%/yr (worst year FY12-FY20 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE        3.19  29.4x  $     94    18.0%     56.1%   -38.1pp  EPS +61.7%/yr (Q4 CER growth + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY21 median
+  BULL        3.19  44.1x  $    141    62.8%     16.1%   +46.8pp  EPS +61.7%/yr (FY12-FY20 ex-FY19 CAGR); P/E holds its 75th pct
+  XBULL       3.44  67.0x  $    230    14.0%      3.0%   +11.0pp  EPS +67.8%/yr (best 2-yr run FY12-FY20 ex-FY19); P/E at its 90th pct
+
+  Proxy EV (2yr): $138  /  Market EV: $83  /  Current: $63
+  Conservative EV (2yr, ④): $90 + $2.97 divs = $93 total value
+  Downside (→ Bear $4): 93.7%   Upside (→ Bull $141): 123.0%   Ratio B 0.76x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $63 the market needs $84 in two years —
+  at or below the BASE case. That is a market composite of 1.87 against a model
+  read of 2.80: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.76x     +92%    +0.93  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.39x     +92%    +1.26  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.99x     +92%    +0.35  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.72x     +92%    +0.96  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.81x     +92%    +0.88  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.76x     +92%    +1.23  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.76x     +73%    +0.93  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.76x     +92%    +1.03  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2022 print (late April) — the next read on US sales (+64.9% now) and the guide
+  (2) Gross margin — -1847.3bp in Q4 2021: cost of sales against mix and write-downs, what must hold if US sales do not
+  (3) A numeric FY22 EPS guide — none yet
+  (4) Pre-tax margin — -5.30% in Q4 2021 (-2104.4bp): where restructuring, amortization and impairment charges land
+  (5) Capital return at 52x — dividends paid $3,856M in the year, against $3,572M (Q4 2021 release, cash flow statement): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $33  |  ADD below ~$80  |  TRIM above $141
+════════════════════════════════════════════════════════════════════════
+

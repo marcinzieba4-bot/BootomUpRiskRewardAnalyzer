@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABBV  ·  AbbVie Inc.  ·  $134.21  ·  RETROSPECTIVE as of 2022-09-30
+  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +0.30  [MODESTLY UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2022-09-30; latest print Q2 2022 (2022-07-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $  46.164  $46.164  $59.178    +0.000    +13.014
+    +24.8% revenues in 2021
+  International             $  13.461  $13.461  $17.256    +0.000    +3.795
+    +16.1% revenues in 2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  59.625  $59.625  $76.434    +0.000    +16.809
+  FY2022E = FY21 $56.197B × (1 + 6.1%: no FY22 revenue guide in numbers: the Q2 2022 growth excluding exchange (+6.1%) on FY21 (display)); split pro rata to 2021 net revenues by region (the FY2021 10-K's MD&A)
+  Q2 2022 (2022-07-29): net sales $14.583B +4.5% (+6.1% excl. FX); U.S. +5.6%, international +7.6% excl. FX;
+  gross margin 71.41% (+380.7bp); operating margin 22.59% (-922.0bp); EPS $0.51 vs $0.42
+  Activity: U.S. net sales $11,410M, international $3,173M (+0.6% reported, +7.6% excluding exchange); EPS GAAP, diluted; adjusted EPS $3.37 shown only (the adjusted figure excludes intangible asset amortization and the change in fair value of contingent consideration, which recur (from 2022 it keeps acquired IPR&D and milestones, the 8-K of 2022-04-21): unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013; the LLY 2022 reading))
+  FY22 outlook (Q2 2022 release): no GAAP diluted EPS range (the release gives the year's adjusted diluted EPS range only and no GAAP range; no filing withdraws or revises the Q4 2021 release's GAAP range, so it stands (the UNH, MMM and PCG reading of an adjusted-only update)); the Q4 2021 release's GAAP range $9.26-9.46 stands ('AbbVie is issuing its GAAP diluted EPS guidance for the full-year 2022 of $9.26 to $9.46.'); adjusted $13.78-13.98 shown only ('AbbVie is confirming its adjusted diluted EPS guidance range for the full-year 2022 of $13.78 - $13.98 which includes an unfavorable impact of $0.23 per share related to acquired IPR&D and milestones expense incurred year-to-date through the second quarter 2022.': the adjusted figure excludes intangible asset amortization and the change in fair value of contingent consideration, which recur (from 2022 it keeps acquired IPR&D and milestones, the 8-K of 2022-04-21): unused (the AVGO, PFE, V, LLY and AMGN rule, as decided in 2013; the LLY 2022 reading)); no revenue or margin guide in numbers
+
+  FY2022E EPS check:  $59.625B × 23.1% pre-tax × (1−11.1%) ÷ 1.776B  =  $6.90  (FY2022E: GAAP diluted EPS guide $9.26-9.46 (Q4 2021 release), midpoint $9.36, standing: the Q2 2022 release guides adjusted diluted EPS only)
+  FY2024E BEAR check: $59.625B × 23.1% ÷ 1.821B  =  $6.73  (scenario $2.48)
+  FY2024E BULL check: $76.434B × 23.5% ÷ 1.821B  =  $8.77  (scenario $10.83)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth               +7.0%    ≥7.0%    ≥8.0%   ≥11.0%     +5.6%  ⚠ BEAR  █░░░
+  International sales growth (excl. FX)    +6.0%    ≥8.0%   ≥10.0%   ≥12.0%     +7.6%  ⚠ BEAR  █░░░
+  Revenue growth                      -7.0%    ≥0.0%    ≥8.0%   ≥12.0%     +4.5%  ◦ BASE  ██░░
+  Gross margin change               +60.0bp  ≥90.0bp  ≥110.0bp  ≥210.0bp  +380.7bp  ★ XBULL  ████
+  Operating margin change           -1430.0bp  ≥-940.0bp  ≥-450.0bp  ≥1090.0bp  -922.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   1.95 / 4.00  (back-solved from $134 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.25  →  Gap +0.30  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +22.7%; Q2 U.S. net sales +5.6%, net sales +6.1% excluding exchange  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.3x FY22E vs a 18.1x 9.7-yr ex-FY14 median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 2022 net sales growth excluding exchange (as the Q2 2022 release states it) +6.1% vs a 12.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY21 free cash flow $21.99B, dividend $5.64 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                +5.6%     +7.0%   +1.4%  Generic entry and U.S. pricing outrun…
+  International sales growth (excl. FX)     +7.6%     +6.0%   -1.6%  Austerity pricing and competition sta…
+  Revenue growth                       +4.5%     -7.0%  -11.5%  Net sales shrink: loss of exclusivity…
+  Gross margin change               +380.7bp   +60.0bp  -320.7bp  Mix, rebates and generic erosion sque…
+  Operating margin change           -922.0bp  -1430.0bp  -508.0bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a res…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$86  (model)  /  $37 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: U.S. net sales growth went from +6.1% (Q1 2022) to +5.6% (Q2 2022);
+  the bear case needs net sales (revenues +6.1% excluding exchange now) and the
+  gross margin (+380.7bp now) to give way as well. Loss of exclusivity and biosimilars are the company's own named risks; the bear needs
+  a HUMIRA biosimilar to take share, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.36  (FY2022E: GAAP diluted EPS guide $9.26-9.46 (Q4 2021 release), midpoint $9.36, standing: the Q2 2022 release guides adjusted diluted EPS only)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2013 13.2x, 2015 15.4x, 2016 14.1x, 2017 18.2x, 2018 21.3x, 2019 11.9x, 2020 23.7x, 2021 15.9x, 2022 14.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $140/share
+  Current $134 vs Updated EPP $140:  -4%  ✓ BELOW panic floor — deep-value zone
+  Bear $37 vs Updated EPP $140:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                        7.0       +1.4   BASE floor (vs +6 now)
+  International sales growth (excl. FX)             8.0       +0.4   BASE floor (vs +8 now)
+  Revenue growth                               0.0       -4.5   BASE floor (vs +4 now)
+  Gross margin change                         90.0     -290.7   BASE floor (vs +381 now)
+  Operating margin change                   -940.0      -18.0   BASE floor (vs -922 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.36 × (1+2.8%)² = $9.90
+  At 18x P/E (conservative):  $178/share
+  + Cumul. dividends (2yr):  +$11.62/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $178  (▲44 from $134)
+  Conservative total return:  +41% over 2yr  = +21%/yr
+
+  At 14.3x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2024E EPS of $6.81,
+  i.e. -14.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $106.86  –  $175.91  (at 40th pct of range)
+  Annual dividend:      $5.64/share  (yield 4.2%)
+  Realized vol:         22% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.34
+  1-sigma range (1yr):  $105  –  $164  ($134 ± 22%)
+  2-sigma range (1yr):  $75  –  $194
+  ────────────────────────────────────────────────────────────
+  Bear $37 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  A research-based pharmaceutical company with a 0.3 beta: the stock is +25% off its October
+  low while U.S. net sales growth went from +6.1% (Q1 2022) to +5.6% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.48  14.9x  $     37    23.0%     20.2%    +2.8pp  EPS -48.5%/yr (worst year FY12-FY21 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE       10.29  18.1x  $    186    57.5%     59.6%    -2.1pp  EPS +4.8%/yr (Q2 growth (excl. FX) + margin + buyback); P/E at its 9.7-yr ex-FY14 median
+  BULL       10.83  24.1x  $    261    16.5%     17.1%    -0.6pp  EPS +7.6%/yr (FY12-FY21 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.98  31.2x  $    467     3.1%      3.2%    -0.1pp  EPS +26.5%/yr (best 2-yr run FY12-FY21 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $173  /  Market EV: $178  /  Current: $134
+  Conservative EV (2yr, ④): $178 + $11.62 divs = $190 total value
+  Downside (→ Bear $37): 72.4%   Upside (→ Bull $261): 94.5%   Ratio B 0.77x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $134 the market needs $177 in two years —
+  at or below the BASE case. That is a market composite of 1.95 against a model
+  read of 2.25: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.77x      -4%    +0.30  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.46x      -4%    +0.63  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.61x      -4%    -0.10  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.71x      -4%    +0.36  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.83x      -4%    +0.25  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.77x      -4%    +0.60  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.77x     -20%    +0.30  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.77x      -4%    +0.44  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 results (the release date was not yet public) — the next read on U.S. sales (+5.6% now) and HUMIRA-led growth (+6.1% net sales excl. FX now)
+  (2) Currency — revenues +4.5% as reported against +6.1% excluding currency in Q2 2022: the dollar moves EPS
+  (3) The FY22 outlook — GAAP diluted EPS $9.26-9.46 (Q4 2021 release, standing)
+  (4) Free cash flow — FY21 $21.99B: operating cash flow less capital expenditures
+  (5) Capital return at 14x — a dividend of $5.64 a year ($1.41 a quarter) and a $5 billion increase to the existing stock repurchase program (ABBV42, 2019-01-25): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $140  |  ADD below ~$158  |  TRIM above $261
+════════════════════════════════════════════════════════════════════════
+

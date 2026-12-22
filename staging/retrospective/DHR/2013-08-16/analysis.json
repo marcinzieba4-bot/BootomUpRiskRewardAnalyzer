@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DHR",
+ "company": "Danaher Corporation",
+ "as_of": "2013-08-16",
+ "price_date": "2013-08-16",
+ "price": 66.73,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified manufacturer signals with Danaher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Danaher Corporation designs, manufactures and markets professional, medical, industrial and commercial products and services, which are typically characterized by strong brand names, innovative technology and major market positions.' 'Our business consists of five segments: Test & Measurement; Environmental; Life Sciences & Diagnostics; Dental and Industrial Technologies.' The FY2012 10-K's risk factors say 'Our growth could suffer if the markets into which we sell our products decline, do not grow as anticipated or experience cyclicality.' and 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); no disruption theme in the registry is live for a diversified manufacturer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': neither names a manufacturer), so the watch list is empty; the FY2012 10-K does not name cloud computing (the word 'cloud' does not occur in it)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Danaher Corporation designs, manufactures and markets professional, medical, industrial and commercial products and services, which are typically characterized by strong brand names, innovative technology and major market positions.' 'Our business consists of five segments: Test & Measurement; Environmental; Life Sciences & Diagnostics; Dental and Industrial Technologies.' The FY2012 10-K's risk factors say 'Our growth could suffer if the markets into which we sell our products decline, do not grow as anticipated or experience cyclicality.' and 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.', so the kind is CYCLICAL (label only: the class, scenarios and tier do not depend on it); no disruption theme in the registry is live for a diversified manufacturer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': neither names a manufacturer), so the watch list is empty; the FY2012 10-K does not name cloud computing (the word 'cloud' does not occur in it). cyclical (obsolescence risk 2/5); price rich; Ratio B 0.84x; +23% to EPP floor; model-vs-market gap -0.57; conservative 2yr -3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.84,
+  "ratio_b_fmt": "0.84x",
+  "epp": 54.32,
+  "epp_gap_pct": 22.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.02,
+  "adj_composite": 2.02,
+  "market_composite": 2.59,
+  "adj_gap": -0.57,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.58,
+    "pe": 16.3,
+    "price": 42,
+    "desc": "EPS -12.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.49,
+    "pe": 19.6,
+    "price": 68,
+    "desc": "EPS +1.4%/yr (Q2 core growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.59,
+    "pe": 21.0,
+    "price": 96,
+    "desc": "EPS +16.2%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.89,
+    "pe": 22.8,
+    "price": 134,
+    "desc": "EPS +31.8%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -2.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.11,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.74,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -2.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 3.4,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 22.8,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -2.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DHR (retrospective, 2013-08-16) ◎ ACCUMULATE — Ratio B 0.84x (37.1% downside to Bear $42 / +43.9% upside to Bull $96) | Adj composite 2.02 vs market 2.59: gap -0.57 [OVERVALUED] | +23% above the EPP floor $54 (16x FY13E $3.40) | Conservative 2-yr case: -2.9% total (-1.5%/yr) | At 19.7x FY13E the 15% hurdle price $88 sits between the BASE and BULL cases; core revenues +2.5% and EPS +7.4% (adjusted where stated) in Q2 2013, forward revenues +2.5% (no FY13 revenue guide, Q2 2013 core growth); no theme in the registry is live for a diversified manufacturer on this date (CLOUD and OFFSHORE are scoped to IT); none has dated evidence.",
+ "sources": [
+  {
+   "id": "DH42",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-22 08:11 ET (before the open)",
+   "title": "Danaher Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361613000026/0000313616-13-000026.txt",
+   "supports": "Item 6 (2008-2012), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH41",
+   "published": "2013-01-29",
+   "filed": "accepted 2013-01-28 18:24 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q4 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312513026534/0001193125-13-026534.txt",
+   "supports": "the Q4 2012 print and FY2012 actuals; the FY2013 guide"
+  },
+  {
+   "id": "DH36",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 07:39 ET (before the open)",
+   "title": "Danaher Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312512076756/0001193125-12-076756.txt",
+   "supports": "Item 6 (2007-2011), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH35",
+   "published": "2012-01-31",
+   "filed": "accepted 2012-01-30 19:19 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q4 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312512030121/0001193125-12-030121.txt",
+   "supports": "the Q4 2011 print and FY2011 actuals; FY2011 and FY2010 adjusted EPS from continuing operations ($2.83, $2.20); the FY2012 guide"
+  },
+  {
+   "id": "DH25",
+   "published": "2010-02-25",
+   "filed": "accepted 2010-02-24 16:48 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312510038977/0001193125-10-038977.txt",
+   "supports": "Item 6 (2005-2009), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH20",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-25 16:49 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312509037468/0001193125-09-037468.txt",
+   "supports": "Item 6 (2004-2008), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH15",
+   "published": "2008-02-21",
+   "filed": "accepted 2008-02-20 18:51 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312508034637/0001193125-08-034637.txt",
+   "supports": "Item 6 (2003-2007), the statements, segments, risk factors"
+  },
+  {
+   "id": "DH14",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-23 17:53 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q4 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312508010663/0001193125-08-010663.txt",
+   "supports": "the Q4 2007 print and FY2007 actuals; FY2007 and FY2006 adjusted EPS from continuing operations ($3.83, $3.20)"
+  },
+  {
+   "id": "DH43",
+   "published": "2013-04-18",
+   "filed": "accepted 2013-04-17 17:58 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q1 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312513159064/0001193125-13-159064.txt",
+   "supports": "the Q1 2013 print and FY2013 guide"
+  },
+  {
+   "id": "DH45",
+   "published": "2013-07-18",
+   "filed": "accepted 2013-07-17 18:00 ET (after the close), so dated the next trading day",
+   "title": "Danaher Corporation Q2 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361613000086/0000313616-13-000086.txt",
+   "supports": "the Q2 2013 print and FY2013 guide"
+  },
+  {
+   "id": "DHS1",
+   "published": "1998-06-01",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 1998-06-01), as the FY1999 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 1998 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "DHS2",
+   "published": "2004-05-21",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 2004-05-21); the FY2004 and later 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 2004 two-for-one split (per-share figures published before it halved)"
+  },
+  {
+   "id": "DHS3",
+   "published": "2010-06-14",
+   "filed": "price data",
+   "title": "Yahoo Finance's DHR split record (2:1 on 2010-06-14); the Q2 2010 and later releases and 10-Ks state per-share figures after it",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "the 2010 two-for-one split (per-share figures published before it halved, share counts doubled)"
+  },
+  {
+   "id": "DH8",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 08:27 ET (before the open)",
+   "title": "Danaher Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312507043522/0001193125-07-043522.txt",
+   "supports": "Item 6 (2002-2006), the statements, segments, risk factors; rule T: the 2002-2004 changes, 2006 core growth"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-08-16",
+   "title": "Yahoo Finance daily prices, Danaher Corporation common stock (NYSE: DHR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DHR/history",
+   "supports": "close $66.73 as traded on AS_OF (Yahoo's close x1.48783: the factors Yahoo records after AS_OF undone), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-08-18"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

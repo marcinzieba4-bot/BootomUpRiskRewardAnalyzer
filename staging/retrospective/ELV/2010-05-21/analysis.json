@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ELV",
+ "company": "WellPoint, Inc.",
+ "as_of": "2010-05-21",
+ "price_date": "2010-05-21",
+ "price": 51.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premium, benefit expense ratio, fee revenue, SG&A expense ratio and operating gain margin signals with WellPoint's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are the largest health benefits company in terms of medical membership in the United States, serving 33.7 million medical members as of December 31, 2009.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has experienced a recent downturn, with the potential for continued higher unemployment.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are the largest health benefits company in terms of medical membership in the United States, serving 33.7 million medical members as of December 31, 2009.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.' 'The national economy has experienced a recent downturn, with the potential for continued higher unemployment.'; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.06x; -53% to EPP floor; model-vs-market gap +0.83; conservative 2yr +170%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.06,
+  "ratio_b_fmt": "0.06x",
+  "epp": 108.68,
+  "epp_gap_pct": -52.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.7,
+  "sca": 0.15,
+  "adj_composite": 2.05,
+  "market_composite": 1.22,
+  "adj_gap": 0.83,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 169.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.24,
+    "pe": 5.4,
+    "price": 39.1,
+    "desc": "EPS -14.4%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.53,
+    "pe": 14.1,
+    "price": 106.17,
+    "desc": "EPS -12.7%/yr (FY10 guide + margin + buyback); P/E at its 8.6-yr median"
+   },
+   "BULL": {
+    "eps": 16.12,
+    "pe": 15.3,
+    "price": 246.64,
+    "desc": "EPS +27.8%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.49,
+    "pe": 16.5,
+    "price": 338.08,
+    "desc": "EPS +44.0%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.13,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 0.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 1.13,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -62.9,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -52.8,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 169.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "WLP (retrospective, 2010-05-21) ◉ BUY — Ratio B 0.06x (23.7% downside to Bear $39.10 / +381.2% upside to Bull $246.64) | Adj composite 2.05 vs market 1.22: gap +0.83 [UNDERVALUED] | -53% above the EPP floor $108.68 (11x FY10E $9.88) | Conservative 2-yr case: +169.9% total (+84.9%/yr) | At 5.2x FY10E the 15% hurdle price $67.78 sits at or below the BASE case; operating revenue -2.8% YoY in Q1 2010, forward operating revenue -3.8% (FY10 operating revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EL2",
+   "published": "2003-03-10",
+   "filed": "accepted 2003-03-07 17:12 ET, after the close: counts from 2003-03-10",
+   "title": "Anthem, Inc. FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000095013103001203/0000950131-03-001203.txt",
+   "supports": "statements of income (rule T); the diluted shares of 2001 and 2000"
+  },
+  {
+   "id": "EL3",
+   "published": "2004-02-27",
+   "filed": "accepted 2004-02-27 11:30 ET, during the session",
+   "title": "Anthem, Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312504030877/0001193125-04-030877.txt",
+   "supports": "statements of income (rule T)"
+  },
+  {
+   "id": "EL4",
+   "published": "2005-03-14",
+   "filed": "accepted 2005-03-14 15:46 ET, during the session",
+   "title": "WellPoint, Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312505049418/0001193125-05-049418.txt",
+   "supports": "statements of income (rule T); per-share and operating revenue history of the earliest years"
+  },
+  {
+   "id": "EL5",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 16:12 ET, after the close: counts from 2006-02-24",
+   "title": "WellPoint, Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312506037706/0001193125-06-037706.txt",
+   "supports": "statements of income (rule T); per-share and operating revenue history of the earliest years"
+  },
+  {
+   "id": "EL6",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-26 17:15 ET, after the close: counts from 2007-02-27",
+   "title": "WellPoint, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312507039867/0001193125-07-039867.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL7",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 16:59 ET, after the close: counts from 2008-02-22",
+   "title": "WellPoint, Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312508035367/0001193125-08-035367.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL8",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 15:37 ET, during the session",
+   "title": "WellPoint, Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312509033022/0001193125-09-033022.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "EL25",
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-18 15:30 ET, during the session",
+   "title": "WellPoint, Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510034180/0001193125-10-034180.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  {
+   "id": "EL29",
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-27 06:08 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2009 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510013601/0001193125-10-013601.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL30",
+   "published": "2010-04-28",
+   "filed": "accepted 2010-04-28 06:18 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2010 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510095635/0001193125-10-095635.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  {
+   "id": "EL45",
+   "published": "2010-03-17",
+   "filed": "accepted 2010-03-17 07:55 ET, before the open",
+   "title": "WellPoint, Inc. 8-K on the 2010 financial outlook (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312510059110/0001193125-10-059110.txt",
+   "supports": "the FY2010 guide"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-05-21",
+   "title": "Yahoo Finance daily prices, ELV (the WLP history) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ELV/history",
+   "supports": "close $51.25 as traded on AS_OF, 52-week range, realized vol, beta, the 8.6-yr P/E distribution from 2001-10-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

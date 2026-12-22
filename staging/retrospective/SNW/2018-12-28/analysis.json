@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SNW",
+ "company": "Sanofi",
+ "as_of": "2018-12-28",
+ "price_date": "2018-12-28",
+ "price": 75.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of therapeutic solutions.' (FY2017 20-F, Item 4); its words on generics: 'We are faced with intense competition from generic products, biosimilars and brand-name drugs including from retail chains and distributors' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2017 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2017 20-F names the cloud as part of its own information systems ('dependent on our information systems (including cloud-based'); ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2017 20-F nowhere contains the word e-commerce, and its words on online sales are the approval of online sales of non-prescription drugs in Japan and a common EU logo for online pharmacies; STREAMING read as out of scope: the FY2017 20-F names television as a channel for marketing medicines to patients only; ENERGY_TRANSITION read as out of scope: the company holds no oil, gas or coal reserves, and the FY2017 20-F names greenhouse gases as an environmental challenge of its own operations only ('greenhouse gas emissions and climate disruption')), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Sanofi is a leading global healthcare company, focused on patient needs and engaged in the research, development, manufacture and marketing of therapeutic solutions.' (FY2017 20-F, Item 4); its words on generics: 'We are faced with intense competition from generic products, biosimilars and brand-name drugs including from retail chains and distributors' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2017 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no pharmaceutical business, and the FY2017 20-F names the cloud as part of its own information systems ('dependent on our information systems (including cloud-based'); ECOMMERCE read as out of scope: the company makes medicines and sells them mainly to wholesalers, pharmacies and hospitals; the FY2017 20-F nowhere contains the word e-commerce, and its words on online sales are the approval of online sales of non-prescription drugs in Japan and a common EU logo for online pharmacies; STREAMING read as out of scope: the FY2017 20-F names television as a channel for marketing medicines to patients only; ENERGY_TRANSITION read as out of scope: the company holds no oil, gas or coal reserves, and the FY2017 20-F names greenhouse gases as an environmental challenge of its own operations only ('greenhouse gas emissions and climate disruption')), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.01x; +40% to EPP floor; model-vs-market gap -1.21; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.01,
+  "ratio_b_fmt": "4.01x",
+  "epp": 53.82,
+  "epp_gap_pct": 39.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.099,
+  "adj_composite": 2.099,
+  "market_composite": 3.31,
+  "adj_gap": -1.21,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -0.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.69,
+    "pe": 11.6,
+    "price": 20,
+    "desc": "EPS -24.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.4,
+    "pe": 21.3,
+    "price": 72,
+    "desc": "EPS +6.7%/yr (Q3 sales ex-FX + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.4,
+    "pe": 26.2,
+    "price": 89,
+    "desc": "EPS +6.7%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.25,
+    "pe": 28.2,
+    "price": 120,
+    "desc": "EPS +19.2%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.01,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.56,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.29,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -1.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.22,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -1.31,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.01,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.01,
+   "epp_gap_pct": 19.8,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.01,
+   "epp_gap_pct": 39.8,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SNW (retrospective, 2018-12-28) ✕ AVOID — Ratio B 4.01x (73.4% downside to Bear €20 / +18.3% upside to Bull €89) | Adj composite 2.10 vs market 3.31: gap -1.21 [OVERVALUED] | +40% above the EPP floor €54 (18x FY18E €2.99) | Conservative 2-yr case: -0.2% total (-0.1%/yr) | At 25.2x FY18E the 15% hurdle price €99 sits above the BULL case; U.S. sales +5.5% in Q3 2018, forward revenues +6.3% (no FY18 sales guide, Q3 2018 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SW27",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-03-01 12:59 Paris time, during the session",
+   "title": "sanofi-aventis FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312511050947/d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW43",
+   "published": "2014-03-07",
+   "filed": "accepted 2014-03-07 17:04 Paris time, during the session",
+   "title": "Sanofi FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000104746914001951/a2217900z20-f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW48",
+   "published": "2015-03-12",
+   "filed": "accepted 2015-03-11 19:39 Paris time, after the close",
+   "title": "Sanofi FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000104746915001974/a2222977z20-f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW53",
+   "published": "2016-03-07",
+   "filed": "accepted 2016-03-04 19:43 Paris time, after the close",
+   "title": "Sanofi FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312516493072/d246196d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW58",
+   "published": "2017-03-06",
+   "filed": "accepted 2017-03-03 18:13 Paris time, after the close",
+   "title": "Sanofi FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312517069257/d245496d20f.htm",
+   "supports": "selected financial data, income statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW63",
+   "published": "2018-03-08",
+   "filed": "accepted 2018-03-07 19:39 Paris time, after the close",
+   "title": "Sanofi FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518073307/d466787d20f.htm",
+   "supports": "income statement, cash flow statement, net sales by geographic region (IFRS), business description and risk factors"
+  },
+  {
+   "id": "SW62",
+   "published": "2018-02-07",
+   "filed": "release dated 2018-02-07, no hour given, so used from the next trading day",
+   "title": "Sanofi Q4 2017 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518034550/d528561dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW64",
+   "published": "2018-04-27",
+   "filed": "release dated 2018-04-27, public by that day's Paris close (a republished copy of the release is stamped 11:26 UTC, 13:26 in Paris, before that day's close)",
+   "title": "Sanofi Q1 2018 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518138290/d573546dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW65",
+   "published": "2018-07-31",
+   "filed": "release dated 2018-07-31, no hour given, so used from the next trading day",
+   "title": "Sanofi Q2 2018 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518232871/d451116dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "SW66",
+   "published": "2018-10-31",
+   "filed": "release dated 2018-10-31, no hour given, so used from the next trading day",
+   "title": "Sanofi Q3 2018 results release (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518313798/d647789dex991.htm",
+   "supports": "net sales by region, consolidated (IFRS) income statement, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2018-12-28",
+   "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAN.PA/history",
+   "supports": "close €75.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ELV",
+ "as_of": "2015-05-22",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (ELV, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-11-20",
+   "price": 131.29,
+   "dividends": 1.25,
+   "total_return_pct": -19.3,
+   "benchmark_total_return_pct": -0.8,
+   "excess_pct": -18.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-05-20",
+   "price": 135.73,
+   "dividends": 2.52,
+   "total_return_pct": -15.8,
+   "benchmark_total_return_pct": -1.5,
+   "excess_pct": -14.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-05-22",
+   "price": 176.5,
+   "dividends": 5.12,
+   "total_return_pct": 10.6,
+   "benchmark_total_return_pct": 16.6,
+   "excess_pct": -6.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-05-22",
+   "price": 233.93,
+   "dividends": 7.92,
+   "total_return_pct": 47.3,
+   "benchmark_total_return_pct": 34.4,
+   "excess_pct": 12.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-05-11",
+   "price": 182.72
+  },
+  "low": {
+   "date": "2016-02-08",
+   "price": 117.22
+  },
+  "max_drawdown_pct": -31.5,
+  "return_to_avg_price_m12_m24_pct": -12.2
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Elevance: managed care; Medicaid/MA cost trend and policy risk",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ABT",
+ "company": "Abbott Laboratories",
+ "as_of": "2021-06-25",
+ "price_date": "2021-06-25",
+ "price": 112.72,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott’s* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2020 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott’s future revenues and operating income.' (FY2020 10-K); no disruption theme in the registry is live for a diversified health care company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a health care business, and no Abbott 10-K to this date contains the words cloud, e-commerce, streaming, electric vehicle, crypto or blockchain, and Abbott holds no oil, gas or coal reserves and no refining (the FY2020 10-K's only climate words are its risk factors' 'global climate, extreme weather and natural disasters')), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Abbott Laboratories is an Illinois corporation, incorporated in 1900. Abbott’s* principal business is the discovery, development, manufacture, and sale of a broad and diversified line of health care products.' (FY2020 10-K); 'The expiration or loss of patent protection and licenses may affect Abbott’s future revenues and operating income.' (FY2020 10-K); no disruption theme in the registry is live for a diversified health care company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a health care business, and no Abbott 10-K to this date contains the words cloud, e-commerce, streaming, electric vehicle, crypto or blockchain, and Abbott holds no oil, gas or coal reserves and no refining (the FY2020 10-K's only climate words are its risk factors' 'global climate, extreme weather and natural disasters')), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.08x; +16% to EPP floor; model-vs-market gap +2.42; conservative 2yr +80%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.08,
+  "ratio_b_fmt": "0.08x",
+  "epp": 96.9,
+  "epp_gap_pct": 16.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.55,
+  "sca": 0.295,
+  "adj_composite": 3.845,
+  "market_composite": 1.42,
+  "adj_gap": 2.42,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 79.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.85,
+    "pe": 35.7,
+    "price": 102,
+    "desc": "EPS +0.0%/yr (worst year FY18-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.0,
+    "pe": 41.4,
+    "price": 207,
+    "desc": "EPS +32.5%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 3.5-yr median"
+   },
+   "BULL": {
+    "eps": 5.42,
+    "pe": 45.0,
+    "price": 244,
+    "desc": "EPS +37.9%/yr (FY18-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.42,
+    "pe": 50.1,
+    "price": 272,
+    "desc": "EPS +37.9%/yr (best 2-yr run FY18-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.46,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 16.3,
+   "adj_gap": 2.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ABT (retrospective, 2021-06-25) ◉ BUY — Ratio B 0.08x (9.5% downside to Bear $102 / +116.5% upside to Bull $244) | Adj composite 3.84 vs market 1.42: gap +2.42 [UNDERVALUED] | +16% above the EPP floor $97 (34x FY21E $2.85) | Conservative 2-yr case: +79.7% total (+39.8%/yr) | At 39.6x FY21E the 15% hurdle price $149 sits at or below the BASE case; U.S. sales +34.4% in Q1 2021, forward revenues +32.9% (no FY21 sales guide in numbers, Q1 2021 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AB68",
+   "published": "2021-02-22",
+   "filed": "2021-02-19 16:10 ET, after the close",
+   "title": "Abbott Laboratories FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921025751/abt-20201231x10k.htm",
+   "supports": "history vintage: statement of earnings (no Item 6 table: the statement's three years), statement of earnings, statement of cash flows, segment and geographic notes, Items 1 and 1A"
+  },
+  {
+   "id": "AB81",
+   "published": "2021-01-27",
+   "filed": "2021-01-27 07:41 ET, before the open",
+   "title": "Abbott Q4 2020 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921007942/tm214153d1_ex99-1.htm",
+   "supports": "Q4 2020: sales summary (total U.S. sales +41.8%, international +21.4%, total +28.7% reported, +28.4% organic), consolidated statement of earnings (net sales $10,701.0M vs $8,314.0M, cost of products sold, earnings before taxes $2,388.0M, GAAP diluted EPS $1.20), the declared dividend; the 2020 specified items, after tax and per share: the one-off test; FY2021 GAAP EPS guide 'at least' a figure (a bound)"
+  },
+  {
+   "id": "AB82",
+   "published": "2021-04-20",
+   "filed": "2021-04-20 07:38 ET, before the open",
+   "title": "Abbott Q1 2021 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921052205/tm2113390d1_ex99-1.htm",
+   "supports": "Q1 2021: sales summary (total U.S. sales +34.4%, international +35.9%, total +35.3% reported, +32.9% organic), consolidated statement of earnings (net sales $10,456.0M vs $7,726.0M, cost of products sold, earnings before taxes $2,043.0M, GAAP diluted EPS $1.00), the declared dividend; FY2021 GAAP EPS guide 'at least' a figure (a bound)"
+  },
+  {
+   "id": "AB85",
+   "published": "2021-06-04",
+   "filed": "2021-06-03 16:22 ET, after the close",
+   "title": "Abbott 8-K (Items 2.05, 7.01): 'Abbott Issues Updated 2021 Outlook', Exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465921076394/tm2118332d1_ex99-1.htm",
+   "supports": "the FY2021 guide: GAAP EPS $2.75-2.95, excluding specified items $4.30-4.50"
+  },
+  {
+   "id": "AB69",
+   "published": "2018-01-24",
+   "filed": "2018-01-24 07:49 ET, before the open",
+   "title": "Abbott Q4 2017 earnings release (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000110465918003691/a18-3627_1ex99d1.htm",
+   "supports": "Q4 2017: sales summary (total U.S. sales +61.7%, international +33.6%, total +42.3% reported, +7.7% comparable operational), consolidated statement of earnings (net sales $7,589.0M vs $5,333.0M, cost of products sold, earnings before taxes $574.0M, GAAP diluted EPS $-0.50), the declared dividend; the 2017 specified items, after tax and per share: the one-off test; FY2018 guide: GAAP EPS $1.22-1.32, excluding specified items $2.80-2.90"
+  },
+  {
+   "id": "W0",
+   "published": "2021-06-25",
+   "title": "Yahoo Finance daily prices, ABT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ABT/history",
+   "supports": "close $112.72 as traded on AS_OF, 52-week range, realized vol, beta, the 3.5-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
