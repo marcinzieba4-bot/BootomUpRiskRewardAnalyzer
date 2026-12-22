@@ -1,0 +1,42 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "DHR",
+ "as_of": "2026-05-01",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (DHR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-10-30",
+   "price": 232.23,
+   "dividends": 0.8,
+   "total_return_pct": 33.0,
+   "benchmark_total_return_pct": 5.4,
+   "excess_pct": 27.7,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-12-21",
+   "price": 238.5
+  },
+  "low": {
+   "date": "2026-05-15",
+   "price": 161.91
+  },
+  "max_drawdown_pct": -12.7,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Danaher: life-science tools compounder",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
