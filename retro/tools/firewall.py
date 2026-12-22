@@ -93,6 +93,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
+    python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -2939,6 +2940,9 @@ try:
         for y, e in list(fc["fy_ends"].items()):
             if f["sources"][fc["fy_end_sources"][y]]["published"] >= cutoff:
                 fc["fy_ends"][y] = (dt.date.fromisoformat(e) - dt.timedelta(days=14)).isoformat()
+        # (JNJ 2010-2013) the later vintage reading every live theme with planted words, the CLOUD reading among them
+        v["theme_reads"] = {k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
+                            for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:

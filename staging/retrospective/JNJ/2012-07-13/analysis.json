@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2012-07-13",
+ "price_date": "2012-07-13",
+ "price": 68.61,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2011 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2011 10-K); 'Sales of the Company’s largest product, REMICADE® (infliximab), accounted for 8.4% of Johnson & Johnson’s total revenues for fiscal 2011.' (FY2011 10-K); 'In June of 2011, LEVAQUIN® lost market exclusivity and became subject to generic competition in the United States.' (FY2011 10-K); 'Sales of LEVAQUIN® declined 54.1% in 2011 as compared to 2010.' (FY2011 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Johnson & Johnson’s primary focus has been on products related to human health and well-being.' (FY2011 10-K); 'This Committee oversees and coordinates the activities of the Consumer, Pharmaceutical and Medical Devices and Diagnostics business segments.' (FY2011 10-K); 'Sales of the Company’s largest product, REMICADE® (infliximab), accounted for 8.4% of Johnson & Johnson’s total revenues for fiscal 2011.' (FY2011 10-K); 'In June of 2011, LEVAQUIN® lost market exclusivity and became subject to generic competition in the United States.' (FY2011 10-K); 'Sales of LEVAQUIN® declined 54.1% in 2011 as compared to 2010.' (FY2011 10-K). durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.75x; +23% to EPP floor; model-vs-market gap -1.51; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.75,
+  "ratio_b_fmt": "4.75x",
+  "epp": 55.84,
+  "epp_gap_pct": 22.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": -0.067,
+  "adj_composite": 1.733,
+  "market_composite": 3.24,
+  "adj_gap": -1.51,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -1.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.86,
+    "pe": 13.0,
+    "price": 24,
+    "desc": "EPS -27.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.63,
+    "pe": 18.0,
+    "price": 65,
+    "desc": "EPS +2.1%/yr (Q1 operational growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.92,
+    "pe": 19.8,
+    "price": 78,
+    "desc": "EPS +6.0%/yr (FY02-FY11 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.11,
+    "pe": 22.8,
+    "price": 117,
+    "desc": "EPS +20.9%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 19.08,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.83,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 7.14,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 3.5,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 22.9,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "JNJ (retrospective, 2012-07-13) ✕ AVOID — Ratio B 4.75x (65.0% downside to Bear $24 / +13.7% upside to Bull $78) | Adj composite 1.73 vs market 3.24: gap -1.51 [OVERVALUED] | +23% above the EPP floor $56 (16x FY12E $3.49) | Conservative 2-yr case: -1.0% total (-0.5%/yr) | At 19.7x FY12E the 15% hurdle price $91 sits above the BULL case; U.S. sales -5.1% in Q1 2012, forward revenues +1% (no FY12 sales guide in numbers, Q1 2012 operational growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ41",
+   "published": "2012-02-24",
+   "filed": "2012-02-23 17:11 ET, after the close",
+   "title": "Johnson & Johnson FY2011 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312512075565/d281803d10k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ40",
+   "published": "2012-01-24",
+   "filed": "2012-01-24 08:27 ET, before the open",
+   "title": "Johnson & Johnson Q4 2011 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000144530512000096/a4q20118-kexhibit9915.htm",
+   "supports": "Q4 2011: condensed consolidated statement of earnings (sales to customers $16,255M vs $15,644M, cost of products sold $5,338M, earnings before provision for taxes on income $318M, GAAP diluted EPS $0.08), supplementary sales data (U.S., international, worldwide operational growth +4.0%); FY2012 guide: EPS $5.05-5.15 excluding special items"
+  },
+  {
+   "id": "JJ42",
+   "published": "2012-04-17",
+   "filed": "2012-04-17 08:37 ET, before the open",
+   "title": "Johnson & Johnson Q1 2012 earnings release (8-K, Exhibits 99.15 and 99.20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040612000061/a1q20128-kexhibit9915.htm",
+   "supports": "Q1 2012: condensed consolidated statement of earnings (sales to customers $16,139M vs $16,173M, cost of products sold $4,915M, earnings before provision for taxes on income $5,045M, GAAP diluted EPS $1.41), supplementary sales data (U.S., international, worldwide operational growth +1.0%); FY2012 guide: EPS $5.07-5.17 excluding special items"
+  },
+  {
+   "id": "JJ43",
+   "published": "2012-04-30",
+   "filed": "2012-04-27 17:08 ET, after the close",
+   "title": "Johnson & Johnson 8-K (annual meeting; dividend increase, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040612000074/a20120426ex991dividendincr.htm",
+   "supports": "the quarterly dividend rate $0.610 (the April increase, first stated here)"
+  },
+  {
+   "id": "JJ7",
+   "published": "2003-03-19",
+   "filed": "2003-03-18 16:06 ET, after the close",
+   "title": "Johnson & Johnson FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012303002936/y83983e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ8",
+   "published": "2004-03-11",
+   "filed": "2004-03-11 08:55 ET, before the open",
+   "title": "Johnson & Johnson FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012304003155/y94471e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ9",
+   "published": "2005-03-16",
+   "filed": "2005-03-15 16:26 ET, after the close",
+   "title": "Johnson & Johnson FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012305003140/y06203e10vk.txt",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ10",
+   "published": "2006-03-15",
+   "filed": "2006-03-14 16:15 ET, after the close",
+   "title": "Johnson & Johnson FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012306003129/y17887e10vk.htm",
+   "supports": "cover: the fiscal year end"
+  },
+  {
+   "id": "JJ11",
+   "published": "2007-02-22",
+   "filed": "2007-02-21 17:22 ET, after the close",
+   "title": "Johnson & Johnson FY2006 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012307002542/y29901e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration; rule T (the Summary's 1996-2006 columns)"
+  },
+  {
+   "id": "JJ16",
+   "published": "2008-02-27",
+   "filed": "2008-02-26 16:39 ET, after the close",
+   "title": "Johnson & Johnson FY2007 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012308002130/y47910e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ22",
+   "published": "2009-02-23",
+   "filed": "2009-02-20 16:18 ET, after the close",
+   "title": "Johnson & Johnson FY2008 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012309003187/y74152e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ29",
+   "published": "2010-03-02",
+   "filed": "2010-03-01 16:50 ET, after the close",
+   "title": "Johnson & Johnson FY2009 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012310019392/y80744e10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ35",
+   "published": "2011-02-25",
+   "filed": "2011-02-24 21:48 ET, after the close",
+   "title": "Johnson & Johnson FY2010 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012311018128/y86310ke10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "W0",
+   "published": "2012-07-13",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $68.61 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

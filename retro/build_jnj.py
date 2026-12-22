@@ -23,7 +23,8 @@ and the P/E window run ten full years. The method r2 inputs map as follows (retr
   - guided margin step: none (no margin guide); the margin signal takes the latest quarter's pre-tax margin change.
 U.S. and international sales growth is each release's supplementary sales data, against the year-ago quarter in the same release.
 No disruption theme in the registry is live for a health care company in 2008-2009 (OFFSHORE is scoped to IT services), so the
-watch list is empty and the builder refuses a later live theme until its reading for Johnson & Johnson is decided.
+watch list is empty and the builder refuses a later live theme until its reading for Johnson & Johnson is decided (the fact sheet's
+vintages' 'theme_reads': 2010-2013, CLOUD out of scope, quoted in the "why" from its live date with every live theme's scope).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open or during the session on its release
@@ -34,6 +35,7 @@ Output goes to staging/retrospective/JNJ until the series is added to the archiv
 Usage
   python3 retro/build_jnj.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_jnj.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_jnj.py --weekly 2010-01-04 2013-12-31     # 2010-2013 (retro/README.md, "JNJ 2010-2013")
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/JNJ/<AS_OF>
 """
 import argparse
@@ -239,6 +241,11 @@ def build(as_of, facts, raw, spx, engine, out):
     last_rev = rev[max(rev)]
 
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
+    # what the special items recur as: purchased in-process R&D (2007-2009); from the 2010 guides also the litigation and product
+    # liability items the releases list in every year from 2008 (the 2010-2013 wording; the 2008-2009 models keep theirs)
+    RECUR, RECUR_LONG = (("purchased in-process R&D", "purchased in-process research and development") if cur_fy < 2010 else
+                         ("in-process R&D charges and litigation items",
+                          "in-process research and development charges and the litigation and product liability items"))
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, ga, gr, gx = stated("eps_guide"), stated("eps_adj"), stated("rev_guide_usd_b"), stated("rev_withdrawn")
@@ -250,7 +257,7 @@ def build(as_of, facts, raw, spx, engine, out):
     else:   # no numeric GAAP EPS guide, or a guided loss (no P/E, the r2 loss rule): the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[last_fy]
         why = (f"the GAAP EPS guide (${eps_rng(*ge['eps_guide'])}, {ge['doc']}) is a loss, which has no P/E" if loss_guide
-               else f"every {fy_e_s[:-1]} EPS guide excludes special items, among them purchased in-process R&D, which recurs "
+               else f"every {fy_e_s[:-1]} EPS guide excludes special items, among them {RECUR}, which recur{'s' if cur_fy < 2010 else ''} "
                     "(shown only)"
                if ga else "no numeric EPS guide yet")
         eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
@@ -286,7 +293,7 @@ def build(as_of, facts, raw, spx, engine, out):
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range"]) + \
                ([f"EPS ${eps_rng(*ga['eps_adj'])} excluding special items ('{ga['adj_quote']}'; shown only: the company's "
-                 "special items include purchased in-process research and development, which recurs)"] if ga else []) + \
+                 f"special items include {RECUR_LONG}, which recur{'s' if cur_fy < 2010 else ''})"] if ga else []) + \
                ["no sales guide in numbers"] + \
                ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B)"]
                 if gr else []) + \
@@ -341,11 +348,22 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  decline, by the company's own account; the bear needs new products and cost cuts to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    # 2008-2009: OFFSHORE alone is live, scoped to IT services (not a health care company); a later live theme needs its reading
-    # for Johnson & Johnson first (the later ranges decide it on the 10-Ks' words)
-    if [k for _, k, _ in live] != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: a live theme needs its scope reading for Johnson & Johnson first: {[k for _, k, _ in live]}")
+    # 2008-2009: OFFSHORE alone is live, scoped to IT services (not a health care company); every later live theme needs its
+    # reading for Johnson & Johnson first, decided on the 10-Ks' own words (the fact sheet's 'theme_reads'; 2010-2013: CLOUD, live
+    # 2012-10-30, out of scope, no 10-K containing the word 'cloud'), each in the latest vintage's own 'theme_reads'
+    reads = h.get("theme_reads", {})
+    later = [(f, k, sc) for f, k, sc in live if k != "OFFSHORE"]
+    missing = [k for _, k, _ in later if k not in reads]
+    if missing:
+        sys.exit(f"{as_of}: a live theme needs its scope reading for Johnson & Johnson first: {missing}")
+    for _, k, _ in later:
+        assert not reads[k]["in_scope"] and not reads[k]["acknowledged"], (k, "an in-scope theme needs its watch encoding first")
     why = h["why"]
+    if later:
+        # from the first live theme after OFFSHORE, the "why" quotes every live theme's scope and its reading (the CB wording)
+        why += "; live themes on AS_OF: " + "; ".join(
+            f"{k} ('{sc}', live {f}): " + ("out of scope, IT services" if k == "OFFSHORE" else reads[k]["reading"])
+            for f, k, sc in live)
     cat3 = (f"(3) {fy_now} EPS guide excluding special items ${eps_rng(*ga['eps_adj'])} ({ga['doc']}; shown only)" if ga
             else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
