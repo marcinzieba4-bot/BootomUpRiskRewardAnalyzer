@@ -5,12 +5,13 @@ after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/lin/controls_lin.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/lin/controls_lin.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
+    python3 retro/generators/lin/controls_lin.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_lin.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each guide's EPS range is raised by $0.10, its
 sales growth range by 5 points, its sales range in dollars by $0.5 billion and its next-quarter EPS range (display only) by $0.10,
-and each dividend declared in its own filing by $0.10 a quarter.
+and each dividend declared in its own filing by $0.10 a quarter; each pending-deal text is replaced.
 """
 import argparse
 import contextlib
@@ -107,6 +108,10 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend declared {d['published']}, +$0.10 a quarter", d["published"],
                    lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.1)))
+for i, d in enumerate(facts0.get("pending_deals", [])):
+    if inside(d):
+        cs.append((f"pending-deal text of {d['published']}, changed", d["published"],
+                   lambda f, i=i: f["pending_deals"][i].update(note="CHANGED")))
 try:
     base = one(None)
     bad = live = 0

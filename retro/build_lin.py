@@ -2,7 +2,7 @@
 """
 Build LIN retrospective models from the dated fact sheet (retro/facts/LIN.json).
 
-LIN is the series key (the folder, TICKER and Yahoo's symbol). In 2008-2013 the company is Praxair, Inc., NYSE: PX (CIK 884905), and
+LIN is the series key (the folder, TICKER and Yahoo's symbol). In 2008-2017 the company is Praxair, Inc., NYSE: PX (CIK 884905), and
 every model prints that name and symbol. The MMM sibling for an industrial gas company: the same frozen rules (retro method r2), the
 same weekly dates and the same market statistics, with Praxair's own signals and rule-T thresholds (retro/templates/
 lin_engine.py.tmpl). For each as-of date the builder
@@ -19,7 +19,8 @@ The method r2 inputs map as follows (retro/README.md, "LIN"; decided before any 
     with none, the last full year's EPS stands (the rollover rule);
   - forward revenue growth: no next-quarter sales guide, so the fiscal-year sales guide: the year-over-year growth range as published
     (2007, 2008), or the range in dollars read as growth on the last full year's sales (2009; the UNH, LLY and HON rule); with none,
-    the latest quarter's sales growth without currency (the LLY rule; not reached in 2008-2013);
+    the latest quarter's sales growth without currency (the LLY rule; 2016 and 2017), or where that quarter's filings give none, the
+    latest quarter's that do (Q4 2016);
   - no operating margin guide, so no guided step; the next quarter's EPS guide is display only;
   - dividend: the quarterly rate each 10-K states as declared in January, or a later declaration in a release's own 8-K (the OKE rule;
     the fourth quarter of 2011).
@@ -28,15 +29,18 @@ quarter of 2012), the same day's 10-Q gives it in whole percent (fx_pct, fx_sour
 currency (lc_pct None, scored at BASE, printed "n/r").
 A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE: the 10-Ks
 call some customers' businesses cyclical, not Praxair's own (the MU, CAT and MMM rule). No disruption theme in taxonomy_eras.json is
-live for an industrial gas company in 2008-2013 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors, and the 'why'
-says so from then), so the builder refuses events, a change of name and any other live theme until an encoding is decided.
+live for an industrial gas company in 2008-2017 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors; ECOMMERCE,
+STREAMING and ENERGY_TRANSITION, live in 2015, are read on each 10-K's own words, 'theme_reads'; the 'why' says so from each live date),
+so the builder refuses events, a change of name and any other live theme until an encoding is decided. The combination with Linde AG is
+text only while pending ('pending_deals', the EXC and D encoding): the latest step public on AS_OF, in the 'why'.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it (every release of the range came on a Wednesday).
+is the first trading day after it (a release on a Friday, both of them before the open, dates its own day).
 
 Usage
   python3 retro/build_lin.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_lin.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_lin.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_lin.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LIN/20*/ --no-index
 """
@@ -61,6 +65,7 @@ SYMBOL = "LIN"        # the series key and Yahoo's symbol; the models print the 
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"lc": (-3, 2, 7, 14), "eps": (-52, -17, 18, 26), "sales": (-16, -4, 8, 17), "op_margin": (-340, -160, 20, 140),
                      "roc": (-330, -160, 10, 180)}
+READ_THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]   # live by 2017-12-31, in the order they went live
 RULE_T_KEYS = {"lc": (1, False), "eps": (1, False), "sales": (1, False), "op_margin": (10, False), "roc": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "lc_pct",
               "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "roc", "roc_bp", "diluted_shares_m", "rows", "next_print",
@@ -114,10 +119,12 @@ def rule_t(rt):
 
 
 def lc_of(r):
-    """A quarter's sales growth without currency: from the effect in dollars (the release's note), or the whole percent the quarter's
-    10-Q tabulates; None where no filing public with the print gives either."""
+    """A quarter's sales growth without currency: from the effect in dollars (the release's note), as the release states it, or the whole
+    percent the quarter's 10-Q tabulates; None where no filing public with the print gives either."""
     if r.get("fx_m") is not None:
         return round(((r["rev_m"] - r["fx_m"]) / r["rev_prior_m"] - 1) * 100 + 0.0, 1)
+    if "lc_stated" in r:                           # the growth itself, as a fourth quarter's own release states it (whole percent)
+        return float(r["lc_stated"])
     if "fx_pct" in r:
         return round(round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1) - r["fx_pct"], 1)
     return None
@@ -135,7 +142,7 @@ def check_print(p):
             "roc_bp": round((r["roc"] - r["roc_prior"]) * 100 + 0.0, 1), "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
-    assert ("fx_source" in p) == ("fx_pct" in r), (p["quarter"], "a currency effect from the 10-Q names its source")
+    assert ("fx_source" in p) == ("fx_pct" in r), (p["quarter"], "a currency effect in percent names its source")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -233,10 +240,14 @@ def build(as_of, facts, raw, spx, engine, out):
     else:                                              # none: the latest quarter's sales growth without currency (LLY)
         rev_fig, rev_txt = None, "no sales guide"
         fwd = [latest["lc_pct"]] * 2
-        fwd_kind = f"no {fy_now} sales guide: {latest['quarter']} sales growth without currency"
-        fwd_label = f"no {fy_now} sales guide, {latest['quarter']} sales ex currency"
-        fwd_short, fwd_period = f"{latest['quarter'][:2]} sales ex currency", latest["quarter"]
-        fy_rev_label = f"no {fy_now} sales guide, {latest['quarter']} growth without currency, applied to the year"
+        fq, none = latest["quarter"], ""
+        if latest["lc_pct"] is None:               # no figure in that quarter's filings: the latest quarter's that give one
+            src = next(p for p in reversed(public) if p["lc_pct"] is not None)
+            fwd, fq, none = [src["lc_pct"]] * 2, src["quarter"], f" and no currency effect in numbers for {latest['quarter']}"
+        fwd_kind = f"no {fy_now} sales guide{none}: {fq} sales growth without currency"
+        fwd_label = f"no {fy_now} sales guide, {fq} sales ex currency"
+        fwd_short, fwd_period = f"{fq[:2]} sales ex currency", fq
+        fy_rev_label = f"no {fy_now} sales guide, {fq} growth without currency, applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     if gq and gq["published"] < latest["published"]:
         gq = None                                      # a quarter's EPS guide, shown until that quarter's print
@@ -286,7 +297,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an industrial gas company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for LIN first", live)
+    keys = [k for _, k, _ in live]
+    assert keys == READ_THEMES[:len(keys)], (as_of, "a live theme needs its scope reading for LIN first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers industrial gases"
     theme_summary = "no theme in the registry is live for an industrial gas company on this date; none has dated evidence"
@@ -297,6 +309,14 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; no disruption theme in the registry is live for an industrial gas company on this date (of the live themes, {scopes}: "
                 f"none names industrial gases), so the watch list is empty; {h['cloud_note']}")
         theme_summary = "no theme in the registry is live for an industrial gas company on this date (CLOUD and OFFSHORE are scoped to IT)"
+    if len(live) > 2:                              # (LIN 2014-2017) from ECOMMERCE's 2015-01-01: each later theme's reading of the 10-K in force
+        why += "".join(f"; {h['theme_reads'][k]}" for k in keys[2:])
+        theme_summary = f"no theme in the registry is live for an industrial gas company on this date ({', '.join(keys)} are scoped to other industries)"
+    # (LIN 2014-2017) an agreed or intended combination not completed by AS_OF is text only, in no figure (the pending-deal rule): its
+    # latest public step
+    pending = [d for d in facts.get("pending_deals", []) if d["published"] <= as_of][-1:]
+    assert all(set(d) == {"published", "source", "note"} for d in pending), (as_of, "pending_deals")
+    why += "".join(f"; {d['note']}" for d in pending)
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — none yet")
@@ -317,7 +337,7 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]]
            + [p["fx_source"] for p in [public[i - 1]] + prints if "fx_source" in p] + guide_ids + split_ids
-           + [d["source"] for d in declared] + [listing[-1]["source"]])
+           + [d["source"] for d in declared] + [d["source"] for d in pending] + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
