@@ -4412,7 +4412,10 @@ touching either directory.
   to 2013-12-31, none refused; GAAP still (the non-GAAP also removes recurring purchase accounting, left out of the one-off tests: the
   call), so 2009 (the mirror test: the partnership and Merial gains) and 2010 (the AAPL test) are distorted, gaps until 2011 is kept, then
   the history and window start with 2011; GAAP range midpoints, FY2010's dollar revenue range and "at or near" flat as BASE; RICH 160,
-  CHEAP 28, FAIR 21; 2010 kept moves 152 classes (retro/README.md, "MRK 2010-2013").
+  CHEAP 28, FAIR 21; 2010 kept moves 152 classes (retro/README.md, "MRK 2010-2013"). From 2014: 208 dates to 2017-12-29, none refused;
+  GAAP still, every year kept (2014's $4.07 with the Consumer Care gain passes the mirror test on the frozen tax apportionment, the call:
+  excluded, 54 classes), the 8-K of 2017-02-23 restating 2016 to $1.41; GAAP range midpoints, the dollar revenue ranges as BASE; four live
+  themes out of scope on each 10-K's words; RICH 167, CHEAP 23, FAIR 18; the non-GAAP guides move 187 classes (retro/README.md, "MRK 2014-2017").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external
