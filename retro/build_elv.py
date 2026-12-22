@@ -29,20 +29,27 @@ How the method r2 inputs map (retro/README.md, "ELV"; decided before any ELV mod
     vintage carries it, the builder reads one figure a year as before;
   - (2014-2017) 'company_names': the name and symbol from the filing that reports the change (Anthem, Inc., ANTM, from 2014-12-03; the ACN
     rule, with the symbol); 'deals': the latest published state of each announced deal, text only, dropped once it is in the figures.
-The kind is DURABLE: no FY2006-FY2016 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
-benefits company in 2008-2017: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
-and data-center outsourcing, ECOMMERCE, STREAMING and ENERGY_TRANSITION (2015) to retail, television and fossil fuels, and no 10-K names one
+  - (2018-2021) a guide may withdraw named fields of its year ('withdrawn': the Q1 2020 release withdraws every FY2020 metric but the EPS
+    bound; the LOW, SHW and WMT rule): they are void in every earlier guide for that year, and the no-guide rules apply;
+  - (2018-2021) 'fee_m' is operating revenue other than premiums, so product revenue (from 2019) is in it, and 'drugs_m' the cost of
+    products sold; 'deals' also carries the Cigna and Blue Cross Blue Shield litigation, text only; 'cloud_text' (FY2018 and FY2020
+    10-Ks) says where a 10-K names cloud when one accounting standard is not all of it.
+The kind is DURABLE: no FY2006-FY2020 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
+benefits company in 2008-2021: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
+and data-center outsourcing, ECOMMERCE, STREAMING and ENERGY_TRANSITION (2015) to retail, television and fossil fuels, EV and
+CRYPTO (2020) to combustion vehicles and to payments, banks and exchanges, and no 10-K names one
 of them as a threat ('theme_readings' in the fact sheet; the FY2015 and FY2016 10-Ks name cloud only in an accounting standard,
 'cloud_words'). The builder refuses, until an encoding is decided: events, a distribution, any other live theme, a split after 2005, and
 a guide or name field it does not know.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2017 was accepted before the open on its release day.
+is the first trading day after it. Every earnings 8-K of 2007-2021 was accepted before the open on its release day.
 
 Usage
   python3 retro/build_elv.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_elv.py --weekly 2010-01-04 2013-12-31      # 209 dates
   python3 retro/build_elv.py --weekly 2014-01-01 2017-12-31      # 209 dates
+  python3 retro/build_elv.py --weekly 2018-01-01 2021-12-31      # 209 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ELV/20*/ --no-index
 """
 import argparse
@@ -70,7 +77,8 @@ ENGINE_THRESHOLDS = {"prem": (11, 19, 28, 118), "ber": (250, 120, -10, -210), "f
                      "opm": (-120, -10, 110, 180)}
 RULE_T_KEYS = {"prem": (1, False), "ber": (10, True), "fee": (1, False), "sgar": (10, True), "opm": (10, False)}   # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quotes", "note", "eps_guide", "eps_guide_note", "eps_gaap", "rev_guide_usd_b", "rev_label",
-              "eps_bound"}      # (2010-2013) a one-sided EPS bound, no field
+              "eps_bound",      # (2010-2013) a one-sided EPS bound, no field
+              "withdrawn", "withdrawn_quote"}      # (2018-2021) fields a release withdraws, void in every earlier guide for its year
 
 
 def fiscal_year(day):
@@ -228,6 +236,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: each field from the latest guide public on AS_OF that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)       # (2018-2021) the Q1 2020 withdrawal
+    if wd:
+        assert wd["withdrawn"] == ["rev_guide_usd_b"], (as_of, "only a revenue guide's withdrawal has an encoding")
+        guides = [{k: v for k, v in g.items() if k not in wd["withdrawn"]} if g["published"] < wd["published"] else g for g in guides]
     stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
     gb = stated("eps_bound") if not ge else None       # (2010-2013) a one-sided bound, shown while no range stands
@@ -253,6 +265,9 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = [latest["sales_pct"]] * 2
         fwd_label, fwd_short, fwd_period = f"{latest['quarter']} operating revenue growth (no {fy_now} guide)", f"{latest['quarter'][:2]} operating revenue YoY", latest["quarter"]
         fwd_kind = f"no revenue guide in numbers: {latest['quarter']} operating revenue growth"
+        if wd:
+            fwd_label = f"{latest['quarter']} operating revenue growth (the {fy_now} guide is withdrawn)"
+            fwd_kind = f"the {fy_now} revenue guide is withdrawn ({wd['doc']}): {latest['quarter']} operating revenue growth"
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]     # no filing guides an operating margin
     if guides:
@@ -260,7 +275,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 if ge else [f"no EPS range in numbers ({gb['doc']}: '{gb['eps_bound']}', a one-sided bound)" if gb else "no EPS guide in numbers"]) + \
                ([f"${eps_rng(*gg['eps_gaap'])} with it"] if gg else []) + \
                ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
-                if gr else ["no operating revenue guide in numbers"]) + ["no operating margin guide in numbers"] + \
+                if gr else [f"operating revenue guide withdrawn ({wd['doc']}: '{wd['withdrawn_quote']}')"] if wd else
+                ["no operating revenue guide in numbers"]) + ["no operating margin guide in numbers"] + \
                ([g["note"] for g in guides[-1:] if g.get("note")])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
@@ -315,6 +331,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: a live theme has no reading in the fact sheet; the ELV builder needs an encoding for it first")
     tenk = ("no 10-K names cloud or offshore delivery" if not h.get("cloud_words") else       # (2014-2017) from the FY2015 10-K
             f"no 10-K names offshore delivery, and the {h['fy_label']} 10-K names cloud only in an accounting standard ('{h['cloud_words']}')")
+    if h.get("cloud_text"):    # (2018-2021) more than one accounting standard, or a vendor's services
+        tenk = f"no 10-K names offshore delivery, and the {h['fy_label']} 10-K {h['cloud_text']}"
     if len(live) > 1:          # from CLOUD's 2012-10-30: every live theme with its registered scope (the CB and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live "

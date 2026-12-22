@@ -11,6 +11,7 @@ as a separate control, its operating revenue 1%. (2010-2013) A guide with a one-
 each dividend rate is raised $0.20. (2014-2017) A change of name and each deal's state are altered too. The controls run in parallel, each in its own scratch folder.
     python3 retro/generators/elv/controls_elv.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
     python3 retro/generators/elv/controls_elv.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+    python3 retro/generators/elv/controls_elv.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
 """
 import argparse
 import contextlib
@@ -90,6 +91,9 @@ for i, g in enumerate(facts0["guides"]):
         if g.get("rev_guide_usd_b"):
             cs.append((f"FY{g['fy']} guide of the {g['doc']}, operating revenue +1%", g["published"],
                        lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[round(e * 1.01, 4) for e in f["guides"][i]["rev_guide_usd_b"]])))
+        if g.get("withdrawn"):          # (2018-2021) a withdrawal removed: the range it voids stands again
+            cs.append((f"FY{g['fy']} guide of the {g['doc']}, its withdrawal removed", g["published"],
+                       lambda f, i=i: [f["guides"][i].pop(k) for k in ("withdrawn", "withdrawn_quote")]))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend rate ${d['annual']:.2f} +$0.20", d["published"], lambda f, i=i: f["dividends"][i].update(annual=f["dividends"][i]["annual"] + 0.2)))
