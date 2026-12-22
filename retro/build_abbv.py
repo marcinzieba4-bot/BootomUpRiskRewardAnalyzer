@@ -4,6 +4,7 @@ ABBV (AbbVie Inc.) retrospective builder: the buildability gate, then the models
 
     python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31      # 271 refused (2008-01-04 .. 2013-03-08), 43 built (2013-03-15 .. 2013-12-31)
     python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31      # ABBV 2014-2017: every weekly date built
+    python3 retro/build_abbv.py --weekly 2018-01-01 2021-12-31      # ABBV 2018-2021: every weekly date built
     python3 retro/build_abbv.py --gate-md                           # rewrite staging/retrospective/ABBV/GATE.md (every range)
     python3 retro/build_abbv.py --check START END --json            # the dates that pass the gate as JSON (firewall.py's ABBV gate test)
     python3 retro/build_abbv.py 2013-03-15                          # one date
@@ -59,8 +60,8 @@ FACTS = os.path.join(HERE, "facts", "ABBV.json")
 ENGINE = os.path.join(HERE, "templates", "abbv_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "ABBV")
 SYMBOL = "ABBV"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
-LAST_BUILT = "2017-12-31"   # the facts were read to the end of 2017 (ABBV 2014-2017): later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"   # the facts were read to the end of 2021 (ABBV 2018-2021): later dates need the next batch's facts first
 PRE_LISTING_END = "2012-12-30"   # the last Sunday before the listing week (2012-12-31 .. 2013-01-04)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us_sales": (7, 7, 8, 11), "intl_sales": (6, 8, 10, 12), "revenue": (-7, 0, 8, 12),
@@ -72,10 +73,11 @@ STATED = ("us_pct", "intl_pct", "intl_xc_pct", "sales_xc_pct")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_note", "raw", "xc_note", "shares_note",
               "next_print", "guide", "eps_adjusted", "eps_adjusted_why", "restated", "guide_words", "fy_actual", *DERIVED, *STATED}
 GUIDE_KEYS = {"fy", "eps", "basis", "quotes", "none_given", "eps_adjusted", "adj_quote", "adj_why", "note",
-              "rev_quote", "rev_guide_usd_b", "no_field", "one_off_estimate"}   # the last four from ABBV 2014-2017
+              "rev_quote", "rev_guide_usd_b", "no_field", "one_off_estimate",   # these four from ABBV 2014-2017
+              "rev_guide_pct", "rev_superseded"}                                  # these two from ABBV 2018-2021
 # the themes read for ABBV on these dates (every theme live by 2017-12-31; CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION on each
 # 10-K's words; OFFSHORE names IT services)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # EV and CRYPTO from ABBV 2018-2021
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -199,6 +201,11 @@ def history(as_of, facts):
                  prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{a['fy'] % 100:02d}")
         h["extended"] += (f"; extended by the {p['quarter']} release ({p['source']}, {p['published']}) until its 10-K: FY{a['fy'] % 100:02d} "
                           + (f"GAAP ${a['eps_gaap']:.2f}, excluded" if a["excluded"] else f"GAAP ${a['eps_gaap']:.2f}"))
+    # (ABBV 2018-2021) the ten fiscal years to the latest one, a Q4 print's year included (the HON, UPS, WM, TMO and AWK rule; every
+    # history before 2019-01-25 holds ten years or fewer, so no earlier model changes)
+    last = max(int(y) for y in set(h["eps_normalized"]) | set(h["eps_excluded"]))
+    for k in ("eps_normalized", "eps_excluded", "revenue_usd_b", "diluted_shares_m"):
+        h[k] = {y: x for y, x in h[k].items() if int(y) > last - 10}
     assert h["eps_normalized"], (as_of, "the gate passed with no year in the EPS history")
     return h, public
 
@@ -243,8 +250,12 @@ def build(as_of, facts, raw, spx, engine, out):
             g, g_src = x, f"8-K of {x['published']}"
     # the year's revenue guide in dollars: the latest numeric one public for the current year (words keep it), read as growth on the
     # last full year (the UNH, LLY and HON rule)
-    rg = [p for p in public if p["guide"]["fy"] == cur_fy and p["guide"].get("rev_guide_usd_b")]
-    rev_g = rg[-1] if rg else None
+    # (ABBV 2018-2021) or a growth figure ("approaching 8.0 percent on an operational basis"), used as the growth itself; a later print
+    # of the year whose guidance 'supersedes previously issued' guidance ends it (the 2020 combined company guidance)
+    rg = [p for p in public if p["guide"]["fy"] == cur_fy and (p["guide"].get("rev_guide_usd_b") or p["guide"].get("rev_guide_pct"))]
+    sup = [p for p in public if p["guide"]["fy"] == cur_fy and p["guide"].get("rev_superseded")]
+    rev_g = rg[-1] if rg and not (sup and sup[-1]["published"] > rg[-1]["published"]) else None
+    rev_sup = sup[-1] if sup and rg and sup[-1]["published"] > rg[-1]["published"] else None
 
     # ── current-FY EPS: the latest GAAP EPS guide's midpoint; none given, the last full year's EPS stands (the rollover rule) ──
     _d = lambda v: f"${v[0]:.2f}" if v[0] == v[1] else f"${v[0]:.2f}-{v[1]:.2f}"
@@ -268,7 +279,14 @@ def build(as_of, facts, raw, spx, engine, out):
                                         latest["next_print"].split(" results")[0])
     fwd_comment = ("no revenue guide in numbers: the latest period's net sales growth excluding exchange (method r2's local-currency "
                    "fallback)")
-    if rev_g:
+    if rev_g and rev_g["guide"].get("rev_guide_pct") is not None:
+        gr = rev_g["guide"]["rev_guide_pct"]
+        fwd = [gr, gr]
+        fwd_label = f"the {fy_now} net revenue growth guide, about {gr:.1f}% operational ({rev_g['quarter']} release)"
+        fwd_short = f"{fy_now} revenue guide"
+        fwd_comment = (f"the {fy_now} revenue growth guide, operational (excluding exchange) as stated, a level ('approaching', the UNH "
+                       f"reading), as published: '{rev_g['guide']['rev_quote']}'")
+    elif rev_g:
         base_y = cur_fy - 1
         base_b = {int(k): v for k, v in h["revenue_usd_b"].items()}[base_y]
         gr = round((rev_g["guide"]["rev_guide_usd_b"] / base_b - 1) * 100, 2)
@@ -288,7 +306,12 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now} outlook ({g_src}): GAAP diluted EPS {_d(g['eps'])} ('{g['quotes'][0]}')"
                       + (f", no field ({g['no_field']})" if g.get("no_field") else "")
                       + f"; adjusted {_d(g['eps_adjusted'])} shown only ('{g['adj_quote']}': {g['adj_why']})"
-                      + (f"; revenue about ${rev_g['guide']['rev_guide_usd_b']:g}B ('{rev_g['guide']['rev_quote']}')" if rev_g else
+                      + (f" ({g['note']})" if g.get("note") else "")
+                      + (f"; revenue growth about {rev_g['guide']['rev_guide_pct']:.1f}% ('{rev_g['guide']['rev_quote']}')"
+                         if rev_g and rev_g["guide"].get("rev_guide_pct") is not None else
+                         f"; revenue about ${rev_g['guide']['rev_guide_usd_b']:g}B ('{rev_g['guide']['rev_quote']}')" if rev_g else
+                         f"; the earlier revenue guide superseded ('{rev_sup['guide']['rev_superseded']}', {rev_sup['quarter']} release)"
+                         if rev_sup else
                          f"; revenue: '{g['rev_quote']}' (no figure)" if g.get("rev_quote") else "; no revenue guide in numbers")
                       + "; no margin guide in numbers")
 
@@ -424,7 +447,11 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev = rev[last_rev_y] * (1 + xc / 100)
     fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth excluding exchange ({xc:+.1f}%) on "
                     f"FY{last_rev_y % 100:02d} (display)")
-    if rev_g:
+    if rev_g and rev_g["guide"].get("rev_guide_pct") is not None:
+        fy_rev = rev[last_rev_y] * (1 + rev_g["guide"]["rev_guide_pct"] / 100)
+        fy_rev_label = (f"the {fy_now} revenue growth guide, about {rev_g['guide']['rev_guide_pct']:.1f}% operational ({rev_g['quarter']} "
+                        f"release), on FY{last_rev_y % 100:02d}")
+    elif rev_g:
         fy_rev = rev_g["guide"]["rev_guide_usd_b"]
         fy_rev_label = f"the {fy_now} net revenue guide, about ${fy_rev:g}B ({rev_g['quarter']} release)"
     sh_now = r_["dil_sh_m"]
