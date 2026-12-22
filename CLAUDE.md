@@ -4362,7 +4362,11 @@ touching either directory.
   `gen_dhr_1013.py` appending, every earlier fact asserted unchanged): 209 dates to 2013-12-31, none refused; the 2010-06-14 split a third
   `splits` record; five vintages (FY2009-FY2012 10-Ks, the 8-K of 2011-04-21 recasting for Pacific Scientific Aerospace, whose GAAP FY10 $2.58
   with the Apex gain anchors 41 dates: 27 classes the other way); EPS ranges from the Q4 2011 release (FY2012 GAAP, FY2013 adjusted) as
-  `guides`; CLOUD out of scope; CHEAP 124, RICH 55, FAIR 30 (retro/README.md, "DHR 2010-2013").
+  `guides`; CLOUD out of scope; CHEAP 124, RICH 55, FAIR 30 (retro/README.md, "DHR 2010-2013"). From 2014: 209 dates to 2017-12-29,
+  none refused; the Fortive spin-off (Yahoo's 1319:1000 factor of 2016-07-05) is a `distributions` record, prices as traded, the history
+  keeping Fortive until the Q4 2016 release and FY2016 10-K restate it (a seam); from the 2015 guidance the adjusted EPS also removes
+  amortization, so the GAAP forecast-table ranges are the guides and the history GAAP from FY2015 (FY13 $3.42, FY14 $3.68 adjusted); the
+  FY2014-FY2015 core revenue ranges are BASE; RICH 199, FAIR 7, CHEAP 3; the adjusted guides move 45 classes (retro/README.md, "DHR 2014-2017").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

@@ -72595,6 +72595,184 @@ Judgement calls that could carry hindsight:
 The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
 `staging/retrospective/DHR/FINDINGS.md`.
 
+### DHR 2014-2017: five vintages and the Communications recast, the Fortive distribution, GAAP forecast-table guides, core revenue guides
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for DHR, 2014-2017. same rules as before"); the code is the
+coordinator's branch `claude/loving-albattani-a2z88z` (0c1799e879, the DHR 2010-2013 merge), worked on as `claude/dhr-retro-2014-2017`;
+nothing else was merged in. ABBV, ABT, MRK, JNJ and BSX were being built by other sessions at the same time and are separate. Built in a
+new session without opening the 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`; TMO, HON, MMM, SYK, ISRG, AMGN, ADBE, MA and (for the
+spin-off encoding) DTE, HON, IBM and WMB were read for method encodings only, and no 2026 analysis of Danaher was opened.
+
+```bash
+python3 retro/tools/edgar.py index 313616 <dir>
+python3 retro/tools/edgar.py fetch 313616 <dir> --from 2013-12-20 --to 2018-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/dhr/gen_dhr_1417.py --filings <dir> --facts-in <2008-2013 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_dhr_1417.json                               # 327/327
+python3 retro/build_dhr.py --weekly 2008-01-01 2013-12-31                                       # the 314 earlier models, byte-identical
+python3 retro/build_dhr.py --weekly 2014-01-01 2017-12-31                                       # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/DHR/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/dhr/controls_dhr.py --from 2013-12-20 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/dhr/sens_dhr_1417.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c DHR; done
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Yahoo's chart API
+served DHR and the S&P 500 (the cached series).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item
+2.02, exhibit 99.1: the opening paragraphs with the guidance sentences, the reconciliations of adjusted EPS and the forecast tables, the
+components of revenue growth and the statements of earnings); Items 1, 1A, 5, 6, 7 and 8 of the FY2013-FY2016 10-Ks; the 8-K of
+2015-11-24 updating the FY2014 10-K's Items 6, 7 and 8 for the Communications business (exhibit 99.1); the 8-K of 2017-06-19 (the FY2016
+statements revised for the finance subsidiaries' guarantees, asserted unchanged on every row the models read: no vintage); the Item 2.02
+8-Ks without a release (2014-01-14, 2014-10-14 with the NetScout combination, 2015-01-13 and 2017-01-10 conference slides, 2016-01-12);
+the Pall agreement and separation 8-K (2015-05-13), the Pall closing 8-K (2015-08-31), the Fortive distribution 8-Ks (2016-06-01 and
+2016-07-08). Every other 8-K of 2013-12-20 to 2017-12-31 was read by its items and exhibits: officers, meetings and by-laws (5.02, 5.03,
+5.07), the split-off exchange offer (8.01, 2015-06-30), notes, credit facilities and underwriting (1.01, 2.03, 8.01), the Pall associate
+materials, Fortive's notes offerings, a 10b5-1 plan (8.01, 2016-11-10) and the separation's blackout notice (5.04, 2016-06-01); none states a
+guided number. The Q4 2017 release (2018-01-30) and the preliminary 8-K of 2018-01-08 are after the range and were listed only. **Not
+read:** the 10-Qs beyond their listing (the releases carry every figure the models use), the proxy statements, the 10-K exhibits, the
+8-K/A of 2015-11-05 (Pall's statements and the pro forma statements, unused), the Fortive pro forma exhibits (unused), and the calls,
+slides and "full earnings report" the releases point to on the website (not filed). The source ids are `DH47`-`DH77`, each dated by
+EDGAR's acceptance time. Decided on 2026-12-22, before any 2014-2017 model was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Danaher Corporation, NYSE: DHR on every date; no change of name, listing or issuer in the
+  range. Five segments to the FY2015 10-K (Test & Measurement, Environmental, Life Sciences & Diagnostics, Dental, Industrial
+  Technologies), four from the FY2016 10-K (Life Sciences, Diagnostics, Dental, Environmental & Applied Solutions; display only).
+- **The Communications business** was split off on 2015-07-14 by an exchange offer (26 million Danaher shares tendered for the units
+  that merged with NetScout): an exchange, not a pro rata distribution, so Yahoo records no factor (the PG Folgers rule) and the shares
+  reach the models through the diluted counts; the releases present it as a discontinued operation from Q3 2015.
+- **The Fortive distribution** (one Fortive share for every two Danaher shares, distribution date 2016-07-02; the 8-K of 2016-06-01,
+  dated 2016-06-02) is the `distributions` record (new in `build_dhr.py`; the SO, OKE, HON, WMB, IBM and DTE rule): Yahoo books it as a
+  1319:1000 split on 2016-07-05, the first trading day without Fortive, so from that date its factor is undone for the days before it and
+  every price stays as traded (the window's days before it with Fortive); per-share facts are not restated, and the history keeps
+  Fortive until a filing restates it. The builder asserts every factor Yahoo records and refuses a date on or after 2023-10-02 (the
+  Veralto distribution) until that factor is encoded.
+- **Release timing.** Every earnings 8-K was accepted after the close but the Q4 2014 (2015-01-27 06:06 ET) and Q2 2016 (2016-07-25
+  06:14 ET) releases, before the open; each counts from the day it became public before the open. The FY2013 10-K was accepted before
+  the open (2014-02-21), the FY2014-FY2016 10-Ks and the recast 8-K after the close.
+- **Five more history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2013
+  10-K (2014-02-21), the FY2014 10-K (2015-02-26), the 8-K of 2015-11-24 recasting the FY2014 10-K for the Communications business (a
+  vintage of its own by the MSFT recast rule: 2010-2014 from continuing operations, 2005-2009 carried from the FY2014 vintage with the
+  business in, a seam as published), the FY2015 10-K (2016-02-25) and the FY2016 10-K (2017-02-23; 2012-2016 from continuing operations
+  without Fortive, 2007-2011 carried from the FY2015 vintage with Fortive's businesses in, **a seam as published**: FY11 $2.58 beside FY12
+  $1.98, -23.3%, which sets BEAR from that date). Each Q4 print precedes its 10-K by three to four weeks and its full year extends the
+  history until then; the Q4 2016 release's FY2015 from continuing operations without Fortive ($2.47) restates the vintage's $3.67 from
+  2017-02-01 (`fy_actual.restates`, the 2008 encoding), the earlier years keeping Fortive for the three weeks to the 10-K.
+- **EPS, as decided in 2008: the company's adjusted diluted EPS where a filing on the vintage's basis prints the year excluding only the
+  items it lists as one-offs (the ACN rule), GAAP otherwise.** FY2013 is the Q4 2013 release's $3.42 (without the Apex and Align gains, the
+  retroactive tax items and the Communications impairment; GAAP $3.80), FY2014 the Q4 2014 release's $3.68 (without the tax items, the
+  securities and electric vehicle systems product line gains, the restructuring "in excess of amounts originally budgeted" and the Nobel
+  Biocare costs; GAAP $3.63). **From the 2015 guidance (the Q4 2014 release's forecast table) the company's adjusted EPS also removes the
+  amortization of acquisition-related intangible assets** ("Amortization of acquisition-related intangible assets in ... the year ending
+  December 31, 2015 ($441 million pre-tax, $337 million after-tax) | 0.12 | 0.12 | 0.47 | 0.47"), which recurs (the AVGO, PFE, V, TMO, SYK
+  and AMGN rule), so from FY2015 every year is GAAP diluted EPS from continuing operations (FY15 $3.67, then $2.47 without Fortive; FY16
+  $3.08), and the recast vintage's 2010-2014 are GAAP from continuing operations, as no filing on that basis public by its date prints them
+  excluding only one-offs (FY13 $3.65 with the Apex and Align gains, the 2008 recast rule; the FY2014 vintage's figures instead move no
+  class). **The one-off test** on each year's listed items net after tax: 2013 $270.2M of benefits, 2014 $35.8M of charges, 2015 $62M of
+  charges, 2016 $80M of benefits (amortization left in), against $2.15-2.66 billion: no year is excluded.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** (as decided in 2010-2013). FY2014 is guided on diluted EPS as reported
+  ($3.60-3.75 from the Q4 2013 release, "reaffirms", the opening range given elsewhere; reaffirmed; $3.67-3.72 from the Q2 2014 release,
+  which stands through the Q3 2014 release's fourth-quarter range). From the Q4 2014 release each release gives a forecast table with the
+  GAAP range beside the company's adjusted range; the adjusted range also removes amortization, so **the GAAP range is the year's guide**
+  (`adj_range` shown only, new in `build_dhr.py`; the SYK and AMGN reading), one-offs in as published: FY2015 $3.81-3.91, $3.74-3.84, then
+  $3.82-3.90 from continuing operations without the Communications business (the Q2 2015 release, used as published ahead of the
+  history's recast, standing through the Q3 2015 release's fourth-quarter range); FY2016 $4.01-4.16 and $4.27-4.40 with Fortive, then
+  **$2.79-2.86 and $2.86-2.90 without it** ("Both the third quarter and full year 2016 guidance treat Fortive as a discontinued operation
+  for the full year 2016."; used as published while the history keeps Fortive, the batch's largest call); FY2017 $3.13-3.23, $3.16-3.23,
+  $3.23-3.27.
+- **Forward revenue growth:** the Q4 2013 and Q4 2014 releases state the fiscal year's core revenue growth ("with core revenue expected
+  to grow between 2% and 4%"; "Core revenue for the full year 2015 is anticipated to grow between 3% and 4%."), Danaher's organic measure
+  and the basis of the prints' core growth: method r2's fiscal-year revenue guide, read ahead of the latest quarter (`rev_guides`, new in
+  `build_dhr.py`; the MMM and PG organic rule). No other filing guides revenue in numbers (the FY2015 10-K's MD&A expects growth in words), so
+  BASE is the latest quarter's core growth as stated in 2016-2017 ('flat' is 0). The 8-K of 2014-10-14's "approximately 3%" core growth for
+  the quarter just ended would be that quarter's guide by the TMO rule; it equals the FY2014 range's midpoint that BASE reads, so it is
+  recorded as text (`text_only`) and no field differs. **No guided margin step.**
+- **The 2016 conference slides** (8-K of 2017-01-10) estimate the year just ended to $0.1 billion inside a cash conversion ratio
+  ("Estimated Net Earnings from Continuing Operations (GAAP) | 2.1"): an approximation, not an EPS or earnings guide, so no field (about
+  $2.99 over 701.3 million shares, against the Q3 2016 range's $2.86-2.90 that stands on its 3 dates); the 2015 slides' "Adjusted EPS
+  guidance range of $4.35-$4.45" is a year not yet current on its dates, its basis amortization-free: text.
+- **Prints:** the GAAP figures from each release's statements (continuing operations once a business is discontinued; the Q2 2015 print
+  with the Communications business and the Q2 2016 print with Fortive, as each release's statements show them); EPS at the company's
+  adjusted figure where the release reconciles both quarters and the figure excludes only one-offs (Q1 2014, Q4 2014), GAAP otherwise
+  (Q4 2013 reconciles its own quarter only, so $1.11 against $0.89, with the Align gain: 6 classes the other way; from Q1 2015 the
+  adjusted figures remove amortization).
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged.
+- **Dividends:** each vintage's dividends declared per share as Item 6 states them ($0.10, $0.40, $0.54, $0.57; no release states a rate;
+  the FY2016 10-K's "reduced its quarterly dividend rate to $0.125 per share as a result of the Separation of Fortive" quoted).
+- **Themes and kind.** CYCLICAL still (each 10-K: "Our growth could suffer if the markets into which we sell our products and services
+  decline, do not grow as anticipated or experience cyclicality." and "Certain of our businesses operate in industries that may experience
+  periodic, cyclical downturns."; label only). From each new vintage the "why" reads every live theme on the vintage's own 10-K
+  (`theme_reads`, new in `build_dhr.py`), all out of scope, so the watch list stays empty: CLOUD (the FY2014 10-K names the cloud only as
+  a market of the communications business, a supplier to network operators; the others do not contain the word), ECOMMERCE (live
+  2015-01-01; the FY2016 10-K's one "e-commerce" is Danaher's own sales channel), STREAMING (live 2015-08-04; no word), ENERGY_TRANSITION
+  (live 2015-12-12; Danaher holds no reserves or refinery: its retail/commercial petroleum business made fuel-station equipment, a
+  supplier to fuel retail, and left with Fortive; no 10-K contains "climate"). The batch's theme call is ENERGY_TRANSITION out of scope for
+  the fuel-dispenser business (EV, which names fuel retail, is not live until 2020).
+- **Anachronism list:** nothing added (Fortive is already on it from 2016-01-26, the first filing that names it; no model before that
+  date contains the word, asserted by the scans).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Thirteen carry a false calendar-year warning ("2057", the Q1 2017 print's sales of
+  $4.2057B, 2017-04-21 to 2017-07-14).
+- **Regression:** the 314 2008-2013 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_dhr.py`, in memory): each print's sales +10%, each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue, each EPS range +$0.10 and each core revenue range +5 points: 41 controls, none changes a model dated before its
+  publication, and all 41 change the first weekly date on or after it (none inert).
+- **Leak scan:** 14 hits in 83,431 (model, later token) pairs, all benign: each Q4 print's "FY13/FY14/FY15/FY16 operating profit on
+  sales, as reported" on the three or four dates before the 10-K, which the 10-K repeats. Positive control: the latest print's tokens in
+  209 of 209 models. **Forward references:** 0 in 68 facts (a first draft's guide notes named the later Q1 2014, Q3 2014 and Q3 2015
+  releases; rewritten before any validation output). **Self-text scan:** 0 misses in 766 tokens with "The FY", "Five" and "TV" (the
+  STREAMING reading's "pay-TV", a word of the theme's registered scope) allowed.
+- **Firewall:** see below (run after the build, validation outputs and this section were committed and pushed, before any outcome).
+
+Seen in the build (method behaviour, not tuned). The window's median is 19.6-20.3x to the FY2016 10-K and 24.9-25.5x after it, once
+2012-2016 are restated without Fortive while their prices stay as traded with it:
+- **RICH 199, FAIR 7, CHEAP 3 of 209 dates;** legacy tier AVOID 169, WATCHLIST 36, ACCUMULATE 4.
+- **FY13E (the 2013 adjusted range, $3.395)** on the 4 dates of January 2014: 21.8-22.9x against 19.6x, RICH.
+- **FY14E ($3.675, then $3.695)** (2014-01-30 to 2015-01-23, 52 dates): 19.4-23.5x; FAIR 7 (2014-01-30 to 2014-04-11, BASE on the
+  2-4% core range), RICH 45.
+- **FY15E ($3.86, $3.79, $3.86)** (2015-01-28 to 2016-01-22, 52 dates): 21.5-25.2x, RICH on all.
+- **FY16E with Fortive ($4.085, $4.335)** (2016-01-28 to 2016-07-22, 26 dates): 18.7-23.6x; RICH 23, CHEAP 3 (2016-07-08 to 2016-07-22,
+  the as-traded price after the distribution against the Q1 2016 range with Fortive, until the Q2 2016 release's range without it).
+- **FY16E without Fortive ($2.825, $2.88)** (2016-07-26 to 2017-01-27, 27 dates): 26.7-28.8x against 20.3x, RICH on all.
+- **FY17E ($3.18 to $3.25)** (2017-02-02 to 2017-12-29, 48 dates): 25.0-28.9x against 20.3x, then 24.9-25.5x; RICH on all.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_dhr_1417.py`; no outcome consulted):
+- **the company's adjusted ranges (amortization out) as the guides:** 45 classes (RICH to FAIR 28, RICH to CHEAP 17), 113 tiers, all from
+  2016-01-28: the batch's largest call; **the adjusted EPS (amortization out) as history and guides from 2015:** 42 classes, 108 tiers;
+- **every data signal at its XBULL value:** 40 classes (RICH to FAIR 33, RICH to CHEAP 5, FAIR to CHEAP 2); **at its BEAR value:** 10;
+- **a five-year P/E window:** 39 classes (RICH to FAIR 28, FAIR to RICH 7, RICH to CHEAP 4), 67 tiers;
+- **the ex-Fortive FY2016 ranges unused** (the Q1 2016 range with Fortive standing to the Q4 2016 print): 22 classes (RICH to CHEAP 20,
+  RICH to FAIR 2), 27 tiers, 2016-08-19 to 2017-01-27;
+- **the Q4 2013 print at the adjusted $0.96:** 6 classes (FAIR to RICH); **GAAP EPS throughout:** 5 classes, 3 tiers;
+- **BASE on the latest quarter's reported sales growth:** 4 classes; **the Fortive distribution read as a split:** 3 classes (the 3 CHEAP
+  dates to RICH); **no net buyback term:** 1;
+- **no core revenue guide** (BASE the latest quarter in 2014-2015) and **the recast vintage's 2010-2014 at the FY2014 vintage's figures:**
+  no class.
+The RICH calls rest on the GAAP ranges (with amortization in) against a window whose EPS was, to 2014, mostly the company's adjusted
+figures, and from 2016-07-26 on ranges without Fortive against a window whose earlier days are priced with it.
+
+Judgement calls that could carry hindsight:
+- the GAAP forecast-table ranges as the guides from 2015, the company's adjusted ranges removing recurring amortization (45 classes the
+  other way), and the history GAAP from FY2015 beside the company's adjusted FY2013-FY2014 (a seam of basis);
+- the FY2016 ranges without Fortive used as published from 2016-07-26 while the history keeps Fortive until the Q4 2016 release and the
+  FY2016 10-K restate it, and the prices before 2016-07-05 kept as traded (with Fortive) in the window afterwards, which lifts the
+  window's median from about 20x to about 25x once 2012-2016 are restated (22 and 3 classes on the tested alternatives);
+- the FY2016 10-K's seam (2007-2011 with Fortive, 2012-2016 without), which sets BEAR from 2017-02-23;
+- the fiscal-year core revenue ranges read as BASE's revenue guide (no class either way);
+- the company's adjusted FY2013-FY2014 read as excluding only one-offs (the ACN rule as decided in 2008; GAAP throughout moves 5);
+- the signals and their frozen 1997-2006 thresholds (40 and 10 classes at XBULL and BEAR), chosen by a builder who knows 2008-2017;
+- the ten-year window as written (39 classes on five years);
+- CYCLICAL from the 10-Ks' own words (label only) and every live theme read as out of scope (ENERGY_TRANSITION for the fuel-dispenser
+  business above all);
+- the parts of the filings listed as not read.
+
+The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
+`staging/retrospective/DHR/FINDINGS.md`.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
