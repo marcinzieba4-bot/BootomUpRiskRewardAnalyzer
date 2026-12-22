@@ -4632,4 +4632,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2009 rights issue (2 for 7 at €14) changes neither Yahoo's prices (as traded, checked to the cent) nor EPS (as published), so P/Es from 2009-02-23 read too low. No objective gives a field. The H1 2008
   release is read from a copy in the AMF update of February 2009. DURABLE, then CYCLICAL from the 2008 document (label only). CHEAP 94, FAIR 4, RICH 7. EPS as reported would move 56 classes, the new share
   count 20. Next: the 2009 document may restate EPS for the rights issue; CLOUD needs a reading from 2012-10-30 (README, "SGO").
+  2010-2013 (209 dates, 314 in all; `gen_sgo_2010.py` appends, README "SGO 2010-2013"): the ten-year tables of the 2009-2012 documents restate nothing, so 2008's €5.00 stays on
+  the shares before the rights issue and 2009's €1.20 on those after it. EPS stays on the shares in issue (from February 2012 the releases print the shares in circulation first).
+  H1 2012 restated for IAS 19 enters with the H1 2013 release only. Objectives are all words. Dividends paid in shares, the packaging division and the fine's provision are dated
+  notes. CYCLICAL throughout; CLOUD does not apply (no document names it). RICH 181, CHEAP 23, FAIR 5. A three-year window would move 49 classes, EPS as reported 27, 2009 left out
+  of the growth rules 22. Yahoo has no bar for 2010-12-31 and 2012-12-31. Next: the 2013 document (IAS 19), the car-glass ruling, ECOMMERCE from 2015-01-01.
 <!-- SGO notes end -->

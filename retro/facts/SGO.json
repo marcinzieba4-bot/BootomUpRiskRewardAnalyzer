@@ -997,7 +997,7 @@
    "kind": "CYCLICAL",
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2009, risk factors)",
    "pe_window_start": "2000-01-01",
-   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 on the shares after the capital increase of early 2009, earlier years on those before it"
   },
   {
    "published": "2011-03-31",
@@ -1142,7 +1142,7 @@
    "kind": "CYCLICAL",
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2010, risk factors)",
    "pe_window_start": "2001-01-01",
-   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 to 2010 on the shares after the capital increase of early 2009, earlier years on those before it"
   },
   {
    "published": "2012-03-27",
@@ -1287,7 +1287,7 @@
    "kind": "CYCLICAL",
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2011, risk factors)",
    "pe_window_start": "2002-01-01",
-   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 to 2011 on the shares after the capital increase of early 2009, earlier years on those before it"
   },
   {
    "published": "2013-04-02",
@@ -1432,7 +1432,7 @@
    "kind": "CYCLICAL",
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2012, risk factors)",
    "pe_window_start": "2003-01-01",
-   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; 2009 to 2012 on the shares after the capital increase of early 2009, earlier years on those before it"
   }
  ],
  "prints": [

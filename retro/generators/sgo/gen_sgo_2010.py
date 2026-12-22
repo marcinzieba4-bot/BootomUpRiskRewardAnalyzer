@@ -327,7 +327,7 @@ for f, y in TAB.items():
                           "glass-cartel fines among them); restructuring and asbestos costs stay in; "
                           "French GAAP to 2003, IFRS from 2004"
                           + ("; years to 2002 divided by 4 for the split of June 2002" if y - 9 <= 2002 else "")
-                          + "; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it")})
+                          + ("; 2009" if y == 2009 else f"; 2009 to {y}") + " on the shares after the capital increase of early 2009, earlier years on those before it")})
 
 # ══════════════════════════════════════════════════════════════════
 # 4. The prints: sales every quarter, results every half
