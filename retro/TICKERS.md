@@ -4616,7 +4616,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   LIN (in progress)
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (in progress)
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2009-12-31, 105 dates), a full-data batch: the JNJ machinery with SHW's
+  signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
+  EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
+  settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
+  for the 8-K of 2007-11-02, `restates_eps` and `restates_revenue` on the Q4 prints). No fiscal-year guide exists, so the last full year's EPS stands and BASE is the latest quarter's sales growth, less
+  currency from the 10-Q's date (`fx_effects`), SigmaKalon's sales included (+35-43% in 2008). Quarter EPS ranges (`quarter_guides`) are shown only. Signals: coatings segments' sales, gross margin, net
+  sales, chemicals and optical sales, pre-tax margin. DURABLE; no 10-K says "cyclical". CHEAP 63, RICH 38 (all from 2009-04-17), FAIR 4. On adjusted EPS every RICH date is CHEAP (40 classes, the largest
+  call). Next range: extend `gen_ppg.py` (PP1-PP32 keep their ids), read CLOUD (2012-10-30) in the vintage's `theme_reads`, measure EPS growth on Q1 2009's loss, watch the 2013 commodity chemicals
+  separation (a distribution may need its record). Details: README, "PPG".
 <!-- PPG notes end -->
 <!-- ECL notes start -->
   ECL (in progress)
