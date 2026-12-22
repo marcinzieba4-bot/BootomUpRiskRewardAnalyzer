@@ -67,3 +67,48 @@ What the labels say (hypotheses only):
 - **The FY2014 exclusion** (the batch's largest call, 49 classes) and **the adjusted guides** (56 classes) both move 2015-2017 dates toward
   CHEAP; with CHEAP already right on 80 of 82, the outcomes do not separate those readings from the ones used. Untested here, by design.
 - **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2014-2017 one (DURABLE, risk 2): no drift.
+
+# ABBV 2018-2021: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It reads the `outcome.json` files of the 209 dates of 2018-01-05 to 2021-12-31, written by
+`retro_tool.py outcome` after this range's models, validation, README section and firewall result were committed (retro/README.md,
+"ABBV 2018-2021"). These are hypotheses for the live model, never inputs: no rule of the ABBV archive changes because of them, and
+nothing here enters another ticker's models. The 2014-2017 findings above were first opened after this range's models were committed.
+
+Tables: `python3 retro/generators/abbv/findings_tables.py --from 2018-01-01 --to 2021-12-31` (same columns as above).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 171 | +25.5 | +2.7 | +48.5 | +27.0 | +74.0 | +36.5 | +30.6 | -32.1 | 132/171 |
+| FAIR | 30 | +25.8 | -1.1 | +49.3 | +20.9 | +76.9 | +40.1 | +28.4 | -34.0 | 6/30 |
+| RICH | 8 | +19.1 | +2.7 | +50.4 | -0.0 | +93.5 | +64.1 | +25.1 | -34.0 | 3/8 |
+| 2018 H1 | 26 | -17.2 | -25.1 | -6.9 | -18.4 | +23.4 | -33.9 | -21.9 | -40.7 | 3/26 |
+| 2018 H2 | 26 | -16.5 | -24.4 | +10.1 | -16.1 | +37.8 | -27.4 | -6.2 | -34.2 | 3/26 |
+| 2019 H1 | 26 | +12.9 | +8.8 | +47.8 | +2.9 | +108.7 | +52.0 | +19.8 | -34.0 | 25/26 |
+| 2019 H2 | 26 | +27.6 | +9.3 | +61.0 | +11.1 | +113.8 | +82.0 | +43.8 | -34.0 | 23/26 |
+| 2020 H1 | 26 | +31.4 | -8.9 | +78.0 | +34.8 | +95.3 | +51.8 | +39.8 | -20.8 | 21/26 |
+| 2020 H2 | 27 | +27.9 | -6.7 | +64.0 | +49.4 | +74.0 | +39.1 | +44.0 | -23.3 | 18/27 |
+| 2021 H1 | 25 | +39.6 | +37.1 | +49.0 | +43.0 | +66.7 | +38.2 | +38.5 | -23.3 | 25/25 |
+| 2021 H2 | 27 | +33.2 | +45.1 | +31.2 | +32.4 | +77.6 | +49.4 | +28.1 | -24.3 | 23/27 |
+| all | 209 | +25.2 | +2.4 | +48.5 | +23.5 | +75.6 | +38.7 | +29.3 | -34.0 | 141/209 |
+
+2-year scenario landing by class: CHEAP BASE 95, CHEAP BEAR 73, CHEAP BULL 3, FAIR BASE 8, FAIR BEAR 8, FAIR BULL 14, RICH BASE 3, RICH BULL 5
+
+What the labels say (hypotheses only):
+- **CHEAP held on 132 of 171 dates**, and every miss but 3 is a 2018 date: CHEAP held on 3 of its 41 dates of 2018 (two-year median
+  -16 to -18 points against SPY for the year's dates) and on 129 of its 130 dates of 2019-2021. The 2018 CHEAP calls rested on the 2018
+  GAAP guides ($6.44-6.87, with the Tax Act's one-time benefit) and BASE at +13.4% (the "approaching $32 billion" revenue guide); the
+  Stemcentrx impairment, the international HUMIRA biosimilars and the lower 2019 GAAP guides followed, and the stock fell to $65 by
+  August 2019. Nothing in the 2018 filings' numbers marked those dates apart from the CHEAP dates of 2019-2021 that held.
+- **FAIR was right on 6 of 30 dates** (all six the FY19E $5.09 dates of late 2019); the FAIR dates of early 2018, of the first combined
+  2020 guide and of December 2021 were followed by returns well above the hurdle. **RICH held on 3 of 8** (January 2018; the five RICH
+  dates of late 2019 and January 2020, on FY19E $5.09, did not).
+- **The lowered GAAP guides** (FY19E after the Rova-T impairment, FY20E with the Allergan charges) produced every FAIR and RICH date after
+  March 2018, and those dates did as well as the CHEAP ones over two and three years: the GAAP guide's one-offs moved the class, not the
+  outcome. The adjusted guides as fields (35 classes, FAIR to CHEAP) would have moved most of those FAIR dates to CHEAP; giving the four
+  large-exclusion ranges no field (32 classes, mostly to RICH) would have called RICH on 2020-2021 dates that beat SPY over two years.
+  Untested as rules here, by design: the archive keeps GAAP as decided in 2013.
+- **The comparable-operational quarters** (BASE on the reported growth with Allergan, +26% to +59%) carry the 65 dates of 2020-07-31 to
+  2021-10-22: every one returned at least +25% over two years (median +45.7 points over SPY), and the CHEAP and FAIR calls held on 56 of
+  them. BASE at 0% there (40 classes, mostly to RICH or FAIR) would have turned those hits into misses. Hypothesis only.
+- **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2018-2021 one (DURABLE, risk 2): no drift.

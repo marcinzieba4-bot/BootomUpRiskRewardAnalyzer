@@ -71945,6 +71945,185 @@ and its 2018 guidance, adjusted only so far) and the FY2017 10-K; EV and CRYPTO 
 
 The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
+### ABBV 2018-2021: the Tax Act and the Stemcentrx impairment at GAAP, Allergan, guides with large recurring exclusions
+
+```bash
+python3 retro/tools/edgar.py fetch 1551152 <dir> --from 2012-06-01 --to 2021-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-1 S-1/A
+python3 -I retro/generators/abbv/gen_abbv.py --filings <dir> --out <scratch>/base.json   # the 2008-2013 sheet, byte for byte
+python3 -I retro/generators/abbv/gen_abbv_1417.py --filings <dir> --check   # the 2008-2017 sheet, byte for byte
+python3 -I retro/generators/abbv/gen_abbv_1821.py --filings <dir>           # appends 2018-2021 (--check: reproduce the committed sheet)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abbv_1821.json          # 442/442
+python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31                 # the regression: the 43 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31                 # the regression: the 209 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2018-01-01 2021-12-31                 # 209 built, none refused
+python3 retro/build_abbv.py --gate-md                                      # GATE.md: 732 dates, 271 refused (all before 2013-03-15)
+python3 retro/generators/abbv/controls_abbv.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-31 --window 120
+python3 retro/generators/abbv/sens_abbv_1821.py <scratch>
+for c in 2018-01-26 2018-02-16 2018-04-26 2018-11-02 2019-01-25 2019-02-28 2019-06-26 2019-11-01 2020-02-07 2020-05-01 \
+         2020-05-11 2020-07-31 2021-02-03 2021-02-19 2021-10-29 2022-01-01; do python3 retro/tools/firewall.py $c ABBV; done
+```
+
+**What was built.** The coordinating session asked, for the owner, for the weekly dates from the week after 2017-12-29 to the end of
+2021 on the same rules, in a new session that did not open ABBV's earlier outcomes, SERIES.md or FINDINGS.md before this range's models
+were built and committed. **All 209 weekly dates, 2018-01-05 to 2021-12-31, pass the gate and are built**; none is refused. Yahoo still
+records no split or distribution for ABBV (its chart events hold dividends only), so the close is the price as traded; AbbVie Inc. and
+NYSE: ABBV on every date. The 2008-2017 models rebuild byte for byte with the extended builder (the regression, 252 of 252), and the
+fact sheet's 2008-2017 part is asserted unchanged by the new generator (and `gen_abbv_1417.py --check` still reproduces it).
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-22 (no contact address; the owner's email was not used). Read by the session's model directly: the sixteen
+earnings releases from Q4 2017 to Q3 2021 (each key product revenue table's total row and header, statement of earnings, reconciliation
+of specified items, full-year outlook paragraph and dividend and repurchase sentences; for the Q4 releases the twelve-month
+reconciliation; for the four releases whose guide excludes more than its GAAP midpoint, the year-to-date and quarter reconciliations), the
+FY2017-FY2020 10-Ks (Item 6 where printed, the statements of earnings and cash flows, the MD&A's U.S. and international net revenues, the
+business, HUMIRA share and HUMIRA patent sentences, the risk-factor headings and the words each live theme names), the 10-Qs (by their
+dividend and repurchase sentences) and every other 8-K of the range by its item text and exhibits. `gen_abbv_1821.py` reads each figure
+from its labelled row, computes every rate, margin and test, asserts every identity (each release's reconciliation sums and GAAP EPS
+against its statement, each 10-K's statements against its Item 6, the U.S. and international revenues against the total, each guide's
+stated exclusion against its two ranges) and quotes 442 strings verbatim (442/442). Sources `ABBV38`-`ABBV59`. Decided on 2026-12-22,
+before any outcome of this range was computed:
+
+- **Release timing.** Every release of the range was filed before the open (07:41-08:41 ET), so each print is public on its release day;
+  thirteen came on a Friday (their own week's date), two on a Thursday (2018-04-26, 2019-04-25: the week's date is the Friday after) and
+  one on a Wednesday (2021-02-03: the week's date is Thursday 2021-02-04, the first trading day after it). The FY2017, FY2019 and FY2020
+  10-Ks were filed during a Friday session and date their own week; the FY2018 10-K was accepted 2019-02-27 16:45 ET, after the close, so
+  it counts from 2019-02-28.
+- **A Q4 release's year extends the history until its 10-K** (`fy_actual`, as decided in 2014-2017): FY2017 from 2018-01-26 (3 weeks),
+  FY2018 from 2019-01-25 (5 weeks), FY2019 from 2020-02-07 (2 weeks), FY2020 from 2021-02-04 (3 weeks).
+- **EPS: GAAP diluted, each year from the latest 10-K that reports it**, as decided in 2013 (FY17 $3.30, FY18 $3.66, FY19 $5.28, FY20
+  $2.72; no year restated, asserted). The FY2020 10-K prints no selected data (Item 6 is not in it), so its vintage takes 2018-2020 from the
+  statement of earnings (EPS and net earnings "attributable to AbbVie Inc.", a noncontrolling interest appearing with Allergan) and carries
+  the earlier years (the ACN FY21 rule). New for ABBV: **each vintage holds the ten fiscal years to the latest one, a Q4 print's year
+  included** ("Adding dates" step 4; the HON, UPS, WM, TMO and AWK rule): 2008 leaves with the Q4 2018 print, 2009 with the Q4 2019 print,
+  2010 with the Q4 2020 print (`build_abbv.py` cuts the extended history too; every history before 2019-01-25 held ten years or fewer, so no
+  earlier model changes). FY2014 stays excluded ("ex-FY14"). The releases' adjusted EPS ($5.60, $7.91, $8.94, $10.56) still removes
+  intangible asset amortization, acquired IPR&D, collaboration and milestone payments and the change in fair value of contingent
+  consideration, which recur: shown only, as since 2013.
+- **The one-off tests, after tax on each Q4 release's twelve-month reconciliation**, as decided in 2014-2017, the recurring items left out
+  and every other specified item a one-off (impairments, litigation, acquisition and integration costs, restructuring, the 2018 charitable
+  contribution, the tax items, the Reata divestiture, "Other"); every year of the range is kept:
+  - FY2017: $5,156M of charges (the Tax Act's $4,509M repatriation tax, litigation reserves, the intangible asset impairment, acquisition
+    costs, other) and $3,358M of benefits (the Tax Act's other impacts, a tax audit settlement) against $5,309M of net earnings: kept at
+    GAAP $3.30 (the Tax Act's net charge is $0.77 a share);
+  - FY2018: $4,744M of charges (the $4,117M Stemcentrx-related impairment, charitable contributions, litigation, other) and $751M of
+    benefits against $5,687M: kept at GAAP $3.66, the range's closest test;
+  - FY2019: $1,431M of charges and $1,111M of benefits against $7,882M; FY2020: $3,065M (Allergan's acquisition and integration costs) and
+    $1,889M (tax law changes, audit settlements) against $4,616M.
+- **Current-FY EPS: the latest fiscal-year GAAP range's midpoint**, as decided in 2013, every range as published with what it holds:
+  FY18E $6.50, $6.87, $6.52, $6.44 (the 2018 ranges hold the Tax Act's one-time net tax benefit "related to the timing of the phase in";
+  the Stemcentrx impairment came after the last); FY19E $7.44, $7.31, $5.74 (the SKYRIZI contingent consideration charge in), $5.09 (the
+  Rova-T impairment in); FY20E $7.71 and $7.65 **standalone** (the pending Allergan acquisition out, used as published through its close:
+  the UPS and OKE pending-deal rule), then **combined company** $4.17 and $3.90 (Allergan's results from 2020-05-08, as published: "Combined
+  company guidance supersedes previously issued standalone guidance."); FY21E $6.79, $7.37, $6.09, $6.31. No range was withdrawn in 2020.
+  **A range whose exclusion exceeds its midpoint** (Q2 and Q3 2020, Q2 and Q3 2021: the Allergan amortization and contingent consideration
+  charges) is tested as the Q3 2014 range was: the stated exclusion ("excludes $6.23 per share ...") less the recurring items the
+  year-to-date reconciliation states and the remaining quarters' amortization at the latest quarter's rate leaves $2.59, $2.20, $1.13 and
+  $0.56 of one-offs against midpoints of $4.17, $3.90, $6.09 and $6.31, so each passes and is a field (`one_off_estimate`, passes; the
+  estimate overstates the one-offs, as it leaves the rest of the year's contingent consideration and IPR&D in them). Every other range's
+  whole exclusion is under its midpoint (asserted).
+- **BASE.** The year's revenue guide where a filing gives one in numbers (the UNH, LLY and HON rule, as decided for 2014): the Q4 2017
+  release's "Provides 2018 Guidance for Revenue of Approaching $32 Billion" (a level, the UNH reading of "approaching"), read as growth on
+  FY2017's $28.216B (+13.4%) through every 2018 date after it; and, new, **a revenue growth guide** (`rev_guide_pct`): the Q4 2019 release's
+  "AbbVie expects standalone revenue growth approaching 8.0 percent on an operational basis." (+8.0%, operational as BASE's own basis)
+  from 2020-02-07 until the Q2 2020 release supersedes it (`rev_superseded`: the combined company guidance names no revenue figure). Else
+  the latest quarter's net revenue growth excluding exchange as each release states it ("operational"), plus the net share change
+  (the 2018 tender offer and repurchases, then the Allergan shares, as published). **From Q2 2020 to Q2 2021 the releases state growth
+  excluding exchange only as "Comparable Operational"**, which counts Allergan's results in both years as if acquired on 2019-01-01: pro
+  forma, unused; so on those five prints the reported growth stands in (Allergan in from its close, as published: +26.3%, +51.9%, +59.2%,
+  +50.1%, +33.9%), U.S. and international alike (`xc_note` says so on each). From Q3 2021 the table states operational growth again. No
+  margin step (no margin guide in numbers).
+- **Signals and thresholds unchanged** (rule T as frozen on 2013-03-15), each print against its year-ago quarter as the release shows it,
+  the key product table's three layouts read by their headers; the GAAP margins carry the Stemcentrx impairment (Q4 2018 an operating
+  loss, -5,242bp; Q4 2019 +7,484bp against it), the Allergan inventory step-up and the contingent consideration charges as published.
+- **Allergan** (`deals`): agreed 2019-06-25 (the 8-K's Item 1.01, after the close, dated 2019-06-26), text only while pending; completed
+  2020-05-08 (the 8-K's Item 2.01, after the close, dated 2020-05-11), in the figures as published from then. The 8-K/A of 2020-05-14 (Allergan's
+  statements and the pro forma combined information) and the 8-K of 2020-07-29 (Allergan's revenues recast) are pro forma or the acquired
+  company's own figures: unused.
+- **Dividends**, each rate from the first filing that states it as declared: $0.96 (the FY2017 10-K; the press release of 2018-02-15 was
+  not filed), $1.07 (Q3 2018 release), $1.18 (Q3 2019), $1.30 (Q3 2020), $1.41 (Q3 2021, payable February 2022). The $10.0 billion program
+  of 2018-02-15 (from the FY2017 10-K), the $7.5 billion modified Dutch auction tender offer (the Q1 2018 release) and the $5 billion increase
+  (the Q4 2018 release) are text (`buyback_programs`); they reach BASE only through the diluted share counts.
+- **Durability and themes.** DURABLE, risk 2: no 10-K of the range contains "cyclical" (asserted). The "why" quotes each 10-K's own business,
+  HUMIRA share (65% of total net revenues in 2017, 61%, 58%, 43% in 2020) and HUMIRA patent sentences (the U.S. composition of matter
+  patent "expired in December 2016", the European one in October 2018) and the patent and biosimilar risk headings. EV (2020-01-01) and
+  CRYPTO (2020-10-21) join the live themes; all seven are read on each 10-K's own words (`theme_reads`, text only) and none names a
+  pharmaceutical business: no FY2017-FY2020 10-K contains "cloud", "e-commerce", "online", "streaming", "climate", "greenhouse", "oil",
+  "petroleum", "electric vehicle", "battery", "crypto", "blockchain", "bitcoin" or "digital currency" (asserted). No registry theme covers
+  patent expiries or biosimilars, so the watch list stays empty.
+- **Adds nothing:** the Irish Takeover Rules profit-forecast reports of the 8-K of 2019-09-16 (the forecast they report on was
+  "previously publicly disclosed" in no filing; the 8-K states no figure), the investor presentation of 2021-01-12 (multi-year words), the
+  financing, exchange-offer and scheme 8-Ks, the impairment 8-K of 2019-01-04 (Item 2.06; the charge is in the Q4 2018 release's figures),
+  the officer, by-law, blackout and annual-meeting 8-Ks, the patent settlement 8-K of 2021-08-19, and the 10-Qs beyond their dividend
+  sentences. From Q2 2020 each release also files an exhibit 99.2 (a quarterly trend table): display, unread.
+- **Names:** none added. The anachronism list's AbbVie names (Orilissa, Skyrizi, Rinvoq among them) appear in no model before their listed
+  dates (`retro_tool run` passes on all 209).
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_abbv.py`, extended for the revenue growth guide and its supersession): 129 controls, 0 failed; 4 inert (the
+  Allergan completion's quote, which the models name by status only, and the EV and CRYPTO readings of 10-Ks superseded before those themes
+  went live).
+- **Leak scans:** `leak_scan.py` 15 hits, 12 a Q4 release's full-year revenue printed before the 10-K that repeats it (the Q4 extension) and
+  3 coincidences (a close of $67.62, two trading-day counts); positive control 209 of 209. `forward_refs.py` 2, both the 2021-01-12
+  presentation's own years (2023, 2024) in its adds-nothing reason. `selftext.py` 2 misses, both the computed $2,354M sum of FY2014's
+  one-offs carried in the FY2017 and FY2018 vintages ("MD&A" and the theme key "ENERGY" allowed).
+- **Years after the as-of date:** 38 models carry a calendar-year warning, every one a dividend's payable date (February of the next year);
+  `retro_tool run` passes on all 209.
+- **Firewall** (after the validation outputs were committed, before any outcome): passes at the 16 cutoffs above, each exit 0 (now with a
+  revenue growth guide, its supersession words, EV and CRYPTO readings and a closed deal planted). The gate test changes no refusal or pass
+  before any cutoff (526 to 731 weekly dates); the model test rebuilds the 255 to 461 models dated before each cutoff with every kind of fact
+  planted after it and every price times 10 from it: 0 files changed, 0 models contain planted text. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 171, FAIR 30, RICH 8 of 209 dates** (2018: CHEAP 41, FAIR 8, RICH 3; 2019: CHEAP 43, FAIR 6, RICH 3; 2020: CHEAP 39,
+  FAIR 12, RICH 2; 2021: CHEAP 48, FAIR 4); legacy tier BUY 162, WATCHLIST 22, ACCUMULATE 20, AVOID 5; robustness one class across all eight
+  variants on 164 of 209.
+- **The multiple.** The window is the stock's own life (5.0 to 9.0 years from 2013-01-02, less FY2014's days) and its median stays 17-19x.
+  The three RICH dates of January 2018 price $101-112 on FY17E's $4.28 (the Q3 2017 range, before the Q4 print); from the 2018 guides
+  ($6.50-6.87) the price falls from $123 to $80 by early 2019 and sits low in its own range (at or below its 5th percentile on 56 of the
+  105 dates of 2019-2020), so CHEAP from 2018-03-23. The FAIR and RICH dates after that are those on two lowered GAAP guides: FY19E $5.09
+  (after the Rova-T impairment, 2019-11-01 to 2020-01-31: FAIR 9, RICH 5) and FY20E $4.17 (the first combined company range, 2020-07-31 to
+  2020-10-09: FAIR 9); FY20E $3.90 meets lower prices and the 2021 ranges ($6.09-7.37) prices of $100-125, CHEAP but for the four FAIR dates
+  of December 2021 ($125-135 on FY21E $6.31).
+- **BASE** follows the guides and the operational growth: +13.4% (the 2018 revenue guide), +0.4% to +8.3% in 2019, +8.0% (the 2020
+  standalone growth guide), then the reported growth with Allergan, +26% to +59%, in the five comparable-operational quarters, +10.8% after.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_abbv_1821.py`):
+- **every signal at its BEAR value:** 50 classes (FAIR to RICH 30, CHEAP to FAIR 14, CHEAP to RICH 6), 0 tiers; **at its XBULL value:** 29
+  classes, 0 tiers;
+- **BASE at 0% on the five comparable-operational quarters** (instead of their reported growth with Allergan): 40 classes (CHEAP to RICH
+  20, CHEAP to FAIR 11, FAIR to RICH 9), 65 tiers, 2020-07-31 to 2021-10-22: the batch's largest own call;
+- **the adjusted EPS guides as each year's field:** 35 classes (FAIR to CHEAP 30, RICH to CHEAP 5), 44 tiers;
+- **the four ranges with an estimated one-off share given no field** (FY19's $5.28, then FY20's $2.72, standing instead): 32 classes, 33
+  tiers;
+- **FY2018 excluded** (the Stemcentrx impairment read as distorting): 23 classes, 42 tiers, all from 2019-11-01;
+- **no net share change in BASE:** 3 classes, 9 tiers; **BASE on reported growth** (exchange in) and **the 2018 revenue guide unused:** 1
+  class each; **the 2020 standalone growth guide unused:** none.
+
+Judgement calls that could carry hindsight:
+- the reported growth with Allergan standing in for the growth excluding exchange on the five quarters whose releases state it only on a
+  comparable (pro forma) basis (40 classes against BASE at 0% there);
+- the four 2020-2021 GAAP ranges used as fields on an estimate of their one-off share built from the filings public each day (32 classes);
+- FY2017 and FY2018 kept at GAAP by the one-off tests on after-tax amounts (FY2018 excluded moves 23 classes), the 2018 charitable
+  contribution, the Reata divestiture and "Other" read as one-offs, contingent consideration as recurring;
+- the standalone 2020 guides used as published through the Allergan close and the combined guide's supersession read as ending the
+  standalone revenue growth guide (no class either way);
+- "approaching" read as a level for both revenue guides (1 class);
+- GAAP EPS and GAAP guides, the adjusted figures read as removing recurring items (35 classes);
+- the ten-year history cut from 2019 (the method's decade; untested, as the builder's cut is not a fact);
+- DURABLE with HUMIRA at 43-65% of revenues and its European patent expiring in the range, no registry theme covering biosimilars;
+- the signals and rule-T thresholds frozen in 2013 by a builder who knew 2013, unchanged here;
+- this batch was decided in a session that had read the 2008-2017 README sections (their method decisions), not their outcomes or
+  findings.
+
+**Ready to extend.** The sheet's lists stay in date order; the builder refuses a print or guide field, a restatement, guide words, an
+event, a change of name, a split or distribution and a live theme it has no encoding for, and any date after 2021-12-31 (`LAST_BUILT`). A
+2022-2026 batch starts with the Q4 2021 release of early February 2022 (FY2021 GAAP EPS, its one-off test and the 2022 guidance) and the
+FY2021 10-K, appended by a `gen_abbv_2226.py` that asserts this sheet unchanged (`gen_abbv_1821.py --check` cuts the committed sheet at
+2021); GENAI (2022-11-30) and GLP1 (2023-08-08) go live and need their readings, and the 10-Ks from FY2021 print no selected data.
+
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 ## ABT (Abbott Laboratories): the hundred-and-third ticker, in staging, 2008-2009
 

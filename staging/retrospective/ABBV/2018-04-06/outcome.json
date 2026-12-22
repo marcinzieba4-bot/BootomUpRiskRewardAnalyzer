@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ABBV",
+ "as_of": "2018-04-06",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (ABBV, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2018-10-05",
+   "price": 94.38,
+   "dividends": 1.92,
+   "total_return_pct": 7.3,
+   "benchmark_total_return_pct": 11.8,
+   "excess_pct": -4.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2019-04-05",
+   "price": 83.45,
+   "dividends": 3.95,
+   "total_return_pct": -2.7,
+   "benchmark_total_return_pct": 13.1,
+   "excess_pct": -15.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2020-04-06",
+   "price": 75.73,
+   "dividends": 8.34,
+   "total_return_pct": -6.4,
+   "benchmark_total_return_pct": 6.2,
+   "excess_pct": -12.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2021-04-06",
+   "price": 105.38,
+   "dividends": 13.18,
+   "total_return_pct": 32.1,
+   "benchmark_total_return_pct": 62.8,
+   "excess_pct": -30.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2018-05-21",
+   "price": 106.23
+  },
+  "low": {
+   "date": "2019-08-15",
+   "price": 62.98
+  },
+  "max_drawdown_pct": -40.7,
+  "return_to_avg_price_m12_m24_pct": -12.4
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "AbbVie: Skyrizi/Rinvoq replaced Humira; patent cycle managed",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

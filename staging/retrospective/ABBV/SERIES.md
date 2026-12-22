@@ -256,3 +256,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $97.45 | AbbVie Inc. 8-K | 2.35 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.8% | -24.3pp | -20.2% | ✓ |
 | 2017-12-22 | $98.21 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.1% | -25.0pp | -20.7% | ✓ |
 | 2017-12-29 | $96.71 | AbbVie Inc. 8-K | 2.35 | -1.54 | 205.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -24.6pp | -19.4% | ✓ |
+| 2018-01-05 | $101.11 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.5% | -26.3pp | -22.9% | ✓ |
+| 2018-01-12 | $100.34 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -25.2pp | -22.3% | ✓ |
+| 2018-01-19 | $104.64 | AbbVie Inc. 8-K | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -30.1pp | -25.5% | ✓ |
+| 2018-01-26 | $123.21 | AbbVie Inc. 8-K | 2.20 | -0.36 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.4% | -43.9pp | -36.7% | ✗ |
+| 2018-02-02 | $115.17 | AbbVie Inc. 8-K | 2.20 | +0.06 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -22.4% | -43.1pp | -32.2% | ✗ |
+| 2018-02-09 | $111.30 | AbbVie Inc. 8-K | 2.20 | +0.25 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -9.6% | -40.7pp | -29.7% | ✗ |
+| 2018-02-16 | $118.60 | AbbVie Inc. 8-K | 2.20 | -0.12 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.7% | -41.2pp | -33.8% | ✗ |
+| 2018-02-23 | $118.75 | AbbVie Inc. 8-K | 2.20 | -0.13 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.0% | -38.3pp | -33.7% | ✗ |
+| 2018-03-02 | $115.04 | AbbVie Inc. 8-K | 2.20 | +0.04 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -15.7% | -34.5pp | -31.4% | ✗ |
+| 2018-03-09 | $119.29 | AbbVie Inc. 8-K | 2.20 | -0.17 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -21.5% | -23.7pp | -33.7% | ✗ |
+| 2018-03-16 | $113.71 | AbbVie Inc. 8-K | 2.20 | +0.11 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -27.4% | -18.3pp | -30.4% | ✗ |
+| 2018-03-23 | $97.46 | AbbVie Inc. 8-K | 2.20 | +0.92 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.3% | -15.9pp | -19.0% | ✗ |
+| 2018-03-29 | $94.65 | AbbVie Inc. 8-K | 2.20 | +0.77 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.4% | -14.9pp | -16.7% | ✗ |
+| 2018-04-06 | $89.78 | AbbVie Inc. 8-K | 2.20 | +1.05 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.4% | -12.6pp | -12.4% | ✗ |
+| 2018-04-13 | $91.83 | AbbVie Inc. 8-K | 2.20 | +0.81 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.5% | -12.6pp | -14.4% | ✗ |
+| 2018-04-20 | $92.60 | AbbVie Inc. 8-K | 2.20 | +0.80 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.1% | -9.8pp | -15.1% | ✗ |
+| 2018-04-27 | $98.73 | AbbVie Inc. 8-K | 3.10 | +1.68 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.6% | -17.4pp | -20.3% | ✗ |
+| 2018-05-04 | $100.17 | AbbVie Inc. 8-K | 3.10 | +1.65 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -9.7% | -20.5pp | -21.4% | ✗ |
+| 2018-05-11 | $104.18 | AbbVie Inc. 8-K | 3.10 | +1.57 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.4% | -18.7pp | -24.2% | ✗ |
+| 2018-05-18 | $105.98 | AbbVie Inc. 8-K | 3.10 | +1.53 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.6% | -18.4pp | -25.3% | ✗ |
+| 2018-05-25 | $101.08 | AbbVie Inc. 8-K | 3.10 | +1.62 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.4% | -13.0pp | -21.5% | ✗ |
+| 2018-06-01 | $98.05 | AbbVie Inc. 8-K | 3.10 | +1.68 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.2% | -14.5pp | -18.8% | ✗ |
+| 2018-06-08 | $100.43 | AbbVie Inc. 8-K | 3.10 | +1.63 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.7% | -17.4pp | -20.4% | ✗ |
+| 2018-06-15 | $99.57 | AbbVie Inc. 8-K | 3.10 | +1.64 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.1% | -12.2pp | -19.4% | ✗ |
+| 2018-06-22 | $93.49 | AbbVie Inc. 8-K | 3.10 | +1.94 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.2% | -3.9pp | -13.8% | ✗ |
+| 2018-06-29 | $92.65 | AbbVie Inc. 8-K | 3.10 | +1.95 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.3% | -3.0pp | -12.5% | ✗ |
+| 2018-07-06 | $96.92 | AbbVie Inc. 8-K | 3.10 | +1.68 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.0% | -8.2pp | -15.9% | ✗ |
+| 2018-07-13 | $96.63 | AbbVie Inc. 8-K | 3.10 | +1.69 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.1% | -7.5pp | -15.1% | ✗ |
+| 2018-07-20 | $88.91 | AbbVie Inc. 8-K | 3.10 | +2.01 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.8% | +1.9pp | -7.1% | ✓ |
+| 2018-07-27 | $90.56 | AbbVie Inc. 8-K | 2.95 | +1.76 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.0% | -1.8pp | -8.1% | ✗ |
+| 2018-08-03 | $96.53 | AbbVie Inc. 8-K | 2.95 | +1.45 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.5% | -11.4pp | -13.2% | ✗ |
+| 2018-08-10 | $95.80 | AbbVie Inc. 8-K | 2.95 | +1.47 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.6% | -16.9pp | -11.9% | ✗ |
+| 2018-08-17 | $98.81 | AbbVie Inc. 8-K | 2.95 | +1.40 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.4% | -16.1pp | -14.0% | ✗ |
+| 2018-08-24 | $97.40 | AbbVie Inc. 8-K | 2.95 | +1.43 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.0% | -17.1pp | -12.2% | ✗ |
+| 2018-08-31 | $95.98 | AbbVie Inc. 8-K | 2.95 | +1.46 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.3% | -17.3pp | -10.3% | ✗ |
+| 2018-09-07 | $94.17 | AbbVie Inc. 8-K | 2.95 | +1.50 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.9% | -16.1pp | -8.1% | ✗ |
+| 2018-09-14 | $95.68 | AbbVie Inc. 8-K | 2.95 | +1.46 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.8% | -16.4pp | -9.1% | ✗ |
+| 2018-09-21 | $92.26 | AbbVie Inc. 8-K | 2.95 | +1.52 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.1% | -9.7pp | -5.4% | ✗ |
+| 2018-09-28 | $94.58 | AbbVie Inc. 8-K | 2.95 | +1.48 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.6% | -17.2pp | -7.4% | ✗ |
+| 2018-10-05 | $94.38 | AbbVie Inc. 8-K | 2.95 | +1.48 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.5% | -19.5pp | -6.9% | ✗ |
+| 2018-10-12 | $90.69 | AbbVie Inc. 8-K | 2.95 | +1.75 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.0% | -25.8pp | -2.9% | ✗ |
+| 2018-10-19 | $87.97 | AbbVie Inc. 8-K | 2.95 | +1.80 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.1% | -21.8pp | +0.4% | ✗ |
+| 2018-10-26 | $80.79 | AbbVie Inc. 8-K | 2.95 | +1.91 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.0% | -17.1pp | +9.5% | ✗ |
+| 2018-11-02 | $79.56 | AbbVie Inc. 8-K | 2.90 | +1.87 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -3.3pp | +11.3% | ✗ |
+| 2018-11-09 | $88.79 | AbbVie Inc. 8-K | 2.90 | +1.71 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | -14.4pp | -0.1% | ✗ |
+| 2018-11-16 | $91.53 | AbbVie Inc. 8-K | 2.90 | +1.47 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | -19.2pp | -2.8% | ✗ |
+| 2018-11-23 | $85.63 | AbbVie Inc. 8-K | 2.90 | +1.77 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.8% | -10.2pp | +4.2% | ✗ |
+| 2018-11-30 | $94.27 | AbbVie Inc. 8-K | 2.90 | +1.41 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.5% | -14.9pp | -5.1% | ✗ |
+| 2018-12-07 | $86.96 | AbbVie Inc. 8-K | 2.90 | +1.75 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.1% | -12.2pp | +3.3% | ✗ |
+| 2018-12-14 | $85.61 | AbbVie Inc. 8-K | 2.90 | +1.76 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.2% | -12.1pp | +5.4% | ✓ |
+| 2018-12-21 | $84.92 | AbbVie Inc. 8-K | 2.90 | +1.77 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.7% | -24.8pp | +6.6% | ✓ |
+| 2018-12-28 | $91.12 | AbbVie Inc. 8-K | 2.90 | +1.47 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.4% | -31.4pp | -0.4% | ✗ |
+| 2019-01-04 | $89.07 | AbbVie Inc. 8-K | 2.90 | +1.50 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.4% | -22.2pp | +2.2% | ✗ |
+| 2019-01-11 | $88.31 | AbbVie Inc. 8-K | 2.90 | +1.52 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.6% | -16.9pp | +3.4% | ✓ |
+| 2019-01-18 | $89.50 | AbbVie Inc. 8-K | 2.90 | +1.50 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.8% | -11.4pp | +2.5% | ✓ |
+| 2019-01-25 | $80.54 | AbbVie Inc. 8-K | 2.35 | +1.42 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.7% | -0.2pp | +14.5% | ✓ |
+| 2019-02-01 | $80.50 | AbbVie Inc. 8-K | 2.35 | +1.42 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.5% | -5.0pp | +15.1% | ✓ |
+| 2019-02-08 | $79.67 | AbbVie Inc. 8-K | 2.35 | +1.42 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.7% | -2.9pp | +16.8% | ✓ |
+| 2019-02-15 | $80.85 | AbbVie Inc. 8-K | 2.35 | +1.41 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | -5.0pp | +15.2% | ✓ |
+| 2019-02-22 | $80.02 | AbbVie Inc. 8-K | 2.35 | +1.42 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.3% | +2.6pp | +16.7% | ✓ |
+| 2019-03-01 | $80.10 | AbbVie Inc. 8-K | 2.35 | +1.41 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.9% | +3.9pp | +17.1% | ✓ |
+| 2019-03-08 | $77.58 | AbbVie Inc. 8-K | 2.35 | +1.45 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.7% | +5.5pp | +21.3% | ✓ |
+| 2019-03-15 | $81.34 | AbbVie Inc. 8-K | 2.35 | +1.39 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.9% | +2.4pp | +16.3% | ✓ |
+| 2019-03-22 | $79.76 | AbbVie Inc. 8-K | 2.35 | +1.41 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.3% | -0.3pp | +19.4% | ✓ |
+| 2019-03-29 | $80.59 | AbbVie Inc. 8-K | 2.35 | +1.39 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.9% | -0.2pp | +19.1% | ✓ |
+| 2019-04-05 | $83.45 | AbbVie Inc. 8-K | 2.35 | +1.34 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -6.5pp | +15.7% | ✓ |
+| 2019-04-12 | $80.78 | AbbVie Inc. 8-K | 2.35 | +1.38 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.1% | -1.7pp | +20.2% | ✓ |
+| 2019-04-18 | $77.57 | AbbVie Inc. 8-K | 2.35 | +1.43 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.3% | +3.5pp | +25.7% | ✓ |
+| 2019-04-26 | $79.70 | AbbVie Inc. 8-K | 2.30 | +1.15 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.6% | +5.4pp | +23.1% | ✓ |
+| 2019-05-03 | $78.71 | AbbVie Inc. 8-K | 2.30 | +1.16 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.7% | +11.6pp | +25.4% | ✓ |
+| 2019-05-10 | $77.45 | AbbVie Inc. 8-K | 2.30 | +1.18 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.3% | +13.3pp | +28.3% | ✓ |
+| 2019-05-17 | $79.46 | AbbVie Inc. 8-K | 2.30 | +1.14 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.0% | +9.7pp | +25.7% | ✓ |
+| 2019-05-24 | $80.06 | AbbVie Inc. 8-K | 2.30 | +1.13 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.6% | +4.3pp | +25.3% | ✓ |
+| 2019-05-31 | $76.71 | AbbVie Inc. 8-K | 2.30 | +1.19 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.9% | +3.2pp | +31.3% | ✓ |
+| 2019-06-07 | $77.43 | AbbVie Inc. 8-K | 2.30 | +1.17 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.2% | +7.4pp | +30.6% | ✓ |
+| 2019-06-14 | $78.69 | AbbVie Inc. 8-K | 2.30 | +1.15 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.7% | +7.7pp | +29.0% | ✓ |
+| 2019-06-21 | $78.78 | AbbVie Inc. 8-K | 2.30 | +1.14 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.6% | +10.6pp | +29.3% | ✓ |
+| 2019-06-28 | $72.72 | AbbVie Inc. 8-K | 2.30 | +1.24 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.4% | +18.6pp | +40.6% | ✓ |
+| 2019-07-05 | $72.99 | AbbVie Inc. 8-K | 2.30 | +1.23 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.7% | +21.6pp | +40.4% | ✓ |
+| 2019-07-12 | $70.28 | AbbVie Inc. 8-K | 2.30 | +1.27 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.3% | +30.2pp | +46.3% | ✓ |
+| 2019-07-19 | $68.54 | AbbVie Inc. 8-K | 2.30 | +1.28 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.5% | +35.7pp | +50.6% | ✓ |
+| 2019-07-26 | $67.76 | AbbVie Inc. 8-K | 2.15 | +0.88 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.1% | +38.4pp | +52.9% | ✓ |
+| 2019-08-02 | $65.35 | AbbVie Inc. 8-K | 2.15 | +0.92 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.5% | +38.1pp | +59.1% | ✓ |
+| 2019-08-09 | $65.58 | AbbVie Inc. 8-K | 2.15 | +0.92 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.7% | +33.2pp | +59.2% | ✓ |
+| 2019-08-16 | $64.43 | AbbVie Inc. 8-K | 2.15 | +0.94 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.8% | +40.2pp | +62.7% | ✓ |
+| 2019-08-23 | $65.97 | AbbVie Inc. 8-K | 2.15 | +0.90 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.6% | +34.6pp | +59.6% | ✓ |
+| 2019-08-30 | $65.74 | AbbVie Inc. 8-K | 2.15 | +0.91 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.1% | +39.6pp | +61.0% | ✓ |
+| 2019-09-06 | $67.62 | AbbVie Inc. 8-K | 2.15 | +0.87 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.4% | +23.6pp | +57.1% | ✓ |
+| 2019-09-13 | $70.51 | AbbVie Inc. 8-K | 2.15 | +0.80 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.2% | +14.1pp | +51.0% | ✓ |
+| 2019-09-20 | $72.39 | AbbVie Inc. 8-K | 2.15 | +0.76 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.4% | +11.1pp | +47.6% | ✓ |
+| 2019-09-27 | $74.85 | AbbVie Inc. 8-K | 2.15 | +0.69 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.9% | +3.2pp | +43.3% | ✓ |
+| 2019-10-04 | $74.66 | AbbVie Inc. 8-K | 2.15 | +0.69 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.6% | +9.1pp | +44.2% | ✓ |
+| 2019-10-11 | $73.63 | AbbVie Inc. 8-K | 2.15 | +0.72 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.6% | +11.0pp | +46.8% | ✓ |
+| 2019-10-18 | $76.46 | AbbVie Inc. 8-K | 2.15 | +0.63 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.5% | -0.4pp | +42.0% | ✓ |
+| 2019-10-25 | $76.53 | AbbVie Inc. 8-K | 2.15 | +0.63 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.7% | -0.1pp | +42.5% | ✓ |
+| 2019-11-01 | $81.75 | AbbVie Inc. 8-K | 2.05 | -0.16 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +52.6% | -1.4pp | +34.1% | ✓ |
+| 2019-11-08 | $85.21 | AbbVie Inc. 8-K | 2.05 | -0.31 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.8% | -7.6pp | +29.2% | ✓ |
+| 2019-11-15 | $88.63 | AbbVie Inc. 8-K | 2.05 | -0.50 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +43.0% | -10.5pp | +24.6% | ✗ |
+| 2019-11-22 | $86.05 | AbbVie Inc. 8-K | 2.05 | -0.36 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.9% | -8.1pp | +28.8% | ✓ |
+| 2019-11-29 | $87.73 | AbbVie Inc. 8-K | 2.05 | -0.45 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.5% | -6.9pp | +26.6% | ✓ |
+| 2019-12-06 | $86.98 | AbbVie Inc. 8-K | 2.05 | -0.42 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +50.9% | +1.6pp | +27.9% | ✓ |
+| 2019-12-13 | $87.84 | AbbVie Inc. 8-K | 2.05 | -0.45 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.3% | +4.7pp | +27.1% | ✓ |
+| 2019-12-20 | $89.29 | AbbVie Inc. 8-K | 2.05 | -0.54 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +57.7% | +12.3pp | +25.6% | ✗ |
+| 2019-12-27 | $89.20 | AbbVie Inc. 8-K | 2.05 | -0.53 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +61.8% | +10.4pp | +26.2% | ✗ |
+| 2020-01-03 | $88.70 | AbbVie Inc. 8-K | 2.05 | -0.50 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +63.9% | +12.1pp | +27.6% | ✗ |
+| 2020-01-10 | $89.06 | AbbVie Inc. 8-K | 2.05 | -0.53 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +64.3% | +17.9pp | +27.7% | ✗ |
+| 2020-01-17 | $88.00 | AbbVie Inc. 8-K | 2.05 | -0.49 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +65.9% | +22.5pp | +29.7% | ✗ |
+| 2020-01-24 | $83.54 | AbbVie Inc. 8-K | 2.05 | -0.24 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.3% | +33.1pp | +37.1% | ✗ |
+| 2020-01-31 | $81.02 | AbbVie Inc. 8-K | 2.05 | -0.13 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +82.8% | +41.8pp | +42.0% | ✗ |
+| 2020-02-07 | $92.29 | AbbVie Inc. 8-K | 2.65 | +1.55 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.4% | +27.4pp | +25.5% | ✓ |
+| 2020-02-14 | $94.05 | AbbVie Inc. 8-K | 2.65 | +1.52 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.8% | +29.4pp | +24.0% | ✓ |
+| 2020-02-21 | $94.96 | AbbVie Inc. 8-K | 2.65 | +1.50 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.4% | +28.7pp | +23.4% | ✓ |
+| 2020-02-28 | $85.71 | AbbVie Inc. 8-K | 2.65 | +1.63 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.2% | +33.0pp | +37.7% | ✓ |
+| 2020-03-06 | $88.82 | AbbVie Inc. 8-K | 2.65 | +1.59 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.9% | +31.8pp | +33.7% | ✓ |
+| 2020-03-13 | $85.37 | AbbVie Inc. 8-K | 2.65 | +1.63 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.5% | +26.3pp | +40.0% | ✓ |
+| 2020-03-20 | $68.82 | AbbVie Inc. 8-K | 2.65 | +2.06 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +146.1% | +46.8pp | +75.1% | ✓ |
+| 2020-03-27 | $72.67 | AbbVie Inc. 8-K | 2.65 | +1.84 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +136.0% | +52.9pp | +67.3% | ✓ |
+| 2020-04-03 | $73.37 | AbbVie Inc. 8-K | 2.65 | +2.00 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +135.6% | +48.5pp | +67.2% | ✓ |
+| 2020-04-09 | $79.75 | AbbVie Inc. 8-K | 2.65 | +1.70 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +132.1% | +67.1pp | +55.3% | ✓ |
+| 2020-04-17 | $83.45 | AbbVie Inc. 8-K | 2.65 | +1.64 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.9% | +50.2pp | +49.6% | ✓ |
+| 2020-04-24 | $83.59 | AbbVie Inc. 8-K | 2.65 | +1.64 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.8% | +43.3pp | +50.5% | ✓ |
+| 2020-05-01 | $82.84 | AbbVie Inc. 8-K | 2.35 | +1.34 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.8% | +40.1pp | +52.9% | ✓ |
+| 2020-05-08 | $83.96 | AbbVie Inc. 8-K | 2.35 | +1.32 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.4% | +49.8pp | +51.7% | ✓ |
+| 2020-05-15 | $90.71 | AbbVie Inc. 8-K | 2.35 | +1.22 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.7% | +36.4pp | +41.2% | ✓ |
+| 2020-05-22 | $92.10 | AbbVie Inc. 8-K | 2.35 | +1.20 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.2% | +39.5pp | +39.8% | ✓ |
+| 2020-05-29 | $92.67 | AbbVie Inc. 8-K | 2.35 | +1.19 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.1% | +32.9pp | +39.8% | ✓ |
+| 2020-06-05 | $93.85 | AbbVie Inc. 8-K | 2.35 | +1.17 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.9% | +35.8pp | +38.6% | ✓ |
+| 2020-06-12 | $92.46 | AbbVie Inc. 8-K | 2.35 | +1.19 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.1% | +34.2pp | +41.4% | ✓ |
+| 2020-06-19 | $96.71 | AbbVie Inc. 8-K | 2.35 | +1.13 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.7% | +31.4pp | +35.6% | ✓ |
+| 2020-06-26 | $96.13 | AbbVie Inc. 8-K | 2.35 | +1.13 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.3% | +35.4pp | +37.1% | ✓ |
+| 2020-07-02 | $98.88 | AbbVie Inc. 8-K | 2.35 | +1.09 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.0% | +40.2pp | +34.1% | ✓ |
+| 2020-07-10 | $96.83 | AbbVie Inc. 8-K | 2.35 | +1.12 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.6% | +42.5pp | +37.5% | ✓ |
+| 2020-07-17 | $100.83 | AbbVie Inc. 8-K | 2.35 | +1.06 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.9% | +39.6pp | +32.8% | ✓ |
+| 2020-07-24 | $97.11 | AbbVie Inc. 8-K | 2.35 | +1.11 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.8% | +37.1pp | +38.5% | ✓ |
+| 2020-07-31 | $94.91 | AbbVie Inc. 8-K | 2.20 | -0.04 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.4% | +32.7pp | +42.4% | ✗ |
+| 2020-08-07 | $92.92 | AbbVie Inc. 8-K | 2.20 | +0.05 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.0% | +32.9pp | +45.9% | ✗ |
+| 2020-08-14 | $95.07 | AbbVie Inc. 8-K | 2.20 | -0.04 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.2% | +30.9pp | +43.2% | ✗ |
+| 2020-08-21 | $94.86 | AbbVie Inc. 8-K | 2.20 | -0.03 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.7% | +33.0pp | +44.0% | ✗ |
+| 2020-08-28 | $94.17 | AbbVie Inc. 8-K | 2.20 | -0.01 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.1% | +37.1pp | +45.4% | ✗ |
+| 2020-09-04 | $91.87 | AbbVie Inc. 8-K | 2.20 | +0.10 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +59.9% | +42.0pp | +49.5% | ✗ |
+| 2020-09-11 | $89.70 | AbbVie Inc. 8-K | 2.20 | +0.21 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +69.5% | +44.3pp | +53.7% | ✗ |
+| 2020-09-18 | $90.11 | AbbVie Inc. 8-K | 2.20 | +0.18 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +71.6% | +51.5pp | +53.8% | ✗ |
+| 2020-09-25 | $86.23 | AbbVie Inc. 8-K | 2.20 | +0.44 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +78.2% | +62.7pp | +61.5% | ✓ |
+| 2020-10-02 | $86.12 | AbbVie Inc. 8-K | 2.20 | +0.44 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.2% | +57.6pp | +62.4% | ✓ |
+| 2020-10-09 | $87.70 | AbbVie Inc. 8-K | 2.20 | +0.29 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +70.3% | +62.3pp | +60.2% | ✗ |
+| 2020-10-16 | $86.27 | AbbVie Inc. 8-K | 2.20 | +0.44 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +78.3% | +71.9pp | +63.6% | ✓ |
+| 2020-10-23 | $84.34 | AbbVie Inc. 8-K | 2.20 | +0.49 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.2% | +75.6pp | +68.2% | ✓ |
+| 2020-10-30 | $85.10 | AbbVie Inc. 8-K | 2.95 | +1.44 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.2% | +63.4pp | +67.7% | ✓ |
+| 2020-11-06 | $92.85 | AbbVie Inc. 8-K | 2.95 | +1.31 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.1% | +57.3pp | +54.3% | ✓ |
+| 2020-11-13 | $99.04 | AbbVie Inc. 8-K | 2.95 | +1.24 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.6% | +48.0pp | +45.3% | ✓ |
+| 2020-11-20 | $100.84 | AbbVie Inc. 8-K | 2.95 | +1.22 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.4% | +49.7pp | +43.4% | ✓ |
+| 2020-11-27 | $104.89 | AbbVie Inc. 8-K | 2.95 | +1.17 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.5% | +48.6pp | +38.5% | ✓ |
+| 2020-12-04 | $107.28 | AbbVie Inc. 8-K | 2.95 | +1.14 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.7% | +49.4pp | +36.2% | ✓ |
+| 2020-12-11 | $106.34 | AbbVie Inc. 8-K | 2.95 | +1.15 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.5% | +52.9pp | +38.2% | ✓ |
+| 2020-12-18 | $104.45 | AbbVie Inc. 8-K | 2.95 | +1.18 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.0% | +56.9pp | +41.4% | ✓ |
+| 2020-12-24 | $103.26 | AbbVie Inc. 8-K | 2.95 | +1.20 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.4% | +61.4pp | +43.5% | ✓ |
+| 2020-12-31 | $107.15 | AbbVie Inc. 8-K | 2.95 | +1.15 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.9% | +55.4pp | +38.7% | ✓ |
+| 2021-01-08 | $107.27 | AbbVie Inc. 8-K | 2.95 | +1.16 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.4% | +60.4pp | +39.1% | ✓ |
+| 2021-01-15 | $110.52 | AbbVie Inc. 8-K | 2.95 | +1.12 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +39.7pp | +35.4% | ✓ |
+| 2021-01-22 | $110.86 | AbbVie Inc. 8-K | 2.95 | +1.11 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.9% | +38.3pp | +35.2% | ✓ |
+| 2021-01-29 | $102.48 | AbbVie Inc. 8-K | 2.95 | +1.22 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.5% | +40.6pp | +46.5% | ✓ |
+| 2021-02-04 | $108.53 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.9% | +34.1pp | +38.5% | ✓ |
+| 2021-02-12 | $104.44 | AbbVie Inc. 8-K | 2.80 | +1.82 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.1% | +49.2pp | +44.0% | ✓ |
+| 2021-02-19 | $105.01 | AbbVie Inc. 8-K | 2.80 | +1.82 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.6% | +47.1pp | +43.3% | ✓ |
+| 2021-02-26 | $107.74 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.0% | +44.6pp | +39.8% | ✓ |
+| 2021-03-05 | $106.70 | AbbVie Inc. 8-K | 2.80 | +1.81 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.6% | +48.1pp | +41.2% | ✓ |
+| 2021-03-12 | $108.22 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.5% | +47.5pp | +39.3% | ✓ |
+| 2021-03-19 | $103.42 | AbbVie Inc. 8-K | 2.80 | +1.83 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.8% | +56.5pp | +45.7% | ✓ |
+| 2021-03-26 | $105.98 | AbbVie Inc. 8-K | 2.80 | +1.81 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.5% | +56.5pp | +42.1% | ✓ |
+| 2021-04-01 | $108.52 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.0% | +51.8pp | +38.7% | ✓ |
+| 2021-04-09 | $107.54 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.5% | +58.0pp | +39.8% | ✓ |
+| 2021-04-16 | $107.91 | AbbVie Inc. 8-K | 2.80 | +1.80 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.1% | +58.3pp | +39.3% | ✓ |
+| 2021-04-23 | $111.38 | AbbVie Inc. 8-K | 2.80 | +1.76 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.9% | +54.0pp | +35.1% | ✓ |
+| 2021-04-30 | $111.50 | AbbVie Inc. 8-K | 2.80 | +1.77 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.6% | +43.0pp | +35.0% | ✓ |
+| 2021-05-07 | $115.75 | AbbVie Inc. 8-K | 2.80 | +1.74 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.6% | +36.9pp | +30.0% | ✓ |
+| 2021-05-14 | $116.43 | AbbVie Inc. 8-K | 2.80 | +1.73 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.0% | +34.3pp | +29.1% | ✓ |
+| 2021-05-21 | $116.12 | AbbVie Inc. 8-K | 2.80 | +1.73 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.6% | +30.8pp | +29.3% | ✓ |
+| 2021-05-28 | $113.20 | AbbVie Inc. 8-K | 2.80 | +1.76 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.4% | +28.5pp | +32.5% | ✓ |
+| 2021-06-04 | $112.36 | AbbVie Inc. 8-K | 2.80 | +1.76 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.8% | +27.6pp | +33.4% | ✓ |
+| 2021-06-11 | $115.42 | AbbVie Inc. 8-K | 2.80 | +1.74 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.4% | +25.2pp | +29.6% | ✓ |
+| 2021-06-18 | $113.12 | AbbVie Inc. 8-K | 2.80 | +1.76 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.5% | +23.5pp | +32.3% | ✓ |
+| 2021-06-25 | $112.98 | AbbVie Inc. 8-K | 2.80 | +1.76 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.2% | +25.7pp | +32.3% | ✓ |
+| 2021-07-02 | $115.17 | AbbVie Inc. 8-K | 2.80 | +1.74 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.7% | +21.6pp | +29.4% | ✓ |
+| 2021-07-09 | $116.58 | AbbVie Inc. 8-K | 2.80 | +1.73 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.8% | +22.3pp | +27.6% | ✓ |
+| 2021-07-16 | $117.50 | AbbVie Inc. 8-K | 2.80 | +1.71 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.4% | +18.4pp | +26.3% | ✓ |
+| 2021-07-23 | $118.19 | AbbVie Inc. 8-K | 2.80 | +1.71 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.2% | +25.6pp | +25.4% | ✓ |
+| 2021-07-30 | $116.30 | AbbVie Inc. 8-K | 3.70 | +2.21 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.5% | +32.4pp | +27.4% | ✓ |
+| 2021-08-06 | $114.45 | AbbVie Inc. 8-K | 3.70 | +2.24 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.0% | +35.2pp | +29.6% | ✓ |
+| 2021-08-13 | $116.48 | AbbVie Inc. 8-K | 3.70 | +2.21 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.4% | +37.7pp | +27.5% | ✓ |
+| 2021-08-20 | $118.82 | AbbVie Inc. 8-K | 3.70 | +2.17 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.9% | +34.7pp | +25.2% | ✓ |
+| 2021-08-27 | $119.58 | AbbVie Inc. 8-K | 3.70 | +2.16 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.2% | +31.7pp | +24.5% | ✓ |
+| 2021-09-03 | $111.62 | AbbVie Inc. 8-K | 3.70 | +2.29 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.0% | +40.6pp | +33.6% | ✓ |
+| 2021-09-10 | $106.68 | AbbVie Inc. 8-K | 3.70 | +2.36 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.4% | +47.5pp | +39.9% | ✓ |
+| 2021-09-17 | $107.73 | AbbVie Inc. 8-K | 3.70 | +2.34 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.8% | +48.4pp | +38.7% | ✓ |
+| 2021-09-24 | $107.07 | AbbVie Inc. 8-K | 3.70 | +2.36 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.3% | +53.5pp | +39.8% | ✓ |
+| 2021-10-01 | $109.09 | AbbVie Inc. 8-K | 3.70 | +2.31 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.1% | +45.7pp | +37.4% | ✓ |
+| 2021-10-08 | $111.18 | AbbVie Inc. 8-K | 3.70 | +2.29 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.6% | +42.6pp | +35.0% | ✓ |
+| 2021-10-15 | $109.33 | AbbVie Inc. 8-K | 3.70 | +2.31 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.9% | +46.3pp | +37.4% | ✓ |
+| 2021-10-22 | $109.14 | AbbVie Inc. 8-K | 3.70 | +2.31 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.6% | +48.8pp | +37.7% | ✓ |
+| 2021-10-29 | $114.67 | AbbVie Inc. 8-K | 2.80 | +0.74 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.2% | +39.1pp | +30.9% | ✓ |
+| 2021-11-05 | $117.18 | AbbVie Inc. 8-K | 2.80 | +0.67 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.6% | +35.1pp | +28.1% | ✓ |
+| 2021-11-12 | $116.97 | AbbVie Inc. 8-K | 2.80 | +0.67 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.4% | +31.4pp | +28.2% | ✓ |
+| 2021-11-19 | $116.24 | AbbVie Inc. 8-K | 2.80 | +0.70 | 1.16x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.9% | +30.1pp | +28.7% | ✓ |
+| 2021-11-26 | $116.51 | AbbVie Inc. 8-K | 2.80 | +0.69 | 1.17x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.9% | +27.0pp | +28.1% | ✓ |
+| 2021-12-03 | $118.85 | AbbVie Inc. 8-K | 2.80 | +0.63 | 1.25x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.4% | +26.3pp | +25.3% | ✓ |
+| 2021-12-10 | $125.47 | AbbVie Inc. 8-K | 2.80 | +0.49 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.2% | +27.7pp | +18.4% | ✗ |
+| 2021-12-17 | $129.53 | AbbVie Inc. 8-K | 2.80 | +0.41 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.8% | +23.0pp | +14.5% | ✗ |
+| 2021-12-23 | $133.09 | AbbVie Inc. 8-K | 2.80 | +0.24 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.1% | +21.7pp | +11.3% | ✗ |
+| 2021-12-31 | $135.40 | AbbVie Inc. 8-K | 2.80 | +0.20 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.0% | +20.2pp | +9.3% | ✗ |
