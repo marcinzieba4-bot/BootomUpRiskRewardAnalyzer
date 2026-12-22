@@ -4477,7 +4477,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
-  AZN (AstraZeneca PLC): in progress, no range merged yet.
+  AZN (AstraZeneca PLC, NYSE: AZN, CIK 901832), the hundred-and-eleventh ticker, sits in `staging/retrospective/AZN` (2008-01-04 to 2009-12-31):
+  the US line in dollars, one ADS to one ordinary share (Yahoo's 2015 and 2026 factors come later and cancel; each needs a `splits` record when
+  it comes into range). The JNJ machinery (`build_azn.py`, `azn_engine.py.tmpl`, `retro/generators/azn/`). Results releases count from their own
+  day (07:00 New York), though the monthly 6-K carrying them is filed up to two weeks later. EPS is IFRS diluted as reported, UK GAAP before
+  2003, before exceptional items in 1999-2002 and 2004 (2007 $3.73, 2008 $4.20); Core EPS removes recurring amortization, so it and every target
+  are shown only and the last full year's EPS stands. The P/E window starts on 1999-04-06 (the Astra-Zeneca merger). BASE: the sales guide at
+  constant exchange rates where it is a number (2007 7-8%, 2009 0% until the Q2 release), else the latest quarter's growth. Dividend: the last
+  full year's two payments. DURABLE, no live theme; 31 later product names in the anachronism list. CHEAP and BUY on all 105 dates; no single
+  call moves a class (retro/README.md, "AZN").
 <!-- AZN notes end -->
 
 <!-- NOV notes start -->

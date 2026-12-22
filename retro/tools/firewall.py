@@ -95,6 +95,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate, and from 2020-02-28 its models (retro/README.md, "VST", "VST 2020-2023")
     python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
+    python3 retro/tools/firewall.py 2009-01-01 AZN          # the AZN series (AstraZeneca PLC) in staging/retrospective (retro/README.md, "AZN")
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
@@ -407,7 +408,9 @@ CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later g
 range, a planted quote and note, then a still later GAAP and loss range, a later dividend rate, a later vintage excluding a year with
 a planted window start and planted texts, and every fiscal year end whose source is published on or after CUTOFF moved two weeks
 earlier, the ADBE plant; from JNJ 2018-2021 a later revision of every earlier print; from JNJ 2022-2026 a later history
-restatement of every year with absurd figures and a later sales guide stating the operational growth alone); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
+restatement of every year with absurd figures and a later sales guide stating the operational growth alone); AZN: the JNJ plants without its fiscal calendar and restatements (a
+later print and Q4 print with absurd figures, a later target and sales guide for every guided year, then a still later sales guide in
+words, a later year's dividends, a later vintage excluding a year with a planted window start and texts); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
 raw figures are absurd, with absurd full-year actuals for the year after the latest vintage or Q4 print before CUTOFF, a later Q4
 print whose full-year actuals exclude its own year, a later guide for every quarter guided before CUTOFF, as a stated level and in
 words, planted words for every guided quarter, and a later vintage excluding a year with planted texts, figures, kind and window
@@ -534,6 +537,7 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "VST": "staging/retrospective/VST",
           "AMGN": "staging/retrospective/AMGN",
           "JNJ": "staging/retrospective/JNJ",
+          "AZN": "staging/retrospective/AZN",
           "ABT": "staging/retrospective/ABT",
           "MRK": "staging/retrospective/MRK",
           "GILD": "staging/retrospective/GILD",
@@ -737,6 +741,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
                      pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
                      next_print="PLANTED", cash_return_text="PLANTED", release_time="PLANTED during the session",
+                     raw=dict(rev_m=2, rev_prior_m=198, ps_m=2, ps_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99,
+                              us_m=1, us_prior_m=99, intl_m=1, intl_prior_m=99, diluted_shares_m=1)),
+         "AZN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_note="PLANTED",
+                     us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
+                     pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
+                     next_print="PLANTED", cash_return_text="PLANTED", release_time="PLANTED before the open",
                      raw=dict(rev_m=2, rev_prior_m=198, ps_m=2, ps_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99,
                               us_m=1, us_prior_m=99, intl_m=1, intl_prior_m=99, diluted_shares_m=1)),
          "KMI": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
@@ -1210,6 +1220,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "JNJ": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", note="PLANTED", rev_guide_usd_b=[0.1, 0.2],
                            rev_lc_pct=[-99.0, -98.0], rev_label="PLANTED", rev_quote="PLANTED"),   # (JNJ 2014-2017) the sales guides
                "BSX": dict(eps_adj=[0.1, 0.2], rev_guide_usd_b=[0.1, 0.2], quote="PLANTED"),
+               "AZN": dict(eps_adj=[0.1, 0.2], adj_quote="PLANTED", adj_measure="PLANTED", note="PLANTED", rev_lc_pct=[-99.0, -98.0],
+                           rev_label="PLANTED", rev_quote="PLANTED"),
                "CTVA": dict(rev_guide_m=[1, 2], rev_guide_note="PLANTED", display="PLANTED", release_time="PLANTED before the open"),
                "NVDA": dict(quarter="Q9 FY99", seq_pct=[-50, -40], base_quarter="PLANTED", base_sales_m=1, level_m=[0.5, 0.6],
                             prior_label="PLANTED", prior_sales_m=1, prior_source="NV1", yoy_pct=[-50, -40], quote="PLANTED",
@@ -3252,6 +3264,35 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_adj": [0.5, 0.6], "adj_quote": "PLANTED",
                                 "rev_lc_pct": [-95.0, -94.0], "rev_label": "PLANTED", "rev_quote": "PLANTED", "note": "PLANTED"})
+    if TICKER == "AZN":    # (the JNJ block) absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4
+                           # print) before CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a
+                           # year with a planted window start; a later year's dividends; a later target and sales guide for every guided
+                           # year, then a still later one in words; planted interim dividends and theme readings (AZN 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]}
+        rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
+                             "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(pe_window_start="2098-01-01", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", why="PLANTED",
+                 normalization="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", fcf_b=999.0, fcf_note="PLANTED",
+                 cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", business_line="PLANTED",
+                 theme_reads={k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
+                              for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**last["fy_actual"], "fy": 2098, "fy_label": "FY98"}
+        f["prints"].append(q4)
+        for d in f["dividends"]:
+            d.setdefault("annual", 9.99)               # the generic planted dividend carries the 'quarterly' key only
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        f["first_interim_dividends"].append({"published": later, "first_interim": 9.99})
+        for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
+            for n, x in ((1, {"rev_lc_pct": [-97.0, -96.0], "rev_label": "PLANTED", "rev_quote": "PLANTED"}), (2, {"rev_withdrawn": "PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", "eps_adj": [0.3, 0.4], "adj_quote": "PLANTED",
+                                    "adj_measure": "PLANTED", "note": "PLANTED", **x})
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
