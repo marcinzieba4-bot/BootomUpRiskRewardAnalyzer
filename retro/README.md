@@ -73568,6 +73568,8 @@ Judgement calls that could carry hindsight:
 - the 2010 U.S. and international growth against Old Merck's own year-ago quarters rather than the pro forma column;
 - the signals and DURABLE, as in 2008-2009; the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2010-2013 findings"): hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
