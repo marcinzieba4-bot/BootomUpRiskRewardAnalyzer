@@ -7,7 +7,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 The TMO controls' design (build_dhr.py's check that every print matches its raw figures refuses a bare eps_q change): each print's
 sales are raised 10% with every derived field re-derived, a Q4 print's full-year revenue and EPS are raised, each vintage's last-year
-EPS and revenue are raised. DHR has no guide or dividend fact in 2008-2009.
+EPS and revenue are raised. DHR has no guide or dividend fact in 2008-2009; from 2012 each fiscal-year EPS range is raised $0.10
+(DHR 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31).
 """
 import argparse
 import contextlib
@@ -78,7 +79,8 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10), ("rev_guide_usd_b", 0.5), ("core_organic", 5)):   # (2022-2026) core
+    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10), ("rev_guide_usd_b", 0.5), ("core_organic", 5),   # (2022-2026) core
+                      ("eps_guide", 0.10)):                                                                     # (DHR 2010-2013)
         if fld in g and (fld != "rev_guide_usd_b" or "rev_growth" not in g):   # (TMO 2014-2017) a dollar range with no stated growth
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
