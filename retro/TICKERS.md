@@ -4442,7 +4442,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
-  VRTX (Vertex Pharmaceuticals Incorporated): in progress, no range merged yet.
+  VRTX (Vertex Pharmaceuticals Incorporated, Nasdaq: VRTX, CIK 875320), the hundred-and-eighth ticker, is set up in `staging/retrospective/VRTX`
+  with no model yet: all 314 weekly dates of 2008-01-04 to 2013-12-31 are refused (`GATE.md` gives each reason; the MRNA, CHTR and FANG set-up).
+  Every year from 1997 to 2010 and 2012 is a loss. 2011's GAAP $0.14 is the only positive year, and the one-off test excludes it: the lines the
+  Q4 2011 release lists net to a $201.3M benefit after tax (milestones against an impairment), and without them the year is a $171.8M loss. The
+  company's $0.08 also removes stock-based compensation, which recurs. This is the deciding call: 2011 kept would let 101 dates pass from
+  2012-02-03. 1993's profit is outside every ten-year history, and interim profits are not years.
+  Yahoo records one split (2-for-1, 2000-08-24) and no dividend. The builder stops at the first date that passes, because no print, guide or
+  signal is transcribed; the engine (the MRNA short-history code path, thresholds unset) refuses to run. To extend: `gen_vrtx_1417.py` appends the
+  later 10-Ks, Q4 releases, one-off tests and interims, and `GATE_RANGES` grows (retro/README.md, "VRTX", "VRTX 2008-2013").
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->

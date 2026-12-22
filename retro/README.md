@@ -76099,9 +76099,122 @@ The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2022-
 
 <!-- end of ELV -->
 
-## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging
+## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, set up for 2008-2013 (every date refused)
 
-<!-- VRTX section: in progress -->
+Vertex has its own fact sheet (`retro/facts/VRTX.json`, written by `retro/generators/vrtx/gen_vrtx.py` from the filings), builder
+(`retro/build_vrtx.py`, a gate that writes nothing but `GATE.md` when a date cannot be built) and engine
+(`retro/templates/vrtx_engine.py.tmpl`). The set-up is the one MRNA, CHTR and FANG used for ranges without a usable year. The method is still
+r2. No fact, parameter, outcome or finding of another ticker enters these files, and no 2026 analysis was opened (the VRTX entry in
+`data/business_profiles.json`, `reports/`, `scripts/quality_classify.py`, the signal models in the root).
+
+```bash
+python3 retro/tools/edgar.py index 875320 DIR
+python3 retro/tools/edgar.py fetch 875320 DIR --from 1997-01-01 --to 2013-12-31 --forms 10-K 10-K/A 10-K405
+python3 retro/tools/edgar.py fetch 875320 DIR --from 2007-10-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-Q/A
+python3 -I retro/generators/vrtx/gen_vrtx.py --filings DIR                  # retro/facts/VRTX.json, DIR/checklist_vrtx.json
+python3 -I retro/tools/verbatim.py DIR/checklist_vrtx.json                 # 185/185
+python3 retro/build_vrtx.py --weekly 2008-01-01 2013-12-31                 # 314 dates, every one refused, nothing written
+python3 retro/build_vrtx.py --gate-md                                      # staging/retrospective/VRTX/GATE.md
+python3 retro/generators/vrtx/controls_vrtx.py                             # 34 of 34
+python3 retro/generators/vrtx/sens_vrtx.py                                 # the readings below (writes nothing)
+for c in 2008-02-12 2008-04-22 2009-01-01 2009-02-10 2009-02-17 2009-08-06 2010-01-01 2010-02-05 2010-02-22 2010-10-26 2011-01-28 \
+         2011-02-18 2011-10-28 2012-01-13 2012-02-03 2012-02-23 2012-04-27 2012-07-31 2012-11-02 2013-01-10 2013-01-30 2013-03-04 \
+         2013-07-30 2013-10-29 2014-01-01; do python3 retro/tools/firewall.py $c VRTX; done
+```
+
+### VRTX 2008-2013: requested, no date can be built
+
+The coordinating session asked for weekly dates from 2008-01-04 to 2013-12-31 on the existing rules. **All 314 are refused.** Method r2
+needs at least one usable full year of positive EPS among the ten to the latest one, and no Vertex filing public to 2013-12-31 gives one.
+Every date has a closing price; the missing piece is always the P/E.
+
+| Dates | Number | Why each is refused |
+| --- | ---: | --- |
+| 2008-01-04 to 2012-01-27 | 213 | Every year of the ten-year history is a loss (1997 to 2010, from $(0.35) to $(3.77) a share) |
+| 2012-02-03 to 2013-01-25 | 52 | 2011's $0.14 is the only positive year, and its one-offs distort it |
+| 2013-02-01 to 2013-12-31 | 49 | The same, and 2012 is a loss, $(0.50) |
+
+**2011 is the deciding call.** GAAP net income attributable to Vertex was $29.6M, $0.14 a diluted share. The Q4 2011 release (accepted
+2012-02-02 16:30 ET, so dated 2012-02-03) lists these adjustments, after tax:
+
+| Line in the release | Added back to net income | Read as |
+| --- | ---: | --- |
+| September 2009 financial transactions ($250.0M of Janssen milestones less $38.5M of financing costs) | -$211.5M | one-off |
+| Mitsubishi Tanabe milestone | -$65.0M | one-off |
+| Intangible asset impairment, net of tax (VX-759, $105.8M before tax) | +$73.1M | one-off |
+| Restructuring | +$2.1M | one-off |
+| Stock-based compensation | +$117.9M | recurring, left out |
+| Alios consolidation (every period from June 2011) | +$70.0M | recurring, left out |
+
+- **The test.** Every listed line is summed and recurring lines are left out, the encoding of AMD 2010-2013. The one-offs net to a benefit of
+  $201.3M. Without them 2011 is a loss of $171.8M, $(0.82) a share, so the mirror of the AAPL FY2002 test is met (as for MU FY2013 and AMD
+  FY2009, years that are losses without their gains).
+- **No published figure replaces it.** The company's non-GAAP $0.08 also removes stock-based compensation and Alios, which recur (the AVGO,
+  PFE and V rule). No later release or 10-K to 2013-12-31 prints another figure for 2011, and the FY2012 10-K and Q4 2012 release repeat
+  the same amounts.
+- **Nothing is left to anchor.** With 2011 excluded, the history is empty. CHTR FY2017 (a first positive year distorted by a benefit) and V
+  FY2008 (a history left empty) were refused the same way.
+
+**Other candidates, each ruled out by an existing rule:**
+
+- **1993** was a profit, $0.16 a share as first printed (FY1996 and FY1997 10-Ks). It is outside the ten fiscal years to the latest one on
+  every date, so it never enters. The later 10-Ks' "operating losses each year since our inception" does not contradict it: that is about
+  operating losses, and 1993 had net income.
+- **Interim profits** are not years (the CTVA 2017 rule): $1.02 in Q3 2011, $0.43 in Q1 2012, $0.12 for the first half of 2012.
+- **Guidance** could not help: Vertex guided INCIVEK revenue and operating expenses for 2012, not EPS, and a guide does not replace a missing
+  history.
+
+**Data.** SEC served every document to `edgar.py`'s generic client name on 2026-12-22. The sheet has 39 sources (`VRT1`-`VRT39`): the
+FY1996, FY1997 and FY2001-FY2012 10-Ks, the six Q4 releases of 2007-2012 and the 19 Q1-Q3 releases of Q3 2007 to Q3 2013. Each figure is read
+from its labelled row by the generator.
+
+- **Vintages.** Each 10-K gives five years, so the older years of a ten-year history come from the latest earlier 10-K that reports them
+  (`carried_from`). 1997 to 2000 are therefore on the basis restated for the 2001 Aurora merger.
+- **Q4 releases** extend the history until their 10-K. The Q4 2009 release prints $(3.70); the 10-K, two weeks later, $(3.71).
+- **Dates.** Releases and 10-Ks were accepted after the close and count from the next trading day, except the Q3 2013 release (2013-10-29,
+  before the open) and five 10-Ks filed by 2005 (during the session, or dated by the day only).
+- **Amendments.** The three 10-Q/As of 2011-2012 refile exhibits only. The January pre-announcements of 2009-2011 all forecast a net loss.
+- **Prices.** Yahoo's series starts on 1991-07-24. It does record one split, 2-for-1 on 2000-08-24, contrary to the coordinator's note; the
+  FY2001 10-K confirms it. It is before the range, so every 2008-2013 close is as traded. No dividend: "We have never declared or paid any cash
+  dividends on our common stock" (each 10-K).
+
+**What is ready for 2014 on.** The next range appends its 10-Ks, Q4 releases, one-off tests and interims in a `gen_vrtx_1417.py` that asserts
+every fact here unchanged, and adds its years to `GATE_RANGES`. The builder stops with an error at the first date that passes, because no
+print, guide, signal or theme event is transcribed yet. That range then chooses VRTX's signals and rule-T thresholds. The engine is the
+short-history code path of `mrna_engine.py.tmpl` with every threshold unset, so it refuses to run and carries no Moderna value; with
+Moderna's thresholds put back in a scratch copy it reproduced MRNA's 2024-06-07 result exactly. The filings of 2014 on were not read, so the
+first date that can be built is not known here. "INCIVEK" and "KALYDECO" join the anachronism list at their first appearance in these
+downloads (approximate).
+
+**Checks.** No model exists, so `retro_tool.py run`, outcomes, the series table and the leak scan have nothing to process.
+
+- Verbatim 185 of 185 strings. Forward references 0 in 89 dated facts. Self-text 0 misses of 186 tokens. No refusal names a later date. The
+  sheet and `GATE.md` regenerate byte for byte.
+- Controls 34 of 34: a clean positive year in any vintage or Q4 release lets through exactly the dates from its publication to the next
+  10-K; 2011 passes only when all its one-offs are zero; a changed interim changes only the refusals that name it. The Q4 2007 control is
+  vacuous (its 10-K came the same day).
+- Firewall: at the 25 cutoffs above, planted later facts change no earlier refusal and change every date of the control window. Three other
+  cutoffs (2011-02-03, 2011-02-04, 2012-01-20) also changed nothing earlier, but their control windows are empty because a real filing
+  replaces the plant, so the tool exits 1 there by design.
+
+**Sensitivity** (nothing written, no outcome consulted):
+
+- **2011 kept at GAAP $0.14:** 101 dates would pass, 2012-02-03 to 2013-12-31. They would rest on a P/E of about 263 on the first of them
+  ($36.78 on $0.14).
+- **How firm the exclusion is:** of the 64 ways to read the six listed lines as one-offs or not, 57 exclude 2011 and 7 keep it. The seven count
+  no large item at all (2), count the $65M milestone but not the $250M ones (4), or count every line, stock-based compensation included (1, a
+  ratio of 1.84 against the test's 2). If the milestones are ordinary revenue, the impairment alone excludes the year.
+- **A trailing-twelve-month EPS as a year:** 52 dates would pass, 2012-02-03 to 2013-01-25. That is a new rule.
+
+**Judgement calls that could carry hindsight** (the builder knows how Vertex's stock and earnings developed later):
+
+- reading 2011's milestones and impairment as one-offs, and stock-based compensation and Alios as recurring. This decides 101 dates;
+- no trailing-twelve-month anchor and no use of 1993;
+- the placeholder signal names in the engine, on which no model runs;
+- the two anachronism dates.
+
+Building the 101 dates would need a decision by the owner to keep 2011 against the existing test, and then prints, guides and signals for
+2012-2013. No outcome was computed, so there is no `FINDINGS.md`.
 
 <!-- end of VRTX -->
 

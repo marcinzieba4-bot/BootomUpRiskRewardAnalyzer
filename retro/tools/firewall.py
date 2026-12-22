@@ -87,6 +87,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2013-01-01 META         # the META series (Facebook, Inc., FB) in staging/retrospective (from the 2012 listing)
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
+    python3 retro/tools/firewall.py 2012-02-03 VRTX         # the VRTX gate (no model yet; retro/README.md, "VRTX")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
@@ -523,6 +524,7 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "AXP": "staging/retrospective/AXP",
           "WFC": "staging/retrospective/WFC",
           "MRNA": "staging/retrospective/MRNA",
+          "VRTX": "staging/retrospective/VRTX",
           "VST": "staging/retrospective/VST",
           "AMGN": "staging/retrospective/AMGN",
           "JNJ": "staging/retrospective/JNJ",
@@ -1248,6 +1250,37 @@ if git("status", "--porcelain", "retro/facts", OUTDIR).strip():
     sys.exit("commit first: the fact sheet or the archive has uncommitted changes")
 
 later = (dt.date.fromisoformat(cutoff) + dt.timedelta(days=10)).isoformat()
+if TICKER == "VRTX":   # the gate's test (the MRNA encoding; retro/README.md, "VRTX"): in memory, a later 10-K vintage and a later Q4 release's
+                       # year (positive, with a clean one-off test), a later interim, listing, no-dividend statement and split, and a later
+                       # test that clears 2011; every weekly date before CUTOFF must keep its exact refusal, and the planted vintage must
+                       # change the gate's result on every date after it until a real later vintage or Q4 release replaces it
+    sys.path.insert(0, os.path.join(ROOT, "retro"))
+    import build_vrtx
+    with open(FACTS, encoding="utf-8") as fh:
+        f0 = json.load(fh)
+    f1 = copy.deepcopy(f0)
+    vrtx, spx = build_vrtx.trading_days("VRTX"), build_vrtx.trading_days("^GSPC")
+    g = lambda d, f: build_vrtx.gate(d, f, {k: c for k, c in vrtx.items() if k <= d})
+    yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
+                    "net_income_m": 99.99, "eps_diluted": 99.99, "diluted_shares_m": 1.0, "source": "PLANTED"}
+    test = lambda y: {"published": later, "source": "PLANTED", "fy": y, "income_m": 99.99, "eps_diluted": 99.99, "lines": [],
+                      "one_off_adjustment_m": 0, "income_without_m": 99.99, "distorted": False, "figure_without_published": None}
+    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2099": yr(2099)}})
+    f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2098, "period": yr(2098)})
+    f1["one_off_tests"] += [test(2098), test(2099), test(2011)]
+    f1["interims"].append({"published": later, "source": "PLANTED", "fy": 2097, "q": 3, "months": 9, "quarter_eps_diluted": 99.99,
+                           "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
+    for k in ("listings", "no_dividend", "splits"):
+        f1[k].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
+    before = build_vrtx.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+    nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
+    after = [d for d in build_vrtx.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+             if d < nxt]
+    changed = [d for d in before if g(d, f0) != g(d, f1)]
+    moved = [d for d in after if g(d, f0) != g(d, f1)]
+    print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
+          f"control: {len(moved)} of {len(after)} dates after {later} changed")
+    sys.exit(1 if changed or not after or len(moved) != len(after) else 0)
 if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/README.md, "MRNA"): in memory, a later 10-K vintage, a later Q4
                        # release's year, a later interim, a later listing and a later no-dividend statement; the planted vintage's years are
                        # positive where the real facts refuse the dates after the plant and losses where they pass them ("MRNA 2022-2026"), so
