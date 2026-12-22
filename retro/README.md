@@ -79603,6 +79603,8 @@ Judgement calls that could carry hindsight:
 - DURABLE rather than CYCLICAL (label only);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/PPG/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of PPG -->
 
 ## ECL (Ecolab Inc.): the hundred-and-sixteenth ticker, in staging
