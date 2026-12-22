@@ -79640,6 +79640,7 @@ Controls and checks (before any outcome):
 - **Leak scan** 0 hits in 47,095 pairs (positive control 209 of 209); **forward references** 0 in 63 facts; **self-text** 0 misses in 398 tokens.
 - **Firewall:** 0 files changed and no planted text at 19 cutoffs from 2010-01-01 to 2014-01-01, over up to 314 dates, with a planted
   dividend and CLOUD note added to LIN's own entry.
+- **Reproducible:** the generator writes the committed sheet byte for byte from the filings, and all 314 models rebuild unchanged from it.
 - **Shared files:** only LIN's entries in the firewall tool and `taxonomy_eras.json` changed; two MMM dates rebuild unchanged.
 
 Seen in the build (method behaviour, not tuned). The median multiple rises from 18.1x to 19.0x:
