@@ -175,3 +175,117 @@ CHEAP on 138 dates, FAIR on 2 and RICH on 69, 63 of them from 2012-10-26 on. The
 | latest print Q3 2013 (2013-10-31 to 2013-12-31) | 10 | +14.2% | +8.0% to +24.1% | 0 | 1 | +14.3% | 9 |
 
 3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -7.3% to +19.8%.
+
+# SNW 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight,** written after the 209 models of 2014-2017 were built, validated, firewalled, committed and pushed. The
+limits at the top of this file apply: hypotheses only, never inputs; SPY is in dollars; weekly dates overlap heavily, and with one class
+throughout they hold about one independent call.
+Tables: `python3 retro/generators/snw/findings_tables.py 2014,2015,2016,2017`.
+
+## What happened, in one paragraph
+
+The share began 2014 at €76.26, reached €99.06 on 2015-07-17 (weekly closes), fell to €67.64 on 2016-09-30 and ended 2017 at €71.85. The
+models said RICH on all 209 dates. Over two years, dividends in, the dates returned -17.0% to +34.9% (median +1.8%); 82 of 209 lost money. The
+call check held on 202, 2 dates cleared the 15%/yr hurdle and 6 beat SPY. Over three years the median was +14.7% (-23.3% to +39.1%), with
+none clearing the hurdle or beating SPY.
+
+## Observations (hypotheses)
+
+1. **RICH held, and more fully than in 2012-2013.** There every RICH date still made money; here the median return is close to the dividends
+   alone. It is one long call on one stock, in years when almost nothing beat SPY, so the 202 of 209 is not 202 successes.
+2. **The class never moved, so it timed nothing.** Within RICH the starting price did the sorting: 13 dates below €70 returned a median
+   +16.4%, 104 at €70-80 +5.4%, 73 at €80-90 -0.8% and 19 at €90 or more -4.7%. These buckets were cut afterwards and share the same few swings.
+3. **All seven failures sit at local lows:** two weeks in early 2014, one after the fall of October 2014, and four in December 2017. The last
+   five weeks of 2017 returned a median +29.5%. The models had come closest to their median there (54th percentile, the range's lowest).
+   Hypothesis: the distance inside RICH carries more than the label. Test it on other tickers.
+4. **Depressed EPS did not make RICH a false alarm.** IFRS EPS of €2.77 to €3.63 against €4.26 in 2011 lifted the multiple, a usual way for a
+   P/E to mislead; here earnings did not recover enough for the price to follow. Business EPS gave the same class on every date, so this range
+   cannot choose between the two.
+5. **The legacy tier's only move, WATCHLIST on three dates of January 2014, came before +8.5% to +13.6%,** better than AVOID's 2014 median
+   (+2.6%), but three near-adjacent weeks are no evidence.
+6. **Landing.** 129 dates landed nearest BULL and 80 nearest BASE, none nearest BEAR or XBULL. The BULL prices were low because the scenarios
+   apply the ten-year multiples to a low EPS base, as in 2013.
+
+## Tables, 2014-2017
+
+### 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-03 to 2014-12-24) | 49 | +2.6% | -17.0% to +13.2% | 0 | 2 | +3.2% | 47 |
+| class RICH, legacy tier WATCHLIST (2014-01-10 to 2014-01-31) | 3 | +12.9% | +8.5% to +13.6% | 0 | 1 | +20.8% | 2 |
+| FY13E €3.74 (2014-01-03 to 2014-01-31) | 5 | +11.9% | +2.2% to +13.6% | 0 | 1 | +19.3% | 4 |
+| FY14E €2.81 (2014-02-07 to 2014-02-28) | 4 | +5.3% | +1.7% to +9.4% | 0 | 1 | +19.4% | 3 |
+| FY14E €2.78 (2014-03-07 to 2014-12-24) | 43 | +1.6% | -17.0% to +13.2% | 0 | 1 | +1.1% | 42 |
+| latest print Q3 2013 (2014-01-03 to 2014-01-31) | 5 | +11.9% | +2.2% to +13.6% | 0 | 1 | +19.3% | 4 |
+| latest print Q4 2013 (2014-02-07 to 2014-04-25) | 12 | +5.3% | -1.5% to +13.1% | 0 | 1 | +15.2% | 11 |
+| latest print Q1 2014 (2014-04-30 to 2014-07-25) | 13 | -1.2% | -6.0% to +8.3% | 0 | 0 | +4.6% | 13 |
+| latest print Q2 2014 (2014-08-01 to 2014-10-24) | 13 | -9.9% | -17.0% to +4.0% | 0 | 0 | -9.8% | 13 |
+| latest print Q3 2014 (2014-10-29 to 2014-12-24) | 9 | +7.5% | +3.9% to +13.2% | 0 | 1 | -3.1% | 8 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +2.5% to +28.8%
+
+1y range 1.1 36.5 excess 2y -29.6 2.6
+
+drawdown -33.2 -25.8
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-30) | 53 | -0.8% | -10.9% to +11.2% | 0 | 0 | -12.9% | 53 |
+| FY14E €2.78 (2015-01-02 to 2015-01-30) | 5 | +3.3% | -3.5% to +11.2% | 0 | 0 | -9.0% | 5 |
+| FY15E €3.34 (2015-02-06 to 2015-03-06) | 5 | -1.2% | -4.2% to +0.7% | 0 | 0 | -16.1% | 5 |
+| FY15E €3.3 (2015-03-13 to 2015-12-30) | 43 | -0.8% | -10.9% to +8.9% | 0 | 0 | -11.9% | 43 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-30) | 5 | +3.3% | -3.5% to +11.2% | 0 | 0 | -9.0% | 5 |
+| latest print Q4 2014 (2015-02-06 to 2015-04-24) | 12 | -2.7% | -8.5% to +0.7% | 0 | 0 | -17.9% | 12 |
+| latest print Q1 2015 (2015-04-30 to 2015-07-24) | 13 | +1.8% | -10.6% to +8.9% | 0 | 0 | -15.6% | 13 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-23) | 13 | -0.5% | -10.9% to +7.1% | 0 | 0 | -9.5% | 13 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-30) | 10 | -0.8% | -4.7% to +4.0% | 0 | 0 | +2.7% | 10 |
+
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -23.3% to +13.9%
+
+1y range -23.2 9.4 excess 2y -37.1 -2.2
+
+drawdown -33.2 -19.5
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +5.8% | -9.3% to +22.0% | 0 | 0 | +4.0% | 52 |
+| FY15E €3.3 (2016-01-08 to 2016-02-05) | 5 | +4.5% | +0.7% to +10.6% | 0 | 0 | +9.5% | 5 |
+| FY16E €3.28 (2016-02-10 to 2016-03-04) | 4 | -0.2% | -4.3% to +0.8% | 0 | 0 | +15.0% | 4 |
+| FY16E €3.25 (2016-03-11 to 2016-12-30) | 43 | +8.1% | -9.3% to +22.0% | 0 | 0 | +2.7% | 43 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-05) | 5 | +4.5% | +0.7% to +10.6% | 0 | 0 | +9.5% | 5 |
+| latest print Q4 2015 (2016-02-10 to 2016-04-22) | 11 | -3.1% | -9.3% to +1.9% | 0 | 0 | +10.8% | 11 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-22) | 13 | +1.8% | -2.8% to +10.1% | 0 | 0 | +6.4% | 13 |
+| latest print Q2 2016 (2016-07-29 to 2016-10-21) | 13 | +16.4% | +5.8% to +22.0% | 0 | 0 | +3.8% | 13 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +13.2% | +5.6% to +17.0% | 0 | 0 | -5.7% | 10 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +4.2% to +39.1%
+
+1y range -2.7 32.5 excess 2y -52.6 -3.4
+
+drawdown -32.0 -22.8
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +1.7% | -11.8% to +34.9% | 2 | 3 | -8.6% | 48 |
+| FY16E €3.25 (2017-01-06 to 2017-02-03) | 5 | +6.1% | +2.6% to +7.6% | 0 | 0 | -5.6% | 5 |
+| FY17E €3.66 (2017-02-09 to 2017-03-03) | 4 | -0.3% | -4.3% to +1.3% | 0 | 0 | -10.7% | 4 |
+| FY17E €3.63 (2017-03-10 to 2017-12-29) | 43 | +0.9% | -11.8% to +34.9% | 2 | 3 | -8.9% | 39 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-03) | 5 | +6.1% | +2.6% to +7.6% | 0 | 0 | -5.6% | 5 |
+| latest print Q4 2016 (2017-02-09 to 2017-04-21) | 11 | -0.2% | -4.6% to +3.5% | 0 | 0 | -12.0% | 11 |
+| latest print Q1 2017 (2017-04-28 to 2017-07-28) | 14 | -4.7% | -11.8% to +0.6% | 0 | 0 | -12.9% | 14 |
+| latest print Q2 2017 (2017-08-01 to 2017-10-27) | 13 | +5.2% | -0.9% to +8.8% | 0 | 0 | -7.8% | 13 |
+| latest print Q3 2017 (2017-11-03 to 2017-12-29) | 9 | +21.1% | +10.9% to +34.9% | 2 | 3 | +3.6% | 5 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +1.1% to +33.5%
+
+1y range -24.8 10.7 excess 2y -36.6 9.9
+
+drawdown -32.0 -15.0
