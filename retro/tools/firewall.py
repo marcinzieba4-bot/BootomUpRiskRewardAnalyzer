@@ -102,6 +102,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
     python3 retro/tools/firewall.py 2013-03-01 ABBV         # the ABBV gate, and from 2013-03-15 its models (AbbVie Inc.; retro/README.md, "ABBV")
+    python3 retro/tools/firewall.py 2020-05-11 ABBV         # ABBV 2018-2021: the same, with a growth guide, its supersession and a closed deal planted
     python3 retro/tools/firewall.py 2015-02-01 ABBV         # ABBV 2014-2017: also a planted full year, revenue guide and deal (retro/README.md, "ABBV 2014-2017")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
@@ -1604,7 +1605,8 @@ if TICKER == "ABBV":   # (retro/README.md, "ABBV") the gate's test (the DOW and 
                     next_print="PLANTED", xc_note="PLANTED", shares_note="PLANTED", us_pct=-99.0, intl_pct=-99.0, intl_xc_pct=-99.0,
                     sales_xc_pct=-99.0, eps_adjusted=9.99, eps_adjusted_why="PLANTED", **build_abbv.derived(r),
                     guide={"fy": 2100, "eps": [0.01, 0.02], "basis": "diluted", "quotes": ["PLANTED"], "eps_adjusted": [0.03, 0.04],
-                           "adj_quote": "PLANTED", "adj_why": "PLANTED", "rev_guide_usd_b": 99.0, "rev_quote": "PLANTED"},
+                           "adj_quote": "PLANTED", "adj_why": "PLANTED", "rev_guide_usd_b": 99.0, "rev_quote": "PLANTED",
+                           "rev_guide_pct": 99.0, "rev_superseded": "PLANTED"},   # (ABBV 2018-2021) a growth guide and its supersession
                     fy_actual={"fy": 2099, "eps_gaap": 99.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "net_income_m": 9.0,
                                "diluted_shares_m": 1.0, "op_margin": -99.0, "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0,
                                "one_off_test": {"kept": True}, "excluded": False})   # (ABBV 2014-2017) a planted full year and revenue guide
@@ -1624,6 +1626,9 @@ if TICKER == "ABBV":   # (retro/README.md, "ABBV") the gate's test (the DOW and 
         f["no_dividend"].append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
         f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
         f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
+        for th in ("EV", "CRYPTO"):   # (ABBV 2018-2021) the readings of the themes live from 2020
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "closed", "quote": "PLANTED"})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
