@@ -6765,7 +6765,7 @@
    "published": "2020-02-05",
    "source": "MK87",
    "quote": "Merck (NYSE: MRK), known as MSD outside the United States and Canada, today announced its intention to spin-off products from its Women’s Health, trusted Legacy Brands, and Biosimilars businesses into a new, yet-to-be-named, independent, publicly traded company.",
-   "closed_by_distribution": "2021-06-03",
+   "closed_by_distribution": true,
    "note": "the Organon & Co. spin-off, text until the filing that states it completed (the distribution record's source)"
   }
  ],

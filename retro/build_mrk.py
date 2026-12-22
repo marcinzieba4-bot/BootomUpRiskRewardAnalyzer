@@ -425,7 +425,7 @@ def build(as_of, facts, raw, spx, engine, out):
     deal_src = []
     for d in [d for d in facts.get("pending_deals", []) if d["published"] <= as_of]:
         if d.get("closed_by_distribution"):       # (MRK 2018-2021) the Organon spin-off: pending until its distribution's filing
-            if d["closed_by_distribution"] > as_of:
+            if not [x for x in dists if x["effective"] <= as_of]:
                 why += f"; pending (text only until it closes): '{d['quote']}' ({facts['sources'][d['source']]['title'].split(' (')[0]})"
                 deal_src.append(d["source"])
         elif not [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:   # pending until its completion is filed

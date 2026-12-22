@@ -873,7 +873,7 @@ DISTRIBUTIONS = [{
     "completed_note": f"completed: '{SPIN}' (MK83)",
     "later_notes": [{"published": SOURCES["MK84"]["published"], "source": "MK84",
                      "note": f"the 8-K of 2021-06-21's continuing-operations recast is furnished, not a vintage: '{REC}'"}]}]
-PENDING = [{"published": SOURCES["MK87"]["published"], "source": "MK87", "quote": ANN, "closed_by_distribution": "2021-06-03",
+PENDING = [{"published": SOURCES["MK87"]["published"], "source": "MK87", "quote": ANN, "closed_by_distribution": True,
             "note": "the Organon & Co. spin-off, text until the filing that states it completed (the distribution record's source)"}]
 
 # ══════════════════════════════════════════════════════════════════════════════════
