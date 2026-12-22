@@ -1,0 +1,111 @@
+# PPG retrospective series
+
+Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
+
+| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2008-01-04 | $66.66 | - | 3.00 | +0.27 | 1.81x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.8% | +13.6pp | -27.1% | ✓ |
+| 2008-01-11 | $63.20 | - | 3.00 | +0.69 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.3% | +18.9pp | -22.5% | ✗ |
+| 2008-01-18 | $62.06 | - | 2.80 | +1.67 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.8% | +17.0pp | -20.6% | ✓ |
+| 2008-01-25 | $63.00 | - | 2.80 | +1.65 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.7% | +17.5pp | -21.1% | ✓ |
+| 2008-02-01 | $67.19 | - | 2.80 | +1.55 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.1% | +13.2pp | -25.4% | ✓ |
+| 2008-02-08 | $64.37 | - | 2.80 | +1.61 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.8% | +12.9pp | -21.5% | ✓ |
+| 2008-02-15 | $63.85 | - | 2.80 | +1.63 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.1% | +17.6pp | -20.2% | ✓ |
+| 2008-02-22 | $64.38 | - | 2.80 | +1.67 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.0% | +17.4pp | -20.1% | ✓ |
+| 2008-02-29 | $61.98 | - | 2.80 | +1.72 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.1% | +19.7pp | -16.1% | ✓ |
+| 2008-03-07 | $58.57 | - | 2.80 | +1.78 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.3% | +23.4pp | -10.1% | ✓ |
+| 2008-03-14 | $59.01 | - | 2.80 | +1.77 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.9% | +23.1pp | -9.8% | ✓ |
+| 2008-03-20 | $59.04 | - | 2.80 | +1.77 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.2% | +25.8pp | -8.8% | ✓ |
+| 2008-03-28 | $59.28 | - | 2.80 | +1.76 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | +26.4pp | -8.2% | ✓ |
+| 2008-04-04 | $64.81 | - | 2.80 | +1.66 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.1% | +19.6pp | -15.3% | ✓ |
+| 2008-04-11 | $63.18 | - | 2.80 | +1.69 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.4% | +22.2pp | -12.4% | ✓ |
+| 2008-04-18 | $66.41 | - | 2.65 | +1.80 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.5% | +20.9pp | -15.9% | ✓ |
+| 2008-04-25 | $64.84 | - | 2.65 | +1.82 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | +25.8pp | -13.1% | ✓ |
+| 2008-05-02 | $62.85 | - | 2.65 | +1.79 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | +31.4pp | -9.5% | ✓ |
+| 2008-05-09 | $62.08 | - | 2.65 | +1.80 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.6% | +26.1pp | -7.7% | ✓ |
+| 2008-05-16 | $66.24 | - | 2.65 | +1.75 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.7% | +21.5pp | -12.8% | ✓ |
+| 2008-05-23 | $62.47 | - | 2.65 | +1.80 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.2% | +24.5pp | -6.9% | ✓ |
+| 2008-05-30 | $63.03 | - | 2.65 | +1.79 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.4% | +27.1pp | -7.2% | ✓ |
+| 2008-06-06 | $61.23 | - | 2.65 | +1.81 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.9% | +26.0pp | -3.9% | ✓ |
+| 2008-06-13 | $61.97 | - | 2.65 | +1.80 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.4% | +27.4pp | -4.5% | ✓ |
+| 2008-06-20 | $59.97 | - | 2.65 | +1.83 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.3% | +29.9pp | -0.6% | ✓ |
+| 2008-06-27 | $57.15 | - | 2.65 | +1.86 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.6% | +29.4pp | +5.1% | ✓ |
+| 2008-07-03 | $55.63 | - | 2.65 | +1.88 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.5% | +32.0pp | +8.5% | ✓ |
+| 2008-07-11 | $55.42 | - | 2.65 | +1.89 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.3% | +33.4pp | +9.6% | ✓ |
+| 2008-07-18 | $60.78 | - | 3.20 | +2.42 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.8% | +21.5pp | +0.5% | ✓ |
+| 2008-07-25 | $60.48 | - | 3.20 | +2.42 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.9% | +27.2pp | +1.5% | ✓ |
+| 2008-08-01 | $59.14 | - | 3.20 | +2.40 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.7% | +33.6pp | +4.3% | ✓ |
+| 2008-08-08 | $63.34 | - | 3.20 | +2.34 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.6% | +26.1pp | -2.2% | ✓ |
+| 2008-08-15 | $64.57 | - | 3.20 | +2.33 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.3% | +22.6pp | -3.7% | ✓ |
+| 2008-08-22 | $62.45 | - | 3.20 | +2.35 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.6% | +25.1pp | +0.0% | ✓ |
+| 2008-08-29 | $62.86 | - | 3.20 | +2.35 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.6% | +27.0pp | -0.3% | ✓ |
+| 2008-09-05 | $65.09 | - | 3.20 | +2.32 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.1% | +21.3pp | -3.3% | ✓ |
+| 2008-09-12 | $67.77 | - | 3.20 | +2.29 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.8% | +18.7pp | -6.8% | ✓ |
+| 2008-09-19 | $66.97 | - | 3.20 | +2.30 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.0% | +19.7pp | -5.3% | ✓ |
+| 2008-09-26 | $61.44 | - | 3.20 | +2.37 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.7% | +26.9pp | +3.6% | ✓ |
+| 2008-10-03 | $55.11 | - | 3.20 | +2.45 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.4% | +32.5pp | +16.1% | ✓ |
+| 2008-10-10 | $46.30 | - | 3.20 | +2.75 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.7% | +34.9pp | +38.8% | ✓ |
+| 2008-10-17 | $48.17 | - | 3.00 | +2.55 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.3% | +37.2pp | +34.1% | ✓ |
+| 2008-10-24 | $45.11 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.9% | +37.8pp | +43.9% | ✓ |
+| 2008-10-31 | $49.58 | - | 3.00 | +2.55 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.4% | +36.3pp | +31.7% | ✓ |
+| 2008-11-07 | $46.81 | - | 3.00 | +2.55 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.2% | +42.7pp | +40.3% | ✓ |
+| 2008-11-14 | $45.38 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.7% | +34.7pp | +45.5% | ✓ |
+| 2008-11-21 | $38.52 | - | 3.00 | +2.55 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +112.1% | +55.1pp | +72.2% | ✓ |
+| 2008-11-28 | $43.92 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.6% | +49.7pp | +51.7% | ✓ |
+| 2008-12-05 | $43.50 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.7% | +50.8pp | +54.0% | ✓ |
+| 2008-12-12 | $43.89 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.1% | +49.2pp | +53.6% | ✓ |
+| 2008-12-19 | $41.46 | - | 3.00 | +2.55 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +108.2% | +62.2pp | +63.7% | ✓ |
+| 2008-12-26 | $39.39 | - | 3.00 | +2.55 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +121.1% | +71.9pp | +73.3% | ✓ |
+| 2009-01-02 | $43.55 | - | 3.00 | +2.55 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +102.9% | +62.9pp | +57.8% | ✓ |
+| 2009-01-09 | $43.31 | - | 3.00 | +2.55 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +100.0% | +52.3pp | +59.6% | ✓ |
+| 2009-01-16 | $41.43 | - | 2.95 | +1.32 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +111.1% | +53.8pp | +67.9% | ✓ |
+| 2009-01-23 | $39.21 | - | 2.95 | +1.44 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +120.5% | +60.7pp | +78.2% | ✓ |
+| 2009-01-30 | $37.58 | - | 2.95 | +1.51 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +132.9% | +73.4pp | +87.2% | ✓ |
+| 2009-02-06 | $39.12 | - | 2.95 | +1.44 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +130.5% | +74.6pp | +81.2% | ✓ |
+| 2009-02-13 | $36.21 | - | 2.95 | +1.56 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +156.0% | +89.8pp | +97.3% | ✓ |
+| 2009-02-20 | $32.67 | - | 2.95 | +1.64 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +189.2% | +109.7pp | +120.2% | ✓ |
+| 2009-02-27 | $31.06 | - | 2.95 | +1.70 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +195.4% | +110.4pp | +133.0% | ✓ |
+| 2009-03-06 | $29.42 | - | 2.95 | +1.76 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +215.8% | +117.1pp | +147.7% | ✓ |
+| 2009-03-13 | $33.00 | - | 2.95 | +1.63 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +178.3% | +100.5pp | +122.3% | ✓ |
+| 2009-03-20 | $34.71 | - | 2.95 | +1.56 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +164.4% | +92.1pp | +112.6% | ✓ |
+| 2009-03-27 | $36.80 | - | 2.95 | +1.47 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +154.8% | +88.5pp | +101.8% | ✓ |
+| 2009-04-03 | $44.56 | - | 2.95 | +0.74 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +123.1% | +59.9pp | +67.8% | ✗ |
+| 2009-04-09 | $44.97 | - | 2.95 | +0.71 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +121.6% | +61.6pp | +67.5% | ✗ |
+| 2009-04-17 | $45.29 | - | 1.75 | -0.82 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +114.1% | +57.4pp | +67.4% | ✗ |
+| 2009-04-24 | $45.46 | - | 1.75 | -0.82 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.7% | +58.2pp | +67.6% | ✗ |
+| 2009-05-01 | $44.02 | - | 1.75 | -0.69 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +124.9% | +64.6pp | +74.1% | ✗ |
+| 2009-05-08 | $44.72 | - | 1.75 | -0.74 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +111.9% | +62.8pp | +72.5% | ✗ |
+| 2009-05-15 | $42.20 | - | 1.75 | -0.59 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +120.0% | +63.9pp | +83.9% | ✗ |
+| 2009-05-22 | $44.63 | - | 1.75 | -0.74 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +107.1% | +52.0pp | +75.0% | ✗ |
+| 2009-05-29 | $44.47 | - | 1.75 | -0.73 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +107.3% | +58.2pp | +76.7% | ✗ |
+| 2009-06-05 | $45.04 | - | 1.75 | -0.77 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.3% | +55.6pp | +75.3% | ✗ |
+| 2009-06-12 | $45.13 | - | 1.75 | -0.77 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +96.1% | +57.2pp | +75.9% | ✗ |
+| 2009-06-19 | $42.82 | - | 1.75 | -0.62 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +108.1% | +65.2pp | +86.2% | ✗ |
+| 2009-06-26 | $43.57 | - | 1.75 | -0.67 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +110.1% | +67.0pp | +84.0% | ✗ |
+| 2009-07-02 | $42.15 | - | 1.75 | -0.58 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +128.3% | +74.1pp | +91.6% | ✗ |
+| 2009-07-10 | $41.94 | - | 1.75 | -0.57 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +130.1% | +72.1pp | +93.6% | ✗ |
+| 2009-07-17 | $49.56 | - | 2.05 | -0.98 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.7% | +45.0pp | +64.9% | ✗ |
+| 2009-07-24 | $52.56 | - | 2.05 | -1.14 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.5% | +35.7pp | +56.4% | ✗ |
+| 2009-07-31 | $55.00 | - | 2.05 | -1.23 | 7.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.0% | +25.5pp | +50.1% | ✗ |
+| 2009-08-07 | $56.20 | - | 2.05 | -1.29 | 10.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.4% | +22.3pp | +47.2% | ✗ |
+| 2009-08-14 | $54.58 | - | 2.05 | -1.21 | 6.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.6% | +23.9pp | +51.8% | ✗ |
+| 2009-08-21 | $54.55 | - | 2.05 | -1.21 | 6.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +20.5pp | +52.2% | ✗ |
+| 2009-08-28 | $55.94 | - | 2.05 | -1.27 | 9.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +18.7pp | +48.6% | ✗ |
+| 2009-09-04 | $54.89 | - | 2.05 | -1.23 | 7.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.1% | +22.1pp | +51.7% | ✗ |
+| 2009-09-11 | $57.30 | - | 2.05 | -1.33 | 14.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +20.3pp | +45.5% | ✗ |
+| 2009-09-18 | $59.65 | - | 2.05 | -1.44 | 121.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | +21.0pp | +39.9% | ✗ |
+| 2009-09-25 | $57.65 | - | 2.05 | -1.35 | 17.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +13.9pp | +44.8% | ✗ |
+| 2009-10-02 | $56.26 | - | 2.05 | -1.29 | 10.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +18.5pp | +48.3% | ✗ |
+| 2009-10-09 | $59.75 | - | 2.05 | -1.44 | 171.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | +18.1pp | +39.6% | ✗ |
+| 2009-10-16 | $61.30 | - | 2.05 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +20.4pp | +36.1% | ✗ |
+| 2009-10-23 | $59.34 | - | 2.05 | -1.43 | 64.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | +29.4pp | +40.7% | ✗ |
+| 2009-10-30 | $56.43 | - | 2.05 | -1.28 | 11.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.2% | +37.5pp | +48.3% | ✗ |
+| 2009-11-06 | $58.80 | - | 2.05 | -1.39 | 34.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.1% | +35.6pp | +42.6% | ✗ |
+| 2009-11-13 | $60.36 | - | 2.05 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.3% | +33.5pp | +39.3% | ✗ |
+| 2009-11-20 | $59.25 | - | 2.05 | -1.41 | 56.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | +32.9pp | +42.1% | ✗ |
+| 2009-11-27 | $59.33 | - | 2.05 | -1.41 | 63.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +31.0pp | +42.0% | ✗ |
+| 2009-12-04 | $60.38 | - | 2.05 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +31.2pp | +39.8% | ✗ |
+| 2009-12-11 | $58.51 | - | 2.05 | -1.37 | 27.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +33.4pp | +44.4% | ✗ |
+| 2009-12-18 | $57.78 | - | 2.05 | -1.34 | 18.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.6% | +32.9pp | +46.2% | ✗ |
+| 2009-12-24 | $59.57 | - | 2.05 | -1.43 | 99.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.6% | +31.0pp | +41.7% | ✗ |
+| 2009-12-31 | $58.54 | - | 2.05 | -1.37 | 28.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.2% | +33.2pp | +44.2% | ✗ |

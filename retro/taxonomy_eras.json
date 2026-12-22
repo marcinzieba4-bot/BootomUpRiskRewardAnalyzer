@@ -6321,6 +6321,40 @@
     "first_seen": "2024-06-27",
     "approx": true,
     "note": "A construction-chemicals company Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Architectural Coatings EMEA",
+    "first_seen": "2008-04-17",
+    "note": "PPG's reporting segment for the acquired SigmaKalon architectural business; first in PPG's Q1 2008 release, 8-K 0001193125-08-083216, accepted 2008-04-17 08:12 ET (PPG 2008-2009)"
+   },
+   {
+    "term": "Architectural Coatings - EMEA",
+    "first_seen": "2008-04-17",
+    "note": "the same segment, as later filings write it (PPG 2008-2009)"
+   },
+   {
+    "term": "Axiall",
+    "first_seen": "2013-01-14",
+    "approx": true,
+    "note": "the company PPG's commodity chemicals business merged into (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 425 0001193125-13-011617); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Homax",
+    "first_seen": "2014-07-23",
+    "approx": true,
+    "note": "an acquired consumer products company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 10-Q 0000079879-14-000054); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Tikkurila",
+    "first_seen": "2018-02-15",
+    "approx": true,
+    "note": "a Nordic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 10-K 0000079879-18-000010); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Ennis-Flint",
+    "first_seen": "2021-01-21",
+    "approx": true,
+    "note": "an acquired traffic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 8-K 0000079879-21-000002); not read beyond the search result; no model of any other ticker found with it"
    }
   ]
  }
