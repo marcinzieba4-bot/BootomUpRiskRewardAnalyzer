@@ -8,7 +8,8 @@ Generate retro/facts/SGO.json (Compagnie de Saint-Gobain, Euronext Paris: SGO) f
 Saint-Gobain files nothing with the SEC: the documents come from three official French registers (fetch_sgo.py lists the exact URLs).
 Every figure is read from its own labelled row, every rate is computed, every quoted French sentence is asserted present in its own
 document with an English rendering beside it (marked as a translation), and DIR/checklist_sgo.json is written for verbatim.py.
-A document released after the 17:30 close, or dated by a register without an hour, counts from the next Paris trading day.
+A results or sales document keeps its release day, and a model never meets it before the next Paris trading day unless it came before the
+close (the builder refuses that day); a document de référence dated by a register without an hour is dated the next trading day.
 --check compares the output with the committed fact sheet. Later ranges append to this sheet, so keep it byte-stable.
 """
 import datetime as dt
@@ -109,21 +110,21 @@ R06 = source("SG1", "2007-024700", "Saint-Gobain document de référence 2006 (A
 E06 = source("SG2", "2007-04135501", "Saint-Gobain 2006 results release (AMF CP.07.041355)", "2006 figures and sales by division",
              nxt("2007-01-25"), "release of 2007-01-25, no hour given, so used from the next trading day", "amf")
 H107 = source("SG3", "200709050713986", "Saint-Gobain half-year accounts and report to 30 June 2007 (BALO of 2007-09-05)",
-              "H1 2007 and H1 2006 figures, 2007 objectives, glass proceedings", nxt("2007-09-05"),
+              "H1 2007 and H1 2006 figures, 2007 objectives, glass proceedings", "2007-09-05",
               "official gazette of 2007-09-05, no hour given, so used from the next trading day", "balo")
 S307 = source("SG4", "200710310716207", "Saint-Gobain quarterly sales (BALO of 2007-10-31)", "sales by quarter, 2007 and 2006",
-              nxt("2007-10-31"), "official gazette of 2007-10-31, no hour given, so used from the next trading day", "balo")
+              "2007-10-31", "official gazette of 2007-10-31, no hour given, so used from the next trading day", "balo")
 E07 = source("SG5", "FCMAN093232_20090731", "Saint-Gobain estimated 2007 results release", "2007 figures, sales by division, 2008 objectives",
-             nxt("2008-01-24"), "released 2008-01-24 17:59, after the close, so used from the next trading day", "info")
+             "2008-01-24", "released 2008-01-24 17:59, after the close, so used from the next trading day", "info")
 R07 = source("SG6", "2008-021400", "Saint-Gobain document de référence 2007 (AMF D.08-0214)",
              "ten-year table of consolidated data, dividend, share prices", nxt("2008-04-08"),
              "filed with the AMF 2008-04-08, no reliable hour, so used from the next trading day", "amf")
 S108 = source("SG7", "200804300804782", "Saint-Gobain quarterly sales (BALO of 2008-04-30)", "Q1 2008 and Q1 2007 sales",
-              nxt("2008-04-30"), "official gazette of 2008-04-30, no hour given, so used from the next trading day", "balo")
+              "2008-04-30", "official gazette of 2008-04-30, no hour given, so used from the next trading day", "balo")
 H108 = source("SG8", "2008-0214-A01-00", "Saint-Gobain first-half 2008 results release", "H1 2008 figures, like-for-like sales by quarter, 2008 objectives",
-              nxt("2008-07-24"), "release dated 2008-07-24, after the close, so used from the next trading day", "amf")
+              "2008-07-24", "release dated 2008-07-24, after the close, so used from the next trading day", "amf")
 S908 = source("SG9", "FCECO009038_20081022", "Saint-Gobain nine-month 2008 sales release", "nine-month sales, like-for-like sales, 2008 objectives",
-              nxt("2008-10-22"), "released 2008-10-22 17:48 Paris time, after the close, so used from the next trading day", "info")
+              "2008-10-22", "released 2008-10-22 17:48 Paris time, after the close, so used from the next trading day", "info")
 EC08 = source("SG10", "FCECO009340_20081112", "Saint-Gobain statement on the European Commission's car-glass decision", "the fine of €896 million",
               "2008-11-12", "released 2008-11-12 12:20 Paris time, during the session", "info")
 E08 = source("SG11", "FCECO010536_20090220", "Saint-Gobain 2008 results and capital increase release",
@@ -134,12 +135,12 @@ CAP = source("SG12", "FCECO010805_20090318", "Saint-Gobain release on the close 
 R08 = source("SG13", "2009-014900", "Saint-Gobain document de référence 2008 (AMF D.09-0149)",
              "ten-year table of consolidated data, dividend, share prices", "2009-03-26",
              "made available 2009-03-26 15:00 Paris time, during the session", "amf")
-S109 = source("SG14", "FCECO011387_20090429", "Saint-Gobain first-quarter 2009 sales release", "Q1 2009 sales, outlook", nxt("2009-04-29"),
+S109 = source("SG14", "FCECO011387_20090429", "Saint-Gobain first-quarter 2009 sales release", "Q1 2009 sales, outlook", "2009-04-29",
               "released 2009-04-29 17:49 Paris time, after the close, so used from the next trading day", "info")
 H109 = source("SG15", "FCECO012562_20090723", "Saint-Gobain first-half 2009 results release", "H1 2009 figures, like-for-like sales by quarter, outlook",
-              nxt("2009-07-23"), "released 2009-07-23 18:02 Paris time, after the close, so used from the next trading day", "info")
+              "2009-07-23", "released 2009-07-23 18:02 Paris time, after the close, so used from the next trading day", "info")
 S909 = source("SG16", "FCECO013545_20091022", "Saint-Gobain nine-month 2009 sales release", "nine-month and Q3 2009 sales, outlook",
-              nxt("2009-10-22"), "released 2009-10-22 17:42 Paris time, after the close, so used from the next trading day", "info")
+              "2009-10-22", "released 2009-10-22 17:42 Paris time, after the close, so used from the next trading day", "info")
 SID = {s["file"][:-4]: k for k, s in SOURCES.items()}
 PUB = lambda f: SOURCES[SID[f]]["published"]
 quote(H108, "24 juillet 2008")
@@ -425,7 +426,7 @@ for q, f in DOC.items():
         "fwd_pct": lf[0] if lf else rep, "fwd_note": note, "half": half, "results_new": qn in (2, 4),
         "op_margin": round(m, 2), "op_margin_bp": round((m - m0) * 100, 1), "op_pct": pct(*h["op"]), "rec_pct": pct(*h["rec"]),
         "rec_m": h["rec"][0], "rec_prior_m": h["rec"][1], "cf_pct": pct(*h["cf"]), "shares_m": SHARES[q],
-        "next_print": NEXT[qn].format(y=y, n=y + 1, w="late January" if y == 2007 else "22 January for the sales, 19 February" if y == 2008 else "25 February")})
+        "next_print": NEXT[qn].format(y=y, n=y + 1, w="late January" if y == 2007 else "19 February" if y == 2008 else "25 February")})
 quote(S908, "Résultats définitifs de l’année 2008 : 19 février 2009 après bourse")
 quote(S909, "Résultats de l’année 2009 : 25 février 2010 après bourse")
 for q, f, fy, eps in (("Q4 2007", E07, 2007, r"BNPA \(Bénéfice Net Par Action\) \(1\) courant \(en €\) \*\*"), ("Q4 2008", E08, 2008, r"BNPA \(Bénéfice Net Par Action\)3 courant2 \(en €\)")):
@@ -483,7 +484,7 @@ note("fine", E08, "European Commission car-glass fine (€896M, under appeal): a
 note("rights", E08, "Capital increase of about €1.5B: one warrant per share held after the close of 20 February 2009, 7 warrants for 2 new shares at €14; "
      "prices are as traded and per-share figures as published, on the shares before the issue", "7 BSA permettront de souscrire à titre irréductible 2 actions nouvelles au prix de 14 euros par action")
 note("rights", CAP, "Capital increase closed: 108.0M new shares at €14 (2 for 7); prices are as traded and per-share figures as published, "
-     "on the shares before the issue until the company restates them", "par la création de 108 017 212 actions nouvelles")
+     "on the shares before the issue", "par la création de 108 017 212 actions nouvelles")
 
 # ══════════════════════════════════════════════════════════════════
 # 6. The closes as traded against the prices the company prints (Euronext Paris)

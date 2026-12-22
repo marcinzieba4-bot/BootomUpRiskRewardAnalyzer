@@ -1,0 +1,190 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2008-05-02",
+ "price_date": "2008-05-02",
+ "price": 52.41,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; the document de référence 2007 nowhere calls the business cyclical; no disruption theme in the registry is live for a building-materials company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; the document de référence 2007 nowhere calls the business cyclical; no disruption theme in the registry is live for a building-materials company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; -7% to EPP floor; model-vs-market gap +0.94; conservative 2yr +37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.09,
+  "ratio_b_fmt": "0.09x",
+  "epp": 56.5,
+  "epp_gap_pct": -7.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.5,
+  "sca": 0.15,
+  "adj_composite": 2.85,
+  "market_composite": 1.91,
+  "adj_gap": 0.94,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 37.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.11,
+    "pe": 9.6,
+    "price": 49,
+    "desc": "EPS -4.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.45,
+    "pe": 12.4,
+    "price": 68,
+    "desc": "EPS -1.8%/yr (Q1 reported sales + margin + buyback); P/E at its 8.3-yr median"
+   },
+   "BULL": {
+    "eps": 6.98,
+    "pe": 13.2,
+    "price": 92,
+    "desc": "EPS +11.1%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.58,
+    "pe": 14.0,
+    "price": 120,
+    "desc": "EPS +23.2%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.1,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 1.07,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 1.24,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -28.6,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -7.2,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SGO (retrospective, 2008-05-02) ◉ BUY — Ratio B 0.09x (6.5% downside to Bear €49 / +75.5% upside to Bull €92) | Adj composite 2.85 vs market 1.91: gap +0.94 [UNDERVALUED] | -7% above the EPP floor €56 (10x FY08E €5.65) | Conservative 2-yr case: +37.4% total (+18.7%/yr) | At 9.3x FY08E the 15% hurdle price €69 sits between the BASE and BULL cases; sales -1.4% in Q1 2008, forward revenues -1.4% (no FY08 sales guide, Q1 2008 reported sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SG6",
+   "published": "2008-04-09",
+   "filed": "filed with the AMF 2008-04-08, no reliable hour, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2007 (AMF D.08-0214)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, dividend, share prices"
+  },
+  {
+   "id": "SG5",
+   "published": "2008-01-24",
+   "filed": "released 2008-01-24 17:59, after the close, so used from the next trading day",
+   "title": "Saint-Gobain estimated 2007 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2007 figures, sales by division, 2008 objectives"
+  },
+  {
+   "id": "SG7",
+   "published": "2008-04-30",
+   "filed": "official gazette of 2008-04-30, no hour given, so used from the next trading day",
+   "title": "Saint-Gobain quarterly sales (BALO of 2008-04-30)",
+   "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
+   "supports": "Q1 2008 and Q1 2007 sales"
+  },
+  {
+   "id": "W0",
+   "published": "2008-05-02",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €52.41 as traded on AS_OF, 52-week range, realized vol, beta, the 8.3-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

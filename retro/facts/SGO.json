@@ -21,7 +21,7 @@
    "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2007/CP.07.041355/7450F6A2C7CE3745755043966527DC7A973F381FC92E4AB2C2782C43419232F7.PDF"
   },
   "SG3": {
-   "published": "2007-09-06",
+   "published": "2007-09-05",
    "filed": "official gazette of 2007-09-05, no hour given, so used from the next trading day",
    "title": "Saint-Gobain half-year accounts and report to 30 June 2007 (BALO of 2007-09-05)",
    "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
@@ -30,7 +30,7 @@
    "document_url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2007/0905/200709050713986.pdf"
   },
   "SG4": {
-   "published": "2007-11-01",
+   "published": "2007-10-31",
    "filed": "official gazette of 2007-10-31, no hour given, so used from the next trading day",
    "title": "Saint-Gobain quarterly sales (BALO of 2007-10-31)",
    "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
@@ -39,7 +39,7 @@
    "document_url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2007/1031/200710310716207.pdf"
   },
   "SG5": {
-   "published": "2008-01-25",
+   "published": "2008-01-24",
    "filed": "released 2008-01-24 17:59, after the close, so used from the next trading day",
    "title": "Saint-Gobain estimated 2007 results release",
    "url": "https://www.info-financiere.gouv.fr/",
@@ -57,7 +57,7 @@
    "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2008/D.08-0214/FD3709353884E192B8C7CE9877A83C4387E17037EA65E28D6499C0C9AC81A0C2.pdf"
   },
   "SG7": {
-   "published": "2008-05-02",
+   "published": "2008-04-30",
    "filed": "official gazette of 2008-04-30, no hour given, so used from the next trading day",
    "title": "Saint-Gobain quarterly sales (BALO of 2008-04-30)",
    "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
@@ -66,7 +66,7 @@
    "document_url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2008/0430/200804300804782.pdf"
   },
   "SG8": {
-   "published": "2008-07-25",
+   "published": "2008-07-24",
    "filed": "release dated 2008-07-24, after the close, so used from the next trading day",
    "title": "Saint-Gobain first-half 2008 results release",
    "url": "https://bdif.amf-france.org/",
@@ -75,7 +75,7 @@
    "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2009/D.08-0214-A01/E2F7B7334D554E8F422A1FA562976B9D286E6D21D17092E1E945CA521130C99E.pdf"
   },
   "SG9": {
-   "published": "2008-10-23",
+   "published": "2008-10-22",
    "filed": "released 2008-10-22 17:48 Paris time, after the close, so used from the next trading day",
    "title": "Saint-Gobain nine-month 2008 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
@@ -120,7 +120,7 @@
    "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2009/D.09-0149/06D9C2AE63AF41551D439368CBEAA3E262E2EA9C5DDCF0E64DC60125C3847D0F.pdf"
   },
   "SG14": {
-   "published": "2009-04-30",
+   "published": "2009-04-29",
    "filed": "released 2009-04-29 17:49 Paris time, after the close, so used from the next trading day",
    "title": "Saint-Gobain first-quarter 2009 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
@@ -129,7 +129,7 @@
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2009/04/FCECO011387_20090429.pdf"
   },
   "SG15": {
-   "published": "2009-07-24",
+   "published": "2009-07-23",
    "filed": "released 2009-07-23 18:02 Paris time, after the close, so used from the next trading day",
    "title": "Saint-Gobain first-half 2009 results release",
    "url": "https://www.info-financiere.gouv.fr/",
@@ -138,7 +138,7 @@
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2009/07/FCECO012562_20090723.pdf"
   },
   "SG16": {
-   "published": "2009-10-23",
+   "published": "2009-10-22",
    "filed": "released 2009-10-22 17:42 Paris time, after the close, so used from the next trading day",
    "title": "Saint-Gobain nine-month 2009 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
@@ -599,7 +599,7 @@
    "quarter": "Q2 2007",
    "fy": 2007,
    "q": 2,
-   "published": "2007-09-06",
+   "published": "2007-09-05",
    "source": "SG3",
    "released": "2007-09-05",
    "release": "Sep 5, half-year accounts in the official gazette",
@@ -649,7 +649,7 @@
    "quarter": "Q3 2007",
    "fy": 2007,
    "q": 3,
-   "published": "2007-11-01",
+   "published": "2007-10-31",
    "source": "SG4",
    "released": "2007-10-31",
    "release": "Oct 31, quarterly sales in the official gazette",
@@ -699,7 +699,7 @@
    "quarter": "Q4 2007",
    "fy": 2007,
    "q": 4,
-   "published": "2008-01-25",
+   "published": "2008-01-24",
    "source": "SG5",
    "released": "2008-01-24",
    "release": "Jan 24, estimated annual results",
@@ -797,7 +797,7 @@
    "quarter": "Q1 2008",
    "fy": 2008,
    "q": 1,
-   "published": "2008-05-02",
+   "published": "2008-04-30",
    "source": "SG7",
    "released": "2008-04-30",
    "release": "Apr 30, quarterly sales in the official gazette",
@@ -847,7 +847,7 @@
    "quarter": "Q2 2008",
    "fy": 2008,
    "q": 2,
-   "published": "2008-07-25",
+   "published": "2008-07-24",
    "source": "SG8",
    "released": "2008-07-24",
    "release": "Jul 24, half-year results",
@@ -897,7 +897,7 @@
    "quarter": "Q3 2008",
    "fy": 2008,
    "q": 3,
-   "published": "2008-10-23",
+   "published": "2008-10-22",
    "source": "SG9",
    "released": "2008-10-22",
    "release": "Oct 22, nine-month sales",
@@ -941,7 +941,7 @@
    "rec_prior_m": 1067.0,
    "cf_pct": -2.0,
    "shares_m": 382.5,
-   "next_print": "Q4 2008 print (full-year results, 22 January for the sales, 19 February)"
+   "next_print": "Q4 2008 print (full-year results, 19 February)"
   },
   {
    "quarter": "Q4 2008",
@@ -1040,7 +1040,7 @@
    "quarter": "Q1 2009",
    "fy": 2009,
    "q": 1,
-   "published": "2009-04-30",
+   "published": "2009-04-29",
    "source": "SG14",
    "released": "2009-04-29",
    "release": "Apr 29, first-quarter sales",
@@ -1090,7 +1090,7 @@
    "quarter": "Q2 2009",
    "fy": 2009,
    "q": 2,
-   "published": "2009-07-24",
+   "published": "2009-07-23",
    "source": "SG15",
    "released": "2009-07-23",
    "release": "Jul 23, half-year results",
@@ -1140,7 +1140,7 @@
    "quarter": "Q3 2009",
    "fy": 2009,
    "q": 3,
-   "published": "2009-10-23",
+   "published": "2009-10-22",
    "source": "SG16",
    "released": "2009-10-22",
    "release": "Oct 22, nine-month sales",
@@ -1190,7 +1190,7 @@
  "guides": [
   {
    "fy": 2007,
-   "published": "2007-09-06",
+   "published": "2007-09-05",
    "source": "SG3",
    "doc": "Q2 2007 document",
    "words": "Croissance du résultat net courant d’au moins +20%",
@@ -1198,7 +1198,7 @@
   },
   {
    "fy": 2008,
-   "published": "2008-01-25",
+   "published": "2008-01-24",
    "source": "SG5",
    "doc": "Q4 2007 document",
    "words": "une croissance modérée de son résultat d’exploitation, à taux de change constants (taux moyens de l’année 2007) et de son résultat net courant",
@@ -1206,7 +1206,7 @@
   },
   {
    "fy": 2008,
-   "published": "2008-07-25",
+   "published": "2008-07-24",
    "source": "SG8",
    "doc": "Q2 2008 document",
    "words": "vise désormais le maintien à un haut niveau, proche de celui de 2007, du résultat d’exploitation (à taux de change constants*) et du résultat net courant",
@@ -1214,7 +1214,7 @@
   },
   {
    "fy": 2008,
-   "published": "2008-10-23",
+   "published": "2008-10-22",
    "source": "SG9",
    "doc": "Q3 2008 document",
    "words": "s’attend à être légèrement en-dessous des objectifs 2008 annoncés fin juillet",
@@ -1230,7 +1230,7 @@
   },
   {
    "fy": 2009,
-   "published": "2009-04-30",
+   "published": "2009-04-29",
    "source": "SG14",
    "doc": "Q1 2009 document",
    "words": "l’ensemble du premier semestre 2009 sera particulièrement difficile",
@@ -1238,7 +1238,7 @@
   },
   {
    "fy": 2009,
-   "published": "2009-07-24",
+   "published": "2009-07-23",
    "source": "SG15",
    "doc": "Q2 2009 document",
    "words": "hors dégradation supplémentaire de la conjoncture, hausse du résultat d’exploitation et du résultat net courant par rapport au 1er semestre",
@@ -1246,7 +1246,7 @@
   },
   {
    "fy": 2009,
-   "published": "2009-10-23",
+   "published": "2009-10-22",
    "source": "SG16",
    "doc": "Q3 2009 document",
    "words": "le résultat d’exploitation et le résultat net courant du 2nd semestre seront supérieurs à ceux du 1er semestre",
@@ -1264,13 +1264,13 @@
  "notes": [
   {
    "kind": "fine",
-   "published": "2007-09-06",
+   "published": "2007-09-05",
    "source": "SG3",
    "text": "European Commission glass proceedings: a €650M provision in H1 2007, outside recurring net income"
   },
   {
    "kind": "fine",
-   "published": "2008-01-25",
+   "published": "2008-01-24",
    "source": "SG5",
    "text": "European Commission glass proceedings: €694M provided at the end of 2007 for the building-glass fine (€133.9M, decided 28 November 2007) and the car-glass case, outside recurring net income"
   },
@@ -1296,7 +1296,7 @@
    "kind": "rights",
    "published": "2009-03-18",
    "source": "SG12",
-   "text": "Capital increase closed: 108.0M new shares at €14 (2 for 7); prices are as traded and per-share figures as published, on the shares before the issue until the company restates them"
+   "text": "Capital increase closed: 108.0M new shares at €14 (2 for 7); prices are as traded and per-share figures as published, on the shares before the issue"
   }
  ],
  "events": [],
