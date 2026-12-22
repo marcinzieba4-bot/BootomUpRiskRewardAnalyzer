@@ -97,6 +97,8 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
     python3 retro/tools/firewall.py 2022-01-01 JNJ          # JNJ 2018-2021: also a planted later revision of every earlier print
+    python3 retro/tools/firewall.py 2026-12-19 JNJ          # JNJ 2022-2026: also a planted later history restatement and a later
+                                                            # sales guide in operational growth alone
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -401,7 +403,8 @@ quarter EPS, notes and raw figures are absurd, with absurd full-year actuals for
 CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later guide for every guided year with an adjusted EPS
 range, a planted quote and note, then a still later GAAP and loss range, a later dividend rate, a later vintage excluding a year with
 a planted window start and planted texts, and every fiscal year end whose source is published on or after CUTOFF moved two weeks
-earlier, the ADBE plant); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
+earlier, the ADBE plant; from JNJ 2018-2021 a later revision of every earlier print; from JNJ 2022-2026 a later history
+restatement of every year with absurd figures and a later sales guide stating the operational growth alone); AMD: the MU plants (a print whose net revenue, margins, opex and inventory gaps, quarter EPS, cash, debt, notes and
 raw figures are absurd, with absurd full-year actuals for the year after the latest vintage or Q4 print before CUTOFF, a later Q4
 print whose full-year actuals exclude its own year, a later guide for every quarter guided before CUTOFF, as a stated level and in
 words, planted words for every guided quarter, and a later vintage excluding a year with planted texts, figures, kind and window
@@ -3096,6 +3099,18 @@ try:
                 x.setdefault("restated", []).append({"published": later, "source": x["source"], "raw": {"pretax_m": pre},
                                                      "pretax_margin": round(t1, 2), "pretax_margin_bp": round((t1 - t0) * 100, 1),
                                                      "eps_q": 9.99, "eps_note": "PLANTED", "note": "PLANTED"})
+        # (JNJ 2022-2026) a later history restatement ('history_restatements') of every year of the latest vintage before CUTOFF,
+        # with absurd figures, and a still later sales guide stating the operational growth alone (no dollar range)
+        f.setdefault("history_restatements", []).append(
+            {"published": later, "source": last["source"], "note": "PLANTED",
+             "eps_normalized": {y: 0.01 for y in v0["eps_normalized"]}, "revenue_usd_b": {y: 0.01 for y in v0["revenue_usd_b"]},
+             "diluted_shares_m": {y: 1.0 for y in v0["diluted_shares_m"]},
+             "prev_fy": {"fy": int(max(v0["revenue_usd_b"])), "prev_fy_pretax_margin": -50.0, "prev_fy_pretax_margin_note": "PLANTED",
+                         "prev_fy_gross_margin": 1.0, "prev_fy_sales_growth": -60.0, "prev_fy_us_pct": -60.0, "prev_fy_intl_pct": -60.0}})
+        for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "eps_adj": [0.5, 0.6], "adj_quote": "PLANTED",
+                                "rev_lc_pct": [-95.0, -94.0], "rev_label": "PLANTED", "rev_quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:

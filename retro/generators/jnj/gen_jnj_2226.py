@@ -762,9 +762,10 @@ for q, acc, sid in REL:
     if q == "Q3 2023":
         notes.append("from this release Consumer Health (Kenvue Inc.) is a discontinued operation, after the exchange offer "
                      "completed on 2023-08-23; the quarter's figures are continuing operations, as published")
-    if q in ("Q1 2023", "Q2 2023"):
-        notes.append("Consumer Health consolidated (Kenvue Inc. listed on 2023-05-04, Johnson & Johnson retaining the majority), "
-                     "as published")
+    if q == "Q2 2023":
+        kq = quote(pt, "Johnson & Johnson intends to \"split off\" Kenvue shares through an exchange offer as the form of its next "
+                       "step in the separation, subject to market conditions")
+        notes.append(f"Consumer Health still consolidated, as published; the release: '{kq}' (pending, text only)")
     if notes:
         pr["note"] = "; ".join(notes)
     YA[q] = (f["raw"]["rev_m"], f["raw"]["pretax_m"], f["eps_q"], f["raw"]["us_m"], f["raw"]["intl_m"])

@@ -7316,8 +7316,7 @@
    "lc_note": "'operational growth of 9.0%' (the supplementary sales data's worldwide operations column: +9.0%)",
    "cash_return_text": "the release reports no share repurchases",
    "next_print": "Q2 2023 print (mid-July)",
-   "eps_note": "GAAP diluted EPS -0.03 against +1.93 (a loss quarter on basic shares, as published); the company's adjusted EPS $2.68 against $2.67 (shown only)",
-   "note": "Consumer Health consolidated (Kenvue Inc. listed on 2023-05-04, Johnson & Johnson retaining the majority), as published"
+   "eps_note": "GAAP diluted EPS -0.03 against +1.93 (a loss quarter on basic shares, as published); the company's adjusted EPS $2.68 against $2.67 (shown only)"
   },
   {
    "quarter": "Q2 2023",
@@ -7359,7 +7358,7 @@
    "cash_return_text": "the release reports no share repurchases",
    "next_print": "Q3 2023 print (mid-October)",
    "eps_note": "GAAP diluted EPS $1.96 against $1.80; the company's adjusted EPS $2.80 against $2.59 (shown only)",
-   "note": "Consumer Health consolidated (Kenvue Inc. listed on 2023-05-04, Johnson & Johnson retaining the majority), as published",
+   "note": "Consumer Health still consolidated, as published; the release: 'Johnson & Johnson intends to \"split off\" Kenvue shares through an exchange offer as the form of its next step in the separation, subject to market conditions' (pending, text only)",
    "restated": [
     {
      "published": "2023-08-30",
