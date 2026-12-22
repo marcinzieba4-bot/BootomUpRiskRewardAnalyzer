@@ -71735,6 +71735,20 @@ classes); reading the sales guides (the stated operational growth first, else th
 ten-year window holding 2008-2012's lower multiples and 2011's -27.0% (the BEAR every RICH date rests on); and the theme readings.
 Nothing about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
 
+
+### JNJ 2018-2021: not built (session stopped)
+
+The 2018-2021 range was started on 2026-12-22 on branch `claude/jnj-retro-2018-2021` (base `63f66ad191`) and stopped before any
+fact, model or outcome was written: a safety check stopped two of the session's responses while its filings were being read, so the
+session ended early rather than retry. Nothing of JNJ changed: the fact sheet, generators, builder, firewall entry and the 522 built
+dates of 2008-2017 are as merged. The filings had been listed and downloaded to the session's scratchpad only (`www.sec.gov` and
+`data.sec.gov` served `edgar.py`'s generic client name). No JNJ outcome, `SERIES.md` or `FINDINGS.md` was opened. Notes for a later
+session, read from the filings but not yet encoded: FY2017's GAAP $0.47 carries the 10-K's provisional $13.0 billion tax charge (the
+release's $13.6 billion) against $1,300 million of net earnings, so the AAPL FY2002 test would exclude it (the AMGN FY2017 encoding);
+the FY2020 10-K reserves Item 6 (three statement years, the rest carried); from Q1 2019 the releases give the guide as a table
+(operational sales, estimated reported sales, adjusted EPS), and Q2-Q3 2021 give base-business and including-vaccine columns; an 8-K
+of 2019-10-23 revises the Q3 2019 print (pre-tax $1,647M, EPS $0.66); the FY2018 and FY2019 10-Ks state no January dividend; the
+dividend rates are $0.90 (8-K of 2018-04-30), $0.95 (8-K of 2019-04-26), $1.01 (Q1 2020 release) and $1.06 (Q1 2021 10-Q).
 ## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
 
 The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
