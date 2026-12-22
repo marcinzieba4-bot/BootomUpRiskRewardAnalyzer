@@ -4492,7 +4492,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- SNW notes start -->
   SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
-  `staging/retrospective/SNW` (2008-2017: 523 weekly dates, 2008-01-04 to 2017-12-29, none refused). SNW is the Xetra symbol, the series key
+  `staging/retrospective/SNW` (2008-2021: 732 weekly dates, 2008-01-04 to 2021-12-31, none refused). SNW is the Xetra symbol, the series key
   only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
   company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
   year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
@@ -4509,6 +4509,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (regions from Appendix 1's total without it) but stays in total EPS; VaxServe leaves in 2016. The line is Europe again from Q1 2016. A Q4
   release's year beyond ten drops the earliest. 2017 growth includes acquired businesses. To extend: FY2017's EPS holds the Animal Health
   gain (mirror test), new themes EV and CRYPTO need `theme_reads` (retro/README.md, "SNW 2014-2017").
+  2018-2021 (`gen_snw_2018.py`, 209 dates): RICH 161 to 2021-01-29, CHEAP 48 from 2021-02-05, all on FY2020's €9.77, whose Regeneron gain the one-off
+  test (net, after tax) keeps at 1.94 times against a limit of 2; excluded, all 48 are RICH. FY2017 is €2.99, the statement's own diluted EPS without
+  Animal Health (52 classes on the total), and later years use that line too. FY2019 kept at 0.51 (no class). Consumer Healthcare is a third segment
+  from FY2017; the 2020 releases drop Emerging Markets. To extend: test each year net and after tax, FY2021's EPS replaces €9.77 on 2022-02-04, dates
+  from 2022-05-06 stay refused, GENAI and GLP1 need `theme_reads` (retro/README.md, "SNW 2018-2021").
 <!-- SNW notes end -->
 
 <!-- AZN notes start -->
