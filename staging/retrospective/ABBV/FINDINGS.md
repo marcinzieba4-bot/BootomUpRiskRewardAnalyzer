@@ -28,3 +28,42 @@ What the labels say (hypotheses only):
 - **The EPS anchor mattered less than the window.** The adjusted guides, BASE at reported growth and the signals at either extreme moved no
   class (`sens_abbv.py`); the outcomes do not distinguish between those readings.
 - **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2013 one (DURABLE, risk 2): no drift.
+
+
+# ABBV 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It reads the `outcome.json` files of the 209 dates of 2014-01-03 to 2017-12-29, written by
+`retro_tool.py outcome` after this range's models, validation, README section and firewall result were committed (retro/README.md,
+"ABBV 2014-2017"). These are hypotheses for the live model, never inputs: no rule of the ABBV archive changes because of them, and
+nothing here enters another ticker's models. The 2013 findings above were first opened after this range's models were committed.
+
+Tables: `python3 retro/generators/abbv/findings_tables.py --from 2014-01-01 --to 2017-12-31` (same columns as above).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 82 | +18.1 | +2.1 | +59.6 | +25.1 | +53.1 | +12.8 | +44.0 | -27.1 | 80/82 |
+| FAIR | 43 | +4.4 | +2.6 | +10.5 | -8.0 | +58.7 | +16.4 | +7.4 | -32.2 | 26/43 |
+| RICH | 84 | +12.1 | +2.4 | +14.7 | +3.8 | +42.0 | +7.6 | +5.8 | -32.2 | 37/84 |
+| 2014 H1 | 26 | +26.6 | +14.0 | +19.8 | +7.7 | +37.1 | +4.3 | +19.1 | -32.2 | 1/26 |
+| 2014 H2 | 26 | +6.4 | +1.0 | +15.1 | +3.2 | +52.4 | +18.6 | +2.4 | -32.2 | 10/26 |
+| 2015 H1 | 26 | -3.0 | -2.0 | +9.5 | -9.1 | +70.1 | +35.2 | -2.3 | -32.2 | 25/26 |
+| 2015 H2 | 27 | +7.0 | -3.7 | +60.9 | +29.9 | +61.5 | +16.4 | +16.4 | -20.2 | 26/27 |
+| 2016 H1 | 25 | +16.1 | -5.5 | +82.5 | +38.9 | +56.2 | +9.1 | +47.3 | -25.3 | 25/25 |
+| 2016 H2 | 27 | +44.8 | +26.5 | +55.3 | +21.4 | +33.9 | -9.5 | +56.1 | -27.8 | 17/27 |
+| 2017 H1 | 26 | +59.9 | +41.2 | +33.1 | +8.9 | +53.1 | +16.4 | +39.2 | -37.4 | 22/26 |
+| 2017 H2 | 26 | +8.6 | -4.8 | -1.1 | -24.5 | +20.5 | -23.6 | -11.9 | -48.9 | 17/26 |
+| all | 209 | +16.5 | +2.2 | +24.2 | +8.0 | +50.7 | +12.1 | +18.7 | -32.2 | 143/209 |
+
+2-year scenario landing by class: CHEAP BASE 70, CHEAP BULL 10, CHEAP XBULL 2, FAIR BASE 34, FAIR BEAR 2, FAIR BULL 5, FAIR XBULL 2, RICH BASE 22, RICH BULL 32, RICH XBULL 30
+
+What the labels say (hypotheses only):
+- **CHEAP held on 80 of 82 dates** (median +59.6% over two years, +25.1 points over SPY), almost all of them 2015-2017 dates priced on
+  the FY2015-FY2017 GAAP guides with BASE carrying the operational growth of the Pharmacyclics and HUMIRA years; the two misses are of 2015.
+- **RICH held on 37 of 84 dates.** In 2014 (every date RICH, 11 hits of 52) the stock still beat SPY over two years from most dates: the
+  RICH call there rested on the 2014 GAAP guides and the no-field range (FY13's $2.56) against a window of the stock's first two years, as
+  in 2013. In 2017 RICH held on 17 of its 19 dates (most of them September to December, whose two-year ends fall in late 2019).
+- **FAIR was the weakest group** (26 hits of 43; -8.0 points against SPY over two years at the median), its 2015 dates held (23 of 23) and its
+  2016-2017 dates did not (3 of 20).
+- **The FY2014 exclusion** (the batch's largest call, 49 classes) and **the adjusted guides** (56 classes) both move 2015-2017 dates toward
+  CHEAP; with CHEAP already right on 80 of 82, the outcomes do not separate those readings from the ones used. Untested here, by design.
+- **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2014-2017 one (DURABLE, risk 2): no drift.
