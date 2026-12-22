@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRK",
+ "company": "Merck & Co., Inc.",
+ "as_of": "2008-08-08",
+ "price_date": "2008-08-08",
+ "price": 35.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2008 calls the business cyclical",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2008 calls the business cyclical. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.13x; +18% to EPP floor; model-vs-market gap +0.02; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.13,
+  "ratio_b_fmt": "1.13x",
+  "epp": 30.45,
+  "epp_gap_pct": 18.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.095,
+  "adj_composite": 2.595,
+  "market_composite": 2.58,
+  "adj_gap": 0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 16.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.3,
+    "pe": 14.8,
+    "price": 19,
+    "desc": "EPS -19.8%/yr (worst year FY98-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.84,
+    "pe": 19.7,
+    "price": 36,
+    "desc": "EPS -4.8%/yr (Q2 sales ex-FX + margin + buyback); P/E at its 10-yr ex-FY07 median"
+   },
+   "BULL": {
+    "eps": 2.01,
+    "pe": 25.4,
+    "price": 51,
+    "desc": "EPS -0.6%/yr (FY98-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.67,
+    "pe": 30.7,
+    "price": 82,
+    "desc": "EPS +14.7%/yr (best 2-yr run FY98-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.43,
+   "epp_gap_pct": 18.1,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.21,
+   "epp_gap_pct": 18.1,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.13,
+   "epp_gap_pct": -1.6,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.0,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MRK (retrospective, 2008-08-08) ◐ WATCHLIST — Ratio B 1.13x (47.1% downside to Bear $19 / +41.9% upside to Bull $51) | Adj composite 2.60 vs market 2.58: gap +0.02 [FAIRLY VALUED] | +18% above the EPP floor $30 (15x FY08E $2.03) | Conservative 2-yr case: +16.0% total (+8.0%/yr) | At 17.7x FY08E the 15% hurdle price $48 sits between the BASE and BULL cases; U.S. sales -10.0% in Q2 2008, forward revenues -6% (no FY08 sales guide in numbers, Q2 2008 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MK1",
+   "published": "2004-03-11",
+   "filed": "2004-03-10 16:11 ET, after the close",
+   "title": "Merck & Co., Inc. FY2003 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012304003093/y94774exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK2",
+   "published": "2005-03-14",
+   "filed": "2005-03-11 16:21 ET, after the close",
+   "title": "Merck & Co., Inc. FY2004 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012305003003/y06253exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK3",
+   "published": "2006-03-14",
+   "filed": "2006-03-13 16:10 ET, after the close",
+   "title": "Merck & Co., Inc. FY2005 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012306003031/y18212exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK4",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:17 ET, after the close",
+   "title": "Merck & Co., Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012307002918/y30486e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK5",
+   "published": "2008-02-29",
+   "filed": "2008-02-28 16:41 ET, after the close",
+   "title": "Merck & Co., Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308002272/y44547e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK10",
+   "published": "2008-01-30",
+   "filed": "2008-01-30 07:47 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308000919/y47535exv99w1.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK11",
+   "published": "2008-04-21",
+   "filed": "2008-04-21 08:01 ET, before the open",
+   "title": "Merck & Co., Inc. Q1 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312508085195/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK12",
+   "published": "2008-07-22",
+   "filed": "2008-07-21 16:52 ET, after the close",
+   "title": "Merck & Co., Inc. Q2 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312508154408/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK9",
+   "published": "2007-12-11",
+   "filed": "2007-12-11 08:40 ET, before the open",
+   "title": "Merck & Co., Inc. 8-K of 2007-12-11 (Item 7.01: 2007 and 2008 guidance)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012307016516/y43795e8vk.htm",
+   "supports": "the 2007 and 2008 GAAP and non-GAAP EPS ranges"
+  },
+  {
+   "id": "W0",
+   "published": "2008-08-08",
+   "title": "Yahoo Finance daily prices, MRK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRK/history",
+   "supports": "close $35.95 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY07 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
