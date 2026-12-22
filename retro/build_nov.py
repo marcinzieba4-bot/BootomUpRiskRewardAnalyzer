@@ -21,9 +21,11 @@ The method r2 inputs map as follows (decided before any NOV model was built or s
   - signals: diabetes care, biopharmaceuticals and total sales growth in kroner, the gross margin change and the operating margin change
     (without the costs of discontinuing AERx, where the announcement prints it so), the quarter against the year-ago quarter;
   - dividend: the last full year's dividend per share, proposed with the full-year results.
-Kind DURABLE. OFFSHORE, the one live theme in 2008-2009, is scoped to IT services. CLOUD (live 2012-10-30) is out of scope by the
-reading each annual report's vintage carries ('theme_reads', from FY2009): any other live theme, event or change of name is refused until
-its encoding is decided.
+Kind DURABLE. OFFSHORE, the one live theme in 2008-2009, is scoped to IT services. CLOUD (live 2012-10-30), and ECOMMERCE, STREAMING and
+ENERGY_TRANSITION (2015), are out of scope by the reading each annual report's vintage carries ('theme_reads', from FY2009): any other live
+theme, event or change of name is refused until its encoding is decided.
+A one-off with a company-published figure without it (the NNIT gain of Q1 2015) follows that figure in EPS and the operating margin. From the
+first print that uses it (Q2 2015, 'dc_name') the diabetes segment carries its new name; the line itself is unchanged.
 
 Weekly dates (--weekly START END): one per ISO week on the Copenhagen trading days, the week's last, except in a week with a print, where it
 is the first trading day after its 'published' date.
@@ -31,6 +33,7 @@ is the first trading day after its 'published' date.
 Usage
   python3 retro/build_nov.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_nov.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_nov.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_nov.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOV/20*/ --no-index
 """
@@ -58,7 +61,7 @@ ENGINE_THRESHOLDS = {"dc": (-2, 6, 14, 24), "bio": (-4, 4, 12, 34), "sales": (-4
 RULE_T_UNITS = {"dc": 1, "bio": 1, "sales": 1, "gm": 10, "opm": 10}
 RAW_KEYS = {f"{k}{s}" for k in ("sales", "gp", "op", "opx", "pbt", "np", "dc", "bio") for s in ("_m", "_prior_m")} | {"eps_q", "eps_q_prior"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "dc_pct", "bio_pct", "gross_margin",
-              "gross_margin_bp", "op_margin", "op_margin_bp", "op_note", "next_print", "fy_actual"}
+              "gross_margin_bp", "op_margin", "op_margin_bp", "op_note", "next_print", "fy_actual", "dc_name"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_dkk_b", "diluted_shares_m", "sales_growth", "net_profit_m", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "sales_lc", "sales_dkk", "kind", "quote", "components", "note"}      # 'sens_components' is not read here
 
@@ -146,7 +149,7 @@ def num_lit(x, as_of):
 
 
 dic = lambda d, as_of: "{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in d.items()) + "}"
-rng = lambda v: f"{v[0]:g}%" if v[0] == v[1] else f"{v[0]:g}-{v[1]:g}%"
+rng = lambda v: f"{v[0]:g}%" if v[0] == v[1] else f"{v[0]:g}% to {v[1]:g}%" if min(v) < 0 else f"{v[0]:g}-{v[1]:g}%"
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -197,8 +200,14 @@ def build(as_of, facts, raw, spx, engine, out):
                 for k in ("eps_normalized", "revenue_dkk_b", "diluted_shares_m"):
                     h[k].pop(y0)
                 split_years = [x for x in split_years if x != y0]
-    split_note = (f"; {', '.join(split_years)} ÷{splits_in[0]['ratio']:g} for the split of {splits_in[0]['effective']} ({splits_in[0]['source']}; published before it)"
-                  if split_years else "")
+    split_note, groups_ = "", {}          # the years by the splits their figures were published before
+    for y in split_years:
+        groups_.setdefault(tuple(i for i, x in enumerate(splits_in) if h["eps_published"][y] < x["effective"]), []).append(y)
+    for ix, ys in groups_.items():
+        xs = [splits_in[i] for i in ix]
+        split_note += (f"; {', '.join(ys)} ÷{math.prod(x['ratio'] for x in xs):g} for the split{'s' * (len(xs) > 1)} of "
+                       + " and ".join(f"{x['effective']} ({x['source']}{'; published before it' if len(xs) == 1 else ''})" for x in xs)
+                       + (", published before both" if len(xs) > 1 else ""))
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is in the fact sheet for this date")
     latest = prints[-1]
@@ -278,6 +287,14 @@ def build(as_of, facts, raw, spx, engine, out):
     tag = (f"(day of the {same_day[-1]['quarter']} print, public by the close)" if same_day else
            f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)")
 
+    # the diabetes segment's name: the new one from the first print that uses it, in the engine's wording too (32 columns for the signal)
+    dc_low, dc_cap = "diabetes care", "Diabetes care"
+    if "dc_name" in latest:
+        dc_cap = latest["dc_name"]
+        dc_low = dc_cap[0].lower() + dc_cap[1:]
+        assert engine.count('"Diabetes care sales growth"') == 1
+        engine = (engine.replace('"Diabetes care sales growth"', '"Diabetes & obesity care growth"').replace("diabetes care", dc_low).replace("Diabetes care", dc_cap))
+
     company = facts["company"]
     ids = list(h["sources"]) + [p["source"] for p in prints] + [pv["source"]] + [x["source"] for x in gs] + [d_["source"], bb["source"]] + [x["source"] for x in splits_in]
     # 'filed' (the 6-K's acceptance, often days after the announcement it carries) stays in the fact sheet: it can be later than AS_OF
@@ -294,7 +311,7 @@ def build(as_of, facts, raw, spx, engine, out):
     LATEST.update(eps_q=round(r_["eps_q"] / eps_r, 4), eps_q_prior=round(r_["eps_q_prior"] / eps_r, 4))
     rev = {int(k): v for k, v in h["revenue_dkk_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
-    activity = (f"{latest['quarter']}: diabetes care DKK {r_['dc_m']:,.0f}M vs DKK {r_['dc_prior_m']:,.0f}M, biopharmaceuticals DKK {r_['bio_m']:,.0f}M vs "
+    activity = (f"{latest['quarter']}: {dc_low} DKK {r_['dc_m']:,.0f}M vs DKK {r_['dc_prior_m']:,.0f}M, biopharmaceuticals DKK {r_['bio_m']:,.0f}M vs "
                 f"DKK {r_['bio_prior_m']:,.0f}M, {latest['op_note'] if 'reported:' in latest['op_note'] else 'operating profit'} DKK {r_['opx_m']:,.0f}M vs "
                 f"DKK {r_['opx_prior_m']:,.0f}M, profit before income taxes DKK {r_['pbt_m']:,.0f}M vs DKK {r_['pbt_prior_m']:,.0f}M")
     fy_rev = rev[max(rev)] * (1 + sum(g["sales_dkk"]) / 2 / 100)
@@ -303,7 +320,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 NOV Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company}, B shares ({exchange}: {listed}, in Danish kroner)  ·  Diabetes care and biopharmaceuticals
+{company}, B shares ({exchange}: {listed}, in Danish kroner)  ·  {dc_cap} and biopharmaceuticals
 Generated by retro/build_nov.py from retro/facts/NOV.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -364,7 +381,7 @@ KIND_TEXT     = "A health care company"
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {dic(LATEST, as_of)}
-PREV_SEG        = {R((pv["dc_pct"], pv["quarter"]))}   # the previous print's diabetes care sales growth
+PREV_SEG        = {R((pv["dc_pct"], pv["quarter"]))}   # the previous print's {dc_low} sales growth
 EPP_TODAY_EPS   = {num_lit(eps_now, as_of)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # the outlook's sales growth in local currencies ({g["source"]}, {g["published"]})
@@ -378,7 +395,7 @@ SHARES_DIL_B    = {num_lit(round(shares[max(shares)] / 1000, 5), as_of)}   # {h[
 GROUPS          = {R([tuple(x) for x in h["groups"]])}
 GROUPS_BASIS    = {R(f"FY{max(int(y) for y in vintages[-1]['eps_normalized']) % 100:02d} sales by segment, DKK bn")}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}%; {latest['quarter'].split()[0]} diabetes care {latest['dc_pct']:+.1f}%, biopharmaceuticals {latest['bio_pct']:+.1f}%")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}%; {latest['quarter'].split()[0]} {dc_low} {latest['dc_pct']:+.1f}%, biopharmaceuticals {latest['bio_pct']:+.1f}%")}
 BALANCE_TEXT    = {R(f"dividend DKK {dividend:.2f} a share for the last full year; {bb['note']} (in BASE as net buyback)")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(f"a dividend of DKK {dividend:.2f} a share for the last full year; {bb['note']} ({bb['source']})")}
@@ -386,7 +403,7 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live disruption theme covers health care"
 THEME_SUMMARY        = "no theme in the registry is live for a health care company on this date; none has dated evidence"
-KEY_TRIGGER_TAIL     = "Diabetes care is about {dc_share:.0f}% of sales;\\n  the bear needs its growth and the margin to give way together."
+KEY_TRIGGER_TAIL     = "{dc_cap} is about {dc_share:.0f}% of sales;\\n  the bear needs its growth and the margin to give way together."
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
