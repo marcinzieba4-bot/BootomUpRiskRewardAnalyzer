@@ -48,8 +48,8 @@ with open(OUT, encoding="utf-8") as fh:
     BASE = json.load(fh)
 if CHECK:      # the committed sheet holds the 2018-2021 facts: cut it back to the 2008-2017 base
     BASE = {**BASE, "sources": {k: v for k, v in BASE["sources"].items() if int(k[2:]) <= 64},
-            **{k: [x for x in BASE[k] if x["published"] < "2018-01-01"]
-               for k in ("history_vintages", "prints", "guides", "dividends", "distributions")}}
+            **{k: [x for x in BASE[k] if x.get("published", x.get("effective")) < "2018-01-01"]
+               for k in ("history_vintages", "prints", "guides", "dividends", "distributions", "pending_deals")}}
     BASE.pop("_doc_2018_2021", None)
 assert all(x["published"] < "2018-01-01" for k in ("history_vintages", "prints", "guides", "dividends") for x in BASE[k])
 assert max(int(k[2:]) for k in BASE["sources"]) == 64 and BASE["distributions"] == []
@@ -705,5 +705,205 @@ for key, fy, grx in GUIDE_SPEC:
                                    "operations, the history's FY2020 holds Organon)" if key in CONT else ", Organon in it"))
     GUIDES.append(g)
 GUIDES.sort(key=lambda g: (g["published"], g["source"]))
-for g in GUIDES:
-    print(g["doc"], g["eps_guide"], g["one_off_test"][-110:], g.get("distorted"), g["rev_guide_usd_b"], g.get("rev_growth_stated"))
+
+
+# ══════════════════════════════════════════════════════════════════════════════════
+# 5. The Q4 prints' years and their tests: 2017 distorted (the AAPL FY2002 test), 2018-2020 kept; the FY2017 10-K revises Q4 2017
+#    (the $226 million verubecestat impairment recorded in 2017, inside the recurring acquisition-related costs)
+# ══════════════════════════════════════════════════════════════════════════════════
+def items_text(t):
+    return ", ".join(f"{k} ${v:,.0f}M" for k, v in t["items"].items() if v and not re.match(RECURRING_RX, k))
+
+
+def kept_text(y, t=None):
+    t = t or TESTS[y]
+    e0 = (t["ni"] + t["one_at"]) / t["shares"]
+    return (f"${t['eps']:.2f} kept: its reconciliation's one-off items ({items_text(t)}; the recurring ${t['rec']:,.0f}M of "
+            f"acquisition-related costs left out) come to "
+            f"{'$' if t['one_at'] >= 0 else '-$'}{abs(t['one_at']):,.0f}M after tax (the reconciliation's tax apportioned by amount), "
+            f"about {sm(t['one_at'] / t['shares'])} a share against ${e0:.2f} without them (neither test is met; a negative figure is a "
+            "net benefit)")
+
+
+T17 = TESTS[2017]
+TAX17 = sentence(PREL["Q4 2017"], r"amounts for fourth-quarter and full-year 2017 include a \$2\.6 billion provisional charge related to "
+                                  r"U\.S\. tax legislation")
+# the tax charge sits inside the reconciliation's tax line: read whole as an after-tax one-off, with only the rest apportioned, the
+# one-offs are larger still (the verdict does not move)
+ALT17 = round(T17["one"] * (1 + (T17["tax"] - 2600) / T17["total"]) + 2600, 1)
+assert T17["verdict"] == "AAPL" and verdict(SEL[2017][2017]["ni"], T17["one_at"]) == "AAPL" and verdict(T17["ni"], ALT17) == "AAPL"
+EXCL17 = (f"a distorted year: GAAP diluted EPS $0.93 (Q4 2017 release; $0.87 in the FY2017 10-K, the verubecestat impairment added); "
+          f"the items its reconciliation lists ({items_text(T17)}; the recurring ${T17['rec']:,.0f}M of acquisition- and "
+          f"divestiture-related costs left out) leave ${T17['one']:,.0f}M before tax, ${T17['one_at']:,.0f}M after the table's tax "
+          f"apportioned by amount (its tax line includes '{TAX17}'; read whole, ${ALT17:,.0f}M): its listed one-off charges after tax "
+          f"exceed its net income of ${T17['ni']:,.0f}M (${SEL[2017][2017]['ni']:,.0f}M in the 10-K): reported EPS is under half the "
+          f"${(T17['ni'] + T17['one_at']) / T17['shares']:.2f} without them (the AAPL FY2002 test), and no figure excluding only one-offs "
+          "is published (the company's non-GAAP EPS also removes the recurring acquisition-related costs and the restructuring costs); "
+          "as the latest year it is excluded with its own days out of the P/E window (the NKE FY2018 rule, MRK's 2010)")
+for q in ("Q4 2017", "Q4 2018", "Q4 2019", "Q4 2020"):
+    a = PQ[q]["fy_actual"]
+    y = a["fy"]
+    if y == 2017:
+        a["excluded"] = EXCL17
+        a["normalization_note"] = "FY17 excluded: " + EXCL17.split("; as the latest year")[0]
+        a["eps_normalized"] = None
+        continue
+    assert TESTS[y]["verdict"] is None
+    a["normalization_note"] = (f"FY{y % 100:02d} ${a['eps_gaap']:.2f} GAAP diluted EPS from the {q} release ({kept_text(y)}; the company's "
+                               "non-GAAP figure also removes the recurring acquisition-related costs: shown only)")
+    a["eps_normalized"] = a["eps_gaap"]
+
+PRE17, EPS17 = interim_10k(2017, 4)
+assert (PRE17, EPS17) == (1879.0, -0.39) and SEL[2017][2017]["eps"] == 0.87
+VERU = sentence(P10K[2017], r"The IPR&D impairment charges in 2017 also include a charge of \$226 million to write-off the intangible asset "
+                            r"related to verubecestat[^.]*\.")
+r17 = PQ["Q4 2017"]["raw"]
+tm17 = PRE17 / r17["rev_m"] * 100
+PQ["Q4 2017"]["restated"] = [{
+    "published": SOURCES["MK66"]["published"], "source": "MK66",
+    "note": (f"revised by the FY2017 10-K's condensed interim financial data (income before taxes ${PRE17:,.0f}M, diluted EPS $(0.39)): "
+             f"'{VERU}' (an impairment of an acquired intangible, inside the recurring acquisition-related costs)"),
+    "raw": {"pretax_m": PRE17}, "eps_q": EPS17, "pretax_margin": round(tm17, 2),
+    "pretax_margin_bp": round((tm17 - r17["pretax_prior_m"] / r17["rev_prior_m"] * 100) * 100, 1)}]
+
+
+# ══════════════════════════════════════════════════════════════════════════════════
+# 6. The history vintages (FY2017-FY2020 10-Ks): the ten fiscal years to the latest one, each year from the latest filing that
+#    reports it; 2017 excluded as distorted (from the Q4 2018 print, once 2018 is kept, it takes the years before it: the builder's
+#    rule, MRK's 2007 and 2010); the history keeps Organon (no 10-K of the range restates it)
+# ══════════════════════════════════════════════════════════════════════════════════
+NORM_HEAD = ("diluted EPS attributable to Merck & Co., Inc. common shareholders, GAAP, each year from the latest filing that reports it "
+             "(Item 6; the FY2020 10-K's statement of income); the company's non-GAAP EPS also removes the amortization of acquired "
+             "intangibles, purchase accounting adjustments and intangible impairments ('acquisition- and divestiture-related costs') and "
+             "the restructuring costs, which recur, so it is shown only; one-off tests: ")
+EXCL17_V = lambda fy: EXCL17.replace("$0.93 (Q4 2017 release; $0.87 in the FY2017 10-K, the verubecestat impairment added)",
+                                     f"$0.87 (the FY{fy} 10-K; $0.93 in the Q4 2017 release, before the verubecestat impairment)")
+
+
+def vintage(fy):
+    p = P10K[fy]
+    eps, es, rev, sh = {}, {}, {}, {}
+    for y in range(fy - 9, fy + 1):
+        f = max((f for f in SEL if f <= fy and y in SEL[f]), default=None)
+        if f is not None:
+            x = SEL[f][y]
+            eps[str(y)], rev[str(y)], sh[str(y)], es[str(y)] = x["eps"], round(x["sales"] / 1000, 4), x["shares"], TENK_ID[f]
+        else:     # the years the new 10-Ks no longer print: the FY2016 vintage's, on their own sources
+            eps[str(y)], es[str(y)] = V16["eps_gaap"][str(y)], V16["eps_sources"][str(y)]
+            if str(y) in V16["revenue_usd_b"]:
+                rev[str(y)], sh[str(y)] = V16["revenue_usd_b"][str(y)], V16["diluted_shares_m"][str(y)]
+    x, x0 = SEL[fy][fy], SEL[fy][fy - 1]
+    g = GEO[fy]
+    us, us0 = g[fy][0], g[fy - 1][0]
+    ocf = nums(find_row(p, r"Net Cash Provided by Operating Activities")[0])[0]
+    capex = abs(nums(find_row(p, r"Capital expenditures", line_index(p, r"^Net Cash Provided by Operating Activities"))[0])[0])
+    cash = nums(find_row(p, r"Cash and cash equivalents")[0])[0]
+    sti = nums(find_row(p, r"Short-term investments")[0])[0]
+    buy = abs(nums(find_row(p, r"Purchases of treasury stock")[0])[0])
+    opening, patent, generic = sentence(p, OPENING_RX), sentence(p, PATENT_RX), sentence(p, GENERIC_RX)
+    divs, rate = DIV_RX[fy]
+    dsent = sentence(p, divs)
+    keep = lambda d: {k: v for k, v in d.items() if int(k) >= 2011}
+    kept = [f"{y}: {kept_text(y, {**TESTS[y], 'ni': SEL[fy][y]['ni'], 'eps': SEL[fy][y]['eps']})}" for y in range(2018, fy + 1)]
+    norm_eps = {k: v for k, v in keep(eps).items() if k != "2017"}
+    v = {"published": SOURCES[TENK_ID[fy]]["published"], "sources": sorted(set(es.values()) | {TENK_ID[fy]}, key=lambda z: int(z[2:])),
+         "company": "Merck & Co., Inc.", "exchange": "NYSE", "fy_label": f"FY{fy % 100:02d}",
+         "business_line": "prescription medicines, vaccines, biologic therapies and animal health products",
+         "eps_gaap": dict(eps), "eps_normalized": norm_eps, "eps_excluded": {"2017": EXCL17_V(fy)}, "eps_sources": es,
+         "revenue_usd_b": keep(rev), "revenue_sources": {k: es[k] for k in keep(rev)}, "revenue_label": "sales",
+         "diluted_shares_m": keep(sh), "shares_sources": {k: es[k] for k in keep(sh)},
+         "shares_note": ("average common shares outstanding assuming dilution, millions (selected financial data" +
+                         ("; FY2018-FY2020 from the FY2020 10-K's earnings per share note)" if fy == 2020 else ")")),
+         "margin_signal_name": "Pre-tax margin change",
+         "prev_fy_pretax_margin": round(x["pretax"] / x["sales"] * 100, 2),
+         "prev_fy_pretax_margin_note": f"FY{fy % 100:02d} income before taxes ${x['pretax']:,.1f}M / sales ${x['sales']:,.1f}M (FY{fy} 10-K)",
+         "prev_fy_gross_margin": round((x["sales"] - x["cos"]) / x["sales"] * 100, 2),
+         "prev_fy_sales_growth": pct(x["sales"], x0["sales"]),
+         "prev_fy_us_pct": pct(us, us0), "prev_fy_intl_pct": pct(g[fy][1] - us, g[fy - 1][1] - us0),
+         "tax_rate": round(x["taxes"] / x["pretax"], 4),
+         "tax_note": f"FY{fy % 100:02d} taxes on income ${x['taxes']:,.1f}M / pre-tax ${x['pretax']:,.1f}M (FY{fy} 10-K)",
+         "fcf_label": f"FY{fy % 100:02d}", "fcf_b": round((ocf - capex) / 1000, 2),
+         "fcf_note": f"net cash provided by operating activities ${ocf:,.1f}M less capital expenditures ${capex:,.1f}M",
+         "cash_b": round((cash + sti) / 1000, 2),
+         "cash_note": f"cash and cash equivalents ${cash:,.1f}M and short-term investments ${sti:,.1f}M at December 31",
+         "dividend_annual": round(rate * 4, 2), "dividend_note": f"${rate:.2f} quarterly: '{dsent}' (FY{fy} 10-K)",
+         "cash_return_text": (f"dividends ${rate:.2f} a quarter; purchases of treasury stock ${buy:,.1f}M in {fy} (FY{fy} 10-K, statement "
+                              "of cash flows)"),
+         "groups": segments(fy), "groups_basis": f"FY{fy % 100:02d} sales by segment, the rest as other revenues (FY{fy} 10-K)",
+         "why": (f"'{opening}' (FY{fy} 10-K, Item 1); its risk factors: '{patent}' and '{generic}'; no 10-K of FY2009 to FY{fy} calls the "
+                 "business cyclical"),
+         "pe_window_start": "2011-01-01", "eps_first_excluded": copy.deepcopy(V16["eps_first_excluded"]),
+         "note_sources": V16["note_sources"] + [SID[TESTS[y]["q"]] for y in range(2017, fy + 1)],
+         "theme_reads": THEMES[fy],
+         "normalization": NORM_HEAD + "; ".join(["2011 to 2016: kept as the FY2016 vintage tested them",
+                                                 "2017: " + EXCL17_V(fy).split("; as the latest year")[0]] + kept)}
+    return v
+
+
+VINTAGES = [vintage(fy) for fy in TENK]
+
+
+# ══════════════════════════════════════════════════════════════════════════════════
+# 7. The Organon & Co. spin-off: announced in the 8-K of 2020-02-05 (Item 8.01, exhibit 99.3: text while pending), completed on
+#    2021-06-02 (the 8-K of 2021-06-03, before the open); Yahoo books it as a 1048:1000 split on 2021-06-03, the first day MRK
+#    traded without Organon: a distribution, so from that date its factor is undone for the days before it and prices stay as
+#    traded (the SO Mirant, OKE, HON, WMB, IBM, DTE and DHR reading); per-share facts are not restated, and the history keeps
+#    Organon until a 10-K restates it (none by 2021-12-31; the 8-K of 2021-06-21's unaudited recast is furnished, not a vintage)
+# ══════════════════════════════════════════════════════════════════════════════════
+PANN = source("MK87", "0001104659-20-010958", "eightk", "EX-99.3__*.rows.txt", "Merck & Co., Inc. press release of 2020-02-05 on the "
+              "planned spin-off (8-K Item 8.01, exhibit 99.3)", "the intention to spin off the Women's Health, Legacy Brands and "
+              "Biosimilars businesses into a new company (text while pending)")
+ANN = sentence(PANN, r"Merck \(NYSE: MRK\), known as MSD outside the United States and Canada, today announced its intention to spin-off "
+                     r"products from its Women’s Health, trusted Legacy Brands, and Biosimilars businesses into a new, yet-to-be-named, "
+                     r"independent, publicly traded company\.")
+SPIN = sentence(PSPIN, r"On June 2, 2021, Merck & Co\., Inc\. \(the “Company”\) completed the separation of Organon & Co\.[^.]*\.")
+DIST = sentence(PSPIN, r"Each Company shareholder was entitled to receive one-tenth of a share of Organon common stock for each share "
+                       r"of Company common stock[^.]*\.")
+REC = sentence(PRECAST, r"The recast consolidated statements of income on a continuing operations basis and the financial information "
+                        r"contained herein are for informational purposes only\.")
+assert SOURCES["MK83"]["published"] == "2021-06-03"
+DISTRIBUTIONS = [{
+    "effective": "2021-06-03", "yahoo_factor": 1.048, "source": "MK83", "kind": "spin-off", "completed_source": "MK83",
+    "note": (f"the spin-off of Organon & Co.: '{DIST}' (8-K accepted {SOURCES['MK83']['filed']}, MK83); Yahoo books it as a 1048:1000 "
+             "split on 2021-06-03, the first day MRK traded without Organon; it is not a split, so from that date its factor is undone for "
+             "the days before it and prices stay as traded (the window's days before it with Organon, the SO Mirant, OKE ONE Gas, HON, "
+             "WMB, IBM, DTE and DHR reading); per-share facts are not restated, and the history keeps Organon until a filing restates it "
+             f"(none by the last built date: the 8-K of 2021-06-21's recast is furnished: '{REC}', MK84)"),
+    "completed_note": f"completed: '{SPIN}' (MK83)"}]
+PENDING = [{"published": SOURCES["MK87"]["published"], "source": "MK87", "quote": ANN, "closed_by_distribution": "2021-06-03",
+            "note": "the Organon & Co. spin-off, text until the filing that states it completed (the distribution record's source)"}]
+
+# ══════════════════════════════════════════════════════════════════════════════════
+# 8. Write: the base, unchanged, then the 2018-2021 facts appended
+# ══════════════════════════════════════════════════════════════════════════════════
+FACTS = copy.deepcopy(BASE)
+for k, x in BASE0.items():
+    assert FACTS[k] == x, k
+FACTS["_doc_2018_2021"] = ("Merck & Co., Inc. (NYSE: MRK) 2018-2021, appended by retro/generators/mrk/gen_mrk_1821.py from the filings of "
+                           "the registrant CIK 310158 (retro/README.md, 'MRK 2018-2021'). Method r2.")
+FACTS["sources"] = dict(sorted({**BASE["sources"], **SOURCES}.items(), key=lambda kv: int(kv[0][2:])))
+FACTS["history_vintages"] = BASE["history_vintages"] + VINTAGES
+FACTS["prints"] = BASE["prints"] + PRINTS
+FACTS["guides"] = BASE["guides"] + GUIDES
+FACTS["distributions"] = BASE["distributions"] + DISTRIBUTIONS
+FACTS["pending_deals"] = BASE["pending_deals"] + PENDING
+order = ["_doc_2008_2009", "_doc_2010_2013", "_doc_2014_2017", "_doc_2018_2021", "ticker", "sources", "history_vintages", "prints",
+         "guides", "dividends", "events", "company_names", "successor_issuers", "pending_deals", "splits", "distributions",
+         "theme_readings", "rule_t", "price_basis"]
+assert set(order) == set(FACTS), set(FACTS) ^ set(order)
+FACTS = {k: FACTS[k] for k in order}
+out = json.dumps(FACTS, indent=1, ensure_ascii=False) + "\n"
+if CHECK:
+    with open(OUT, encoding="utf-8") as fh:
+        assert fh.read() == out, "the generated fact sheet differs from the committed one"
+    print("MRK.json matches")
+else:
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(out)
+    print(f"wrote {OUT}: {len(PRINTS)} prints, {len(GUIDES)} guides, {len(VINTAGES)} vintages, {len(SOURCES)} sources added")
+for y, t in sorted(TESTS.items()):
+    print(f"  FY{y}: NI {t['ni']:,.0f}, one-offs {t['one']:,.0f} pre-tax, {t['one_at']:,.0f} after tax, recurring {t['rec']:,.0f}: {t['verdict']}")
+ck = {p: sorted(set(v)) for p, v in CHECKLIST.items() if v}
+with open(os.path.join(D, "checklist_mrk_1821.json"), "w", encoding="utf-8") as fh:
+    json.dump(ck, fh, indent=1, ensure_ascii=False)
+print(f"checklist: {sum(len(v) for v in ck.values())} strings in {len(ck)} files")
