@@ -72294,6 +72294,8 @@ event, a change of name, a split or distribution and a live theme it has no enco
 later batch starts with the Q4 2026 release of early 2027 (FY2026 GAAP EPS and its one-off test, the 2027 guidance) and the FY2026 10-K,
 appended by its own generator that asserts this sheet unchanged.
 
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
 ## ABT (Abbott Laboratories): the hundred-and-third ticker, in staging, 2008-2009
 
 The ABT series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

@@ -112,3 +112,50 @@ What the labels say (hypotheses only):
   2021-10-22: every one returned at least +25% over two years (median +45.7 points over SPY), and the CHEAP and FAIR calls held on 56 of
   them. BASE at 0% there (40 classes, mostly to RICH or FAIR) would have turned those hits into misses. Hypothesis only.
 - **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2018-2021 one (DURABLE, risk 2): no drift.
+
+
+# ABBV 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It reads the `outcome.json` files of the 258 dates of 2022-01-07 to 2026-12-11 (2026-12-18 has no
+close after it yet), written by `retro_tool.py outcome` after this range's models, validation, README section and firewall result were
+committed (retro/README.md, "ABBV 2022-2026"). These are hypotheses for the live model, never inputs: no rule of the ABBV archive
+changes because of them, and nothing here enters another ticker's models. The earlier findings above were first opened after this
+range's models were committed. Two-year outcomes exist only to the dates of late 2024, one-year ones to late 2025.
+
+Tables: `python3 retro/generators/abbv/findings_tables.py --from 2022-01-01 --to 2026-12-31` (same columns as above).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 13 | +9.0 | +1.7 | +31.3 | +5.7 | +49.9 | +2.1 | +8.7 | -20.4 | 11/13 |
+| FAIR | 39 | +1.5 | -7.1 | +21.2 | -15.1 | +46.1 | -13.1 | +9.7 | -20.4 | 16/39 |
+| RICH | 206 | +21.4 | +0.6 | +42.5 | +0.5 | +77.7 | +0.6 | +27.7 | -20.4 | 10/102 |
+| 2022 H1 | 25 | +4.3 | +10.2 | +21.2 | +0.1 | +41.2 | +2.2 | +3.0 | -24.3 | 14/25 |
+| 2022 H2 | 27 | +1.4 | -14.8 | +35.1 | -18.8 | +58.4 | -15.1 | +14.5 | -20.4 | 15/27 |
+| 2023 H1 | 26 | +18.4 | -9.7 | +38.5 | -5.9 | +59.6 | -16.6 | +19.9 | -19.6 | 5/26 |
+| 2023 H2 | 26 | +32.0 | +0.1 | +55.6 | +3.5 | +93.7 | +20.7 | +30.5 | -21.5 | 0/26 |
+| 2024 H1 | 26 | +15.7 | +2.7 | +36.0 | -2.5 | n/a | n/a | +25.6 | -21.5 | 3/26 |
+| 2024 H2 | 26 | +16.9 | +1.6 | +50.2 | +14.0 | n/a | n/a | +19.4 | -21.5 | 0/24 |
+| 2025 H1 | 26 | +20.6 | -6.2 | n/a | n/a | n/a | n/a | +38.6 | -19.2 | 0/0 |
+| 2025 H2 | 26 | +28.7 | +11.0 | n/a | n/a | n/a | n/a | +30.5 | -17.9 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -8.3 | 0/0 |
+| 2026 H2 | 24 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -6.6 | 0/0 |
+| all | 258 | +17.2 | -0.4 | +39.3 | -1.6 | +58.5 | -5.4 | +24.4 | -20.4 | 37/154 |
+
+2-year scenario landing by class: CHEAP BASE 13, FAIR BASE 39, RICH BASE 6, RICH BULL 62, RICH None 104, RICH XBULL 34
+
+What the labels say (hypotheses only):
+- **RICH missed on 92 of the 102 dates with a two-year outcome** (2022: 1 of 4 missed; 2023: 44 of 48; 2024: 47 of 50). From those dates
+  the stock returned a median +42.5% over two years with dividends, above the 15%/yr hurdle, and kept pace with SPY (+0.5 points); no
+  RICH date of the range had a negative two-year return. The RICH calls of 2023-2026 rest on GAAP years that carry the Allergan
+  amortization ($3.50-3.76 a share a year), the contingent consideration charges ($1.55-3.56) and the impairments (FY22's $6.63, then
+  FY23's $2.72 and FY25's $2.36 standing as no GAAP guide was filed), so the prices sat at 25-125x and the 75th-100th percentile of the
+  window. The adjusted guides as fields (237 classes, mostly RICH to CHEAP) is the reading these outcomes favour; the archive keeps GAAP as
+  decided in 2013, and whether a company guiding only adjusted EPS, its GAAP EPS a third of it through recurring acquisition accounting,
+  should be priced on its GAAP history is a question for the live model, untested here by design.
+- **CHEAP held on 11 of 13 dates** (2022, on the Q4 2021 GAAP range's FY22E $9.36 standing at 14-15x): a median +31.3% over two years,
+  +5.7 points over SPY. **FAIR was right on 16 of 39** (the 2022 dates returned a median +18.5% over two years but lagged SPY by 15
+  points). Using FY21's EPS instead of the standing range (49 classes, to RICH) would have called RICH on the 13 CHEAP dates, which beat SPY
+  over two years.
+- **FY2024's exclusion** (the emraclidine impairment and deal costs) moved no class; the outcomes do not distinguish the readings.
+- **2025-2026:** RICH on every date; one-year outcomes for 2025 give a median +4.8 points over SPY: too early to call.
+- **Profile drift:** the outcome files record the 2026 profile (DURABLE, risk 2) beside the 2022-2026 one (DURABLE, risk 2): no drift.
