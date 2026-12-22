@@ -86,7 +86,7 @@ REF_LOW         = 56.83   # lowest close of the last 52 weeks, 2008-01-10
 REF_LOW_LABEL   = 'January'
 
 # ── FACTS: company history (SG1, SG2, vintage 2007-03-30) ──
-EPS_NORM      = {1997: 1.8375, 1998: 2.1875, 1999: 2.53, 2000: 3.01, 2001: 3.1, 2002: 3.08, 2003: 2.93, 2004: 3.78, 2005: 3.72, 2006: 4.62}   # the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002
+EPS_NORM      = {1997: 1.8375, 1998: 2.1875, 1999: 2.53, 2000: 3.01, 2001: 3.1, 2002: 3.08, 2003: 2.93, 2004: 3.78, 2005: 3.72, 2006: 4.62}   # the company's recurring EPS (bénéfice net par action, hors plus-values): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002
 REVENUE_HIST  = {1997: 16.324, 1998: 17.821, 1999: 22.952, 2000: 28.815, 2001: 30.39, 2002: 30.274, 2003: 29.59, 2004: 32.172, 2005: 35.11, 2006: 41.596}   # sales (chiffre d'affaires et produits accessoires), EUR bn
 SHARES_HIST   = {1997: 357.0, 1998: 361.1, 1999: 349.0, 2000: 340.9, 2001: 341.0, 2002: 341.2, 2003: 348.1, 2004: 341.0, 2005: 345.2, 2006: 368.4}   # in issue at year-end, millions (recurring net income / recurring EPS)
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2007E', 'FY07E', 'FY2009E', 'FY06'
@@ -159,7 +159,7 @@ def _f(v):
 
 # Short history (the bounds rule of method r2): where a rule cannot be measured, its own bound stands: BEAR's 0% cap, BULL's
 # BASE floor, XBULL's BULL floor, no net buyback from one share count, a neutral growth factor from one revenue year
-# (retro/README.md, "SGO": the ten-year table always gives enough years here, so each line is r2's).
+# (retro/README.md, "SGO": a ten-year table gives enough years, so each line is r2's).
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]

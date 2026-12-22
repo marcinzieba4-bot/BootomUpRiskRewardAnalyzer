@@ -102,7 +102,7 @@ REF_LOW         = 17.49   # lowest close of the last 52 weeks, 2009-02-26
 REF_LOW_LABEL   = 'February'
 
 # ── FACTS: company history (SG6, SG5, vintage 2008-04-09, FY08 from SG11 (2009-02-20) (FY98 leaves: the ten fiscal years to the latest one)) ──
-EPS_NORM      = {1999: 2.53, 2000: 3.01, 2001: 3.1, 2002: 3.08, 2003: 2.93, 2004: 3.78, 2005: 3.72, 2006: 4.62, 2007: 5.65, 2008: 5.0}   # the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs and the glass-cartel fines; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; FY08 from the Q4 2008 release (recurring EPS €5.00)
+EPS_NORM      = {1999: 2.53, 2000: 3.01, 2001: 3.1, 2002: 3.08, 2003: 2.93, 2004: 3.78, 2005: 3.72, 2006: 4.62, 2007: 5.65, 2008: 5.0}   # the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs and the glass-cartel fines; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; FY08 from the Q4 2008 release (recurring EPS €5.00, glass fines excluded)
 REVENUE_HIST  = {1999: 22.952, 2000: 28.815, 2001: 30.39, 2002: 30.274, 2003: 29.59, 2004: 32.172, 2005: 35.11, 2006: 41.596, 2007: 43.421, 2008: 43.8}   # sales (chiffre d'affaires et produits accessoires), EUR bn
 SHARES_HIST   = {1999: 349.0, 2000: 340.9, 2001: 341.0, 2002: 341.2, 2003: 348.1, 2004: 341.0, 2005: 345.2, 2006: 368.4, 2007: 374.2, 2008: 382.8}   # in issue at year-end, millions (recurring net income / recurring EPS)
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2009E', 'FY09E', 'FY2011E', 'FY08'
@@ -175,7 +175,7 @@ def _f(v):
 
 # Short history (the bounds rule of method r2): where a rule cannot be measured, its own bound stands: BEAR's 0% cap, BULL's
 # BASE floor, XBULL's BULL floor, no net buyback from one share count, a neutral growth factor from one revenue year
-# (retro/README.md, "SGO": the ten-year table always gives enough years here, so each line is r2's).
+# (retro/README.md, "SGO": a ten-year table gives enough years, so each line is r2's).
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]
