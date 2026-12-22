@@ -275,7 +275,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = facts["company"]
     ids = list(h["sources"]) + [p["source"] for p in prints] + [pv["source"]] + [x["source"] for x in gs] + [d_["source"], bb["source"]] + [x["source"] for x in splits_in]
-    sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
+    # 'filed' (the 6-K's acceptance, often days after the announcement it carries) stays in the fact sheet: it can be later than AS_OF
+    sources = [dict(id=x, **{k: v for k, v in facts["sources"][x].items() if k != "filed"}) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} B shares ({exchange}: {listed}, NOVO-B.CO, Danish kroner) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/NOVO-B.CO/history",
