@@ -71949,8 +71949,8 @@ Controls and checks (before any outcome):
   business line. Both price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
-- **CHEAP 121, RICH 73, FAIR 15 of 209 dates;** legacy tier BUY 113, AVOID 72, WATCHLIST 16, ACCUMULATE 8; one price state across the
-  robustness variants on every date.
+- **CHEAP 121, RICH 73, FAIR 15 of 209 dates;** legacy tier BUY 113, AVOID 72, WATCHLIST 16, ACCUMULATE 8; robustness 8 of 8 on
+  171 dates (every CHEAP date and the 50 RICH dates of 2013), 3 to 7 of 8 on the 38 others.
 - **CHEAP on every date of 2010-01-08 to 2011-10-14** (12-18x the GAAP guide midpoints against a median of 17.3-18.2x on the 2007-2011
   window), **RICH and FAIR from the Q3 2011 print to 2012-01-20** (17.1-17.5x FY11E $3.11, the guide carrying the $1.5 billion reserve),
   **CHEAP again from the Q4 2011 print** (11.8-13.1x FY12E $4.65 and $4.53), **FAIR and RICH from 2012-07-19** (15-17x the lower FY12E
