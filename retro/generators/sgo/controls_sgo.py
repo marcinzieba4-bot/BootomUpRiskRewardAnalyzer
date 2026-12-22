@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Controls for the SGO series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date of
+the range, and require that no model dated before the fact's publication changes; report whether the first weekly date on or after it
+does (a fact that changes nothing is 'inert').
+
+    python3 retro/generators/sgo/controls_sgo.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+
+Each print's operating result is raised EUR 100M (its rates re-derived) and its forward growth lowered 5 points; each Q4 print's full-year
+EPS and each vintage's last-year EPS is raised 0.01; each objective's words and each dated note are replaced; each dividend is set to 9.99.
+PART=k/n runs every nth control (independent parts, so they can run side by side).
+"""
+import argparse
+import contextlib
+import copy
+import io
+import json
+import os
+import shutil
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+import build_sgo as B  # noqa: E402
+
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap.add_argument("--from", dest="frm", default="2006-01-01")
+ap.add_argument("--to", default="2009-12-31")
+ap.add_argument("--start", default="2008-01-01")
+ap.add_argument("--end", default="2009-12-31")
+a = ap.parse_args()
+facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+engine = open(B.ENGINE, encoding="utf-8").read()
+raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
+dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+tmp = tempfile.mkdtemp()
+
+
+def build_all(f):
+    out = os.path.join(tmp, "m")
+    with contextlib.redirect_stdout(io.StringIO()):
+        for d in dates:
+            B.build(d, f, raw, spx, engine, out)
+    res = {d: open(os.path.join(out, d, "model.py"), encoding="utf-8").read() for d in dates}
+    shutil.rmtree(out)
+    return res
+
+
+def operating(p):
+    h = p["raw"]["half"]
+    h["op"] = [h["op"][0] + 100.0, h["op"][1]]
+    m, m0 = h["op"][0] / h["sales"][0] * 100, h["op"][1] / h["sales"][1] * 100
+    p.update(op_margin=round(m, 2), op_margin_bp=round((m - m0) * 100, 1), op_pct=round((h["op"][0] / h["op"][1] - 1) * 100 + 0.0, 1))
+
+
+def forward(p):
+    p["fwd_pct"] = p["lfl_pct"] = round(p["fwd_pct"] - 5, 1)
+
+
+inside = lambda x: a.frm <= x["published"] <= a.to
+cs = []
+for i, p in enumerate(facts0["prints"]):
+    if inside(p):
+        cs.append((f"{p['quarter']} print, operating result +100", p["published"], lambda f, i=i: operating(f["prints"][i])))
+        cs.append((f"{p['quarter']} print, forward growth -5 points", p["published"], lambda f, i=i: forward(f["prints"][i])))
+        if "fy_actual" in p:
+            cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
+                eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v):
+        y = max(v["eps_normalized"])
+        cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01", v["published"], lambda f, i=i, y=y: f["history_vintages"][i][
+            "eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g):
+        cs.append((f"FY{g['fy']} objective ({g['doc']}), words replaced", g["published"],
+                   lambda f, i=i: f["guides"][i].update(words="CONTROL", translation="CONTROL", doc="CONTROL")))
+for i, x in enumerate(facts0["notes"]):
+    if inside(x):
+        cs.append((f"{x['kind']} note of {x['published']}, text replaced", x["published"], lambda f, i=i: f["notes"][i].update(text="CONTROL")))
+for i, d in enumerate(facts0["dividends"]):
+    if inside(d):
+        cs.append((f"dividend of {d['published']}, 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
+for i, n in enumerate(facts0["company_names"]):
+    if inside(n):
+        cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
+PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
+cs = cs[PART[0]::PART[1]]
+try:
+    base = build_all(facts0)
+    bad = live = 0
+    for name, pub, fn in cs:
+        f = copy.deepcopy(facts0)
+        fn(f)
+        r = build_all(f)
+        ch = [d for d in dates if r[d] != base[d]]
+        early = [d for d in ch if d < pub]
+        first = min((d for d in dates if d >= pub), default=None)
+        bad += bool(early)
+        live += bool(ch)
+        print(f"{name} (published {pub}): {len(ch)} dates change, first {ch[0] if ch else '-'}, last {ch[-1] if ch else '-'}; "
+              f"before publication {len(early)}; first weekly date on/after it {first} {'changes' if first in ch else 'unchanged'}",
+              flush=True)
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+print(f"SGO {len(dates)} dates, {len(cs)} controls: {live} change dates on or after their publication, {len(cs) - live} inert, "
+      f"{bad} change an earlier date")
+sys.exit(1 if bad else 0)
