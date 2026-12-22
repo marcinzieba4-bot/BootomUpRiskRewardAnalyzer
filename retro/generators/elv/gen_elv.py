@@ -465,7 +465,7 @@ def main():
         L = f"FY{y % 100:02d}"
         m_ = lambda v: f"${v:,.1f}M"
         vintages.append(dict(
-            published=pub(key), sources=[sid[("10-K", k)] for k in range(2002, y + 1)], fy_label=L, kind="DURABLE",
+            published=pub(key), sources=[sid[("10-K", k)] for k in range(2001, y + 1)], fy_label=L, kind="DURABLE",
             why=" ".join(f"'{x}'" for x in why), eps_normalized={str(yy): SEL[ke[yy]][yy][1] for yy in yrs},
             eps_sources={str(yy): sid[("10-K", ke[yy])] for yy in yrs}, eps_published={str(yy): pub(("10-K", ke[yy])) for yy in yrs},
             eps_excluded={"1999": excluded_note}, revenue_usd_b={str(yy): round(SEL[ke[yy]][yy][0] / 1000, 4) for yy in yrs},
