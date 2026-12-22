@@ -145,6 +145,267 @@
    "supports": "nine-month and Q3 2009 sales, outlook",
    "file": "FCECO013545_20091022.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2009/10/FCECO013545_20091022.pdf"
+  },
+  "SG17": {
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives",
+   "file": "FCECO014974_20100225.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/02/FCECO014974_20100225.pdf"
+  },
+  "SG18": {
+   "published": "2010-04-06",
+   "filed": "announced available 2010-04-01 19:35 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2009 (AMF D.10-0194)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision",
+   "file": "2010-019400.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2010/D.10-0194/2811167EE9C19A31BA685E706CE24331241CAFF2A7221D3AB25C92C70AB324AE.pdf"
+  },
+  "SG19": {
+   "published": "2010-04-22",
+   "filed": "released 2010-04-22 17:37 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2010 sales, 2010 objectives",
+   "file": "FCECO015669_20100422.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/04/FCECO015669_20100422.pdf"
+  },
+  "SG20": {
+   "published": "2010-06-30",
+   "filed": "released 2010-06-30 17:38 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the 2009 dividend paid in shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "12.9 million new shares",
+   "file": "FCECO016719_20100630.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/06/FCECO016719_20100630.pdf"
+  },
+  "SG21": {
+   "published": "2010-07-29",
+   "filed": "released 2010-07-29 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2010 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2010 figures, sales by quarter, 2010 objectives",
+   "file": "FCECO017141_20100729.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/07/FCECO017141_20100729.pdf"
+  },
+  "SG22": {
+   "published": "2010-10-13",
+   "filed": "released 2010-10-13 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on a possible listing of the packaging division",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "preparatory work for a listing",
+   "file": "FCECO018031_20101013.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/10/FCECO018031_20101013.pdf"
+  },
+  "SG23": {
+   "published": "2010-10-21",
+   "filed": "released 2010-10-21 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2010 sales, 2010 objectives",
+   "file": "FCECO018117_20101021.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2010/10/FCECO018117_20101021.pdf"
+  },
+  "SG24": {
+   "published": "2011-02-24",
+   "filed": "released 2011-02-24 17:37 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2010 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2010 figures, sales by division, dividend, 2011 objectives",
+   "file": "FCECO019610_20110224.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/02/FCECO019610_20110224.pdf"
+  },
+  "SG25": {
+   "published": "2011-03-31",
+   "filed": "announced available 2011-03-30 18:07 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2010 (AMF D.11-0189)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision",
+   "file": "2011-018900.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2011/D.11-0189/9DF9ABA969969827D1465DC5B67E80B7FCAF297DA45457D14107C8EA70F3B3CD.pdf"
+  },
+  "SG26": {
+   "published": "2011-04-28",
+   "filed": "released 2011-04-28 17:52 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2011 sales, 2011 objectives",
+   "file": "FCECO020529_20110428.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/04/FCECO020529_20110428.pdf"
+  },
+  "SG27": {
+   "published": "2011-06-07",
+   "filed": "released 2011-06-07 08:45 Paris time, before the open",
+   "title": "Saint-Gobain release on the launch of the listing of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the offer",
+   "file": "FCECO021232_20110607.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/06/FCECO021232_20110607.pdf"
+  },
+  "SG28": {
+   "published": "2011-06-20",
+   "filed": "released 2011-06-20 21:07 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the postponed listing of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the offer postponed",
+   "file": "FCECO021371_20110620.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/06/FCECO021371_20110620.pdf"
+  },
+  "SG29": {
+   "published": "2011-07-28",
+   "filed": "released 2011-07-28 18:05 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2011 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 figures, sales by quarter, 2011 objectives",
+   "file": "FCECO021872_20110728.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/07/FCECO021872_20110728.pdf"
+  },
+  "SG30": {
+   "published": "2011-10-25",
+   "filed": "released 2011-10-25 17:46 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2011 sales, 2011 objectives",
+   "file": "FCECO022860_20111025.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2011/10/FCECO022860_20111025.pdf"
+  },
+  "SG31": {
+   "published": "2012-02-16",
+   "filed": "released 2012-02-16 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2011 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2011 figures, sales by division, dividend, 2012 objectives",
+   "file": "FCECO024050_20120216.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2012/02/FCECO024050_20120216.pdf"
+  },
+  "SG32": {
+   "published": "2012-03-27",
+   "filed": "announced available 2012-03-26 18:27 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2011 (AMF D.12-0212)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision",
+   "file": "2012-021200.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2012/D.12-0212/02EA7E3DF06C3F2E678DBE48117F0D9E35FEA6D8C6EA43A91D4E3718EE7FE0AA.pdf"
+  },
+  "SG33": {
+   "published": "2012-05-03",
+   "filed": "released 2012-05-03 17:36 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2012 sales, 2012 objectives",
+   "file": "FCECO025105_20120503.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2012/05/FCECO025105_20120503.pdf"
+  },
+  "SG34": {
+   "published": "2012-06-01",
+   "filed": "released 2012-06-01 17:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 9.5 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "531,052,614 shares in issue",
+   "file": "FCECO025479_20120601.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2012/06/FCECO025479_20120601.pdf"
+  },
+  "SG35": {
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2012 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2012 figures, sales by quarter, 2012 objectives",
+   "file": "FCECO026766_20120726.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2012/07/FCECO026766_20120726.pdf"
+  },
+  "SG36": {
+   "published": "2012-10-25",
+   "filed": "released 2012-10-25 18:10 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2012 sales, 2012 objectives",
+   "file": "FCECO027693_20121025.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2012/10/FCECO027693_20121025.pdf"
+  },
+  "SG37": {
+   "published": "2013-01-14",
+   "filed": "released 2013-01-14 07:08 Paris time, before the open",
+   "title": "Saint-Gobain release on an offer for Verallia North America",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "a firm offer of 1,694 million dollars",
+   "file": "FCECO028439_20130114.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/01/FCECO028439_20130114.pdf"
+  },
+  "SG38": {
+   "published": "2013-01-17",
+   "filed": "released 2013-01-17 18:05 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release accepting the offer for Verallia North America",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the offer accepted",
+   "file": "FCECO028490_20130117.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/01/FCECO028490_20130117.pdf"
+  },
+  "SG39": {
+   "published": "2013-02-20",
+   "filed": "released 2013-02-20 18:14 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2012 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2012 figures, sales by division, dividend, 2013 objectives",
+   "file": "FCECO028839_20130220.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/02/FCECO028839_20130220.pdf"
+  },
+  "SG40": {
+   "published": "2013-04-02",
+   "filed": "announced available 2013-03-30 09:58 Paris time, not a trading day, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2012 (AMF D.13-0235)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision",
+   "file": "2013-023500.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2013/D.13-0235/88833FBC9A32D9F5B702896FEAE39F692D1772C873BC533BED101E4481F008C3.pdf"
+  },
+  "SG41": {
+   "published": "2013-04-25",
+   "filed": "released 2013-04-25 17:57 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2013 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2013 sales, 2013 objectives",
+   "file": "FCECO029636_20130425.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/04/FCECO029636_20130425.pdf"
+  },
+  "SG42": {
+   "published": "2013-07-02",
+   "filed": "released 2013-07-02 09:08 Paris time, during the session",
+   "title": "Saint-Gobain release on the U.S. antitrust action against the sale of Verallia North America",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the action of 1 July 2013",
+   "file": "FCECO030396_20130702.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/07/FCECO030396_20130702.pdf"
+  },
+  "SG43": {
+   "published": "2013-07-03",
+   "filed": "released 2013-07-03 17:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the 2012 dividend paid in shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "16.9 million new shares",
+   "file": "FCECO030439_20130703.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/07/FCECO030439_20130703.pdf"
+  },
+  "SG44": {
+   "published": "2013-07-24",
+   "filed": "released 2013-07-24 18:40 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2013 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2013 figures, H1 2012 restated for IAS 19, sales by quarter, 2013 objectives",
+   "file": "FCECO030677_20130724.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/07/FCECO030677_20130724.pdf"
+  },
+  "SG45": {
+   "published": "2013-10-24",
+   "filed": "released 2013-10-24 18:40 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2013 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2013 sales, 2013 objectives",
+   "file": "FCECO031578_20131024.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/10/FCECO031578_20131024.pdf"
   }
  },
  "history_vintages": [
@@ -592,6 +853,586 @@
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2008, risk factors)",
    "pe_window_start": "1999-01-01",
    "normalization": "the company's recurring EPS (bénéfice net courant par action, to 2006 'hors plus-values'): recurring net income over the shares in issue at year-end, excluding only results on disposals, exceptional asset write-downs and the glass-cartel fines and other significant non-recurring provisions; restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002"
+  },
+  {
+   "published": "2010-04-06",
+   "sources": [
+    "SG18",
+    "SG17"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY09",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2000": 3.01,
+    "2001": 3.1,
+    "2002": 3.08,
+    "2003": 2.93,
+    "2004": 3.78,
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2
+   },
+   "eps_reported": {
+    "2000": 4.45,
+    "2001": 3.325,
+    "2002": 3.05,
+    "2003": 2.99,
+    "2004": 3.63,
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39
+   },
+   "eps_printed": {
+    "2000": [
+     12.04,
+     4
+    ],
+    "2001": [
+     12.4,
+     4
+    ],
+    "2002": [
+     12.32,
+     4
+    ],
+    "2003": [
+     2.93,
+     1
+    ],
+    "2004": [
+     3.78,
+     1
+    ],
+    "2005": [
+     3.72,
+     1
+    ],
+    "2006": [
+     4.62,
+     1
+    ],
+    "2007": [
+     5.65,
+     1
+    ],
+    "2008": [
+     5.0,
+     1
+    ],
+    "2009": [
+     1.2,
+     1
+    ]
+   },
+   "revenue_eur_b": {
+    "2000": 28.815,
+    "2001": 30.39,
+    "2002": 30.274,
+    "2003": 29.59,
+    "2004": 32.172,
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2000": 340.9,
+    "2001": 341.0,
+    "2002": 341.2,
+    "2003": 348.1,
+    "2004": 341.0,
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 5.86,
+   "prev_fy_op_margin_note": "FY09 operating result €2,216M / sales €37,786M",
+   "prev_fy_rec_margin": 1.63,
+   "prev_fy_sales_growth": -13.7,
+   "prev_fy_op_growth": -39.3,
+   "prev_fy_rec_growth": -67.8,
+   "tax_rate": 0.4506,
+   "tax_note": "FY09 income tax €196M / (operating income €1,240M less net financial expense €805M)",
+   "fcf_label": "FY09",
+   "cf_b": 2.303,
+   "fcf_b": 1.054,
+   "net_debt_b": 8.554,
+   "dividend_annual": 1.0,
+   "dividend_note": "the dividend for 2009 (2009 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     7.792,
+     -17.4
+    ],
+    [
+     "Construction Products",
+     10.414,
+     -14.4
+    ],
+    [
+     "Building Distribution",
+     17.101,
+     -12.2
+    ],
+    [
+     "Packaging",
+     3.445,
+     -3.8
+    ]
+   ],
+   "groups_basis": "FY09 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2009, risk factors)",
+   "pe_window_start": "2000-01-01",
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2011-03-31",
+   "sources": [
+    "SG25",
+    "SG24"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY10",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2001": 3.1,
+    "2002": 3.08,
+    "2003": 2.93,
+    "2004": 3.78,
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51
+   },
+   "eps_reported": {
+    "2001": 3.325,
+    "2002": 3.05,
+    "2003": 2.99,
+    "2004": 3.63,
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13
+   },
+   "eps_printed": {
+    "2001": [
+     12.4,
+     4
+    ],
+    "2002": [
+     12.32,
+     4
+    ],
+    "2003": [
+     2.93,
+     1
+    ],
+    "2004": [
+     3.78,
+     1
+    ],
+    "2005": [
+     3.72,
+     1
+    ],
+    "2006": [
+     4.62,
+     1
+    ],
+    "2007": [
+     5.65,
+     1
+    ],
+    "2008": [
+     5.0,
+     1
+    ],
+    "2009": [
+     1.2,
+     1
+    ],
+    "2010": [
+     2.51,
+     1
+    ]
+   },
+   "revenue_eur_b": {
+    "2001": 30.39,
+    "2002": 30.274,
+    "2003": 29.59,
+    "2004": 32.172,
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2001": 341.0,
+    "2002": 341.2,
+    "2003": 348.1,
+    "2004": 341.0,
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 7.77,
+   "prev_fy_op_margin_note": "FY10 operating result €3,117M / sales €40,119M",
+   "prev_fy_rec_margin": 3.33,
+   "prev_fy_sales_growth": 6.2,
+   "prev_fy_op_growth": 40.7,
+   "prev_fy_rec_growth": 116.4,
+   "tax_rate": 0.3232,
+   "tax_note": "FY10 income tax €577M / (operating income €2,524M less net financial expense €739M)",
+   "fcf_label": "FY10",
+   "cf_b": 3.004,
+   "fcf_b": 1.554,
+   "net_debt_b": 7.168,
+   "dividend_annual": 1.15,
+   "dividend_note": "the dividend for 2010 (2010 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.283,
+     12.3
+    ],
+    [
+     "Construction Products",
+     10.94,
+     0.0
+    ],
+    [
+     "Building Distribution",
+     17.326,
+     -1.5
+    ],
+    [
+     "Packaging",
+     3.553,
+     0.2
+    ]
+   ],
+   "groups_basis": "FY10 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2010, risk factors)",
+   "pe_window_start": "2001-01-01",
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2012-03-27",
+   "sources": [
+    "SG32",
+    "SG31"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY11",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2002": 3.08,
+    "2003": 2.93,
+    "2004": 3.78,
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24
+   },
+   "eps_reported": {
+    "2002": 3.05,
+    "2003": 2.99,
+    "2004": 3.63,
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4
+   },
+   "eps_printed": {
+    "2002": [
+     12.32,
+     4
+    ],
+    "2003": [
+     2.93,
+     1
+    ],
+    "2004": [
+     3.78,
+     1
+    ],
+    "2005": [
+     3.72,
+     1
+    ],
+    "2006": [
+     4.62,
+     1
+    ],
+    "2007": [
+     5.65,
+     1
+    ],
+    "2008": [
+     5.0,
+     1
+    ],
+    "2009": [
+     1.2,
+     1
+    ],
+    "2010": [
+     2.51,
+     1
+    ],
+    "2011": [
+     3.24,
+     1
+    ]
+   },
+   "revenue_eur_b": {
+    "2002": 30.274,
+    "2003": 29.59,
+    "2004": 32.172,
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2002": 341.2,
+    "2003": 348.1,
+    "2004": 341.0,
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 8.17,
+   "prev_fy_op_margin_note": "FY11 operating result €3,441M / sales €42,116M",
+   "prev_fy_rec_margin": 4.12,
+   "prev_fy_sales_growth": 5.0,
+   "prev_fy_op_growth": 10.4,
+   "prev_fy_rec_growth": 30.0,
+   "tax_rate": 0.3267,
+   "tax_note": "FY11 income tax €656M / (operating income €2,646M less net financial expense €638M)",
+   "fcf_label": "FY11",
+   "cf_b": 3.421,
+   "fcf_b": 1.485,
+   "net_debt_b": 8.095,
+   "dividend_annual": 1.24,
+   "dividend_note": "the dividend for 2011 (2011 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.596,
+     5.8
+    ],
+    [
+     "Construction Products",
+     11.426,
+     4.4
+    ],
+    [
+     "Building Distribution",
+     18.492,
+     5.5
+    ],
+    [
+     "Packaging",
+     3.628,
+     3.0
+    ]
+   ],
+   "groups_basis": "FY11 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2011, risk factors)",
+   "pe_window_start": "2002-01-01",
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; years to 2002 divided by 4 for the split of June 2002; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2013-04-02",
+   "sources": [
+    "SG40",
+    "SG39"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY12",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2003": 2.93,
+    "2004": 3.78,
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24,
+    "2012": 2.12
+   },
+   "eps_reported": {
+    "2003": 2.99,
+    "2004": 3.63,
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4,
+    "2012": 1.44
+   },
+   "eps_printed": {
+    "2003": [
+     2.93,
+     1
+    ],
+    "2004": [
+     3.78,
+     1
+    ],
+    "2005": [
+     3.72,
+     1
+    ],
+    "2006": [
+     4.62,
+     1
+    ],
+    "2007": [
+     5.65,
+     1
+    ],
+    "2008": [
+     5.0,
+     1
+    ],
+    "2009": [
+     1.2,
+     1
+    ],
+    "2010": [
+     2.51,
+     1
+    ],
+    "2011": [
+     3.24,
+     1
+    ],
+    "2012": [
+     2.12,
+     1
+    ]
+   },
+   "revenue_eur_b": {
+    "2003": 29.59,
+    "2004": 32.172,
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116,
+    "2012": 43.198
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2003": 348.1,
+    "2004": 341.0,
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8,
+    "2012": 531.1
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 6.67,
+   "prev_fy_op_margin_note": "FY12 operating result €2,881M / sales €43,198M",
+   "prev_fy_rec_margin": 2.61,
+   "prev_fy_sales_growth": 2.6,
+   "prev_fy_op_growth": -16.3,
+   "prev_fy_rec_growth": -35.1,
+   "tax_rate": 0.3778,
+   "tax_note": "FY12 income tax €476M / (operating income €1,984M less net financial expense €724M)",
+   "fcf_label": "FY12",
+   "cf_b": 2.791,
+   "fcf_b": 1.018,
+   "net_debt_b": 8.49,
+   "dividend_annual": 1.24,
+   "dividend_note": "the dividend for 2012 (2012 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.485,
+     -4.4
+    ],
+    [
+     "Construction Products",
+     11.709,
+     -1.3
+    ],
+    [
+     "Building Distribution",
+     19.233,
+     -2.0
+    ],
+    [
+     "Packaging",
+     3.792,
+     3.5
+    ]
+   ],
+   "groups_basis": "FY12 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2012, risk factors)",
+   "pe_window_start": "2003-01-01",
+   "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
   }
  ],
  "prints": [
@@ -1185,6 +2026,978 @@
    "cf_pct": -43.0,
    "shares_m": 512.9,
    "next_print": "Q4 2009 print (full-year results, 25 February)"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-25",
+   "source": "SG17",
+   "released": "2010-02-25",
+   "release": "Feb 25, annual results",
+   "release_time": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9351.0,
+    "rev_prior_m": 10365.0,
+    "half": {
+     "sales": [
+      19071.0,
+      21659.0
+     ],
+     "op": [
+      1286.0,
+      1644.0
+     ],
+     "rec": [
+      407.0,
+      813.0
+     ],
+     "cf": [
+      1224.0,
+      1630.0
+     ]
+    }
+   },
+   "sales_b": 9.351,
+   "sales_pct": -9.8,
+   "lfl_pct": -8.8,
+   "lfl_quote": "Total Groupe 10 365 9 351 -9,8% -10,2% -8,8%",
+   "lfl_translation": "(table row) group total: -9.8% as reported, -10.2% at comparable structure, -8.8% at comparable structure and exchange rates",
+   "fwd_pct": -8.8,
+   "fwd_note": "like-for-like sales -8.8% as stated (comparable structure and exchange rates); -9.8% as reported",
+   "half": "H2 2009",
+   "results_new": true,
+   "op_margin": 6.74,
+   "op_margin_bp": -84.7,
+   "op_pct": -21.8,
+   "rec_pct": -49.9,
+   "rec_m": 407.0,
+   "rec_prior_m": 813.0,
+   "cf_pct": -24.9,
+   "shares_m": 512.9,
+   "next_print": "Q1 2010 print (first-quarter sales, 22 April)",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 1.2,
+    "revenue_eur_b": 37.786,
+    "shares_m": 514.2,
+    "prev_fy_op_margin": 5.86,
+    "prev_fy_rec_margin": 1.63,
+    "prev_fy_sales_growth": -13.7,
+    "prev_fy_op_growth": -39.3,
+    "prev_fy_rec_growth": -67.8,
+    "tax_rate": 0.4506,
+    "tax_note": "FY09 income tax €196M / (operating income €1,240M less net financial expense €805M)",
+    "fcf_label": "FY09",
+    "cf_b": 2.303,
+    "fcf_b": 1.054,
+    "net_debt_b": 8.554,
+    "groups": [
+     [
+      "Innovative Materials",
+      7.792,
+      -17.4
+     ],
+     [
+      "Construction Products",
+      10.414,
+      -14.4
+     ],
+     [
+      "Building Distribution",
+      17.101,
+      -12.2
+     ],
+     [
+      "Packaging",
+      3.445,
+      -3.8
+     ]
+    ],
+    "groups_basis": "FY09 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY09 operating result €2,216M / sales €37,786M",
+    "normalization_note": "FY09 from the Q4 2009 release (recurring EPS €1.20 on the shares in issue at year-end)"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-22",
+   "source": "SG19",
+   "released": "2010-04-22",
+   "release": "Apr 22, first-quarter sales",
+   "release_time": "released 2010-04-22 17:37 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 8737.0,
+    "rev_prior_m": 8782.0,
+    "half": {
+     "sales": [
+      19071.0,
+      21659.0
+     ],
+     "op": [
+      1286.0,
+      1644.0
+     ],
+     "rec": [
+      407.0,
+      813.0
+     ],
+     "cf": [
+      1224.0,
+      1630.0
+     ]
+    }
+   },
+   "sales_b": 8.737,
+   "sales_pct": -0.5,
+   "lfl_pct": -2.4,
+   "lfl_quote": "Les volumes sont en retrait de -1,7%, tandis que les prix de vente, qui se comparent à un premier trimestre 2009 élevé (+2,3%), s’érodent de -0,7%",
+   "lfl_translation": "volumes are down 1.7%, while selling prices, against a high first quarter of 2009 (+2.3%), slip 0.7%",
+   "fwd_pct": -2.4,
+   "fwd_note": "like-for-like sales -2.4% as stated (comparable structure and exchange rates; prices -0.7%, volumes -1.7%); -0.5% as reported",
+   "half": "H2 2009",
+   "results_new": false,
+   "op_margin": 6.74,
+   "op_margin_bp": -84.7,
+   "op_pct": -21.8,
+   "rec_pct": -49.9,
+   "rec_m": 407.0,
+   "rec_prior_m": 813.0,
+   "cf_pct": -24.9,
+   "shares_m": 512.9,
+   "next_print": "Q2 2010 print (half-year results, 29 July)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-29",
+   "source": "SG21",
+   "released": "2010-07-29",
+   "release": "Jul 29, half-year results",
+   "release_time": "released 2010-07-29 17:45 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10792.0,
+    "rev_prior_m": 9934.0,
+    "half": {
+     "sales": [
+      19529.0,
+      18715.0
+     ],
+     "op": [
+      1445.0,
+      930.0
+     ],
+     "rec": [
+      580.0,
+      210.0
+     ],
+     "cf": [
+      1431.0,
+      1079.0
+     ]
+    }
+   },
+   "sales_b": 10.792,
+   "sales_pct": 8.6,
+   "lfl_pct": 3.9,
+   "lfl_quote": "croissance interne de 3,9%",
+   "lfl_translation": "like-for-like growth of 3.9%",
+   "fwd_pct": 3.9,
+   "fwd_note": "like-for-like sales +3.9% as stated (comparable structure and exchange rates; prices +0.8%, volumes +3.1%); +8.6% as reported",
+   "half": "H1 2010",
+   "results_new": true,
+   "op_margin": 7.4,
+   "op_margin_bp": 243.0,
+   "op_pct": 55.4,
+   "rec_pct": 176.2,
+   "rec_m": 580.0,
+   "rec_prior_m": 210.0,
+   "cf_pct": 32.6,
+   "shares_m": 530.8,
+   "next_print": "Q3 2010 print (nine-month sales, 21 October)"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-21",
+   "source": "SG23",
+   "released": "2010-10-21",
+   "release": "Oct 21, nine-month sales",
+   "release_time": "released 2010-10-21 17:41 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10478.0,
+    "rev_prior_m": 9720.0,
+    "half": {
+     "sales": [
+      19529.0,
+      18715.0
+     ],
+     "op": [
+      1445.0,
+      930.0
+     ],
+     "rec": [
+      580.0,
+      210.0
+     ],
+     "cf": [
+      1431.0,
+      1079.0
+     ]
+    }
+   },
+   "sales_b": 10.478,
+   "sales_pct": 7.8,
+   "lfl_pct": 2.3,
+   "lfl_quote": "interne ressort à +2,3% (dont +0,7% en volumes et +1,6% en prix)",
+   "lfl_translation": "like-for-like growth comes to +2.3% (+0.7% volumes, +1.6% prices)",
+   "fwd_pct": 2.3,
+   "fwd_note": "like-for-like sales +2.3% as stated (comparable structure and exchange rates; prices +1.6%, volumes +0.7%); +7.8% as reported",
+   "half": "H1 2010",
+   "results_new": false,
+   "op_margin": 7.4,
+   "op_margin_bp": 243.0,
+   "op_pct": 55.4,
+   "rec_pct": 176.2,
+   "rec_m": 580.0,
+   "rec_prior_m": 210.0,
+   "cf_pct": 32.6,
+   "shares_m": 530.8,
+   "next_print": "Q4 2010 print (full-year results, 24 February)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-24",
+   "source": "SG24",
+   "released": "2011-02-24",
+   "release": "Feb 24, annual results",
+   "release_time": "released 2011-02-24 17:37 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10112.0,
+    "rev_prior_m": 9351.0,
+    "half": {
+     "sales": [
+      20590.0,
+      19071.0
+     ],
+     "op": [
+      1672.0,
+      1286.0
+     ],
+     "rec": [
+      755.0,
+      407.0
+     ],
+     "cf": [
+      1573.0,
+      1224.0
+     ]
+    }
+   },
+   "sales_b": 10.112,
+   "sales_pct": 8.1,
+   "lfl_pct": 3.3,
+   "lfl_quote": "s’est accélérée entre les 3ème et 4ème trimestres, passant de +2,3% à +3,3%",
+   "lfl_translation": "[like-for-like growth] accelerated between the third and fourth quarters, from +2.3% to +3.3%",
+   "fwd_pct": 3.3,
+   "fwd_note": "like-for-like sales +3.3% as stated (comparable structure and exchange rates); +8.1% as reported",
+   "half": "H2 2010",
+   "results_new": true,
+   "op_margin": 8.12,
+   "op_margin_bp": 137.7,
+   "op_pct": 30.0,
+   "rec_pct": 85.5,
+   "rec_m": 755.0,
+   "rec_prior_m": 407.0,
+   "cf_pct": 28.5,
+   "shares_m": 530.8,
+   "next_print": "Q1 2011 print (first-quarter sales, 28 April)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 2.51,
+    "revenue_eur_b": 40.119,
+    "shares_m": 531.9,
+    "prev_fy_op_margin": 7.77,
+    "prev_fy_rec_margin": 3.33,
+    "prev_fy_sales_growth": 6.2,
+    "prev_fy_op_growth": 40.7,
+    "prev_fy_rec_growth": 116.4,
+    "tax_rate": 0.3232,
+    "tax_note": "FY10 income tax €577M / (operating income €2,524M less net financial expense €739M)",
+    "fcf_label": "FY10",
+    "cf_b": 3.004,
+    "fcf_b": 1.554,
+    "net_debt_b": 7.168,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.283,
+      12.3
+     ],
+     [
+      "Construction Products",
+      10.94,
+      0.0
+     ],
+     [
+      "Building Distribution",
+      17.326,
+      -1.5
+     ],
+     [
+      "Packaging",
+      3.553,
+      0.2
+     ]
+    ],
+    "groups_basis": "FY10 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY10 operating result €3,117M / sales €40,119M",
+    "normalization_note": "FY10 from the Q4 2010 release (recurring EPS €2.51 on the shares in issue at year-end)"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-28",
+   "source": "SG26",
+   "released": "2011-04-28",
+   "release": "Apr 28, first-quarter sales",
+   "release_time": "released 2011-04-28 17:52 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9799.0,
+    "rev_prior_m": 8737.0,
+    "half": {
+     "sales": [
+      20590.0,
+      19071.0
+     ],
+     "op": [
+      1672.0,
+      1286.0
+     ],
+     "rec": [
+      755.0,
+      407.0
+     ],
+     "cf": [
+      1573.0,
+      1224.0
+     ]
+    }
+   },
+   "sales_b": 9.799,
+   "sales_pct": 12.2,
+   "lfl_pct": 9.6,
+   "lfl_quote": "(taux de change et périmètre comparables) sont donc identiques, et s’élèvent à +9,6%",
+   "lfl_translation": "[growth at constant and at comparable exchange rates and structure] is therefore the same, at +9.6%",
+   "fwd_pct": 9.6,
+   "fwd_note": "like-for-like sales +9.6% as stated (comparable structure and exchange rates; prices +2.0%, volumes +7.6%); +12.2% as reported",
+   "half": "H2 2010",
+   "results_new": false,
+   "op_margin": 8.12,
+   "op_margin_bp": 137.7,
+   "op_pct": 30.0,
+   "rec_pct": 85.5,
+   "rec_m": 755.0,
+   "rec_prior_m": 407.0,
+   "cf_pct": 28.5,
+   "shares_m": 530.8,
+   "next_print": "Q2 2011 print (half-year results, 28 July)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-28",
+   "source": "SG29",
+   "released": "2011-07-28",
+   "release": "Jul 28, half-year results",
+   "release_time": "released 2011-07-28 18:05 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11076.0,
+    "rev_prior_m": 10792.0,
+    "half": {
+     "sales": [
+      20875.0,
+      19529.0
+     ],
+     "op": [
+      1720.0,
+      1445.0
+     ],
+     "rec": [
+      902.0,
+      580.0
+     ],
+     "cf": [
+      1721.0,
+      1431.0
+     ]
+    }
+   },
+   "sales_b": 11.076,
+   "sales_pct": 2.6,
+   "lfl_pct": 4.4,
+   "lfl_quote": "interne de 4,4%, à laquelle ont contribué tous les pôles",
+   "lfl_translation": "like-for-like growth of 4.4%, to which all divisions contributed",
+   "fwd_pct": 4.4,
+   "fwd_note": "like-for-like sales +4.4% as stated (comparable structure and exchange rates; prices +2.8%); +2.6% as reported",
+   "half": "H1 2011",
+   "results_new": true,
+   "op_margin": 8.24,
+   "op_margin_bp": 84.0,
+   "op_pct": 19.0,
+   "rec_pct": 55.5,
+   "rec_m": 902.0,
+   "rec_prior_m": 580.0,
+   "cf_pct": 20.3,
+   "shares_m": 535.3,
+   "next_print": "Q3 2011 print (nine-month sales, 25 October)"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-25",
+   "source": "SG30",
+   "released": "2011-10-25",
+   "release": "Oct 25, nine-month sales",
+   "release_time": "released 2011-10-25 17:46 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10754.0,
+    "rev_prior_m": 10478.0,
+    "half": {
+     "sales": [
+      20875.0,
+      19529.0
+     ],
+     "op": [
+      1720.0,
+      1445.0
+     ],
+     "rec": [
+      902.0,
+      580.0
+     ],
+     "cf": [
+      1721.0,
+      1431.0
+     ]
+    }
+   },
+   "sales_b": 10.754,
+   "sales_pct": 2.6,
+   "lfl_pct": 4.1,
+   "lfl_quote": "Croissance interne : +5,8%, dont +4,1% au 3ème trimestre (après +4,4% au 2ème trimestre)",
+   "lfl_translation": "like-for-like growth +5.8%, of which +4.1% in the third quarter (after +4.4% in the second)",
+   "fwd_pct": 4.1,
+   "fwd_note": "like-for-like sales +4.1% as stated (comparable structure and exchange rates; prices +2.9%, volumes +1.2%); +2.6% as reported",
+   "half": "H1 2011",
+   "results_new": false,
+   "op_margin": 8.24,
+   "op_margin_bp": 84.0,
+   "op_pct": 19.0,
+   "rec_pct": 55.5,
+   "rec_m": 902.0,
+   "rec_prior_m": 580.0,
+   "cf_pct": 20.3,
+   "shares_m": 535.3,
+   "next_print": "Q4 2011 print (full-year results, 16 February)"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-16",
+   "source": "SG31",
+   "released": "2012-02-16",
+   "release": "Feb 16, annual results",
+   "release_time": "released 2012-02-16 17:49 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10487.0,
+    "rev_prior_m": 10112.0,
+    "half": {
+     "sales": [
+      21241.0,
+      20590.0
+     ],
+     "op": [
+      1721.0,
+      1672.0
+     ],
+     "rec": [
+      834.0,
+      755.0
+     ],
+     "cf": [
+      1700.0,
+      1573.0
+     ]
+    }
+   },
+   "sales_b": 10.487,
+   "sales_pct": 3.7,
+   "lfl_pct": 2.8,
+   "lfl_quote": "croissance interne a ralenti entre les 3ème et 4ème trimestres, passant de +4,1% à +2,8%",
+   "lfl_translation": "like-for-like growth slowed between the third and fourth quarters, from +4.1% to +2.8%",
+   "fwd_pct": 2.8,
+   "fwd_note": "like-for-like sales +2.8% as stated (comparable structure and exchange rates); +3.7% as reported",
+   "half": "H2 2011",
+   "results_new": true,
+   "op_margin": 8.1,
+   "op_margin_bp": -1.8,
+   "op_pct": 2.9,
+   "rec_pct": 10.5,
+   "rec_m": 834.0,
+   "rec_prior_m": 755.0,
+   "cf_pct": 8.1,
+   "shares_m": 535.6,
+   "next_print": "Q1 2012 print (first-quarter sales, 3 May)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 3.24,
+    "revenue_eur_b": 42.116,
+    "shares_m": 535.8,
+    "prev_fy_op_margin": 8.17,
+    "prev_fy_rec_margin": 4.12,
+    "prev_fy_sales_growth": 5.0,
+    "prev_fy_op_growth": 10.4,
+    "prev_fy_rec_growth": 30.0,
+    "tax_rate": 0.3267,
+    "tax_note": "FY11 income tax €656M / (operating income €2,646M less net financial expense €638M)",
+    "fcf_label": "FY11",
+    "cf_b": 3.421,
+    "fcf_b": 1.485,
+    "net_debt_b": 8.095,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.596,
+      5.8
+     ],
+     [
+      "Construction Products",
+      11.426,
+      4.4
+     ],
+     [
+      "Building Distribution",
+      18.492,
+      5.5
+     ],
+     [
+      "Packaging",
+      3.628,
+      3.0
+     ]
+    ],
+    "groups_basis": "FY11 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY11 operating result €3,441M / sales €42,116M",
+    "normalization_note": "FY11 from the Q4 2011 release (recurring EPS €3.24 on the shares in issue at year-end)"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-05-03",
+   "source": "SG33",
+   "released": "2012-05-03",
+   "release": "May 3, first-quarter sales",
+   "release_time": "released 2012-05-03 17:36 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10162.0,
+    "rev_prior_m": 9799.0,
+    "half": {
+     "sales": [
+      21241.0,
+      20590.0
+     ],
+     "op": [
+      1721.0,
+      1672.0
+     ],
+     "rec": [
+      834.0,
+      755.0
+     ],
+     "cf": [
+      1700.0,
+      1573.0
+     ]
+    }
+   },
+   "sales_b": 10.162,
+   "sales_pct": 3.7,
+   "lfl_pct": 0.9,
+   "lfl_quote": "A structure et taux de change comparables, le chiffre d’affaires progresse donc de +0,9%",
+   "lfl_translation": "at comparable structure and exchange rates sales therefore grow 0.9%",
+   "fwd_pct": 0.9,
+   "fwd_note": "like-for-like sales +0.9% as stated (comparable structure and exchange rates; prices +2.4%, volumes -1.5%); +3.7% as reported",
+   "half": "H2 2011",
+   "results_new": false,
+   "op_margin": 8.1,
+   "op_margin_bp": -1.8,
+   "op_pct": 2.9,
+   "rec_pct": 10.5,
+   "rec_m": 834.0,
+   "rec_prior_m": 755.0,
+   "cf_pct": 8.1,
+   "shares_m": 535.6,
+   "next_print": "Q2 2012 print (half-year results, 26 July)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-26",
+   "source": "SG35",
+   "released": "2012-07-26",
+   "release": "Jul 26, half-year results",
+   "release_time": "released 2012-07-26 17:41 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11428.0,
+    "rev_prior_m": 11076.0,
+    "half": {
+     "sales": [
+      21590.0,
+      20875.0
+     ],
+     "op": [
+      1512.0,
+      1720.0
+     ],
+     "rec": [
+      651.0,
+      902.0
+     ],
+     "cf": [
+      1462.0,
+      1721.0
+     ]
+    }
+   },
+   "sales_b": 11.428,
+   "sales_pct": 3.2,
+   "lfl_pct": -2.3,
+   "lfl_quote": "chiffre d’affaires a en effet baissé de 2,3% à données comparables (-4,2% en volumes et +1,9% en prix)",
+   "lfl_translation": "sales indeed fell 2.3% like for like (-4.2% volumes, +1.9% prices)",
+   "fwd_pct": -2.3,
+   "fwd_note": "like-for-like sales -2.3% as stated (comparable structure and exchange rates; prices +1.9%, volumes -4.2%); +3.2% as reported",
+   "half": "H1 2012",
+   "results_new": true,
+   "op_margin": 7.0,
+   "op_margin_bp": -123.6,
+   "op_pct": -12.1,
+   "rec_pct": -27.8,
+   "rec_m": 651.0,
+   "rec_prior_m": 902.0,
+   "cf_pct": -15.0,
+   "shares_m": 531.1,
+   "next_print": "Q3 2012 print (nine-month sales, 25 October)"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-25",
+   "source": "SG36",
+   "released": "2012-10-25",
+   "release": "Oct 25, nine-month sales",
+   "release_time": "released 2012-10-25 18:10 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10951.0,
+    "rev_prior_m": 10754.0,
+    "half": {
+     "sales": [
+      21590.0,
+      20875.0
+     ],
+     "op": [
+      1512.0,
+      1720.0
+     ],
+     "rec": [
+      651.0,
+      902.0
+     ],
+     "cf": [
+      1462.0,
+      1721.0
+     ]
+    }
+   },
+   "sales_b": 10.951,
+   "sales_pct": 1.8,
+   "lfl_pct": -3.8,
+   "lfl_quote": "interne de -3,8% (dont -5,3% en volumes et +1,5% en prix)",
+   "lfl_translation": "like-for-like growth of -3.8% (-5.3% volumes, +1.5% prices)",
+   "fwd_pct": -3.8,
+   "fwd_note": "like-for-like sales -3.8% as stated (comparable structure and exchange rates; prices +1.5%, volumes -5.3%); +1.8% as reported",
+   "half": "H1 2012",
+   "results_new": false,
+   "op_margin": 7.0,
+   "op_margin_bp": -123.6,
+   "op_pct": -12.1,
+   "rec_pct": -27.8,
+   "rec_m": 651.0,
+   "rec_prior_m": 902.0,
+   "cf_pct": -15.0,
+   "shares_m": 531.1,
+   "next_print": "Q4 2012 print (full-year results, 20 February)"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-20",
+   "source": "SG39",
+   "released": "2013-02-20",
+   "release": "Feb 20, annual results",
+   "release_time": "released 2013-02-20 18:14 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10657.0,
+    "rev_prior_m": 10487.0,
+    "half": {
+     "sales": [
+      21608.0,
+      21241.0
+     ],
+     "op": [
+      1369.0,
+      1721.0
+     ],
+     "rec": [
+      475.0,
+      834.0
+     ],
+     "cf": [
+      1329.0,
+      1700.0
+     ]
+    }
+   },
+   "sales_b": 10.657,
+   "sales_pct": 1.6,
+   "lfl_pct": -2.1,
+   "lfl_quote": "Total Groupe 10 487 10 657 +1,6% -0,9% -2,1%",
+   "lfl_translation": "(table row) group total: +1.6% as reported, -0.9% at comparable structure, -2.1% at comparable structure and exchange rates",
+   "fwd_pct": -2.1,
+   "fwd_note": "like-for-like sales -2.1% as stated (comparable structure and exchange rates); +1.6% as reported",
+   "half": "H2 2012",
+   "results_new": true,
+   "op_margin": 6.34,
+   "op_margin_bp": -176.7,
+   "op_pct": -20.5,
+   "rec_pct": -43.0,
+   "rec_m": 475.0,
+   "rec_prior_m": 834.0,
+   "cf_pct": -21.8,
+   "shares_m": 531.1,
+   "next_print": "Q1 2013 print (first-quarter sales, 25 April)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 2.12,
+    "revenue_eur_b": 43.198,
+    "shares_m": 531.1,
+    "prev_fy_op_margin": 6.67,
+    "prev_fy_rec_margin": 2.61,
+    "prev_fy_sales_growth": 2.6,
+    "prev_fy_op_growth": -16.3,
+    "prev_fy_rec_growth": -35.1,
+    "tax_rate": 0.3778,
+    "tax_note": "FY12 income tax €476M / (operating income €1,984M less net financial expense €724M)",
+    "fcf_label": "FY12",
+    "cf_b": 2.791,
+    "fcf_b": 1.018,
+    "net_debt_b": 8.49,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.485,
+      -4.4
+     ],
+     [
+      "Construction Products",
+      11.709,
+      -1.3
+     ],
+     [
+      "Building Distribution",
+      19.233,
+      -2.0
+     ],
+     [
+      "Packaging",
+      3.792,
+      3.5
+     ]
+    ],
+    "groups_basis": "FY12 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY12 operating result €2,881M / sales €43,198M",
+    "normalization_note": "FY12 from the Q4 2012 release (recurring EPS €2.12 on the shares in issue at year-end)"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-25",
+   "source": "SG41",
+   "released": "2013-04-25",
+   "release": "Apr 25, first-quarter sales",
+   "release_time": "released 2013-04-25 17:57 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9674.0,
+    "rev_prior_m": 10162.0,
+    "half": {
+     "sales": [
+      21608.0,
+      21241.0
+     ],
+     "op": [
+      1369.0,
+      1721.0
+     ],
+     "rec": [
+      475.0,
+      834.0
+     ],
+     "cf": [
+      1329.0,
+      1700.0
+     ]
+    }
+   },
+   "sales_b": 9.674,
+   "sales_pct": -4.8,
+   "lfl_pct": -5.4,
+   "lfl_quote": "recule donc de 5,4%. Les volumes sont en retrait de 6,3%, tandis que les prix de vente progressent de +0,9%",
+   "lfl_translation": "[sales] therefore fall 5.4%; volumes are down 6.3%, while selling prices rise 0.9%",
+   "fwd_pct": -5.4,
+   "fwd_note": "like-for-like sales -5.4% as stated (comparable structure and exchange rates; prices +0.9%, volumes -6.3%); -4.8% as reported",
+   "half": "H2 2012",
+   "results_new": false,
+   "op_margin": 6.34,
+   "op_margin_bp": -176.7,
+   "op_pct": -20.5,
+   "rec_pct": -43.0,
+   "rec_m": 475.0,
+   "rec_prior_m": 834.0,
+   "cf_pct": -21.8,
+   "shares_m": 531.1,
+   "next_print": "Q2 2013 print (half-year results, 24 July)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-24",
+   "source": "SG44",
+   "released": "2013-07-24",
+   "release": "Jul 24, half-year results (H1 2012 restated for IAS 19)",
+   "release_time": "released 2013-07-24 18:40 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11097.0,
+    "rev_prior_m": 11428.0,
+    "half": {
+     "sales": [
+      20771.0,
+      21590.0
+     ],
+     "op": [
+      1260.0,
+      1494.0
+     ],
+     "rec": [
+      422.0,
+      608.0
+     ],
+     "cf": [
+      1146.0,
+      1419.0
+     ]
+    }
+   },
+   "sales_b": 11.097,
+   "sales_pct": -2.9,
+   "lfl_pct": -1.2,
+   "lfl_quote": "(-1,2%, dont -2,2% en volumes et +1,0% en prix)",
+   "lfl_translation": "(-1.2%: -2.2% volumes, +1.0% prices)",
+   "fwd_pct": -1.2,
+   "fwd_note": "like-for-like sales -1.2% as stated (comparable structure and exchange rates; prices +1.0%, volumes -2.2%); -2.9% as reported",
+   "half": "H1 2013",
+   "results_new": true,
+   "op_margin": 6.07,
+   "op_margin_bp": -85.4,
+   "op_pct": -15.7,
+   "rec_pct": -30.6,
+   "rec_m": 422.0,
+   "rec_prior_m": 608.0,
+   "cf_pct": -19.2,
+   "shares_m": 552.8,
+   "next_print": "Q3 2013 print (nine-month sales, 24 October)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-24",
+   "source": "SG45",
+   "released": "2013-10-24",
+   "release": "Oct 24, nine-month sales",
+   "release_time": "released 2013-10-24 18:40 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10802.0,
+    "rev_prior_m": 10951.0,
+    "half": {
+     "sales": [
+      20771.0,
+      21590.0
+     ],
+     "op": [
+      1260.0,
+      1494.0
+     ],
+     "rec": [
+      422.0,
+      608.0
+     ],
+     "cf": [
+      1146.0,
+      1419.0
+     ]
+    }
+   },
+   "sales_b": 10.802,
+   "sales_pct": -1.4,
+   "lfl_pct": 3.1,
+   "lfl_quote": "Redressement de l’activité au 3ème trimestre avec +3,1% de croissance interne",
+   "lfl_translation": "business recovers in the third quarter, with +3.1% like-for-like growth",
+   "fwd_pct": 3.1,
+   "fwd_note": "like-for-like sales +3.1% as stated (comparable structure and exchange rates; prices +0.9%, volumes +2.2%); -1.4% as reported",
+   "half": "H1 2013",
+   "results_new": false,
+   "op_margin": 6.07,
+   "op_margin_bp": -85.4,
+   "op_pct": -15.7,
+   "rec_pct": -30.6,
+   "rec_m": 422.0,
+   "rec_prior_m": 608.0,
+   "cf_pct": -19.2,
+   "shares_m": 552.8,
+   "next_print": "Q4 2013 print (full-year results, 19 February)"
   }
  ],
  "guides": [
@@ -1251,6 +3064,134 @@
    "doc": "Q3 2009 document",
    "words": "le résultat d’exploitation et le résultat net courant du 2nd semestre seront supérieurs à ceux du 1er semestre",
    "translation": "the operating result and recurring net income of the second half will be above those of the first half"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-25",
+   "source": "SG17",
+   "doc": "Q4 2009 document",
+   "words": "une forte croissance de son résultat d’exploitation, à taux de change constants",
+   "translation": "strong growth in its operating result, at constant exchange rates"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-22",
+   "source": "SG19",
+   "doc": "Q1 2010 document",
+   "words": "une forte croissance de son résultat d’exploitation, à taux de change constants",
+   "translation": "strong growth in its operating result, at constant exchange rates"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-29",
+   "source": "SG21",
+   "doc": "Q2 2010 document",
+   "words": "confirme son objectif d’une forte croissance de son résultat d’exploitation, à taux de change constants (taux de change de 2009), avec un résultat d’exploitation du second semestre légèrement supérieur à celui du premier",
+   "translation": "confirms its objective of strong growth in its operating result, at constant exchange rates (2009 rates), with a second-half operating result slightly above the first half's"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-21",
+   "source": "SG23",
+   "doc": "Q3 2010 document",
+   "words": "une forte croissance de son résultat d’exploitation, à taux de change constants (taux de change de 2009), avec un résultat d’exploitation du second semestre légèrement supérieur à celui du premier",
+   "translation": "strong growth in its operating result, at constant exchange rates (2009 rates), with a second-half operating result slightly above the first half's"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-24",
+   "source": "SG24",
+   "doc": "Q4 2010 document",
+   "words": "une croissance à deux chiffres de son résultat d’exploitation (à taux de change constants*)",
+   "translation": "double-digit growth in its operating result (at constant exchange rates)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-28",
+   "source": "SG26",
+   "doc": "Q1 2011 document",
+   "words": "nous confirmons nos objectifs 2011 d’une croissance interne soutenue et d’une croissance à deux chiffres de notre résultat d’exploitation",
+   "translation": "we confirm our 2011 objectives of sustained like-for-like growth and double-digit growth in our operating result"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-28",
+   "source": "SG29",
+   "doc": "Q2 2011 document",
+   "words": "une croissance à deux chiffres de son résultat d’exploitation (à taux de change constants*)",
+   "translation": "double-digit growth in its operating result (at constant exchange rates)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-25",
+   "source": "SG30",
+   "doc": "Q3 2011 document",
+   "words": "nos objectifs d’une croissance interne soutenue et d’une croissance à deux chiffres de notre résultat d’exploitation",
+   "translation": "our objectives of sustained like-for-like growth and double-digit growth in our operating result"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-16",
+   "source": "SG31",
+   "doc": "Q4 2011 document",
+   "words": "une bonne résistance de son résultat d’exploitation et de sa rentabilité",
+   "translation": "good resilience of its operating result and profitability"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-03",
+   "source": "SG33",
+   "doc": "Q1 2012 document",
+   "words": "une bonne résistance de son résultat d’exploitation et de sa rentabilité",
+   "translation": "good resilience of its operating result and profitability"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-26",
+   "source": "SG35",
+   "doc": "Q2 2012 document",
+   "words": "un résultat d’exploitation du second semestre en baisse modérée par rapport à celui du 1er semestre 2012",
+   "translation": "a second-half operating result moderately below that of the first half of 2012"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-25",
+   "source": "SG36",
+   "doc": "Q3 2012 document",
+   "words": "le Groupe maintient globalement ses objectifs, avec néanmoins une baisse du résultat d’exploitation du second semestre (par rapport au premier) un peu plus prononcée qu’anticipé fin juillet",
+   "translation": "the Group broadly keeps its objectives, with however a fall in the second-half operating result (against the first) a little sharper than expected at the end of July"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-20",
+   "source": "SG39",
+   "doc": "Q4 2012 document",
+   "words": "un redressement de son résultat d’exploitation au second semestre, après un point bas atteint entre mi-2012 et mi-2013",
+   "translation": "a recovery in its operating result in the second half, after a low point reached between mid-2012 and mid-2013"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-25",
+   "source": "SG41",
+   "doc": "Q1 2013 document",
+   "words": "un redressement de son résultat d’exploitation au second semestre, après un point bas atteint entre mi-2012 et mi-2013",
+   "translation": "a recovery in its operating result in the second half, after a low point reached between mid-2012 and mid-2013"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-24",
+   "source": "SG44",
+   "doc": "Q2 2013 document",
+   "words": "un redressement de son résultat d’exploitation au second semestre, après un point bas atteint au premier semestre 2013",
+   "translation": "a recovery in its operating result in the second half, after a low point reached in the first half of 2013"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-24",
+   "source": "SG45",
+   "doc": "Q3 2013 document",
+   "words": "un redressement du résultat d’exploitation au 2nd semestre après un point bas atteint au 1er semestre 2013, à un niveau qui montrera une progression par rapport au 2nd semestre 2012",
+   "translation": "a recovery in the operating result in the second half after a low point in the first half of 2013, to a level that will show progress on the second half of 2012"
   }
  ],
  "dividends": [
@@ -1259,6 +3200,30 @@
    "source": "SG11",
    "annual": 1.0,
    "note": "the dividend for 2008 management recommends ('un dividende par action de 1,00 €')"
+  },
+  {
+   "published": "2010-02-25",
+   "source": "SG17",
+   "annual": 1.0,
+   "note": "the dividend for 2009 the board proposes ('de 1 euro par action, inchangé par rapport à l’an dernier'), in cash or in shares at the shareholder's choice"
+  },
+  {
+   "published": "2011-02-24",
+   "source": "SG24",
+   "annual": 1.15,
+   "note": "the dividend for 2010 the board proposes ('dividende par action de 1,15 euro, en augmentation de 15% sur celui de l’an dernier'), in cash"
+  },
+  {
+   "published": "2012-02-16",
+   "source": "SG31",
+   "annual": 1.24,
+   "note": "the dividend for 2011 the board proposes ('dividende par action de 1,24 euro, en augmentation de 8% sur celui de l’an dernier'), in cash"
+  },
+  {
+   "published": "2013-02-20",
+   "source": "SG39",
+   "annual": 1.24,
+   "note": "the dividend for 2012 the board proposes ('de distribuer un dividende de 1,24 euro par action, inchangé par rapport à l’an dernier'), in cash or in shares at the shareholder's choice"
   }
  ],
  "notes": [
@@ -1297,6 +3262,90 @@
    "published": "2009-03-18",
    "source": "SG12",
    "text": "Capital increase closed: 108.0M new shares at €14 (2 for 7); prices are as traded and per-share figures as published, on the shares before the issue"
+  },
+  {
+   "kind": "rights",
+   "published": "2010-02-26",
+   "source": "SG17",
+   "text": "Per-share figures stand as published: 2009's recurring EPS (€1.20) is on the 512.9M shares after the capital increase of early 2009 (108.0M new shares at €14), 2008's (€5.00) and earlier years' on the shares before it; prices are as traded"
+  },
+  {
+   "kind": "fine",
+   "published": "2010-04-06",
+   "source": "SG18",
+   "text": "European Commission car-glass fine (€896M, under appeal, a bank guarantee standing in place of payment): €991M provided at the end of 2009"
+  },
+  {
+   "kind": "shares",
+   "published": "2010-07-01",
+   "source": "SG20",
+   "text": "72.1% of the dividend for 2009 is paid in shares: 12.9M new shares, which makes 530.8M in issue"
+  },
+  {
+   "kind": "packaging",
+   "published": "2010-10-14",
+   "source": "SG22",
+   "text": "Packaging: preparatory work has begun for a possible listing of the division (€3.445B of sales in 2009)"
+  },
+  {
+   "kind": "fine",
+   "published": "2011-03-31",
+   "source": "SG25",
+   "text": "European Commission car-glass fine (€896M, under appeal, a bank guarantee standing in place of payment): €1,029M provided at the end of 2010"
+  },
+  {
+   "kind": "packaging",
+   "published": "2011-06-07",
+   "source": "SG27",
+   "text": "Packaging: the listing of Verallia, the division, is launched: 40% of its capital offered at €29.50 to €36.00 a share, €785M to €958M"
+  },
+  {
+   "kind": "packaging",
+   "published": "2011-06-21",
+   "source": "SG28",
+   "text": "Packaging: the listing of Verallia, the division, is postponed because of very unfavourable market conditions"
+  },
+  {
+   "kind": "fine",
+   "published": "2012-03-27",
+   "source": "SG32",
+   "text": "European Commission car-glass fine (€896M, under appeal, a bank guarantee standing in place of payment): €1,066M provided at the end of 2011"
+  },
+  {
+   "kind": "shares",
+   "published": "2012-06-04",
+   "source": "SG34",
+   "text": "9.5M treasury shares were cancelled on 31 May 2012, which leaves 531.1M in issue"
+  },
+  {
+   "kind": "packaging",
+   "published": "2013-01-14",
+   "source": "SG37",
+   "text": "Packaging: a firm offer from Ardagh for Verallia North America at $1,694M (about €1,275M, 6.5 times its 2012 EBITDA)"
+  },
+  {
+   "kind": "packaging",
+   "published": "2013-01-18",
+   "source": "SG38",
+   "text": "Packaging: Ardagh's offer for Verallia North America is accepted, $1,694M (about €1,275M), subject to the U.S. antitrust authorities"
+  },
+  {
+   "kind": "fine",
+   "published": "2013-04-02",
+   "source": "SG40",
+   "text": "European Commission car-glass fine (€896M, under appeal, a bank guarantee standing in place of payment): €1,098M provided at the end of 2012; the EU General Court heard the case on 11 December 2012, its ruling expected within six to twelve months"
+  },
+  {
+   "kind": "packaging",
+   "published": "2013-07-02",
+   "source": "SG42",
+   "text": "Packaging: the U.S. Federal Trade Commission decided on 1 July 2013 to go to court to suspend the sale of Verallia North America to Ardagh ($1,694M); both companies contest it"
+  },
+  {
+   "kind": "shares",
+   "published": "2013-07-04",
+   "source": "SG43",
+   "text": "72.5% of the dividend for 2012 is paid in shares: 16.9M new shares, which makes 552.7M in issue"
   }
  ],
  "events": [],
@@ -1763,6 +3812,108 @@
    "published": "2009-03-26",
    "source": "SG13",
    "value": 0.9085
+  }
+ },
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/sgo/gen_sgo_2010.py from the French registers (retro/README.md, 'SGO 2010-2013'). Method r2. Do not edit by hand.",
+ "price_basis_2010_2013": {
+  "yahoo_symbol": "SGO.PA",
+  "yearly_high_low": {
+   "2009": [
+    40.65,
+    16.65
+   ],
+   "2010": [
+    40.54,
+    27.81
+   ],
+   "2011": [
+    47.64,
+    26.07
+   ],
+   "2012": [
+    37.625,
+    23.9
+   ]
+  },
+  "sources": {
+   "2009": "SG18",
+   "2010": "SG40",
+   "2011": "SG40",
+   "2012": "SG40"
+  },
+  "note": "each year's high and low on Euronext Paris as the documents de référence print them; Yahoo's match to the cent, and its last closes of 2009 and 2011 too. It has no bar for 2010-12-31 and 2012-12-31, two sessions the documents quote (38.50 and 32.22)"
+ },
+ "theme_reads": [
+  {
+   "theme": "CLOUD",
+   "published": "2010-04-06",
+   "source": "SG18",
+   "applies": false,
+   "text": "the document de référence 2009 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2011-03-31",
+   "source": "SG25",
+   "applies": false,
+   "text": "the document de référence 2010 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2012-03-27",
+   "source": "SG32",
+   "applies": false,
+   "text": "the document de référence 2011 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2013-04-02",
+   "source": "SG40",
+   "applies": false,
+   "text": "the document de référence 2012 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  }
+ ],
+ "one_off_tests_2010_2013": {
+  "2009": {
+   "published": "2010-02-25",
+   "source": "SG17",
+   "eps_recurring": 1.2,
+   "eps_reported": 0.39,
+   "disposals_and_write_downs_m": -380.0,
+   "reported_under_half": true,
+   "reported_over_double": false,
+   "note": "EPS as reported is under half the recurring figure, but the company publishes the figure without the one-offs, so the year stays in the history on recurring EPS (the one-off rule excludes only a year with no such figure)"
+  },
+  "2010": {
+   "published": "2011-02-24",
+   "source": "SG24",
+   "eps_recurring": 2.51,
+   "eps_reported": 2.13,
+   "disposals_and_write_downs_m": -147.0,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2011": {
+   "published": "2012-02-16",
+   "source": "SG31",
+   "eps_recurring": 3.24,
+   "eps_reported": 2.4,
+   "disposals_and_write_downs_m": -400.0,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2012": {
+   "published": "2013-02-20",
+   "source": "SG39",
+   "eps_recurring": 2.12,
+   "eps_reported": 1.44,
+   "disposals_and_write_downs_m": -390.0,
+   "reported_under_half": false,
+   "reported_over_double": false
   }
  }
 }
