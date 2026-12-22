@@ -76260,6 +76260,9 @@ which the exception does not cover. "INCIVEK" and "KALYDECO" join the anachronis
 
 The dates are weak evidence for a P/E model: one $0.14 year carries every price in them.
 
+Outcomes were computed after this section and the firewall result were committed. They are in
+[FINDINGS.md](../staging/retrospective/VRTX/FINDINGS.md), hindsight only.
+
 <!-- end of VRTX -->
 
 ## GILD (Gilead Sciences, Inc.): the hundred-and-ninth ticker, in staging
