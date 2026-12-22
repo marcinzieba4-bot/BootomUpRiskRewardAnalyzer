@@ -4442,15 +4442,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ELV notes end -->
 
 <!-- VRTX notes start -->
-  VRTX (Vertex Pharmaceuticals Incorporated, Nasdaq: VRTX, CIK 875320), the hundred-and-eighth ticker, is set up in `staging/retrospective/VRTX`
-  with no model yet: all 314 weekly dates of 2008-01-04 to 2013-12-31 are refused (`GATE.md` gives each reason; the MRNA, CHTR and FANG set-up).
-  Every year from 1997 to 2010 and 2012 is a loss. 2011's GAAP $0.14 is the only positive year, and the one-off test excludes it: the lines the
-  Q4 2011 release lists net to a $201.3M benefit after tax (milestones against an impairment), and without them the year is a $171.8M loss. The
-  company's $0.08 also removes stock-based compensation, which recurs. This is the deciding call: 2011 kept would let 101 dates pass from
-  2012-02-03. 1993's profit is outside every ten-year history, and interim profits are not years.
-  Yahoo records one split (2-for-1, 2000-08-24) and no dividend. The builder stops at the first date that passes, because no print, guide or
-  signal is transcribed; the engine (the MRNA short-history code path, thresholds unset) refuses to run. To extend: `gen_vrtx_1417.py` appends the
-  later 10-Ks, Q4 releases, one-off tests and interims, and `GATE_RANGES` grows (retro/README.md, "VRTX", "VRTX 2008-2013").
+  VRTX (Vertex Pharmaceuticals Incorporated, Nasdaq: VRTX, CIK 875320), the hundred-and-eighth ticker, sits in `staging/retrospective/VRTX`:
+  101 dates, 2012-02-03 to 2013-12-31, and 213 earlier ones refused (`GATE.md`; losses only from 1997 to 2010). **The models rest on an exception
+  by the owner (2026-12-22, before any model or outcome): 2011's GAAP $0.14 anchors although the one-off test excludes it** (listed one-offs net to
+  a $201.3M benefit; without them a $171.8M loss). VRTX and 2011 only; every model says "OWNER EXCEPTION"; `build_vrtx.py --rule` shows the
+  rule without it (all 314 refused). Never carry it to another ticker or year.
+  The MRNA short-history path: history and window from FY2011, FY2012 a loss (ex-FY12 from 2013-01-30), BASE on the year's revenue guide (INCIVEK
+  sales for 2012, total revenue for 2013), VRTX's own rule T (2001-2010). CHEAP 43, FAIR 7, RICH 51. One EPS year carries every price, so the
+  classes are weak evidence; the INCIVEK guide's base moves 36 of them. Yahoo has one split (2000) and no dividend. To extend:
+  `gen_vrtx_1417.py`, and a one-off test for each new positive year (retro/README.md, "VRTX", "VRTX 2008-2013"). FINDINGS.md is hindsight only.
 <!-- VRTX notes end -->
 
 <!-- GILD notes start -->
