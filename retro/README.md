@@ -76147,6 +76147,7 @@ python3 retro/tools/leak_scan.py NOV && python3 retro/tools/forward_refs.py NOV
 for c in 2008-01-04 2008-01-15 2008-01-31 2008-02-11 2008-04-30 2008-08-07 2008-10-30 2009-01-29 2009-02-10 2009-04-30 2009-08-06 2009-10-29 \
          2010-01-01; do python3 retro/tools/firewall.py $c NOV; done   # one at a time
 python3 retro/generators/nov/outcome_nov.py staging/retrospective/NOV/20*/   # not 'retro_tool.py outcome': see "Prices"
+python3 retro/retro_tool.py --archive staging/retrospective series NOV && python3 retro/generators/nov/outcome_nov.py --series
 ```
 
 **Filings read.** The seven annual reports of FY2002-FY2008 (the last three are the vintages), the
