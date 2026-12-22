@@ -73421,6 +73421,172 @@ cut (display only).
 
 The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
 
+### BSX 2018-2021: four more vintages, FY2017 and FY2019 excluded as distorted (FY2019 by the mirror test), FY2018 kept at GAAP, the regional dollars again, reported-growth quarter guides, the preliminary sales estimates, the 2020 withdrawal, EV and CRYPTO read on the filings
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for BSX, 2018-2021. same rules as before"); the code is the
+branch `claude/loving-albattani-a2z88z` at aa5d51f9d4 (106 tickers), as the coordinating session named it; nothing else was merged in.
+ABBV, DHR, ABT, MRK and JNJ were extended in other sessions at the same time; this section touches none of them. Built in a new session
+without opening BSX's 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md` before this range's models were built, validated, committed and
+pushed. The 2026 analyses (any BSX profile in `data/business_profiles.json`, `reports/*`, `scripts/quality_classify.py`, any root signal
+model) were not opened.
+
+```bash
+python3 retro/tools/edgar.py index 885725 <dir>
+python3 retro/tools/edgar.py fetch 885725 <dir> --from 2017-12-01 --to 2022-02-28 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+(plus the fetches of the 2008-2009, 2010-2013 and 2014-2017 sections, for the base)
+python3 -I retro/generators/bsx/gen_bsx_1417.py <dir> --check           # the base, byte for byte (on the 2008-2017 sheet)
+python3 -I retro/generators/bsx/gen_bsx_1821.py <dir>                   # appends 2018-2021 (--check: byte for byte)
+python3 -I retro/tools/verbatim.py <dir>/checklist_bsx_1821.json        # 462/462
+python3 retro/build_bsx.py --weekly 2018-01-01 2021-12-31               # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/bsx/controls_bsx_1821.py; python3 retro/generators/bsx/sens_bsx_1821.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), `efts.sec.gov`
+answered the same client for the anachronism dates, and Yahoo's chart API served BSX's series (no split, distribution or dividend after
+2003). Read by the session's model directly: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item 2.02, exhibit 99.1: the
+text, the guidance paragraphs, the three- and twelve-month statements of operations, the worldwide and regional sales tables, the
+non-GAAP reconciliations); the five other Item 2.02 8-Ks (the preliminary sales releases of 2018-01-09, 2019-01-08, 2020-01-14 and
+2021-01-12, the withdrawal of 2020-03-30 and the COVID-19 update of 2020-04-02); Items 1, 5, 6 and 7, the statements of operations and
+cash flows, the net sales by business and by region and the quarterly results of the FY2017-FY2020 10-Ks (each searched whole for
+"cyclical", "cloud", "e-commerce", "streaming", "climate change", "greenhouse gas", "electric vehicle" and the crypto words); the
+statements of operations of the twelve 10-Qs of 2018-2021 (each equal to its release on net sales, income before income taxes and EPS,
+asserted); every other 8-K of December 2017 to December 2021 by its items and exhibits (officers and directors, the annual meetings,
+credit agreements, notes and tender offers, the BTG offer documents, the 2020 common and mandatory convertible preferred offerings, the
+acquisition and divestiture 8-Ks, the Item 2.05 8-Ks of 2018-11-15, 2020-11-18 and 2020-12-01). The Q4 2021 release (2022-02-02) and
+the FY2021 10-K are after the range and were listed only. **Not read:** the 10-Qs beyond their statements of operations, the proxy
+statements, and the conference calls, investor day material and website material the releases point to (never filed). Source ids
+`BX103`-`BX144`. Decided on 2026-12-22, before any 2018-2021 model was built or any outcome computed:
+
+- **Release timing.** Every earnings release of the range was accepted before the open (06:33-06:44 ET; the call "today at 7:30 a.m."
+  or "8:00 a.m.") and is dated its own day; a weekly date is the first trading day after it. The FY2017 10-K was accepted before the
+  open of 2018-02-20; the FY2018-FY2020 10-Ks after the close, so they count from 2019-02-20, 2020-02-26 and 2021-02-24.
+- **Four more vintages,** each the latest 10-K's Item 6 (five years of net sales, income before income taxes and diluted EPS; the share
+  count from the statement of operations' three years), the years it no longer prints carried from the latest earlier vintage, the ten
+  fiscal years to the latest one (2007 leaves with the FY2017 10-K, 2008 with the FY2018 10-K, 2009 with the FY2019
+  10-K, 2010 with the FY2020 10-K; a Q4 print's year drops the earliest year beyond ten, as since 2013). No year's net
+  sales or EPS is restated by a later 10-K (asserted; ASC 606 from 2018 without restatement). From the FY2017 10-K the cash flow
+  statement ends with restricted cash, so the year-end cash shown is Item 6's "cash, cash equivalents and marketable securities", the
+  figure each MD&A overview calls cash and cash equivalents (display only).
+- **EPS as decided in 2008:** GAAP from 2006, a loss excluded as the latest year and then a gap, and each positive year faced with the
+  AAPL FY2002 test and its mirror on its Q4 release's twelve-month reconciliation, every line but the amortization expense (which recurs)
+  summed after tax (the reading decided for FY2011 in 2010-2013 and kept in 2014-2017). From the Q4 2018 release the reconciliation is a
+  multi-column table, read by its "Net Income (Loss)" column (the "After-Tax" column to the Q4 2017 release).
+  - **FY2017** (GAAP $0.08): $1,157M of listed one-offs (the $861M TCJA net charge, litigation $172M, restructuring $75M, investment
+    impairments $36M, acquisition $9M, intangible impairments $4M) against $104M of net income: distorted, excluded ("ex-FY17").
+  - **FY2018** (GAAP $1.19): the listed lines net a $130M benefit (discrete tax items $(328)M against litigation $79M, restructuring
+    $77M, intangible impairments $31M, investment impairments $6M, acquisition $5M) under the $1,541M without them: **kept at GAAP**, the
+    first kept year since FY2011; from the Q4 2018 print (2019-02-06) the history holds FY11's $0.29 and FY18's $1.19, so the bounds-rule
+    engine of 2016-2018 gives way to the frozen engine (BULL the FY11-FY18 CAGR).
+  - **FY2019** (GAAP $3.33): the listed lines net a $3,095M benefit (the $4,102M deferred tax benefit of the intra-entity transfer of
+    intellectual property, against acquisition and divestiture charges of $672M, intangible impairments $102M and the rest) over the
+    $1,605M of net income without them: distorted by **the mirror of the AAPL FY2002 test**, excluded as the latest year and then a gap
+    ("ex-FY19"); the adjusted $1.58 also removes amortization, so no filing publishes the year excluding only one-offs.
+  - **FY2020** ($(0.12) in the Q4 2020 release, $(0.08) in the FY2020 10-K): a loss, excluded ("ex-FY20").
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** used as published with its one-offs in: FY2018 $0.93-0.98, $0.90-0.94,
+  $0.99-1.03 (with the $250 million IRS settlement benefit), $1.08-1.10; FY2019 $1.13-1.18, $1.09-1.13, $0.94-0.98, $0.72-0.75 (the BTG
+  acquisition charges); FY2020 $0.95-1.00; FY2021 $0.72-0.82, $0.81-0.88, $0.79-0.83, $0.83-0.85 (the 2021 ranges "EPS on a GAAP basis",
+  net income available to common stockholders). The first five dates of 2018 keep the Q3 2017 release's FY2017 $0.71-0.75. The adjusted
+  ranges remove amortization and are shown only; the fiscal-year revenue guides set the segment bridge only (dollar ranges in 2018, from
+  the Q4 2018 release growth on a reported basis: `rev_guide_pct`, new in `build_bsx.py`).
+- **The 2020 withdrawal.** The 8-K of 2020-03-30 (Item 2.02, before the open: "is withdrawing its guidance for the first quarter and full
+  year 2020 previously issued on February 5, 2020") is a `withdrawn` guide (new in `build_bsx.py`, the SPGI, UNH and MMM encoding: every
+  earlier field of the year void) and a withdrawal of the Q1 2020 guide (`q_updates`, new); the Q1-Q3 2020 releases give no guide ("The
+  company did not provide second quarter sales and EPS guidance due to ongoing uncertainty ..."), so FY18's $1.19 stands for FY2020E from
+  2020-03-30 to the Q4 2020 print (the rollover rule; the label names FY19 as "distorted by its listed one-offs").
+- **Forward revenue growth as decided in 2008,** extended: the 2018 releases' next-quarter net sales ranges in dollars against the
+  year-ago quarter as its own release printed it (the level rule; their organic ranges unused, as from 2016; no operational range is
+  stated); from the Q4 2018 release the next-quarter guide is stated only as growth against the prior year period ("in a range of
+  approximately 6 to 7 percent on a reported basis"), the level rule's own output, used as stated (`rep_range`, decided here; organic
+  unused); where a release gives no guide (Q1-Q3 2020) BASE is the latest quarter's net sales growth as reported. **The preliminary sales
+  8-Ks** estimate the quarter just ended before its release and are read as its guide (the TMO and AMD rule, `q_updates`): each states
+  the growth "on an operational basis (excludes the impact of changes in foreign currency exchange rates)", method r2's local-currency
+  guide as in 2009 and 2016 (Q4 2017 8.1%, Q4 2018 8.2%, Q4 2019 14.1%, Q4 2020 (8.3)%), and the 8-K of 2020-04-02's "approximately flat
+  to up slightly" GAAP growth for Q1 2020 is 0% (the 'flat is 0' rule; "up slightly" gives no number, the organic decline unused). No
+  margin guide in numbers. The net buyback term is the decade rate of the diluted shares (the May 2020 common offering and the 2020
+  repurchases in it).
+- **Restatements.** The FY2020 10-K's quarterly results restate the Q4 2020 print (EPS $0.10 to $0.14; income before income taxes $248M
+  to $307M, the 10-K's year of $(79)M less the release's nine months; net sales unchanged; neither filing explains the change), from the
+  10-K's date (`restated`, the 2010-2013 encoding). The other Q4 prints equal their 10-K's quarterly results and the twelve 10-Qs their
+  releases (asserted).
+- **Signals unchanged** (the frozen rule-T thresholds of 2008), and **U.S. and international in dollars again:** from the Q1 2018 release
+  each release prints net sales by region (U.S., EMEA, APAC, Latin America and Canada), so the two signals read the 2008 definition once
+  more (`raw` dollars, checked by `check_print`): U.S. as printed, international the net sales less U.S. less the business the release
+  prints outside the regional Medical Devices total ("BTG Acquisition (Worldwide)" in Q3 2019, Specialty Pharmaceuticals from Q4 2019),
+  the three regions summed and asserted within rounding; Q4 2017 states the U.S. growth only (the 2014-2017 encoding, international n/r).
+  Constant-currency growth (display) is the worldwide row's "Operational Basis" column (the releases add acquisition and organic columns
+  from 2018).
+- **Deals and capital.** NxThera, Claret, Augmenix, Millipede, Vertiflex, BTG (2019-08-19), the intrauterine health and Specialty
+  Pharmaceuticals divestitures, Preventice (2021-03-01), Lumenis' surgical business (2021-09-01), Farapulse and Devoro are in the
+  figures as published; pending deals are text, and the acquisition 8-Ks' accretion and dilution words add nothing to a guided number
+  (`adds_nothing`; the 8-K of 2019-04-17's $25 million revenue effect and the 8-K of 2019-11-26's "does not impact Boston Scientific's
+  financial guidance for 2019" are quoted in the models as words on the FY2019 guide). The 5.50% mandatory convertible preferred stock
+  (May 2020) is in EPS as published (net income available to common stockholders). No dividend on the common stock; the $1.0 billion
+  repurchase program of 2020-12-14 is text (`buyback_programs`), the 2013 program's last $535 million used in Q4 2020.
+- **Themes.** DURABLE, risk 2 (no FY2017-FY2020 10-K contains "cyclical"). EV (live 2020-01-01) and CRYPTO (live 2020-10-21) join the
+  live themes, each read on the vintage 10-K's own words (`theme_reads`): no electric vehicle, crypto, digital currency or blockchain
+  words (the FY2020 10-K's only word beginning "crypto" is "cryptogenic", a stroke of unknown cause, in a product description); with
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION as before (the 10-Ks' one greenhouse gas sentence about their own operations), all out of
+  scope, the watch list empty. The FY2018-FY2020 10-Ks contain "cloud" only in ASU 2018-15's title, quoted in the cloud reading.
+- **Anachronism list:** Apollo Endosurgery and Acotec (2023-02-01), Relievant (2023-10-26), Axonics (2024-01-08), Silk Road Medical
+  (2024-07-24) and Bolt Medical (2025-02-05) join `taxonomy_eras.json`, each the earliest file date in EDGAR full-text search results
+  under CIK 885725 (all hits returned); no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning;** the 523 earlier models rebuild byte for byte.
+- **Controls** (`controls_bsx_1821.py`, in memory): each print's quarter EPS and constant-currency growth, its next-quarter guide (dollars
+  or reported growth), its U.S. dollars, each Q4 print's full-year net sales (and FY2018's EPS), the Q4 2020 restatement's EPS, each
+  vintage's last-year net sales and last kept EPS year, each fiscal-year GAAP EPS guide and revenue guide, the withdrawal, each
+  preliminary estimate, the words on the FY2019 guide and the 2020 repurchase program: 94 controls, 91 change the first weekly date on
+  or after their publication, none an earlier date; 3 inert (two 2010 facts, and the 2020-03-30 withdrawal's Q1 words, superseded by the
+  2020-04-02 estimate before the next weekly date).
+- **Leak scan:** 15 hits in 66,750 (model, later token) pairs, all benign: the FY2019 segment bridge's $10.73B (the 9-9.5% growth guide
+  on FY2018's $9.823B, 2019-10-24 to 2020-01-31) equals FY2019's later $10.735B rounded; positive control in 209 of 209 models.
+  **Forward references:** 0 in 84 facts. **Self-text scan:** a first draft's FY2018 vintage note named Specialty Pharmaceuticals (a
+  business that entered with BTG in 2019), caught and fixed before any outcome; then 3 misses in 1,011 tokens (`--allow BX`), all the
+  computed $3,095M sum of FY2019's listed lines (a method figure).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at 33 cutoffs (2018-01-01, every print, vintage, guide, withdrawal, preliminary estimate,
+  restatement, guide-words and repurchase date of the range, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01: 523 to 732 dates
+  each), 0 files changed and no planted text. Both price caches parse after the runs. New plants: a later print with no guide and
+  one with a guide stated as reported growth, later estimates and withdrawals of every quarter of the cutoff's year and the next, a
+  later withdrawal and growth guide of every guided year, and the later vintage's EV and CRYPTO readings.
+
+Seen in the build (method behaviour, not tuned). The window holds 2011's days at $0.29, from 2019 2018's at $1.19, and each date's own
+year at its current-FY EPS (a median of 24-32x, 42x on 2021-12-31 once 2011's days leave the ten years):
+- **RICH 200, FAIR 8, CHEAP 1 of 209 dates;** legacy tier AVOID 119, WATCHLIST 37, ACCUMULATE 29, BUY 24.
+- **2018-2019:** RICH at 28-36x the FY2018 guide midpoints and 33-55x the FY2019 ones (the 89th-100th percentile; the Q3 2019 range's
+  $0.735 after the BTG charges prices FY2019 at 55x).
+- **2020:** RICH but for 2020-03-20 (CHEAP, 27.9x FY20E's $0.975, the 69th percentile, BASE the Q1 2020 guide's 10-12%) and 2020-04-03
+  (FAIR, 26.2x FY18's $1.19 after the withdrawal, BASE the 2020-04-02 estimate's 0%); 31-35x FY18's $1.19 for the rest of the year.
+- **2021:** RICH at 46-56x the FY2021 guides, FAIR on 2021-07-09 to 2021-07-23 (BASE the Q2 2021 guide's 46-50% against 2020's second
+  quarter) and on 2021-11-26, 2021-12-03, 2021-12-17 and 2021-12-31 (the price at 46-51x, the 62nd-78th percentile).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_bsx_1821.py`; no outcome
+consulted):
+- **FY2017 kept at GAAP** (the AAPL FY2002 test not applied: $0.08 in the history and 2017's days in the window at 300x and more): 188
+  classes (89 RICH to CHEAP, 91 RICH to FAIR, 8 FAIR to CHEAP, 2018-02-02 to 2021-12-31), 181 tiers: **the batch's deciding call**;
+- **FY2019 kept at GAAP** (the mirror test not applied: $3.33 in the history and the window): 53 classes (43 RICH to CHEAP, 7 FAIR to
+  RICH, 2020-03-20 to 2021-12-31), 36 tiers;
+- **a five-year P/E window:** 27 classes, 118 tiers; **every data signal at its XBULL value:** 28 (27 RICH to FAIR); **at its BEAR
+  value:** 9; **BASE on the latest quarter's constant-currency growth on every date:** 19 (all in the second half of 2021);
+- **the company's adjusted EPS throughout** (amortization read as a one-off: 2017-2020 at $1.26, $1.47, $1.58, $0.96 and the adjusted
+  guides): 18 classes, 91 tiers;
+- **no net buyback term:** 2; **the preliminary estimates unused**, **the 2020 withdrawal unread** and **the U.S. and international
+  dollars unused:** 1 class each; **the Q4 2020 restatement unused:** none.
+
+Judgement calls that could carry hindsight:
+- FY2017 excluded as distorted on its listed one-offs summed (the 2011 reading; kept, 188 classes move) and FY2019 excluded by the mirror
+  test (kept, 53 classes), FY2018 kept: the same summed reading on each, which this batch did not revisit;
+- the reported-growth quarter guides read as BASE as stated, the preliminary sales releases read as the guide of the quarter just ended
+  (their operational growth as the LC guide), and the 2020-04-02 "flat to up slightly" read as 0% (each 0-1 class);
+- the regional dollars read as the 2008 U.S. and international signals again, the business outside the regional total left out of both
+  (1 class);
+- the decisions carried from 2008 (GAAP from 2006, amortization read as recurring, the loss years excluded, the signals and their frozen
+  thresholds), which this batch did not revisit;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
+
 ## DHR (Danaher Corporation): the hundred-and-second ticker, in staging, 2008-2009
 
 The DHR series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

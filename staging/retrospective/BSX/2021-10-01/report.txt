@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  BSX  ·  Boston Scientific Corporation  ·  $43.80  ·  RETROSPECTIVE as of 2021-10-01
+  Signal: ✕ AVOID   Ratio B: 1.83x   Adj gap: -0.25  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2021-10-01; latest print Q2 2021 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Interventional Cardiolog  $     2.8  $   2.8  $   3.0      +0.0      +0.2
+    -18.4% revenues in FY20
+  Endoscopy                 $     2.2  $   2.2  $   2.3      +0.0      +0.1
+    -6.0% revenues in FY20
+  Cardiac Rhythm Managemen  $     2.1  $   2.1  $   2.2      +0.0      +0.1
+    -12.1% revenues in FY20
+  Peripheral Interventions  $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +13.3% revenues in FY20
+  Urology and Pelvic Healt  $     1.6  $   1.6  $   1.7      +0.0      +0.1
+    -9.0% revenues in FY20
+  Neuromodulation           $     0.9  $   0.9  $   1.0      +0.0      +0.1
+    -12.8% revenues in FY20
+  Electrophysiology         $     0.3  $   0.3  $   0.4      +0.0      +0.1
+    -12.8% revenues in FY20
+  Specialty Pharmaceutical  $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    +170.4% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.1  $  12.1  $  12.9      +0.0      +0.8
+  FY2021E = FY20 $9.91B × (1 + 21.5%: FY21 net sales growth guide midpoint (Q2 2021 release) on FY20's net sales); split pro rata to FY20 net sales by business (FY2020 10-K, MD&A)
+  Q2 2021 (Jul 27): net sales $3.08B +53.6%; U.S. net sales +70.1%; international +45.6%; gross margin 69.29% (+877.9bp);
+  pre-tax margin 4.84% (+1387.9bp); EPS $0.12 vs $-0.11
+  U.S. and international net sales: U.S. $1,800M against $1,058M, international (EMEA, APAC and Latin America and Canada) $1,277M against $877M, from the release's regional table in dollars ('U.S. | 1,800 | 1,058 | 70.1% | —% | 70.1%'); Specialty Pharmaceuticals ($0M against $68M) outside the regional Medical Devices total and outside both; worldwide net sales +53.6% as reported, +49.6% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 3,077 | 2,003 | 53.6% | 4.0% | 49.6% | (2.8)% | 52.4%'); GAAP diluted EPS $0.12 against $(0.11) (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)
+  Guides (Q2 2021 release, Q4 2020 release, Q1 2021 release): Q3 2021 net sales +12-14% reported, GAAP EPS $0.20-0.22 (a quarter: no fiscal-year field); FY21 GAAP EPS $0.79-0.83; the company's adjusted EPS $1.58-1.62 (shown only: it also removes amortization expense, which recurs); FY21 net sales growth +21-22% reported (the segment bridge)
+
+  FY2021E EPS check:  $12.1B × -0.8% pre-tax × (1−-2.5%) ÷ 1.433B  =  $-0.07  (FY2021E GAAP EPS, guide midpoint)
+  FY2023E BEAR check: $12.1B × -0.8% ÷ 1.410B  =  $-0.07  (scenario $0.81)
+  FY2023E BULL check: $12.9B × -0.4% ÷ 1.410B  =  $-0.04  (scenario $1.21)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth              -29.0%   ≥-9.0%   ≥10.0%   ≥82.0%    +70.1%  ▲ BULL  ███░
+  International net sales growth     -17.0%   ≥-1.0%   ≥15.0%   ≥37.0%    +45.6%  ★ XBULL  ████
+  Net sales growth                   -31.0%   ≥-6.0%   ≥19.0%   ≥62.0%    +53.6%  ▲ BULL  ███░
+  Gross margin change               -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥470.0bp  +877.9bp  ★ XBULL  ████
+  Pre-tax margin change             -11470.0bp  ≥-5940.0bp  ≥-410.0bp  ≥3210.0bp  +1387.9bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   3.35 / 4.00  (back-solved from $44 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 3.10  →  Gap -0.25  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales -7.7% (U.S. net sales -9.7%, international -8.2%), Interventional Cardiology 23% of net sales; Q2 gross margin 69.29% (+877.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 54.1x FY21E vs a 30.0x 10-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2021 net sales guide +12-14% vs a 3.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 year-end cash and cash equivalents $1.73B, FY20 free cash flow $1.13B, dividend $0.00 a year, no dividend; 'During the fourth quarter of 2020, we repurchased approximately $535 million of our common stock under the 2013 share repurchase program, which represented the full amount remaining under that authorization.' 'As of December 31, 2020, we had the full amount remaining available under the 2020 share repurchase program.' (FY2020 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth               +70.1%    -29.0%  -99.1%  Stent and defibrillator markets shrin…
+  International net sales growth      +45.6%    -17.0%  -62.6%  Price cuts, competition and currency …
+  Net sales growth                    +53.6%    -31.0%  -84.6%  Franchise declines outrun new products
+  Gross margin change               +877.9bp  -1190.0bp  -2067.9bp  Price and mix pressure raise cost of …
+  Pre-tax margin change             +1387.9bp  -11470.0bp  -12857.9bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22  (model)  /  $16 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: U.S. net sales growth went from +8.6% (Q1 2021) to +70.1% (Q2 2021);
+  the bear case needs U.S. demand losses that international growth (+45.6% now)
+  and the cost base no longer absorb. Stent and defibrillator market swings drive the decline, by the company's own account
+  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.81  (FY2021E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2011 17.6x, 2018 21.2x, 2021 43.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $17/share
+  Current $44 vs Updated EPP $17:  +157%  ⚠ far above floor — large drawdown room
+  Bear $16 vs Updated EPP $17:  -6%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                       -9.0      -79.1   BASE floor (vs +70 now)
+  International net sales growth              -1.0      -46.6   BASE floor (vs +46 now)
+  Net sales growth                            -6.0      -59.6   BASE floor (vs +54 now)
+  Gross margin change                       -620.0    -1497.9   BASE floor (vs +878 now)
+  Pre-tax margin change                    -5940.0    -7327.9   BASE floor (vs +1388 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.81 × (1+11.8%)² = $1.01
+  At 30x P/E (conservative):  $30/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30  (▼13 from $44)
+  Conservative total return:  -31% over 2yr  = -15%/yr
+
+  11.8% EPS growth is what is left once the premium multiple (54.1x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2023E EPS of $1.46,
+  i.e. 34.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $32.99  –  $46.29  (at 81th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.91
+  1-sigma range (1yr):  $33  –  $55  ($44 ± 25%)
+  2-sigma range (1yr):  $22  –  $66
+  ────────────────────────────────────────────────────────────
+  Bear $16 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A medical device company with a 0.9 beta: the stock is +32% off its November
+  low while U.S. net sales growth went from +8.6% (Q1 2021) to +70.1% (Q2 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.81  19.9x  $     16     3.7%      3.0%    +0.7pp  Flat EPS (no EPS change in FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.05  30.0x  $     32    12.9%     10.4%    +2.6pp  EPS +13.8%/yr (Q3 2021 guide + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 ex-FY20 median
+  BULL        1.21  48.7x  $     59    45.1%     36.2%    +9.0pp  EPS +22.3%/yr (FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 CAGR); P/E holds its 75th pct
+  XBULL       1.21  54.0x  $     65    38.2%     50.5%   -12.3pp  EPS +22.3%/yr (no 2-yr run in FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $56  /  Market EV: $58  /  Current: $44
+  Conservative EV (2yr, ④): $30 + $0.00 divs = $30 total value
+  Downside (→ Bear $16): 63.5%   Upside (→ Bull $59): 34.7%   Ratio B 1.83x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $44 the market needs $58 in two years —
+  between the BASE and BULL cases. That is a market composite of 3.35 against a model
+  read of 3.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.83x    +157%    -0.25  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.17x    +157%    +0.51  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +157%    -0.67  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.56x    +157%    -0.10  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.11x    +157%    -0.41  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.83x    +157%    +0.05  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.83x    +125%    -0.25  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.83x    +157%    +0.26  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2021 print — the next read on U.S. net sales (+70.1% now) and the guide
+  (2) Gross margin — +877.9bp in Q2 2021: cost of products sold against price and mix, what must hold if U.S. net sales do not
+  (3) FY21 GAAP EPS guide $0.79-0.83 (Q2 2021 release)
+  (4) Pre-tax margin — 4.84% in Q2 2021 (+1387.9bp): where litigation, purchased R&D, restructuring and impairment charges land
+  (5) Capital return at 54x — no dividend; 'During the fourth quarter of 2020, we repurchased approximately $535 million of our common stock under the 2013 share repurchase program, which represented the full amount remaining under that authorization.' 'As of December 31, 2020, we had the full amount remaining available under the 2020 share repurchase program.' (FY2020 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $17  |  ADD below ~$27  |  TRIM above $59
+════════════════════════════════════════════════════════════════════════
+

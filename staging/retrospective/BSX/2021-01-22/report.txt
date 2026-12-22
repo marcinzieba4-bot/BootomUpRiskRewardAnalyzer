@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  BSX  ·  Boston Scientific Corporation  ·  $37.03  ·  RETROSPECTIVE as of 2021-01-22
+  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: -1.18  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2021-01-22; latest print Q3 2020 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Interventional Cardiolog  $     2.6  $   2.6  $   2.8      +0.0      +0.2
+    +8.7% revenues in FY19
+  Cardiac Rhythm Managemen  $     1.8  $   1.8  $   1.9      +0.0      +0.1
+    -0.6% revenues in FY19
+  Endoscopy                 $     1.7  $   1.7  $   1.9      +0.0      +0.2
+    +7.5% revenues in FY19
+  Urology and Pelvic Healt  $     1.3  $   1.3  $   1.4      +0.0      +0.1
+    +13.5% revenues in FY19
+  Peripheral Interventions  $     1.3  $   1.3  $   1.4      +0.0      +0.1
+    +17.3% revenues in FY19
+  Neuromodulation           $     0.8  $   0.8  $   0.9      +0.0      +0.1
+    +12.1% revenues in FY19
+  Electrophysiology         $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    +5.8% revenues in FY19
+  Specialty Pharmaceutical  $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    new in FY19 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.9  $   9.9  $  10.7      +0.0      +0.8
+  FY2020E = FY19 $10.73B × (1 − 8.3%: no FY20 net sales guide in a filing: the Q4 2020 estimate's growth applied to the year); split pro rata to FY19 net sales by business (FY2019 10-K, MD&A)
+  Q3 2020 (Oct 28): net sales $2.66B -1.8%; U.S. net sales -4.2%; international -3.0%; gross margin 67.32% (-397.8bp);
+  pre-tax margin -8.54% (-1189.9bp); EPS $-0.12 vs $0.09
+  U.S. and international net sales: U.S. $1,496M against $1,561M, international (EMEA, APAC and Latin America and Canada) $1,089M against $1,123M, from the release's regional table in dollars ('U.S. | 1,496 | 1,561 | (4.2)% | —% | (4.2)%'); Specialty Pharmaceuticals ($74M against $23M) outside the regional Medical Devices total and outside both; worldwide net sales -1.8% as reported, -2.5% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,659 | 2,707 | (1.8)% | 0.7% | (2.5)% | 3.2% | (5.7)%'); GAAP diluted EPS $(0.12) against $0.09 (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)
+  Guides (Q3 2020 release, Q4 2019 release, 8-K of 2020-03-30): no Q4 2020 guide: the Q3 2020 release gives none and says 'The company had not provided third quarter sales and EPS guidance due to ongoing uncertainty associated with the scope and duration of the COVID-19 pandemic.'; 8-K of 2021-01-12: Q4 2020 estimate -8.3%; the FY20 guidance withdrawn (8-K of 2020-03-30: 'Boston Scientific Corporation (the “Company”) is withdrawing its guidance for the first quarter and full year 2020 previously issued on February 5, 2020.')
+
+  FY2020E EPS check:  $9.9B × 6.4% pre-tax × (1−-584.1%) ÷ 1.431B  =  $3.03  (FY2020E: the FY20 guidance was withdrawn (8-K of 2020-03-30: 'Boston Scientific Corporation (the “Company”) is withdrawing its guidance for the first quarter and full year 2020 previously issued on February 5, 2020.') and no later guide is in a filing, FY18's $1.19 at GAAP stands (FY19 excluded: distorted by its listed one-offs, with no figure excluding only them))
+  FY2022E BEAR check: $9.9B × 6.4% ÷ 1.408B  =  $3.08  (scenario $1.19)
+  FY2022E BULL check: $10.7B × 6.8% ÷ 1.408B  =  $3.54  (scenario $1.78)
+  Every 1pp of pre-tax margin ≈ $0.47 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. net sales growth              -29.0%   ≥-9.0%   ≥10.0%   ≥82.0%     -4.2%  ◦ BASE  ██░░
+  International net sales growth     -17.0%   ≥-1.0%   ≥15.0%   ≥37.0%     -3.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -31.0%   ≥-6.0%   ≥19.0%   ≥62.0%     -1.8%  ◦ BASE  ██░░
+  Gross margin change               -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥470.0bp  -397.8bp  ◦ BASE  ██░░
+  Pre-tax margin change             -11470.0bp  ≥-5940.0bp  ≥-410.0bp  ≥3210.0bp  -1189.9bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.79 / 4.00  (back-solved from $37 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.61  →  Gap -1.18  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales +9.3% (U.S. net sales +10.1%, international +6.3%), Interventional Cardiology 26% of net sales; Q3 gross margin 67.32% (-397.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.1x FY20E vs a 27.5x 10-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 median (78th percentile of its own range)  (-0.47 × 25%  =  -0.117)
+    -  Growth vs own history: Q4 2020 estimate -8.3% vs a 3.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 year-end cash and cash equivalents $0.22B, FY19 free cash flow $1.38B, dividend $0.00 a year, no dividend; 'We did not repurchase any shares of our common stock during 2019, 2018 or 2017.' 'We made no share repurchases in 2019, 2018 or 2017 and as of December 31, 2019, we had approximately $535 million remaining available under the 2013 share repurchase program .' (FY2019 10-K); since then the $1.0 billion share repurchase program of 2020-12-14 ('On December 14, 2020, the Board of Directors of Boston Scientific Corporation (the “Company”) approved a new stock repurchase program authorizing the Company to repurchase up to $1.0 billion of Common Stock, par value $0.01 per share (“Common Stock”).') (BX144)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. net sales growth                -4.2%    -29.0%  -24.8%  Stent and defibrillator markets shrin…
+  International net sales growth       -3.0%    -17.0%  -14.0%  Price cuts, competition and currency …
+  Net sales growth                     -1.8%    -31.0%  -29.2%  Franchise declines outrun new products
+  Gross margin change               -397.8bp  -1190.0bp  -792.2bp  Price and mix pressure raise cost of …
+  Pre-tax margin change             -1189.9bp  -11470.0bp  -10280.1bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$28  (model)  /  $25 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: U.S. net sales growth went from -28.4% (Q2 2020) to -4.2% (Q3 2020);
+  the bear case needs U.S. demand losses that international growth (-3.0% now)
+  and the cost base no longer absorb. Stent and defibrillator market swings drive the decline, by the company's own account
+  (the Q4 2006 release); the bear needs net sales to keep falling while charges continue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.19  (FY2020E: the FY20 guidance was withdrawn (8-K of 2020-03-30: 'Boston Scientific Corporation (the “Company”) is withdrawing its guidance for the first quarter and full year 2020 previously issued on February 5, 2020.') and no later guide is in a filing, FY18's $1.19 at GAAP stands (FY19 excluded: distorted by its listed one-offs, with no figure excluding only them))
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2011 17.6x, 2018 21.2x, 2020 21.7x, 2021 29.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25/share
+  Current $37 vs Updated EPP $25:  +48%  ⚠ far above floor — large drawdown room
+  Bear $25 vs Updated EPP $25:  +0%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. net sales growth                       -9.0       -4.8   BASE floor (vs -4 now)
+  International net sales growth              -1.0       +2.0   BASE floor (vs -3 now)
+  Net sales growth                            -6.0       -4.2   BASE floor (vs -2 now)
+  Gross margin change                       -620.0     -222.2   BASE floor (vs -398 now)
+  Pre-tax margin change                    -5940.0    -4750.1   BASE floor (vs -1190 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.19 × (1+0.0%)² = $1.19
+  At 27x P/E (conservative):  $32/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $32  (▼5 from $37)
+  Conservative total return:  -13% over 2yr  = -7%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (31.1x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2022E EPS of $1.37,
+  i.e. 7.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $24.10  –  $44.20  (at 64th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   45% annualized
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $20  –  $54  ($37 ± 45%)
+  2-sigma range (1yr):  $4  –  $70
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~0.7σ price move  (within normal vol range)
+  A medical device company with a 1.0 beta: the stock is +43% off its March
+  low while U.S. net sales growth went from -28.4% (Q2 2020) to -4.2% (Q3 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.19  21.1x  $     25    29.4%      5.2%   +24.2pp  Flat EPS (no EPS change in FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.02  27.5x  $     28    52.7%     18.1%   +34.6pp  EPS +-7.5%/yr (Q4 2020 estimate + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY19 median
+  BULL        1.78  30.8x  $     55    15.1%     63.1%   -48.0pp  EPS +22.3%/yr (FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 CAGR); P/E holds its 75th pct
+  XBULL       1.78  32.7x  $     58     2.9%     13.6%   -10.8pp  EPS +22.3%/yr (no 2-yr run in FY11-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $32  /  Market EV: $49  /  Current: $37
+  Conservative EV (2yr, ④): $32 + $0.00 divs = $32 total value
+  Downside (→ Bear $25): 32.5%   Upside (→ Bull $55): 48.5%   Ratio B 0.67x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $37 the market needs $49 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.79 against a model
+  read of 1.61: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.67x     +48%    -1.18  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.43x     +48%    -0.96  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.17x     +48%    -1.77  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.58x     +48%    -1.09  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.82x     +48%    -1.49  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.67x     +48%    -0.88  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.67x     +30%    -1.08  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.67x     +48%    -0.94  OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print — the next read on U.S. net sales (-4.2% now) and the guide
+  (2) Gross margin — -397.8bp in Q3 2020: cost of products sold against price and mix, what must hold if U.S. net sales do not
+  (3) A FY20 GAAP EPS guide in a filing — withdrawn (8-K of 2020-03-30), none since
+  (4) Pre-tax margin — -8.54% in Q3 2020 (-1189.9bp): where litigation, purchased R&D, restructuring and impairment charges land
+  (5) Capital return at 31x — no dividend; 'We did not repurchase any shares of our common stock during 2019, 2018 or 2017.' 'We made no share repurchases in 2019, 2018 or 2017 and as of December 31, 2019, we had approximately $535 million remaining available under the 2013 share repurchase program .' (FY2019 10-K); since then the $1.0 billion share repurchase program of 2020-12-14 ('On December 14, 2020, the Board of Directors of Boston Scientific Corporation (the “Company”) approved a new stock repurchase program authorizing the Company to repurchase up to $1.0 billion of Common Stock, par value $0.01 per share (“Common Stock”).') (BX144): management's own read of the multiple
+  ◉ BUY  |  EPP floor $25  |  ADD below ~$24  |  TRIM above $55
+════════════════════════════════════════════════════════════════════════
+

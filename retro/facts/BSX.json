@@ -715,6 +715,300 @@
    "title": "Boston Scientific 8-K of 2017-11-29 (the Lotus Edge delay)",
    "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572517000043/productupdatepressrelease.htm",
    "supports": "words only: no guided number changes"
+  },
+  "BX103": {
+   "published": "2018-02-20",
+   "filed": "2018-02-20 06:20 ET, before the open",
+   "title": "Boston Scientific FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000010/a2017form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  "BX104": {
+   "published": "2019-02-20",
+   "filed": "2019-02-19 17:21 ET, after the close",
+   "title": "Boston Scientific FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000011/a2018form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  "BX105": {
+   "published": "2020-02-26",
+   "filed": "2020-02-25 16:58 ET, after the close",
+   "title": "Boston Scientific FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000012/a2019form10-k.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  "BX106": {
+   "published": "2021-02-24",
+   "filed": "2021-02-23 16:21 ET, after the close",
+   "title": "Boston Scientific FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000008/bsx-20201231.htm",
+   "supports": "history vintage: five-year selected financial data, statement of operations, net sales by business and by region, quarterly results, cash flow statement, Items 1 and 5"
+  },
+  "BX107": {
+   "published": "2018-02-01",
+   "filed": "2018-02-01 06:36 ET, before the open",
+   "title": "Boston Scientific Q4 2017 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000006/q42017earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX108": {
+   "published": "2018-04-25",
+   "filed": "2018-04-25 06:35 ET, before the open",
+   "title": "Boston Scientific Q1 2018 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000019/q12018earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX109": {
+   "published": "2018-07-25",
+   "filed": "2018-07-25 06:37 ET, before the open",
+   "title": "Boston Scientific Q2 2018 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000030/q22018earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX110": {
+   "published": "2018-10-24",
+   "filed": "2018-10-24 06:40 ET, before the open",
+   "title": "Boston Scientific Q3 2018 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000042/q32018earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX111": {
+   "published": "2019-02-06",
+   "filed": "2019-02-06 06:36 ET, before the open",
+   "title": "Boston Scientific Q4 2018 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000009/q42018earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX112": {
+   "published": "2019-04-24",
+   "filed": "2019-04-24 06:33 ET, before the open",
+   "title": "Boston Scientific Q1 2019 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000021/q12019earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX113": {
+   "published": "2019-07-24",
+   "filed": "2019-07-24 06:37 ET, before the open",
+   "title": "Boston Scientific Q2 2019 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000038/q22019earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX114": {
+   "published": "2019-10-23",
+   "filed": "2019-10-23 06:35 ET, before the open",
+   "title": "Boston Scientific Q3 2019 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000043/q32019earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX115": {
+   "published": "2020-02-05",
+   "filed": "2020-02-05 06:34 ET, before the open",
+   "title": "Boston Scientific Q4 2019 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000009/q42019earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX116": {
+   "published": "2020-04-29",
+   "filed": "2020-04-29 06:37 ET, before the open",
+   "title": "Boston Scientific Q1 2020 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000019/q12020earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX117": {
+   "published": "2020-07-29",
+   "filed": "2020-07-29 06:41 ET, before the open",
+   "title": "Boston Scientific Q2 2020 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000031/q22020earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX118": {
+   "published": "2020-10-28",
+   "filed": "2020-10-28 06:38 ET, before the open",
+   "title": "Boston Scientific Q3 2020 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000041/q32020earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX119": {
+   "published": "2021-02-03",
+   "filed": "2021-02-03 06:36 ET, before the open",
+   "title": "Boston Scientific Q4 2020 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000006/q42020earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX120": {
+   "published": "2021-04-28",
+   "filed": "2021-04-28 06:34 ET, before the open",
+   "title": "Boston Scientific Q1 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000012/q12021earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX121": {
+   "published": "2021-07-27",
+   "filed": "2021-07-27 06:40 ET, before the open",
+   "title": "Boston Scientific Q2 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000028/q22021earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX122": {
+   "published": "2021-10-27",
+   "filed": "2021-10-27 06:44 ET, before the open",
+   "title": "Boston Scientific Q3 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000049/q32021earningsrelease.htm",
+   "supports": "the quarter's statement of operations, worldwide and regional sales tables, the next quarter's and the fiscal year's guidance"
+  },
+  "BX123": {
+   "published": "2018-01-09",
+   "filed": "2018-01-09 06:33 ET, before the open",
+   "title": "Boston Scientific 8-K of 2018-01-09 (Item 2.02: preliminary unaudited Q4 2017 sales)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000003/pressrelease2017preliminar.htm",
+   "supports": "an estimate of Q4 2017 net sales and their growth, the quarter just ended"
+  },
+  "BX124": {
+   "published": "2019-01-08",
+   "filed": "2019-01-08 06:35 ET, before the open",
+   "title": "Boston Scientific 8-K of 2019-01-08 (Item 2.02: preliminary unaudited Q4 2018 sales)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000003/pressrelease2018preliminar.htm",
+   "supports": "an estimate of Q4 2018 net sales and their growth, the quarter just ended"
+  },
+  "BX125": {
+   "published": "2020-01-14",
+   "filed": "2020-01-14 06:36 ET, before the open",
+   "title": "Boston Scientific 8-K of 2020-01-14 (Item 2.02: preliminary unaudited Q4 2019 sales)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000003/pressrelease2019prelim.htm",
+   "supports": "an estimate of Q4 2019 net sales and their growth, the quarter just ended"
+  },
+  "BX126": {
+   "published": "2021-01-12",
+   "filed": "2021-01-12 06:36 ET, before the open",
+   "title": "Boston Scientific 8-K of 2021-01-12 (Item 2.02: preliminary unaudited Q4 2020 sales)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000002/pressrelease-2020prelimina.htm",
+   "supports": "an estimate of Q4 2020 net sales and their growth, the quarter just ended"
+  },
+  "BX127": {
+   "published": "2020-03-30",
+   "filed": "2020-03-30 06:30 ET, before the open",
+   "title": "Boston Scientific 8-K of 2020-03-30 (Item 2.02: guidance withdrawn)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000014/a8-kmarch2020.htm",
+   "supports": "the first quarter and full year 2020 guidance withdrawn (COVID-19)"
+  },
+  "BX128": {
+   "published": "2020-04-02",
+   "filed": "2020-04-02 06:40 ET, before the open",
+   "title": "Boston Scientific 8-K of 2020-04-02 (Items 2.02 and 7.01: COVID-19 update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000017/pressreleaseapril22020.htm",
+   "supports": "a preliminary estimate of Q1 2020 revenue growth, the quarter just ended"
+  },
+  "BX129": {
+   "published": "2018-03-23",
+   "filed": "2018-03-22 16:33 ET, after the close",
+   "title": "Boston Scientific 8-K of 2018-03-22 (the NxThera agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000017/pressrelease-nxtheraagreem.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX130": {
+   "published": "2018-05-31",
+   "filed": "2018-05-31 06:31 ET, before the open",
+   "title": "Boston Scientific 8-K of 2018-05-31 (the IRS transfer pricing settlement final)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000023/form8-kirssettlementmay2018.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX131": {
+   "published": "2018-09-12",
+   "filed": "2018-09-11 16:09 ET, after the close",
+   "title": "Boston Scientific 8-K of 2018-09-11 (the Augmenix agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572518000038/augmenixpressrelease.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX132": {
+   "published": "2018-12-27",
+   "filed": "2018-12-27 09:15 ET, before the open",
+   "title": "Boston Scientific 8-K of 2018-12-27 (the Millipede option exercised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465918074790/a18-42121_1ex99d1.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX133": {
+   "published": "2019-04-17",
+   "filed": "2019-04-17 06:27 ET, before the open",
+   "title": "Boston Scientific 8-K of 2019-04-17 (Item 7.01: the FDA order on transvaginal mesh)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000019/apr2019meshannouncement.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX134": {
+   "published": "2019-05-10",
+   "filed": "2019-05-09 16:16 ET, after the close",
+   "title": "Boston Scientific 8-K of 2019-05-09 (the Vertiflex agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572519000026/vertiflexform8-k.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX135": {
+   "published": "2019-08-19",
+   "filed": "2019-08-19 06:22 ET, before the open",
+   "title": "Boston Scientific 8-K of 2019-08-19 (the BTG acquisition completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000094787119000602/ss147530_ex9902.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX136": {
+   "published": "2019-11-26",
+   "filed": "2019-11-26 09:00 ET, before the open",
+   "title": "Boston Scientific 8-K of 2019-11-26 (the royalty sale to OMERS)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000094787119000866/ss158334_8k.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX137": {
+   "published": "2020-11-18",
+   "filed": "2020-11-17 18:21 ET, after the close",
+   "title": "Boston Scientific 8-K of 2020-11-18 (Item 2.05: the LOTUS platform retired)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000046/bsx-20201117.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX138": {
+   "published": "2020-12-01",
+   "filed": "2020-12-01 06:37 ET, before the open",
+   "title": "Boston Scientific 8-K of 2020-12-01 (Item 2.05: the specialty pharmaceuticals sale)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000051/bsx-20201125.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX139": {
+   "published": "2021-01-21",
+   "filed": "2021-01-21 07:05 ET, before the open",
+   "title": "Boston Scientific 8-K of 2021-01-21 (the Preventice agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000004/exhibit991january212021pre.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX140": {
+   "published": "2021-03-03",
+   "filed": "2021-03-03 07:05 ET, before the open",
+   "title": "Boston Scientific 8-K of 2021-03-03 (the Lumenis surgical business agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000110465921031097/tm218538d1_ex99-1.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX141": {
+   "published": "2021-06-25",
+   "filed": "2021-06-24 16:29 ET, after the close",
+   "title": "Boston Scientific 8-K of 2021-06-24 (the Farapulse option exercised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000024/exhibit991june242021pressr.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX142": {
+   "published": "2021-09-22",
+   "filed": "2021-09-21 16:42 ET, after the close",
+   "title": "Boston Scientific 8-K of 2021-09-21 (the Devoro Medical agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000043/exhibit991september212021p.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX143": {
+   "published": "2021-10-07",
+   "filed": "2021-10-06 16:48 ET, after the close",
+   "title": "Boston Scientific 8-K of 2021-10-06 (the Baylis Medical agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572521000045/bsx-20211006.htm",
+   "supports": "words only: no guided number changes"
+  },
+  "BX144": {
+   "published": "2020-12-15",
+   "filed": "2020-12-14 16:21 ET, after the close",
+   "title": "Boston Scientific 8-K of 2020-12-14 (Item 8.01: the stock repurchase program)",
+   "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572520000053/bsx-20201214.htm",
+   "supports": "the $1.0 billion share repurchase program (text only)"
   }
  },
  "history_vintages": [
@@ -2732,6 +3026,808 @@
     "ECOMMERCE": "no e-commerce words",
     "STREAMING": "no streaming words",
     "ENERGY_TRANSITION": "no oil, gas or coal reserves or refining of its own; 'Specifically, we are working to optimize energy and resource usage, ultimately reducing greenhouse gas emissions and waste.' (the company's own operations, not reserves)"
+   }
+  },
+  {
+   "published": "2018-02-20",
+   "sources": [
+    "BX33",
+    "BX34",
+    "BX35",
+    "BX71",
+    "BX72",
+    "BX73",
+    "BX74",
+    "BX103"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY17",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2008": "2008-12-31",
+    "2009": "2009-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31"
+   },
+   "eps_gaap": {
+    "2008": -1.36,
+    "2009": -0.68,
+    "2010": -0.7,
+    "2011": 0.29,
+    "2012": -2.89,
+    "2013": -0.09,
+    "2014": -0.09,
+    "2015": -0.18,
+    "2016": 0.25,
+    "2017": 0.08
+   },
+   "eps_normalized": {
+    "2011": 0.29
+   },
+   "eps_basis": {
+    "2011": "GAAP"
+   },
+   "eps_sources": {
+    "2008": "BX35",
+    "2009": "BX71",
+    "2010": "BX72",
+    "2011": "BX34",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX103",
+    "2015": "BX103",
+    "2016": "BX103",
+    "2017": "BX103"
+   },
+   "eps_published": {
+    "2011": "2012-02-21"
+   },
+   "eps_excluded": {
+    "2008": "a loss: $(1.38) a diluted share in the Q4 2008 release, $(1.36) in the FY2008 10-K (after the 8-K of 2009-02-26's goodwill impairment finalization and litigation settlement); the adjusted figure still removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2012": "a loss: $(2.89) a diluted share (the Q4 2012 release, then the FY2012 10-K, after $4,492M of goodwill and other intangible asset impairment charges); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2013": "a loss: $(0.09) a diluted share (the Q4 2013 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2014": "a loss: $(0.09) a diluted share in the FY2016 10-K, after the approximately $600 million Johnson & Johnson settlement charge recorded in the fourth quarter as a recognized subsequent event (the Q4 2014 release's GAAP $0.20 was already distorted by its listed one-offs: ded (distorted: GAAP $0.20 in the Q4 2014 release, its listed one-offs net $477M after tax against $267M of net income); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2015": "a loss: $(0.18) a diluted share (the Q4 2015 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2016": "distorted: GAAP $0.25 a diluted share (the Q4 2016 release, then the FY2016 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $709M after tax against $347M of net income (the AAPL FY2002 test); the adjusted $1.11 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2017": "distorted: GAAP $0.08 a diluted share (the Q4 2017 release, then the FY2017 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test); the adjusted $1.26 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2008": 8.05,
+    "2009": 8.188,
+    "2010": 7.806,
+    "2011": 7.622,
+    "2012": 7.249,
+    "2013": 7.143,
+    "2014": 7.38,
+    "2015": 7.477,
+    "2016": 8.386,
+    "2017": 9.048
+   },
+   "revenue_sources": {
+    "2008": "BX35",
+    "2009": "BX71",
+    "2010": "BX72",
+    "2011": "BX73",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX103",
+    "2015": "BX103",
+    "2016": "BX103",
+    "2017": "BX103"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2008": 1498.5,
+    "2009": 1507.9,
+    "2010": 1517.8,
+    "2011": 1519.0,
+    "2012": 1406.7,
+    "2013": 1341.2,
+    "2014": 1324.3,
+    "2015": 1341.2,
+    "2016": 1377.2,
+    "2017": 1392.7
+   },
+   "shares_sources": {
+    "2008": "BX33",
+    "2009": "BX34",
+    "2010": "BX35",
+    "2011": "BX71",
+    "2012": "BX72",
+    "2013": "BX73",
+    "2014": "BX74",
+    "2015": "BX103",
+    "2016": "BX103",
+    "2017": "BX103"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (the statement of operations; Item 6 prints none)",
+   "pe_window_start": "2008-01-01",
+   "normalization": "diluted EPS GAAP from 2006, FY11 $0.29 kept (each year's listed one-offs, summed, under the AAPL FY2002 test and its mirror); the ten fiscal years to the latest one, so 2007 leaves the history; FY08 is excluded (a loss with no figure excluding only one-offs). FY09 is excluded (a loss with no figure excluding only one-offs). FY10 is excluded (a loss with no figure excluding only one-offs). FY12 is excluded (a loss with no figure excluding only one-offs). FY13 is excluded (a loss with no figure excluding only one-offs). FY14 is excluded (a loss with no figure excluding only one-offs). FY15 is excluded (a loss with no figure excluding only one-offs). FY16 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY17 is excluded (distorted by its listed one-offs, with no figure excluding only them).",
+   "adj_quotes": {},
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.31,
+   "prev_fy_pretax_margin_note": "FY17 income before income taxes $933M / net sales $9,048M (FY2017 10-K)",
+   "prev_fy_gross_margin": 71.34,
+   "prev_fy_sales_growth": 7.9,
+   "prev_fy_us_pct": 8.5,
+   "prev_fy_intl_pct": 7.1,
+   "tax_rate": 0.8875,
+   "tax_note": "FY17 income tax $828M on pre-tax income of $933M (FY2017 10-K, as reported)",
+   "fcf_label": "FY17",
+   "fcf_b": 1.11,
+   "fcf_note": "cash provided by operating activities $1,426M less purchases of property, plant and equipment $319M",
+   "cash_b": 0.19,
+   "cash_note": "cash, cash equivalents and marketable securities $188M at December 31 (Item 6)",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend on the common stock ('We did not pay a cash dividend in 2017, 2016 or 2015 and currently we do not intend to pay cash dividends.', FY2017 10-K)",
+   "cash_return_text": "no dividend; 'We did not repurchase any shares of our common stock during 2017, 2016 or 2015.' 'As of December 31, 2017, we had approximately $535 million remaining available under the 2013 share repurchase program.' (FY2017 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.419,
+     6.0
+    ],
+    [
+     "Cardiac Rhythm Management",
+     1.895,
+     2.4
+    ],
+    [
+     "Endoscopy",
+     1.619,
+     12.4
+    ],
+    [
+     "Urology and Pelvic Health",
+     1.124,
+     11.8
+    ],
+    [
+     "Peripheral Interventions",
+     1.081,
+     6.9
+    ],
+    [
+     "Neuromodulation",
+     0.635,
+     14.2
+    ],
+    [
+     "Electrophysiology",
+     0.278,
+     14.4
+    ]
+   ],
+   "groups_basis": "FY17 net sales by business (FY2017 10-K, MD&A)",
+   "geo_basis": "U.S. and the rest of net sales from the segment note's net sales by geography",
+   "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2017 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2017 calls the business cyclical",
+   "cloud_note": "the FY2017 10-K contains no cloud words",
+   "theme_reads": {
+    "ECOMMERCE": "no e-commerce words",
+    "STREAMING": "no streaming words",
+    "ENERGY_TRANSITION": "no oil, gas or coal reserves or refining of its own; 'Specifically, we are working to optimize energy and resource usage, ultimately reducing greenhouse gas emissions and waste.' (the company's own operations, not reserves)",
+    "EV": "no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel",
+    "CRYPTO": "no crypto, digital currency or blockchain words"
+   }
+  },
+  {
+   "published": "2019-02-20",
+   "sources": [
+    "BX34",
+    "BX35",
+    "BX71",
+    "BX72",
+    "BX73",
+    "BX74",
+    "BX103",
+    "BX104"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY18",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2009": "2009-12-31",
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31"
+   },
+   "eps_gaap": {
+    "2009": -0.68,
+    "2010": -0.7,
+    "2011": 0.29,
+    "2012": -2.89,
+    "2013": -0.09,
+    "2014": -0.09,
+    "2015": -0.18,
+    "2016": 0.25,
+    "2017": 0.08,
+    "2018": 1.19
+   },
+   "eps_normalized": {
+    "2011": 0.29,
+    "2018": 1.19
+   },
+   "eps_basis": {
+    "2011": "GAAP",
+    "2018": "GAAP"
+   },
+   "eps_sources": {
+    "2009": "BX71",
+    "2010": "BX72",
+    "2011": "BX34",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX104",
+    "2016": "BX104",
+    "2017": "BX104",
+    "2018": "BX104"
+   },
+   "eps_published": {
+    "2011": "2012-02-21",
+    "2018": "2019-02-06"
+   },
+   "eps_excluded": {
+    "2009": "a loss: $(0.68) a diluted share (the Q4 2009 release, then the FY2009 10-K, after $1,725M of litigation charges for the Johnson & Johnson settlement); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2012": "a loss: $(2.89) a diluted share (the Q4 2012 release, then the FY2012 10-K, after $4,492M of goodwill and other intangible asset impairment charges); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2013": "a loss: $(0.09) a diluted share (the Q4 2013 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2014": "a loss: $(0.09) a diluted share in the FY2016 10-K, after the approximately $600 million Johnson & Johnson settlement charge recorded in the fourth quarter as a recognized subsequent event (the Q4 2014 release's GAAP $0.20 was already distorted by its listed one-offs: ded (distorted: GAAP $0.20 in the Q4 2014 release, its listed one-offs net $477M after tax against $267M of net income); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2015": "a loss: $(0.18) a diluted share (the Q4 2015 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2016": "distorted: GAAP $0.25 a diluted share (the Q4 2016 release, then the FY2016 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $709M after tax against $347M of net income (the AAPL FY2002 test); the adjusted $1.11 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2017": "distorted: GAAP $0.08 a diluted share (the Q4 2017 release, then the FY2018 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test); the adjusted $1.26 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2009": 8.188,
+    "2010": 7.806,
+    "2011": 7.622,
+    "2012": 7.249,
+    "2013": 7.143,
+    "2014": 7.38,
+    "2015": 7.477,
+    "2016": 8.386,
+    "2017": 9.048,
+    "2018": 9.823
+   },
+   "revenue_sources": {
+    "2009": "BX71",
+    "2010": "BX72",
+    "2011": "BX73",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX104",
+    "2016": "BX104",
+    "2017": "BX104",
+    "2018": "BX104"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2009": 1507.9,
+    "2010": 1517.8,
+    "2011": 1519.0,
+    "2012": 1406.7,
+    "2013": 1341.2,
+    "2014": 1324.3,
+    "2015": 1341.2,
+    "2016": 1377.2,
+    "2017": 1392.7,
+    "2018": 1401.4
+   },
+   "shares_sources": {
+    "2009": "BX34",
+    "2010": "BX35",
+    "2011": "BX71",
+    "2012": "BX72",
+    "2013": "BX73",
+    "2014": "BX74",
+    "2015": "BX103",
+    "2016": "BX104",
+    "2017": "BX104",
+    "2018": "BX104"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (the statement of operations; Item 6 prints none)",
+   "pe_window_start": "2009-01-01",
+   "normalization": "diluted EPS GAAP from 2006, FY11 $0.29, FY18 $1.19 kept (each year's listed one-offs, summed, under the AAPL FY2002 test and its mirror); the ten fiscal years to the latest one, so 2008 leaves the history; FY09 is excluded (a loss with no figure excluding only one-offs). FY10 is excluded (a loss with no figure excluding only one-offs). FY12 is excluded (a loss with no figure excluding only one-offs). FY13 is excluded (a loss with no figure excluding only one-offs). FY14 is excluded (a loss with no figure excluding only one-offs). FY15 is excluded (a loss with no figure excluding only one-offs). FY16 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY17 is excluded (distorted by its listed one-offs, with no figure excluding only them).",
+   "adj_quotes": {},
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 14.48,
+   "prev_fy_pretax_margin_note": "FY18 income before income taxes $1,422M / net sales $9,823M (FY2018 10-K)",
+   "prev_fy_gross_margin": 71.36,
+   "prev_fy_sales_growth": 8.6,
+   "prev_fy_us_pct": 7.3,
+   "prev_fy_intl_pct": 10.3,
+   "tax_rate": -0.1751,
+   "tax_note": "FY18 income tax $-249M on pre-tax income of $1,422M (FY2018 10-K, as reported)",
+   "fcf_label": "FY18",
+   "fcf_b": -0.01,
+   "fcf_note": "cash provided by operating activities $310M less purchases of property, plant and equipment $316M",
+   "cash_b": 0.15,
+   "cash_note": "cash, cash equivalents and marketable securities $146M at December 31 (Item 6)",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend on the common stock ('We did not pay a cash dividend in 2018, 2017 or 2016 and currently we do not intend to pay cash dividends.', FY2018 10-K)",
+   "cash_return_text": "no dividend; 'We did not repurchase any shares of our common stock during 2018, 2017 or 2016.' 'As of December 31, 2018, we had approximately $535 million remaining available under the 2013 share repurchase program.' (FY2018 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.59,
+     7.1
+    ],
+    [
+     "Cardiac Rhythm Management",
+     1.951,
+     3.0
+    ],
+    [
+     "Endoscopy",
+     1.762,
+     8.8
+    ],
+    [
+     "Urology and Pelvic Health",
+     1.245,
+     10.8
+    ],
+    [
+     "Peripheral Interventions",
+     1.187,
+     9.8
+    ],
+    [
+     "Neuromodulation",
+     0.779,
+     22.7
+    ],
+    [
+     "Electrophysiology",
+     0.311,
+     11.9
+    ]
+   ],
+   "groups_basis": "FY18 net sales by business (FY2018 10-K, MD&A)",
+   "geo_basis": "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region",
+   "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2018 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2018 calls the business cyclical",
+   "cloud_note": "the FY2018 10-K's only cloud words are an accounting standard's title ('In August 2018, the FASB issued ASC Update No. 2018-15, Intangibles – Goodwill and Other – Internal-Use Software (Subtopic 350-40): Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract.'), the accounting for a customer's implementation costs in a cloud computing arrangement: no Boston Scientific 10-K names cloud computing as its market or a competitor",
+   "theme_reads": {
+    "ECOMMERCE": "no e-commerce words",
+    "STREAMING": "no streaming words",
+    "ENERGY_TRANSITION": "no oil, gas or coal reserves or refining of its own; 'Specifically, we are working to optimize energy and resource usage, ultimately reducing greenhouse gas emissions and waste.' (the company's own operations, not reserves)",
+    "EV": "no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel",
+    "CRYPTO": "no crypto, digital currency or blockchain words"
+   }
+  },
+  {
+   "published": "2020-02-26",
+   "sources": [
+    "BX34",
+    "BX35",
+    "BX71",
+    "BX72",
+    "BX73",
+    "BX74",
+    "BX103",
+    "BX104",
+    "BX105"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY19",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2010": "2010-12-31",
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31"
+   },
+   "eps_gaap": {
+    "2010": -0.7,
+    "2011": 0.29,
+    "2012": -2.89,
+    "2013": -0.09,
+    "2014": -0.09,
+    "2015": -0.18,
+    "2016": 0.25,
+    "2017": 0.08,
+    "2018": 1.19,
+    "2019": 3.33
+   },
+   "eps_normalized": {
+    "2011": 0.29,
+    "2018": 1.19
+   },
+   "eps_basis": {
+    "2011": "GAAP",
+    "2018": "GAAP"
+   },
+   "eps_sources": {
+    "2010": "BX72",
+    "2011": "BX34",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX105",
+    "2016": "BX105",
+    "2017": "BX105",
+    "2018": "BX105",
+    "2019": "BX105"
+   },
+   "eps_published": {
+    "2011": "2012-02-21",
+    "2018": "2019-02-06"
+   },
+   "eps_excluded": {
+    "2010": "a loss: $(0.70) a diluted share (the Q4 2010 release, then the FY2010 10-K, after the $1,817M goodwill impairment charge); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2012": "a loss: $(2.89) a diluted share (the Q4 2012 release, then the FY2012 10-K, after $4,492M of goodwill and other intangible asset impairment charges); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2013": "a loss: $(0.09) a diluted share (the Q4 2013 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2014": "a loss: $(0.09) a diluted share in the FY2016 10-K, after the approximately $600 million Johnson & Johnson settlement charge recorded in the fourth quarter as a recognized subsequent event (the Q4 2014 release's GAAP $0.20 was already distorted by its listed one-offs: ded (distorted: GAAP $0.20 in the Q4 2014 release, its listed one-offs net $477M after tax against $267M of net income); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2015": "a loss: $(0.18) a diluted share (the Q4 2015 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2016": "distorted: GAAP $0.25 a diluted share (the Q4 2016 release, then the FY2016 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $709M after tax against $347M of net income (the AAPL FY2002 test); the adjusted $1.11 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2017": "distorted: GAAP $0.08 a diluted share (the Q4 2017 release, then the FY2019 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test); the adjusted $1.26 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2019": "distorted: GAAP $3.33 a diluted share (the Q4 2019 release, then the FY2019 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net a $3,095M benefit after tax against $1,605M of net income without them (the mirror of the AAPL FY2002 test); the adjusted $1.58 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2010": 7.806,
+    "2011": 7.622,
+    "2012": 7.249,
+    "2013": 7.143,
+    "2014": 7.38,
+    "2015": 7.477,
+    "2016": 8.386,
+    "2017": 9.048,
+    "2018": 9.823,
+    "2019": 10.735
+   },
+   "revenue_sources": {
+    "2010": "BX72",
+    "2011": "BX73",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX105",
+    "2016": "BX105",
+    "2017": "BX105",
+    "2018": "BX105",
+    "2019": "BX105"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2010": 1517.8,
+    "2011": 1519.0,
+    "2012": 1406.7,
+    "2013": 1341.2,
+    "2014": 1324.3,
+    "2015": 1341.2,
+    "2016": 1377.2,
+    "2017": 1392.7,
+    "2018": 1401.4,
+    "2019": 1410.6
+   },
+   "shares_sources": {
+    "2010": "BX35",
+    "2011": "BX71",
+    "2012": "BX72",
+    "2013": "BX73",
+    "2014": "BX74",
+    "2015": "BX103",
+    "2016": "BX104",
+    "2017": "BX105",
+    "2018": "BX105",
+    "2019": "BX105"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (the statement of operations; Item 6 prints none)",
+   "pe_window_start": "2010-01-01",
+   "normalization": "diluted EPS GAAP from 2006, FY11 $0.29, FY18 $1.19 kept (each year's listed one-offs, summed, under the AAPL FY2002 test and its mirror); the ten fiscal years to the latest one, so 2009 leaves the history; FY10 is excluded (a loss with no figure excluding only one-offs). FY12 is excluded (a loss with no figure excluding only one-offs). FY13 is excluded (a loss with no figure excluding only one-offs). FY14 is excluded (a loss with no figure excluding only one-offs). FY15 is excluded (a loss with no figure excluding only one-offs). FY16 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY17 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY19 is excluded (distorted by its listed one-offs, with no figure excluding only them).",
+   "adj_quotes": {},
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 6.4,
+   "prev_fy_pretax_margin_note": "FY19 income before income taxes $687M / net sales $10,735M (FY2019 10-K)",
+   "prev_fy_gross_margin": 70.97,
+   "prev_fy_sales_growth": 9.3,
+   "prev_fy_us_pct": 10.1,
+   "prev_fy_intl_pct": 6.3,
+   "tax_rate": -5.8413,
+   "tax_note": "FY19 income tax $-4,013M on pre-tax income of $687M (FY2019 10-K, as reported)",
+   "fcf_label": "FY19",
+   "fcf_b": 1.38,
+   "fcf_note": "cash provided by operating activities $1,836M less purchases of property, plant and equipment $461M",
+   "cash_b": 0.22,
+   "cash_note": "cash, cash equivalents and marketable securities $217M at December 31 (Item 6)",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend on the common stock ('We did not pay a cash dividend in 2019, 2018 or 2017 and currently we do not intend to pay cash dividends.', FY2019 10-K)",
+   "cash_return_text": "no dividend; 'We did not repurchase any shares of our common stock during 2019, 2018 or 2017.' 'We made no share repurchases in 2019, 2018 or 2017 and as of December 31, 2019, we had approximately $535 million remaining available under the 2013 share repurchase program .' (FY2019 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.816,
+     8.7
+    ],
+    [
+     "Cardiac Rhythm Management",
+     1.939,
+     -0.6
+    ],
+    [
+     "Endoscopy",
+     1.894,
+     7.5
+    ],
+    [
+     "Urology and Pelvic Health",
+     1.413,
+     13.5
+    ],
+    [
+     "Peripheral Interventions",
+     1.392,
+     17.3
+    ],
+    [
+     "Neuromodulation",
+     0.873,
+     12.1
+    ],
+    [
+     "Electrophysiology",
+     0.329,
+     5.8
+    ],
+    [
+     "Specialty Pharmaceuticals",
+     0.081,
+     null
+    ]
+   ],
+   "groups_basis": "FY19 net sales by business (FY2019 10-K, MD&A)",
+   "geo_basis": "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region (Specialty Pharmaceuticals outside both)",
+   "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2019 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2019 calls the business cyclical",
+   "cloud_note": "the FY2019 10-K's only cloud words are an accounting standard's title ('In August 2018, the FASB issued ASC Update No. 2018-15, Intangibles – Goodwill and Other – Internal-Use Software (Subtopic 350-40): Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract.'), the accounting for a customer's implementation costs in a cloud computing arrangement: no Boston Scientific 10-K names cloud computing as its market or a competitor",
+   "theme_reads": {
+    "ECOMMERCE": "no e-commerce words",
+    "STREAMING": "no streaming words",
+    "ENERGY_TRANSITION": "no oil, gas or coal reserves or refining of its own; 'Specifically, we are working to optimize energy and resource usage, ultimately reducing greenhouse gas emissions and waste.' (the company's own operations, not reserves)",
+    "EV": "no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel",
+    "CRYPTO": "no crypto, digital currency or blockchain words"
+   }
+  },
+  {
+   "published": "2021-02-24",
+   "sources": [
+    "BX34",
+    "BX71",
+    "BX72",
+    "BX73",
+    "BX74",
+    "BX103",
+    "BX104",
+    "BX105",
+    "BX106"
+   ],
+   "company": "Boston Scientific Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY20",
+   "business_line": "medical devices: interventional cardiology (drug-eluting stents), cardiac rhythm management, endosurgery and neuromodulation",
+   "fiscal_year_ends": {
+    "2011": "2011-12-31",
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31"
+   },
+   "eps_gaap": {
+    "2011": 0.29,
+    "2012": -2.89,
+    "2013": -0.09,
+    "2014": -0.09,
+    "2015": -0.18,
+    "2016": 0.25,
+    "2017": 0.08,
+    "2018": 1.19,
+    "2019": 3.33,
+    "2020": -0.08
+   },
+   "eps_normalized": {
+    "2011": 0.29,
+    "2018": 1.19
+   },
+   "eps_basis": {
+    "2011": "GAAP",
+    "2018": "GAAP"
+   },
+   "eps_sources": {
+    "2011": "BX34",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX105",
+    "2016": "BX106",
+    "2017": "BX106",
+    "2018": "BX106",
+    "2019": "BX106",
+    "2020": "BX106"
+   },
+   "eps_published": {
+    "2011": "2012-02-21",
+    "2018": "2019-02-06"
+   },
+   "eps_excluded": {
+    "2012": "a loss: $(2.89) a diluted share (the Q4 2012 release, then the FY2012 10-K, after $4,492M of goodwill and other intangible asset impairment charges); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2013": "a loss: $(0.09) a diluted share (the Q4 2013 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2014": "a loss: $(0.09) a diluted share in the FY2016 10-K, after the approximately $600 million Johnson & Johnson settlement charge recorded in the fourth quarter as a recognized subsequent event (the Q4 2014 release's GAAP $0.20 was already distorted by its listed one-offs: ded (distorted: GAAP $0.20 in the Q4 2014 release, its listed one-offs net $477M after tax against $267M of net income); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2015": "a loss: $(0.18) a diluted share (the Q4 2015 release, then the FY2016 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap",
+    "2016": "distorted: GAAP $0.25 a diluted share (the Q4 2016 release, then the FY2016 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $709M after tax against $347M of net income (the AAPL FY2002 test); the adjusted $1.11 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2017": "distorted: GAAP $0.08 a diluted share (the Q4 2017 release, then the FY2020 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test); the adjusted $1.26 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2019": "distorted: GAAP $3.33 a diluted share (the Q4 2019 release, then the FY2020 10-K), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net a $3,095M benefit after tax against $1,605M of net income without them (the mirror of the AAPL FY2002 test); the adjusted $1.58 also removes amortization expense, so no filing publishes the year excluding only one-offs; excluded as the latest year and then a gap",
+    "2020": "a loss: $(0.08) a diluted share (the Q4 2020 release printed $(0.12), then the FY2020 10-K); the adjusted figure removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap"
+   },
+   "revenue_usd_b": {
+    "2011": 7.622,
+    "2012": 7.249,
+    "2013": 7.143,
+    "2014": 7.38,
+    "2015": 7.477,
+    "2016": 8.386,
+    "2017": 9.048,
+    "2018": 9.823,
+    "2019": 10.735,
+    "2020": 9.913
+   },
+   "revenue_sources": {
+    "2011": "BX73",
+    "2012": "BX74",
+    "2013": "BX103",
+    "2014": "BX104",
+    "2015": "BX105",
+    "2016": "BX106",
+    "2017": "BX106",
+    "2018": "BX106",
+    "2019": "BX106",
+    "2020": "BX106"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2011": 1519.0,
+    "2012": 1406.7,
+    "2013": 1341.2,
+    "2014": 1324.3,
+    "2015": 1341.2,
+    "2016": 1377.2,
+    "2017": 1392.7,
+    "2018": 1401.4,
+    "2019": 1410.6,
+    "2020": 1416.7
+   },
+   "shares_sources": {
+    "2011": "BX71",
+    "2012": "BX72",
+    "2013": "BX73",
+    "2014": "BX74",
+    "2015": "BX103",
+    "2016": "BX104",
+    "2017": "BX105",
+    "2018": "BX106",
+    "2019": "BX106",
+    "2020": "BX106"
+   },
+   "shares_note": "weighted average shares outstanding assuming dilution, millions (the statement of operations; Item 6 prints none)",
+   "pe_window_start": "2011-01-01",
+   "normalization": "diluted EPS GAAP from 2006, FY11 $0.29, FY18 $1.19 kept (each year's listed one-offs, summed, under the AAPL FY2002 test and its mirror); the ten fiscal years to the latest one, so 2010 leaves the history; FY12 is excluded (a loss with no figure excluding only one-offs). FY13 is excluded (a loss with no figure excluding only one-offs). FY14 is excluded (a loss with no figure excluding only one-offs). FY15 is excluded (a loss with no figure excluding only one-offs). FY16 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY17 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY19 is excluded (distorted by its listed one-offs, with no figure excluding only them). FY20 is excluded (a loss with no figure excluding only one-offs).",
+   "adj_quotes": {},
+   "special_charges_quotes": {
+    "2003": "Reported net income for the year, including net special charges of $49 million, was $472 million or $0.56 per share, as compared to reported net income of $373 million or $0.45 per share for the prior year.",
+    "2004": "Reported results for 2004 included charges (after-tax) of $332 million, or $0.39 per share, which primarily related to: costs for a civil settlement; a one-time enhancement to the 401(k) Plan; purchased research and development; a non-cash stock option modification charge; and a charge related to taxes on the approximately $1 billion that the Company repatriated in 2005 under the American Jobs Creation Act.",
+    "2005": "Reported results for 2005 included charges (after-tax) of $894 million, or $1.07 per share, which primarily related to: a litigation settlement with Medinol; purchased research and development; expenses related Boston Scientific Corporation/Page 2 February 7, 2006 to certain retirement benefits; and costs that resulted from certain business optimization initiatives."
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -0.8,
+   "prev_fy_pretax_margin_note": "FY20 loss before income taxes $-79M / net sales $9,913M (FY2020 10-K)",
+   "prev_fy_gross_margin": 65.05,
+   "prev_fy_sales_growth": -7.7,
+   "prev_fy_us_pct": -9.7,
+   "prev_fy_intl_pct": -8.2,
+   "tax_rate": -0.0253,
+   "tax_note": "FY20 income tax $2M on a pre-tax loss of $79M (FY2020 10-K, as reported)",
+   "fcf_label": "FY20",
+   "fcf_b": 1.13,
+   "fcf_note": "cash provided by operating activities $1,508M less purchases of property, plant and equipment $376M",
+   "cash_b": 1.73,
+   "cash_note": "cash, cash equivalents and marketable securities $1,734M at December 31 (Item 6)",
+   "dividend_annual": 0.0,
+   "dividend_note": "no dividend on the common stock ('We did not pay a cash dividend in 2020, 2019 or 2018 on our common stock and currently we do not intend to pay cash dividends on our common stock.', FY2020 10-K)",
+   "cash_return_text": "no dividend; 'During the fourth quarter of 2020, we repurchased approximately $535 million of our common stock under the 2013 share repurchase program, which represented the full amount remaining under that authorization.' 'As of December 31, 2020, we had the full amount remaining available under the 2020 share repurchase program.' (FY2020 10-K)",
+   "groups": [
+    [
+     "Interventional Cardiology",
+     2.299,
+     -18.4
+    ],
+    [
+     "Endoscopy",
+     1.78,
+     -6.0
+    ],
+    [
+     "Cardiac Rhythm Management",
+     1.704,
+     -12.1
+    ],
+    [
+     "Peripheral Interventions",
+     1.577,
+     13.3
+    ],
+    [
+     "Urology and Pelvic Health",
+     1.286,
+     -9.0
+    ],
+    [
+     "Neuromodulation",
+     0.761,
+     -12.8
+    ],
+    [
+     "Electrophysiology",
+     0.287,
+     -12.8
+    ],
+    [
+     "Specialty Pharmaceuticals",
+     0.219,
+     170.4
+    ]
+   ],
+   "groups_basis": "FY20 net sales by business (FY2020 10-K, MD&A)",
+   "geo_basis": "U.S. and EMEA, APAC and Latin America and Canada from the net sales by region (Specialty Pharmaceuticals outside both)",
+   "why": "'Boston Scientific Corporation is a global developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties.' (FY2020 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2020 calls the business cyclical",
+   "cloud_note": "the FY2020 10-K's only cloud words are an accounting standard's title ('In August 2018, the FASB issued ASC Update No. 2018-15, Intangibles – Goodwill and Other – Internal-Use Software (Subtopic 350-40): Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract.'), the accounting for a customer's implementation costs in a cloud computing arrangement: no Boston Scientific 10-K names cloud computing as its market or a competitor",
+   "theme_reads": {
+    "ECOMMERCE": "no e-commerce words",
+    "STREAMING": "no streaming words",
+    "ENERGY_TRANSITION": "no oil, gas or coal reserves or refining of its own; 'Specifically, we are working to optimize energy and resource usage, ultimately reducing greenhouse gas emissions and waste.' (the company's own operations, not reserves)",
+    "EV": "no electric vehicle words: a medical device maker makes no powertrains, auto parts or fuel",
+    "CRYPTO": "no crypto, digital currency or blockchain words (its only word beginning 'crypto' is 'cryptogenic', a stroke of unknown cause, in a product description)"
    }
   }
  ],
@@ -5489,6 +6585,1007 @@
     "year_ago_source": "BX87"
    },
    "eps_note": "GAAP diluted EPS $0.20 against $0.17"
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-01",
+   "source": "BX107",
+   "release": "Feb 1",
+   "release_time": "8-K accepted 2018-02-01 06:36 ET, before the open; the release states its conference call at '7:30 a.m. (ET)', so it is public before the open of 2018-02-01",
+   "period_end": "2017-12-31",
+   "raw": {
+    "rev_m": 2408.0,
+    "rev_prior_m": 2191.0,
+    "cos_m": 673.0,
+    "cos_prior_m": 619.0,
+    "pretax_m": 227.0,
+    "pretax_prior_m": 89.0,
+    "us_m": null,
+    "us_prior_m": null,
+    "intl_m": null,
+    "intl_prior_m": null,
+    "divested_m": null,
+    "divested_prior_m": null,
+    "diluted_shares_m": 1373.3
+   },
+   "sales_b": 2.408,
+   "sales_pct": 9.9,
+   "us_pct": 8.5,
+   "intl_pct": null,
+   "geo_stated": {
+    "us_pct": 8.5,
+    "intl_pct": null
+   },
+   "geo_note": "not reported in dollars: the worldwide sales table is by business unit (from 2013) and no filing public on AS_OF splits the quarter's net sales into U.S. and international; the release states U.S. +8.5% as reported ('Q4 2017 Regional Net Sales as compared to Q4 2016: U.S. | Europe | AMEA | Emerging Markets / Percentage change in net sales, as reported | 8.5% | 17.1% | 7.7% | 15.4%'), used as the signal; the other is n/r",
+   "gross_margin": 72.05,
+   "gross_margin_bp": 30.3,
+   "pretax_margin": 9.43,
+   "pretax_margin_bp": 536.5,
+   "eps_q": -0.45,
+   "eps_q_prior": 0.09,
+   "diluted_shares_m": 1373.3,
+   "lc_pct": 8.1,
+   "lc_note": "worldwide net sales +9.9% as reported, +8.1% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,408 | 2,191 | 9.9% | 1.8% | 8.1%')",
+   "next_print": "Q1 2018 print",
+   "q_guide": {
+    "quarter": "Q1 2018",
+    "eps_gaap": [
+     0.19,
+     0.22
+    ],
+    "quote": "The company estimates sales for the first quarter of 2018 in a range of $2.320 to $2.350 billion, which versus the prior year period represents a growth range of approximately 7 to 9 percent on a reported basis and a growth range of approximately 4 to 5 percent on an organic basis excluding the impact of changes in foreign currency exchange rates and contribution of approximately 80 basis points from Symetis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.19 to $0.22 per share and adjusted earnings, excluding amortization expense, acquisition-related, and restructuring- and restructuring-related net credits (charges) in a range of $0.30 to $0.32 per share.",
+    "rev_usd_b": [
+     2.32,
+     2.35
+    ],
+    "year_ago_m": 2160.0,
+    "year_ago_source": "BX88"
+   },
+   "eps_note": "GAAP diluted EPS $(0.45) against $0.09",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_gaap": 0.08,
+    "revenue_usd_b": 9.048,
+    "diluted_shares_m": 1392.7,
+    "pretax_margin": 10.31,
+    "pretax_margin_note": "FY17 income before income taxes $933M / net sales $9,048M (BX107)",
+    "gross_margin": 71.34,
+    "sales_growth": 7.9,
+    "tax_rate": 0.8875,
+    "tax_note": "FY17 income tax $828M on pre-tax income of $933M (as reported)",
+    "us_pct": null,
+    "intl_pct": null,
+    "eps_normalized": null,
+    "one_off_test": {
+     "net_income_m": 104.0,
+     "items_m": {
+      "Intangible asset impairment charges": 4.0,
+      "Acquisition-related net charges (credits) (b)": 9.0,
+      "Restructuring and restructuring-related net charges (credits) (c)": 75.0,
+      "Litigation-related net charges (credits)": 172.0,
+      "Investment impairment charges (d)": 36.0,
+      "TCJA net charges (e)": 861.0
+     },
+     "net_items_m": 1157.0,
+     "amortization_m": 492.0,
+     "adjusted": 1.26,
+     "reading": "summed: the one-off lines (every reconciliation line but the amortization expense, after tax) net to a charge larger than the year's net income, so reported EPS is under half the year's EPS without them (the AAPL FY2002 test): distorted, and no filing publishes the year excluding only them"
+    },
+    "normalization_note": "FY17 is excluded (distorted: GAAP $0.08 in the Q4 2017 release, its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test)).",
+    "excluded_note": "distorted: GAAP $0.08 a diluted share for the year in the Q4 2017 release (BX107), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net $1,157M after tax against $104M of net income (the AAPL FY2002 test); the adjusted $1.26 also removes amortization expense, so no filing publishes the year excluding only one-offs; it is excluded as the latest year and then a gap (the NKE FY2018 and BSX rule)"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-04-25",
+   "source": "BX108",
+   "release": "Apr 25",
+   "release_time": "8-K accepted 2018-04-25 06:35 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2018-04-25",
+   "period_end": "2018-03-31",
+   "raw": {
+    "rev_m": 2379.0,
+    "rev_prior_m": 2160.0,
+    "cos_m": 672.0,
+    "cos_prior_m": 650.0,
+    "pretax_m": 323.0,
+    "pretax_prior_m": 305.0,
+    "us_m": 1310.0,
+    "us_prior_m": 1249.0,
+    "intl_m": 1069.0,
+    "intl_prior_m": 911.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1396.8
+   },
+   "sales_b": 2.379,
+   "sales_pct": 10.1,
+   "us_pct": 4.9,
+   "intl_pct": 17.3,
+   "geo_note": "U.S. $1,310M against $1,249M, international (EMEA, APAC and Latin America and Canada) $1,069M against $911M, from the release's regional table in dollars ('U.S. | 1,310 | 1,249 | 4.8% | —% | 4.8% | —% | 4.8%')",
+   "gross_margin": 71.75,
+   "gross_margin_bp": 184.5,
+   "pretax_margin": 13.58,
+   "pretax_margin_bp": -54.3,
+   "eps_q": 0.21,
+   "eps_q_prior": 0.21,
+   "diluted_shares_m": 1396.8,
+   "lc_pct": 6.2,
+   "lc_note": "worldwide net sales +10.1% as reported, +6.2% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,379 | 2,160 | 10.1% | 3.9% | 6.2% | 1.0% | 5.2%')",
+   "next_print": "Q2 2018 print",
+   "q_guide": {
+    "quarter": "Q2 2018",
+    "eps_gaap": [
+     0.21,
+     0.23
+    ],
+    "quote": "The company estimates sales for the second quarter of 2018 to be in a range of $2.450 to $2.500 billion, which versus the prior year period represents a growth range of approximately 9 to 11 percent on a reported basis and a growth range of approximately 5 to 7 percent on an organic basis, excluding the impact of foreign currency fluctuations and contribution of approximately 70 basis points from Symetis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.21 to $0.23 per share and adjusted earnings, excluding amortization expense, acquisition-related and restructuring and restructuring-related net charges (credits), in a range of $0.33 to $0.35 per share.",
+    "rev_usd_b": [
+     2.45,
+     2.5
+    ],
+    "year_ago_m": 2257.0,
+    "year_ago_source": "BX89"
+   },
+   "eps_note": "GAAP diluted EPS $0.21 against $0.21"
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-07-25",
+   "source": "BX109",
+   "release": "Jul 25",
+   "release_time": "8-K accepted 2018-07-25 06:37 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2018-07-25",
+   "period_end": "2018-06-30",
+   "raw": {
+    "rev_m": 2490.0,
+    "rev_prior_m": 2257.0,
+    "cos_m": 739.0,
+    "cos_prior_m": 632.0,
+    "pretax_m": 347.0,
+    "pretax_prior_m": 91.0,
+    "us_m": 1394.0,
+    "us_prior_m": 1291.0,
+    "intl_m": 1096.0,
+    "intl_prior_m": 966.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1398.9
+   },
+   "sales_b": 2.49,
+   "sales_pct": 10.3,
+   "us_pct": 8.0,
+   "intl_pct": 13.5,
+   "geo_note": "U.S. $1,394M against $1,291M, international (EMEA, APAC and Latin America and Canada) $1,096M against $966M, from the release's regional table in dollars ('U.S. | 1,394 | 1,291 | 7.9% | —% | 7.9% | —% | 7.9%')",
+   "gross_margin": 70.32,
+   "gross_margin_bp": -167.7,
+   "pretax_margin": 13.94,
+   "pretax_margin_bp": 990.4,
+   "eps_q": 0.4,
+   "eps_q_prior": 0.11,
+   "diluted_shares_m": 1398.9,
+   "lc_pct": 8.6,
+   "lc_note": "worldwide net sales +10.3% as reported, +8.6% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,490 | 2,257 | 10.3% | 1.7% | 8.6% | 0.7% | 7.9%')",
+   "next_print": "Q3 2018 print",
+   "q_guide": {
+    "quarter": "Q3 2018",
+    "eps_gaap": [
+     0.21,
+     0.23
+    ],
+    "quote": "The company estimates sales for the third quarter of 2018 to be in a range of $2.380 to $2.420 billion, which versus the prior year period represents a growth range of approximately 7 to 9 percent on a reported basis and a growth range of approximately 7 to 8 percent on an organic basis, excluding the impact of foreign currency fluctuations.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.21 to $0.23 per share and adjusted earnings, excluding amortization expense, acquisition-related net charges (credits) and restructuring and restructuring-related net charges (credits), in a range of $0.33 to $0.35 per share.",
+    "rev_usd_b": [
+     2.38,
+     2.42
+    ],
+    "year_ago_m": 2222.0,
+    "year_ago_source": "BX90"
+   },
+   "eps_note": "GAAP diluted EPS $0.40 against $0.11"
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-10-24",
+   "source": "BX110",
+   "release": "Oct 24",
+   "release_time": "8-K accepted 2018-10-24 06:40 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2018-10-24",
+   "period_end": "2018-09-30",
+   "raw": {
+    "rev_m": 2393.0,
+    "rev_prior_m": 2222.0,
+    "cos_m": 672.0,
+    "cos_prior_m": 637.0,
+    "pretax_m": 456.0,
+    "pretax_prior_m": 309.0,
+    "us_m": 1375.0,
+    "us_prior_m": 1257.0,
+    "intl_m": 1018.0,
+    "intl_prior_m": 965.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1403.9
+   },
+   "sales_b": 2.393,
+   "sales_pct": 7.7,
+   "us_pct": 9.4,
+   "intl_pct": 5.5,
+   "geo_note": "U.S. $1,375M against $1,257M, international (EMEA, APAC and Latin America and Canada) $1,018M against $965M, from the release's regional table in dollars ('U.S. | 1,375 | 1,257 | 9.4% | —% | 9.4%')",
+   "gross_margin": 71.92,
+   "gross_margin_bp": 58.6,
+   "pretax_margin": 19.06,
+   "pretax_margin_bp": 514.9,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.2,
+   "diluted_shares_m": 1403.9,
+   "lc_pct": 9.1,
+   "lc_note": "worldwide net sales +7.7% as reported, +9.1% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,393 | 2,222 | 7.7% | (1.4 | )% | 9.1% | 0.4% | 8.7%')",
+   "next_print": "Q4 2018 print",
+   "q_guide": {
+    "quarter": "Q4 2018",
+    "eps_gaap": [
+     0.15,
+     0.17
+    ],
+    "quote": "The company estimates sales for the fourth quarter of 2018 to be in a range of $2.525 to $2.565 billion, which versus the prior year period represents a growth range of approximately 5 to 7 percent on a reported basis and a growth range of approximately 6 to 7 percent on an organic basis, excluding the impact of foreign currency fluctuations and contribution of approximately 120 basis points from recent acquisitions with no prior period related net sales.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.15 to $0.17 per share and adjusted earnings, excluding amortization expense, acquisition-related net charges (credits) and restructuring and restructuring-related net charges (credits), in a range of $0.30 to $0.32 per share.",
+    "rev_usd_b": [
+     2.525,
+     2.565
+    ],
+    "year_ago_m": 2408.0,
+    "year_ago_source": "BX107"
+   },
+   "eps_note": "GAAP diluted EPS $0.31 against $0.20"
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-02-06",
+   "source": "BX111",
+   "release": "Feb 6",
+   "release_time": "8-K accepted 2019-02-06 06:36 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2019-02-06",
+   "period_end": "2018-12-31",
+   "raw": {
+    "rev_m": 2561.0,
+    "rev_prior_m": 2408.0,
+    "cos_m": 729.0,
+    "cos_prior_m": 673.0,
+    "pretax_m": 296.0,
+    "pretax_prior_m": 227.0,
+    "us_m": 1459.0,
+    "us_prior_m": 1364.0,
+    "intl_m": 1102.0,
+    "intl_prior_m": 1044.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1406.2
+   },
+   "sales_b": 2.561,
+   "sales_pct": 6.4,
+   "us_pct": 7.0,
+   "intl_pct": 5.6,
+   "geo_note": "U.S. $1,459M against $1,364M, international (EMEA, APAC and Latin America and Canada) $1,102M against $1,044M, from the release's regional table in dollars ('U.S. | 1,459 | 1,364 | 7.0% | —% | 7.0%')",
+   "gross_margin": 71.53,
+   "gross_margin_bp": -51.7,
+   "pretax_margin": 11.56,
+   "pretax_margin_bp": 213.1,
+   "eps_q": 0.27,
+   "eps_q_prior": -0.45,
+   "diluted_shares_m": 1406.2,
+   "lc_pct": 8.2,
+   "lc_note": "worldwide net sales +6.3% as reported, +8.2% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,561 | 2,408 | 6.3% | (1.9 | )% | 8.2% | 1.2% | 7.0%')",
+   "next_print": "Q1 2019 print",
+   "q_guide": {
+    "quarter": "Q1 2019",
+    "eps_gaap": [
+     0.32,
+     0.33
+    ],
+    "quote": "The company estimates revenue growth for the first quarter of 2019, versus the prior year period, to be in a range of approximately 6 to 7 percent on a reported basis and a growth range of approximately 7 to 8 percent on an organic basis, excluding the impact of changes in foreign currency exchange rates and contribution of approximately 160 basis points from the acquisitions of NxThera, Claret and Augmenix, each with no prior year comparable sales.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.32 to $0.33 per share and estimates adjusted earnings, excluding amortization expense, acquisition-related, restructuring- and restructuring-related and litigation-related net charges (credits) in a range of $0.35 to $0.36 per share.",
+    "rep_range": [
+     6.0,
+     7.0
+    ],
+    "rep_quote": "to be in a range of approximately 6 to 7 percent on a reported basis",
+    "year_ago_m": 2379.0,
+    "year_ago_source": "BX108"
+   },
+   "eps_note": "GAAP diluted EPS $0.27 against $(0.45)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_gaap": 1.19,
+    "revenue_usd_b": 9.823,
+    "diluted_shares_m": 1401.4,
+    "pretax_margin": 14.48,
+    "pretax_margin_note": "FY18 income before income taxes $1,422M / net sales $9,823M (BX111)",
+    "gross_margin": 71.36,
+    "sales_growth": 8.6,
+    "tax_rate": -0.1751,
+    "tax_note": "FY18 income tax $-249M on pre-tax income of $1,422M (as reported)",
+    "us_pct": 7.3,
+    "intl_pct": 10.3,
+    "eps_normalized": 1.19,
+    "eps_basis": "GAAP",
+    "one_off_test": {
+     "net_income_m": 1671.0,
+     "items_m": {
+      "Intangible asset impairment charges": 31.0,
+      "Acquisition-related net charges (credits)": 5.0,
+      "Restructuring and restructuring-related net charges (credits)": 77.0,
+      "Litigation-related net charges (credits)": 79.0,
+      "Investment impairment charges": 6.0,
+      "Discrete tax items": -328.0
+     },
+     "net_items_m": -130.0,
+     "amortization_m": 520.0,
+     "adjusted": 1.47,
+     "reading": "summed: the one-off lines (every reconciliation line but the amortization expense, after tax) net to a $130M benefit, under the year's $1,541M net income without them: neither the AAPL FY2002 test nor its mirror is met, so the year is kept at GAAP"
+    },
+    "normalization_note": "FY18 is GAAP $1.19 (the Q4 2018 release; its listed one-offs, summed, net a $130M benefit against $1,541M of net income without them: kept)."
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-04-24",
+   "source": "BX112",
+   "release": "Apr 24",
+   "release_time": "8-K accepted 2019-04-24 06:33 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2019-04-24",
+   "period_end": "2019-03-31",
+   "raw": {
+    "rev_m": 2493.0,
+    "rev_prior_m": 2379.0,
+    "cos_m": 730.0,
+    "cos_prior_m": 672.0,
+    "pretax_m": 457.0,
+    "pretax_prior_m": 323.0,
+    "us_m": 1403.0,
+    "us_prior_m": 1310.0,
+    "intl_m": 1090.0,
+    "intl_prior_m": 1069.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1408.4
+   },
+   "sales_b": 2.493,
+   "sales_pct": 4.8,
+   "us_pct": 7.1,
+   "intl_pct": 2.0,
+   "geo_note": "U.S. $1,403M against $1,310M, international (EMEA, APAC and Latin America and Canada) $1,090M against $1,069M, from the release's regional table in dollars ('U.S. | 1,403 | 1,310 | 7.1% | —% | 7.1%')",
+   "gross_margin": 70.72,
+   "gross_margin_bp": -103.5,
+   "pretax_margin": 18.33,
+   "pretax_margin_bp": 475.4,
+   "eps_q": 0.3,
+   "eps_q_prior": 0.21,
+   "diluted_shares_m": 1408.4,
+   "lc_pct": 7.8,
+   "lc_note": "worldwide net sales +4.8% as reported, +7.8% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,493 | 2,379 | 4.8% | (3.0 | )% | 7.8% | 1.5% | 6.3%')",
+   "next_print": "Q2 2019 print",
+   "q_guide": {
+    "quarter": "Q2 2019",
+    "eps_gaap": [
+     0.23,
+     0.25
+    ],
+    "quote": "The company estimates revenue growth for the second quarter of 2019, versus the prior year period, to be in a range of approximately 5 to 7 percent on a reported basis and a growth range of approximately 6 to 7 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.23 to $0.25 per share and adjusted earnings, excluding certain charges (credits), in a range of $0.37 to $0.39 per share.",
+    "rep_range": [
+     5.0,
+     7.0
+    ],
+    "rep_quote": "to be in a range of approximately 5 to 7 percent on a reported basis",
+    "year_ago_m": 2490.0,
+    "year_ago_source": "BX109"
+   },
+   "eps_note": "GAAP diluted EPS $0.30 against $0.21"
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-07-24",
+   "source": "BX113",
+   "release": "Jul 24",
+   "release_time": "8-K accepted 2019-07-24 06:37 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2019-07-24",
+   "period_end": "2019-06-30",
+   "raw": {
+    "rev_m": 2631.0,
+    "rev_prior_m": 2490.0,
+    "cos_m": 758.0,
+    "cos_prior_m": 739.0,
+    "pretax_m": 145.0,
+    "pretax_prior_m": 347.0,
+    "us_m": 1478.0,
+    "us_prior_m": 1394.0,
+    "intl_m": 1153.0,
+    "intl_prior_m": 1096.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1408.6
+   },
+   "sales_b": 2.631,
+   "sales_pct": 5.7,
+   "us_pct": 6.0,
+   "intl_pct": 5.2,
+   "geo_note": "U.S. $1,478M against $1,394M, international (EMEA, APAC and Latin America and Canada) $1,153M against $1,096M, from the release's regional table in dollars ('U.S. | 1,478 | 1,394 | 6.0% | —% | 6.0%')",
+   "gross_margin": 71.19,
+   "gross_margin_bp": 86.8,
+   "pretax_margin": 5.51,
+   "pretax_margin_bp": -842.5,
+   "eps_q": 0.11,
+   "eps_q_prior": 0.4,
+   "diluted_shares_m": 1408.6,
+   "lc_pct": 8.0,
+   "lc_note": "worldwide net sales +5.6% as reported, +8% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,631 | 2,490 | 5.6% | (2.4 | )% | 8.0% | 1.7% | 6.3%')",
+   "next_print": "Q3 2019 print",
+   "q_guide": {
+    "quarter": "Q3 2019",
+    "eps_gaap": [
+     0.23,
+     0.25
+    ],
+    "quote": "The company estimates revenue growth for the third quarter of 2019, versus the prior year period, to be in a range of approximately 8 to 10 percent on a reported basis and a growth range of approximately 7.5 to 9 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.23 to $0.25 per share and adjusted earnings, excluding certain charges (credits), in a range of $0.37 to $0.39 per share.",
+    "rep_range": [
+     8.0,
+     10.0
+    ],
+    "rep_quote": "to be in a range of approximately 8 to 10 percent on a reported basis",
+    "year_ago_m": 2393.0,
+    "year_ago_source": "BX110"
+   },
+   "eps_note": "GAAP diluted EPS $0.11 against $0.40"
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-10-23",
+   "source": "BX114",
+   "release": "Oct 23",
+   "release_time": "8-K accepted 2019-10-23 06:35 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2019-10-23",
+   "period_end": "2019-09-30",
+   "raw": {
+    "rev_m": 2707.0,
+    "rev_prior_m": 2393.0,
+    "cos_m": 777.0,
+    "cos_prior_m": 672.0,
+    "pretax_m": 91.0,
+    "pretax_prior_m": 456.0,
+    "us_m": 1521.0,
+    "us_prior_m": 1375.0,
+    "intl_m": 1115.0,
+    "intl_prior_m": 1018.0,
+    "divested_m": 71.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1412.2
+   },
+   "sales_b": 2.707,
+   "sales_pct": 13.1,
+   "us_pct": 10.6,
+   "intl_pct": 9.5,
+   "geo_note": "U.S. $1,521M against $1,375M, international (EMEA, APAC and Latin America and Canada) $1,115M against $1,018M, from the release's regional table in dollars ('U.S. | 1,521 | 1,375 | 10.6% | —% | 10.6%'); BTG Acquisition (Worldwide) ($71M against $0M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 71.3,
+   "gross_margin_bp": -62.1,
+   "pretax_margin": 3.36,
+   "pretax_margin_bp": -1569.4,
+   "eps_q": 0.09,
+   "eps_q_prior": 0.31,
+   "diluted_shares_m": 1412.2,
+   "lc_pct": 14.2,
+   "lc_note": "worldwide net sales +13.1% as reported, +14.2% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,707 | 2,393 | 13.1% | (1.1 | )% | 14.2% | 4.9% | 9.3%')",
+   "next_print": "Q4 2019 print",
+   "q_guide": {
+    "quarter": "Q4 2019",
+    "eps_gaap": [
+     0.22,
+     0.25
+    ],
+    "quote": "The company estimates revenue growth for the fourth quarter of 2019, versus the prior year period, to be in a range of approximately 13 to 15 percent on a reported basis and a growth range of approximately 8 to 9 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.22 to $0.25 per share and adjusted earnings, excluding certain charges (credits), in a range of $0.42 to $0.45 per share.",
+    "rep_range": [
+     13.0,
+     15.0
+    ],
+    "rep_quote": "to be in a range of approximately 13 to 15 percent on a reported basis",
+    "year_ago_m": 2561.0,
+    "year_ago_source": "BX111"
+   },
+   "eps_note": "GAAP diluted EPS $0.09 against $0.31"
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-02-05",
+   "source": "BX115",
+   "release": "Feb 5",
+   "release_time": "8-K accepted 2020-02-05 06:34 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2020-02-05",
+   "period_end": "2019-12-31",
+   "raw": {
+    "rev_m": 2905.0,
+    "rev_prior_m": 2561.0,
+    "cos_m": 851.0,
+    "cos_prior_m": 729.0,
+    "pretax_m": -6.0,
+    "pretax_prior_m": 296.0,
+    "us_m": 1654.0,
+    "us_prior_m": 1459.0,
+    "intl_m": 1193.0,
+    "intl_prior_m": 1102.0,
+    "divested_m": 58.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1413.1
+   },
+   "sales_b": 2.905,
+   "sales_pct": 13.4,
+   "us_pct": 13.4,
+   "intl_pct": 8.3,
+   "geo_note": "U.S. $1,654M against $1,459M, international (EMEA, APAC and Latin America and Canada) $1,193M against $1,102M, from the release's regional table in dollars ('U.S. | 1,654 | 1,459 | 13.4% | 0.0% | 13.4%'); Specialty Pharmaceuticals ($58M against $0M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 70.71,
+   "gross_margin_bp": -82.9,
+   "pretax_margin": -0.21,
+   "pretax_margin_bp": -1176.5,
+   "eps_q": 2.83,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1413.1,
+   "lc_pct": 14.1,
+   "lc_note": "worldwide net sales +13.4% as reported, +14.1% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,905 | 2,561 | 13.4% | (0.7 | )% | 14.1% | 6.8% | 7.3%')",
+   "next_print": "Q1 2020 print",
+   "q_guide": {
+    "quarter": "Q1 2020",
+    "eps_gaap": [
+     0.16,
+     0.19
+    ],
+    "quote": "The company estimates revenue growth for the first quarter of 2020, versus the prior year period, to be in a range of approximately 10 to 12 percent on a reported basis and a growth range of approximately 5 to 7 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.16 to $0.19 per share and estimates adjusted earnings, excluding certain charges (credits) in a range of $0.37 to $0.40 per share.",
+    "rep_range": [
+     10.0,
+     12.0
+    ],
+    "rep_quote": "to be in a range of approximately 10 to 12 percent on a reported basis",
+    "year_ago_m": 2493.0,
+    "year_ago_source": "BX112"
+   },
+   "eps_note": "GAAP diluted EPS $2.83 against $0.27",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_gaap": 3.33,
+    "revenue_usd_b": 10.735,
+    "diluted_shares_m": 1410.6,
+    "pretax_margin": 6.4,
+    "pretax_margin_note": "FY19 income before income taxes $687M / net sales $10,735M (BX115)",
+    "gross_margin": 70.97,
+    "sales_growth": 9.3,
+    "tax_rate": -5.8413,
+    "tax_note": "FY19 income tax $-4,013M on pre-tax income of $687M (as reported)",
+    "us_pct": 10.1,
+    "intl_pct": 6.3,
+    "eps_normalized": null,
+    "one_off_test": {
+     "net_income_m": 4700.0,
+     "items_m": {
+      "Intangible asset impairment charges": 102.0,
+      "Acquisition / divestitures-related net charges (credits)": 672.0,
+      "Restructuring and restructuring-related net charges (credits)": 68.0,
+      "Litigation-related net charges (credits)": 72.0,
+      "Investment impairment charges": 3.0,
+      "EU MDR implementation charges": 5.0,
+      "Debt extinguishment charges": 67.0,
+      "Deferred tax expenses (benefits)": -4102.0,
+      "Discrete tax items": 18.0
+     },
+     "net_items_m": -3095.0,
+     "amortization_m": 628.0,
+     "adjusted": 1.58,
+     "reading": "summed: the one-off lines (every reconciliation line but the amortization expense, after tax) net to a benefit ($3,095M) larger than the year's net income without them ($1,605M), so reported EPS is over twice the year's EPS without them (the mirror of the AAPL FY2002 test): distorted, and no filing publishes the year excluding only them"
+    },
+    "normalization_note": "FY19 is excluded (distorted: GAAP $3.33 in the Q4 2019 release, its listed one-offs (every reconciliation line but the amortization expense, which recurs) net a $3,095M benefit after tax against $1,605M of net income without them (the mirror of the AAPL FY2002 test)).",
+    "excluded_note": "distorted: GAAP $3.33 a diluted share for the year in the Q4 2019 release (BX115), its listed one-offs (every reconciliation line but the amortization expense, which recurs) net a $3,095M benefit after tax against $1,605M of net income without them (the mirror of the AAPL FY2002 test); the adjusted $1.58 also removes amortization expense, so no filing publishes the year excluding only one-offs; it is excluded as the latest year and then a gap (the NKE FY2018 and BSX rule)"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-04-29",
+   "source": "BX116",
+   "release": "Apr 29",
+   "release_time": "8-K accepted 2020-04-29 06:37 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2020-04-29",
+   "period_end": "2020-03-31",
+   "raw": {
+    "rev_m": 2543.0,
+    "rev_prior_m": 2493.0,
+    "cos_m": 806.0,
+    "cos_prior_m": 730.0,
+    "pretax_m": 22.0,
+    "pretax_prior_m": 457.0,
+    "us_m": 1452.0,
+    "us_prior_m": 1403.0,
+    "intl_m": 1050.0,
+    "intl_prior_m": 1090.0,
+    "divested_m": 41.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1413.5
+   },
+   "sales_b": 2.543,
+   "sales_pct": 2.0,
+   "us_pct": 3.5,
+   "intl_pct": -3.7,
+   "geo_note": "U.S. $1,452M against $1,403M, international (EMEA, APAC and Latin America and Canada) $1,050M against $1,090M, from the release's regional table in dollars ('U.S. | 1,452 | 1,403 | 3.5% | —% | 3.5%'); Specialty Pharmaceuticals ($41M against $0M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 68.31,
+   "gross_margin_bp": -241.3,
+   "pretax_margin": 0.87,
+   "pretax_margin_bp": -1746.6,
+   "eps_q": 0.01,
+   "eps_q_prior": 0.3,
+   "diluted_shares_m": 1413.5,
+   "lc_pct": 3.2,
+   "lc_note": "worldwide net sales +2% as reported, +3.2% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,543 | 2,493 | 2.0% | (1.2 | )% | 3.2% | 6.1% | (2.9 | )%')",
+   "next_print": "Q2 2020 print",
+   "q_guide": null,
+   "eps_note": "GAAP diluted EPS $0.01 against $0.30",
+   "q_guide_none": "On March 30, 2020, the company withdrew its Q1 2020 sales and EPS guidance, originally provided on February 5, 2020."
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-07-29",
+   "source": "BX117",
+   "release": "Jul 29",
+   "release_time": "8-K accepted 2020-07-29 06:41 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2020-07-29",
+   "period_end": "2020-06-30",
+   "raw": {
+    "rev_m": 2003.0,
+    "rev_prior_m": 2631.0,
+    "cos_m": 791.0,
+    "cos_prior_m": 758.0,
+    "pretax_m": -181.0,
+    "pretax_prior_m": 145.0,
+    "us_m": 1058.0,
+    "us_prior_m": 1478.0,
+    "intl_m": 877.0,
+    "intl_prior_m": 1153.0,
+    "divested_m": 68.0,
+    "divested_prior_m": 0.0,
+    "diluted_shares_m": 1410.9
+   },
+   "sales_b": 2.003,
+   "sales_pct": -23.9,
+   "us_pct": -28.4,
+   "intl_pct": -23.9,
+   "geo_note": "U.S. $1,058M against $1,478M, international (EMEA, APAC and Latin America and Canada) $877M against $1,153M, from the release's regional table in dollars ('U.S. | 1,058 | 1,478 | (28.4)% | —% | (28.4)%'); Specialty Pharmaceuticals ($68M against $0M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 60.51,
+   "gross_margin_bp": -1068.0,
+   "pretax_margin": -9.04,
+   "pretax_margin_bp": -1454.8,
+   "eps_q": -0.11,
+   "eps_q_prior": 0.11,
+   "diluted_shares_m": 1410.9,
+   "lc_pct": -23.1,
+   "lc_note": "worldwide net sales -23.9% as reported, -23.1% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,003 | 2,631 | (23.9)% | (0.8)% | (23.1)% | 5.6% | (28.7)%')",
+   "next_print": "Q3 2020 print",
+   "q_guide": null,
+   "eps_note": "GAAP diluted EPS $(0.11) against $0.11 (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)",
+   "q_guide_none": "The company did not provide second quarter sales and EPS guidance due to ongoing uncertainty associated with the scope and duration of the COVID-19 pandemic."
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-28",
+   "source": "BX118",
+   "release": "Oct 28",
+   "release_time": "8-K accepted 2020-10-28 06:38 ET, before the open; the release states its conference call at '8:00 a.m. EDT', so it is public before the open of 2020-10-28",
+   "period_end": "2020-09-30",
+   "raw": {
+    "rev_m": 2659.0,
+    "rev_prior_m": 2707.0,
+    "cos_m": 869.0,
+    "cos_prior_m": 777.0,
+    "pretax_m": -227.0,
+    "pretax_prior_m": 91.0,
+    "us_m": 1496.0,
+    "us_prior_m": 1561.0,
+    "intl_m": 1089.0,
+    "intl_prior_m": 1123.0,
+    "divested_m": 74.0,
+    "divested_prior_m": 23.0,
+    "diluted_shares_m": 1430.9
+   },
+   "sales_b": 2.659,
+   "sales_pct": -1.8,
+   "us_pct": -4.2,
+   "intl_pct": -3.0,
+   "geo_note": "U.S. $1,496M against $1,561M, international (EMEA, APAC and Latin America and Canada) $1,089M against $1,123M, from the release's regional table in dollars ('U.S. | 1,496 | 1,561 | (4.2)% | —% | (4.2)%'); Specialty Pharmaceuticals ($74M against $23M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 67.32,
+   "gross_margin_bp": -397.8,
+   "pretax_margin": -8.54,
+   "pretax_margin_bp": -1189.9,
+   "eps_q": -0.12,
+   "eps_q_prior": 0.09,
+   "diluted_shares_m": 1430.9,
+   "lc_pct": -2.5,
+   "lc_note": "worldwide net sales -1.8% as reported, -2.5% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,659 | 2,707 | (1.8)% | 0.7% | (2.5)% | 3.2% | (5.7)%')",
+   "next_print": "Q4 2020 print",
+   "q_guide": null,
+   "eps_note": "GAAP diluted EPS $(0.12) against $0.09 (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)",
+   "q_guide_none": "The company had not provided third quarter sales and EPS guidance due to ongoing uncertainty associated with the scope and duration of the COVID-19 pandemic."
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-03",
+   "source": "BX119",
+   "release": "Feb 3",
+   "release_time": "8-K accepted 2021-02-03 06:36 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2021-02-03",
+   "period_end": "2020-12-31",
+   "raw": {
+    "rev_m": 2708.0,
+    "rev_prior_m": 2905.0,
+    "cos_m": 1000.0,
+    "cos_prior_m": 851.0,
+    "pretax_m": 248.0,
+    "pretax_prior_m": -6.0,
+    "us_m": 1502.0,
+    "us_prior_m": 1654.0,
+    "intl_m": 1170.0,
+    "intl_prior_m": 1193.0,
+    "divested_m": 36.0,
+    "divested_prior_m": 58.0,
+    "diluted_shares_m": 1440.6
+   },
+   "sales_b": 2.708,
+   "sales_pct": -6.8,
+   "us_pct": -9.2,
+   "intl_pct": -1.9,
+   "geo_note": "U.S. $1,502M against $1,654M, international (EMEA, APAC and Latin America and Canada) $1,170M against $1,193M, from the release's regional table in dollars ('U.S. | 1,502 | 1,654 | (9.2)% | 0.0% | (9.2)%'); Specialty Pharmaceuticals ($36M against $58M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 63.07,
+   "gross_margin_bp": -763.3,
+   "pretax_margin": 9.16,
+   "pretax_margin_bp": 936.5,
+   "eps_q": 0.1,
+   "eps_q_prior": 2.83,
+   "diluted_shares_m": 1440.6,
+   "lc_pct": -8.3,
+   "lc_note": "worldwide net sales -6.8% as reported, -8.3% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,708 | 2,905 | (6.8)% | 1.5% | (8.3)% | (0.3)% | (8.0)%')",
+   "next_print": "Q1 2021 print",
+   "q_guide": {
+    "quarter": "Q1 2021",
+    "eps_gaap": [
+     0.05,
+     0.11
+    ],
+    "quote": "The company estimates revenue growth for the first quarter of 2021, versus the prior year period, to be in a range of approximately 0 to 6 percent on a reported basis and a growth range of approximately (3) to 3 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.05 to $0.11 per share and estimates adjusted earnings, excluding certain charges (credits) in a range of $0.28 to $0.34 per share.",
+    "rep_range": [
+     0.0,
+     6.0
+    ],
+    "rep_quote": "to be in a range of approximately 0 to 6 percent on a reported basis",
+    "year_ago_m": 2543.0,
+    "year_ago_source": "BX116"
+   },
+   "eps_note": "GAAP diluted EPS $0.10 against $2.83 (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_gaap": -0.12,
+    "revenue_usd_b": 9.913,
+    "diluted_shares_m": 1416.7,
+    "pretax_margin": -1.39,
+    "pretax_margin_note": "FY20 loss before income taxes $-138M / net sales $9,913M (BX119)",
+    "gross_margin": 65.05,
+    "sales_growth": -7.7,
+    "tax_rate": -0.0145,
+    "tax_note": "FY20 income tax $2M on a pre-tax loss of $138M (as reported)",
+    "us_pct": -9.7,
+    "intl_pct": -8.1,
+    "eps_normalized": null,
+    "normalization_note": "FY20 is excluded (a loss: $(0.12) a diluted share in the Q4 2020 release).",
+    "excluded_note": "a loss: $(0.12) a diluted share for the year in the Q4 2020 release (BX119); its adjusted figure also removes amortization expense, which recurs, so no filing publishes the year excluding only one-offs; a loss has no P/E, so the year is excluded as the latest year and then a gap (the NKE FY2018, BMY FY2015, MU and AMD rule)"
+   },
+   "restated": [
+    {
+     "published": "2021-02-24",
+     "source": "BX106",
+     "pretax_m": 307.0,
+     "eps_q": 0.14,
+     "pretax_margin": 11.34,
+     "pretax_margin_bp": 1154.3,
+     "note": "restated by the FY2020 10-K: income before income taxes $248M to $307M (the year's $(79)M less the release's nine months), GAAP EPS $0.10 to $0.14 (the 10-K's quarterly results); net sales unchanged; neither filing explains the change"
+    }
+   ]
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-04-28",
+   "source": "BX120",
+   "release": "Apr 28",
+   "release_time": "8-K accepted 2021-04-28 06:34 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2021-04-28",
+   "period_end": "2021-03-31",
+   "raw": {
+    "rev_m": 2752.0,
+    "rev_prior_m": 2543.0,
+    "cos_m": 894.0,
+    "cos_prior_m": 806.0,
+    "pretax_m": 325.0,
+    "pretax_prior_m": 22.0,
+    "us_m": 1577.0,
+    "us_prior_m": 1452.0,
+    "intl_m": 1162.0,
+    "intl_prior_m": 1050.0,
+    "divested_m": 13.0,
+    "divested_prior_m": 41.0,
+    "diluted_shares_m": 1430.8
+   },
+   "sales_b": 2.752,
+   "sales_pct": 8.2,
+   "us_pct": 8.6,
+   "intl_pct": 10.7,
+   "geo_note": "U.S. $1,577M against $1,452M, international (EMEA, APAC and Latin America and Canada) $1,162M against $1,050M, from the release's regional table in dollars ('U.S. | 1,577 | 1,452 | 8.6% | —% | 8.6%'); Specialty Pharmaceuticals ($13M against $41M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 67.51,
+   "gross_margin_bp": -79.1,
+   "pretax_margin": 11.81,
+   "pretax_margin_bp": 1094.4,
+   "eps_q": 0.23,
+   "eps_q_prior": 0.01,
+   "diluted_shares_m": 1430.8,
+   "lc_pct": 5.6,
+   "lc_note": "worldwide net sales +8.2% as reported, +5.6% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,752 | 2,543 | 8.2% | 2.6% | 5.6% | (0.3)% | 5.9%')",
+   "next_print": "Q2 2021 print",
+   "q_guide": {
+    "quarter": "Q2 2021",
+    "eps_gaap": [
+     0.16,
+     0.18
+    ],
+    "quote": "The company estimates net sales growth for the second quarter of 2021, versus the prior year period, to be in a range of approximately 46 to 50 percent on a reported basis and approximately 44 to 48 percent on an organic basis.",
+    "eps_quote": "The company estimates earnings on a GAAP basis in a range of $0.16 to $0.18 per share and adjusted earnings, excluding certain charges (credits), of $0.36 to $0.38 per share.",
+    "rep_range": [
+     46.0,
+     50.0
+    ],
+    "rep_quote": "to be in a range of approximately 46 to 50 percent on a reported basis",
+    "year_ago_m": 2003.0,
+    "year_ago_source": "BX117"
+   },
+   "eps_note": "GAAP diluted EPS $0.23 against $0.01 (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-07-27",
+   "source": "BX121",
+   "release": "Jul 27",
+   "release_time": "8-K accepted 2021-07-27 06:40 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2021-07-27",
+   "period_end": "2021-06-30",
+   "raw": {
+    "rev_m": 3077.0,
+    "rev_prior_m": 2003.0,
+    "cos_m": 945.0,
+    "cos_prior_m": 791.0,
+    "pretax_m": 149.0,
+    "pretax_prior_m": -181.0,
+    "us_m": 1800.0,
+    "us_prior_m": 1058.0,
+    "intl_m": 1277.0,
+    "intl_prior_m": 877.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 68.0,
+    "diluted_shares_m": 1432.5
+   },
+   "sales_b": 3.077,
+   "sales_pct": 53.6,
+   "us_pct": 70.1,
+   "intl_pct": 45.6,
+   "geo_note": "U.S. $1,800M against $1,058M, international (EMEA, APAC and Latin America and Canada) $1,277M against $877M, from the release's regional table in dollars ('U.S. | 1,800 | 1,058 | 70.1% | —% | 70.1%'); Specialty Pharmaceuticals ($0M against $68M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 69.29,
+   "gross_margin_bp": 877.9,
+   "pretax_margin": 4.84,
+   "pretax_margin_bp": 1387.9,
+   "eps_q": 0.12,
+   "eps_q_prior": -0.11,
+   "diluted_shares_m": 1432.5,
+   "lc_pct": 49.6,
+   "lc_note": "worldwide net sales +53.6% as reported, +49.6% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 3,077 | 2,003 | 53.6% | 4.0% | 49.6% | (2.8)% | 52.4%')",
+   "next_print": "Q3 2021 print",
+   "q_guide": {
+    "quarter": "Q3 2021",
+    "eps_gaap": [
+     0.2,
+     0.22
+    ],
+    "quote": "The company estimates net sales growth for the third quarter of 2021, versus the prior year period, to be in a range of approximately 12 to 14 percent on both a reported and organic basis.",
+    "eps_quote": "The company estimates EPS on a GAAP basis in a range of $0.20 to $0.22 and adjusted EPS, excluding certain charges (credits), of $0.39 to $0.41.",
+    "rep_range": [
+     12.0,
+     14.0
+    ],
+    "rep_quote": "to be in a range of approximately 12 to 14 percent on both a reported and organic basis",
+    "year_ago_m": 2659.0,
+    "year_ago_source": "BX118"
+   },
+   "eps_note": "GAAP diluted EPS $0.12 against $(0.11) (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-10-27",
+   "source": "BX122",
+   "release": "Oct 27",
+   "release_time": "8-K accepted 2021-10-27 06:44 ET, before the open; the release states its conference call at '8:00 a.m. ET', so it is public before the open of 2021-10-27",
+   "period_end": "2021-09-30",
+   "raw": {
+    "rev_m": 2932.0,
+    "rev_prior_m": 2659.0,
+    "cos_m": 900.0,
+    "cos_prior_m": 869.0,
+    "pretax_m": 483.0,
+    "pretax_prior_m": -227.0,
+    "us_m": 1726.0,
+    "us_prior_m": 1496.0,
+    "intl_m": 1206.0,
+    "intl_prior_m": 1089.0,
+    "divested_m": 0.0,
+    "divested_prior_m": 74.0,
+    "diluted_shares_m": 1435.6
+   },
+   "sales_b": 2.932,
+   "sales_pct": 10.3,
+   "us_pct": 15.4,
+   "intl_pct": 10.7,
+   "geo_note": "U.S. $1,726M against $1,496M, international (EMEA, APAC and Latin America and Canada) $1,206M against $1,089M, from the release's regional table in dollars ('U.S. | 1,726 | 1,496 | 15.4% | —% | 15.4%'); Specialty Pharmaceuticals ($0M against $74M) outside the regional Medical Devices total and outside both",
+   "gross_margin": 69.3,
+   "gross_margin_bp": 198.6,
+   "pretax_margin": 16.47,
+   "pretax_margin_bp": 2501.0,
+   "eps_q": 0.28,
+   "eps_q_prior": -0.12,
+   "diluted_shares_m": 1435.6,
+   "lc_pct": 9.7,
+   "lc_note": "worldwide net sales +10.3% as reported, +9.7% on an operational (constant currency) basis (the worldwide sales table: 'Net Sales | 2,932 | 2,659 | 10.3% | 0.6% | 9.7% | (0.9)% | 10.6%')",
+   "next_print": "Q4 2021 print",
+   "q_guide": {
+    "quarter": "Q4 2021",
+    "eps_gaap": [
+     0.21,
+     0.23
+    ],
+    "quote": "The company estimates net sales growth for the fourth quarter of 2021, versus the prior year period, to be in a range of approximately 13 to 17 percent on a reported basis, and approximately 12 to 16 percent on an organic basis.",
+    "eps_quote": "The company estimates EPS on a GAAP basis in a range of $0.21 to $0.23 and adjusted EPS, excluding certain charges (credits), of $0.43 to $0.45.",
+    "rep_range": [
+     13.0,
+     17.0
+    ],
+    "rep_quote": "to be in a range of approximately 13 to 17 percent on a reported basis",
+    "year_ago_m": 2708.0,
+    "year_ago_source": "BX119"
+   },
+   "eps_note": "GAAP diluted EPS $0.28 against $(0.12) (net income available to common stockholders, after the mandatory convertible preferred stock's dividends)"
   }
  ],
  "guides": [
@@ -6190,6 +8287,261 @@
     9.015
    ],
    "quote": "'The company now estimates revenue for the full year 2017 to be in a range of $8.985 to $9.015 billion (compared to prior guidance of $8.890 to $8.990 billion), which versus the prior year period, represents a growth range of approximately 7 to 8 percent on a reported basis and growth of approximately 7 percent on an operational basis including contribution of approximately 120 basis points from EndoChoice and Symetis.'; 'The company now estimates income on a GAAP basis in a range of $0.71 to $0.75 per share (compared to prior guidance of $0.70 to $0.74 per share) and now estimates adjusted earnings, excluding intangible asset impairment charges, acquisition-related net charges, restructuring and restructuring-related net charges, litigation-related net charges, certain investment impairment charges and amortization expense, in a range of $1.24 to $1.27 per share (compared to prior guidance of $1.23 to $1.27 per share).'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-01",
+   "source": "BX107",
+   "doc": "Q4 2017 release",
+   "eps_guide": [
+    0.93,
+    0.98
+   ],
+   "eps_adj": [
+    1.35,
+    1.39
+   ],
+   "rev_guide_usd_b": [
+    9.65,
+    9.8
+   ],
+   "quote": "'The company estimates revenue for the full year 2018 to be in a range of $9.650 to $9.800 billion, which versus the prior year period represents a growth range of approximately 7 to 8 percent on a reported basis and a growth range of approximately 5 to 6 percent on an organic basis excluding the impact of changes in foreign currency exchange rates and contribution of approximately 30 basis points from Symetis.'; 'The company estimates income on a GAAP basis in a range of $0.93 to $0.98 per share and adjusted earnings, excluding amortization expense, acquisition-related, and restructuring- and restructuring-related net credits (charges) in a range of $1.35 to $1.39 per share.'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-04-25",
+   "source": "BX108",
+   "doc": "Q1 2018 release",
+   "eps_guide": [
+    0.9,
+    0.94
+   ],
+   "eps_adj": [
+    1.37,
+    1.41
+   ],
+   "rev_guide_usd_b": [
+    9.75,
+    9.9
+   ],
+   "quote": "'The company now estimates revenue for the full year 2018 to be in a range of $9.750 to $9.900 billion (compared to prior guidance of $9.650 to $9.800 billion), which versus the prior year period represents a growth range of approximately 8 to 10 percent on a reported basis and growth of approximately 5 to 7 percent on an organic basis excluding the impact of foreign currency fluctuations and contribution of approximately 40 basis points from Symetis.'; 'The company now estimates income on a GAAP basis in a range of $0.90 to $0.94 per share (compared to prior guidance of $0.93 to $0.98 per share) and estimates adjusted earnings, excluding amortization expense, intangible asset impairment charges, acquisition-related, restructuring and restructuring-related net charges (credits), investment impairment charges and certain discrete tax items, in a range of $1.37 to $1.41 per share (compared to prior guidance of $1.35 to $1.39 per share).'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-07-25",
+   "source": "BX109",
+   "doc": "Q2 2018 release",
+   "eps_guide": [
+    0.99,
+    1.03
+   ],
+   "eps_adj": [
+    1.37,
+    1.41
+   ],
+   "rev_guide_usd_b": [
+    9.8,
+    9.88
+   ],
+   "quote": "'The company now estimates revenue for the full year 2018 to be in a range of $9.800 to $9.880 billion (compared to prior guidance of $9.750 to $9.900 billion), which versus the prior year period represents a growth range of approximately 8 to 9 percent on a reported basis and growth of approximately 6 to 7 percent on an organic basis excluding the impact of foreign currency fluctuations and contribution of approximately 40 basis points from acquisitions.'; 'The company now estimates income on a GAAP basis in a range of $0.99 to $1.03 per share (compared to prior guidance of $0.90 to $0.94 per share) and estimates adjusted earnings, excluding amortization expense, intangible asset impairment charges, acquisition-related net charges (credits), restructuring and restructuring-related net charges (credits), certain investment impairments and certain discrete tax items, in a range of $1.37 to $1.41 per share (compared to prior guidance of $1.37 to $1.41 per share).'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-10-24",
+   "source": "BX110",
+   "doc": "Q3 2018 release",
+   "eps_guide": [
+    1.08,
+    1.1
+   ],
+   "eps_adj": [
+    1.38,
+    1.4
+   ],
+   "rev_guide_usd_b": [
+    9.787,
+    9.827
+   ],
+   "quote": "'The company now estimates revenue for the full year 2018 to be in a range of $9.787 to $9.827 billion (compared to prior guidance of $9.800 to $9.880 billion), which versus the prior year period represents a growth range of approximately 8 to 9 percent on a reported basis and growth of approximately 7 percent on an organic basis excluding the impact of foreign currency fluctuations and contribution of approximately 80 basis points from recent acquisitions with no prior period related net sales.'; 'The company now estimates income on a GAAP basis in a range of $1.08 to $1.10 per share (compared to prior guidance of $0.99 to $1.03 per share) and estimates adjusted earnings, excluding amortization expense, intangible asset impairment charges, acquisition-related net charges (credits), restructuring and restructuring-related net charges (credits), litigation-related net charges, certain investment impairments and certain discrete tax items, in a range of $1.38 to $1.40 per share (compared to prior guidance of $1.37 to $1.41 per share).'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-06",
+   "source": "BX111",
+   "doc": "Q4 2018 release",
+   "eps_guide": [
+    1.13,
+    1.18
+   ],
+   "eps_adj": [
+    1.53,
+    1.58
+   ],
+   "rev_guide_pct": [
+    7.0,
+    9.0
+   ],
+   "quote": "'The company estimates revenue growth for the full year 2019, versus the prior year period, to be in a range of approximately 7 to 9 percent on a reported basis and a growth range of approximately 7 to 8.5 percent on an organic basis, excluding the impact of changes in foreign currency exchange rates and contribution of approximately 110 basis points from the acquisitions of NxThera, Claret and Augmenix, each with no prior year comparable sales.'; 'The company estimates income on a GAAP basis in a range of $1.13 to $1.18 per share and estimates adjusted earnings, excluding amortization expense, acquisition-related, restructuring- and restructuring-related and litigation-related net charges (credits) in a range of $1.53 to $1.58 per share.'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-04-24",
+   "source": "BX112",
+   "doc": "Q1 2019 release",
+   "eps_guide": [
+    1.09,
+    1.13
+   ],
+   "eps_adj": [
+    1.54,
+    1.58
+   ],
+   "rev_guide_pct": [
+    7.0,
+    8.0
+   ],
+   "quote": "'The company now estimates revenue growth for the full year 2019, versus the prior year period, to be in a range of approximately 7 to 8 percent on a reported basis (compared to prior guidance of 7 to 9 percent), and a growth range of approximately 7 to 8 percent on an organic basis (compared to prior guidance of 7 to 8.5 percent).'; 'The company now estimates income on a GAAP basis in a range of $1.09 to $1.13 per share (compared to prior guidance of $1.13 to $1.18 per share) and estimates adjusted earnings, excluding certain charges (credits), in a range of $1.54 to $1.58 per share (compared to prior guidance of $1.53 to $1.58 per share).'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-07-24",
+   "source": "BX113",
+   "doc": "Q2 2019 release",
+   "eps_guide": [
+    0.94,
+    0.98
+   ],
+   "eps_adj": [
+    1.54,
+    1.58
+   ],
+   "rev_guide_pct": [
+    7.0,
+    8.0
+   ],
+   "quote": "'The company estimates revenue growth for the full year 2019, versus the prior year period, to be in a range of approximately 7 to 8 percent on a reported basis (consistent with prior guidance), and a growth range of approximately 7 to 8 percent on an organic basis (consistent with prior guidance).'; 'The company now estimates income on a GAAP basis in a range of $0.94 to $0.98 per share (compared to prior guidance of $1.09 to $1.13 per share) and estimates adjusted earnings, excluding certain charges (credits), in a range of $1.54 to $1.58 per share (consistent with prior guidance).'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-10-23",
+   "source": "BX114",
+   "doc": "Q3 2019 release",
+   "eps_guide": [
+    0.72,
+    0.75
+   ],
+   "eps_adj": [
+    1.55,
+    1.58
+   ],
+   "rev_guide_pct": [
+    9.0,
+    9.5
+   ],
+   "quote": "'The company estimates revenue growth for the full year 2019, versus the prior year period, to be in a range of approximately 9 to 9.5 percent on a reported basis (compared to prior guidance of 7 to 8 percent), and to be approximately 7.5 percent on an organic basis (compared to prior guidance of 7 to 8 percent).'; 'The company now estimates income on a GAAP basis in a range of $0.72 to $0.75 per share (compared to prior guidance of $0.94 to $0.98 per share) and estimates adjusted earnings, excluding certain charges (credits), in a range of $1.55 to $1.58 per share (compared to prior guidance of $1.54 to $1.58 per share).'"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-05",
+   "source": "BX115",
+   "doc": "Q4 2019 release",
+   "eps_guide": [
+    0.95,
+    1.0
+   ],
+   "eps_adj": [
+    1.74,
+    1.79
+   ],
+   "rev_guide_pct": [
+    10.0,
+    12.0
+   ],
+   "quote": "'The company estimates revenue growth for the full year 2020, versus the prior year period, to be in a range of approximately 10 to 12 percent on a reported basis and a growth range of approximately 6.5 to 8.5 percent on an organic basis.'; 'The company estimates income on a GAAP basis in a range of $0.95 to $1.00 per share and estimates adjusted earnings, excluding certain charges (credits) in a range of $1.74 to $1.79 per share.'"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-03-30",
+   "source": "BX127",
+   "doc": "8-K of 2020-03-30",
+   "withdrawn": true,
+   "quote": "'Boston Scientific Corporation (the “Company”) is withdrawing its guidance for the first quarter and full year 2020 previously issued on February 5, 2020.'"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-03",
+   "source": "BX119",
+   "doc": "Q4 2020 release",
+   "eps_guide": [
+    0.72,
+    0.82
+   ],
+   "eps_adj": [
+    1.5,
+    1.6
+   ],
+   "rev_guide_pct": [
+    13.0,
+    19.0
+   ],
+   "quote": "'The company estimates revenue growth for the full year 2021, versus the prior year period, to be in a range of approximately 13 to 19 percent on a reported basis and a growth range of approximately 12 to 18 percent on an organic basis.'; 'The company estimates income on a GAAP basis in a range of $0.72 to $0.82 per share and estimates adjusted earnings, excluding certain charges (credits) in a range of $1.50 to $1.60 per share.'"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-04-28",
+   "source": "BX120",
+   "doc": "Q1 2021 release",
+   "eps_guide": [
+    0.81,
+    0.88
+   ],
+   "eps_adj": [
+    1.53,
+    1.6
+   ],
+   "rev_guide_pct": [
+    16.0,
+    19.0
+   ],
+   "quote": "'The company now estimates net sales growth for the full year 2021, versus the prior year period, to be in a range of approximately 16 to 19 percent on a reported basis, and approximately 15 to 18 percent on an organic basis.'; 'The company now estimates earnings on a GAAP basis in a range of $0.81 to $0.88 per share and estimates adjusted earnings, excluding certain charges (credits), of $1.53 to $1.60 per share.'"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-07-27",
+   "source": "BX121",
+   "doc": "Q2 2021 release",
+   "eps_guide": [
+    0.79,
+    0.83
+   ],
+   "eps_adj": [
+    1.58,
+    1.62
+   ],
+   "rev_guide_pct": [
+    21.0,
+    22.0
+   ],
+   "quote": "'The company now estimates net sales growth for the full year 2021, versus the prior year period, to be in a range of approximately 21 to 22 percent on a reported basis, and approximately 19 to 20 percent on an organic basis.'; 'The company now estimates EPS on a GAAP basis in a range of $0.79 to $0.83 and estimates adjusted EPS, excluding certain charges (credits), of $1.58 to $1.62.'"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-10-27",
+   "source": "BX122",
+   "doc": "Q3 2021 release",
+   "eps_guide": [
+    0.83,
+    0.85
+   ],
+   "eps_adj": [
+    1.6,
+    1.62
+   ],
+   "rev_guide_pct": [
+    19.0,
+    20.0
+   ],
+   "quote": "'The company now estimates net sales growth for the full year 2021, versus the prior year period, to be in a range of approximately 19 to 20 percent on a reported basis, and approximately 18 to 19 percent on an organic basis.'; 'The company now estimates EPS on a GAAP basis in a range of $0.83 to $0.85 and estimates adjusted EPS, excluding certain charges (credits), of $1.60 to $1.62.'"
   }
  ],
  "dividends": [],
@@ -6329,6 +8681,72 @@
    "guide_fy": 2017,
    "published": "2017-11-29",
    "doc": "8-K of 2017-11-29"
+  },
+  "BX129": {
+   "source": "BX129",
+   "quote": "The acquisition of NxThera is expected to be immaterial to Boston Scientific adjusted earnings per share (EPS) through 2020 and accretive thereafter."
+  },
+  "BX130": {
+   "source": "BX130",
+   "quote": "On May 24, 2018, the final condition contained in the Stipulations of Settled Issues was satisfied and on May 30, 2018, the parties filed final stipulated decisions to be entered the United Sates Tax Court concluding all disputes for both the Tax Court period and the Appeals period."
+  },
+  "BX131": {
+   "source": "BX131",
+   "quote": "The transaction is expected to be immaterial to adjusted earnings per share in 2018 and 2019, accretive in 2020 and increasingly accretive thereafter."
+  },
+  "BX132": {
+   "source": "BX132",
+   "quote": "On an adjusted basis, the transaction is expected to be dilutive to earnings per share (EPS) for each of the next several years; however, all dilutive impact is expected to be absorbed via internal trade-offs, resulting in no net adjusted EPS impact."
+  },
+  "BX133": {
+   "source": "BX133",
+   "quote": "As a result, Boston Scientific anticipates an approximate $25 million negative impact globally to 2019 full year revenue.",
+   "guide_fy": 2019,
+   "published": "2019-04-17",
+   "doc": "8-K of 2019-04-17"
+  },
+  "BX134": {
+   "source": "BX134",
+   "quote": "The transaction is expected to be immaterial to adjusted earnings per share in 2019 and 2020, and accretive thereafter."
+  },
+  "BX135": {
+   "source": "BX135",
+   "quote": "The transaction is expected to be immaterial to adjusted earnings per share in 2019 as a result of the BTG transaction closing later than originally anticipated, the divestiture of the Boston Scientific embolic microspheres portfolio, and the treatment of the licensing business as an asset for accounting purposes and its intended divestiture."
+  },
+  "BX136": {
+   "source": "BX136",
+   "quote": "Additionally, the transaction does not impact Boston Scientific’s financial guidance for 2019 as the royalty business was deemed a passive business and accounted for as an asset on Boston Scientific’s balance sheet.",
+   "guide_fy": 2019,
+   "published": "2019-11-26",
+   "doc": "8-K of 2019-11-26"
+  },
+  "BX137": {
+   "source": "BX137",
+   "quote": "The Company estimates the decision will result in total pre-tax charges of approximately $225 million to $300 million, which includes $50 million to $100 million of estimated charges expected to result in future cash outlays."
+  },
+  "BX138": {
+   "source": "BX138",
+   "quote": "Boston Scientific Corporation (the “Company”) expects to record an estimated $200 million pre-tax GAAP loss during the fourth quarter of 2020."
+  },
+  "BX139": {
+   "source": "BX139",
+   "quote": "The acquisition is projected to close by mid-2021, subject to customary closing conditions, and to be immaterial to adjusted earnings per share in 2021, accretive by at least one cent in 2022, and increasingly accretive thereafter."
+  },
+  "BX140": {
+   "source": "BX140",
+   "quote": "The impact to adjusted earnings per share is expected to be immaterial in 2021, approximately two cents accretive in 2022 and increasingly accretive thereafter."
+  },
+  "BX141": {
+   "source": "BX141",
+   "quote": "On an adjusted basis, the transaction is expected to be slightly dilutive to adjusted earnings per share (EPS) in 2021 and 2022, which Boston Scientific expects to offset via internal cost efficiencies and trade-offs."
+  },
+  "BX142": {
+   "source": "BX142",
+   "quote": "On an adjusted basis, the transaction is expected to be slightly dilutive to earnings per share (EPS) in 2021, which Boston Scientific expects to offset via internal cost efficiencies and trade-offs."
+  },
+  "BX143": {
+   "source": "BX143",
+   "quote": "On an adjusted basis, the transaction is expected to be approximately one cent accretive to adjusted earnings per share (EPS) in 2022 and increasingly accretive thereafter."
   }
  },
  "adjusted_definitions": {
@@ -6879,7 +9297,73 @@
    "published": "2011-07-28",
    "source": "BX69",
    "text": "the $1.0 billion share repurchase program of 2011-07-28 ('Natick, MA (July 28, 2011) -- Boston Scientific Corporation's (NYSE: BSX) Board of Directors has approved a new program authorizing the repurchase of up to $1.0 billion of its common stock and re-approving the approximately 37 million shares remaining under an existing share repurchase program.')"
+  },
+  {
+   "published": "2020-12-15",
+   "source": "BX144",
+   "text": "the $1.0 billion share repurchase program of 2020-12-14 ('On December 14, 2020, the Board of Directors of Boston Scientific Corporation (the “Company”) approved a new stock repurchase program authorizing the Company to repurchase up to $1.0 billion of Common Stock, par value $0.01 per share (“Common Stock”).')"
   }
  ],
- "_doc_2014_2017": "2014-2017 appended by retro/generators/bsx/gen_bsx_1417.py from the FY2013-FY2016 10-Ks, the Q4 2013 to Q3 2017 earnings releases, the 8-Ks of the range and the FY2014 10-K's restatement of the Q4 2014 print (retro/README.md, 'BSX 2014-2017')."
+ "_doc_2014_2017": "2014-2017 appended by retro/generators/bsx/gen_bsx_1417.py from the FY2013-FY2016 10-Ks, the Q4 2013 to Q3 2017 earnings releases, the 8-Ks of the range and the FY2014 10-K's restatement of the Q4 2014 print (retro/README.md, 'BSX 2014-2017').",
+ "_doc_2018_2021": "2018-2021 appended by retro/generators/bsx/gen_bsx_1821.py from the FY2017-FY2020 10-Ks, the Q4 2017 to Q3 2021 earnings releases, the preliminary sales 8-Ks, the 2020 withdrawal, the 8-Ks of the range and the FY2020 10-K's restatement of the Q4 2020 print (retro/README.md, 'BSX 2018-2021').",
+ "q_updates": [
+  {
+   "published": "2018-01-09",
+   "source": "BX123",
+   "quarter": "Q4 2017",
+   "kind": "estimate",
+   "lc_point": 8.1,
+   "doc": "8-K of 2018-01-09",
+   "quote": "Boston Scientific Corporation (NYSE: BSX) generated sales, based upon preliminary unaudited financial information, of approximately $2.41 billion during the fourth quarter ended December 31, 2017. This represents growth of approximately 9.9 percent on a reported basis, approximately 8.1 percent on an operational basis (excludes the impact of changes in foreign currency exchange rates) and approximately 6.8 percent on an organic basis, all compared to the prior year period.",
+   "basis": "stated as growth on an operational basis (excludes the impact of changes in foreign currency exchange rates)"
+  },
+  {
+   "published": "2019-01-08",
+   "source": "BX124",
+   "quarter": "Q4 2018",
+   "kind": "estimate",
+   "lc_point": 8.2,
+   "doc": "8-K of 2019-01-08",
+   "quote": "Boston Scientific Corporation (NYSE: BSX) generated sales, based upon preliminary unaudited financial information, of approximately $2.56 billion during the fourth quarter of 2018. This represents growth of approximately 6.3 percent on a reported basis, approximately 8.2 percent on an operational1 basis and approximately 7.0 percent on an organic2 basis, all compared to the prior year period.",
+   "basis": "stated as growth on an operational basis (excludes the impact of changes in foreign currency exchange rates)"
+  },
+  {
+   "published": "2020-01-14",
+   "source": "BX125",
+   "quarter": "Q4 2019",
+   "kind": "estimate",
+   "lc_point": 14.1,
+   "doc": "8-K of 2020-01-14",
+   "quote": "Boston Scientific Corporation (NYSE: BSX) generated sales, based upon preliminary unaudited financial information, of approximately $2.90 billion during the fourth quarter of 2019. This represents growth of approximately 13.4 percent on a reported basis, compared to the company's guidance range of 13 to 15 percent; approximately 14.1 percent on an operational1 basis, compared to the company's guidance range of 14 to 16 percent; and approximately 7.3 percent on an organic2 basis, compared to the company's guidance range of 8 to 9 percent, all compared to the prior year period.",
+   "basis": "stated as growth on an operational basis (excludes the impact of changes in foreign currency exchange rates)"
+  },
+  {
+   "published": "2021-01-12",
+   "source": "BX126",
+   "quarter": "Q4 2020",
+   "kind": "estimate",
+   "lc_point": -8.3,
+   "doc": "8-K of 2021-01-12",
+   "quote": "Boston Scientific Corporation (NYSE: BSX) generated net sales, based upon preliminary unaudited financial information, of approximately $2.71 billion during the fourth quarter of 2020. This represents a decline of approximately (6.8) percent on a reported basis, approximately (8.3) percent on an operational1 basis and approximately (8.0) percent on an organic2 basis, all compared to the prior year period.",
+   "basis": "stated as growth on an operational basis (excludes the impact of changes in foreign currency exchange rates)"
+  },
+  {
+   "published": "2020-03-30",
+   "source": "BX127",
+   "quarter": "Q1 2020",
+   "kind": "withdrawn",
+   "doc": "8-K of 2020-03-30",
+   "quote": "Boston Scientific Corporation (the “Company”) is withdrawing its guidance for the first quarter and full year 2020 previously issued on February 5, 2020."
+  },
+  {
+   "published": "2020-04-02",
+   "source": "BX128",
+   "quarter": "Q1 2020",
+   "kind": "estimate",
+   "rep_point": 0.0,
+   "doc": "8-K of 2020-04-02",
+   "quote": "Subsequently, the company now expects first quarter 2020 revenue growth on a GAAP basis to be approximately flat to up slightly versus the prior year period, and an organic* revenue decline of approximately two to three percent.",
+   "basis": "stated on a GAAP (reported) basis as 'approximately flat to up slightly': flat is 0 (the 'up slightly' words give no number); no operational figure is stated, the organic decline unused"
+  }
+ ]
 }
