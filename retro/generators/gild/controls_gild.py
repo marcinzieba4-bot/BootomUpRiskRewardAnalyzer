@@ -7,7 +7,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's total revenues are raised by $10M (with every field derived from them) and its quarter EPS by $0.01; its U.S. antiviral
 sales by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue, and its first year's EPS; from 2010
-each product sales guide's ends by $100M and each restated year's EPS by $0.10.
+each product sales guide's ends by $100M and each restated year's EPS by $0.10; from 2014 each quarterly dividend rate by $0.10.
+--part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
@@ -20,6 +21,7 @@ ap.add_argument("--from", dest="frm", default="2007-01-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", default="0/1")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -69,6 +71,12 @@ for i, p in enumerate(facts0["prints"]):
         if a.frm <= p["published"] <= a.to:
             CS.append((f"{p['quarter']} print, restated {y} EPS +$0.10", p["published"],
                        lambda f, i=i, y=y: bump(f["prints"][i]["fy_actual"]["restates"][y], "eps", 0.10)))
+
+for i, d in enumerate(facts0["dividends"]):            # (GILD 2014-2017) the dividend rates
+    if a.frm <= d["published"] <= a.to:
+        CS.append((f"${d['quarterly']:.2f} quarterly dividend, +$0.10", d["published"], lambda f, i=i: bump(f["dividends"][i], "quarterly", 0.10)))
+_k, _n = map(int, a.part.split("/"))
+CS = CS[:1] + CS[1:][_k::_n]
 
 
 def build_all(n):

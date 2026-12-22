@@ -4484,15 +4484,19 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- GILD notes start -->
   GILD (Gilead Sciences, Inc., Nasdaq: GILD, CIK 882095), the hundred-and-ninth ticker, sits in `staging/retrospective/GILD`
-  (2008-01-04 to 2013-12-31, 314 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, then `gen_gild_2010.py`.
+  (2008-01-04 to 2017-12-29, 523 dates, none refused). Builder `retro/build_gild.py`, generators `retro/generators/gild/gen_gild.py`, `gen_gild_2010.py`, `gen_gild_2014.py`.
   EPS is the company's full-year figure for 2002-2006 (it excludes only one-offs; 2003 and 2006 are GAAP losses on acquired research), then
   GAAP from 2007, as its non-GAAP EPS then also removes stock compensation. 2001 is excluded (one-off gains), so history and window start
   with 2002. No filing gives an EPS guide: the last full year's EPS stands and BASE carries the latest quarter's revenue growth ex-currency,
   or a full-year net product sales guide once a filing prints it (Q1 2011, Q1 2013, Q3 2013), read as growth on last year's product sales.
   Per-share facts are stored as printed and restated by the `splits` records (2001, 2002, 2004, 2007, 2013-01-28). FY2008 is $2.06 from
   2010-01-27. CLOUD is read as out of scope (`theme_readings`). 2010-2012 are CHEAP on every date; 2013 is 6 CHEAP, 8 FAIR, 39 RICH, as the
-  price outruns FY12's EPS. The builder refuses dividends, events, excluded latest years and any live theme without a reading. For 2014: that
-  year's guide excludes Sovaldi, so decide its basis first. Anachronism dates of names from 2014 on are still upper bounds.
+  price outruns FY12's EPS. The builder refuses events, excluded latest years and any live theme without a reading.
+  2014-2017: every release prints a product sales guide. The first two of 2014 exclude Sovaldi ('excludes'), so 2013's base leaves it out too; not
+  using them moves 13 dates. FY13's $1.81 stands to 2015-02-04, so 2014 is 36 RICH and 16 FAIR; January 2015 is 5 FAIR, then all 152 dates are CHEAP. The
+  first dividend ($0.43 a quarter) enters with the FY2014 10-K, the first filing that states it (`dividends`). ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION are read as out of scope. In early 2017 BASE growth (the falling guide) is below BEAR's. For 2018: test FY2017 for one-offs (tax
+  law, Kite) before it joins the history. Anachronism dates of names from 2014 on are still upper bounds.
   Details, sensitivities and judgement calls: retro/README.md, "GILD". FINDINGS.md and outcomes are hindsight only.
 <!-- GILD notes end -->
 
