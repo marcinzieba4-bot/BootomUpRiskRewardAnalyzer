@@ -72244,6 +72244,10 @@ Controls and checks (before any outcome):
   encoding") were caught by `retro_tool run`'s calendar-year warning and reworded before any outcome.
 - **Years after the as-of date:** 62 models carry a calendar-year warning, 47 a dividend's payable date (February of the next year) and
   15 a trading-day count in the P/E window's comment; `retro_tool run` passes on all 259.
+- **Firewall** (after the validation outputs were committed, before any outcome): passes at the 13 cutoffs above (now with GENAI and GLP1
+  readings and an adjusted-only print planted). The gate test changes no refusal or pass before any cutoff (736 to 990 weekly dates); the
+  model test rebuilds the 465 to 720 models dated before each cutoff with every kind of fact planted after it and every price times 10
+  from it: 0 files changed, 0 models contain planted text. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 207, FAIR 39, CHEAP 13 of 259 dates** (2022: FAIR 35, CHEAP 13, RICH 4; 2023: RICH 48, FAIR 4; 2024, 2025 and 2026: RICH on
