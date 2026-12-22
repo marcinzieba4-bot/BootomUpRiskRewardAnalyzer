@@ -53,14 +53,26 @@ def lower_lc(p):
     if r["lc_stated_pct"] is not None:
         r["lc_stated_pct"] = round(r["lc_stated_pct"] - 3, 1)
     else:
-        r["fx_points"] = round(r["fx_points"] + 3, 1)
+        r["fx_points"] = round((r["fx_points"] or 0.0) + 3, 1)
     p["lc_pct"] = round(p["lc_pct"] - 3, 1)
     p["eps_q"] = round(p["eps_q"] + 0.01, 2)
 
 
 def lower_us(p):
-    p["raw"]["us_stated_pct"] = round(p["raw"]["us_stated_pct"] - 5, 1)
-    p["us_pct"] = round(p["us_pct"] - 5, 1)
+    r = p["raw"]
+    if "us_stated_pct" in r:
+        r["us_stated_pct"] = round(r["us_stated_pct"] - 5, 1)
+        p["us_pct"] = round(p["us_pct"] - 5, 1)
+        return
+    # (MRK 2010-2013) a derived split (the 2010 quarters) or the later one (Q4 2009's geo_later): $100M moved from U.S. to international
+    g = r if "us_prior_m" in r else p["geo_later"]
+    g["us_m"], g["intl_m"] = g["us_m"] - 100, g["intl_m"] + 100
+    us = round((g["us_m"] / g["us_prior_m"] - 1) * 100, 1)
+    intl = round((g["intl_m"] / g["intl_prior_m"] - 1) * 100, 1)
+    if g is r:
+        p["us_pct"], p["intl_pct"] = us, intl
+    else:
+        g["us_pct"], g["intl_pct"] = us, intl
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -84,6 +96,23 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("eps_guide") is not None:
         cs.append((f"FY{g['fy']} GAAP EPS guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.10, 2) for x in f["guides"][i]["eps_guide"]])))
+for i, g in enumerate(facts0["guides"]):   # (MRK 2010-2013) the revenue outlooks
+    if inside(g) and g.get("rev_guide_usd_b"):
+        cs.append((f"FY{g['fy']} revenue guide of {g['published']} ({g['doc']}), +$1.0B", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[round(x + 1.0, 1) for x in f["guides"][i]["rev_guide_usd_b"]])))
+    if inside(g) and g.get("rev_growth_lc"):
+        cs.append((f"FY{g['fy']} sales outlook of {g['published']} ({g['doc']}), -1 point", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_growth_lc=[round(x - 1.0, 2) for x in f["guides"][i]["rev_growth_lc"]])))
+for i, p in enumerate(facts0["prints"]):   # (MRK 2010-2013) the revision of a print and a Q4 release's restated year
+    for j, r in enumerate(p.get("restated", [])):
+        if inside(r):
+            cs.append((f"{p['quarter']} revision of {r['published']}, quarter EPS +$0.01 and the year's EPS +$0.10", r["published"],
+                       lambda f, i=i, j=j: (f["prints"][i]["restated"][j].update(eps_q=round(f["prints"][i]["restated"][j]["eps_q"] + 0.01, 2)),
+                                            f["prints"][i]["restated"][j]["fy_actual"].update(
+                                                eps_normalized=round(f["prints"][i]["restated"][j]["fy_actual"]["eps_normalized"] + 0.1, 2)))))
+    if inside(p) and p.get("fy_actual", {}).get("restates"):
+        cs.append((f"{p['quarter']} print, its restated earlier year +$0.01", p["published"],
+                   lambda f, i=i: [v.update(eps=round(v["eps"] + 0.01, 2)) for v in f["prints"][i]["fy_actual"]["restates"].values()]))
 for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("withdrawn"):
         cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), removed", g["published"],

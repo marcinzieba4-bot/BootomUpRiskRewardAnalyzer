@@ -2940,6 +2940,35 @@ try:
         f.setdefault("successor_issuers", []).append({"effective": later, "published": later, "sources": [last["source"]],
                                                       "predecessor": "PLANTED", "successor": "PLANTED",
                                                       "quotes": ["PLANTED", "PLANTED", "PLANTED"], "reading": "PLANTED"})
+        # (MRK 2010-2013) later revenue outlooks (dollars, constant currency, a converted decline, words) and one-off test texts for every
+        # year guided before CUTOFF and the cutoff's year and the next; a later geography on every earlier print (geo_later) and a later
+        # revision of every earlier print and its year (restated); the planted Q4 print restating every year of the vintage; the later
+        # vintage citing the planted print in its notes
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for k, extra in enumerate(({"rev_guide_usd_b": [0.1, 0.2], "rev_quote": "PLANTED", "one_off_test": "PLANTED"},
+                                       {"rev_growth_lc": [-60.0, -50.0], "rev_note": "PLANTED", "rev_quote": "PLANTED"},
+                                       {"rev_growth_nominal": [-70.0, -60.0], "rev_fx_points": -9.0, "rev_growth_lc": [-61.0, -51.0],
+                                        "rev_note": "PLANTED", "rev_quote": "PLANTED"},
+                                       {"rev_words": "PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=5 + k)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", **extra})
+        for p in [p for p in f["prints"] if p["published"] < cutoff]:
+            r = p["raw"]
+            if p.get("geo_later") and p["geo_later"]["published"] < cutoff:   # a later split already public stays (Q4 2009's)
+                p["restated"] = p.get("restated", [])
+            else:
+                p["geo_later"] = {"published": later, "source": last["source"], "us_m": r["rev_m"] - 1, "intl_m": 1.0,
+                                  "us_prior_m": 1.0, "intl_prior_m": 99.0, "note": "PLANTED",
+                                  "us_pct": round(((r["rev_m"] - 1) / 1.0 - 1) * 100, 1), "intl_pct": round((1.0 / 99.0 - 1) * 100, 1)}
+            p["restated"] = p.get("restated", []) + [{"published": later, "source": last["source"], "note": "PLANTED",
+                                                      "raw": {"pretax_m": -99.0},
+                                                      "pretax_margin": round(-99.0 / r["rev_m"] * 100, 2),
+                                                      "pretax_margin_bp": round((-99.0 / r["rev_m"] - r["pretax_prior_m"] / r["rev_prior_m"]) * 10000, 1),
+                                                      "eps_q": -9.99,
+                                                      **({"fy_actual": {"eps_gaap": 0.01, "eps_normalized": 0.01, "normalization_note": "PLANTED",
+                                                                        "tax_rate": 0.99, "tax_note": "PLANTED"}} if p.get("fy_actual") else {})}]
+        last["fy_actual"]["restates"] = {y: {"eps": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
+        v["note_sources"] = [last["source"]]
     if TICKER == "AMGN":   # absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4 print) before
                            # CUTOFF; a later Q4 print whose full-year actuals exclude its own year; a later vintage excluding a year; a
                            # later withdrawal of every guided year's revenue range, then a still later loss range (the loss-guide rule)

@@ -74205,6 +74205,170 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md`: hypotheses, never inputs.
 
+### MRK 2010-2013: four more vintages, the Schering-Plough merger in the figures, 2009 and 2010 distorted, CLOUD read as out of scope
+
+Built in a new session (2026-12-22) on `claude/loving-albattani-a2z88z` at efd56151c5 (106 tickers), as the coordinating session named
+it; nothing else was merged in. The 2008-2009 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models were
+built, validated, committed and run through the firewall. PFE's, BMY's, LLY's, ABT's, VMC's, MNST's, DUK's, XOM's, AMGN's, ADBE's and
+MA's sections were read for method encodings only; no figure, threshold, outcome or finding of another ticker enters an MRK model, and
+the other tickers of this batch (ABBV, DHR, ABT, JNJ, BSX) are separate. The method is still r2. No 2026 analysis was opened.
+
+```bash
+python3 retro/tools/edgar.py fetch 310158 <sgp> --from 2009-10-01 --to 2014-03-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q   # plus the base's
+python3 -I retro/generators/mrk/gen_mrk.py <mrk> <sgp>          # the 2008-2009 sheet (the base)
+python3 -I retro/generators/mrk/gen_mrk_1013.py <mrk> <sgp>     # appends 2010-2013 (--check compares, cutting the sheet back first)
+python3 -I retro/tools/verbatim.py <sgp>/checklist_mrk_1013.json                      # 437/437
+python3 retro/build_mrk.py --weekly 2008-01-01 2009-12-31                             # regression: the 105 models byte for byte
+python3 retro/build_mrk.py --weekly 2010-01-04 2013-12-31                             # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/mrk/controls_mrk.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31
+python3 retro/generators/mrk/sens_mrk_1013.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-22 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name ("BottomUpRetro research-bot"; the owner's email was not used), and Yahoo's chart API served the prices.
+Every filing of the range is the successor registrant's (CIK 310158). Read, in short scripted excerpts: the earnings releases of Q4
+2009 to Q3 2013 (8-K Item 2.02, exhibit 99.1: the headline, the worldwide sales and foreign exchange sentences, the consolidated
+statement of operations, the GAAP to non-GAAP reconciliations for the quarter and the year and for the year's guidance, the "Financial
+Targets" paragraphs; exhibit 99.2: the "TOTAL SALES" rows by geography); the 8-K of 2013-02-19 (the ENHANCE securities litigation
+settlement and the revised 2012 statements) and the 8-K of 2013-10-01 (Item 2.05, the 2013 Restructuring Program and a revised 2013 GAAP
+range); Items 1, 1A and 6, the geographic and segment sales, cash flow and balance sheet rows and the dividend sentences of the
+FY2009-FY2012 10-Ks. Every other 8-K of January 2010 to December 2013 was listed by its items and its exhibits searched for EPS or
+revenue guidance (none found): the Item 7.01 presentations of 2010-05-11 and 2011-11-10 (multi-year non-GAAP targets, display only),
+the Centocor arbitration statements of 2010-09-07 and 2010-10-14, the Item 2.05 8-K of 2010-07-08, the sanofi-aventis animal health
+call option amendment (2010-03-11) and its termination (2011-03-24), the J&J settlement of 2011-04-15, the derivative-suit, debt,
+officer, by-law and meeting 8-Ks, and the accelerated share repurchase of 2013-05-22 (text, through the share count only). **Not read:**
+the 10-Qs beyond their dividend sentences, the proxy statements, the conference calls and slides (never filed), the 10-Ks beyond the
+parts named, and the "Supplemental Combined Non-GAAP" (pro forma) sales tables but for their headers. Sources `MK22`-`MK43`; each date is
+EDGAR's acceptance time (every release before the open; the FY2009 and FY2010 10-Ks before the open, the FY2011 10-K during the session,
+the FY2012 10-K and the two revising 8-Ks after the close).
+
+Decided on 2026-12-22, before any 2010-2013 model was built or any outcome computed:
+
+- **Four vintages,** the FY2009 (2010-03-01), FY2010 (2011-02-28), FY2011 (2012-02-28) and FY2012 (2013-03-01) 10-Ks of the successor
+  registrant, each year from the latest filing that reports it (Item 6's five years of sales, materials and production costs, income
+  before taxes, taxes, diluted EPS and diluted shares; the years before from the FY2008 vintage, on their own sources). Old Merck is the
+  accounting acquirer, so its years are the company's (the 2008 successor-issuer reading), and Schering-Plough is in the figures from
+  2009-11-03 as published (pro forma and "Supplemental Combined Non-GAAP" figures unused). The FY2009 10-K restates 2005-2008 diluted
+  EPS for the two-class method (2008 $3.63, 2006 $2.02); the Q4 2009 release already prints 2008 at $3.63, read from its date
+  (`fy_actual.restates`, new in `build_mrk.py`). Each later 10-K repeats the earlier years as the one before printed them (asserted).
+- **EPS stays GAAP diluted EPS,** as decided in 2008: the company's non-GAAP EPS now also removes "purchase accounting adjustments"
+  (from the Q2 2011 release "acquisition-related costs": the amortization of acquired intangibles and inventory step-up, with intangible
+  impairments) and the restructuring costs, which recur; it is shown only.
+- **The one-off tests (the batch's deciding call),** per share and after tax on the items each reconciliation lists other than that
+  purchase accounting line, read as recurring (the PFE 2010-2013 reading; restructuring, merger-related costs, legal charges and gains
+  stay listed one-offs as decided in 2008); the reconciliation's estimated income tax on its items is apportioned to the one-off items by
+  their share of the pre-tax items, an after-tax line (the 2010 health care reform tax charge) added in full:
+  - **2009 is distorted by the mirror of the AAPL FY2002 test:** GAAP $5.65 with $10,693M of gains (the remeasurement of the Merck/
+    Schering-Plough partnership interest, $7,530M, and the sale of Merial, $3,163M) less $2,525M of restructuring and merger costs:
+    $8,168M of net benefits before tax, about $7,626M after it, against $5,273M of net income without them (reported EPS more than double
+    the ~$2.32 without them).
+  - **2010 is distorted by the AAPL FY2002 test:** GAAP $0.28 with $2,889M of listed charges (restructuring $1,986M, merger-related costs
+    $396M, the $950M legal reserve, less the $443M AstraZeneca option gain), about $2,393M after tax against $861M of net income.
+  - 2011 ($2.02; $1,443M of listed items after tax against $7,715M without them) and 2012 ($2.16, then $2.00) pass.
+  - The tests straddle only at an extreme: with the purchase accounting untaxed, 2010's one-off items after tax ($847M) fall just under
+    its $861M of net income, so the test would not be met; read on pre-tax income both years are distorted as here.
+- **So, by the r2 rules and MRK's own encoding:** each is excluded as the latest year ("ex-FY09" from the Q4 2009 print, "ex-FY09
+  ex-FY10" from the Q4 2010 print); while no kept year follows them, starting the history after them would leave no year, so they stay
+  gaps with their own days out of the window (the NKE "would leave neither" note, the MU encoding; a builder change: a distorted year
+  takes the years before it only when a kept year follows it, and moves no 2008-2009 model); from the Q4 2011 print, which adds 2011
+  (kept), they take the years before them, so the history and the P/E window start with 2011 (MRK's 2007 rule; one year of history to the
+  Q4 2012 print, the bounds rule). The window's 2008 days stay in through 2012-01-27.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** each from the release's "Financial Targets" and its own reconciliation
+  (the 8-K of 2013-10-01 too), every one passing the one-off test on its own reconciliation at its midpoint (the 2008 rule compared
+  midpoints; the Q3 2010 range's low end alone would fail it): FY2010 $1.15-1.50, $0.82-1.16, $0.66-0.97; FY2011 $2.05-2.33, $2.04-2.39,
+  $1.95-2.17, $2.03-2.20; FY2012 $2.04-2.30 (three times), $2.08-2.24; FY2013 $2.03-2.26, $1.92-2.16, $1.84-2.05, $1.58-1.82 (the 8-K of
+  2013-10-01, with the 2013 Restructuring Program), $1.61-1.79. The Q4 2009 release gives no 2010 range ("expects to provide 2010
+  financial targets around the time of its first quarter"), so FY08's $3.63 stands to the Q1 2010 release. The non-GAAP ranges ($3.27 to
+  $3.85) and the multi-year targets are shown only.
+- **Forward revenue growth.** FY2010's revenue range in dollars ($45.4-46.4B, then $45.4-46.1B) is BASE, read as growth on FY2009's
+  $27.428B (+65.5% to +69.2%; Schering-Plough for the full year against two months, as published: the PFE Wyeth reading). FY2011's
+  "low to mid-single digit percent range" is words (no field: the latest quarter stands). FY2012's "at or near 2011 levels on a constant
+  currency basis" and FY2013's "near 2012 levels" are read as 0% excluding exchange (the "flat is 0" rule), and the 2013 updates' reported
+  declines ("approximately 3 to 4 percent below prior year levels with foreign exchange accounting for more than 2 percentage points",
+  then 5-6% with approximately 3 and 2.5 points) are converted by their stated exchange points (the V `revenue_nominal` rule; "more than
+  2" taken at 2). Otherwise BASE is the latest quarter's sales growth excluding exchange: the statement's growth less the exchange points
+  the release states for total sales (against the Supplemental Combined quarter in 2010, as the release states them), the release's own
+  figure where it gives one (Q2 2012 "5 percent excluding foreign exchange"; Q3 2012 "comparable" read as 0), reported growth where it
+  states none (Q2-Q4 2010, Q1 2011, Q4 2011). No margin guide in numbers, so no guided step.
+- **U.S. and international sales.** From Q1 2011 the release's "TOTAL SALES" row by geography compares GAAP quarters, as stated. In 2010
+  its year-ago column is Supplemental Combined Non-GAAP (unused), so each 2010 quarter's growth is the GAAP quarter against Old Merck's
+  own year-ago quarter (from the 2009 releases in the base sheet; Q4 2010's year-ago from the FY2009 10-K's revenues by area less Old
+  Merck's first nine months). The Q4 2009 release prints no GAAP split, so the print's U.S. and international growth is n/r (BASE) until
+  the FY2009 10-K gives it (`geo_later`, new in `build_mrk.py`; the LLY `geo_later` encoding).
+- **The 2012 revision.** The 8-K of 2013-02-19 (after the close, so 2013-02-20) records a $493M net charge for the ENHANCE securities
+  settlement in the fourth quarter of 2012 ("The Company Records $493 Million Charge Reducing 2012 GAAP Results") and re-files the
+  statements: the Q4 2012 print and its year take them from its date (`restated`, the JPM, SCHW and NFLX encoding, new in
+  `build_mrk.py`; Q4 2012 EPS $0.30, FY2012 $2.00), the year still passing the test.
+- **Dividends:** each vintage's dividend is the rate its 10-K states as last declared: $0.38 a quarter (FY2009-FY2010), $0.42 ("In
+  November 2011, the Board of Directors declared a quarterly dividend of $0.42 per share", FY2011 10-K) and $0.43 (FY2012 10-K).
+- **Live themes.** CLOUD (live 2012-10-30, scoped to on-premise IT) is read as out of scope: its registered scope names no pharmaceutical
+  business, and no Merck 10-K of FY2009-FY2012 contains the word cloud (asserted); from its live date the "why" quotes every live theme's
+  scope (the AMGN, LLY, NEM and ABT wording; `theme_readings`, new). No 10-K calls the business cyclical (asserted): DURABLE. Patent
+  expiries (Singulair's U.S. exclusivity in 2012, quoted from the FY2011 and FY2012 10-Ks) are the business's own risk, not a theme. No
+  anachronism added. The models print Merck & Co., Inc. and NYSE: MRK on every date.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none refused. Its only calendar-year warnings are false: "2039" on the 6 dates of
+  2010-01-08 to 2010-02-12 is FY2008's 0.2039 tax rate.
+- **Regression:** the 105 models of 2008-2009 rebuild byte for byte with the new builder and sheet; `gen_mrk_1013.py --check` reproduces
+  the sheet.
+- **Controls** (`controls_mrk.py`, in memory, 223 dates from 2009-10-01): each print's growth ex-exchange and quarter EPS, each print's
+  U.S. growth (the derived and later splits by $100M moved), each Q4 print's full-year EPS, each vintage's last kept year, each GAAP EPS
+  guide, each revenue outlook, the 2012 revision and the restated 2008: 69 controls, none changes a model dated before its publication;
+  67 change the first weekly date on or after it, 2 are inert (the full-year EPS of the excluded 2009 and 2010).
+- **Leak scan:** 0 hits in 72,986 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in the new facts (a
+  first draft named the Q2 2011 "acquisition-related costs" label in the FY2009-FY2010 vintages' notes; caught by `retro_tool run`'s
+  calendar-year warning and fixed before any outcome). **Self-text:** 18 misses in 1,217 tokens, each a figure this batch computes (the
+  one-off items before and after tax and the income without them, the derived Q4 2009 geography), none a word or year.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 24 cutoffs
+  (2010-01-04, every print, vintage, guide, revision and later-geography date of the range, and 2014-01-01: 105 to 314 dates each), 0
+  files changed and no planted text; five 2008-2009 cutoffs re-run pass too. New plants: later revenue outlooks (dollars, constant
+  currency, a converted decline, words) and one-off test texts for every guided year, a later geography on every earlier print without
+  one, a later revision of every earlier print and its year, the planted Q4 print restating every year of the vintage, and the later
+  vintage citing it. A first run changed 21 models: the geography plant had replaced Q4 2009's own (public) later split; the plant now
+  leaves a public one in place (a plant bug, no model or fact changed). The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 160, CHEAP 28, FAIR 21 of 209 dates;** legacy tier AVOID 156, BUY 49, WATCHLIST 2, ACCUMULATE 2.
+- **January 2010** (the FY2008 vintage; FY09E is FY08's $3.64, as the merger ended the stand-alone guide): RICH on the 6 dates at
+  10.1-10.8x against an 8.8-8.9x median of the 2008-2009 window.
+- **2010-02-17 to 2011-01-28** (CHEAP 28, FAIR 21, RICH 1): FY10E is FY08's $3.63, then the GAAP ranges' midpoints ($1.325, $0.99,
+  $0.815), so the price stands at 9.7-45.8x against a window of 2008's and 2010's days (2009's out) whose median rises from 10.2x to
+  40.3x as 2010's days at the low GAAP guide enter it; BASE is +66% (Q4 2009 ex-exchange), then +65.5% to +69.2% (the dollar range).
+- **From 2011-02-04 (153 dates):** RICH on every date: FY2011E-FY2013E at 14.6-29.4x the GAAP midpoints against a median of 10.2-20.3x
+  (the 2008 and 2010-2011 days to 2012-01-27, then a window from 2011-01-01, 1.1 to 3.0 years), BASE +20% to -3.5%.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_mrk_1013.py`; no outcome consulted):
+- **2010 kept at GAAP $0.28** (the history and window from 2010 once 2011 is kept): 152 classes, 153 tiers (128 RICH to CHEAP, 24 RICH to
+  FAIR; every date from 2011-02-04) — the batch's largest call; **2009 and 2010 both kept**: 181 classes;
+- **2009 kept at GAAP $5.65** (the mirror test not applied): 48 classes, 69 tiers (2010-05-05 to 2012-01-27);
+- **the purchase accounting read as a listed one-off** (2009 kept; every GAAP range tested against its non-GAAP range, the 2008 rule as
+  encoded): 32 classes, 53 tiers;
+- **the non-GAAP guides as current-year EPS** (history unchanged): 112 classes (88 RICH to CHEAP); **the non-GAAP basis throughout**
+  (history and guides, no year excluded): 36 classes;
+- **no revenue outlook read** (BASE the latest quarter throughout): 18 classes (all in 2010); "at or near" read as words: 0 classes, 6
+  tiers; the 2013 updates at their reported decline: 0;
+- **the Q3 2010 range read as failing the test** (its low end): 9 classes; **the 2012 revision unread**: 0 classes, 1 tier;
+- **BASE on reported sales growth**: 0 classes; **a five-year P/E window**: 0 classes;
+- **every data signal at its BEAR value**: 34 classes (all in 2010); **at its XBULL value**: 5 classes.
+
+So the classes rest on the reading of 2009 and 2010: on GAAP EPS with both distorted, the window that starts in 2011 holds only the
+2011-2013 multiples (a median of 15-20x), and the 2012-2013 prices at 17-29x the GAAP midpoints are RICH; kept, the 2010 days at its $0.28 lift the
+median and the same prices read CHEAP or FAIR.
+
+Judgement calls that could carry hindsight:
+- the purchase accounting line read as recurring and left out of the one-off tests, so 2009 is distorted (the batch's deciding call;
+  with it in, 2009 is kept);
+- 2009 and 2010 excluded, gaps while no kept year follows, then taking the years before them once 2011 is kept, so the history and the
+  window start with 2011 (2010 kept at GAAP moves 152 classes);
+- the GAAP ranges used as published, tested at their midpoints;
+- FY2010's dollar range read on FY2009's two months of Schering-Plough, and "at or near" read as flat;
+- the 2010 U.S. and international growth against Old Merck's own year-ago quarters rather than the pro forma column;
+- the signals and DURABLE, as in 2008-2009; the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2010-2013 findings"): hypotheses, never inputs.
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
