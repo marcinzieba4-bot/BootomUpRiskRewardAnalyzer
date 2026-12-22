@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ANTM  ·  Anthem, Inc.  ·  $273.26  ·  RETROSPECTIVE as of 2020-10-29
+  Signal: ◎ ACCUMULATE   Ratio B: 0.89x   Adj gap: -0.38  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2020-10-29; latest print Q3 2020 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E operating revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial & Specialty Busin  $ 43.37  $43.37  $49.34    +0.00    +5.97
+    +4.6% operating revenue in FY19
+  Government Business           $ 72.59  $72.59  $82.58    +0.00    +9.99
+    +13.2% operating revenue in FY19
+  Other                         $  3.58  $ 3.58  $ 4.07    +0.00    +0.49
+    +1363.5% operating revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $119.54  $119.54  $135.99    +0.00   +16.45
+  FY2020E = FY19 $103.141B × (1 + 15.9%: the Q3 2020 operating revenue growth (the FY20 guide is withdrawn), applied to the year); split pro rata to FY19 operating revenue (FY19 growth)
+  Q3 2020 (Oct 28): operating revenue $30.649B +15.9% YoY (+5.0% QoQ); premiums +10.9%; administrative fees and other revenue +60.6%;
+  benefit expense ratio 86.85% (-37.5bp); SG&A expense ratio 17.31% (+438.3bp); operating gain margin 0.66% (-512.2bp); EPS $0.87 vs $4.55
+  Operating revenue $30,649M vs $26,444M a year earlier, $29,178M the quarter before (premiums, fees, product and other revenue); premiums $26,392M (+10.9%), product revenue $2,598M, administrative fees and other revenue $1,659M (+60.6% together); net investment income $280M (+15.7%), outside operating revenue; diluted EPS $0.87 vs $4.55 a year earlier (GAAP net income per share; 'GAAP net income was $0.87 per share in the third quarter, including net negative adjustment items of $3.33 per share'); diluted shares 254.2M vs 260.0M a year earlier; medical members 42.6M at the quarter's end; the cost of products sold ($2,222M vs $745M) is subtracted in operating gain, as the company defines it; SG&A holds $594M related to the BCBSA litigation settlement accrual and $607M of business optimization charges
+  FY20 guide (Q4 2019 release, Q1 2020 release, Q2 2020 release, Q3 2020 release): no EPS range in numbers (Q3 2020 release: 'greater than $17.87 per share', a one-sided bound); operating revenue guide withdrawn (Q1 2020 release: 'the Company is withdrawing all other previously issued financial guidance metrics for 2020 until visibility improves'); no operating margin guide in numbers; beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $22.30'; 'the Company is not providing other financial guidance metrics for 2020'; a terminated merger, in court: 'the Delaware Court issued an opinion finding that neither party was owed damages and that we did not owe Cigna the $1,850 termination fee' (in $ millions; Q3 2020 10-Q); a pending settlement of the Blue Cross Blue Shield antitrust suit: 'The BCBSA and Blue plans have approved a settlement agreement and release, or the Subscriber Settlement Agreement, with the subscriber plaintiffs', subject to the court's approval (Q3 2020 10-Q)
+
+  FY2020E EPS check:  $119.540B × 5.8% pre-tax × (1−19.7%) ÷ 0.254B  =  $21.91  (FY2020E: no numeric EPS guide: the Q3 2020 release's 'greater than $17.87 per share' is a one-sided bound, no field (the CAT rule), FY19's $18.47 stands)
+  FY2022E BEAR check: $119.540B × 5.8% ÷ 0.228B  =  $24.45  (scenario $17.81)
+  FY2022E BULL check: $135.990B × 6.2% ÷ 0.228B  =  $29.73  (scenario $27.15)
+  Every 1pp of pre-tax margin ≈ $3.777 EPS ≈ $50.99/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premium growth                        +11.0%    ≥19.0%    ≥28.0%   ≥118.0%    +10.9%  ⚠ BEAR  █░░░
+  Benefit expense ratio               +250.0bp  ≤120.0bp  ≤-10.0bp  ≤-210.0bp   -37.5bp  ▲ BULL  ███░
+  Fee revenue (admin fees+other)         -7.0%     ≥9.0%    ≥24.0%    ≥93.0%    +60.6%  ▲ BULL  ███░
+  SG&A expense ratio                   +20.0bp  ≤-30.0bp  ≤-80.0bp  ≤-300.0bp  +438.3bp  ⚠ BEAR  █░░░
+  Operating gain margin change        -120.0bp  ≥-10.0bp  ≥110.0bp  ≥180.0bp  -512.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.28 / 4.00  (back-solved from $273.26 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj -0.10  →  Adj composite 1.90  →  Gap -0.38  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 operating revenue +12.9%, premiums +10.2%, benefit expense ratio 86.85%; Q3 benefit expense ratio 86.85% (-38bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.8x FY20E vs a 13.5x 10-yr median (67th percentile of its own range)  (-0.28 × 25%  =  -0.070)
+    +  Growth vs own history: Q3 2020 operating revenue growth (the FY20 guide is withdrawn) +15.9% vs a 5.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY19 cash and investments $26.16B, cash flows from operations $6.06B, debt-to-total-capital 39.5%, dividend $3.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premium growth                        +10.9%    +11.0%   +0.1%  Fully insured membership and premium …
+  Benefit expense ratio                -37.5bp  +250.0bp  +287.5bp  Medical costs outrun premium rates
+  Fee revenue (admin fees+other)        +60.6%     -7.0%  -67.6%  Self-funded clients and services shrink
+  SG&A expense ratio                  +438.3bp   +20.0bp  -418.3bp  Administrative costs outgrow revenue
+  Operating gain margin change        -512.2bp  -120.0bp  +392.2bp  Benefit and administrative costs outr…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$210.18  (model)  /  $144.26 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: operating revenue went from +15.9% (Q2 2020) to +15.9% YoY (Q3 2020), +5.0% on the quarter before;
+  the bear case needs the benefit expense ratio (-37.5bp YoY now) rising further
+  and premium growth (+10.9% YoY) fading as fully insured membership shrinks. Medical cost trends that outrun premium rates show up in the benefit expense ratio first;
+  staffing, technology and legal costs land in the SG&A expense ratio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $18.47  (FY2020E: no numeric EPS guide: the Q3 2020 release's 'greater than $17.87 per share' is a one-sided bound, no field (the CAT rule), FY19's $18.47 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2010 7.9x, 2011 7.9x, 2012 6.5x, 2013 6.8x, 2014 9.4x, 2015 13.1x, 2016 12.7x, 2017 10.0x, 2018 15.2x, 2019 12.7x, 2020 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $166.23/share
+  Current $273.26 vs Updated EPP $166.23:  +64%  ⚠ far above floor — large drawdown room
+  Bear $144.26 vs Updated EPP $166.23:  -13%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premium growth                                19.0       +8.1   BASE floor (vs +11 now)
+  Benefit expense ratio                        120.0     +157.5   BASE floor (vs -38 now)
+  Fee revenue (admin fees+other)                 9.0      -51.6   BASE floor (vs +61 now)
+  SG&A expense ratio                           -30.0     -468.3   BASE floor (vs +438 now)
+  Operating gain margin change                 -10.0     +502.2   BASE floor (vs -512 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $18.47 × (1+19.2%)² = $26.26
+  At 13x P/E (conservative):  $341.40/share
+  + Cumul. dividends (2yr):  +$7.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $341.40  (▲68.14 from $273.26)
+  Conservative total return:  +28% over 2yr  = +14%/yr
+
+  19.2% EPS growth is what is left once the premium multiple (14.8x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2022E EPS of $20.42,
+  i.e. 5.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $171.03  –  $311.75  (at 73th pct of range)
+  Annual dividend:      $3.80/share  (yield 1.4%)
+  Realized vol:         53% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.19
+  1-sigma range (1yr):  $128.16  –  $418.36  ($273.26 ± 53%)
+  2-sigma range (1yr):  $-16.94  –  $563.46
+  ────────────────────────────────────────────────────────────
+  Bear $144.26 requires:  ~0.9σ price move  (within normal vol range)
+  A health benefits company whose earnings follow medical cost trends against premium rates: the stock is +56% off its March
+  low (52 weeks) while operating revenue went from +15.9% (Q2 2020) to +15.9% YoY (Q3 2020), +5.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       17.81    8.1x  $ 144.26    26.1%     13.3%   +12.7pp  EPS -1.8%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       27.15   13.5x  $ 366.52    55.2%     46.5%    +8.7pp  EPS +21.2%/yr (Q3 operating revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       27.15   15.4x  $ 418.11    15.8%     33.8%   -18.0pp  EPS +21.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      28.46   16.6x  $ 472.44     3.0%      6.4%    -3.4pp  EPS +24.1%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $319.93  /  Market EV: $361.17  /  Current: $273.26
+  Conservative EV (2yr, ④): $341.40 + $7.83 divs = $349.23 total value
+  Downside (→ Bear $144.26): 47.2%   Upside (→ Bull $418.11): 53.0%   Ratio B 0.89x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $273.26 the market needs $361.39 in two years —
+  at or below the BASE case. That is a market composite of 2.28 against a model
+  read of 1.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.89x     +64%    -0.38  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.57x     +64%    +0.07  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.50x     +64%    -1.17  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.79x     +64%    -0.26  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.01x     +64%    -0.51  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.89x     +64%    -0.07  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.89x     +23%    -0.27  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.89x     +64%    -0.02  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print (the quarter ends in Dec) — operating revenue against the Q3 2020 operating revenue growth (the FY20 guide is withdrawn): +15.9% YoY
+  (2) Medical costs — the benefit expense ratio was 86.85% in Q3 2020 (-37.5bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY20 EPS guide — 'greater than $17.87 per share' (Q3 2020 release): a bound, no range yet
+  (4) Administrative costs — SG&A expense ratio 17.31% in Q3 2020 (+438.3bp YoY): what is left of premiums after claims has to cover it
+  (5) Capital at 15x — dividend $3.80 a year: 'On January 28, 2020, our Audit Committee declared a quarterly cash dividend to shareholders of $0.95 per share' (FY19 10-K); diluted shares 254.2M vs 260.0M a year earlier
+  ◎ ACCUMULATE  |  EPP floor $166.23  |  ADD below ~$311.54  |  TRIM above $418.11
+════════════════════════════════════════════════════════════════════════
+
