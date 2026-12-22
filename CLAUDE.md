@@ -4450,7 +4450,11 @@ touching either directory.
   charge and the AstraZeneca charge) distorted by the AAPL test, excluded, then from the Q4 2018 print the history and window start with 2018;
   2018-2020 GAAP kept; GAAP range midpoints, 2021's stated sales growth over the dollar range; the Organon spin-off (2021-06-03, Yahoo's
   1048:1000) a `distributions` record, prices as traded, the history keeping Organon, Q2-Q3 2021 continuing operations; CHEAP 170, RICH 23,
-  FAIR 16; the signals at BEAR move 60 classes, the non-GAAP guides 35, 2017 kept 17 (retro/README.md, "MRK 2018-2021").
+  FAIR 16; the signals at BEAR move 60 classes, the non-GAAP guides 35, 2017 kept 17 (retro/README.md, "MRK 2018-2021"). From 2022: 259 dates to 2026-12-18, none refused; GAAP
+  still; the FY2021 10-K restates 2019-2020 to continuing operations and 2020 ($1.78), re-tested on that basis, is distorted (the
+  equity marks recurring; kept, 85 classes), so the window starts with 2021; 2023 ($0.14) distorted, then the window from 2024; the
+  business development charges the releases list per share count as one-offs; non-GAAP-only outlooks from Q2 2023 give no field (the
+  last full year stands); RICH 131, CHEAP 117, FAIR 11 (retro/README.md, "MRK 2022-2026").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

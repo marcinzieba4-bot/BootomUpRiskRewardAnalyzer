@@ -125,6 +125,14 @@ for i, p in enumerate(facts0["prints"]):   # (MRK 2010-2013) the revision of a p
     if inside(p) and p.get("fy_actual", {}).get("restates"):
         cs.append((f"{p['quarter']} print, its restated earlier year +$0.01", p["published"],
                    lambda f, i=i: [v.update(eps=round(v["eps"] + 0.01, 2)) for v in f["prints"][i]["fy_actual"]["restates"].values()]))
+for i, p in enumerate(facts0["prints"]):   # (MRK 2022-2026) a restated year read as distorted, kept instead
+    if inside(p) and any(v.get("excluded") for v in p.get("fy_actual", {}).get("restates", {}).values()):
+        cs.append((f"{p['quarter']} print, its restated earlier year kept (not distorted)", p["published"],
+                   lambda f, i=i: [v.pop("excluded") for v in f["prints"][i]["fy_actual"]["restates"].values()]))
+for i, g in enumerate(facts0["guides"]):   # (MRK 2022-2026) the non-GAAP-only outlooks (display only)
+    if inside(g) and g.get("adj_only"):
+        cs.append((f"FY{g['fy']} non-GAAP-only guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
+                   lambda f, i=i: f["guides"][i].update(eps_adj=[round(x + 0.10, 2) for x in f["guides"][i]["eps_adj"]])))
 for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("withdrawn"):
         cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), removed", g["published"],
