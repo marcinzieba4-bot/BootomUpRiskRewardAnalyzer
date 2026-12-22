@@ -71853,7 +71853,10 @@ Controls and checks (before any outcome):
   hits in 72,342 (model, later token) pairs, the positive control finding the latest print's own token in 209 of 209.
 - **Regression:** the 522 models of 2008-2017 rebuild byte for byte; the builder's new branches (`as_restated`, a vintage without a
   dividend) are reached only from 2019.
-- **Firewall:** FIREWALL_LINE
+- **Firewall:** after the build and validation were committed, before any outcome: 0 files changed and no planted text at all 28
+  cutoffs (2018-01-05, every print, vintage, dividend and guide date of the range, the restatement's 2019-10-24, the live dates of EV
+  and CRYPTO, and 2022-01-01: 522 to 731 dates each). The plants are the 2008-2017 ones plus, new, a later restatement of every print
+  not yet restated (absurd pre-tax earnings and EPS) and a later vintage stating no January dividend.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH and AVOID on all 209 dates.** The price is 20.4-24.8x the standing EPS in 2018 (92nd-100th percentile of the window, median
