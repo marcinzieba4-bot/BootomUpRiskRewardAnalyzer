@@ -128,7 +128,13 @@ def check_print(p):
     r = p["raw"]
     m, m0 = (r["rev_m"] - r["cos_m"]) / r["rev_m"] * 100, (r["rev_prior_m"] - r["cos_prior_m"]) / r["rev_prior_m"] * 100
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
-    lc = r["lc_stated_pct"] if r["lc_stated_pct"] is not None else round(r["total_stated_pct"] - r["fx_points"], 1)
+    if r["lc_stated_pct"] is not None:
+        lc = r["lc_stated_pct"]
+    elif r["fx_points"] is not None:
+        lc = round(r["total_stated_pct"] - r["fx_points"], 1)
+    else:   # (ABT 2014-2017) the 2017 releases state reported and comparable operational (pro forma) growth only: reported as stated
+        assert "comparable_op_pct" in r, (p["quarter"], "no growth excluding exchange and no comparable figure")
+        lc = r["total_stated_pct"]
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
             "us_pct": r["us_stated_pct"], "intl_pct": r["intl_stated_pct"], "lc_pct": lc,
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
@@ -155,6 +161,10 @@ def _src_of_note(facts, h):
         out.append("AB12")
     if "2001" in h.get("eps_first_excluded", {}):
         out += ["AB5", "AB8"]
+    if "2012" in h.get("eps_first_excluded", {}) or "2012" in h.get("eps_excluded", {}):   # (ABT 2014-2017) the debt loss
+        out.append("AB40")
+    if "2016" in h.get("eps_excluded", {}):
+        out.append("AB61")
     return out
 
 
@@ -213,8 +223,24 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
             y = str(a["fy"])
+            # (ABT 2014-2017) a Q4 release that prints the prior year on a new basis (businesses discontinued) restates it until the
+            # next 10-K (the FISV, CB and AMGN 'restates' reading); a restated year that fails the one-off test is excluded
+            for ry, rv in a.get("restates", {}).items():
+                assert ry in h["revenue_usd_b"], (p["quarter"], ry)
+                eps_n = {k: v for k, v in h["eps_normalized"].items() if k != ry}
+                if "excluded" in rv:
+                    h["eps_excluded"] = {**h.get("eps_excluded", {}), ry: rv["excluded"]}
+                else:
+                    eps_n[ry] = rv["eps_normalized"]
+                h.update(eps_normalized=dict(sorted(eps_n.items())),
+                         revenue_usd_b={**h["revenue_usd_b"], ry: rv["revenue_usd_b"]},
+                         diluted_shares_m={**h["diluted_shares_m"], ry: rv["diluted_shares_m"]},
+                         normalization=f'{h["normalization"]}; {rv["note"]}')
+            if "excluded" in a:   # (ABT 2014-2017) the Q4 print's own year fails the one-off test: excluded as the latest year
+                h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded"]}
             h.update(fy_label=a["fy_label"],
-                     eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+                     eps_normalized=({**h["eps_normalized"], y: a["eps_normalized"]} if "excluded" not in a
+                                     else h["eps_normalized"]),
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -272,6 +298,8 @@ def build(as_of, facts, raw, spx, engine, out):
     g_now = latest["lc_pct"]
     fwd = [g_now] * 2
     fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} sales growth ex-exchange"
+    if "comparable_op_pct" in latest["raw"]:   # (ABT 2014-2017) 2017: no growth excluding exchange on the reported basis
+        fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} reported sales growth (no ex-exchange figure on that basis)"
     fwd_short, fwd_period = f"{q2} sales ex-FX", latest["quarter"]
     fwd_kind = f"no sales guide in numbers (the outlook is words): {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
@@ -338,13 +366,17 @@ def build(as_of, facts, raw, spx, engine, out):
     # (ABT 2010-2013) CLOUD (live 2012-10-30) is read as out of scope: its registered scope names no health care business, and no
     # Abbott 10-K to the FY2012 one contains the word cloud (gen_abt_1013.py asserts it); from its live date the 'why' quotes every
     # live theme's scope (the AMGN, LLY and NEM wording)
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for Abbott first", live)
+    # (ABT 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on each 10-K's
+    # words too (the vintage's 'theme_note', gen_abt_1417.py asserts the words are absent): all out of scope
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] == known[:len(live)] and len(live) <= 5 and \
+        (len(live) <= 2 or "theme_note" in h), (as_of, "a live theme needs its scope reading for Abbott first", live)
     why = h["why"]
     if [k for _, k, _ in live] != ["OFFSHORE"]:
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        reading = h.get("theme_note", "no Abbott 10-K to this date names cloud computing")
         why += ("; no disruption theme in the registry is live for a diversified health care company on this date (of the live "
-                f"themes, {scopes}: none names a health care business, and no Abbott 10-K to this date names cloud computing), so "
-                "the watch list is empty")
+                f"themes, {scopes}: none names a health care business, and {reading}), so the watch list is empty")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "

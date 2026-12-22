@@ -9,7 +9,9 @@ Each print's sales growth ex-exchange is lowered by 3 points (with the raw figur
 stated operational growth in 2009) and its quarter EPS raised by $0.01; each print's U.S. growth is lowered by 5 points (with its raw
 stated figure); each Q4 print's full-year EPS is raised by $0.10; each vintage's last kept year's EPS and revenue are raised; each
 fiscal-year GAAP EPS guide by $0.10; each dividend rate set to $0.99 a quarter; (2010-2013) the AbbVie distribution's business
-line after it. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31.
+line after it. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31. For 2014-2017 (a 2017
+print's reported growth is checked against its statement, so only its EPS moves; each Q4 print's restated prior year is raised, or
+kept at an absurd EPS where it is excluded): --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31.
 """
 import argparse
 import contextlib
@@ -53,8 +55,11 @@ def lower_lc(p):
     r = p["raw"]
     if r["lc_stated_pct"] is not None:
         r["lc_stated_pct"] = round(r["lc_stated_pct"] - 3, 1)
-    else:
+    elif r["fx_points"] is not None:
         r["fx_points"] = round(r["fx_points"] + 3, 1)
+    else:       # (ABT 2014-2017) a 2017 print: the reported growth is checked against the statement, so only its EPS moves
+        p["eps_q"] = round(p["eps_q"] + 0.01, 2)
+        return
     p["lc_pct"] = round(p["lc_pct"] - 3, 1)
     p["eps_q"] = round(p["eps_q"] + 0.01, 2)
 
@@ -75,6 +80,15 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+        for ry, rv in (p.get("fy_actual") or {}).get("restates", {}).items():   # (ABT 2014-2017) a restated prior year
+            if "excluded" in rv:
+                cs.append((f"{p['quarter']} print, restated {ry} kept at EPS $9.99", p["published"],
+                           lambda f, i=i, ry=ry: (f["prints"][i]["fy_actual"]["restates"][ry].pop("excluded"),
+                                                  f["prints"][i]["fy_actual"]["restates"][ry].update(eps_normalized=9.99))))
+            else:
+                cs.append((f"{p['quarter']} print, restated {ry} EPS +$0.10", p["published"],
+                           lambda f, i=i, ry=ry: f["prints"][i]["fy_actual"]["restates"][ry].update(
+                               eps_normalized=round(f["prints"][i]["fy_actual"]["restates"][ry]["eps_normalized"] + 0.10, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"], key=int)
