@@ -58,7 +58,7 @@ Details are in the generator READMEs: [TTWO](generators/ttwo/README.md), [TMUS](
 ## Owner decisions
 
 Decisions 1 and 2 were approved and implemented the same day, as methods r3 and r4, decision 3 as a correction to DTEGY's builder, and decision 4 the next day as a correction to T's builder with a clarifying note in r2. Decision 5 was decided the same day with no change, and decision 6 the same day as corrections to VZ's and T's builders
-with a new note in r2 (VZ's own spin-offs remain open); decision 7 is open. Each of the open ones needs a
+with a new note in r2; decision 7 is open. Each of the open ones needs a
 new method version or a change to a ticker's frozen rule. The counts are class or tier moves
 measured by rebuilding with one change. No returns were consulted.
 
@@ -136,9 +136,10 @@ measured by rebuilding with one change. No returns were consulted.
      is on the continuing basis use the distribution-adjusted price. 243 weeks change, 6 price states and 21 tiers, exactly
      as measured.
    - VZ's BEAR steps across a change of basis and T's pension marks stay as published.
-   - VZ, measured only: its Idearc (FY2005-06) and Frontier (FY2010) figures exclude the distributed businesses, so the
-     same rule would change 652 VZ models and move 16 price states and 13 tiers (2008-11-28 to 2019-04-05). FairPoint was
-     never recast. No other ticker carries a distribution factor. Applying it to VZ is an open owner decision.
+   - VZ follows the same perimeter rule (the owner's follow-up the same day, after seeing these counts): its Idearc
+     (FY2005-06) and Frontier (FY2010) figures exclude the distributed businesses, as dated recasts now added to its fact
+     sheet show. 652 VZ models change, with 16 price states and 13 tiers, as measured. FairPoint was never recast. No other
+     ticker carries a distribution factor.
 7. **The second-review text.** Lines added to report.txt after outcome scoring (stress lines, "Additional
    sensitivity" blocks) are point-in-time facts. But choosing which alternatives to display was done after returns were
    seen. Keep them, as now with disclosure, or strip them from training exports.
@@ -218,9 +219,11 @@ measured by rebuilding with one change. No returns were consulted.
 - The owner chose from the class and tier counts in the decision text and the ledgers; no outcome was consulted. Both
   changes reproduced the review's measurements (87 states and 82 tiers; 6 states and 21 tiers) before anything else was
   written.
-- The VZ spin-off counts were measured afterwards on class and tier only, as a disclosure; nothing was applied to VZ.
+- The VZ spin-off counts were measured on class and tier only. The owner then applied the rule to VZ from those counts,
+  and the rebuild reproduced them (16 states, 13 tiers). The five recast quotes were checked word for word
+  against hash-verified copies of the filings, as the review's earlier VZ quotes were.
 - `extended_checks.md` was read only through a filter that hides its hindsight sections.
-- The outcome files of VZ's 255 and T's 243 changed weeks were re-scored unread. The index, both series tables, their
+- The outcome files of VZ's 255 and T's 243 changed weeks, then VZ's 644 for the spin-off rule, were re-scored unread. The index, both series tables, their
   FINDINGS tables and their `DIAGNOSTICS.md` were regenerated unread, and the FINDINGS notes name the change.
 - The hindsight tables in `extended_checks.md` were not recomputed, and their notes now say so.
 
@@ -235,7 +238,8 @@ justification for each change and the measured counts above, not ignorance.
   - EA dates from 2021-08-04 kept their staged market blocks. This method was byte-identical on 657 earlier dates.
 - **VZ:** `gen_vz.py` was updated but not re-run, because that needs the full EDGAR download. `VZ.json` was patched to
   the same layout, and its 10 new quotes were checked word for word. Decision 6 changed only the builder, so no fact was
-  regenerated. The spin-off perimeter rule is not applied to VZ (an open owner decision).
+  regenerated. The spin-off rule added dated `recasts` to the three distribution records, patched by hand in the same
+  layout that `gen_vz.py` now emits.
 - **T:** for decision 4, `gen_t.py` was re-run on a fresh SEC download without its dividend step, because AT&T's
   investor-relations dividend page now answers 403. Every fact outside the dividend records matched, apart from the
   intended FY2008 fields; the dividend records were carried over unchanged.

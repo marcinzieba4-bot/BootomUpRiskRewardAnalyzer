@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 from lxml import html
 
-from evidence import DISTORTED, DISTRIBUTIONS, DIVIDEND_FILINGS, EVENTS, GUIDES, profile
+from evidence import DISTORTED, DISTRIBUTIONS, DIVIDEND_FILINGS, EVENTS, GUIDES, RECASTS, profile
 from filings import catalog, read
 from statements import annual, cells, find, number, statement, with_segments
 
@@ -178,6 +178,7 @@ def main():
     )
     checklist = defaultdict(list)
     annual_history = {}
+    recasts = {}
     by_q = {}
     checked = 0
     same_day = {}
@@ -499,7 +500,7 @@ def main():
                 f'{name} distribution',
                 'Completion and regular-way trading. Existing common shares continue unchanged.',
             )
-            ledger['distributions'].append(dict(**source, effective=effective, name=name, quote=quote))
+            ledger['distributions'].append(dict(**source, effective=effective, name=name, quote=quote, recasts=[]))
         if day in EVENTS and EVENTS[day][0] in text:
             quote, note = EVENTS[day]
             verify(quote)
@@ -527,6 +528,10 @@ def main():
             ledger['guides'].append(dict(**source, fy=year, quotes=quotes, note=note, **fields))
             if day == '2011-01-27':
                 vintage({2010: dict(adjusted_eps=2.08)})
+        if day in RECASTS and role in ('release', 'event review'):
+            name, key, years, quotes = RECASTS[day]
+            verify(*quotes)
+            recasts[name] = dict(source=key, published=published, fiscal_years=years, quotes=list(quotes))
     for yr, row in sorted(annual_history.items()):
         dates = [ledger['sources'][s]['published'] for s in row['sources']]
         assert 1997 <= yr <= 2006 and max(dates) <= ledger['start']
@@ -561,6 +566,11 @@ def main():
             dict(published=enters, source=sid, quarterly_dividend=amount, declared=day, **timing)
         )
     assert sorted(same_day) == ['2017-03-03', '2026-01-30'], same_day
+    assert sorted(recasts) == ['Frontier', 'Idearc'], sorted(recasts)
+    for item in ledger['distributions']:
+        if item['name'] in recasts:
+            assert recasts[item['name']]['source'] in ledger['sources'], item['name']
+            item['recasts'].append(recasts[item['name']])
     first, second = DISTORTED['recast'], DISTORTED['release']
     ledger['distorted_years'] = [
         dict(

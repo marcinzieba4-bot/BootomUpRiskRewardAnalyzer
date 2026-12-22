@@ -32,22 +32,22 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2015 10-K, 2016-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2015 10-K (2016-02-23): “…business customers that we serve may delay purchasing decisions”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.63x; +3% to EPP floor; model-vs-market gap +0.75; conservative 2yr +21%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2015 10-K, 2016-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2015 10-K (2016-02-23): “…business customers that we serve may delay purchasing decisions”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.65x; +3% to EPP floor; model-vs-market gap +0.72; conservative 2yr +21%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.63,
-  "ratio_b_fmt": "0.63x",
+  "ratio_b": 0.65,
+  "ratio_b_fmt": "0.65x",
   "epp": 51.87,
   "epp_gap_pct": 2.6,
   "epp_adj": 0.0,
   "proxy_composite": 2.95,
-  "sca": 0.21,
-  "adj_composite": 3.16,
-  "market_composite": 2.41,
-  "adj_gap": 0.75,
+  "sca": 0.2,
+  "adj_composite": 3.15,
+  "market_composite": 2.43,
+  "adj_gap": 0.72,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 21.2,
   "scenarios": {
@@ -59,14 +59,14 @@
    },
    "BASE": {
     "eps": 3.96,
-    "pe": 15.4,
-    "price": 60.98,
+    "pe": 15.2,
+    "price": 60.19,
     "desc": "EPS -0.4%/yr (Q4 FY2015 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 4.62,
-    "pe": 17.3,
-    "price": 79.93,
+    "pe": 17.2,
+    "price": 79.46,
     "desc": "EPS +7.6%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -80,9 +80,9 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.63,
+   "ratio_b": 0.65,
    "epp_gap_pct": 2.6,
-   "adj_gap": 0.75,
+   "adj_gap": 0.72,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -90,9 +90,9 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.42,
+   "ratio_b": 0.45,
    "epp_gap_pct": 2.6,
-   "adj_gap": 1.04,
+   "adj_gap": 1.01,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -100,9 +100,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.03,
+   "ratio_b": 1.09,
    "epp_gap_pct": 2.6,
-   "adj_gap": 0.37,
+   "adj_gap": 0.3,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 21.2,
@@ -110,9 +110,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.54,
+   "ratio_b": 0.55,
    "epp_gap_pct": 2.6,
-   "adj_gap": 0.83,
+   "adj_gap": 0.8,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -120,19 +120,19 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.74,
+   "ratio_b": 0.76,
    "epp_gap_pct": 2.6,
-   "adj_gap": 0.66,
+   "adj_gap": 0.63,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
+   "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 21.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.63,
+   "ratio_b": 0.65,
    "epp_gap_pct": 2.6,
-   "adj_gap": 1.05,
+   "adj_gap": 1.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -140,9 +140,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.63,
+   "ratio_b": 0.65,
    "epp_gap_pct": -16.6,
-   "adj_gap": 0.95,
+   "adj_gap": 0.92,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -150,9 +150,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.63,
+   "ratio_b": 0.65,
    "epp_gap_pct": 2.6,
-   "adj_gap": 1.01,
+   "adj_gap": 0.97,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 21.2,
@@ -163,7 +163,7 @@
   "CHEAP",
   "FAIR"
  ],
- "summary": "VZ (retrospective, 2016-03-18) ◉ BUY — Ratio B 0.63x (31.8% downside to Bear $36.30 / +50.1% upside to Bull $79.93) | Adj composite 3.16 vs market 2.41: gap +0.75 [UNDERVALUED] | +3% vs the EPP floor $51.87 (13x FY2015 before special items EPS carried forward $3.99) | Conservative 2-yr case: +21.2% total (+10.1%/yr CAGR) | At 13.3x on FY2015 before special items EPS carried forward, the 15% hurdle price $70.41 sits between the BASE and BULL cases; revenue +3.2% YoY in Q4 FY2015, forward revenues +3.2% (Q4 FY2015 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2016-03-18) ◉ BUY — Ratio B 0.65x (31.8% downside to Bear $36.30 / +49.2% upside to Bull $79.46) | Adj composite 3.15 vs market 2.43: gap +0.72 [UNDERVALUED] | +3% vs the EPP floor $51.87 (13x FY2015 before special items EPS carried forward $3.99) | Conservative 2-yr case: +21.2% total (+10.1%/yr CAGR) | At 13.3x on FY2015 before special items EPS carried forward, the 15% hurdle price $70.41 sits between the BASE and BULL cases; revenue +3.2% YoY in Q4 FY2015, forward revenues +3.2% (Q4 FY2015 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -567,5 +567,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

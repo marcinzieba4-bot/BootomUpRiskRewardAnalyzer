@@ -44,8 +44,8 @@
   "epp_gap_pct": 8.8,
   "epp_adj": 0.0,
   "proxy_composite": 1.95,
-  "sca": 0.095,
-  "adj_composite": 2.045,
+  "sca": 0.088,
+  "adj_composite": 2.038,
   "market_composite": 2.95,
   "adj_gap": -0.91,
   "valuation": "OVERVALUED",
@@ -90,7 +90,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.96,
+   "ratio_b": 1.01,
    "epp_gap_pct": 8.8,
    "adj_gap": -0.6,
    "verdict": "OVERVALUED",
@@ -606,5 +606,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

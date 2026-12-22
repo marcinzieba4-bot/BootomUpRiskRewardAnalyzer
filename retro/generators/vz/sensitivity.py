@@ -12,9 +12,14 @@ def variants(builder, facts, inputs, prices, spx):
     # A distorted year missing from the EPS history keeps its days out of the window unless a variant restores it.
     gaps = dict.fromkeys(y for y in history if y not in eps)
 
-    def valuation(series, anchor, years=10, restore=True):
+    # One perimeter for each P/E reading (owner decision 6); the current year follows the base anchor's year.
+    anchor_year = prior + 1 if builder.usable_eps_guide(facts, day, guide) else max(eps)
+
+    def valuation(series, anchor, years=10, restore=True, one_perimeter=True):
         quotes = builder.price_basis(prices, facts, day, years, restore)
-        market = builder.price_fields(day, quotes, spx, {**gaps, **series}, anchor)
+        window = {**gaps, **series}
+        rebase = builder.perimeter(facts, day, quotes, window, anchor_year) if restore and one_perimeter else {}
+        market = builder.price_fields(day, quotes, spx, window, anchor, rebase)
         assert market['CURRENT_PRICE'] == inputs['CURRENT_PRICE']
         result = {k: market[k] for k in ('PE_PCTL', 'PE_NOW_PCTL', 'YEARLY_MIN_PE')}
         return dict(result, EPS_NORM=series, EPP_TODAY_EPS=anchor)
@@ -39,6 +44,10 @@ def variants(builder, facts, inputs, prices, spx):
     yield 'no_guide', overrides
     # Treat a historical distribution as a price adjustment as in a chart, not an actual change in units.
     yield 'chart_pe', valuation(eps, holding, restore=False)
+    # The rule before owner decision 6: every pre-distribution day at the price as traded, whatever its EPS perimeter.
+    quotes = builder.price_basis(prices, facts, day)
+    mixed = builder.perimeter(facts, day, quotes, {**gaps, **eps}, anchor_year)
+    yield 'Price as traded before distributions', valuation(eps, holding, one_perimeter=False) if mixed else {}
     # From the first amortization exclusion, use management's republished adjusted basis for EPS history.
     alt = dict(eps)
     for yr, row in history.items():

@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2006 revenue $88.1bn; Wireless 43%, Wireline 58%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.02x; +31% to EPP floor; model-vs-market gap -0.52; conservative 2yr +2%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2006 revenue $88.1bn; Wireless 43%, Wireline 58%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.02x; +31% to EPP floor; model-vs-market gap -0.53; conservative 2yr +2%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -35,10 +35,10 @@
   "epp_gap_pct": 30.9,
   "epp_adj": 0.0,
   "proxy_composite": 2.65,
-  "sca": 0.045,
-  "adj_composite": 2.695,
-  "market_composite": 3.21,
-  "adj_gap": -0.52,
+  "sca": 0.04,
+  "adj_composite": 2.689,
+  "market_composite": 3.22,
+  "adj_gap": -0.53,
   "valuation": "OVERVALUED",
   "cons_return_2yr": 2.1,
   "scenarios": {
@@ -50,8 +50,8 @@
    },
    "BASE": {
     "eps": 2.27,
-    "pe": 16.8,
-    "price": 38.14,
+    "pe": 16.5,
+    "price": 37.45,
     "desc": "EPS +5.0%/yr (Q3 FY2007 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 4.02,
    "epp_gap_pct": 30.9,
-   "adj_gap": -0.52,
+   "adj_gap": -0.53,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.1,
@@ -81,7 +81,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.68,
+   "ratio_b": 1.71,
    "epp_gap_pct": 30.9,
    "adj_gap": -0.16,
    "verdict": "FAIRLY VALUED",
@@ -91,9 +91,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 52.95,
+   "ratio_b": Infinity,
    "epp_gap_pct": 30.9,
-   "adj_gap": -0.82,
+   "adj_gap": -0.83,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.1,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 4.02,
    "epp_gap_pct": 30.9,
-   "adj_gap": -0.22,
+   "adj_gap": -0.23,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.1,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 4.02,
    "epp_gap_pct": 7.8,
-   "adj_gap": -0.52,
+   "adj_gap": -0.53,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.1,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 4.02,
    "epp_gap_pct": 30.9,
-   "adj_gap": -0.28,
+   "adj_gap": -0.29,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 2.1,
@@ -154,7 +154,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2008-01-25) ✕ AVOID — Ratio B 4.02x (49.9% downside to Bear $18.90 / +12.4% upside to Bull $42.45) | Adj composite 2.69 vs market 3.21: gap -0.52 [OVERVALUED] | +31% vs the EPP floor $28.84 (14x FY2006 before special items EPS carried forward $2.06) | Conservative 2-yr case: +2.1% total (+1.0%/yr CAGR) | At 18.3x on FY2006 before special items EPS carried forward, the 15% hurdle price $49.94 sits above the BULL case; revenue +5.8% YoY in Q3 FY2007, forward revenues +5.8% (Q3 FY2007 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2008-01-25) ✕ AVOID — Ratio B 4.02x (49.9% downside to Bear $18.90 / +12.4% upside to Bull $42.45) | Adj composite 2.69 vs market 3.22: gap -0.53 [OVERVALUED] | +31% vs the EPP floor $28.84 (14x FY2006 before special items EPS carried forward $2.06) | Conservative 2-yr case: +2.1% total (+1.0%/yr CAGR) | At 18.3x on FY2006 before special items EPS carried forward, the 15% hurdle price $49.94 sits above the BULL case; revenue +5.8% YoY in Q3 FY2007, forward revenues +5.8% (Q3 FY2007 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -342,5 +342,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

@@ -23,7 +23,7 @@
   Operating margin 19.09% (+1723.3bp YoY). Reported diluted EPS $1.23 vs $0.47.
   Operating income $6,639m (margin as reported), D&A $4,105m, interest $1,159m (Q4 FY2019 release, 2020-01-30).
   Wireless operating context (unscored)  ·  Retail postpaid churn 1.09% in Q4 FY2019 (release, 2020-01-30): +1 bp vs Q4 FY2018 and +4 bp vs Q3 FY2019 on the same measure.
-  FY2019 EPS $4.81 before special items (reported $4.65). Prices before the Frontier (2010-07-02) distribution are used as traded, without the vendor’s distribution adjustment. 8-K, 2019-06-19: The new Consumer and Business groups reorganize the network businesses by customer.
+  FY2019 EPS $4.81 before special items (reported $4.65). Prices before the Frontier (2010-07-02) distribution are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2019-06-19: The new Consumer and Business groups reorganize the network businesses by customer.
   FY2020 adjusted EPS outlook (Q4 FY2019 release, 2020-01-30): “Adjusted EPS growth (non-GAAP) of 2 to 4 percent”. Growth applies to FY2019 adjusted EPS of $4.81. The revenue outlook is qualitative. No numeric consolidated revenue outlook; BASE uses Q4 FY2019 revenue growth of +1.4%.
   Risk factor, FY2019 10-K (2020-02-21): “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”.
   Watch STREAMING — Verizon names the shift away from linear video (FY2019 10-K, 2020-02-21: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it.
@@ -32,7 +32,7 @@
   FY2020E EPS check:  $133.710B × 15.10% net ÷ 4.1410B  ≈  $4.88
   FY2022E BEAR check: $133.710B × 15.10% net ÷ 4.4899B  ≈  $4.50  (scenario $4.63)
   FY2022E BULL check: $140.200B × 15.50% net ÷ 4.4899B  ≈  $4.84  (scenario $5.97)
-  Every 1pp of net margin ≈ $0.323 EPS ≈ $4.39/share at the median P/E
+  Every 1pp of net margin ≈ $0.323 EPS ≈ $4.36/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,7 +50,7 @@
 
   Structural factors:
     +  Franchise: Retail postpaid churn 1.09% in Q4 FY2019; FY2019 revenue $131.9bn, +0.8% on FY2018  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 11.8x FY2020 adjusted guidance vs a 13.6x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 11.8x FY2020 adjusted guidance vs a 13.5x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2019 reported growth +1.4% vs a 3.8% 9-yr median  (-0.24 × 20%  =  -0.048)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2019 interest $1,159m, 3.3% of revenue (-16.5bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2019 10-K: “shift from traditional linear video to OTT offerings”)  (+0.20 × 10%  =  +0.020)
@@ -66,7 +66,7 @@
   Operating margin change             +1723.3bp  -660.0bp  -2383.3bp  Operating costs absorb more revenue
   Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
 
-  Bear composite:  1.00  →  Bear scenario price: ~$58.73  (model)  /  $52.78 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$58.63  (model)  /  $52.78 (defined)
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from +0.9% (Q3 FY2019) to +1.4% YoY (Q4 FY2019), +5.7% QoQ;
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.95  (FY2020 adjusted EPS growth +2% to +4% on $4.81)
-  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.1x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.1x, 2020 10.1x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $54.50/share
   Current $58.46 vs Updated EPP $54.50:  +7%  moderate distance to floor
@@ -116,17 +116,17 @@
   Bear $52.78 is -0.4σ from the current price (1-yr volatility scale)
   The stock is +17% above its 52-week low in March.
   Latest print: operating revenue went from +0.9% (Q3 FY2019) to +1.4% YoY (Q4 FY2019), +5.7% QoQ.
-  The current multiple is 11.8x against a 10-yr median of 13.6x.
+  The current multiple is 11.8x against a 10-yr median of 13.5x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        4.63   11.4x  $  52.78     6.7%     14.0%    -7.3pp  EPS -3.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
-  BASE        4.69   13.6x  $  63.78    23.5%     48.9%   -25.4pp  EPS -2.7%/yr (Q4 FY2019 reported growth + margin + buyback); P/E at its 10-yr median
+  BASE        4.69   13.5x  $  63.32    23.5%     48.9%   -25.4pp  EPS -2.7%/yr (Q4 FY2019 reported growth + margin + buyback); P/E at its 10-yr median
   BULL        5.97   16.7x  $  99.70    58.7%     31.2%   +27.5pp  EPS +9.8%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       7.41   17.8x  $ 131.90    11.1%      5.9%    +5.2pp  EPS +22.3%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $91.68  /  Market EV: $77.45  /  Current: $58.46
+  Proxy EV (2yr): $91.57  /  Market EV: $77.23  /  Current: $58.46
   Conservative EV (2yr, ④): $64.41 + $5.07 divs = $69.47 total value
   Return to Bear $52.78 is -9.7%. Return to Bull $99.70 is +70.5%. Ratio B 0.14x  →  ◉ BUY
   The 15%/yr hurdle requires $77.31 in two years, between the BASE and BULL cases.
@@ -138,12 +138,12 @@
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.14x      +7%    +0.61  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.05x      +7%    +1.09  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.35x      +7%    +0.23  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.36x      +7%    +0.22  MODESTLY UNDERVALUED / BUY
   Scenario EPS × 1.015²                           0.09x      +7%    +0.68  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.19x      +7%    +0.55  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.19x      +7%    +0.54  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.14x      +7%    +0.91  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.14x     -16%    +0.81  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.14x      +7%    +0.84  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.14x      +7%    +0.83  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +152,6 @@
   (3) Retail postpaid churn 1.09% in Q4 FY2019 (+1 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2019 10-K risk — check outage costs and customer retention in both segments.
   (5) Capital return at 12x — quarterly dividend $0.615 declared 2020-03-05, $2.46 a year
-  ◉ BUY  |  EPP floor $54.50  |  ADD below ~$54.21  |  TRIM above $99.70
+  ◉ BUY  |  EPP floor $54.50  |  ADD below ~$53.82  |  TRIM above $99.70
 ════════════════════════════════════════════════════════════════════════
 

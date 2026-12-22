@@ -44,8 +44,8 @@
   "epp_gap_pct": 6.6,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": 0.135,
-  "adj_composite": 2.434,
+  "sca": 0.13,
+  "adj_composite": 2.429,
   "market_composite": 2.49,
   "adj_gap": -0.06,
   "valuation": "FAIRLY VALUED",
@@ -59,8 +59,8 @@
    },
    "BASE": {
     "eps": 4.42,
-    "pe": 13.9,
-    "price": 61.44,
+    "pe": 13.7,
+    "price": 60.55,
     "desc": "EPS -3.2%/yr (Q3 FY2019 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -100,9 +100,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.35,
+   "ratio_b": 1.45,
    "epp_gap_pct": 6.6,
-   "adj_gap": -0.53,
+   "adj_gap": -0.55,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.1,
@@ -112,7 +112,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.54,
    "epp_gap_pct": 6.6,
-   "adj_gap": 0.01,
+   "adj_gap": -0.0,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 10.1,
@@ -122,7 +122,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 0.73,
    "epp_gap_pct": 6.6,
-   "adj_gap": -0.13,
+   "adj_gap": -0.14,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 10.1,
@@ -152,7 +152,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.63,
    "epp_gap_pct": 6.6,
-   "adj_gap": 0.15,
+   "adj_gap": 0.14,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 10.1,
@@ -639,5 +639,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

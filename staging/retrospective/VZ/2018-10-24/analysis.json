@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2017 revenue $126.0bn; Wireless 69%, Wireline 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2017 10-K, 2018-02-23: “shift from traditional linear video to over the top offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2017 10-K (2018-02-23): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.21x; +28% to EPP floor; model-vs-market gap -0.99; conservative 2yr -0%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2017 revenue $126.0bn; Wireless 69%, Wireline 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2017 10-K, 2018-02-23: “shift from traditional linear video to over the top offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2017 10-K (2018-02-23): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.21x; +28% to EPP floor; model-vs-market gap -1.00; conservative 2yr -7%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -46,10 +46,10 @@
   "proxy_composite": 2.15,
   "sca": 0.026,
   "adj_composite": 2.176,
-  "market_composite": 3.17,
-  "adj_gap": -0.99,
+  "market_composite": 3.18,
+  "adj_gap": -1.0,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": -0.2,
+  "cons_return_2yr": -6.7,
   "scenarios": {
    "BEAR": {
     "eps": 2.81,
@@ -59,8 +59,8 @@
    },
    "BASE": {
     "eps": 3.66,
-    "pe": 14.0,
-    "price": 51.24,
+    "pe": 13.9,
+    "price": 50.87,
     "desc": "EPS -1.1%/yr (Q3 FY2018 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -82,10 +82,10 @@
    "variant": "Main case",
    "ratio_b": 2.21,
    "epp_gap_pct": 27.9,
-   "adj_gap": -0.99,
+   "adj_gap": -1.0,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
@@ -95,7 +95,7 @@
    "adj_gap": -0.66,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
@@ -105,64 +105,64 @@
    "adj_gap": -1.24,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.77,
    "epp_gap_pct": 27.9,
-   "adj_gap": -0.91,
+   "adj_gap": -0.92,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.84,
    "epp_gap_pct": 27.9,
-   "adj_gap": -1.07,
+   "adj_gap": -1.08,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 2.21,
    "epp_gap_pct": 27.9,
-   "adj_gap": -0.69,
+   "adj_gap": -0.7,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 2.21,
    "epp_gap_pct": 2.4,
-   "adj_gap": -0.99,
+   "adj_gap": -1.0,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 2.21,
    "epp_gap_pct": 27.9,
-   "adj_gap": -0.72,
+   "adj_gap": -0.73,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -0.2,
+   "cons_return_2yr": -6.7,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2018-10-24) ✕ AVOID — Ratio B 2.21x (41.3% downside to Bear $33.72 / +18.7% upside to Bull $68.14) | Adj composite 2.18 vs market 3.17: gap -0.99 [OVERVALUED] | +28% vs the EPP floor $44.88 (12x FY2017 before special items EPS carried forward $3.74) | Conservative 2-yr case: -0.2% total (-0.1%/yr CAGR) | At 15.4x on FY2017 before special items EPS carried forward, the 15% hurdle price $75.94 sits above the BULL case; revenue +2.8% YoY in Q3 FY2018, forward revenues +2.8% (Q3 FY2018 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2018-10-24) ✕ AVOID — Ratio B 2.21x (41.3% downside to Bear $33.72 / +18.7% upside to Bull $68.14) | Adj composite 2.18 vs market 3.18: gap -1.00 [OVERVALUED] | +28% vs the EPP floor $44.88 (12x FY2017 before special items EPS carried forward $3.74) | Conservative 2-yr case: -6.7% total (-3.4%/yr CAGR) | At 15.4x on FY2017 before special items EPS carried forward, the 15% hurdle price $75.94 sits above the BULL case; revenue +2.8% YoY in Q3 FY2018, forward revenues +2.8% (Q3 FY2018 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -614,5 +614,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

@@ -23,24 +23,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2010 revenue $106.6bn; Wireless 60%, Wireline 39%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.73x; +20% to EPP floor; model-vs-market gap -1.06; conservative 2yr +14%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2010 revenue $106.6bn; Wireless 60%, Wireline 39%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.99x; +20% to EPP floor; model-vs-market gap -1.04; conservative 2yr +8%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 2.73,
-  "ratio_b_fmt": "2.73x",
+  "ratio_b": 2.99,
+  "ratio_b_fmt": "2.99x",
   "epp": 28.8,
   "epp_gap_pct": 20.5,
   "epp_adj": 0.0,
   "proxy_composite": 2.65,
-  "sca": 0.089,
-  "adj_composite": 2.738,
-  "market_composite": 3.8,
-  "adj_gap": -1.06,
+  "sca": 0.076,
+  "adj_composite": 2.726,
+  "market_composite": 3.77,
+  "adj_gap": -1.04,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": 14.3,
+  "cons_return_2yr": 7.5,
   "scenarios": {
    "BEAR": {
     "eps": 1.51,
@@ -50,20 +50,20 @@
    },
    "BASE": {
     "eps": 2.47,
-    "pe": 15.1,
-    "price": 37.3,
+    "pe": 14.9,
+    "price": 36.8,
     "desc": "EPS +5.6%/yr (FY2011 consolidated growth target + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 2.47,
-    "pe": 16.4,
-    "price": 40.51,
+    "pe": 16.2,
+    "price": 40.01,
     "desc": "EPS +5.6%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 2.73,
-    "pe": 17.5,
-    "price": 47.77,
+    "pe": 17.2,
+    "price": 46.96,
     "desc": "EPS +11.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
    }
   }
@@ -71,90 +71,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 2.73,
+   "ratio_b": 2.99,
    "epp_gap_pct": 20.5,
-   "adj_gap": -1.06,
+   "adj_gap": -1.04,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.66,
+   "ratio_b": 1.86,
    "epp_gap_pct": 20.5,
-   "adj_gap": -0.45,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 14.3,
-   "price_state": "FAIR"
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.5,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 6.41,
+   "ratio_b": 7.94,
    "epp_gap_pct": 20.5,
-   "adj_gap": -1.02,
+   "adj_gap": -1.2,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 2.17,
+   "ratio_b": 2.34,
    "epp_gap_pct": 20.5,
-   "adj_gap": -0.79,
+   "adj_gap": -0.91,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 3.57,
+   "ratio_b": 3.99,
    "epp_gap_pct": 20.5,
-   "adj_gap": -1.03,
+   "adj_gap": -1.04,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 2.73,
+   "ratio_b": 2.99,
    "epp_gap_pct": 20.5,
-   "adj_gap": -0.76,
+   "adj_gap": -0.74,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 2.73,
+   "ratio_b": 2.99,
    "epp_gap_pct": -2.1,
-   "adj_gap": -0.86,
+   "adj_gap": -0.84,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 2.73,
+   "ratio_b": 2.99,
    "epp_gap_pct": 20.5,
-   "adj_gap": -0.45,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 14.3,
+   "cons_return_2yr": 7.5,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2011-08-19) ✕ AVOID — Ratio B 2.73x (45.6% downside to Bear $18.88 / +16.7% upside to Bull $40.51) | Adj composite 2.74 vs market 3.80: gap -1.06 [OVERVALUED] | +21% vs the EPP floor $28.80 (13x FY2011 adjusted guidance $2.22) | Conservative 2-yr case: +14.3% total (+6.9%/yr CAGR) | At 15.7x on FY2011 adjusted guidance, the 15% hurdle price $45.90 sits above the BULL case; revenue +2.8% YoY in Q2 FY2011, forward revenues +4-8% (FY2011 consolidated growth target); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2011-08-19) ✕ AVOID — Ratio B 2.99x (45.6% downside to Bear $18.88 / +15.3% upside to Bull $40.01) | Adj composite 2.73 vs market 3.77: gap -1.04 [OVERVALUED] | +21% vs the EPP floor $28.80 (13x FY2011 adjusted guidance $2.22) | Conservative 2-yr case: +7.5% total (+3.7%/yr CAGR) | At 15.7x on FY2011 adjusted guidance, the 15% hurdle price $45.90 sits above the BULL case; revenue +2.8% YoY in Q2 FY2011, forward revenues +4-8% (FY2011 consolidated growth target); no disruption theme on watch. Closest grid EV $45.13 misses the hurdle target by $0.77. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -470,5 +469,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

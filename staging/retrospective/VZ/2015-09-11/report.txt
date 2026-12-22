@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $45.73  ·  RETROSPECTIVE as of 2015-09-11
-  Signal: ◉ BUY   Ratio B: 0.70x   Adj gap: +0.38  [MODESTLY UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.72x   Adj gap: +0.16  [FAIRLY VALUED]
   Point-in-time: 51 sources, latest published 2015-09-11; latest print Q2 FY2015 (2015-07-21)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 24.27% (-13.9bp YoY). Reported diluted EPS $1.04 vs $1.01.
   Operating income $7,821m (margin as reported), D&A $3,980m, interest $1,208m (Q2 FY2015 release, 2015-07-21).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.90% in Q2 FY2015 (release, 2015-07-21): -4 bp vs Q2 FY2014 and -13 bp vs Q1 FY2015 on the same measure.
-  FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
+  FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29) and FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
   FY2015 revenue outlook (Q2 FY2015 release, 2015-07-21): “consolidated revenue growth of at least 3.0 percent”. The minimum excludes AOL revenue; BASE applies it to FY2014 revenue.
   Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”.
   Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2014 10-K, 2015-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it.
@@ -32,7 +32,7 @@
   FY2015E EPS check:  $130.890B × 10.49% net ÷ 4.0850B  ≈  $3.36
   FY2017E BEAR check: $130.890B × 10.49% net ÷ 4.3988B  ≈  $3.12  (scenario $2.52)
   FY2017E BULL check: $149.670B × 10.89% net ÷ 4.3988B  ≈  $3.71  (scenario $3.73)
-  Every 1pp of net margin ≈ $0.320 EPS ≈ $5.00/share at the median P/E
+  Every 1pp of net margin ≈ $0.320 EPS ≈ $4.90/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,12 +45,12 @@
   Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.50 / 4.00
-  Market composite:   2.54 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.92  →  Gap +0.38  [MODESTLY UNDERVALUED]
+  Market composite:   2.56 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.72  →  Gap +0.16  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 0.90% in Q2 FY2015; FY2014 revenue $127.1bn, +5.4% on FY2013  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 13.7x FY2014 before special items EPS carried forward vs a 15.6x 10-yr median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 13.7x FY2014 before special items EPS carried forward vs a 15.3x 10-yr median (18th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: FY2015 consolidated growth target +3% vs a 4.5% 9-yr median  (-0.15 × 20%  =  -0.030)
     +  Debt service only (the fact sheet has no balance-sheet data): Q2 FY2015 interest $1,208m, 3.7% of revenue (+5.2bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2014 10-K: “the use of over-the-top video and user generated content and data accelerates”)  (+0.20 × 10%  =  +0.020)
@@ -66,7 +66,7 @@
   Operating margin change              -13.9bp  -660.0bp  -646.1bp  Operating costs absorb more revenue
   Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
 
-  Bear composite:  1.00  →  Bear scenario price: ~$39.00  (model)  /  $32.51 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$38.77  (model)  /  $32.51 (defined)
   Bear probability (proxy model):  9.3%
 
   KEY TRIGGER: operating revenue went from +3.8% (Q1 FY2015) to +2.4% YoY (Q2 FY2015), +0.8% QoQ;
@@ -76,12 +76,12 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.35  (No FY2015 EPS guide; FY2014 EPS before special items carried forward)
-  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 13.0x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2005 13.6x, 2006 14.2x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 13.0x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $46.90/share
-  Current $45.73 vs Updated EPP $46.90:  -2%  ✓ BELOW panic floor — deep-value zone
-  Bear $32.51 vs Updated EPP $46.90:  -31%  ← bear sits below the floor
-  EPP-distance adjustment (v2):    +0.20 on the composite
+  UPDATED EPP:                     $43.55/share
+  Current $45.73 vs Updated EPP $43.55:  +5%  moderate distance to floor
+  Bear $32.51 vs Updated EPP $43.55:  -25%  ← bear sits below the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
@@ -116,39 +116,39 @@
   Bear $32.51 is -1.9σ from the current price (1-yr volatility scale)
   The stock is +5% above its 52-week low in August.
   Latest print: operating revenue went from +3.8% (Q1 FY2015) to +2.4% YoY (Q2 FY2015), +0.8% QoQ.
-  The current multiple is 13.7x against a 10-yr median of 15.6x.
+  The current multiple is 13.7x against a 10-yr median of 15.3x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        2.52   12.9x  $  32.51     9.3%      8.6%    +0.7pp  EPS -13.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
-  BASE        3.30   15.6x  $  51.48    32.4%     29.9%    +2.5pp  EPS -0.8%/yr (FY2015 consolidated growth target + margin + buyback); P/E at its 10-yr median
-  BULL        3.73   17.3x  $  64.53    49.1%     51.8%    -2.7pp  EPS +5.5%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       5.01   18.3x  $  91.68     9.3%      9.8%    -0.5pp  EPS +22.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+  BEAR        2.52   12.9x  $  32.51     9.3%      8.2%    +1.1pp  EPS -13.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        3.30   15.3x  $  50.49    32.4%     28.7%    +3.7pp  EPS -0.8%/yr (FY2015 consolidated growth target + margin + buyback); P/E at its 10-yr median
+  BULL        3.73   17.2x  $  64.16    49.1%     53.1%    -4.0pp  EPS +5.5%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.01   18.3x  $  91.68     9.3%     10.0%    -0.8pp  EPS +22.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $59.86  /  Market EV: $60.55  /  Current: $45.73
+  Proxy EV (2yr): $59.35  /  Market EV: $60.40  /  Current: $45.73
   Conservative EV (2yr, ④): $50.25 + $4.66 divs = $54.91 total value
-  Return to Bear $32.51 is -28.9%. Return to Bull $64.53 is +41.1%. Ratio B 0.70x  →  ◉ BUY
+  Return to Bear $32.51 is -28.9%. Return to Bull $64.16 is +40.3%. Ratio B 0.72x  →  ◉ BUY
   The 15%/yr hurdle requires $60.48 in two years, between the BASE and BULL cases.
-  The closest market composite is 2.54 against a model reading of 2.92.
-  At that level, the numbers support more than the price asks.
+  The closest market composite is 2.56 against a model reading of 2.72.
+  At that level, price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.70x      -2%    +0.38  MODESTLY UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.45x      -2%    +0.68  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     1.16x      -2%    +0.00  FAIRLY VALUED / WATCHLIST
-  Scenario EPS × 1.015²                           0.59x      -2%    +0.48  MODESTLY UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.84x      -2%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
-  Structural read +0.30 (bullish SCA)             0.70x      -2%    +0.68  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.70x     -20%    +0.38  MODESTLY UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.70x      -2%    +0.68  UNDERVALUED / BUY
+  Main case                                       0.72x      +5%    +0.16  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.45x      +5%    +0.47  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.28x      +5%    -0.24  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS × 1.015²                           0.60x      +5%    +0.26  MODESTLY UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.86x      +5%    +0.04  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.72x      +5%    +0.46  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.72x     -15%    +0.36  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.72x      +5%    +0.44  MODESTLY UNDERVALUED / BUY
 
   Additional sensitivity (the first line of prices uses the original assumptions)
   The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.
-  Annual minimum +3%  ·  P/E 13.7x, EPP $46.90, BASE $51.48, CHEAP / BUY
-  Latest reported quarter +2.4% YoY  ·  P/E 13.7x, EPP $46.90, BASE $50.86, CHEAP / BUY
+  Annual minimum +3%  ·  P/E 13.7x, EPP $43.55, BASE $50.49, CHEAP / BUY
+  Latest reported quarter +2.4% YoY  ·  P/E 13.7x, EPP $43.55, BASE $49.88, CHEAP / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -157,6 +157,6 @@
   (3) Retail postpaid churn 0.90% in Q2 FY2015 (-4 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2014 10-K risk — track business usage and the cost of funding the network.
   (5) Capital return at 14x — quarterly dividend $0.565 declared 2015-09-03, $2.26 a year
-  ◉ BUY  |  EPP floor $46.90  |  ADD below ~$43.76  |  TRIM above $64.53
+  ◉ BUY  |  EPP floor $43.55  |  ADD below ~$42.92  |  TRIM above $64.16
 ════════════════════════════════════════════════════════════════════════
 

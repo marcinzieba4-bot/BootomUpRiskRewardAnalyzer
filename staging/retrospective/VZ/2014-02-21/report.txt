@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $47.27  ·  RETROSPECTIVE as of 2014-02-21
-  Signal: ✕ AVOID   Ratio B: 4.10x   Adj gap: -1.11  [OVERVALUED]
+  Signal: ✕ AVOID   Ratio B: 4.34x   Adj gap: -1.16  [OVERVALUED]
   Point-in-time: 43 sources, latest published 2014-02-21; latest print Q4 FY2013 (2014-01-21)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 19.53% (+524.5bp YoY). Reported diluted EPS $1.76 vs $(1.48).
   Operating income $12,063m (margin before special items), D&A $4,183m, interest $1,061m (Q4 FY2013 release, 2014-01-21).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.96% in Q4 FY2013 (release, 2014-01-21): +1 bp vs Q4 FY2012 and -1 bp vs Q3 FY2013 on the same measure.
-  FY2013 EPS $2.84 before special items (reported $4.00). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
+  FY2013 EPS $2.84 before special items (reported $4.00). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29) and FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.
   No FY2014 outlook published. No numeric consolidated revenue outlook; BASE uses Q4 FY2013 revenue growth of +3.4%.
   Risk factor, FY2012 10-K (2013-02-26): “…an increased number of our consumer and business customers that are unable to pay for services”.
 
@@ -31,7 +31,7 @@
   FY2014E EPS check:  $124.650B × 6.77% net ÷ 2.8750B  ≈  $2.94
   FY2016E BEAR check: $124.650B × 6.77% net ÷ 2.8846B  ≈  $2.93  (scenario $1.93)
   FY2016E BULL check: $142.620B × 7.17% net ÷ 2.8846B  ≈  $3.55  (scenario $3.03)
-  Every 1pp of net margin ≈ $0.434 EPS ≈ $7.07/share at the median P/E
+  Every 1pp of net margin ≈ $0.434 EPS ≈ $6.98/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -44,12 +44,12 @@
   No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.35 / 4.00
-  Market composite:   3.53 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 2.42  →  Gap -1.11  [OVERVALUED]
+  Market composite:   3.56 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.40  →  Gap -1.16  [OVERVALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 0.96% in Q4 FY2013; FY2013 revenue $120.5bn, +4.1% on FY2012  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 16.6x FY2013 before special items EPS carried forward vs a 16.3x 10-yr median (57th percentile of its own range)  (-0.12 × 25%  =  -0.030)
+    -  Multiple: 16.6x FY2013 before special items EPS carried forward vs a 16.1x 10-yr median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
     -  Growth vs own history: Q4 FY2013 reported growth +3.4% vs a 4.5% 9-yr median  (-0.11 × 20%  =  -0.022)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2013 interest $1,061m, 3.4% of revenue (+150.2bp YoY)  (+0.30 × 15%  =  +0.045)
 
@@ -63,7 +63,7 @@
   Operating margin change             +524.5bp  -660.0bp  -1184.5bp  Operating costs absorb more revenue
   No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
-  Bear composite:  1.00  →  Bear scenario price: ~$32.11  (model)  /  $24.90 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$31.96  (model)  /  $24.90 (defined)
   Bear probability (proxy model):  12.0%
 
   KEY TRIGGER: operating revenue went from +4.4% (Q3 FY2013) to +3.4% YoY (Q4 FY2013), +2.6% QoQ;
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.84  (No FY2014 EPS guide; FY2013 EPS before special items carried forward)
-  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 16.2x]
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 13.6x, 2005 13.6x, 2006 14.2x, 2007 15.1x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 16.2x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $39.76/share
   Current $47.27 vs Updated EPP $39.76:  +19%  moderate distance to floor
@@ -113,34 +113,34 @@
   Bear $24.90 is -2.6σ from the current price (1-yr volatility scale)
   The stock is +4% above its 52-week low in February.
   Latest print: operating revenue went from +4.4% (Q3 FY2013) to +3.4% YoY (Q4 FY2013), +2.6% QoQ.
-  The current multiple is 16.6x against a 10-yr median of 16.3x.
+  The current multiple is 16.6x against a 10-yr median of 16.1x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.93   12.9x  $  24.90    12.0%      2.1%    +9.9pp  EPS -17.5%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
-  BASE        3.03   16.3x  $  49.39    42.0%      7.3%   +34.7pp  EPS +3.2%/yr (Q4 FY2013 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        3.03   17.4x  $  52.72    38.7%     25.6%   +13.1pp  EPS +3.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       3.75   18.4x  $  69.00     7.3%     65.0%   -57.7pp  EPS +14.9%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+  BEAR        1.93   12.9x  $  24.90    12.0%      2.0%   +10.1pp  EPS -17.5%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        3.03   16.1x  $  48.78    42.0%      6.9%   +35.2pp  EPS +3.2%/yr (Q4 FY2013 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        3.03   17.3x  $  52.42    38.7%     23.9%   +14.7pp  EPS +3.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.75   18.3x  $  68.62     7.3%     67.3%   -60.0pp  EPS +14.9%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $49.16  /  Market EV: $62.48  /  Current: $47.27
+  Proxy EV (2yr): $48.76  /  Market EV: $62.52  /  Current: $47.27
   Conservative EV (2yr, ④): $46.57 + $4.37 divs = $50.93 total value
-  Return to Bear $24.90 is -47.3%. Return to Bull $52.72 is +11.5%. Ratio B 4.10x  →  ✕ AVOID
+  Return to Bear $24.90 is -47.3%. Return to Bull $52.42 is +10.9%. Ratio B 4.34x  →  ✕ AVOID
   The 15%/yr hurdle requires $62.51 in two years, above the BULL case.
-  The closest market composite is 3.53 against a model reading of 2.42.
+  The closest market composite is 3.56 against a model reading of 2.40.
   At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       4.10x     +19%    -1.11  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     2.27x     +19%    -0.74  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)    11.01x     +19%    -1.38  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           3.07x     +19%    -0.99  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           5.96x     +19%    -1.26  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             4.10x     +19%    -0.81  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)                 4.10x      -2%    -0.91  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                    4.10x     +19%    -0.76  OVERVALUED / AVOID
+  Main case                                       4.34x     +19%    -1.16  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.40x     +19%    -0.77  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    15.46x     +19%    -1.53  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           3.21x     +19%    -1.03  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           6.44x     +19%    -1.32  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.34x     +19%    -0.86  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.34x      -2%    -0.96  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.34x     +19%    -0.81  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -149,6 +149,6 @@
   (3) Retail postpaid churn 0.96% in Q4 FY2013 (+1 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2012 10-K risk — track bad debt as device subsidies and pricing change.
   (5) Capital return at 17x — quarterly dividend $0.53 declared 2013-12-05, $2.12 a year
-  ✕ AVOID  |  EPP floor $39.76  |  ADD below ~$41.98  |  TRIM above $52.72
+  ✕ AVOID  |  EPP floor $39.76  |  ADD below ~$41.46  |  TRIM above $52.42
 ════════════════════════════════════════════════════════════════════════
 

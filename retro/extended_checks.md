@@ -34,7 +34,7 @@ A review of each series against method r2, the filings and the Claude-built prec
 
 **T's FY2008 gap (2026-12-22, owner decision 4).** The pension recast that made FY2008 a loss no longer restarts T's history in FY2009: FY2008 is a gap, its own days leave the P/E window, and earlier years stay as published, the reading XOM, AVGO and NKE apply, now stated in r2 ([details](generators/t/README.md#decision-4-fy2008-as-a-gap-2026-12-22)). T stays on r2. Metrics change on 368 weeks from 2011-01-14 to 2018-01-26, with 51 price states and 98 tiers. The restored years bring a basis seam (recast FY2006–07 against old-basis FY2001–05) that sets XBULL at +46.5%/yr to January 2015. The T rows in this file were re-measured.
 
-**VZ's anchor and T's perimeter (2026-12-22, owner decision 6).** VZ's EPS outlooks from January 25, 2022 exclude acquisition amortization, which its history keeps, so they now give no EPS value and the last full year carries forward (the PEP 2008 core rule and the AVGO rule; [details](generators/vz/README.md#decision-6-one-eps-basis-from-2022-2026-12-22)). 255 weeks change, with 87 price states and 82 tiers. T's P/E readings now use one perimeter after the WarnerMedia spin-off: pre-April-11 days whose EPS is on the continuing basis use the distribution-adjusted price, a new r2 note ([details](generators/t/README.md#decision-6-one-perimeter-after-the-separation-2026-12-22)). 243 weeks change, with 6 price states and 21 tiers. VZ's BEAR seams and T's pension marks stay as published. The same perimeter rule would move 16 VZ price states (Idearc and Frontier); it is not applied, pending the owner. Both stay on r2. The VZ and T rows in this file were re-measured.
+**VZ's anchor and T's perimeter (2026-12-22, owner decision 6).** VZ's EPS outlooks from January 25, 2022 exclude acquisition amortization, which its history keeps, so they now give no EPS value and the last full year carries forward (the PEP 2008 core rule and the AVGO rule; [details](generators/vz/README.md#decision-6-one-eps-basis-from-2022-2026-12-22)). 255 weeks change, with 87 price states and 82 tiers. T's P/E readings now use one perimeter after the WarnerMedia spin-off: pre-April-11 days whose EPS is on the continuing basis use the distribution-adjusted price, a new r2 note ([details](generators/t/README.md#decision-6-one-perimeter-after-the-separation-2026-12-22)). 243 weeks change, with 6 price states and 21 tiers. VZ's BEAR seams and T's pension marks stay as published. The owner then applied the same rule to VZ, from dated recasts added to its fact sheet (Idearc's FY2005–06, Frontier's FY2010): 652 weeks change, with 16 price states and 13 tiers. Both stay on r2. The VZ and T rows in this file were re-measured.
 
 ## Validation before scoring
 
@@ -120,20 +120,21 @@ Measured on the method r4 series (2026-12-21): r3's full-year rule, with the 241
 
 ### [VZ](generators/vz/sensitivity.py) · 989 starts
 
-Measured after owner decision 6 (2026-12-22). “Amortization-excluding guidance” restores the pre-decision anchor, the numeric outlook, on the 255 weeks from 2022-01-26; it replaces the “Comparable annual EPS” row, which measured the same switch from the other side. “Exclude amortization” uses the issuer's adjusted figures on both sides.
+Measured after owner decision 6 (2026-12-22), including its one-perimeter rule for VZ's distributions. “Amortization-excluding guidance” restores the pre-decision anchor, the numeric outlook, on the 255 weeks from 2022-01-26; it replaces the “Comparable annual EPS” row, which measured the same switch from the other side. “Price as traded before distributions” restores the earlier mixed perimeter. “Exclude amortization” uses the issuer's adjusted figures on both sides.
 
 | Variant | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | State | Tier | Proxy | Prices | Floor |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 47 | 18 | 86 | 151 | 15 | 317 | 0 | 989 | 0 | 0 |
-| XBULL cutoffs | 27 | 21 | 47 | 33 | 2 | 130 | 0 | 989 | 0 | 0 |
-| Flat shares | 2 | 1 | 14 | 10 | 1 | 28 | 10 | 0 | 950 | 0 |
+| BEAR cutoffs | 49 | 16 | 83 | 151 | 15 | 314 | 0 | 989 | 0 | 0 |
+| XBULL cutoffs | 27 | 16 | 53 | 35 | 2 | 133 | 0 | 989 | 0 | 0 |
+| Flat shares | 2 | 1 | 14 | 12 | 1 | 30 | 14 | 0 | 950 | 0 |
 | Zero forecast dividend | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 24 | 2 | 32 | 118 | 3 | 179 | 149 | 0 | 989 | 563 |
-| Reported earnings | 42 | 127 | 133 | 45 | 12 | 359 | 372 | 0 | 989 | 817 |
+| Five-year P/E | 26 | 2 | 35 | 118 | 3 | 184 | 176 | 0 | 989 | 604 |
+| Reported earnings | 44 | 125 | 139 | 47 | 12 | 367 | 370 | 0 | 989 | 817 |
 | Amortization-excluding guidance | 0 | 0 | 0 | 0 | 87 | 87 | 82 | 0 | 255 | 255 |
-| Quarter growth for sales floors | 0 | 0 | 8 | 0 | 0 | 8 | 0 | 0 | 52 | 0 |
-| Remove guidance | 0 | 0 | 8 | 4 | 0 | 12 | 7 | 0 | 283 | 184 |
-| Vendor P/E basis | 9 | 3 | 34 | 7 | 0 | 53 | 80 | 0 | 646 | 296 |
+| Quarter growth for sales floors | 0 | 0 | 6 | 0 | 0 | 6 | 0 | 0 | 52 | 0 |
+| Remove guidance | 0 | 0 | 6 | 4 | 0 | 10 | 2 | 0 | 283 | 184 |
+| Vendor P/E basis | 7 | 1 | 26 | 5 | 0 | 39 | 70 | 0 | 623 | 238 |
+| Price as traded before distributions | 2 | 2 | 10 | 2 | 0 | 16 | 13 | 0 | 592 | 110 |
 | Exclude amortization | 0 | 0 | 0 | 0 | 129 | 129 | 151 | 0 | 203 | 203 |
 
 ### [T](generators/t/sensitivity.py) · 989 starts

@@ -90,7 +90,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.4,
+   "ratio_b": 1.46,
    "epp_gap_pct": 16.5,
    "adj_gap": -1.02,
    "verdict": "OVERVALUED",
@@ -102,7 +102,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 5.62,
    "epp_gap_pct": 16.5,
-   "adj_gap": -1.48,
+   "adj_gap": -1.49,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 8.8,
@@ -606,5 +606,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

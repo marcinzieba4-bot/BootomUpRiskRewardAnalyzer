@@ -182,6 +182,19 @@ def price_basis(raw, facts, day, years=10, restore=True):
     """
     chart = retro_tool.chart(SYMBOL)
     factor = retro_tool.split_factor(chart, day)
+    corrections = distribution_factors(facts, day)
+    floor = minus_years(day, years)
+    result = {}
+    for d in sorted((d for d in raw if floor < d <= day), reverse=True):
+        result[d] = tuple(v * factor for v in raw[d])
+        if restore and d in corrections:
+            factor *= corrections[d]
+    return result
+
+
+def distribution_factors(facts, day):
+    """Yahoo's factor for each distribution public by the day, keyed by its trading date."""
+    chart = retro_tool.chart(SYMBOL)
     past = {r['effective'] for r in facts['distributions'] if r['published'] <= day and r['effective'] <= day}
     corrections = {}
     for item in chart.get('events', {}).get('splits', {}).values():
@@ -192,16 +205,37 @@ def price_basis(raw, facts, day, years=10, restore=True):
             corrections[date_key] = item['numerator'] / item['denominator']
     if past != corrections.keys():
         raise ValueError(f'{day} missing distribution factors')
-    floor = minus_years(day, years)
+    return corrections
+
+
+def perimeter(facts, day, prices, eps_history, anchor_year):
+    """One perimeter for each P/E reading (owner decision 6, 2026-12-22; r2, "A distribution of a business").
+
+    A day before a distribution keeps the price as traded while its year's EPS includes the distributed business. Once a
+    dated recast says that year's EPS excludes it, the day uses the distribution-adjusted price. Days after the history
+    use the anchor's year. Returns the divisor for each such day; volatility, beta and the range are not affected.
+    """
+    post = {}
+    for item in facts['distributions']:
+        if item['published'] > day or item['effective'] > day:
+            continue
+        years = {y for r in item['recasts'] if r['published'] <= day for y in r['fiscal_years'] if eps_history.get(y)}
+        if years:
+            post[item['effective']] = years
+    if not post:
+        return {}
+    factors = distribution_factors(facts, day)
+    last = max(eps_history)
     result = {}
-    for d in sorted((d for d in raw if floor < d <= day), reverse=True):
-        result[d] = tuple(v * factor for v in raw[d])
-        if restore and d in corrections:
-            factor *= corrections[d]
+    for d in prices:
+        year = int(d[:4]) if int(d[:4]) <= last else anchor_year
+        scale = math.prod(factors[e] for e, years in post.items() if d < e and year in years)
+        if scale != 1:
+            result[d] = scale
     return result
 
 
-def price_fields(as_of, prices, spx, eps_history, eps_now):
+def price_fields(as_of, prices, spx, eps_history, eps_now, rebase=None):
     days = sorted(d for d in prices if d <= as_of)
     if as_of not in prices:
         raise ValueError(f'{as_of} is not a VZ trading day')
@@ -221,7 +255,7 @@ def price_fields(as_of, prices, spx, eps_history, eps_now):
         year = int(d[:4])
         eps = eps_history.get(year) if year <= max(eps_history) else eps_now
         if eps is not None and eps > 0:
-            window[d] = prices[d][2] / eps
+            window[d] = prices[d][2] / (rebase or {}).get(d, 1) / eps
         else:
             omitted.add(year)
     multiples = sorted(window.values())
@@ -562,7 +596,10 @@ def build(as_of, facts, raw, spx, engine, out):
     guide, ref = guidance(facts, as_of, fy, prev, latest, eps_year, history[eps_year], excluded)
     prices = price_basis(raw, facts, as_of)
     # An excluded year's own days leave the P/E window (labelled ex-FY).
-    market = price_fields(as_of, prices, spx, {**eps, **dict.fromkeys(excluded)}, guide['EPP_TODAY_EPS'])
+    window_eps = {**eps, **dict.fromkeys(excluded)}
+    anchor_year = fy if usable_eps_guide(facts, as_of, ref or {}) else eps_year
+    rebase = perimeter(facts, as_of, prices, window_eps, anchor_year)
+    market = price_fields(as_of, prices, spx, window_eps, guide['EPP_TODAY_EPS'], rebase)
     quarter = latest['quarter']
     now, prior = latest['actual'], latest['year_ago']
     values = signals(now, prior)
@@ -602,11 +639,27 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         note = (f'FY{last} EPS is reported, ${eps[last]:.2f}; '
                 'no full-year figure before special items has been published yet. ')
+    recasts_cited = []
     if distributions:
         names = [f'{x["name"]} ({x["effective"]})' for x in distributions]
         listed = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
         note += (f'Prices before the {listed} distribution{"s" if len(names) > 1 else ""} are used as traded, '
-                 'without the vendor’s distribution adjustment. ')
+                 'without the vendor’s distribution adjustment')
+        clauses = []
+        for x in distributions:
+            used = [r for r in x['recasts'] if r['published'] <= as_of]
+            years = sorted({y for r in used for y in r['fiscal_years']
+                            if any(d < x['effective'] and int(d[:4]) == y for d in rebase)})
+            if years:
+                span = f'FY{years[0]}' + (f'–{years[-1]}' if len(years) > 1 else '')
+                clauses.append(f'{span} EPS excludes the business distributed to {x["name"]} '
+                               f'({"; ".join(cite(facts, r["source"]) for r in used)})')
+                recasts_cited += [r['source'] for r in used]
+        if clauses:
+            note += (', where the year’s EPS includes the distributed business. ' + ' and '.join(clauses)
+                     + ', so those years’ days use the adjusted price: one perimeter for each P/E reading')
+        note += '. '
+
     if not any(e['scope'] == 'full ownership' for e in events):
         note += (
             f'Verizon owns 55% of Verizon Wireless and Vodafone 45% ({cite(facts, facts["ownership"]["source"])}); '
@@ -636,7 +689,7 @@ def build(as_of, facts, raw, spx, engine, out):
     source_ids += sources + prev_sources + [dividend['source']] + profile['evidence']
     source_ids += [dividend['timing_source']] if 'timing_source' in dividend else []
     source_ids += [s for item in excluded.values() for s in item['evidence']]
-    source_ids += [x['source'] for x in distributions + events]
+    source_ids += [x['source'] for x in distributions + events] + recasts_cited
     source_ids += wireless_sources
     if amortization:
         source_ids.append(amortization)

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $35.59  ·  RETROSPECTIVE as of 2008-04-11
-  Signal: ◐ WATCHLIST   Ratio B: 1.21x   Adj gap: -0.14  [FAIRLY VALUED]
+  Signal: ◐ WATCHLIST   Ratio B: 1.21x   Adj gap: -0.17  [FAIRLY VALUED]
   Point-in-time: 24 sources, latest published 2008-04-11; latest print Q4 FY2007 (2008-01-28)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 18.15% (+197.4bp YoY). Reported diluted EPS $0.37 vs $0.48.
   Operating income $3,423m (margin before special items), D&A $3,666m, interest $439m (Q4 FY2007 release, 2008-01-28).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q4 FY2007 (release, 2008-01-28): -2 bp vs Q3 FY2007 on the same measure.
-  FY2007 EPS $2.36 before special items (reported $1.90). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.
+  FY2007 EPS $2.36 before special items (reported $1.90). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29), so those years’ days use the adjusted price: one perimeter for each P/E reading. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share.
   FY2008 outlook (8-K, 2008-03-14): “strong revenue growth trends in 2007 will continue”. Management describes consolidated growth in words. The wireless margin target excludes wireline. No numeric consolidated revenue outlook; BASE uses Q4 FY2007 revenue growth of +5.5%.
   Risk factor, FY2007 10-K (2008-02-29): “Accordingly, our competitors may be able to offer services at lower prices”.
 
@@ -31,7 +31,7 @@
   FY2008E EPS check:  $98.610B × 7.33% net ÷ 2.8910B  ≈  $2.50
   FY2010E BEAR check: $98.610B × 7.33% net ÷ 2.9235B  ≈  $2.47  (scenario $1.61)
   FY2010E BULL check: $110.030B × 7.73% net ÷ 2.9235B  ≈  $2.91  (scenario $2.60)
-  Every 1pp of net margin ≈ $0.341 EPS ≈ $5.63/share at the median P/E
+  Every 1pp of net margin ≈ $0.341 EPS ≈ $5.53/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -44,12 +44,12 @@
   No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.65 / 4.00
-  Market composite:   3.01 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.87  →  Gap -0.14  [FAIRLY VALUED]
+  Market composite:   3.03 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 2.86  →  Gap -0.17  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 0.94% in Q4 FY2007; FY2007 revenue $93.5bn, +6.0% on FY2006  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 15.1x FY2007 before special items EPS carried forward vs a 16.5x 10-yr median (26th percentile of its own range)  (+0.40 × 25%  =  +0.100)
+    +  Multiple: 15.1x FY2007 before special items EPS carried forward vs a 16.2x 10-yr median (29th percentile of its own range)  (+0.35 × 25%  =  +0.087)
     -  Growth vs own history: Q4 FY2007 reported growth +5.5% vs a 5.7% 9-yr median  (-0.02 × 20%  =  -0.004)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2007 interest $439m, 1.8% of revenue (-59.6bp YoY)  (+0.30 × 15%  =  +0.045)
 
@@ -63,7 +63,7 @@
   Operating margin change             +197.4bp  -660.0bp  -857.4bp  Operating costs absorb more revenue
   No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
-  Bear composite:  1.00  →  Bear scenario price: ~$27.99  (model)  /  $21.74 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$27.83  (model)  /  $21.74 (defined)
   Bear probability (proxy model):  6.7%
 
   KEY TRIGGER: operating revenue went from +5.8% (Q3 FY2007) to +5.5% YoY (Q4 FY2007), +0.3% QoQ;
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.36  (No FY2008 EPS guide; FY2007 EPS before special items carried forward)
-  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 15.4x, 1999 18.0x, 2000 13.9x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 14.3x]
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 15.4x, 1999 18.0x, 2000 13.9x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 13.6x, 2006 14.2x, 2007 15.1x, 2008 14.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $33.04/share
   Current $35.59 vs Updated EPP $33.04:  +8%  moderate distance to floor
@@ -113,34 +113,34 @@
   Bear $21.74 is -1.6σ from the current price (1-yr volatility scale)
   The stock is +5% above its 52-week low in March.
   Latest print: operating revenue went from +5.8% (Q3 FY2007) to +5.5% YoY (Q4 FY2007), +0.3% QoQ.
-  The current multiple is 15.1x against a 10-yr median of 16.5x.
+  The current multiple is 15.1x against a 10-yr median of 16.2x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.61   13.5x  $  21.74     6.7%      4.5%    +2.2pp  EPS -17.5%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
-  BASE        2.60   16.5x  $  42.90    23.5%     15.8%    +7.7pp  EPS +4.9%/yr (Q4 FY2007 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        2.60   18.1x  $  47.06    58.7%     55.0%    +3.7pp  EPS +4.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       2.69   20.2x  $  54.34    11.1%     24.7%   -13.6pp  EPS +6.8%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+  BEAR        1.61   13.5x  $  21.74     6.7%      4.4%    +2.3pp  EPS -17.5%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        2.60   16.2x  $  42.12    23.5%     15.5%    +8.0pp  EPS +4.9%/yr (Q4 FY2007 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        2.60   18.1x  $  47.06    58.7%     54.1%    +4.6pp  EPS +4.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.69   20.2x  $  54.34    11.1%     26.0%   -14.9pp  EPS +6.8%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $45.19  /  Market EV: $47.06  /  Current: $35.59
+  Proxy EV (2yr): $45.00  /  Market EV: $47.06  /  Current: $35.59
   Conservative EV (2yr, ④): $40.01 + $3.54 divs = $43.56 total value
   Return to Bear $21.74 is -38.9%. Return to Bull $47.06 is +32.2%. Ratio B 1.21x  →  ◐ WATCHLIST
   The 15%/yr hurdle requires $47.07 in two years, above the BULL case.
-  The closest market composite is 3.01 against a model reading of 2.87.
+  The closest market composite is 3.03 against a model reading of 2.86.
   At that level, price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.21x      +8%    -0.14  FAIRLY VALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.68x      +8%    +0.59  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     2.09x      +8%    -0.90  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.02x      +8%    +0.15  FAIRLY VALUED / ACCUMULATE
-  Scenario EPS × 0.985²                           1.44x      +8%    -0.35  MODESTLY OVERVALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.21x      +8%    +0.16  FAIRLY VALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.21x     -11%    +0.06  FAIRLY VALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.21x      +8%    +0.49  MODESTLY UNDERVALUED / WATCHLIST
+  Main case                                       1.21x      +8%    -0.17  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.69x      +8%    +0.58  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.34x      +8%    -0.91  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.02x      +8%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS × 0.985²                           1.44x      +8%    -0.37  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.21x      +8%    +0.13  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.21x     -11%    +0.03  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.21x      +8%    +0.44  MODESTLY UNDERVALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -149,6 +149,6 @@
   (3) Retail postpaid churn 0.94% in Q4 FY2007: check whether retention improves as equipment sales and prices change.
   (4) FY2007 10-K risk — compare retention with network spending as prices fall.
   (5) Capital return at 15x — quarterly dividend $0.43 declared 2008-03-06, $1.72 a year
-  ◐ WATCHLIST  |  EPP floor $33.04  |  ADD below ~$36.46  |  TRIM above $47.06
+  ◐ WATCHLIST  |  EPP floor $33.04  |  ADD below ~$35.80  |  TRIM above $47.06
 ════════════════════════════════════════════════════════════════════════
 

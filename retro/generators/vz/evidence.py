@@ -191,6 +191,36 @@ DISTRIBUTIONS = {
     '2010-07-01': ('2010-07-02', 'Frontier', 'New Communications Holdings Inc.'),
 }
 
+# Filings whose EPS for earlier fiscal years excludes a distributed business (owner decision 6, 2026-12-22; r2,
+# "A distribution of a business"). Filing day: (distribution, ledger source key, fiscal years, verbatim strings).
+# Verizon never recast earlier years for FairPoint.
+RECASTS = {
+    '2007-01-29': (
+        'Idearc',
+        'Q4_2006',
+        [2005, 2006],
+        (
+            'Verizon’s adjusted earnings from continuing operations (non-GAAP) exclude income from directories '
+            'publishing, Verizon Dominicana and PRT, and were 52 cents per share for the fourth quarter 2006 and $2.06 per '
+            'share for the full year.',
+            'Discontinued operations include Verizon’s former directory publishing unit, which was spun-off to '
+            'shareholders in the fourth quarter 2006',
+            'Diluted Adjusted Earnings per Common Share (3) (4) Income before discontinued operations | .52 | .51 | 2.0 | '
+            '2.06 | 2.07',
+        ),
+    ),
+    '2011-01-27': (
+        'Frontier',
+        'G20110127',
+        [2010],
+        (
+            'On a comparable and adjusted basis (non-GAAP, adjusting for non-operational items and removing impacts from '
+            'businesses since divested), 2010 EPS was $2.08.',
+            'the spinoff to Frontier of local exchange and related landline assets in 14 states, effective on July 1, 2010',
+        ),
+    ),
+}
+
 
 # Each tuple gives the guide year, one or more verbatim strings, the applied
 # numeric basis and the distinction between consolidated and divisional forecasts.

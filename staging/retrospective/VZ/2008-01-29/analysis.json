@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2007 revenue $93.5bn; Wireless 47%, Wireline 54%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.97x; +17% to EPP floor; model-vs-market gap -0.77; conservative 2yr +12%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2007 revenue $93.5bn; Wireless 47%, Wireline 54%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2006 10-K (2007-03-01): “The resulting pressure on the price of services provided by us may result in reduced revenues and reduction of profits”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.97x; +17% to EPP floor; model-vs-market gap -0.80; conservative 2yr +12%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -35,10 +35,10 @@
   "epp_gap_pct": 17.2,
   "epp_adj": 0.0,
   "proxy_composite": 2.65,
-  "sca": 0.134,
-  "adj_composite": 2.784,
-  "market_composite": 3.55,
-  "adj_gap": -0.77,
+  "sca": 0.114,
+  "adj_composite": 2.764,
+  "market_composite": 3.56,
+  "adj_gap": -0.8,
   "valuation": "OVERVALUED",
   "cons_return_2yr": 12.5,
   "scenarios": {
@@ -50,8 +50,8 @@
    },
    "BASE": {
     "eps": 2.6,
-    "pe": 16.6,
-    "price": 43.16,
+    "pe": 16.3,
+    "price": 42.38,
     "desc": "EPS +4.9%/yr (Q4 FY2007 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -73,7 +73,7 @@
    "variant": "Main case",
    "ratio_b": 1.97,
    "epp_gap_pct": 17.2,
-   "adj_gap": -0.77,
+   "adj_gap": -0.8,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -81,9 +81,9 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.04,
+   "ratio_b": 1.07,
    "epp_gap_pct": 17.2,
-   "adj_gap": 0.09,
+   "adj_gap": 0.07,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 12.5,
@@ -91,9 +91,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 4.14,
+   "ratio_b": 5.02,
    "epp_gap_pct": 17.2,
-   "adj_gap": -1.15,
+   "adj_gap": -1.01,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -103,7 +103,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.63,
    "epp_gap_pct": 17.2,
-   "adj_gap": -0.57,
+   "adj_gap": -0.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 12.5,
@@ -113,7 +113,7 @@
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": 2.45,
    "epp_gap_pct": 17.2,
-   "adj_gap": -0.99,
+   "adj_gap": -1.01,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -123,7 +123,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.97,
    "epp_gap_pct": 17.2,
-   "adj_gap": -0.47,
+   "adj_gap": -0.5,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -133,7 +133,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.97,
    "epp_gap_pct": -3.5,
-   "adj_gap": -0.57,
+   "adj_gap": -0.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -143,7 +143,7 @@
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.97,
    "epp_gap_pct": 17.2,
-   "adj_gap": -0.16,
+   "adj_gap": -0.2,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.5,
@@ -154,7 +154,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2008-01-29) ✕ AVOID — Ratio B 1.97x (43.8% downside to Bear $21.74 / +22.2% upside to Bull $47.32) | Adj composite 2.78 vs market 3.55: gap -0.77 [OVERVALUED] | +17% vs the EPP floor $33.04 (14x FY2007 before special items EPS carried forward $2.36) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 16.4x on FY2007 before special items EPS carried forward, the 15% hurdle price $51.19 sits above the BULL case; revenue +5.5% YoY in Q4 FY2007, forward revenues +5.5% (Q4 FY2007 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2008-01-29) ✕ AVOID — Ratio B 1.97x (43.8% downside to Bear $21.74 / +22.2% upside to Bull $47.32) | Adj composite 2.76 vs market 3.56: gap -0.80 [OVERVALUED] | +17% vs the EPP floor $33.04 (14x FY2007 before special items EPS carried forward $2.36) | Conservative 2-yr case: +12.5% total (+6.1%/yr CAGR) | At 16.4x on FY2007 before special items EPS carried forward, the 15% hurdle price $51.19 sits above the BULL case; revenue +5.5% YoY in Q4 FY2007, forward revenues +5.5% (Q4 FY2007 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -326,5 +326,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

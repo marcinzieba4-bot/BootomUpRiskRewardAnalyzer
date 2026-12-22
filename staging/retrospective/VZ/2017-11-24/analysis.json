@@ -44,8 +44,8 @@
   "epp_gap_pct": 12.7,
   "epp_adj": 0.0,
   "proxy_composite": 2.3,
-  "sca": 0.123,
-  "adj_composite": 2.423,
+  "sca": 0.118,
+  "adj_composite": 2.418,
   "market_composite": 3.04,
   "adj_gap": -0.62,
   "valuation": "OVERVALUED",
@@ -90,7 +90,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.28,
+   "ratio_b": 1.33,
    "epp_gap_pct": 12.7,
    "adj_gap": -0.27,
    "verdict": "MODESTLY OVERVALUED",
@@ -102,7 +102,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 4.98,
    "epp_gap_pct": 12.7,
-   "adj_gap": -0.84,
+   "adj_gap": -0.85,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 12.8,
@@ -631,5 +631,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

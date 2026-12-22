@@ -23,22 +23,22 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2009 revenue $107.8bn; Wireless 58%, Wireline 43%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2008 10-K (2009-02-25): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; -4% to EPP floor; model-vs-market gap +1.01; conservative 2yr +52%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2009 revenue $107.8bn; Wireless 58%, Wireline 43%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2008 10-K (2009-02-25): “…could negatively affect the affordability of and demand for some of our products and services”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.52x; -4% to EPP floor; model-vs-market gap +0.97; conservative 2yr +52%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.5,
-  "ratio_b_fmt": "0.50x",
+  "ratio_b": 0.52,
+  "ratio_b_fmt": "0.52x",
   "epp": 31.2,
   "epp_gap_pct": -4.3,
   "epp_adj": 0.2,
   "proxy_composite": 2.35,
   "sca": 0.334,
   "adj_composite": 2.884,
-  "market_composite": 1.87,
-  "adj_gap": 1.01,
+  "market_composite": 1.91,
+  "adj_gap": 0.97,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 52.3,
   "scenarios": {
@@ -50,20 +50,20 @@
    },
    "BASE": {
     "eps": 2.88,
-    "pe": 15.4,
-    "price": 44.35,
+    "pe": 15.2,
+    "price": 43.78,
     "desc": "EPS +9.5%/yr (Q4 FY2009 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 2.88,
-    "pe": 17.0,
-    "price": 48.96,
+    "pe": 16.7,
+    "price": 48.1,
     "desc": "EPS +9.5%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 2.96,
-    "pe": 18.3,
-    "price": 54.17,
+    "pe": 18.2,
+    "price": 53.87,
     "desc": "EPS +11.0%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
    }
   }
@@ -71,9 +71,9 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.5,
+   "ratio_b": 0.52,
    "epp_gap_pct": -4.3,
-   "adj_gap": 1.01,
+   "adj_gap": 0.97,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -83,7 +83,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.34,
    "epp_gap_pct": -4.3,
-   "adj_gap": 1.21,
+   "adj_gap": 1.19,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -91,9 +91,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.71,
+   "ratio_b": 0.74,
    "epp_gap_pct": -4.3,
-   "adj_gap": 0.54,
+   "adj_gap": 0.51,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -101,9 +101,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.43,
+   "ratio_b": 0.45,
    "epp_gap_pct": -4.3,
-   "adj_gap": 1.08,
+   "adj_gap": 1.05,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -111,9 +111,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.57,
+   "ratio_b": 0.6,
    "epp_gap_pct": -4.3,
-   "adj_gap": 0.92,
+   "adj_gap": 0.88,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -121,9 +121,9 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.5,
+   "ratio_b": 0.52,
    "epp_gap_pct": -4.3,
-   "adj_gap": 1.31,
+   "adj_gap": 1.27,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -131,9 +131,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.5,
+   "ratio_b": 0.52,
    "epp_gap_pct": -22.2,
-   "adj_gap": 1.01,
+   "adj_gap": 0.97,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -141,9 +141,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.5,
+   "ratio_b": 0.52,
    "epp_gap_pct": -4.3,
-   "adj_gap": 1.19,
+   "adj_gap": 1.17,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 52.3,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "VZ (retrospective, 2010-01-27) ◉ BUY — Ratio B 0.50x (31.8% downside to Bear $20.38 / +63.9% upside to Bull $48.96) | Adj composite 2.88 vs market 1.87: gap +1.01 [UNDERVALUED] | -4% vs the EPP floor $31.20 (13x FY2009 before special items EPS carried forward $2.40) | Conservative 2-yr case: +52.3% total (+23.4%/yr CAGR) | At 12.4x on FY2009 before special items EPS carried forward, the 15% hurdle price $39.50 sits at or below the BASE case; revenue +9.9% YoY in Q4 FY2009, forward revenues +9.9% (Q4 FY2009 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2010-01-27) ◉ BUY — Ratio B 0.52x (31.8% downside to Bear $20.38 / +61.0% upside to Bull $48.10) | Adj composite 2.88 vs market 1.91: gap +0.97 [UNDERVALUED] | -4% vs the EPP floor $31.20 (13x FY2009 before special items EPS carried forward $2.40) | Conservative 2-yr case: +52.3% total (+23.4%/yr CAGR) | At 12.4x on FY2009 before special items EPS carried forward, the 15% hurdle price $39.50 sits at or below the BASE case; revenue +9.9% YoY in Q4 FY2009, forward revenues +9.9% (Q4 FY2009 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -381,5 +381,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

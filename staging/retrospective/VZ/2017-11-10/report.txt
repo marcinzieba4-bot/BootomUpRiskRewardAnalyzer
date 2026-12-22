@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $44.88  ·  RETROSPECTIVE as of 2017-11-10
-  Signal: ◐ WATCHLIST   Ratio B: 1.49x   Adj gap: -0.40  [MODESTLY OVERVALUED]
+  Signal: ◐ WATCHLIST   Ratio B: 1.49x   Adj gap: -0.41  [MODESTLY OVERVALUED]
   Point-in-time: 58 sources, latest published 2017-11-10; latest print Q3 FY2017 (2017-10-19)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 22.73% (+158.6bp YoY). Reported diluted EPS $0.89 vs $0.89.
   Operating income $7,208m (margin as reported), D&A $4,272m, interest $1,164m (Q3 FY2017 release, 2017-10-19).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.97% in Q3 FY2017 (release, 2017-10-19): -7 bp vs Q3 FY2016 and +3 bp vs Q2 FY2017 on the same measure.
-  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
+  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
   FY2017 outlook (Q4 FY2016 release, 2017-01-24): “full-year 2017 consolidated adjusted EPS trends to be similar to consolidated revenue trends”. Organic sales and adjusted earnings trends are qualitative. No numeric consolidated revenue outlook; BASE uses Q3 FY2017 revenue growth of +2.5%.
   Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.
   Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.
@@ -46,11 +46,11 @@
 
   Proxy composite:    2.30 / 4.00
   Market composite:   2.87 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 2.47  →  Gap -0.40  [MODESTLY OVERVALUED]
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.46  →  Gap -0.41  [MODESTLY OVERVALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 0.97% in Q3 FY2017; FY2016 revenue $126.0bn, -4.3% on FY2015  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 14.0x FY2016 reported EPS carried forward vs a 15.0x 10-yr median (31st percentile of its own range)  (+0.32 × 25%  =  +0.080)
+    +  Multiple: 14.0x FY2016 reported EPS carried forward vs a 15.0x 10-yr median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
     -  Growth vs own history: Q3 FY2017 reported growth +2.5% vs a 4.1% 9-yr median  (-0.16 × 20%  =  -0.032)
     +  Debt service only (the fact sheet has no balance-sheet data): Q3 FY2017 interest $1,164m, 3.7% of revenue (+31.5bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2016 10-K: “launch of video streaming products and services”)  (+0.20 × 10%  =  +0.020)
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.21  (No FY2017 EPS guide; FY2016 EPS reported carried forward)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 17.5x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 17.5x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $41.73/share
   Current $44.88 vs Updated EPP $41.73:  +8%  moderate distance to floor
@@ -130,20 +130,20 @@
   Conservative EV (2yr, ④): $48.15 + $4.86 divs = $53.01 total value
   Return to Bear $25.17 is -43.9%. Return to Bull $58.14 is +29.5%. Ratio B 1.49x  →  ◐ WATCHLIST
   The 15%/yr hurdle requires $59.35 in two years, above the BULL case.
-  The closest market composite is 2.87 against a model reading of 2.47.
+  The closest market composite is 2.87 against a model reading of 2.46.
   At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.49x      +8%    -0.40  MODESTLY OVERVALUED / WATCHLIST
-  Multiples one band richer (p25/p75/p90/max)     0.99x      +8%    -0.03  FAIRLY VALUED / ACCUMULATE
-  Multiples one band cheaper (p5/p25/med/p75)     3.09x      +8%    -0.68  OVERVALUED / AVOID
-  Scenario EPS × 1.015²                           1.26x      +8%    -0.27  MODESTLY OVERVALUED / WATCHLIST
-  Scenario EPS × 0.985²                           1.77x      +8%    -0.51  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)             1.49x      +8%    -0.10  FAIRLY VALUED / WATCHLIST
-  EPP P/E +3 turns (softer floor)                 1.49x     -13%    -0.20  FAIRLY VALUED / WATCHLIST
-  Hurdle 10%/yr instead of 15%                    1.49x      +8%    -0.05  FAIRLY VALUED / WATCHLIST
+  Main case                                       1.49x      +8%    -0.41  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.03x      +8%    -0.04  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     3.09x      +8%    -0.69  OVERVALUED / AVOID
+  Scenario EPS × 1.015²                           1.26x      +8%    -0.28  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS × 0.985²                           1.77x      +8%    -0.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.49x      +8%    -0.11  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.49x     -13%    -0.21  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.49x      +8%    -0.06  FAIRLY VALUED / WATCHLIST
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

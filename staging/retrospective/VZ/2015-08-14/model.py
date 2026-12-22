@@ -13,10 +13,10 @@ FILING_RISK = 'Risk factor, FY2014 10-K (2015-02-23): “…delay full implement
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 47.49
-PE_PCTL = {'p5': 12.4, 'p10': 12.9, 'p25': 14.2, 'median': 15.6, 'p75': 17.3, 'p90': 18.3, 'max': 21.1}
-PE_NOW_PCTL = 25
+PE_PCTL = {'p5': 12.4, 'p10': 12.9, 'p25': 14.1, 'median': 15.3, 'p75': 17.2, 'p90': 18.3, 'max': 21.1}
+PE_NOW_PCTL = 27
 WINDOW_LABEL = '10-yr'
-YEARLY_MIN_PE = [('2005', 14.1, '2005-10-20'), ('2006', 14.7, '2006-01-03'), ('2007', 15.1, '2007-03-07'), ('2008', 9.9, '2008-10-24'), ('2009', 10.9, '2009-03-09'), ('2010', 12.7, '2010-07-12'), ('2011', 15.4, '2011-08-08'), ('2012', 16.4, '2012-04-10'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 13.6, '2015-01-30')]
+YEARLY_MIN_PE = [('2005', 13.6, '2005-10-20'), ('2006', 14.2, '2006-01-03'), ('2007', 15.1, '2007-03-07'), ('2008', 9.9, '2008-10-24'), ('2009', 10.9, '2009-03-09'), ('2010', 12.1, '2010-05-26'), ('2011', 15.4, '2011-08-08'), ('2012', 16.4, '2012-04-10'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 13.6, '2015-01-30')]
 VOL_ANNUAL_PCT = 0.139
 VOL_BETA = 0.65
 VOL_52W_LOW = 45.09
@@ -64,7 +64,7 @@ NEXT_PRINT_EPS = '; no numeric FY2015 EPS guide'
 SHARE_GAIN_TEXT = 'Franchise: Retail postpaid churn 0.90% in Q2 FY2015; FY2014 revenue $127.1bn, +5.4% on FY2013'
 WIRELESS_READ = 'Retail postpaid churn 0.90% in Q2 FY2015 (release, 2015-07-21): -4 bp vs Q2 FY2014 and -13 bp vs Q1 FY2015 on the same measure.'
 BALANCE_TEXT = 'Debt service only (the fact sheet has no balance-sheet data): Q2 FY2015 interest $1,208m, 3.7% of revenue (+5.2bp YoY)'
-REVENUE_TEXT = 'FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.'
+REVENUE_TEXT = 'FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29) and FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.'
 QUARTER_TABLE = 'Operating income $7,821m (margin as reported), D&A $3,980m, interest $1,208m (Q2 FY2015 release, 2015-07-21).'
 CAPITAL_RETURN = 'quarterly dividend $0.55 declared 2015-06-04, $2.20 a year'
 THEME_FACTORS = [('Streaming opportunity: more video carried on Verizon’s networks (FY2014 10-K: “the use of over-the-top video and user generated content and data accelerates”)', 0.2, 0.1), ('Streaming risk: fewer bundled pay-TV subscribers (an inference from the same 10-K)', -0.2, 0.1)]
@@ -73,7 +73,7 @@ THEME_SIGNAL_TRIGGER = 'Loss of paid video subscribers'
 THEME_SUMMARY = 'bundled video on watch without a market read'
 CATALYST_3 = '(3) Retail postpaid churn 0.90% in Q2 FY2015 (-4 bp YoY): check whether retention improves as equipment sales and prices change.'
 CATALYST_4 = '(4) FY2014 10-K risk — track business usage and the cost of funding the network.'
-BASIS_CHECK = ['The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.', 'Annual minimum +3%  ·  P/E 14.2x, EPP $46.90, BASE $51.48, FAIR / ACCUMULATE', 'Latest reported quarter +2.4% YoY  ·  P/E 14.2x, EPP $46.90, BASE $50.86, FAIR / ACCUMULATE']
+BASIS_CHECK = ['The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.', 'Annual minimum +3%  ·  P/E 14.2x, EPP $43.55, BASE $50.49, FAIR / ACCUMULATE', 'Latest reported quarter +2.4% YoY  ·  P/E 14.2x, EPP $43.55, BASE $49.88, FAIR / ACCUMULATE']
 
 
 # ═════════════════════════════════════════════════════════════════════════════

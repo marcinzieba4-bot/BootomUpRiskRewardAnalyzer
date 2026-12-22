@@ -13,10 +13,10 @@ FILING_RISK = 'Risk factor, FY2014 10-K (2015-02-23): “…delay full implement
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS = 2
 CURRENT_PRICE = 49.57
-PE_PCTL = {'p5': 12.4, 'p10': 12.9, 'p25': 14.2, 'median': 15.8, 'p75': 17.3, 'p90': 18.3, 'max': 21.1}
-PE_NOW_PCTL = 36
+PE_PCTL = {'p5': 12.4, 'p10': 12.9, 'p25': 14.1, 'median': 15.6, 'p75': 17.2, 'p90': 18.3, 'max': 21.1}
+PE_NOW_PCTL = 39
 WINDOW_LABEL = '10-yr'
-YEARLY_MIN_PE = [('2005', 14.1, '2005-10-20'), ('2006', 14.7, '2006-01-03'), ('2007', 15.1, '2007-03-07'), ('2008', 9.9, '2008-10-24'), ('2009', 10.9, '2009-03-09'), ('2010', 12.7, '2010-07-12'), ('2011', 15.4, '2011-08-08'), ('2012', 16.4, '2012-04-10'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 13.6, '2015-01-30')]
+YEARLY_MIN_PE = [('2005', 13.6, '2005-10-20'), ('2006', 14.2, '2006-01-03'), ('2007', 15.1, '2007-03-07'), ('2008', 9.9, '2008-10-24'), ('2009', 10.9, '2009-03-09'), ('2010', 12.1, '2010-05-26'), ('2011', 15.4, '2011-08-08'), ('2012', 16.4, '2012-04-10'), ('2013', 14.6, '2013-01-16'), ('2014', 13.6, '2014-12-15'), ('2015', 13.6, '2015-01-30')]
 VOL_ANNUAL_PCT = 0.141
 VOL_BETA = 0.65
 VOL_52W_LOW = 45.09
@@ -64,7 +64,7 @@ NEXT_PRINT_EPS = '; no numeric FY2015 EPS guide'
 SHARE_GAIN_TEXT = 'Franchise: Retail postpaid churn 1.03% in Q1 FY2015; FY2014 revenue $127.1bn, +5.4% on FY2013'
 WIRELESS_READ = 'Retail postpaid churn 1.03% in Q1 FY2015 (release, 2015-04-21): -4 bp vs Q1 FY2014 and -11 bp vs Q4 FY2014 on the same measure.'
 BALANCE_TEXT = 'Debt service only (the fact sheet has no balance-sheet data): Q1 FY2015 interest $1,332m, 4.2% of revenue (+22.5bp YoY)'
-REVENUE_TEXT = 'FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.'
+REVENUE_TEXT = 'FY2014 EPS $3.35 before special items (reported $2.42). Prices before the Idearc (2006-11-20), FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29) and FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2014-02-21: Verizon completed the purchase of Vodafone’s indirect 45% wireless interest. Wireless sales were already consolidated. Earnings attribution, interest and diluted shares change together.'
 QUARTER_TABLE = 'Operating income $7,960m (margin as reported), D&A $3,989m, interest $1,332m (Q1 FY2015 release, 2015-04-21).'
 CAPITAL_RETURN = 'quarterly dividend $0.55 declared 2015-03-06, $2.20 a year'
 THEME_FACTORS = []
@@ -73,7 +73,7 @@ THEME_SIGNAL_TRIGGER = 'No company-specific theme on watch'
 THEME_SUMMARY = 'no disruption theme on watch'
 CATALYST_3 = '(3) Retail postpaid churn 1.03% in Q1 FY2015 (-4 bp YoY): check whether retention improves as equipment sales and prices change.'
 CATALYST_4 = '(4) FY2014 10-K risk — track business usage and the cost of funding the network.'
-BASIS_CHECK = ['The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.', 'Annual minimum +4%  ·  P/E 14.8x, EPP $46.90, BASE $53.25, RICH / WATCHLIST', 'Latest reported quarter +3.8% YoY  ·  P/E 14.8x, EPP $46.90, BASE $52.93, RICH / WATCHLIST']
+BASIS_CHECK = ['The issuer set a minimum sales growth rate. The estimate uses the minimum as a point.', 'Annual minimum +4%  ·  P/E 14.8x, EPP $43.55, BASE $52.57, RICH / WATCHLIST', 'Latest reported quarter +3.8% YoY  ·  P/E 14.8x, EPP $43.55, BASE $52.26, RICH / WATCHLIST']
 
 
 # ═════════════════════════════════════════════════════════════════════════════

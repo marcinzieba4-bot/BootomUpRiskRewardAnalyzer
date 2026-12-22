@@ -23,7 +23,7 @@
   Operating margin 26.95% (+1203.2bp YoY). Reported diluted EPS $1.07 vs $0.17.
   Operating income $8,232m (margin as reported), D&A $4,167m, interest $1,218m (Q2 FY2017 release, 2017-07-27).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.94% in Q2 FY2017 (release, 2017-07-27): +0 bp vs Q2 FY2016 and -21 bp vs Q1 FY2017 on the same measure.
-  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
+  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
   FY2017 outlook (Q4 FY2016 release, 2017-01-24): “full-year 2017 consolidated adjusted EPS trends to be similar to consolidated revenue trends”. Organic sales and adjusted earnings trends are qualitative. No numeric consolidated revenue outlook; BASE uses Q2 FY2017 revenue growth of +0.1%.
   Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.
   Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.
@@ -32,7 +32,7 @@
   FY2017E EPS check:  $126.110B × 10.41% net ÷ 4.0870B  ≈  $3.21
   FY2019E BEAR check: $126.110B × 10.41% net ÷ 4.3976B  ≈  $2.99  (scenario $2.08)
   FY2019E BULL check: $134.760B × 10.81% net ÷ 4.3976B  ≈  $3.31  (scenario $3.44)
-  Every 1pp of net margin ≈ $0.309 EPS ≈ $4.66/share at the median P/E
+  Every 1pp of net margin ≈ $0.309 EPS ≈ $4.63/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -50,7 +50,7 @@
 
   Structural factors:
     +  Franchise: Retail postpaid churn 0.94% in Q2 FY2017; FY2016 revenue $126.0bn, -4.3% on FY2015  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 15.5x FY2016 reported EPS carried forward vs a 15.1x 10-yr median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
+    -  Multiple: 15.5x FY2016 reported EPS carried forward vs a 15.0x 10-yr median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
     -  Growth vs own history: Q2 FY2017 reported growth +0.1% vs a 4.1% 9-yr median  (-0.40 × 20%  =  -0.080)
     +  Debt service only (the fact sheet has no balance-sheet data): Q2 FY2017 interest $1,218m, 4.0% of revenue (+66.9bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2016 10-K: “launch of video streaming products and services”)  (+0.20 × 10%  =  +0.020)
@@ -66,7 +66,7 @@
   Operating margin change             +1203.2bp  -660.0bp  -1863.2bp  Operating costs absorb more revenue
   Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
 
-  Bear composite:  1.00  →  Bear scenario price: ~$31.95  (model)  /  $25.17 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$31.88  (model)  /  $25.17 (defined)
   Bear probability (proxy model):  13.8%
 
   KEY TRIGGER: operating revenue went from -7.3% (Q1 FY2017) to +0.1% YoY (Q2 FY2017), +2.5% QoQ;
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.21  (No FY2017 EPS guide; FY2016 EPS reported carried forward)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 17.5x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 17.5x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $41.73/share
   Current $49.90 vs Updated EPP $41.73:  +20%  moderate distance to floor
@@ -116,17 +116,17 @@
   Bear $25.17 is -2.9σ from the current price (1-yr volatility scale)
   The stock is +16% above its 52-week low in July.
   Latest print: operating revenue went from -7.3% (Q1 FY2017) to +0.1% YoY (Q2 FY2017), +2.5% QoQ.
-  The current multiple is 15.5x against a 10-yr median of 15.1x.
+  The current multiple is 15.5x against a 10-yr median of 15.0x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
   BEAR        2.08   12.1x  $  25.17    13.8%      3.8%   +10.0pp  EPS -19.5%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
-  BASE        2.98   15.1x  $  45.00    48.3%     13.3%   +35.0pp  EPS -3.6%/yr (Q2 FY2017 reported growth + margin + buyback); P/E at its 10-yr median
+  BASE        2.98   15.0x  $  44.70    48.3%     13.3%   +35.0pp  EPS -3.6%/yr (Q2 FY2017 reported growth + margin + buyback); P/E at its 10-yr median
   BULL        3.44   17.0x  $  58.48    31.8%     46.3%   -14.4pp  EPS +3.5%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       4.80   18.2x  $  87.36     6.0%     36.7%   -30.6pp  EPS +22.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $49.10  /  Market EV: $66.01  /  Current: $49.90
+  Proxy EV (2yr): $48.95  /  Market EV: $65.97  /  Current: $49.90
   Conservative EV (2yr, ④): $48.15 + $4.86 divs = $53.01 total value
   Return to Bear $25.17 is -49.6%. Return to Bull $58.48 is +17.2%. Ratio B 2.88x  →  ✕ AVOID
   The 15%/yr hurdle requires $65.99 in two years, above the BULL case.
@@ -137,10 +137,10 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       2.88x     +20%    -0.91  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.70x     +20%    -0.63  OVERVALUED / WATCHLIST
-  Multiples one band cheaper (p5/p25/med/p75)    12.63x     +20%    -1.12  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.75x     +20%    -0.63  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    15.16x     +20%    -1.13  OVERVALUED / AVOID
   Scenario EPS × 1.015²                           2.32x     +20%    -0.83  OVERVALUED / AVOID
-  Scenario EPS × 0.985²                           3.73x     +20%    -0.98  OVERVALUED / AVOID
+  Scenario EPS × 0.985²                           3.73x     +20%    -0.99  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)             2.88x     +20%    -0.61  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                 2.88x      -3%    -0.71  OVERVALUED / AVOID
   Hurdle 10%/yr instead of 15%                    2.88x     +20%    -0.66  OVERVALUED / AVOID
@@ -152,6 +152,6 @@
   (3) Retail postpaid churn 0.94% in Q2 FY2017 (+0 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2016 10-K risk — compare wireline volume losses with new wireless connections.
   (5) Capital return at 16x — quarterly dividend $0.59 declared 2017-09-07, $2.36 a year
-  ✕ AVOID  |  EPP floor $41.73  |  ADD below ~$38.25  |  TRIM above $58.48
+  ✕ AVOID  |  EPP floor $41.73  |  ADD below ~$38.00  |  TRIM above $58.48
 ════════════════════════════════════════════════════════════════════════
 

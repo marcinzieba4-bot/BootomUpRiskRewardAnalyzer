@@ -23,24 +23,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2011 revenue $110.9bn; Wireless 63%, Wireline 37%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.60x; +16% to EPP floor; model-vs-market gap -0.76; conservative 2yr +22%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2011 revenue $110.9bn; Wireless 63%, Wireline 37%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2010 10-K (2011-02-28): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.75x; +16% to EPP floor; model-vs-market gap -0.86; conservative 2yr +14%.",
   "theme": null
  },
- "legacy_signal_short": "WATCHLIST",
- "legacy_signal": "◐ WATCHLIST",
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 1.6,
-  "ratio_b_fmt": "1.60x",
+  "ratio_b": 1.75,
+  "ratio_b_fmt": "1.75x",
   "epp": 32.56,
   "epp_gap_pct": 15.7,
   "epp_adj": 0.0,
   "proxy_composite": 2.4,
-  "sca": 0.17,
-  "adj_composite": 2.57,
-  "market_composite": 3.33,
-  "adj_gap": -0.76,
+  "sca": 0.158,
+  "adj_composite": 2.558,
+  "market_composite": 3.42,
+  "adj_gap": -0.86,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": 21.9,
+  "cons_return_2yr": 14.5,
   "scenarios": {
    "BEAR": {
     "eps": 1.7,
@@ -50,20 +50,20 @@
    },
    "BASE": {
     "eps": 2.89,
-    "pe": 15.1,
-    "price": 43.64,
+    "pe": 14.9,
+    "price": 43.06,
     "desc": "EPS +7.5%/yr (Q4 FY2011 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 2.89,
-    "pe": 16.6,
-    "price": 47.97,
+    "pe": 16.3,
+    "price": 47.11,
     "desc": "EPS +7.5%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 3.09,
-    "pe": 17.6,
-    "price": 54.38,
+    "pe": 17.4,
+    "price": 53.77,
     "desc": "EPS +11.0%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
    }
   }
@@ -71,90 +71,90 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.6,
+   "ratio_b": 1.75,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.76,
+   "adj_gap": -0.86,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.5,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.11,
+   "ratio_b": 1.18,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
+   "cons_return_2yr": 14.5,
    "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 2.91,
+   "ratio_b": 3.22,
    "epp_gap_pct": 15.7,
-   "adj_gap": -1.18,
+   "adj_gap": -1.21,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 21.9,
+   "cons_return_2yr": 14.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 1.35,
+   "ratio_b": 1.46,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.56,
+   "adj_gap": -0.67,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
+   "cons_return_2yr": 14.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 1.93,
+   "ratio_b": 2.13,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.98,
+   "adj_gap": -1.09,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 21.9,
+   "cons_return_2yr": 14.5,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.6,
+   "ratio_b": 1.75,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.46,
-   "verdict": "MODESTLY OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
-   "price_state": "FAIR"
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.5,
+   "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.6,
+   "ratio_b": 1.75,
    "epp_gap_pct": -6.0,
-   "adj_gap": -0.56,
+   "adj_gap": -0.66,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.5,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.6,
+   "ratio_b": 1.75,
    "epp_gap_pct": 15.7,
-   "adj_gap": -0.04,
+   "adj_gap": -0.16,
    "verdict": "FAIRLY VALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 21.9,
-   "price_state": "FAIR"
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.5,
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2012-01-25) ◐ WATCHLIST — Ratio B 1.60x (43.6% downside to Bear $21.25 / +27.3% upside to Bull $47.97) | Adj composite 2.57 vs market 3.33: gap -0.76 [OVERVALUED] | +16% vs the EPP floor $32.56 (13x FY2012 adjusted guidance $2.50) | Conservative 2-yr case: +21.9% total (+10.4%/yr CAGR) | At 15.0x on FY2012 adjusted guidance, the 15% hurdle price $49.85 sits above the BULL case; revenue +7.7% YoY in Q4 FY2011, forward revenues +7.7% (Q4 FY2011 reported growth); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2012-01-25) ✕ AVOID — Ratio B 1.75x (43.6% downside to Bear $21.25 / +25.0% upside to Bull $47.11) | Adj composite 2.56 vs market 3.42: gap -0.86 [OVERVALUED] | +16% vs the EPP floor $32.56 (13x FY2012 adjusted guidance $2.50) | Conservative 2-yr case: +14.5% total (+7.0%/yr CAGR) | At 15.0x on FY2012 adjusted guidance, the 15% hurdle price $49.85 sits above the BULL case; revenue +7.7% YoY in Q4 FY2011, forward revenues +7.7% (Q4 FY2011 reported growth); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -462,5 +462,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

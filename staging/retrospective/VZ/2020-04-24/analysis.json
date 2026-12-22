@@ -32,7 +32,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2019 revenue $131.9bn; Consumer 69%, Business 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2019 10-K, 2020-02-21: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2019 10-K (2020-02-21): “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +10% to EPP floor; model-vs-market gap -0.10; conservative 2yr +17%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2019 revenue $131.9bn; Consumer 69%, Business 24%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon names the shift away from linear video (FY2019 10-K, 2020-02-21: “shift from traditional linear video to OTT offerings”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2019 10-K (2020-02-21): “Cyber attacks against companies, including Verizon, have increased in frequency, scope and potential harm”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +10% to EPP floor; model-vs-market gap -0.11; conservative 2yr +17%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -46,8 +46,8 @@
   "proxy_composite": 2.1,
   "sca": 0.133,
   "adj_composite": 2.232,
-  "market_composite": 2.33,
-  "adj_gap": -0.1,
+  "market_composite": 2.34,
+  "adj_gap": -0.11,
   "valuation": "FAIRLY VALUED",
   "cons_return_2yr": 16.7,
   "scenarios": {
@@ -59,8 +59,8 @@
    },
    "BASE": {
     "eps": 4.27,
-    "pe": 13.6,
-    "price": 58.07,
+    "pe": 13.5,
+    "price": 57.64,
     "desc": "EPS -5.7%/yr (Q1 FY2020 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -82,7 +82,7 @@
    "variant": "Main case",
    "ratio_b": 0.17,
    "epp_gap_pct": 9.5,
-   "adj_gap": -0.1,
+   "adj_gap": -0.11,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 16.7,
@@ -100,19 +100,19 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.43,
+   "ratio_b": 0.44,
    "epp_gap_pct": 9.5,
-   "adj_gap": -0.49,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 16.7,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 0.12,
    "epp_gap_pct": 9.5,
-   "adj_gap": -0.04,
+   "adj_gap": -0.05,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 16.7,
@@ -132,8 +132,8 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.17,
    "epp_gap_pct": 9.5,
-   "adj_gap": 0.2,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 16.7,
    "price_state": "CHEAP"
@@ -142,7 +142,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.17,
    "epp_gap_pct": -14.0,
-   "adj_gap": 0.1,
+   "adj_gap": 0.09,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 16.7,
@@ -161,9 +161,9 @@
  ],
  "robustness_price_states": [
   "CHEAP",
-  "FAIR"
+  "RICH"
  ],
- "summary": "VZ (retrospective, 2020-04-24) ◉ BUY — Ratio B 0.17x (11.6% downside to Bear $51.19 / +66.9% upside to Bull $96.69) | Adj composite 2.23 vs market 2.33: gap -0.10 [FAIRLY VALUED] | +9% vs the EPP floor $52.91 (11x FY2020 adjusted guidance $4.81) | Conservative 2-yr case: +16.7% total (+8.0%/yr CAGR) | At 12.0x on FY2020 adjusted guidance, the 15% hurdle price $76.61 sits between the BASE and BULL cases; revenue -1.6% YoY in Q1 FY2020, forward revenues -1.6% (Q1 FY2020 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2020-04-24) ◉ BUY — Ratio B 0.17x (11.6% downside to Bear $51.19 / +66.9% upside to Bull $96.69) | Adj composite 2.23 vs market 2.34: gap -0.11 [FAIRLY VALUED] | +9% vs the EPP floor $52.91 (11x FY2020 adjusted guidance $4.81) | Conservative 2-yr case: +16.7% total (+8.0%/yr CAGR) | At 12.0x on FY2020 adjusted guidance, the 15% hurdle price $76.61 sits between the BASE and BULL cases; revenue -1.6% YoY in Q1 FY2020, forward revenues -1.6% (Q1 FY2020 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -599,5 +599,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

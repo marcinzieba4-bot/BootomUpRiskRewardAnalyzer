@@ -10,12 +10,12 @@ Each number is a Spearman rank correlation with the stock’s two-year total ret
 
 | Starts | N | Entry price | Proxy | Ratio B | Conservative |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 886 | -0.752 | -0.258 | +0.195 | +0.142 |
-| First week of each run | 62 | -0.360 | -0.084 | +0.119 | +0.443 |
-| 2008–09 | 105 | -0.934 | -0.742 | -0.943 | +0.936 |
-| 2010–13 | 209 | -0.949 | -0.536 | -0.891 | +0.902 |
-| 2014–17 | 208 | -0.508 | -0.180 | +0.169 | -0.078 |
-| 2018–21 | 209 | -0.434 | -0.260 | +0.746 | -0.386 |
+| All weeks | 886 | -0.752 | -0.258 | +0.203 | +0.079 |
+| First week of each run | 56 | -0.304 | -0.025 | +0.155 | +0.248 |
+| 2008–09 | 105 | -0.934 | -0.742 | -0.940 | +0.915 |
+| 2010–13 | 209 | -0.949 | -0.536 | -0.884 | +0.857 |
+| 2014–17 | 208 | -0.508 | -0.180 | +0.167 | -0.065 |
+| 2018–21 | 209 | -0.434 | -0.260 | +0.746 | -0.547 |
 | 2022–26 | 155 | -0.810 | -0.607 | -0.066 | +0.306 |
 
 A run starts when the archived CHEAP, FAIR or RICH label changes, including the first observation. Each run contributes its first week even if a different rule would move the start. This limits repetition. Nearby runs can still share much of their return path. Price levels and business mix drift over time, so inspect the periods alongside the pooled figures.
@@ -30,11 +30,11 @@ Each comparison column shows the number of passes if every entry had received th
 
 | Starts | N | Original | Always CHEAP | Always FAIR | Always RICH |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| All weeks | 886 | 365 | 366 | 348 | 516 |
-| First week of each run | 62 | 26 | 21 | 30 | 40 |
+| All weeks | 886 | 366 | 366 | 348 | 516 |
+| First week of each run | 56 | 22 | 18 | 26 | 37 |
 | 2008–09 | 105 | 86 | 88 | 56 | 17 |
-| 2010–13 | 209 | 125 | 114 | 48 | 95 |
-| 2014–17 | 208 | 52 | 89 | 147 | 116 |
+| 2010–13 | 209 | 124 | 114 | 48 | 95 |
+| 2014–17 | 208 | 54 | 89 | 147 | 116 |
 | 2018–21 | 209 | 48 | 27 | 36 | 181 |
 | 2022–26 | 155 | 54 | 48 | 61 | 107 |
 
@@ -46,33 +46,35 @@ Original and Test count passes. Moved counts changed states. Gained and Lost cou
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 886 | 365 | 504 | 314 | 217 | 78 | +139 |
-| XBULL cutoffs | 886 | 365 | 366 | 128 | 38 | 37 | +1 |
-| Flat shares | 886 | 365 | 360 | 27 | 2 | 7 | -5 |
-| Zero forecast dividend | 886 | 365 | 365 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 886 | 365 | 396 | 176 | 83 | 52 | +31 |
-| Reported earnings | 886 | 365 | 378 | 347 | 158 | 145 | +13 |
-| Amortization-excluding guidance | 886 | 365 | 365 | 34 | 17 | 17 | 0 |
-| Quarter growth for sales floors | 886 | 365 | 365 | 8 | 0 | 0 | 0 |
-| Remove guidance | 886 | 365 | 366 | 12 | 1 | 0 | +1 |
-| Vendor P/E basis | 886 | 365 | 377 | 53 | 19 | 7 | +12 |
-| Exclude amortization | 886 | 365 | 359 | 48 | 21 | 27 | -6 |
+| BEAR cutoffs | 886 | 366 | 503 | 311 | 215 | 78 | +137 |
+| XBULL cutoffs | 886 | 366 | 365 | 131 | 39 | 40 | -1 |
+| Flat shares | 886 | 366 | 361 | 29 | 2 | 7 | -5 |
+| Zero forecast dividend | 886 | 366 | 366 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 886 | 366 | 391 | 181 | 83 | 58 | +25 |
+| Reported earnings | 886 | 366 | 378 | 355 | 159 | 147 | +12 |
+| Amortization-excluding guidance | 886 | 366 | 366 | 34 | 17 | 17 | 0 |
+| Quarter growth for sales floors | 886 | 366 | 366 | 6 | 0 | 0 | 0 |
+| Remove guidance | 886 | 366 | 367 | 10 | 1 | 0 | +1 |
+| Vendor P/E basis | 886 | 366 | 377 | 39 | 16 | 5 | +11 |
+| Price as traded before distributions | 886 | 366 | 365 | 16 | 2 | 3 | -1 |
+| Exclude amortization | 886 | 366 | 360 | 48 | 21 | 27 | -6 |
 
 ### First weeks of original runs
 
 | Alternative | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| BEAR cutoffs | 62 | 26 | 40 | 46 | 26 | 12 | +14 |
-| XBULL cutoffs | 62 | 26 | 21 | 36 | 6 | 11 | -5 |
-| Flat shares | 62 | 26 | 25 | 15 | 1 | 2 | -1 |
-| Zero forecast dividend | 62 | 26 | 26 | 0 | 0 | 0 | 0 |
-| Five-year P/E | 62 | 26 | 21 | 39 | 11 | 16 | -5 |
-| Reported earnings | 62 | 26 | 19 | 40 | 6 | 13 | -7 |
-| Amortization-excluding guidance | 62 | 26 | 25 | 1 | 0 | 1 | -1 |
-| Quarter growth for sales floors | 62 | 26 | 26 | 3 | 0 | 0 | 0 |
-| Remove guidance | 62 | 26 | 27 | 5 | 1 | 0 | +1 |
-| Vendor P/E basis | 62 | 26 | 29 | 23 | 7 | 4 | +3 |
-| Exclude amortization | 62 | 26 | 25 | 1 | 0 | 1 | -1 |
+| BEAR cutoffs | 56 | 22 | 37 | 43 | 26 | 11 | +15 |
+| XBULL cutoffs | 56 | 22 | 18 | 31 | 4 | 8 | -4 |
+| Flat shares | 56 | 22 | 21 | 15 | 1 | 2 | -1 |
+| Zero forecast dividend | 56 | 22 | 22 | 0 | 0 | 0 | 0 |
+| Five-year P/E | 56 | 22 | 17 | 37 | 11 | 16 | -5 |
+| Reported earnings | 56 | 22 | 18 | 36 | 6 | 10 | -4 |
+| Amortization-excluding guidance | 56 | 22 | 21 | 1 | 0 | 1 | -1 |
+| Quarter growth for sales floors | 56 | 22 | 22 | 1 | 0 | 0 | 0 |
+| Remove guidance | 56 | 22 | 23 | 3 | 1 | 0 | +1 |
+| Vendor P/E basis | 56 | 22 | 27 | 20 | 8 | 3 | +5 |
+| Price as traded before distributions | 56 | 22 | 22 | 7 | 1 | 1 | 0 |
+| Exclude amortization | 56 | 22 | 21 | 1 | 0 | 1 | -1 |
 
 ## Did the result persist across entry periods?
 
@@ -82,10 +84,10 @@ Each row groups by the date of the decision. Periods with no completed calls are
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 105 | 86 | 62 | 47 | 10 | 34 | -24 |
-| 2010–13 | 209 | 125 | 108 | 18 | 0 | 17 | -17 |
-| 2014–17 | 208 | 52 | 115 | 86 | 70 | 7 | +63 |
-| 2018–21 | 209 | 48 | 153 | 151 | 125 | 20 | +105 |
+| 2008–09 | 105 | 86 | 60 | 49 | 10 | 36 | -26 |
+| 2010–13 | 209 | 124 | 108 | 16 | 0 | 16 | -16 |
+| 2014–17 | 208 | 54 | 115 | 83 | 67 | 6 | +61 |
+| 2018–21 | 209 | 48 | 154 | 151 | 126 | 20 | +106 |
 | 2022–26 | 155 | 54 | 66 | 12 | 12 | 0 | +12 |
 
 ### XBULL cutoffs
@@ -93,19 +95,19 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 92 | 27 | 6 | 0 | +6 |
-| 2010–13 | 209 | 125 | 138 | 21 | 13 | 0 | +13 |
-| 2014–17 | 208 | 52 | 40 | 47 | 14 | 26 | -12 |
-| 2018–21 | 209 | 48 | 42 | 33 | 5 | 11 | -6 |
+| 2010–13 | 209 | 124 | 137 | 16 | 13 | 0 | +13 |
+| 2014–17 | 208 | 54 | 40 | 53 | 15 | 29 | -14 |
+| 2018–21 | 209 | 48 | 42 | 35 | 5 | 11 | -6 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
 ### Flat shares
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 105 | 86 | 88 | 2 | 2 | 0 | +2 |
-| 2010–13 | 209 | 125 | 125 | 1 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 47 | 14 | 0 | 5 | -5 |
-| 2018–21 | 209 | 48 | 46 | 10 | 0 | 2 | -2 |
+| 2008–09 | 105 | 86 | 87 | 2 | 1 | 0 | +1 |
+| 2010–13 | 209 | 124 | 124 | 1 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 50 | 14 | 1 | 5 | -4 |
+| 2018–21 | 209 | 48 | 46 | 12 | 0 | 2 | -2 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
 ### Zero forecast dividend
@@ -113,8 +115,8 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 86 | 0 | 0 | 0 | 0 |
-| 2010–13 | 209 | 125 | 125 | 0 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 52 | 0 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 124 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 54 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 48 | 48 | 0 | 0 | 0 | 0 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
@@ -122,9 +124,9 @@ Each row groups by the date of the decision. Periods with no completed calls are
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 105 | 86 | 68 | 24 | 1 | 19 | -18 |
-| 2010–13 | 209 | 125 | 124 | 2 | 0 | 1 | -1 |
-| 2014–17 | 208 | 52 | 34 | 32 | 0 | 18 | -18 |
+| 2008–09 | 105 | 86 | 65 | 26 | 1 | 22 | -21 |
+| 2010–13 | 209 | 124 | 122 | 2 | 0 | 2 | -2 |
+| 2014–17 | 208 | 54 | 34 | 35 | 0 | 20 | -20 |
 | 2018–21 | 209 | 48 | 116 | 118 | 82 | 14 | +68 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
@@ -132,10 +134,10 @@ Each row groups by the date of the decision. Periods with no completed calls are
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 105 | 86 | 89 | 42 | 9 | 6 | +3 |
-| 2010–13 | 209 | 125 | 117 | 127 | 59 | 67 | -8 |
-| 2014–17 | 208 | 52 | 91 | 133 | 82 | 43 | +39 |
-| 2018–21 | 209 | 48 | 27 | 45 | 8 | 29 | -21 |
+| 2008–09 | 105 | 86 | 89 | 44 | 9 | 6 | +3 |
+| 2010–13 | 209 | 124 | 117 | 125 | 59 | 66 | -7 |
+| 2014–17 | 208 | 54 | 91 | 139 | 83 | 46 | +37 |
+| 2018–21 | 209 | 48 | 27 | 47 | 8 | 29 | -21 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
 ### Amortization-excluding guidance
@@ -143,8 +145,8 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 86 | 0 | 0 | 0 | 0 |
-| 2010–13 | 209 | 125 | 125 | 0 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 52 | 0 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 124 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 54 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 48 | 48 | 0 | 0 | 0 | 0 |
 | 2022–26 | 155 | 54 | 54 | 34 | 17 | 17 | 0 |
 
@@ -153,8 +155,8 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 86 | 0 | 0 | 0 | 0 |
-| 2010–13 | 209 | 125 | 125 | 0 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 52 | 8 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 124 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 54 | 6 | 0 | 0 | 0 |
 | 2018–21 | 209 | 48 | 48 | 0 | 0 | 0 | 0 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
@@ -163,8 +165,8 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 86 | 0 | 0 | 0 | 0 |
-| 2010–13 | 209 | 125 | 125 | 0 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 52 | 8 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 124 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 54 | 6 | 0 | 0 | 0 |
 | 2018–21 | 209 | 48 | 49 | 4 | 1 | 0 | +1 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
@@ -172,10 +174,20 @@ Each row groups by the date of the decision. Periods with no completed calls are
 
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008–09 | 105 | 86 | 83 | 9 | 1 | 4 | -3 |
-| 2010–13 | 209 | 125 | 123 | 3 | 0 | 2 | -2 |
-| 2014–17 | 208 | 52 | 68 | 34 | 17 | 1 | +16 |
-| 2018–21 | 209 | 48 | 49 | 7 | 1 | 0 | +1 |
+| 2008–09 | 105 | 86 | 83 | 7 | 1 | 4 | -3 |
+| 2010–13 | 209 | 124 | 123 | 1 | 0 | 1 | -1 |
+| 2014–17 | 208 | 54 | 68 | 26 | 14 | 0 | +14 |
+| 2018–21 | 209 | 48 | 49 | 5 | 1 | 0 | +1 |
+| 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
+
+### Price as traded before distributions
+
+| Period | N | Original | Test | Moved | Gained | Lost | Net |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2008–09 | 105 | 86 | 86 | 2 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 125 | 2 | 1 | 0 | +1 |
+| 2014–17 | 208 | 54 | 52 | 10 | 1 | 3 | -2 |
+| 2018–21 | 209 | 48 | 48 | 2 | 0 | 0 | 0 |
 | 2022–26 | 155 | 54 | 54 | 0 | 0 | 0 | 0 |
 
 ### Exclude amortization
@@ -183,7 +195,7 @@ Each row groups by the date of the decision. Periods with no completed calls are
 | Period | N | Original | Test | Moved | Gained | Lost | Net |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 2008–09 | 105 | 86 | 86 | 0 | 0 | 0 | 0 |
-| 2010–13 | 209 | 125 | 125 | 0 | 0 | 0 | 0 |
-| 2014–17 | 208 | 52 | 52 | 0 | 0 | 0 | 0 |
+| 2010–13 | 209 | 124 | 124 | 0 | 0 | 0 | 0 |
+| 2014–17 | 208 | 54 | 54 | 0 | 0 | 0 | 0 |
 | 2018–21 | 209 | 48 | 48 | 0 | 0 | 0 | 0 |
 | 2022–26 | 155 | 54 | 48 | 48 | 21 | 27 | -6 |

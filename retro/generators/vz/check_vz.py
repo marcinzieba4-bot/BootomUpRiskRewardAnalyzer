@@ -163,7 +163,11 @@ def main():
         '2026-12-11': ('EPP_TODAY_EPS', 4.06),
     }
     examples = {
-        '2015-02-06': ('BASIS_CHECK', ('BASE $53.92, RICH', 'BASE $56.96, FAIR')),
+        '2015-02-06': ('BASIS_CHECK', ('BASE $52.91, RICH', 'BASE $55.89, RICH')),
+        # Owner decision 6: days before a distribution whose EPS excludes the business use the adjusted price.
+        '2008-01-04': ('REVENUE_TEXT', ('FY2005–2006 EPS excludes the business distributed to Idearc',)),
+        '2011-03-04': ('REVENUE_TEXT', ('FY2005–2006 EPS excludes the business distributed to Idearc',
+                                        'FY2010 EPS excludes the business distributed to Frontier')),
         '2018-04-25': ('WIRELESS_READ', ('phone churn 0.80%', 'different measure')),
         '2024-01-24': ('WIRELESS_READ', ('1.18%', '+4 bp vs Q4 FY2022', '+3 bp vs Q3 FY2023')),
         '2026-12-11': ('WIRELESS_READ', ('406,000', '+222,000 vs Q2 FY2026')),

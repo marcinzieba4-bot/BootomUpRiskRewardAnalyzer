@@ -59,8 +59,8 @@
    },
    "BASE": {
     "eps": 3.66,
-    "pe": 14.1,
-    "price": 51.61,
+    "pe": 14.0,
+    "price": 51.24,
     "desc": "EPS -1.1%/yr (Q3 FY2018 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
@@ -90,7 +90,7 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.1,
+   "ratio_b": 1.11,
    "epp_gap_pct": 23.2,
    "adj_gap": -0.49,
    "verdict": "MODESTLY OVERVALUED",
@@ -100,7 +100,7 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 9.91,
+   "ratio_b": 12.1,
    "epp_gap_pct": 23.2,
    "adj_gap": -1.13,
    "verdict": "OVERVALUED",
@@ -112,7 +112,7 @@
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": 1.36,
    "epp_gap_pct": 23.2,
-   "adj_gap": -0.77,
+   "adj_gap": -0.78,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 3.7,
@@ -623,5 +623,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

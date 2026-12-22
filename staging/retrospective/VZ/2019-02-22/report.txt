@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $56.92  ·  RETROSPECTIVE as of 2019-02-22
-  Signal: ◉ BUY   Ratio B: 0.47x   Adj gap: -0.31  [MODESTLY OVERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.47x   Adj gap: -0.32  [MODESTLY OVERVALUED]
   Point-in-time: 54 sources, latest published 2019-02-22; latest print Q4 FY2018 (2019-01-29)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 1.86% (-1422.5bp YoY). Reported diluted EPS $0.47 vs $4.56.
   Operating income $637m (margin as reported), D&A $4,352m, interest $1,199m (Q4 FY2018 release, 2019-01-29).
   Wireless operating context (unscored)  ·  Retail postpaid churn 1.08% in Q4 FY2018 (release, 2019-01-29): +8 bp vs Q4 FY2017 on the same measure.
-  FY2018 EPS $4.71 before special items (reported $3.76). Prices before the Frontier (2010-07-02) distribution are used as traded, without the vendor’s distribution adjustment. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
+  FY2018 EPS $4.71 before special items (reported $3.76). Prices before the Frontier (2010-07-02) distribution are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
   FY2019 outlook (Q4 FY2018 release, 2019-01-29): “Low single-digit percentage growth in full-year consolidated revenues”. Revenue growth and adjusted earnings guidance are qualitative. No numeric consolidated revenue outlook; BASE uses Q4 FY2018 revenue growth of +1.0%.
   Risk factor, FY2018 10-K (2019-02-15): “The potential costs associated with these attacks could exceed the insurance coverage we maintain”.
   Watch STREAMING — Verizon names the shift away from linear video (FY2018 10-K, 2019-02-15: “shift from traditional linear video to over-the-top offerings”). No dated evidence shows the market repricing Verizon for it.
@@ -32,7 +32,7 @@
   FY2019E EPS check:  $132.170B × 14.87% net ÷ 4.1410B  ≈  $4.75
   FY2021E BEAR check: $132.170B × 14.87% net ÷ 4.4855B  ≈  $4.38  (scenario $3.54)
   FY2021E BULL check: $137.990B × 15.27% net ÷ 4.4855B  ≈  $4.70  (scenario $5.47)
-  Every 1pp of net margin ≈ $0.319 EPS ≈ $4.44/share at the median P/E
+  Every 1pp of net margin ≈ $0.319 EPS ≈ $4.37/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -45,12 +45,12 @@
   Watch bundled video                   +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.85 / 4.00
-  Market composite:   2.35 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 2.04  →  Gap -0.31  [MODESTLY OVERVALUED]
+  Market composite:   2.36 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 2.04  →  Gap -0.32  [MODESTLY OVERVALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 1.08% in Q4 FY2018; FY2018 revenue $130.9bn, +3.8% on FY2017  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 12.1x FY2018 before special items EPS carried forward vs a 13.9x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 12.1x FY2018 before special items EPS carried forward vs a 13.7x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2018 reported growth +1% vs a 3.8% 9-yr median  (-0.28 × 20%  =  -0.056)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2018 interest $1,199m, 3.5% of revenue (-9.2bp YoY)  (+0.30 × 15%  =  +0.045)
     +  Streaming opportunity: more video carried on Verizon’s networks (FY2018 10-K: “shift from traditional linear video to over-the-top offerings”)  (+0.20 × 10%  =  +0.020)
@@ -66,7 +66,7 @@
   Operating margin change             -1422.5bp  -660.0bp  +762.5bp  Operating costs absorb more revenue
   Watch bundled video                   +2.0/4    +1.0/4  -1.0/4  Loss of paid video subscribers
 
-  Bear composite:  1.00  →  Bear scenario price: ~$48.95  (model)  /  $40.71 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$48.77  (model)  /  $40.71 (defined)
   Bear probability (proxy model):  26.1%
 
   KEY TRIGGER: operating revenue went from +2.8% (Q3 FY2018) to +1.0% YoY (Q4 FY2018), +5.1% QoQ;
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.71  (No FY2019 EPS guide; FY2018 EPS before special items carried forward)
-  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.3x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 11.4x, 2017 11.5x, 2018 9.8x, 2019 11.3x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $51.81/share
   Current $56.92 vs Updated EPP $51.81:  +10%  moderate distance to floor
@@ -116,34 +116,34 @@
   Bear $40.71 is -1.4σ from the current price (1-yr volatility scale)
   The stock is +23% above its 52-week low in March.
   Latest print: operating revenue went from +2.8% (Q3 FY2018) to +1.0% YoY (Q4 FY2018), +5.1% QoQ.
-  The current multiple is 12.1x against a 10-yr median of 13.9x.
+  The current multiple is 12.1x against a 10-yr median of 13.7x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        3.54   11.5x  $  40.71    26.1%     12.0%   +14.0pp  EPS -13.3%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
-  BASE        4.42   13.9x  $  61.44    55.2%     42.0%   +13.1pp  EPS -3.1%/yr (Q4 FY2018 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        5.47   16.7x  $  91.35    15.8%     38.7%   -22.8pp  EPS +7.8%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       7.04   17.8x  $ 125.31     3.0%      7.3%    -4.3pp  EPS +22.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+  BEAR        3.54   11.5x  $  40.71    26.1%     11.9%   +14.2pp  EPS -13.3%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        4.42   13.7x  $  60.55    55.2%     41.4%   +13.8pp  EPS -3.1%/yr (Q4 FY2018 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        5.47   16.7x  $  91.35    15.8%     39.3%   -23.5pp  EPS +7.8%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.04   17.8x  $ 125.31     3.0%      7.4%    -4.4pp  EPS +22.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $62.67  /  Market EV: $75.17  /  Current: $56.92
+  Proxy EV (2yr): $62.18  /  Market EV: $75.13  /  Current: $56.92
   Conservative EV (2yr, ④): $61.23 + $4.96 divs = $66.19 total value
   Return to Bear $40.71 is -28.5%. Return to Bull $91.35 is +60.5%. Ratio B 0.47x  →  ◉ BUY
   The 15%/yr hurdle requires $75.28 in two years, between the BASE and BULL cases.
-  The closest market composite is 2.35 against a model reading of 2.04.
+  The closest market composite is 2.36 against a model reading of 2.04.
   At that level, the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.47x     +10%    -0.31  MODESTLY OVERVALUED / BUY
+  Main case                                       0.47x     +10%    -0.32  MODESTLY OVERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.32x     +10%    +0.04  FAIRLY VALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.96x     +10%    -0.71  OVERVALUED / ACCUMULATE
-  Scenario EPS × 1.015²                           0.40x     +10%    -0.25  MODESTLY OVERVALUED / BUY
-  Scenario EPS × 0.985²                           0.55x     +10%    -0.38  MODESTLY OVERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.47x     +10%    -0.01  FAIRLY VALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.47x     -14%    -0.11  FAIRLY VALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.47x     +10%    -0.11  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.02x     +10%    -0.75  OVERVALUED / ACCUMULATE
+  Scenario EPS × 1.015²                           0.40x     +10%    -0.26  MODESTLY OVERVALUED / BUY
+  Scenario EPS × 0.985²                           0.55x     +10%    -0.39  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.47x     +10%    -0.02  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.47x     -14%    -0.12  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.47x     +10%    -0.12  FAIRLY VALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -152,6 +152,6 @@
   (3) Retail postpaid churn 1.08% in Q4 FY2018 (+8 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2018 10-K risk — monitor network security losses and insurance coverage.
   (5) Capital return at 12x — quarterly dividend $0.6025 declared 2018-12-06, $2.41 a year
-  ◉ BUY  |  EPP floor $51.81  |  ADD below ~$52.22  |  TRIM above $91.35
+  ◉ BUY  |  EPP floor $51.81  |  ADD below ~$51.47  |  TRIM above $91.35
 ════════════════════════════════════════════════════════════════════════
 

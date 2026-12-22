@@ -44,8 +44,8 @@
   "epp_gap_pct": -0.7,
   "epp_adj": 0.2,
   "proxy_composite": 1.95,
-  "sca": 0.133,
-  "adj_composite": 2.283,
+  "sca": 0.13,
+  "adj_composite": 2.28,
   "market_composite": 2.51,
   "adj_gap": -0.23,
   "valuation": "MODESTLY OVERVALUED",
@@ -607,5 +607,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

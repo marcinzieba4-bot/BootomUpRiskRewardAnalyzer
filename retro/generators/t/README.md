@@ -217,8 +217,8 @@ no return was computed.
   before a distribution keeps the price as traded while its year's EPS includes the distributed business, and uses the
   distribution-adjusted price once that EPS excludes it. In `build_t.py`, `perimeter()` lists the fiscal years whose EPS in
   force comes from a filing published on or after April 11, 2022 (FY2021 from the 2022-04-18 supplemental comparison);
-  days in the current year use the anchor's year. T stays on r2: no earlier T output and no other ticker's output changes,
-  except VZ, which is not yet applied (below).
+  days in the current year use the anchor's year. T stays on r2: no earlier T output changes; VZ, the only other ticker
+  with distribution factors, follows the same rule (below).
 - **What the weeks use.** From 2022-04-22, readings from 2021 and from 2022 before April 11 divide the adjusted price by
   continuing EPS. Example, 2022-04-22: P/E 10th percentile 7.0x (9.3x before), 5th 6.3x (8.3x); the median is unchanged.
 - **Effect against the earlier build** (price state and tier only, never returns):
@@ -227,8 +227,8 @@ no return was computed.
   - 21 tiers: BUY to ACCUMULATE 12, ACCUMULATE to WATCHLIST 5, WATCHLIST to AVOID 4.
   - These equal the review's measurement of the alternative.
 - **Kept by the same decision:** reported EPS with pension marks (judgement call 2).
-- **VZ, measured only.** VZ's three Yahoo factors (Idearc 2006, FairPoint 2008, Frontier 2010) would also move under the
-  rule: 16 price states and 13 tiers. The owner decides separately (retro/generators/vz/README.md, "Decision 6").
+- **VZ.** The owner applied the rule to VZ the same day, from dated recasts of its Idearc (FY2005-06) and Frontier
+  (FY2010) figures: 652 weeks, 16 price states and 13 tiers (retro/generators/vz/README.md, "Decision 6").
 - **Regeneration.** No fact changed, so `gen_t.py` was not re-run. All 989 models were rebuilt; the 243 changed outcome files
   were re-scored unread, and the index, SERIES.md, the FINDINGS tables and DIAGNOSTICS.md were regenerated unread.
 

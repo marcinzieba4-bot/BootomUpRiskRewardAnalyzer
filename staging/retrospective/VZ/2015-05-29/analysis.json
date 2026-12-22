@@ -16,30 +16,30 @@
   ]
  },
  "classification": {
-  "quality_class": "QUALITY, NEUTRALLY VALUED",
-  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
-  "price_state": "FAIR",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2014 revenue $127.1bn; Wireless 69%, Wireline 30%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.12x; +5% to EPP floor; model-vs-market gap -0.48; conservative 2yr +11%.",
+  "price_state": "RICH",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2014 revenue $127.1bn; Wireless 69%, Wireline 30%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2014 10-K (2015-02-23): “…delay full implementation of service offerings or reduce their use of services”. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.15x; +14% to EPP floor; model-vs-market gap -0.51; conservative 2yr +11%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
  "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 1.12,
-  "ratio_b_fmt": "1.12x",
-  "epp": 46.9,
-  "epp_gap_pct": 5.4,
+  "ratio_b": 1.15,
+  "ratio_b_fmt": "1.15x",
+  "epp": 43.55,
+  "epp_gap_pct": 13.5,
   "epp_adj": 0.0,
   "proxy_composite": 2.2,
-  "sca": 0.178,
-  "adj_composite": 2.378,
-  "market_composite": 2.86,
-  "adj_gap": -0.48,
-  "valuation": "MODESTLY OVERVALUED",
+  "sca": 0.165,
+  "adj_composite": 2.365,
+  "market_composite": 2.88,
+  "adj_gap": -0.51,
+  "valuation": "OVERVALUED",
   "cons_return_2yr": 10.8,
   "scenarios": {
    "BEAR": {
@@ -50,14 +50,14 @@
    },
    "BASE": {
     "eps": 3.37,
-    "pe": 15.7,
-    "price": 52.91,
+    "pe": 15.5,
+    "price": 52.23,
     "desc": "EPS +0.2%/yr (FY2015 consolidated growth target + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 3.73,
-    "pe": 17.3,
-    "price": 64.53,
+    "pe": 17.2,
+    "price": 64.16,
     "desc": "EPS +5.5%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -71,19 +71,19 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.12,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.48,
-   "verdict": "MODESTLY OVERVALUED",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.8,
-   "price_state": "FAIR"
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.73,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.11,
+   "ratio_b": 0.74,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.13,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 10.8,
@@ -91,9 +91,9 @@
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 1.99,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.76,
+   "ratio_b": 2.17,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.79,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": 10.8,
@@ -101,9 +101,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.94,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.33,
+   "ratio_b": 0.96,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.38,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 10.8,
@@ -111,9 +111,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 1.36,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.6,
+   "ratio_b": 1.4,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.63,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.8,
@@ -121,19 +121,19 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.12,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.18,
-   "verdict": "FAIRLY VALUED",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.8,
    "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.12,
-   "epp_gap_pct": -13.2,
-   "adj_gap": -0.28,
+   "ratio_b": 1.15,
+   "epp_gap_pct": -7.8,
+   "adj_gap": -0.31,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.8,
@@ -141,9 +141,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.12,
-   "epp_gap_pct": 5.4,
-   "adj_gap": -0.09,
+   "ratio_b": 1.15,
+   "epp_gap_pct": 13.5,
+   "adj_gap": -0.12,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 10.8,
@@ -155,7 +155,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2015-05-29) ◐ WATCHLIST — Ratio B 1.12x (34.2% downside to Bear $32.51 / +30.5% upside to Bull $64.53) | Adj composite 2.38 vs market 2.86: gap -0.48 [MODESTLY OVERVALUED] | +5% vs the EPP floor $46.90 (14x FY2014 before special items EPS carried forward $3.35) | Conservative 2-yr case: +10.8% total (+5.3%/yr CAGR) | At 14.8x on FY2014 before special items EPS carried forward, the 15% hurdle price $65.38 sits above the BULL case; revenue +3.8% YoY in Q1 FY2015, forward revenues +4% (FY2015 consolidated growth target); no disruption theme on watch.",
+ "summary": "VZ (retrospective, 2015-05-29) ◐ WATCHLIST — Ratio B 1.15x (34.2% downside to Bear $32.51 / +29.8% upside to Bull $64.16) | Adj composite 2.37 vs market 2.88: gap -0.51 [OVERVALUED] | +14% vs the EPP floor $43.55 (13x FY2014 before special items EPS carried forward $3.35) | Conservative 2-yr case: +10.8% total (+5.3%/yr CAGR) | At 14.8x on FY2014 before special items EPS carried forward, the 15% hurdle price $65.38 sits above the BULL case; revenue +3.8% YoY in Q1 FY2015, forward revenues +4% (FY2015 consolidated growth target); no disruption theme on watch.",
  "sources": [
   {
    "id": "MERGER",
@@ -551,5 +551,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   VZ  ·  Verizon Communications Inc.  ·  $28.81  ·  RETROSPECTIVE as of 2009-02-20
-  Signal: ◉ BUY   Ratio B: 0.35x   Adj gap: +1.06  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.35x   Adj gap: +1.05  [UNDERVALUED]
   Point-in-time: 26 sources, latest published 2009-02-20; latest print Q4 FY2008 (2009-01-27)
 ════════════════════════════════════════════════════════════════════════
 
@@ -23,7 +23,7 @@
   Operating margin 18.57% (+35.0bp YoY). Reported diluted EPS $0.43 vs $0.37.
   Operating income $3,832m (margin before special items), D&A $3,747m, interest $517m (Q4 FY2008 release, 2009-01-27).
   Wireless operating context (unscored)  ·  Retail postpaid churn 1.05% in Q4 FY2008 (release, 2009-01-27): +11 bp vs Q4 FY2007 and +2 bp vs Q3 FY2008 on the same measure.
-  FY2008 EPS $2.54 before special items (reported $2.26). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share. 8-K, 2009-01-12: Alltel joins wireless. Subscriber and revenue growth can include purchased operations.
+  FY2008 EPS $2.54 before special items (reported $2.26). Prices before the Idearc (2006-11-20) and FairPoint (2008-04-01) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2005–2006 EPS excludes the business distributed to Idearc (Q4 FY2006 release, 2007-01-29), so those years’ days use the adjusted price: one perimeter for each P/E reading. Verizon owns 55% of Verizon Wireless and Vodafone 45% (FY2006 10-K, 2007-03-01); wireless revenue is consolidated and EPS is Verizon’s share. 8-K, 2009-01-12: Alltel joins wireless. Subscriber and revenue growth can include purchased operations.
   FY2009 outlook (8-K, 2009-01-13): “expects to increase consolidated revenues”. Management expects growth in revenue and continuing earnings without a numeric range. No numeric consolidated revenue outlook; BASE uses Q4 FY2008 revenue growth of +3.4%.
   Risk factor, FY2007 10-K (2008-02-29): “Accordingly, our competitors may be able to offer services at lower prices”.
 
@@ -31,7 +31,7 @@
   FY2009E EPS check:  $100.660B × 7.44% net ÷ 2.8410B  ≈  $2.63
   FY2011E BEAR check: $100.660B × 7.44% net ÷ 2.8574B  ≈  $2.62  (scenario $1.73)
   FY2011E BULL check: $113.020B × 7.84% net ÷ 2.8574B  ≈  $3.10  (scenario $2.70)
-  Every 1pp of net margin ≈ $0.354 EPS ≈ $5.67/share at the median P/E
+  Every 1pp of net margin ≈ $0.354 EPS ≈ $5.63/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
@@ -44,12 +44,12 @@
   No disruption theme on watch          +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.45 / 4.00
-  Market composite:   1.79 / 4.00  (closest grid fit to the 15% hurdle)
-  SCA adjustment:    +0.20  ·  EPP-distance adj +0.20  →  Adj composite 2.85  →  Gap +1.06  [UNDERVALUED]
+  Market composite:   1.80 / 4.00  (closest grid fit to the 15% hurdle)
+  SCA adjustment:    +0.20  ·  EPP-distance adj +0.20  →  Adj composite 2.85  →  Gap +1.05  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: Retail postpaid churn 1.05% in Q4 FY2008; FY2008 revenue $97.4bn, +4.2% on FY2007  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 11.3x FY2008 before special items EPS carried forward vs a 16.0x 10-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 11.3x FY2008 before special items EPS carried forward vs a 15.9x 10-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q4 FY2008 reported growth +3.4% vs a 5.7% 9-yr median  (-0.23 × 20%  =  -0.046)
     +  Debt service only (the fact sheet has no balance-sheet data): Q4 FY2008 interest $517m, 2.1% of revenue (+25.6bp YoY)  (+0.30 × 15%  =  +0.045)
 
@@ -63,7 +63,7 @@
   Operating margin change              +35.0bp  -660.0bp  -695.0bp  Operating costs absorb more revenue
   No disruption theme on watch          +2.0/4    +1.0/4  -1.0/4  No company-specific theme on watch
 
-  Bear composite:  1.00  →  Bear scenario price: ~$28.48  (model)  /  $22.14 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$28.42  (model)  /  $22.14 (defined)
   Bear probability (proxy model):  10.2%
 
   KEY TRIGGER: operating revenue went from +4.1% (Q3 FY2008) to +3.4% YoY (Q4 FY2008), -0.4% QoQ;
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.54  (No FY2009 EPS guide; FY2008 EPS before special items carried forward)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 1999 18.0x, 2000 13.9x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 14.1x, 2006 14.7x, 2007 15.1x, 2008 9.9x, 2009 11.0x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 1999 18.0x, 2000 13.9x, 2001 15.3x, 2002 9.0x, 2003 12.1x, 2004 13.6x, 2005 13.6x, 2006 14.2x, 2007 15.1x, 2008 9.9x, 2009 11.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $33.02/share
   Current $28.81 vs Updated EPP $33.02:  -13%  ✓ BELOW panic floor — deep-value zone
@@ -91,15 +91,15 @@
   No disruption theme on watch                   2.0       +0.0   BASE floor (vs +2.0/4 now)
 
   Conservative 2yr EPS:   $2.54 × (1+1.1%)² = $2.60
-  At 16x P/E (conservative):  $41.55/share
+  At 15x P/E (conservative):  $38.95/share
   + Cumul. dividends (2yr):  +$3.79/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $41.55  (▲12.74 from $28.81)
-  Conservative total return:  +57.4% over 2yr  = +25.4%/yr CAGR
+  Conservative 2yr price:     $38.95  (▲10.14 from $28.81)
+  Conservative total return:  +48.4% over 2yr  = +21.8%/yr CAGR
 
-  At 11.3x today, the conservative case assumes an exit at 16x.
-  Breakeven at that multiple needs FY2011E EPS of $1.56,
-  or -21.5%/yr from the normalized EPS base.
+  At 11.3x today, the conservative case assumes an exit at 15x.
+  Breakeven at that multiple needs FY2011E EPS of $1.67,
+  or -19.0%/yr from the normalized EPS base.
 
   ⑤ VOLATILITY CONTEXT  (1-yr)
   ──────────────────────────────────────────────────────────────────────
@@ -113,33 +113,33 @@
   Bear $22.14 is -0.5σ from the current price (1-yr volatility scale)
   The stock is +15% above its 52-week low in October.
   Latest print: operating revenue went from +4.1% (Q3 FY2008) to +3.4% YoY (Q4 FY2008), -0.4% QoQ.
-  The current multiple is 11.3x against a 10-yr median of 16.0x.
+  The current multiple is 11.3x against a 10-yr median of 15.9x.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
-  BEAR        1.73   12.8x  $  22.14    10.2%     30.1%   -19.9pp  EPS -17.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
-  BASE        2.70   16.0x  $  43.20    35.5%     52.1%   -16.6pp  EPS +3.1%/yr (Q4 FY2008 reported growth + margin + buyback); P/E at its 10-yr median
-  BULL        2.70   17.8x  $  48.06    45.6%     14.9%   +30.7pp  EPS +3.1%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       3.13   19.6x  $  61.35     8.6%      2.8%    +5.8pp  EPS +11.0%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
+  BEAR        1.73   12.8x  $  22.14    10.2%     29.4%   -19.2pp  EPS -17.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE        2.70   15.9x  $  42.93    35.5%     52.7%   -17.1pp  EPS +3.1%/yr (Q4 FY2008 reported growth + margin + buyback); P/E at its 10-yr median
+  BULL        2.70   17.8x  $  48.06    45.6%     15.1%   +30.6pp  EPS +3.1%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.13   19.6x  $  61.35     8.6%      2.9%    +5.8pp  EPS +11.0%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $44.84  /  Market EV: $38.10  /  Current: $28.81
-  Conservative EV (2yr, ④): $41.55 + $3.79 divs = $45.34 total value
+  Proxy EV (2yr): $44.74  /  Market EV: $38.12  /  Current: $28.81
+  Conservative EV (2yr, ④): $38.95 + $3.79 divs = $42.74 total value
   Return to Bear $22.14 is -23.2%. Return to Bull $48.06 is +66.8%. Ratio B 0.35x  →  ◉ BUY
   The 15%/yr hurdle requires $38.10 in two years, at or below the BASE case.
-  The closest market composite is 1.79 against a model reading of 2.85.
+  The closest market composite is 1.80 against a model reading of 2.85.
   At that level, the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.35x     -13%    +1.06  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.16x     -13%    +1.29  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.55x     -13%    +0.69  UNDERVALUED / BUY
-  Scenario EPS × 1.015²                           0.29x     -13%    +1.13  UNDERVALUED / BUY
-  Scenario EPS × 0.985²                           0.41x     -13%    +0.98  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.35x     -13%    +1.36  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.35x     -29%    +1.06  UNDERVALUED / BUY
+  Main case                                       0.35x     -13%    +1.05  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.17x     -13%    +1.28  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.56x     -13%    +0.66  UNDERVALUED / BUY
+  Scenario EPS × 1.015²                           0.29x     -13%    +1.12  UNDERVALUED / BUY
+  Scenario EPS × 0.985²                           0.41x     -13%    +0.97  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.35x     -13%    +1.35  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.35x     -29%    +1.05  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.35x     -13%    +1.24  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
@@ -149,6 +149,6 @@
   (3) Retail postpaid churn 1.05% in Q4 FY2008 (+11 bp YoY): check whether retention improves as equipment sales and prices change.
   (4) FY2007 10-K risk — compare retention with network spending as prices fall.
   (5) Capital return at 11x — quarterly dividend $0.46 declared 2008-12-04, $1.84 a year
-  ◉ BUY  |  EPP floor $33.02  |  ADD below ~$36.72  |  TRIM above $48.06
+  ◉ BUY  |  EPP floor $33.02  |  ADD below ~$36.49  |  TRIM above $48.06
 ════════════════════════════════════════════════════════════════════════
 

@@ -23,7 +23,7 @@
   Operating margin 24.81% (-363.8bp YoY). Reported diluted EPS $1.10 vs $1.32.
   Operating income $8,023m (margin as reported), D&A $3,987m, interest $1,137m (Q4 FY2016 release, 2017-01-24).
   Wireless operating context (unscored)  ·  Retail postpaid churn 1.10% in Q4 FY2016 (release, 2017-01-24): +14 bp vs Q4 FY2015 and +6 bp vs Q3 FY2016 on the same measure.
-  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.
+  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale.
   FY2017 outlook (Q4 FY2016 release, 2017-01-24): “full-year 2017 consolidated adjusted EPS trends to be similar to consolidated revenue trends”. Organic sales and adjusted earnings trends are qualitative. No numeric consolidated revenue outlook; BASE uses Q4 FY2016 revenue growth of -5.6%.
   Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.
   Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.21  (No FY2017 EPS guide; FY2016 EPS reported carried forward)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 15.6x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 15.0x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 15.6x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 15.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $41.73/share
   Current $50.39 vs Updated EPP $41.73:  +21%  moderate distance to floor
@@ -137,7 +137,7 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       2.87x     +21%    -1.40  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.74x     +21%    -1.14  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.81x     +21%    -1.15  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)    10.14x     +21%    -1.59  OVERVALUED / AVOID
   Scenario EPS × 1.015²                           2.31x     +21%    -1.32  OVERVALUED / AVOID
   Scenario EPS × 0.985²                           3.70x     +21%    -1.47  OVERVALUED / AVOID

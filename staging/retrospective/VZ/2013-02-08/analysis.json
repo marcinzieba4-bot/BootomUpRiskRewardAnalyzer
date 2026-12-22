@@ -23,7 +23,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2012 revenue $115.8bn; Wireless 65%, Wireline 34%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2011 10-K (2012-02-24): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; +41% to EPP floor; model-vs-market gap -1.55; conservative 2yr -9%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2012 revenue $115.8bn; Wireless 65%, Wireline 34%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Risk factor, FY2011 10-K (2012-02-24): “…an increased number of our consumer and business customers that are unable to pay for services”. durable franchise (obsolescence risk 2/5); price rich; +52% to EPP floor; model-vs-market gap -1.52; conservative 2yr -9%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -31,39 +31,39 @@
  "metrics": {
   "ratio_b": Infinity,
   "ratio_b_fmt": "infx",
-  "epp": 31.36,
-  "epp_gap_pct": 41.4,
+  "epp": 29.12,
+  "epp_gap_pct": 52.3,
   "epp_adj": -0.1,
   "proxy_composite": 2.35,
   "sca": 0.0,
   "adj_composite": 2.25,
-  "market_composite": 3.8,
-  "adj_gap": -1.55,
+  "market_composite": 3.77,
+  "adj_gap": -1.52,
   "valuation": "OVERVALUED",
   "cons_return_2yr": -9.1,
   "scenarios": {
    "BEAR": {
     "eps": 1.52,
-    "pe": 12.8,
-    "price": 19.46,
+    "pe": 12.7,
+    "price": 19.3,
     "desc": "EPS -17.5%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.5,
-    "pe": 15.7,
-    "price": 39.25,
+    "pe": 15.5,
+    "price": 38.75,
     "desc": "EPS +5.6%/yr (Q4 FY2012 reported growth + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
     "eps": 2.5,
-    "pe": 17.1,
-    "price": 42.75,
+    "pe": 17.0,
+    "price": 42.5,
     "desc": "EPS +5.6%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 2.76,
-    "pe": 18.5,
-    "price": 51.06,
+    "pe": 18.4,
+    "price": 50.78,
     "desc": "EPS +11.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
    }
   }
@@ -72,8 +72,8 @@
   {
    "variant": "Main case",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
-   "adj_gap": -1.55,
+   "epp_gap_pct": 52.3,
+   "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -81,8 +81,8 @@
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 12.22,
-   "epp_gap_pct": 41.4,
+   "ratio_b": 14.16,
+   "epp_gap_pct": 52.3,
    "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
@@ -92,8 +92,8 @@
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
-   "adj_gap": -1.65,
+   "epp_gap_pct": 52.3,
+   "adj_gap": -1.68,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -102,8 +102,8 @@
   {
    "variant": "Scenario EPS × 1.015²",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
-   "adj_gap": -1.5,
+   "epp_gap_pct": 52.3,
+   "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -112,7 +112,7 @@
   {
    "variant": "Scenario EPS × 0.985²",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
+   "epp_gap_pct": 52.3,
    "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
@@ -122,8 +122,8 @@
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
-   "adj_gap": -1.25,
+   "epp_gap_pct": 52.3,
+   "adj_gap": -1.22,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -132,8 +132,8 @@
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": Infinity,
-   "epp_gap_pct": 16.5,
-   "adj_gap": -1.45,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.42,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -142,8 +142,8 @@
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": Infinity,
-   "epp_gap_pct": 41.4,
-   "adj_gap": -1.55,
+   "epp_gap_pct": 52.3,
+   "adj_gap": -1.52,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
    "cons_return_2yr": -9.1,
@@ -153,7 +153,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "VZ (retrospective, 2013-02-08) ✕ AVOID — Ratio B infx (56.1% downside to Bear $19.46 / -3.6% upside to Bull $42.75) | Adj composite 2.25 vs market 3.80: gap -1.55 [OVERVALUED] | +41% vs the EPP floor $31.36 (14x FY2012 before special items EPS carried forward $2.24) | Conservative 2-yr case: -9.1% total (-4.7%/yr CAGR) | At 19.8x on FY2012 before special items EPS carried forward, the 15% hurdle price $58.65 sits above the BULL case; revenue +5.7% YoY in Q4 FY2012, forward revenues +5.7% (Q4 FY2012 reported growth); no disruption theme on watch. Closest grid EV $48.92 misses the hurdle target by $9.74. Interpret the composite gap with caution.",
+ "summary": "VZ (retrospective, 2013-02-08) ✕ AVOID — Ratio B infx (56.5% downside to Bear $19.30 / -4.2% upside to Bull $42.50) | Adj composite 2.25 vs market 3.77: gap -1.52 [OVERVALUED] | +52% vs the EPP floor $29.12 (13x FY2012 before special items EPS carried forward $2.24) | Conservative 2-yr case: -9.1% total (-4.7%/yr CAGR) | At 19.8x on FY2012 before special items EPS carried forward, the 15% hurdle price $58.65 sits above the BULL case; revenue +5.7% YoY in Q4 FY2012, forward revenues +5.7% (Q4 FY2012 reported growth); no disruption theme on watch. Closest grid EV $48.63 misses the hurdle target by $10.02. Interpret the composite gap with caution.",
  "sources": [
   {
    "id": "MERGER",
@@ -469,5 +469,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

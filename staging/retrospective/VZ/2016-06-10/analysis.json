@@ -32,23 +32,23 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2015 10-K, 2016-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2015 10-K (2016-02-23): “…business customers that we serve may delay purchasing decisions”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.60x; +2% to EPP floor; model-vs-market gap -0.20; conservative 2yr +22%.",
+  "quality_note": "Verizon bills wireless and fixed connections monthly (FY2015 revenue $131.6bn; Wireless 70%, Wireline 29%); a rival national network is costly to build, but price competition and technology shifts can compress margins. Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2015 10-K, 2016-02-23: “the use of over-the-top video and user generated content and data accelerates”). No dated evidence shows the market repricing Verizon for it. Risk factor, FY2015 10-K (2016-02-23): “…business customers that we serve may delay purchasing decisions”. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.61x; +2% to EPP floor; model-vs-market gap -0.21; conservative 2yr +22%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.6,
-  "ratio_b_fmt": "0.60x",
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
   "epp": 51.87,
   "epp_gap_pct": 1.5,
   "epp_adj": 0.0,
   "proxy_composite": 2.1,
-  "sca": 0.153,
-  "adj_composite": 2.253,
-  "market_composite": 2.45,
-  "adj_gap": -0.2,
-  "valuation": "FAIRLY VALUED",
+  "sca": 0.146,
+  "adj_composite": 2.246,
+  "market_composite": 2.46,
+  "adj_gap": -0.21,
+  "valuation": "MODESTLY OVERVALUED",
   "cons_return_2yr": 22.5,
   "scenarios": {
    "BEAR": {
@@ -65,8 +65,8 @@
    },
    "BULL": {
     "eps": 4.62,
-    "pe": 17.3,
-    "price": 79.93,
+    "pe": 17.2,
+    "price": 79.46,
     "desc": "EPS +7.6%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
@@ -80,19 +80,19 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.6,
+   "ratio_b": 0.61,
    "epp_gap_pct": 1.5,
-   "adj_gap": -0.2,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.42,
+   "ratio_b": 0.43,
    "epp_gap_pct": 1.5,
-   "adj_gap": 0.07,
+   "adj_gap": 0.06,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -102,7 +102,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 1.05,
    "epp_gap_pct": 1.5,
-   "adj_gap": -0.59,
+   "adj_gap": -0.6,
    "verdict": "OVERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 22.5,
@@ -110,9 +110,9 @@
   },
   {
    "variant": "Scenario EPS × 1.015²",
-   "ratio_b": 0.51,
+   "ratio_b": 0.52,
    "epp_gap_pct": 1.5,
-   "adj_gap": -0.12,
+   "adj_gap": -0.13,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -120,9 +120,9 @@
   },
   {
    "variant": "Scenario EPS × 0.985²",
-   "ratio_b": 0.7,
+   "ratio_b": 0.71,
    "epp_gap_pct": 1.5,
-   "adj_gap": -0.28,
+   "adj_gap": -0.29,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -130,9 +130,9 @@
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.6,
+   "ratio_b": 0.61,
    "epp_gap_pct": 1.5,
-   "adj_gap": 0.1,
+   "adj_gap": 0.09,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -140,9 +140,9 @@
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.6,
+   "ratio_b": 0.61,
    "epp_gap_pct": -17.5,
-   "adj_gap": 0.0,
+   "adj_gap": -0.01,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -150,9 +150,9 @@
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.6,
+   "ratio_b": 0.61,
    "epp_gap_pct": 1.5,
-   "adj_gap": 0.03,
+   "adj_gap": 0.02,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 22.5,
@@ -163,7 +163,7 @@
   "CHEAP",
   "RICH"
  ],
- "summary": "VZ (retrospective, 2016-06-10) ◉ BUY — Ratio B 0.60x (31.1% downside to Bear $36.30 / +51.8% upside to Bull $79.93) | Adj composite 2.25 vs market 2.45: gap -0.20 [FAIRLY VALUED] | +2% vs the EPP floor $51.87 (13x FY2015 before special items EPS carried forward $3.99) | Conservative 2-yr case: +22.5% total (+10.7%/yr CAGR) | At 13.2x on FY2015 before special items EPS carried forward, the 15% hurdle price $69.66 sits between the BASE and BULL cases; revenue +0.6% YoY in Q1 FY2016, forward revenues +0.6% (Q1 FY2016 reported growth); bundled video on watch without a market read.",
+ "summary": "VZ (retrospective, 2016-06-10) ◉ BUY — Ratio B 0.61x (31.1% downside to Bear $36.30 / +50.9% upside to Bull $79.46) | Adj composite 2.25 vs market 2.46: gap -0.21 [MODESTLY OVERVALUED] | +2% vs the EPP floor $51.87 (13x FY2015 before special items EPS carried forward $3.99) | Conservative 2-yr case: +22.5% total (+10.7%/yr CAGR) | At 13.2x on FY2015 before special items EPS carried forward, the 15% hurdle price $69.66 sits between the BASE and BULL cases; revenue +0.6% YoY in Q1 FY2016, forward revenues +0.6% (Q1 FY2016 reported growth); bundled video on watch without a market read.",
  "sources": [
   {
    "id": "MERGER",
@@ -583,5 +583,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-21"
+ "generated": "2026-12-22"
 }

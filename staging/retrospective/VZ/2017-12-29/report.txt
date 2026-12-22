@@ -23,7 +23,7 @@
   Operating margin 22.73% (+158.6bp YoY). Reported diluted EPS $0.89 vs $0.89.
   Operating income $7,208m (margin as reported), D&A $4,272m, interest $1,164m (Q3 FY2017 release, 2017-10-19).
   Wireless operating context (unscored)  ·  Retail postpaid churn 0.97% in Q3 FY2017 (release, 2017-10-19): -7 bp vs Q3 FY2016 and +3 bp vs Q2 FY2017 on the same measure.
-  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
+  FY2016 EPS is reported, $3.21; no full-year figure before special items has been published yet. Prices before the FairPoint (2008-04-01) and Frontier (2010-07-02) distributions are used as traded, without the vendor’s distribution adjustment, where the year’s EPS includes the distributed business. FY2010 EPS excludes the business distributed to Frontier (8-K, 2011-01-28), so those years’ days use the adjusted price: one perimeter for each P/E reading. 8-K, 2016-04-01: The Frontier landline sale changes wireline comparisons. Verizon shareholders receive no new stock from this sale. 8-K, 2017-07-27: The sale of data centers and the acquisition of Yahoo affect year-ago comparisons.
   FY2017 outlook (Q4 FY2016 release, 2017-01-24): “full-year 2017 consolidated adjusted EPS trends to be similar to consolidated revenue trends”. Organic sales and adjusted earnings trends are qualitative. No numeric consolidated revenue outlook; BASE uses Q3 FY2017 revenue growth of +2.5%.
   Risk factor, FY2016 10-K (2017-02-21): “…delay full implementation of service offerings or reduce their use of services”.
   Watch STREAMING — Verizon describes video carried over its networks; a risk to bundled TV is an inference (FY2016 10-K, 2017-02-21: “launch of video streaming products and services”). No dated evidence shows the market repricing Verizon for it.
@@ -76,7 +76,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.21  (No FY2017 EPS guide; FY2016 EPS reported carried forward)
-  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 18.5x, 2008 9.9x, 2009 10.9x, 2010 12.7x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2007 18.5x, 2008 9.9x, 2009 10.9x, 2010 12.1x, 2011 15.4x, 2012 16.4x, 2013 14.6x, 2014 13.6x, 2015 10.7x, 2016 13.8x, 2017 13.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $41.73/share
   Current $52.93 vs Updated EPP $41.73:  +27%  moderate distance to floor
@@ -137,7 +137,7 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       5.71x     +27%    -1.05  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     2.97x     +27%    -0.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.04x     +27%    -0.76  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx     +27%    -1.25  OVERVALUED / AVOID
   Scenario EPS × 1.015²                           4.08x     +27%    -0.98  OVERVALUED / AVOID
   Scenario EPS × 0.985²                           9.08x     +27%    -1.13  OVERVALUED / AVOID
