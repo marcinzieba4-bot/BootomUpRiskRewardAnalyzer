@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $84.07  ·  RETROSPECTIVE as of 2010-12-31
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.95  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2010-12-31; latest print Q3 2010 (Oct 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $     4.4  $   4.4  $   4.7      +0.0      +0.3
+    -13.2% revenues in FY09
+  Industrial Coatings       $     3.3  $   3.3  $   3.6      +0.0      +0.3
+    -23.3% revenues in FY09
+  Architectural Coatings -  $     2.1  $   2.1  $   2.3      +0.0      +0.2
+    -13.2% revenues in FY09
+  Commodity Chemicals       $     1.4  $   1.4  $   1.5      +0.0      +0.1
+    -30.7% revenues in FY09
+  Optical and Specialty Ma  $     1.1  $   1.1  $   1.2      +0.0      +0.1
+    -11.6% revenues in FY09
+  Glass                     $     0.9  $   0.9  $   1.0      +0.0      +0.1
+    -55.6% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.2  $  13.2  $  14.3      +0.0      +1.1
+  FY2010E = FY09 $12.24B × (1 + 7.3%: Q3 2010 net sales growth, applied to the year); split pro rata to FY09 net sales by reportable segment (FY2009 10-K, segment note)
+  Q3 2010 (Oct 21): sales $3.46B +7.3%; coatings +3.4%; chemicals and optical +21.0%; gross margin 39.08% (+75.0bp);
+  pre-tax margin 11.16% (+262.9bp); EPS $1.58 vs $0.96
+  Segments: coatings segments $1,103M + $927M + $512M against $1,075M + $824M + $559M, optical and specialty materials with commodity chemicals $288M + $370M against $257M + $287M, glass $260M against $223M (the release's segment table); GAAP diluted EPS $1.58 against $0.96; the company's adjusted $1.59 against $0.97 (shown only)
+  FY10: no fiscal-year EPS or sales guide in numbers
+
+  FY2010E EPS check:  $13.2B × 5.0% pre-tax × (1−31.0%) ÷ 0.165B  =  $2.78  (FY2010E: no fiscal-year EPS range, FY09's $2.03 stands)
+  FY2012E BEAR check: $13.2B × 5.0% ÷ 0.164B  =  $2.81  (scenario $0.79)
+  FY2012E BULL check: $14.3B × 5.4% ÷ 0.164B  =  $3.28  (scenario $2.36)
+  Every 1pp of pre-tax margin ≈ $0.55 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%     +3.4%  ◦ BASE  ██░░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp   +75.0bp  ★ XBULL  ████
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%     +7.3%  ▲ BULL  ███░
+  Chemicals & optical sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%    +21.0%  ★ XBULL  ████
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  +262.9bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $84 + 15% hurdle)
+  SCA adjustment:    -0.00  ·  EPP-distance adj -0.20  →  Adj composite 2.80  →  Gap -0.95  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 net sales -22.8% (coatings -16.9%, chemicals and optical -23.4%), Performance Coatings 33% of sales; Q3 gross margin 39.08% (+75.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 41.4x FY10E vs a 18.4x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY10 sales guide in numbers, Q3 2010 net sales growth +7.3% vs a 7.5% 9-yr median  (-0.02 × 20%  =  -0.004)
+    +  FY09 year-end cash and cash equivalents $1.06B, FY09 free cash flow $1.11B, dividend $2.20 a year, purchase of treasury stock $59M in FY09 (FY2009 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth                +3.4%    -19.0%  -22.4%  Automotive, industrial and paint volu…
+  Gross margin change                +75.0bp  -220.0bp  -295.0bp  Raw materials and energy outrun prices
+  Net sales growth                     +7.3%    -16.0%  -23.3%  Volumes and currency fall together
+  Chemicals & optical sales growth    +21.0%    -18.0%  -39.0%  Caustic soda and chlorine prices fall
+  Pre-tax margin change             +262.9bp  -1620.0bp  -1882.9bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$21  (model)  /  $11 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: Coatings sales growth went from +9.3% (Q2 2010) to +3.4% (Q3 2010);
+  the bear case needs coatings demand losses that chemicals and optical sales (+21.0% now)
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.03  (FY2010E: no fiscal-year EPS range, FY09's $2.03 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2001 15.0x, 2002 14.8x, 2003 17.6x, 2004 14.0x, 2005 15.4x, 2006 13.4x, 2007 12.5x, 2008 11.4x, 2009 14.0x, 2010 28.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $28/share
+  Current $84 vs Updated EPP $28:  +196%  ⚠ far above floor — large drawdown room
+  Bear $11 vs Updated EPP $28:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0       -8.4   BASE floor (vs +3 now)
+  Gross margin change                       -110.0     -185.0   BASE floor (vs +75 now)
+  Net sales growth                            -5.0      -12.3   BASE floor (vs +7 now)
+  Chemicals & optical sales growth            -7.0      -28.0   BASE floor (vs +21 now)
+  Pre-tax margin change                     -850.0    -1112.9   BASE floor (vs +263 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.03 × (1+5.8%)² = $2.27
+  At 18x P/E (conservative):  $41/share
+  + Cumul. dividends (2yr):  +$4.53/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $41  (▼43 from $84)
+  Conservative total return:  -46% over 2yr  = -23%/yr
+
+  5.8% EPS growth is what is left once the premium multiple (41.4x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2012E EPS of $4.42,
+  i.e. 47.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.96  –  $84.59  (at 98th pct of range)
+  Annual dividend:      $2.20/share  (yield 2.6%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $63  –  $105  ($84 ± 25%)
+  2-sigma range (1yr):  $43  –  $125
+  ────────────────────────────────────────────────────────────
+  Bear $11 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  A coatings, chemicals and glass company with a 1.1 beta: the stock is +46% off its February
+  low while coatings sales growth went from +9.3% (Q2 2010) to +3.4% (Q3 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.79  14.4x  $     11     4.6%      1.2%    +3.3pp  EPS -37.5%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.36  18.4x  $     43    15.9%      4.3%   +11.6pp  EPS +7.8%/yr (Q3 net sales + margin + buyback); P/E at its 10-yr median
+  BULL        2.36  20.7x  $     49    55.5%     15.0%   +40.4pp  EPS +7.8%/yr (FY00-FY09 CAGR); P/E holds its 75th pct
+  XBULL       3.05  29.7x  $     91    24.1%     79.5%   -55.4pp  EPS +22.6%/yr (best 2-yr run FY00-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $56  /  Market EV: $82  /  Current: $84
+  Conservative EV (2yr, ④): $41 + $4.53 divs = $45 total value
+  Downside (→ Bear $11): 86.9%   Upside (→ Bull $49): -41.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $84 the market needs $111 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +196%    -0.95  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +196%    -0.88  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +196%    -0.97  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +196%    -0.95  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +196%    -0.97  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +196%    -0.65  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +144%    -0.95  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +196%    -0.95  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2010 print (mid-January) — the next read on coatings sales (+3.4% now) and demand
+  (2) Gross margin — +75.0bp in Q3 2010: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) A numeric FY10 EPS guide — none yet
+  (4) Pre-tax margin — 11.16% in Q3 2010 (+262.9bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 41x — purchase of treasury stock $59M in FY09 (FY2009 10-K, statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $28  |  ADD below ~$37  |  TRIM above $49
+════════════════════════════════════════════════════════════════════════
+
