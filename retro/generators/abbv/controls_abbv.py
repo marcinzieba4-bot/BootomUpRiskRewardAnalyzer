@@ -6,6 +6,9 @@ folder, and require that no model dated before the fact's publication changes an
     python3 retro/generators/abbv/controls_abbv.py --from 2014-01-01 --to 2017-12-31 --facts-after 2013-12-31 --window 120
                                                     # ABBV 2014-2017: each control on the dates 120 days either side of its fact
 
+(ABBV 2018-2021) also each revenue growth guide (+1 point) and the words that supersede it:
+    python3 retro/generators/abbv/controls_abbv.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-31 --window 120
+
 (ABBV 2014-2017) also: each 8-K guide revision's range (+0.10), each revenue guide in dollars (+1B), each guide's no-field reason, each
 Q4 release's full year (its EPS +0.10, or its exclusion reason where excluded) and each deal fact's quote.
 
@@ -76,6 +79,12 @@ def main():
         if p["guide"].get("rev_guide_usd_b"):
             ctl.append((f"{p['quarter']} revenue guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(rev_guide_usd_b=f["prints"][i]["guide"]["rev_guide_usd_b"] + 1)))
+        if p["guide"].get("rev_guide_pct") is not None:   # (ABBV 2018-2021) a revenue growth guide, and its supersession
+            ctl.append((f"{p['quarter']} revenue growth guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(rev_guide_pct=f["prints"][i]["guide"]["rev_guide_pct"] + 1)))
+        if p["guide"].get("rev_superseded"):
+            ctl.append((f"{p['quarter']} supersession words", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(rev_superseded="CONTROL")))
         if p["guide"].get("no_field"):
             ctl.append((f"{p['quarter']} no-field reason", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(no_field="CONTROL")))
