@@ -5946,7 +5946,7 @@
    ],
    "next_print": "Q1 2019 print",
    "organic_note": "core revenue growth as the release states it ('For the fourth quarter 2018, revenues increased 5.5% year-over-year to $5.4 billion, with non-GAAP core revenue growth of 5.5%.')",
-   "note": "GAAP EPS from continuing operations (the year-ago quarter with the Tax Act items and discrete tax gains; the adjusted figures also remove amortization); sales, operating profit and net earnings (from continuing operations once a business is discontinued) from the release's statements, the year-ago quarter from its own column",
+   "note": "GAAP EPS from continuing operations (the year-ago quarter with the Tax Cuts and Jobs Act items and discrete tax gains; the adjusted figures also remove amortization); sales, operating profit and net earnings (from continuing operations once a business is discontinued) from the release's statements, the year-ago quarter from its own column",
    "fy_actual": {
     "fy": 2018,
     "fy_label": "FY18",
@@ -7816,6 +7816,7 @@
   "DH91_envista_ipo": "the 8-K of 2019-09-20: 'In connection with the Separation, Envista completed its previously announced initial public offering (the “IPO”) of 30,783,200 shares of its common stock' (Envista consolidated with a noncontrolling interest until the split-off, as published)",
   "DH93_envista_splitoff": "the 8-K of 2019-12-18: 'Pursuant to the exchange offer, Danaher accepted an aggregate of 22,921,984 shares of Danaher common stock from its stockholders in exchange for 127,868,000 shares of Envista common stock owned by Danaher.' (an exchange, not a pro rata distribution, so Yahoo records no factor: the PG Folgers and DHR 2015 Communications rule; the shares reach the models through the diluted counts; Envista a discontinued operation from the Q4 2019 release; the pro forma exhibit of the same day's Item 7.01 8-K unused)",
   "words_guides": "the next-quarter core growth outlooks in words give no field: the Q2 2020 release's 'mid- to high-single digit', the Q3 2020 release's 'low-double digit', the Q4 2020 release's 'mid to high-teens', the Q1 2021 release's 'mid-20 percent' (and the year's 'high-teens percent range'), the Q2 2021 release's 'mid- to high-teens' and the Q3 2021 release's 'low-to-mid teens' (and the year's 'more than 20%', a bound)",
+  "fy2021_bound": "the Q3 2021 release's 'more than 20%' for the year's core growth including Cytiva is a one-sided bound: no field, and it does not withdraw the Q2 2021 release's 'approximately 20%', which stands to the Q4 2021 print",
   "no_eps_guide_2021": "no filing of 2020-04-13 to 2021-12-31 states an EPS range for 2020 or 2021 (the releases from Q1 2020 give core revenue growth outlooks only), so FY19's and then FY20's EPS stand (the rollover rule)"
  },
  "no_guide_1013": {
@@ -7870,7 +7871,7 @@
     20.0,
     20.0
    ],
-   "note": "the fiscal year's core revenue growth (Danaher's organic measure, the basis of the prints' core growth): method r2's fiscal-year revenue guide, ahead of the latest quarter (the MMM and PG organic rule); 'approximately 20%' a point (the Q1 2021 release's 'high-teens percent range' is words, and the Q3 2021 release's 'more than 20%' a one-sided bound, so neither gives a field and this one stands)"
+   "note": "the fiscal year's core revenue growth (Danaher's organic measure, the basis of the prints' core growth): method r2's fiscal-year revenue guide, ahead of the latest quarter (the MMM and PG organic rule); 'approximately 20%' a point (the Q1 2021 release's 'high-teens percent range' is words: no field)"
   }
  ],
  "no_guide_1417": {

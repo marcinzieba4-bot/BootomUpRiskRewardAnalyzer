@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  DHR  ·  Danaher Corporation  ·  $253.94  ·  RETROSPECTIVE as of 2021-04-30
+  Signal: ✕ AVOID   Ratio B: 2.42x   Adj gap: +0.24  [MODESTLY UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2021-04-30; latest print Q1 2021 (2021-04-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences             $    13.7  $  13.7  $  14.9      +0.0      +1.2
+    +52.2% revenues in 2020
+  Diagnostics               $     9.6  $   9.6  $  10.4      +0.0      +0.8
+    +12.8% revenues in 2020
+  Environmental & Applied   $     5.6  $   5.6  $   6.1      +0.0      +0.5
+    -2.1% revenues in 2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    28.9  $  28.9  $  31.4      +0.0      +2.5
+  FY2021E = FY20 $22.28B × (1 + 30.0%: no FY21 revenue guide, Q1 2021 core growth, applied to the year); split pro rata to 2020 sales by segment ($ millions)
+  Q1 2021 (2021-04-22): sales $6.86B +57.9%; core +30.0%;
+  operating margin 29.12% (+1305.0bp), net 24.82% (+1112.0bp); EPS $2.29 vs $0.81 (+182.7%), adjusted where the release reconciles both quarters, else GAAP
+  Activity: Q1 2021 sales +57.9%, core +30.0% (core revenue growth as the release states it ('Revenues increased 58.0% year-over-year to $6.9 billion, with 30.0% non-GAAP core revenue growth including Cytiva.')); GAAP diluted EPS per common share (the adjusted figures also remove amortization); sales, operating profit and net earnings (from continuing operations once a business is discontinued) from the release's statements, the year-ago quarter from its own column
+  FY21: no EPS range or margin figure in any filing since the 2020 guidance was withdrawn; core revenue growth outlooks in words only (no field)
+
+  FY2021E EPS check:  $28.9B × 20.2% pre-tax × (1−18.9%) ÷ 0.735B  =  $6.43  (FY2021E: no EPS range in any filing since the 2020 guidance was withdrawn (2020-04-13; the releases give core revenue growth outlooks only), so FY20's $4.89 (GAAP) stands (the rollover rule))
+  FY2023E BEAR check: $28.9B × 20.2% ÷ 0.739B  =  $6.40  (scenario $2.88)
+  FY2023E BULL check: $31.4B × 20.6% ÷ 0.739B  =  $7.09  (scenario $8.23)
+  Every 1pp of pre-tax margin ≈ $0.32 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Core revenue growth                 -2.0%    ≥2.0%    ≥6.0%    ≥9.0%    +30.0%  ★ XBULL  ████
+  EPS growth (adjusted where stated)   -44.0%  ≥-10.0%   ≥24.0%   ≥39.0%   +182.7%  ★ XBULL  ████
+  Sales growth                       -16.0%    ≥0.0%   ≥16.0%   ≥30.0%    +57.9%  ★ XBULL  ████
+  Op. margin chg                    -290.0bp  ≥-130.0bp  ≥20.0bp  ≥210.0bp  +1305.0bp  ★ XBULL  ████
+  Net margin change (GAAP)          -220.0bp  ≥-90.0bp  ≥40.0bp  ≥190.0bp  +1112.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.70 / 4.00
+  Market composite:   3.46 / 4.00  (back-solved from $254 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.70  →  Gap +0.24  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales +24.4% as reported (acquisitions in), core +9.5% (the FY2020 10-K's components of sales growth, Cytiva included: 'Core sales growth including Cytiva (non-GAAP) | 9.5%'); Q1 core +30.0%, operating margin 29.12% (+1305bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 51.9x FY21E vs a 30.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 revenue guide, Q1 2021 core growth +30% vs a 5.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $5.42B (operating cash flow $6.215B less capital spending $0.791B), dividends $0.72 a year, On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Core revenue growth                 +30.0%     -2.0%  -32.0%  Short-cycle industrial and OEM demand…
+  EPS growth (adjusted where stated)   +182.7%    -44.0%  -226.7%  Deleverage outruns cost actions and a…
+  Sales growth                        +57.9%    -16.0%  -73.9%  Volumes, a stronger dollar and fewer …
+  Op. margin chg                    +1305.0bp  -290.0bp  -1595.0bp  Deleverage and mix squeeze margins
+  Net margin change (GAAP)          +1112.0bp  -220.0bp  -1332.0bp  Restructuring, interest and tax add t…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$128  (model)  /  $72 (defined)
+  Bear probability (proxy model):  1.4%
+
+  KEY TRIGGER: Core revenue growth went from +15.5% (Q4 2020) to +30.0% (Q1 2021);
+  the bear case needs EPS (+182.7% now) and sales
+  (+57.9% now) to give way as well. Three segments, life-science and diagnostic instruments and consumables
+  beside water quality and product identification; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.89  (FY2021E: no EPS range in any filing since the 2020 guidance was withdrawn (2020-04-13; the releases give core revenue growth outlooks only), so FY20's $4.89 (GAAP) stands (the rollover rule))
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2011 15.7x, 2012 24.4x, 2013 23.4x, 2014 31.3x, 2015 40.5x, 2016 28.4x, 2017 25.6x, 2018 27.2x, 2019 29.9x, 2020 24.8x, 2021 43.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $132/share
+  Current $254 vs Updated EPP $132:  +92%  ⚠ far above floor — large drawdown room
+  Bear $72 vs Updated EPP $132:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Core revenue growth                          2.0      -28.0   BASE floor (vs +30 now)
+  EPS growth (adjusted where stated)           -10.0     -192.7   BASE floor (vs +183 now)
+  Sales growth                                 0.0      -57.9   BASE floor (vs +58 now)
+  Op. margin chg                            -130.0    -1435.0   BASE floor (vs +1305 now)
+  Net margin change (GAAP)                   -90.0    -1202.0   BASE floor (vs +1112 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.89 × (1+27.7%)² = $7.98
+  At 30x P/E (conservative):  $239/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $239  (▼15 from $254)
+  Conservative total return:  -5% over 2yr  = -3%/yr
+
+  27.7% EPS growth is what is left once the premium multiple (51.9x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2023E EPS of $8.42,
+  i.e. 31.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $155.61  –  $260.37  (at 94th pct of range)
+  Annual dividend:      $0.72/share  (yield 0.3%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 0.65
+  1-sigma range (1yr):  $192  –  $316  ($254 ± 24%)
+  2-sigma range (1yr):  $130  –  $378
+  ────────────────────────────────────────────────────────────
+  Bear $72 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A diversified manufacturer with a 0.7 beta: the stock is +61% off its May
+  low while Core revenue growth went from +15.5% (Q4 2020) to +30.0% (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.88  25.1x  $     72     1.4%      2.4%    -1.0pp  EPS -23.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        8.23  30.5x  $    251     4.9%      8.5%    -3.6pp  EPS +29.7%/yr (Q1 core growth + margin + buyback); P/E at its 10-yr median
+  BULL        8.23  40.0x  $    329    17.1%     29.6%   -12.5pp  EPS +29.7%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.23  44.0x  $    362    76.6%     59.5%   +17.1pp  EPS +29.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $347  /  Market EV: $336  /  Current: $254
+  Conservative EV (2yr, ④): $239 + $1.48 divs = $241 total value
+  Downside (→ Bear $72): 71.6%   Upside (→ Bull $329): 29.6%   Ratio B 2.42x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $254 the market needs $336 in two years —
+  above the BULL case. That is a market composite of 3.46 against a model
+  read of 3.70: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.42x     +92%    +0.24  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.62x     +92%    +1.15  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +92%    -0.07  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.12x     +92%    +0.43  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.83x     +92%    +0.01  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.42x     +92%    +0.54  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.42x     +73%    +0.24  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.42x     +92%    +0.87  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 print — the next read on core revenue growth (+30.0% now) and revenues (+57.9% now)
+  (2) Margins — operating +1305.0bp in Q1 2021 (as the release reports it): volume, mix, restructuring and acquisitions
+  (3) The FY21 outlook — none in any filing (given on the calls)
+  (4) Acquisitions — Danaher grows by acquisition; the purchase-accounting charges of each deal are among the items its adjusted EPS removes
+  (5) Capital return at 52x — On July 16, 2013, the Company's Board of Directors approved a repurchase program (the “Repurchase Program”) authorizing the repurchase of up to 20 million shares of the Company's common stock from time to time on the open market or in privately negotiated transactions.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $132  |  ADD below ~$213  |  TRIM above $329
+════════════════════════════════════════════════════════════════════════
+

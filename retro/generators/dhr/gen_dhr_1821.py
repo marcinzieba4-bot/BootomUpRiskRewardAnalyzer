@@ -456,7 +456,7 @@ def main():
                              "Diluted | 711.2 | 707.6 | 710.2 | 706.1", "Core Revenue Growth from Continuing Operations (Non-GAAP) 2 | 5.5% | 6.0%"],
          "For the fourth quarter 2018, revenues increased 5.5% year-over-year to $5.4 billion, with non-GAAP core revenue growth of 5.5%.",
          dict(rev=5363.5, rev0=5085.7, oi=962.6, oi0=937.5, ni=746.8, ni0=856.6, eps=1.05, eps0=1.21, sh=711.2, core=5.5),
-         f"GAAP EPS from continuing operations (the year-ago quarter with the Tax Act items and discrete tax gains; {amort})"),
+         f"GAAP EPS from continuing operations (the year-ago quarter with the Tax Cuts and Jobs Act items and discrete tax gains; {amort})"),
         ("Q1 2019", "DH89", ["Sales | 4,879.9 | 4,695.4", "Operating profit | 723.8 | 743.0", "Net earnings | 333.8 | 566.6", "Diluted | 0.46 | 0.80",
                              "Diluted | 718.5 | 709.5", "Core revenue growth (non-GAAP) | 5.5%"],
          "For the first quarter 2019, revenues increased 4.0% year-over-year to $4.9 billion, with non-GAAP core revenue growth of 5.5%.",
@@ -672,8 +672,7 @@ def main():
           {"fy": 2021, "published": SRC["DH107"][0], "source": "DH107", "doc": "Q2 2021 release",
            "quote": need("DH107", "For the full year 2021, the Company now anticipates that the non-GAAP core revenue growth rate including "
                                   "Cytiva will be approximately 20%."), "core_range": [20.0, 20.0],
-           "note": rg_note + "; 'approximately 20%' a point (the Q1 2021 release's 'high-teens percent range' is words, and the Q3 2021 "
-                             "release's 'more than 20%' a one-sided bound, so neither gives a field and this one stands)"}]
+           "note": rg_note + "; 'approximately 20%' a point (the Q1 2021 release's 'high-teens percent range' is words: no field)"}]
     QG = []
     for quarter, sid, rng, quote_, kind in [
             ("Q1 2020", "DH98", [4.5, 4.5], "announced today that for the quarter ended April 3, 2020 it expects revenue growth of approximately "
@@ -760,6 +759,8 @@ def main():
                          "Q3 2020 release's 'low-double digit', the Q4 2020 release's 'mid to high-teens', the Q1 2021 release's 'mid-20 "
                          "percent' (and the year's 'high-teens percent range'), the Q2 2021 release's 'mid- to high-teens' and the Q3 2021 "
                          "release's 'low-to-mid teens' (and the year's 'more than 20%', a bound)"),
+        "fy2021_bound": ("the Q3 2021 release's 'more than 20%' for the year's core growth including Cytiva is a one-sided bound: no "
+                         "field, and it does not withdraw the Q2 2021 release's 'approximately 20%', which stands to the Q4 2021 print"),
         "no_eps_guide_2021": ("no filing of 2020-04-13 to 2021-12-31 states an EPS range for 2020 or 2021 (the releases from Q1 2020 give "
                               "core revenue growth outlooks only), so FY19's and then FY20's EPS stand (the rollover rule)"),
     }
