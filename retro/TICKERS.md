@@ -4619,7 +4619,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   PPG (in progress)
 <!-- PPG notes end -->
 <!-- ECL notes start -->
-  ECL (in progress)
+  ECL (Ecolab Inc., NYSE: ECL, CIK 31462; the hundred-and-sixteenth ticker), 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Own fact sheet (`gen_ecl.py`), builder (the
+  MMM builder cut down) and engine. EPS is the company's pro forma figure excluding special gains and charges and discrete tax items for 2007 ($1.66) and 2008 ($1.86) and for every range;
+  earlier years as the eleven-year summaries restate them (SFAS No. 123R). Sales are guided in words, so BASE takes the latest quarter's fixed-currency growth from the segment table. The next
+  quarter's gross margin and SG&A ranges are text only. Yahoo carries the splits of 1998-01-16 and 2003-06-09 and no factor after them; the builder refuses any new one. RICH 5 (January and
+  February 2008), CHEAP 100 (all dates from 2008-02-13). Largest calls: every signal at BEAR 45 classes, 2009 on a derived GAAP EPS 17, no EPS guide 17. DURABLE, no live theme.
+  Next (2010-2013): extend with a `gen_ecl_1013.py`; the Q4 2009 release renames "pro forma" EPS "adjusted", so the EPS table's row label changes; CLOUD needs its scope reading from
+  2012-10-30; look in the filings for any distribution, as Yahoo lists none (README, "ECL").
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (in progress)
