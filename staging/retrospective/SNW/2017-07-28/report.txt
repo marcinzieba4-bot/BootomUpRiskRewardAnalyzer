@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAN  ·  Sanofi  ·  €81.59  ·  RETROSPECTIVE as of 2017-07-28
+  Signal: ✕ AVOID   Ratio B: 2.82x   Adj gap: -0.92  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2017-07-28; latest print Q1 2017 (Apr 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, EUR bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals           €    31.8  €  31.8  €  33.1      +0.0      +1.3
+    +0.2% revenues in FY16
+  Vaccines                  €     5.0  €   5.0  €   5.2      +0.0      +0.2
+    +8.8% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    36.8  €  36.8  €  38.3      +0.0      +1.5
+  FY2017E = FY16 €33.82B × (1 + 8.6%: Q1 2017 sales growth ex-exchange, applied to the year); split pro rata to FY16 net sales by segment, growth at constant exchange rates (FY2016 20-F)
+  Q1 2017 (Apr 28): revenues €8.65B +11.1%; U.S. +3.0%; Europe +10.4%; gross margin 70.68% (+25.3bp);
+  pre-tax margin 18.94% (+561.7bp); EPS €4.52 vs €0.84
+  Net sales by region: U.S. €2,764M +3.0%, Europe €2,411M +10.4%, Emerging Markets €2,543M +11.3%, rest of the world €930M +14.9%, at constant exchange rates, as stated; Europe is Western and Eastern Europe without Russia, Ukraine, Georgia, Belarus, Armenia and Turkey; excluding exchange rates +8.6% (net sales +8.6% at constant exchange rates, as stated (+11.1% reported; IFRS EPS €4.52 includes €4,427M net income of the Animal Health business, its exchange gain included))
+  FY17 outlook (Q4 2016 release, Q1 2017 release): growth in business EPS stable to -3% (constant exchange rates) (Q1 2017 release: 'continues to expect 2017 Business EPS(2) to be stable to -3%(6) at CER'), shown only: that figure excludes amortization and impairment of intangible assets and restructuring costs, and the amortization recurs; no IFRS EPS or sales guide
+
+  FY2017E EPS check:  €36.8B × 16.8% pre-tax × (1−23.4%) ÷ 1.262B  =  €3.75  (FY2017E: the outlook is a growth rate of the company's business EPS only, FY16's IFRS €3.63 stands)
+  FY2019E BEAR check: €36.8B × 16.8% ÷ 1.250B  =  €3.79  (scenario €2.06)
+  FY2019E BULL check: €38.3B × 17.2% ÷ 1.250B  =  €4.04  (scenario €4.32)
+  Every 1pp of pre-tax margin ≈ €0.22 EPS ≈ €4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. sales growth                   -8.0%    ≥4.0%   ≥16.0%   ≥33.0%     +3.0%  ⚠ BEAR  █░░░
+  European sales growth               -6.0%    ≥1.0%    ≥8.0%   ≥12.0%    +10.4%  ▲ BULL  ███░
+  Net sales growth                    -4.0%    ≥4.0%   ≥12.0%   ≥87.0%    +11.1%  ◦ BASE  ██░░
+  Gross margin change               -1520.0bp  ≥-720.0bp  ≥80.0bp  ≥490.0bp   +25.3bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1230.0bp  ≥-590.0bp  ≥60.0bp  ≥710.0bp  +561.7bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.12 / 4.00  (back-solved from €82 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj -0.10  →  Adj composite 2.20  →  Gap -0.92  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 sales -0.7% (U.S. +5.1%, Europe +0.6%), Pharmaceuticals 86% of sales; Q1 gross margin 70.68% (+25.3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.5x FY17E vs a 18.1x 10-yr median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
+    +  Growth vs own history: no FY17 sales guide, Q1 2017 sales growth ex-exchange +8.6% vs a 3.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY16 year-end cash and cash equivalents €10.27B, FY16 free cash flow €5.75B, dividend €2.96 a year, €2,908M of treasury shares acquired in 2016  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. sales growth                    +3.0%     -8.0%  -11.0%  Generic entry as U.S. patents expire
+  European sales growth               +10.4%     -6.0%  -16.4%  Health-care cost controls and generics
+  Net sales growth                    +11.1%     -4.0%  -15.1%  Exclusivity losses outrun new products
+  Gross margin change                +25.3bp  -1520.0bp  -1545.3bp  Write-offs, mix and costs raise cost …
+  Pre-tax margin change             +561.7bp  -1230.0bp  -1791.7bp  Impairments, restructuring and fallin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€41  (model)  /  €24 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: U.S. sales growth went from +11.3% (Q4 2016) to +3.0% (Q1 2017);
+  the bear case needs U.S. exclusivity losses that European growth (+10.4% now)
+  and the cost base no longer absorb. Lost patent protection and generic entry on its major products drive the decline, by the
+  company's own risk factors; the bear needs newer products and vaccines to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.63  (FY2017E: the outlook is a growth rate of the company's business EPS only, FY16's IFRS €3.63 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2007 14.7x, 2008 12.9x, 2009 9.8x, 2010 10.7x, 2011 10.4x, 2012 14.5x, 2013 24.0x, 2014 21.0x, 2015 22.5x, 2016 18.5x, 2017 20.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €51/share
+  Current €82 vs Updated EPP €51:  +61%  ⚠ far above floor — large drawdown room
+  Bear €24 vs Updated EPP €51:  -53%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. sales growth                            4.0       +1.0   BASE floor (vs +3 now)
+  European sales growth                        1.0       -9.4   BASE floor (vs +10 now)
+  Net sales growth                             4.0       -7.1   BASE floor (vs +11 now)
+  Gross margin change                       -720.0     -745.3   BASE floor (vs +25 now)
+  Pre-tax margin change                     -590.0    -1151.7   BASE floor (vs +562 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.63 × (1+7.1%)² = €4.16
+  At 18x P/E (conservative):  €75/share
+  + Cumul. dividends (2yr):  +€6.10/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €75  (▼7 from €82)
+  Conservative total return:  -1% over 2yr  = -0%/yr
+
+  7.1% EPS growth is what is left once the premium multiple (22.5x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2019E EPS of €4.19,
+  i.e. 7.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €66.72  –  €92.97  (at 57th pct of range)
+  Annual dividend:      €2.96/share  (yield 3.6%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.62
+  1-sigma range (1yr):  €67  –  €96  (€82 ± 18%)
+  2-sigma range (1yr):  €53  –  €111
+  ────────────────────────────────────────────────────────────
+  Bear €24 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A pharmaceutical group with a 0.6 beta: the stock is +21% off its September
+  low while U.S. sales growth went from +11.3% (Q4 2016) to +3.0% (Q1 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.06  11.6x  €     24    15.5%      4.1%   +11.4pp  EPS -24.7%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        4.32  18.1x  €     78    54.1%     14.2%   +39.9pp  EPS +9.1%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 10-yr median
+  BULL        4.32  23.5x  €    102    25.6%     49.6%   -24.0pp  EPS +9.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.16  27.4x  €    141     4.8%     32.1%   -27.3pp  EPS +19.2%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €79  /  Market EV: €108  /  Current: €82
+  Conservative EV (2yr, ④): €75 + €6.10 divs = €81 total value
+  Downside (→ Bear €24): 70.6%   Upside (→ Bull €102): 25.0%   Ratio B 2.82x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €82 the market needs €108 in two years —
+  above the BULL case. That is a market composite of 3.12 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.82x     +61%    -0.92  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.53x     +61%    -0.29  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +61%    -1.46  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.42x     +61%    -0.82  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.57x     +61%    -1.02  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.82x     +61%    -0.62  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.82x     +32%    -0.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.82x     +61%    -0.58  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2017 print (end of July) — the next read on U.S. sales (+3.0% now) and the guide
+  (2) Gross margin — +25.3bp in Q1 2017: cost of sales against the mix lost to generics, what must hold if U.S. sales do not
+  (3) The FY17 outlook for business EPS: stable to -3% (constant exchange rates) (Q1 2017 release)
+  (4) Pre-tax margin — 18.94% in Q1 2017 (+561.7bp): where impairments and restructuring costs land
+  (5) Capital return at 22x — dividend €2.96 a year; €2,908M of treasury shares acquired in 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €51  |  ADD below ~€66  |  TRIM above €102
+════════════════════════════════════════════════════════════════════════
+

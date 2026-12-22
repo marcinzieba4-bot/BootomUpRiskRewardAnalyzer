@@ -7,8 +7,9 @@ does (a fact that changes nothing is 'inert').
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its stated U.S. growth lowered 5 points; each Q4 print's
 full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01; each outlook's quote is replaced; each dividend is set to
-9.99; each change of company name is replaced. PART=k/n runs every nth control (independent parts); for 2010-2013:
+9.99; each change of company name is replaced. PART=k/n runs every nth control (independent parts); for 2010-2013 and 2014-2017:
     PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
+    PART=0/4 python3 retro/generators/snw/controls_snw.py --from 2014-01-01 --to 2017-12-31 --start 2013-07-01 --end 2017-12-31
 """
 import argparse
 import contextlib

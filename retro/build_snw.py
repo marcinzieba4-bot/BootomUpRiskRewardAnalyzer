@@ -24,10 +24,15 @@ From 2010 (retro/README.md, "SNW 2010-2013"):
   - Sanofi from the filing of 2011-05-09 that announces the change of name ('company_names'), until a later vintage carries it,
   - from 2012-10-30 each vintage reads the live themes on its own 20-F's words ('theme_reads').
 
+From 2014 (retro/README.md, "SNW 2014-2017"):
+  - the history holds the ten fiscal years to the latest one, so a Q4 release's year beyond ten drops the earliest (the IBE rule),
+  - Europe again from the Q1 2016 release and the FY2016 20-F (Western and Eastern Europe without Russia, Turkey and neighbours),
+  - sales leave out Animal Health from the Q4 2015 release; EPS stays the total attributable to equity holders.
+
 Output goes to staging/retrospective/SNW until the series is added to the archive (--out archive/retrospective/SNW).
 
 Usage
-  python3 retro/build_snw.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_snw.py --weekly 2008-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SNW/20*/ --no-index
 """
 import argparse
@@ -125,8 +130,9 @@ def check_price_basis(facts, px):
 
 def check_price_basis_2010(facts, px, as_of):
     """(SNW 2010-2013) the same for every full year from 2009 that ended before AS_OF, on the 20-Fs already public."""
-    pb = facts.get("price_basis_2010_2013", {"yearly_high_low": {}, "sources": []})
-    for (y, want), sid in zip(pb["yearly_high_low"].items(), pb["sources"]):
+    none = {"yearly_high_low": {}, "sources": []}
+    pbs = [facts.get(k, none) for k in ("price_basis_2010_2013", "price_basis_2014_2017")]
+    for (y, want), sid in [z for pb in pbs for z in zip(pb["yearly_high_low"].items(), pb["sources"])]:
         if facts["sources"][sid]["published"] <= as_of:
             have = [max(v[0] for d, v in px.items() if d[:4] == y), min(v[1] for d, v in px.items() if d[:4] == y)]
             assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SAN.PA prices are not as traded", have, want)
@@ -190,6 +196,13 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_us_pct=a["us_pct"], prev_fy_eu_pct=a["eu_pct"], eu_label=a.get("eu_label", "Europe"),
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    # (SNW 2014-2017) the ten fiscal years to the latest one: a Q4 release's year beyond ten drops the earliest (the IBE, HON, UPS, WM and
+    # TMO rule); no date before 2015 holds more than ten years
+    while len(h["eps_normalized"]) > 10:
+        y0 = min(h["eps_normalized"], key=int)
+        for k in ("eps_normalized", "revenue_eur_b", "diluted_shares_m"):
+            h[k] = {y: v for y, v in h[k].items() if y != y0}
+        h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
