@@ -119,20 +119,36 @@ def check_print(p):
     r = p["raw"]
     m, m0 = (r["rev_m"] - r["cos_m"]) / r["rev_m"] * 100, (r["rev_prior_m"] - r["cos_prior_m"]) / r["rev_prior_m"] * 100
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
-    lc = r["lc_stated_pct"] if r["lc_stated_pct"] is not None else r["total_stated_pct"] - r["fx_points"]
+    lc = r["lc_stated_pct"] if r["lc_stated_pct"] is not None else r["total_stated_pct"] - (r["fx_points"] or 0.0)
+    if "us_stated_pct" in r:                       # the table's stated change (2008-2009, and from Q1 2011)
+        us, intl = r["us_stated_pct"], r["intl_stated_pct"]
+    elif "us_prior_m" in r:                        # (MRK 2010-2013) the 2010 quarters against the GAAP year-ago quarter, derived
+        us, intl = (round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1), round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1))
+    else:                                          # (MRK 2010-2013) Q4 2009: no GAAP split in the release (geo_later)
+        us = intl = None
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
-            "us_pct": r["us_stated_pct"], "intl_pct": r["intl_stated_pct"], "lc_pct": lc,
+            "us_pct": us, "intl_pct": intl, "lc_pct": lc,
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": r["diluted_shares_m"]}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and p[k] is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     # exhibit 99.2's table adds up (U.S. plus foreign is total sales, in whole millions; its change is stated in whole percent)
-    assert abs(r["us_m"] + r["intl_m"] - r["rev_m"]) <= 1.5, (p["quarter"], "U.S. + foreign")
+    if "us_m" in r:
+        assert abs(r["us_m"] + r["intl_m"] - r["rev_m"]) <= 1.5, (p["quarter"], "U.S. + foreign")
+    gl = p.get("geo_later")
+    if gl:      # (MRK 2010-2013) the later geography re-derives from its own figures
+        assert gl["us_pct"] == round((gl["us_m"] / gl["us_prior_m"] - 1) * 100, 1)
+        assert gl["intl_pct"] == round((gl["intl_m"] / gl["intl_prior_m"] - 1) * 100, 1)
+        assert abs(gl["us_m"] + gl["intl_m"] - r["rev_m"]) <= 1.5, (p["quarter"], "later U.S. + international")
     assert abs(p["sales_pct"] - r["total_stated_pct"]) <= 0.55, (p["quarter"], "stated growth")
 
 
 def geo(p, as_of):
-    """A print's company-wide U.S. and international sales growth (each release's sales summary states both)."""
+    """A print's company-wide U.S. and international sales growth (each release's sales summary states both; (MRK 2010-2013) the
+    Q4 2009 release prints no GAAP split, so n/r until the FY2009 10-K's revenues by area give it: geo_later)."""
+    gl = p.get("geo_later")
+    if gl and gl["published"] <= as_of:
+        return gl["us_pct"], gl["intl_pct"], gl["note"], gl["source"]
     return p["us_pct"], p["intl_pct"], p["geo_note"], None
 
 
@@ -143,6 +159,7 @@ def _src_of_note(facts, h):
         out.append("MK10")
     if "Full-Year 2008 Non-GAAP EPS" in h["normalization"]:
         out.append("MK15")
+    out += h.get("note_sources", [])         # (MRK 2010-2013) the Q4 releases whose reconciliations the excluded years' notes cite
     return out
 
 
@@ -174,6 +191,18 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, sid in list(v["eps_sources"].items()) + list(v["shares_sources"].items()):   # one basis with the 1999 split
             assert facts["sources"][sid]["published"] > max(BASIS_SPLITS), (y, sid, "a per-share fact on a pre-split basis")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    restated_ids = []
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:
+        # (MRK 2010-2013) a later filing that revises a print (the 8-K of 2013-02-19 for Q4 2012) replaces its figures from its own
+        # date (the JPM, SCHW and NFLX `restated` encoding)
+        for r in [r for r in p.get("restated", []) if r["published"] <= as_of]:
+            assert set(r) <= {"published", "source", "note", "raw", "pretax_margin", "pretax_margin_bp", "eps_q", "fy_actual"}, r
+            p["raw"] = {**p["raw"], **r.get("raw", {})}
+            p.update({k: v for k, v in r.items() if k in ("pretax_margin", "pretax_margin_bp", "eps_q")})
+            if r.get("fy_actual"):
+                p["fy_actual"] = {**p["fy_actual"], **r["fy_actual"]}
+            p["eps_note"] = f'{p["eps_note"]}; {r["note"]}'
+            restated_ids.append(r["source"])
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert not [s for s in facts.get("splits", []) if s["published"] <= as_of], \
@@ -202,6 +231,11 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):                        # the 10-K vintage, once out, wins
             y = str(a["fy"])
+            for ry, rr in a.get("restates", {}).items():   # (MRK 2010-2013) a year the Q4 release restates, from its date
+                if ry in h["eps_normalized"]:
+                    h["eps_normalized"] = {**h["eps_normalized"], ry: rr["eps"]}
+                    h["normalization"] = f'{h["normalization"]}; {rr["note"]}'
+
             if a.get("excluded"):    # a distorted latest year leaves alone with its own days (the NKE FY2018 rule)
                 h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded"]}
             else:
@@ -219,12 +253,19 @@ def build(as_of, facts, raw, spx, engine, out):
     # before it with it: the history (EPS, revenue, shares) and the P/E window start after it (the ACN FY02, PFE 2003 and ABT 2006
     # rule; MRK's 2007 from the Q4 2008 print)
     for y in sorted(int(k) for k in h.get("eps_excluded", {})):
-        if y < max(reported(h)):
+        # (MRK 2010-2013) only when a kept year follows it: otherwise starting the history after it would leave no year, so it stays
+        # a gap with its own days out of the window (the NKE 'would leave neither' note, the MU encoding; MRK's 2009 while 2010 is
+        # itself excluded); a cut drops the excluded years before it too
+        if y < max(reported(h)) and [k for k in h["eps_normalized"] if int(k) > y]:
             note = h["eps_excluded"].pop(str(y))
             cut = lambda d: {k: v for k, v in d.items() if int(k) > y}
+            earlier = {k: v for k, v in h.get("eps_excluded", {}).items() if int(k) < y}
+            for k in earlier:
+                h["eps_excluded"].pop(k)
             h.update(eps_normalized=cut(h["eps_normalized"]), revenue_usd_b=cut(h["revenue_usd_b"]),
                      diluted_shares_m=cut(h["diluted_shares_m"]), pe_window_start=f"{y + 1}-01-01",
-                     eps_first_excluded={str(y): note.split("; as the latest year")[0] + "; not the latest year once the Q4 print "
+                     eps_first_excluded={**h.get("eps_first_excluded", {}), **earlier,
+                                         str(y): note.split("; as the latest year")[0] + "; not the latest year once the Q4 print "
                                                  "adds the next, it takes the years before it, so the history and the P/E window "
                                                  f"start with {y + 1} (the ACN FY02 and PFE 2003 rule)"},
                      normalization=(f'{h["normalization"]}; from the Q4 print that adds FY{(y + 1) % 100:02d}, FY{y % 100:02d} '
@@ -248,7 +289,8 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
         assert set(g) <= {"fy", "published", "source", "doc", "eps_guide", "eps_quote", "eps_adj", "eps_adj_quote", "distorted",
-                          "withdrawn", "extra_sources"}, (g["doc"], "a guide field with no encoding yet")
+                          "withdrawn", "extra_sources", "one_off_test", "rev_quote", "rev_guide_usd_b", "rev_growth_lc", "rev_note",
+                          "rev_growth_nominal", "rev_fx_points", "rev_words"}, (g["doc"], "a guide field with no encoding yet")
     wd = [g for g in guides if "withdrawn" in g]
     live = [g for g in guides if not wd or g["published"] > wd[-1]["published"]]     # a withdrawal voids the earlier fields
     stated = lambda k: next((g for g in reversed(live) if k in g), None)
@@ -275,11 +317,38 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide in numbers (the outlook is words): {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} sales growth ex-exchange, applied to the year"
+    # (MRK 2010-2013) the revenue outlook, each from the latest guide that states one: FY2010 in dollars, read as growth on the last
+    # full year's sales in the history (the PFE, UNH, LLY and HON rule; Schering-Plough in it as published); FY2012-FY2013 'at or near'
+    # the last year's level at constant currency, read as 0% excluding exchange, then the 2013 updates' reported decline converted by
+    # their stated exchange points (the V rule); FY2011 in words, no field (the latest quarter stands)
+    gr = next((g for g in reversed(live) if "rev_guide_usd_b" in g or "rev_growth_lc" in g or "rev_words" in g), None)
+    rev_bit = None
+    if gr and "rev_guide_usd_b" in gr:
+        assert max(rev) == cur_fy - 1, (as_of, "a dollar revenue guide needs the last full year's sales")
+        fwd = [round((v / last_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide", f"{fy_now} guide", fy_now
+        fwd_kind = (f"fiscal-year revenue guide ${gr['rev_guide_usd_b'][0]:.1f}-{gr['rev_guide_usd_b'][1]:.1f}B on FY{(cur_fy - 1) % 100:02d}'s "
+                    f"${last_rev:.3f}B, Schering-Plough in it as published ({gr['doc']})")
+        fy_rev_b, fy_rev_label = sum(gr["rev_guide_usd_b"]) / 2, f"{fy_now} revenue guide midpoint"
+        rev_bit = (f"revenue ${gr['rev_guide_usd_b'][0]:.1f}-{gr['rev_guide_usd_b'][1]:.1f}B ({fwd[0]:+.1f}% to {fwd[1]:+.1f}% on "
+                   f"FY{(cur_fy - 1) % 100:02d}'s ${last_rev:.2f}B): '{gr['rev_quote']}'")
+    elif gr and "rev_growth_lc" in gr:
+        fwd = list(gr["rev_growth_lc"])
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide ex-exchange", f"{fy_now} guide", fy_now
+        fwd_kind = f"fiscal-year sales outlook: {gr['rev_note']} ({gr['doc']})"
+        fy_rev_b, fy_rev_label = last_rev * (1 + sum(fwd) / 200), f"{fy_now} sales outlook ex-exchange, applied to FY{(cur_fy - 1) % 100:02d}"
+        rev_bit = f"sales '{gr['rev_quote']}' ({gr['rev_note']})"
+    elif gr:
+        rev_bit = f"revenue in words only, no field (the latest quarter stands): '{gr['rev_words']}'"
     if guides:
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range in force"]) + \
                ([f"the company's non-GAAP EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes the restructuring costs "
-                 f"booked every year, {ga['doc']})"] if ga else []) + \
+                 f"booked every year, {ga['doc']})"] if ga and cur_fy < 2010 else []) + \
+               ([f"the company's non-GAAP EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also removes the recurring amortization of "
+                 f"acquired intangibles and the restructuring costs, {ga['doc']})"] if ga and cur_fy >= 2010 else []) + \
+               ([f"the GAAP range's one-off test: {ge['one_off_test']}"] if ge and ge.get("one_off_test") else []) + \
+               ([rev_bit] if rev_bit else []) + \
                ([f"GAAP range not used: {ge['distorted']}"] if bad_guide else []) + \
                ([f"withdrawn by the {wd[-1]['doc']}: {wd[-1]['withdrawn']}"] if wd else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
@@ -330,8 +399,16 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  company's own risk factors; the bear needs newer products and vaccines to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for Merck first", live)
+    # (MRK 2010-2013) CLOUD (live 2012-10-30) is read as out of scope (the fact sheet's theme_readings: its registered scope names no
+    # pharmaceutical business, and no Merck 10-K of FY2009-FY2012 contains the word cloud); from its live date the 'why' quotes every
+    # live theme's scope (the AMGN, LLY, NEM and ABT wording)
+    readings = facts.get("theme_readings", {})
+    assert all(k == "OFFSHORE" or k in readings for _, k, _ in live), (as_of, "a live theme needs its scope reading for Merck first", live)
     why = h["why"]
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, "
+                f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
     deal_src = []
     for d in [d for d in facts.get("pending_deals", []) if d["published"] <= as_of]:
         if not [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:   # pending until its completion is filed
@@ -361,7 +438,7 @@ def build(as_of, facts, raw, spx, engine, out):
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
            + [x["source"] for x in dists if x["effective"] <= as_of and window[0] < x["effective"]]
            + list(dict.fromkeys(_src_of_note(facts, h))) + deal_src
-           + [x for g in guides for x in g.get("extra_sources", [])])
+           + [x for g in guides for x in g.get("extra_sources", [])] + restated_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, MRK and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/MRK/history",
