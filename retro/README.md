@@ -72147,6 +72147,140 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ABT/FINDINGS.md`: hypotheses, never inputs.
 
+### ABT 2010-2013: four more vintages, the AbbVie separation, CLOUD read as out of scope
+
+Built in a new session (2026-12-21/22) on `claude/loving-albattani-a2z88z` at 07c8be3743 (103 tickers), as the coordinating session
+named it; nothing else was merged in. The 2008-2009 outcomes, `SERIES.md` and `FINDINGS.md` were not opened before this range's models
+were built, validated, committed and run through the firewall. PFE's, BMY's, LLY's, TMO's, SYK's, ISRG's, PG's, AMGN's, ADBE's and MA's
+sections were read for method encodings only, and the other tickers of this batch (ABBV, DHR, MRK, JNJ, BSX) are separate: AbbVie's own
+facts, prices and findings enter no ABT model. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 1800 <dir> --from 2010-03-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus the base's two
+python3 -I retro/generators/abt/gen_abt.py <dir>         # the 2008-2009 sheet (the base)
+python3 -I retro/generators/abt/gen_abt_1013.py <dir>    # appends 2010-2013 (--check compares, cutting the sheet back first)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abt_1013.json                     # 376/376
+python3 retro/build_abt.py --weekly 2008-01-01 2009-12-31                            # regression: the 105 models byte for byte
+python3 retro/build_abt.py --weekly 2010-01-04 2013-12-31                            # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/abt/controls_abt.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31
+python3 retro/generators/abt/sens_abt_1013.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-21 `www.sec.gov` and `data.sec.gov` served every document and the submissions index to `edgar.py`'s
+default generic client name ("BottomUpRetro research-bot"; the owner's email was not used), and Yahoo's chart API served the prices.
+Read: the earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02, exhibit 99.1: the sales summary, the consolidated statements of
+earnings for the quarter and the year to date or full year, the specified-items footnotes, the outlook paragraphs and the dividend
+sentences); Items 1, 1A, 5 and 6, the statements of earnings and cash flows and the segment and geographic notes of the FY2009-FY2012
+10-Ks; the FY2012 10-K/A (2013-03-27); and every other 8-K of January 2010 to December 2013 by its items and a guidance search of its
+exhibits (the Solvay closing of 2010-02-16, the Piramal agreement and closing, the Solvay restructuring 2.05 of 2010-09-21, the recall and
+withdrawal 8.01s of 2010, the separation announcement of 2011-10-25, the AbbVie distribution 8-K of 2012-11-28, the separation agreement
+of 2012-11-30, the completion 8-K of 2013-01-02, the pro forma 8-K of 2013-01-07 and the non-GAAP 2012 baseline 8-K of 2013-04-16, and
+the officer, by-law, debt and auditor 8-Ks): none states a guided EPS or sales number for a year beyond the releases' ranges. **Not
+read:** the 10-Qs beyond their listing, the proxy statements, the conference calls and slides (never filed), and the 10-Ks beyond the
+parts named. Sources `AB24`-`AB44`; each source's date is EDGAR's acceptance time.
+
+Decided on 2026-12-21, before any 2010-2013 model was built or any outcome computed:
+
+- **Four vintages,** the FY2009 (after the close of 2010-02-19, so 2010-02-22), FY2010 (2011-02-18), FY2011 (2012-02-21) and FY2012
+  (2013-02-15) 10-Ks, each year from the latest filing that reports it (Item 6's net sales and diluted EPS from continuing operations,
+  diluted shares from the statements of earnings, three years each); the history still starts with 2007, as 2006 keeps taking the years
+  before it. No year is restated (2007 $2.31, 2008 $3.03, 2009 $3.69, 2010 $2.96, 2011 $3.01, 2012 $3.72). The FY2009 and FY2010 10-Ks put
+  a footnote marker '1' after Item 6's 2006 column, dropped (asserted). The FY2012 10-K/A re-files the 10-K for the auditor's report
+  alone ("this Form 10-K/A amends and restates only the Report of Independent Registered Public Accounting Firm in Item 8"), so it is no
+  vintage (the NEM rule). Each Q4 print extends the history to its 10-K (FY2009 on 4 dates, FY2010 on 3, FY2011 on 4, FY2012 on 3).
+- **EPS stays GAAP diluted EPS from continuing operations,** as decided in 2008: the releases' ongoing EPS "excluding specified items"
+  still removes acquired in-process R&D, cost reduction, restructuring and integration costs, and from 2013 intangible amortization
+  ("These non-GAAP financial measures also exclude intangible amortization expense", the 8-K of 2013-04-16), all recurring; it is shown
+  only. **The one-off tests pass every year,** per share and after tax on each Q4 release's listed specified items: 2009 $3.69 against
+  $3.72 ($0.47 of charges, $0.44 of benefits: the TAP contingent liability derecognition and a patent settlement); 2010 $2.96 against $4.17
+  ($1.21 of charges, the Solvay and Piramal acquisition and restructuring costs above all); 2011 $3.01 against $4.66 ($2.02 of charges, the
+  $1.5 billion Depakote litigation reserve's $0.92 above all, $0.37 of tax benefits); 2012 $3.72 against $5.07 ($1.61 of charges, the
+  $0.54 debt extinguishment loss above all, $0.26 of tax benefits): each reported EPS over half the year without its items, each year's
+  benefits far under its income without them (`gen_abt_1013.py` asserts the footnote's per-share items sum to the gap).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint,** "projected earnings per share under GAAP" in every release (from 2013
+  "from continuing operations"), charges in as published: FY2010 $3.92-3.97 (Q4 2009), $3.79-3.84, $3.58-3.63, $2.92-2.94 (Q3 2010, with
+  the Solvay restructuring, the sibutramine impairment and the litigation reserve); FY2011 $3.76-3.86, $3.70-3.80, $3.98-4.08, $3.10-3.12
+  (Q3 2011, with the $1.5 billion litigation reserve); FY2012 $4.60-4.70, $4.48-4.58, $4.29-4.39, $3.83-3.85 (Q3 2012, with the debt
+  extinguishment costs); FY2013 $1.39-1.45 (the Q4 2012 release, the first figure for Abbott without AbbVie), confirmed in Q1 and Q2 2013,
+  then $1.46-1.52 (Q3 2013). Six ranges state that they leave out costs not yet quantified (the Solvay integration costs in 2010, the
+  separation and bond refinancing costs in 2012; `gaap_basis_note`): used as published, the GAAP figure the company printed (the LLY rule
+  of ranges used as published). The ongoing ranges ($4.20-4.25 to $1.98-2.04) and the quarter guides are shown only.
+- **Forward revenue growth.** No sales guide in numbers in any filing ("consistent with previous guidance" in the Q1 2013 release points
+  to the call, not filed), so BASE stays the latest quarter's operational sales growth as the release's sales summary states it. The
+  summary's columns are read from its header: the Q4 2009 release prints operational | foreign exchange | reported, the 2010 releases
+  reported | foreign exchange | operational, and from the Q1 2011 release one 'Total Sales' row (U.S. | Int'l | Total sales, U.S. % |
+  Int'l operational | Int'l reported | Total operational | Total reported); the Q4 2009 release's U.S. growth "—" is 0.0 (the UNP
+  dash rule). Still no margin guide in numbers, so no guided step.
+- **The AbbVie separation** (the research-based pharmaceuticals business; one AbbVie share for every Abbott share, record date
+  2012-12-12, paid 2013-01-01, AbbVie trading from 2013-01-02) is the second `distributions` record, from the 8-K of 2012-11-28 (after
+  the close, so 2012-11-29) that states its terms: Yahoo's 10000:4798 factor of 2013-01-02 is undone for the days before it, so every
+  price is as traded and the window's 2007-2012 days are priced with AbbVie (the Hospira, SO Mirant, OKE ONE Gas, WMB WPX, HON and EXC
+  reading). The history keeps AbbVie as every filing of the range publishes it (the FY2012 10-K reports 2012 with it; no GAAP filing to
+  2013-12-31 restates an earlier year without it: the 8-K of 2013-01-07 is pro forma and the 8-K of 2013-04-16 a non-GAAP 2012 baseline,
+  both unused), while from the Q4 2012 release the guides are Abbott's without it; so 2007-2012's days pair the price with AbbVie and the
+  EPS with it, 2013's days the price and the FY2013E guide without it. From the distribution the business line is the one the 8-K states
+  for Abbott after it ("diagnostics, medical devices, nutritionals and branded generic pharmaceuticals"), and the bear tail names AbbVie's
+  departure. The 2013 prints compare continuing operations with the year-ago quarter as each release restates it (no year-ago check).
+- **The 2013 statements** split the "Amortization of intangible assets" out of cost of products sold; as every earlier statement carried
+  it inside ("Intangible asset amortization is included in Cost of products sold in the consolidated statement of earnings.", FY2012
+  10-K), the gross margin signal adds it back (`cos_excl_amort_m`, `amort_m`; the builder asserts the sum).
+- **Dividends,** each quarterly rate from the first filing that states it: $0.44 (the Q1 2010 release), $0.48 (Q1 2011), $0.51 (Q1
+  2012), $0.14 (the Q4 2012 release, declared 2012-12-14 for Abbott after the separation; the FY2012 10-K's footnote too), and $0.22 from
+  the Q3 2013 release, which announces the increase with its payment and record dates ("Today Abbott is announcing an increase in the
+  company's quarterly common dividend to $0.22 per share from $0.14 per share"; read as the declared rate, decided here; as an intention,
+  0 classes).
+- **Live themes.** CLOUD (live 2012-10-30, scoped to on-premise hardware, storage, legacy databases and data-center outsourcing) is read
+  as out of scope: no FY2009-FY2012 Abbott 10-K contains the word cloud (asserted), and from its live date the "why" quotes every live
+  theme's scope (the AMGN, LLY and NEM wording). No 10-K calls the business cyclical (asserted): DURABLE. No anachronism added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** none refused; 52 dates (2010-01-28 to 2011-01-21) carry a false calendar-year warning,
+  the FY2009 tax rate 0.2013.
+- **Regression:** the 105 models of 2008-2009 rebuild byte for byte with the new builder and sheet.
+- **Controls** (`controls_abt.py`, in memory, 223 dates from 2009-10-01): each print's operational growth and quarter EPS, U.S. growth,
+  each Q4 print's full-year EPS, each vintage's last year, each GAAP EPS guide, each dividend rate and the distribution's business line:
+  62 controls, every one changes the first weekly date on or after its publication, none an earlier date, none inert.
+- **Leak scan:** 1 hit in 70,579 pairs, a coincidence (the 2011-06-03 close, $51.08, equals the Q1 2013 print's 51.08% gross margin);
+  positive control 209 of 209. **Forward references:** 0 in 62 facts. **Self-text scan:** 0 misses in 813 tokens against 130 dated
+  filings (its first run caught a rounded operating cash flow and a derived cost-of-sales sum in the notes; both now as filed).
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): 0 files changed and no
+  planted text at all 24 cutoffs (2010-01-27, every print, vintage and dividend date, CLOUD's 2012-10-30, the distribution's 2012-11-29
+  and 2013-01-02, and 2014-01-01: 108 to 314 dates each); the plants now include a print's 2013 cost lines and a later distribution's
+  business line. Both price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 121, RICH 73, FAIR 15 of 209 dates;** legacy tier BUY 113, AVOID 72, WATCHLIST 16, ACCUMULATE 8; robustness 8 of 8 on
+  171 dates (every CHEAP date and the 50 RICH dates of 2013), 3 to 7 of 8 on the 38 others.
+- **CHEAP on every date of 2010-01-08 to 2011-10-14** (12-18x the GAAP guide midpoints against a median of 17.3-18.2x on the 2007-2011
+  window), **RICH and FAIR from the Q3 2011 print to 2012-01-20** (17.1-17.5x FY11E $3.11, the guide carrying the $1.5 billion reserve),
+  **CHEAP again from the Q4 2011 print** (11.8-13.1x FY12E $4.65 and $4.53), **FAIR and RICH from 2012-07-19** (15-17x the lower FY12E
+  ranges, $3.84 with the debt extinguishment costs), **CHEAP on 2013-01-04, -11 and -18** (8.6x: the price without AbbVie against FY12E
+  with it, as no figure for Abbott without AbbVie was public before the Q4 2012 release; the HON 2026 reading), and **RICH on all 50 dates
+  from the Q4 2012 print** (23-25x FY13E $1.42-1.49 against a 17.4-17.6x median of the window's days with AbbVie).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; `sens_abt_1013.py`; no outcome
+consulted):
+- **the specified-items basis** (2007-2012 at the company's $2.84 to $5.07, the ongoing ranges as current-year EPS): 38 classes, 69 tiers
+  (22 RICH and 15 FAIR to CHEAP, 1 RICH to FAIR, 2011-10-20 to 2012-12-28); **the ongoing ranges alone:** 46 classes, 64 tiers (to
+  2013-10-11);
+- **BASE on reported sales growth** (exchange in): 11 classes (RICH to FAIR, 2011-10-20 to 2012-01-20);
+- **the AbbVie distribution read as a split** (Yahoo's adjusted closes): 3 classes (the January 2013 dates, CHEAP to RICH);
+- **a five-year P/E window:** 4 classes; **the $0.22 dividend read as an intention:** 0;
+- **every data signal at its BEAR value:** 28 classes; **at its XBULL value:** 19.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS rather than the ongoing figure (as decided in 2008; 38-46 classes, the batch's largest call, all from the Q3 2011 print);
+- the AbbVie separation as a distribution with the history kept as published, which makes the 3 dates before the Q4 2012 print CHEAP on
+  2012's EPS with AbbVie and every later 2013 date RICH against a window of days priced and earned with AbbVie (3 classes as a split; the
+  2013 RICH calls rest on the window, which no tested encoding moves);
+- the six GAAP ranges that leave out costs not yet quantified, used as published;
+- the Q3 2013 dividend announcement read as a declaration (0 classes);
+- the gross margin with the 2013 amortization added back (the signal's definition kept);
+- the frozen signals and rule-T thresholds of 2008, chosen by a builder who knows the later years;
+- DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2010-2013 section): hypotheses, never inputs.
+
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
 The BSX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

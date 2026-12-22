@@ -27,6 +27,13 @@ with 2007 (one year, then two: the bounds rule, through the engine's HON lines).
   - guided margin step: none (the gross margin and expense outlooks are words or on the specified-items basis); the margin signal
     takes the latest quarter's pre-tax margin change.
 
+2010-2013 (retro/README.md, "ABT 2010-2013"): four more vintages (the FY2009-FY2012 10-Ks; 2009-2012 pass the one-off test, so
+the history runs from 2007), the Q4 2009 to Q3 2013 prints (from Q1 2011 one 'Total Sales' row with the operational growth as stated;
+from Q1 2013 both quarters from continuing operations, cost of products sold the line excluding amortization plus the amortization),
+the GAAP EPS ranges of every release, CLOUD read as out of scope from its live date, and the AbbVie separation of 2013-01-02 as a
+second 'distributions' record (prices as traded, the history keeping AbbVie as each filing publishes it; from that date the business
+line is the one the distribution 8-K states for Abbott after it).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where
 it is the first trading day after it. Every earnings 8-K of Q3 2007 to Q3 2009 was accepted before the open, so each print's
 'published' date is its release day and the week's date the next trading day.
@@ -128,6 +135,9 @@ def check_print(p):
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": r["diluted_shares_m"]}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    if "cos_excl_amort_m" in r:   # (ABT 2010-2013) from 2013 the statement splits the amortization out of cost of products sold
+        assert abs(r["cos_excl_amort_m"] + r["amort_m"] - r["cos_m"]) < 1e-6 and \
+            abs(r["cos_excl_amort_prior_m"] + r["amort_prior_m"] - r["cos_prior_m"]) < 1e-6, (p["quarter"], "cost of products sold")
     # the sales summary adds up (U.S. plus international is total sales, as the statement of earnings prints it)
     assert abs(r["us_m"] + r["intl_m"] - r["rev_m"]) <= 1.5, (p["quarter"], "U.S. + international")
     assert abs(p["sales_pct"] - r["total_stated_pct"]) <= 0.15, (p["quarter"], "stated growth")
@@ -315,14 +325,26 @@ def build(as_of, facts, raw, spx, engine, out):
     ref = min(yr, key=lambda d: px[d][2])
 
     # ── era-dependent text, from facts only: no disruption theme has dated evidence on AS_OF ──
+    after = [x for x in dists if x["effective"] <= as_of and x.get("business_line_after")]
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Generic entry on its drugs (Depakote, Omnicef) and slower U.S. sales drive the decline, by the\n"
                 "  company's own account; the bear needs HUMIRA, devices and nutritionals to stop covering them.")
+    if after:   # (ABT 2010-2013) HUMIRA and the research-based drugs left with AbbVie on 2013-01-01
+        key_tail = ("Generic competition and pricing pressure on its branded generics drive the decline, by its 10-Ks'\n"
+                    "  risk factors; with AbbVie gone, the bear needs nutritionals, diagnostics and devices to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for Abbott first", live)
+    # (ABT 2010-2013) CLOUD (live 2012-10-30) is read as out of scope: its registered scope names no health care business, and no
+    # Abbott 10-K to the FY2012 one contains the word cloud (gen_abt_1013.py asserts it); from its live date the 'why' quotes every
+    # live theme's scope (the AMGN, LLY and NEM wording)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for Abbott first", live)
     why = h["why"]
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for a diversified health care company on this date (of the live "
+                f"themes, {scopes}: none names a health care business, and no Abbott 10-K to this date names cloud computing), so "
+                "the watch list is empty")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
@@ -337,6 +359,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
+    if after:   # (ABT 2010-2013) after the AbbVie separation the business line the distribution 8-K states for Abbott after it
+        h["business_line"] = after[-1]["business_line_after"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
@@ -362,6 +386,7 @@ def build(as_of, facts, raw, spx, engine, out):
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest segment: Pharmaceutical Products
     sw, gw_basis = "net sales", "net sales"
     lead = lead_v / sum(v for _, v, _ in groups) * 100
+    dist_note = "".join(f", the AbbVie factor before {x['effective']}" for x in dists if x["effective"] <= as_of and x.get("business_line_after"))
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -394,7 +419,7 @@ PIT_PROFILE = {{
 }}
 
 # ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
-CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded (Yahoo's adjusted close x{fx:g}, the Hospira factor undone before 2004-05-03)
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded (Yahoo's adjusted close x{fx:g}, the Hospira factor undone before 2004-05-03{dist_note})
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below

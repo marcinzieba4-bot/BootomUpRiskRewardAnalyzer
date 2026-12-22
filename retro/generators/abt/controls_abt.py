@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 Each print's sales growth ex-exchange is lowered by 3 points (with the raw figure it is derived from: the exchange points to 2008, the
 stated operational growth in 2009) and its quarter EPS raised by $0.01; each print's U.S. growth is lowered by 5 points (with its raw
 stated figure); each Q4 print's full-year EPS is raised by $0.10; each vintage's last kept year's EPS and revenue are raised; each
-fiscal-year GAAP EPS guide by $0.10; each dividend rate set to $0.99 a quarter.
+fiscal-year GAAP EPS guide by $0.10; each dividend rate set to $0.99 a quarter; (2010-2013) the AbbVie distribution's business
+line after it. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31.
 """
 import argparse
 import contextlib
@@ -88,6 +89,10 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"],
                    lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+for i, x in enumerate(facts0["distributions"]):     # (ABT 2010-2013) the AbbVie separation: its stated business line after it
+    if x.get("business_line_after") and a.frm <= x["effective"] <= a.to:
+        cs.append((f"distribution of {x['effective']}, business line after it", x["effective"],
+                   lambda f, i=i: f["distributions"][i].update(business_line_after="CONTROL")))
 try:
     base = build_all(facts0)
     bad = live = 0
