@@ -71645,6 +71645,169 @@ it has no encoding for, and any date after 2013-12-31 (`LAST_BUILT`). A 2014-201
 
 The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
+### ABBV 2014-2017: the Shire year excluded, a guide that fails the one-off test, Pharmacyclics and Stemcentrx
+
+```bash
+python3 retro/tools/edgar.py fetch 1551152 <dir> --from 2012-06-01 --to 2017-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-1 S-1/A
+python3 -I retro/generators/abbv/gen_abbv.py --filings <dir> --out <scratch>/base.json   # the 2008-2013 sheet, byte for byte
+python3 -I retro/generators/abbv/gen_abbv_1417.py --filings <dir>           # appends 2014-2017 (--check: reproduce the committed sheet)
+python3 -I retro/tools/verbatim.py <dir>/checklist_abbv_1417.json          # 356/356
+python3 retro/build_abbv.py --weekly 2008-01-01 2013-12-31                 # the regression: the 43 earlier models byte for byte
+python3 retro/build_abbv.py --weekly 2014-01-01 2017-12-31                 # 209 built, none refused
+python3 retro/build_abbv.py --gate-md                                      # GATE.md: 523 dates, 271 refused (all before 2013-03-15)
+python3 retro/generators/abbv/controls_abbv.py --from 2014-01-01 --to 2017-12-31 --facts-after 2013-12-31 --window 120
+python3 retro/generators/abbv/sens_abbv_1417.py <scratch>
+for c in 2014-01-31 2014-02-21 2014-06-23 2014-09-04 2014-10-31 2015-02-01 2015-05-26 2016-01-29 2016-06-01 2017-01-27 \
+         2017-10-27 2018-01-01; do python3 retro/tools/firewall.py $c ABBV; done
+```
+
+**What was built.** The coordinating session asked, for the owner, for the weekly dates from the week after 2013-12-31 to the end of
+2017 on the same rules, in a new session that did not open ABBV's 2008-2013 outcomes, SERIES.md or FINDINGS.md before this range's
+models were built and committed. **All 209 weekly dates, 2014-01-03 to 2017-12-29, pass the gate and are built**; none is refused.
+Yahoo still records no split or distribution for ABBV (its chart events hold dividends only), so the close is the price as traded;
+AbbVie Inc. and NYSE: ABBV on every date (no change of name or listing). The 2008-2013 models rebuild byte for byte with the extended
+builder (the regression), and the fact sheet's 2008-2013 part is asserted unchanged by the new generator.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-21 and
+2026-12-22 (no contact address; the owner's email was not used). Read by the session's model directly: the sixteen earnings releases
+from Q4 2013 to Q3 2017 (each key product sales table's total row, statement of earnings, reconciliation of specified items, outlook
+paragraph and, for the Q4 releases, the twelve-month reconciliation), the FY2013-FY2016 10-Ks (Item 6, the statements of earnings and
+cash flows, the MD&A's U.S. and international net revenues, the business, HUMIRA share and HUMIRA patent sentences, the risk-factor
+headings and the words each live theme names), the 10-Qs (the dividend and repurchase sentences) and every other 8-K of the range by
+its item text and exhibits. `gen_abbv_1417.py` reads each figure from its labelled row, computes every rate, margin and test, asserts
+every identity (each release's reconciliation sums, each 10-K's statements against its Item 6, the U.S. and international revenues
+against the total) and quotes 356 strings verbatim (356/356). Sources `ABBV7`-`ABBV37`. Decided on 2026-12-21 and 2026-12-22, before any
+outcome of this range was computed:
+
+- **Release timing.** Every release of the range was filed before the open (07:03-08:10 ET), so each print is public on its release
+  day; thirteen came on a Friday (their own week's date), three on a Thursday (the week's date is the Friday after them). Each 10-K was filed
+  during a Friday session (2014-02-21, 2015-02-20, 2016-02-19, 2017-02-17), so it dates its own week.
+- **A Q4 release's year extends the history until its 10-K** (`fy_actual`, the PM and WM encoding, new in `build_abbv.py`): the year's
+  GAAP EPS, net revenues, diluted shares and margins from the release's statement, 3 weeks each (2014-01-31, 2015-01-30, 2016-01-29,
+  2017-01-27 to the 10-K).
+- **EPS: GAAP diluted, each year from the latest 10-K that reports it**, as decided in 2013: Item 6 prints five years, so the years it
+  no longer prints are carried from the latest earlier vintage with their own source (`carried_from`, the AWK and PYPL encoding; 2008
+  from the FY2012 10-K, then 2009-2011); no year is restated (asserted). FY13 $2.56, FY15 $3.13, FY16 $3.63. The releases' adjusted EPS
+  ($3.14, $3.32, $4.29, $4.82) still removes intangible asset amortization, acquired IPR&D and collaboration payments, which recur, and
+  from 2016 the change in fair value of contingent consideration: shown only, as in 2013.
+- **The one-off tests now on after-tax amounts:** each Q4 release's twelve-month reconciliation states every specified item pre-tax and
+  after tax; the AAPL FY2002 test and its mirror run on the after-tax amounts of the items that are one-offs (separation costs,
+  restructuring, the Shire transaction costs and termination, the Branded Prescription Drug Fee's additional year, the Pharmacyclics and
+  Stemcentrx acquisition costs, legal reserves, the Venezuela devaluation, the Section 987 revaluation, milestone and prior-period royalty
+  revenue as benefits), the recurring ones left out (amortization, acquired IPR&D, R&D collaboration and milestone payments, the Calico
+  collaboration payments, read as acquired IPR&D is, and the contingent consideration's fair value change). The 2008-2012 tests had only
+  the 10-K's pre-tax amounts; read pre-tax, every verdict of this range is the same.
+- **FY2014 is excluded as distorted** (the batch's largest call): GAAP $1.10 against $1,774M of net earnings, with $2,354M of one-offs
+  after tax (the Shire transaction costs $1,802M, the break fee and the foreign currency positions among them; separation costs $385M;
+  the Branded Prescription Drug Fee's additional year and restructuring $167M; prior-period royalty revenue a $81M benefit). No filing
+  publishes the year excluding only them (the adjusted $3.32 also removes the recurring items), so from the Q4 2014 print FY2014 is
+  excluded as the latest year and then a gap ("ex-FY14"): its days leave the P/E window, and FY2015's GAAP guides stand on the 2015
+  days (the NKE FY2018, NEM 2011 and SYK 2014 encoding). FY2013, FY2015 and FY2016 pass both tests by far ($230M, $1,030M and $828M of
+  one-offs against $4,128M, $5,144M and $5,953M).
+- **Current-FY EPS: the latest fiscal-year GAAP range's midpoint**, as decided in 2013 (FY14E $2.68, FY15E $4.01, $3.67, $3.36, $3.17,
+  FY16E $4.55, $3.97, $3.87, $3.75, FY17E $4.60, $4.28), the GAAP ranges as published with their one-offs (the Q1 2015 range "excluding
+  certain transaction related costs to be quantified following the close of the Pharmacyclics acquisition" a range excluding only
+  one-offs, the ACN rule). New: **an 8-K's numeric revision of the year's GAAP range after the latest print replaces it** (`guides`): the
+  Item 7.01 releases of 2014-06-23 ($2.69-2.79) and 2014-09-03, after the close, so from 2014-09-04 ($2.11-2.21, the Calico and
+  Infinity upfront investments in); the Stemcentrx 8-K's revision is adjusted only (the Q1 2016 release, a day earlier, already holds both
+  ranges). New: **a GAAP range that fails the one-off test gives no field** (the SYK 2014 reading, `no_field`): the Q3 2014 release's
+  $1.15-1.17 excludes $2.10 a share, of which the recurring items the filings public that day state (the 9M14 reconciliation's
+  amortization, acquired IPR&D, R&D and Calico $0.46, the rest of the $0.47 Calico investment of the 8-K of 2014-09-03, $0.32, and a
+  quarter's amortization, $0.04) leave about $1.28 of one-offs against a $1.16 midpoint, so FY13's $2.56 stands on the 13 dates to the
+  Q4 2014 print (0 classes either way). Every other range's whole exclusion is under its midpoint, so each passes whatever it holds
+  (asserted). The Q3 2017 release's 2018 guide is adjusted only, never current in this range.
+- **BASE.** New: **the 2014 revenue guide in dollars** ("AbbVie expects 2014 revenue of approximately $19 billion, excluding any potential
+  revenue from the expected 2014 U.S. launch of our HCV therapy.", the Q4 2013 release, confirmed by the Q1 2014 release; the later 2014
+  outlooks keep the exclusion in words, so the figure stands) is read as growth on FY2013's $18.79B (+1.1%; the UNH, LLY and HON rule;
+  used as published, the potential HCV revenue out, the LLY Elanco reading) on the 52 dates of 2014-01-31 to 2015-01-23 (0 classes
+  either way). No other year is guided in numbers (the October 2015 long-term objectives were in a release that was not filed: never
+  read), so BASE is the latest quarter's net revenue growth excluding exchange ("operational", as each release states it) plus the net
+  share change, which now has AbbVie's own counts (1,604M in 2013, 1,610M, 1,637M with the Pharmacyclics shares, 1,631M after the 2015
+  and 2016 accelerated repurchases and the Stemcentrx shares; dilution read in BASE as published, the PYPL rule). From Q4 2014 the key
+  product table's total is "adjusted" in some quarters (milestone and prior-period royalty revenue out of U.S. and total net revenues, as
+  its note says); the U.S. and total growth are read on that basis as stated (`xc_note`). No margin step.
+- **Signals and thresholds unchanged** (rule T as frozen on 2013-03-15), each print against its year-ago quarter as the release shows it;
+  the GAAP margins carry the Shire, Calico, Pharmacyclics and Stemcentrx items as published (Q4 2014 an operating loss, -3,765bp; Q4
+  2015 +4,063bp against it).
+- **Deals** (`deals`, new): Shire (agreed 2014-07-18, terminated 2014-10-21, the AbbVie Private Limited successor never formed), text
+  only while pending; Pharmacyclics (agreed 2015-03-04, the 8-K after the close dated 2015-03-09; closed 2015-05-26) and Stemcentrx
+  (agreed 2016-04-25, the 8-K after the close dated 2016-05-02; closed 2016-06-01) in the figures as published from their close, pro
+  forma unused. The $5.0 billion and $3.8 billion accelerated repurchases (8-Ks of 2015-05-27 and 2016-06-02) and the $5 billion program of
+  2014-10-20 are text (`buyback_programs`); they reach BASE only through the diluted share counts.
+- **Dividends**, each rate from the first filing that states it as declared: $0.42 (the Q1 2014 release), $0.49 (Q3 2014 release),
+  $0.51 (Q1 2015 release), $0.57 (the Q3 2015 10-Q; the release does not state it), $0.64 (Q3 2016 release), $0.71 (Q3 2017 release,
+  payable February 2018).
+- **Durability and themes.** DURABLE, risk 2: no 10-K of the range contains "cyclical" (asserted). The "why" quotes each 10-K's own
+  business sentence, HUMIRA share ("HUMIRA accounted for approximately 57 percent of AbbVie's total sales in 2013." to 63% in 2016) and
+  HUMIRA patent sentence (the U.S. composition of matter patent expiring in December 2016, then "expired in December 2016"), and the
+  patent and biosimilar risk headings. ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and
+  CLOUD as live themes, each read on each 10-K's own words (`theme_reads`, text only): none names a pharmaceutical business, and no 10-K
+  of the range contains "cloud", "e-commerce", "online", "streaming", "climate", "greenhouse" or "petroleum" (asserted); the FY2016
+  10-K's one "oil" is "Due to oil market conditions in recent years, liquidity issues in certain countries may result in delays in the
+  collection of receivables." No registry theme covers patent expiries, generic entry or biosimilars, so the watch list stays empty.
+- **Adds nothing:** the Shire offer's 8-Ks and slides of June-July 2014 (Items 7.01 and 8.01, their figures the June guide's), the
+  financing 8-Ks (notes, credit agreements, the bridge facility), the officer, by-law, blackout and annual-meeting 8-Ks, the 8-K/As
+  (exhibits), and the 10-Qs beyond their dividend sentences (the releases are the prints).
+- **Names:** none added. The anachronism list's AbbVie names (Viekira, Venclexta, Stemcentrx, Mavyret) appear in no model before their
+  listed dates (`retro_tool run` passes on all 209).
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_abbv.py`, extended for the new kinds and with a `--window` so each control rebuilds the dates 120 days either
+  side of its fact): 128 controls, 0 failed; 5 inert (the closed and terminated deals' quotes, which the models name by status only, and
+  the FY2013 10-K's STREAMING and ENERGY_TRANSITION readings, superseded before those themes went live).
+- **Leak scans:** `forward_refs.py` 6, all the 10-Ks' own HUMIRA patent expiry dates (December 2016, April or October 2018); a first
+  draft's two text leaks were caught and fixed before any outcome (the FY2013 vintage's notes named FY2014's exclusion and the 2015-2016
+  acquisitions' shares; the one-off test's basis listed the Calico label, a later item, in FY2013's). `selftext.py` 4 misses, all the
+  computed $2,354M sum of FY2014's one-offs ("MD&A" and the theme key "ENERGY" allowed). `leak_scan.py` 12 hits, all a Q4 release's
+  full-year revenue printed before the 10-K that repeats it (the Q4 extension); positive control 209 of 209.
+- **Years after the as-of date:** 202 models carry a calendar-year warning, every one the filings' own dates (the HUMIRA patent expiries
+  in 2016 and 2018, the dividends payable in February 2015, 2017 and 2018); `retro_tool run` passes on all 209.
+- **Firewall** (after the validation outputs were committed, before any outcome): passes at the 12 cutoffs above. The gate test changes
+  no refusal or pass before any cutoff (318 to 522 weekly dates); the model test rebuilds the 47 to 252 models dated before each cutoff
+  with every kind of fact planted after it (now with a full year, a revenue guide and a pending deal) and every price times 10 from it:
+  0 files changed, 0 models contain planted text. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 84, FAIR 43, CHEAP 82 of 209 dates** (2014: RICH 52 of 52; 2015: FAIR 23, CHEAP 21, RICH 9; 2016: CHEAP 42, FAIR 6, RICH
+  4; 2017: RICH 19, CHEAP 19, FAIR 14); legacy tier AVOID 78, ACCUMULATE 50, BUY 45, WATCHLIST 36; robustness one class across all eight
+  variants on 130 of 209.
+- **The multiple.** The window is still the stock's own short life (1.0 to 5.0 years from 2013-01-02, less FY2014's days from 2015-01-30)
+  and its median stays 17-19x. In 2014 the price sits near the top of that range on the 2014 guides (FY14E $2.68, then FY13's $2.56 under
+  the no-field range); from the FY2015 guides ($4.01, falling to $3.17 as the Pharmacyclics costs enter) the same prices are 15-19x and
+  CHEAP or FAIR, and from Q3 2017 the price ($96.71 on 2017-12-29) is at the top of its range on FY17E $4.28.
+- **BASE** follows the operational growth: +1.1% (the 2014 revenue guide), then +8.9% to +26.2% in 2015-2016 with Imbruvica in, +6.9% to
+  +10.1% in 2017, less the dilution of 2015.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_abbv_1417.py`):
+- **every signal at its BEAR value:** 63 classes (FAIR to RICH 43, CHEAP to RICH 17, CHEAP to FAIR 3), 0 tiers; **at its XBULL value:**
+  34 classes, 0 tiers;
+- **the adjusted EPS guides as each year's field:** 56 classes (FAIR to CHEAP 41, RICH to CHEAP 11), 96 tiers;
+- **FY2014 kept at GAAP $1.10:** 49 classes (FAIR to CHEAP 38, RICH to CHEAP 8, RICH to FAIR 3), 82 tiers, all from 2015-01-30;
+- **BASE on reported growth (exchange in):** 24 classes, 39 tiers;
+- **no net share change in BASE:** 7 classes, 14 tiers;
+- **the Q3 2014 GAAP range used as published,** and **the 2014 revenue guide unused:** no class, no tier.
+
+Judgement calls that could carry hindsight:
+- FY2014 excluded as distorted on the Shire transaction costs (49 classes), and the Calico collaboration payments read as recurring like
+  acquired IPR&D (the verdict is the same either way);
+- the one-off tests on after-tax amounts where the releases state them (no verdict moves on pre-tax);
+- the Q3 2014 range given no field on an estimate of its one-offs built from the filings public that day (no class either way);
+- the 2014 revenue guide used as published without the potential HCV revenue (no class either way);
+- GAAP EPS and GAAP guides, the adjusted figures read as removing recurring amortization, IPR&D and collaboration payments (56 classes);
+- the U.S. and total growth of the "adjusted" key product tables read as stated;
+- DURABLE with HUMIRA at 57-63% of revenues and its U.S. compound patent expiring in the range, no registry theme covering biosimilars;
+- the signals and rule-T thresholds frozen in 2013 by a builder who knew 2013, unchanged here;
+- this batch was decided in a session that had read the 2008-2013 README section (its method decisions), not its outcomes or findings.
+
+**Ready to extend.** The sheet's lists stay in date order; the builder refuses a print or guide field, a restatement, guide words, an
+event, a change of name, a split or distribution and a live theme it has no encoding for, and any date after 2017-12-31 (`LAST_BUILT`). A
+2018-2021 batch starts with the Q4 2017 release of 2018-01-26 (FY2017 GAAP EPS with the Tax Act's charge, the first test of that year,
+and its 2018 guidance, adjusted only so far) and the FY2017 10-K; EV and CRYPTO go live in 2020 and need their readings.
+
+The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 

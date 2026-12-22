@@ -4325,7 +4325,11 @@ touching either directory.
   2011 $2.03 would admit the 10, the owner's call); GAAP EPS, as the adjusted EPS removes recurring amortization and IPR&D (shown only);
   FY12's $3.35, then the GAAP guide midpoints ($2.71, $2.69, $2.55); BASE the operational growth, no buyback, no margin step; DURABLE, no
   theme in scope; RICH and AVOID on all 43 dates (the window is the stock's first year); no tested encoding moves a class; ABT, DHR, MRK,
-  JNJ and BSX are separate (retro/README.md, "ABBV").
+  JNJ and BSX are separate (retro/README.md, "ABBV"). From 2014: 209 dates, 2014-01-03 to 2017-12-29, none refused; GAAP EPS still (FY13
+  $2.56, FY15 $3.13, FY16 $3.63), FY2014 ($1.10) excluded by the AAPL test on the Shire costs after tax ("ex-FY14"; kept, 49 classes); each
+  Q4 release's year until its 10-K; the GAAP ranges as published, two 8-K revisions, the Q3 2014 range no field (it fails the test); the
+  2014 $19B revenue guide BASE; Pharmacyclics and Stemcentrx as published; RICH 84, FAIR 43, CHEAP 82; built in a new session without
+  opening the 2013 outcomes or findings (retro/README.md, "ABBV 2014-2017").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

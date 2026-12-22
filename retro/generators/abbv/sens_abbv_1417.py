@@ -108,7 +108,8 @@ V["the 2014 revenue guide unused"] = (f, engine0)
 # no net share change in BASE (one share count only)
 f = copy.deepcopy(facts0)
 for v in f["history_vintages"]:
-    v["diluted_shares_m"] = {k: s for k, s in v["diluted_shares_m"].items() if k == "2013"}
+    if "diluted_shares_m" in v:
+        v["diluted_shares_m"] = {k: s for k, s in v["diluted_shares_m"].items() if k == "2013"}
 for p in f["prints"]:
     if p.get("fy_actual"):
         p["fy_actual"]["diluted_shares_m"] = 1604.0
