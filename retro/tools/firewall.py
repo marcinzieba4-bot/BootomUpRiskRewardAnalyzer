@@ -39,6 +39,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 UNH          # the UNH series (UnitedHealth Group) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ECL          # the ECL series (Ecolab Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 ECL          # its 2010-2013 dates (cutoffs at each kind of fact of the range)
+    python3 retro/tools/firewall.py 2018-01-01 ECL          # its 2014-2017 dates (cutoffs at each kind of fact and at each new theme)
     python3 retro/tools/firewall.py 2009-01-01 CRM          # the CRM series (salesforce.com) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SCHW         # the SCHW series (The Charles Schwab Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NEE          # the NEE series (FPL Group, FPL) in staging/retrospective
@@ -5906,7 +5907,8 @@ try:
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
         v["shares_published"]["2099"] = later
         # (ECL 2010-2013) planted texts and growth note on the vintage, a pro forma base for every year's print, a later dividend 8-K
-        v.update(trade="PLANTED", key_buyers="PLANTED", cloud_note="PLANTED", fc_growth_note="PLANTED")
+        v.update(trade="PLANTED", key_buyers="PLANTED", cloud_note="PLANTED", fc_growth_note="PLANTED",
+                 retail_note="PLANTED", energy_note="PLANTED")     # (ECL 2014-2017) the readings of the later themes
         last["fy_actual"]["fc_growth_note"] = "PLANTED"
         last["pf_base"] = {"fy": last["fy_actual"]["fy"], "rev_b": 0.01, "source": last["source"], "note": "PLANTED", "row": "PLANTED"}
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
