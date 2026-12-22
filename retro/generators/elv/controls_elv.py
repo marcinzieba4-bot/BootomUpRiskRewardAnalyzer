@@ -8,8 +8,9 @@ after it changes (a fact that changes nothing is 'inert').
 Each print's operating revenue is raised 10% with its operating gain and every derived field re-derived (a Q4 print's full-year operating
 revenue +0.5 and EPS +0.01 too); each vintage's last-year operating revenue and EPS are raised; each guide's EPS range is raised $0.05 and,
 as a separate control, its operating revenue 1%. (2010-2013) A guide with a one-sided EPS bound or words only has that text altered, and
-each dividend rate is raised $0.20. The controls run in parallel, each in its own scratch folder.
+each dividend rate is raised $0.20. (2014-2017) A change of name and each deal's state are altered too. The controls run in parallel, each in its own scratch folder.
     python3 retro/generators/elv/controls_elv.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
+    python3 retro/generators/elv/controls_elv.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
 """
 import argparse
 import contextlib
@@ -92,6 +93,14 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend rate ${d['annual']:.2f} +$0.20", d["published"], lambda f, i=i: f["dividends"][i].update(annual=f["dividends"][i]["annual"] + 0.2)))
+
+for i, n in enumerate(facts0.get("company_names", [])):     # (2014-2017)
+    if inside(n):
+        cs.append((f"change of name to {n['name']}, name and symbol altered", n["published"],
+                   lambda f, i=i: f["company_names"][i].update(name="ALTERED", symbol="ALT")))
+for i, x in enumerate(facts0.get("deals", [])):
+    if inside(x):
+        cs.append((f"deal {x['deal']}, its state altered", x["published"], lambda f, i=i: f["deals"][i].update(note="ALTERED")))
 
 
 def run(j):

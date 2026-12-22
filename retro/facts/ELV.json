@@ -358,6 +358,279 @@
    "title": "WellPoint, Inc. 8-K revising the FY2013 guidance (Items 7.01 and 8.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312513331701/0001193125-13-331701.txt",
    "supports": "the FY2013 guide"
+  },
+  "EL52": {
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-20 14:47 ET, during the session",
+   "title": "WellPoint, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603914000003/0001156039-14-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL53": {
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 13:20 ET, during the session",
+   "title": "Anthem, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603915000003/0001156039-15-000003.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL54": {
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 10:48 ET, during the session",
+   "title": "Anthem, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603916000018/0001156039-16-000018.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL55": {
+   "published": "2017-02-22",
+   "filed": "accepted 2017-02-22 13:09 ET, during the session",
+   "title": "Anthem, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603917000002/0001156039-17-000002.txt",
+   "supports": "statements of income, selected financial data, segments, Items 1, 1A and 5; history vintage"
+  },
+  "EL56": {
+   "published": "2014-01-29",
+   "filed": "accepted 2014-01-29 06:15 ET, before the open",
+   "title": "WellPoint, Inc. Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514025245/0001193125-14-025245.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL57": {
+   "published": "2014-04-30",
+   "filed": "accepted 2014-04-30 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q1 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514168859/0001193125-14-168859.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL58": {
+   "published": "2014-07-30",
+   "filed": "accepted 2014-07-30 06:09 ET, before the open",
+   "title": "WellPoint, Inc. Q2 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514285569/0001193125-14-285569.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL59": {
+   "published": "2014-10-29",
+   "filed": "accepted 2014-10-29 06:16 ET, before the open",
+   "title": "WellPoint, Inc. Q3 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514385958/0001193125-14-385958.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL60": {
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 06:13 ET, before the open",
+   "title": "Anthem, Inc. Q4 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515022519/0001193125-15-022519.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL61": {
+   "published": "2015-04-29",
+   "filed": "accepted 2015-04-29 06:08 ET, before the open",
+   "title": "Anthem, Inc. Q1 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515154234/0001193125-15-154234.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL62": {
+   "published": "2015-07-29",
+   "filed": "accepted 2015-07-29 06:07 ET, before the open",
+   "title": "Anthem, Inc. Q2 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515266931/0001193125-15-266931.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL63": {
+   "published": "2015-10-28",
+   "filed": "accepted 2015-10-28 06:06 ET, before the open",
+   "title": "Anthem, Inc. Q3 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515355329/0001193125-15-355329.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL64": {
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 06:07 ET, before the open",
+   "title": "Anthem, Inc. Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516438986/0001193125-16-438986.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL65": {
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 06:11 ET, before the open",
+   "title": "Anthem, Inc. Q1 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516557495/0001193125-16-557495.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL66": {
+   "published": "2016-07-27",
+   "filed": "accepted 2016-07-27 06:07 ET, before the open",
+   "title": "Anthem, Inc. Q2 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516659014/0001193125-16-659014.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL67": {
+   "published": "2016-11-02",
+   "filed": "accepted 2016-11-02 06:11 ET, before the open",
+   "title": "Anthem, Inc. Q3 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516756099/0001193125-16-756099.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL68": {
+   "published": "2017-02-01",
+   "filed": "accepted 2017-02-01 06:06 ET, before the open",
+   "title": "Anthem, Inc. Q4 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517026526/0001193125-17-026526.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL69": {
+   "published": "2017-04-26",
+   "filed": "accepted 2017-04-26 06:08 ET, before the open",
+   "title": "Anthem, Inc. Q1 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517137799/0001193125-17-137799.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL70": {
+   "published": "2017-07-26",
+   "filed": "accepted 2017-07-26 06:05 ET, before the open",
+   "title": "Anthem, Inc. Q2 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517235594/0001193125-17-235594.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL71": {
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 06:06 ET, before the open",
+   "title": "Anthem, Inc. Q3 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517318390/0001193125-17-318390.txt",
+   "supports": "the quarter's statement of income, the outlook"
+  },
+  "EL72": {
+   "published": "2014-01-08",
+   "filed": "accepted 2014-01-07 17:07 ET, after the close: counts from 2014-01-08",
+   "title": "WellPoint, Inc. 8-K on the 1-800 CONTACTS impairment (Items 2.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514004278/0001193125-14-004278.txt",
+   "supports": "the FY2013 guide"
+  },
+  "EL73": {
+   "published": "2014-01-14",
+   "filed": "accepted 2014-01-13 17:00 ET, after the close: counts from 2014-01-14",
+   "title": "WellPoint, Inc. 8-K on the preliminary 2013 result (Items 2.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514009489/0001193125-14-009489.txt",
+   "supports": "the FY2013 guide"
+  },
+  "EL74": {
+   "published": "2014-03-21",
+   "filed": "accepted 2014-03-21 06:06 ET, before the open",
+   "title": "WellPoint, Inc. 2014 investor conference release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514109022/0001193125-14-109022.txt",
+   "supports": "the FY2014 guide"
+  },
+  "EL75": {
+   "published": "2014-08-13",
+   "filed": "accepted 2014-08-12 16:26 ET, after the close: counts from 2014-08-13",
+   "title": "WellPoint, Inc. 8-K on the debt refinancing (Items 7.01 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514306698/0001193125-14-306698.txt",
+   "supports": "the FY2014 guide"
+  },
+  "EL76": {
+   "published": "2015-01-13",
+   "filed": "accepted 2015-01-13 08:15 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the preliminary 2014 result (Items 2.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515008817/0001193125-15-008817.txt",
+   "supports": "the FY2014 guide"
+  },
+  "EL77": {
+   "published": "2015-07-24",
+   "filed": "accepted 2015-07-24 06:20 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the Cigna merger agreement and the FY2015 outlook (Items 2.02, 7.01 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515261907/0001193125-15-261907.txt",
+   "supports": "the FY2015 guide; the agreement"
+  },
+  "EL78": {
+   "published": "2016-01-12",
+   "filed": "accepted 2016-01-12 06:07 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the preliminary 2015 result (Items 2.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516427226/0001193125-16-427226.txt",
+   "supports": "the FY2015 guide"
+  },
+  "EL79": {
+   "published": "2017-01-10",
+   "filed": "accepted 2017-01-10 06:05 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the preliminary 2016 result (Items 2.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517006246/0001193125-17-006246.txt",
+   "supports": "the FY2016 guide"
+  },
+  "EL80": {
+   "published": "2014-12-03",
+   "filed": "accepted 2014-12-02 16:17 ET, after the close: counts from 2014-12-03",
+   "title": "Anthem, Inc. 8-K on the change of name to Anthem, Inc. (Items 5.02 and 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514430982/0001193125-14-430982.txt",
+   "supports": "the new name, effective 2014-12-02"
+  },
+  "EL81": {
+   "published": "2014-09-23",
+   "filed": "accepted 2014-09-23 07:30 ET, before the open",
+   "title": "WellPoint, Inc. 2014 special meeting proxy statement (DEF 14A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514349184/0001193125-14-349184.txt",
+   "supports": "the new NYSE symbol, at the change of name"
+  },
+  "EL82": {
+   "published": "2014-12-22",
+   "filed": "accepted 2014-12-22 06:08 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the Simply Healthcare agreement (Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312514449428/0001193125-14-449428.txt",
+   "supports": "the Simply Healthcare deal"
+  },
+  "EL83": {
+   "published": "2015-06-22",
+   "filed": "accepted 2015-06-22 09:32 ET, during the session",
+   "title": "Anthem, Inc. 8-K on the proposal to Cigna (Items 7.01 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515229740/0001193125-15-229740.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL84": {
+   "published": "2015-12-03",
+   "filed": "accepted 2015-12-03 12:51 ET, during the session",
+   "title": "Anthem, Inc. 8-K on the vote on the Cigna merger (Items 5.07 and 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312515394038/0001193125-15-394038.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL85": {
+   "published": "2016-07-21",
+   "filed": "accepted 2016-07-21 10:37 ET, during the session",
+   "title": "Anthem, Inc. 8-K on the antitrust suit against the Cigna merger (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312516653206/0001193125-16-653206.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL86": {
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 06:09 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the District Court's ruling on the Cigna merger (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517035280/0001193125-17-035280.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL87": {
+   "published": "2017-02-15",
+   "filed": "accepted 2017-02-15 06:09 ET, before the open",
+   "title": "Anthem, Inc. 8-K on the suit against Cigna (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517044351/0001193125-17-044351.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL88": {
+   "published": "2017-05-01",
+   "filed": "accepted 2017-04-28 16:52 ET, after the close: counts from 2017-05-01",
+   "title": "Anthem, Inc. 8-K on the Court of Appeals' ruling on the Cigna merger (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517148549/0001193125-17-148549.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL89": {
+   "published": "2017-05-12",
+   "filed": "accepted 2017-05-12 12:31 ET, during the session",
+   "title": "Anthem, Inc. 8-K terminating the Cigna merger agreement (Items 1.02 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312517168291/0001193125-17-168291.txt",
+   "supports": "the state of the Cigna deal"
+  },
+  "EL90": {
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 12:18 ET, during the session",
+   "title": "Anthem, Inc. Q3 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603917000013/0001156039-17-000013.txt",
+   "supports": "the pending America's 1st Choice and HealthSun acquisitions"
   }
  },
  "history_vintages": [
@@ -1408,6 +1681,636 @@
    "cash_inv_b": 22.474,
    "cfo_b": 2.7446,
    "debt_to_cap": 38.6
+  },
+  {
+   "published": "2014-02-20",
+   "sources": [
+    "EL6",
+    "EL7",
+    "EL8",
+    "EL25",
+    "EL26",
+    "EL27",
+    "EL28",
+    "EL52"
+   ],
+   "fy_label": "FY13",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 35.7 million medical members through our affiliated health plans and more than 67.8 million individuals through all subsidiaries as of December 31, 2013.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'",
+   "eps_normalized": {
+    "2004": 3.05,
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25,
+    "2012": 8.17,
+    "2013": 8.67
+   },
+   "eps_sources": {
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL52",
+    "2011": "EL52",
+    "2012": "EL52",
+    "2013": "EL52"
+   },
+   "eps_published": {
+    "2004": "2009-02-19",
+    "2005": "2010-02-18",
+    "2006": "2011-02-18",
+    "2007": "2012-02-23",
+    "2008": "2013-02-22",
+    "2009": "2014-02-20",
+    "2010": "2014-02-20",
+    "2011": "2014-02-20",
+    "2012": "2014-02-20",
+    "2013": "2014-02-20"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2004": 20.3983,
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652,
+    "2012": 60.514,
+    "2013": 70.1914
+   },
+   "revenue_sources": {
+    "2004": "EL8",
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL52",
+    "2011": "EL52",
+    "2012": "EL52",
+    "2013": "EL52"
+   },
+   "diluted_shares_m": {
+    "2004": 314.6,
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1,
+    "2012": 324.8,
+    "2013": 303.8
+   },
+   "shares_sources": {
+    "2004": "EL6",
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL28",
+    "2011": "EL52",
+    "2012": "EL52",
+    "2013": "EL52"
+   },
+   "shares_published": {
+    "2004": "2007-02-27",
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2013-02-22",
+    "2011": "2014-02-20",
+    "2012": "2014-02-20",
+    "2013": "2014-02-20"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2013 $8.20, 2012 $8.18); 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 1.75,
+   "dividend_note": "$1.75 a year: 'On January 28, 2014, our Board of Directors declared a quarterly cash dividend to shareholders of $0.4375 per share.' (FY13 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     38.7901,
+     -0.2
+    ],
+    [
+     "Government Business",
+     31.3667,
+     45.0
+    ],
+    [
+     "Other",
+     0.0346,
+     -2.3
+    ]
+   ],
+   "groups_basis": "FY13 operating revenue (FY13 growth)",
+   "company": "WellPoint, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "WLP",
+   "listing_quote": "under the symbol “WLP",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 5.7,
+   "prev_fy_op_margin_note": "operating gain $4,001.4M / operating revenue $70,191.4M (FY2013 10-K)",
+   "prev_fy_pretax_margin": 5.47,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,840.2M / operating revenue $70,191.4M (FY2013 10-K)",
+   "prev_fy_ber": 85.05,
+   "prev_fy_sgar": 14.18,
+   "prev_fy_sales_growth": 16.0,
+   "prev_fy_premium_growth": 17.0,
+   "tax_rate": 0.314,
+   "tax_note": "tax $1,205.9M on pre-tax $3,840.2M (FY2013 10-K)",
+   "cash_inv_b": 22.3959,
+   "cfo_b": 3.0523,
+   "debt_to_cap": 36.9
+  },
+  {
+   "published": "2015-02-24",
+   "sources": [
+    "EL7",
+    "EL8",
+    "EL25",
+    "EL26",
+    "EL27",
+    "EL28",
+    "EL52",
+    "EL53"
+   ],
+   "fy_label": "FY14",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 37.5 million medical members through our affiliated health plans as of December 31, 2014.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through underwriting criteria, medical management, product design and negotiation of favorable provider contracts.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'",
+   "eps_normalized": {
+    "2005": 3.94,
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25,
+    "2012": 8.17,
+    "2013": 8.67,
+    "2014": 8.96
+   },
+   "eps_sources": {
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL53",
+    "2012": "EL53",
+    "2013": "EL53",
+    "2014": "EL53"
+   },
+   "eps_published": {
+    "2005": "2010-02-18",
+    "2006": "2011-02-18",
+    "2007": "2012-02-23",
+    "2008": "2013-02-22",
+    "2009": "2014-02-20",
+    "2010": "2015-02-24",
+    "2011": "2015-02-24",
+    "2012": "2015-02-24",
+    "2013": "2015-02-24",
+    "2014": "2015-02-24"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2005": 43.9943,
+    "2006": 56.1798,
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652,
+    "2012": 60.514,
+    "2013": 70.1914,
+    "2014": 73.0217
+   },
+   "revenue_sources": {
+    "2005": "EL25",
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL53",
+    "2012": "EL53",
+    "2013": "EL53",
+    "2014": "EL53"
+   },
+   "diluted_shares_m": {
+    "2005": 625.8,
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1,
+    "2012": 324.8,
+    "2013": 303.8,
+    "2014": 285.9
+   },
+   "shares_sources": {
+    "2005": "EL7",
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL28",
+    "2011": "EL52",
+    "2012": "EL53",
+    "2013": "EL53",
+    "2014": "EL53"
+   },
+   "shares_published": {
+    "2005": "2008-02-22",
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2013-02-22",
+    "2011": "2014-02-20",
+    "2012": "2015-02-24",
+    "2013": "2015-02-24",
+    "2014": "2015-02-24"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2013 $8.20, 2014 $8.99, 2012 $8.18); 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 2.5,
+   "dividend_note": "$2.50 a year: 'On January 27, 2015, our Board of Directors declared a quarterly cash dividend to shareholders of $0.6250 per share.' (FY14 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     39.1996,
+     -0.5
+    ],
+    [
+     "Government Business",
+     33.7964,
+     9.9
+    ],
+    [
+     "Other",
+     0.0257,
+     -25.7
+    ]
+   ],
+   "groups_basis": "FY14 operating revenue (FY14 growth)",
+   "company": "Anthem, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ANTM",
+   "listing_quote": "under the symbol “ANTM",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 6.05,
+   "prev_fy_op_margin_note": "operating gain $4,418.4M / operating revenue $73,021.7M (FY2014 10-K)",
+   "prev_fy_pretax_margin": 5.98,
+   "prev_fy_pretax_margin_note": "income before income taxes $4,368.1M / operating revenue $73,021.7M (FY2014 10-K)",
+   "prev_fy_ber": 83.13,
+   "prev_fy_sgar": 16.09,
+   "prev_fy_sales_growth": 4.0,
+   "prev_fy_premium_growth": 3.4,
+   "tax_rate": 0.4139,
+   "tax_note": "tax $1,808.0M on pre-tax $4,368.1M (FY2014 10-K)",
+   "cash_inv_b": 23.7777,
+   "cfo_b": 3.3693,
+   "debt_to_cap": 38.5
+  },
+  {
+   "published": "2016-02-19",
+   "sources": [
+    "EL8",
+    "EL25",
+    "EL26",
+    "EL27",
+    "EL28",
+    "EL52",
+    "EL53",
+    "EL54"
+   ],
+   "fy_label": "FY15",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in terms of medical membership in the United States, serving 38.6 million medical members through our affiliated health plans as of December 31, 2015.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'",
+   "eps_normalized": {
+    "2006": 4.82,
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25,
+    "2012": 8.17,
+    "2013": 8.67,
+    "2014": 8.96,
+    "2015": 9.38
+   },
+   "eps_sources": {
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL54",
+    "2012": "EL54",
+    "2013": "EL54",
+    "2014": "EL54",
+    "2015": "EL54"
+   },
+   "eps_published": {
+    "2006": "2011-02-18",
+    "2007": "2012-02-23",
+    "2008": "2013-02-22",
+    "2009": "2014-02-20",
+    "2010": "2015-02-24",
+    "2011": "2016-02-19",
+    "2012": "2016-02-19",
+    "2013": "2016-02-19",
+    "2014": "2016-02-19",
+    "2015": "2016-02-19"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2006": 56.1798,
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652,
+    "2012": 60.514,
+    "2013": 70.1914,
+    "2014": 73.0217,
+    "2015": 78.4048
+   },
+   "revenue_sources": {
+    "2006": "EL26",
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL54",
+    "2012": "EL54",
+    "2013": "EL54",
+    "2014": "EL54",
+    "2015": "EL54"
+   },
+   "diluted_shares_m": {
+    "2006": 642.1,
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1,
+    "2012": 324.8,
+    "2013": 303.8,
+    "2014": 285.9,
+    "2015": 272.9
+   },
+   "shares_sources": {
+    "2006": "EL8",
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL28",
+    "2011": "EL52",
+    "2012": "EL53",
+    "2013": "EL54",
+    "2014": "EL54",
+    "2015": "EL54"
+   },
+   "shares_published": {
+    "2006": "2009-02-19",
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2013-02-22",
+    "2011": "2014-02-20",
+    "2012": "2015-02-24",
+    "2013": "2016-02-19",
+    "2014": "2016-02-19",
+    "2015": "2016-02-19"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2013 $8.20, 2014 $8.99, 2012 $8.18); 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 2.6,
+   "dividend_note": "$2.60 a year: 'On February 18, 2016, our Board of Directors declared a quarterly cash dividend to shareholders of $0.6500 per share.' (FY15 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     37.5708,
+     -4.2
+    ],
+    [
+     "Government Business",
+     40.813,
+     20.8
+    ],
+    [
+     "Other",
+     0.021,
+     -18.3
+    ]
+   ],
+   "groups_basis": "FY15 operating revenue (FY15 growth)",
+   "company": "Anthem, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ANTM",
+   "listing_quote": "under the symbol “ANTM",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 6.06,
+   "prev_fy_op_margin_note": "operating gain $4,753.1M / operating revenue $78,404.8M (FY2015 10-K)",
+   "prev_fy_pretax_margin": 5.91,
+   "prev_fy_pretax_margin_note": "income before income taxes $4,631.0M / operating revenue $78,404.8M (FY2015 10-K)",
+   "prev_fy_ber": 83.28,
+   "prev_fy_sgar": 15.99,
+   "prev_fy_sales_growth": 7.4,
+   "prev_fy_premium_growth": 7.3,
+   "tax_rate": 0.4472,
+   "tax_note": "tax $2,071.0M on pre-tax $4,631.0M (FY2015 10-K)",
+   "cash_inv_b": 23.1247,
+   "cfo_b": 4.116,
+   "debt_to_cap": 40.8,
+   "cloud_words": "Customer’s Accounting for Fees Paid in a Cloud Computing Arrangement"
+  },
+  {
+   "published": "2017-02-22",
+   "sources": [
+    "EL25",
+    "EL26",
+    "EL27",
+    "EL28",
+    "EL52",
+    "EL53",
+    "EL54",
+    "EL55"
+   ],
+   "fy_label": "FY16",
+   "kind": "DURABLE",
+   "why": "'We are one of the largest health benefits companies in the United States in terms of medical membership, serving 39.9 million medical members through our affiliated health plans as of December 31, 2016.' 'Our profitability depends in large part on accurately predicting health care costs and on our ability to manage future health care costs through medical management, product design, negotiation of favorable provider contracts and underwriting criteria.' 'A significant reduction in the enrollment in our health benefits programs could have an adverse effect on our business and profitability.'",
+   "eps_normalized": {
+    "2007": 5.56,
+    "2008": 4.76,
+    "2009": 9.88,
+    "2010": 6.94,
+    "2011": 7.25,
+    "2012": 8.17,
+    "2013": 8.67,
+    "2014": 8.96,
+    "2015": 9.38,
+    "2016": 9.21
+   },
+   "eps_sources": {
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL54",
+    "2012": "EL55",
+    "2013": "EL55",
+    "2014": "EL55",
+    "2015": "EL55",
+    "2016": "EL55"
+   },
+   "eps_published": {
+    "2007": "2012-02-23",
+    "2008": "2013-02-22",
+    "2009": "2014-02-20",
+    "2010": "2015-02-24",
+    "2011": "2016-02-19",
+    "2012": "2017-02-22",
+    "2013": "2017-02-22",
+    "2014": "2017-02-22",
+    "2015": "2017-02-22",
+    "2016": "2017-02-22"
+   },
+   "eps_excluded": {
+    "1999": "1999 is distorted (the AAPL FY2002 test): $50.9M of income from continuing operations after $71.8M (net of tax) of contributions to non-profit foundations and the $41.9M Office of Inspector General settlement, under half the income without them; no figure excluding only them is published, so the history starts with 2000"
+   },
+   "revenue_usd_b": {
+    "2007": 60.094,
+    "2008": 61.5037,
+    "2009": 60.74,
+    "2010": 57.7405,
+    "2011": 59.8652,
+    "2012": 60.514,
+    "2013": 70.1914,
+    "2014": 73.0217,
+    "2015": 78.4048,
+    "2016": 84.194
+   },
+   "revenue_sources": {
+    "2007": "EL27",
+    "2008": "EL28",
+    "2009": "EL52",
+    "2010": "EL53",
+    "2011": "EL54",
+    "2012": "EL55",
+    "2013": "EL55",
+    "2014": "EL55",
+    "2015": "EL55",
+    "2016": "EL55"
+   },
+   "diluted_shares_m": {
+    "2007": 602.0,
+    "2008": 523.0,
+    "2009": 480.5,
+    "2010": 415.8,
+    "2011": 365.1,
+    "2012": 324.8,
+    "2013": 303.8,
+    "2014": 285.9,
+    "2015": 272.9,
+    "2016": 268.1
+   },
+   "shares_sources": {
+    "2007": "EL25",
+    "2008": "EL26",
+    "2009": "EL27",
+    "2010": "EL28",
+    "2011": "EL52",
+    "2012": "EL53",
+    "2013": "EL54",
+    "2014": "EL55",
+    "2015": "EL55",
+    "2016": "EL55"
+   },
+   "shares_published": {
+    "2007": "2010-02-18",
+    "2008": "2011-02-18",
+    "2009": "2012-02-23",
+    "2010": "2013-02-22",
+    "2011": "2014-02-20",
+    "2012": "2015-02-24",
+    "2013": "2016-02-19",
+    "2014": "2017-02-22",
+    "2015": "2017-02-22",
+    "2016": "2017-02-22"
+   },
+   "normalization": "GAAP diluted net income per share from continuing operations, each year from the latest 10-K that reports it (1-800 CONTACTS is a discontinued operation from the FY2013 10-K; with it, net income per share is 2013 $8.20, 2014 $8.99, 2012 $8.18); 2009 is GAAP, with the gain on the NextRx sale ($2,361.2M after tax, $4.91 a share) in it: the gain is less than the year's income without it ($2,384.7M), so the year stays, and no figure excluding only the gain is published (the adjusted $6.09 also removes net investment losses)",
+   "margin_signal_name": "Operating gain margin change",
+   "dividend_annual": 2.6,
+   "dividend_note": "$2.60 a year: 'On February 22, 2017, our Board of Directors declared a quarterly cash dividend to shareholders of $0.6500 per share.' (FY16 10-K)",
+   "business_line": "health benefits: Commercial & Specialty Business, Government Business, Other",
+   "groups": [
+    [
+     "Commercial & Specialty Business",
+     38.6921,
+     3.0
+    ],
+    [
+     "Government Business",
+     45.4777,
+     11.4
+    ],
+    [
+     "Other",
+     0.0242,
+     15.2
+    ]
+   ],
+   "groups_basis": "FY16 operating revenue (FY16 growth)",
+   "company": "Anthem, Inc.",
+   "exchange": "NYSE",
+   "listed_symbol": "ANTM",
+   "listing_quote": "under the symbol “ANTM",
+   "pe_window_start": "2001-10-30",
+   "fiscal_year": "the calendar year",
+   "prev_fy_op_margin": 5.7,
+   "prev_fy_op_margin_note": "operating gain $4,801.7M / operating revenue $84,194.0M (FY2016 10-K)",
+   "prev_fy_pretax_margin": 5.41,
+   "prev_fy_pretax_margin_note": "income before income taxes $4,555.4M / operating revenue $84,194.0M (FY2016 10-K)",
+   "prev_fy_ber": 84.75,
+   "prev_fy_sgar": 14.92,
+   "prev_fy_sales_growth": 7.4,
+   "prev_fy_premium_growth": 7.5,
+   "tax_rate": 0.4578,
+   "tax_note": "tax $2,085.6M on pre-tax $4,555.4M (FY2016 10-K)",
+   "cash_inv_b": 25.519,
+   "cfo_b": 3.2045,
+   "debt_to_cap": 38.5,
+   "cloud_words": "Customer’s Accounting for Fees Paid in a Cloud Computing Arrangement"
   }
  ],
  "prints": [
@@ -3028,6 +3931,974 @@
     "Net income was $2.16 per share, including income of $0.06 per share from certain items"
    ],
    "next_print": "Q4 2013 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-29",
+   "source": "EL56",
+   "release": "Jan 29",
+   "release_time": "8-K accepted 2014-01-29 06:15 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2013-12-31",
+   "raw": {
+    "prem_m": 16609.6,
+    "prem_prior_m": 14160.1,
+    "fee_m": 1036.1,
+    "fee_prior_m": 1013.4,
+    "rev_m": 17645.7,
+    "rev_prior_m": 15173.5,
+    "ben_m": 14580.8,
+    "ben_prior_m": 12363.8,
+    "sga_m": 2645.5,
+    "sga_prior_m": 2385.3,
+    "og_m": 419.4,
+    "og_prior_m": 424.4,
+    "pretax_m": 469.9,
+    "pretax_prior_m": 480.2,
+    "inv_m": 176.3,
+    "inv_prior_m": 179.1,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 17733.0
+   },
+   "sales_b": 17.6457,
+   "sales_pct": 16.3,
+   "seq_pct": -0.5,
+   "prem_pct": 17.3,
+   "fee_pct": 2.2,
+   "ber": 87.79,
+   "ber_bp": 47.1,
+   "sgar": 14.99,
+   "sgar_bp": -72.8,
+   "op_margin": 2.38,
+   "op_margin_bp": -42.0,
+   "inv_pct": -1.6,
+   "eps_q": 0.49,
+   "eps_q_prior": 1.51,
+   "diluted_shares_m": 301.7,
+   "members_m": 35.7,
+   "sales_note": "operating revenue $17,645.7M vs $15,173.5M a year earlier, $17,733.0M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $16,609.6M (+17.3%), administrative fees $1,025.5M and other revenue $10.6M (+2.2% together); net investment income $176.3M (-1.6%), outside operating revenue",
+   "eps_note": "diluted EPS $0.49 vs $1.51 a year earlier (GAAP net income per share; 'fourth quarter 2013 net income was $148.2 million, or $0.49 per share. These results included net costs of approximately $0.38 per share')",
+   "shares_note": "diluted shares 301.7M vs 307.4M a year earlier",
+   "note": "medical members 35.7M at the quarter's end; net income carries $(160.7)M from discontinued operations ($0.8M a year earlier), the 1-800 CONTACTS business, outside every signal; the quarter before is as first published, with that business in it, so the sequential change crosses the reclassification",
+   "item_quotes": [
+    "fourth quarter 2013 net income was $148.2 million, or $0.49 per share. These results included net costs of approximately $0.38 per share"
+   ],
+   "next_print": "Q1 2014 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 8.2,
+    "revenue_usd_b": 70.1914,
+    "diluted_shares_m": 303.8,
+    "normalization_note": "FY13 $8.20 (GAAP, Q4 2013 release; net income per share, the only figure the release prints, with $(144.6)M from the discontinued 1-800 CONTACTS business in it)",
+    "op_margin": 5.7,
+    "op_margin_note": "operating revenue less benefit and SG&A costs / operating revenue $70,191.4M (Q4 2013 release)",
+    "pretax_margin": 5.47,
+    "pretax_margin_note": "income before income taxes $3,840.2M / operating revenue $70,191.4M (Q4 2013 release)",
+    "ber": 85.05,
+    "sgar": 14.18,
+    "sales_growth": 16.0,
+    "premium_growth": 17.0,
+    "tax_rate": 0.314,
+    "tax_note": "tax $1,205.9M on pre-tax $3,840.2M (Q4 2013 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-30",
+   "source": "EL57",
+   "release": "Apr 30",
+   "release_time": "8-K accepted 2014-04-30 06:16 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2014-03-31",
+   "raw": {
+    "prem_m": 16517.0,
+    "prem_prior_m": 16435.6,
+    "fee_m": 1127.8,
+    "fee_prior_m": 999.5,
+    "rev_m": 17644.8,
+    "rev_prior_m": 17435.1,
+    "ben_m": 13664.6,
+    "ben_prior_m": 13748.7,
+    "sga_m": 2861.5,
+    "sga_prior_m": 2329.1,
+    "og_m": 1118.7,
+    "og_prior_m": 1357.3,
+    "pretax_m": 1130.1,
+    "pretax_prior_m": 1282.5,
+    "inv_m": 183.7,
+    "inv_prior_m": 162.0,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 17645.7
+   },
+   "sales_b": 17.6448,
+   "sales_pct": 1.2,
+   "seq_pct": -0.0,
+   "prem_pct": 0.5,
+   "fee_pct": 12.8,
+   "ber": 82.73,
+   "ber_bp": -92.1,
+   "sgar": 16.22,
+   "sgar_bp": 285.9,
+   "op_margin": 6.34,
+   "op_margin_bp": -144.5,
+   "inv_pct": 13.4,
+   "eps_q": 2.4,
+   "eps_q_prior": 2.89,
+   "diluted_shares_m": 292.6,
+   "members_m": 36.9,
+   "sales_note": "operating revenue $17,644.8M vs $17,435.1M a year earlier, $17,645.7M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $16,517.0M (+0.5%), administrative fees $1,118.3M and other revenue $9.5M (+12.8% together); net investment income $183.7M (+13.4%), outside operating revenue",
+   "eps_note": "diluted EPS $2.40 vs $2.89 a year earlier (GAAP net income per share; 'first quarter 2014 net income was $701.0 million, or $2.40 per share. These results included net gains of approximately $0.10 per share')",
+   "shares_note": "diluted shares 292.6M vs 305.9M a year earlier",
+   "note": "medical members 36.9M at the quarter's end; net income carries $9.6M from discontinued operations ($12.9M a year earlier), the 1-800 CONTACTS business, outside every signal",
+   "item_quotes": [
+    "first quarter 2014 net income was $701.0 million, or $2.40 per share. These results included net gains of approximately $0.10 per share"
+   ],
+   "next_print": "Q2 2014 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-30",
+   "source": "EL58",
+   "release": "Jul 30",
+   "release_time": "8-K accepted 2014-07-30 06:09 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2014-06-30",
+   "raw": {
+    "prem_m": 17068.9,
+    "prem_prior_m": 16493.0,
+    "fee_m": 1161.1,
+    "fee_prior_m": 998.9,
+    "rev_m": 18230.0,
+    "rev_prior_m": 17491.9,
+    "ben_m": 14121.3,
+    "ben_prior_m": 13832.6,
+    "sga_m": 2885.8,
+    "sga_prior_m": 2435.6,
+    "og_m": 1222.9,
+    "og_prior_m": 1223.7,
+    "pretax_m": 1263.7,
+    "pretax_prior_m": 1208.1,
+    "inv_m": 188.5,
+    "inv_prior_m": 153.2,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 17644.8
+   },
+   "sales_b": 18.23,
+   "sales_pct": 4.2,
+   "seq_pct": 3.3,
+   "prem_pct": 3.5,
+   "fee_pct": 16.2,
+   "ber": 82.73,
+   "ber_bp": -113.8,
+   "sgar": 15.83,
+   "sgar_bp": 190.6,
+   "op_margin": 6.71,
+   "op_margin_bp": -28.8,
+   "inv_pct": 23.0,
+   "eps_q": 2.56,
+   "eps_q_prior": 2.64,
+   "diluted_shares_m": 286.0,
+   "members_m": 37.3,
+   "sales_note": "operating revenue $18,230.0M vs $17,491.9M a year earlier, $17,644.8M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $17,068.9M (+3.5%), administrative fees $1,151.6M and other revenue $9.5M (+16.2% together); net investment income $188.5M (+23.0%), outside operating revenue",
+   "eps_note": "diluted EPS $2.56 vs $2.64 a year earlier (GAAP net income per share; 'second quarter 2014 net income was $731.1 million, or $2.56 per share. These results included net gains of approximately $0.12 per share')",
+   "shares_note": "diluted shares 286.0M vs 303.2M a year earlier",
+   "note": "medical members 37.3M at the quarter's end; net income carries $0.0M from discontinued operations ($0.8M a year earlier), the 1-800 CONTACTS business, outside every signal",
+   "item_quotes": [
+    "second quarter 2014 net income was $731.1 million, or $2.56 per share. These results included net gains of approximately $0.12 per share"
+   ],
+   "next_print": "Q3 2014 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-29",
+   "source": "EL59",
+   "release": "Oct 29",
+   "release_time": "8-K accepted 2014-10-29 06:16 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2014-09-30",
+   "raw": {
+    "prem_m": 17226.0,
+    "prem_prior_m": 16580.9,
+    "fee_m": 1144.7,
+    "fee_prior_m": 1037.8,
+    "rev_m": 18370.7,
+    "rev_prior_m": 17618.7,
+    "ben_m": 14211.1,
+    "ben_prior_m": 14075.0,
+    "sga_m": 2968.3,
+    "sga_prior_m": 2542.7,
+    "og_m": 1191.3,
+    "og_prior_m": 1001.0,
+    "pretax_m": 1087.2,
+    "pretax_prior_m": 879.7,
+    "inv_m": 174.4,
+    "inv_prior_m": 167.6,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 18230.0
+   },
+   "sales_b": 18.3707,
+   "sales_pct": 4.3,
+   "seq_pct": 0.8,
+   "prem_pct": 3.9,
+   "fee_pct": 10.3,
+   "ber": 82.5,
+   "ber_bp": -238.9,
+   "sgar": 16.16,
+   "sgar_bp": 172.6,
+   "op_margin": 6.48,
+   "op_margin_bp": 80.3,
+   "inv_pct": 4.1,
+   "eps_q": 2.22,
+   "eps_q_prior": 2.16,
+   "diluted_shares_m": 284.1,
+   "members_m": 37.5,
+   "sales_note": "operating revenue $18,370.7M vs $17,618.7M a year earlier, $18,230.0M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $17,226.0M (+3.9%), administrative fees $1,134.4M and other revenue $10.3M (+10.3% together); net investment income $174.4M (+4.1%), outside operating revenue",
+   "eps_note": "diluted EPS $2.22 vs $2.16 a year earlier (GAAP net income per share; 'third quarter 2014 net income was $630.9 million, or $2.22 per share. These results included net losses of approximately $0.14 per share')",
+   "shares_note": "diluted shares 284.1M vs 304.5M a year earlier",
+   "note": "medical members 37.5M at the quarter's end; net income carries $0.0M from discontinued operations ($2.4M a year earlier), the 1-800 CONTACTS business, outside every signal",
+   "item_quotes": [
+    "third quarter 2014 net income was $630.9 million, or $2.22 per share. These results included net losses of approximately $0.14 per share"
+   ],
+   "next_print": "Q4 2014 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-28",
+   "source": "EL60",
+   "release": "Jan 28",
+   "release_time": "8-K accepted 2015-01-28 06:13 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2014-12-31",
+   "raw": {
+    "prem_m": 17577.9,
+    "prem_prior_m": 16609.6,
+    "fee_m": 1198.3,
+    "fee_prior_m": 1036.1,
+    "rev_m": 18776.2,
+    "rev_prior_m": 17645.7,
+    "ben_m": 14857.9,
+    "ben_prior_m": 14580.8,
+    "sga_m": 3032.8,
+    "sga_prior_m": 2645.5,
+    "og_m": 885.5,
+    "og_prior_m": 419.4,
+    "pretax_m": 887.1,
+    "pretax_prior_m": 469.9,
+    "inv_m": 177.8,
+    "inv_prior_m": 176.3,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 18370.7
+   },
+   "sales_b": 18.7762,
+   "sales_pct": 6.4,
+   "seq_pct": 2.2,
+   "prem_pct": 5.8,
+   "fee_pct": 15.7,
+   "ber": 84.53,
+   "ber_bp": -325.9,
+   "sgar": 16.15,
+   "sgar_bp": 116.0,
+   "op_margin": 4.72,
+   "op_margin_bp": 233.9,
+   "inv_pct": 0.9,
+   "eps_q": 1.8,
+   "eps_q_prior": 0.49,
+   "diluted_shares_m": 281.0,
+   "members_m": 37.5,
+   "sales_note": "operating revenue $18,776.2M vs $17,645.7M a year earlier, $18,370.7M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $17,577.9M (+5.8%), administrative fees $1,186.3M and other revenue $12.0M (+15.7% together); net investment income $177.8M (+0.9%), outside operating revenue",
+   "eps_note": "diluted EPS $1.80 vs $0.49 a year earlier (GAAP net income per share; 'fourth quarter 2014 net income was $506.7 million, or $1.80 per share. These results included net gains of approximately $0.07 per share')",
+   "shares_note": "diluted shares 281.0M vs 301.7M a year earlier",
+   "note": "medical members 37.5M at the quarter's end; net income carries $0.0M from discontinued operations ($(160.7)M a year earlier), the 1-800 CONTACTS business, outside every signal",
+   "item_quotes": [
+    "fourth quarter 2014 net income was $506.7 million, or $1.80 per share. These results included net gains of approximately $0.07 per share"
+   ],
+   "next_print": "Q1 2015 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 8.99,
+    "revenue_usd_b": 73.0217,
+    "diluted_shares_m": 285.9,
+    "normalization_note": "FY14 $8.99 (GAAP, Q4 2014 release; net income per share, the only figure the release prints, with $9.6M from the discontinued 1-800 CONTACTS business in it)",
+    "op_margin": 6.05,
+    "op_margin_note": "operating revenue less benefit and SG&A costs / operating revenue $73,021.7M (Q4 2014 release)",
+    "pretax_margin": 5.98,
+    "pretax_margin_note": "income before income taxes $4,368.1M / operating revenue $73,021.7M (Q4 2014 release)",
+    "ber": 83.13,
+    "sgar": 16.09,
+    "sales_growth": 4.0,
+    "premium_growth": 3.4,
+    "tax_rate": 0.4139,
+    "tax_note": "tax $1,808.0M on pre-tax $4,368.1M (Q4 2014 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-29",
+   "source": "EL61",
+   "release": "Apr 29",
+   "release_time": "8-K accepted 2015-04-29 06:08 ET, before the open; 'conference call and webcast today at 8:00 a.m. Eastern Daylight Time'",
+   "period_end": "2015-03-31",
+   "raw": {
+    "prem_m": 17610.5,
+    "prem_prior_m": 16517.0,
+    "fee_m": 1240.9,
+    "fee_prior_m": 1127.8,
+    "rev_m": 18851.4,
+    "rev_prior_m": 17644.8,
+    "ben_m": 14126.9,
+    "ben_prior_m": 13664.6,
+    "sga_m": 3145.2,
+    "sga_prior_m": 2861.5,
+    "og_m": 1579.3,
+    "og_prior_m": 1118.7,
+    "pretax_m": 1569.1,
+    "pretax_prior_m": 1130.1,
+    "inv_m": 167.6,
+    "inv_prior_m": 183.7,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 18776.2
+   },
+   "sales_b": 18.8514,
+   "sales_pct": 6.8,
+   "seq_pct": 0.4,
+   "prem_pct": 6.6,
+   "fee_pct": 10.0,
+   "ber": 80.22,
+   "ber_bp": -251.2,
+   "sgar": 16.68,
+   "sgar_bp": 46.7,
+   "op_margin": 8.38,
+   "op_margin_bp": 203.8,
+   "inv_pct": -8.8,
+   "eps_q": 3.09,
+   "eps_q_prior": 2.4,
+   "diluted_shares_m": 280.4,
+   "members_m": 38.5,
+   "sales_note": "operating revenue $18,851.4M vs $17,644.8M a year earlier, $18,776.2M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $17,610.5M (+6.6%), administrative fees $1,227.1M and other revenue $13.8M (+10.0% together); net investment income $167.6M (-8.8%), outside operating revenue",
+   "eps_note": "diluted EPS $3.09 vs $2.40 a year earlier (GAAP net income per share; 'first quarter 2015 net income was $865.2 million, or $3.09 per share. These results included net losses of $0.05 per share')",
+   "shares_note": "diluted shares 280.4M vs 292.6M a year earlier",
+   "note": "medical members 38.5M at the quarter's end; net income carries $0.0M from discontinued operations ($9.6M a year earlier), the 1-800 CONTACTS business, outside every signal",
+   "item_quotes": [
+    "first quarter 2015 net income was $865.2 million, or $3.09 per share. These results included net losses of $0.05 per share"
+   ],
+   "next_print": "Q2 2015 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-29",
+   "source": "EL62",
+   "release": "Jul 29",
+   "release_time": "8-K accepted 2015-07-29 06:07 ET, before the open; 'conference call and webcast today at 8:00 a.m. Eastern Daylight Time'",
+   "period_end": "2015-06-30",
+   "raw": {
+    "prem_m": 18516.3,
+    "prem_prior_m": 17068.9,
+    "fee_m": 1242.0,
+    "fee_prior_m": 1161.1,
+    "rev_m": 19758.3,
+    "rev_prior_m": 18230.0,
+    "ben_m": 15205.4,
+    "ben_prior_m": 14121.3,
+    "sga_m": 3040.8,
+    "sga_prior_m": 2885.8,
+    "og_m": 1512.1,
+    "og_prior_m": 1222.9,
+    "pretax_m": 1558.0,
+    "pretax_prior_m": 1263.7,
+    "inv_m": 186.7,
+    "inv_prior_m": 188.5,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 18851.4
+   },
+   "sales_b": 19.7583,
+   "sales_pct": 8.4,
+   "seq_pct": 4.8,
+   "prem_pct": 8.5,
+   "fee_pct": 7.0,
+   "ber": 82.12,
+   "ber_bp": -61.2,
+   "sgar": 15.39,
+   "sgar_bp": -44.0,
+   "op_margin": 7.65,
+   "op_margin_bp": 94.5,
+   "inv_pct": -1.0,
+   "eps_q": 3.13,
+   "eps_q_prior": 2.56,
+   "diluted_shares_m": 274.3,
+   "members_m": 38.5,
+   "sales_note": "operating revenue $19,758.3M vs $18,230.0M a year earlier, $18,851.4M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $18,516.3M (+8.5%), administrative fees $1,229.5M and other revenue $12.5M (+7.0% together); net investment income $186.7M (-1.0%), outside operating revenue",
+   "eps_note": "diluted EPS $3.13 vs $2.56 a year earlier (GAAP net income per share; 'second quarter 2015 net income was $859.1 million, or $3.13 per share. These results included net gains of $0.03 per share')",
+   "shares_note": "diluted shares 274.3M vs 286.0M a year earlier",
+   "note": "medical members 38.5M at the quarter's end",
+   "item_quotes": [
+    "second quarter 2015 net income was $859.1 million, or $3.13 per share. These results included net gains of $0.03 per share"
+   ],
+   "next_print": "Q3 2015 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-28",
+   "source": "EL63",
+   "release": "Oct 28",
+   "release_time": "8-K accepted 2015-10-28 06:06 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2015-09-30",
+   "raw": {
+    "prem_m": 18513.0,
+    "prem_prior_m": 17226.0,
+    "fee_m": 1258.4,
+    "fee_prior_m": 1144.7,
+    "rev_m": 19771.4,
+    "rev_prior_m": 18370.7,
+    "ben_m": 15469.1,
+    "ben_prior_m": 14211.1,
+    "sga_m": 3080.4,
+    "sga_prior_m": 2968.3,
+    "og_m": 1221.9,
+    "og_prior_m": 1191.3,
+    "pretax_m": 1129.6,
+    "pretax_prior_m": 1087.2,
+    "inv_m": 161.2,
+    "inv_prior_m": 174.4,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 19758.3
+   },
+   "sales_b": 19.7714,
+   "sales_pct": 7.6,
+   "seq_pct": 0.1,
+   "prem_pct": 7.5,
+   "fee_pct": 9.9,
+   "ber": 83.56,
+   "ber_bp": 106.0,
+   "sgar": 15.58,
+   "sgar_bp": -57.8,
+   "op_margin": 6.18,
+   "op_margin_bp": -30.5,
+   "inv_pct": -7.6,
+   "eps_q": 2.43,
+   "eps_q_prior": 2.22,
+   "diluted_shares_m": 269.2,
+   "members_m": 38.7,
+   "sales_note": "operating revenue $19,771.4M vs $18,370.7M a year earlier, $19,758.3M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $18,513.0M (+7.5%), administrative fees $1,249.6M and other revenue $8.8M (+9.9% together); net investment income $161.2M (-7.6%), outside operating revenue",
+   "eps_note": "diluted EPS $2.43 vs $2.22 a year earlier (GAAP net income per share; 'third quarter 2015 net income was $654.8 million, or $2.43 per share. These results included net negative adjustment items of $0.30 per share')",
+   "shares_note": "diluted shares 269.2M vs 284.1M a year earlier",
+   "note": "medical members 38.7M at the quarter's end",
+   "item_quotes": [
+    "third quarter 2015 net income was $654.8 million, or $2.43 per share. These results included net negative adjustment items of $0.30 per share"
+   ],
+   "next_print": "Q4 2015 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-01-27",
+   "source": "EL64",
+   "release": "Jan 27",
+   "release_time": "8-K accepted 2016-01-27 06:07 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2015-12-31",
+   "raw": {
+    "prem_m": 18745.3,
+    "prem_prior_m": 17577.9,
+    "fee_m": 1278.4,
+    "fee_prior_m": 1198.3,
+    "rev_m": 20023.7,
+    "rev_prior_m": 18776.2,
+    "ben_m": 16315.5,
+    "ben_prior_m": 14857.9,
+    "sga_m": 3268.4,
+    "sga_prior_m": 3032.8,
+    "og_m": 439.8,
+    "og_prior_m": 885.5,
+    "pretax_m": 374.3,
+    "pretax_prior_m": 887.1,
+    "inv_m": 162.1,
+    "inv_prior_m": 177.8,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 19771.4
+   },
+   "sales_b": 20.0237,
+   "sales_pct": 6.6,
+   "seq_pct": 1.3,
+   "prem_pct": 6.6,
+   "fee_pct": 6.7,
+   "ber": 87.04,
+   "ber_bp": 251.2,
+   "sgar": 16.32,
+   "sgar_bp": 17.0,
+   "op_margin": 2.2,
+   "op_margin_bp": -252.0,
+   "inv_pct": -8.8,
+   "eps_q": 0.68,
+   "eps_q_prior": 1.8,
+   "diluted_shares_m": 268.0,
+   "members_m": 38.6,
+   "sales_note": "operating revenue $20,023.7M vs $18,776.2M a year earlier, $19,771.4M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $18,745.3M (+6.6%), administrative fees $1,270.4M and other revenue $8.0M (+6.7% together); net investment income $162.1M (-8.8%), outside operating revenue",
+   "eps_note": "diluted EPS $0.68 vs $1.80 a year earlier (GAAP net income per share; 'fourth quarter 2015 net income was $180.9 million, or $0.68 per share. These results included net negative adjustment items of $0.46 per share')",
+   "shares_note": "diluted shares 268.0M vs 281.0M a year earlier",
+   "note": "medical members 38.6M at the quarter's end",
+   "item_quotes": [
+    "fourth quarter 2015 net income was $180.9 million, or $0.68 per share. These results included net negative adjustment items of $0.46 per share"
+   ],
+   "next_print": "Q1 2016 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 9.38,
+    "revenue_usd_b": 78.4048,
+    "diluted_shares_m": 272.9,
+    "normalization_note": "FY15 $9.38 (GAAP, Q4 2015 release)",
+    "op_margin": 6.06,
+    "op_margin_note": "operating revenue less benefit and SG&A costs / operating revenue $78,404.8M (Q4 2015 release)",
+    "pretax_margin": 5.91,
+    "pretax_margin_note": "income before income taxes $4,631.0M / operating revenue $78,404.8M (Q4 2015 release)",
+    "ber": 83.28,
+    "sgar": 15.99,
+    "sales_growth": 7.4,
+    "premium_growth": 7.3,
+    "tax_rate": 0.4472,
+    "tax_note": "tax $2,071.0M on pre-tax $4,631.0M (Q4 2015 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-27",
+   "source": "EL65",
+   "release": "Apr 27",
+   "release_time": "8-K accepted 2016-04-27 06:11 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2016-03-31",
+   "raw": {
+    "prem_m": 18988.9,
+    "prem_prior_m": 17610.5,
+    "fee_m": 1320.5,
+    "fee_prior_m": 1240.9,
+    "rev_m": 20309.4,
+    "rev_prior_m": 18851.4,
+    "ben_m": 15538.8,
+    "ben_prior_m": 14126.9,
+    "sga_m": 3200.2,
+    "sga_prior_m": 3145.2,
+    "og_m": 1570.4,
+    "og_prior_m": 1579.3,
+    "pretax_m": 1312.0,
+    "pretax_prior_m": 1569.1,
+    "inv_m": 171.1,
+    "inv_prior_m": 167.6,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 20023.7
+   },
+   "sales_b": 20.3094,
+   "sales_pct": 7.7,
+   "seq_pct": 1.4,
+   "prem_pct": 7.8,
+   "fee_pct": 6.4,
+   "ber": 81.83,
+   "ber_bp": 161.2,
+   "sgar": 15.76,
+   "sgar_bp": -92.7,
+   "op_margin": 7.73,
+   "op_margin_bp": -64.5,
+   "inv_pct": 2.1,
+   "eps_q": 2.63,
+   "eps_q_prior": 3.09,
+   "diluted_shares_m": 267.5,
+   "members_m": 39.6,
+   "sales_note": "operating revenue $20,309.4M vs $18,851.4M a year earlier, $20,023.7M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $18,988.9M (+7.8%), administrative fees $1,311.0M and other revenue $9.5M (+6.4% together); net investment income $171.1M (+2.1%), outside operating revenue",
+   "eps_note": "diluted EPS $2.63 vs $3.09 a year earlier (GAAP net income per share; 'first quarter 2016 net income was $703.0 million, or $2.63 per share. These results included net negative adjustment items of $0.83 per share')",
+   "shares_note": "diluted shares 267.5M vs 280.4M a year earlier",
+   "note": "medical members 39.6M at the quarter's end",
+   "item_quotes": [
+    "first quarter 2016 net income was $703.0 million, or $2.63 per share. These results included net negative adjustment items of $0.83 per share"
+   ],
+   "next_print": "Q2 2016 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-27",
+   "source": "EL66",
+   "release": "Jul 27",
+   "release_time": "8-K accepted 2016-07-27 06:07 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2016-06-30",
+   "raw": {
+    "prem_m": 19948.0,
+    "prem_prior_m": 18516.3,
+    "fee_m": 1326.5,
+    "fee_prior_m": 1242.0,
+    "rev_m": 21274.5,
+    "rev_prior_m": 19758.3,
+    "ben_m": 16805.2,
+    "ben_prior_m": 15205.4,
+    "sga_m": 2969.1,
+    "sga_prior_m": 3040.8,
+    "og_m": 1500.2,
+    "og_prior_m": 1512.1,
+    "pretax_m": 1448.3,
+    "pretax_prior_m": 1558.0,
+    "inv_m": 194.9,
+    "inv_prior_m": 186.7,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 20309.4
+   },
+   "sales_b": 21.2745,
+   "sales_pct": 7.7,
+   "seq_pct": 4.8,
+   "prem_pct": 7.7,
+   "fee_pct": 6.8,
+   "ber": 84.25,
+   "ber_bp": 212.6,
+   "sgar": 13.96,
+   "sgar_bp": -143.4,
+   "op_margin": 7.05,
+   "op_margin_bp": -60.1,
+   "inv_pct": 4.4,
+   "eps_q": 2.91,
+   "eps_q_prior": 3.13,
+   "diluted_shares_m": 268.2,
+   "members_m": 39.8,
+   "sales_note": "operating revenue $21,274.5M vs $19,758.3M a year earlier, $20,309.4M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $19,948.0M (+7.7%), administrative fees $1,315.8M and other revenue $10.7M (+6.8% together); net investment income $194.9M (+4.4%), outside operating revenue",
+   "eps_note": "diluted EPS $2.91 vs $3.13 a year earlier (GAAP net income per share; 'second quarter 2016 net income was $780.6 million, or $2.91 per share. These results included net negative adjustment items of $0.42 per share')",
+   "shares_note": "diluted shares 268.2M vs 274.3M a year earlier",
+   "note": "medical members 39.8M at the quarter's end",
+   "item_quotes": [
+    "second quarter 2016 net income was $780.6 million, or $2.91 per share. These results included net negative adjustment items of $0.42 per share"
+   ],
+   "next_print": "Q3 2016 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-11-02",
+   "source": "EL67",
+   "release": "Nov 2",
+   "release_time": "8-K accepted 2016-11-02 06:11 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2016-09-30",
+   "raw": {
+    "prem_m": 19786.1,
+    "prem_prior_m": 18513.0,
+    "fee_m": 1339.1,
+    "fee_prior_m": 1258.4,
+    "rev_m": 21125.2,
+    "rev_prior_m": 19771.4,
+    "ben_m": 16922.5,
+    "ben_prior_m": 15469.1,
+    "sga_m": 3124.6,
+    "sga_prior_m": 3080.4,
+    "og_m": 1078.1,
+    "og_prior_m": 1221.9,
+    "pretax_m": 1136.5,
+    "pretax_prior_m": 1129.6,
+    "inv_m": 200.9,
+    "inv_prior_m": 161.2,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 21274.5
+   },
+   "sales_b": 21.1252,
+   "sales_pct": 6.8,
+   "seq_pct": -0.7,
+   "prem_pct": 6.9,
+   "fee_pct": 6.4,
+   "ber": 85.53,
+   "ber_bp": 196.9,
+   "sgar": 14.79,
+   "sgar_bp": -78.9,
+   "op_margin": 5.1,
+   "op_margin_bp": -107.7,
+   "inv_pct": 24.6,
+   "eps_q": 2.3,
+   "eps_q_prior": 2.43,
+   "diluted_shares_m": 268.1,
+   "members_m": 39.9,
+   "sales_note": "operating revenue $21,125.2M vs $19,771.4M a year earlier, $21,274.5M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $19,786.1M (+6.9%), administrative fees $1,330.0M and other revenue $9.1M (+6.4% together); net investment income $200.9M (+24.6%), outside operating revenue",
+   "eps_note": "diluted EPS $2.30 vs $2.43 a year earlier (GAAP net income per share; 'third quarter 2016 net income was $617.8 million, or $2.30 per share. These results included net negative adjustment items of $0.15 per share')",
+   "shares_note": "diluted shares 268.1M vs 269.2M a year earlier",
+   "note": "medical members 39.9M at the quarter's end",
+   "item_quotes": [
+    "third quarter 2016 net income was $617.8 million, or $2.30 per share. These results included net negative adjustment items of $0.15 per share"
+   ],
+   "next_print": "Q4 2016 print (the quarter ends in Dec)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-01",
+   "source": "EL68",
+   "release": "Feb 1",
+   "release_time": "8-K accepted 2017-02-01 06:06 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2016-12-31",
+   "raw": {
+    "prem_m": 20137.1,
+    "prem_prior_m": 18745.3,
+    "fee_m": 1347.8,
+    "fee_prior_m": 1278.4,
+    "rev_m": 21484.9,
+    "rev_prior_m": 20023.7,
+    "ben_m": 17567.9,
+    "ben_prior_m": 16315.5,
+    "sga_m": 3264.0,
+    "sga_prior_m": 3268.4,
+    "og_m": 653.0,
+    "og_prior_m": 439.8,
+    "pretax_m": 658.6,
+    "pretax_prior_m": 374.3,
+    "inv_m": 212.6,
+    "inv_prior_m": 162.1,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 21125.2
+   },
+   "sales_b": 21.4849,
+   "sales_pct": 7.3,
+   "seq_pct": 1.7,
+   "prem_pct": 7.4,
+   "fee_pct": 5.4,
+   "ber": 87.24,
+   "ber_bp": 20.4,
+   "sgar": 15.19,
+   "sgar_bp": -113.1,
+   "op_margin": 3.04,
+   "op_margin_bp": 84.3,
+   "inv_pct": 31.2,
+   "eps_q": 1.37,
+   "eps_q_prior": 0.68,
+   "diluted_shares_m": 268.7,
+   "members_m": 39.9,
+   "sales_note": "operating revenue $21,484.9M vs $20,023.7M a year earlier, $21,125.2M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $20,137.1M (+7.4%), administrative fees $1,342.0M and other revenue $5.8M (+5.4% together); net investment income $212.6M (+31.2%), outside operating revenue",
+   "eps_note": "diluted EPS $1.37 vs $0.68 a year earlier (GAAP net income per share; 'fourth quarter 2016 net income was $368.4 million, or $1.37 per share. These results included net negative adjustment items of $0.39 per share')",
+   "shares_note": "diluted shares 268.7M vs 268.0M a year earlier",
+   "note": "medical members 39.9M at the quarter's end",
+   "item_quotes": [
+    "fourth quarter 2016 net income was $368.4 million, or $1.37 per share. These results included net negative adjustment items of $0.39 per share"
+   ],
+   "next_print": "Q1 2017 print (the quarter ends in Mar)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 9.21,
+    "revenue_usd_b": 84.194,
+    "diluted_shares_m": 268.1,
+    "normalization_note": "FY16 $9.21 (GAAP, Q4 2016 release)",
+    "op_margin": 5.7,
+    "op_margin_note": "operating revenue less benefit and SG&A costs / operating revenue $84,194.0M (Q4 2016 release)",
+    "pretax_margin": 5.41,
+    "pretax_margin_note": "income before income taxes $4,555.4M / operating revenue $84,194.0M (Q4 2016 release)",
+    "ber": 84.75,
+    "sgar": 14.92,
+    "sales_growth": 7.4,
+    "premium_growth": 7.5,
+    "tax_rate": 0.4578,
+    "tax_note": "tax $2,085.6M on pre-tax $4,555.4M (Q4 2016 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-26",
+   "source": "EL69",
+   "release": "Apr 26",
+   "release_time": "8-K accepted 2017-04-26 06:08 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2017-03-31",
+   "raw": {
+    "prem_m": 20951.3,
+    "prem_prior_m": 18988.9,
+    "fee_m": 1368.2,
+    "fee_prior_m": 1320.5,
+    "rev_m": 22319.5,
+    "rev_prior_m": 20309.4,
+    "ben_m": 17542.8,
+    "ben_prior_m": 15538.8,
+    "sga_m": 3191.3,
+    "sga_prior_m": 3200.2,
+    "og_m": 1585.4,
+    "og_prior_m": 1570.4,
+    "pretax_m": 1515.0,
+    "pretax_prior_m": 1312.0,
+    "inv_m": 207.2,
+    "inv_prior_m": 171.1,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 21484.9
+   },
+   "sales_b": 22.3195,
+   "sales_pct": 9.9,
+   "seq_pct": 3.9,
+   "prem_pct": 10.3,
+   "fee_pct": 3.6,
+   "ber": 83.73,
+   "ber_bp": 190.0,
+   "sgar": 14.3,
+   "sgar_bp": -145.9,
+   "op_margin": 7.1,
+   "op_margin_bp": -62.9,
+   "inv_pct": 21.1,
+   "eps_q": 3.73,
+   "eps_q_prior": 2.63,
+   "diluted_shares_m": 270.4,
+   "members_m": 40.6,
+   "sales_note": "operating revenue $22,319.5M vs $20,309.4M a year earlier, $21,484.9M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $20,951.3M (+10.3%), administrative fees $1,363.2M and other revenue $5.0M (+3.6% together); net investment income $207.2M (+21.1%), outside operating revenue",
+   "eps_note": "diluted EPS $3.73 vs $2.63 a year earlier (GAAP net income per share; 'first quarter 2017 net income was $1,009.9 million, or $3.73 per share. These results included net negative adjustment items of $0.95 per share')",
+   "shares_note": "diluted shares 270.4M vs 267.5M a year earlier",
+   "note": "medical members 40.6M at the quarter's end",
+   "item_quotes": [
+    "first quarter 2017 net income was $1,009.9 million, or $3.73 per share. These results included net negative adjustment items of $0.95 per share"
+   ],
+   "next_print": "Q2 2017 print (the quarter ends in Jun)"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-26",
+   "source": "EL70",
+   "release": "Jul 26",
+   "release_time": "8-K accepted 2017-07-26 06:05 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Standard Time'",
+   "period_end": "2017-06-30",
+   "raw": {
+    "prem_m": 20813.1,
+    "prem_prior_m": 19948.0,
+    "fee_m": 1384.9,
+    "fee_prior_m": 1326.5,
+    "rev_m": 22198.0,
+    "rev_prior_m": 21274.5,
+    "ben_m": 17917.2,
+    "ben_prior_m": 16805.2,
+    "sga_m": 3053.8,
+    "sga_prior_m": 2969.1,
+    "og_m": 1227.0,
+    "og_prior_m": 1500.2,
+    "pretax_m": 1205.7,
+    "pretax_prior_m": 1448.3,
+    "inv_m": 200.2,
+    "inv_prior_m": 194.9,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 22319.5
+   },
+   "sales_b": 22.198,
+   "sales_pct": 4.3,
+   "seq_pct": -0.5,
+   "prem_pct": 4.3,
+   "fee_pct": 4.4,
+   "ber": 86.09,
+   "ber_bp": 184.1,
+   "sgar": 13.76,
+   "sgar_bp": -19.9,
+   "op_margin": 5.53,
+   "op_margin_bp": -152.4,
+   "inv_pct": 2.7,
+   "eps_q": 3.16,
+   "eps_q_prior": 2.91,
+   "diluted_shares_m": 270.8,
+   "members_m": 40.4,
+   "sales_note": "operating revenue $22,198.0M vs $21,274.5M a year earlier, $22,319.5M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $20,813.1M (+4.3%), administrative fees $1,378.9M and other revenue $6.0M (+4.4% together); net investment income $200.2M (+2.7%), outside operating revenue",
+   "eps_note": "diluted EPS $3.16 vs $2.91 a year earlier (GAAP net income per share; 'second quarter 2017 net income was $855.3 million, or $3.16 per share. These results included net negative adjustment items of $0.21 per share')",
+   "shares_note": "diluted shares 270.8M vs 268.2M a year earlier",
+   "note": "medical members 40.4M at the quarter's end",
+   "item_quotes": [
+    "second quarter 2017 net income was $855.3 million, or $3.16 per share. These results included net negative adjustment items of $0.21 per share"
+   ],
+   "next_print": "Q3 2017 print (the quarter ends in Sep)"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-25",
+   "source": "EL71",
+   "release": "Oct 25",
+   "release_time": "8-K accepted 2017-10-25 06:06 ET, before the open; 'conference call and webcast today at 8:30 a.m. Eastern Daylight Time'",
+   "period_end": "2017-09-30",
+   "raw": {
+    "prem_m": 20797.0,
+    "prem_prior_m": 19786.1,
+    "fee_m": 1299.7,
+    "fee_prior_m": 1339.1,
+    "rev_m": 22096.7,
+    "rev_prior_m": 21125.2,
+    "ben_m": 18103.6,
+    "ben_prior_m": 16922.5,
+    "sga_m": 3011.1,
+    "sga_prior_m": 3124.6,
+    "og_m": 982.0,
+    "og_prior_m": 1078.1,
+    "pretax_m": 1118.9,
+    "pretax_prior_m": 1136.5,
+    "inv_m": 220.2,
+    "inv_prior_m": 200.9,
+    "drugs_m": 0.0,
+    "drugs_prior_m": 0.0,
+    "rev_prev_q_m": 22198.0
+   },
+   "sales_b": 22.0967,
+   "sales_pct": 4.6,
+   "seq_pct": -0.5,
+   "prem_pct": 5.1,
+   "fee_pct": -2.9,
+   "ber": 87.05,
+   "ber_bp": 152.2,
+   "sgar": 13.63,
+   "sgar_bp": -116.4,
+   "op_margin": 4.44,
+   "op_margin_bp": -65.9,
+   "inv_pct": 9.6,
+   "eps_q": 2.8,
+   "eps_q_prior": 2.3,
+   "diluted_shares_m": 267.0,
+   "members_m": 40.3,
+   "sales_note": "operating revenue $22,096.7M vs $21,125.2M a year earlier, $22,198.0M the quarter before (premiums, administrative fees and other revenue)",
+   "mix_note": "premiums $20,797.0M (+5.1%), administrative fees $1,289.2M and other revenue $10.5M (-2.9% together); net investment income $220.2M (+9.6%), outside operating revenue",
+   "eps_note": "diluted EPS $2.80 vs $2.30 a year earlier (GAAP net income per share; 'third quarter 2017 net income was $746.9 million, or $2.80 per share. These results included net positive adjustment items of $0.15 per share')",
+   "shares_note": "diluted shares 267.0M vs 268.1M a year earlier",
+   "note": "medical members 40.3M at the quarter's end",
+   "item_quotes": [
+    "third quarter 2017 net income was $746.9 million, or $2.80 per share. These results included net positive adjustment items of $0.15 per share"
+   ],
+   "next_print": "Q4 2017 print (the quarter ends in Dec)"
   }
  ],
  "guides": [
@@ -3671,6 +5542,410 @@
     72.0
    ],
    "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2013,
+   "published": "2014-01-08",
+   "source": "EL72",
+   "doc": "8-K of 2014-01-07",
+   "quotes": [
+    "WellPoint now expects GAAP net income of at least $7.88 per share for the full year 2013"
+   ],
+   "eps_bound": "at least $7.88 per share"
+  },
+  {
+   "fy": 2013,
+   "published": "2014-01-14",
+   "source": "EL73",
+   "doc": "8-K of 2014-01-13",
+   "quotes": [
+    "now expects full year 2013 net income to be $8.20 per share"
+   ],
+   "eps_guide": [
+    8.2,
+    8.2
+   ],
+   "eps_guide_note": "net income per share, GAAP, with the 1-800 CONTACTS impairment in it; the company's preliminary result"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-01-29",
+   "source": "EL56",
+   "doc": "Q4 2013 release",
+   "quotes": [
+    "Net income is expected to be above $8.00 per share",
+    "Operating revenue is expected to grow to approximately $73 billion"
+   ],
+   "eps_bound": "above $8.00 per share",
+   "rev_guide_usd_b": [
+    73.0,
+    73.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-03-21",
+   "source": "EL74",
+   "doc": "8-K of 2014-03-21",
+   "quotes": [
+    "expects full year 2014 net income to be greater than $8.20 per share",
+    "Operating Revenue (1) | $70.2 billion | $73.0 billion"
+   ],
+   "eps_bound": "greater than $8.20 per share",
+   "rev_guide_usd_b": [
+    73.0,
+    73.0
+   ],
+   "rev_label": "operating revenue"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-30",
+   "source": "EL57",
+   "doc": "Q1 2014 release",
+   "quotes": [
+    "Net income is now expected to be greater than $8.50 per share",
+    "Excluding these items, adjusted net income is expected to be greater than $8.40",
+    "Operating revenue is now expected to be greater than $73.5 billion"
+   ],
+   "eps_bound": "greater than $8.50 per share",
+   "note": "'Operating revenue is now expected to be greater than $73.5 billion' is a one-sided bound, so the last number stands; beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $8.40'"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-30",
+   "source": "EL58",
+   "doc": "Q2 2014 release",
+   "quotes": [
+    "Net income is now expected to be greater than $8.81 per share",
+    "Excluding these items, adjusted net income is expected to be greater than $8.60",
+    "Operating revenue is expected to be greater than $73.5 billion"
+   ],
+   "eps_bound": "greater than $8.81 per share",
+   "note": "'Operating revenue is expected to be greater than $73.5 billion' is a one-sided bound, so the last number stands; beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $8.60'"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-08-13",
+   "source": "EL75",
+   "doc": "8-K of 2014-08-12",
+   "quotes": [
+    "now expects net income for the full year 2014 to be greater than $8.61 per share"
+   ],
+   "eps_bound": "greater than $8.61 per share"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-29",
+   "source": "EL59",
+   "doc": "Q3 2014 release",
+   "quotes": [
+    "Net income is now expected to be within the range of $8.83 – $8.93 per share",
+    "Operating revenue is now expected to be in the range of $73.25 – $73.5 billion",
+    "Excluding these items, adjusted net income is now expected to be within the range of $8.75 – $8.85"
+   ],
+   "eps_guide": [
+    8.83,
+    8.93
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "rev_guide_usd_b": [
+    73.25,
+    73.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be within the range of $8.75 – $8.85'"
+  },
+  {
+   "fy": 2014,
+   "published": "2015-01-13",
+   "source": "EL76",
+   "doc": "8-K of 2015-01-13",
+   "quotes": [
+    "currently expects full year 2014 net income to be $8.99 per share"
+   ],
+   "eps_guide": [
+    8.99,
+    8.99
+   ],
+   "eps_guide_note": "net income per share, GAAP; the company's preliminary result"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-01-28",
+   "source": "EL60",
+   "doc": "Q4 2014 release",
+   "quotes": [
+    "Net income is expected to be greater than $9.30 per share",
+    "Operating revenue is expected to be within the range of $78.0 - $78.5 billion",
+    "Excluding this item, adjusted net income is expected to be greater than $9.70"
+   ],
+   "eps_bound": "greater than $9.30 per share",
+   "rev_guide_usd_b": [
+    78.0,
+    78.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding this item, adjusted net income is expected to be greater than $9.70'"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-29",
+   "source": "EL61",
+   "doc": "Q1 2015 release",
+   "quotes": [
+    "Net income is now expected to be greater than $9.47 per share",
+    "Operating revenue is now expected to be approximately $78.5 billion",
+    "Excluding these items, adjusted net income is expected to be greater than $9.90"
+   ],
+   "eps_bound": "greater than $9.47 per share",
+   "rev_guide_usd_b": [
+    78.5,
+    78.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $9.90'"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-24",
+   "source": "EL77",
+   "doc": "8-K of 2015-07-24",
+   "quotes": [
+    "now expects full year 2015 net income to be greater than $9.75 per share"
+   ],
+   "eps_bound": "greater than $9.75 per share"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-29",
+   "source": "EL62",
+   "doc": "Q2 2015 release",
+   "quotes": [
+    "Net income is now expected to be greater than $9.55 per share",
+    "Operating revenue is now expected to be approximately $78.0 billion",
+    "Excluding these items, adjusted net income is expected to be greater than $10.00"
+   ],
+   "eps_bound": "greater than $9.55 per share",
+   "rev_guide_usd_b": [
+    78.0,
+    78.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $10.00'"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-28",
+   "source": "EL63",
+   "doc": "Q3 2015 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $9.53 - $9.63 per share",
+    "Operating revenue is expected to be approximately $78.0 billion",
+    "Excluding these items, adjusted net income is now expected to be in the range of $10.10 - $10.20"
+   ],
+   "eps_guide": [
+    9.53,
+    9.63
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "rev_guide_usd_b": [
+    78.0,
+    78.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be in the range of $10.10 - $10.20'"
+  },
+  {
+   "fy": 2015,
+   "published": "2016-01-12",
+   "source": "EL78",
+   "doc": "8-K of 2016-01-12",
+   "quotes": [
+    "expects full year 2015 net income to be approximately $9.38 per share"
+   ],
+   "eps_guide": [
+    9.38,
+    9.38
+   ],
+   "eps_guide_note": "net income per share, GAAP; the company's preliminary result"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-01-12",
+   "source": "EL78",
+   "doc": "8-K of 2016-01-12",
+   "quotes": [
+    "currently expects net income to be greater than $10.35 per share"
+   ],
+   "eps_bound": "greater than $10.35 per share"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-01-27",
+   "source": "EL64",
+   "doc": "Q4 2015 release",
+   "quotes": [
+    "Net income is expected to be greater than $10.35 per share",
+    "Operating Revenue | $78.4 billion | $80.0 - $81.0 billion",
+    "Excluding this item, adjusted net income is expected to be greater than $10.80"
+   ],
+   "eps_bound": "greater than $10.35 per share",
+   "rev_guide_usd_b": [
+    80.0,
+    81.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding this item, adjusted net income is expected to be greater than $10.80'"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "EL65",
+   "doc": "Q1 2016 release",
+   "quotes": [
+    "Net income is now expected to be greater than $9.65 per share",
+    "Operating revenue is now expected to in the range of $81.0 - $82.0 billion",
+    "Excluding these items, adjusted net income is expected to be greater than $10.80"
+   ],
+   "eps_bound": "greater than $9.65 per share",
+   "rev_guide_usd_b": [
+    81.0,
+    82.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $10.80'"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-27",
+   "source": "EL66",
+   "doc": "Q2 2016 release",
+   "quotes": [
+    "Net income is now expected to be greater than $9.34 per share",
+    "Operating revenue is now expected to in the range of $82.5 – $83.5 billion",
+    "Excluding these items, adjusted net income is expected to be greater than $10.80"
+   ],
+   "eps_bound": "greater than $9.34 per share",
+   "rev_guide_usd_b": [
+    82.5,
+    83.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $10.80'"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-11-02",
+   "source": "EL67",
+   "doc": "Q3 2016 release",
+   "quotes": [
+    "Net income is now expected to be approximately $9.28 per share",
+    "Operating revenue is now expected to be approximately $83.5 billion",
+    "Excluding these items, adjusted net income is now expected to be approximately $10.80"
+   ],
+   "eps_guide": [
+    9.28,
+    9.28
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "rev_guide_usd_b": [
+    83.5,
+    83.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be approximately $10.80'"
+  },
+  {
+   "fy": 2016,
+   "published": "2017-01-10",
+   "source": "EL79",
+   "doc": "8-K of 2017-01-10",
+   "quotes": [
+    "expects full year 2016 net income to be approximately $9.21 per share"
+   ],
+   "eps_guide": [
+    9.21,
+    9.21
+   ],
+   "eps_guide_note": "net income per share, GAAP; the company's preliminary result"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-01",
+   "source": "EL68",
+   "doc": "Q4 2016 release",
+   "quotes": [
+    "Net income is expected to be greater than $11.11 per share",
+    "Operating revenue is expected to be in the range of $86.5 - $87.5 billion",
+    "Excluding these items, adjusted net income is expected to be greater than $11.50"
+   ],
+   "eps_bound": "greater than $11.11 per share",
+   "rev_guide_usd_b": [
+    86.5,
+    87.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is expected to be greater than $11.50'"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-26",
+   "source": "EL69",
+   "doc": "Q1 2017 release",
+   "quotes": [
+    "Net income is now expected to be greater than $10.37 per share",
+    "Operating revenue is now expected to be in the range of $88.0 - $89.0 billion",
+    "Excluding these items, adjusted net income is now expected to be greater than $11.60"
+   ],
+   "eps_bound": "greater than $10.37 per share",
+   "rev_guide_usd_b": [
+    88.0,
+    89.0
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be greater than $11.60'"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-26",
+   "source": "EL70",
+   "doc": "Q2 2017 release",
+   "quotes": [
+    "Net income is expected to be greater than $10.35 per share",
+    "Operating revenue is now expected to be in the range of $88.5 - $89.5 billion",
+    "Excluding these items, adjusted net income is now expected to be greater than $11.70"
+   ],
+   "eps_bound": "greater than $10.35 per share",
+   "rev_guide_usd_b": [
+    88.5,
+    89.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be greater than $11.70'"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-25",
+   "source": "EL71",
+   "doc": "Q3 2017 release",
+   "quotes": [
+    "Net income is now expected to be in the range of $10.80 - $10.90 per share",
+    "Operating revenue is expected to be in the range of $88.5 - $89.5 billion",
+    "Excluding these items, adjusted net income is now expected to be in the range of $11.90 - $12.00"
+   ],
+   "eps_guide": [
+    10.8,
+    10.9
+   ],
+   "eps_guide_note": "net income per share, GAAP",
+   "rev_guide_usd_b": [
+    88.5,
+    89.5
+   ],
+   "rev_label": "operating revenue",
+   "note": "beside it, not used: 'Excluding these items, adjusted net income is now expected to be in the range of $11.90 - $12.00'"
   }
  ],
  "dividends": [
@@ -3689,10 +5964,33 @@
    "source": "EL37",
    "quote": "On January 24, 2012, the Board of Directors increased the Company’s dividend by 15 percent and declared a quarterly dividend to shareholders for the first quarter of 2012 of $0.2875 per share.",
    "note": "$1.15 a year (a quarterly $0.2875, increased 'by 15 percent' on January 24, 2012; Q4 2011 release)"
+  },
+  {
+   "published": "2014-01-29",
+   "annual": 1.75,
+   "quarterly": 0.4375,
+   "source": "EL56",
+   "quote": "declared a first quarter 2014 dividend to shareholders of $0.4375 per share. On an annualized basis, this equates to a dividend of $1.75 per share",
+   "note": "$1.75 a year (a quarterly $0.4375; 'On an annualized basis, this equates to a dividend of $1.75 per share', Q4 2013 release)"
+  },
+  {
+   "published": "2015-01-28",
+   "annual": 2.5,
+   "quarterly": 0.625,
+   "source": "EL60",
+   "quote": "declared a first quarter 2015 dividend to shareholders of $0.625 per share. On an annualized basis, this equates to a dividend of $2.50 per share",
+   "note": "$2.50 a year (a quarterly $0.625; 'On an annualized basis, this equates to a dividend of $2.50 per share', Q4 2014 release)"
+  },
+  {
+   "published": "2017-07-26",
+   "annual": 2.8,
+   "quarterly": 0.7,
+   "source": "EL70",
+   "quote": "declared a third quarter 2017 dividend to shareholders of $0.70 per share, an increase of $0.05 per share from the second quarter dividend. On an annualized basis, this equates to a dividend of $2.80 per share",
+   "note": "$2.80 a year (a quarterly $0.70; 'On an annualized basis, this equates to a dividend of $2.80 per share', Q2 2017 release)"
   }
  ],
  "events": [],
- "company_names": [],
  "splits": [
   {
    "effective": "2005-06-01",
@@ -4910,7 +7208,192 @@
    "sources": [
     "EL28"
    ]
+  },
+  {
+   "theme": "CLOUD",
+   "live_from": "2012-10-30",
+   "applies": false,
+   "basis": "read again for 2014-2017: its registered scope is on-premise hardware, storage, legacy databases and data-center outsourcing; the FY2013 and FY2014 10-Ks do not name cloud, the FY2015 and FY2016 ones only in an accounting standard ('Customer’s Accounting for Fees Paid in a Cloud Computing Arrangement')",
+   "sources": [
+    "EL52",
+    "EL53",
+    "EL54",
+    "EL55"
+   ]
+  },
+  {
+   "theme": "ECOMMERCE",
+   "live_from": "2015-01-01",
+   "applies": false,
+   "basis": "its registered scope is physical retail, malls, grocery and distribution; no FY2013-FY2016 10-K of the company names e-commerce or Amazon (asserted by the generator)",
+   "sources": [
+    "EL52",
+    "EL53",
+    "EL54",
+    "EL55"
+   ]
+  },
+  {
+   "theme": "STREAMING",
+   "live_from": "2015-08-04",
+   "applies": false,
+   "basis": "its registered scope is linear TV networks and pay-TV bundles; no FY2013-FY2016 10-K of the company names streaming (asserted by the generator)",
+   "sources": [
+    "EL52",
+    "EL53",
+    "EL54",
+    "EL55"
+   ]
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "live_from": "2015-12-12",
+   "applies": false,
+   "basis": "its registered scope is oil, gas and coal reserves and refining; no FY2013-FY2016 10-K of the company names climate change (asserted by the generator)",
+   "sources": [
+    "EL52",
+    "EL53",
+    "EL54",
+    "EL55"
+   ]
   }
  ],
- "_doc_2010_2013": "2010-2013 appended by retro/generators/elv/gen_elv_2010.py (sources EL25 on); every 2008-2009 fact is unchanged. 'eps_bound' is a one-sided EPS guide, no field; 'dividends' are annual rates; 'drugs_m' is cost of drugs to 2009, nothing in 2010 and 2011, and cost of products from Q2 2012."
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/elv/gen_elv_2010.py (sources EL25 on); every 2008-2009 fact is unchanged. 'eps_bound' is a one-sided EPS guide, no field; 'dividends' are annual rates; 'drugs_m' is cost of drugs to 2009, nothing in 2010 and 2011, and cost of products from Q2 2012.",
+ "company_names": [
+  {
+   "published": "2014-12-03",
+   "name": "Anthem, Inc.",
+   "symbol": "ANTM",
+   "source": "EL80",
+   "symbol_source": "EL81",
+   "quotes": [
+    "The amendment to the Articles was effective on December 2, 2014",
+    "to amend the name of the Company to Anthem, Inc.",
+    "We expect that our common stock will begin trading under a new NYSE symbol, “ANTM,” which we have already reserved, at the time we effect our name change."
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "deal": "1-800 CONTACTS",
+   "published": "2014-01-29",
+   "source": "EL56",
+   "note": "a pending sale: the company 'entered into agreements to divest its 1-800 CONTACTS subsidiary' (Q4 2013 release)",
+   "quotes": [
+    "entered into agreements to divest its 1-800 CONTACTS subsidiary"
+   ]
+  },
+  {
+   "deal": "1-800 CONTACTS",
+   "published": "2014-02-20",
+   "source": "EL52",
+   "note": null,
+   "quotes": [
+    "The divestitures were completed on January 31, 2014."
+   ]
+  },
+  {
+   "deal": "Simply Healthcare",
+   "published": "2014-12-22",
+   "source": "EL82",
+   "note": "a pending purchase: 'it has entered into an agreement to acquire Simply Healthcare Holdings, Inc.' (8-K of 2014-12-22)",
+   "quotes": [
+    "it has entered into an agreement to acquire Simply Healthcare Holdings, Inc."
+   ]
+  },
+  {
+   "deal": "Simply Healthcare",
+   "published": "2015-02-24",
+   "source": "EL53",
+   "note": null,
+   "quotes": [
+    "On February 17, 2015, we completed our acquisition of Simply Healthcare Holdings, Inc."
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2015-06-22",
+   "source": "EL83",
+   "note": "a proposed merger: Anthem published 'its proposal to acquire all of the outstanding shares of common stock of Cigna Corporation (“Cigna”) for consideration of $184 per share in cash and shares of common stock of Anthem' (8-K of 2015-06-22)",
+   "quotes": [
+    "its proposal to acquire all of the outstanding shares of common stock of Cigna Corporation (“Cigna”) for consideration of $184 per share in cash and shares of common stock of Anthem"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2015-07-24",
+   "source": "EL77",
+   "note": "a pending merger: Anthem and Cigna signed an Agreement and Plan of Merger dated July 23, 2015, 'pursuant to which the Company will acquire all outstanding shares of Cigna' (8-K of 2015-07-24); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "pursuant to which the Company will acquire all outstanding shares of Cigna",
+    "they have entered into an Agreement and Plan of Merger, dated as of July 23, 2015",
+    "This guidance does not include any future merger related transaction costs"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2015-12-03",
+   "source": "EL84",
+   "note": "a pending merger: Anthem's shareholders 'approved the issuance of Anthem common stock to Cigna Corporation (“Cigna”) shareholders' for the merger agreed on July 23, 2015 (8-K of 2015-12-03); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "approved the issuance of Anthem common stock to Cigna Corporation (“Cigna”) shareholders"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2016-07-21",
+   "source": "EL85",
+   "note": "a pending merger: Anthem responds to 'the decision by the U.S. Department of Justice (“DOJ”) to file a civil antitrust lawsuit to block the Company’s acquisition of Cigna Corporation' and 'is fully committed to challenging the DOJ’s decision in court' (8-K of 2016-07-21); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "the decision by the U.S. Department of Justice (“DOJ”) to file a civil antitrust lawsuit to block the Company’s acquisition of Cigna Corporation"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2017-02-09",
+   "source": "EL86",
+   "note": "a blocked merger: 'the decision by the U.S. District Court for the District of Columbia granting the U.S. Department of Justice’s request to block the Company’s proposed acquisition of Cigna Corporation'; Anthem intends to appeal (8-K of 2017-02-09); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "the decision by the U.S. District Court for the District of Columbia granting the U.S. Department of Justice’s request to block the Company’s proposed acquisition of Cigna Corporation"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2017-02-15",
+   "source": "EL87",
+   "note": "a blocked merger under appeal: Anthem sued Cigna, 'seeking a temporary restraining order to enjoin Cigna from terminating, and taking any action contrary to the terms of, that certain Agreement and Plan of Merger' (8-K of 2017-02-15); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "seeking a temporary restraining order to enjoin Cigna from terminating, and taking any action contrary to the terms of, that certain Agreement and Plan of Merger"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2017-05-01",
+   "source": "EL88",
+   "note": "a blocked merger: the Court of Appeals decided, 'affirming the ruling of the U.S. District Court for the District of Columbia, which blocks the Company’s proposed acquisition of Cigna Corporation' (8-K of 2017-04-28); the guide leaves out its benefits and the costs still to come",
+   "quotes": [
+    "affirming the ruling of the U.S. District Court for the District of Columbia, which blocks the Company’s proposed acquisition of Cigna Corporation"
+   ]
+  },
+  {
+   "deal": "Cigna",
+   "published": "2017-05-12",
+   "source": "EL89",
+   "note": "a terminated merger: 'on May 12, 2017, the Company delivered to Cigna a notice terminating the Agreement and Plan of Merger' (8-K of 2017-05-12)",
+   "quotes": [
+    "on May 12, 2017, the Company delivered to Cigna a notice terminating the Agreement and Plan of Merger"
+   ]
+  },
+  {
+   "deal": "HealthSun and America's 1st Choice",
+   "published": "2017-10-25",
+   "source": "EL90",
+   "note": "two pending purchases: 'On September 20, 2017, we announced that we entered into an agreement to acquire HealthSun Health Plans, Inc.' and 'On October 24, 2017, we announced that we entered into an agreement to acquire Freedom Health, Inc., Optimum HealthCare, Inc., America’s 1st Choice of South Carolina, Inc. and related entities' (Q3 2017 10-Q)",
+   "quotes": [
+    "On September 20, 2017, we announced that we entered into an agreement to acquire HealthSun Health Plans, Inc.",
+    "On October 24, 2017, we announced that we entered into an agreement to acquire Freedom Health, Inc., Optimum HealthCare, Inc., America’s 1st Choice of South Carolina, Inc. and related entities"
+   ]
+  }
+ ],
+ "_doc_2014_2017": "2014-2017 appended by retro/generators/elv/gen_elv_2014.py (sources EL52 on); every earlier fact is unchanged. EPS is from continuing operations from the FY2013 10-K vintage; 'company_names' carries the new name and symbol, 'deals' the published states of each announced deal (text only; no note once closed), 'cloud_words' the only place a 10-K names cloud; 'drugs_m' is 0 (no such line)."
 }

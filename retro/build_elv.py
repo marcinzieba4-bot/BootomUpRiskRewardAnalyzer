@@ -24,19 +24,25 @@ How the method r2 inputs map (retro/README.md, "ELV"; decided before any ELV mod
   - dividend: the latest annual rate public on AS_OF, the vintage's or a later one from the first filing that states it ('dividends');
     none to 2011-02-23 ('No cash dividends have been paid on our common stock.', each 10-K to FY2009);
   - (2010-2013) a one-sided EPS bound ('at least $6.00 per share', 'eps_bound') is no field: the last full year's EPS stands until the
-    year's first range (the UNH and CAT rule); the bound is shown in the text.
-The kind is DURABLE: no FY2006-FY2012 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
-benefits company in 2008-2013: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
-and data-center outsourcing, and no FY2006-FY2012 10-K contains 'cloud' or 'offshore' ('theme_readings' in the fact sheet). The builder
-refuses, until an encoding is decided: events, a change of company name, a distribution, any other live theme, a split after 2005, and a
-guide field it does not know.
+    year's first range (the UNH and CAT rule); the bound is shown in the text;
+  - (2014-2017) EPS is from continuing operations once a filing prints it (the FY2013 10-K, 1-800 CONTACTS; the LOW and UNP rule); a
+    vintage carries it, the builder reads one figure a year as before;
+  - (2014-2017) 'company_names': the name and symbol from the filing that reports the change (Anthem, Inc., ANTM, from 2014-12-03; the ACN
+    rule, with the symbol); 'deals': the latest published state of each announced deal, text only, dropped once it is in the figures.
+The kind is DURABLE: no FY2006-FY2016 10-K calls the business cyclical. No disruption theme in taxonomy_eras.json is live for a health
+benefits company in 2008-2017: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to on-premise hardware, storage, databases
+and data-center outsourcing, ECOMMERCE, STREAMING and ENERGY_TRANSITION (2015) to retail, television and fossil fuels, and no 10-K names one
+of them as a threat ('theme_readings' in the fact sheet; the FY2015 and FY2016 10-Ks name cloud only in an accounting standard,
+'cloud_words'). The builder refuses, until an encoding is decided: events, a distribution, any other live theme, a split after 2005, and
+a guide or name field it does not know.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open on its release day.
+is the first trading day after it. Every earnings 8-K of 2007-2017 was accepted before the open on its release day.
 
 Usage
   python3 retro/build_elv.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_elv.py --weekly 2010-01-04 2013-12-31      # 209 dates
+  python3 retro/build_elv.py --weekly 2014-01-01 2017-12-31      # 209 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ELV/20*/ --no-index
 """
 import argparse
@@ -148,7 +154,7 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values()}
     assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
-    for kind in ("events", "company_names", "distributions"):
+    for kind in ("events", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the ELV builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:   # a guide public on AS_OF: only fields with an encoding
@@ -175,6 +181,15 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]   # (2014-2017) name and symbol
+    assert all(set(n) == {"published", "name", "symbol", "source", "symbol_source", "quotes"} for n in renames), (as_of, "a name field")
+    if renames:                                        # from the filing that reports the change, until a 10-K prints the new name
+        h = {**h, "company": renames[-1]["name"], "listed_symbol": renames[-1]["symbol"]}
+    deals = {}                                         # (2014-2017) the latest published state of each announced deal, text only
+    for x in facts.get("deals", []):
+        if x["published"] <= as_of:
+            deals[x["deal"]] = x
+    deals = [x for x in deals.values() if x["note"]]   # no note: closed, in the figures as published
     symbol = h["listed_symbol"]
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
@@ -250,6 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's operating revenue growth stands in (the UNP rule)"
+    guide_text += "".join(f"; {x['note']}" for x in deals)
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (f"; ${eps_rng(*gg['eps_gaap'])} with the gain on the NextRx sale" if gg else "")
             if ge else f"(3) The {fy_now} EPS guide — '{gb['eps_bound']}' ({gb['doc']}): a bound, no range yet" if gb
             else f"(3) A numeric {fy_now} EPS guide — none yet")
@@ -297,10 +313,12 @@ def build(as_of, facts, raw, spx, engine, out):
     decided = {t["theme"] for t in facts.get("theme_readings", []) if not t["applies"]} | {"OFFSHORE"}
     if {k for _, k, _ in live} - decided:
         sys.exit(f"{as_of}: a live theme has no reading in the fact sheet; the ELV builder needs an encoding for it first")
+    tenk = ("no 10-K names cloud or offshore delivery" if not h.get("cloud_words") else       # (2014-2017) from the FY2015 10-K
+            f"no 10-K names offshore delivery, and the {h['fy_label']} 10-K names cloud only in an accounting standard ('{h['cloud_words']}')")
     if len(live) > 1:          # from CLOUD's 2012-10-30: every live theme with its registered scope (the CB and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (of the live "
-               f"themes, {scopes}: none names health benefits, and no 10-K names cloud or offshore delivery), so the watch list is empty "
+               f"themes, {scopes}: none names health benefits, and {tenk}), so the watch list is empty "
                "and these words stay here (the PEP obesity rule)")
     else:
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a health benefits company on this date (OFFSHORE is "
@@ -317,7 +335,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
-           + ([dividend_src] if dividend_src else []) + split_ids)
+           + ([dividend_src] if dividend_src else []) + split_ids + [x for n in renames for x in (n["source"], n["symbol_source"])]
+           + [x["source"] for x in deals])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, ELV (the {symbol} history) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ELV/history",
@@ -333,6 +352,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     cash_return = f"dividend {dividend_note}; {latest['shares_note']}"
     split_note = h.get("split_note")
+    own = "WellPoint's" if h["company"].startswith("WellPoint") else "the company's"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -354,7 +374,7 @@ AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
 METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
                "derived from dated facts by frozen rules (retro/README.md); premium, benefit expense ratio, "
-               "fee revenue, SG&A expense ratio and operating gain margin signals with WellPoint's own rule-T thresholds")
+               "fee revenue, SG&A expense ratio and operating gain margin signals with {own} own rule-T thresholds")
 SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.

@@ -179,6 +179,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 PGR          # the PGR series (The Progressive Corporation) in staging/retrospective (retro/README.md, "PGR")
     python3 retro/tools/firewall.py 2026-12-12 PGR          # PGR 2022-2026: also planted GENAI and GLP1 readings
     python3 retro/tools/firewall.py 2010-01-01 ELV          # the ELV series (WellPoint, Inc., NYSE: WLP) in staging/retrospective (retro/README.md, "ELV")
+    python3 retro/tools/firewall.py 2018-01-01 ELV          # ELV 2014-2017: also a planted later name and symbol, deal states and cloud words
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
     python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
     python3 retro/tools/firewall.py 2010-01-01 D            # the D series (Dominion Resources, Inc.) in staging/retrospective (retro/README.md, "D")
@@ -4089,6 +4090,12 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "eps_bound": "PLANTED", "note": "PLANTED",     # a one-sided bound
                                 "quotes": ["PLANTED"]})
         f["dividends"][-1]["annual"] = 9.99                                                    # and a later annual rate (ELV 2010-2013)
+        f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "symbol": "PLANTED", "source": last["source"],
+                                                  "symbol_source": last["source"], "quotes": ["PLANTED"]})      # (ELV 2014-2017) a later
+        for x in {x["deal"] for x in f.get("deals", [])} | {"PLANTED"}:                        # name, a later state of every deal and a
+            f.setdefault("deals", []).append({"deal": x, "published": later, "source": last["source"], "note": "PLANTED",   # new one,
+                                              "quotes": ["PLANTED"]})
+        v["cloud_words"] = "PLANTED"                                                           # and words on cloud in a later 10-K
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v.update(normalization="PLANTED", business_line="PLANTED", why="PLANTED", company="PLANTED", listed_symbol="PLANTED",
                  listing_quote="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-99.0,
