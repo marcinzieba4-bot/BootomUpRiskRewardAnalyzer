@@ -72899,6 +72899,13 @@ Controls and checks (before any outcome):
   `--allow CIK` (its first run caught "U.S. Vioxx Settlement Agreement", the 10-K's spelling, in a note dated by the release, which spells
   it VIOXX; corrected).
 - **Regression:** the shared code is untouched but for the firewall tool's MRK entry and `taxonomy_eras.json`'s eight terms.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): it passes at all 15 cutoffs
+  (2008-01-04, every print, vintage, guide, deal and successor date of the range, and 2010-01-01: 0 to 105 dates each), 0 files changed
+  and no planted text. The plants: a print with absurd sales, U.S. and foreign growth, growth ex-exchange, margins, EPS, notes and raw
+  figures and absurd full-year actuals; a later Q4 print whose year is excluded; a later vintage whose texts, figures, groups, window
+  start and excluded and first excluded years are planted; later GAAP, non-GAAP, distorted, withdrawn and loss ranges for every guided
+  year and the cutoff's year and the next; a later pending deal and successor registrant; the generic dividend, company name and split;
+  prices from the cutoff multiplied by 10. The price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 50, RICH 47, FAIR 8 of 105 dates;** legacy tier BUY 58, AVOID 30, ACCUMULATE 11, WATCHLIST 6.
