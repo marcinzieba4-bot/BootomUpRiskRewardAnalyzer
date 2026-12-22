@@ -674,7 +674,7 @@ SUCCESSORS = [{"effective": "2009-11-04", "published": dated("0001193125-09-2239
                "reading": ("one New Merck share for each Old Merck share, under the same name and NYSE symbol, so Yahoo's MRK series "
                            "carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and "
                            "MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that "
-                           "publishes them, none by 2009-12-31")}]
+                           "publishes them")}]
 PENDING = [{"published": SOURCES["MK16"]["published"], "source": "MK16", "closed": SUCCESSORS[0]["published"],
             "quote": m_deal.group(0), "note": "the Schering-Plough merger, text until it closes (2009-11-03, public 2009-11-05)"}]
 PRICE_BASIS = ("Yahoo's MRK series is adjusted for the 3-for-1 split of 1992-05-26, the 2-for-1 split of 1999-02-17 and a 1048:1000 "
