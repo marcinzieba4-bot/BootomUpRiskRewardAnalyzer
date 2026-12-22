@@ -4,15 +4,18 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/lin/controls_lin.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/lin/controls_lin.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_lin.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each guide's EPS range is raised by $0.10, its
-sales growth range by 5 points, its sales range in dollars by $0.5 billion and its next-quarter EPS range (display only) by $0.10.
+sales growth range by 5 points, its sales range in dollars by $0.5 billion and its next-quarter EPS range (display only) by $0.10,
+and each dividend declared in its own filing by $0.10 a quarter.
 """
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import multiprocessing
@@ -25,6 +28,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RETRO = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, RETRO)
 import build_lin as B  # noqa: E402
+
+B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)                    # read once: the builders never change them
+B.retro_tool.load_taxonomy = functools.lru_cache(None)(B.retro_tool.load_taxonomy)
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-01-01")
@@ -64,7 +70,7 @@ def bump_print(p):
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
     m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
     p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1), op_margin=m,
-             lc_pct=round(((r["rev_m"] - r["fx_m"]) / r["rev_prior_m"] - 1) * 100 + 0.0, 1),
+             lc_pct=B.lc_of(r),
              op_margin_bp=round((m - m0) * 100, 1))
 
 
@@ -97,6 +103,10 @@ for i, g in enumerate(facts0["guides"]):
     if "q_eps_guide" in g:
         cs.append((f"{g['q_eps_guide']['quarter']} EPS guide of {g['published']} ({g['doc']}), +0.1", g["published"],
                    lambda f, i=i: f["guides"][i]["q_eps_guide"].update(range=[x + 0.1 for x in f["guides"][i]["q_eps_guide"]["range"]])))
+for i, d in enumerate(facts0["dividends"]):
+    if inside(d):
+        cs.append((f"dividend declared {d['published']}, +$0.10 a quarter", d["published"],
+                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.1)))
 try:
     base = one(None)
     bad = live = 0

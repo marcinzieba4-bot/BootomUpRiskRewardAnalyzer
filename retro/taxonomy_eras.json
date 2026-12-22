@@ -6187,9 +6187,8 @@
    },
    {
     "term": "NuCO2",
-    "first_seen": "2013-04-24",
-    "approx": true,
-    "note": "a business Praxair bought later (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 10-Q 0000884905-13-000051; not read beyond the search result"
+    "first_seen": "2013-02-05",
+    "note": "a business Praxair bought in 2013 (LIN); first in Praxair's 8-K of 2013-02-05 announcing the agreement (0001157523-13-000474; accepted 07:13 ET), read for LIN 2010-2013; the earlier entry's approximate 2013-04-24 was full-text search's first hit"
    }
   ]
  }
