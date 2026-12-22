@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRK",
+ "company": "Merck & Co., Inc.",
+ "as_of": "2010-02-26",
+ "price_date": "2010-02-26",
+ "price": 36.88,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2008 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2008 calls the business cyclical; the listed MRK shares are the successor registrant's from 2009-11-04: 'Pursuant to the Mergers, each outstanding share of Old Merck Common Stock immediately prior to the Mergers was converted into one share of common stock, par value $0.50 per share, of New Merck (“New Merck Common Stock”).' 'As a result of the Mergers, Schering-Plough was renamed “Merck & Co., Inc.” (referred to herein as “New Merck”) and Old Merck, renamed Merck Sharp & Dohme Corp., became a wholly-owned subsidiary of New Merck.' 'As previously announced, Schering-Plough will change its name to Merck and its common stock will trade under the ticker symbol “MRK” on the New York Stock Exchange.' (one New Merck share for each Old Merck share, under the same name and NYSE symbol, so Yahoo's MRK series carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that publishes them)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2008 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2008 calls the business cyclical; the listed MRK shares are the successor registrant's from 2009-11-04: 'Pursuant to the Mergers, each outstanding share of Old Merck Common Stock immediately prior to the Mergers was converted into one share of common stock, par value $0.50 per share, of New Merck (“New Merck Common Stock”).' 'As a result of the Mergers, Schering-Plough was renamed “Merck & Co., Inc.” (referred to herein as “New Merck”) and Old Merck, renamed Merck Sharp & Dohme Corp., became a wholly-owned subsidiary of New Merck.' 'As previously announced, Schering-Plough will change its name to Merck and its common stock will trade under the ticker symbol “MRK” on the New York Stock Exchange.' (one New Merck share for each Old Merck share, under the same name and NYSE symbol, so Yahoo's MRK series carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that publishes them). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.13x; +27% to EPP floor; model-vs-market gap +1.40; conservative 2yr +155%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.13,
+  "ratio_b_fmt": "0.13x",
+  "epp": 29.04,
+  "epp_gap_pct": 27.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.233,
+  "adj_composite": 2.683,
+  "market_composite": 1.28,
+  "adj_gap": 1.4,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 155.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.63,
+    "pe": 7.6,
+    "price": 28,
+    "desc": "Flat EPS (no EPS change in FY08-FY08 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.34,
+    "pe": 10.2,
+    "price": 95,
+    "desc": "EPS +60.4%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 2.2-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 9.34,
+    "pe": 11.0,
+    "price": 103,
+    "desc": "EPS +60.4%/yr (no FY08-FY08 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.34,
+    "pe": 12.7,
+    "price": 119,
+    "desc": "EPS +60.4%/yr (no 2-yr run in FY08-FY08: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.46,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.37,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -7.6,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MRK (retrospective, 2010-02-26) ◉ BUY — Ratio B 0.13x (24.1% downside to Bear $28 / +179.3% upside to Bull $103) | Adj composite 2.68 vs market 1.28: gap +1.40 [UNDERVALUED] | +27% above the EPP floor $29 (8x FY10E $3.63) | Conservative 2-yr case: +155.4% total (+77.7%/yr) | At 10.2x FY10E the 15% hurdle price $49 sits at or below the BASE case; U.S. sales n/r in Q4 2009, forward revenues +66% (no FY10 sales guide in numbers, Q4 2009 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MK2",
+   "published": "2005-03-14",
+   "filed": "2005-03-11 16:21 ET, after the close",
+   "title": "Merck & Co., Inc. FY2004 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012305003003/y06253exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK3",
+   "published": "2006-03-14",
+   "filed": "2006-03-13 16:10 ET, after the close",
+   "title": "Merck & Co., Inc. FY2005 annual report (Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012306003031/y18212exv13.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales"
+  },
+  {
+   "id": "MK4",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:17 ET, after the close",
+   "title": "Merck & Co., Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012307002918/y30486e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK5",
+   "published": "2008-02-29",
+   "filed": "2008-02-28 16:41 ET, after the close",
+   "title": "Merck & Co., Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308002272/y44547e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK6",
+   "published": "2009-03-02",
+   "filed": "2009-02-27 16:30 ET, after the close",
+   "title": "Merck & Co., Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012309003688/y74217e10vk.htm",
+   "supports": "selected financial data (sales, materials and production costs, income before taxes, diluted EPS from continuing operations, diluted shares), geographic sales, statements and notes"
+  },
+  {
+   "id": "MK15",
+   "published": "2009-02-03",
+   "filed": "2009-02-03 07:57 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2008 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509016985/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK17",
+   "published": "2009-04-21",
+   "filed": "2009-04-21 07:39 ET, before the open",
+   "title": "Merck & Co., Inc. Q1 2009 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509083023/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK18",
+   "published": "2009-07-21",
+   "filed": "2009-07-21 07:45 ET, before the open",
+   "title": "Merck & Co., Inc. Q2 2009 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509151892/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK19",
+   "published": "2009-10-22",
+   "filed": "2009-10-22 07:57 ET, before the open",
+   "title": "Merck & Co., Inc. Q3 2009 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509211550/dex991.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK26",
+   "published": "2010-02-16",
+   "filed": "2010-02-16 08:03 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2009 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, the sales tables and reconciliations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312510031545/dex991.htm",
+   "supports": "the consolidated statement of operations for the quarter (and year), sales by geography, the GAAP to non-GAAP reconciliations, the GAAP and non-GAAP EPS ranges and the revenue outlook"
+  },
+  {
+   "id": "MK10",
+   "published": "2008-01-30",
+   "filed": "2008-01-30 07:47 ET, before the open",
+   "title": "Merck & Co., Inc. Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1; exhibit 99.2, other financial disclosures)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000095012308000919/y47535exv99w1.htm",
+   "supports": "consolidated results for the quarter (and year), the sales table by volume, price and exchange, EPS guidance"
+  },
+  {
+   "id": "MK20",
+   "published": "2009-11-05",
+   "filed": "2009-11-04 17:02 ET, after the close",
+   "title": "Merck & Co., Inc. (now Merck Sharp & Dohme Corp.) 8-K of 2009-11-04 (Items 1.01, 3.01, 5.01: the mergers completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64978/000119312509223934/d8k.htm",
+   "supports": "each Old Merck share converted into one New Merck share; Old Merck delisted"
+  },
+  {
+   "id": "MK21",
+   "published": "2009-11-05",
+   "filed": "2009-11-04 16:59 ET, after the close",
+   "title": "Merck & Co., Inc. (formerly Schering-Plough Corporation, CIK 310158) 8-K of 2009-11-04 (Items 2.01, 5.03: the mergers completed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312509223917/d8k.htm",
+   "supports": "New Merck the registrant of the listed MRK shares; Schering-Plough renamed Merck & Co., Inc."
+  },
+  {
+   "id": "W0",
+   "published": "2010-02-26",
+   "title": "Yahoo Finance daily prices, MRK and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRK/history",
+   "supports": "close $36.88 as traded on AS_OF, 52-week range, realized vol, beta, the 2.2-yr ex-FY09 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -249,7 +249,7 @@ def segments(fy):
     ph = [tot[0] - oth[0], tot[1] - oth[1]]
     rest = [sales[0] - tot[0], sales[1] - tot[1]]
     out = []
-    for n, (a, b) in (("Pharmaceutical segment", ph), ("Other segments (Animal Health, Consumer Care, Alliances)", (oth[0], oth[1])),
+    for n, (a, b) in (("Pharmaceutical segment", ph), ("Other segments (as the 10-K's segment note names them)", (oth[0], oth[1])),
                       ("Other revenues", rest)):
         out.append([n, round(a / 1000, 3), round((a / b - 1) * 100, 1) if b > 0 else None])
     return out
@@ -935,11 +935,13 @@ def vintage(fy):
          "cash_return_text": (f"dividends ${rate:.2f} a quarter; purchases of treasury stock ${-buy:,.1f}M in {fy} (FY{fy} 10-K, statement of "
                               "cash flows)"),
          "groups": segments(fy), "groups_basis": f"FY{fy % 100:02d} sales by segment, the rest as other revenues (FY{fy} 10-K)",
-         "why": (f"'{opening}' (FY{fy} 10-K, Item 1); its risk factors: '{patent}' and '{generic}'; no 10-K of FY2009-FY{fy} calls the "
-                 "business cyclical"),
+         "why": (f"'{opening}' (FY{fy} 10-K, Item 1); its risk factors: '{patent}' and '{generic}'; "
+                 + ("the FY2009 10-K does not call the business cyclical" if fy == 2009 else
+                    f"no 10-K of FY2009 to FY{fy} calls the business cyclical")),
          "pe_window_start": "2008-01-01", "eps_first_excluded": {"2007": EXCL07},
          "note_sources": sorted({SID[TESTS[y]["q"]] for y in (2009, 2010) if y <= fy}, key=lambda x: int(x[2:])),
-         "normalization": NORM_HEAD + "; ".join(
+         "normalization": NORM_HEAD.format(later=", 'acquisition-related costs' from the Q2 2011 release" if fy >= 2011 else "")
+                          + "; ".join(
              [f"2008: kept ($3.63 as the FY2009 10-K restates it for the two-class method; 2008's listed items a net $0.22 of benefits)"]
              + [f"{y}: {kept_text(y)}" for y in (2011, 2012) if y <= fy])}
     if excluded:
@@ -960,8 +962,8 @@ def vintage(fy):
 
 NORM_HEAD = ("diluted EPS attributable to Merck & Co., Inc. common shareholders, GAAP, each year from the latest filing that reports it "
              "(Item 6; the FY2009 10-K restates 2005-2008 for the two-class method); the company's non-GAAP EPS also removes the "
-             "amortization of acquired intangibles and inventory step-up ('purchase accounting adjustments', from 2011 'acquisition-"
-             "related costs') and the restructuring costs, which recur, so it is shown only; one-off tests: ")
+             "amortization of acquired intangibles and inventory step-up ('purchase accounting adjustments'{later}) and the "
+             "restructuring costs, which recur, so it is shown only; one-off tests: ")
 VINTAGES = [vintage(fy) for fy in TENK]
 
 # ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
