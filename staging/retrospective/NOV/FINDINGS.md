@@ -294,3 +294,121 @@ drawdown -43.0 -22.2
 3y (52 dates with one): 36 of 52 cleared, 43 beat SPY; range +34.3% to +89.0%
 1y range -11.1 43.5 excess 2y -8.8 28.4
 drawdown -24.1 -24.1
+
+# NOV 2018-2021: findings (HINDSIGHT)
+
+**Everything below is hindsight**, written after the 209 models were built, validated, firewalled, committed and pushed (retro/README.md, "NOV
+2018-2021"). These are hypotheses for the live model; none may feed the fact sheet, the builder, the engine or any rule. Outcomes and tables as above
+(`findings_tables.py 2018,2019,2020,2021`); returns are in kroner with dividends against SPY in dollars. Prices are as traded, on the DKK 0.20 share.
+
+## What happened
+
+On the weekly dates the B shares fell from DKK 338.35 (2018-01-05) to 273.35 (2018-10-12), then rose to 453.80 (2020-10-09) and 764.90 (2021-12-17). Over two years
+every date made money (+18.0% to +160.9%); 202 of 209 cleared the 15%/yr hurdle and 188 beat SPY. Calls held on 43 of 209.
+
+| Class | Dates | Held | Median 2-yr return | Median excess over SPY | Cleared the hurdle | Beat SPY |
+|---|---|---|---|---|---|---|
+| RICH | 165 | 1 | +86.3% | +51.3pp | 159 | 157 |
+| CHEAP | 43 | 42 | +60.3% | +11.7pp | 42 | 30 |
+| FAIR | 1 | 0 | +65.8% | +38.0pp | 1 | 1 |
+
+| Tier | Dates | Median 2-yr return | Median excess over SPY | Beat SPY |
+|---|---|---|---|---|
+| BUY | 104 | +51.2% | +20.8pp | 84 |
+| ACCUMULATE | 19 | +102.8% | +76.5pp | 19 |
+| WATCHLIST | 37 | +96.7% | +76.9pp | 36 |
+| AVOID | 49 | +95.3% | +92.7pp | 49 |
+
+## Observations (hypotheses)
+
+1. **RICH failed on 164 of 165 dates.** The one that held is 2018-01-05. This is the 2010-2013 pattern again, and the opposite of 2015-2016. What separated the periods was the
+   direction of the outlook: raised through 2019-2021, cut through 2016. The class does not read direction; it reads the level of growth against price.
+2. **The order of the classes and tiers is reversed.** RICH returned more than CHEAP, and AVOID more than BUY. Part of this is the calendar: BUY falls in 2018-2019, AVOID in 2020-2021, and the
+   later dates caught more of the re-rating. It is not evidence that a high multiple is good.
+3. **A price above the BULL scenario did not mark a top.** The 24 such dates of 2021 (up to 42.5x) returned +73.0% to +121.6%. In 2015 the same reading (43 dates) mostly preceded losses. Hypothesis: the reading
+   says only that a decade of past EPS growth does not support the price; it needs a view on whether growth is speeding up or slowing.
+4. **RICH and BUY together was not a warning here.** Its 60 dates returned a median +47.5% and 53 beat SPY; in 2016 the same pair trailed. The 2014-2017 hypothesis ("trust the class") does not carry over.
+5. **CHEAP was safe, not best.** All 43 dates gained at least 28.9%. The one miss (2019-03-29) failed the hurdle by a little over 3 points; 13 dates of February to April 2019 trailed SPY, whose own two years from there were strong.
+6. **The scenarios were too low from 2020.** 104 of the 105 dates of 2020-2021 landed nearest XBULL, against 42 of 52 nearest BASE in 2018. EPS grew faster than the scenario's inputs and the multiple rose too.
+7. **The biggest input call did not matter to the result.** Deriving the current-year EPS would have moved 8 classes toward CHEAP, a small part of the 164 RICH misses.
+
+What to take from it for the live model, as a question to test on other tickers: does adding the direction of the latest outlook change (raised, held or cut) separate the RICH calls that hold (2015-2016) from those that
+fail (2010-2013, 2018-2021)? On this one ticker it looks so, but the idea comes from the outcomes, so this series cannot test it.
+
+No profile named NOV exists in today's `data/business_profiles.json`, so no profile drift is recorded.
+
+## Tables
+
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2018-01-05 to 2018-12-28) | 49 | +44.8% | +18.0% to +61.1% | 43 | 45 | +26.5% | 1 |
+| class CHEAP, legacy tier BUY (2018-10-12 to 2018-10-26) | 2 | +76.0% | +65.7% to +76.0% | 2 | 2 | +51.3% | 2 |
+| class FAIR, legacy tier BUY (2018-10-19 to 2018-10-19) | 1 | +65.8% | +65.8% to +65.8% | 1 | 1 | +46.8% | 0 |
+| FY17E DKK 15 (2018-01-05 to 2018-01-26) | 4 | +22.9% | +18.0% to +25.1% | 0 | 3 | +1.2% | 1 |
+| FY18E DKK 15.4 (2018-02-02 to 2018-12-28) | 48 | +47.6% | +22.7% to +76.0% | 46 | 45 | +27.8% | 2 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +22.9% | +18.0% to +25.1% | 0 | 3 | +1.2% | 1 |
+| latest print Q4 2017 (2018-02-02 to 2018-04-26) | 13 | +41.5% | +22.7% to +61.1% | 11 | 13 | +18.4% | 0 |
+| latest print Q1 2018 (2018-05-03 to 2018-08-03) | 14 | +49.3% | +34.6% to +55.4% | 14 | 14 | +24.0% | 0 |
+| latest print Q2 2018 (2018-08-09 to 2018-10-26) | 12 | +49.8% | +36.7% to +76.0% | 12 | 12 | +34.9% | 2 |
+| latest print Q3 2018 (2018-11-02 to 2018-12-28) | 9 | +50.3% | +42.6% to +53.2% | 9 | 6 | +41.5% | 0 |
+3y (52 dates with one): 46 of 52 cleared, 41 beat SPY; range +32.6% to +169.2%
+1y range -10.6 38.1 excess 2y -4.5 51.3
+drawdown -24.1 -18.8
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2019-01-04 to 2019-12-13) | 9 | +89.2% | +42.3% to +106.6% | 9 | 6 | +40.4% | 0 |
+| class CHEAP, legacy tier BUY (2019-02-01 to 2019-10-25) | 39 | +59.1% | +28.9% to +95.9% | 38 | 26 | +34.3% | 38 |
+| class RICH, legacy tier ACCUMULATE (2019-11-08 to 2019-12-27) | 4 | +94.2% | +77.2% to +94.7% | 4 | 4 | +41.5% | 0 |
+| FY18E DKK 15.4 (2019-01-04 to 2019-01-25) | 4 | +44.7% | +42.3% to +53.9% | 4 | 1 | +35.6% | 0 |
+| FY19E DKK 15.9 (2019-02-01 to 2019-12-27) | 48 | +76.5% | +28.9% to +106.6% | 47 | 35 | +34.8% | 38 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +44.7% | +42.3% to +53.9% | 4 | 1 | +35.6% | 0 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-26) | 13 | +41.8% | +28.9% to +45.1% | 12 | 0 | +30.2% | 12 |
+| latest print Q1 2019 (2019-05-03 to 2019-08-02) | 14 | +60.3% | +51.5% to +82.8% | 14 | 14 | +36.8% | 14 |
+| latest print Q2 2019 (2019-08-09 to 2019-10-25) | 12 | +91.9% | +82.0% to +95.9% | 12 | 12 | +38.1% | 12 |
+| latest print Q3 2019 (2019-11-01 to 2019-12-27) | 9 | +92.5% | +77.2% to +106.6% | 9 | 9 | +40.9% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +108.1% to +171.6%
+1y range 7.7 42.9 excess 2y -15.3 53.1
+drawdown -20.7 -20.7
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2020-01-03 to 2020-03-27) | 2 | +92.6% | +90.6% to +92.6% | 2 | 2 | +61.3% | 0 |
+| class RICH, legacy tier ACCUMULATE (2020-01-10 to 2020-12-04) | 8 | +94.4% | +59.2% to +121.0% | 8 | 8 | +76.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2020-01-17 to 2020-12-30) | 26 | +91.5% | +49.7% to +124.7% | 26 | 25 | +68.6% | 0 |
+| class RICH, legacy tier AVOID (2020-02-06 to 2020-12-18) | 15 | +76.0% | +51.2% to +112.4% | 15 | 15 | +52.5% | 0 |
+| class CHEAP, legacy tier BUY (2020-03-13 to 2020-03-20) | 2 | +111.4% | +95.5% to +111.4% | 2 | 2 | +70.1% | 2 |
+| FY19E DKK 15.9 (2020-01-03 to 2020-01-31) | 5 | +59.2% | +49.7% to +90.6% | 5 | 5 | +40.2% | 0 |
+| FY20E DKK 16.4 (2020-02-06 to 2020-12-30) | 48 | +90.4% | +51.2% to +124.7% | 48 | 47 | +66.7% | 2 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-31) | 5 | +59.2% | +49.7% to +90.6% | 5 | 5 | +40.2% | 0 |
+| latest print Q4 2019 (2020-02-06 to 2020-05-01) | 13 | +86.7% | +51.2% to +111.4% | 13 | 12 | +49.1% | 2 |
+| latest print Q1 2020 (2020-05-07 to 2020-07-31) | 13 | +85.4% | +70.6% to +109.5% | 13 | 13 | +56.2% | 0 |
+| latest print Q2 2020 (2020-08-07 to 2020-10-23) | 12 | +89.3% | +75.2% to +103.2% | 12 | 12 | +72.5% | 0 |
+| latest print Q3 2020 (2020-10-30 to 2020-12-30) | 10 | +112.4% | +91.5% to +124.7% | 10 | 10 | +80.6% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +124.6% to +247.0%
+1y range 2.2 78.4 excess 2y -0.4 118.6
+drawdown -21.0 -20.7
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2021-01-08 to 2021-05-06) | 11 | +127.6% | +115.0% to +160.9% | 11 | 11 | +83.3% | 0 |
+| class RICH, legacy tier ACCUMULATE (2021-02-26 to 2021-04-09) | 7 | +141.1% | +126.5% to +156.5% | 7 | 7 | +94.1% | 0 |
+| class RICH, legacy tier AVOID (2021-05-12 to 2021-12-30) | 34 | +103.8% | +73.0% to +150.3% | 34 | 34 | +60.9% | 0 |
+| FY20E DKK 16.4 (2021-01-08 to 2021-01-29) | 4 | +127.6% | +116.2% to +132.1% | 4 | 4 | +83.3% | 0 |
+| FY21E DKK 18 (2021-02-04 to 2021-12-30) | 48 | +114.2% | +73.0% to +160.9% | 48 | 48 | +69.3% | 0 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-29) | 4 | +127.6% | +116.2% to +132.1% | 4 | 4 | +83.3% | 0 |
+| latest print Q4 2020 (2021-02-04 to 2021-04-29) | 13 | +141.1% | +115.0% to +160.9% | 13 | 13 | +90.8% | 0 |
+| latest print Q1 2021 (2021-05-06 to 2021-07-30) | 13 | +117.5% | +86.1% to +150.3% | 13 | 13 | +78.5% | 0 |
+| latest print Q2 2021 (2021-08-06 to 2021-10-29) | 13 | +103.8% | +73.0% to +121.6% | 13 | 13 | +57.9% | 0 |
+| latest print Q3 2021 (2021-11-04 to 2021-12-30) | 9 | +92.1% | +76.9% to +104.7% | 9 | 9 | +52.5% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +76.0% to +329.3%
+1y range 9.6 90.7 excess 2y 69.2 159.1
+drawdown -21.0 -17.2

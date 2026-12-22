@@ -2438,7 +2438,7 @@ if TICKER == "NOV":   # (retro/README.md, "NOV") the model test on Novo Nordisk 
         last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
         last.pop("fy_actual", None)
         last.update(published=later, **copy.deepcopy(PLANT))
-        last.update(sales_b=0.001, sales_pct=-99.0, dc_pct=-99.0, bio_pct=-99.0, gross_margin=100.0, gross_margin_bp=0.0, op_margin=100.0, op_margin_bp=0.0, dc_name="PLANTED")   # dc_name: from the Q2 2015 print
+        last.update(sales_b=0.001, sales_pct=-99.0, dc_pct=-99.0, bio_pct=-99.0, gross_margin=100.0, gross_margin_bp=0.0, op_margin=100.0, op_margin_bp=0.0, dc_name="PLANTED", bio_name="PLANTED")   # dc_name: from the Q2 2015 print; bio_name: from Q4 2019
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in v0["eps_normalized"]} | {p_["fy_actual"]["fy"] for p_ in f["prints"] if p_.get("fy_actual") and p_["published"] < cutoff}
         q4 = copy.deepcopy(last)
@@ -2452,7 +2452,7 @@ if TICKER == "NOV":   # (retro/README.md, "NOV") the model test on Novo Nordisk 
                  eps_normalized={y: 0.01 for y in v0["eps_normalized"]}, revenue_dkk_b={y: 0.01 for y in v0["revenue_dkk_b"]},
                  diluted_shares_m={y: 1.0 for y in v0["diluted_shares_m"]}, eps_published={y: later for y in v0["eps_normalized"]},
                  shares_published={y: later for y in v0["diluted_shares_m"]},
-                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "sales_lc": [-99.0, -98.0], "sales_dkk": [-99.0, -98.0],
