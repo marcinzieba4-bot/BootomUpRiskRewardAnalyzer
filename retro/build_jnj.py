@@ -39,6 +39,9 @@ Usage
   python3 retro/build_jnj.py --weekly 2014-01-06 2017-12-31     # 2014-2017 (retro/README.md, "JNJ 2014-2017"): from the Q4 2015
                                                                 # release the sales guides in dollars feed BASE (the stated
                                                                 # operational growth where given, else growth on the last year)
+  python3 retro/build_jnj.py --weekly 2018-01-01 2021-12-31     # 2018-2021 (retro/README.md, "JNJ 2018-2021"): FY2017 excluded
+                                                                # (the TCJA's provisional tax charge), the Q3 2019 print restated
+                                                                # by the 8-K of 2019-10-23 ('restated')
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/JNJ/<AS_OF>
 """
 import argparse
@@ -138,6 +141,19 @@ def check_print(p):
         (p["quarter"], "U.S. + international")
 
 
+def as_restated(p, as_of):
+    """(JNJ 2018-2021) a print a later filing revises takes the revised figures from that filing's date (the JPM, SCHW, NFLX, INTC
+    and ADBE 'restated' encoding): Q3 2019, the 8-K of 2019-10-23's amended schedules (pre-tax earnings and EPS)."""
+    r = p.get("restated")
+    if not r or r["published"] > as_of:
+        return p
+    q = {**p, "raw": {**p["raw"], **r["raw"]}, "eps_q": r["eps_q"], "pretax_margin": r["pretax_margin"],
+         "pretax_margin_bp": r["pretax_margin_bp"], "restated_sources": r["sources"],
+         "note": r["note"], "eps_note": f"GAAP diluted EPS ${r['eps_q']:.2f} against ${p['eps_q_prior']:.2f} (restated)"}
+    check_print(q)
+    return q
+
+
 def geo(p, as_of):
     """A print's U.S. and international sales growth (each release's supplementary sales data states both)."""
     return p["us_pct"], p["intl_pct"], p["geo_note"], None
@@ -169,12 +185,22 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
+    # (2018-2021) a print restated by a later filing public on AS_OF takes the restated figures (its source becomes the restating one)
+    if any(p.get("restated") for p in facts["prints"]):
+        facts = {**facts, "prints": [as_restated(p, as_of) if p["published"] <= as_of else p for p in facts["prints"]]}
     # on_basis (the shared split helper) divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it
     # there and None comes back after (the NKE, XOM, PFE, BMY, LLY and AMGN encoding; JNJ has no split after 2001)
     held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
     facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p
                                  for p in facts["prints"]]}
+    # (2018-2021) a vintage with no January dividend ('dividend_annual' None: the FY2018 and FY2019 10-Ks) passes on_basis as a NaN
+    nodiv = {v["published"] for v in facts["history_vintages"] if v["dividend_annual"] is None}
+    facts = {**facts, "history_vintages": [{**v, "dividend_annual": math.nan} if v["published"] in nodiv else v
+                                           for v in facts["history_vintages"]]}
     facts, split_ids = on_basis(facts, as_of)
+    for v in facts["history_vintages"]:
+        if v["published"] in nodiv:
+            v["dividend_annual"] = None
     for p in facts["prints"]:
         if p["quarter"] in held:
             p["fy_actual"]["eps_normalized"] = None
@@ -327,7 +353,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: the latest declared rate (the April rates first stated in each Q1 10-Q, the January ones in the 10-K) ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
-    divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
+    if h["dividend_annual"] is not None:      # (2018-2021) the FY2018 and FY2019 10-Ks state no January dividend: skipped
+        divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -401,7 +428,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+    ids = (list(h["sources"]) + [s for p in prints for s in [p["source"]] + p.get("restated_sources", [])]
+           + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + ([geo_src] if geo_src else []) + split_ids
            + sorted({cal["fy_end_sources"][str(fy(d))] for d in window if str(fy(d)) in fy_ends}, key=lambda x: int(x[2:])))
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]

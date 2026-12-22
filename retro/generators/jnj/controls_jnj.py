@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone; here each print's worldwide operational growth (lc_pct, which
 the builder's raw-figure check does not derive) is lowered by 3 points and its quarter EPS raised by $0.01, each Q4 print's full-year
 EPS is raised by $0.10, each vintage's last-year EPS and revenue are raised, each fiscal-year EPS guide excluding special items
-(shown only) by $0.10, each sales guide (2016-2017) by $1.0 billion and its stated operational growth by a point, each dividend rate by $0.01, and each fiscal year end in the window moved three days earlier.
+(shown only) by $0.10, each sales guide (2016-2017) by $1.0 billion and its stated operational growth by a point, each dividend rate by $0.01, and each fiscal year end in the window moved three days earlier, and (2018-2021) each restated print's restated EPS by $0.01.
 """
 import argparse
 import contextlib
@@ -49,16 +49,20 @@ def build_all(f):
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
+inside_r = lambda p: bool(p.get("restated")) and a.frm <= p["restated"]["published"] <= a.to
 cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, operational growth -3 points and quarter EPS +$0.01", p["published"],
                    lambda f, i=i: f["prints"][i].update(lc_pct=f["prints"][i]["lc_pct"] - 3,
                                                         eps_q=round(f["prints"][i]["eps_q"] + 0.01, 2))))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is not None:
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+    if inside_r(p):           # (2018-2021) a print restated by a later filing: its restated EPS +$0.01 and pre-tax -$10M
+        cs.append((f"{p['quarter']} restatement ({p['restated']['source']}), EPS +$0.01", p["restated"]["published"],
+                   lambda f, i=i: f["prints"][i]["restated"].update(eps_q=round(f["prints"][i]["restated"]["eps_q"] + 0.01, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])

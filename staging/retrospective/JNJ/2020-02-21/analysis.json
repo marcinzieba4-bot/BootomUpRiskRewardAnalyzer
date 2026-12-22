@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "JNJ",
+ "company": "Johnson & Johnson",
+ "as_of": "2020-02-21",
+ "price_date": "2020-02-21",
+ "price": 149.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Company’s primary focus is products related to human health and well-being.' (FY2019 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer, Pharmaceutical and Medical Devices.' (FY2019 10-K); 'Sales of the Company’s largest product, STELARA® (ustekinumab), accounted for approximately 7.8% of the Company's total revenues for fiscal 2019.' (FY2019 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2019 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading), and the FY2019 10-K names online selling only as the company's own channel for its consumer products ('These products are marketed to the general public and sold online and to retail outlets and distributors throughout the world.', Item 1), not as a substitute for the business; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2019 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; the FY2019 10-K does not contain 'fossil' or 'oil and gas'; its words on climate are a physical risk of the business, 'Changes to global climate, extreme weather and natural disasters that could affect demand for the Company's products and services' (the cautionary statement), and 'the investment and commercial climate' of its international operations; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2019 10-K does not contain the words 'electric vehicle'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Company’s primary focus is products related to human health and well-being.' (FY2019 10-K); 'This Committee oversees and coordinates the activities of the Company's three business segments: Consumer, Pharmaceutical and Medical Devices.' (FY2019 10-K); 'Sales of the Company’s largest product, STELARA® (ustekinumab), accounted for approximately 7.8% of the Company's total revenues for fiscal 2019.' (FY2019 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no health care products business, and the FY2019 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery, distribution) names the retailers and distributors a maker of health care products sells through, not the maker (the PG channel reading), and the FY2019 10-K names online selling only as the company's own channel for its consumer products ('These products are marketed to the general public and sold online and to retail outlets and distributors throughout the world.', Item 1), not as a substitute for the business; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no health care products business, and the FY2019 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no health care products business, which holds no reserves or refinery; the FY2019 10-K does not contain 'fossil' or 'oil and gas'; its words on climate are a physical risk of the business, 'Changes to global climate, extreme weather and natural disasters that could affect demand for the Company's products and services' (the cautionary statement), and 'the investment and commercial climate' of its international operations; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (ICE powertrains, auto parts suppliers and fuel retail) names no health care products business, and the FY2019 10-K does not contain the words 'electric vehicle'. durable franchise (obsolescence risk 2/5); price rich; +66% to EPP floor; model-vs-market gap -1.93; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 90.08,
+  "epp_gap_pct": 66.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": 0.016,
+  "adj_composite": 1.866,
+  "market_composite": 3.8,
+  "adj_gap": -1.93,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -22.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.0,
+    "pe": 15.0,
+    "price": 45,
+    "desc": "EPS -27.0%/yr (worst year FY10-FY19 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.26,
+    "pe": 18.4,
+    "price": 115,
+    "desc": "EPS +5.4%/yr (FY20 guide + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 6.26,
+    "pe": 20.6,
+    "price": 129,
+    "desc": "EPS +5.4%/yr (FY10-FY19 ex-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.31,
+    "pe": 24.3,
+    "price": 202,
+    "desc": "EPS +21.5%/yr (best 2-yr run FY10-FY19 ex-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 47.31,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -2.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 40.2,
+   "adj_gap": -1.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.4,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "JNJ (retrospective, 2020-02-21) ✕ AVOID — Ratio B infx (70.0% downside to Bear $45 / +-14.0% upside to Bull $129) | Adj composite 1.87 vs market 3.80: gap -1.93 [OVERVALUED] | +66% above the EPP floor $90 (16x FY20E $5.63) | Conservative 2-yr case: -22.5% total (-11.2%/yr) | At 26.6x FY20E the 15% hurdle price $198 sits above the BULL case; U.S. sales +1.4% in Q4 2019, forward revenues +4.5-5.5% (FY20 sales guide, operational growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "JJ91",
+   "published": "2020-02-19",
+   "filed": "2020-02-18 16:34 ET, after the close",
+   "title": "Johnson & Johnson FY2019 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040620000010/form10-k20191229.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Item 6's Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment sales, dividend declaration"
+  },
+  {
+   "id": "JJ90",
+   "published": "2020-01-22",
+   "filed": "2020-01-22 07:30 ET, before the open",
+   "title": "Johnson & Johnson Q4 2019 earnings release (8-K, Exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040620000004/a2019q4exhibit991.htm",
+   "supports": "Q4 2019: condensed consolidated statement of earnings (sales to customers $20,747M vs $20,394M, cost of products sold $7,134M, earnings before provision for taxes on income $4,218M, GAAP diluted EPS $1.50), supplementary sales data (U.S., international, worldwide operational growth +2.6%); FY2020 guide: adjusted EPS $8.95-9.10, estimated reported sales $85.4-86.2 billion, operational growth 4.5% to 5.5%"
+  },
+  {
+   "id": "JJ86",
+   "published": "2019-04-29",
+   "filed": "2019-04-26 16:51 ET, after the close",
+   "title": "Johnson & Johnson 8-K (annual meeting; dividend increase, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040619000028/a20190425ex991pressrelease.htm",
+   "supports": "the quarterly dividend rate $0.950 (the April increase, first stated here)"
+  },
+  {
+   "id": "JJ35",
+   "published": "2011-02-25",
+   "filed": "2011-02-24 21:48 ET, after the close",
+   "title": "Johnson & Johnson FY2010 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000095012311018128/y86310ke10vk.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ41",
+   "published": "2012-02-24",
+   "filed": "2012-02-23 17:11 ET, after the close",
+   "title": "Johnson & Johnson FY2011 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000119312512075565/d281803d10k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ47",
+   "published": "2013-02-22",
+   "filed": "2013-02-21 18:44 ET, after the close",
+   "title": "Johnson & Johnson FY2012 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040613000038/a2012123010-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents and Trademarks); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ53",
+   "published": "2014-02-21",
+   "filed": "2014-02-21 14:29 ET, during the session",
+   "title": "Johnson & Johnson FY2013 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040614000033/a2013122910-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ59",
+   "published": "2015-02-24",
+   "filed": "2015-02-23 19:11 ET, after the close",
+   "title": "Johnson & Johnson FY2014 10-K (with Exhibit 13, the Annual Report's financial section)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040615000004/a2014122810-k.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Exhibit 13: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ66",
+   "published": "2016-02-25",
+   "filed": "2016-02-24 16:58 ET, after the close",
+   "title": "Johnson & Johnson FY2015 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040616000071/form10-k20160103.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Items 6 and 8: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ72",
+   "published": "2017-02-28",
+   "filed": "2017-02-27 16:52 ET, after the close",
+   "title": "Johnson & Johnson FY2016 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements; no Exhibit 13 is filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040617000006/form10-k20170101.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Items 6 and 8: Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment note, dividend declaration"
+  },
+  {
+   "id": "JJ84",
+   "published": "2019-02-21",
+   "filed": "2019-02-20 16:40 ET, after the close",
+   "title": "Johnson & Johnson FY2018 10-K (Item 6, Selected Financial Data, and Item 8, the financial statements)",
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040619000009/form10-k20181230.htm",
+   "supports": "cover (fiscal year end), Item 1 (General, Patents); Item 6's Summary of Operations and Statistical Data, statements of earnings and cash flows, balance sheet, segment sales, dividend declaration"
+  },
+  {
+   "id": "W0",
+   "published": "2020-02-21",
+   "title": "Yahoo Finance daily prices, JNJ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/JNJ/history",
+   "supports": "close $149.93 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

@@ -96,6 +96,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 JNJ          # the JNJ series (Johnson & Johnson) in staging/retrospective (retro/README.md, "JNJ")
     python3 retro/tools/firewall.py 2014-01-01 JNJ          # JNJ 2010-2013: also a planted theme reading for every live theme in the later vintage
     python3 retro/tools/firewall.py 2018-01-01 JNJ          # JNJ 2014-2017: also planted sales guides (dollars and operational growth)
+    python3 retro/tools/firewall.py 2022-01-01 JNJ          # JNJ 2018-2021: also a planted restatement of every print and a vintage with no dividend
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -2998,6 +2999,19 @@ try:
         # (JNJ 2010-2013) the later vintage reading every live theme with planted words, the CLOUD reading among them
         v["theme_reads"] = {k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
                             for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        # (JNJ 2018-2021) a later restatement of every print public before CUTOFF that no earlier filing restated (absurd pre-tax
+        # earnings and EPS, the margins consistent with them), and a still later vintage stating no January dividend
+        for p in f["prints"]:
+            if p["published"] < cutoff and not (p.get("restated") and p["restated"]["published"] < cutoff):
+                r = p["raw"]
+                tm, tm0 = 1.0 / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
+                p["restated"] = {"published": later, "source": last["source"], "sources": [last["source"]],
+                                 "raw": {"pretax_m": 1.0}, "eps_q": -9.99, "pretax_margin": round(tm, 2),
+                                 "pretax_margin_bp": round((tm - tm0) * 100, 1), "note": "PLANTED"}
+        v2 = copy.deepcopy(v)
+        v2.update(published=(dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(), dividend_annual=None,
+                  dividend_note="PLANTED")
+        f["history_vintages"].append(v2)
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
