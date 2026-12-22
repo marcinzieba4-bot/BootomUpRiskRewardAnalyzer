@@ -185,6 +185,34 @@ def correct_adr_quotes(symbol, data):
     return data
 
 
+def add_unlisted_factor(symbol, data):
+    """Give SAN.PA the split event Yahoo's series needs and does not list, in the decoded chart only (the cache stays intact).
+
+    Sanofi distributed EUROAPI shares to its holders with an ex-date of 2022-05-06. Yahoo divides every close before that day by
+    1.005463 and books no event for it, so split_factor() could not give the close as traded. Times the factor, the closes are
+    whole cents and the yearly highs and lows are those of the 20-Fs (retro/README.md, "SNW"). Yahoo's dividends before that day
+    are the declared amounts, so they are put on the basis of the closes here.
+    """
+    if symbol != "SAN.PA":
+        return data
+    ex, factor = "2022-05-06", 1.005463
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    events = data.setdefault("events", {})
+    listed = [day(v["date"]) for v in events.get("splits", {}).values()]
+    if any("2022-04-01" <= d <= "2022-06-30" for d in listed):
+        raise ValueError(f"Yahoo now lists a SAN.PA factor itself ({listed}): remove this correction")
+    stamp = [t for t in data["timestamp"] if day(t) == ex]
+    if len(stamp) != 1:
+        raise ValueError(f"No SAN.PA trading day on {ex}")
+    for v in events.get("dividends", {}).values():
+        if day(v["date"]) < ex:
+            v["amount"] /= factor
+    events.setdefault("splits", {})[str(stamp[0])] = {"date": stamp[0], "numerator": factor, "denominator": 1,
+                                                      "splitRatio": "1.005463:1"}
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -207,7 +235,7 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0])
+        return add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0]))
 
 
 def split_factor(d, date):
