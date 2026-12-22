@@ -4598,3 +4598,21 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   'Obesity and Diabetes' and 'Blood & endocrine disorders' (Q3 2026). GENAI and GLP1 are out of scope: Novo Nordisk makes the GLP-1 medicines. RICH 153 (to December 2024), FAIR 5, CHEAP 101 (from 2025-01-31 on every date; the last is CHEAP, BUY at 11.9x). A derived EPS would move 42 classes, a five-year
   window 13, all toward CHEAP, none on the last dates. CHEAP is against its own ten years: the FY2026 outlook is about flat. FY2026's reported EPS will hold the 340B reversal and needs the one-off test (README, "NOV 2022-2026").
 <!-- NOV notes end -->
+<!-- FCX notes start -->
+  FCX (in progress)
+<!-- FCX notes end -->
+<!-- LIN notes start -->
+  LIN (in progress)
+<!-- LIN notes end -->
+<!-- PPG notes start -->
+  PPG (in progress)
+<!-- PPG notes end -->
+<!-- ECL notes start -->
+  ECL (in progress)
+<!-- ECL notes end -->
+<!-- BAS notes start -->
+  BAS (in progress)
+<!-- BAS notes end -->
+<!-- SGO notes start -->
+  SGO (in progress)
+<!-- SGO notes end -->

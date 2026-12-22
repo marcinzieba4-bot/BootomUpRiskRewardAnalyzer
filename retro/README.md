@@ -79129,6 +79129,42 @@ prints a day after theirs; GENAI and GLP1 out of scope; DURABLE kept while the m
 
 <!-- end of NOV -->
 
+## FCX (Freeport-McMoRan Copper & Gold Inc., later Freeport-McMoRan Inc.): the hundred-and-thirteenth ticker, in staging
+
+<!-- FCX section: in progress -->
+
+<!-- end of FCX -->
+
+## LIN (Praxair, Inc., later Linde plc): the hundred-and-fourteenth ticker, in staging
+
+<!-- LIN section: in progress -->
+
+<!-- end of LIN -->
+
+## PPG (PPG Industries, Inc.): the hundred-and-fifteenth ticker, in staging
+
+<!-- PPG section: in progress -->
+
+<!-- end of PPG -->
+
+## ECL (Ecolab Inc.): the hundred-and-sixteenth ticker, in staging
+
+<!-- ECL section: in progress -->
+
+<!-- end of ECL -->
+
+## BAS (BASF SE): the hundred-and-seventeenth ticker, in staging
+
+<!-- BAS section: in progress -->
+
+<!-- end of BAS -->
+
+## SGO (Compagnie de Saint-Gobain): the hundred-and-eighteenth ticker, in staging
+
+<!-- SGO section: in progress -->
+
+<!-- end of SGO -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
