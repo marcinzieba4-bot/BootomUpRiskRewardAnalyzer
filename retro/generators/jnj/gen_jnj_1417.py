@@ -694,8 +694,7 @@ for q, acc, sid, nxt in REL:
             g["rev_lc_pct"] = [float(sg.group(6)), float(sg.group(7))]
     if q == "Q1 2017":
         g["note"] = (f"'{quote(pt, 'The Company is now including the estimated impact of the Actelion transaction in its financial guidance.')}' "
-                     "(the Actelion acquisition was pending until 2017-06-16; the guide is used as published, no range "
-                     "without it being given after it)")
+                     "(the Actelion acquisition was then pending; the guide, which includes it, is used as published)")
     GUIDES.append(g)
 
 # ════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
