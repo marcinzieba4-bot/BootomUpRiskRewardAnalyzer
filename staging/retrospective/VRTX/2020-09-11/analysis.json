@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VRTX",
+ "company": "Vertex Pharmaceuticals Incorporated",
+ "as_of": "2020-09-11",
+ "price_date": "2020-09-11",
+ "price": 257.96,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); CF medicines signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2019 10-K: it does not call the business cyclical, so the kind is DURABLE (label only; the rule for a drug maker); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a maker of cystic fibrosis medicines",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2019 10-K: it does not call the business cyclical, so the kind is DURABLE (label only; the rule for a drug maker); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a maker of cystic fibrosis medicines. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; +30% to EPP floor; model-vs-market gap +1.91; conservative 2yr +91%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.04,
+  "ratio_b_fmt": "0.04x",
+  "epp": 198.44,
+  "epp_gap_pct": 30.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.233,
+  "adj_composite": 3.083,
+  "market_composite": 1.17,
+  "adj_gap": 1.91,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 90.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.51,
+    "pe": 38.6,
+    "price": 174,
+    "desc": "Flat EPS (no EPS change in FY17-FY19 ex-FY18 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.58,
+    "pe": 59.1,
+    "price": 507,
+    "desc": "EPS +38.0%/yr (FY20 guide + margin + buyback); P/E at its 3.7-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 19.56,
+    "pe": 111.8,
+    "price": 2187,
+    "desc": "EPS +108.2%/yr (FY17-FY19 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 19.56,
+    "pe": 144.1,
+    "price": 2819,
+    "desc": "EPS +108.2%/yr (best 2-yr run FY17-FY19 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 2.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 21.7,
+   "adj_gap": 1.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 30.0,
+   "adj_gap": 1.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 90.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "VRTX (retrospective, 2020-09-11) ◉ BUY — Ratio B 0.04x (32.5% downside to Bear $174 / +747.8% upside to Bull $2187) | Adj composite 3.08 vs market 1.17: gap +1.91 [UNDERVALUED] | +30% above the EPP floor $198 (44x FY20E $4.51) | Conservative 2-yr case: +90.7% total (+45.3%/yr) | At 57.2x FY20E the 15% hurdle price $341 sits at or below the BASE case; revenue +62.0% and R&D +11.0% in Q2 2020, forward revenues +37-41.8% (FY20 product revenue guide $5.7-5.9B vs FY19's $4.161B (VRT66)); no theme in the registry is live for a cystic fibrosis medicines maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "VRT78",
+   "published": "2020-02-14",
+   "filed": "2020-02-13 16:48 ET (after the close)",
+   "accession": "0000875320-20-000007",
+   "title": "Vertex FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532020000007/a201910k-main.htm",
+   "supports": "Item 6, the five-year selected financial data: revenues, net loss or income, its diluted per-share figure and shares; Item 5 (the listing); the dividend policy; the statement of operations"
+  },
+  {
+   "id": "VRT64",
+   "published": "2020-01-31",
+   "filed": "2020-01-30 16:06 ET (after the close)",
+   "accession": "0000875320-20-000003",
+   "title": "Vertex Q4 2019 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532020000003/ex-991q42019.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year and the year-ago columns; the reconciliation of GAAP to non-GAAP net income for the year; the cash position; the financial guidance"
+  },
+  {
+   "id": "VRT65",
+   "published": "2020-04-30",
+   "filed": "2020-04-29 16:14 ET (after the close)",
+   "accession": "0000875320-20-000014",
+   "title": "Vertex Q1 2020 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532020000014/ex-991q12020.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year-ago columns; the cash position; the financial guidance"
+  },
+  {
+   "id": "VRT66",
+   "published": "2020-07-31",
+   "filed": "2020-07-30 18:45 ET (after the close)",
+   "accession": "0000875320-20-000027",
+   "title": "Vertex Q2 2020 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532020000027/ex-991q22020.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year to date and the year-ago columns; the cash position; the financial guidance"
+  },
+  {
+   "id": "VRT82",
+   "published": "2019-09-18",
+   "filed": "2019-09-17 17:08 ET (after the close)",
+   "accession": "0000875320-19-000046",
+   "title": "Vertex 8-K of 2019-09-17 (Items 1.01 and 2.03, the credit agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532019000046/a8-ksep2019creditfacil.htm",
+   "supports": "the statement quoted"
+  },
+  {
+   "id": "VRT56",
+   "published": "2018-02-01",
+   "filed": "2018-01-31 16:11 ET (after the close)",
+   "accession": "0000875320-18-000002",
+   "title": "Vertex Q4 2017 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532018000002/ex-991_q42017.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year and the year-ago columns; the reconciliation of GAAP to non-GAAP net income for the year; the cash position; the financial guidance"
+  },
+  {
+   "id": "VRT62",
+   "published": "2019-08-01",
+   "filed": "2019-07-31 16:10 ET (after the close)",
+   "accession": "0000875320-19-000031",
+   "title": "Vertex Q2 2019 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532019000031/ex-991_q22019.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year to date and the year-ago columns; the cash position; the financial guidance"
+  },
+  {
+   "id": "VRT60",
+   "published": "2019-02-06",
+   "filed": "2019-02-05 16:15 ET (after the close)",
+   "accession": "0000875320-19-000003",
+   "title": "Vertex Q4 2018 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532019000003/ex-991_q42018.htm",
+   "supports": "the consolidated statement of operations for the quarter and the year and the year-ago columns; the reconciliation of GAAP to non-GAAP net income for the year; the cash position; the financial guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-09-11",
+   "title": "Yahoo Finance daily prices, Vertex Pharmaceuticals Incorporated common stock (Nasdaq: VRTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VRTX/history",
+   "supports": "close $257.96 as traded on AS_OF, 52-week range, realized vol, beta, the 3.7-yr ex-FY18 P/E distribution from the history start (2017-01-03)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}
