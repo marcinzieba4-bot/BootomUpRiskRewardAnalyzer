@@ -51,6 +51,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 SYK          # the SYK series (Stryker Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ISRG         # the ISRG series (Intuitive Surgical, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ABT          # the ABT series (Abbott Laboratories) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MRK          # the MRK series (Merck & Co., Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 BSX          # the BSX series (Boston Scientific Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 TMO          # its 2010-2013 dates (cutoffs at each print, vintage and dividend of the range)
     python3 retro/tools/firewall.py 2018-01-01 TMO          # its 2014-2017 dates (cutoffs at each print, vintage and live theme of the range)
@@ -2906,8 +2907,7 @@ try:
                                        {"withdrawn": "PLANTED"}, {"eps_guide": [-0.2, -0.1], "eps_adj": [0.1, 0.2]})):
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1 + k)).isoformat(),
                                     "source": last["source"], "doc": "PLANTED", **extra})
-        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "closed": "2099-12-31",
-                                                  "quote": "PLANTED", "note": "PLANTED"})
+        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
         f.setdefault("successor_issuers", []).append({"effective": later, "published": later, "sources": [last["source"]],
                                                       "predecessor": "PLANTED", "successor": "PLANTED",
                                                       "quotes": ["PLANTED", "PLANTED", "PLANTED"], "reading": "PLANTED"})

@@ -4367,6 +4367,16 @@ touching either directory.
   `splits` record; five vintages (FY2009-FY2012 10-Ks, the 8-K of 2011-04-21 recasting for Pacific Scientific Aerospace, whose GAAP FY10 $2.58
   with the Apex gain anchors 41 dates: 27 classes the other way); EPS ranges from the Q4 2011 release (FY2012 GAAP, FY2013 adjusted) as
   `guides`; CLOUD out of scope; CHEAP 124, RICH 55, FAIR 30 (retro/README.md, "DHR 2010-2013").
+  MRK (Merck & Co., Inc., NYSE: MRK, CIK 64978; from the 2009-11-03 Schering-Plough merger the successor registrant CIK 310158), the hundred-and-fourth ticker, sits in `staging/retrospective/MRK` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-22): the ABT
+  machinery (`build_mrk.py`, `mrk_engine.py.tmpl`, `retro/generators/mrk/`); the reverse merger's New Merck (formerly Schering-Plough)
+  takes the listed MRK shares one for one under the same name and symbol (`successor_issuers`, the VMC, DUK and MNST reading, text only);
+  prices as traded (the 1999 split on one basis with every per-share fact; no Yahoo factor for the 2003 Medco Health spin-off; the 2021
+  Organon factor undone, dates from it refused); EPS GAAP diluted from continuing operations, as the non-GAAP figure also removes the
+  restructuring costs booked every year; 2007 ($1.49, the Vioxx settlement) fails the AAPL FY2002 test, so from the Q4 2008 print the
+  history and window start with 2008 (59 classes if kept, the largest call); GAAP EPS ranges as current-FY EPS, the 12-11-2007 range
+  failing the test, the Q2 2008 words and the merger's close read as withdrawals; DURABLE, no live theme; CHEAP 50, RICH 47, FAIR 8 of 105
+  dates; any MRK profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "MRK").
 - **TTWO, TMUS, VZ, T, DTEGY and EA** have 5,492 weekly starts in staging. See the [checks and sensitivities](retro/extended_checks.md) and each issuer's ledger under `retro/generators/`. TMUS starts on 2016-02-18. EA stops on 2026-08-04 with no outcome file on the final day. Preserve the EA price history adapter and the AT&T dividend conversion when scoring. The six `FINDINGS.md` files and all `outcome.json` files are hindsight.
 
 - **Never use the owner's personal email** in request headers to external

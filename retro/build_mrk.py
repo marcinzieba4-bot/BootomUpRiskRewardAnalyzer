@@ -334,7 +334,7 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     deal_src = []
     for d in [d for d in facts.get("pending_deals", []) if d["published"] <= as_of]:
-        if as_of < d["closed"]:
+        if not [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:   # pending until its completion is filed
             why += f"; pending (text only until it closes): '{d['quote']}' ({facts['sources'][d['source']]['title'].split(' (')[0]})"
             deal_src.append(d["source"])
     for x in [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]:

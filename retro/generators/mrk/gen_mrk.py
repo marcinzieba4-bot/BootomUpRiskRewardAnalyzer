@@ -504,7 +504,7 @@ assert round(T07["vioxx"] + T07["restructuring"] + T07["civil"] + T07["insurance
 NI07 = SEL[2007][2007]["eps"]
 assert NI07 == 1.49 and T07["eps"] == 1.71
 EXCL_2007 = (f"a distorted year: GAAP diluted EPS $1.49 (the Q4 2007 release and the FY2007 10-K), while the items the Q4 2007 "
-             f"release lists for the year (pre-tax: the U.S. Vioxx Settlement Agreement charge ${T07['vioxx']:,.0f}M, costs related to "
+             f"release lists for the year (pre-tax: the U.S. VIOXX Settlement Agreement charge ${T07['vioxx']:,.0f}M, costs related to "
              f"the global restructuring program ${T07['restructuring']:,.0f}M, the civil governmental investigations charge "
              f"${T07['civil']:,.0f}M, less the insurance arbitration gain ${-T07['insurance']:,.0f}M, and income tax benefits of "
              f"${-T07['tax']:,.0f}M) reduce net income by ${T07['reduction']:,.0f}M, ${T07['eps']:.2f} a share, more than the year's "
@@ -544,7 +544,7 @@ def normalization(vfy):
 
 NORMALIZATION_HEAD = ("diluted EPS from continuing operations, GAAP, each year from the latest filing that reports it (Item 6; the FY2003 "
                  "annual report restates 1997-2003 with Medco Health discontinued); the company's EPS 'excluding restructuring "
-                 "charges', then 'non-GAAP EPS' (the 8-K of 2007-12-11 on), also removes the global restructuring program's "
+                 "charges', also removes the global restructuring program's "
                  "costs, booked every year from 2005 (and in 2006 the Sirna acquired research charge but not GlycoFi's), so it does "
                  "not exclude only one-offs and is shown only (the PFE, BMY, LLY and ABT rule); one-off tests: ")
 
@@ -675,8 +675,8 @@ SUCCESSORS = [{"effective": "2009-11-04", "published": dated("0001193125-09-2239
                            "carries on (no factor) and the predecessor registrant's filed history is the company's own (the VMC, DUK and "
                            "MNST successor-issuer reading; text only). Schering-Plough is in the figures from the first filing that "
                            "publishes them")}]
-PENDING = [{"published": SOURCES["MK16"]["published"], "source": "MK16", "closed": SUCCESSORS[0]["published"],
-            "quote": m_deal.group(0), "note": "the Schering-Plough merger, text until it closes (2009-11-03, public 2009-11-05)"}]
+PENDING = [{"published": SOURCES["MK16"]["published"], "source": "MK16", "quote": m_deal.group(0),
+            "note": "the Schering-Plough merger, text until a filing states it completed (a successor_issuers record)"}]
 PRICE_BASIS = ("Yahoo's MRK series is adjusted for the 3-for-1 split of 1992-05-26, the 2-for-1 split of 1999-02-17 and a 1048:1000 "
                "factor on 2021-06-03 (the Organon & Co. spin-off, after every built date); the builder multiplies Yahoo's close by "
                "the factors after AS_OF, so the close on AS_OF is as traded and the days before 1999-02-17 are on the post-split "
