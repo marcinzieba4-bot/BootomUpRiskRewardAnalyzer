@@ -4381,7 +4381,7 @@ touching either directory.
   summed (kept, 48 classes of 2017 move, the batch's call), so FY11's $0.29 is the only EPS year from 2016 (`bsx2_engine.py.tmpl`, the bounds
   rule); the GAAP guide midpoints as published, the operational next-quarter ranges from 2016, the releases' stated U.S. or international
   growth as the signals; RICH and AVOID on all 209; built in a new session without opening the 2008-2013 outcomes (retro/README.md, "BSX 2014-2017").
-  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2021-12-31 so far),
+  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2026-12-18 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
   power quality sale); the 1998 and 2004 splits are `splits` records, Yahoo's 2010 split and 2016 and 2023 distribution factors undone (dates
@@ -4403,6 +4403,11 @@ touching either directory.
   exchange (no factor, discontinued from Q4 2019, the FY2019 10-K a seam) and Cytiva in as published; the 8-K of 2020-04-13 withdraws the 2020
   guidance (`withdrawals`), so FY19's $3.26 and FY20's $4.89 stand; quarter core growth guides first (`q_rev_guides`); EV and CRYPTO out of
   scope; RICH 208, FAIR 1; a five-year window moves 63 classes, the adjusted guides 62 (retro/README.md, "DHR 2018-2021").
+  From 2022: 259 dates to 2026-12-18, none refused; GAAP EPS still (FY21 $8.50, FY22 $9.66, FY23 $5.65, FY24 $5.29, FY25 $5.03); no GAAP
+  range is filed, and from 2025 the releases' adjusted-only EPS ranges (amortization out) are shown only, so the last full year's EPS stands
+  (as fields with the adjusted history, 116 classes); the Veralto spin-off (Yahoo's 1128:1000 factor of 2023-10-02) a second `distributions`
+  record, prices as traded; core growth guides in numbers as BASE; GENAI and GLP1 out of scope; RICH 160, CHEAP 85, FAIR 14
+  (retro/README.md, "DHR 2022-2026").
   MRK (Merck & Co., Inc., NYSE: MRK, CIK 64978; from the 2009-11-03 Schering-Plough merger the successor registrant CIK 310158), the hundred-and-fourth ticker, sits in `staging/retrospective/MRK` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-22): the ABT
   machinery (`build_mrk.py`, `mrk_engine.py.tmpl`, `retro/generators/mrk/`); the reverse merger's New Merck (formerly Schering-Plough)
