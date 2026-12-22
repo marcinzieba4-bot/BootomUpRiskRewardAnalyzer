@@ -17,10 +17,17 @@ The method r2 inputs map as follows (retro/README.md, "SNW"):
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change,
   - the history and the P/E window start with 2004, the first IFRS year (the IBE reading).
 
+From 2010 (retro/README.md, "SNW 2010-2013"):
+  - the outlooks are growth rates of the company's 'business' EPS (each guide's 'measure'), which also removes recurring amortization,
+  - the European line is Western Europe from the Q2 2010 release and the FY2010 20-F ('eu_label'); only the label changes, the
+    thresholds stand,
+  - Sanofi from the filing of 2011-05-09 that announces the change of name ('company_names'), until a later vintage carries it,
+  - from 2012-10-30 each vintage reads the live themes on its own 20-F's words ('theme_reads').
+
 Output goes to staging/retrospective/SNW until the series is added to the archive (--out archive/retrospective/SNW).
 
 Usage
-  python3 retro/build_snw.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_snw.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SNW/20*/ --no-index
 """
 import argparse
@@ -51,8 +58,12 @@ RULE_T_KEYS = {"us": (1, False), "eu": (1, False), "sales": (1, False), "gross_m
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "us_pct", "eu_pct",
               "geo_note", "gross_margin", "gross_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "shares_m",
-              "lc_pct", "lc_note", "next_print", "prior_source", "fy_actual"}
+              "lc_pct", "lc_note", "next_print", "prior_source", "fy_actual", "eu_label"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "adj_growth", "adj_quote"}
+GUIDE_KEYS_2010 = GUIDE_KEYS | {"measure", "excludes"}      # (SNW 2010-2013) the measure an outlook is a growth rate of
+# (SNW 2010-2013) the engine's words for the European line, once the company's own line is Western Europe
+EU_WORDS = (('"European sales growth"', '"Western European sales growth"'), ('f"Europe {_now(', 'f"Western Europe {_now('),
+            ("that European growth (", "that Western European growth ("))
 
 
 def fiscal_year(day):
@@ -112,6 +123,26 @@ def check_price_basis(facts, px):
     assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), ("the SAN.PA prices are not as traded", have, want)
 
 
+def check_price_basis_2010(facts, px, as_of):
+    """(SNW 2010-2013) the same for every full year from 2009 that ended before AS_OF, on the 20-Fs already public."""
+    pb = facts.get("price_basis_2010_2013", {"yearly_high_low": {}, "sources": []})
+    for (y, want), sid in zip(pb["yearly_high_low"].items(), pb["sources"]):
+        if facts["sources"][sid]["published"] <= as_of:
+            have = [max(v[0] for d, v in px.items() if d[:4] == y), min(v[1] for d, v in px.items() if d[:4] == y)]
+            assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SAN.PA prices are not as traded", have, want)
+
+
+def european(engine, label):
+    """The engine's text with the European line's own name (the engine as it is while the company reports Europe)."""
+    if label == "Europe":
+        return engine
+    assert label == "Western Europe", (label, "a European line with no encoding yet")
+    for old, new in EU_WORDS:
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new)
+    return engine
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a Paris trading day")
@@ -125,11 +156,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # the close times the later factors: the price as traded
     check_price_basis(facts, px)
+    check_price_basis_2010(facts, px, as_of)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "company_names", "splits", "distributions"):
+    for k in ("events", "splits", "distributions"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the SNW builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -155,7 +187,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
-                     prev_fy_us_pct=a["us_pct"], prev_fy_eu_pct=a["eu_pct"],
+                     prev_fy_us_pct=a["us_pct"], prev_fy_eu_pct=a["eu_pct"], eu_label=a.get("eu_label", "Europe"),
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -173,11 +205,13 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
+        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS_2010), (g["doc"], "a guide field with no encoding yet")
     # every guide is a growth rate of the company's adjusted EPS, so none gives a field: the last full year's IFRS EPS stands
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]
-    eps_label = (f"{fy_e}: " + ("the outlook is a growth rate of the company's adjusted EPS only" if ga else "no outlook for the year yet")
+    business = bool(ga) and "measure" in ga        # (SNW 2010-2013) business EPS replaces the adjusted EPS excluding selected items
+    measure = ga["measure"] if business else "adjusted EPS excluding selected items"
+    eps_label = (f"{fy_e}: " + (f"the outlook is a growth rate of the company's {'business' if business else 'adjusted'} EPS only" if ga else "no outlook for the year yet")
                  + f", FY{last_fy % 100:02d}'s IFRS €{money(eps_now)} stands")
     # no revenue guide: the latest quarter's sales growth excluding exchange rates (the NKE, MSFT, BMY, LLY and MRK rule)
     q2 = latest["quarter"][:2]
@@ -188,7 +222,11 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide: {latest['quarter']} {latest['lc_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} sales growth ex-exchange, applied to the year"
-    if guides:
+    if business:
+        guide_text = (f"{fy_now} outlook ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): growth in {measure} "
+                      f"{ga['adj_growth']} ({ga['doc']}: '{ga['adj_quote']}'), shown only: that figure excludes {ga['excludes']}, "
+                      "and the amortization recurs; no IFRS EPS or sales guide")
+    elif guides:
         guide_text = (f"{fy_now} outlook ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): growth in adjusted EPS excluding selected "
                       f"items {ga['adj_growth']} ({ga['doc']}: '{ga['adj_quote']}'), shown only: that figure also removes the recurring "
                       "amortization of the intangibles acquired with Aventis; no IFRS EPS or sales guide")
@@ -237,10 +275,16 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  company's own risk factors; the bear needs newer products and vaccines to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "read the live themes on the company's own filings first", live)
+    # (SNW 2010-2013) CLOUD (live 2012-10-30) is read on the words of the 20-F in force (the vintage's theme_reads; the MRK wording)
+    readings = h.get("theme_reads", {})
+    assert all(k == "OFFSHORE" or k in readings for _, k, _ in live), (as_of, "read the live themes on the company's own filings first", live)
     why = (h["why"] + "; no disruption theme in the registry is live for a pharmaceutical company on this date (OFFSHORE is scoped to IT "
            "services), so the watch list is empty")
-    cat3 = (f"(3) The {fy_now} outlook for adjusted EPS excluding selected items: {ga['adj_growth']} ({ga['doc']})" if ga
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + "; no disruption theme in the registry is live for a pharmaceutical company on this date (of the live themes, "
+               f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
+    cat3 = (f"(3) The {fy_now} outlook for {measure}: {ga['adj_growth']} ({ga['doc']})" if ga
             else f"(3) The {fy_now} outlook — none given yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where impairments and restructuring costs land")
@@ -254,9 +298,15 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public by the close)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
+    # (SNW 2010-2013) the name from the filing that announces it, until a later vintage carries it (the ACN, SPGI and NEE encoding)
+    renames = [x for x in facts["company_names"] if h["published"] < x["published"] <= as_of]
+    if renames:
+        company = renames[-1]["name"]
+    eu_l, eu_h = latest.get("eu_label", "Europe"), h.get("eu_label", "Europe")
+    engine = european(engine, eu_l)
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p["prior_source"])] + [g["source"] for g in guides]
-           + ([dividend_src] if dividend_src else []))
+           + ([dividend_src] if dividend_src else []) + [x["source"] for x in renames[-1:]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SAN.PA/history",
@@ -348,7 +398,7 @@ SHARES_DIL_B    = {latest["shares_m"] / 1000:.4f}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (U.S. {pv(h['prev_fy_us_pct'])}, Europe {pv(h['prev_fy_eu_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (U.S. {pv(h['prev_fy_us_pct'])}, {eu_h} {pv(h['prev_fy_eu_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents €{h['cash_b']:.2f}B, {h['fcf_label']} free cash flow €{h['fcf_b']:.2f}B, dividend €{dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year; {h['cash_return_text']}")}
