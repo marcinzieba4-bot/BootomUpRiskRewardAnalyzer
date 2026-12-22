@@ -4,7 +4,7 @@
  "company": "sanofi-aventis",
  "as_of": "2009-05-15",
  "price_date": "2009-05-15",
- "price": 43.98,
+ "price": 44.22,
  "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); pharmaceutical signals",
  "pit_profile": {
   "kind": "DURABLE",
@@ -21,16 +21,16 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2008 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2008 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.39x; -17% to EPP floor; model-vs-market gap +0.41; conservative 2yr +64%.",
+  "quality_note": "'We are a global pharmaceutical group engaged in the research, development, manufacture and marketing of healthcare products.' (FY2008 20-F, Item 4); its words on generics: 'Generic versions of some of our products may be approved for sale in one or more of their major markets' and 'We also face competition from generic drugs that enter the market when our patent protection or regulatory exclusivity expires'; the FY2008 20-F nowhere calls the business cyclical; no disruption theme in the registry is live for a pharmaceutical company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.40x; -16% to EPP floor; model-vs-market gap +0.41; conservative 2yr +63%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
  "legacy_signal": "◉ BUY",
  "metrics": {
-  "ratio_b": 0.39,
-  "ratio_b_fmt": "0.39x",
+  "ratio_b": 0.4,
+  "ratio_b_fmt": "0.40x",
   "epp": 52.92,
-  "epp_gap_pct": -16.9,
+  "epp_gap_pct": -16.4,
   "epp_adj": 0.2,
   "proxy_composite": 1.75,
   "sca": 0.218,
@@ -38,30 +38,30 @@
   "market_composite": 1.76,
   "adj_gap": 0.41,
   "valuation": "MODESTLY UNDERVALUED",
-  "cons_return_2yr": 64.1,
+  "cons_return_2yr": 63.2,
   "scenarios": {
    "BEAR": {
     "eps": 1.68,
-    "pe": 15.2,
+    "pe": 15.3,
     "price": 26,
     "desc": "EPS -24.4%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 2.45,
-    "pe": 23.6,
+    "pe": 23.7,
     "price": 58,
     "desc": "EPS -8.8%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 5.4-yr median"
    },
    "BULL": {
     "eps": 3.42,
-    "pe": 26.3,
+    "pe": 26.4,
     "price": 90,
     "desc": "EPS +7.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 6.81,
-    "pe": 40.4,
-    "price": 275,
+    "pe": 40.7,
+    "price": 277,
     "desc": "EPS +52.2%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
    }
   }
@@ -69,89 +69,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.39,
-   "epp_gap_pct": -16.9,
+   "ratio_b": 0.4,
+   "epp_gap_pct": -16.4,
    "adj_gap": 0.41,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.18,
-   "epp_gap_pct": -16.9,
+   "epp_gap_pct": -16.4,
    "adj_gap": 0.64,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.51,
-   "epp_gap_pct": -16.9,
-   "adj_gap": -0.07,
+   "ratio_b": 0.52,
+   "epp_gap_pct": -16.4,
+   "adj_gap": -0.06,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
    "ratio_b": 0.37,
-   "epp_gap_pct": -16.9,
-   "adj_gap": 0.46,
+   "epp_gap_pct": -16.4,
+   "adj_gap": 0.45,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
    "ratio_b": 0.44,
-   "epp_gap_pct": -16.9,
+   "epp_gap_pct": -16.4,
    "adj_gap": 0.35,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.39,
-   "epp_gap_pct": -16.9,
+   "ratio_b": 0.4,
+   "epp_gap_pct": -16.4,
    "adj_gap": 0.71,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.39,
-   "epp_gap_pct": -28.8,
+   "ratio_b": 0.4,
+   "epp_gap_pct": -28.4,
    "adj_gap": 0.41,
    "verdict": "MODESTLY UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.39,
-   "epp_gap_pct": -16.9,
-   "adj_gap": 0.55,
+   "ratio_b": 0.4,
+   "epp_gap_pct": -16.4,
+   "adj_gap": 0.54,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 64.1,
+   "cons_return_2yr": 63.2,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "SNW (retrospective, 2009-05-15) ◉ BUY — Ratio B 0.39x (40.9% downside to Bear €26 / +104.6% upside to Bull €90) | Adj composite 2.17 vs market 1.76: gap +0.41 [MODESTLY UNDERVALUED] | -17% above the EPP floor €53 (18x FY09E €2.94) | Conservative 2-yr case: +64.1% total (+32.0%/yr) | At 15.0x FY09E the 15% hurdle price €58 sits between the BASE and BULL cases; U.S. sales -5.1% in Q1 2009, forward revenues -0.2% (no FY09 sales guide, Q1 2009 sales growth ex-exchange); no disruption theme has dated evidence.",
+ "summary": "SNW (retrospective, 2009-05-15) ◉ BUY — Ratio B 0.40x (41.2% downside to Bear €26 / +103.5% upside to Bull €90) | Adj composite 2.17 vs market 1.76: gap +0.41 [MODESTLY UNDERVALUED] | -16% above the EPP floor €53 (18x FY09E €2.94) | Conservative 2-yr case: +63.2% total (+31.6%/yr) | At 15.0x FY09E the 15% hurdle price €58 sits between the BASE and BULL cases; U.S. sales -5.1% in Q1 2009, forward revenues -0.2% (no FY09 sales guide, Q1 2009 sales growth ex-exchange); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "SW4",
@@ -198,7 +198,7 @@
    "published": "2009-05-15",
    "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/SAN.PA/history",
-   "supports": "close €43.98 on AS_OF (Yahoo's series, which every price below uses; as traded €44.22, x1.00546), 52-week range, realized vol, beta, the 5.4-yr P/E distribution"
+   "supports": "close €44.22 as traded on AS_OF, 52-week range, realized vol, beta, the 5.4-yr P/E distribution"
   }
  ],
  "warnings": [],

@@ -73,7 +73,7 @@ SOURCES = [
         "published": "2008-06-06",
         "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
         "url": "https://finance.yahoo.com/quote/SAN.PA/history",
-        "supports": "close €44.62 on AS_OF (Yahoo's series, which every price below uses; as traded €44.86, x1.00546), 52-week range, realized vol, beta, the 4.4-yr P/E distribution"
+        "supports": "close €44.86 as traded on AS_OF, 52-week range, realized vol, beta, the 4.4-yr P/E distribution"
     }
 ]
 
@@ -87,18 +87,18 @@ PIT_PROFILE = {
 }
 
 # ── FACTS: market (prices truncated at AS_OF) ──────────
-CURRENT_PRICE   = 44.62   # EUR, Euronext Paris close 2008-06-06: Yahoo's series, which every price below uses; as traded €44.86, x1.00546
+CURRENT_PRICE   = 44.86   # EUR, Euronext Paris close 2008-06-06, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 12.7, 'p10': 15.1, 'p25': 17.0, 'median': 24.7, 'p75': 27.0, 'p90': 40.8, 'max': 45.0}   # current-FY P/E over the window below
+PE_PCTL         = {'p5': 12.8, 'p10': 15.2, 'p25': 17.1, 'median': 24.9, 'p75': 27.2, 'p90': 41.1, 'max': 45.2}   # current-FY P/E over the window below
 PE_NOW_PCTL     = 0    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = '4.4-yr'   # P/E window: 2004-01-01 .. AS_OF
-YEARLY_MIN_PE   = [('2004', 22.8, '2004-04-28'), ('2005', 33.4, '2005-02-02'), ('2006', 22.0, '2006-11-28'), ('2007', 14.6, '2007-08-16'), ('2008', 11.5, '2008-03-17')]   # (calendar year, lowest P/E, date)
+YEARLY_MIN_PE   = [('2004', 22.9, '2004-04-28'), ('2005', 33.6, '2005-02-02'), ('2006', 22.1, '2006-11-28'), ('2007', 14.7, '2007-08-16'), ('2008', 11.5, '2008-03-17')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.251   # 1-yr realized, daily log returns
 VOL_BETA        = 0.56    # 1-yr beta vs S&P 500
-VOL_52W_LOW     = 44.06
-VOL_52W_HIGH    = 68.58
-REF_LOW         = 44.55   # lowest close of the last 52 weeks, 2008-03-17
+VOL_52W_LOW     = 44.30
+VOL_52W_HIGH    = 68.95
+REF_LOW         = 44.79   # lowest close of the last 52 weeks, 2008-03-17
 REF_LOW_LABEL   = 'March'
 
 # ── FACTS: company history (SW4, SW5, vintage 2008-03-07) ──

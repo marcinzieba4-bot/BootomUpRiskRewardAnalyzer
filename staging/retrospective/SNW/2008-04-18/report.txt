@@ -1,6 +1,6 @@
 
 ════════════════════════════════════════════════════════════════════════
-  SAN  ·  sanofi-aventis  ·  €48.69  ·  RETROSPECTIVE as of 2008-04-18
+  SAN  ·  sanofi-aventis  ·  €48.96  ·  RETROSPECTIVE as of 2008-04-18
   Signal: ◉ BUY   Ratio B: 0.12x   Adj gap: +0.64  [UNDERVALUED]
   Point-in-time: 5 sources, latest published 2008-04-18; latest print Q4 2007 (Feb 12)
 ════════════════════════════════════════════════════════════════════════
@@ -24,7 +24,7 @@
   FY2008E EPS check:  €27.5B × 20.6% pre-tax × (1−11.9%) ÷ 1.335B  =  €3.73  (FY2008E: the outlook is a growth rate of the company's adjusted EPS only, FY07's IFRS €3.89 stands)
   FY2010E BEAR check: €27.5B × 20.6% ÷ 1.682B  =  €2.96  (scenario €2.33)
   FY2010E BULL check: €42.1B × 21.0% ÷ 1.682B  =  €4.62  (scenario €5.74)
-  Every 1pp of pre-tax margin ≈ €0.18 EPS ≈ €4/share at the median P/E
+  Every 1pp of pre-tax margin ≈ €0.18 EPS ≈ €5/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -42,7 +42,7 @@
 
   Structural factors:
     +  Franchise: FY07 sales -1.1% (U.S. +3.8%, Europe -0.4%), Pharmaceuticals 90% of sales; Q4 gross margin 76.07% (-17.0bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 12.5x FY08E vs a 24.8x 4.3-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 12.6x FY08E vs a 25.0x 4.3-yr median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: no FY08 sales guide, Q4 2007 sales growth ex-exchange -1.8% vs a 3.9% 3-yr median  (-0.50 × 20%  =  -0.100)
     +  FY07 year-end cash and cash equivalents €1.71B, FY07 free cash flow €5.50B, dividend €2.07 a year, €1,806M of treasury shares acquired in 2007  (+0.30 × 15%  =  +0.045)
 
@@ -67,7 +67,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          €3.89  (FY2008E: the outlook is a growth rate of the company's adjusted EPS only, FY07's IFRS €3.89 stands)
-  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2004 22.8x, 2005 33.4x, 2006 22.0x, 2007 14.6x, 2008 11.5x]
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2004 22.9x, 2005 33.6x, 2006 22.1x, 2007 14.7x, 2008 11.5x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     €86/share
   Current €49 vs Updated EPP €86:  -43%  ✓ BELOW panic floor — deep-value zone
@@ -85,23 +85,23 @@
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
   Conservative 2yr EPS:   €3.89 × (1+0.0%)² = €3.89
-  At 24x P/E (conservative):  €93/share
+  At 25x P/E (conservative):  €97/share
   + Cumul. dividends (2yr):  +€4.26/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     €93  (▲45 from €49)
-  Conservative total return:  +101% over 2yr  = +50%/yr
+  Conservative 2yr price:     €97  (▲48 from €49)
+  Conservative total return:  +107% over 2yr  = +54%/yr
 
-  At 12.5x the multiple is already near its 24x median, so the conservative
-  case is a growth question: breakeven at 24x needs FY2010E EPS of €1.85,
-  i.e. -31.0%/yr — the business, not the multiple, carries the risk.
+  At 12.6x the multiple is already near its 25x median, so the conservative
+  case is a growth question: breakeven at 25x needs FY2010E EPS of €1.79,
+  i.e. -32.2%/yr — the business, not the multiple, carries the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        €44.06  –  €71.56  (at 17th pct of range)
-  Annual dividend:      €2.07/share  (yield 4.3%)
+  52-week range:        €44.30  –  €71.95  (at 17th pct of range)
+  Annual dividend:      €2.07/share  (yield 4.2%)
   Realized vol (1yr):   24% annualized
   Beta vs broad market: 0.54
-  1-sigma range (1yr):  €37  –  €60  (€49 ± 24%)
+  1-sigma range (1yr):  €37  –  €61  (€49 ± 24%)
   2-sigma range (1yr):  €25  –  €72
   ────────────────────────────────────────────────────────────
   Bear €36 requires:  ~1.1σ price move  (within normal vol range)
@@ -112,16 +112,16 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        2.33  15.4x  €     36    33.0%     56.4%   -23.4pp  EPS -22.6%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct
-  BASE        2.87  24.8x  €     71    50.0%     32.5%   +17.5pp  EPS -14.1%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 4.3-yr median
-  BULL        5.74  27.2x  €    156    14.3%      9.3%    +5.0pp  EPS +21.5%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       9.01  40.8x  €    368     2.7%      1.8%    +0.9pp  EPS +52.2%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct
+  BEAR        2.33  15.5x  €     36    33.0%     56.4%   -23.4pp  EPS -22.6%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct
+  BASE        2.87  25.0x  €     72    50.0%     32.5%   +17.5pp  EPS -14.1%/yr (Q4 sales ex-FX + margin + buyback); P/E at its 4.3-yr median
+  BULL        5.74  27.3x  €    157    14.3%      9.3%    +5.0pp  EPS +21.5%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.01  41.1x  €    370     2.7%      1.8%    +0.9pp  EPS +52.2%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): €80  /  Market EV: €64  /  Current: €49
-  Conservative EV (2yr, ④): €93 + €4.26 divs = €98 total value
-  Downside (→ Bear €36): 26.1%   Upside (→ Bull €156): 220.4%   Ratio B 0.12x  →  ◉ BUY
+  Proxy EV (2yr): €80  /  Market EV: €65  /  Current: €49
+  Conservative EV (2yr, ④): €97 + €4.26 divs = €102 total value
+  Downside (→ Bear €36): 26.5%   Upside (→ Bull €157): 220.7%   Ratio B 0.12x  →  ◉ BUY
 
-  To earn the 15%/yr hurdle from €49 the market needs €64 in two years —
+  To earn the 15%/yr hurdle from €49 the market needs €65 in two years —
   at or below the BASE case. That is a market composite of 1.46 against a model
   read of 2.10: the numbers support more than the price asks.
 
@@ -129,10 +129,10 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.12x     -43%    +0.64  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.05x     -43%    +0.83  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.18x     -43%    +0.29  MODESTLY UNDERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.10x     -43%    +0.67  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.13x     -43%    +0.60  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.04x     -43%    +0.84  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.17x     -43%    +0.30  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.11x     -43%    +0.67  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.14x     -43%    +0.61  UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.12x     -43%    +0.94  UNDERVALUED / BUY
   EPP P/E +3 turns (softer floor)                 0.12x     -50%    +0.64  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.12x     -43%    +0.75  UNDERVALUED / BUY
@@ -144,6 +144,6 @@
   (3) The FY08 outlook for adjusted EPS excluding selected items: +7% (at the 2007 exchange rate) (Q4 2007 release)
   (4) Pre-tax margin — 13.20% in Q4 2007 (+735.1bp): where impairments and restructuring costs land
   (5) Capital return at 13x — dividend €2.07 a year; €1,806M of treasury shares acquired in 2007: management's own read of the multiple
-  ◉ BUY  |  EPP floor €86  |  ADD below ~€60  |  TRIM above €156
+  ◉ BUY  |  EPP floor €86  |  ADD below ~€61  |  TRIM above €157
 ════════════════════════════════════════════════════════════════════════
 

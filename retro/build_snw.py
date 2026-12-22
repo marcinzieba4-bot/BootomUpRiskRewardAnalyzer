@@ -42,6 +42,8 @@ FACTS = os.path.join(HERE, "facts", "SNW.json")
 ENGINE = os.path.join(HERE, "templates", "snw_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "SNW")
 SYMBOL = "SAN.PA"                     # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
+# the one factor on SAN.PA (retro_tool.add_unlisted_factor); the builder refuses a date on or after it until it is encoded
+YAHOO_FACTORS = {"2022-05-06": 1.005463}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us": (-8, 4, 16, 33), "eu": (-6, 1, 8, 12), "sales": (-4, 4, 12, 87),
                      "gross_margin": (-1520, -720, 80, 490), "pretax_margin": (-1230, -590, 60, 710)}
@@ -103,26 +105,26 @@ def check_print(p):
     assert abs(r["us_m"] + r["eu_m"] + r["other_m"] - r["rev_m"]) <= 1.5, (p["quarter"], "regions")
 
 
-def price_basis(facts, raw):
-    """(basis, factor to the price as traded). Yahoo's SAN.PA prices of this period carry a factor it lists nowhere (the fact
-    sheet's price_basis: the 20-Fs' yearly highs and lows against Yahoo's). The 2007 high, public before every AS_OF, tells which
-    basis the series is on: Yahoo's own, or already as traded should the shared chart reader correct it."""
-    b = facts["price_basis"]
-    want, have = b["yearly_high_low"]["2007"][0], max(v[0] for d, v in raw.items() if d[:4] == "2007")
-    for name, f in (("as traded", 1.0), ("Yahoo", b["factor"])):
-        if abs(have * f - want) < 0.011:
-            return name, f
-    sys.exit("the SAN.PA price series is on neither basis the fact sheet knows; decide its encoding first")
+def check_price_basis(facts, px):
+    """The prices as traded must give the yearly high and low the 20-F prints for 2007, the year before every AS_OF of this range."""
+    want = facts["price_basis"]["yearly_high_low"]["2007"]
+    have = [max(v[0] for d, v in px.items() if d[:4] == "2007"), min(v[1] for d, v in px.items() if d[:4] == "2007")]
+    assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), ("the SAN.PA prices are not as traded", have, want)
 
 
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a Paris trading day")
     chart = retro_tool.chart(SYMBOL)
-    if chart.get("events", {}).get("splits"):
-        sys.exit(f"{as_of}: Yahoo lists a split or distribution for SAN.PA; decide its encoding first")
-    px = raw
-    basis, traded_x = price_basis(facts, raw)
+    off = chart["meta"]["gmtoffset"]
+    factors = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
+               for v in chart.get("events", {}).get("splits", {}).values()}
+    assert factors == YAHOO_FACTORS, (as_of, "the price series' factors differ from the encoded ones", factors)
+    if as_of >= min(YAHOO_FACTORS):
+        sys.exit(f"{as_of}: the factor of {min(YAHOO_FACTORS)} needs its encoding first")
+    fx = retro_tool.split_factor(chart, as_of)
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # the close times the later factors: the price as traded
+    check_price_basis(facts, px)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -255,12 +257,10 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p["prior_source"])] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []))
-    price_note = ("the price as traded" if basis == "as traded" else
-                  f"Yahoo's series, which every price below uses; as traded €{close * traded_x:.2f}, x{traded_x:g}")
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SAN.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SAN.PA/history",
-                    "supports": f"close €{close:.2f} on AS_OF ({price_note}), 52-week range, realized vol, beta, the {window_label} P/E distribution"})
+                    "supports": f"close €{close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -306,7 +306,7 @@ PIT_PROFILE = {{
 }}
 
 # ── FACTS: market (prices truncated at AS_OF) ──────────
-CURRENT_PRICE   = {close:.2f}   # EUR, {exchange} close {as_of}: {price_note}
+CURRENT_PRICE   = {close:.2f}   # EUR, {exchange} close {as_of}, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below

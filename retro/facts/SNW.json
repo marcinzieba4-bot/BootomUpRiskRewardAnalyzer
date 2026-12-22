@@ -1211,7 +1211,6 @@
  },
  "price_basis": {
   "yahoo_symbol": "SAN.PA",
-  "factor": 1.005463,
   "sources": [
    "SW5",
    "SW6"
@@ -1242,7 +1241,7 @@
     36.055
    ]
   },
-  "note": "Yahoo's SAN.PA prices in this period sit 0.54% under the prices as traded: times 1.005463 every close is a whole cent (half cents from September 2008) and each year's high and low is the 20-F's Bloomberg figure to the cent; Yahoo lists no split or distribution for it"
+  "note": "each year's high and low on Euronext Paris as the 20-F prints them (source: Bloomberg); the prices used match them to the cent"
  },
  "sixk_accepted": {
   "SW7": "accepted 2006-08-02 21:46 Paris time, after the close",

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
-  SAN  ·  sanofi-aventis  ·  €43.98  ·  RETROSPECTIVE as of 2009-05-15
-  Signal: ◉ BUY   Ratio B: 0.39x   Adj gap: +0.41  [MODESTLY UNDERVALUED]
+  SAN  ·  sanofi-aventis  ·  €44.22  ·  RETROSPECTIVE as of 2009-05-15
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +0.41  [MODESTLY UNDERVALUED]
   Point-in-time: 6 sources, latest published 2009-05-15; latest print Q1 2009 (Apr 29)
 ════════════════════════════════════════════════════════════════════════
 
@@ -42,7 +42,7 @@
 
   Structural factors:
     +  Franchise: FY08 sales -1.7% (U.S. +5.4%, Europe -0.6%), Pharmaceuticals 90% of sales; Q1 gross margin 79.98% (+311.4bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 15.0x FY09E vs a 23.6x 5.4-yr median (8th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 15.0x FY09E vs a 23.7x 5.4-yr median (8th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: no FY09 sales guide, Q1 2009 sales growth ex-exchange -0.2% vs a 1.4% 4-yr median  (-0.16 × 20%  =  -0.032)
     +  FY08 year-end cash and cash equivalents €4.23B, FY08 free cash flow €6.92B, dividend €2.20 a year, €1,227M of treasury shares acquired in 2008  (+0.30 × 15%  =  +0.045)
 
@@ -67,10 +67,10 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          €2.94  (FY2009E: the outlook is a growth rate of the company's adjusted EPS only, FY08's IFRS €2.94 stands)
-  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2004 22.8x, 2005 33.4x, 2006 22.0x, 2007 14.6x, 2008 12.8x, 2009 13.3x]
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2004 22.9x, 2005 33.6x, 2006 22.1x, 2007 14.7x, 2008 12.9x, 2009 13.4x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     €53/share
-  Current €44 vs Updated EPP €53:  -17%  ✓ BELOW panic floor — deep-value zone
+  Current €44 vs Updated EPP €53:  -16%  ✓ BELOW panic floor — deep-value zone
   Bear €26 vs Updated EPP €53:  -51%  ← bear sits below the floor (multiple-driven)
   EPP-distance adjustment (v2):    +0.20 on the composite
 
@@ -88,20 +88,20 @@
   At 23x P/E (conservative):  €68/share
   + Cumul. dividends (2yr):  +€4.53/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     €68  (▲24 from €44)
-  Conservative total return:  +64% over 2yr  = +32%/yr
+  Conservative 2yr price:     €68  (▲23 from €44)
+  Conservative total return:  +63% over 2yr  = +32%/yr
 
   At 15.0x the multiple is already near its 23x median, so the conservative
-  case is a growth question: breakeven at 23x needs FY2011E EPS of €1.72,
-  i.e. -23.6%/yr — the business, not the multiple, carries the risk.
+  case is a growth question: breakeven at 23x needs FY2011E EPS of €1.73,
+  i.e. -23.4%/yr — the business, not the multiple, carries the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        €35.86  –  €50.97  (at 54th pct of range)
+  52-week range:        €36.05  –  €51.25  (at 54th pct of range)
   Annual dividend:      €2.20/share  (yield 5.0%)
   Realized vol (1yr):   44% annualized
   Beta vs broad market: 0.33
-  1-sigma range (1yr):  €25  –  €63  (€44 ± 44%)
+  1-sigma range (1yr):  €25  –  €64  (€44 ± 44%)
   2-sigma range (1yr):  €5  –  €83
   ────────────────────────────────────────────────────────────
   Bear €26 requires:  ~0.9σ price move  (within normal vol range)
@@ -112,14 +112,14 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.68  15.2x  €     26    33.0%     32.2%    +0.7pp  EPS -24.4%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
-  BASE        2.45  23.6x  €     58    50.0%     50.5%    -0.5pp  EPS -8.8%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 5.4-yr median
-  BULL        3.42  26.3x  €     90    14.3%     14.5%    -0.2pp  EPS +7.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       6.81  40.4x  €    275     2.7%      2.7%    -0.0pp  EPS +52.2%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
+  BEAR        1.68  15.3x  €     26    33.0%     32.2%    +0.7pp  EPS -24.4%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct
+  BASE        2.45  23.7x  €     58    50.0%     50.5%    -0.5pp  EPS -8.8%/yr (Q1 sales ex-FX + margin + buyback); P/E at its 5.4-yr median
+  BULL        3.42  26.4x  €     90    14.3%     14.5%    -0.2pp  EPS +7.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.81  40.7x  €    277     2.7%      2.7%    -0.0pp  EPS +52.2%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): €58  /  Market EV: €58  /  Current: €44
   Conservative EV (2yr, ④): €68 + €4.53 divs = €72 total value
-  Downside (→ Bear €26): 40.9%   Upside (→ Bull €90): 104.6%   Ratio B 0.39x  →  ◉ BUY
+  Downside (→ Bear €26): 41.2%   Upside (→ Bull €90): 103.5%   Ratio B 0.40x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from €44 the market needs €58 in two years —
   between the BASE and BULL cases. That is a market composite of 1.76 against a model
@@ -128,14 +128,14 @@
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.39x     -17%    +0.41  MODESTLY UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.18x     -17%    +0.64  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.51x     -17%    -0.07  FAIRLY VALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.37x     -17%    +0.46  MODESTLY UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.44x     -17%    +0.35  MODESTLY UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.39x     -17%    +0.71  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.39x     -29%    +0.41  MODESTLY UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.39x     -17%    +0.55  UNDERVALUED / BUY
+  Main case                                       0.40x     -16%    +0.41  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.18x     -16%    +0.64  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -16%    -0.06  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.37x     -16%    +0.45  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.44x     -16%    +0.35  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x     -16%    +0.71  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x     -28%    +0.41  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x     -16%    +0.54  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

@@ -104,9 +104,8 @@ assert e != engine0
 V["no net share change in BASE (the shares issued for Aventis)"] = (facts0, e, B)
 V["BASE on reported sales growth"] = (facts0, engine0, variant_module('    g_now = latest["lc_pct"]\n', '    g_now = latest["sales_pct"]\n'))
 V["a three-year P/E window"] = (facts0, engine0, variant_module('if d > minus_years(as_of, 10)', 'if d > minus_years(as_of, 3)'))
-V["the prices as traded (x1.005463)"] = (facts0, engine0, variant_module(
-    "    px = raw\n    basis, traded_x = price_basis(facts, raw)\n",
-    "    basis, traded_x = price_basis(facts, raw)\n    px = {d: tuple(v * traded_x for v in hlc) for d, hlc in raw.items()}\n"))
+V["Yahoo's own closes, 0.54% under the prices as traded"] = (facts0, engine0, variant_module(
+    "    check_price_basis(facts, px)\n", "    px = raw\n"))
 for lab, vals in (("BEAR", ("-8.0", "-6.0", "-4.0", "-1520.0", "-1230.0")), ("XBULL", ("33.0", "12.0", "87.0", "490.0", "710.0"))):
     e = engine0
     i0, i1 = e.index("SIGNALS = ["), e.index("(THEME_SIGNAL_NAME, \"/4\"")
