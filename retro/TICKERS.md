@@ -4638,7 +4638,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (all of 2013), FAIR 16; 2010 at GAAP moves 25 classes, a five-year window 30, last year's EPS for the guide 103.
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2009-12-31, 105 dates), a full-data batch: the JNJ machinery with SHW's
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2013-12-31, 314 dates), a full-data batch: the JNJ machinery with SHW's
   signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
   EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
   settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
@@ -4647,6 +4647,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   sales, chemicals and optical sales, pre-tax margin. DURABLE; no 10-K says "cyclical". CHEAP 63, RICH 38 (all from 2009-04-17), FAIR 4. On adjusted EPS every RICH date is CHEAP (40 classes, the largest
   call). Next range: extend `gen_ppg.py` (PP1-PP32 keep their ids), read CLOUD (2012-10-30) in the vintage's `theme_reads`, measure EPS growth on Q1 2009's loss, watch the 2013 commodity chemicals
   separation (a distribution may need its record). Details: README, "PPG".
+  2010-2013 (209 dates, `gen_ppg_2010.py`, PP33-PP68): from the Q1 2011 release the company's adjusted EPS leaves the asbestos item in, so 2010 is $5.14 (from 2012-01-19) and 2012 $7.94 at its figures;
+  2009 stays GAAP $2.03. The commodity chemicals split-off (2013-01-28) was an exchange offer: no distribution, no factor in Yahoo's closes. It leaves the prints with the Q1 2013 release (`optical_only`)
+  and the history with the recast 8-K of 2013-07-29, a vintage of its own (2012 $6.44; the 2007-2008 seam stays, BEAR -61%/yr). `fx_words` holds a 10-Q's currency wording without a figure. CLOUD is out of
+  scope. RICH 153, FAIR 38, CHEAP 18; the largest calls are 2006-2010 at adjusted EPS (48 classes) and 2009 alone (32). Next range: `gen_ppg_2014.py`, a `splits` record for 2015-06-15, `theme_reads` for
+  the 2015 themes, FY2013's one-offs tested on the Q4 2013 release.
 <!-- PPG notes end -->
 <!-- ECL notes start -->
   ECL (Ecolab Inc., NYSE: ECL, CIK 31462; the hundred-and-sixteenth ticker), 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Own fact sheet (`gen_ecl.py`), builder (the

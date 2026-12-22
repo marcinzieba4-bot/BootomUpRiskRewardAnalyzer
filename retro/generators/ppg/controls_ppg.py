@@ -4,16 +4,18 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/ppg/controls_ppg.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/ppg/controls_ppg.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --jobs 4
 
 Each print's net sales are raised by 3% (its growth rates and margins re-derived) and its quarter EPS by $0.01, each Q4 print's
 full-year EPS by $0.10, each vintage's last-year EPS and revenue, the 8-K's recast of 2006, each currency effect by 3 points, each
-quarter EPS range by $0.10 and each dividend rate by $0.01.
+quarter EPS range by $0.10, a 10-Q's words on currency ('fx_words') replaced and each dividend rate by $0.01.
 """
 import argparse
 import contextlib
 import copy
 import io
 import json
+import multiprocessing as mp
 import os
 import shutil
 import sys
@@ -29,6 +31,7 @@ ap.add_argument("--from", dest="frm", default="2007-01-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--jobs", type=int, default=1)
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -38,7 +41,7 @@ tmp = tempfile.mkdtemp()
 
 
 def build_all(f):
-    out = os.path.join(tmp, "m")
+    out = tempfile.mkdtemp(dir=tmp)
     with contextlib.redirect_stdout(io.StringIO()):
         for d in dates:
             B.build(d, f, raw, spx, engine, out)
@@ -91,25 +94,34 @@ for i, g in enumerate(facts0["quarter_guides"]):
     if inside(g):
         cs.append((f"{g['quarter']} EPS range of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["quarter_guides"][i].update(q_eps=[round(x + 0.10, 2) for x in f["quarter_guides"][i]["q_eps"]])))
+for i, w in enumerate(facts0.get("fx_words", [])):
+    if inside(w):
+        cs.append((f"{w['quarter']} currency words ({w['source']})", w["published"], lambda f, i=i: f["fx_words"][i].update(words="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} ({d['source']}), +$0.01 a quarter", d["published"],
                    lambda f, i=i: f["dividends"][i].update(quarterly=round(f["dividends"][i]["quarterly"] + 0.01, 3))))
+
+
+def altered(i):
+    f = copy.deepcopy(facts0)
+    cs[i][2](f)
+    r = build_all(f)
+    return [d for d in dates if r[d] != base[d]]
+
+
 try:
     base = build_all(facts0)
     bad = live = 0
-    for name, pub, fn in cs:
-        f = copy.deepcopy(facts0)
-        fn(f)
-        r = build_all(f)
-        ch = [d for d in dates if r[d] != base[d]]
-        early = [d for d in ch if d < pub]
-        first = min((d for d in dates if d >= pub), default=None)
-        bad += bool(early)
-        live += bool(ch)
-        print(f"{name} (published {pub}): {len(ch)} dates change, first {ch[0] if ch else '-'}, last {ch[-1] if ch else '-'}; "
-              f"before publication {len(early)}; first weekly date on/after it {first} {'changes' if first in ch else 'unchanged'}",
-              flush=True)
+    with mp.get_context("fork").Pool(a.jobs) as pool:
+        for (name, pub, _), ch in zip(cs, pool.imap(altered, range(len(cs)))):
+            early = [d for d in ch if d < pub]
+            first = min((d for d in dates if d >= pub), default=None)
+            bad += bool(early)
+            live += bool(ch)
+            print(f"{name} (published {pub}): {len(ch)} dates change, first {ch[0] if ch else '-'}, last {ch[-1] if ch else '-'}; "
+                  f"before publication {len(early)}; first weekly date on/after it {first} {'changes' if first in ch else 'unchanged'}",
+                  flush=True)
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 print(f"PPG {len(dates)} dates, {len(cs)} controls: {live} change dates on or after their publication, {len(cs) - live} inert, "

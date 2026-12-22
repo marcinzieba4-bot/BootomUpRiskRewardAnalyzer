@@ -1,12 +1,12 @@
 # PPG retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 105 PPG weekly dates from 2008-01-04 to 2009-12-31. They are **labels and hypotheses**: never feed
-them back into the method or the fact sheet, and never into another ticker's. The batch was scored only after its point-in-time build,
+Patterns seen in `outcome.json` for the 314 PPG weekly dates from 2008-01-04 to 2013-12-31. They are **labels and hypotheses**: never feed
+them back into the method or the fact sheet, and never into another ticker's. The 2008-2009 batch was scored only after its point-in-time build,
 validation outputs, README section and firewall result were committed and pushed (1429c61321, af02fd1eb6, 5eea9d8549, 7ce2aa0173, 210365e390), on 2026-12-22.
 The one-line 2026 profile that `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today CYCLICAL, risk 2) was first seen
 there, after every model had been committed; the models keep DURABLE. Every date has its 6-month, 1-, 2- and 3-year horizons with dividends.
 The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat SPY.
-The tables come from `retro/generators/ppg/findings_tables.py 2008,2009`.
+The tables come from `retro/generators/ppg/findings_tables.py 2008,2009` (and `2010,2011,2012,2013`).
 
 ## 2008 (52 dates)
 
@@ -46,7 +46,7 @@ drawdown -58.0 -36.8
 1y range 23.8 122.4 excess 2y 13.9 117.1
 drawdown -36.8 -15.2
 
-## What stands out
+## What stands out, 2008-2009
 
 - **Every date beat SPY over two and three years,** whatever its class (two-year excess +13 to +117 points). So the class did not separate
   winners from losers against the index: all 63 CHEAP calls "held", and none of the 38 RICH ones did.
@@ -64,3 +64,99 @@ drawdown -36.8 -15.2
 - **Scenario landing:** nearest BEAR on 52 dates (2008 to early January 2009), BULL on 15, XBULL on 36, BASE on 2.
 - **The dates overlap.** 105 weekly dates over two years are a few independent observations (one crash, one rebound), so no hit rate here is a
   statistic.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2010-01-08 to 2010-12-31) | 52 | +63.7% | +43.7% to +80.3% | 52 | 52 | +32.2% | 0 |
+| FY09E $3.25 (2010-01-08 to 2010-01-15) | 2 | +48.2% | +44.5% to +48.2% | 2 | 2 | +36.8% | 0 |
+| FY10E $2.03 (2010-01-22 to 2010-12-31) | 50 | +63.7% | +43.7% to +80.3% | 50 | 50 | +32.0% | 0 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-15) | 2 | +48.2% | +44.5% to +48.2% | 2 | 2 | +36.8% | 0 |
+| latest print Q4 2009 (2010-01-22 to 2010-04-09) | 12 | +54.6% | +43.7% to +64.0% | 12 | 12 | +36.0% | 0 |
+| latest print Q1 2010 (2010-04-16 to 2010-07-09) | 13 | +65.5% | +46.6% to +80.3% | 13 | 13 | +35.2% | 0 |
+| latest print Q2 2010 (2010-07-16 to 2010-10-15) | 14 | +69.8% | +57.2% to +73.9% | 14 | 14 | +32.2% | 0 |
+| latest print Q3 2010 (2010-10-22 to 2010-12-31) | 11 | +60.0% | +55.4% to +66.5% | 11 | 11 | +27.8% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +103.1% to +164.5%
+1y range -2.6 55.3 excess 2y 24.0 48.3
+drawdown -28.8 -28.8
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2011-01-07 to 2011-12-30) | 37 | +73.7% | +42.7% to +137.8% | 37 | 37 | +38.7% | 0 |
+| class FAIR, legacy tier AVOID (2011-06-03 to 2011-09-16) | 6 | +89.7% | +84.9% to +116.1% | 6 | 6 | +50.8% | 0 |
+| class FAIR, legacy tier WATCHLIST (2011-07-29 to 2011-10-07) | 7 | +127.6% | +97.0% to +143.1% | 7 | 7 | +90.2% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2011-08-19 to 2011-09-23) | 2 | +144.3% | +134.5% to +144.3% | 2 | 2 | +105.2% | 2 |
+| FY10E $2.03 (2011-01-07 to 2011-01-14) | 2 | +75.2% | +73.5% to +75.2% | 2 | 2 | +30.0% | 0 |
+| FY11E $4.63 (2011-01-21 to 2011-12-30) | 50 | +89.0% | +42.7% to +144.3% | 50 | 50 | +50.8% | 2 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-14) | 2 | +75.2% | +73.5% to +75.2% | 2 | 2 | +30.0% | 0 |
+| latest print Q4 2010 (2011-01-21 to 2011-04-15) | 13 | +59.1% | +42.7% to +79.3% | 13 | 13 | +29.3% | 0 |
+| latest print Q1 2011 (2011-04-21 to 2011-07-15) | 13 | +78.5% | +54.5% to +89.7% | 13 | 13 | +41.5% | 0 |
+| latest print Q2 2011 (2011-07-22 to 2011-10-14) | 13 | +121.2% | +84.9% to +144.3% | 13 | 13 | +88.2% | 2 |
+| latest print Q3 2011 (2011-10-21 to 2011-12-30) | 11 | +126.6% | +107.7% to +137.8% | 11 | 11 | +79.7% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +109.3% to +207.7%
+1y range 3.1 74.2 excess 2y 20.8 89.2
+drawdown -28.8 -9.8
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2012-01-06 to 2012-12-28) | 18 | +77.1% | +63.3% to +126.9% | 18 | 18 | +64.0% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2012-01-20 to 2012-06-01) | 11 | +109.6% | +99.1% to +120.8% | 11 | 11 | +78.5% | 11 |
+| class FAIR, legacy tier ACCUMULATE (2012-03-16 to 2012-04-13) | 5 | +110.4% | +101.2% to +113.5% | 5 | 5 | +78.5% | 0 |
+| class FAIR, legacy tier WATCHLIST (2012-04-27 to 2012-09-07) | 13 | +89.2% | +84.7% to +103.7% | 13 | 13 | +69.1% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2012-05-25 to 2012-07-13) | 5 | +101.0% | +97.5% to +106.0% | 5 | 5 | +72.6% | 5 |
+| FY11E $4.63 (2012-01-06 to 2012-01-13) | 2 | +126.9% | +120.0% to +126.9% | 2 | 2 | +85.8% | 0 |
+| FY12E $6.87 (2012-01-20 to 2012-12-28) | 50 | +91.9% | +63.3% to +120.8% | 50 | 50 | +70.9% | 16 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-13) | 2 | +126.9% | +120.0% to +126.9% | 2 | 2 | +85.8% | 0 |
+| latest print Q4 2011 (2012-01-20 to 2012-04-13) | 13 | +110.9% | +99.1% to +120.8% | 13 | 13 | +78.5% | 8 |
+| latest print Q1 2012 (2012-04-20 to 2012-07-13) | 13 | +101.0% | +87.2% to +108.7% | 13 | 13 | +72.3% | 8 |
+| latest print Q2 2012 (2012-07-20 to 2012-10-12) | 13 | +85.1% | +65.0% to +93.6% | 13 | 13 | +68.6% | 0 |
+| latest print Q3 2012 (2012-10-19 to 2012-12-28) | 11 | +78.3% | +63.3% to +87.8% | 11 | 11 | +62.3% | 0 |
+3y (52 dates with one): 51 of 52 cleared, 52 beat SPY; range +51.8% to +171.7%
+1y range 38.7 67.3 excess 2y 24.3 79.3
+drawdown -16.0 -9.8
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2013-01-04 to 2013-12-31) | 46 | +36.7% | +6.1% to +73.5% | 25 | 27 | +37.0% | 17 |
+| class FAIR, legacy tier WATCHLIST (2013-02-22 to 2013-04-05) | 4 | +78.4% | +70.3% to +82.7% | 4 | 4 | +56.3% | 0 |
+| class FAIR, legacy tier AVOID (2013-03-08 to 2013-04-12) | 3 | +72.2% | +72.2% to +72.6% | 3 | 3 | +53.5% | 0 |
+| FY12E $6.87 (2013-01-04 to 2013-01-11) | 2 | +68.1% | +63.3% to +68.1% | 2 | 2 | +43.5% | 0 |
+| FY13E $7.94 (2013-01-15 to 2013-07-26) | 28 | +62.2% | +34.8% to +82.7% | 28 | 28 | +45.2% | 0 |
+| FY13E $6.44 (2013-08-02 to 2013-12-31) | 23 | +17.0% | +6.1% to +36.7% | 2 | 4 | +23.6% | 17 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-11) | 2 | +68.1% | +63.3% to +68.1% | 2 | 2 | +43.5% | 0 |
+| latest print Q4 2012 (2013-01-15 to 2013-04-12) | 13 | +72.2% | +61.5% to +82.7% | 13 | 13 | +51.0% | 0 |
+| latest print Q1 2013 (2013-04-19 to 2013-07-12) | 13 | +52.4% | +49.0% to +64.8% | 13 | 13 | +39.7% | 0 |
+| latest print Q2 2013 (2013-07-19 to 2013-10-11) | 13 | +23.1% | +10.1% to +43.8% | 4 | 6 | +34.9% | 5 |
+| latest print Q3 2013 (2013-10-18 to 2013-12-31) | 12 | +16.5% | +6.1% to +18.4% | 0 | 0 | +18.5% | 12 |
+3y (53 dates with one): 10 of 53 cleared, 31 beat SPY; range +4.4% to +75.3%
+1y range 8.0 52.0 excess 2y -8.7 38.9
+drawdown -28.9 -16.0
+
+## What stands out, 2010-2013
+
+Written on 2026-12-22, after the build, checks, README part and firewall result of 2010-2013 were committed and pushed. Every date has its 1-, 2- and
+3-year horizons.
+
+- **All 156 dates of 2010-2012 cleared the 15%/yr hurdle and beat SPY over two years,** RICH, FAIR and CHEAP alike (+42.7% to +144.3%). As in 2009, the
+  class did not separate winners from losers: all 18 CHEAP calls held (+97.5% to +144.3%), and none of the 107 RICH calls of those three years did.
+- **CHEAP calls did better than RICH ones within the same year** (2011: medians +144% on 2 dates against +74%; 2012: +110% and +101% against +77%).
+  The CHEAP dates are the August-September 2011 lows and the first half of 2012, so this is largely one observation of buying lower.
+- **2010's RICH calls stand on a trough.** They set the price against GAAP $3.25 and $2.03, a year with $0.86 of restructuring charges, and the
+  company then earned $4.63 and $6.87. No sensitivity changed them. The hypothesis of 2009 (GAAP EPS near a trough calls a recovering business RICH) is
+  repeated, not confirmed: it is the same recovery.
+- **The RICH calls began to hold only in the second half of 2013.** From 2013-08-02, after the recast to $6.44, 17 of 23 held: two-year returns of +6.1%
+  to +36.7%, only 2 above the hurdle. All 12 dates after the Q3 2013 print held, at 24x to 29x. The 28 dates between the Q4 2012 release and the recast
+  still returned +34.8% to +82.7%.
+- **That success depends on the seam.** On the recast years alone those 23 dates would have been CHEAP or FAIR (the README's sensitivity, run before any
+  outcome). So the calls that held did so with a history that mixes two bases: a caution about the evidence, no support for the rule.
+- **Acquired sales in BASE did not cause a miss:** without them five CHEAP dates of 2012 become FAIR, and those five cleared the hurdle.
+- **Scenario landing:** nearest XBULL on 105 dates and BULL on 104; no date landed nearest BASE or BEAR. XBULL's own prices ($512 to $726 from 2012 on) came
+  from the 2009-2011 rebound rate and were never approached.
+- **The dates overlap:** 209 weekly dates over two-year horizons are one long recovery that slowed for the latest starts, so no hit rate here is a statistic.

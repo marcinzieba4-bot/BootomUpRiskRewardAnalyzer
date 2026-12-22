@@ -6354,6 +6354,21 @@
     "first_seen": "2021-01-21",
     "approx": true,
     "note": "an acquired traffic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 8-K 0000079879-21-000002); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Dyrup",
+    "first_seen": "2011-07-21",
+    "note": "a European architectural coatings company PPG agreed to buy; first in PPG's Q2 2011 release, 8-K 0001193125-11-193207, accepted 2011-07-21 10:05 ET (PPG 2010-2013); no model of any other ticker found with it"
+   },
+   {
+    "term": "Eagle Spinco",
+    "first_seen": "2012-07-20",
+    "note": "the PPG subsidiary holding the commodity chemicals business for its split-off; first in PPG's filings in the merger agreement 8-K 0001193125-12-307560, accepted 2012-07-19 16:57 ET, after the close (PPG 2010-2013); no model of any other ticker found with it"
+   },
+   {
+    "term": "Spraylat",
+    "first_seen": "2012-10-29",
+    "note": "an acquired coatings company; first in PPG's filings in the Q3 2012 10-Q 0000079879-12-000018, accepted 2012-10-29 13:37 ET (PPG 2010-2013); no model of any other ticker found with it"
    }
   ]
  }

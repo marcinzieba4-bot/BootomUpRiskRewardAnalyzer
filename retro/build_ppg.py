@@ -30,10 +30,16 @@ Weekly dates (--weekly START END): one per ISO week, the week's last trading day
 is the first trading day after it. Every release of 2007-2009 came on a Thursday, so its date is the Friday, but for the Q4 2008
 release: Friday 2009-01-16, before the open, so that week is dated its release day.
 
+2010-2013 (gen_ppg_2010.py) adds: 'fx_words' (what a 10-Q says of currency without a figure, shown beside the reported growth);
+'theme_reads' for CLOUD (live 2012-10-30, out of scope); the commodity chemicals business, split off on 2013-01-28 by an exchange
+offer (no distribution, and Yahoo's closes carry no factor for it), out of the prints from the Q1 2013 release ('optical_only': the
+chemicals signal is Optical and Specialty Materials alone, and OPTICAL_TEXT puts the engine's wording on it) and out of the history
+from the 8-K of 2013-07-29, a vintage of its own ('chem_label').
+
 Output goes to staging/retrospective/PPG until the series is added to the archive (--out archive/retrospective/PPG).
 
 Usage
-  python3 retro/build_ppg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ppg.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PPG/<AS_OF>
 """
 import argparse
@@ -58,6 +64,12 @@ ENGINE_THRESHOLDS = {"coat": (-19, -5, 8, 17), "gross_margin": (-220, -110, -10,
                      "chem": (-18, -7, 3, 18), "pretax_margin": (-1620, -850, -80, 1000)}
 RULE_T_KEYS = {"coat": (1, False), "gross_margin": (10, False), "sales": (1, False), "chem": (1, False),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
+# from the first print without the commodity chemicals business (Q1 2013), the engine's wording on the chemicals signal; no rule changes
+OPTICAL_TEXT = [('("Chemicals & optical sales growth", "% YoY"', '("Optical & specialty sales growth", "% YoY"'),
+                ('"Caustic soda and chlorine prices fall"', '"Optical lens and silica volumes fall"'),
+                ("f\"chemicals and optical {_now(L['chem_pct'], '%')};", "f\"optical and specialty {_now(L['chem_pct'], '%')};"),
+                ("demand losses that chemicals and optical sales (", "demand losses that optical and specialty sales ("),
+                ("A coatings, chemicals and glass company with", "A coatings, optical materials and glass company with")]
 LATER_SPLITS = {"2015-06-15": 2.0}         # Yahoo's splits after every built date: prices are multiplied back to the AS_OF basis
 
 
@@ -235,11 +247,16 @@ def build(as_of, facts, raw, spx, engine, out):
     # releases give no total currency effect; the NKE, PEP and SHW rule); acquired and divested sales stay in, as published
     q2 = latest["quarter"][:2]
     cur = [x for x in facts["fx_effects"] if x["quarter"] == latest["quarter"] and x["published"] <= as_of]
+    words = []
     if cur:
         g_now = round(latest["sales_pct"] - cur[-1]["fx_pct"] + 0.0, 1)
         g_kind = "net sales growth less currency"
         fwd_kind = (f"no sales guide in numbers: {latest['quarter']} net sales {latest['sales_pct']:+.1f}% less the currency effect of "
                     f"{cur[-1]['fx_pct']:+g} points its 10-Q states ({cur[-1]['source']}: {cur[-1]['note']})")
+    elif words := [x for x in facts.get("fx_words", []) if x["quarter"] == latest["quarter"] and x["published"] <= as_of]:
+        g_now, g_kind = latest["sales_pct"], "net sales growth"
+        fwd_kind = (f"no sales guide in numbers: {latest['quarter']} net sales growth as reported (its 10-Q gives no figure for the currency "
+                    f"effect: {words[-1]['words']}, {words[-1]['source']})")
     else:
         g_now, g_kind = latest["sales_pct"], "net sales growth"
         fwd_kind = (f"no sales guide in numbers: {latest['quarter']} net sales growth as reported (no filing public on AS_OF states the "
@@ -325,11 +342,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         rt = same_day[-1].get("release_time", "")
         assert "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
-        tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
+        tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)" if "before the open" in rt else \
+            f"(day of the {same_day[-1]['quarter']} release, public during the session)"
 
     company, exchange = h["company"], h["exchange"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [x["source"] for x in cur]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [x["source"] for x in cur + words]
            + [g["source"] for g in qg] + ([dividend_src] if dividend_src else []) + split_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, PPG and S&P 500, truncated at AS_OF",
@@ -345,6 +363,10 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = (f"Segments: {latest['seg_note']}; {latest['eps_note']}" + (f"; {latest['note']}" if latest.get("note") else ""))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest segment
     lead = lead_v / sum(v for _, v, _ in groups) * 100
+    if latest.get("optical_only"):
+        for old, new in OPTICAL_TEXT:
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -419,7 +441,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}% (coatings {pv(h['prev_fy_coat_pct'])}, chemicals and optical {pv(h['prev_fy_chem_pct'])}), {lead_name} {lead:.0f}% of sales; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}% (coatings {pv(h['prev_fy_coat_pct'])}, {h.get('chem_label', 'chemicals and optical')} {pv(h['prev_fy_chem_pct'])}), {lead_name} {lead:.0f}% of sales; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
