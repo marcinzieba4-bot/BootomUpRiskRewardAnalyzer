@@ -135,15 +135,16 @@ def on_basis(facts, as_of):
         return facts, []
     f = copy.deepcopy(facts)
     k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    public = lambda xs: [x for x in xs if x["published"] <= as_of]     # a later fact is never read
     pub = lambda sid: f["sources"][sid]["published"]
     of = "; ".join(f"the {s['ratio']}-for-1 split effective {s['effective']} ({s['source']})" for s in splits)
-    for v in f["history_vintages"]:
+    for v in public(f["history_vintages"]):
         old = sorted(y for y in v["eps_normalized"] if k(pub(v["eps_sources"][y])) != 1)
         v["eps_normalized"] = {y: e / k(pub(v["eps_sources"][y])) for y, e in v["eps_normalized"].items()}
         v["diluted_shares_m"] = {y: n * k(pub(v["shares_sources"][y])) for y, n in v["diluted_shares_m"].items()}
         if old:
             v["normalization"] += f"; {old[0]}-{old[-1]} restated here for {of}, which their filings precede"
-    for p in f["prints"]:
+    for p in public(f["prints"]):
         r = k(p["published"])
         if r != 1:
             p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r, p["eps_q_prior"] / r, p["diluted_shares_m"] * r
@@ -152,7 +153,7 @@ def on_basis(facts, as_of):
                 a = p["fy_actual"]
                 a["eps"], a["diluted_shares_m"] = a["eps"] / r, a["diluted_shares_m"] * r
                 a["note"] += f"; as published, divided by {r} for {of}"
-    for d in f["dividends"]:
+    for d in public(f["dividends"]):
         r = k(d["published"])
         if r != 1:
             d["quarterly"] /= r
