@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $56.02 | AstraZeneca Q3 2021 results release | 2.80 | +0.89 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.8% | +16.0pp | +22.4% | ✓ |
 | 2021-12-23 | $57.64 | AstraZeneca Q3 2021 results release | 2.80 | +0.85 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.0% | +16.6pp | +18.9% | ✓ |
 | 2021-12-31 | $58.25 | AstraZeneca Q3 2021 results release | 2.80 | +0.85 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.6% | +17.8pp | +17.6% | ✓ |
+| 2022-01-07 | $57.48 | AstraZeneca Q3 2021 results release | 2.80 | +0.87 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.0% | +20.8pp | +19.2% | ✓ |
+| 2022-01-14 | $58.85 | AstraZeneca Q3 2021 results release | 2.80 | +0.83 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.9% | +17.5pp | +16.3% | ✓ |
+| 2022-01-21 | $59.10 | AstraZeneca Q3 2021 results release | 2.80 | +0.83 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.5% | +4.4pp | +15.7% | ✓ |
+| 2022-01-28 | $59.30 | AstraZeneca Q3 2021 results release | 2.80 | +0.82 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.0% | +4.8pp | +15.4% | ✓ |
+| 2022-02-04 | $55.72 | AstraZeneca Q3 2021 results release | 2.80 | +0.92 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.0% | +9.9pp | +22.9% | ✓ |
+| 2022-02-11 | $58.04 | AstraZeneca Q4 2021 results release | 2.80 | +1.02 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.3% | -4.5pp | +17.9% | ✗ |
+| 2022-02-18 | $59.86 | AstraZeneca Q4 2021 results release | 2.80 | +0.98 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.2% | -5.8pp | +14.1% | ✗ |
+| 2022-02-25 | $60.58 | AstraZeneca Q4 2021 results release | 2.80 | +0.96 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +13.5% | -5.5pp | +12.7% | ✗ |
+| 2022-03-04 | $57.47 | AstraZeneca Q4 2021 results release | 2.80 | +1.02 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.8% | -3.8pp | +18.7% | ✗ |
+| 2022-03-11 | $60.30 | AstraZeneca Q4 2021 results release | 2.80 | +0.97 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.0% | -7.8pp | +13.2% | ✗ |
+| 2022-03-18 | $63.23 | AstraZeneca Q4 2021 results release | 2.80 | +0.93 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.7% | -9.6pp | +8.0% | ✗ |
+| 2022-03-25 | $65.13 | AstraZeneca Q4 2021 results release | 2.80 | +0.89 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.6% | -12.2pp | +4.8% | ✗ |
+| 2022-04-01 | $66.81 | AstraZeneca Q4 2021 results release | 2.80 | +0.75 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.0% | -13.2pp | +2.2% | ✓ |
+| 2022-04-08 | $71.14 | AstraZeneca Q4 2021 results release | 2.80 | +0.63 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.8% | -19.6pp | -4.1% | ✗ |
+| 2022-04-14 | $69.05 | AstraZeneca Q4 2021 results release | 2.80 | +0.69 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.0% | -15.7pp | -1.4% | ✗ |
+| 2022-04-22 | $65.86 | AstraZeneca Q4 2021 results release | 2.80 | +0.88 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.9% | -9.5pp | +3.2% | ✗ |
+| 2022-04-29 | $66.40 | AstraZeneca Q1 2022 results release | 2.80 | +0.71 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.0% | -9.0pp | +2.4% | ✓ |
+| 2022-05-06 | $64.36 | AstraZeneca Q1 2022 results release | 2.80 | +0.86 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.2% | -6.6pp | +5.7% | ✗ |
+| 2022-05-13 | $63.14 | AstraZeneca Q1 2022 results release | 2.80 | +0.90 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.2% | -5.7pp | +7.8% | ✗ |
+| 2022-05-20 | $66.21 | AstraZeneca Q1 2022 results release | 2.80 | +0.73 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.8% | -18.6pp | +2.8% | ✗ |
+| 2022-05-27 | $67.40 | AstraZeneca Q1 2022 results release | 2.80 | +0.70 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.8% | -9.8pp | +1.1% | ✓ |
+| 2022-06-03 | $65.70 | AstraZeneca Q1 2022 results release | 2.80 | +0.84 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.6% | -7.1pp | +3.9% | ✗ |
+| 2022-06-10 | $61.79 | AstraZeneca Q1 2022 results release | 2.80 | +0.93 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.5% | -6.3pp | +10.7% | ✓ |
+| 2022-06-17 | $61.09 | AstraZeneca Q1 2022 results release | 2.80 | +0.95 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.6% | -18.1pp | +12.1% | ✓ |
+| 2022-06-24 | $66.90 | AstraZeneca Q1 2022 results release | 2.80 | +0.73 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.0% | -19.6pp | +2.5% | ✗ |
+| 2022-07-01 | $65.95 | AstraZeneca Q1 2022 results release | 2.80 | +0.75 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.6% | -24.0pp | +4.2% | ✗ |
+| 2022-07-08 | $66.98 | AstraZeneca Q1 2022 results release | 2.80 | +0.72 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.5% | -26.8pp | +2.9% | ✗ |
+| 2022-07-15 | $67.36 | AstraZeneca Q1 2022 results release | 2.80 | +0.72 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.3% | -29.0pp | +2.7% | ✗ |
+| 2022-07-22 | $65.25 | AstraZeneca Q1 2022 results release | 2.80 | +0.87 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.8% | -18.0pp | +6.3% | ✗ |
+| 2022-07-29 | $66.23 | AstraZeneca Q2 2022 results release | 2.60 | +0.11 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +22.7% | -12.8pp | +5.0% | ✓ |
+| 2022-08-05 | $66.03 | AstraZeneca Q2 2022 results release | 2.60 | +0.12 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.5% | -3.8pp | +5.6% | ✓ |
+| 2022-08-12 | $66.64 | AstraZeneca Q2 2022 results release | 2.60 | +0.11 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.2% | +0.2pp | +5.0% | ✗ |
+| 2022-08-19 | $67.17 | AstraZeneca Q2 2022 results release | 2.60 | +0.09 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.6% | -5.1pp | +4.6% | ✓ |
+| 2022-08-26 | $66.32 | AstraZeneca Q2 2022 results release | 2.60 | +0.12 | 1.70x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +35.0% | -6.6pp | +6.4% | ✗ |
+| 2022-09-02 | $60.69 | AstraZeneca Q2 2022 results release | 2.60 | +0.35 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.2% | +2.1pp | +16.8% | ✓ |
+| 2022-09-09 | $60.85 | AstraZeneca Q2 2022 results release | 2.60 | +0.35 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.8% | +0.1pp | +17.0% | ✓ |
+| 2022-09-16 | $58.05 | AstraZeneca Q2 2022 results release | 2.60 | +0.42 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +41.2% | -7.8pp | +23.1% | ✓ |
+| 2022-09-23 | $54.58 | AstraZeneca Q2 2022 results release | 2.60 | +0.58 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +46.7% | -11.8pp | +31.3% | ✓ |
+| 2022-09-30 | $54.84 | AstraZeneca Q2 2022 results release | 2.60 | +0.56 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.4% | -17.0pp | +31.1% | ✓ |
+| 2022-10-07 | $55.40 | AstraZeneca Q2 2022 results release | 2.60 | +0.54 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +44.1% | -16.2pp | +30.1% | ✓ |
+| 2022-10-14 | $54.97 | AstraZeneca Q2 2022 results release | 2.60 | +0.55 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.4% | -19.7pp | +31.5% | ✓ |
+| 2022-10-21 | $54.97 | AstraZeneca Q2 2022 results release | 2.60 | +0.55 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +46.2% | -13.3pp | +31.9% | ✓ |
+| 2022-10-28 | $58.71 | AstraZeneca Q2 2022 results release | 2.60 | +0.42 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +34.5% | -18.3pp | +24.0% | ✗ |
+| 2022-11-04 | $60.99 | AstraZeneca Q2 2022 results release | 2.60 | +0.37 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.9% | -33.1pp | +19.6% | ✗ |
+| 2022-11-11 | $62.77 | AstraZeneca Q3 2022 results release | 2.95 | +0.32 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.9% | -45.7pp | +16.3% | ✓ |
+| 2022-11-18 | $65.07 | AstraZeneca Q3 2022 results release | 2.95 | +0.26 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.9% | -50.0pp | +12.2% | ✓ |
+| 2022-11-25 | $66.17 | AstraZeneca Q3 2022 results release | 2.95 | +0.12 | 5.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -47.1pp | +10.3% | ✓ |
+| 2022-12-02 | $68.47 | AstraZeneca Q3 2022 results release | 2.95 | +0.06 | 6.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.2% | -49.5pp | +6.7% | ✓ |
+| 2022-12-09 | $69.55 | AstraZeneca Q3 2022 results release | 2.95 | +0.05 | 6.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.8% | -54.4pp | +5.1% | ✓ |
+| 2022-12-16 | $67.94 | AstraZeneca Q3 2022 results release | 2.95 | +0.08 | 5.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.8% | -59.6pp | +7.7% | ✓ |
+| 2022-12-23 | $67.98 | AstraZeneca Q3 2022 results release | 2.95 | +0.08 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.3% | -56.6pp | +7.6% | ✓ |
+| 2022-12-30 | $67.80 | AstraZeneca Q3 2022 results release | 2.95 | +0.09 | 5.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -56.4pp | +7.9% | ✓ |
+| 2023-01-06 | $70.80 | AstraZeneca Q3 2022 results release | 2.95 | +0.13 | 8.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.4% | -58.4pp | +3.3% | ✓ |
+| 2023-01-13 | $71.08 | AstraZeneca Q3 2022 results release | 2.95 | +0.13 | 8.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.4% | -52.7pp | +2.8% | ✓ |
+| 2023-01-20 | $69.15 | AstraZeneca Q3 2022 results release | 2.95 | +0.17 | 6.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.6% | -53.9pp | +5.7% | ✓ |
+| 2023-01-27 | $65.53 | AstraZeneca Q3 2022 results release | 2.95 | +0.31 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.4% | -39.7pp | +11.6% | ✓ |
+| 2023-02-03 | $63.44 | AstraZeneca Q3 2022 results release | 2.95 | +0.39 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -33.5pp | +15.3% | ✓ |
+| 2023-02-10 | $68.88 | AstraZeneca Q4 2022 results release | 2.65 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -41.8pp | +6.4% | ✓ |
+| 2023-02-17 | $68.97 | AstraZeneca Q4 2022 results release | 2.65 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -42.1pp | +6.6% | ✓ |
+| 2023-02-24 | $66.37 | AstraZeneca Q4 2022 results release | 2.65 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.1% | -37.1pp | +11.0% | ✓ |
+| 2023-03-03 | $65.20 | AstraZeneca Q4 2022 results release | 2.65 | -0.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | -26.5pp | +13.3% | ✓ |
+| 2023-03-10 | $64.19 | AstraZeneca Q4 2022 results release | 2.65 | -0.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.1% | -25.8pp | +15.5% | ✓ |
+| 2023-03-17 | $65.61 | AstraZeneca Q4 2022 results release | 2.65 | -0.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -26.1pp | +13.3% | ✓ |
+| 2023-03-24 | $67.91 | AstraZeneca Q4 2022 results release | 2.65 | -0.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | -35.1pp | +9.7% | ✓ |
+| 2023-03-31 | $69.41 | AstraZeneca Q4 2022 results release | 2.65 | -0.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -28.5pp | +7.5% | ✓ |
+| 2023-04-06 | $72.34 | AstraZeneca Q4 2022 results release | 2.65 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.2% | -28.1pp | +3.3% | ✓ |
+| 2023-04-14 | $73.86 | AstraZeneca Q4 2022 results release | 2.65 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.9% | -37.9pp | +1.0% | ✓ |
+| 2023-04-21 | $75.60 | AstraZeneca Q4 2022 results release | 2.65 | -0.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -35.6pp | -1.3% | ✓ |
+| 2023-04-28 | $73.22 | AstraZeneca Q1 2023 results release | 2.25 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.4% | -36.2pp | +1.8% | ✓ |
+| 2023-05-05 | $75.27 | AstraZeneca Q1 2023 results release | 2.25 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -40.2pp | -1.0% | ✓ |
+| 2023-05-12 | $74.73 | AstraZeneca Q1 2023 results release | 2.25 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.7% | -48.7pp | -0.5% | ✓ |
+| 2023-05-19 | $74.79 | AstraZeneca Q1 2023 results release | 2.25 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.8% | -48.2pp | -0.9% | ✓ |
+| 2023-05-26 | $72.52 | AstraZeneca Q1 2023 results release | 2.25 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.2% | -40.0pp | +2.0% | ✓ |
+| 2023-06-02 | $72.59 | AstraZeneca Q1 2023 results release | 2.25 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.2% | -38.5pp | +1.8% | ✓ |
+| 2023-06-09 | $74.06 | AstraZeneca Q1 2023 results release | 2.25 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.6% | -40.1pp | -0.4% | ✓ |
+| 2023-06-16 | $75.22 | AstraZeneca Q1 2023 results release | 2.25 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.8% | -38.2pp | -2.1% | ✓ |
+| 2023-06-23 | $72.12 | AstraZeneca Q1 2023 results release | 2.25 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -39.7pp | +1.9% | ✓ |
+| 2023-06-30 | $71.57 | AstraZeneca Q1 2023 results release | 2.25 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.8% | -40.7pp | +2.4% | ✓ |
+| 2023-07-07 | $64.85 | AstraZeneca Q1 2023 results release | 2.25 | -0.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.0% | -32.7pp | +12.9% | ✓ |
+| 2023-07-14 | $67.38 | AstraZeneca Q1 2023 results release | 2.25 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -31.3pp | +8.5% | ✓ |
+| 2023-07-21 | $69.34 | AstraZeneca Q1 2023 results release | 2.25 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -38.7pp | +5.1% | ✓ |
+| 2023-07-28 | $71.33 | AstraZeneca Q2 2023 results release | 2.40 | -0.65 | 39.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -37.6pp | +2.0% | ✓ |
+| 2023-08-04 | $69.40 | AstraZeneca Q2 2023 results release | 2.40 | -0.61 | 17.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -32.6pp | +4.7% | ✓ |
+| 2023-08-11 | $70.37 | AstraZeneca Q2 2023 results release | 2.40 | -0.62 | 17.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.6% | -36.2pp | +3.1% | ✓ |
+| 2023-08-18 | $68.46 | AstraZeneca Q2 2023 results release | 2.40 | -0.59 | 11.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.0% | -30.6pp | +5.8% | ✓ |
+| 2023-08-25 | $68.25 | AstraZeneca Q2 2023 results release | 2.40 | -0.58 | 10.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.2% | -28.0pp | +5.9% | ✓ |
+| 2023-09-01 | $68.14 | AstraZeneca Q2 2023 results release | 2.40 | -0.58 | 10.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -24.3pp | +5.9% | ✓ |
+| 2023-09-08 | $68.22 | AstraZeneca Q2 2023 results release | 2.40 | -0.58 | 10.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | -24.8pp | +5.7% | ✓ |
+| 2023-09-15 | $68.27 | AstraZeneca Q2 2023 results release | 2.40 | -0.58 | 10.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | -33.1pp | +5.6% | ✓ |
+| 2023-09-22 | $67.83 | AstraZeneca Q2 2023 results release | 2.40 | -0.56 | 8.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | -39.5pp | +6.3% | ✓ |
+| 2023-09-29 | $67.72 | AstraZeneca Q2 2023 results release | 2.40 | -0.56 | 8.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.0% | -44.6pp | +6.4% | ✓ |
+| 2023-10-06 | $67.42 | AstraZeneca Q2 2023 results release | 2.40 | -0.56 | 8.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | -28.3pp | +7.0% | ✓ |
+| 2023-10-13 | $67.33 | AstraZeneca Q2 2023 results release | 2.40 | -0.55 | 8.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | -26.9pp | +7.4% | ✓ |
+| 2023-10-20 | $63.83 | AstraZeneca Q2 2023 results release | 2.40 | -0.35 | 5.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | -26.6pp | +13.5% | ✗ |
+| 2023-10-27 | $61.89 | AstraZeneca Q2 2023 results release | 2.40 | -0.27 | 4.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -29.6pp | +17.2% | ✗ |
+| 2023-11-03 | $63.96 | AstraZeneca Q2 2023 results release | 2.40 | -0.35 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | -27.9pp | +13.7% | ✗ |
+| 2023-11-10 | $63.17 | AstraZeneca Q3 2023 results release | 2.25 | -0.56 | 7.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.3% | -14.6pp | +15.7% | ✗ |
+| 2023-11-17 | $64.13 | AstraZeneca Q3 2023 results release | 2.25 | -0.59 | 8.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.2% | -6.7pp | +14.7% | ✗ |
+| 2023-11-24 | $64.50 | AstraZeneca Q3 2023 results release | 2.25 | -0.60 | 9.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.6% | -3.4pp | +14.9% | ✗ |
+| 2023-12-01 | $64.79 | AstraZeneca Q3 2023 results release | 2.25 | -0.61 | 9.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | -6.9pp | +15.0% | ✗ |
+| 2023-12-08 | $63.25 | AstraZeneca Q3 2023 results release | 2.25 | -0.56 | 7.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.1% | -2.5pp | +18.5% | ✗ |
+| 2023-12-15 | $64.80 | AstraZeneca Q3 2023 results release | 2.25 | -0.61 | 9.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | -1.7pp | +16.4% | ✗ |
+| 2023-12-22 | $66.29 | AstraZeneca Q3 2023 results release | 2.25 | -0.74 | 12.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.7% | -4.9pp | +14.5% | ✗ |
+| 2023-12-29 | $67.35 | AstraZeneca Q3 2023 results release | 2.25 | -0.77 | 16.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.9% | -5.8pp | +13.4% | ✗ |
+| 2024-01-05 | $68.38 | AstraZeneca Q3 2023 results release | 2.25 | -0.70 | 23.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | -12.2pp | +12.3% | ✗ |
+| 2024-01-12 | $69.42 | AstraZeneca Q3 2023 results release | 2.25 | -0.72 | 40.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.3% | -9.6pp | +11.3% | ✗ |
+| 2024-01-19 | $66.54 | AstraZeneca Q3 2023 results release | 2.25 | -0.65 | 13.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | +0.1pp | +16.9% | ✗ |
+| 2024-01-26 | $67.10 | AstraZeneca Q3 2023 results release | 2.25 | -0.67 | 15.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.0% | -0.1pp | +16.6% | ✗ |
+| 2024-02-02 | $65.64 | AstraZeneca Q3 2023 results release | 2.25 | -0.62 | 11.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | +4.6pp | +19.9% | ✗ |
+| 2024-02-09 | $62.26 | AstraZeneca Q4 2023 results release | 2.10 | +0.33 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.9% | +14.6pp | +27.1% | ✓ |
+| 2024-02-16 | $64.27 | AstraZeneca Q4 2023 results release | 2.10 | +0.28 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.7% | +25.3pp | +23.9% | ✗ |
+| 2024-02-23 | $65.83 | AstraZeneca Q4 2023 results release | 2.10 | +0.33 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +60.4% | +23.2pp | +21.8% | ✓ |
+| 2024-03-01 | $64.60 | AstraZeneca Q4 2023 results release | 2.10 | +0.36 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +66.2% | +29.6pp | +24.8% | ✓ |
+| 2024-03-08 | $66.50 | AstraZeneca Q4 2023 results release | 2.10 | +0.30 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +50.8% | +16.6pp | +21.9% | ✓ |
+| 2024-03-15 | $66.31 | AstraZeneca Q4 2023 results release | 2.10 | +0.30 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +47.9% | +15.5pp | +22.9% | ✓ |
+| 2024-03-22 | $66.26 | AstraZeneca Q4 2023 results release | 2.10 | +0.30 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +43.3% | +16.1pp | +23.5% | ✓ |
+| 2024-03-28 | $67.75 | AstraZeneca Q4 2023 results release | 2.10 | +0.25 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +43.7% | +19.7pp | +21.4% | ✗ |
+| 2024-04-05 | $67.45 | AstraZeneca Q4 2023 results release | 2.10 | +0.25 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +55.5% | +26.2pp | +22.6% | ✗ |
+| 2024-04-12 | $68.93 | AstraZeneca Q4 2023 results release | 2.10 | +0.19 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +52.6% | +16.7pp | +21.0% | ✗ |
+| 2024-04-19 | $68.55 | AstraZeneca Q4 2023 results release | 2.10 | +0.21 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +54.0% | +7.6pp | +22.6% | ✓ |
+| 2024-04-26 | $75.17 | AstraZeneca Q1 2024 results release | 3.05 | +1.15 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.4% | -12.9pp | +12.6% | ✗ |
+| 2024-05-03 | $76.35 | AstraZeneca Q1 2024 results release | 3.05 | +1.09 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.1% | -18.7pp | +11.4% | ✗ |
+| 2024-05-10 | $77.18 | AstraZeneca Q1 2024 results release | 3.05 | +1.07 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.5% | -21.9pp | +10.8% | ✗ |
+| 2024-05-17 | $76.90 | AstraZeneca Q1 2024 results release | 3.05 | +1.08 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.1% | -20.2pp | +11.8% | ✗ |
+| 2024-05-24 | $78.54 | AstraZeneca Q1 2024 results release | 3.05 | +1.03 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.1% | -20.5pp | +10.1% | ✗ |
+| 2024-05-31 | $78.02 | AstraZeneca Q1 2024 results release | 3.05 | +1.03 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.0% | -23.2pp | +11.3% | ✗ |
+| 2024-06-07 | $80.02 | AstraZeneca Q1 2024 results release | 3.05 | +0.98 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.1% | -20.7pp | +8.9% | ✗ |
+| 2024-06-14 | $79.59 | AstraZeneca Q1 2024 results release | 3.05 | +0.99 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.2% | -23.1pp | +9.9% | ✗ |
+| 2024-06-21 | $78.88 | AstraZeneca Q1 2024 results release | 3.05 | +1.00 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.9% | -25.0pp | +11.3% | ✗ |
+| 2024-06-28 | $77.99 | AstraZeneca Q1 2024 results release | 3.05 | +1.03 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.8% | -11.8pp | +13.1% | ✓ |
+| 2024-07-05 | $77.34 | AstraZeneca Q1 2024 results release | 3.05 | +1.06 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.2% | -6.7pp | +14.5% | ✓ |
+| 2024-07-12 | $79.24 | AstraZeneca Q1 2024 results release | 3.05 | +0.99 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.2% | -25.2pp | +12.3% | ✗ |
+| 2024-07-19 | $78.71 | AstraZeneca Q1 2024 results release | 3.05 | +1.00 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.3% | -26.8pp | +13.4% | ✗ |
+| 2024-07-26 | $78.13 | AstraZeneca Q2 2024 results release | 2.55 | +0.50 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.3% | -26.1pp | +14.6% | ✗ |
+| 2024-08-02 | $81.81 | AstraZeneca Q2 2024 results release | 2.55 | +0.38 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.5% | -35.4pp | +9.7% | ✗ |
+| 2024-08-09 | $81.19 | AstraZeneca Q2 2024 results release | 2.55 | +0.39 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.7% | -45.2pp | +10.7% | ✗ |
+| 2024-08-16 | $84.41 | AstraZeneca Q2 2024 results release | 2.55 | +0.30 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.2% | -46.9pp | +6.5% | ✓ |
+| 2024-08-23 | $86.66 | AstraZeneca Q2 2024 results release | 2.55 | +0.13 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.2% | -40.0pp | +3.8% | ✓ |
+| 2024-08-30 | $87.62 | AstraZeneca Q2 2024 results release | 2.55 | +0.09 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -43.2pp | +2.7% | ✓ |
+| 2024-09-06 | $83.05 | AstraZeneca Q2 2024 results release | 2.55 | +0.33 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.1% | -44.1pp | +8.3% | ✗ |
+| 2024-09-13 | $78.27 | AstraZeneca Q2 2024 results release | 2.55 | +0.48 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.7% | -32.9pp | +15.0% | ✗ |
+| 2024-09-20 | $78.38 | AstraZeneca Q2 2024 results release | 2.55 | +0.47 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.3% | -27.3pp | +14.9% | ✗ |
+| 2024-09-27 | $77.62 | AstraZeneca Q2 2024 results release | 2.55 | +0.48 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.7% | -26.9pp | +16.3% | ✗ |
+| 2024-10-04 | $77.47 | AstraZeneca Q2 2024 results release | 2.55 | +0.48 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.7% | -32.2pp | +16.5% | ✗ |
+| 2024-10-11 | $77.35 | AstraZeneca Q2 2024 results release | 2.55 | +0.48 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.3% | -30.6pp | +16.5% | ✗ |
+| 2024-10-18 | $78.26 | AstraZeneca Q2 2024 results release | 2.55 | +0.46 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.1% | -24.0pp | +15.1% | ✗ |
+| 2024-10-25 | $75.05 | AstraZeneca Q2 2024 results release | 2.55 | +0.56 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.8% | -16.0pp | +20.0% | ✗ |
+| 2024-11-01 | $71.42 | AstraZeneca Q2 2024 results release | 2.55 | +0.67 | 1.14x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.4% | -0.6pp | +26.2% | ✓ |
+| 2024-11-08 | $64.49 | AstraZeneca Q2 2024 results release | 2.55 | +0.92 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.6% | +23.2pp | +40.1% | ✓ |
+| 2024-11-13 | $65.29 | AstraZeneca Q3 2024 results release | 2.75 | +1.18 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.3% | +16.5pp | +38.6% | ✓ |
+| 2024-11-22 | $65.63 | AstraZeneca Q3 2024 results release | 2.75 | +1.16 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.9% | +18.5pp | +37.8% | ✓ |
+| 2024-11-29 | $67.62 | AstraZeneca Q3 2024 results release | 2.75 | +1.10 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.7% | +16.4pp | +33.7% | ✓ |
+| 2024-12-06 | $68.20 | AstraZeneca Q3 2024 results release | 2.75 | +1.07 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.5% | +20.3pp | +32.7% | ✓ |
+| 2024-12-13 | $66.58 | AstraZeneca Q3 2024 results release | 2.75 | +1.12 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.7% | +23.5pp | +36.0% | ✓ |
+| 2024-12-20 | $65.35 | AstraZeneca Q3 2024 results release | 2.75 | +1.15 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.6% | +11.0pp | +38.5% | ✓ |
+| 2024-12-27 | $66.26 | AstraZeneca Q3 2024 results release | 2.75 | +1.12 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.5% | - |
+| 2025-01-03 | $66.25 | AstraZeneca Q3 2024 results release | 2.75 | +1.12 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.5% | - |
+| 2025-01-10 | $67.01 | AstraZeneca Q3 2024 results release | 2.75 | +1.09 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.8% | - |
+| 2025-01-17 | $66.60 | AstraZeneca Q3 2024 results release | 2.75 | +1.12 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +35.5% | - |
+| 2025-01-24 | $69.06 | AstraZeneca Q3 2024 results release | 2.75 | +1.02 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +30.6% | - |
+| 2025-01-31 | $70.76 | AstraZeneca Q3 2024 results release | 2.75 | +0.96 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +27.4% | - |
+| 2025-02-07 | $71.99 | AstraZeneca Q4 2024 results release | 3.05 | +1.59 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +25.1% | - |
+| 2025-02-14 | $73.58 | AstraZeneca Q4 2024 results release | 3.05 | +1.57 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +22.1% | - |
+| 2025-02-21 | $74.22 | AstraZeneca Q4 2024 results release | 3.05 | +1.52 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +20.7% | - |
+| 2025-02-28 | $76.21 | AstraZeneca Q4 2024 results release | 3.05 | +1.47 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +17.1% | - |
+| 2025-03-07 | $77.50 | AstraZeneca Q4 2024 results release | 3.05 | +1.43 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +14.8% | - |
+| 2025-03-14 | $77.60 | AstraZeneca Q4 2024 results release | 3.05 | +1.43 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +14.4% | - |
+| 2025-03-21 | $74.93 | AstraZeneca Q4 2024 results release | 3.05 | +1.50 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +18.3% | - |
+| 2025-03-28 | $73.79 | AstraZeneca Q4 2024 results release | 3.05 | +1.53 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +20.0% | - |
+| 2025-04-04 | $68.46 | AstraZeneca Q4 2024 results release | 3.05 | +1.65 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +29.0% | - |
+| 2025-04-11 | $66.29 | AstraZeneca Q4 2024 results release | 3.05 | +1.71 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +32.6% | - |
+| 2025-04-17 | $67.59 | AstraZeneca Q4 2024 results release | 3.05 | +1.67 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +29.5% | - |
+| 2025-04-25 | $69.57 | AstraZeneca Q4 2024 results release | 3.05 | +1.62 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +25.4% | - |
+| 2025-04-30 | $71.79 | AstraZeneca Q1 2025 results release | 1.95 | -0.03 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +21.3% | - |
+| 2025-05-09 | $67.57 | AstraZeneca Q1 2025 results release | 1.95 | +0.14 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +28.6% | - |
+| 2025-05-16 | $68.81 | AstraZeneca Q1 2025 results release | 1.95 | +0.08 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +26.0% | - |
+| 2025-05-23 | $70.41 | AstraZeneca Q1 2025 results release | 1.95 | +0.02 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +22.8% | - |
+| 2025-05-30 | $72.83 | AstraZeneca Q1 2025 results release | 1.95 | -0.06 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +18.5% | - |
+| 2025-06-06 | $72.88 | AstraZeneca Q1 2025 results release | 1.95 | -0.07 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +18.2% | - |
+| 2025-06-13 | $74.42 | AstraZeneca Q1 2025 results release | 1.95 | -0.11 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +15.6% | - |
+| 2025-06-20 | $69.95 | AstraZeneca Q1 2025 results release | 1.95 | +0.03 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +22.9% | - |
+| 2025-06-27 | $69.85 | AstraZeneca Q1 2025 results release | 1.95 | +0.05 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +22.7% | - |
+| 2025-07-03 | $69.45 | AstraZeneca Q1 2025 results release | 1.95 | +0.06 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +23.0% | - |
+| 2025-07-11 | $71.13 | AstraZeneca Q1 2025 results release | 1.95 | +0.00 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +19.7% | - |
+| 2025-07-18 | $68.79 | AstraZeneca Q1 2025 results release | 1.95 | +0.09 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +23.8% | - |
+| 2025-07-25 | $72.66 | AstraZeneca Q1 2025 results release | 1.95 | -0.05 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +17.3% | - |
+| 2025-07-30 | $76.59 | AstraZeneca Q2 2025 results release | 2.50 | +0.41 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +11.2% | - |
+| 2025-08-08 | $73.55 | AstraZeneca Q2 2025 results release | 2.50 | +0.51 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +16.2% | - |
+| 2025-08-15 | $79.17 | AstraZeneca Q2 2025 results release | 2.50 | +0.32 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.4% | - |
+| 2025-08-22 | $80.97 | AstraZeneca Q2 2025 results release | 2.50 | +0.26 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +6.3% | - |
+| 2025-08-29 | $79.90 | AstraZeneca Q2 2025 results release | 2.50 | +0.29 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.0% | - |
+| 2025-09-05 | $81.70 | AstraZeneca Q2 2025 results release | 2.50 | +0.24 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +6.0% | - |
+| 2025-09-12 | $79.56 | AstraZeneca Q2 2025 results release | 2.50 | +0.32 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.3% | - |
+| 2025-09-19 | $76.28 | AstraZeneca Q2 2025 results release | 2.50 | +0.44 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +14.5% | - |
+| 2025-09-26 | $73.76 | AstraZeneca Q2 2025 results release | 2.50 | +0.53 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +18.9% | - |
+| 2025-10-03 | $85.31 | AstraZeneca Q2 2025 results release | 2.50 | +0.13 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +3.6% | - |
+| 2025-10-10 | $84.53 | AstraZeneca Q2 2025 results release | 2.50 | +0.16 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +5.6% | - |
+| 2025-10-17 | $84.69 | AstraZeneca Q2 2025 results release | 2.50 | +0.15 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +6.4% | - |
+| 2025-10-24 | $83.29 | AstraZeneca Q2 2025 results release | 2.50 | +0.19 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +9.1% | - |
+| 2025-10-31 | $82.40 | AstraZeneca Q2 2025 results release | 2.50 | +0.22 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +10.8% | - |
+| 2025-11-07 | $84.58 | AstraZeneca Q3 2025 results release | 2.95 | +0.56 | 1.96x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +7.6% | - |
+| 2025-11-14 | $89.10 | AstraZeneca Q3 2025 results release | 2.95 | +0.42 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +1.7% | - |
+| 2025-11-21 | $91.00 | AstraZeneca Q3 2025 results release | 2.95 | +0.35 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.1% | - |
+| 2025-11-28 | $92.72 | AstraZeneca Q3 2025 results release | 2.95 | +0.19 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.0% | - |
+| 2025-12-05 | $90.18 | AstraZeneca Q3 2025 results release | 2.95 | +0.39 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +0.0% | - |
+| 2025-12-12 | $89.83 | AstraZeneca Q3 2025 results release | 2.95 | +0.40 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.2% | - |
+| 2025-12-19 | $91.36 | AstraZeneca Q3 2025 results release | 2.95 | +0.24 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -4.4% | - |
+| 2025-12-26 | $92.90 | AstraZeneca Q3 2025 results release | 2.95 | +0.28 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-02 | $91.57 | AstraZeneca Q3 2025 results release | 2.95 | +0.33 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-09 | $94.65 | AstraZeneca Q3 2025 results release | 2.95 | +0.22 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $94.39 | AstraZeneca Q3 2025 results release | 2.95 | +0.23 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-23 | $92.95 | AstraZeneca Q3 2025 results release | 2.95 | +0.28 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-30 | $92.77 | AstraZeneca Q3 2025 results release | 2.95 | +0.30 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-06 | $193.03 | AstraZeneca Q3 2025 results release | 2.95 | +0.18 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-11 | $204.76 | AstraZeneca Q4 2025 results release | 2.00 | -0.15 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-20 | $204.20 | AstraZeneca Q4 2025 results release | 2.00 | -0.15 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-27 | $208.45 | AstraZeneca Q4 2025 results release | 2.00 | -0.20 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-06 | $194.22 | AstraZeneca Q4 2025 results release | 2.00 | -0.07 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $189.90 | AstraZeneca Q4 2025 results release | 2.00 | -0.02 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $183.60 | AstraZeneca Q4 2025 results release | 2.00 | +0.07 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $188.42 | AstraZeneca Q4 2025 results release | 2.00 | -0.00 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $203.49 | AstraZeneca Q4 2025 results release | 2.00 | -0.17 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-10 | $204.03 | AstraZeneca Q4 2025 results release | 2.00 | -0.17 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-17 | $204.80 | AstraZeneca Q4 2025 results release | 2.00 | -0.17 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-24 | $189.75 | AstraZeneca Q4 2025 results release | 2.00 | -0.01 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-30 | $187.37 | AstraZeneca Q1 2026 results release | 2.20 | +0.44 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $182.85 | AstraZeneca Q1 2026 results release | 2.20 | +0.50 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $181.58 | AstraZeneca Q1 2026 results release | 2.20 | +0.52 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $187.03 | AstraZeneca Q1 2026 results release | 2.20 | +0.45 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $185.67 | AstraZeneca Q1 2026 results release | 2.20 | +0.46 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $185.95 | AstraZeneca Q1 2026 results release | 2.20 | +0.46 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $178.75 | AstraZeneca Q1 2026 results release | 2.20 | +0.56 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $174.93 | AstraZeneca Q1 2026 results release | 2.20 | +0.80 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $188.41 | AstraZeneca Q1 2026 results release | 2.20 | +0.42 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $195.15 | AstraZeneca Q1 2026 results release | 2.20 | +0.31 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $171.61 | AstraZeneca Q1 2026 results release | 2.20 | +0.84 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $168.90 | AstraZeneca Q1 2026 results release | 2.20 | +0.86 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $169.26 | AstraZeneca Q1 2026 results release | 2.20 | +0.86 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-28 | $172.48 | AstraZeneca Q2 2026 results release | 1.85 | +0.37 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $161.42 | AstraZeneca Q2 2026 results release | 1.85 | +0.48 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $156.45 | AstraZeneca Q2 2026 results release | 1.85 | +0.52 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $165.98 | AstraZeneca Q2 2026 results release | 1.85 | +0.44 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $162.70 | AstraZeneca Q2 2026 results release | 1.85 | +0.47 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $162.70 | AstraZeneca Q2 2026 results release | 1.85 | +0.47 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $160.17 | AstraZeneca Q2 2026 results release | 1.85 | +0.49 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $166.08 | AstraZeneca Q2 2026 results release | 1.85 | +0.44 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $166.58 | AstraZeneca Q2 2026 results release | 1.85 | +0.43 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $156.90 | AstraZeneca Q2 2026 results release | 1.85 | +0.52 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $159.20 | AstraZeneca Q2 2026 results release | 1.85 | +0.50 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $165.41 | AstraZeneca Q2 2026 results release | 1.85 | +0.45 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $171.49 | AstraZeneca Q2 2026 results release | 1.85 | +0.38 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $186.65 | AstraZeneca Q3 2026 results release | 2.15 | +0.36 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $186.43 | AstraZeneca Q3 2026 results release | 2.15 | +0.36 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $184.45 | AstraZeneca Q3 2026 results release | 2.15 | +0.40 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $174.35 | AstraZeneca Q3 2026 results release | 2.15 | +0.73 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $183.69 | AstraZeneca Q3 2026 results release | 2.15 | +0.42 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $189.13 | AstraZeneca Q3 2026 results release | 2.15 | +0.32 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $184.69 | AstraZeneca Q3 2026 results release | 2.15 | +0.40 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $173.30 | AstraZeneca Q3 2026 results release | 2.15 | +0.74 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
