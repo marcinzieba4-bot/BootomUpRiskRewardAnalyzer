@@ -4623,7 +4623,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
-  (2008-01-04 to 2017-12-29, 523 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
+  (2008-01-04 to 2021-12-30, 732 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
   its own day and counts from the next Xetra trading day). EPS is reported EPS from the ten-year summaries: IFRS from 2004, German GAAP before; 2001 is excluded
   (extraordinary income, a loss without it). BASF's adjusted EPS, first printed on 2009-07-30, stays out: it also removes recurring amortization. No EPS is guided, so the
   last full year's stands; BASE is the one sales figure ("close to €58 billion" for 2007), then the latest quarter's sales growth less stated currency points. The 2:1 split of
@@ -4638,6 +4638,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASF's release of 2016-01-27 (impairments, preliminary 2015 sales of €70.4 billion) is a sales figure until the Report 2015. The gas trading disposal stays in sales growth; a segment's growth over a
   year-ago loss is measured on the loss's absolute value (Q4 2016). ENERGY_TRANSITION is live from 2015-12-12 without evidence in BASF's words. RICH 201, FAIR 8; no call moves more than 8 classes.
   The next range is a new `gen_bas_2018.py`; look first for the January 2018 notice of preliminary 2017 figures and for a reclassified Oil & Gas segment. Details: README, "BAS 2014-2017".
+  2018-2021 (209 dates, `gen_bas_2018.py`, which runs `gen_bas_2014.py` first and must be used from now on): from 2018-10-29 EPS is the figure from continuing operations (€5.84, 4.29, then 4.26, 2.72), the
+  repository's rule, because BASF prints it once oil and gas is discontinued; total EPS would move 113-137 classes. 2020 is a loss and excluded, so €2.72 stands through 2021. Oil & Gas EBIT is n/r (BASE) from Q3 2018.
+  Nine BASF releases enter from their own days (preliminary sales, the outlook withdrawn on 2020-04-29); sales outlooks from 2020 are ranges. EV and CRYPTO are live without evidence. RICH 144, FAIR 46, CHEAP 19.
+  The next range is a new `gen_bas_2022.py`; GENAI needs a reading in `theme_reads`. Details: README, "BAS 2018-2021".
 <!-- BAS notes end -->
 <!-- SGO notes start -->
   SGO (in progress)
