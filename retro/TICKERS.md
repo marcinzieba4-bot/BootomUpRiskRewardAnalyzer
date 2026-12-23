@@ -4941,6 +4941,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   words for the other years. From Q1 2016 the volume signal leaves out Venezuela's deconsolidation, as the company's column does; net sales keep it. The 2016-07-28
   recast is a vintage. ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_reads`). RICH 208; tiers AVOID 195, WATCHLIST 13. A later range adds
   `gen_cl_2018.py` and needs a reading for EV and CRYPTO as they go live. Details: retro/README.md, "CL 2014-2017".
+  2018-2021: 209 more dates (2018-01-05 to 2021-12-31), `gen_cl_2018.py`; none refused. EPS as before ($2.87, $2.97, $2.83, $3.06); growth ranges only in the Q3 2018 and Q3 2020
+  releases. From 2019-01-25 BASE takes the year's organic sales range (`organic_guide`); the 2020 one is withdrawn on 2020-05-01 (`withdrawn`), and the latest quarter stands to 2021-01-22.
+  The 2018 margins are measured against year-ago quarters restated for ASU 2017-07; no vintage. EV and CRYPTO are out of scope. RICH 209; tiers AVOID 185, WATCHLIST 19,
+  ACCUMULATE 5. A later range adds `gen_cl_2022.py` and needs readings for GENAI and GLP1 as they go live. Details: retro/README.md, "CL 2018-2021".
 <!-- CL notes end -->
 <!-- KHC notes start -->
   KHC (in progress)
