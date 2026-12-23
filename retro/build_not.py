@@ -16,21 +16,25 @@ The fiscal year is the calendar year. EPS is the diluted IFRS EPS of continuing 
 year any filing states in dollars. The company's adjusted (from the Q3 2009 release, core) EPS, which also removes recurring amortization,
 is shown and never used. The method r2 inputs map as follows (retro/README.md, "NOT"):
   - current-FY EPS: no release or annual report guides it in numbers, so the last full year's EPS stands (the rollover rule),
-  - forward revenue growth: the outlook is in words on every date ('at a mid-single-digit rate'; words are not figures), so the latest
-    quarter's sales growth in local currencies serves, plus the net buyback,
+  - forward revenue growth: where the outlook puts the year's sales in constant currencies 'in line with' the year before (2012, and 2013 to the
+    Q1 2013 release), it is a figure, 0% (the AZN, RCL and LOW reading), until a later release replaces it by words; every other outlook is in words
+    ('at a mid-single-digit rate'; words are not figures), so the latest quarter's sales growth in local or constant currencies serves; plus the
+    net buyback,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
 A Q4 print's full-year actuals extend the history until the 20-F, and it restates the year before where a business was sold ('restates',
 the PFE encoding). The P/E window starts with 1999, the first year of the history, until ten years have passed.
-No disruption theme in the registry is live for a health care company in 2008-2009 (OFFSHORE is scoped to IT services); the builder
-refuses a later live theme until its reading for Novartis is decided ('theme_reads' in the vintages).
+Three releases of 2011 print no sales by region: the two geographic signals are then None, score BASE and print "n/r".
+OFFSHORE is scoped to IT services and CLOUD (live from 2012-10-30) names no pharmaceutical business; the builder refuses a live theme whose
+reading for Novartis is not decided ('theme_reads' in the vintages).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
-the first trading day after it. Every release of 2007-2009 came out from a Monday to a Thursday, so none meets its own day's close.
+the first trading day after it. Every release of 2007-2013 came out from a Monday to a Thursday, so none meets its own day's close.
 
 Output goes to staging/retrospective/NOT until the series is added to the archive (--out archive/retrospective/NOT).
 
 Usage
   python3 retro/build_not.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_not.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOT/20*/ --no-index
 """
 import argparse
@@ -104,14 +108,18 @@ def check_print(p):
     m, m0 = (r["ps_m"] - r["cos_m"]) / r["ps_m"] * 100, (r["ps_prior_m"] - r["cos_prior_m"]) / r["ps_prior_m"] * 100
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
-            "us_pct": round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
-            "intl_pct": round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
+            "us_pct": None if r["us_m"] is None else round((r["us_m"] / r["us_prior_m"] - 1) * 100, 1),
+            "intl_pct": None if r["intl_m"] is None else round((r["intl_m"] / r["intl_prior_m"] - 1) * 100, 1),
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": float(r["diluted_shares_m"])}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    if r["us_m"] is None:                                  # no regional table in the release (Q2 to Q4 2011): all six figures are absent
+        assert all(r[k] is None for k in ("us_prior_m", "intl_m", "intl_prior_m", "geo_total_m", "geo_total_prior_m")), p["quarter"]
+        return
     # US plus the rest of the world add to the total of the release's own regional table, this year and the year before; that total is the
-    # quarter's sales, except in the 2007 releases before the Q4 one, whose table also holds the businesses sold in 2007
+    # quarter's sales, except in the 2007 releases before the Q4 one, whose table also holds the businesses sold in 2007, and those of Q3 2010
+    # to Q1 2011, whose table leaves Alcon, Inc. out
     assert abs(r["us_m"] + r["intl_m"] - r["geo_total_m"]) < 1.5 and abs(r["us_prior_m"] + r["intl_prior_m"] - r["geo_total_prior_m"]) < 1.5, \
         (p["quarter"], "US + rest of the world")
 
@@ -156,8 +164,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a health care company in 2008-2009 (OFFSHORE is scoped to IT services;
-    # the others are not live yet); the builder refuses events until a theme encoding is decided
+    # no live theme of taxonomy_eras.json has a health care company in its scope to 2013 (OFFSHORE: IT services; CLOUD: the vintages'
+    # 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the NOT builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -209,26 +217,43 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
 
-    # ── the outlook for the current fiscal year: words only, from the latest release that gives one ──
+    # ── the outlook for the current fiscal year, from the latest release that gives one: words, or sales 'in line with' the year before ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    assert all(set(g) == {"fy", "published", "source", "doc", "words"} for g in guides), (as_of, "a guide in numbers needs its NOT encoding first")
+    known = {"fy", "published", "source", "doc", "words"}
+    assert all(known <= set(g) <= known | {"rev_lc_pct", "rev_label", "rev_quote", "rev_withdrawn"} for g in guides), \
+        (as_of, "this kind of guide needs its NOT encoding first")
     said = guides[-1] if guides else None
     # no EPS guide in numbers: the last full year's EPS stands (the rollover rule)
     eps_now = eps_hist[last_fy]
     why = "no EPS guide in numbers"
     eps_label = (f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
                  "".join(f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy)))
-    # no sales guide in numbers: the latest quarter's sales growth in local currencies, as the release states it (the NKE, MSFT, BMY, LLY,
-    # AMGN, JNJ and AZN rule)
     q2 = latest["quarter"][:2]
-    fwd = [latest["lc_pct"]] * 2
-    fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} growth in local currencies"
-    fwd_short, fwd_period = f"{q2} local-currency growth", latest["quarter"]
-    fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth in local currencies ({latest['lc_note']})"
-    fy_rev_b = last_rev * (1 + latest["lc_pct"] / 100)
-    fy_rev_label = f"{latest['quarter']} growth in local currencies, applied to the year"
-    guide_text = (f"{fy_now} outlook ({said['doc']}), in words only: '{said['words']}'; no EPS figure and no sales growth in numbers" if said
-                  else f"{fy_now}: no outlook yet")
+    term = latest.get("lc_term", "local currencies")       # the releases' own words: 'constant currencies' from Q1 2010
+    gr = next((g for g in reversed(guides) if "rev_lc_pct" in g), None)     # the sales guide in numbers
+    gx = next((g for g in reversed(guides) if "rev_withdrawn" in g), None)  # a later release that puts it into words: the number is gone
+    if gr and gx and gx["published"] > gr["published"]:
+        gr = None
+    if gr:
+        # the fiscal-year sales guide in constant currencies: method r2's local-currency guide (no next-quarter guide; the AZN encoding)
+        fwd = list(gr["rev_lc_pct"])
+        fwd_label, fwd_short, fwd_period = f"{fy_now} {gr['rev_label']}, guided", f"{fy_now} guide", fy_now
+        fwd_kind = f"fiscal-year {gr['rev_label']}: '{gr['rev_quote']}' ({gr['doc']}), read as 0%; no next-quarter guide"
+        assert fwd == [0.0, 0.0] and "in line with" in gr["rev_quote"], (as_of, "another sales guide in numbers needs its reading first")
+        fy_rev_b = last_rev * (1 + sum(fwd) / 200)
+        fy_rev_label = f"{fy_now} outlook 'in line with' the year before, in constant currencies"
+        guide_text = (f"{fy_now} outlook ({said['doc']}): '{said['words']}', read as 0% growth in constant currencies; no EPS figure")
+    else:
+        # no sales guide in numbers: the latest quarter's sales growth in local currencies, as the release states it (the NKE, MSFT, BMY, LLY,
+        # AMGN, JNJ and AZN rule)
+        fwd = [latest["lc_pct"]] * 2
+        fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} growth in {term}"
+        fwd_short, fwd_period = f"{q2} {term.split()[0]}-currency growth", latest["quarter"]
+        fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth in {term} ({latest['lc_note']})"
+        fy_rev_b = last_rev * (1 + latest["lc_pct"] / 100)
+        fy_rev_label = f"{latest['quarter']} growth in {term}, applied to the year"
+        guide_text = (f"{fy_now} outlook ({said['doc']}), in words only: '{said['words']}'; no EPS figure and no sales growth in numbers" if said
+                      else f"{fy_now}: no outlook yet")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
 
@@ -275,7 +300,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  decline, by the company's own account; the bear needs new products and generics to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    # 2008-2009: OFFSHORE alone is live, scoped to IT services (not a health care company); every later live theme needs its reading for
+    # OFFSHORE is scoped to IT services (not a health care company); every later live theme (CLOUD from 2012-10-30) needs its reading for
     # Novartis first, decided on the annual reports' own words, in the vintage's 'theme_reads'
     reads = h.get("theme_reads", {})
     later = [(f, k, sc) for f, k, sc in live if k != "OFFSHORE"]
@@ -290,7 +315,8 @@ def build(as_of, facts, raw, spx, engine, out):
         why += "; live themes on AS_OF: " + "; ".join(
             f"{k} ('{sc}', live {f}): " + ("out of scope, IT services" if k == "OFFSHORE" else reads[k]["reading"])
             for f, k, sc in live)
-    cat3 = (f"(3) {fy_now} outlook in words ({said['doc']}): the first figure for sales or EPS would replace the latest quarter's growth" if said
+    cat3 = (f"(3) {fy_now} sales outlook ({said['doc']}), 'in line with' the year before: a later release can move it or put it into words" if gr else
+            f"(3) {fy_now} outlook in words ({said['doc']}): the first figure for sales or EPS would replace the latest quarter's growth" if said
             else f"(3) A {fy_now} outlook — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring, amortization and impairment charges land")
@@ -298,7 +324,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release of 2007-2009 came out from a Monday to a Thursday, so the week's date is the next trading day)
+    # (every release of 2007-2013 came out from a Monday to a Thursday, so the week's date is the next trading day)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
@@ -403,7 +429,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (US sales {pv(h['prev_fy_us_pct'])}, rest of the world {pv(h['prev_fy_intl_pct'])}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} {sw} {h['prev_fy_sales_growth']:+.1f}% (US sales {pv(h['prev_fy_us_pct'])}, rest of the world {pv(h['prev_fy_intl_pct'])}{h.get('geo_suffix', '')}), {lead_name} {lead:.0f}% of {gw_basis}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(latest["cash_return_text"])}

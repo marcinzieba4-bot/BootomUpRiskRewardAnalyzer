@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOT",
+ "company": "Novartis AG",
+ "as_of": "2013-03-01",
+ "price_date": "2013-03-01",
+ "price": 68.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our patented pharmaceuticals businesses, and other key products, face, and will continue to face, important patent expirations and aggressive generic competition.' (FY2012 20-F); 'In 2013, the impact of generic competition on our net sales is expected to be as much as $3.5 billion' (FY2012 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2012 20-F, where the company says 'Novartis provides healthcare solutions that address the evolving needs of patients and societies worldwide.', does not contain the word 'cloud'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our patented pharmaceuticals businesses, and other key products, face, and will continue to face, important patent expirations and aggressive generic competition.' (FY2012 20-F); 'In 2013, the impact of generic competition on our net sales is expected to be as much as $3.5 billion' (FY2012 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2012 20-F, where the company says 'Novartis provides healthcare solutions that address the evolving needs of patients and societies worldwide.', does not contain the word 'cloud'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.26x; +10% to EPP floor; model-vs-market gap -1.11; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.26,
+  "ratio_b_fmt": "1.26x",
+  "epp": 62.24,
+  "epp_gap_pct": 9.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.02,
+  "adj_composite": 1.92,
+  "market_composite": 3.03,
+  "adj_gap": -1.11,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -1.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.06,
+    "pe": 12.4,
+    "price": 38,
+    "desc": "EPS -11.3%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.88,
+    "pe": 16.8,
+    "price": 65,
+    "desc": "EPS +-0.2%/yr (FY13 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.58,
+    "pe": 20.0,
+    "price": 92,
+    "desc": "EPS +8.5%/yr (FY03-FY12 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.22,
+    "pe": 21.1,
+    "price": 110,
+    "desc": "EPS +15.9%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": -7.8,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 9.5,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "NVS (retrospective, 2013-03-01) ◐ WATCHLIST — Ratio B 1.26x (44.2% downside to Bear $38 / +35.0% upside to Bull $92) | Adj composite 1.92 vs market 3.03: gap -1.11 [OVERVALUED] | +9% above the EPP floor $62 (16x FY13E $3.89) | Conservative 2-yr case: -1.1% total (-0.5%/yr) | At 17.5x FY13E the 15% hurdle price $90 sits between the BASE and BULL cases; US sales -0.2% in Q4 2012, forward revenues +0% (FY13 sales growth in constant currencies, guided); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NT4",
+   "published": "2006-01-31",
+   "filed": "2006-01-30 16:08 ET, after the close",
+   "title": "Novartis FY2005 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746906001059/a2166684z20-f.htm",
+   "supports": "selected financial data: 2001; net sales by country 2003-2005; diluted average shares 2003"
+  },
+  {
+   "id": "NT5",
+   "published": "2007-01-31",
+   "filed": "2007-01-31 14:22 ET, during the session",
+   "title": "Novartis FY2006 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746907000510/a2175772z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT9",
+   "published": "2008-01-29",
+   "filed": "2008-01-28 16:40 ET, after the close",
+   "title": "Novartis FY2007 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746908000606/a2182117z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT14",
+   "published": "2009-01-28",
+   "filed": "2009-01-28 07:33 ET, before the open",
+   "title": "Novartis FY2008 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746909000435/a2190064z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT19",
+   "published": "2010-01-26",
+   "filed": "2010-01-26 09:27 ET, before the open",
+   "title": "Novartis FY2009 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746910000310/a2196017z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT24",
+   "published": "2011-01-27",
+   "filed": "2011-01-27 11:41 ET, during the session",
+   "title": "Novartis FY2010 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746911000325/a2201576z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT29",
+   "published": "2012-01-25",
+   "filed": "2012-01-25 10:03 ET, during the session",
+   "title": "Novartis FY2011 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746912000354/a2205643z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT34",
+   "published": "2013-01-23",
+   "filed": "2013-01-23 10:47 ET, during the session",
+   "title": "Novartis FY2012 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746913000377/a2212460z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT33",
+   "published": "2013-01-23",
+   "filed": "released 2013-01-23 (dateline 'Basel, January 23, 2013'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2012 results release (January 23, 2013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036813000002/a130123-99_1.htm",
+   "supports": "Q4 2012 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036813000002/a130123-99_2.htm"
+  },
+  {
+   "id": "NT1",
+   "published": "2002-03-18",
+   "filed": "2002-03-18 (EDGAR gives the date alone)",
+   "title": "Novartis FY2001 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000091205702010233/a2072042z20-f.htm",
+   "supports": "diluted average shares 1999-2000; the ADS split of 2000-05-11 and the ratio of one ADS to one share from 2001-05-07"
+  },
+  {
+   "id": "W0",
+   "published": "2013-03-01",
+   "title": "Yahoo Finance daily prices, NVS (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NVS/history",
+   "supports": "close $68.15 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
