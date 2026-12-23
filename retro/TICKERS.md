@@ -4776,7 +4776,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   XBULL runs at +53.1% a year from 2023-02-24 (2020 to 2022). Last date 2026-12-18: RICH, ACCUMULATE. Next: the 2026 results of 2027-02-18 (after the close), the sale of the Nordic distribution businesses.
 <!-- SGO notes end -->
 <!-- CVX notes start -->
-  CVX (in progress)
+  CVX (Chevron Corporation, NYSE: CVX, CIK 93410), the hundred-and-nineteenth ticker, sits in `staging/retrospective/CVX` (2008-01-04 to
+  2009-12-31 so far, 105 dates, none refused), a full-data batch: the XOM machinery (`build_cvx.py`, `cvx_engine.py.tmpl`,
+  `retro/generators/cvx/`); Friday pre-open releases meet their own day's close; closes as traded (the 2004 split restates earlier per-share
+  facts); 1997-2000 on the combined Chevron and Texaco basis; EPS diluted from continuing operations, the company's operating EPS in
+  1999-2002, 1998 ($1.75) and 2004 left at GAAP as no per-share figure without their items is published; no year excluded; no guide in
+  numbers, so the last full year's EPS stands and BASE is the latest quarter's reported revenue growth; interim updates (`interim_updates`,
+  public the day after an after-the-close 8-K) and 10-K production outlooks are text only; refinery crude input in the place of XOM's
+  chemical sales; CYCLICAL, no live theme; CHEAP 104, FAIR 1; BASE on production growth moves 6 classes, a five-year window 9. The builder
+  refuses events, renames and dates with another live theme (CLOUD from 2012-10-30) until encoded. Any CVX profile, report or root signal
+  model is a 2026 analysis, never an input (retro/README.md, "CVX").
 <!-- CVX notes end -->
 <!-- PSX notes start -->
   PSX (Phillips 66, NYSE: PSX, CIK 1534701), the hundred-and-twentieth ticker, sits in `staging/retrospective/PSX` (2012-08-02 to 2013-12-31,
