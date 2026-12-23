@@ -4927,6 +4927,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   figures then leave out hedge marks (the PEP 2008 core rule; 27 classes against the company's figures). FY2010's $5.06 keeps the Coca-Cola Enterprises gain, and
   FY2011's fall from it is BEAR from 2012-02-08: CHEAP before, RICH from 2012-03-16. The 2012 split is encoded (`splits`, `on_basis`); two recast 8-Ks are vintages.
   CLOUD is out of scope. Next range: README, "KO 2010-2013", "Ready to extend".
+  2014-2017 built, 208 dates (2014-01-10 to 2017-12-29), none refused (`gen_ko_2014.py`, `sens_ko_2014.py`): GAAP throughout (FY13-FY16 $1.90, $1.60, $1.67, $1.49), RICH and AVOID on
+  every date; no judgement call moves a class. Outlooks for organic revenue and comparable EPS are display only (`off_basis`, the PEP rule), refranchised bottlers stay in growth (-14% in
+  2017), and two segment recasts are vintages (`recast`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_notes`). Next range: README, "KO 2014-2017", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
   KMB (in progress)
