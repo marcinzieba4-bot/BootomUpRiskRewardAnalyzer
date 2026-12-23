@@ -1071,7 +1071,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(ns=2, ns0=198, mf=1, mf0=99, cogs=1, cogs0=1, op=-99, op0=99, eps=0.01, eps0=9.99, shares=1000),
                       adjust=dict(ns=0, mf=0, cogs=0, op=0), adjust_prior=dict(ns=0, mf=0, cogs=0, op=0), adjust_note="", sales_b=0.0, sales_pct=-99.0,
                       sales_pct_reported=-99.0, membership_m=0.0, membership_pct=-99.0, gross_margin=50.0, gross_margin_bp=-4949.5,
-                      op_margin=-4950.0, op_margin_bp=-500000.0, comps_pct=-60, comps_us=-60, comps_intl=-60, comps_ex="PLANTED",
+                      op_margin=-4950.0, op_margin_bp=-500000.0, comps_pct=-60, comps_us=-60, comps_intl=None, comps_ca=-60, comps_oi=-60, comps_ex="PLANTED",
                       warehouses=1, warehouse_plan="PLANTED", eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
                       note="PLANTED", next_print="PLANTED"),
          # </COST plant>
@@ -6972,7 +6972,7 @@ try:
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"}]
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
-        v.update(warehouses_basis="PLANTED", theme_reads={"CLOUD": "PLANTED"})             # (COST 2010-2013) and a later special dividend
+        v.update(warehouses_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("CLOUD", "STREAMING", "ENERGY_TRANSITION")})   # (COST 2010-2013, 2014-2017) and a later special dividend
         f["special_dividends"] = [d for d in f.get("special_dividends", []) if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "amount": 9.99, "quote": "PLANTED"}]
     # </COST firewall block>

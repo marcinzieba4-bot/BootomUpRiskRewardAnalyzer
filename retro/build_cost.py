@@ -35,10 +35,17 @@ rate it was declared under ('special_dividends', the SPGI 2012 rule); a vintage 
 ('warehouses_basis'); and from CLOUD's 2012-10-30 the 'why' quotes both live themes' scopes and the vintage 10-K's own cloud words
 ('theme_reads', the SBUX rule): CLOUD is scoped to on-premise IT, so the watch list stays empty.
 
+2014-2017 adds three more (decided before any of its dates was built or scored): from ECOMMERCE's 2015-01-01 the vintage 10-K's competition
+risk factor puts that theme on the watch list ('events', kind ecommerce_company_acknowledged, the LOW and WMT rule: a factor pair that nets
+to zero, the theme signal at 2/4, text only), while the other live themes are named with their scope and the 10-K's own words; Canada and
+Other International comparable sales are shown apart from the first release that splits them (Q4 FY15); and a print accepted after the close,
+so dated the next trading day, may meet that day's close when it is the week's last (the MU rule).
+
 Usage
   python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/<AS_OF>
 """
 import argparse
@@ -69,7 +76,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quot
 ENGINE_THRESHOLDS = {"comps": (1, 4, 8, 11), "gross_margin": (-30, -10, 0, 20), "sales": (4, 8, 11, 17), "membership": (6, 9, 13, 21),
                      "op_margin": (-70, -40, 0, 60)}
 RULE_T_KEYS = {"comps": 1, "gross_margin": 10, "sales": 1, "membership": 1, "op_margin": 10}       # rounding unit
-THEMES_READ = ["OFFSHORE", "CLOUD"]        # the live themes this builder has read for a membership-warehouse retailer
+# the live themes this builder has read for a membership-warehouse retailer (the last three in 2014-2017)
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
 
 
 def fiscal_year_end(n):
@@ -148,7 +156,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if any(s["effective"] <= as_of for s in facts["splits"]) or any(LAST_SPLIT < d <= as_of for d in yahoo):
         sys.exit(f"{as_of}: a split after {LAST_SPLIT} needs its encoding first (the per-share facts published before it)")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
-    for kind in ("events", "distributions", "company_names"):
+    events = [e for e in facts["events"] if e["published"] <= as_of]
+    if [e for e in events if e["kind"] != "ecommerce_company_acknowledged"]:
+        sys.exit(f"{as_of}: the COST builder has no encoding for this kind of event; decide one first")
+    for kind in ("distributions", "company_names"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the COST builder has no encoding for {kind}; decide one first")
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -289,6 +300,33 @@ def build(as_of, facts, raw, spx, engine, out):
                + "; ".join(f"{k} is scoped to '{sc}'" for _, k, sc in live)
                + f"; Costco sells goods in its warehouses, not IT, and {h['theme_reads']['CLOUD']}), so the watch list is empty and the "
                "internet-based competitors its 10-K names stay in these words")
+    if "ECOMMERCE" in [k for _, k, _ in live]:
+        # ECOMMERCE, live from 2015-01-01 and scoped to physical retail: the vintage 10-K's competition risk factor puts it on the watch list
+        # (company-acknowledged, no market read). The factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The
+        # registry's market-pricing event does not name Costco: quoted from its date, it re-files nothing. The other live themes are out of scope
+        e = next(e for e in reversed(events) if e["published"] == h["published"])
+        reads = h.get("theme_reads", {})
+        rest = [(k, sc) for _, k, sc in live if k != "ECOMMERCE"]
+        assert all(k in reads for k, _ in rest if k != "OFFSHORE"), (as_of, "a live theme the vintage has not read")
+        mp = [x for x in TAXO["themes"]["ECOMMERCE"]["pit_evidence"] if x["date"] <= as_of]
+        mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
+                  "does not name Costco." if mp else "")
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Costco's own {e['doc']} says '{e['risk_quote']}' At the same time {e['offering']} "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}.{mp_txt} Re-file as DISRUPTION_EXPOSED "
+                             "(ECOMMERCE) only if dated evidence shows the market pricing online substitution of Costco's warehouse "
+                             "sales specifically.")}]
+        factors = [(f"Omni-channel: {e['offering_short']} — Costco sells online itself", 0.2, 0.10),
+                   (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "E-commerce: net effect on warehouse sales"
+        trigger = "Online rivals take members' spending faster than Costco's own online sales grow"
+        theme_summary = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why = (h["why"] + f"; ECOMMERCE is live (from 2015-01-01, scoped to '{TAXO['themes']['ECOMMERCE']['scope']}') and its competition risk factor "
+               "puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live "
+               "themes are out of scope (" + "; ".join(f"{k} is scoped to '{sc}'" + (f", and {reads[k]}" if k in reads else "") for k, sc in rest)
+               + "; Costco sells goods in its warehouses and online, and fuel at its gas stations)")
     cat3 = (f"(3) The {fy_now} EPS guide — {rng(ge['eps_guide'], usd=True)} ({ge['doc']})" if ge else
             f"(3) {fy_now} EPS against {fy_last}'s ${money(eps_now)} — the company gives no fiscal-year EPS guide in numbers")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
@@ -299,8 +337,9 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:                             # AS_OF's close may meet a print of the day only if it was public before the close
         rt_ = same_day[-1]["release_time"]
-        assert "before the open" in rt_ or "during market hours" in rt_, (as_of, rt_)
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
+        late = "after the close), so dated the next trading day" in rt_          # accepted the evening before
+        assert late or "before the open" in rt_ or "during market hours" in rt_, (as_of, rt_)
+        tag = f"(day of the {same_day[-1]['quarter']} print, public before the {'open' if late else 'close'})"
 
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]]
@@ -321,7 +360,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if L["comps_pct"] is None:
         vol_bits.append(f"Comparable sales: n/r for the quarter ({L['note']})")
     else:
-        vol_bits.append(f"Comparable sales: U.S. {L['comps_us']:+g}%, international {L['comps_intl']:+g}%, total company {L['comps_pct']:+g}%"
+        abroad = (f"international {L['comps_intl']:+g}%" if L["comps_intl"] is not None else
+                  f"Canada {L['comps_ca']:+g}%, other international {L['comps_oi']:+g}%")
+        vol_bits.append(f"Comparable sales: U.S. {L['comps_us']:+g}%, {abroad}, total company {L['comps_pct']:+g}%"
                         + (f" ({L['comps_ex']})" if L.get("comps_ex") else ""))
     if L.get("warehouses"):
         vol_bits.append(f"{L['warehouses']} warehouses at the release, Mexico included")
