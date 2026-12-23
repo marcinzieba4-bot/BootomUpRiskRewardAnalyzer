@@ -5212,6 +5212,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $2.21 on the split basis), because no later release publishes an adjusted figure; Hess's retail operations and MarkWest are in the growth rates
   as reported (0 classes). Leaving 2006-2009 out moves 116 classes. ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE is read as
   out of scope. Details: retro/README.md, "MPC 2014-2017".
+  2018-2021 (2018-01-05 to 2021-12-31, 209 dates: CHEAP 119, RICH 60, FAIR 30; none refused), built by `gen_mpc_1821.py`: 2017 GAAP $6.70 with the tax
+  law's $2.93 in it (52 classes), 2018 $5.28 then adjusted $6.78 and 2019 adjusted $4.94 from 2020-01-29, 2020 a loss on both figures and left out, so
+  $4.94 stands to the end. BASE is reported revenue growth, with Andeavor (from Q4 2018) and 2021's rebound in it (+144%/yr): read the CHEAP dates of
+  2019 and late 2021 with care. Speedway is discontinued from 2020-11-02 and sold 2021-05-14 (volumes n/r). EV is on the watch list from 2020-01-03.
+  Never build a weekly range across the end of 2013. Details: retro/README.md, "MPC 2018-2021".
 <!-- MPC notes end -->
 <!-- ENI notes start -->
   ENI (Eni S.p.A., Borsa Italiana: ENI, Yahoo ENI.MI, euros, CIK 1002242), the hundred-and-thirty-seventh ticker, sits in `staging/retrospective/ENI`

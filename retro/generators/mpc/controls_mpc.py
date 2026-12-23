@@ -2,7 +2,7 @@
 """Controls for the MPC models (retro/README.md, "MPC"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mpc/controls_mpc.py [--from 2011-08-01] [--to 2013-12-31] [--part 1/4]
+    python3 retro/generators/mpc/controls_mpc.py [--from 2011-08-01] [--to 2013-12-31] [--part 1/4]   # 2018-01-01 to 2021-12-31 for the last range
 
 One control per fact: each print's refinery throughputs (its growth re-derived), Speedway gallons, revenues, pre-tax income and pipeline
 volumes, its
@@ -63,6 +63,8 @@ def main():
     for i, p in enumerate(facts["prints"]):
         for name, key, by in (("refinery throughputs", "thru", 50), ("Speedway gallons", "gallons", 50), ("revenues", "ns_m", 500),
                               ("pre-tax income", "pti_m", 100), ("pipeline volumes", "pipe", 100)):
+            if p["raw"][key] is None:
+                continue   # a volume the release no longer prints
             ctl.append((f"{p['quarter']} {name}", p["published"],
                         lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
         for k in ("production_note", "items_note"):
@@ -102,7 +104,7 @@ def main():
     live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
     for k, r in enumerate(facts["theme_reads"]):
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
-                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL", transition_quote="CONTROL")))   # ENERGY_TRANSITION's
+                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL", transition_quote="CONTROL", ev_quote="CONTROL")))
     ctl = [c for c in ctl if a.match in c[0] and (dates[0] <= c[1] <= dates[-1] or a.start <= c[1] <= a.end)][part - 1::parts]
     bad = inert = 0
     for name, pub, fn in ctl:
