@@ -1,0 +1,340 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MPC",
+ "company": "Marathon Petroleum Corporation",
+ "as_of": "2025-10-24",
+ "price_date": "2025-10-24",
+ "price": 196.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining, fuel retail and pipeline signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2024 10-K (MPC84): 'Market conditions in the oil and gas industry are cyclical and subject to global economic and political events and new and changing governmental regulations.' 'The downstream petroleum business is highly competitive, particularly with regard to accessing crude oil and other feedstock supply and the marketing of refined products.' 'Price differentials between sweet and sour crude oils, ANS, WTI and MEH crude oils and other market structure impacts also affect our operating results.' The kind is CYCLICAL: the company's own word, and earnings that follow crude differentials and refining margins. Risk factors also say: 'We may experience a decrease in demand for refined products due to an increase in combined fleet mileage or due to refined products being replaced by renewable fuels.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a refining, fuel retail or pipeline business; CLOUD read on the filings (MPC84, 2025-02-27): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2024 10-K uses the word only of the computing environments and services its own systems run on; CRYPTO read on the filings (MPC84, 2025-02-27): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2024 10-K contains no word 'cryptocurrency', 'digital currency' or 'blockchain'; ECOMMERCE read on the filings (MPC84, 2025-02-27): out of scope: its scope names physical retail, malls, grocery and distribution; the company has sold Speedway's stores, and the FY2024 10-K names 'Non-traditional transportation fuel retailers, such as supermarkets, club stores and mass merchants, may be better able to withstand volatile market conditions' and no e-commerce or online retailer among the competitors; EV read on the filings (MPC84, 2025-02-27): in scope, on the watch list: its scope names fuel retail, and the FY2024 10-K's own words tie electric vehicle mandates to demand; GENAI read on the filings (MPC84, 2025-02-27): out of scope: its scope names software seats, IT services, business process, information, search, education and mobility products, and the FY2024 10-K uses the words 'artificial intelligence' of cyberattacks and of the technologies in its own processes only; GLP1 read on the filings (MPC84, 2025-02-27): out of scope: its scope names snacks, beverages and medical devices, and the FY2024 10-K contains no words 'GLP-1' or 'obesity'; STREAMING read on the filings (MPC84, 2025-02-27): out of scope: its scope names television networks and pay-TV, and the FY2024 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): the company 'refines crude oil and other feedstocks at our refineries in the Gulf Coast, Mid-Continent and West Coast regions of the United States' (FY2024 10-K, MPC84, 2025-02-27), and its words on greenhouse gas measures, 'These include actions to develop international, federal, regional or statewide programs, which could require reductions in our GHG or other emissions, establish a carbon tax and decrease the demand for refined products.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Marathon Petroleum",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2024 10-K says of greenhouse gas measures: 'These include actions to develop international, federal, regional or statewide programs, which could require reductions in our GHG or other emissions, establish a carbon tax and decrease the demand for refined products.' The stock trades at 20.6x FY25E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Marathon Petroleum's refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2024 10-K says 'Demand for our refined products also may decrease as a result of low carbon fuel standard programs or electric vehicle mandates.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Marathon Petroleum's fuel sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2024 10-K (MPC84): 'Market conditions in the oil and gas industry are cyclical and subject to global economic and political events and new and changing governmental regulations.' 'The downstream petroleum business is highly competitive, particularly with regard to accessing crude oil and other feedstock supply and the marketing of refined products.' 'Price differentials between sweet and sour crude oils, ANS, WTI and MEH crude oils and other market structure impacts also affect our operating results.' The kind is CYCLICAL: the company's own word, and earnings that follow crude differentials and refining margins. Risk factors also say: 'We may experience a decrease in demand for refined products due to an increase in combined fleet mileage or due to refined products being replaced by renewable fuels.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a refining, fuel retail or pipeline business; CLOUD read on the filings (MPC84, 2025-02-27): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2024 10-K uses the word only of the computing environments and services its own systems run on; CRYPTO read on the filings (MPC84, 2025-02-27): out of scope: its scope names payments networks, banks, exchanges and remittance, and the FY2024 10-K contains no word 'cryptocurrency', 'digital currency' or 'blockchain'; ECOMMERCE read on the filings (MPC84, 2025-02-27): out of scope: its scope names physical retail, malls, grocery and distribution; the company has sold Speedway's stores, and the FY2024 10-K names 'Non-traditional transportation fuel retailers, such as supermarkets, club stores and mass merchants, may be better able to withstand volatile market conditions' and no e-commerce or online retailer among the competitors; EV read on the filings (MPC84, 2025-02-27): in scope, on the watch list: its scope names fuel retail, and the FY2024 10-K's own words tie electric vehicle mandates to demand; GENAI read on the filings (MPC84, 2025-02-27): out of scope: its scope names software seats, IT services, business process, information, search, education and mobility products, and the FY2024 10-K uses the words 'artificial intelligence' of cyberattacks and of the technologies in its own processes only; GLP1 read on the filings (MPC84, 2025-02-27): out of scope: its scope names snacks, beverages and medical devices, and the FY2024 10-K contains no words 'GLP-1' or 'obesity'; STREAMING read on the filings (MPC84, 2025-02-27): out of scope: its scope names television networks and pay-TV, and the FY2024 10-K contains no word 'streaming'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): the company 'refines crude oil and other feedstocks at our refineries in the Gulf Coast, Mid-Continent and West Coast regions of the United States' (FY2024 10-K, MPC84, 2025-02-27), and its words on greenhouse gas measures, 'These include actions to develop international, federal, regional or statewide programs, which could require reductions in our GHG or other emissions, establish a carbon tax and decrease the demand for refined products.', put the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Marathon Petroleum. cyclical (obsolescence risk 2/5); price rich; +129% to EPP floor; model-vs-market gap -0.33; conservative 2yr -38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 85.59,
+  "epp_gap_pct": 129.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.3,
+  "sca": -0.1,
+  "adj_composite": 2.0,
+  "market_composite": 2.33,
+  "adj_gap": -0.33,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -38.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.54,
+    "pe": 4.4,
+    "price": 7,
+    "desc": "EPS -59.8%/yr (worst year FY15-FY24 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.49,
+    "pe": 12.1,
+    "price": 103,
+    "desc": "EPS -5.5%/yr (Q2 revenue growth + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 10.85,
+    "pe": 17.9,
+    "price": 194,
+    "desc": "EPS +6.8%/yr (FY15-FY24 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 91.72,
+    "pe": 21.8,
+    "price": 1999,
+    "desc": "EPS +210.6%/yr (best 2-yr run FY15-FY24 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.52,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 50.06,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 71.9,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.3,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MPC (retrospective, 2025-10-24) ✕ AVOID — Ratio B infx (96.4% downside to Bear $7 / +-1.1% upside to Bull $194) | Adj composite 2.00 vs market 2.33: gap -0.33 [MODESTLY OVERVALUED] | +129% above the EPP floor $86 (9x FY25E $9.51) | Conservative 2-yr case: -38.0% total (-19.0%/yr) | At 20.6x FY25E the 15% hurdle price $260 sits above the BULL case; refinery throughputs +0.3% and revenues -10.8% in Q2 2025, forward revenues -10.8% (Q2 2025 revenue growth, as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "MPC84",
+   "published": "2025-02-27",
+   "filed": "2025-02-27 12:01 ET (during the session)",
+   "title": "Marathon Petroleum FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/mpc-20241231.htm"
+  },
+  {
+   "id": "MPC83",
+   "published": "2025-02-04",
+   "filed": "2025-02-04 06:32 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000005/mpcq42024earningsrelease.htm"
+  },
+  {
+   "id": "MPC56",
+   "published": "2020-01-29",
+   "filed": "2020-01-29 06:33 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029520000002/mpcq42019earningsrelea.htm"
+  },
+  {
+   "id": "MPC68",
+   "published": "2022-02-02",
+   "filed": "2022-02-02 06:08 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029522000006/mpcq42021earningsrelease.htm"
+  },
+  {
+   "id": "MPC73",
+   "published": "2023-01-31",
+   "filed": "2023-01-31 06:40 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029523000005/mpcq42022earningsrelease.htm"
+  },
+  {
+   "id": "MPC78",
+   "published": "2024-01-30",
+   "filed": "2024-01-30 06:41 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029524000005/mpcq42023earningsrelease.htm"
+  },
+  {
+   "id": "MPC34",
+   "published": "2016-02-26",
+   "filed": "2016-02-26 14:59 ET (during the session)",
+   "title": "Marathon Petroleum FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029516000078/mpc-20151231x10k.htm"
+  },
+  {
+   "id": "MPC38",
+   "published": "2017-02-01",
+   "filed": "2017-02-01 06:37 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029517000009/mpcq42016earningsrelease.htm"
+  },
+  {
+   "id": "MPC45",
+   "published": "2018-02-28",
+   "filed": "2018-02-28 15:37 ET (during the session)",
+   "title": "Marathon Petroleum FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029518000024/mpc-20171231x10k.htm"
+  },
+  {
+   "id": "MPC52",
+   "published": "2019-02-28",
+   "filed": "2019-02-28 14:17 ET (during the session)",
+   "title": "Marathon Petroleum FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029519000014/mpc-20181231x10k.htm"
+  },
+  {
+   "id": "MPC57",
+   "published": "2020-03-02",
+   "filed": "2020-02-28 16:23 ET (after the close)",
+   "title": "Marathon Petroleum FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029520000006/mpc-20191231x10k.htm"
+  },
+  {
+   "id": "MPC63",
+   "published": "2021-02-26",
+   "filed": "2021-02-26 08:25 ET (before the open)",
+   "title": "Marathon Petroleum FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029521000027/mpc-20201231.htm"
+  },
+  {
+   "id": "MPC62",
+   "published": "2021-02-02",
+   "filed": "2021-02-02 06:42 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029521000019/mpcq42020earningsrelease.htm"
+  },
+  {
+   "id": "MPC69",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 13:07 ET (during the session)",
+   "title": "Marathon Petroleum FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029522000011/mpc-20211231.htm"
+  },
+  {
+   "id": "MPC74",
+   "published": "2023-02-23",
+   "filed": "2023-02-23 13:32 ET (during the session)",
+   "title": "Marathon Petroleum FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029523000012/mpc-20221231.htm"
+  },
+  {
+   "id": "MPC79",
+   "published": "2024-02-28",
+   "filed": "2024-02-28 14:31 ET (during the session)",
+   "title": "Marathon Petroleum FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029524000015/mpc-20231231.htm"
+  },
+  {
+   "id": "MPC85",
+   "published": "2025-05-06",
+   "filed": "2025-05-06 06:31 ET (before the open)",
+   "title": "Marathon Petroleum Q1 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000038/mpcq12025earningsrelease.htm"
+  },
+  {
+   "id": "MPC86",
+   "published": "2025-08-05",
+   "filed": "2025-08-05 06:34 ET (before the open)",
+   "title": "Marathon Petroleum Q2 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000052/mpcq22025earningsrelease.htm"
+  },
+  {
+   "id": "MPC1",
+   "published": "2011-05-27",
+   "filed": "2011-05-26 16:43 ET (after the close)",
+   "title": "Marathon Petroleum Form 10, Amendment No. 5, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511151775/dex991.htm"
+  },
+  {
+   "id": "MPC5",
+   "published": "2011-09-22",
+   "filed": "2011-09-21 16:21 ET (after the close)",
+   "title": "Marathon Petroleum S-4 of 2011-09-21 (exchange of the notes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511253290/d234219ds4.htm"
+  },
+  {
+   "id": "MPC82",
+   "published": "2024-11-05",
+   "filed": "2024-11-05 06:42 ET (before the open)",
+   "title": "Marathon Petroleum Q3 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029524000078/mpcq32024earningsrelease.htm"
+  },
+  {
+   "id": "MPC2",
+   "published": "2011-07-01",
+   "filed": "2011-07-01 09:22 ET (before the open)",
+   "title": "Marathon Petroleum 8-K of 2011-07-01: the completed spin-off",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511179960/d8k.htm"
+  },
+  {
+   "id": "MPC28",
+   "published": "2015-04-30",
+   "filed": "2015-04-30 07:04 ET (before the open)",
+   "title": "Marathon Petroleum Q1 2015 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029515000011/mpcq12015earningsrelease.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-10-24",
+   "title": "Yahoo Finance daily prices, Marathon Petroleum common stock (NYSE: MPC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MPC/history",
+   "supports": "close $196.22 as traded on AS_OF, the range of 52 weeks, realized vol, beta, the 10-yr ex-FY20 P/E distribution from the listing (2011-07-01)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2079 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

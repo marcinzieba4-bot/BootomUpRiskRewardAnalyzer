@@ -125,3 +125,112 @@ Tables by `python3 retro/generators/mpc/findings_tables.py --from 2018-01-01 --t
 
 **Limits.** The dates overlap almost entirely and cover one fall and one rise, both set by the pandemic and by the refining margins after it. That is one
 or two independent observations, not a hit rate.
+
+# MPC 2022-2026: findings (HINDSIGHT)
+
+Computed on 2026-12-23, after the 259 models, the README part and the firewall result were committed. Labels and hypotheses, **never inputs**.
+Tables by `python3 retro/generators/mpc/findings_tables.py --from 2022-01-03 --to 2026-12-18`; figures are medians. The two-year view ends with the
+date 2024-12-20 (155 dates) and the one-year view with 2025-12-19 (207); later dates show n/a, and their drawdown covers the days so far.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 108 | +14.7 | -3.3 | +39.6 | -6.1 | +137.9 | +73.4 | +23.8 | -40.9 | 59/102 |
+| FAIR | 1 | -43.2 | -42.0 | +13.6 | -15.7 | n/a | n/a | -18.0 | -45.9 | 0/1 |
+| RICH | 150 | +57.0 | +40.2 | +84.6 | +48.5 | +79.0 | +22.2 | +86.7 | -30.9 | 9/52 |
+| 2022 H1 | 25 | +54.9 | +63.1 | +124.3 | +109.7 | +92.6 | +46.3 | +73.7 | -30.2 | 4/25 |
+| 2022 H2 | 27 | +41.4 | +24.0 | +69.5 | +7.8 | +85.5 | +11.6 | +62.7 | -27.6 | 5/27 |
+| 2023 H1 | 26 | +55.3 | +27.8 | +26.1 | -23.9 | +92.7 | +21.6 | +34.7 | -42.3 | 13/26 |
+| 2023 H2 | 26 | +9.2 | -23.1 | +29.9 | -21.9 | +162.6 | +92.4 | +8.6 | -45.9 | 11/26 |
+| 2024 H1 | 26 | -8.0 | -30.2 | +22.0 | -13.8 | n/a | n/a | +2.7 | -45.9 | 10/26 |
+| 2024 H2 | 26 | +14.7 | -1.7 | +144.3 | +112.1 | n/a | n/a | +47.2 | -31.9 | 25/25 |
+| 2025 H1 | 26 | +57.7 | +33.2 | n/a | n/a | n/a | n/a | +120.4 | -30.9 | 0/0 |
+| 2025 H2 | 26 | +107.5 | +93.6 | n/a | n/a | n/a | n/a | +113.4 | -30.9 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -30.9 | 0/0 |
+| 2026 H2 | 25 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -30.9 | 0/0 |
+| all | 259 | +34.5 | +16.2 | +49.2 | +5.1 | +101.9 | +43.3 | +52.3 | -30.9 | 68/155 |
+
+2-year scenario landing by class: CHEAP BASE 70, CHEAP BEAR 13, CHEAP BULL 19, CHEAP None 6, FAIR BASE 1, RICH BULL 21, RICH None 98, RICH XBULL 31
+
+**What happened**
+- **Neither label helped.** RICH dates returned +84.6% in two years, 48.5 points ahead of SPY, and CHEAP dates +39.6%, 6.1 points behind it. The check
+  counts 9 of 52 RICH calls and 59 of 102 CHEAP calls as right.
+- **RICH was wrong in 2022 because the anchor was a poor year.** The 52 RICH dates from 2022-02-03 to 2023-01-27 ($77 to $133) stood at 31 to 54 times 2021's
+  $2.45, while the quarters of 2022 were already earning several times that. They beat SPY by 48.5 points at the median.
+- **CHEAP on peak earnings disappointed in 2023.** The 52 dates from February 2023 to January 2024 ($109 to $161), at 4 to 6 times 2022's $26.16, returned +28.0%,
+  24.1 points behind SPY: 20 right. EPS then fell to $9.51 in 2024.
+- **The same label paid again after the price had fallen.** The CHEAP dates to July 2024 ($165 to $209) returned +40.4%, 4.0 points behind SPY. The 21 scored ones from
+  August 2024 ($133 to $180) returned +145.1%, 118.1 points ahead, all right, with the stock's rise of 2026 in them.
+- **RICH since February 2025 has been wrong so far.** Its 46 dates with a full year returned +83.0% in that year, 63.0 points ahead of SPY; none has a two-year result yet.
+- **No signal ranked well.** Rank correlations with the two-year return: price -0.36, adjusted gap +0.14, and Ratio B +0.43 (142 dates where it is finite), the
+  wrong sign.
+
+**Hypotheses for the live model** (to test on other tickers, not to apply here)
+1. A cyclical company's last full year is a poor anchor once the quarters move far from it: RICH on a trough year and CHEAP on a peak year are the
+   same error in both directions. Trailing four quarters, or a mid-cycle figure, would be the variants to test.
+2. A CHEAP label on the highest EPS in the history deserves a check against that peak before it is acted on.
+3. A record XBULL or BEAR from one pair of years (+210.6%, -59.8% a year) carries no information about the next two.
+
+**Limits.** The dates overlap almost entirely and cover two rises and one fall of refining margins: two or three independent observations, not a hit rate. A
+two-year result is missing for 104 of the 259 dates.
+
+## Across 2011-2026 (HINDSIGHT)
+
+All 796 dates from 2011-09-23 to 2026-12-18; the 692 to 2024-12-20 have a two-year result. Numbers and tables by
+`python3 retro/tools/all_years_summary.py MPC` (`--check` proves the tables). They are labels, never inputs.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 238 | 133 (56%) | 57% | +40.2% | -5.0 | 48% |
+| FAIR | 70 | 3 (4%) | 25% | +50.9% | +29.1 | 59% |
+| RICH | 384 | 166 (43%) | 43% | +32.5% | +3.0 | 53% |
+| All | 692 | 302 (44%) |  | +36.7% | +3.0 | 52% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2011 | 27.06-38.33 | 10/5/0 | +144.3% | +92.1 | 15 | 10 of 15 |
+| 2012 | 31.66-62.83 | 2/6/44 | +90.4% | +45.2 | 52 | 2 of 52 |
+| 2013 | 61.99-91.73 | 5/10/38 | +35.6% | +6.7 | 31 | 25 of 53 |
+| 2014 | 76.91-96.92 | 0/1/50 | -1.8% | -15.2 | 0 | 48 of 51 |
+| 2015 | 46.09-105.57 | 0/0/53 | +10.0% | -11.2 | 3 | 46 of 53 |
+| 2016 | 31.59-50.78 | 0/17/35 | +101.0% | +64.2 | 48 | 0 of 52 |
+| 2017 | 47.90-66.36 | 0/0/52 | +11.6% | -13.6 | 9 | 34 of 52 |
+| 2018 | 56.74-84.51 | 13/27/12 | -46.0% | -66.0 | 0 | 12 of 52 |
+| 2019 | 45.76-68.01 | 52/0/0 | +8.7% | -42.6 | 5 | 5 of 52 |
+| 2020 | 18.95-60.22 | 32/3/18 | +193.8% | +173.5 | 51 | 30 of 53 |
+| 2021 | 43.16-67.52 | 22/0/30 | +143.8% | +140.1 | 52 | 22 of 52 |
+| 2022 | 70.70-125.20 | 4/0/48 | +90.1% | +53.9 | 47 | 9 of 52 |
+| 2023 | 108.81-155.31 | 48/0/4 | +28.0% | -23.9 | 20 | 24 of 52 |
+| 2024 | 133.38-219.13 | 50/1/0 | +59.4% | +20.0 | 34 | 35 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 193 | +48.3% | +5.2 | 53% |
+| tier ACCUMULATE | 55 | +93.0% | +48.5 | 58% |
+| tier WATCHLIST | 77 | +64.3% | +30.6 | 68% |
+| tier AVOID | 367 | +26.6% | -2.7 | 47% |
+| price below the EPP floor | 88 | +49.1% | +5.4 | 53% |
+| price above the EPP floor | 604 | +34.2% | +2.8 | 51% |
+| CHEAP on the highest EPS of the history | 75 | +24.4% | -26.9 | 21% |
+| CHEAP on a lower EPS | 163 | +110.4% | +61.3 | 61% |
+| label holds in every robustness variant | 476 | +30.2% | -4.2 | 46% |
+| label changes in some variant | 216 | +61.8% | +30.0 | 64% |
+
+**What fifteen years show**
+- **The labels added nothing to the direction of the stock.** 302 of 692 calls held (44%). CHEAP held on 56% of its dates, where calling every date CHEAP would have held
+  on 57%. RICH held on 43%, the same as RICH on every date. FAIR held on 3 of 70.
+- **RICH did not mean poor returns:** +32.5% in two years, 3.0 points ahead of SPY, against +40.2% and 5.0 points behind for CHEAP. RICH was mostly right in 2014 and 2015 (93 of
+  its 103 dates), and wrong on nearly every date in 2012, 2016 and 2022.
+- **Where the anchor stood mattered more than the label.** CHEAP on a lower EPS returned +110.4%, 61.3 points ahead of SPY (163 dates). CHEAP on the highest EPS in
+  the history returned +24.4%, 26.9 points behind (75 dates, 48 of them in 2023).
+- **Within a year, a lower entry price went with a higher return in all fourteen years** (-0.39 over all dates). That is partly arithmetic, since the entry price is part of the
+  return. The adjusted gap ranks correctly inside each year too, but has the wrong sign over all dates (-0.12): levels cannot be compared across years here.
+- **The robust labels were the weaker ones.** Labels that hold in all eight variants returned +30.2%, 4.2 points behind SPY; those that change returned +61.8%, 30.0 ahead.
+- **The panic floor says little:** 88 dates below it returned +49.1% and beat SPY by 5.4 points. The 20 of 2020 all beat it; of the 48 of 2023, 11 did.
+
+**What it might mean, to be tested on other refiners first**
+1. For a refiner without a guide, the class reads the age of last year's EPS and the latest change in fuel prices more than value.
+2. A trough year in the window sets a BEAR price near zero for up to ten years, which makes Ratio B a measure of the upside only.
+3. The most useful single check was whether the EPS in use is the peak of the history. It was found by looking at outcomes, so it is a hypothesis, not a rule.
+
+**Limits.** One stock, about seven independent two-year spans, and three large swings (2011-2015, 2018-2020, 2020-2026). On the last date, 2026-12-18, the reading is
+RICH and AVOID at $359.81; by this record that label alone says nothing reliable about the next two years.

@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MPC",
+ "as_of": "2025-09-19",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (MPC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-03-19",
+   "price": 235.78,
+   "dividends": 2.0,
+   "total_return_pct": 28.2,
+   "benchmark_total_return_pct": -0.3,
+   "excess_pct": 28.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-09-18",
+   "price": 424.89,
+   "dividends": 4.0,
+   "total_return_pct": 131.3,
+   "benchmark_total_return_pct": 15.9,
+   "excess_pct": 115.4,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-10-14",
+   "price": 484.92
+  },
+  "low": {
+   "date": "2025-12-31",
+   "price": 162.63
+  },
+  "max_drawdown_pct": -30.9,
+  "return_to_avg_price_m12_m24_pct": 117.6
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Marathon Petroleum: refining crack spreads at a geopolitical peak",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

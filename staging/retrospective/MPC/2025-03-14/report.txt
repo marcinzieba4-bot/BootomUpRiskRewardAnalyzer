@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  MPC  ·  Marathon Petroleum Corporation  ·  $141.15  ·  RETROSPECTIVE as of 2025-03-14
+  Signal: ✕ AVOID   Ratio B: 2.93x   Adj gap: -0.25  [MODESTLY OVERVALUED]
+  Point-in-time: 22 sources, latest published 2025-03-14; latest print Q4 2024 (2025-02-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining & Marketing      $ 120.271  $120.271  $139.150    +0.000    +18.879
+    -7.2% revenues in 2024
+  Midstream                 $   4.750  $ 4.750  $ 5.496    +0.000    +0.746
+    +5.8% revenues in 2024
+  Renewable Diesel          $   1.900  $ 1.900  $ 2.198    +0.000    +0.298
+    +27.3% revenues in 2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $ 126.921  $126.921  $146.844    +0.000    +19.923
+  FY2025E = FY24 $138.864B × (1 − 8.6%: no FY25 revenue guide in numbers: the Q4 2024 growth as reported (-8.6%) on FY24 (display)); split pro rata to 2024 revenues from external customers by segment (the FY2024 10-K's segment note)
+  Q4 2024 (2025-02-04): revenues $33.137B -8.6%; refinery throughputs
+  +2.6%, Speedway gallons n/r, pipeline volumes +1.2%;
+  pre-tax margin 2.70% (-359.6bp); EPS $1.15 vs $3.84 (GAAP)
+  Activity: refinery throughputs 2,997 thousand barrels a day, Speedway gasoline and distillate sales not reported, pipeline volumes 5,939 thousand barrels a day; the quarter's adjusted EPS $0.77 (special items out); throughputs leave out the renewable diesel plants, a segment of its own from the Q4 2024 release, in both quarters; the release reports no Speedway fuel volumes, the business having been sold on 2021-05-14
+  FY25 outlook (Q4 2024 release): no revenue, EPS or margin guide in numbers; shown only: 'MPC’s standalone (excluding MPLX) capital spending outlook for 2025 is $1.25 billion.'
+
+  FY2025E EPS check:  $126.921B × 4.3% pre-tax × (1−14.9%) ÷ 0.321B  =  $14.43  (FY2025E: no EPS guide in a filing (Q4 2024 release), so FY24's adjusted $9.51 (GAAP $10.08) stands (the rollover rule))
+  FY2027E BEAR check: $126.921B × 4.3% ÷ 0.288B  =  $16.08  (scenario $1.54)
+  FY2027E BULL check: $146.844B × 4.7% ÷ 0.288B  =  $20.34  (scenario $10.85)
+  Every 1pp of pre-tax margin ≈ $3.36 EPS ≈ $36/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughputs                -8.0%    ≥0.0%    ≥8.0%   ≥16.0%     +2.6%  ◦ BASE  ██░░
+  Speedway fuel volumes               +0.0%    ≥1.0%    ≥1.0%    ≥2.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -68.0%  ≥-30.0%    ≥8.0%   ≥37.0%     -8.6%  ◦ BASE  ██░░
+  Pipeline volumes                   -10.0%   ≥-5.0%    ≥0.0%    ≥5.0%     +1.2%  ▲ BULL  ███░
+  Pre-tax margin change             -220.0bp  ≥-140.0bp  ≥-60.0bp  ≥10.0bp  -359.6bp  ⚠ BEAR  █░░░
+  Energy transition: refined product demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.11 / 4.00  (back-solved from $141 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.86  →  Gap -0.25  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenues -6.4%; Q4 refinery throughputs +2.6%, revenues -8.6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.8x FY25E vs a 10.8x 10-yr ex-FY20 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    -  Growth vs own history: Q4 2024 revenue growth, as reported -8.6% vs a 20.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY24 free cash flow $6.13B, dividend $3.64 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughputs                 +2.6%     -8.0%  -10.6%  Turnarounds and weak margins idle ref…
+  Speedway fuel volumes                  n/r     +0.0%     n/r  Fuel demand falls and stores are sold
+  Revenue growth                       -8.6%    -68.0%  -59.4%  Crude and product prices fall together
+  Pipeline volumes                     +1.2%    -10.0%  -11.2%  Crude and product flows leave the system
+  Pre-tax margin change             -359.6bp  -220.0bp  +139.6bp  Crude discounts and crack spreads narrow
+  Energy transition: refined product demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse gas rules raise costs and …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58  (model)  /  $7 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: refinery throughput growth went from +1.1% (Q3 2024) to +2.6% (Q4 2024);
+  the bear case needs sales (revenues -8.6% now) and the pre-tax
+  margin (-359.6bp now) to give way as well. Refining margins and crude oil differentials set the
+  cycle; one quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.51  (FY2025E: no EPS guide in a filing (Q4 2024 release), so FY24's adjusted $9.51 (GAAP $10.08) stands (the rollover rule))
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2015 8.3x, 2016 13.9x, 2017 7.1x, 2018 8.0x, 2019 9.0x, 2021 16.6x, 2022 2.5x, 2023 4.4x, 2024 13.8x, 2025 14.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $76/share
+  Current $141 vs Updated EPP $76:  +86%  ⚠ far above floor — large drawdown room
+  Bear $7 vs Updated EPP $76:  -91%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughputs                         0.0       -2.6   BASE floor (vs +3 now)
+  Speedway fuel volumes                        1.0        n/r   BASE floor (not reported now)
+  Revenue growth                             -30.0      -21.4   BASE floor (vs -9 now)
+  Pipeline volumes                            -5.0       -6.2   BASE floor (vs +1 now)
+  Pre-tax margin change                     -140.0     +219.6   BASE floor (vs -360 now)
+  Energy transition: refined product demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.51 × (1+0.0%)² = $9.51
+  At 10x P/E (conservative):  $95/share
+  + Cumul. dividends (2yr):  +$7.50/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95  (▼46 from $141)
+  Conservative total return:  -27% over 2yr  = -14%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (14.8x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2027E EPS of $13.37,
+  i.e. 18.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $130.54  –  $221.11  (at 12th pct of range)
+  Annual dividend:      $3.64/share  (yield 2.6%)
+  Realized vol:         31% annualized (52-week, 249 daily returns)
+  Beta vs broad market: 0.55
+  1-sigma range (1yr):  $98  –  $185  ($141 ± 31%)
+  2-sigma range (1yr):  $54  –  $228
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A refining and midstream company with a 0.6 beta: the stock is +7% off its December
+  low while refinery throughput growth went from +1.1% (Q3 2024) to +2.6% (Q4 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.54   4.4x  $      7    17.6%     16.1%    +1.5pp  EPS -59.8%/yr (worst year FY15-FY24 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        8.89  10.8x  $     96    61.5%     56.2%    +5.2pp  EPS -3.3%/yr (Q4 revenue growth + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL       10.85  17.2x  $    187    17.6%     23.3%    -5.6pp  EPS +6.8%/yr (FY15-FY24 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      91.72  21.8x  $  1,999     3.3%      4.4%    -1.1pp  EPS +210.6%/yr (best 2-yr run FY15-FY24 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $160  /  Market EV: $186  /  Current: $141
+  Conservative EV (2yr, ④): $95 + $7.50 divs = $103 total value
+  Downside (→ Bear $7): 95.0%   Upside (→ Bull $187): 32.5%   Ratio B 2.93x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $141 the market needs $187 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.11 against a model
+  read of 1.86: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.93x     +86%    -0.25  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.35x     +86%    +0.09  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +86%    -0.48  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.64x     +86%    -0.23  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.37x     +86%    -0.27  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.93x     +86%    +0.05  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.93x     +35%    -0.15  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.93x     +86%    -0.19  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2025 results (the release date was not yet public) — the next read on refinery throughputs (+2.6% now) and refining margins; no guide to read it against
+  (2) Pre-tax margin — -359.6bp in Q4 2024: crude discounts, crack spreads and special items move it
+  (3) The FY25 outlook — no revenue, EPS or margin guide in numbers in a filing
+  (4) Free cash flow — FY24 $6.13B: operating cash flow less additions to property, plant and equipment
+  (5) Capital return at 15x — a dividend of $3.64 a year ($0.91 a quarter) and another $5 billion of repurchases authorized (MPC82, 2024-11-05): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $76  |  ADD below ~$82  |  TRIM above $187
+════════════════════════════════════════════════════════════════════════
+

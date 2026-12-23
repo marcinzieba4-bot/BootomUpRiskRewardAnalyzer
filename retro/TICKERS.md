@@ -5229,6 +5229,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $4.94 stands to the end. BASE is reported revenue growth, with Andeavor (from Q4 2018) and 2021's rebound in it (+144%/yr): read the CHEAP dates of
   2019 and late 2021 with care. Speedway is discontinued from 2020-11-02 and sold 2021-05-14 (volumes n/r). EV is on the watch list from 2020-01-03.
   Never build a weekly range across the end of 2013. Details: retro/README.md, "MPC 2018-2021".
+  2022-2026 (2022-01-07 to 2026-12-18, 259 dates: RICH 150, CHEAP 108, FAIR 1; none refused; the last range), built by `gen_mpc_2226.py`: adjusted EPS in every
+  year from 2021 ($2.45 without the Speedway gain, GAAP $15.24: 62 classes; then $26.16, $23.63, $9.51, $10.70), 2020 still left out. No guide, so the class
+  follows the age of last year's EPS: RICH in 2022 on $2.45, CHEAP in 2023-2024 on the best two years, RICH since February 2025. Speedway volumes n/r on every
+  date; a renewable diesel segment from Q4 2024; GENAI and GLP1 out of scope. Last date: RICH, AVOID. Details: retro/README.md, "MPC 2022-2026".
 <!-- MPC notes end -->
 <!-- ENI notes start -->
   ENI (Eni S.p.A., Borsa Italiana: ENI, Yahoo ENI.MI, euros, CIK 1002242), the hundred-and-thirty-seventh ticker, sits in `staging/retrospective/ENI`
