@@ -4623,7 +4623,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
-  (2008-01-04 to 2021-12-30, 732 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
+  (2008-01-04 to 2026-12-18, 991 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
   its own day and counts from the next Xetra trading day). EPS is reported EPS from the ten-year summaries: IFRS from 2004, German GAAP before; 2001 is excluded
   (extraordinary income, a loss without it). BASF's adjusted EPS, first printed on 2009-07-30, stays out: it also removes recurring amortization. No EPS is guided, so the
   last full year's stands; BASE is the one sales figure ("close to €58 billion" for 2007), then the latest quarter's sales growth less stated currency points. The 2:1 split of
@@ -4642,6 +4642,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   repository's rule, because BASF prints it once oil and gas is discontinued; total EPS would move 113-137 classes. 2020 is a loss and excluded, so €2.72 stands through 2021. Oil & Gas EBIT is n/r (BASE) from Q3 2018.
   Nine BASF releases enter from their own days (preliminary sales, the outlook withdrawn on 2020-04-29); sales outlooks from 2020 are ranges. EV and CRYPTO are live without evidence. RICH 144, FAIR 46, CHEAP 19.
   The next range is a new `gen_bas_2022.py`; GENAI needs a reading in `theme_reads`. Details: README, "BAS 2018-2021".
+  2022-2026 (259 dates to 2026-12-18, `gen_bas_2022.py`, which runs `gen_bas_2018.py` first and must be used from now on): 2022 (a loss), 2023 and 2024 (one-off test) are left out, so 2021's €6.05 stands to 2026-02-27,
+  then 2025's €1.63. 2024 is the near case (0.465 before tax, 0.493-0.506 after): kept, it would move 52 classes. The 2024 results are a release of 2025-02-28, three weeks before the report; 2024 restated without
+  coatings is a vintage from 2025-10-30. EV is on the watch list (BASF expects the decline of its catalysts), GENAI and GLP1 out of scope. CHEAP 210, RICH 42, FAIR 7. BASF's lists of ad hoc and news releases can be
+  read in full (address in the README). Details: README, "BAS 2022-2026".
 <!-- BAS notes end -->
 <!-- SGO notes start -->
   SGO (in progress)
