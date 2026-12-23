@@ -96372,7 +96372,8 @@ regenerates the sheet byte for byte, asserts that each year-ago column equals th
 first date on or after publication; the inert one is the Q4 2014 release's full-year EPS, replaced by the 10-K the next day. `leak_scan --show 9999`: 5 hits in 91,091 pairs, all read, all trading-day counts in the P/E window
 comment (positive control 208 of 208). `forward_refs`: 1, the company's own rescinded 2016 outlook. `selftext --allow CG`: 4 misses in 339 tokens, all the plural "10-Ks". Models of each vintage were read by eye.
 
-**Firewall:** run on the committed models, one cutoff at a time (result to follow).
+**Firewall:** 0 files changed and no planted text at all 32 cutoffs (314 to 522 models). CMG's block now also plants a reading of every theme, words on the year and an EPS guide for each year around the cutoff. Positive
+controls: an EPS guide, words on a quarter and the theme readings, planted on 2016-11-22, reach 2016-11-25 and not 2016-11-18; a print whose source is dated after AS_OF is refused.
 
 **Regression.** Outside CMG's own files only its firewall block changes. `taxonomy_eras.json` gains one term: Tasty Made (2017-02-07). No CMG model holds it; the other tickers' models are not in this checkout.
 
