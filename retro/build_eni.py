@@ -34,6 +34,12 @@ From 2014 (gen_eni_2014.py):
     and lists its items (the DVN, WFC, D and ABT reading), so FY2014 is out from its Q4 release and back from the 20-F for FY2016,
   - ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) are out of scope like CLOUD; ENERGY_TRANSITION (2015-12-12) names oil and gas reserves and
     refining, so the 20-F's own risk factor puts it on the watch list, company-acknowledged, with no market read (the COP encoding: text only).
+From 2018 (gen_eni_2018.py):
+  - FY2019 (special items above the profit) and FY2020 (a loss with and without them) are excluded like FY2015 and FY2016, so FY2018 stands,
+  - from 2020 a release that states the year's own dividend sets the rate (the r2 rule); a plan's intention for a year not ended still does not,
+  - EV (2020-01-01) names fuel retail, and the 20-F's own risk factor names electric vehicles, so it goes on the watch list, company-acknowledged,
+    with no market read (the PSX reading); CRYPTO (2020-10-21) is out of scope; from a theme's market-pricing date the text says whom its registered
+    evidence names; the word cloud, in the 20-Fs from FY2017, is of the company's own computer systems ('cloud_quote').
 A release counts from its own dateline, not from the 6-K that collects it weeks later. One made on the last trading day of a week
 meets that day's close only on the company's own evidence of the hour ('release_time').
 
@@ -43,6 +49,7 @@ Usage
   python3 retro/build_eni.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_eni.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_eni.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_eni.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ENI/20*/ --no-index
 """
 import argparse
@@ -141,10 +148,11 @@ def build(as_of, facts, raw, spx, engine, out):
     for k in ("events", "splits", "company_names"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the ENI builder has no encoding for {k} yet; decide one first")
-    # OFFSHORE, scoped to IT services, CLOUD (from 2012-10-30), ECOMMERCE and STREAMING are out of scope; ENERGY_TRANSITION is on the watch list
+    # OFFSHORE, scoped to IT services, CLOUD (from 2012-10-30), ECOMMERCE and STREAMING are out of scope; ENERGY_TRANSITION is on the watch list,
+    # and so is EV (from 2020-01-01); CRYPTO (from 2020-10-21) is out of scope
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted((k for k, t in themes.items() if t["live_from"] <= as_of), key=lambda k: themes[k]["live_from"])
-    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}:
+    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for Eni decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -278,24 +286,43 @@ def build(as_of, facts, raw, spx, engine, out):
     if h.get("why_theme_tail") and not transition:  # from the 20-F for FY2013 the theme clause follows the theme's status on AS_OF
         why += f"; {h['why_theme_tail']}"
     if h.get("theme_words") and len(live) > 1:     # and the words of every live theme out of scope are read in the 20-F in force and the latest release
-        far = [k for k in live if k != "ENERGY_TRANSITION"]
-        ws = [h["theme_words"][k] for k in far if k != "OFFSHORE"]
+        far = [k for k in live if k not in ("ENERGY_TRANSITION", "EV")]
+        ws = [h["theme_words"][k] for k in far if k in h["theme_words"]]
         words = f"the word {ws[0]}" if len(ws) == 1 else f"the words {', '.join(ws[:-1])} or {ws[-1]}"
         why += ("; of the live themes, " + " and ".join(f"{k} is scoped to '{themes[k]['scope']}'" for k in far)
                 + f": none names an oil and gas producer, and neither its own 20-F for FY{vintage_fy} nor the {latest['quarter']} release contains {words}"
                 + ("" if transition else ", so the watch list is empty"))
+        if h.get("cloud_quote"):                   # the 20-Fs from FY2017 use the word cloud once, in the risk factor on cyber attacks
+            why += f"; that 20-F's one use of the word cloud is of the company's own computer systems ('{h['cloud_quote']}')"
         if transition:
             t = h["transition"]
             val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
             stage = "transition"
             watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                      "reason": (f"Live: Eni's own {t['doc']} names as a risk factor '{t['risk_quote']}'" + (f" and says '{t['more']}'" if t["more"] else ".")
+                      "reason": (f"Live: Eni's own {t['doc']} names as a risk factor '{t['risk_quote']}'" + (f" and says '{t['more']}'" + ("" if t["more"].endswith(".") else ".") if t["more"] else ".")
                                  + f" The stock trades at {close / eps_now:.1f}x {fy_e_s}: {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
                                  "evidence shows the market pricing decarbonisation of Eni's reserves and refining specifically.")}]
             sig_name, trigger = "Energy transition: oil and gas reserves, refining", "Decarbonisation strands oil and gas reserves and refining"
             theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
             why += (f"; ENERGY_TRANSITION is live from {themes['ENERGY_TRANSITION']['live_from']} and scoped to '{themes['ENERGY_TRANSITION']['scope']}': that risk factor puts it "
                     "on the watch list, company-acknowledged, with no dated evidence that the market prices it for Eni")
+            # from a theme's registered market-pricing date: whom that evidence names (the CVX, KMI and SO reading)
+            def priced(k):
+                x = themes[k]["market_pricing_from"]
+                if x > as_of:
+                    return ""
+                ev = [z["event"] for z in themes[k]["pit_evidence"] if z["date"] == x]
+                return f" The registered market evidence, of {x}, is '{ev[0]}': it does not name Eni."
+            watch[0]["reason"] += priced("ENERGY_TRANSITION")
+            if t.get("sector"):
+                watch[0]["reason"] += f" The {t['doc']} also explains its own cost of capital by '{t['sector']}': a premium on the whole sector."
+            if "EV" in live:
+                v = h["ev"]
+                watch.append({"theme": "EV", "status": "live, company-acknowledged; no market read",
+                              "reason": (f"Live: scoped to '{themes['EV']['scope']}'. Eni had {v['stations']}, and its own {v['doc']} names '{v['risk_quote']}' among its risk factors. Re-file only if "
+                                         "dated evidence shows the market pricing the loss of fuel sales to electric vehicles for Eni specifically." + priced("EV"))})
+                why += (f"; EV is live from {themes['EV']['live_from']} and scoped to '{themes['EV']['scope']}': the company sells motor fuel and names electric vehicles as a risk, so it is on the watch list too, "
+                        "with no dated evidence that the market prices it for Eni")
     elif len(live) > 1:                            # from CLOUD's 2012-10-30: every live theme with its registered scope (the CVX encoding)
         why += ("; of the live themes, " + " and ".join(f"{k} is scoped to '{themes[k]['scope']}'" for k in live)
                 + f": none names an oil and gas producer, and neither its own 20-F for FY{vintage_fy} "
