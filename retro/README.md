@@ -96044,7 +96044,7 @@ searched, since this partial clone would have had to download each one.
 
 **Results (no outcome consulted).** RICH 18, FAIR 25, CHEAP 6; AVOID 6, WATCHLIST 10, ACCUMULATE 8, BUY 25. RICH to 2021-02-26 and mostly from 2021-10-29; CHEAP from 2021-05-14 to
 2021-06-18. **Read these with care.** The stock trades at 908x to 1,910x a first year of thin earnings, against a window of the same stock on the same $0.64. A BUY here means
-that nearly doubling revenue, carried to EPS for two years, at that median multiple, clears the price. The conservative case inherits both inputs.
+that a quarter's 74-98% revenue growth, carried to EPS for two years, at that median multiple, clears the price. The conservative case inherits both inputs.
 
 Checks:
 - **Verbatim** 315/315. **Forward references** 0 in 180 dated facts. **Self-text** 0 misses in 513 tokens. **Validation** 49 of 49, no warning.
