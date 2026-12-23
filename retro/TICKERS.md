@@ -4667,8 +4667,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (merged 2011-12-01): 2012's sales growth is against the releases' pro forma 2011, margins and EPS as published; Champion (2013-04-10) stays in the growth. Merger shares stay in the net
   buyback. Dividends from the 8-Ks of 2011-12-02 and 2012-12-07; the 8-K of 2013-04-26 (four segments) is a vintage. CLOUD out of scope. Largest calls: every signal at BEAR 123 classes, no
   EPS guide 81, GAAP history and ranges 70, a five-year window 57, 2012 as reported 19.
-  Next (2014-2017): `gen_ecl_2014.py`; the Q4 2013 release's year-ago quarter is the adjusted $0.89; the builder needs a dividend note for each later vintage, a `cloud_note` and a scope
-  reading for ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12: the energy segment); rule T stays 1997-2006 (README, "ECL 2010-2013").
+  2014-2017 (`gen_ecl_2014.py`): 208 dates, 2014-01-10 to 2017-12-29 (2013-12-31 holds the ISO week of 2014-01-03), none refused; RICH 160, CHEAP 41, FAIR 7. EPS stays the company's adjusted
+  row; the FY2015 and FY2016 10-Ks print five years, so earlier years keep the latest 10-K that reported them. Champion stays in to its anniversary; 2016's growth is against quarters that hold
+  Venezuela. Dividends from the 10-Ks only. ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope from the 10-Ks' words. Largest calls: every signal at XBULL 154 classes, GAAP history 70, every
+  signal at BEAR 48, no EPS guide 47, a five-year window 44.
+  Next (2018-2021): `gen_ecl_2018.py`; the Q4 2017 release's year-ago quarter is the adjusted $1.25; each later vintage needs `cloud_note`, `retail_note`, `energy_note`, `trade` and `key_buyers`; the
+  builder refuses EV (2020-01-01) and CRYPTO (2020-10-21) until each has a scope reading; rule T stays 1997-2006 (README, "ECL 2014-2017").
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
