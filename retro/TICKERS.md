@@ -5244,6 +5244,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   continuing operations (FY2012 €1.16; €2.15 in total, 1 class). The Board's March statements change the Q4 releases' year (`recasts`; FY2009 €1.27 to €1.21). Production
   growth is the company's row net of new gas conversion rates. Matters are text only; CLOUD is out of scope. RICH 121, FAIR 71, CHEAP 17: the EPS anchor falls in
   February 2010 and February 2013. BASE on production moves 83 classes, adjusted EPS 49. The next session needs readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION.
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_eni_2014.py`): FY2014 (special items above the profit), FY2015 and FY2016 (losses) are excluded, so earnings
+  of 2013 or 2014 anchor every date from 2014-02-14: €1.42, €0.96 once Saipem and Versalis are discontinued, €0.48 from the 20-F for FY2016, on whose figures FY2014 passes the
+  test and returns (41 classes: 35 CHEAP, 6 FAIR if it stayed out). RICH on all 208 dates, AVOID on all. Exploration on the successful-effort method from 2016.
+  ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE and STREAMING are out of scope. The builder stops when an excluded year would leave the ten. Next: EV,
+  CRYPTO and the energy transition's market-pricing date.
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
   SHEL (Royal Dutch Shell plc, Class A ADR, NYSE: RDS.A on these dates; CIK 1306965, before 2005 Royal Dutch Petroleum, CIK 85486), the
