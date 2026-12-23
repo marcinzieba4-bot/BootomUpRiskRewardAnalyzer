@@ -3,11 +3,12 @@
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
     python3 retro/generators/khc/controls_khc.py [--from 2017-01-01] [--to 2017-12-31] [--part 1/4]
+    python3 retro/generators/khc/controls_khc.py --facts-from 2018-01-01 --to 2021-12-31 --after 6 --part 1/4     # the 2018-2021 facts
 
 One control per fact: each print's stated growth, currency effect, organic growth, price, volume/mix, gross profit, operating income and
 Adjusted EPS (display), the Q4 2016 release's full year, each dividend, each text note, each theme reading (from its theme's live date), and
 each vintage's words, free cash flow, last EPS and last net sales. A later fact can stand in front of a changed one (reported as inert).
-Nothing on disk changes.
+Nothing on disk changes. --after N rebuilds every date before the fact and only the N dates from it on (the test needs no more).
 """
 import argparse
 import contextlib
@@ -39,6 +40,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2017-01-01")
     ap.add_argument("--to", dest="end", default="2017-12-31")
+    ap.add_argument("--facts-from", default="", help="only the facts published from this date on")
+    ap.add_argument("--after", type=int, default=10**6, help="dates rebuilt from the fact's publication on (every date before it always is)")
     ap.add_argument("--part", default="1/1", help="run the k-th of n shares of the controls, so that n processes can share the work")
     a = ap.parse_args()
     part, parts = (int(x) for x in a.part.split("/"))
@@ -62,11 +65,16 @@ def main():
                               ("price", "price", 1), ("volume/mix", "volume", 1), ("gross profit", "gp_m", 100), ("operating income", "oi_m", 100)):
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
         ctl.append((f"{p['quarter']} Adjusted EPS (display)", p["published"], lambda f, i=i: f["prints"][i].update(eps_adjusted=9.99)))
+        if p["guide"].get("words"):
+            ctl.append((f"{p['quarter']} outlook words", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(words="CONTROL")))
         if p.get("weeks_note"):
             ctl.append((f"{p['quarter']} 53rd-week words", p["published"], lambda f, i=i: f["prints"][i].update(weeks_note="CONTROL")))
         if p.get("fy_actual"):
-            ctl.append((f"{p['quarter']} full year's EPS", p["published"],
-                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0, eps_gaap=9.0)))
+            if p["fy_actual"]["excluded"]:
+                ctl.append((f"{p['quarter']} full year's exclusion", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+            else:
+                ctl.append((f"{p['quarter']} full year's EPS", p["published"],
+                            lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0, eps_gaap=9.0)))
             ctl.append((f"{p['quarter']} full year's net sales", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(revenue_m=30000.0)))
     for k, dv in enumerate(facts["dividends"]):
         ctl.append((f"dividend of {dv['published']}", dv["published"], lambda f, k=k: f["dividends"][k].update(annual=9.0)))
@@ -77,6 +85,10 @@ def main():
             continue   # the merger prospectus: read by the gate only
         ctl.append((f"{v['source']} words", v["published"], lambda f, k=k: f["history_vintages"][k].update(why_quotes=["CONTROL"])))
         ctl.append((f"{v['source']} free cash flow", v["published"], lambda f, k=k: f["history_vintages"][k].update(fcf_b=9.99)))
+        if v["published"] >= "2018-01-01":
+            ctl.append((f"{v['source']} segments", v["published"], lambda f, k=k: f["history_vintages"][k]["groups"][0].__setitem__(1, 99999.0)))
+            ctl.append((f"{v['source']} excluded years", v["published"], lambda f, k=k: f["history_vintages"][k]["eps_excluded"].update({"2017": "CONTROL"})))
+            ctl.append((f"{v['source']} share count", v["published"], lambda f, k=k: f["history_vintages"][k]["diluted_shares_m"].update({"2016": 1300.0})))
         for y in v["eps_normalized"]:
             ctl.append((f"{v['source']} FY{y} EPS", v["published"], lambda f, k=k, y=y: (
                 f["history_vintages"][k]["eps_normalized"].update({y: 3.0}), f["history_vintages"][k]["eps_gaap"].update({y: 3.0}))))
@@ -87,13 +99,14 @@ def main():
                     lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
         if r.get("risk_quote"):
             ctl.append((f"{r['theme']} words of {r['published']}", r["published"], lambda f, k=k: f["theme_reads"][k].update(risk_quote="CONTROL")))
-    ctl = ctl[part - 1::parts]
+    ctl = [c for c in ctl if a.facts_from <= c[1] <= a.end][part - 1::parts]
     bad = inert = 0
     for name, pub, fn in ctl:
         f = copy.deepcopy(facts)
         fn(f)
-        m = models(f, dates, raw, spx, engine)
-        changed = [d for d in dates if m[d] != base[d]]
+        span = [d for d in dates if d < pub] + [d for d in dates if d >= pub][:a.after]
+        m = models(f, span, raw, spx, engine)
+        changed = [d for d in span if m[d] != base[d]]
         early = [d for d in changed if d < pub]
         first = next((d for d in dates if d >= pub), None)
         still = first is not None and first not in changed

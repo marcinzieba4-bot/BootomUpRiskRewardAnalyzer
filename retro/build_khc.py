@@ -66,6 +66,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "eps", "none_given", "words"}
 # the themes live by the end of 2021 (OFFSHORE names IT services; the others read on the filings' words, ECOMMERCE from the FY2016 10-K in scope)
 LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+WINDOW_GAPS = {2015, 2017, 2018}   # the years out of the EPS history, whose days leave the P/E window
 NOTE_KINDS = {"proposal", "cash_flow", "sale", "investigation", "late_filing", "restatement", "business_update"}   # text only
 
 
@@ -267,7 +268,7 @@ def build(as_of, facts, raw, spx, engine, out):
         f" ex-FY{y % 100:02d}" for y in gone)
     win_note = "" if not gone else "; the days of the loss year 2015 have no P/E" if gone == [2015] else (
         f"; the days of {' and '.join(str(y) for y in gone)}, out of the EPS history, have no P/E")
-    assert set(gone) <= {2015, 2017, 2018}, (as_of, gone, "an excluded year inside the window needs its wording first")
+    assert set(gone) <= WINDOW_GAPS, (as_of, gone, "an excluded year inside the window needs its wording first")
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)

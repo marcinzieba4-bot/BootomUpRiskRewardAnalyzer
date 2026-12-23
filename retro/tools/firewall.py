@@ -161,6 +161,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
+    python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2010-01-01 BAS          # the BAS series (BASF, Xetra; retro/README.md, "BAS")
     python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
@@ -6989,18 +6990,24 @@ try:
                           "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0, "one_off_test": {"kept": True}, "excluded": False,
                           "groups": [["PLANTED", 1, -99]],
                           **{k: "PLANTED" for k in ("groups_basis", "revenue_note", "shares_note", "normalization", "note")}}})
-        years = ("2014", "2015", "2016", "2017")
+        x = copy.deepcopy(f["prints"][-1])     # and a later Q4 print whose year leaves the EPS history, with outlook words
+        x.update(quarter="Q4 2098", fy=2098, guide={"fy": 2099, "eps": None, "none_given": "PLANTED", "words": "PLANTED"})
+        x["fy_actual"].update(fy=2098, eps=None, eps_gaap=-9.99, one_off_test={"kept": False}, excluded=True, excluded_note="PLANTED")
+        f["prints"].insert(-1, x)
+        years = tuple(str(y) for y in range(2014, 2022))
         v = copy.deepcopy(f0["history_vintages"][-1])
         v.update(published=later, source=last["source"], fy_label="FY99", periods=whole, eps_normalized={y: 0.01 for y in years},
-                 eps_gaap={y: 0.01 for y in years}, eps_excluded={"2013": "PLANTED"}, revenue_usd_b={y: 0.01 for y in years},
+                 eps_gaap={y: 0.01 for y in years}, eps_excluded={"2013": "PLANTED"}, also_sources=[last["source"]], revenue_usd_b={y: 0.01 for y in years},
                  diluted_shares_m={y: 1.0 for y in years}, groups=[["PLANTED", 1, -99]], why_quotes=["PLANTED"],
                  one_off_tests={y: {"kept": True} for y in years},
-                 **{k: "PLANTED" for k in ("kind", "normalization", "revenue_note", "shares_note", "words_from", "groups_basis", "fcf_label")},
+                 kind="PLANTED 10-K", **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "words_from", "groups_basis", "fcf_label")},
                  **{k: 99.0 for k in ("prev_fy_pretax_margin", "tax_rate", "fcf_b", "prev_fy_sales_growth")})
         f["history_vintages"].append(v)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED", "note": "PLANTED"})
         for kind in sorted(build_khc.NOTE_KINDS):
             f["notes"].append({"published": later, "source": last["source"], "kind": kind, "text": "PLANTED", "quote": "PLANTED"})
+        for n in f0["notes"]:      # and a later note that replaces each earlier one
+            f["notes"].append({"published": later, "source": last["source"], "kind": n["kind"], "text": "PLANTED", "quote": "PLANTED", "replaces": n["source"]})
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED",
                                      "risk_quote": "PLANTED", "effect_quote": "PLANTED"})
