@@ -63,7 +63,7 @@ Tables by `python3 retro/generators/mpc/findings_tables.py --from 2014-01-06 --t
 - **RICH was right in 2014 and 2015 and wrong in 2016.** The 103 RICH dates of 2014-2015 returned +4.1% in two years, 12.0 points behind SPY; the
   check counts 93 as right. The 35 RICH dates of 2016 ($38 to $51) returned +91.3%, 52.9 points ahead, and none was right.
 - **FAIR found the low, not the size of it.** The 17 FAIR dates of February to July 2016 ($32 to $37) returned +114.5%, 76.0 points ahead of SPY. The
-  9 RICH dates among them returned +99.7%, so most of the gain came from the period, not from the label. No date reached CHEAP.
+  9 RICH dates between February and July returned +99.7%, so most of the gain came from the period, not from the label. No date reached CHEAP.
 - **2017 split in two.** RICH dates returned +11.6%, 13.6 points behind SPY. The first half gained 27.6% and the second 7.3%, with a median
   drawdown of 48.3% in the second half's two years.
 - **Nothing landed in BEAR or XBULL.** 172 of 208 dates landed in the BULL band after two years, and 36, all in 2014, in BASE. BEAR stood at $1 to $6
