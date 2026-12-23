@@ -6,10 +6,11 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/bas/controls_bas.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/bas/controls_bas.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31      # 2010-2013
     python3 retro/generators/bas/controls_bas.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31      # 2014-2017
+    python3 retro/generators/bas/controls_bas.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31      # 2018-2021
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its Oil & Gas EBIT raised EUR 100M (its growth re-derived); each Q4
 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced;
-a sales figure (2007, 2010, 2015) is raised EUR 5 billion; a reading of a live theme is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
+a sales figure (2007, 2010, 2015, from 2018 also a range) is raised EUR 5 billion; the withdrawal of an outlook is undone; a reading of a live theme is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -62,10 +63,13 @@ def oil_gas(p):
 
 
 def sales_figure(g):
-    v = [h for h in facts0["history_vintages"] if h["published"] < g["published"]][-1]["revenue_eur_b"]
+    v = [h for h in facts0["history_vintages"] if h["published"] <= g["published"]][-1]["revenue_eur_b"]
     base = v[max(v)]
     g["sales_b"] += 5.0
     g["sales_growth"] = round((g["sales_b"] / base - 1) * 100, 1)
+    if "sales_range_b" in g:
+        g["sales_range_b"] = [x + 5.0 for x in g["sales_range_b"]]
+        g["sales_range_growth"] = [round((x / base - 1) * 100, 1) for x in g["sales_range_b"]]
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -73,7 +77,8 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, pre-tax income +100", p["published"], lambda f, i=i: pretax(f["prints"][i])))
-        cs.append((f"{p['quarter']} print, Oil & Gas EBIT +100", p["published"], lambda f, i=i: oil_gas(f["prints"][i])))
+        if p["og_pct"] is not None:
+            cs.append((f"{p['quarter']} print, Oil & Gas EBIT +100", p["published"], lambda f, i=i: oil_gas(f["prints"][i])))
         if "fy_actual" in p:
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
                 eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
@@ -90,6 +95,8 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
+        if g.get("withdrawn"):
+            cs.append((f"FY{g['fy']} outlook ({g['doc']}), withdrawal undone", g["published"], lambda f, i=i: f["guides"][i].pop("withdrawn")))
         if "sales_growth" in g:
             cs.append((f"FY{g['fy']} sales figure ({g['doc']}), +5 billion", g["published"], lambda f, i=i: sales_figure(f["guides"][i])))
 for i, n in enumerate(facts0["company_names"]):
