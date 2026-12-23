@@ -49,13 +49,21 @@ on or after a Yahoo factor without its record until an encoding is decided.
   - EV (2020-01-01) and CRYPTO (2020-10-21) are read on the words of the 10-K in force like the other live themes ('theme_reads');
   - the tax law, the arbitration settlement, the Cenovus shares, disposals, curtailments and acquisitions are text ('deals').
 
+2022-2026 (retro/README.md, "COP 2022-2026"):
+  - FY2021's adjusted earnings are positive and end FY2019's stand as current EPS; FY2020 stays excluded, and each later year is positive;
+  - the variable return of cash, declared apart from the ordinary dividend from the Q4 2021 release to the Q2 2024 release, is text and not in
+    the rate (the FANG rule); the one dividend of $0.78 declared in the Q3 2024 release takes its place in the rate;
+  - GENAI (2022-11-30) and GLP1 (2023-08-08) are read on the words of the 10-K in force like the other live themes ('theme_reads');
+  - Surmont, Marathon Oil, the disposals, projects and cost programmes are text ('deals') until a reported quarter holds them.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/COP until the series is added to the archive (--out archive/retrospective/COP).
 
 Usage
-  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
+  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31,
+                                                                 # 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COP/<AS_OF>
 """
 import argparse
@@ -378,7 +386,7 @@ def build(as_of, facts, raw, spx, engine, out):
                     "  prices first; the bear needs them to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil company first", live)
     why = h["why"]
     if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the separation

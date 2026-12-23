@@ -1,0 +1,32 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "COP",
+ "as_of": "2026-09-18",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (COP, benchmark SPY)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-10-30",
+   "price": 154.03
+  },
+  "low": {
+   "date": "2026-12-15",
+   "price": 123.04
+  },
+  "max_drawdown_pct": -20.1,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "ConocoPhillips: E&P; earnings are the oil price",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
