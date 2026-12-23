@@ -4970,7 +4970,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY09 and the FY2009 10-K (its 10-K/A too), when the seam leaves. Outcomes and FINDINGS.md are hindsight only.
 <!-- TGT notes end -->
 <!-- MO notes start -->
-  MO (in progress)
+  MO (Altria Group, Inc., NYSE: MO, CIK 764180), the hundred-and-thirtieth ticker, sits in `staging/retrospective/MO` (105 dates, 2008-01-04 to
+  2009-12-31, none refused), a full-data batch on the PM engine (`build_mo.py`, `mo_engine.py.tmpl`, `retro/generators/mo/`). Kraft Foods left the share
+  on 2007-04-02 and Philip Morris International on 2008-03-31 (Yahoo: cash of $21.909 and $51.06, no factor), so every annual figure carries its basis:
+  the P/E window pairs each day's price as traded with the published EPS of the businesses the share then held, and the growth rules measure each
+  year's change inside one basis. Never mix the bases (62 classes move). GAAP diluted EPS from continuing operations; the reported guide where filed,
+  else the adjusted one; BASE the latest quarter's revenue growth without excise taxes and currency; signals on PM USA's volume, revenues and income,
+  then the company's revenues and operating margin; DURABLE, no live theme. RICH 42, FAIR 41, CHEAP 22. Any MO profile or root model is a 2026
+  analysis, never an input; PM is separate (retro/README.md, "MO").
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in

@@ -1114,6 +1114,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               ebit_m=-9, ebit_prior_m=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1.0, company_growth_pct=-60.0)),
          # </TGT plant>
          # <MO plant>
+         "MO": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="before the open", basis="altria", sales_b=0.002,
+                    sales_pct=-99.0, sales_xc_pct=-99.0, vol_pct=-99.0, cig_pct=-99.0, oci_pct=-99.0, op_margin=-4950.0, op_margin_bp=-499950.0,
+                    next_print="PLANTED", scope_note="PLANTED", xc_note="PLANTED",
+                    raw=dict(nr_m=3, nr_prior_m=201, ex_m=1, ex_prior_m=1, oi_m=-99, oi_prior_m=99, fx_m=0, cig_nr_m=2, cig_nr_prior_m=101,
+                             cig_ex_m=1, cig_ex_prior_m=1, cig_oci_m=1, cig_oci_prior_m=100, vol_b=1, vol_prior_b=100, vol_stated_pct=-99.0,
+                             eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </MO plant>
          # <MDLZ plant>
          "MDLZ": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
@@ -1407,6 +1413,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "TGT": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"]),
                # </TGT guide plant>
                # <MO guide plant>
+               "MO": dict(basis="altria", measure="reported", eps_quote="PLANTED", note="PLANTED"),
                # </MO guide plant>
                # <MDLZ guide plant>
                "MDLZ": dict(kind="eps", fy=2099, eps_guide=[0.01, 0.02], note="PLANTED", doc="PLANTED", quote="PLANTED"),
@@ -7205,6 +7212,43 @@ try:
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
     # </TGT firewall block>
     # <MO firewall block>
+    if TICKER == "MO":     # on every basis the shares have traded on: a later filing whose five-year review restates every year, a later Q4
+                           # release for the year after the latest one public before CUTOFF (restating the year before it, and a year on
+                           # another basis), later guides of both measures for every guided year and the cutoff's year and the next, a
+                           # later dividend; a later spin-off, deal and distorted one-off test (MO 2008-2009)
+        bases = ("with_kraft", "with_pmi", "altria")
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff and x["kind"] == "vintage"), key=lambda x: x["published"])
+        ys = sorted({y for x in f["history_vintages"] for y in x["eps_normalized"]} | {"2099"})
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later]
+        for b_ in bases:
+            f["history_vintages"].append({**copy.deepcopy(v0), "published": later, "source": last["source"], "kind": "vintage", "basis": b_,
+                                          "fy_label": "FY99", "doc": "PLANTED", "eps_normalized": {y: 0.01 for y in ys},
+                                          "revenue_usd_b": {y: 0.01 for y in ys}, "diluted_shares_m": {y: 1.0 for y in ys},
+                                          "op_margin": {y: -99.0 for y in ys}, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED",
+                                          "business_quote": "PLANTED", "competition_quote": "PLANTED", "litigation_quote": "PLANTED",
+                                          "regulation_quote": "PLANTED", "check_pretax_margin": -50.0, "tax_rate": 0.99, "fcf_b": 999.0,
+                                          "fcf_label": "PLANTED", "prev_fy_op_margin": -99.0, "prev_fy_sales_growth": -99.0})
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        fig = {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0}
+        for k_, b_ in enumerate(bases):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, basis=b_, published=(dt.date.fromisoformat(later) + dt.timedelta(days=k_)).isoformat(),
+                      fy_actual={"fy": y0 + 1, "fy_label": "FY99", "basis": b_, **fig, "restates": {str(y0): fig}, "op_margin": -99.0,
+                                 "sales_growth": -99.0, "pretax_margin": -50.0, "tax_rate": 0.99,
+                                 "other_basis": {"basis": bases[k_ - 1], "eps_normalized": {str(y0): 0.01, str(y0 + 1): 0.01}, "row": "PLANTED",
+                                                 "revenue_usd_b": {str(y0): 0.01, str(y0 + 1): 0.01}, "revenue_note": "PLANTED"}})
+            f["prints"].append(q4)
+            f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "basis": b_, "kind": "declared", "quote": "PLANTED"})
+            for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+                for m_ in ("adjusted", "reported"):
+                    f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "fy": y, "basis": b_, "measure": m_,
+                                        "eps_guide": [0.01, 0.02], "eps_quote": "PLANTED", "note": "PLANTED"})
+        f["distributions"].append({"published": later, "effective": later, "source": last["source"], "name": "PLANTED", "basis_before": "altria",
+                                   "basis_after": "with_kraft", "quote": "PLANTED", "yahoo_cash": 99.0, "last_day_with": "PLANTED"})
+        for k_ in ("agreed", "completed"):
+            f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "kind": k_, "quote": "PLANTED"})
+        f["one_off_tests"].append({"fy": 2003, "basis": "altria", "published": later, "source": last["source"], "listed_items_m": 99.0,
+                                   "earnings_m": 1.0, "benefit": False, "distorted": True, "words": "PLANTED"})
     # </MO firewall block>
     # <MDLZ firewall block>
     if TICKER == "MDLZ":   # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every fiscal
