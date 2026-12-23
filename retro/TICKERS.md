@@ -5368,6 +5368,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   which refranchising lowers. Signals: comparable sales, Company-operated margin, revenue and Systemwide sales growth excluding currency, operating margin. The monthly sales releases (8-K) are neither prints
   nor signals; three that speak of a quarter's earnings are shown as text. DURABLE, risk 2, no live theme. The split of 1999-03-08 precedes every per-share source, so nothing is restated.
   CHEAP 81, FAIR 20, RICH 4: RICH only in January 2008, while 2006's $2.30 was the anchor. Details, sensitivities and notes for 2010-2013: retro/README.md, "MCD".
+  **2010-2013** (209 dates, none refused; `gen_mcd_2010.py`): EPS as reported in every new year ($4.11, $4.58, $5.27, $5.36), because no filing prints a figure without the listed items; still no guide in
+  numbers; three outlook sentences on results as a whole are text; CLOUD is out of scope. RICH 130, FAIR 48, CHEAP 31. Every date from 2012-07-24 is RICH, while 25 dates of 2013 are BUY on the legacy tier: the
+  FY2012 10-K drops 2002, so BEAR turns flat. Last year's EPS as the anchor lifts the P/E of a growing company (47 classes). Details: retro/README.md, "MCD 2010-2013".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
   ABNB (in progress)
