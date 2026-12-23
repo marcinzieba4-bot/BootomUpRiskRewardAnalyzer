@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""How far each CMG judgement call moves the classes: rebuild the dates with one encoding changed (in memory, into a scratch folder)
+and classify offline with retro_tool's own classifier. No outcome is read.
+
+    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31
+
+PART of PARTS (1 2, then 2 2) runs a share of the list, so that no run is long.
+"""
+import collections, contextlib, copy, functools, io, json, multiprocessing, os, runpy, shutil, sys, types
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+OUT = sys.argv[1]
+sys.path.insert(0, os.path.join(REPO, "retro"))
+import build_cmg as B  # noqa: E402
+import retro_tool as T  # noqa: E402
+from build_acn import load_series, weekly_dates  # noqa: E402
+
+T.chart = functools.lru_cache(None)(T.chart)          # a pure function, cached for speed
+
+START, END = sys.argv[2:4] if len(sys.argv) > 3 else ("2008-01-01", "2009-12-31")
+facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+engine0 = open(B.ENGINE, encoding="utf-8").read()
+raw, spx = load_series("CMG"), load_series("^GSPC")
+dates = weekly_dates(START, END, sorted(raw), facts0["prints"])
+tax = T.load_taxonomy()
+SRC = open(B.__file__, encoding="utf-8").read()
+
+
+def module(*pairs):
+    """A copy of build_cmg with passages of its source replaced (the module on disk is untouched)."""
+    src = SRC
+    for a, b in pairs:
+        assert src.count(a) == 1, a
+        src = src.replace(a, b)
+    m = types.ModuleType("variant")
+    m.__file__ = B.__file__
+    exec(compile(src, B.__file__, "exec"), m.__dict__)
+    return m
+
+
+def eps(f, table):       # {year: EPS} in every vintage that holds the year, and in a Q4 release's year
+    for v in f["history_vintages"]:
+        for y, e in table.items():
+            if y in v["eps_normalized"]:
+                v["eps_normalized"][y] = e
+    for p in f["prints"]:
+        a = p.get("fy_actual")
+        if a and str(a["fy"]) in table:
+            a["eps_normalized"] = table[str(a["fy"])]
+
+
+def from_2005(f):        # the history without 2004, the first year after the losses
+    for v in f["history_vintages"]:
+        for k in ("eps_normalized", "revenue_usd_m", "diluted_shares_m"):
+            v[k].pop("2004")
+        v["eps_first_excluded"]["2004"] = 0.24
+
+
+def shares(f, table):
+    for v in f["history_vintages"]:
+        v["diluted_shares_m"].update({y: x for y, x in table.items() if y in v["diluted_shares_m"]})
+
+
+FWD = 'fwd = [latest["revenue_pct"]] * 2'
+NOW = "    eps_now = eps_hist[last_fy]\n"
+WIN = 'window = [d for d in days if d > minus_years(as_of, 10) and d >= h["listing"]]'
+BB = "BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))"
+XB = '    "XBULL": max(_cagr(EPS_NORM[y - 2], EPS_NORM[y], 2) for y in _FY[2:] if y - 2 in EPS_NORM),'
+XB0 = '    "XBULL": max([_cagr(EPS_NORM[y - 2], EPS_NORM[y], 2) for y in _FY[2:] if y - 2 in EPS_NORM] or [0]),'
+SCORE = "def score_signal(val, base_f, bull_f, xbull_f, hib):\n"
+V = [("base", None, None, None),
+     ("2005 as reported ($1.43)", lambda f: eps(f, {"2005": 1.43}), None, None),
+     ("2005 excluded", lambda f: [v["eps_normalized"].pop("2005") for v in f["history_vintages"]],
+      ('revenue_usd_m=trim(h["revenue_usd_m"])', 'revenue_usd_m=h["revenue_usd_m"]'),
+      (("min(0.0, min(EPS_YOY))", "min(0.0, min(EPS_YOY or [0]))"), ("for y in _FY[2:] if y - 2", "for y in _FY[1:] if y - 2"))),
+     ("2004 taxed at 2005's 42.6% rate ($0.14)", lambda f: eps(f, {"2004": 0.14}), None, None),
+     ("the history from 2005, without 2004", from_2005, None, (XB, XB0)),
+     ("the last four quarters' EPS as current-year EPS", None, (NOW, '    eps_now = {2: 1.93, 3: 2.13}.get(len(public)) or round(sum(p["eps_q"] for p in public[-4:]), 2)\n'), None),
+     ("current-year EPS at the long-term words' 25% on the last full year", None, (NOW, "    eps_now = round(eps_hist[last_fy] * 1.25, 2)\n"), None),
+     ("no net share issuance in BASE", None, None, (BB, "BUYBACK           = 0.0")),
+     ("net share issuance from 2006, after the listing", lambda f: shares(f, {"2004": 32.465, "2005": 32.465}), None, None),
+     ("BASE growth 3 points lower", None, (FWD, 'fwd = [round(latest["revenue_pct"] - 3, 1)] * 2'), None),
+     ("BASE growth 3 points higher", None, (FWD, 'fwd = [round(latest["revenue_pct"] + 3, 1)] * 2'), None),
+     ("a one-year P/E window", None, (WIN, 'window = [d for d in days if d > minus_years(as_of, 1) and d >= h["listing"]]'), None),
+     ("the P/E window without the first six months of trading", None, (WIN, 'window = [d for d in days if d >= "2006-07-26"]'), None),
+     ("rule T on 2002-2006, without the prospectus's 2001", None, None,
+      (('-60.0, 90.0, 230.0, 540.0', '0.0, 120.0, 240.0, 540.0'), ('11.0, 31.0, 52.0, 94.0', '13.0, 31.0, 49.0, 56.0'), ('20.0, 260.0, 500.0, 1160.0', '140.0, 260.0, 380.0, 1020.0')))]
+for lab, n in (("BEAR", 1), ("XBULL", 4)):
+    V.append((f"every data signal at {lab}", None, None, (SCORE, SCORE + f"    if xbull_f != 4.0:\n        return {n}\n")))
+
+if len(sys.argv) > 5:
+    part, parts = int(sys.argv[4]), int(sys.argv[5])
+    V = [V[0]] + V[1:][part - 1::parts]
+
+
+def task(t):
+    """One variant over every fourth date: {date: (model text, class, tier, gap)}; a model equal to the base's is not run again."""
+    k, part, base = t
+    name, ff, mm, ee = V[k]
+    f = copy.deepcopy(facts0)
+    if ff:
+        ff(f)
+    mod, eng = module(*(mm if isinstance(mm[0], tuple) else (mm,))) if mm else B, engine0
+    for x, y in ((ee if isinstance(ee[0], tuple) else (ee,)) if ee else ()):
+        assert eng.count(x) == 1, x
+        eng = eng.replace(x, y)
+    out, res = os.path.join(OUT, f"v{k}_{part}"), {}
+    shutil.rmtree(out, ignore_errors=True)
+    for d in dates[part::4]:
+        with contextlib.redirect_stdout(io.StringIO()):
+            mod.build(d, f, raw, spx, eng, out)
+        path = os.path.join(out, d, "model.py")
+        txt = open(path, encoding="utf-8").read()
+        if base and base[d][0] == txt:
+            res[d] = base[d]
+            continue
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            g = runpy.run_path(path, run_name="__retro__")
+        q = T.retro_classify(dict(g["RESULT"], report=buf.getvalue()), g["PIT_PROFILE"], tax)
+        res[d] = (txt, q["price_state"], g["RESULT"]["signal_short"], g["RESULT"]["adj_gap"])
+    shutil.rmtree(out)
+    return k, res
+
+
+if __name__ == "__main__":
+    R = [{} for _ in V]
+    with multiprocessing.get_context("fork").Pool(4) as pool:
+        for _, x in pool.imap_unordered(task, [(0, i, None) for i in range(4)]):
+            R[0].update(x)
+        for k, x in pool.imap_unordered(task, [(k, i, {d: R[0][d] for d in dates[i::4]}) for k in range(1, len(V)) for i in range(4)]):
+            R[k].update(x)
+    R = [{d: r[d][1:] for d in dates} for r in R]
+    b = R[0]
+    print("base:", dict(collections.Counter(x[0] for x in b.values())), dict(collections.Counter(x[1] for x in b.values())))
+    for (name, *_), r in list(zip(V, R))[1:]:
+        ch = [d for d in dates if r[d][0] != b[d][0]]
+        mv = dict(collections.Counter(f"{b[d][0]}->{r[d][0]}" for d in ch))
+        print(f"{name}: {len(ch)} classes, {sum(r[d][1] != b[d][1] for d in dates)} tiers {mv}" + (f" {ch[0]}..{ch[-1]}" if ch else ""))

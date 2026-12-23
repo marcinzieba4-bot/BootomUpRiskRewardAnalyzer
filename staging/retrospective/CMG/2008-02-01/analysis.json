@@ -1,0 +1,198 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CMG",
+ "company": "Chipotle Mexican Grill, Inc.",
+ "as_of": "2008-02-01",
+ "price_date": "2008-02-01",
+ "price": 123.05,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals with Chipotle's rule-T thresholds; calendar fiscal years; the P/E window runs from the listing",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A restaurant company (the FY2006 10-K: 'People outside our company tend to categorize us as a “fast casual” concept') whose regions 'report into a single segment'. 'The fast-casual segment of the restaurant industry is highly competitive and fragmented.' 'fast-casual restaurants compete against other segments of the restaurant industry, including quick-service restaurants and casual dining restaurants'. Its risk factors: 'Our success depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A restaurant company (the FY2006 10-K: 'People outside our company tend to categorize us as a “fast casual” concept') whose regions 'report into a single segment'. 'The fast-casual segment of the restaurant industry is highly competitive and fragmented.' 'fast-casual restaurants compete against other segments of the restaurant industry, including quick-service restaurants and casual dining restaurants'. Its risk factors: 'Our success depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.19x; +124% to EPP floor; model-vs-market gap -0.10; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.19,
+  "ratio_b_fmt": "0.19x",
+  "epp": 55.04,
+  "epp_gap_pct": 123.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.85,
+  "sca": 0.068,
+  "adj_composite": 1.718,
+  "market_composite": 1.82,
+  "adj_gap": -0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -26.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.28,
+    "pe": 39.1,
+    "price": 50,
+    "desc": "Flat EPS (worst year FY04-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.98,
+    "pe": 47.7,
+    "price": 94,
+    "desc": "EPS +24.3%/yr (Q3 revenue less net share issuance); P/E at its 2.0-yr median"
+   },
+   "BULL": {
+    "eps": 6.83,
+    "pe": 74.5,
+    "price": 509,
+    "desc": "EPS +130.9%/yr (FY04-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.83,
+    "pe": 98.4,
+    "price": 672,
+    "desc": "EPS +130.9%/yr (best 2-yr run FY04-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 123.6,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": 123.6,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 123.6,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 123.6,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 123.6,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 123.6,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 109.0,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 123.6,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CMG (retrospective, 2008-02-01) ◉ BUY — Ratio B 0.19x (59.4% downside to Bear $50 / +313.7% upside to Bull $509) | Adj composite 1.72 vs market 1.82: gap -0.10 [FAIRLY VALUED] | +124% above the EPP floor $55 (43x FY07E $1.28) | Conservative 2-yr case: -26.9% total (-13.5%/yr) | At 96.1x FY07E the 15% hurdle price $163 sits between the BASE and BULL cases; comparable restaurant sales +12.4% in Q3 2007, forward revenue +35.6% (no FY07 revenue guide in numbers, Q3 2007 revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CG3",
+   "published": "2007-02-16",
+   "title": "Chipotle Q4 2006 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312507033032/0001193125-07-033032-index.htm",
+   "supports": "2005 diluted EPS without the reversal of the tax valuation allowance ($0.66)",
+   "filed": "accepted 2007-02-15 16:07 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG4",
+   "published": "2007-02-23",
+   "title": "Chipotle FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312507038325/0001193125-07-038325-index.htm",
+   "supports": "five-year selected data, 2002-2006; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2007-02-23 15:46 ET (during market hours)"
+  },
+  {
+   "id": "CG5",
+   "published": "2007-08-01",
+   "title": "Chipotle Q2 2007 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312507166748/0001193125-07-166748-index.htm",
+   "supports": "Q2 2007 results",
+   "filed": "accepted 2007-07-31 16:38 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG6",
+   "published": "2007-10-31",
+   "title": "Chipotle Q3 2007 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312507229741/0001193125-07-229741-index.htm",
+   "supports": "Q3 2007 results; outlook for 2007 and 2008",
+   "filed": "accepted 2007-10-30 17:14 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG0",
+   "published": "2008-02-01",
+   "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CMG/history",
+   "supports": "close $123.05 as traded on AS_OF, 52-week range, realized vol, beta, the 2.0-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
