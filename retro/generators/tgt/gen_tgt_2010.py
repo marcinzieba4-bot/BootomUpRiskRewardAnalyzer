@@ -371,7 +371,7 @@ guide("TG67", 2010, "release of January 13, 2011 on the Zellers leases", ["it ha
       "interests in up to 220 sites", "resulting in dilution to earnings prior to store openings followed by accretion to earnings in the first full year of store operations",
       "it intends to actively pursue the sale of its credit card receivables portfolio"],
       new=("0001104659-11-001371", f"{NAME} release on the Zellers leases in Canada {S99}", "C$1.825 billion for up to 220 leasehold interests in Canada; the intended sale of the credit card receivables"),
-      fy_words="fourth-quarter EPS of $1.40 'a reasonable estimate' (January 6, 2011); up to 220 Canadian sites bought for C$1.825 billion, 'resulting in dilution to earnings prior to store openings'; a sale of "
+      fy_words="fourth-quarter EPS of $1.40 'a reasonable estimate' (January 6, 2011); up to 220 store leases in Canada to be bought for C$1.825 billion, 'resulting in dilution to earnings prior to store openings'; a sale of "
       "the credit card receivables to be pursued")
 guide("TG41", 2011, "FY2010 10-K", ["we expect that comparable-store sales will increase in the 4 to 5 percent range in 2011", "In 2011 we expect to produce a full-year EBIT margin rate consistent with 2010",
       "Our direct costs associated with entry into Canada may add expenses equating to an earnings per share (EPS) equivalent in the range of $0.10 for 2011"], pat="10-K__*.rows.txt",
