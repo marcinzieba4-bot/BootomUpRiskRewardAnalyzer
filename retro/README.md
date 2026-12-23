@@ -44660,6 +44660,28 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
 
+### WMB December 2026 (2026-12-04 to 2026-12-18)
+
+The owner asked for WMB again on 2026-12-22 (with CVX, PSX, COP, SLB and DVN). The series already ran from 2008-01-04 to 2026-11-27, so the coordinating session only added the three
+weeks to the last complete one: 991 dates in all. **No new fact.** EDGAR's index for CIK 107263 (read 2026-12-23) lists no 8-K, 10-Q or 10-K after the last built date: from 2026-11-20 to
+2026-12-18 only Forms 3/A, 4 and 144. So `retro/facts/WMB.json`, the generators, the builder and the engine template are unchanged, and the three models differ from 2026-11-27's only in the
+prices and what follows from them.
+
+```bash
+python3 retro/build_wmb.py --weekly 2026-11-30 2026-12-18                                         # 2026-12-04, 12-11, 12-18
+python3 retro/generators/wmb/controls_wmb.py --from 2026-07-01 --to 2026-12-18 --start 2026-07-01 --end 2026-12-18
+python3 retro/tools/firewall.py 2026-12-19 WMB
+```
+
+| Date | Close | Class | Tier |
+|---|---|---|---|
+| 2026-12-04 | $73.10 | RICH | WATCHLIST |
+| 2026-12-11 | $68.64 | FAIR | ACCUMULATE |
+| 2026-12-18 | $72.11 | RICH | WATCHLIST |
+
+`retro_tool run` passes on the three dates without a warning. Controls: 4, none changes a date before its publication; the Q3 2026 print and guide reach the three new dates. Leak scan: no hit on
+them. Judgement calls: none new; those of "WMB 2022-2026" carry on (the guided $2.35 with the pending Momentum acquisition among them).
+
 ## IBM (International Business Machines Corporation): the fifty-seventh ticker, in staging, 2008-2009
 
 The IBM series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

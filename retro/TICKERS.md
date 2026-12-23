@@ -1599,7 +1599,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   excluded 20, a five-year window 17; a first-draft forward reference (a segment rename named in the 2022-2024 prints' notes) was caught by
   `forward_refs.py` and fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "SYK 2022-2026").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-11-27 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-12-18 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1680,7 +1680,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   only); Gulf of America, Power Innovation, Transmission, Power & Gulf and Momentum Midstream join the anachronism list; CHEAP 141, FAIR 78,
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
-  "WMB 2022-2026").
+  "WMB 2022-2026"). Three weeks were added on 2026-12-23 (2026-12-04 RICH, 12-11 FAIR, 12-18 RICH) without a new fact: no 8-K, 10-Q or 10-K
+  after 2026-11-20 (README, "WMB December 2026").
   IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-02): the WMB machinery (`build_ibm.py`,
   `ibm_engine.py.tmpl`, `retro/generators/ibm/`); Yahoo's 1999 two-for-one split falls inside the ten-year window, every per-share fact
