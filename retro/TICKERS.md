@@ -4926,7 +4926,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CL (in progress)
 <!-- CL notes end -->
 <!-- KHC notes start -->
-  KHC (in progress)
+  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2017-12-29, 46 dates): the stock lists on 2015-07-06. 392 dates before it
+  have no share, and 84 after it no full year of positive EPS (2014 and 2015 are losses; pro forma and predecessor figures unused). The Q4 2016
+  release prints the first, $2.81. EPS is GAAP (Adjusted EPS removes restructuring and hedge marks, which recur); the history and the P/E window start with
+  2016, so BULL and XBULL take BASE's rate (the bounds rule). No guide in numbers: BASE is the quarter's stated growth less currency, and EPS stays 2016's.
+  Signals: volume/mix, price, organic growth, gross and operating margin (rule T on two years). ECOMMERCE on the watch list from the FY2016 10-K.
+  RICH 46 of 46, but the pro forma 2015 EPS would make them CHEAP: that one call decides the range. `sens_khc.py` measures each call.
+  Next (2018-2021): the Q4 2017 release (8-K of 2018-02-16), FY2017's one-off tests (tax law), two share counts for a buyback, EV's and CRYPTO's readings.
 <!-- KHC notes end -->
 <!-- TGT notes start -->
   TGT (in progress)
