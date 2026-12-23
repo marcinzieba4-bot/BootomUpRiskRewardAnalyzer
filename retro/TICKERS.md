@@ -5555,6 +5555,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   operations (FY2011 $2.80); FY2013's $2.39 excluded, distorted by $3.11 of dividend equivalents, and the guide of 2013-08-06 set aside by the same test (FY2012's $5.97 stands on 14 dates); special dividends of $12.85 and $22.00
   as text; CLOUD out of scope. RICH 150, CHEAP 37, FAIR 22: the CHEAP dates (2011-11-18 to 2012-11-09) rest on sales guides that include purchases (none stays CHEAP on organic growth); adjusted EPS throughout moves 77 classes.
   A later range adds a generator file the same way, lets the builder take FY2013 as a gap once FY2014 joins, and tests each year and guide for dividend equivalents.
+  **2014-2017** (2014-01-03 to 2017-12-29, 209 dates, none refused; `gen_tdg_2014.py`, README "TDG 2014-2017"): FY2014's $3.16 fails the one-off test too ($2.22 of dividend equivalents, $1.58 of refinancing costs), and FY2013 and FY2014
+  stay a gap once FY2015 joins (the NKE, XOM and PFE 2023 rule; the ACN FY02 reading would move 101 classes); the guide of 2014-08-05 set aside (14 dates on $5.97); FY2017 $8.45 from continuing operations; FY2007 leaves
+  with FY2017 (ten-year cut); special dividends of $25.00, $24.00 and $22.00 as text; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 171, FAIR 37, CHEAP 1; adjusted EPS throughout moves 44 classes.
+  A later range tests FY2018 for Tax Act benefits first.
 <!-- TDG notes end -->
 <!-- PH notes start -->
   PH (in progress)
