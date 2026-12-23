@@ -4940,6 +4940,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   else the adjusted one; BASE the latest quarter's revenue growth without excise taxes and currency; signals on PM USA's volume, revenues and income,
   then the company's revenues and operating margin; DURABLE, no live theme. RICH 42, FAIR 41, CHEAP 22. Any MO profile or root model is a 2026
   analysis, never an input; PM is separate (retro/README.md, "MO").
+  **2010-2013** (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_mo_2010.py`) keeps every rule: reported ranges, new ones in 8-Ks from their own
+  day, the $490M leveraged lease charge of Q2 2011 left out of BASE's growth only, smokeable products in place of cigarettes in two signals from the
+  Q1 2012 print, CLOUD out of scope. RICH 187, FAIR 22. The like-for-like bases decide every class (all CHEAP on mixed bases): keep them.
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (in progress)
