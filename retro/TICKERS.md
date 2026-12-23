@@ -5548,6 +5548,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   next quarter's range. Operating margin ranges give a guided step against the base each was given on. The monthly order 8-Ks are display only.
   Signals: underlying sales, EPS, net sales, operating margin and pre-tax margin. DURABLE: no 10-K read says "cyclical". Classes: CHEAP 78, RICH 24, FAIR 3.
   Generator `retro/generators/emr/gen_emr.py`, builder `retro/build_emr.py`; details and what to watch for in the next range are in `retro/README.md`, "EMR".
+  2010-2013 (`gen_emr_2010.py`): 209 more dates, 2010-01-08 to 2013-12-31, none refused; CHEAP 97, RICH 74, FAIR 38. 2009 is recast in November 2010 (the motors businesses leave).
+  2012 ($3.39) and 2013 ($3.54) are the company's figures without goodwill impairments and a tax on repatriated cash; pre-tax margins of the charged periods are taken before the impairment.
+  The FY2013 margin guide is an EBIT margin. FY2010's reported-EPS range of 2010-09-09 and the reported-sales range for Q1 FY12 are not used. CLOUD is read on each 10-K: it does not apply.
 <!-- EMR notes end -->
 <!-- TDG notes start -->
   TDG (in progress)
