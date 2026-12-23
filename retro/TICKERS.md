@@ -5544,7 +5544,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   EMR (in progress)
 <!-- EMR notes end -->
 <!-- TDG notes start -->
-  TDG (in progress)
+  TDG (TransDigm Group Incorporated, NYSE: TDG, CIK 1260221), the hundred-and-fifty-fourth ticker, sits in `staging/retrospective/TDG` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch on the HON machinery with AVGO's listing and short-history rules (`build_tdg.py`, `tdg_engine.py.tmpl`, `retro/generators/tdg/`). Listed 2006-03-15, no split; fiscal years end on 30 September.
+  EPS is GAAP diluted: the company's adjusted EPS also removes stock-based compensation. FY2006 is excluded (refinancing costs above its net income), so history and window start with FY2007 ($1.83, $2.65,
+  $3.23). Anchor: the GAAP EPS guide's midpoint; BASE: the fiscal-year net sales guide in dollars; no margin step from the dollar EBITDA guide. The $7.65 special dividend of October 2009 is text, not a rate.
+  Signals: organic and total net sales, the EBITDA As Defined and gross margins, net interest as a share of net sales; rule T over FY2002-FY2007 (organic FY2004-FY2007). CYCLICAL; no theme in scope; seven
+  later names join the anachronism list. CHEAP 94, FAIR 4, RICH 7 (from 2009-11-20, when the FY2010 guide of $2.38 replaces $3.21); adjusted EPS throughout moves 7 classes, no EPS guide 41. A later range
+  starts with the amended FY2009 filings of February 2010 (read them first: never an input before their date) and the Q1 FY10 release. Any TDG profile in the repository is a 2026 analysis, never an input.
 <!-- TDG notes end -->
 <!-- PH notes start -->
   PH (in progress)

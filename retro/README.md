@@ -99746,7 +99746,7 @@ for c in 2008-01-11 2008-02-08 2008-05-06 2008-08-05 2008-11-20 2008-11-25 2009-
 
 **Filings read** (CIK 1260221; sources `TD1`-`TD23`), in scripted excerpts: the prospectus of March 2006 (selected data, the combined FY2003 column, the sales sentences); the
 releases of Q2 FY06 to Q4 FY09, each from Q3 FY07 a print; the selected data, statements of income, EPS note, quarterly table, price table, dividend, risk and sales passages of the
-FY2006 to FY2009 10-Ks; and every other 8-K of 2008-2009, searched for guides. The two investor presentations (June and July 2008) only repeat the midpoints of the May 2008 guide. **Not read:** the
+FY2006 to FY2009 10-Ks; and every other 8-K of 2008-2009, searched for guides. The two investor presentations (June and July 2008) repeat the midpoints of the May 2008 guide; June's option-plan slide also shows EPS for 2008 to 2013 as inputs to a dilution estimate, not as a guide, so it is not used. **Not read:** the
 rest of the 10-Ks, the 10-Qs beyond their organic-sales sentences, the proxy statements and the conference calls (not filed). The company amended its FY2009 10-K and 10-Qs in
 February 2010, after the last date: listed in EDGAR's index, not opened, and never an input here.
 
@@ -99831,7 +99831,8 @@ How far each call moves the classes (`sens_tdg.py`; no outcome consulted):
 FY2007 guide and the FY2007 year in the Q4 release, superseded before the first date). `leak_scan`: 0 hits in 25,958 pairs, positive control 105 of 105. `forward_refs`: 6 hits, read: three quotations and three guided years. `selftext`: 0 misses in 413 tokens.
 Models of each vintage were read by eye.
 
-FIREWALL_RESULT
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 13 cutoffs 0 files changed and 0 models hold planted text: 1, 5, 18, 31, 46, 47, 57, 70,
+83, 92, 98, 99 and 105 models before each. Positive controls: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and leave 2008-05-30 unchanged, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only TDG's entries; no shared code changes.
 
