@@ -1332,6 +1332,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <EMR plant>
          # </EMR plant>
          # <TDG plant>
+         "TDG": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_m=1.0, sales_pct=-60.0, organic_pct=-60.0,
+                     organic_quote="PLANTED", ebitda_m=-50.0, ebitda_bp=-10000.0, gm=-50.0, gm_bp=-10000.0, int_share=99.0, int_bp=9800.0, eps_q=0.01,
+                     eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", margin_note="PLANTED", cash_note="PLANTED", eps_note="PLANTED",
+                     outlook_quote="PLANTED", next_print="PLANTED", rows={"PLANTED": "PLANTED"},
+                     raw=dict(sales_k=1000, sales_prior_k=2500, ebitda_k=-500, ebitda_prior_k=1250, gp_k=-500, gp_prior_k=1250, int_k=990, int_prior_k=25,
+                              eps_q=0.01, eps_q_prior=9.99, dil_sh_k=1000)),
          # </TDG plant>
          # <PH plant>
          # </PH plant>
@@ -8478,6 +8484,27 @@ try:
     # <EMR firewall block>
     # </EMR firewall block>
     # <TDG firewall block>
+    if TICKER == "TDG":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF; a later vintage whose
+                           # every text and figure the models quote is planted; a later guide with every field for every year guided before CUTOFF,
+                           # the cutoff's year and the next two; a later capital event (TDG 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.001, "diluted_shares_m": 1.0,
+                             "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99,
+                             "tax_note": "PLANTED", "sales_growth": -60.0, "normalization_note": "PLANTED"}
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_sales_growth=-60.0,
+                 dividend_annual=9.99, dividend_note="PLANTED", fcf_m=-99.0, fcf_label="PLANTED", fcf_note="PLANTED", debt_text="PLANTED",
+                 groups=[["PLANTED", 1]], groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", why="PLANTED",
+                 pe_window_start="2099-01-01", kind="DURABLE", eps_first_excluded={"2097": "PLANTED"},
+                 eps_normalized={**v["eps_normalized"], "2099": 0.01}, revenue_usd_b={**v["revenue_usd_b"], "2099": 0.001},
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
+        y0 = int(cutoff[:4])
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0, y0 + 1, y0 + 2}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "eps_guide": [0.01, 0.02],
+                                "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.001, 0.002], "display": "PLANTED", "adj_eps_guide": [0.01, 0.02]})
+        f["capital"].append({"published": later, "filed": "PLANTED", "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
     # </TDG firewall block>
     # <PH firewall block>
     # </PH firewall block>
