@@ -4929,7 +4929,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   KHC (in progress)
 <!-- KHC notes end -->
 <!-- TGT notes start -->
-  TGT (in progress)
+  TGT (Target Corporation, NYSE: TGT, CIK 27419), the hundred-and-twenty-ninth ticker, sits in `staging/retrospective/TGT` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused). Its builder is `retro/build_tgt.py` (the WMT builder with LOW's fiscal calendar), its sheet comes from `retro/generators/tgt/gen_tgt.py`. Total
+  revenues, credit card revenue included, are the growth line; gross margin is on retail sales; the operating margin is EBIT on total revenues. Monthly sales releases
+  are text only. EPS is on continuing operations from fiscal 2000; 1997-1999 are before unusual items and include Marshall Field's and Mervyn's, a seam that sets BEAR
+  (-16.5%/yr) on every date. $3.60 stands for fiscal 2007 and the 10-K's 8-9% sales growth for fiscal 2008, words notwithstanding; otherwise the last full
+  year's EPS and the latest quarter's revenue growth. CHEAP and BUY on all 105 dates; no encoding choice moves a class, a five-year P/E window moves 34. Next: Q4
+  FY09 and the FY2009 10-K (its 10-K/A too), when the seam leaves. Outcomes and FINDINGS.md are hindsight only.
 <!-- TGT notes end -->
 <!-- MO notes start -->
   MO (in progress)
