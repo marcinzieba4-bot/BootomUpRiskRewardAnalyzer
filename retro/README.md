@@ -83455,7 +83455,12 @@ Controls and checks (before any outcome):
   for the years they cover. **Self-text scan:** 0 misses in 472 tokens.
 - **By eye:** models of each vintage were read for sentences about later filings; the rule name with a later year in it was reworded.
 - **Regression:** no shared code is changed; `firewall.py` gains DVN's entries and `taxonomy_eras.json` the three terms.
-- **Firewall:** to be run after this section is committed and before any outcome.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  15 cutoffs above (0 to 105 dates each), 0 files changed and no planted text. The plants: a print with absurd figures, notes and
+  full-year actuals, two later Q4 prints (one excluding its year), a later vintage with every text and figure planted and the other
+  kind, later forecasts for every guided year, later dividend records, a later split, distribution, name and listing, and prices from the
+  cutoff multiplied by 10. Positive controls: a planted print dated 2008-06-03 reaches 2008-06-06 and not 2008-05-30, and one whose source
+  is published after AS_OF is refused.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH on 77 dates, CHEAP on 26, FAIR on 2;** tiers AVOID 37, WATCHLIST 10, ACCUMULATE 15, BUY 43. All eight robustness variants agree with the class on 82
