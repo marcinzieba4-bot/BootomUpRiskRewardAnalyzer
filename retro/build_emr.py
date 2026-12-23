@@ -13,13 +13,17 @@ signals (retro/templates/emr_engine.py.tmpl). For each as-of date the builder
 The method r2 inputs (decided before any EMR model was built; retro/README.md, "EMR"):
   - fiscal year n ends on September 30 of calendar year n; days after it keep the last guided year's EPS until the Q4 release (the rollover rule),
   - EPS: diluted EPS from continuing operations; a year the company published without a one-off item uses that figure (the ACN rule: 2001
-    without the repositioning charge, 2005 without the tax on repatriated earnings, 2012 and 2013 without the goodwill impairments and 2013's
-    tax on repatriated cash; the pre-tax margin of those years and quarters is taken before the impairment). The history and the P/E window run the full ten years,
+    without the repositioning charge, 2005 without the tax on repatriated earnings, 2012 to 2014 without the goodwill impairments and 2013's
+    tax on repatriated cash, 2015 without the divestiture gains, 2017 without the first-year acquisition accounting charges; the pre-tax margin of
+    those years and quarters is taken before the items with a line of their own: raw 'impairment', or raw 'items' for the net of gains and
+    separation costs). The history and the P/E window run the full ten years,
   - each year from the latest filing public on the date that reports it. Between two 10-Ks a filing that prints an earlier year on a new basis
     ('recasts') replaces it from its own date (2007 without the European appliance motor and pump business, May 2008; 2009 without the motors
-    businesses, November 2010), and a Q4 release's full year extends the history until its 10-K,
+    businesses, November 2010; 2015's net sales without Network Power and the motors, drives and power generation businesses, November 2016; the
+    segments of fiscal 2017 for 2016, December 2016), and a Q4 release's full year extends the history until its 10-K,
   - current-year EPS: the midpoint of the latest EPS range for the year (a growth range is converted on the base it names: the UPS and PG
-    rule); no range: the last full year's EPS stands,
+    rule); a range given only with a gain in it is used as published (the MMM and PFE rule: fiscal 2015); a figure for the year just ended,
+    published before its results, is a point (the UPS rule: October 2017); no range: the last full year's EPS stands,
   - BASE growth: a next-quarter underlying sales range where the latest release gives one (method r2's first input), else the fiscal-year
     underlying sales range (without currency and deals: the MMM organic local-currency rule), else the latest quarter's underlying growth,
   - margin step: the latest operating margin range for the year against the base the guide itself names or was given on (the ACN FY19 rule);
@@ -34,6 +38,7 @@ Weekly dates (--weekly START END): one per ISO week, the week's last trading day
 Usage
   python3 retro/build_emr.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_emr.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_emr.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_emr.py 2008-02-06
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EMR/20*/ --no-index
 """
@@ -63,6 +68,8 @@ ENGINE_THRESHOLDS = {"underlying": (-29, -11, 7, 12), "eps": (-40, -15, 10, 26),
 RULE_T_UNITS = {"underlying": 1, "eps": 1, "sales": 1, "op_margin": 10, "pt_margin": 10}
 RAW_KEYS = {k + s for k in ("sales", "cogs", "sga", "pt", "eps") for s in ("", "_prior")} | {"underlying_pct"}
 RAW_OPT = {"impairment", "impairment_prior"}      # a goodwill impairment the release's own EPS leaves out: the pre-tax margin is taken before it
+RAW_ITEMS = {"items", "items_prior"}              # the same for the net charge of several items with lines of their own (a gain is negative)
+COUNT = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "underlying_pct", "underlying_quote",
               "op_margin", "op_margin_bp", "pt_margin", "pt_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "segments_note", "items_note",
               "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "buyback_note", "outlook", "next_print", "fy_actual"}
@@ -72,7 +79,7 @@ FYA_OPT = {"eps_gaap", "eps_basis"}               # the reported EPS beside the 
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_note", "underlying", "reported", "op_margin", "op_margin_base",
               "q_underlying", "margin_words", "margin_name", "eps_words"}
 RECAST_KEYS = {"published", "source", "fy", "note", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "vintage"}
-RECAST_VINTAGE_KEYS = {"prev_fy_sales_growth", "prev_fy_op_margin", "prev_fy_pretax_margin", "prev_fy_pretax_margin_note", "tax_rate", "tax_note",
+RECAST_VINTAGE_KEYS = {"business_line", "prev_fy_sales_growth", "prev_fy_op_margin", "prev_fy_pretax_margin", "prev_fy_pretax_margin_note", "tax_rate", "tax_note",
                        "groups", "groups_basis"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "month", "total", "ends"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
@@ -117,7 +124,7 @@ def derived(r):
     """A print's growth rates and margins from its raw published figures."""
     m = lambda x, s: x / s * 100
     om, om0 = (m(r["sales" + s] - r["cogs" + s] - r["sga" + s], r["sales" + s]) for s in ("", "_prior"))
-    pm, pm0 = (m(r["pt" + s] + r.get("impairment" + s, 0), r["sales" + s]) for s in ("", "_prior"))
+    pm, pm0 = (m(r["pt" + s] + r.get("impairment" + s, 0) + r.get("items" + s, 0), r["sales" + s]) for s in ("", "_prior"))
     assert r["eps_prior"] > 0, "a year-ago loss needs its encoding first"
     return {"sales_b": round(r["sales"] / 1000, 4), "sales_pct": pct(r["sales_prior"], r["sales"]), "underlying_pct": r["underlying_pct"],
             "op_margin": round(om, 2), "op_margin_bp": round((om - om0) * 100 + 0.0, 1), "pt_margin": round(pm, 2), "pt_margin_bp": round((pm - pm0) * 100 + 0.0, 1),
@@ -126,7 +133,7 @@ def derived(r):
 
 def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
-    assert set(p["raw"]) in (RAW_KEYS, RAW_KEYS | RAW_OPT), (p["quarter"], sorted(set(p["raw"]) ^ RAW_KEYS), "a raw field with no encoding yet")
+    assert set(p["raw"]) in (RAW_KEYS, RAW_KEYS | RAW_OPT, RAW_KEYS | RAW_ITEMS), (p["quarter"], sorted(set(p["raw"]) ^ RAW_KEYS), "a raw field with no encoding yet")
     for k, v in derived(p["raw"]).items():
         assert abs(p[k] - v) < (0.051 if k.endswith("_bp") else 1e-9), (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
@@ -393,7 +400,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter']} underlying sales {latest['underlying_pct']:+g}%")}
-BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} (borrowings less cash and equivalents), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Net {'debt' if latest['net_debt_m'] >= 0 else 'cash'} ${abs(latest['net_debt_m']) / 1000:.2f}B at {latest['net_debt_date']} ({'borrowings less cash and equivalents' if latest['net_debt_m'] >= 0 else 'cash and equivalents less borrowings'}), dividend ${dividend:.2f} a year")}
 ACTIVITY_TEXT   = {R(activity)}
 ORDERS_TEXT     = {R(orders_text)}
 CAPITAL_RETURN  = {R(f"a dividend of ${dividend:.2f} a year; {latest['buyback_note']}")}
@@ -401,7 +408,7 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers an industrial"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = "Five segments sell\\n  to different end markets: the bear needs most of them to fall together."
+KEY_TRIGGER_TAIL     = "{COUNT[len(h["groups"])]} segments sell\\n  to different end markets: the bear needs most of them to fall together."
 CATALYST_3      = {R(f"(3) The {fy_now} outlook — " + (f"EPS {eps_fig} ({ge['doc']})" if ge else "no EPS guide in numbers") + f"; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip('.')}'")}
 CATALYST_4      = {R(f"(4) Capital expenditures — {latest['capex_note']}")}
 '''

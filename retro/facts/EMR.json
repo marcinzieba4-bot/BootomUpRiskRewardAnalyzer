@@ -800,6 +800,461 @@
    "title": "Emerson Electric Co., November 2013 orders (8-K) (accession 0000032604-13-000048)",
    "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000048/a2014novorders8k.htm",
    "supports": "trailing three-month orders (display only)"
+  },
+  "EM53": {
+   "published": "2014-02-04",
+   "filed": "accepted 2014-02-04 06:53 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2014 results (8-K) (accession 0000032604-14-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000006/a2014q1release_8k.htm",
+   "supports": "the Q1 FY2014 print and the FY2014 guide"
+  },
+  "EM54": {
+   "published": "2014-05-06",
+   "filed": "accepted 2014-05-06 06:53 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2014 results (8-K) (accession 0000032604-14-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000021/a2014q2release_8k.htm",
+   "supports": "the Q2 FY2014 print and the FY2014 guide"
+  },
+  "EM55": {
+   "published": "2014-08-05",
+   "filed": "accepted 2014-08-05 06:49 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2014 results (8-K) (accession 0000032604-14-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000032/a2014q3release_8k.htm",
+   "supports": "the Q3 FY2014 print and the FY2014 guide"
+  },
+  "EM56": {
+   "published": "2014-11-04",
+   "filed": "accepted 2014-11-04 06:52 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2014 results (8-K) (accession 0000032604-14-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000042/a2014q4release_8k.htm",
+   "supports": "the Q4 FY2014 print, the FY2014 figures and the FY2015 guide"
+  },
+  "EM57": {
+   "published": "2014-11-19",
+   "filed": "accepted 2014-11-19 14:26 ET, before the close",
+   "title": "Emerson Electric Co., FY2014 Form 10-K (accession 0000032604-14-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000048/emr930201410-k.htm",
+   "supports": "the FY2014 history vintage: FY2010-FY2014; the business and risk sentences; the FY2015 outlook; the $0.47 dividend; a possible sale of the power transmission business"
+  },
+  "EM58": {
+   "published": "2015-02-03",
+   "filed": "accepted 2015-02-03 07:01 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2015 results (8-K) (accession 0000032604-15-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000008/a2015q1release_8k.htm",
+   "supports": "the Q1 FY2015 print and the FY2015 guide; the power transmission sale closed"
+  },
+  "EM59": {
+   "published": "2015-05-05",
+   "filed": "accepted 2015-05-05 06:58 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2015 results (8-K) (accession 0000032604-15-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000022/a2015q2release_8k.htm",
+   "supports": "the Q2 FY2015 print and the FY2015 guide"
+  },
+  "EM60": {
+   "published": "2015-06-30",
+   "filed": "accepted 2015-06-30 06:00 ET, before the open",
+   "title": "Emerson Electric Co., Network Power spin-off plan (8-K) (accession 0000032604-15-000030)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000030/portfoliorepositioning8k.htm",
+   "supports": "the plan to spin off Network Power (display only)"
+  },
+  "EM61": {
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-04 07:00 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2015 results (8-K) (accession 0000032604-15-000034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000034/a2015q3release_8k.htm",
+   "supports": "the Q3 FY2015 print and the FY2015 guide"
+  },
+  "EM62": {
+   "published": "2015-11-03",
+   "filed": "accepted 2015-11-03 06:56 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2015 results (8-K) (accession 0000032604-15-000047)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000047/a2015q4release_8k.htm",
+   "supports": "the Q4 FY2015 print, the FY2015 figures and the FY2016 guide"
+  },
+  "EM63": {
+   "published": "2015-11-19",
+   "filed": "accepted 2015-11-18 17:24 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2015 Form 10-K (accession 0000032604-15-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000051/emr930201510-k.htm",
+   "supports": "the FY2015 history vintage: FY2011-FY2015; the business and risk sentences; the FY2016 outlook; the $0.475 dividend"
+  },
+  "EM64": {
+   "published": "2016-02-02",
+   "filed": "accepted 2016-02-02 07:00 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2016 results (8-K) (accession 0000032604-16-000060)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000060/a2016q1release_8k.htm",
+   "supports": "the Q1 FY2016 print and the FY2016 and Q2 FY2016 guides"
+  },
+  "EM65": {
+   "published": "2016-05-03",
+   "filed": "accepted 2016-05-03 06:48 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2016 results (8-K) (accession 0000032604-16-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000082/a2016q2release_8k.htm",
+   "supports": "the Q2 FY2016 print and the FY2016 and Q3 FY2016 guides"
+  },
+  "EM66": {
+   "published": "2016-08-02",
+   "filed": "accepted 2016-08-02 06:41 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2016 results (8-K) (accession 0000032604-16-000091)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000091/a2016q3release_8k.htm",
+   "supports": "the Q3 FY2016 print and the FY2016 guide; the agreed sales of Network Power and of the motors, drives and power generation businesses"
+  },
+  "EM67": {
+   "published": "2016-08-19",
+   "filed": "accepted 2016-08-18 16:37 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., Valves & Controls purchase agreement (8-K) (accession 0000950138-16-001272)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013816001272/emerson8k_08152016.htm",
+   "supports": "the agreed purchase of Pentair's Valves & Controls business (display only)"
+  },
+  "EM68": {
+   "published": "2016-11-01",
+   "filed": "accepted 2016-11-01 06:47 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2016 results (8-K) (accession 0000032604-16-000101)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000101/a2016q4release_8k.htm",
+   "supports": "the Q4 FY2016 print, the FY2016 figures, FY2015 net sales without the discontinued businesses and the FY2017 guide"
+  },
+  "EM69": {
+   "published": "2016-11-17",
+   "filed": "accepted 2016-11-16 17:15 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2016 Form 10-K (accession 0000032604-16-000105)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000105/emr930201610-k.htm",
+   "supports": "the FY2016 history vintage: FY2012-FY2016; FY2015 EPS without the divestiture gains; the business and risk sentences; the FY2017 outlook; the $0.48 dividend"
+  },
+  "EM70": {
+   "published": "2016-12-01",
+   "filed": "accepted 2016-12-01 09:34 ET, before the close",
+   "title": "Emerson Electric Co., Network Power sale completed (8-K) (accession 0000032604-16-000111)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000111/emersonproforma8-k.htm",
+   "supports": "the completed sale of Network Power (display only)"
+  },
+  "EM71": {
+   "published": "2016-12-19",
+   "filed": "accepted 2016-12-19 09:21 ET, before the open",
+   "title": "Emerson Electric Co., Supplemental historical segment information (8-K) (accession 0000032604-16-000113)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000113/supplementalhistoricalinfo.htm",
+   "supports": "fiscal 2016 sales by the new segments; the recast quarters of fiscal 2015 and 2016"
+  },
+  "EM72": {
+   "published": "2017-02-07",
+   "filed": "accepted 2017-02-07 06:34 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2017 results (8-K) (accession 0000032604-17-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000004/a2017q1release_8k.htm",
+   "supports": "the Q1 FY2017 print and the FY2017 guide"
+  },
+  "EM73": {
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 15:05 ET, before the close",
+   "title": "Emerson Electric Co., Q1 FY2017 Form 10-Q (accession 0000032604-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000007/emr-12312016x10q.htm",
+   "supports": "the completed sale of the motors, drives and power generation businesses (display only)"
+  },
+  "EM74": {
+   "published": "2017-05-01",
+   "filed": "accepted 2017-04-28 16:07 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., Valves & Controls purchase completed (8-K) (accession 0000950138-17-000361)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013817000361/emerson8k_04252017.htm",
+   "supports": "the completed purchase of Valves & Controls (display only)"
+  },
+  "EM75": {
+   "published": "2017-05-02",
+   "filed": "accepted 2017-05-02 06:36 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2017 results (8-K) (accession 0000032604-17-000020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000020/a2017q2release_8k.htm",
+   "supports": "the Q2 FY2017 print and the FY2017 guide"
+  },
+  "EM76": {
+   "published": "2017-08-01",
+   "filed": "accepted 2017-08-01 06:52 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2017 results (8-K) (accession 0000032604-17-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000031/a2017q3release_8k.htm",
+   "supports": "the Q3 FY2017 print and the FY2017 guide"
+  },
+  "EM77": {
+   "published": "2017-10-23",
+   "filed": "accepted 2017-10-23 06:57 ET, before the open",
+   "title": "Emerson Electric Co., Preliminary Q4 FY2017 results (8-K) (accession 0000032604-17-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000040/a2017q4pre_8k.htm",
+   "supports": "the FY2017 EPS before the results"
+  },
+  "EM78": {
+   "published": "2017-11-07",
+   "filed": "accepted 2017-11-07 06:58 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2017 results (8-K) (accession 0000032604-17-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000042/a2017q4release_8k.htm",
+   "supports": "the Q4 FY2017 print, the FY2017 figures and the FY2018 guide"
+  },
+  "EM79": {
+   "published": "2017-11-16",
+   "filed": "accepted 2017-11-16 07:04 ET, before the open",
+   "title": "Emerson Electric Co., Proposal to Rockwell Automation (8-K) (accession 0000950103-17-011227)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095010317011227/dp82953_8k.htm",
+   "supports": "the proposal to buy Rockwell Automation (display only)"
+  },
+  "EM80": {
+   "published": "2017-11-20",
+   "filed": "accepted 2017-11-20 13:57 ET, before the close",
+   "title": "Emerson Electric Co., FY2017 Form 10-K (accession 0000032604-17-000046)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000046/emr-09302017x10xk.htm",
+   "supports": "the FY2017 history vintage: FY2013-FY2017; the business and risk sentences; the FY2018 outlook; the $0.485 dividend"
+  },
+  "EMO63": {
+   "published": "2014-01-22",
+   "filed": "accepted 2014-01-22 06:52 ET, before the open",
+   "title": "Emerson Electric Co., December 2013 orders (8-K) (accession 0000032604-14-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000004/a2014decorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO64": {
+   "published": "2014-02-25",
+   "filed": "accepted 2014-02-25 07:01 ET, before the open",
+   "title": "Emerson Electric Co., January 2014 orders (8-K) (accession 0000032604-14-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000014/a2014janorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO65": {
+   "published": "2014-03-25",
+   "filed": "accepted 2014-03-25 06:59 ET, before the open",
+   "title": "Emerson Electric Co., February 2014 orders (8-K) (accession 0000032604-14-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000016/a2014feborders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO66": {
+   "published": "2014-04-23",
+   "filed": "accepted 2014-04-23 08:44 ET, before the open",
+   "title": "Emerson Electric Co., March 2014 orders (8-K) (accession 0000032604-14-000019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000019/a2014marorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO67": {
+   "published": "2014-05-21",
+   "filed": "accepted 2014-05-21 06:27 ET, before the open",
+   "title": "Emerson Electric Co., April 2014 orders (8-K) (accession 0000032604-14-000026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000026/a2014aprorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO68": {
+   "published": "2014-06-25",
+   "filed": "accepted 2014-06-25 06:53 ET, before the open",
+   "title": "Emerson Electric Co., May 2014 orders (8-K) (accession 0000032604-14-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000028/a2014mayorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO69": {
+   "published": "2014-07-25",
+   "filed": "accepted 2014-07-25 06:55 ET, before the open",
+   "title": "Emerson Electric Co., June 2014 orders (8-K) (accession 0000032604-14-000030)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000030/a2014juneorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO70": {
+   "published": "2014-08-22",
+   "filed": "accepted 2014-08-22 06:54 ET, before the open",
+   "title": "Emerson Electric Co., July 2014 orders (8-K) (accession 0000032604-14-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000036/a2014julyorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO71": {
+   "published": "2014-09-24",
+   "filed": "accepted 2014-09-24 06:57 ET, before the open",
+   "title": "Emerson Electric Co., August 2014 orders (8-K) (accession 0000032604-14-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000038/a2014augorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO72": {
+   "published": "2014-10-22",
+   "filed": "accepted 2014-10-22 07:02 ET, before the open",
+   "title": "Emerson Electric Co., September 2014 orders (8-K) (accession 0000032604-14-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000040/a2014septorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO73": {
+   "published": "2014-11-25",
+   "filed": "accepted 2014-11-25 06:52 ET, before the open",
+   "title": "Emerson Electric Co., October 2014 orders (8-K) (accession 0000032604-14-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000050/a2014octorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO74": {
+   "published": "2014-12-23",
+   "filed": "accepted 2014-12-23 07:02 ET, before the open",
+   "title": "Emerson Electric Co., November 2014 orders (8-K) (accession 0000032604-14-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000054/a2014novorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO75": {
+   "published": "2015-01-26",
+   "filed": "accepted 2015-01-26 06:29 ET, before the open",
+   "title": "Emerson Electric Co., December 2014 orders (8-K) (accession 0000032604-15-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000005/a2014decorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO76": {
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 06:55 ET, before the open",
+   "title": "Emerson Electric Co., January 2015 orders (8-K) (accession 0000032604-15-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000016/a2015janorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO77": {
+   "published": "2015-04-06",
+   "filed": "accepted 2015-04-06 07:10 ET, before the open",
+   "title": "Emerson Electric Co., February 2015 orders (8-K) (accession 0000032604-15-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000018/a2015feborder8k.htm",
+   "supports": "trailing three-month orders (display only); a quarter's underlying sales guide"
+  },
+  "EMO78": {
+   "published": "2015-04-24",
+   "filed": "accepted 2015-04-24 07:06 ET, before the open",
+   "title": "Emerson Electric Co., March 2015 orders (8-K) (accession 0000032604-15-000020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000020/a2015marchorder8k.htm",
+   "supports": "trailing three-month orders (display only); a quarter's underlying sales guide"
+  },
+  "EMO79": {
+   "published": "2015-05-20",
+   "filed": "accepted 2015-05-20 06:58 ET, before the open",
+   "title": "Emerson Electric Co., April 2015 orders (8-K) (accession 0000032604-15-000026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000026/a2015aprilorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO80": {
+   "published": "2015-06-22",
+   "filed": "accepted 2015-06-22 06:58 ET, before the open",
+   "title": "Emerson Electric Co., May 2015 orders (8-K) (accession 0000032604-15-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000028/a2015mayorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO81": {
+   "published": "2015-07-23",
+   "filed": "accepted 2015-07-23 06:59 ET, before the open",
+   "title": "Emerson Electric Co., June 2015 orders (8-K) (accession 0000032604-15-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000032/a2015juneorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO82": {
+   "published": "2015-08-25",
+   "filed": "accepted 2015-08-25 06:59 ET, before the open",
+   "title": "Emerson Electric Co., July 2015 orders (8-K) (accession 0000032604-15-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000038/a2015julyorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO83": {
+   "published": "2015-09-22",
+   "filed": "accepted 2015-09-22 06:02 ET, before the open",
+   "title": "Emerson Electric Co., August 2015 orders (8-K) (accession 0000032604-15-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000040/a2015augorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO84": {
+   "published": "2015-10-16",
+   "filed": "accepted 2015-10-16 06:56 ET, before the open",
+   "title": "Emerson Electric Co., September 2015 orders (8-K) (accession 0000032604-15-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000045/a2015septorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO85": {
+   "published": "2015-12-21",
+   "filed": "accepted 2015-12-21 06:57 ET, before the open",
+   "title": "Emerson Electric Co., November 2015 orders (8-K) (accession 0000032604-15-000057)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000057/a2015novorder8k.htm",
+   "supports": "trailing three-month orders (display only); a quarter's underlying sales guide"
+  },
+  "EMO86": {
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-17 16:50 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., January 2016 orders (8-K) (accession 0000032604-16-000078)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000078/a2016janorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO87": {
+   "published": "2016-03-17",
+   "filed": "accepted 2016-03-16 16:33 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., February 2016 orders (8-K) (accession 0000032604-16-000080)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000080/a2016feborder8k.htm",
+   "supports": "trailing three-month orders (display only); a quarter's underlying sales guide"
+  },
+  "EMO88": {
+   "published": "2016-05-18",
+   "filed": "accepted 2016-05-18 08:46 ET, before the open",
+   "title": "Emerson Electric Co., April 2016 orders (8-K) (accession 0000032604-16-000087)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000087/a2016aprilorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO89": {
+   "published": "2016-06-22",
+   "filed": "accepted 2016-06-22 06:47 ET, before the open",
+   "title": "Emerson Electric Co., May 2016 orders (8-K) (accession 0000032604-16-000089)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000089/a2016mayorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO90": {
+   "published": "2016-09-22",
+   "filed": "accepted 2016-09-22 06:52 ET, before the open",
+   "title": "Emerson Electric Co., August 2016 orders (8-K) (accession 0000032604-16-000099)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000099/a2016augorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO91": {
+   "published": "2016-12-20",
+   "filed": "accepted 2016-12-20 07:04 ET, before the open",
+   "title": "Emerson Electric Co., November 2016 orders (8-K) (accession 0000032604-16-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000115/a2016decorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO92": {
+   "published": "2017-01-19",
+   "filed": "accepted 2017-01-19 06:48 ET, before the open",
+   "title": "Emerson Electric Co., December 2016 orders (8-K) (accession 0000032604-17-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000002/a2017janorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO93": {
+   "published": "2017-03-14",
+   "filed": "accepted 2017-03-14 06:25 ET, before the open",
+   "title": "Emerson Electric Co., February 2017 orders (8-K) (accession 0000032604-17-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000016/a2017marchorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO94": {
+   "published": "2017-04-25",
+   "filed": "accepted 2017-04-25 06:58 ET, before the open",
+   "title": "Emerson Electric Co., March 2017 orders (8-K) (accession 0000032604-17-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000018/a2017aprilorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO95": {
+   "published": "2017-05-24",
+   "filed": "accepted 2017-05-24 06:50 ET, before the open",
+   "title": "Emerson Electric Co., April 2017 orders (8-K) (accession 0000032604-17-000025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000025/a2017mayorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO96": {
+   "published": "2017-06-22",
+   "filed": "accepted 2017-06-22 06:42 ET, before the open",
+   "title": "Emerson Electric Co., May 2017 orders (8-K) (accession 0000032604-17-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000027/a2017juneorder8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO97": {
+   "published": "2017-07-20",
+   "filed": "accepted 2017-07-20 06:47 ET, before the open",
+   "title": "Emerson Electric Co., June 2017 orders (8-K) (accession 0000032604-17-000029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000029/a2017oders8-kjulyrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO98": {
+   "published": "2017-09-14",
+   "filed": "accepted 2017-09-13 16:43 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., August 2017 orders (8-K) (accession 0000032604-17-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000038/a2017orders8-kseptrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO99": {
+   "published": "2017-12-20",
+   "filed": "accepted 2017-12-20 06:55 ET, before the open",
+   "title": "Emerson Electric Co., November 2017 orders (8-K) (accession 0000032604-17-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000051/fy2018orders8-kdecemberrel.htm",
+   "supports": "trailing three-month orders (display only)"
   }
  },
  "rule_t": {
@@ -3061,6 +3516,1029 @@
    "theme_reads": {
     "CLOUD": "does not apply: the FY2013 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control"
    }
+  },
+  {
+   "published": "2014-11-19",
+   "doc": "FY2014 Form 10-K",
+   "sources": [
+    "EM57",
+    "EM56",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37",
+    "EM28",
+    "EM21",
+    "EM12",
+    "EM8"
+   ],
+   "fy_label": "FY14",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Commercial & Residential Solutions)",
+   "eps_normalized": {
+    "2005": 1.775,
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.75
+   },
+   "revenue_usd_b": {
+    "2005": 16.902,
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 24.412,
+    "2013": 24.669,
+    "2014": 24.537
+   },
+   "diluted_shares_m": {
+    "2005": 837.7,
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1
+   },
+   "eps_detail": {
+    "2005": {
+     "printed": 3.55,
+     "source": "EM8",
+     "divided_by": 2,
+     "gaap": 1.69,
+     "gaap_source": "EM28",
+     "basis": "without the $63M tax on repatriated foreign earnings, as the company published it"
+    },
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 2.67,
+     "gaap_source": "EM57",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.76,
+     "gaap_source": "EM57",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.75,
+     "source": "EM56",
+     "divided_by": 1,
+     "gaap": 3.03,
+     "gaap_source": "EM57",
+     "basis": "without the goodwill impairment, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2005": {
+     "printed_m": 837.7,
+     "source": "EM12",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM57",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM57",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2005 ($1.775, reported $1.69) is the company's own figure without the tax on repatriated earnings, and 2012 ($3.39, reported $2.67) is the company's own figure without the goodwill impairment, and 2013 ($3.54, reported $2.76) is the company's own figure without the goodwill impairments and the tax on repatriated cash, and 2014 ($3.75, reported $3.03) is the company's own figure without the goodwill impairment; figures printed before the 2-for-1 split of 2006-12-12 are halved",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2005": {
+     "source": "EM7",
+     "item_m": -63,
+     "income_m": 1422,
+     "note": "the tax on repatriated foreign earnings"
+    },
+    "2012": {
+     "source": "EM47",
+     "item_m": -528,
+     "income_m": 1968,
+     "note": "the goodwill impairment, after tax"
+    },
+    "2013": {
+     "source": "EM52",
+     "item_m": -566,
+     "income_m": 2004,
+     "note": "the goodwill impairments and the tax on repatriated cash, after tax"
+    },
+    "2014": {
+     "source": "EM57",
+     "item_m": -508,
+     "income_m": 2147,
+     "note": "the goodwill impairment, after tax"
+    }
+   },
+   "prev_fy_sales_growth": -0.5,
+   "prev_fy_op_margin": 18.11,
+   "prev_fy_pretax_margin": 15.72,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,856M on $24,537M of net sales",
+   "tax_rate": 0.3019,
+   "tax_note": "$1,164M on the same earnings (EM57)",
+   "groups": [
+    [
+     "Process Management",
+     9189.0,
+     6.7
+    ],
+    [
+     "Industrial Automation",
+     4990.0,
+     2.1
+    ],
+    [
+     "Network Power",
+     5073.0,
+     -17.6
+    ],
+    [
+     "Climate Technologies",
+     4109.0,
+     6.0
+    ],
+    [
+     "Commercial & Residential Solutions",
+     1924.0,
+     3.2
+    ]
+   ],
+   "groups_basis": "FY14 segment sales before eliminations, $M (EM57)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions from a regional manufacturer of electric motors and fans into a diversified global leader in bringing technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2014 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2014 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2014 10-K does not contain the word 'streaming'"
+   }
+  },
+  {
+   "published": "2015-11-19",
+   "doc": "FY2015 Form 10-K",
+   "sources": [
+    "EM63",
+    "EM62",
+    "EM57",
+    "EM56",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37",
+    "EM28",
+    "EM21"
+   ],
+   "fy_label": "FY15",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Commercial & Residential Solutions)",
+   "eps_normalized": {
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.75,
+    "2015": 3.17
+   },
+   "revenue_usd_b": {
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 24.412,
+    "2013": 24.669,
+    "2014": 24.537,
+    "2015": 22.304
+   },
+   "diluted_shares_m": {
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5
+   },
+   "eps_detail": {
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 2.67,
+     "gaap_source": "EM63",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.76,
+     "gaap_source": "EM63",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.75,
+     "source": "EM56",
+     "divided_by": 1,
+     "gaap": 3.03,
+     "gaap_source": "EM63",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2015": {
+     "printed": 3.17,
+     "source": "EM62",
+     "divided_by": 1,
+     "gaap": 3.99,
+     "gaap_source": "EM63",
+     "basis": "without the divestiture gains and the costs of the Network Power spin-off, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM63",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM63",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2012 ($3.39, reported $2.67) is the company's own figure without the goodwill impairment, and 2013 ($3.54, reported $2.76) is the company's own figure without the goodwill impairments and the tax on repatriated cash, and 2014 ($3.75, reported $3.03) is the company's own figure without the goodwill impairment, and 2015 ($3.17, reported $3.99) is the company's own figure without the divestiture gains and the costs of the Network Power spin-off",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM47",
+     "item_m": -528,
+     "income_m": 1968,
+     "note": "the goodwill impairment, after tax"
+    },
+    "2013": {
+     "source": "EM52",
+     "item_m": -566,
+     "income_m": 2004,
+     "note": "the goodwill impairments and the tax on repatriated cash, after tax"
+    },
+    "2014": {
+     "source": "EM57",
+     "item_m": -508,
+     "income_m": 2147,
+     "note": "the goodwill impairment, after tax"
+    },
+    "2015": {
+     "source": "EM63",
+     "item_m": 559,
+     "income_m": 2710,
+     "note": "the divestiture gains less the spin-off costs, after tax"
+    }
+   },
+   "prev_fy_sales_growth": -9.1,
+   "prev_fy_op_margin": 17.32,
+   "prev_fy_pretax_margin": 14.0,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes and without the divestiture gains, $3,122M on $22,304M of net sales",
+   "tax_rate": 0.3203,
+   "tax_note": "$1,000M on the same earnings: $1,428M less the $428M of tax on the gains (EM63)",
+   "groups": [
+    [
+     "Process Management",
+     8516.0,
+     -7.3
+    ],
+    [
+     "Industrial Automation",
+     4121.0,
+     -17.4
+    ],
+    [
+     "Network Power",
+     4441.0,
+     -12.5
+    ],
+    [
+     "Climate Technologies",
+     4011.0,
+     -2.4
+    ],
+    [
+     "Commercial & Residential Solutions",
+     1924.0,
+     0.0
+    ]
+   ],
+   "groups_basis": "FY15 segment sales before eliminations, $M (EM63)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions and divestitures from a regional manufacturer of electric motors and fans into a diversified global leader that brings technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2015 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control, in a business it plans to spin off",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2015 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2015 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2015 10-K does not contain the words 'climate change' or 'greenhouse'"
+   }
+  },
+  {
+   "published": "2016-11-17",
+   "doc": "FY2016 Form 10-K",
+   "sources": [
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37",
+    "EM28"
+   ],
+   "fy_label": "FY16",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Climate Technologies; Commercial & Residential Solutions)",
+   "eps_normalized": {
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45
+   },
+   "revenue_usd_b": {
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522
+   },
+   "diluted_shares_m": {
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8
+   },
+   "eps_detail": {
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM69",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM69",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM69",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM69",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM69",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    }
+   },
+   "prev_fy_sales_growth": -10.6,
+   "prev_fy_op_margin": 19.27,
+   "prev_fy_pretax_margin": 15.95,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes, $2,316M on $14,522M of net sales",
+   "tax_rate": 0.3009,
+   "tax_note": "$697M on the same earnings (EM69)",
+   "groups": [
+    [
+     "Process Management",
+     7484.0,
+     -12.1
+    ],
+    [
+     "Industrial Automation",
+     2072.0,
+     -15.4
+    ],
+    [
+     "Climate Technologies",
+     3949.0,
+     -1.5
+    ],
+    [
+     "Commercial & Residential Solutions",
+     1611.0,
+     -15.8
+    ]
+   ],
+   "groups_basis": "FY16 segment sales before eliminations, $M (EM69)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions and divestitures from a regional manufacturer of electric motors and fans into a diversified global leader that brings technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2016 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control, in a business it has agreed to sell",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2016 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2016 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2016 10-K does not contain the words 'climate change' or 'greenhouse'"
+   }
+  },
+  {
+   "published": "2017-11-20",
+   "doc": "FY2017 Form 10-K",
+   "sources": [
+    "EM80",
+    "EM78",
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37"
+   ],
+   "fy_label": "FY17",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+   "eps_normalized": {
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45,
+    "2017": 2.64
+   },
+   "revenue_usd_b": {
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522,
+    "2017": 15.264
+   },
+   "diluted_shares_m": {
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8,
+    "2017": 643.4
+   },
+   "eps_detail": {
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM80",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM80",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM80",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM80",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM80",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM80",
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 2.64,
+     "source": "EM78",
+     "divided_by": 1,
+     "gaap": 2.54,
+     "gaap_source": "EM80",
+     "basis": "without the first-year acquisition accounting charges of Valves & Controls, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM80",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM80",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 643.4,
+     "source": "EM80",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2017 ($2.64, reported $2.54) is the company's own figure without the first-year acquisition accounting charges of Valves & Controls, and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    },
+    "2017": {
+     "source": "EM80",
+     "item_m": -65,
+     "income_m": 1643,
+     "note": "the first-year acquisition accounting charges, after tax"
+    }
+   },
+   "prev_fy_sales_growth": 5.1,
+   "prev_fy_op_margin": 18.25,
+   "prev_fy_pretax_margin": 15.3,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes, $2,335M on $15,264M of net sales",
+   "tax_rate": 0.2827,
+   "tax_note": "$660M on the same earnings (EM80)",
+   "groups": [
+    [
+     "Automation Solutions",
+     9418.0,
+     4.9
+    ],
+    [
+     "Climate Technologies",
+     4212.0,
+     6.8
+    ],
+    [
+     "Tools & Home Products",
+     1645.0,
+     2.1
+    ]
+   ],
+   "groups_basis": "FY17 segment sales before eliminations, $M (EM80)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions and divestitures from a regional manufacturer of electric motors and fans into a diversified global leader that brings technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2017 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control, in a business it has sold",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2017 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2017 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2017 10-K does not contain the words 'climate change' or 'greenhouse'"
+   }
   }
  ],
  "recasts": [
@@ -3092,6 +4570,40 @@
    "eps_normalized": 2.26,
    "revenue_usd_b": 20.102,
    "note": "2009 $2.26 without the appliance motors and U.S. commercial and industrial motors businesses, from the Q4 FY2010 release"
+  },
+  {
+   "published": "2016-11-01",
+   "source": "EM68",
+   "fy": 2015,
+   "revenue_usd_b": 16.249,
+   "note": "2015 net sales $16.249B without Network Power and the motors, drives and power generation businesses, from the Q4 FY2016 release; its 2015 EPS from continuing operations, $3.71, holds the divestiture gains, and no figure without them is given, so the company's $3.17 stands"
+  },
+  {
+   "published": "2016-12-19",
+   "source": "EM71",
+   "fy": 2016,
+   "note": "fiscal 2016 sales by the segments of fiscal 2017, from the 8-K of 2016-12-19",
+   "vintage": {
+    "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+    "groups": [
+     [
+      "Automation Solutions",
+      8977.0,
+      -11.6
+     ],
+     [
+      "Climate Technologies",
+      3944.0,
+      -1.5
+     ],
+     [
+      "Tools & Home Products",
+      1611.0,
+      -0.9
+     ]
+    ],
+    "groups_basis": "FY16 segment sales before eliminations, on the segments of fiscal 2017, $M (EM71)"
+   }
   }
  ],
  "prints": [
@@ -4483,6 +5995,847 @@
     ],
     "groups_basis": "FY13 segment sales before eliminations, $M (EM51)"
    }
+  },
+  {
+   "quarter": "Q1 FY14",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-02-04",
+   "source": "EM53",
+   "release": "2014-02-04",
+   "release_time": "8-K accepted 2014-02-04 06:53 ET, before the open",
+   "raw": {
+    "sales": 5606.0,
+    "sales_prior": 5553.0,
+    "cogs": 3370.0,
+    "cogs_prior": 3346.0,
+    "sga": 1444.0,
+    "sga_prior": 1394.0,
+    "pt": 643.0,
+    "pt_prior": 673.0,
+    "eps": 0.65,
+    "eps_prior": 0.62,
+    "underlying_pct": 3
+   },
+   "sales_b": 5.606,
+   "sales_pct": 1.0,
+   "underlying_pct": 3,
+   "underlying_quote": "Sales of $5.6 billion increased 1 percent, with underlying sales up 3 percent",
+   "op_margin": 14.13,
+   "op_margin_bp": -51.3,
+   "pt_margin": 11.47,
+   "pt_margin_bp": -65.0,
+   "eps_q": 0.65,
+   "eps_q_prior": 0.62,
+   "eps_pct": 4.8,
+   "segments_note": "Process Management +7.6%, Industrial Automation +1.1%, Network Power -10.7%, Climate Technologies +4.5%, Commercial & Residential Solutions +2.9%",
+   "items_note": "rationalization of operations $13M vs $16M",
+   "diluted_shares_m": 708.1,
+   "net_debt_m": 3055.0,
+   "net_debt_date": "December 31, 2013",
+   "capex_note": "$236M in the three months to December 31, 2013",
+   "buyback_note": "$390M of shares bought in the three months to December 31, 2013",
+   "outlook": "Underlying orders growth has been between 3 and 4 percent for several months, reflecting a slowly improving but uncertain macroeconomic environment.",
+   "next_print": "Q2 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY14",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-05-06",
+   "source": "EM54",
+   "release": "2014-05-06",
+   "release_time": "8-K accepted 2014-05-06 06:53 ET, before the open",
+   "raw": {
+    "sales": 5812.0,
+    "sales_prior": 5960.0,
+    "cogs": 3417.0,
+    "cogs_prior": 3587.0,
+    "sga": 1394.0,
+    "sga_prior": 1426.0,
+    "pt": 817.0,
+    "pt_prior": 831.0,
+    "eps": 0.77,
+    "eps_prior": 0.77,
+    "underlying_pct": 2
+   },
+   "sales_b": 5.812,
+   "sales_pct": -2.5,
+   "underlying_pct": 2,
+   "underlying_quote": "Underlying sales increased 2 percent",
+   "op_margin": 17.22,
+   "op_margin_bp": 133.4,
+   "pt_margin": 14.06,
+   "pt_margin_bp": 11.4,
+   "eps_q": 0.77,
+   "eps_q_prior": 0.77,
+   "eps_pct": 0.0,
+   "segments_note": "Process Management +4.4%, Industrial Automation +1.6%, Network Power -20.9%, Climate Technologies +5.4%, Commercial & Residential Solutions +0.7%",
+   "items_note": "rationalization of operations $21M vs $16M",
+   "diluted_shares_m": 705.2,
+   "net_debt_m": 3773.0,
+   "net_debt_date": "March 31, 2014",
+   "capex_note": "$397M in the six months to March 31, 2014",
+   "buyback_note": "$596M of shares bought in the six months to March 31, 2014",
+   "outlook": "Robust orders growth in the quarter reflects continued improvement in the global macroeconomic environment, although uncertainty persists in some markets, especially the U.S. after anemic GDP growth in the first calendar quarter.",
+   "next_print": "Q3 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY14",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-08-05",
+   "source": "EM55",
+   "release": "2014-08-05",
+   "release_time": "8-K accepted 2014-08-05 06:49 ET, before the open",
+   "raw": {
+    "sales": 6312.0,
+    "sales_prior": 6344.0,
+    "cogs": 3674.0,
+    "cogs_prior": 3776.0,
+    "sga": 1424.0,
+    "sga_prior": 1396.0,
+    "pt": 1072.0,
+    "pt_prior": 511.0,
+    "eps": 1.03,
+    "eps_prior": 0.97,
+    "underlying_pct": 3,
+    "impairment": 0.0,
+    "impairment_prior": 503.0
+   },
+   "sales_b": 6.312,
+   "sales_pct": -0.5,
+   "underlying_pct": 3,
+   "underlying_quote": "Underlying sales grew 3 percent",
+   "op_margin": 19.23,
+   "op_margin_bp": 75.9,
+   "pt_margin": 16.98,
+   "pt_margin_bp": 100.0,
+   "eps_q": 1.03,
+   "eps_q_prior": 0.97,
+   "eps_pct": 6.2,
+   "segments_note": "Process Management +6.2%, Industrial Automation +0.9%, Network Power -17.9%, Climate Technologies +6.4%, Commercial & Residential Solutions +4.2%",
+   "items_note": "rationalization of operations $11M vs $33M; the year-ago EPS as the company states it without a $503M goodwill impairment and a $33M tax charge ($0.27 reported), and its pre-tax margin before the impairment",
+   "diluted_shares_m": 703.3,
+   "net_debt_m": 3491.0,
+   "net_debt_date": "June 30, 2014",
+   "capex_note": "$573M in the nine months to June 30, 2014",
+   "buyback_note": "$783M of shares bought in the nine months to June 30, 2014",
+   "outlook": "Despite areas of ongoing uncertainty around the world, economic momentum continues to improve gradually but unevenly.",
+   "next_print": "Q4 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY14",
+   "fy": 2014,
+   "q": 4,
+   "published": "2014-11-04",
+   "source": "EM56",
+   "release": "2014-11-04",
+   "release_time": "8-K accepted 2014-11-04 06:52 ET, before the open",
+   "raw": {
+    "sales": 6807.0,
+    "sales_prior": 6812.0,
+    "cogs": 3918.0,
+    "cogs_prior": 4008.0,
+    "sga": 1453.0,
+    "sga_prior": 1432.0,
+    "pt": 816.0,
+    "pt_prior": 1181.0,
+    "eps": 1.3,
+    "eps_prior": 1.18,
+    "underlying_pct": 4,
+    "impairment": 508.0,
+    "impairment_prior": 25.0
+   },
+   "sales_b": 6.807,
+   "sales_pct": -0.1,
+   "underlying_pct": 4,
+   "underlying_quote": "Net sales in the fourth quarter were unchanged, as 4 percent underlying sales growth was offset by divestitures and currency translation.",
+   "op_margin": 21.1,
+   "op_margin_bp": 95.5,
+   "pt_margin": 19.45,
+   "pt_margin_bp": 174.7,
+   "eps_q": 1.3,
+   "eps_q_prior": 1.18,
+   "eps_pct": 10.2,
+   "segments_note": "Process Management +8.4%, Industrial Automation +4.9%, Network Power -20.3%, Climate Technologies +7.3%, Commercial & Residential Solutions +4.8%",
+   "items_note": "rationalization of operations $10M vs $13M; EPS as the company states it without the $508M Chloride goodwill impairment ($0.58 reported; the year-ago $1.18 is without a $25M impairment and a $37M tax charge), and the pre-tax margins before the impairments",
+   "diluted_shares_m": 699.6,
+   "net_debt_m": 2875.0,
+   "net_debt_date": "September 30, 2014",
+   "capex_note": "$767M in the twelve months to September 30, 2014",
+   "buyback_note": "$1,048M of shares bought in the twelve months to September 30, 2014",
+   "outlook": "Global macroeconomic trends are mixed but gradually improving, with solid momentum in the NAFTA region and China balanced by increasing uncertainty in Europe and some emerging markets.",
+   "next_print": "Q1 FY15 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 3.75,
+    "eps_gaap": 3.03,
+    "eps_basis": "without the goodwill impairment",
+    "revenue_usd_b": 24.537,
+    "diluted_shares_m": 704.1,
+    "sales_growth": -0.5,
+    "op_margin": 18.11,
+    "pretax_margin": 15.72,
+    "pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,856M on $24,537M of net sales",
+    "tax_rate": 0.3019,
+    "tax_note": "$1,164M on the same earnings",
+    "groups": [
+     [
+      "Process Management",
+      9189.0,
+      6.7
+     ],
+     [
+      "Industrial Automation",
+      4990.0,
+      2.1
+     ],
+     [
+      "Network Power",
+      5073.0,
+      -17.6
+     ],
+     [
+      "Climate Technologies",
+      4109.0,
+      6.0
+     ],
+     [
+      "Commercial & Residential Solutions",
+      1924.0,
+      3.2
+     ]
+    ],
+    "groups_basis": "FY14 segment sales before eliminations, $M (EM56)"
+   }
+  },
+  {
+   "quarter": "Q1 FY15",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-02-03",
+   "source": "EM58",
+   "release": "2015-02-03",
+   "release_time": "8-K accepted 2015-02-03 07:01 ET, before the open",
+   "raw": {
+    "sales": 5587.0,
+    "sales_prior": 5606.0,
+    "cogs": 3307.0,
+    "cogs_prior": 3370.0,
+    "sga": 1405.0,
+    "sga_prior": 1444.0,
+    "pt": 765.0,
+    "pt_prior": 643.0,
+    "eps": 0.75,
+    "eps_prior": 0.65,
+    "underlying_pct": 6
+   },
+   "sales_b": 5.587,
+   "sales_pct": -0.3,
+   "underlying_pct": 6,
+   "underlying_quote": "underlying sales growth of 6 percent was offset by 3 percent declines each from currency translation and divestitures",
+   "op_margin": 15.66,
+   "op_margin_bp": 153.4,
+   "pt_margin": 13.69,
+   "pt_margin_bp": 222.3,
+   "eps_q": 0.75,
+   "eps_q_prior": 0.65,
+   "eps_pct": 15.4,
+   "segments_note": "Process Management +2.8%, Industrial Automation +0.3%, Network Power -14.1%, Climate Technologies +14.5%, Commercial & Residential Solutions +3.0%",
+   "items_note": "rationalization of operations $9M vs $13M",
+   "diluted_shares_m": 694.7,
+   "net_debt_m": 3651.0,
+   "net_debt_date": "December 31, 2014",
+   "capex_note": "$207M in the three months to December 31, 2014",
+   "buyback_note": "$509M of shares bought in the three months to December 31, 2014",
+   "outlook": "The rapid decrease in oil prices and strengthening of the U.S. dollar have contributed to extraordinary business conditions and significant uncertainty.",
+   "next_print": "Q2 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY15",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-05-05",
+   "source": "EM59",
+   "release": "2015-05-05",
+   "release_time": "8-K accepted 2015-05-05 06:58 ET, before the open",
+   "raw": {
+    "sales": 5400.0,
+    "sales_prior": 5812.0,
+    "cogs": 3234.0,
+    "cogs_prior": 3417.0,
+    "sga": 1318.0,
+    "sga_prior": 1394.0,
+    "pt": 1604.0,
+    "pt_prior": 817.0,
+    "eps": 0.65,
+    "eps_prior": 0.77,
+    "underlying_pct": 0,
+    "items": -932.0,
+    "items_prior": 0.0
+   },
+   "sales_b": 5.4,
+   "sales_pct": -7.1,
+   "underlying_pct": 0,
+   "underlying_quote": "Net sales of $5.4 billion decreased 7 percent, with underlying sales flat",
+   "op_margin": 15.7,
+   "op_margin_bp": -151.9,
+   "pt_margin": 12.44,
+   "pt_margin_bp": -161.3,
+   "eps_q": 0.65,
+   "eps_q_prior": 0.77,
+   "eps_pct": -15.6,
+   "segments_note": "Process Management -3.1%, Industrial Automation -16.1%, Network Power -9.2%, Climate Technologies -5.7%, Commercial & Residential Solutions +1.1%",
+   "items_note": "rationalization of operations $44M vs $21M; EPS as the company states it without the $932M pre-tax gain on the sale of the power transmission business ($1.42 reported), and the pre-tax margin without the gain",
+   "diluted_shares_m": 684.1,
+   "net_debt_m": 3374.0,
+   "net_debt_date": "March 31, 2015",
+   "capex_note": "$359M in the six months to March 31, 2015",
+   "buyback_note": "$1,351M of shares bought in the six months to March 31, 2015",
+   "outlook": "Visibility is limited in this environment, so our focus will be on controlling what we can: reducing costs to improve profitability, cash flow, and capital resource allocation.",
+   "next_print": "Q3 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY15",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-08-04",
+   "source": "EM61",
+   "release": "2015-08-04",
+   "release_time": "8-K accepted 2015-08-04 07:00 ET, before the open",
+   "raw": {
+    "sales": 5503.0,
+    "sales_prior": 6312.0,
+    "cogs": 3269.0,
+    "cogs_prior": 3674.0,
+    "sga": 1276.0,
+    "sga_prior": 1424.0,
+    "pt": 796.0,
+    "pt_prior": 1072.0,
+    "eps": 0.84,
+    "eps_prior": 1.03,
+    "underlying_pct": -5
+   },
+   "sales_b": 5.503,
+   "sales_pct": -12.8,
+   "underlying_pct": -5,
+   "underlying_quote": "Net sales of $5.5 billion decreased 13 percent, with underlying sales down 5 percent",
+   "op_margin": 17.41,
+   "op_margin_bp": -182.5,
+   "pt_margin": 14.46,
+   "pt_margin_bp": -251.9,
+   "eps_q": 0.84,
+   "eps_q_prior": 1.03,
+   "eps_pct": -18.4,
+   "segments_note": "Process Management -10.1%, Industrial Automation -23.2%, Network Power -16.9%, Climate Technologies -5.5%, Commercial & Residential Solutions -3.0%",
+   "items_note": "rationalization of operations $36M vs $11M",
+   "diluted_shares_m": 668.9,
+   "net_debt_m": 4076.0,
+   "net_debt_date": "June 30, 2015",
+   "capex_note": "$516M in the nine months to June 30, 2015",
+   "buyback_note": "$2,041M of shares bought in the nine months to June 30, 2015",
+   "outlook": "Little change is expected in market conditions for the remainder of the fiscal year.",
+   "next_print": "Q4 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY15",
+   "fy": 2015,
+   "q": 4,
+   "published": "2015-11-03",
+   "source": "EM62",
+   "release": "2015-11-03",
+   "release_time": "8-K accepted 2015-11-03 06:56 ET, before the open",
+   "raw": {
+    "sales": 5814.0,
+    "sales_prior": 6807.0,
+    "cogs": 3446.0,
+    "cogs_prior": 3918.0,
+    "sga": 1185.0,
+    "sga_prior": 1453.0,
+    "pt": 996.0,
+    "pt_prior": 816.0,
+    "eps": 0.93,
+    "eps_prior": 1.3,
+    "underlying_pct": -7,
+    "items": -107.0,
+    "items_prior": 508.0
+   },
+   "sales_b": 5.814,
+   "sales_pct": -14.6,
+   "underlying_pct": -7,
+   "underlying_quote": "Underlying sales declined 7 percent excluding unfavorable currency translation of 6 percent and a 2 percent impact from the divestiture of the Power Transmission Solutions business.",
+   "op_margin": 20.35,
+   "op_margin_bp": -74.8,
+   "pt_margin": 15.29,
+   "pt_margin_bp": -416.0,
+   "eps_q": 0.93,
+   "eps_q_prior": 1.3,
+   "eps_pct": -28.5,
+   "segments_note": "Process Management -15.9%, Industrial Automation -28.4%, Network Power -9.6%, Climate Technologies -8.0%, Commercial & Residential Solutions -0.8%",
+   "items_note": "rationalization of operations $122M vs $10M; EPS as the company states it without $0.13 of divestiture gains and $0.08 of Network Power spin-off costs ($0.98 reported; the year-ago $1.30 is without a $508M goodwill impairment), and the pre-tax margins without the gains and before the impairment",
+   "diluted_shares_m": 658.1,
+   "net_debt_m": 3788.0,
+   "net_debt_date": "September 30, 2015",
+   "capex_note": "$685M in the twelve months to September 30, 2015",
+   "buyback_note": "$2,501M of shares bought in the twelve months to September 30, 2015",
+   "outlook": "The Company expects difficult market conditions to remain in effect through the first six to nine months of fiscal 2016.",
+   "next_print": "Q1 FY16 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 3.17,
+    "eps_gaap": 3.99,
+    "eps_basis": "without the divestiture gains and the costs of the Network Power spin-off",
+    "revenue_usd_b": 22.304,
+    "diluted_shares_m": 676.5,
+    "sales_growth": -9.1,
+    "op_margin": 17.32,
+    "pretax_margin": 14.0,
+    "pretax_margin_note": "earnings from continuing operations before income taxes and without the divestiture gains, $3,122M on $22,304M of net sales",
+    "tax_rate": 0.3203,
+    "tax_note": "$1,000M on the same earnings: $1,428M less the $428M of tax on the gains",
+    "groups": [
+     [
+      "Process Management",
+      8516.0,
+      -7.3
+     ],
+     [
+      "Industrial Automation",
+      4121.0,
+      -17.4
+     ],
+     [
+      "Network Power",
+      4441.0,
+      -12.5
+     ],
+     [
+      "Climate Technologies",
+      4011.0,
+      -2.4
+     ],
+     [
+      "Commercial & Residential Solutions",
+      1924.0,
+      0.0
+     ]
+    ],
+    "groups_basis": "FY15 segment sales before eliminations, $M (EM62)"
+   }
+  },
+  {
+   "quarter": "Q1 FY16",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-02-02",
+   "source": "EM64",
+   "release": "2016-02-02",
+   "release_time": "8-K accepted 2016-02-02 07:00 ET, before the open",
+   "raw": {
+    "sales": 4713.0,
+    "sales_prior": 5587.0,
+    "cogs": 2824.0,
+    "cogs_prior": 3307.0,
+    "sga": 1226.0,
+    "sga_prior": 1405.0,
+    "pt": 503.0,
+    "pt_prior": 765.0,
+    "eps": 0.56,
+    "eps_prior": 0.75,
+    "underlying_pct": -9,
+    "items": 24.0,
+    "items_prior": 0.0
+   },
+   "sales_b": 4.713,
+   "sales_pct": -15.6,
+   "underlying_pct": -9,
+   "underlying_quote": "Net sales of $4.7 billion decreased 16 percent, with underlying sales down 9 percent",
+   "op_margin": 14.07,
+   "op_margin_bp": -159.4,
+   "pt_margin": 11.18,
+   "pt_margin_bp": -251.1,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.75,
+   "eps_pct": -25.3,
+   "segments_note": "Process Management -14.0%, Industrial Automation -29.9%, Network Power -6.1%, Climate Technologies -12.6%, Commercial & Residential Solutions -18.3%",
+   "items_note": "rationalization of operations $13M vs $9M; EPS as the company states it without the costs of the portfolio repositioning ($0.53 reported), and the pre-tax margin before the $24M of them in other deductions",
+   "diluted_shares_m": 652.5,
+   "net_debt_m": 4343.0,
+   "net_debt_date": "December 31, 2015",
+   "capex_note": "$145M in the three months to December 31, 2015",
+   "buyback_note": "$507M of shares bought in the three months to December 31, 2015",
+   "outlook": "The Company expects difficult conditions to persist in our served markets during fiscal 2016.",
+   "next_print": "Q2 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY16",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-05-03",
+   "source": "EM65",
+   "release": "2016-05-03",
+   "release_time": "8-K accepted 2016-05-03 06:48 ET, before the open",
+   "raw": {
+    "sales": 4928.0,
+    "sales_prior": 5400.0,
+    "cogs": 2934.0,
+    "cogs_prior": 3234.0,
+    "sga": 1218.0,
+    "sga_prior": 1318.0,
+    "pt": 608.0,
+    "pt_prior": 1604.0,
+    "eps": 0.66,
+    "eps_prior": 0.65,
+    "underlying_pct": -5,
+    "items": 31.0,
+    "items_prior": -932.0
+   },
+   "sales_b": 4.928,
+   "sales_pct": -8.7,
+   "underlying_pct": -5,
+   "underlying_quote": "Net sales of $4.9 billion decreased 9 percent, with underlying sales down 5 percent",
+   "op_margin": 15.75,
+   "op_margin_bp": 4.3,
+   "pt_margin": 12.97,
+   "pt_margin_bp": 52.2,
+   "eps_q": 0.66,
+   "eps_q_prior": 0.65,
+   "eps_pct": 1.5,
+   "segments_note": "Process Management -10.5%, Industrial Automation -15.9%, Network Power -4.2%, Climate Technologies +1.3%, Commercial & Residential Solutions -15.3%",
+   "items_note": "rationalization of operations $15M vs $44M; EPS as the company states it without the costs of the portfolio repositioning ($0.57 reported), and the pre-tax margin before the $31M of them in other deductions; the year-ago figures are without the $932M gain on the sale of the power transmission business ($1.42 reported)",
+   "diluted_shares_m": 644.7,
+   "net_debt_m": 3972.0,
+   "net_debt_date": "March 31, 2016",
+   "capex_note": "$247M in the six months to March 31, 2016",
+   "buyback_note": "$555M of shares bought in the six months to March 31, 2016",
+   "outlook": "While the global macroeconomic environment for Emerson's businesses will continue to be challenging, demand levels have begun to stabilize or improve and comparisons become easier for the remainder of the fiscal year.",
+   "next_print": "Q3 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY16",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-08-02",
+   "source": "EM66",
+   "release": "2016-08-02",
+   "release_time": "8-K accepted 2016-08-02 06:41 ET, before the open",
+   "raw": {
+    "sales": 5126.0,
+    "sales_prior": 5503.0,
+    "cogs": 3032.0,
+    "cogs_prior": 3269.0,
+    "sga": 1203.0,
+    "sga_prior": 1276.0,
+    "pt": 744.0,
+    "pt_prior": 796.0,
+    "eps": 0.8,
+    "eps_prior": 0.84,
+    "underlying_pct": -5,
+    "items": 28.0,
+    "items_prior": 0.0
+   },
+   "sales_b": 5.126,
+   "sales_pct": -6.9,
+   "underlying_pct": -5,
+   "underlying_quote": "Quarterly net sales of $5.1 billion decreased 7 percent, with underlying sales down 5 percent",
+   "op_margin": 17.38,
+   "op_margin_bp": -2.7,
+   "pt_margin": 15.06,
+   "pt_margin_bp": 59.6,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.84,
+   "eps_pct": -4.8,
+   "segments_note": "Process Management -13.4%, Industrial Automation -10.8%, Network Power +8.1%, Climate Technologies -2.0%, Commercial & Residential Solutions -16.1%",
+   "items_note": "rationalization of operations $15M vs $36M; EPS as the company states it without the costs of the portfolio repositioning ($0.74 reported), and the pre-tax margin before the $28M of them in other deductions",
+   "diluted_shares_m": 645.2,
+   "net_debt_m": 3766.0,
+   "net_debt_date": "June 30, 2016",
+   "capex_note": "$354M in the nine months to June 30, 2016",
+   "buyback_note": "$555M of shares bought in the nine months to June 30, 2016",
+   "outlook": "Oil and gas served markets in particular have remained at significantly depressed spending levels with no expectation for recovery to occur until the second half of 2017.",
+   "next_print": "Q4 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY16",
+   "fy": 2016,
+   "q": 4,
+   "published": "2016-11-01",
+   "source": "EM68",
+   "release": "2016-11-01",
+   "release_time": "8-K accepted 2016-11-01 06:47 ET, before the open",
+   "raw": {
+    "sales": 3932.0,
+    "sales_prior": 4204.0,
+    "cogs": 2219.0,
+    "cogs_prior": 2381.0,
+    "sga": 855.0,
+    "sga_prior": 846.0,
+    "pt": 674.0,
+    "pt_prior": 887.0,
+    "eps": 0.74,
+    "eps_prior": 0.95,
+    "underlying_pct": -5
+   },
+   "sales_b": 3.932,
+   "sales_pct": -6.5,
+   "underlying_pct": -5,
+   "underlying_quote": "Fourth quarter sales of $3.9 billion decreased 6 percent with underlying sales down 5 percent, excluding a 1 percent impact of divestitures, net of acquisitions.",
+   "op_margin": 21.82,
+   "op_margin_bp": -141.9,
+   "pt_margin": 17.14,
+   "pt_margin_bp": -395.8,
+   "eps_q": 0.74,
+   "eps_q_prior": 0.95,
+   "eps_pct": -22.1,
+   "segments_note": "Process Management -10.7%, Industrial Automation -0.5%, Climate Technologies +6.1%, Commercial & Residential Solutions -15.3%",
+   "items_note": "restructuring costs $65M vs $85M; EPS from continuing operations as reported: the year-ago $0.95 holds a $107M pre-tax divestiture gain, and the release gives no continuing EPS without it",
+   "diluted_shares_m": 645.1,
+   "net_debt_m": 3464.0,
+   "net_debt_date": "September 30, 2016",
+   "capex_note": "$447M in the twelve months to September 30, 2016",
+   "buyback_note": "$601M of shares bought in the twelve months to September 30, 2016",
+   "outlook": "Low growth economic conditions coupled with political uncertainty will continue to dampen both operational and capital spending across multiple end-markets.",
+   "next_print": "Q1 FY17 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 2.45,
+    "revenue_usd_b": 14.522,
+    "diluted_shares_m": 646.8,
+    "sales_growth": -10.6,
+    "op_margin": 19.27,
+    "pretax_margin": 15.95,
+    "pretax_margin_note": "earnings from continuing operations before income taxes, $2,316M on $14,522M of net sales",
+    "tax_rate": 0.3009,
+    "tax_note": "$697M on the same earnings",
+    "groups": [
+     [
+      "Process Management",
+      7484.0,
+      -12.1
+     ],
+     [
+      "Industrial Automation",
+      2072.0,
+      -15.4
+     ],
+     [
+      "Climate Technologies",
+      3949.0,
+      -1.5
+     ],
+     [
+      "Commercial & Residential Solutions",
+      1611.0,
+      -15.8
+     ]
+    ],
+    "groups_basis": "FY16 segment sales before eliminations, $M (EM68)"
+   }
+  },
+  {
+   "quarter": "Q1 FY17",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-02-07",
+   "source": "EM72",
+   "release": "2017-02-07",
+   "release_time": "8-K accepted 2017-02-07 06:34 ET, before the open",
+   "raw": {
+    "sales": 3216.0,
+    "sales_prior": 3337.0,
+    "cogs": 1851.0,
+    "cogs_prior": 1923.0,
+    "sga": 822.0,
+    "sga_prior": 879.0,
+    "pt": 464.0,
+    "pt_prior": 434.0,
+    "eps": 0.56,
+    "eps_prior": 0.46,
+    "underlying_pct": -3
+   },
+   "sales_b": 3.216,
+   "sales_pct": -3.6,
+   "underlying_pct": -3,
+   "underlying_quote": "Net sales were $3.2 billion, down 4 percent, or 3 percent on an underlying basis",
+   "op_margin": 16.88,
+   "op_margin_bp": 85.2,
+   "pt_margin": 14.43,
+   "pt_margin_bp": 142.2,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.46,
+   "eps_pct": 21.7,
+   "segments_note": "Automation Solutions -9.0%, Climate Technologies +9.3%, Tools & Home Products +0.3%",
+   "items_note": "restructuring costs $11M vs $7M; EPS holds an income tax benefit of $0.07, and the release gives no figure without it",
+   "diluted_shares_m": 644.3,
+   "net_debt_m": -82.0,
+   "net_debt_date": "December 31, 2016",
+   "capex_note": "$100M in the three months to December 31, 2016",
+   "buyback_note": "$0M of shares bought in the three months to December 31, 2016",
+   "outlook": "While we expect significant challenges to persist throughout 2017, we are optimistic that the improving market conditions and broad-based increase in demand within many of our global served markets will benefit Emerson in the second half of the year.",
+   "next_print": "Q2 FY17 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY17",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-05-02",
+   "source": "EM75",
+   "release": "2017-05-02",
+   "release_time": "8-K accepted 2017-05-02 06:36 ET, before the open",
+   "raw": {
+    "sales": 3574.0,
+    "sales_prior": 3579.0,
+    "cogs": 2017.0,
+    "cogs_prior": 2037.0,
+    "sga": 868.0,
+    "sga_prior": 878.0,
+    "pt": 565.0,
+    "pt_prior": 552.0,
+    "eps": 0.58,
+    "eps_prior": 0.57,
+    "underlying_pct": 0
+   },
+   "sales_b": 3.574,
+   "sales_pct": -0.1,
+   "underlying_pct": 0,
+   "underlying_quote": "Sales of $3.6 billion were flat versus the prior year on both a net and underlying basis",
+   "op_margin": 19.28,
+   "op_margin_bp": 72.5,
+   "pt_margin": 15.81,
+   "pt_margin_bp": 38.5,
+   "eps_q": 0.58,
+   "eps_q_prior": 0.57,
+   "eps_pct": 1.8,
+   "segments_note": "Automation Solutions -3.5%, Climate Technologies +6.5%, Tools & Home Products +2.0%",
+   "items_note": "restructuring costs $13M vs $11M",
+   "diluted_shares_m": 644.8,
+   "net_debt_m": -971.0,
+   "net_debt_date": "March 31, 2017",
+   "capex_note": "$194M in the six months to March 31, 2017",
+   "buyback_note": "$120M of shares bought in the six months to March 31, 2017",
+   "outlook": "Our current order trends support positive sales growth in the second half of fiscal 2017 and leading into fiscal 2018.",
+   "next_print": "Q3 FY17 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY17",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-08-01",
+   "source": "EM76",
+   "release": "2017-08-01",
+   "release_time": "8-K accepted 2017-08-01 06:52 ET, before the open",
+   "raw": {
+    "sales": 4039.0,
+    "sales_prior": 3674.0,
+    "cogs": 2361.0,
+    "cogs_prior": 2081.0,
+    "sga": 931.0,
+    "sga_prior": 852.0,
+    "pt": 621.0,
+    "pt_prior": 656.0,
+    "eps": 0.63,
+    "eps_prior": 0.68,
+    "underlying_pct": 4
+   },
+   "sales_b": 4.039,
+   "sales_pct": 9.9,
+   "underlying_pct": 4,
+   "underlying_quote": "Net sales of $4.0 billion increased 10 percent, with underlying sales up 4 percent",
+   "op_margin": 18.49,
+   "op_margin_bp": -167.4,
+   "pt_margin": 15.38,
+   "pt_margin_bp": -248.0,
+   "eps_q": 0.63,
+   "eps_q_prior": 0.68,
+   "eps_pct": -7.4,
+   "segments_note": "Automation Solutions +12.1%, Climate Technologies +7.8%, Tools & Home Products +3.8%",
+   "items_note": "restructuring costs $21M vs $13M; EPS as reported: the release's $0.68 leaves the whole Valves & Controls business out, not only one-off charges",
+   "diluted_shares_m": 643.8,
+   "net_debt_m": 2020.0,
+   "net_debt_date": "June 30, 2017",
+   "capex_note": "$300M in the nine months to June 30, 2017",
+   "buyback_note": "$400M of shares bought in the nine months to June 30, 2017",
+   "outlook": "As we enter the fourth quarter, we expect to see demand and economic conditions improve, enabling our business platforms to continue growing their industry leadership positions.",
+   "next_print": "Q4 FY17 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY17",
+   "fy": 2017,
+   "q": 4,
+   "published": "2017-11-07",
+   "source": "EM78",
+   "release": "2017-11-07",
+   "release_time": "8-K accepted 2017-11-07 06:58 ET, before the open",
+   "raw": {
+    "sales": 4435.0,
+    "sales_prior": 3932.0,
+    "cogs": 2631.0,
+    "cogs_prior": 2219.0,
+    "sga": 997.0,
+    "sga_prior": 855.0,
+    "pt": 685.0,
+    "pt_prior": 674.0,
+    "eps": 0.83,
+    "eps_prior": 0.74,
+    "underlying_pct": 3
+   },
+   "sales_b": 4.435,
+   "sales_pct": 12.8,
+   "underlying_pct": 3,
+   "underlying_quote": "Net sales in the fourth quarter were up 13 percent, with underlying sales up 3 percent excluding favorable currency of 1 percent and an impact from acquisitions of 9 percent.",
+   "op_margin": 18.2,
+   "op_margin_bp": -362.5,
+   "pt_margin": 15.45,
+   "pt_margin_bp": -169.6,
+   "eps_q": 0.83,
+   "eps_q_prior": 0.74,
+   "eps_pct": 12.2,
+   "segments_note": "Automation Solutions +18.4%, Climate Technologies +4.1%, Tools & Home Products +2.4%",
+   "items_note": "restructuring costs $33M vs $65M; EPS as the company states it without the first-year acquisition accounting charges of Valves & Controls ($0.77 reported); the pre-tax margin holds them",
+   "diluted_shares_m": 640.5,
+   "net_debt_m": 1594.0,
+   "net_debt_date": "September 30, 2017",
+   "capex_note": "$476M in the twelve months to September 30, 2017",
+   "buyback_note": "$400M of shares bought in the twelve months to September 30, 2017",
+   "outlook": "In fiscal 2018, the Company expects oil and gas prices to remain stable in a range favorable for energy related markets, while growth in air conditioning, refrigeration and global construction markets is expected to continue.",
+   "next_print": "Q1 FY18 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 2.64,
+    "eps_gaap": 2.54,
+    "eps_basis": "without the first-year acquisition accounting charges of Valves & Controls",
+    "revenue_usd_b": 15.264,
+    "diluted_shares_m": 643.4,
+    "sales_growth": 5.1,
+    "op_margin": 18.25,
+    "pretax_margin": 15.3,
+    "pretax_margin_note": "earnings from continuing operations before income taxes, $2,335M on $15,264M of net sales",
+    "tax_rate": 0.2827,
+    "tax_note": "$660M on the same earnings",
+    "groups": [
+     [
+      "Automation Solutions",
+      9418.0,
+      4.9
+     ],
+     [
+      "Climate Technologies",
+      4212.0,
+      6.8
+     ],
+     [
+      "Tools & Home Products",
+      1645.0,
+      2.1
+     ]
+    ],
+    "groups_basis": "FY17 segment sales before eliminations, $M (EM78)"
+   }
   }
  ],
  "guides": [
@@ -5474,6 +7827,487 @@
     3,
     5
    ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-04",
+   "source": "EM53",
+   "doc": "Q1 FY14 release",
+   "quote": "Emerson's outlook for 2014 is unchanged, with underlying sales growth of 3 to 5 percent and net sales of (1) to 1 percent, reflecting completed acquisitions, divestitures, and currency translation. Margin is expected to improve approximately half a percent / Excluding impairments and repatriation charges in the prior year, earnings per share are expected to increase 4 to 7 percent",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    -1,
+    1
+   ],
+   "op_margin": [
+    17.95,
+    17.95
+   ],
+   "op_margin_base": [
+    17.45,
+    "FY13's, $4,304M on $24,669M; the guide is 'approximately half a percent' above it, and the release does not name the margin"
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-05-06",
+   "source": "EM54",
+   "doc": "Q2 FY14 release",
+   "quote": "the outlook for 2014 is unchanged, with underlying sales growth of 3 to 5 percent and net sales of (1) to 1 percent, reflecting completed acquisitions, divestitures, and currency translation. Margin improvement expectations remain unchanged, excluding the Artesyn equity investment loss, and the earnings per share outlook is reaffirmed at $3.68 to 3.80 on a reported basis.",
+   "eps_guide": [
+    3.68,
+    3.8
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    -1,
+    1
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-08-05",
+   "source": "EM55",
+   "doc": "Q3 FY14 release",
+   "quote": "financial performance trending to the low end of previously communicated expectations of 3 to 5 percent underlying sales growth, (1) to 1 percent net sales change, and earnings per share of $3.68 to $3.80.",
+   "eps_guide": [
+    3.68,
+    3.8
+   ],
+   "eps_note": "full-year earnings per share, 'trending to the low end'",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    -1,
+    1
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2014-11-04",
+   "source": "EM56",
+   "doc": "Q4 FY14 release",
+   "quote": "underlying sales are expected to grow between 4 and 5 percent next year, better than in 2014, with unfavorable currency translation and the potential power transmission divestiture deducting 2 percent each, for a reported sales change of 0 to 1 percent. Profitability is expected to continue to improve modestly.",
+   "underlying": [
+    4,
+    5
+   ],
+   "reported": [
+    0,
+    1
+   ],
+   "margin_words": "Profitability is expected to continue to improve modestly"
+  },
+  {
+   "fy": 2015,
+   "published": "2014-11-19",
+   "source": "EM57",
+   "doc": "FY2014 10-K",
+   "quote": "underlying sales growth for 2015 is expected between 4 and 5 percent, slightly better than 2014 / Reported sales are expected to change 0 to 1 percent. Profitability is expected to continue to improve modestly.",
+   "underlying": [
+    4,
+    5
+   ],
+   "reported": [
+    0,
+    1
+   ],
+   "margin_words": "Profitability is expected to continue to improve modestly"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-03",
+   "source": "EM58",
+   "doc": "Q1 FY15 release",
+   "quote": "supporting an outlook for 3 to 5 percent underlying sales growth for 2015. / for a reported sales decline of 1 to 4 percent. Profitability is expected to continue to improve modestly from favorable mix and accelerated restructuring. / Reported earnings per share are expected to be $4.50 to $4.60, including a significant reduction from currency translation, an estimated divestiture gain of $0.75 per share and accelerated restructuring costs of $0.05 per share.",
+   "eps_guide": [
+    4.5,
+    4.6
+   ],
+   "eps_note": "reported EPS, a $0.75 gain on the power transmission sale included; no range without it is printed",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    -4,
+    -1
+   ],
+   "margin_words": "Profitability is expected to continue to improve modestly"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-06",
+   "source": "EMO77",
+   "doc": "8-K of 2015-04-06",
+   "quote": "We now expect second quarter underlying sales to be approximately flat compared with prior year",
+   "q_underlying": {
+    "quarter": "Q2 FY15",
+    "pct": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-24",
+   "source": "EMO78",
+   "doc": "8-K of 2015-04-24",
+   "quote": "Underlying sales for the second quarter will be flat compared to prior year",
+   "q_underlying": {
+    "quarter": "Q2 FY15",
+    "pct": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-05-05",
+   "source": "EM59",
+   "doc": "Q2 FY15 release",
+   "quote": "We now expect 2015 net sales to decline (7) to (5) percent. Underlying sales growth is expected to be 0 to 2 percent / Reported earnings per share are expected to be $4.17 to $4.32, including a significant reduction from currency translation, the power transmission solutions divestiture gain of $0.77 per share, and accelerated restructuring costs of $0.09 per share.",
+   "eps_guide": [
+    4.17,
+    4.32
+   ],
+   "eps_note": "reported EPS, a $0.77 gain on the power transmission sale included; no range without it is printed",
+   "underlying": [
+    0,
+    2
+   ],
+   "reported": [
+    -7,
+    -5
+   ],
+   "margin_words": "Near-term profitability will be negatively affected by volume deleverage"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-08-04",
+   "source": "EM61",
+   "doc": "Q3 FY15 release",
+   "quote": "We now expect 2015 net sales to decline approximately 9 percent. Underlying sales are expected to be down approximately 2 percent / reported earnings per share are expected to be $3.97 to $4.07, including the power transmission solutions divestiture gain of $0.77 per share.",
+   "eps_guide": [
+    3.97,
+    4.07
+   ],
+   "eps_note": "reported EPS, a $0.77 gain on the power transmission sale included; no range without it is printed",
+   "underlying": [
+    -2,
+    -2
+   ],
+   "reported": [
+    -9,
+    -9
+   ],
+   "margin_words": "Profitability will continue to be challenged by lower underlying growth and the impact of accelerated restructuring"
+  },
+  {
+   "fy": 2016,
+   "published": "2015-11-03",
+   "source": "EM62",
+   "doc": "Q4 FY15 release",
+   "quote": "We expect 2016 net sales to decline approximately 6 to 8 percent. Underlying sales are expected to be down approximately 2 to 5 percent / Adjusted earnings per share are expected to be approximately $3.05 to $3.25 versus $3.17 in 2015.",
+   "eps_guide": [
+    3.05,
+    3.25
+   ],
+   "eps_note": "the company's figure without the repositioning costs",
+   "underlying": [
+    -5,
+    -2
+   ],
+   "reported": [
+    -8,
+    -6
+   ],
+   "margin_words": "Profitability will be negatively impacted by lower underlying growth but supported by cost savings"
+  },
+  {
+   "fy": 2016,
+   "published": "2015-11-19",
+   "source": "EM63",
+   "doc": "FY2015 10-K",
+   "quote": "Net sales for 2016 are expected to decline approximately 6 to 8 percent. Underlying sales are expected to be down approximately 2 to 5 percent / Adjusted earnings per share are expected to be approximately $3.05 to $3.25 in 2016, versus $3.17 in 2015.",
+   "eps_guide": [
+    3.05,
+    3.25
+   ],
+   "eps_note": "the company's figure without the repositioning costs",
+   "underlying": [
+    -5,
+    -2
+   ],
+   "reported": [
+    -8,
+    -6
+   ]
+  },
+  {
+   "fy": 2016,
+   "published": "2015-12-21",
+   "source": "EMO85",
+   "doc": "8-K of 2015-12-21",
+   "quote": "The Company continues to expect first quarter underlying sales to be down approximately 10 percent versus the prior year",
+   "q_underlying": {
+    "quarter": "Q1 FY16",
+    "pct": [
+     -10,
+     -10
+    ]
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-02",
+   "source": "EM64",
+   "doc": "Q1 FY16 release",
+   "quote": "Underlying sales for 2016 are still expected to be down approximately 2 to 5 percent / Reported sales are expected to be down approximately 6 to 9 percent. Underlying sales for the second quarter are expected to decline approximately 4 to 6 percent / We affirm our guidance for adjusted earnings per share of approximately $3.05 to $3.25",
+   "eps_guide": [
+    3.05,
+    3.25
+   ],
+   "eps_note": "the company's figure without the repositioning costs",
+   "underlying": [
+    -5,
+    -2
+   ],
+   "reported": [
+    -9,
+    -6
+   ],
+   "q_underlying": {
+    "quarter": "Q2 FY16",
+    "pct": [
+     -6,
+     -4
+    ]
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-03-17",
+   "source": "EMO87",
+   "doc": "8-K of 2016-03-16",
+   "quote": "The Company expects second quarter underlying sales to be down approximately 5 to 6 percent versus the prior year",
+   "q_underlying": {
+    "quarter": "Q2 FY16",
+    "pct": [
+     -6,
+     -5
+    ]
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-05-03",
+   "source": "EM65",
+   "doc": "Q2 FY16 release",
+   "quote": "We remain committed to our guidance for 2016 underlying sales to be down 2 to 5 percent / Reported sales are expected to be down 5 to 8 percent. Underlying sales for the third quarter are expected to be approximately flat / We affirm our fiscal year guidance for adjusted earnings per share of $3.05 to $3.25",
+   "eps_guide": [
+    3.05,
+    3.25
+   ],
+   "eps_note": "the company's figure without the repositioning costs",
+   "underlying": [
+    -5,
+    -2
+   ],
+   "reported": [
+    -8,
+    -5
+   ],
+   "q_underlying": {
+    "quarter": "Q3 FY16",
+    "pct": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-08-02",
+   "source": "EM66",
+   "doc": "Q3 FY16 release",
+   "quote": "the Company now expects fiscal year 2016 underlying sales to be down 5 to 6 percent / Reported sales are expected to be down 9 to 10 percent. / Adjusted earnings per share has been revised to $2.90 to $3.00",
+   "eps_guide": [
+    2.9,
+    3.0
+   ],
+   "eps_note": "the company's figure without the repositioning costs and the loss on an agreed sale",
+   "underlying": [
+    -6,
+    -5
+   ],
+   "reported": [
+    -10,
+    -9
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2016-11-01",
+   "source": "EM68",
+   "doc": "Q4 FY16 release",
+   "quote": "Total Emerson net and underlying sales are expected to be down 1 to 3 percent. Reported earnings per share from continuing operations are expected to be $2.35 to $2.50, compared against the equivalent 2016 EPS of $2.45.",
+   "eps_guide": [
+    2.35,
+    2.5
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    -3,
+    -1
+   ],
+   "reported": [
+    -3,
+    -1
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2016-11-17",
+   "source": "EM69",
+   "doc": "FY2016 10-K",
+   "quote": "Consolidated net and underlying sales for 2017 are expected to decline 1 to 3 percent. Reported earnings per share from continuing operations are expected to be $2.35 to $2.50, compared with $2.45 in 2016.",
+   "eps_guide": [
+    2.35,
+    2.5
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    -3,
+    -1
+   ],
+   "reported": [
+    -3,
+    -1
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-07",
+   "source": "EM72",
+   "doc": "Q1 FY17 release",
+   "quote": "Full-year net sales are expected to be down 1 to 3 percent, with underlying sales flat to down 2 percent / Earnings per share from continuing operations are now expected to be $2.47 to $2.62, including the $0.07 income tax benefit in the first quarter.",
+   "eps_guide": [
+    2.47,
+    2.62
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    -2,
+    0
+   ],
+   "reported": [
+    -3,
+    -1
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2017-05-02",
+   "source": "EM75",
+   "doc": "Q2 FY17 release",
+   "quote": "Full-year net sales are now expected to be approximately flat, with underlying sales up approximately 1 percent / Earnings per share from continuing operations guidance is being raised to $2.55 to $2.65.",
+   "eps_guide": [
+    2.55,
+    2.65
+   ],
+   "eps_note": "continuing operations, without the purchase of Valves & Controls",
+   "underlying": [
+    1,
+    1
+   ],
+   "reported": [
+    0,
+    0
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2017-08-01",
+   "source": "EM76",
+   "doc": "Q3 FY17 release",
+   "quote": "Full-year net sales are expected to be up approximately 5 percent, with underlying sales up 1 percent / Adjusted earnings per share from continuing operations are expected to be $2.58 to $2.62 including an estimated ($0.05) impact from Valves & Controls operations, but excluding ($0.10) for first year acquisition accounting charges",
+   "eps_guide": [
+    2.58,
+    2.62
+   ],
+   "eps_note": "continuing operations, the company's figure without first-year acquisition accounting charges",
+   "underlying": [
+    1,
+    1
+   ],
+   "reported": [
+    5,
+    5
+   ]
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-23",
+   "source": "EM77",
+   "doc": "8-K of 2017-10-23",
+   "quote": "adjusted earnings per share from continuing operations were $2.64, above management’s previous guidance of $2.58 to $2.62",
+   "eps_guide": [
+    2.64,
+    2.64
+   ],
+   "eps_note": "continuing operations, the preliminary figure for the year just ended without first-year acquisition accounting charges"
+  },
+  {
+   "fy": 2018,
+   "published": "2017-11-07",
+   "source": "EM78",
+   "doc": "Q4 FY17 release",
+   "quote": "Total Emerson net sales are expected to be up 8 to 10 percent, with underlying sales up 4 to 6 percent / Adjusted net earnings per share are expected to be $2.75 to $2.95, excluding a ($0.03) impact from Valves & Controls first year acquisition accounting charges",
+   "eps_guide": [
+    2.75,
+    2.95
+   ],
+   "eps_note": "the company's figure without first-year acquisition accounting charges and a tax-related loss on a divestiture",
+   "underlying": [
+    4,
+    6
+   ],
+   "reported": [
+    8,
+    10
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2017-11-20",
+   "source": "EM80",
+   "doc": "FY2017 10-K",
+   "quote": "Consolidated net sales are expected to be up 8 to 10 percent, with underlying sales up 4 to 6 percent / Earnings per share are expected to be $2.75 to $2.95, excluding a $0.03 impact from valves & controls first year acquisition accounting charges",
+   "eps_guide": [
+    2.75,
+    2.95
+   ],
+   "eps_note": "the company's figure without first-year acquisition accounting charges and a tax-related loss on a divestiture",
+   "underlying": [
+    4,
+    6
+   ],
+   "reported": [
+    8,
+    10
+   ]
   }
  ],
  "notes": [
@@ -6056,6 +8890,374 @@
    "month": "November 2013",
    "total": "0 to +5",
    "text": "Emerson's orders in the three months to November 2013, currency included and without the embedded computing and power business, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2014-01-22",
+   "source": "EMO63",
+   "topic": "orders",
+   "month": "December 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to December 2013, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2014-02-25",
+   "source": "EMO64",
+   "topic": "orders",
+   "month": "January 2014",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to January 2014, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2014-03-25",
+   "source": "EMO65",
+   "topic": "orders",
+   "month": "February 2014",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to February 2014, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2014-04-23",
+   "source": "EMO66",
+   "topic": "orders",
+   "month": "March 2014",
+   "total": "+5 to 10",
+   "text": "Emerson's orders in the three months to March 2014, currency included, against a year earlier (percent): +5 to 10, after 0 to +5 the month before"
+  },
+  {
+   "published": "2014-05-21",
+   "source": "EMO67",
+   "topic": "orders",
+   "month": "April 2014",
+   "total": "+5 to 10",
+   "text": "Emerson's orders in the three months to April 2014, currency included, against a year earlier (percent): +5 to 10, after +5 to 10 the month before"
+  },
+  {
+   "published": "2014-06-25",
+   "source": "EMO68",
+   "topic": "orders",
+   "month": "May 2014",
+   "total": "+5 to 10",
+   "text": "Emerson's orders in the three months to May 2014, currency included, against a year earlier (percent): +5 to 10, after +5 to 10 the month before"
+  },
+  {
+   "published": "2014-07-25",
+   "source": "EMO69",
+   "topic": "orders",
+   "month": "June 2014",
+   "total": "+5",
+   "text": "Emerson's orders in the three months to June 2014, currency included, against a year earlier (percent): +5, after +5 to 10 the month before"
+  },
+  {
+   "published": "2014-08-22",
+   "source": "EMO70",
+   "topic": "orders",
+   "month": "July 2014",
+   "total": "+5 to 10",
+   "text": "Emerson's orders in the three months to July 2014, currency included, against a year earlier (percent): +5 to 10, after +5 the month before"
+  },
+  {
+   "published": "2014-09-24",
+   "source": "EMO71",
+   "topic": "orders",
+   "month": "August 2014",
+   "total": "+5 to 10",
+   "text": "Emerson's orders in the three months to August 2014, currency included, against a year earlier (percent): +5 to 10, after +5 to 10 the month before"
+  },
+  {
+   "published": "2014-10-22",
+   "source": "EMO72",
+   "topic": "orders",
+   "month": "September 2014",
+   "total": "+5",
+   "text": "Emerson's orders in the three months to September 2014, currency included, against a year earlier (percent): +5, after +5 to 10 the month before"
+  },
+  {
+   "published": "2014-11-19",
+   "source": "EM57",
+   "topic": "deal",
+   "text": "A possible sale of the power transmission business",
+   "quote": "management is considering strategic alternatives for the power transmission solutions business, and in the fourth quarter of 2014 received several nonbinding indications of interest."
+  },
+  {
+   "published": "2014-11-25",
+   "source": "EMO73",
+   "topic": "orders",
+   "month": "October 2014",
+   "total": "+5",
+   "text": "Emerson's orders in the three months to October 2014, currency included, against a year earlier (percent): +5, after +5 the month before"
+  },
+  {
+   "published": "2014-12-23",
+   "source": "EMO74",
+   "topic": "orders",
+   "month": "November 2014",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to November 2014, currency included, against a year earlier (percent): 0 to +5, after +5 the month before"
+  },
+  {
+   "published": "2015-01-26",
+   "source": "EMO75",
+   "topic": "orders",
+   "month": "December 2014",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to December 2014, currency included, against a year earlier (percent): -5 to 0, after 0 to +5 the month before"
+  },
+  {
+   "published": "2015-02-03",
+   "source": "EM58",
+   "topic": "deal",
+   "text": "The sale of the power transmission business, completed",
+   "quote": "the previously announced $1.4 billion divestiture of the Power Transmission Solutions business closed.",
+   "ends": true
+  },
+  {
+   "published": "2015-02-24",
+   "source": "EMO76",
+   "topic": "orders",
+   "month": "January 2015",
+   "total": "-10 to -5",
+   "text": "Emerson's orders in the three months to January 2015, currency included, against a year earlier (percent): -10 to -5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2015-04-06",
+   "source": "EMO77",
+   "topic": "orders",
+   "month": "February 2015",
+   "total": "-10",
+   "text": "Emerson's orders in the three months to February 2015, currency included, against a year earlier (percent): -10, after -10 to -5 the month before"
+  },
+  {
+   "published": "2015-04-24",
+   "source": "EMO78",
+   "topic": "orders",
+   "month": "March 2015",
+   "total": "-15 to -10",
+   "text": "Emerson's orders in the three months to March 2015, currency included, against a year earlier (percent): -15 to -10, after -10 the month before"
+  },
+  {
+   "published": "2015-05-20",
+   "source": "EMO79",
+   "topic": "orders",
+   "month": "April 2015",
+   "total": "-15",
+   "text": "Emerson's orders in the three months to April 2015, currency included, against a year earlier (percent): -15, after -15 to -10 the month before"
+  },
+  {
+   "published": "2015-06-22",
+   "source": "EMO80",
+   "topic": "orders",
+   "month": "May 2015",
+   "total": "-20 to -15",
+   "text": "Emerson's orders in the three months to May 2015, currency included, against a year earlier (percent): -20 to -15, after -15 the month before"
+  },
+  {
+   "published": "2015-06-30",
+   "source": "EM60",
+   "topic": "deal",
+   "text": "A plan to spin off Network Power",
+   "quote": "issued a press release announcing it plans to spin off its Network Power business via a tax-free distribution to Emerson shareholders."
+  },
+  {
+   "published": "2015-07-23",
+   "source": "EMO81",
+   "topic": "orders",
+   "month": "June 2015",
+   "total": "-15 to -10",
+   "text": "Emerson's orders in the three months to June 2015, currency included, against a year earlier (percent): -15 to -10, after -20 to -15 the month before"
+  },
+  {
+   "published": "2015-08-25",
+   "source": "EMO82",
+   "topic": "orders",
+   "month": "July 2015",
+   "total": "-20 to -15",
+   "text": "Emerson's orders in the three months to July 2015, currency included, against a year earlier (percent): -20 to -15, after -15 to -10 the month before"
+  },
+  {
+   "published": "2015-09-22",
+   "source": "EMO83",
+   "topic": "orders",
+   "month": "August 2015",
+   "total": "-15",
+   "text": "Emerson's orders in the three months to August 2015, currency included, against a year earlier (percent): -15, after -20 to -15 the month before"
+  },
+  {
+   "published": "2015-10-16",
+   "source": "EMO84",
+   "topic": "orders",
+   "month": "September 2015",
+   "total": "-20 to -15",
+   "text": "Emerson's orders in the three months to September 2015, currency included, against a year earlier (percent): -20 to -15, after -15 the month before"
+  },
+  {
+   "published": "2015-12-21",
+   "source": "EMO85",
+   "topic": "orders",
+   "month": "November 2015",
+   "total": "-15 to -10",
+   "text": "Emerson's orders in the three months to November 2015, currency included, against a year earlier (percent): -15 to -10, after -15 the month before"
+  },
+  {
+   "published": "2016-02-18",
+   "source": "EMO86",
+   "topic": "orders",
+   "month": "January 2016",
+   "total": "-10 to -5",
+   "text": "Emerson's orders in the three months to January 2016, currency included, against a year earlier (percent): -10 to -5, after -15 to -10 the month before"
+  },
+  {
+   "published": "2016-03-17",
+   "source": "EMO87",
+   "topic": "orders",
+   "month": "February 2016",
+   "total": "-10 to -5",
+   "text": "Emerson's orders in the three months to February 2016, currency included, against a year earlier (percent): -10 to -5, after -10 to -5 the month before"
+  },
+  {
+   "published": "2016-05-18",
+   "source": "EMO88",
+   "topic": "orders",
+   "month": "April 2016",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to April 2016, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2016-06-22",
+   "source": "EMO89",
+   "topic": "orders",
+   "month": "May 2016",
+   "total": "-5",
+   "text": "Emerson's orders in the three months to May 2016, currency included, against a year earlier (percent): -5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2016-08-02",
+   "source": "EM66",
+   "topic": "deal",
+   "text": "The agreed sales of Network Power and of the motors, drives and power generation businesses",
+   "quote": "This morning we announced agreements for the sales of our Network Power, Leroy-Somer and Control Techniques businesses for a combined value of $5.2 billion"
+  },
+  {
+   "published": "2016-08-19",
+   "source": "EM67",
+   "topic": "deal",
+   "text": "The agreed purchase of Valves & Controls, with the sales of Network Power and of the motors, drives and power generation businesses pending too",
+   "quote": "pursuant to which Emerson agreed, on the terms and subject to the conditions set forth in the Purchase Agreement, to acquire Pentair's Valves & Controls business (\"Valves & Controls\"). The purchase price for the transaction is $3.15 billion in cash"
+  },
+  {
+   "published": "2016-09-22",
+   "source": "EMO90",
+   "topic": "orders",
+   "month": "August 2016",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to August 2016, currency included, against a year earlier (percent): -5 to 0, after -10 to -5 the month before"
+  },
+  {
+   "published": "2016-12-01",
+   "source": "EM70",
+   "topic": "deal",
+   "text": "The sale of Network Power, completed, with the purchase of Valves & Controls and the sale of the motors, drives and power generation businesses pending",
+   "quote": "completed the previously announced sale of its network power systems business for $4 billion in cash, subject to post-closing adjustments"
+  },
+  {
+   "published": "2016-12-20",
+   "source": "EMO91",
+   "topic": "orders",
+   "month": "November 2016",
+   "total": "-10 to -5",
+   "text": "Emerson's orders in the three months to November 2016, currency included, against a year earlier (percent): -10 to -5, after -10 to -5 the month before"
+  },
+  {
+   "published": "2017-01-19",
+   "source": "EMO92",
+   "topic": "orders",
+   "month": "December 2016",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to December 2016, currency included, against a year earlier (percent): -5 to 0, after -10 to -5 the month before"
+  },
+  {
+   "published": "2017-02-08",
+   "source": "EM73",
+   "topic": "deal",
+   "text": "The sale of the motors, drives and power generation businesses, completed, with the purchase of Valves & Controls pending",
+   "quote": "on January 31, 2017, the Company completed the sale of its power generation, motors and drives business for a value of $1.2 billion"
+  },
+  {
+   "published": "2017-03-14",
+   "source": "EMO93",
+   "topic": "orders",
+   "month": "February 2017",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to February 2017, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2017-04-25",
+   "source": "EMO94",
+   "topic": "orders",
+   "month": "March 2017",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to March 2017, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2017-05-01",
+   "source": "EM74",
+   "topic": "deal",
+   "text": "The purchase of Valves & Controls, completed",
+   "quote": "completed the previously announced acquisition of the Valves and Controls business (\"Valves & Controls\") of Pentair plc",
+   "ends": true
+  },
+  {
+   "published": "2017-05-24",
+   "source": "EMO95",
+   "topic": "orders",
+   "month": "April 2017",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to April 2017, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2017-06-22",
+   "source": "EMO96",
+   "topic": "orders",
+   "month": "May 2017",
+   "total": "5 to 10",
+   "text": "Emerson's orders in the three months to May 2017, currency included, against a year earlier (percent): 5 to 10, after 0 to 5 the month before"
+  },
+  {
+   "published": "2017-07-20",
+   "source": "EMO97",
+   "topic": "orders",
+   "month": "June 2017",
+   "total": "5 to 10",
+   "text": "Emerson's orders in the three months to June 2017, currency included, against a year earlier (percent): 5 to 10, after 5 to 10 the month before"
+  },
+  {
+   "published": "2017-09-14",
+   "source": "EMO98",
+   "topic": "orders",
+   "month": "August 2017",
+   "total": "10",
+   "text": "Emerson's orders in the three months to August 2017, currency included, against a year earlier (percent): 10, after 10 to 15 the month before"
+  },
+  {
+   "published": "2017-11-16",
+   "source": "EM79",
+   "topic": "deal",
+   "text": "A proposal to buy Rockwell Automation",
+   "quote": "proposing to acquire all outstanding shares of Rockwell for $225 per share, consisting of $135 per share in cash and $90 per share in Emerson shares."
+  },
+  {
+   "published": "2017-11-20",
+   "source": "EM80",
+   "topic": "deal",
+   "text": "The proposal to buy Rockwell Automation",
+   "quote": "We are currently pursuing a potential acquisition of Rockwell Automation, Inc. Rockwell has not engaged with the Company on this or previous proposals."
+  },
+  {
+   "published": "2017-12-20",
+   "source": "EMO99",
+   "topic": "orders",
+   "month": "November 2017",
+   "total": "15 to 20",
+   "text": "Emerson's orders in the three months to November 2017, currency included, against a year earlier (percent): 15 to 20, after 10 to 15 the month before"
   }
  ],
  "dividends": [
@@ -6107,6 +9309,34 @@
    "quarterly": 0.43,
    "quote": "the Board of Directors voted to increase the first quarter cash dividend to 43 cents from 41 cents, representing an annual rate of $1.72.",
    "note": "$0.43 a quarter, raised in November 2013"
+  },
+  {
+   "published": "2014-11-19",
+   "source": "EM57",
+   "quarterly": 0.47,
+   "quote": "In November 2014, the Board of Directors voted to increase the quarterly cash dividend 9 percent, to an annualized rate of $1.88 per share.",
+   "note": "$0.47 a quarter, raised in November 2014"
+  },
+  {
+   "published": "2015-11-19",
+   "source": "EM63",
+   "quarterly": 0.475,
+   "quote": "In November 2015, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $1.90 per share.",
+   "note": "$0.475 a quarter, raised in November 2015"
+  },
+  {
+   "published": "2016-11-17",
+   "source": "EM69",
+   "quarterly": 0.48,
+   "quote": "In November 2016, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $1.92 per share.",
+   "note": "$0.48 a quarter, raised in November 2016"
+  },
+  {
+   "published": "2017-11-20",
+   "source": "EM80",
+   "quarterly": 0.485,
+   "quote": "In November 2017, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $1.94 per share.",
+   "note": "$0.485 a quarter, raised in November 2017"
   }
  ],
  "events": [],

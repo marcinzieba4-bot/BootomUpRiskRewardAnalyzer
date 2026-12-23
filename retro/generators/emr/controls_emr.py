@@ -11,6 +11,7 @@ fields too; the dividend becomes $9.99; each note's text changes. Four processes
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import math
@@ -23,6 +24,8 @@ from multiprocessing import Pool
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
 import build_emr as B  # noqa: E402
+
+B.retro_tool.chart, B.minus_years = functools.lru_cache(None)(B.retro_tool.chart), functools.lru_cache(None)(B.minus_years)      # pure reads, once a process
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-08-01")
@@ -64,6 +67,9 @@ def bump_vintage(v):
 
 
 def bump_recast(x):
+    if "eps_normalized" not in x and "revenue_usd_b" not in x:      # a recast of the segments only
+        x["vintage"]["groups"][0][1] += 500
+        return
     k = "eps_normalized" if "eps_normalized" in x else "revenue_usd_b"
     x[k] += 0.5
 
