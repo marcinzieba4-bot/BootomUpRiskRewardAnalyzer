@@ -1081,6 +1081,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <MO plant>
          # </MO plant>
          # <MDLZ plant>
+         "MDLZ": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, org_pct=-60.0, vol_pct=-50.0, gm=10.0, gm_bp=-4000.0, opm=-20.0, opm_bp=-7000.0, eps_q=0.01,
+                      eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", org_note="PLANTED", margin_note="PLANTED",
+                      eps_note="PLANTED", next_print="PLANTED", rows={"organic": "PLANTED"},
+                      raw=dict(sales_m=10, sales_prior_m=25, gm_m=1, gm_prior_m=12.5, oi_m=-2, oi_prior_m=12.5, eps_q=0.01, eps_q_prior=9.99,
+                               dil_sh_m=1.0, org_pct=-60.0, drivers_pp=[-50.0, -10.0], sales_pct_stated=-60.0)),
          # </MDLZ plant>
          # <OR plant>
          # </OR plant>
@@ -1364,6 +1370,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <MO guide plant>
                # </MO guide plant>
                # <MDLZ guide plant>
+               "MDLZ": dict(kind="eps", fy=2099, eps_guide=[0.01, 0.02], note="PLANTED", doc="PLANTED", quote="PLANTED"),
                # </MDLZ guide plant>
                # <OR guide plant>
                # </OR guide plant>
@@ -6955,6 +6962,40 @@ try:
     # <MO firewall block>
     # </MO firewall block>
     # <MDLZ firewall block>
+    if TICKER == "MDLZ":   # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every fiscal
+                           # year guided before CUTOFF and for the cutoff's year and the next; a later restatement of every year; a later Q4
+                           # print with absurd fiscal-year actuals for the year after the latest vintage; a later dividend and listing (MDLZ 2008-2009)
+        f["guides"] = [g for g in f["guides"] if g.get("kind") != "eps" or g["published"] != later]     # the generic plant is replaced below
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", doc="PLANTED", prev_fy_op_margin=-50.0,
+                 prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
+                 tax_note="PLANTED", prev_fy_sales_growth=-60.0, gross_margin=1.0, fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED",
+                 cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED",
+                 kind_text="PLANTED", why="PLANTED", pe_window_start="2099-01-01", op_margins={y: -50.0 for y in v["eps_normalized"]},
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
+                 eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
+                 shares_sources={**v["shares_sources"], "2099": last["source"]})
+        fys = sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
+        for y in fys:
+            base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED at least"}
+            f["guides"] += [{**base, "kind": "eps", "eps_guide": [0.01, 0.02], "ex_items": [0.03, 0.04], "note": "PLANTED"},
+                            {**base, "kind": "fy_org", "org_pct": [-99, -98]},
+                            {**base, "kind": "eps_bound", "why": "PLANTED", "level": 99.0, "ex_items": 99.0},
+                            {**base, "kind": "org_bound", "why": "PLANTED", "level": 99}]
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        f["restatements"].append({"published": later, "source": last["source"], "eps": {y: 0.01 for y in v0["eps_normalized"]},
+                                  "revenue_usd_b": {y: 0.01 for y in v0["revenue_usd_b"]}, "rows": ["PLANTED"], "why": "PLANTED",
+                                  "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 99.0, "quote": "PLANTED", "note": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED",
+                              "note": "PLANTED"})
+        q4 = copy.deepcopy(last)
+        fy4 = max(int(y) for y in v0["eps_normalized"]) + 1
+        q4.update(quarter=f"Q4 FY{fy4 % 100:02d}", fy=fy4, q=4, published=(dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat())
+        q4["fy_actual"] = {"fy": fy4, "fy_label": "FY99", "eps": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                           "margin": -50.0, "margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_note": "PLANTED", "gross_margin": 1.0,
+                           "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0, "note": "PLANTED"}
+        f["prints"].append(q4)
     # </MDLZ firewall block>
     # <OR firewall block>
     # </OR firewall block>
