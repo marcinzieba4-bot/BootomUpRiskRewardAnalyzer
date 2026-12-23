@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $29.55  ·  RETROSPECTIVE as of 2022-08-12
+  Signal: ◎ ACCUMULATE   Ratio B: 1.08x   Adj gap: +1.00  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2022-08-12; latest print Q2 2022 (2022-07-19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $    11.5  $  11.5  $  10.0      +0.0      -1.5
+    +7.3% revenues in FY21
+  Drilling and Evaluation   $     9.4  $   9.4  $   8.2      +0.0      -1.2
+    +4.2% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    20.9  $  20.9  $  18.2      +0.0      -2.7
+  FY2022E = FY21 $15.29B × (1 + 36.9%: no Q3 2022 revenue guide, Q2 2022 revenue as reported, applied to the year); split pro rata to FY21 revenue by segment, $M (HL89)
+  Q2 2022 (2022-07-19): total revenue $5.07B +36.9%; North America +54.6%, outside it +23.9%;
+  segment operating margin 15.47% (+219.9bp); operating margin 14.15% (+244.3bp); EPS $0.49 vs $0.26, continuing operations
+  Activity: outside North America, Latin America +41.9%, Europe/Africa/CIS +5.7%, Middle East/Asia +26.7%; operating income $718M vs $434M, of which the two segments $785M vs $492M; items: EPS and the operating margin as the company states them before a $344M charge for leaving Russia ($333M after tax); none in the year-ago quarter; EPS as reported $0.12, operating income as reported $374M
+  FY22: no EPS, revenue or margin guide in numbers (BASE takes Q2 2022 revenue growth); the Q2 2022 release on its markets, in words, display only: 'Pricing gains across all product service lines supported significant sequential margin expansion in the second quarter.'
+
+  FY2022E EPS check:  $20.9B × 8.2% pre-tax × (1−-17.2%) ÷ 0.909B  =  $2.21  (FY2022E: no EPS guide in numbers, FY21's $1.08 from continuing operations stands, before the items the company lists ($1.63 reported); the check's margin is FY21's as reported, items included)
+  FY2024E BEAR check: $20.9B × 8.2% ÷ 0.901B  =  $2.23  (scenario $0.16)
+  FY2024E BULL check: $18.2B × 8.6% ÷ 0.901B  =  $2.03  (scenario $2.04)
+  Every 1pp of pre-tax margin ≈ $0.27 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    +54.6%  ★ XBULL  ████
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%    +23.9%  ★ XBULL  ████
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%    +36.9%  ★ XBULL  ████
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp  +219.9bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  +244.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.10 / 4.00
+  Market composite:   2.02 / 4.00  (back-solved from $30 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.20  →  Adj composite 3.02  →  Gap +1.00  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +5.9%, Completion and Production +7.3%, Drilling and Evaluation +4.2%; Q2 segment operating margin 15.47% (+220bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.4x FY22E vs a 21.1x 10-yr ex-FY16 median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    +  Growth vs own history: no Q3 2022 revenue guide, Q2 2022 revenue as reported +36.9% vs a 3.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $6.30B at June 30, 2022 (the debt its release shows less cash and marketable securities), dividend $0.48 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               +54.6%    -80.0%  -134.6%  Gas drilling in the US and Canada falls
+  Revenue outside North America       +23.9%    -41.0%  -64.9%  Overseas spending follows oil prices
+  Revenue growth                      +36.9%    -66.0%  -102.9%  Customers cut exploration and drilling
+  Segment margin change             +219.9bp  -1980.0bp  -2199.9bp  Pricing falls faster than costs
+  Operating margin change           +244.3bp  -2030.0bp  -2274.3bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14  (model)  /  $2 (defined)
+  Bear probability (proxy model):  4.2%
+
+  KEY TRIGGER: North America revenue went from +37.1% (Q1 2022) to +54.6% (Q2 2022);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+23.9% now) and the operating margin (+244.3bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.08  (FY2022E: no EPS guide in numbers, FY21's $1.08 from continuing operations stands, before the items the company lists ($1.63 reported); the check's margin is FY21's as reported, items included)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2012 10.0x, 2013 11.3x, 2014 9.4x, 2015 21.4x, 2017 31.7x, 2018 13.2x, 2019 14.0x, 2020 7.1x, 2021 16.0x, 2022 22.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $14/share
+  Current $30 vs Updated EPP $14:  +110%  ⚠ far above floor — large drawdown room
+  Bear $2 vs Updated EPP $14:  -86%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      -86.6   BASE floor (vs +55 now)
+  Revenue outside North America              -18.0      -41.9   BASE floor (vs +24 now)
+  Revenue growth                             -26.0      -62.9   BASE floor (vs +37 now)
+  Segment margin change                     -840.0    -1059.9   BASE floor (vs +220 now)
+  Operating margin change                   -860.0    -1104.3   BASE floor (vs +244 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.08 × (1+35.3%)² = $1.98
+  At 21x P/E (conservative):  $42/share
+  + Cumul. dividends (2yr):  +$0.99/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $42  (▲12 from $30)
+  Conservative total return:  +44% over 2yr  = +22%/yr
+
+  35.3% EPS growth is what is left once the premium multiple (27.4x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2024E EPS of $1.36,
+  i.e. 12.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $17.82  –  $43.99  (at 45th pct of range)
+  Annual dividend:      $0.48/share  (yield 1.6%)
+  Realized vol (1yr):   47% annualized
+  Beta vs broad market: 0.80
+  1-sigma range (1yr):  $16  –  $43  ($30 ± 47%)
+  2-sigma range (1yr):  $2  –  $57
+  ────────────────────────────────────────────────────────────
+  Bear $2 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 0.8 beta: the stock is +63% off its August
+  low while North America revenue went from +37.1% (Q1 2022) to +54.6% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.16  12.8x  $      2     4.2%     17.4%   -13.2pp  EPS -61.2%/yr (worst year FY12-FY21 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.04  21.1x  $     43    14.5%     60.6%   -46.1pp  EPS +37.3%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        2.04  27.2x  $     55    50.6%     18.6%   +32.1pp  EPS +37.3%/yr (FY12-FY21 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.04  35.1x  $     72    30.7%      3.5%   +27.2pp  EPS +37.3%/yr (best 2-yr run FY12-FY21 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $56  /  Market EV: $39  /  Current: $30
+  Conservative EV (2yr, ④): $42 + $0.99 divs = $43 total value
+  Downside (→ Bear $2): 93.2%   Upside (→ Bull $55): 86.1%   Ratio B 1.08x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $30 the market needs $39 in two years —
+  at or below the BASE case. That is a market composite of 2.02 against a model
+  read of 3.02: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.08x    +110%    +1.00  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.63x    +110%    +1.32  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.05x    +110%    +0.36  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.00x    +110%    +1.06  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.13x    +110%    +0.94  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.08x    +110%    +1.30  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.08x     +71%    +1.10  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.08x    +110%    +1.15  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 results (the next quarterly release) — the next read on North America revenue (+54.6% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — +219.9bp in Q2 2022: pricing and utilization against costs
+  (3) A FY22 guide — none in numbers; the Q2 2022 release: 'Pricing gains across all product service lines supported significant sequential margin expansion in the second quarter'
+  (4) Capital expenditures — $410M in the first six months of 2022 against $295M a year earlier
+  (5) Capital return at 27x — a dividend of $0.48 a year; the Q2 2022 release names no share repurchase: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $14  |  ADD below ~$37  |  TRIM above $55
+════════════════════════════════════════════════════════════════════════
+

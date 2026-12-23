@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $19.59  ·  RETROSPECTIVE as of 2025-05-30
+  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +1.07  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2025-05-30; latest print Q1 2025 (2025-04-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $    12.4  $  12.4  $  12.3      +0.0      -0.1
+    -3.2% revenues in FY24
+  Drilling and Evaluation   $     9.0  $   9.0  $   9.0      +0.0      +0.0
+    +3.9% revenues in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    21.4  $  21.4  $  21.3      +0.0      -0.1
+  FY2025E = FY24 $22.94B × (1 − 6.7%: no Q2 2025 revenue guide, Q1 2025 revenue as reported, applied to the year); split pro rata to FY24 revenue by segment, $M (HL105)
+  Q1 2025 (2025-04-22): total revenue $5.42B -6.7%; North America -12.2%, outside it -2.4%;
+  segment operating margin 16.30% (-241.1bp); operating margin 14.53% (-247.7bp); EPS $0.60 vs $0.76, continuing operations
+  Activity: outside North America, Latin America -19.1%, Europe/Africa/CIS +6.3%, Middle East/Asia +6.3%; operating income $787M vs $987M, of which the two segments $883M vs $1,086M; items: EPS and the operating margin as the company states them before $356M of severance, impairments and other charges ($313M after tax); $30M for a software upgrade stays in both; the year-ago EPS before an $82M charge on Argentina and Egypt; EPS as reported $0.24, operating income as reported $431M
+  FY25: no EPS, revenue or margin guide in numbers (BASE takes Q1 2025 revenue growth); the Q1 2025 release on its markets, in words, display only: 'I firmly believe that despite recent pressures on the energy macro, Halliburton’s consistent focus on technology, collaboration, and service quality execution create value for our customers and drive long-term success for Halliburton and its shareholders'
+
+  FY2025E EPS check:  $21.4B × 14.1% pre-tax × (1−22.2%) ÷ 0.866B  =  $2.71  (FY2025E: no EPS guide in numbers, FY24's $2.99 from continuing operations stands, before the items the company lists ($2.83 reported); the check's margin is FY24's as reported, items included)
+  FY2027E BEAR check: $21.4B × 14.1% ÷ 0.873B  =  $2.69  (scenario $0.82)
+  FY2027E BULL check: $21.3B × 14.5% ÷ 0.873B  =  $2.75  (scenario $3.46)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    -12.2%  ◦ BASE  ██░░
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%     -2.4%  ◦ BASE  ██░░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%     -6.7%  ◦ BASE  ██░░
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp  -241.1bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  -247.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.28 / 4.00  (back-solved from $20 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.35  →  Gap +1.07  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue -0.3%, Completion and Production -3.2%, Drilling and Evaluation +3.9%; Q1 segment operating margin 16.30% (-241bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.6x FY25E vs a 18.6x 10-yr ex-FY16 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q2 2025 revenue guide, Q1 2025 revenue as reported -6.7% vs a 5.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $5.74B at March 31, 2025 (the debt its release shows less cash and marketable securities), dividend $0.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               -12.2%    -80.0%  -67.8%  Gas drilling in the US and Canada falls
+  Revenue outside North America        -2.4%    -41.0%  -38.6%  Overseas spending follows oil prices
+  Revenue growth                       -6.7%    -66.0%  -59.3%  Customers cut exploration and drilling
+  Segment margin change             -241.1bp  -1980.0bp  -1738.9bp  Pricing falls faster than costs
+  Operating margin change           -247.7bp  -2030.0bp  -1782.3bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$25  (model)  /  $8 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: North America revenue went from -8.7% (Q4 2024) to -12.2% (Q1 2025);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (-2.4% now) and the operating margin (-247.7bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.99  (FY2025E: no EPS guide in numbers, FY24's $2.99 from continuing operations stands, before the items the company lists ($2.83 reported); the check's margin is FY24's as reported, items included)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2015 21.4x, 2017 31.7x, 2018 13.2x, 2019 14.0x, 2020 7.1x, 2021 16.0x, 2022 10.8x, 2023 8.9x, 2024 8.6x, 2025 6.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36/share
+  Current $20 vs Updated EPP $36:  -45%  ✓ BELOW panic floor — deep-value zone
+  Bear $8 vs Updated EPP $36:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      -19.8   BASE floor (vs -12 now)
+  Revenue outside North America              -18.0      -15.6   BASE floor (vs -2 now)
+  Revenue growth                             -26.0      -19.3   BASE floor (vs -7 now)
+  Segment margin change                     -840.0     -598.9   BASE floor (vs -241 now)
+  Operating margin change                   -860.0     -612.3   BASE floor (vs -248 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.99 × (1+0.0%)² = $2.99
+  At 18x P/E (conservative):  $54/share
+  + Cumul. dividends (2yr):  +$1.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $54  (▲34 from $20)
+  Conservative total return:  +182% over 2yr  = +91%/yr
+
+  At 6.6x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2027E EPS of $1.01,
+  i.e. -41.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $18.72  –  $37.08  (at 5th pct of range)
+  Annual dividend:      $0.68/share  (yield 3.5%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 1.21
+  1-sigma range (1yr):  $12  –  $27  ($20 ± 40%)
+  2-sigma range (1yr):  $4  –  $35
+  ────────────────────────────────────────────────────────────
+  Bear $8 requires:  ~1.5σ price move  (within normal vol range)
+  An oilfield services company with a 1.2 beta: the stock is +2% off its April
+  low while North America revenue went from -8.7% (Q4 2024) to -12.2% (Q1 2025).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.82  10.2x  $      8    17.6%     70.2%   -52.6pp  EPS -47.6%/yr (worst year FY15-FY24 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.58  18.6x  $     48    61.5%     22.2%   +39.2pp  EPS -7.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        3.46  24.6x  $     85    17.6%      6.4%   +11.2pp  EPS +7.5%/yr (FY15-FY24 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.89  34.2x  $    338     3.3%      1.2%    +2.1pp  EPS +81.9%/yr (best 2-yr run FY15-FY24 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $57  /  Market EV: $26  /  Current: $20
+  Conservative EV (2yr, ④): $54 + $1.40 divs = $55 total value
+  Downside (→ Bear $8): 59.2%   Upside (→ Bull $85): 333.9%   Ratio B 0.18x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $20 the market needs $26 in two years —
+  at or below the BASE case. That is a market composite of 1.28 against a model
+  read of 2.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.18x     -45%    +1.07  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.10x     -45%    +1.35  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.26x     -45%    +0.88  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.15x     -45%    +1.33  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.18x     -45%    +1.06  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.18x     -45%    +1.37  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.18x     -56%    +1.07  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.18x     -45%    +1.13  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2025 results (the next quarterly release) — the next read on North America revenue (-12.2% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — -241.1bp in Q1 2025: pricing and utilization against costs
+  (3) A FY25 guide — none in numbers; the Q1 2025 release: 'I firmly believe that despite recent pressures on the energy macro, Halliburton’s consistent focus on technology, collaboration, and service quality execution create value for our customers and drive long-term success for Halliburton and its shareholders'
+  (4) Capital expenditures — $302M in Q1 2025 against $330M a year earlier
+  (5) Capital return at 7x — a dividend of $0.68 a year; 'Repurchased approximately $250 million of its common stock': management's own read of the multiple
+  ◉ BUY  |  EPP floor $36  |  ADD below ~$41  |  TRIM above $85
+════════════════════════════════════════════════════════════════════════
+
