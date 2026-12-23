@@ -9,7 +9,8 @@ r2) with a drug and diagnostics company's facts. For each as-of date the builder
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "RHO"):
-  - EPS is the company's diluted EPS before the one-offs it lists, amortisation kept (Core EPS, which leaves it out, is not used),
+  - EPS is the company's diluted EPS before the one-offs it lists, amortisation kept (Core EPS, which leaves it out, is not used; from the
+    accounts of 2010, which print only Core EPS, the amortisation of the company's own table is put back),
   - current-FY EPS: every target is for Core EPS at constant exchange rates, so none gives a field and the last full year's stands,
   - forward revenue growth: outlooks are words, so the latest sales growth in local currencies, for the months of the year so far,
   - a print is a release or report; each carries the latest results on hand at its day, a half or a year,
@@ -18,7 +19,7 @@ The method r2 inputs map as follows (retro/README.md, "RHO"):
   - Yahoo's closes before 8 June 2000 are put back to the price as traded (the Givaudan spin-off, a factor Yahoo does not list),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
-  python3 retro/build_rho.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHO/20*/ --no-index
 """
 import argparse
@@ -45,10 +46,12 @@ YAHOO_FACTORS = {"2001-05-04": 100.0}  # the factors Yahoo books on RO.SW: any o
 ENGINE_THRESHOLDS = {"sales": (-6, 0, 6, 31), "op_margin": (-510, -200, 100, 250), "pharma": (-11, 1, 13, 25), "diag": (0, 4, 8, 12), "eps": (-49, -17, 16, 38)}
 RULE_T_KEYS = {"sales": (1, False), "op_margin": (10, False), "pharma": (1, False), "diag": (1, False), "eps": (1, False)}  # (unit, lower is better)
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "span", "sales_b", "sales_pct", "lc_pct", "pharma_pct", "diag_pct", "fwd_note",
-              "period", "results_new", "op_margin", "op_margin_bp", "eps", "eps_prior", "eps_pct", "shares_m", "next_print"}
+              "period", "results_new", "op_margin", "op_margin_bp", "eps", "eps_prior", "eps_pct", "shares_m", "next_print",
+              "also"}      # 'also': the other documents that state the print's figures (from 2010)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu")
+NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina")      # the last two from 2010
+THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases"}      # what each live theme displaces: none sells medicines or tests
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
 
 
@@ -127,7 +130,8 @@ def check_print(p):
 
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the closing high, low and last price of each year the annual reports print."""
-    pb = facts["price_basis"]
+    pb = dict(facts["price_basis"])
+    pb["years"] = {**pb["years"], **{y: x for k in facts if k.startswith("price_basis_") for y, x in facts[k]["years"].items()}}
     of = lambda y: sorted(d for d in px if d[:4] == y)
     for y, x in pb["years"].items():
         if facts["sources"][x["source"]]["published"] <= as_of:
@@ -201,7 +205,7 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = f"{fy_now} outlook ({ga['doc']}): {ga['words']} (no field filled)" if ga else f"{fy_now}: no outlook yet"
     margin_guided = False                          # no operating margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
-    # the latest dated note of each kind: the results on hand, Genentech, Ventana, the pandemic sales of Tamiflu
+    # the latest dated note of each kind: the results on hand, Genentech, Ventana, the pandemic sales of Tamiflu, restructuring, Illumina
     kinds = {}
     for n in facts["notes"]:
         assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
@@ -248,8 +252,15 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Lost pandemic orders, price cuts and new competitors drive the decline;\n  the bear needs the cancer medicines and new tests to stop covering it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert all(k == "OFFSHORE" for _, k, _ in live), (as_of, "read the live themes on the company's own documents first", live)
-    why = (h["why"] + "; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services), "
+    # CLOUD (live 2012-10-30) is read on the words of the annual report in force (RHO 2010-2013)
+    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] <= h["published"]}
+    assert all(k == "OFFSHORE" or (k in THEME_SCOPES and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+        as_of, "read the live themes on the company's own documents first", live)
+    scoped = "OFFSHORE is scoped to IT services"
+    named = [k for _, k, _ in live if k != "OFFSHORE"]
+    for i, k in enumerate(named):
+        scoped += f"{' and' if len(named) == 1 else ';'} {k} to {THEME_SCOPES[k]}{';' if len(named) == 1 else ':'} {reads[k]['text']}"
+    why = (h["why"] + f"; no disruption theme in the registry is live for a drug and diagnostics company on this date ({scoped}), "
            "so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: {ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = ((f"(4) EPS before one-offs — CHF {latest['eps']:.2f} in {latest['period']} ({latest['eps_pct']:+.1f}%)" if latest["eps"] else
@@ -265,8 +276,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
-           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes])
+    ids = (list(h["sources"]) + [x for p in prints for x in [p["source"], *p.get("also", [])]] + [g["source"] for g in guides]
+           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes] + [reads[k]["source"] for k in named])
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/RO.SW/history",

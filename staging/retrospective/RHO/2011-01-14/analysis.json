@@ -1,0 +1,272 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHO",
+ "company": "Roche Holding Ltd",
+ "as_of": "2011-01-14",
+ "price_date": "2011-01-14",
+ "price": 143.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drug and diagnostics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Group remains firmly focused on prescription drugs and in vitro diagnostics' (Annual Report 2009), which nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'The Group remains firmly focused on prescription drugs and in vitro diagnostics' (Annual Report 2009), which nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; -34% to EPP floor; model-vs-market gap +1.18; conservative 2yr +99%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.11,
+  "ratio_b_fmt": "0.11x",
+  "epp": 216.03,
+  "epp_gap_pct": -33.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.17,
+  "adj_composite": 2.52,
+  "market_composite": 1.34,
+  "adj_gap": 1.18,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 99.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.92,
+    "pe": 14.2,
+    "price": 112,
+    "desc": "EPS -16.5%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.82,
+    "pe": 24.2,
+    "price": 286,
+    "desc": "EPS +2.0%/yr (first nine months of 2010 in local currencies + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 13.12,
+    "pe": 32.5,
+    "price": 426,
+    "desc": "EPS +7.4%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.98,
+    "pe": 39.0,
+    "price": 818,
+    "desc": "EPS +35.8%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.02,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -42.8,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -33.8,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 99.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RHO (retrospective, 2011-01-14) ◉ BUY — Ratio B 0.11x (21.7% downside to Bear CHF 112 / +197.7% upside to Bull CHF 426) | Adj composite 2.52 vs market 1.34: gap +1.18 [UNDERVALUED] | -34% above the EPP floor CHF 216 (19x FY10E CHF 11.37) | Conservative 2-yr case: +99.3% total (+49.7%/yr) | At 12.6x FY10E the 15% hurdle price CHF 189 sits at or below the BASE case; sales +2.0% in local currencies in the first nine months of 2010, forward revenues +2% (no FY10 sales outlook in numbers, sales growth in local currencies in the first nine months of 2010); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RH21",
+   "published": "2010-02-03",
+   "filed": "released 2010-02-03 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2009 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2009.pdf",
+   "supports": "2009 results before exceptional items, ten-year overview, dividend, 2010 outlook, share prices"
+  },
+  {
+   "id": "RH2",
+   "published": "2001-04-03",
+   "filed": "dated by the annual general meeting of 3 April 2001 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2000",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2000.pdf",
+   "supports": "1999-2000 results on an adjusted basis, share prices before and after the Givaudan spin-off"
+  },
+  {
+   "id": "RH3",
+   "published": "2003-04-01",
+   "filed": "dated by the annual general meeting of 1 April 2003 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2002",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2002.pdf",
+   "supports": "2001-2002 results on an adjusted basis"
+  },
+  {
+   "id": "RH4",
+   "published": "2004-04-06",
+   "filed": "dated by the annual general meeting of 6 April 2004 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2003",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2003.pdf",
+   "supports": "2003 results, share prices"
+  },
+  {
+   "id": "RH5",
+   "published": "2006-02-27",
+   "filed": "dated by the annual general meeting of 27 February 2006 it was presented to, the latest day it can have been published",
+   "title": "Roche Finance Report 2005",
+   "url": "https://assets.cwp.roche.com/f/126832/4ff92c8f51/fb05e.pdf",
+   "supports": "2004-2005 results before exceptional items"
+  },
+  {
+   "id": "RH6",
+   "published": "2007-03-05",
+   "filed": "dated by the annual general meeting of 5 March 2007 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2006 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2006.pdf",
+   "supports": "ten-year overview, 2006 results, share prices"
+  },
+  {
+   "id": "RH9",
+   "published": "2008-01-30",
+   "filed": "released 2008-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2007 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2007.pdf",
+   "supports": "2007 results, ten-year overview, dividend, 2008 outlook, share prices"
+  },
+  {
+   "id": "RH12",
+   "published": "2009-02-04",
+   "filed": "released 2009-02-04 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2008 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2008.pdf",
+   "supports": "2008 results, ten-year overview, dividend, 2009 outlook, share prices"
+  },
+  {
+   "id": "RH22",
+   "published": "2010-04-15",
+   "filed": "released 2010-04-15, so used from the next trading day",
+   "title": "Roche first-quarter 2010 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1199-roche-group-sustained-its-strong-sales-growth-in-the-first-three-months-of-2010",
+   "supports": "Q1 2010 sales growth"
+  },
+  {
+   "id": "RH23",
+   "published": "2010-07-22",
+   "filed": "released 2010-07-22, so used from the next trading day",
+   "title": "Roche half-year 2010 release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1312-roche-posts-good-half-year-results",
+   "supports": "H1 2010 sales growth"
+  },
+  {
+   "id": "RH24",
+   "published": "2010-07-22",
+   "filed": "released 2010-07-22, so used from the next trading day",
+   "title": "Roche Half-Year Report 2010 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/f796568dac/hy10e.pdf",
+   "supports": "H1 2010 operating profit and EPS before exceptional items, 2010 outlook"
+  },
+  {
+   "id": "RH25",
+   "published": "2010-10-14",
+   "filed": "released 2010-10-14, so used from the next trading day",
+   "title": "Roche nine-month 2010 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1436-roche-group-posts-solid-sales-growth-in-first-nine-months",
+   "supports": "nine-month 2010 sales growth, outlook"
+  },
+  {
+   "id": "RH26",
+   "published": "2010-11-17",
+   "filed": "released 2010-11-17, so used from the next trading day",
+   "title": "Roche release on the Operational Excellence programme (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1484-roche-announces-implementation-plans-for-its-operational-excellence-program",
+   "supports": "savings, jobs and costs planned"
+  },
+  {
+   "id": "W0",
+   "published": "2011-01-14",
+   "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RO.SW/history",
+   "supports": "close CHF 143.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2012 after 2011 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
