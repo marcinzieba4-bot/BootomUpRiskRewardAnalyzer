@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $69.88 | ConocoPhillips Q3 2013 results | 2.15 | -0.16 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -26.0% | -40.6pp | -15.8% | ✗ |
 | 2013-12-27 | $70.39 | ConocoPhillips Q3 2013 results | 2.15 | -0.18 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -22.8% | -39.0pp | -17.0% | ✗ |
 | 2013-12-31 | $70.65 | ConocoPhillips Q3 2013 results | 2.15 | -0.19 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -25.9% | -41.7pp | -17.6% | ✗ |
+| 2014-01-03 | $69.96 | ConocoPhillips Q3 2013 results | 2.15 | -0.16 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -25.0% | -40.9pp | -17.0% | ✗ |
+| 2014-01-10 | $68.87 | ConocoPhillips Q3 2013 results | 2.15 | -0.13 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -28.7% | -37.3pp | -16.2% | ✗ |
+| 2014-01-17 | $67.51 | ConocoPhillips Q3 2013 results | 2.15 | -0.09 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.1% | -39.8pp | -15.2% | ✗ |
+| 2014-01-24 | $66.57 | ConocoPhillips Q3 2013 results | 2.15 | -0.04 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.7% | -45.7pp | -14.6% | ✗ |
+| 2014-01-31 | $64.95 | ConocoPhillips Q4 2013 results | 1.80 | -0.43 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -30.9% | -44.2pp | -13.3% | ✗ |
+| 2014-02-07 | $64.97 | ConocoPhillips Q4 2013 results | 1.80 | -0.44 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -40.5% | -49.5pp | -14.3% | ✗ |
+| 2014-02-14 | $65.53 | ConocoPhillips Q4 2013 results | 1.80 | -0.46 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -41.6% | -47.4pp | -16.1% | ✗ |
+| 2014-02-21 | $64.68 | ConocoPhillips Q4 2013 results | 1.80 | -0.43 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -40.9% | -49.7pp | -15.9% | ✗ |
+| 2014-02-28 | $66.50 | ConocoPhillips Q4 2013 results | 1.80 | -0.49 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -40.7% | -49.7pp | -19.2% | ✗ |
+| 2014-03-07 | $66.51 | ConocoPhillips Q4 2013 results | 1.80 | -0.49 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -29.7% | -40.5pp | -20.1% | ✗ |
+| 2014-03-14 | $66.60 | ConocoPhillips Q4 2013 results | 1.80 | -0.49 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -31.9% | -45.9pp | -20.8% | ✗ |
+| 2014-03-21 | $67.48 | ConocoPhillips Q4 2013 results | 1.80 | -0.52 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -29.0% | -43.3pp | -22.5% | ✓ |
+| 2014-03-28 | $70.35 | ConocoPhillips Q4 2013 results | 1.80 | -0.60 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -36.0% | -50.0pp | -26.2% | ✓ |
+| 2014-04-04 | $70.22 | ConocoPhillips Q4 2013 results | 1.80 | -0.59 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -36.7% | -51.8pp | -26.7% | ✓ |
+| 2014-04-11 | $70.87 | ConocoPhillips Q4 2013 results | 1.80 | -0.61 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -34.3% | -51.3pp | -28.0% | ✓ |
+| 2014-04-17 | $74.77 | ConocoPhillips Q4 2013 results | 1.80 | -0.72 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -34.4% | -50.3pp | -32.4% | ✓ |
+| 2014-04-25 | $74.40 | ConocoPhillips Q4 2013 results | 1.80 | -0.72 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -30.6% | -47.1pp | -32.7% | ✓ |
+| 2014-05-02 | $76.52 | ConocoPhillips Q1 2014 results | 2.00 | -0.19 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.8% | -46.8pp | -35.0% | ✗ |
+| 2014-05-09 | $77.64 | ConocoPhillips Q1 2014 results | 2.00 | -0.22 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -39.5% | -53.4pp | -36.6% | ✗ |
+| 2014-05-16 | $78.06 | ConocoPhillips Q1 2014 results | 2.00 | -0.22 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.7% | -51.0pp | -37.5% | ✗ |
+| 2014-05-23 | $78.43 | ConocoPhillips Q1 2014 results | 2.00 | -0.23 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.2% | -50.3pp | -38.3% | ✗ |
+| 2014-05-30 | $79.94 | ConocoPhillips Q1 2014 results | 2.00 | -0.38 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.4% | -51.8pp | -39.9% | ✗ |
+| 2014-06-06 | $80.84 | ConocoPhillips Q1 2014 results | 2.00 | -0.40 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.6% | -50.0pp | -41.0% | ✗ |
+| 2014-06-13 | $83.08 | ConocoPhillips Q1 2014 results | 2.00 | -0.45 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -41.3% | -52.9pp | -43.0% | ✗ |
+| 2014-06-20 | $85.36 | ConocoPhillips Q1 2014 results | 2.00 | -0.51 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -41.9% | -52.3pp | -45.0% | ✓ |
+| 2014-06-27 | $86.00 | ConocoPhillips Q1 2014 results | 2.00 | -0.52 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -46.9% | -53.1pp | -45.8% | ✓ |
+| 2014-07-03 | $86.40 | ConocoPhillips Q1 2014 results | 2.00 | -0.53 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -44.0% | -54.1pp | -46.4% | ✓ |
+| 2014-07-11 | $84.73 | ConocoPhillips Q1 2014 results | 2.00 | -0.48 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -44.1% | -56.9pp | -45.8% | ✗ |
+| 2014-07-18 | $84.76 | ConocoPhillips Q1 2014 results | 2.00 | -0.48 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -44.7% | -58.4pp | -46.1% | ✗ |
+| 2014-07-25 | $85.92 | ConocoPhillips Q1 2014 results | 2.00 | -0.51 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -48.0% | -61.8pp | -47.2% | ✓ |
+| 2014-08-01 | $80.70 | ConocoPhillips Q2 2014 results | 2.00 | -0.54 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -45.4% | -62.5pp | -44.0% | ✓ |
+| 2014-08-08 | $81.33 | ConocoPhillips Q2 2014 results | 2.00 | -0.54 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -43.5% | -60.7pp | -44.7% | ✓ |
+| 2014-08-15 | $80.62 | ConocoPhillips Q2 2014 results | 2.00 | -0.53 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -42.2% | -58.4pp | -44.4% | ✓ |
+| 2014-08-22 | $80.24 | ConocoPhillips Q2 2014 results | 2.00 | -0.52 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -41.4% | -55.3pp | -44.3% | ✓ |
+| 2014-08-29 | $81.22 | ConocoPhillips Q2 2014 results | 2.00 | -0.53 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -42.4% | -55.4pp | -45.0% | ✓ |
+| 2014-09-05 | $80.35 | ConocoPhillips Q2 2014 results | 2.00 | -0.50 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -43.6% | -56.3pp | -44.6% | ✓ |
+| 2014-09-12 | $78.45 | ConocoPhillips Q2 2014 results | 2.00 | -0.35 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -40.0% | -52.8pp | -43.3% | ✗ |
+| 2014-09-19 | $80.56 | ConocoPhillips Q2 2014 results | 2.00 | -0.52 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -45.8% | -56.3pp | -45.0% | ✓ |
+| 2014-09-26 | $78.12 | ConocoPhillips Q2 2014 results | 2.00 | -0.34 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -43.1% | -55.7pp | -43.5% | ✗ |
+| 2014-10-03 | $74.77 | ConocoPhillips Q2 2014 results | 2.00 | -0.24 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -36.0% | -50.2pp | -41.1% | ✗ |
+| 2014-10-10 | $70.36 | ConocoPhillips Q2 2014 results | 2.00 | -0.08 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.7% | -49.6pp | -37.8% | ✗ |
+| 2014-10-17 | $68.08 | ConocoPhillips Q2 2014 results | 2.00 | +0.00 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.8% | -51.1pp | -36.1% | ✗ |
+| 2014-10-24 | $70.07 | ConocoPhillips Q2 2014 results | 2.00 | -0.08 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.1% | -47.8pp | -38.2% | ✗ |
+| 2014-10-31 | $72.15 | ConocoPhillips Q3 2014 results | 1.85 | -0.54 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -32.2% | -41.8pp | -40.3% | ✓ |
+| 2014-11-07 | $72.16 | ConocoPhillips Q3 2014 results | 1.85 | -0.54 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -33.7% | -42.7pp | -40.6% | ✓ |
+| 2014-11-14 | $71.41 | ConocoPhillips Q3 2014 results | 1.85 | -0.52 | 0.79x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -32.7% | -42.9pp | -40.2% | ✓ |
+| 2014-11-21 | $73.64 | ConocoPhillips Q3 2014 results | 1.85 | -0.58 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -31.7% | -42.3pp | -42.3% | ✓ |
+| 2014-11-28 | $66.07 | ConocoPhillips Q3 2014 results | 1.85 | -0.35 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -25.2% | -35.7pp | -35.9% | ✗ |
+| 2014-12-05 | $67.85 | ConocoPhillips Q3 2014 results | 1.85 | -0.41 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -22.2% | -32.5pp | -37.7% | ✗ |
+| 2014-12-12 | $62.45 | ConocoPhillips Q3 2014 results | 1.85 | -0.26 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.4% | -28.3pp | -32.3% | ✗ |
+| 2014-12-19 | $70.98 | ConocoPhillips Q3 2014 results | 1.85 | -0.50 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -21.2% | -34.7pp | -40.3% | ✓ |
+| 2014-12-26 | $69.88 | ConocoPhillips Q3 2014 results | 1.85 | -0.46 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -20.9% | -33.3pp | -39.3% | ✗ |
+| 2015-01-02 | $68.92 | ConocoPhillips Q3 2014 results | 1.85 | -0.44 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -21.5% | -34.6pp | -38.4% | ✗ |
+| 2015-01-09 | $64.92 | ConocoPhillips Q3 2014 results | 1.85 | -0.32 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.4% | -32.6pp | -34.4% | ✗ |
+| 2015-01-16 | $63.08 | ConocoPhillips Q3 2014 results | 1.85 | -0.27 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.6% | -30.5pp | -32.2% | ✗ |
+| 2015-01-23 | $64.65 | ConocoPhillips Q3 2014 results | 1.85 | -0.31 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.7% | -31.3pp | -33.5% | ✗ |
+| 2015-01-30 | $62.98 | ConocoPhillips Q4 2014 results | 1.85 | -0.48 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -18.4% | -36.8pp | -31.3% | ✗ |
+| 2015-02-06 | $67.49 | ConocoPhillips Q4 2014 results | 1.85 | -0.64 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -19.9% | -35.6pp | -35.5% | ✓ |
+| 2015-02-13 | $69.88 | ConocoPhillips Q4 2014 results | 1.85 | -0.72 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -23.9% | -39.0pp | -37.2% | ✓ |
+| 2015-02-20 | $67.38 | ConocoPhillips Q4 2014 results | 1.85 | -0.63 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -24.3% | -39.8pp | -34.5% | ✓ |
+| 2015-02-27 | $65.20 | ConocoPhillips Q4 2014 results | 1.85 | -0.55 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -22.0% | -38.7pp | -31.9% | ✓ |
+| 2015-03-06 | $62.79 | ConocoPhillips Q4 2014 results | 1.85 | -0.47 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -17.5% | -36.3pp | -29.0% | ✗ |
+| 2015-03-13 | $61.64 | ConocoPhillips Q4 2014 results | 1.85 | -0.44 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -20.0% | -39.8pp | -27.4% | ✗ |
+| 2015-03-20 | $63.84 | ConocoPhillips Q4 2014 results | 1.85 | -0.50 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -22.7% | -39.5pp | -29.8% | ✓ |
+| 2015-03-27 | $62.93 | ConocoPhillips Q4 2014 results | 1.85 | -0.49 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -24.1% | -41.9pp | -28.7% | ✗ |
+| 2015-04-02 | $63.18 | ConocoPhillips Q4 2014 results | 1.85 | -0.49 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -15.6% | -34.0pp | -28.8% | ✗ |
+| 2015-04-10 | $66.53 | ConocoPhillips Q4 2014 results | 1.85 | -0.60 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -19.4% | -35.7pp | -32.0% | ✓ |
+| 2015-04-17 | $67.69 | ConocoPhillips Q4 2014 results | 1.85 | -0.65 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -22.6% | -39.6pp | -33.0% | ✓ |
+| 2015-04-24 | $67.51 | ConocoPhillips Q4 2014 results | 1.85 | -0.64 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -23.9% | -40.1pp | -32.8% | ✓ |
+| 2015-05-01 | $67.44 | ConocoPhillips Q1 2015 results | 1.55 | -1.08 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.4% | -41.9pp | -32.7% | ✓ |
+| 2015-05-08 | $67.17 | ConocoPhillips Q1 2015 results | 1.55 | -1.07 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.7% | -42.1pp | -32.4% | ✓ |
+| 2015-05-15 | $65.76 | ConocoPhillips Q1 2015 results | 1.55 | -1.03 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.2% | -39.5pp | -30.8% | ✓ |
+| 2015-05-22 | $65.11 | ConocoPhillips Q1 2015 results | 1.55 | -1.01 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.3% | -39.9pp | -30.0% | ✓ |
+| 2015-05-29 | $63.68 | ConocoPhillips Q1 2015 results | 1.55 | -0.96 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.1% | -42.7pp | -28.4% | ✓ |
+| 2015-06-05 | $63.04 | ConocoPhillips Q1 2015 results | 1.55 | -0.94 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.4% | -45.9pp | -27.7% | ✓ |
+| 2015-06-12 | $63.51 | ConocoPhillips Q1 2015 results | 1.55 | -0.96 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.3% | -43.4pp | -28.3% | ✓ |
+| 2015-06-19 | $62.35 | ConocoPhillips Q1 2015 results | 1.55 | -0.92 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.8% | -41.1pp | -26.9% | ✓ |
+| 2015-06-26 | $62.18 | ConocoPhillips Q1 2015 results | 1.55 | -0.92 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.0% | -44.3pp | -26.7% | ✓ |
+| 2015-07-02 | $60.52 | ConocoPhillips Q1 2015 results | 1.55 | -0.88 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.4% | -43.4pp | -24.6% | ✓ |
+| 2015-07-10 | $59.13 | ConocoPhillips Q1 2015 results | 1.55 | -0.85 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.8% | -42.9pp | -22.8% | ✓ |
+| 2015-07-17 | $57.20 | ConocoPhillips Q1 2015 results | 1.55 | -0.80 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.2% | -39.0pp | -20.2% | ✓ |
+| 2015-07-24 | $52.09 | ConocoPhillips Q1 2015 results | 1.55 | -0.48 | 0.44x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -13.3% | -36.3pp | -12.3% | ✗ |
+| 2015-07-31 | $50.34 | ConocoPhillips Q2 2015 results | 1.55 | -0.41 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -5.1% | -26.6pp | -9.1% | ✗ |
+| 2015-08-07 | $48.84 | ConocoPhillips Q2 2015 results | 1.55 | -0.38 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.3% | -25.8pp | -6.1% | ✗ |
+| 2015-08-14 | $49.77 | ConocoPhillips Q2 2015 results | 1.55 | -0.40 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -5.4% | -27.4pp | -7.7% | ✗ |
+| 2015-08-21 | $45.39 | ConocoPhillips Q2 2015 results | 1.55 | -0.32 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.8% | -28.1pp | +1.3% | ✗ |
+| 2015-08-28 | $46.82 | ConocoPhillips Q2 2015 results | 1.55 | -0.34 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.6% | -29.9pp | -1.8% | ✗ |
+| 2015-09-04 | $47.20 | ConocoPhillips Q2 2015 results | 1.55 | -0.35 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.9% | -34.3pp | -2.5% | ✗ |
+| 2015-09-11 | $47.36 | ConocoPhillips Q2 2015 results | 1.55 | -0.35 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.2% | -31.0pp | -2.7% | ✗ |
+| 2015-09-18 | $48.36 | ConocoPhillips Q2 2015 results | 1.55 | -0.37 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.6% | -29.9pp | -4.5% | ✗ |
+| 2015-09-25 | $47.19 | ConocoPhillips Q2 2015 results | 1.55 | -0.35 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.3% | -22.6pp | -1.8% | ✗ |
+| 2015-10-02 | $51.19 | ConocoPhillips Q2 2015 results | 1.55 | -0.43 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +3.2% | -30.9pp | -9.1% | ✗ |
+| 2015-10-09 | $56.10 | ConocoPhillips Q2 2015 results | 1.55 | -0.75 | 0.58x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.3% | -39.0pp | -16.9% | ✓ |
+| 2015-10-16 | $55.23 | ConocoPhillips Q2 2015 results | 1.55 | -0.72 | 0.55x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.2% | -36.4pp | -15.4% | ✓ |
+| 2015-10-23 | $54.61 | ConocoPhillips Q2 2015 results | 1.55 | -0.71 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.2% | -32.0pp | -14.1% | ✓ |
+| 2015-10-30 | $53.35 | ConocoPhillips Q3 2015 results | 1.55 | -0.66 | 0.49x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +0.2% | -27.7pp | -11.8% | ✓ |
+| 2015-11-06 | $55.77 | ConocoPhillips Q3 2015 results | 1.55 | -0.74 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.1% | -27.7pp | -15.3% | ✓ |
+| 2015-11-13 | $51.83 | ConocoPhillips Q3 2015 results | 1.55 | -0.44 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +5.4% | -26.7pp | -8.5% | ✗ |
+| 2015-11-20 | $52.93 | ConocoPhillips Q3 2015 results | 1.55 | -0.46 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -1.5% | -29.3pp | -10.2% | ✗ |
+| 2015-11-27 | $53.48 | ConocoPhillips Q3 2015 results | 1.55 | -0.67 | 0.50x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -4.2% | -32.8pp | -11.0% | ✓ |
+| 2015-12-04 | $51.19 | ConocoPhillips Q3 2015 results | 1.55 | -0.43 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +4.2% | -26.2pp | -6.8% | ✗ |
+| 2015-12-11 | $48.13 | ConocoPhillips Q3 2015 results | 1.55 | -0.38 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.7% | -24.8pp | -0.9% | ✗ |
+| 2015-12-18 | $45.93 | ConocoPhillips Q3 2015 results | 1.55 | -0.34 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.4% | -20.3pp | +3.9% | ✗ |
+| 2015-12-24 | $48.59 | ConocoPhillips Q3 2015 results | 1.55 | -0.39 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.5% | -16.1pp | -1.7% | ✗ |
+| 2015-12-31 | $46.69 | ConocoPhillips Q3 2015 results | 1.55 | -0.35 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.0% | -13.5pp | +2.4% | ✗ |
+| 2016-01-08 | $43.29 | ConocoPhillips Q3 2015 results | 1.55 | -0.29 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.5% | -10.1pp | +10.8% | ✓ |
+| 2016-01-15 | $39.36 | ConocoPhillips Q3 2015 results | 1.55 | -0.21 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.8% | +4.8pp | +22.2% | ✓ |
+| 2016-01-22 | $37.67 | ConocoPhillips Q3 2015 results | 1.55 | -0.17 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.5% | +13.2pp | +28.2% | ✓ |
+| 2016-01-29 | $39.08 | ConocoPhillips Q3 2015 results | 1.55 | -0.20 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.9% | +6.2pp | +24.0% | ✓ |
+| 2016-02-05 | $32.90 | ConocoPhillips Q4 2015 results | 1.55 | +0.02 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.3% | +30.9pp | +47.9% | ✓ |
+| 2016-02-12 | $32.90 | ConocoPhillips Q4 2015 results | 1.55 | +0.02 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.7% | +21.5pp | +48.2% | ✓ |
+| 2016-02-19 | $32.87 | ConocoPhillips Q4 2015 results | 1.55 | +0.02 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.6% | +25.5pp | +48.6% | ✓ |
+| 2016-02-26 | $34.12 | ConocoPhillips Q4 2015 results | 1.55 | -0.11 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.0% | +24.8pp | +43.6% | ✓ |
+| 2016-03-04 | $41.12 | ConocoPhillips Q4 2015 results | 1.55 | -0.26 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.6% | -2.3pp | +19.4% | ✓ |
+| 2016-03-11 | $40.52 | ConocoPhillips Q4 2015 results | 1.55 | -0.25 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.1% | -1.1pp | +21.5% | ✓ |
+| 2016-03-18 | $43.02 | ConocoPhillips Q4 2015 results | 1.55 | -0.29 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.6% | -6.2pp | +14.9% | ✓ |
+| 2016-03-24 | $40.04 | ConocoPhillips Q4 2015 results | 1.55 | -0.24 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.4% | +17.8pp | +24.0% | ✓ |
+| 2016-04-01 | $39.78 | ConocoPhillips Q4 2015 results | 1.55 | -0.23 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.3% | +22.6pp | +25.3% | ✓ |
+| 2016-04-08 | $41.23 | ConocoPhillips Q4 2015 results | 1.55 | -0.26 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.8% | +17.2pp | +21.3% | ✓ |
+| 2016-04-15 | $43.70 | ConocoPhillips Q4 2015 results | 1.55 | -0.31 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.3% | +21.2pp | +15.1% | ✓ |
+| 2016-04-22 | $47.62 | ConocoPhillips Q4 2015 results | 1.55 | -0.38 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.6% | +10.5pp | +6.4% | ✓ |
+| 2016-04-29 | $47.79 | ConocoPhillips Q1 2016 results | 1.55 | -0.32 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +40.3% | +6.5pp | +6.7% | ✓ |
+| 2016-05-06 | $42.76 | ConocoPhillips Q1 2016 results | 1.55 | -0.22 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.3% | +27.4pp | +20.2% | ✓ |
+| 2016-05-13 | $43.02 | ConocoPhillips Q1 2016 results | 1.55 | -0.23 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.9% | +29.1pp | +20.4% | ✓ |
+| 2016-05-20 | $43.58 | ConocoPhillips Q1 2016 results | 1.55 | -0.24 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.5% | +27.9pp | +19.9% | ✓ |
+| 2016-05-27 | $44.33 | ConocoPhillips Q1 2016 results | 1.55 | -0.26 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.5% | +18.6pp | +18.9% | ✓ |
+| 2016-06-03 | $44.18 | ConocoPhillips Q1 2016 results | 1.55 | -0.26 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.4% | +24.8pp | +20.1% | ✓ |
+| 2016-06-10 | $44.51 | ConocoPhillips Q1 2016 results | 1.55 | -0.26 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.8% | +23.9pp | +20.3% | ✓ |
+| 2016-06-17 | $44.15 | ConocoPhillips Q1 2016 results | 1.55 | -0.26 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.9% | +14.0pp | +22.3% | ✓ |
+| 2016-06-24 | $43.17 | ConocoPhillips Q1 2016 results | 1.55 | -0.24 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +22.1pp | +26.1% | ✓ |
+| 2016-07-01 | $43.51 | ConocoPhillips Q1 2016 results | 1.55 | -0.24 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.9% | +31.1pp | +26.2% | ✓ |
+| 2016-07-08 | $42.30 | ConocoPhillips Q1 2016 results | 1.55 | -0.22 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.7% | +35.7pp | +30.8% | ✓ |
+| 2016-07-15 | $42.94 | ConocoPhillips Q1 2016 results | 1.55 | -0.23 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.6% | +38.7pp | +30.1% | ✓ |
+| 2016-07-22 | $40.76 | ConocoPhillips Q1 2016 results | 1.55 | -0.19 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.1% | +43.9pp | +38.4% | ✓ |
+| 2016-07-29 | $40.82 | ConocoPhillips Q2 2016 results | 1.35 | -0.41 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +80.3% | +46.3pp | +39.5% | ✓ |
+| 2016-08-05 | $40.60 | ConocoPhillips Q2 2016 results | 1.35 | -0.40 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +80.9% | +46.6pp | +41.6% | ✓ |
+| 2016-08-12 | $41.37 | ConocoPhillips Q2 2016 results | 1.35 | -0.42 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +79.1% | +45.1pp | +40.2% | ✓ |
+| 2016-08-19 | $43.32 | ConocoPhillips Q2 2016 results | 1.35 | -0.46 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +66.1% | +31.2pp | +35.1% | ✗ |
+| 2016-08-26 | $42.30 | ConocoPhillips Q2 2016 results | 1.35 | -0.44 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +76.8% | +40.1pp | +39.7% | ✓ |
+| 2016-09-02 | $40.92 | ConocoPhillips Q2 2016 results | 1.35 | -0.41 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.7% | +47.4pp | +45.9% | ✓ |
+| 2016-09-09 | $42.25 | ConocoPhillips Q2 2016 results | 1.35 | -0.44 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +71.3% | +32.0pp | +42.3% | ✓ |
+| 2016-09-16 | $39.87 | ConocoPhillips Q2 2016 results | 1.35 | -0.39 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.8% | +49.5pp | +52.1% | ✓ |
+| 2016-09-23 | $39.94 | ConocoPhillips Q2 2016 results | 1.35 | -0.39 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +96.4% | +56.7pp | +53.2% | ✓ |
+| 2016-09-30 | $43.47 | ConocoPhillips Q2 2016 results | 1.35 | -0.47 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +83.0% | +44.1pp | +42.0% | ✗ |
+| 2016-10-07 | $44.22 | ConocoPhillips Q2 2016 results | 1.35 | -0.49 | 0.28x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +82.2% | +43.8pp | +40.9% | ✗ |
+| 2016-10-14 | $41.67 | ConocoPhillips Q2 2016 results | 1.35 | -0.43 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +82.5% | +48.4pp | +50.8% | ✓ |
+| 2016-10-21 | $41.54 | ConocoPhillips Q2 2016 results | 1.35 | -0.43 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +79.9% | +46.2pp | +52.4% | ✓ |
+| 2016-10-28 | $44.97 | ConocoPhillips Q3 2016 results | 2.00 | +0.46 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.2% | +27.8pp | +41.6% | ✓ |
+| 2016-11-04 | $42.76 | ConocoPhillips Q3 2016 results | 2.00 | +0.57 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.8% | +28.8pp | +49.7% | ✓ |
+| 2016-11-11 | $43.94 | ConocoPhillips Q3 2016 results | 2.00 | +0.52 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.9% | +24.0pp | +46.3% | ✓ |
+| 2016-11-18 | $44.76 | ConocoPhillips Q3 2016 results | 2.00 | +0.47 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.7% | +22.9pp | +44.3% | ✓ |
+| 2016-11-25 | $45.75 | ConocoPhillips Q3 2016 results | 2.00 | +0.41 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.3% | +21.0pp | +41.7% | ✓ |
+| 2016-12-02 | $48.12 | ConocoPhillips Q3 2016 results | 2.00 | +0.29 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.1% | +12.2pp | +35.3% | ✓ |
+| 2016-12-09 | $50.77 | ConocoPhillips Q3 2016 results | 2.00 | +0.20 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.2% | +13.5pp | +28.9% | ✓ |
+| 2016-12-16 | $51.94 | ConocoPhillips Q3 2016 results | 2.00 | +0.15 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.6% | +9.0pp | +26.5% | ✓ |
+| 2016-12-23 | $51.37 | ConocoPhillips Q3 2016 results | 2.00 | +0.18 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.7% | +9.7pp | +28.2% | ✓ |
+| 2016-12-30 | $50.14 | ConocoPhillips Q3 2016 results | 2.00 | +0.21 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.4% | +12.2pp | +31.5% | ✓ |
+| 2017-01-06 | $50.74 | ConocoPhillips Q3 2016 results | 2.00 | -0.01 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.0% | +14.6pp | +30.1% | ✓ |
+| 2017-01-13 | $50.59 | ConocoPhillips Q3 2016 results | 2.00 | -0.00 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.6% | +17.2pp | +30.8% | ✓ |
+| 2017-01-20 | $50.73 | ConocoPhillips Q3 2016 results | 2.00 | -0.00 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.2% | +16.3pp | +30.7% | ✓ |
+| 2017-01-27 | $49.43 | ConocoPhillips Q3 2016 results | 2.00 | +0.04 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.0% | +19.6pp | +34.3% | ✓ |
+| 2017-02-03 | $50.43 | ConocoPhillips Q4 2016 results | 2.45 | +1.34 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | +18.5pp | +32.0% | ✓ |
+| 2017-02-10 | $50.14 | ConocoPhillips Q4 2016 results | 2.45 | +1.34 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.7% | +15.6pp | +33.3% | ✓ |
+| 2017-02-17 | $47.51 | ConocoPhillips Q4 2016 results | 2.45 | +1.41 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.5% | +30.3pp | +41.3% | ✓ |
+| 2017-02-24 | $47.04 | ConocoPhillips Q4 2016 results | 2.45 | +1.43 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.6% | +31.5pp | +43.2% | ✓ |
+| 2017-03-03 | $47.82 | ConocoPhillips Q4 2016 results | 2.45 | +1.41 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.9% | +27.1pp | +41.4% | ✓ |
+| 2017-03-10 | $45.67 | ConocoPhillips Q4 2016 results | 2.45 | +1.46 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | +28.6pp | +48.7% | ✓ |
+| 2017-03-17 | $45.69 | ConocoPhillips Q4 2016 results | 2.45 | +1.46 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.9% | +29.9pp | +49.2% | ✓ |
+| 2017-03-24 | $44.10 | ConocoPhillips Q4 2016 results | 2.45 | +1.51 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.9% | +31.2pp | +55.1% | ✓ |
+| 2017-03-31 | $49.87 | ConocoPhillips Q4 2016 results | 2.45 | +1.35 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.4% | +14.2pp | +37.4% | ✓ |
+| 2017-04-07 | $49.54 | ConocoPhillips Q4 2016 results | 2.45 | +1.36 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.0% | +11.0pp | +38.6% | ✓ |
+| 2017-04-13 | $48.62 | ConocoPhillips Q4 2016 results | 2.45 | +1.39 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.2% | +14.1pp | +41.3% | ✓ |
+| 2017-04-21 | $47.74 | ConocoPhillips Q4 2016 results | 2.45 | +1.41 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.8% | +14.8pp | +44.0% | ✓ |
+| 2017-04-28 | $47.91 | ConocoPhillips Q4 2016 results | 2.45 | +1.40 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.8% | +8.3pp | +43.4% | ✓ |
+| 2017-05-03 | $47.08 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.5% | +9.0pp | +45.8% | ✓ |
+| 2017-05-12 | $46.97 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | +11.9pp | +45.9% | ✓ |
+| 2017-05-19 | $47.48 | ConocoPhillips Q1 2017 results | 2.60 | +2.05 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.6% | +11.5pp | +44.0% | ✓ |
+| 2017-05-26 | $45.35 | ConocoPhillips Q1 2017 results | 2.60 | +2.05 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.1% | +15.9pp | +50.4% | ✓ |
+| 2017-06-02 | $44.26 | ConocoPhillips Q1 2017 results | 2.60 | +2.05 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.4% | +21.5pp | +53.8% | ✓ |
+| 2017-06-09 | $44.82 | ConocoPhillips Q1 2017 results | 2.60 | +2.05 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | +14.4pp | +51.5% | ✓ |
+| 2017-06-16 | $46.53 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.4% | +8.5pp | +45.5% | ✓ |
+| 2017-06-23 | $44.83 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.7% | +14.5pp | +50.7% | ✓ |
+| 2017-06-30 | $43.96 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.0% | +18.5pp | +53.4% | ✓ |
+| 2017-07-07 | $43.00 | ConocoPhillips Q1 2017 results | 2.60 | +2.05 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.7% | +17.1pp | +56.5% | ✓ |
+| 2017-07-14 | $43.45 | ConocoPhillips Q1 2017 results | 2.60 | +1.93 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.4% | +20.8pp | +54.4% | ✓ |
+| 2017-07-21 | $42.65 | ConocoPhillips Q1 2017 results | 2.60 | +2.15 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.9% | +22.4pp | +56.8% | ✓ |
+| 2017-07-28 | $45.26 | ConocoPhillips Q2 2017 results | 1.95 | +1.15 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.0% | +8.5pp | +47.3% | ✓ |
+| 2017-08-04 | $45.56 | ConocoPhillips Q2 2017 results | 1.95 | +1.14 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.1% | +6.6pp | +45.7% | ✓ |
+| 2017-08-11 | $44.79 | ConocoPhillips Q2 2017 results | 1.95 | +1.16 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.8% | +2.1pp | +47.4% | ✓ |
+| 2017-08-18 | $43.11 | ConocoPhillips Q2 2017 results | 1.95 | +1.19 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.8% | +1.5pp | +52.3% | ✓ |
+| 2017-08-25 | $43.58 | ConocoPhillips Q2 2017 results | 1.95 | +1.18 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.1% | +0.4pp | +49.8% | ✓ |
+| 2017-09-01 | $44.24 | ConocoPhillips Q2 2017 results | 1.95 | +1.17 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.2% | +1.1pp | +46.6% | ✓ |
+| 2017-09-08 | $44.47 | ConocoPhillips Q2 2017 results | 1.95 | +1.16 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.9% | +0.8pp | +45.2% | ✓ |
+| 2017-09-15 | $46.51 | ConocoPhillips Q2 2017 results | 1.95 | +1.12 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.3% | +3.8pp | +38.1% | ✓ |
+| 2017-09-22 | $49.08 | ConocoPhillips Q2 2017 results | 1.95 | +1.06 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.7% | +4.9pp | +30.3% | ✓ |
+| 2017-09-29 | $50.05 | ConocoPhillips Q2 2017 results | 1.95 | +1.03 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.4% | -1.4pp | +27.0% | ✗ |
+| 2017-10-06 | $48.86 | ConocoPhillips Q2 2017 results | 1.95 | +1.06 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.3% | -5.6pp | +29.1% | ✗ |
+| 2017-10-13 | $49.40 | ConocoPhillips Q2 2017 results | 1.95 | +1.05 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.4% | -1.9pp | +26.9% | ✗ |
+| 2017-10-20 | $50.25 | ConocoPhillips Q2 2017 results | 1.95 | +1.02 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.3% | -7.6pp | +24.0% | ✗ |
+| 2017-10-27 | $51.21 | ConocoPhillips Q3 2017 results | 2.25 | +0.98 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -6.2pp | +21.2% | ✗ |
+| 2017-11-03 | $52.96 | ConocoPhillips Q3 2017 results | 2.25 | +0.90 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.6% | -9.9pp | +16.7% | ✗ |
+| 2017-11-10 | $52.99 | ConocoPhillips Q3 2017 results | 2.25 | +0.90 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.4% | -7.4pp | +16.3% | ✗ |
+| 2017-11-17 | $50.13 | ConocoPhillips Q3 2017 results | 2.25 | +1.02 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.2% | -3.8pp | +22.7% | ✗ |
+| 2017-11-24 | $50.47 | ConocoPhillips Q3 2017 results | 2.25 | +1.01 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.6% | +0.2pp | +21.6% | ✓ |
+| 2017-12-01 | $51.74 | ConocoPhillips Q3 2017 results | 2.25 | +0.95 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.7% | -2.1pp | +18.4% | ✗ |
+| 2017-12-08 | $51.57 | ConocoPhillips Q3 2017 results | 2.25 | +0.95 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.0% | +2.5pp | +18.6% | ✓ |
+| 2017-12-15 | $52.17 | ConocoPhillips Q3 2017 results | 2.25 | +0.93 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.0% | +2.5pp | +17.1% | ✓ |
+| 2017-12-22 | $55.50 | ConocoPhillips Q3 2017 results | 2.25 | +0.54 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.3% | -4.6pp | +10.2% | ✗ |
+| 2017-12-29 | $54.89 | ConocoPhillips Q3 2017 results | 2.25 | +0.58 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +22.9% | -2.1pp | +11.5% | ✗ |
