@@ -5272,7 +5272,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
-  `staging/retrospective/NOT` (2008-01-04 to 2017-12-29): 522 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  `staging/retrospective/NOT` (2008-01-04 to 2021-12-31): 731 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
   of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
   (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
   adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
@@ -5288,6 +5288,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and Animal Health leave the prints with the Q2 2014 release and 2010-2013 with the FY2014 20-F. "Broadly in line with" is 0% (2016, 2017). The FY2016 statements are
   in the annual report 6-K (NT55). ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH and AVOID on all 208 dates; only the Group's total EPS, with the 2015
   disposal gains, moves classes (52).
+  2018-2021 (`gen_not_2018.py`, 209 dates): EPS $3.25, $5.38, $3.08, $3.52 as reported, continuing operations. 2018 keeps the $5.7 billion gain on the GSK joint venture (below the one-off
+  test's limit of 2). The Alcon spin-off (2019-04-09) is a `distributions` record: prices as traded, Yahoo's factor undone. Alcon leaves the prints with the Q1 2019 release and 2015-2018
+  with the FY2019 20-F. All outlooks in words from 2018-01-25. EV and CRYPTO out of scope; the Roche share sale adds nothing before a results release holds it. RICH 167, CHEAP 33, FAIR 9:
+  every CHEAP and FAIR date is in 2019-04-12 to 2020-01-24 and turns RICH without the joint-venture gain.
 <!-- NOT notes end -->
 <!-- RHO notes start -->
   RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2021. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies

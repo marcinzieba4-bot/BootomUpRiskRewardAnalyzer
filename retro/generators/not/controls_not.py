@@ -79,6 +79,10 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividends of {d['published']} ({d['source']}), +$0.04 a year", d["published"],
                    lambda f, i=i: f["dividends"][i].update(annual=round(f["dividends"][i]["annual"] + 0.04, 2))))
+for i, d in enumerate(facts0.get("distributions", [])):     # (NOT 2018-2021) its words change models from its first trading day on
+    if inside(d):
+        cs.append((f"distribution of {d['effective']} ({d['source']}), its words replaced", d["effective"],
+                   lambda f, i=i: f["distributions"][i].update(groups_note="CONTROL")))
 K, N = (int(x) for x in a.share.split("/"))
 cs = cs[K::N]
 try:

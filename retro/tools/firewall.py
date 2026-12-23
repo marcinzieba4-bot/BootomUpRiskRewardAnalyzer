@@ -7818,6 +7818,10 @@ try:
                                     "source": last["source"], "doc": "PLANTED", "words": "PLANTED", **extra})
         last.update(lc_term="PLANTED currencies", note="PLANTED")
         v["geo_suffix"] = "PLANTED"
+        # (NOT 2018-2021) a later distribution whose factor is not in the price data: read before its day, it stops the builder
+        f["distributions"].append({"published": later, "effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100], "source": last["source"],
+                                   "kind": "spin-off", "of": "PLANTED", "business_line": "PLANTED",
+                                   "note": "PLANTED", "eps_note": "PLANTED", "groups_note": "PLANTED"})
     # </NOT firewall block>
     # <RHO firewall block>
     if TICKER == "RHO":    # a later vintage whose every figure and text is planted; a later outlook for every year guided and the cutoff's and next; a
