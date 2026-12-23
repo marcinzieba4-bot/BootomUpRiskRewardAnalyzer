@@ -4203,6 +4203,36 @@
     "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001260221-18-000016; not read beyond the search result; no fact sheet, builder, template or generator of any ticker contains it (TDG 2014-2017)"
    },
    {
+    "term": "Extant Components",
+    "first_seen": "2018-03-19",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001260221-18-000018, among the company's filings of 2006-2021 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2018-2021)"
+   },
+   {
+    "term": "NavCom Defense",
+    "first_seen": "2018-10-01",
+    "approx": true,
+    "note": "the seller of a TransDigm purchase (TDG); first named in the 8-K 0001260221-18-000053, among the company's filings of 2006-2021 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2018-2021)"
+   },
+   {
+    "term": "Souriau-Sunbank",
+    "first_seen": "2019-07-22",
+    "approx": true,
+    "note": "a business bought with Esterline and sold by TransDigm (TDG); first named in the 8-K 0001260221-19-000022, among the company's filings of 2006-2021 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2018-2021)"
+   },
+   {
+    "term": "ScioTeq",
+    "first_seen": "2019-11-13",
+    "approx": true,
+    "note": "a business bought with Esterline and sold by TransDigm (TDG); first named in the 8-K 0001193125-19-291206, among the company's filings of 2006-2021 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2018-2021)"
+   },
+   {
+    "term": "Cobham Aero Connectivity",
+    "first_seen": "2020-11-24",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001260221-20-000103, among the company's filings of 2006-2021 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2018-2021)"
+   },
+   {
     "term": "Gulf of America",
     "first_seen": "2025-02-25",
     "approx": true,

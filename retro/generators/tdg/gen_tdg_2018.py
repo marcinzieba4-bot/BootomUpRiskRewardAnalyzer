@@ -313,7 +313,9 @@ VINT = {
     "TD159": (2021, (23, 20, 50, 7), 50, SH_21, "our total indebtedness, excluding approximately $31 million of letters of credit outstanding, was approximately $20 billion",
               "117.1% of our total book capitalization"),
 }
-RELEASE = {2018: "TD122", 2019: "TD135", 2020: "TD145", 2021: "TD158"}
+# what each 10-K itself says happened after its year-end: a deal or debt that would otherwise leave the text with the older capital events
+LATER = {2018: "On October 9, 2018, the Company entered into a merger agreement with Esterline Technologies Corporation (“Esterline”), under which the Company agreed to acquire Esterline",
+         2019: "On October 29, 2019, the Company entered into a purchase agreement in connection with a private offering of $2.65 billion aggregate principal amount"}
 
 
 def vintage(sid, prev):
@@ -345,7 +347,6 @@ def vintage(sid, prev):
     keep = lambda d: {y: x for y, x in d.items() if int(y) > fy - 10}          # the ten fiscal years to the latest one
     ex = {"2013": EX13, "2014": EX14}
     E, S, D = at(eps, lambda x: x), at(sales, lambda x: round(x / 1e6, 6)), at(sh, lambda x: round(x / 1000, 3))
-    sources = [sid]
     if "2018" in E:
         assert E["2018"] == 16.28
         E["2018"] = EPS18
@@ -365,9 +366,9 @@ def vintage(sid, prev):
             "FY2018 is $13.65, without the one-time tax benefit of $2.63 a share, as the company gives it in its Q4 release ($16.28 GAAP)",
             f"the ten fiscal years FY{fy - 9} to FY{fy}"]
     bits += [f"FY{y} is excluded: {t}" for y, t in ex.items()]
-    dt_ = f"debt high by design: '{debt}', '{cap}' ({doc})"
+    dt_ = f"debt high by design: '{debt}', '{cap}' ({doc})" + (f"; '{need(sid, LATER[fy])}'" if fy in LATER else "")
     out = {
-        "fy_label": y2, "published": published(sid)[0], "filed": published(sid)[1], "sources": sources + ["TD122"], "company": "TransDigm Group Incorporated",
+        "fy_label": y2, "published": published(sid)[0], "filed": published(sid)[1], "sources": [sid, "TD122"], "company": "TransDigm Group Incorporated",
         "business_line": "proprietary aircraft components for commercial and military aircraft", "fiscal_year_ends": {str(y): f"{y}-09-30" for y in ys}, "pe_window_start": "2006-10-01",
         "eps_normalized": dict(sorted(e_all.items())), "eps_first_excluded": {}, "eps_excluded": ex, "revenue_usd_b": dict(sorted(old("revenue_usd_b", S).items())),
         "diluted_shares_m": dict(sorted(old("diluted_shares_m", D).items())), "normalization": "; ".join(bits), "shares_note": f"shares for diluted EPS under the two-class method, millions ({doc})",
