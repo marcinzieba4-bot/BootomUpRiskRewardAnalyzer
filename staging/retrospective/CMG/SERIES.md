@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $1683.84 | Chipotle Q3 2021 results | 2.25 | -0.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.9% | +30.0pp | +10.7% | ✗ |
 | 2021-12-23 | $1748.67 | Chipotle Q3 2021 results | 2.25 | -0.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.8% | +28.4pp | +7.6% | ✗ |
 | 2021-12-31 | $1748.25 | Chipotle Q3 2021 results | 2.25 | -0.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +28.0pp | +8.4% | ✗ |
+| 2022-01-07 | $1597.81 | Chipotle Q3 2021 results | 2.25 | -0.14 | 17.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +35.3pp | +19.5% | ✗ |
+| 2022-01-14 | $1498.13 | Chipotle Q3 2021 results | 2.25 | -0.10 | 6.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.6% | +46.3pp | +28.5% | ✗ |
+| 2022-01-21 | $1378.40 | Chipotle Q3 2021 results | 2.25 | -0.05 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +69.4% | +56.3pp | +40.5% | ✗ |
+| 2022-01-28 | $1410.02 | Chipotle Q3 2021 results | 2.25 | -0.06 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.0% | +51.8pp | +38.4% | ✗ |
+| 2022-02-04 | $1483.44 | Chipotle Q3 2021 results | 2.25 | -0.09 | 5.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.3% | +54.3pp | +32.6% | ✗ |
+| 2022-02-10 | $1578.00 | Chipotle Q4 2021 results | 1.55 | -0.06 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +67.2% | +52.8pp | +25.8% | ✗ |
+| 2022-02-18 | $1523.32 | Chipotle Q4 2021 results | 1.55 | -0.02 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +70.6% | +52.6pp | +31.6% | ✗ |
+| 2022-02-25 | $1497.00 | Chipotle Q4 2021 results | 1.55 | +0.00 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.8% | +57.8pp | +35.1% | ✗ |
+| 2022-03-04 | $1442.28 | Chipotle Q4 2021 results | 1.55 | +0.05 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +88.6% | +67.1pp | +42.0% | ✗ |
+| 2022-03-11 | $1475.41 | Chipotle Q4 2021 results | 1.55 | +0.02 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +80.5% | +55.7pp | +40.4% | ✗ |
+| 2022-03-18 | $1587.73 | Chipotle Q4 2021 results | 1.55 | -0.06 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +74.7% | +56.3pp | +31.9% | ✗ |
+| 2022-03-25 | $1556.37 | Chipotle Q4 2021 results | 1.55 | -0.04 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +86.6% | +68.8pp | +36.2% | ✗ |
+| 2022-04-01 | $1594.04 | Chipotle Q4 2021 results | 1.55 | -0.06 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +80.5% | +62.3pp | +34.3% | ✗ |
+| 2022-04-08 | $1543.99 | Chipotle Q4 2021 results | 1.55 | -0.03 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +89.9% | +71.0pp | +40.1% | ✗ |
+| 2022-04-14 | $1603.17 | Chipotle Q4 2021 results | 1.55 | -0.06 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +84.5% | +64.8pp | +36.3% | ✗ |
+| 2022-04-22 | $1480.85 | Chipotle Q4 2021 results | 1.55 | +0.02 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +94.8% | +74.4pp | +49.3% | ✗ |
+| 2022-04-28 | $1500.82 | Chipotle Q1 2022 results | 1.15 | -0.50 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +112.3% | +90.5pp | +48.5% | ✗ |
+| 2022-05-06 | $1354.53 | Chipotle Q1 2022 results | 1.15 | -0.40 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +136.2% | +107.4pp | +66.5% | ✗ |
+| 2022-05-13 | $1318.28 | Chipotle Q1 2022 results | 1.15 | -0.36 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +142.4% | +109.4pp | +72.8% | ✗ |
+| 2022-05-20 | $1294.11 | Chipotle Q1 2022 results | 1.15 | -0.34 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +145.4% | +106.0pp | +77.7% | ✗ |
+| 2022-05-27 | $1402.42 | Chipotle Q1 2022 results | 1.15 | -0.43 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +124.7% | +94.1pp | +65.3% | ✗ |
+| 2022-06-03 | $1375.06 | Chipotle Q1 2022 results | 1.15 | -0.40 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +123.7% | +92.0pp | +70.0% | ✗ |
+| 2022-06-10 | $1317.04 | Chipotle Q1 2022 results | 1.15 | -0.36 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +137.6% | +96.8pp | +79.2% | ✗ |
+| 2022-06-17 | $1245.60 | Chipotle Q1 2022 results | 1.15 | -0.29 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +170.2% | +117.5pp | +91.4% | ✗ |
+| 2022-06-24 | $1329.02 | Chipotle Q1 2022 results | 1.15 | -0.37 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +140.3% | +97.7pp | +80.8% | ✗ |
+| 2022-07-01 | $1306.80 | Chipotle Q1 2022 results | 1.15 | -0.35 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +136.5% | +89.9pp | +85.6% | ✗ |
+| 2022-07-08 | $1339.28 | Chipotle Q1 2022 results | 1.15 | -0.38 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +122.2% | +75.9pp | +82.2% | ✗ |
+| 2022-07-15 | $1299.99 | Chipotle Q1 2022 results | 1.15 | -0.34 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +117.7% | +68.5pp | +88.9% | ✗ |
+| 2022-07-22 | $1347.33 | Chipotle Q1 2022 results | 1.15 | -0.38 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +98.8% | +55.0pp | +83.2% | ✗ |
+| 2022-07-28 | $1538.88 | Chipotle Q2 2022 results | 1.35 | -0.30 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +61.9% | +24.5pp | +61.1% | ✗ |
+| 2022-08-05 | $1600.78 | Chipotle Q2 2022 results | 1.35 | -0.34 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.0% | +34.6pp | +55.8% | ✗ |
+| 2022-08-12 | $1663.70 | Chipotle Q2 2022 results | 1.35 | -0.38 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.9% | +39.9pp | +50.9% | ✗ |
+| 2022-08-19 | $1672.26 | Chipotle Q2 2022 results | 1.35 | -0.39 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.4% | +21.7pp | +51.1% | ✗ |
+| 2022-08-26 | $1627.86 | Chipotle Q2 2022 results | 1.35 | -0.35 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.2% | +26.5pp | +56.2% | ✗ |
+| 2022-09-02 | $1616.52 | Chipotle Q2 2022 results | 1.35 | -0.35 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.5% | +26.3pp | +58.3% | ✗ |
+| 2022-09-09 | $1723.32 | Chipotle Q2 2022 results | 1.35 | -0.52 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.5% | +19.8pp | +49.2% | ✗ |
+| 2022-09-16 | $1693.57 | Chipotle Q2 2022 results | 1.35 | -0.49 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +70.2% | +21.2pp | +52.8% | ✗ |
+| 2022-09-23 | $1557.52 | Chipotle Q2 2022 results | 1.35 | -0.31 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +87.1% | +28.6pp | +67.4% | ✗ |
+| 2022-09-30 | $1502.76 | Chipotle Q2 2022 results | 1.35 | -0.26 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +91.7% | +27.3pp | +74.9% | ✗ |
+| 2022-10-07 | $1478.75 | Chipotle Q2 2022 results | 1.35 | -0.24 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +91.8% | +31.6pp | +79.1% | ✗ |
+| 2022-10-14 | $1508.41 | Chipotle Q2 2022 results | 1.35 | -0.26 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +96.5% | +29.3pp | +77.1% | ✗ |
+| 2022-10-21 | $1549.82 | Chipotle Q2 2022 results | 1.35 | -0.30 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +92.6% | +33.1pp | +73.8% | ✗ |
+| 2022-10-27 | $1466.94 | Chipotle Q3 2022 results | 1.50 | -0.16 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +102.6% | +46.7pp | +85.1% | ✗ |
+| 2022-11-04 | $1397.57 | Chipotle Q3 2022 results | 1.50 | -0.11 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +101.7% | +46.7pp | +95.6% | ✗ |
+| 2022-11-11 | $1506.35 | Chipotle Q3 2022 results | 1.50 | -0.20 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +96.7% | +43.1pp | +82.6% | ✗ |
+| 2022-11-18 | $1502.48 | Chipotle Q3 2022 results | 1.50 | -0.19 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +95.7% | +43.8pp | +84.1% | ✗ |
+| 2022-11-25 | $1515.20 | Chipotle Q3 2022 results | 1.50 | -0.21 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +104.6% | +52.7pp | +83.5% | ✗ |
+| 2022-12-02 | $1604.88 | Chipotle Q3 2022 results | 1.50 | -0.28 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +88.6% | +36.9pp | +74.3% | ✗ |
+| 2022-12-09 | $1526.26 | Chipotle Q3 2022 results | 1.50 | -0.22 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +111.6% | +54.4pp | +84.5% | ✗ |
+| 2022-12-16 | $1462.11 | Chipotle Q3 2022 results | 1.50 | -0.15 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +121.6% | +60.2pp | +93.9% | ✗ |
+| 2022-12-23 | $1412.36 | Chipotle Q3 2022 results | 1.50 | -0.12 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +118.0% | +59.1pp | +101.9% | ✗ |
+| 2022-12-30 | $1387.49 | Chipotle Q3 2022 results | 1.50 | -0.09 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +116.5% | +59.1pp | +106.3% | ✗ |
+| 2023-01-06 | $1402.06 | Chipotle Q3 2022 results | 1.50 | -0.11 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +109.7% | +52.7pp | +105.1% | ✗ |
+| 2023-01-13 | $1524.57 | Chipotle Q3 2022 results | 1.50 | -0.21 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +84.5% | +35.2pp | +89.4% | ✗ |
+| 2023-01-20 | $1555.19 | Chipotle Q3 2022 results | 1.50 | -0.24 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +84.9% | +30.5pp | +86.2% | ✗ |
+| 2023-01-27 | $1613.78 | Chipotle Q3 2022 results | 1.50 | -0.28 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +80.6% | +29.5pp | +80.1% | ✗ |
+| 2023-02-03 | $1692.97 | Chipotle Q3 2022 results | 1.50 | -0.33 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +72.4% | +24.1pp | +72.3% | ✗ |
+| 2023-02-09 | $1606.91 | Chipotle Q4 2022 results | 1.85 | +0.38 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.2% | +27.3pp | +81.9% | ✗ |
+| 2023-02-17 | $1617.67 | Chipotle Q4 2022 results | 1.85 | +0.37 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.4% | +23.4pp | +81.0% | ✗ |
+| 2023-02-24 | $1476.73 | Chipotle Q4 2022 results | 1.85 | +0.50 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +73.4% | +19.3pp | +98.2% | ✓ |
+| 2023-03-03 | $1510.00 | Chipotle Q4 2022 results | 1.85 | +0.47 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +79.9% | +32.1pp | +93.9% | ✗ |
+| 2023-03-10 | $1550.71 | Chipotle Q4 2022 results | 1.85 | +0.43 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.7% | +11.9pp | +88.6% | ✓ |
+| 2023-03-17 | $1608.84 | Chipotle Q4 2022 results | 1.85 | +0.38 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.3% | +5.8pp | +81.5% | ✓ |
+| 2023-03-24 | $1624.25 | Chipotle Q4 2022 results | 1.85 | +0.37 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.7% | +4.1pp | +79.3% | ✓ |
+| 2023-03-31 | $1708.29 | Chipotle Q4 2022 results | 1.85 | +0.20 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +46.1% | +7.0pp | +70.1% | ✓ |
+| 2023-04-06 | $1685.21 | Chipotle Q4 2022 results | 1.85 | +0.22 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.3% | +13.4pp | +72.0% | ✓ |
+| 2023-04-14 | $1738.30 | Chipotle Q4 2022 results | 1.85 | +0.18 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.3% | +8.2pp | +66.0% | ✓ |
+| 2023-04-21 | $1800.00 | Chipotle Q4 2022 results | 1.85 | +0.15 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +29.2% | +1.2pp | +59.9% | ✗ |
+| 2023-04-27 | $2036.26 | Chipotle Q1 2023 results | 2.05 | +0.37 | 1.96x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.1% | -9.7pp | +40.9% | ✓ |
+| 2023-05-05 | $2028.21 | Chipotle Q1 2023 results | 2.05 | +0.38 | 1.93x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.3% | -16.6pp | +40.7% | ✗ |
+| 2023-05-12 | $2045.63 | Chipotle Q1 2023 results | 2.05 | +0.37 | 1.98x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.1% | -20.9pp | +38.9% | ✗ |
+| 2023-05-19 | $2106.22 | Chipotle Q1 2023 results | 2.05 | +0.34 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.1% | -21.3pp | +34.3% | ✓ |
+| 2023-05-26 | $2071.02 | Chipotle Q1 2023 results | 2.05 | +0.35 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +22.2% | -18.9pp | +36.1% | ✓ |
+| 2023-06-02 | $2062.23 | Chipotle Q1 2023 results | 2.05 | +0.36 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.8% | -20.9pp | +36.1% | ✓ |
+| 2023-06-09 | $2040.55 | Chipotle Q1 2023 results | 2.05 | +0.37 | 1.97x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.3% | -17.4pp | +37.0% | ✗ |
+| 2023-06-16 | $2032.92 | Chipotle Q1 2023 results | 2.05 | +0.38 | 1.95x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.2% | -10.7pp | +36.9% | ✓ |
+| 2023-06-23 | $2043.68 | Chipotle Q1 2023 results | 2.05 | +0.37 | 1.98x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.6% | -10.2pp | +35.7% | ✓ |
+| 2023-06-30 | $2139.00 | Chipotle Q1 2023 results | 2.05 | +0.33 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.3% | -11.3pp | +29.2% | ✓ |
+| 2023-07-07 | $2077.46 | Chipotle Q1 2023 results | 2.05 | +0.36 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.5% | -11.2pp | +32.8% | ✗ |
+| 2023-07-14 | $2055.98 | Chipotle Q1 2023 results | 2.05 | +0.37 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.3% | -8.9pp | +34.1% | ✗ |
+| 2023-07-21 | $2098.87 | Chipotle Q1 2023 results | 2.05 | +0.34 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.0% | -17.2pp | +31.3% | ✓ |
+| 2023-07-28 | $1912.52 | Chipotle Q2 2023 results | 1.35 | -0.34 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.3% | -25.2pp | +43.9% | ✓ |
+| 2023-08-04 | $1890.61 | Chipotle Q2 2023 results | 1.35 | -0.33 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.4% | -31.0pp | +45.1% | ✓ |
+| 2023-08-11 | $1846.55 | Chipotle Q2 2023 results | 1.35 | -0.30 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +12.7% | -33.1pp | +47.9% | ✓ |
+| 2023-08-18 | $1849.20 | Chipotle Q2 2023 results | 1.35 | -0.31 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +17.3% | -33.3pp | +47.1% | ✓ |
+| 2023-08-25 | $1876.78 | Chipotle Q2 2023 results | 1.35 | -0.31 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.9% | -35.3pp | +44.5% | ✓ |
+| 2023-09-01 | $1938.61 | Chipotle Q2 2023 results | 1.35 | -0.36 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.7% | -37.4pp | +39.3% | ✓ |
+| 2023-09-08 | $1945.10 | Chipotle Q2 2023 results | 1.35 | -0.36 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.9% | -46.9pp | +38.2% | ✓ |
+| 2023-09-15 | $1912.50 | Chipotle Q2 2023 results | 1.35 | -0.34 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.9% | -51.0pp | +39.7% | ✓ |
+| 2023-09-22 | $1875.58 | Chipotle Q2 2023 results | 1.35 | -0.31 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +7.0% | -51.3pp | +41.5% | ✓ |
+| 2023-09-29 | $1831.83 | Chipotle Q2 2023 results | 1.35 | -0.29 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.9% | -49.7pp | +43.8% | ✗ |
+| 2023-10-06 | $1822.27 | Chipotle Q2 2023 results | 1.35 | -0.27 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.2% | -45.4pp | +43.7% | ✗ |
+| 2023-10-13 | $1781.48 | Chipotle Q2 2023 results | 1.35 | -0.16 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.8% | -42.2pp | +46.0% | ✗ |
+| 2023-10-20 | $1831.25 | Chipotle Q2 2023 results | 1.35 | -0.28 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.7% | -49.1pp | +41.1% | ✗ |
+| 2023-10-27 | $1887.59 | Chipotle Q3 2023 results | 1.35 | -0.38 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.8% | -61.6pp | +35.9% | ✓ |
+| 2023-11-03 | $2040.53 | Chipotle Q3 2023 results | 1.35 | -0.47 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -22.8% | -83.3pp | +24.6% | ✓ |
+| 2023-11-10 | $2120.58 | Chipotle Q3 2023 results | 1.35 | -0.52 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -28.1% | -86.0pp | +18.6% | ✓ |
+| 2023-11-17 | $2162.22 | Chipotle Q3 2023 results | 1.35 | -0.54 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -29.4% | -80.2pp | +15.0% | ✓ |
+| 2023-11-24 | $2219.67 | Chipotle Q3 2023 results | 1.35 | -0.56 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -29.7% | -79.8pp | +10.8% | ✓ |
+| 2023-12-01 | $2233.83 | Chipotle Q3 2023 results | 1.35 | -0.57 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -23.4% | -74.6pp | +9.1% | ✓ |
+| 2023-12-08 | $2242.95 | Chipotle Q3 2023 results | 1.35 | -0.57 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -25.1% | -76.7pp | +7.3% | ✓ |
+| 2023-12-15 | $2271.47 | Chipotle Q3 2023 results | 1.35 | -0.58 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -20.9% | -68.6pp | +4.6% | ✓ |
+| 2023-12-22 | $2304.35 | Chipotle Q3 2023 results | 1.35 | -0.60 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.7% | -65.3pp | +2.0% | ✓ |
+| 2023-12-29 | $2286.96 | Chipotle Q3 2023 results | 1.35 | -0.59 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -18.8% | -66.5pp | +2.0% | ✓ |
+| 2024-01-05 | $2212.80 | Chipotle Q3 2023 results | 1.35 | -0.55 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.6% | -63.6pp | +4.6% | ✓ |
+| 2024-01-12 | $2271.90 | Chipotle Q3 2023 results | 1.35 | -0.58 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.2% | -60.1pp | +1.1% | ✓ |
+| 2024-01-19 | $2334.60 | Chipotle Q3 2023 results | 1.35 | -0.62 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.4% | -60.8pp | -2.2% | ✓ |
+| 2024-01-26 | $2326.25 | Chipotle Q3 2023 results | 1.35 | -0.61 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.6% | -59.7pp | -2.5% | ✓ |
+| 2024-02-02 | $2482.28 | Chipotle Q3 2023 results | 1.35 | -0.69 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.4% | -66.0pp | -9.4% | ✓ |
+| 2024-02-08 | $2620.48 | Chipotle Q4 2023 results | 1.35 | -0.30 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -24.8% | -66.3pp | -14.9% | ✓ |
+| 2024-02-16 | $2598.43 | Chipotle Q4 2023 results | 1.35 | -0.30 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -30.2% | -69.5pp | -14.9% | ✗ |
+| 2024-02-23 | $2646.72 | Chipotle Q4 2023 results | 1.35 | -0.32 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -30.8% | -68.0pp | -17.0% | ✓ |
+| 2024-03-01 | $2688.78 | Chipotle Q4 2023 results | 1.35 | -0.34 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -30.8% | -67.3pp | -18.8% | ✓ |
+| 2024-03-08 | $2686.12 | Chipotle Q4 2023 results | 1.35 | -0.34 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -34.2% | -68.4pp | -19.3% | ✓ |
+| 2024-03-15 | $2756.39 | Chipotle Q4 2023 results | 1.35 | -0.37 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -41.0% | -73.4pp | -21.9% | ✓ |
+| 2024-03-22 | $2882.04 | Chipotle Q4 2023 results | 1.35 | -0.40 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.1% | -69.3pp | -25.9% | ✓ |
+| 2024-03-28 | $2906.77 | Chipotle Q4 2023 results | 1.35 | -0.41 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -46.9% | -70.9pp | -27.1% | ✓ |
+| 2024-04-05 | $2905.42 | Chipotle Q4 2023 results | 1.35 | -0.41 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.9% | -72.2pp | -27.6% | ✓ |
+| 2024-04-12 | $2957.60 | Chipotle Q4 2023 results | 1.35 | -0.42 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.4% | -78.2pp | -29.4% | ✓ |
+| 2024-04-19 | $2869.11 | Chipotle Q4 2023 results | 1.35 | -0.40 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -37.6% | -83.9pp | -27.7% | ✓ |
+| 2024-04-26 | $3186.97 | Chipotle Q1 2024 results | 1.35 | -0.55 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -46.3% | -89.7pp | -35.3% | ✓ |
+| 2024-05-03 | $3155.38 | Chipotle Q1 2024 results | 1.35 | -0.53 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.7% | -91.5pp | -35.2% | ✓ |
+| 2024-05-10 | $3239.23 | Chipotle Q1 2024 results | 1.35 | -0.67 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -49.8% | -94.3pp | -37.4% | ✓ |
+| 2024-05-17 | $3213.43 | Chipotle Q1 2024 results | 1.35 | -0.56 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -49.2% | -91.6pp | -37.5% | ✓ |
+| 2024-05-24 | $3151.63 | Chipotle Q1 2024 results | 1.35 | -0.53 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.8% | -91.4pp | -36.9% | ✓ |
+| 2024-05-31 | $3129.52 | Chipotle Q1 2024 results | 1.35 | -0.52 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -49.1% | -95.3pp | -36.9% | ✓ |
+| 2024-06-07 | $3169.02 | Chipotle Q1 2024 results | 1.35 | -0.53 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -53.7% | -94.5pp | -38.4% | ✓ |
+| 2024-06-14 | $3271.71 | Chipotle Q1 2024 results | 1.35 | -0.57 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -50.7% | -90.1pp | -41.0% | ✓ |
+| 2024-06-21 | $3210.49 | Chipotle Q1 2024 results | 1.35 | -0.55 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -49.4% | -89.2pp | -40.3% | ✓ |
+| 2024-06-28 | $62.65 | Chipotle Q1 2024 results | 1.35 | -0.51 | 3.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -46.8% | -83.4pp | -39.6% | ✓ |
+| 2024-07-05 | $62.75 | Chipotle Q1 2024 results | 1.35 | -0.51 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.6% | -80.5pp | -40.2% | ✓ |
+| 2024-07-12 | $57.67 | Chipotle Q1 2024 results | 1.35 | -0.42 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.9% | -76.3pp | -35.7% | ✓ |
+| 2024-07-19 | $53.54 | Chipotle Q1 2024 results | 1.35 | -0.34 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -35.7% | -73.7pp | -31.5% | ✓ |
+| 2024-07-26 | $49.83 | Chipotle Q2 2024 results | 1.55 | +0.05 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.2% | -74.6pp | -27.1% | ✗ |
+| 2024-08-02 | $52.57 | Chipotle Q2 2024 results | 1.55 | -0.01 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.2% | -72.1pp | -31.2% | ✗ |
+| 2024-08-09 | $55.55 | Chipotle Q2 2024 results | 1.55 | -0.07 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -41.0% | -88.8pp | -35.2% | ✗ |
+| 2024-08-16 | $52.47 | Chipotle Q2 2024 results | 1.55 | -0.00 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.2% | -78.9pp | -31.7% | ✗ |
+| 2024-08-23 | $53.71 | Chipotle Q2 2024 results | 1.55 | -0.03 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.3% | -70.1pp | -33.6% | ✗ |
+| 2024-08-30 | $56.08 | Chipotle Q2 2024 results | 1.55 | -0.08 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -32.2% | -71.3pp | -36.6% | ✗ |
+| 2024-09-06 | $53.68 | Chipotle Q2 2024 results | 1.55 | -0.03 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.1% | -76.4pp | -33.9% | ✗ |
+| 2024-09-13 | $56.12 | Chipotle Q2 2024 results | 1.55 | -0.08 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -35.5% | -74.1pp | -36.9% | ✗ |
+| 2024-09-20 | $57.23 | Chipotle Q2 2024 results | 1.55 | -0.10 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -41.6% | -78.2pp | -38.3% | ✓ |
+| 2024-09-27 | $57.34 | Chipotle Q2 2024 results | 1.55 | -0.09 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -45.4% | -82.9pp | -38.6% | ✓ |
+| 2024-10-04 | $57.11 | Chipotle Q2 2024 results | 1.55 | -0.09 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -43.3% | -80.2pp | -38.7% | ✓ |
+| 2024-10-11 | $58.65 | Chipotle Q2 2024 results | 1.55 | -0.12 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -46.1% | -83.0pp | -40.6% | ✓ |
+| 2024-10-18 | $59.39 | Chipotle Q2 2024 results | 1.55 | -0.13 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -49.7% | -82.8pp | -41.7% | ✓ |
+| 2024-10-25 | $59.44 | Chipotle Q2 2024 results | 1.55 | -0.13 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -53.7% | -87.5pp | -42.2% | ✓ |
+| 2024-10-31 | $55.77 | Chipotle Q3 2024 results | 1.15 | -0.61 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.8% | -78.3pp | -38.7% | ✓ |
+| 2024-11-08 | $58.81 | Chipotle Q3 2024 results | 1.15 | -0.66 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -41.5% | -66.9pp | -41.7% | ✓ |
+| 2024-11-15 | $58.63 | Chipotle Q3 2024 results | 1.15 | -0.66 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -39.8% | -71.1pp | -41.4% | ✓ |
+| 2024-11-22 | $62.01 | Chipotle Q3 2024 results | 1.15 | -0.73 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.7% | -61.0pp | -44.4% | ✓ |
+| 2024-11-29 | $61.52 | Chipotle Q3 2024 results | 1.15 | -0.71 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -39.3% | -62.7pp | -43.9% | ✓ |
+| 2024-12-06 | $65.40 | Chipotle Q3 2024 results | 1.15 | -0.79 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -40.9% | -63.1pp | -47.1% | ✓ |
+| 2024-12-13 | $64.59 | Chipotle Q3 2024 results | 1.15 | -0.77 | 3.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.1% | -57.2pp | -46.3% | ✓ |
+| 2024-12-20 | $61.87 | Chipotle Q3 2024 results | 1.15 | -0.71 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.2% | -67.9pp | -43.9% | ✓ |
+| 2024-12-27 | $60.78 | Chipotle Q3 2024 results | 1.15 | -0.70 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -43.0% | - |
+| 2025-01-03 | $59.70 | Chipotle Q3 2024 results | 1.15 | -0.67 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -42.0% | - |
+| 2025-01-10 | $56.50 | Chipotle Q3 2024 results | 1.15 | -0.60 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -38.9% | - |
+| 2025-01-17 | $57.52 | Chipotle Q3 2024 results | 1.15 | -0.63 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -40.2% | - |
+| 2025-01-24 | $56.70 | Chipotle Q3 2024 results | 1.15 | -0.61 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -39.5% | - |
+| 2025-01-31 | $58.35 | Chipotle Q3 2024 results | 1.15 | -0.64 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -41.4% | - |
+| 2025-02-06 | $57.32 | Chipotle Q4 2024 results | 1.15 | -0.29 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -40.6% | - |
+| 2025-02-14 | $57.08 | Chipotle Q4 2024 results | 1.15 | -0.29 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -40.5% | - |
+| 2025-02-21 | $51.51 | Chipotle Q4 2024 results | 1.15 | -0.15 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -34.2% | - |
+| 2025-02-28 | $53.97 | Chipotle Q4 2024 results | 1.15 | -0.21 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -37.3% | - |
+| 2025-03-07 | $50.23 | Chipotle Q4 2024 results | 1.15 | -0.11 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.8% | - |
+| 2025-03-14 | $50.03 | Chipotle Q4 2024 results | 1.15 | -0.10 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.5% | - |
+| 2025-03-21 | $48.53 | Chipotle Q4 2024 results | 1.15 | -0.08 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -30.4% | - |
+| 2025-03-28 | $49.91 | Chipotle Q4 2024 results | 1.15 | -0.10 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.3% | - |
+| 2025-04-04 | $47.29 | Chipotle Q4 2024 results | 1.15 | -0.07 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -28.4% | - |
+| 2025-04-11 | $49.76 | Chipotle Q4 2024 results | 1.15 | -0.10 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.0% | - |
+| 2025-04-17 | $48.17 | Chipotle Q4 2024 results | 1.15 | -0.08 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -29.8% | - |
+| 2025-04-25 | $51.78 | Chipotle Q1 2025 results | 1.15 | -0.25 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -34.8% | - |
+| 2025-05-02 | $51.56 | Chipotle Q1 2025 results | 1.15 | -0.24 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -34.5% | - |
+| 2025-05-09 | $49.72 | Chipotle Q1 2025 results | 1.15 | -0.20 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.0% | - |
+| 2025-05-16 | $52.32 | Chipotle Q1 2025 results | 1.15 | -0.27 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -35.3% | - |
+| 2025-05-23 | $50.63 | Chipotle Q1 2025 results | 1.15 | -0.22 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -33.0% | - |
+| 2025-05-30 | $50.08 | Chipotle Q1 2025 results | 1.15 | -0.21 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -32.2% | - |
+| 2025-06-06 | $52.50 | Chipotle Q1 2025 results | 1.15 | -0.27 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -35.0% | - |
+| 2025-06-13 | $50.24 | Chipotle Q1 2025 results | 1.15 | -0.21 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -31.8% | - |
+| 2025-06-20 | $52.78 | Chipotle Q1 2025 results | 1.15 | -0.29 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -35.0% | - |
+| 2025-06-27 | $55.05 | Chipotle Q1 2025 results | 1.15 | -0.34 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -37.5% | - |
+| 2025-07-03 | $57.07 | Chipotle Q1 2025 results | 1.15 | -0.38 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -39.7% | - |
+| 2025-07-11 | $56.00 | Chipotle Q1 2025 results | 1.15 | -0.36 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -38.5% | - |
+| 2025-07-18 | $53.93 | Chipotle Q1 2025 results | 1.15 | -0.31 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -36.2% | - |
+| 2025-07-25 | $46.76 | Chipotle Q2 2025 results | 1.15 | -0.17 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -26.3% | - |
+| 2025-08-01 | $42.52 | Chipotle Q2 2025 results | 1.15 | +0.08 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -19.0% | - |
+| 2025-08-08 | $41.44 | Chipotle Q2 2025 results | 1.15 | +0.09 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -16.9% | - |
+| 2025-08-15 | $44.04 | Chipotle Q2 2025 results | 1.15 | -0.14 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -21.6% | - |
+| 2025-08-22 | $43.64 | Chipotle Q2 2025 results | 1.15 | -0.13 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -20.9% | - |
+| 2025-08-29 | $42.14 | Chipotle Q2 2025 results | 1.15 | -0.12 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -18.6% | - |
+| 2025-09-05 | $41.06 | Chipotle Q2 2025 results | 1.15 | -0.10 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -17.0% | - |
+| 2025-09-12 | $38.63 | Chipotle Q2 2025 results | 1.15 | +0.13 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -12.1% | - |
+| 2025-09-19 | $39.32 | Chipotle Q2 2025 results | 1.15 | +0.12 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -13.7% | - |
+| 2025-09-26 | $40.08 | Chipotle Q2 2025 results | 1.15 | +0.11 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -15.0% | - |
+| 2025-10-03 | $41.76 | Chipotle Q2 2025 results | 1.15 | -0.11 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -18.0% | - |
+| 2025-10-10 | $39.82 | Chipotle Q2 2025 results | 1.15 | +0.11 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -13.3% | - |
+| 2025-10-17 | $41.86 | Chipotle Q2 2025 results | 1.15 | -0.11 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -16.4% | - |
+| 2025-10-24 | $41.19 | Chipotle Q2 2025 results | 1.15 | -0.10 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -13.1% | - |
+| 2025-10-31 | $31.69 | Chipotle Q3 2025 results | 1.15 | +0.23 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +15.7% | - |
+| 2025-11-07 | $30.59 | Chipotle Q3 2025 results | 1.15 | +0.24 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +21.1% | - |
+| 2025-11-14 | $31.57 | Chipotle Q3 2025 results | 1.15 | +0.23 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +18.2% | - |
+| 2025-11-21 | $31.63 | Chipotle Q3 2025 results | 1.15 | +0.23 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +18.9% | - |
+| 2025-11-28 | $34.52 | Chipotle Q3 2025 results | 1.15 | +0.19 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +9.4% | - |
+| 2025-12-05 | $33.94 | Chipotle Q3 2025 results | 1.15 | +0.20 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +10.7% | - |
+| 2025-12-12 | $36.14 | Chipotle Q3 2025 results | 1.15 | +0.17 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -0.1% | - |
+| 2025-12-19 | $37.64 | Chipotle Q3 2025 results | 1.15 | +0.15 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -4.1% | - |
+| 2025-12-26 | $37.81 | Chipotle Q3 2025 results | 1.15 | +0.15 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $37.49 | Chipotle Q3 2025 results | 1.15 | +0.16 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $40.11 | Chipotle Q3 2025 results | 1.15 | +0.12 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-16 | $39.96 | Chipotle Q3 2025 results | 1.15 | +0.11 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-23 | $40.87 | Chipotle Q3 2025 results | 1.15 | -0.10 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $38.87 | Chipotle Q3 2025 results | 1.15 | +0.12 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-05 | $38.45 | Chipotle Q4 2025 results | 1.15 | +0.33 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-13 | $36.30 | Chipotle Q4 2025 results | 1.15 | +0.45 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $37.54 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $37.22 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $35.37 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $32.52 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $33.37 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $30.86 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $33.16 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $34.09 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $35.83 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $34.21 | Chipotle Q4 2025 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $32.98 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $32.49 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $32.65 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $32.89 | Chipotle Q1 2026 results | 1.15 | +0.45 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $31.86 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $29.34 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $32.23 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $32.49 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $33.34 | Chipotle Q1 2026 results | 1.15 | +0.45 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $35.39 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $35.25 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $34.44 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $31.79 | Chipotle Q1 2026 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $37.22 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $32.79 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $33.50 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $36.90 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $38.03 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $36.96 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $36.20 | Chipotle Q2 2026 results | 1.15 | +0.45 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $33.43 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $31.33 | Chipotle Q2 2026 results | 1.15 | +0.45 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $32.36 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $31.59 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $29.89 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $27.52 | Chipotle Q2 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $31.89 | Chipotle Q3 2026 results | 1.15 | +0.45 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $34.43 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $35.28 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $35.55 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $37.32 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $38.65 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $40.01 | Chipotle Q3 2026 results | 1.15 | +0.24 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $35.73 | Chipotle Q3 2026 results | 1.15 | +0.28 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $2,882.04  ·  RETROSPECTIVE as of 2024-03-22
+  Signal: ✕ AVOID   Ratio B: 2.37x   Adj gap: -0.40  [MODESTLY OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 15 sources, latest published 2024-03-22; latest print Q4 2023 (public 2024-02-07)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2024E revenue, USD m  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Food and beverage revenue     $ 11314.0  $11314.0  $13747.4      +0.0    +2433.4
+    +14.6% in FY23
+  Delivery service revenue      $    77.9  $  77.9  $  94.7      +0.0     +16.8
+    -11.9% in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 11391.9  $11391.9  $13842.1      +0.0    +2450.2
+  FY2024E = FY23 $9,871.6M × (1 + 15.4%: Q4 2023 revenue growth applied to the year (no FY24 revenue guide in numbers)); split pro rata to FY23 revenue by line of the statement of income
+  Q4 2023 (public 2024-02-07): revenue $2516.3M +15.4%; comparable restaurant sales +8.4%; 3437 restaurants (+7.8%);
+  restaurant level margin 25.37% (+140.3bp); operating margin 14.44% (+85.4bp); diluted EPS $10.36 vs $8.29
+  'The increase in total revenue was driven by an 8.4% increase in comparable restaurant sales attributable to higher transactions of 7.4% and an increase in average check of 1.0%, and to a lesser extent, new restaurant openings.'; average restaurant sales $3.018M over twelve months; EPS is the company's adjusted figure, without the one-offs the release lists; as reported $10.21 against $8.02: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, accelerated depreciation and certain other costs.'
+  No FY24 EPS, revenue or margin guide in numbers. Outlook (CG101), components, no field: 2024: 'Full year comparable restaurant sales growth in the mid-single digit range', '285 to 315 new restaurant openings, which assumes developer, permit, inspection, and utility delays do not worsen', 'An estimated underlying effective full year tax rate between 25% and 27% before discrete items'
+
+  FY2024E EPS check:  $11,391.9M × 16.42% pre-tax × (1−24.2%) ÷ 27.62M  =  $51.35  (FY2024E: no EPS guide in numbers, FY23's $44.86 stands)
+  FY2026E BEAR check: $11,391.9M × 16.42% ÷ 26.83M  =  $52.86  (scenario $0.12)
+  FY2026E BULL check: $13,842.1M × 16.82% ÷ 26.83M  =  $65.79  (scenario $61.24)
+  Every 1pp of pre-tax margin ≈ $3.13 EPS ≈ $156/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     +8.4%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  +140.3bp  ◦ BASE  ██░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%    +15.4%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%     +7.8%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp   +85.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   1.70 / 4.00  (back-solved from $2,882 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 1.30  →  Gap -0.40  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +14.3% on comparable restaurant sales +7.9%, 3437 company-operated restaurants at the year's end; Q4 restaurants +7.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 64.2x FY24E vs a 50.0x 10-yr median (74th percentile of its own range)  (-0.40 × 25%  =  -0.100)
+    +  Growth vs own history: no FY24 revenue guide in numbers, Q4 2023 revenue +15.4% vs a 14.3% 9-yr median  (+0.11 × 20%  =  +0.022)
+    +  Balance sheet (FY2023 10-K): cash and marketable investments $1784.5M, deemed landlord financing $0.8M, free cash flow $1222.7M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          +8.4%     +7.0%   -1.4%  Customer visits fall faster than pric…
+  Restaurant level margin change    +140.3bp   -60.0bp  -200.3bp  Food and labor costs outrun menu prices
+  Revenue growth                      +15.4%    +11.0%   -4.4%  Openings slow and comparable sales stall
+  Restaurants in operation             +7.8%    +13.0%   +5.2%  Fewer openings from a larger base
+  Operating margin change            +85.4bp   +20.0bp  -65.4bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,666  (model)  /  $5 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: comparable restaurant sales went from +5.0% (Q3 2023) to +8.4% (Q4 2023);
+  the bear case needs fewer customer visits while the restaurant level margin (+140.3bp now)
+  and new restaurants no longer cover it. The release: 'The increase in total revenue was driven by an 8.4% increase in comparable restaurant sales attributable to higher transactions of 7.4% and an increase in average check of 1.0%, and to a lesser extent, new restaurant openings.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $44.86  (FY2024E: no EPS guide in numbers, FY23's $44.86 stands)
+  Min viable P/E at panic:          36x  [median of calendar-year P/E lows: 2014 33.7x, 2015 31.8x, 2016 467.4x, 2017 39.5x, 2018 27.7x, 2019 31.3x, 2020 43.4x, 2021 51.4x, 2022 36.7x, 2023 30.4x, 2024 49.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1,615/share
+  Current $2,882 vs Updated EPP $1,615:  +78%  ⚠ far above floor — large drawdown room
+  Bear $5 vs Updated EPP $1,615:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0       +1.6   BASE floor (vs +8 now)
+  Restaurant level margin change              90.0      -50.3   BASE floor (vs +140 now)
+  Revenue growth                              31.0      +15.6   BASE floor (vs +15 now)
+  Restaurants in operation                    19.0      +11.2   BASE floor (vs +8 now)
+  Operating margin change                    260.0     +174.6   BASE floor (vs +85 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $44.86 × (1+14.8%)² = $59.16
+  At 50x P/E (conservative):  $2,958/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $2,958  (▲76 from $2,882)
+  Conservative total return:  +3% over 2yr  = +1%/yr
+
+  14.8% EPS growth is what is left once the premium multiple (64.2x)
+  mean-reverts to 50x. Breakeven at 50x needs FY2026E EPS of $57.64,
+  i.e. 13.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1,609.13  –  $3,023.98  (at 90th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.71
+  1-sigma range (1yr):  $2,173  –  $3,591  ($2,882 ± 25%)
+  2-sigma range (1yr):  $1,464  –  $4,300
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A fast-casual restaurant company with a 0.7 beta: the stock is +77% off its March
+  low while comparable restaurant sales went from +5.0% (Q3 2023) to +8.4% (Q4 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.12  38.9x  $      5    65.1%     36.7%   +28.4pp  EPS -94.9%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       61.24  50.0x  $  3,062    26.0%     47.2%   -21.2pp  EPS +16.8%/yr (Q4 revenue + buyback); P/E at its 10-yr median
+  BULL       61.24  66.9x  $  4,097     7.5%     13.5%    -6.1pp  EPS +16.8%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     527.83  132.9x  $ 70,149     1.4%      2.6%    -1.1pp  EPS +243.0%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $2,094  /  Market EV: $3,791  /  Current: $2,882
+  Conservative EV (2yr, ④): $2,958 + $0.00 divs = $2,958 total value
+  Downside (→ Bear $5): 99.8%   Upside (→ Bull $4097): 42.2%   Ratio B 2.37x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $2,882 the market needs $3,811 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.70 against a model
+  read of 1.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.37x     +78%    -0.40  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.55x     +78%    +0.08  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    15.99x     +78%    -0.81  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.15x     +78%    -0.38  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.63x     +78%    -0.43  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.37x     +78%    -0.10  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.37x     +65%    -0.40  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.37x     +78%    -0.34  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2024 results — the next read on comparable restaurant sales (+8.4% now) and customer visits
+  (2) Restaurant level margin — +140.3bp in Q4 2023: menu prices against food, labor and occupancy costs
+  (3) FY24 EPS against FY23's $44.86 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 29.7% of revenue in Q4 2023 against 29.3% a year before; labor 25.0% against 25.6%
+  (5) Capital return at 64x — 'our Board of Directors approved the investment of up to an additional $200 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q4 2023 release); no dividend
+  ✕ AVOID  |  EPP floor $1,615  |  ADD below ~$2,603  |  TRIM above $4,097
+════════════════════════════════════════════════════════════════════════
+

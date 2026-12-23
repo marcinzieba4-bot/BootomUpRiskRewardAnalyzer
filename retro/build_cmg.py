@@ -7,7 +7,7 @@ the same frozen rules (retro method r2), the same weekly dates and the same mark
 own (retro/templates/cmg_engine.py.tmpl). For each as-of date the builder
   1. selects only the history vintage, prints, capital returns and share classes whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded (any split Yahoo books later is undone, and one
-     inside the range is refused until the fact sheet encodes it),
+     inside the range is refused unless the fact sheet encodes it),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The fiscal year is the calendar year. The method r2 inputs map as follows (retro/README.md, "CMG"; decided before any CMG model was
@@ -37,7 +37,12 @@ rule), and a Q4 release that first publishes one for the year before restates th
 reading); a vintage may word its landlord financing itself ('debt_text'); EV (2020-01-01) and CRYPTO (2020-10-21) are read like the
 other themes.
 
-The kind is DURABLE. The builder refuses events, splits and changes of company name until their encoding is decided.
+2022-2026 adds three (decided the same way): the 50-for-one split effective 2024-06-26 ('splits', the NFLX and ISRG encoding): from that day
+every per-share figure published before it is divided by 50 and every share count multiplied by 50, each by its own filing's date
+('eps_sources', 'shares_sources'), and prices stay as traded; words on the year's outlook may stand without words on a quarter (the 8-K of
+2026-08-05); GENAI (2022-11-30) and GLP1 (2023-08-08) are read like the other themes.
+
+The kind is DURABLE. The builder refuses events, changes of company name and any split in the price data that the fact sheet does not encode.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a print, where it is the first
 trading day after it (the print's own day if it falls on the week's last trading day and was public before the close).
@@ -47,9 +52,11 @@ Usage
   python3 retro/build_cmg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cmg.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_cmg.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_cmg.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CMG/<AS_OF>
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -75,7 +82,7 @@ ENGINE_THRESHOLDS = {"comps": (7, 10, 14, 24), "rl_margin": (-60, 90, 230, 540),
                      "op_margin": (20, 260, 500, 1160)}
 RULE_T_KEYS = {"comps": 1, "rl_margin": 10, "revenue": 1, "restaurants": 1, "op_margin": 10}       # rounding unit
 # the live themes this builder has read for a restaurant company
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
 COSTS = ("food", "labor", "occupancy", "other")
 growth = lambda a, b: (b / a - 1) * 100
 rl_margin = lambda t: (t["rev"] - sum(t[k] for k in COSTS)) / t["rev"] * 100      # revenue less restaurant operating costs, over revenue
@@ -117,15 +124,54 @@ def check_print(p):
         assert p[k] == x, (p["quarter"], k, p[k], x)
 
 
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis: a split effective on or before AS_OF divides the per-share figures
+    published before it by its ratio and multiplies share counts by it (the NFLX helper). A figure's basis is its own filing's date (a history
+    year's: 'eps_sources', 'shares_sources'). A figure already on the basis is left untouched, so dates before a split are unchanged."""
+    splits = [s for s in facts["splits"] if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    pub = lambda v, src, y: f["sources"][v[src][y]]["published"] if y in v.get(src, {}) else v["published"]
+    for v in f["history_vintages"]:
+        for kind, src, op in (("eps_normalized", "eps_sources", lambda x, r: x / r), ("diluted_shares_m", "shares_sources", lambda x, r: x * r)):
+            for y, x in v[kind].items():
+                if k(pub(v, src, y)) != 1:
+                    v[kind][y] = op(x, k(pub(v, src, y)))
+        for s in splits:
+            ys = [y for y in sorted(v["eps_normalized"]) if pub(v, "eps_sources", y) < s["effective"]]
+            if ys:
+                v["normalization"] += (f"; per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on "
+                                       f"FY{ys[0][2:]}-FY{ys[-1][2:]}, which are named here as first published")
+    for p in f["prints"]:
+        r = k(p["published"])
+        if r == 1:
+            continue
+        p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = round(p["eps_q"] / r, 4), round(p["eps_q_prior"] / r, 4), round(p["diluted_shares_m"] * r, 3)
+        if p["note"]:
+            p["note"] += "".join(f" (per-share figures in this note as published, before the {s['label']} split effective {s['effective']})"
+                                 for s in splits if p["published"] < s["effective"])
+        a = p.get("fy_actual")
+        if a:
+            a["eps_normalized"], a["diluted_shares_m"] = a["eps_normalized"] / r, a["diluted_shares_m"] * r
+            a["normalization_note"] += f" (÷{r:g} for the split)"
+            a["restates_eps"] = {y: e / r for y, e in a.get("restates_eps", {}).items()}
+    for g in f["guides"]:
+        g["eps"] = g["eps"] / k(g["published"]) if k(g["published"]) != 1 else g["eps"]
+    return f, [i for s in splits for i in (s["source"], s["approved"]["source"])]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
     fx = retro_tool.split_factor(chart, as_of)
-    yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+    yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
-    if any(s["effective"] <= as_of for s in facts["splits"]) or any(d <= as_of for d in yahoo):
+    if {d: x for d, x in yahoo.items() if d <= as_of} != {s["effective"]: s["ratio"] for s in facts["splits"] if s["effective"] <= as_of}:
         sys.exit(f"{as_of}: a split since the listing needs its encoding first (the per-share facts published before it)")
+    facts, split_ids = on_basis(facts, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for kind in ("events", "distributions", "company_names", "dividends"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
@@ -207,7 +253,8 @@ def build(as_of, facts, raw, spx, engine, out):
             guide_text += f"; '{g['quote']}' is a guide for FY{g['fy'] % 100:02d}, not yet the current year"
     said = [w for w in facts.get("quarter_words", []) if w["published"] <= as_of and w["quarter"] not in {p["quarter"] for p in public}]
     for w in said:                           # words on one quarter stand until its print; a quarter's range is no fiscal-year guide
-        guide_text += f"; {w.get('label', 'preliminary')} {w['quarter']} figures, no field: " + ", ".join(f"'{x}'" for x in w["words"]) + f" ({w['source']})"
+        if w["words"]:
+            guide_text += f"; {w.get('label', 'preliminary')} {w['quarter']} figures, no field: " + ", ".join(f"'{x}'" for x in w["words"]) + f" ({w['source']})"
         if w.get("outlook_words"):
             guide_text += "; on the year, no field: " + ", ".join(f"'{x}'" for x in w["outlook_words"]) + f" ({w['source']})"
     margin_guided = False                    # no margin guide in numbers: no guided step
@@ -285,7 +332,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the {'open' if late else 'close'})"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [w["source"] for w in said] + [g["source"] for g in guides] + [public[i - 1]["source"], ret["source"], share["source"]]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [w["source"] for w in said] + [g["source"] for g in guides] + [public[i - 1]["source"], ret["source"], share["source"]] + split_ids
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "CG0", "published": as_of, "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/CMG/history",

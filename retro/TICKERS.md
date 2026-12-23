@@ -5499,4 +5499,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   No guide in numbers; the 2020 outlook is withdrawn (words shown). The $10.00 target stands on 5 dates of January 2018. EV and CRYPTO read on each 10-K: out of scope.
   FY2016's $0.77 sets BEAR (-94.9% a year) and, from 2019-02-08, XBULL (+243%); its P/Es near 500x cap the percentile at the 90th. The tier says little.
   RICH 203, FAIR 6; AVOID 200, WATCHLIST 9. Next: the Q4 2021 release (public 2022-02-09), 10-Ks without selected data, a split in 2024, GENAI, GLP1.
+  2022-2026: 259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_cmg_2022.py` on top of `gen_cmg_2018.py` (check with the latest one). README "CMG 2022-2026".
+  EPS: the company's figures without its listed one-offs ($25.42, $32.78, $44.86, $1.12, $1.17). The 50-for-one split is a `splits` record effective 2024-06-26 (`on_basis`). No guide in numbers.
+  GENAI and GLP1 read on each 10-K: out of scope. FY2016's $0.77 is the first of the ten years from 2026-02-05 (BULL +61.8% a year), so the tier is BUY throughout 2026 and says nothing.
+  RICH 102, FAIR 83, CHEAP 74; AVOID 108, BUY 71, WATCHLIST 59, ACCUMULATE 21. Last date 2026-12-18: CHEAP, BUY. With FY2026's figures FY2016 leaves the history.
 <!-- CMG notes end -->

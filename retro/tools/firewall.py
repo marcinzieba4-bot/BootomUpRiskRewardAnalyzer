@@ -8390,9 +8390,16 @@ try:
         v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")
         v["debt_text"] = "PLANTED"
         q4["fy_actual"]["restates_eps"] = {str(y0): 0.01}
+        # CMG 2022-2026: also the GENAI and GLP1 readings, words on the year alone, and another ratio on a split published from the cutoff on
+        v["theme_reads"].update(GENAI="PLANTED", GLP1="PLANTED")
+        f["quarter_words"].append({"published": later, "source": last["source"], "quarter": "Q4 2097", "words": [], "outlook_words": ["PLANTED"]})
+        for x in f["splits"]:
+            if x["published"] >= cutoff:
+                x.update(ratio=10, label="PLANTED", source=last["source"])
         for k in ("capital_returns", "share_classes"):
             f[k] = [x for x in f[k] if x["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
-        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "label": "PLANTED", "note": "PLANTED",
+                            "approved": {"source": last["source"], "published": later, "quote": "PLANTED"}})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </CMG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})

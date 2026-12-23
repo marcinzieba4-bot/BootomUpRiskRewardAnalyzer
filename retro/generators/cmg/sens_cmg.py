@@ -2,8 +2,8 @@
 """How far each CMG judgement call moves the classes: rebuild the dates with one encoding changed (in memory, into a scratch folder)
 and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31, 2014-01-06 2017-12-31 and
-                                                                                       # 2018-01-01 2021-12-31 add their ranges' calls
+    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31, 2014-01-06 2017-12-31,
+                                                                                       # 2018-01-01 2021-12-31 and 2022-01-03 2026-12-18 add their ranges' calls
 
 PART of PARTS (1 2, then 2 2) runs a share of the list, so that no run is long.
 """
@@ -131,6 +131,39 @@ if START >= "2018":           # the calls of 2018-2021; those on years no longer
           ("the operating margin signal without the releases' one-offs", op_adj, None, None),
           ("one quarter's comparable sales words of 2021 as BASE growth (17%, 29%, 12.5%)", None,
            (FWD, FWD + '\n    fwd = [{"Q4 2020": 17.0, "Q1 2021": 29.0, "Q2 2021": 12.5, "Q3 2021": 12.5}.get(latest["quarter"], fwd[0])] * 2'), None)]
+if START >= "2022":           # the calls of 2022-2026; those on facts no longer in force leave
+    V = [v for v in V if not v[0].startswith(("the 2017 EPS target", "FY17 ", "EPS as reported", "one quarter's comparable sales words of 2021", "the EPS of FY11"))]
+    TOT.update({"Q4 2021": (28037, 14033), "Q1 2022": (3653, 28550), "Q2 2022": (323, 27780), "Q3 2022": (6999, 9343), "Q4 2022": (5716, 28037), "Q1 2023": (0, 3653), "Q2 2023": (11995, 323),
+                "Q3 2023": (1334, 6999), "Q4 2023": (5591, 5716), "Q1 2024": (13275, 0), "Q2 2024": (9791, 11995), "Q3 2024": (-21115, 1334), "Q4 2024": (11574, 5591), "Q1 2025": (11877, 13275),
+                "Q2 2025": (16897, 9791), "Q3 2025": (8058, -21115), "Q4 2025": (-828, 11574), "Q1 2026": (17647, 11877), "Q2 2026": (18204, 16897), "Q3 2026": (5814, 8058)})
+
+    def reported(f):          # each year at the reported EPS, on the share basis of the 10-K it comes from
+        for v in f["history_vintages"]:
+            v["eps_normalized"] = {y: v["eps_gaap"][y] for y in v["eps_normalized"]}
+            if "shares_sources" in v:
+                v["eps_sources"] = dict(v["shares_sources"])
+        for p in f["prints"]:
+            if p.get("fy_actual") and p["fy"] == 2021:
+                p["fy_actual"]["eps_normalized"] = 22.90
+
+    def fy23(f):              # FY23 at $44.86 / 50 after the split, not at the $0.90 the Q4 2024 release prints
+        for v in f["history_vintages"]:
+            if v["eps_normalized"].get("2023") == 0.9:
+                v["eps_normalized"]["2023"] = 44.86 / 50
+
+    def rlm26(f):             # Q1 2026 at the release's margin without the legal costs in labor, 23.7%
+        for p in f["prints"]:
+            if p["quarter"] == "Q1 2026":
+                p["raw"]["cur"]["labor"] -= 11875
+                u, w = p["raw"]["cur"], p["raw"]["prior"]
+                p.update(rl_margin=round(B.rl_margin(u) + 0.0, 2), rl_margin_bp=round((B.rl_margin(u) - B.rl_margin(w)) * 100 + 0.0, 1))
+
+    V += [("EPS as reported for every year", reported, None, None),
+          ("FY23 at $0.8972 on the new share basis throughout", fy23, None, None),
+          ("Q1 2026's restaurant level margin without the legal costs in labor", rlm26, None, None),
+          ("the comparable sales words for Q2 2022 (10% to 12%) as BASE growth", None, (FWD, FWD + '\n    fwd = [10.0, 12.0] if latest["quarter"] == "Q1 2022" else fwd'), None),
+          ("BULL from FY17, the year after FY16, from the FY25 vintage on", None, None,
+           ('    "BULL":  _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]),', '    "BULL":  _cagr(EPS_NORM[max(_FY[0], 2017)], EPS_NORM[_FY[-1]], _FY[-1] - max(_FY[0], 2017)) if _FY[0] == 2016 else _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]),'))]
 for lab, n in (("BEAR", 1), ("XBULL", 4)):
     V.append((f"every data signal at {lab}", None, None, (SCORE, SCORE + f"    if xbull_f != 4.0:\n        return {n}\n")))
 
