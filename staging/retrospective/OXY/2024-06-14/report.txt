@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  OXY  ·  Occidental Petroleum Corporation  ·  $59.84  ·  RETROSPECTIVE as of 2024-06-14
+  Signal: ◉ BUY   Ratio B: 0.57x   Adj gap: +0.50  [MODESTLY UNDERVALUED]
+  Point-in-time: 21 sources, latest published 2024-06-14; latest print Q1 2024 (May 7)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil and Gas                   $ 17.60  $17.60  $19.16    +0.00    +1.56
+    -21.6% revenue in FY23
+  Chemical                      $  4.40  $ 4.40  $ 4.79    +0.00    +0.39
+    -21.3% revenue in FY23
+  Midstream and marketing, net  $  1.37  $ 1.37  $ 1.49    +0.00    +0.12
+    -39.1% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 23.37  $23.37  $25.44    +0.00    +2.07
+  FY2024E = FY23 $28.257B × (1 − 17.3%: the Q1 2024 revenue growth (no revenue guide), YoY, applied to the year (no FY24 revenue guide)); split pro rata to FY23 net sales by segment (FY2023 10-K)
+  Q1 2024 (May 7): net sales $5.975B -17.3% YoY; production 1,172 MBOE a day (-3.9%); chemical net sales $1.186B (-15.6%);
+  pre-tax margin 16.90% (-709.6bp); EPS $0.63 vs $1.09 (-42.2%)
+  Revenue: net sales $5,975M vs $7,225M a year earlier; production 1,172 thousand BOE a day vs 1,220, continuing operations; chemical net sales $1,186M vs $1,405M; adjusted income per diluted share $0.63 vs $1.09 (GAAP, net income of the common stockholders $0.75 vs $1.00); diluted shares 949M
+  FY24: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes Q1 2024 net sales growth)
+
+  FY2024E EPS check:  $23.370B × 22.8% pre-tax × (1−27.0%) ÷ 0.949B  =  $4.09  (FY2024E: no EPS guide in numbers, FY23's $3.70 (adjusted income per diluted share) stands)
+  FY2026E BEAR check: $23.370B × 22.8% ÷ 0.992B  =  $3.91  (scenario $0.00)
+  FY2026E BULL check: $25.440B × 23.2% ÷ 0.992B  =  $4.34  (scenario $3.49)
+  Every 1pp of pre-tax margin ≈ $0.180 EPS ≈ $3.06/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil and gas production                -11.0%    ≥-3.0%     ≥5.0%    ≥14.0%     -3.9%  ⚠ BEAR  █░░░
+  Chemical net sales                    -66.0%   ≥-32.0%     ≥3.0%    ≥26.0%    -15.6%  ◦ BASE  ██░░
+  Revenue growth                        -53.0%   ≥-18.0%    ≥16.0%    ≥52.0%    -17.3%  ◦ BASE  ██░░
+  EPS growth                            -85.0%   ≥-21.0%    ≥44.0%   ≥422.0%    -42.2%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1850.0bp  ≥-720.0bp  ≥420.0bp  ≥1090.0bp  -709.6bp  ◦ BASE  ██░░
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $59.84 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj +0.00  →  Adj composite 1.72  →  Gap +0.50  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 production 1,223 thousand BOE a day (+5.5%), chemical net sales $5.321B (-21.3%) (FY2023 10-K); Q1 1,172 and $1.186B (-3.9% and -15.6% YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.2x FY24E vs a 17.0x 10-yr ex-FY16 ex-FY20 median (40th percentile of its own range)  (+0.17 × 25%  =  +0.043)
+    -  Growth vs own history: Q1 2024 revenue growth (no revenue guide) -17.3% vs a 17.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $1.272B, total debt $19.748B (Q1 2024), FY23 free cash flow $6.038B (operating cash flow from continuing operations $12,308M less capital expenditures $6,270M (FY2023 10-K)), dividend $0.88 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil and gas production                 -3.9%    -11.0%   -7.1%  Decline, contract terms and disruptions
+  Chemical net sales                    -15.6%    -66.0%  -50.4%  Housing and industrial demand fall
+  Revenue growth                        -17.3%    -53.0%  -35.7%  Oil and gas prices fall
+  EPS growth                            -42.2%    -85.0%  -42.8%  Prices fall faster than costs and taxes
+  Pre-tax margin change               -709.6bp  -1850.0bp  -1140.4bp  Costs and impairments outrun prices
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$196.51  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: production went from +0.6% (Q4 2023) to -3.9% YoY (Q1 2024), revenue -17.3%;
+  the bear case needs revenue (-17.3% now) falling faster than costs and taxes,
+  with the pre-tax margin (-709.6bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.70  (FY2024E: no EPS guide in numbers, FY23's $3.70 (adjusted income per diluted share) stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2014 15.1x, 2015 530.3x, 2017 65.2x, 2018 11.4x, 2019 25.8x, 2021 6.8x, 2022 3.3x, 2023 15.0x, 2024 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55.50/share
+  Current $59.84 vs Updated EPP $55.50:  +8%  moderate distance to floor
+  Bear $0.00 vs Updated EPP $55.50:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil and gas production                        -3.0       +0.9   BASE floor (vs -4 now)
+  Chemical net sales                           -32.0      -16.4   BASE floor (vs -16 now)
+  Revenue growth                               -18.0       -0.7   BASE floor (vs -17 now)
+  EPS growth                                   -21.0      +21.2   BASE floor (vs -42 now)
+  Pre-tax margin change                       -720.0      -10.4   BASE floor (vs -710 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.70 × (1+0.0%)² = $3.70
+  At 17x P/E (conservative):  $62.90/share
+  + Cumul. dividends (2yr):  +$1.81/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $62.90  (▲3.06 from $59.84)
+  Conservative total return:  +8% over 2yr  = +4%/yr
+
+  At 16.2x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2026E EPS of $3.41,
+  i.e. -4.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $55.12  –  $71.19  (at 29th pct of range)
+  Annual dividend:      $0.88/share  (yield 1.5%)
+  Realized vol:         23% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.50
+  1-sigma range (1yr):  $46.20  –  $73.48  ($59.84 ± 23%)
+  2-sigma range (1yr):  $32.55  –  $87.13
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  An oil and gas producer with a chemicals business, whose revenue follows prices: the stock is +8% off its December
+  low (52 weeks) while production went from +0.6% (Q4 2023) to -3.9% YoY (Q1 2024), revenue -17.3%.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00    7.3x  $   0.00    40.7%     72.2%   -31.6pp  EPS -97.5%/yr (worst year FY14-FY23 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        2.39   17.0x  $  40.63    44.2%     20.7%   +23.5pp  EPS -19.6%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median
+  BULL        3.49   47.2x  $ 164.73    12.7%      5.9%    +6.7pp  EPS -2.9%/yr (FY14-FY23 ex-FY16 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      27.44  580.2x  $15,920.69     2.4%      1.1%    +1.3pp  EPS +172.3%/yr (best 2-yr run FY14-FY23 ex-FY16 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $419.95  /  Market EV: $196.51  /  Current: $59.84
+  Conservative EV (2yr, ④): $62.90 + $1.81 divs = $64.71 total value
+  Downside (→ Bear $0.00): 100.0%   Upside (→ Bull $164.73): 175.3%   Ratio B 0.57x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $59.84 the market needs $79.14 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.22 against a model
+  read of 1.72: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.57x      +8%    +0.50  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.03x      +8%    +0.50  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx      +8%    -0.33  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.54x      +8%    +0.50  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.60x      +8%    +0.50  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.57x      +8%    +0.80  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.57x     -10%    +0.70  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.57x      +8%    +0.50  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — revenue against the Q1 2024 revenue growth (no revenue guide): -17.3% YoY
+  (2) Pre-tax margin — -710bp in Q1 2024: what must hold if oil and gas prices do not
+  (3) A FY24 outlook — none in scope: Occidental guides production and chemical earnings, not revenue or EPS
+  (4) Volumes — production -3.9% and chemical net sales -15.6% in Q1 2024 against net sales -17.3%: the gap is mostly oil and gas prices
+  (5) Capital structure at 16x — dividend raised to $0.22 a quarter; 'As of December 31, 2023, $1.2 billion remained of Occidental’s $3.0 billion share repurchase program'
+  ◉ BUY  |  EPP floor $55.50  |  ADD below ~$34.54  |  TRIM above $164.73
+════════════════════════════════════════════════════════════════════════
+
