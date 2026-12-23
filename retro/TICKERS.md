@@ -4623,7 +4623,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
-  (2008-01-04 to 2013-12-30, 314 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
+  (2008-01-04 to 2017-12-29, 523 dates). No SEC filings: facts come from BASF's own reports (`gen_bas.py --urls` lists them; the finder's dates are wrong, each report prints
   its own day and counts from the next Xetra trading day). EPS is reported EPS from the ten-year summaries: IFRS from 2004, German GAAP before; 2001 is excluded
   (extraordinary income, a loss without it). BASF's adjusted EPS, first printed on 2009-07-30, stays out: it also removes recurring amortization. No EPS is guided, so the
   last full year's stands; BASE is the one sales figure ("close to €58 billion" for 2007), then the latest quarter's sales growth less stated currency points. The 2:1 split of
@@ -4634,6 +4634,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the one-off test), so it is the standing EPS until 2011-02-25 (RICH on all 52 dates; 41 classes hinge on it). The 2012 figures restated for IFRS 10/11 and IAS 19 are a vintage from
   2013-03-25. One sales figure ("around €63 billion" for 2010). CLOUD is out of scope. CHEAP 103, RICH 75, FAIR 31. IFRS years only would move 66 classes. The next range is a new
   `gen_bas_2014.py`; ECOMMERCE, STREAMING and ENERGY_TRANSITION need a reading in the vintage's `theme_reads`. Details: README, "BAS 2010-2013".
+  2014-2017 (209 dates, `gen_bas_2014.py`, which runs `gen_bas_2010.py` first and must be used from now on): every year kept at reported EPS (€5.27, restated to 5.22 from 2015-03-02; 5.61, 4.34, 4.42).
+  BASF's release of 2016-01-27 (impairments, preliminary 2015 sales of €70.4 billion) is a sales figure until the Report 2015. The gas trading disposal stays in sales growth; a segment's growth over a
+  year-ago loss is measured on the loss's absolute value (Q4 2016). ENERGY_TRANSITION is live from 2015-12-12 without evidence in BASF's words. RICH 201, FAIR 8; no call moves more than 8 classes.
+  The next range is a new `gen_bas_2018.py`; look first for the January 2018 notice of preliminary 2017 figures and for a reclassified Oil & Gas segment. Details: README, "BAS 2014-2017".
 <!-- BAS notes end -->
 <!-- SGO notes start -->
   SGO (in progress)
