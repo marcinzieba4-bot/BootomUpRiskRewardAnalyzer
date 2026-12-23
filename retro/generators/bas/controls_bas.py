@@ -5,10 +5,11 @@ does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/bas/controls_bas.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/bas/controls_bas.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31      # 2010-2013
+    python3 retro/generators/bas/controls_bas.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31      # 2014-2017
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its Oil & Gas EBIT raised EUR 100M (its growth re-derived); each Q4
 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced;
-a sales figure (2007, 2010) is raised EUR 5 billion; a reading of CLOUD is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
+a sales figure (2007, 2010, 2015) is raised EUR 5 billion; a reading of a live theme is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -57,7 +58,7 @@ def pretax(p):
 def oil_gas(p):
     x = p["raw"]["og_ebit_m"]
     x[0] += 100.0
-    p["og_pct"] = round((x[0] / x[1] - 1) * 100 + 0.0, 1)
+    p["og_pct"] = round((x[0] / x[1] - 1) * 100 + 0.0 if x[1] > 0 else (x[0] - x[1]) / abs(x[1]) * 100, 1)
 
 
 def sales_figure(g):
@@ -82,9 +83,9 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01", v["published"], lambda f, i=i, y=y: f["history_vintages"][i][
             "eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
         cs.append((f"{v['fy_label']} vintage, dividend 9.99", v["published"], lambda f, i=i: f["history_vintages"][i].update(dividend_annual=9.99)))
-    if inside(v) and v.get("theme_reads"):
-        cs.append((f"{v['fy_label']} vintage, its reading of CLOUD", v["published"], lambda f, i=i: f["history_vintages"][i].update(
-            theme_reads={"CLOUD": "CONTROL"})))
+    for k in (v.get("theme_reads") or {}) if inside(v) else ():
+        cs.append((f"{v['fy_label']} vintage, its reading of {k}", v["published"], lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update(
+            {k: "CONTROL"})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],

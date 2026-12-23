@@ -17,13 +17,15 @@ The method r2 inputs map as follows (retro/README.md, "BAS"):
     words, so the latest quarter's sales growth less the currency points its report states (as reported where it states none),
   - (BAS 2010-2013) the 2010 sales figure of the Q3 2010 outlook ('around €63 billion') is read the same way; the 2012 figures BASF restated in
     March 2013 are a vintage of their own; CLOUD, live from 2012-10-30, is read on the annual report in force (the vintage's theme_reads),
+  - (BAS 2014-2017) BASF's preliminary 2015 sales (release of 2016-01-27, 'EUR 70.4 billion') are read as a sales figure until the Report 2015; 2013
+    as BASF restated it comes with the Report 2014; ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the annual report in force,
   - guided margin step: none,
   - the two-for-one split of 2008-06-27: per-share figures published before it are divided by two, share counts doubled.
 
 Output goes to staging/retrospective/BAS until the series is added to the archive (--out archive/retrospective/BAS).
 
 Usage
-  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
+  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAS/20*/ --no-index
 """
 import argparse
@@ -93,9 +95,10 @@ def check_print(p):
     r = p["raw"]
     g = lambda x: round((x[0] / x[1] - 1) * 100 + 0.0, 1)
     m = lambda k: (r[k][0] / r["sales_m"][0] * 100, r[k][1] / r["sales_m"][1] * 100)
-    assert r["og_ebit_m"][1] > 0 and r["ch_ebit_m"][1] > 0, (p["quarter"], "a segment's year-ago loss has no growth rate; decide an encoding first")
+    # (BAS 2014-2017) growth over a year-ago loss is measured on the loss's absolute value (the CAT rule)
+    g_seg = lambda x: g(x) if x[1] > 0 else round((x[0] - x[1]) / abs(x[1]) * 100, 1)
     (e, e0), (t, t0) = m("ebit_m"), m("pretax_m")
-    want = {"sales_b": round(r["sales_m"][0] / 1000, 3), "sales_pct": g(r["sales_m"]), "og_pct": g(r["og_ebit_m"]), "ch_pct": g(r["ch_ebit_m"]),
+    want = {"sales_b": round(r["sales_m"][0] / 1000, 3), "sales_pct": g(r["sales_m"]), "og_pct": g_seg(r["og_ebit_m"]), "ch_pct": g_seg(r["ch_ebit_m"]),
             "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "lc_pct": round(g(r["sales_m"]) - (r["fx_points"] or 0.0), 1)}
     for k, v in want.items():
@@ -201,7 +204,7 @@ def build(as_of, facts, raw, spx, engine, out):
         g_now = sg["sales_growth"]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales outlook", f"{fy_now} sales outlook", fy_now
         fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{last_fy % 100:02d}'s €{last_rev:.2f}B"
-        fy_rev_label = f"{fy_now} sales outlook of {sg.get('sales_word', 'close to')} €{sg['sales_b']:.0f}B"
+        fy_rev_label = f"{fy_now} sales outlook of {sg.get('sales_word', 'close to')} €{sg['sales_b']:g}B"
     else:
         g_now = latest["lc_pct"]
         how = "ex-currency" if latest["raw"]["fx_points"] is not None else "as reported"
@@ -264,6 +267,11 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = (h["why"] + f"; no disruption theme in the registry is live for a chemicals company on this date (of the live themes, {scopes}: "
                + "; ".join(f"{k} {reads[k]}" for _, k, _ in live if k in reads) + "), so the watch list is empty")
+    if "ENERGY_TRANSITION" in [k for _, k, _ in live]:              # (BAS 2014-2017) its scope reaches the oil and gas segment: live, no evidence
+        why = why.replace("no disruption theme in the registry is live for a chemicals company on this date", "no live disruption theme has dated "
+                          "evidence for BASF on this date")
+        assert "has dated evidence for BASF" in why
+        sig_name, trigger = "Disruption theme: none with dated evidence", "No disruption theme with dated evidence"
     cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring costs and interest land")
