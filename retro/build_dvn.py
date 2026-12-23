@@ -21,9 +21,15 @@ built or scored):
     derivative line inside revenues as published; the production forecasts are display only (the XOM production rule);
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - a Q4 release comes about three weeks before its 10-K: its full year ('fy_actual') extends the vintage until the 10-K.
-The kind is DURABLE: no 10-K of the range calls the business or its markets cyclical (the MU rule). No disruption theme in
-taxonomy_eras.json is live for an oil and gas producer in 2008-2009, so the builder refuses events, a change of name, a later split and
-a live theme other than OFFSHORE until an encoding is decided.
+The kind is DURABLE to the FY2008 10-K: none of those 10-Ks calls the business or its markets cyclical (the MU rule). No disruption theme in
+taxonomy_eras.json is live for an oil and gas producer in 2008-2013, so the builder refuses events, a change of name, a later split and
+a live theme other than OFFSHORE and CLOUD until an encoding is decided.
+
+2010-2013 (retro/README.md, "DVN 2010-2013"; decided before any model of those years was built or scored): FY2009 and FY2012 are losses
+too, gaps like FY2008; the current-FY EPS is FY07's until the Q4 2010 print, then FY10's, then FY11's (all of 2013 included); from the
+FY2009 10-K the kind is CYCLICAL, on the 10-K's own word for oil and gas prices; from CLOUD's live date (2012-10-30) the 'why' quotes
+the live themes' registered scopes and what the 10-K says of cloud (the NEM and FCX reading); asset sales, joint ventures and pending
+deals are dated records ('deals'), text only, until a print reports them.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -31,7 +37,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/DVN until the series is added to the archive (--out archive/retrospective/DVN).
 
 Usage
-  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DVN/<AS_OF>
 """
 import argparse
@@ -203,7 +209,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
-    assert between in ([], [2008]), (as_of, "an excluded year needs its reason in the label")
+    assert between in ([], [2008], [2008, 2009], [2012]), (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
@@ -221,6 +227,10 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now}: no forecast in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "revenue growth)")
         cat3 = f"(3) A {fy_now} forecast — none in scope yet: Devon forecasts production and costs, not revenue or EPS"
+    deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # asset sales, joint ventures, pending deals: text only
+    if deals:
+        guide_text += f"; asset sales and deals ({deals[-1]['published']}, text only): {deals[-1]['text']}"
+        guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
 
@@ -272,8 +282,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  first; the bear needs prices to stop covering costs, debt and drilling.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEM and FCX 2010-2013)
+        assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
+                f"{scopes}: none names an oil and gas producer, and {h['cloud_words']}), so the watch list is empty")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
             "the gap is oil and gas prices, derivatives and marketing")
 
@@ -302,7 +317,8 @@ def build(as_of, facts, raw, spx, engine, out):
     L = {k: latest.get(k) for k in latest_keys}
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
-    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items())
+                           if int(y) > max(reported(h)) - 10)
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['boe_note']}; {latest['loe_note']}; {latest['eps_note']}; {latest['shares_label']} "
                 f"{latest['diluted_shares_m']:,.0f}M" + (f"; shown only: {latest['adj_note']}" if latest.get("adj_note") else ""))
     R = repr
