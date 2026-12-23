@@ -5,7 +5,7 @@
 | DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | running |
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | running |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | running |
-| FER | 2008-2009 | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | running |
+| FER | 2008-2013 (was 2008-2009; same branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | running |
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | running |
@@ -23,3 +23,7 @@
   only. OPEN, for the owner: an exception for FY2024 as anchor (about 100 dates from 2025-01-24 on), as for VRTX 2011. No outcome may be looked at before.
 - 2026-12-23, UBER: about 46 dates (2026-02-06 to 2026-12-18) on FY2025's $4.73, which passes the mirror test narrowly on the release's amounts ($5,011M
   against $5,042M). The other reading ($620M more, amount only in the 10-K) would refuse nearly all: a switch, disclosed. Told to the owner.
+- 2026-12-23, FER: Yahoo's FER.MC is Cintra's share from 2004-10-27 to 2009-12-04 and the merged Ferrovial's from 2009-12-07 (evidence in the README section,
+  ff2e719af). Decided by the TMUS / KHC / PSX / CTVA / DOW rule: the series and its P/E window start on 2009-12-07; no Cintra close and no predecessor EPS
+  enters. All 105 dates of 2008-2009 are refused (101 without a close, 4 without a positive full-year EPS on the merged share), so the session goes on to 2013.
+  OPEN, for the owner: 2008-2009 as Cintra (another business), or official daily closes of Grupo Ferrovial, which would reopen the 101 dates.
