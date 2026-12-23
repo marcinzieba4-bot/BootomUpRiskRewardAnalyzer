@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2012-11-30",
+ "price_date": "2012-11-30",
+ "price": 104.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market grows steadily, 'tout en étant très résistant dans les moments économiques les plus difficiles' (translation: while being very resilient in the hardest economic times; document de référence 2011); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2011 nowhere names cloud computing), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market grows steadily, 'tout en étant très résistant dans les moments économiques les plus difficiles' (translation: while being very resilient in the hardest economic times; document de référence 2011); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2011 nowhere names cloud computing), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.60x; +21% to EPP floor; model-vs-market gap -1.47; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.6,
+  "ratio_b_fmt": "1.60x",
+  "epp": 86.4,
+  "epp_gap_pct": 20.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.069,
+  "adj_composite": 1.969,
+  "market_composite": 3.44,
+  "adj_gap": -1.47,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 2.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.77,
+    "pe": 18.0,
+    "price": 68,
+    "desc": "EPS -6.5%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.85,
+    "pe": 22.8,
+    "price": 111,
+    "desc": "EPS +6.0%/yr (Q3 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.04,
+    "pe": 25.1,
+    "price": 127,
+    "desc": "EPS +8.1%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.62,
+    "pe": 26.8,
+    "price": 151,
+    "desc": "EPS +14.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.98,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.34,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 5.0,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2012-11-30) ◐ WATCHLIST — Ratio B 1.60x (34.8% downside to Bear €68 / +21.7% upside to Bull €127) | Adj composite 1.97 vs market 3.44: gap -1.47 [OVERVALUED] | +21% above the EPP floor €86 (20x FY12E €4.32) | Conservative 2-yr case: +2.4% total (+1.2%/yr) | At 24.2x FY12E the 15% hurdle price €138 sits above the BULL case; sales +11.8% in Q3 2012, forward revenues +4.6% (no FY12 sales objective in numbers, Q3 2012 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR37",
+   "published": "2012-03-15",
+   "filed": "filed with the AMF 2012-03-14, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2011 (AMF D.12-0155)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices"
+  },
+  {
+   "id": "OR36",
+   "published": "2012-02-13",
+   "filed": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2011 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2011 sales, 2011 results, dividend"
+  },
+  {
+   "id": "OR38",
+   "published": "2012-04-12",
+   "filed": "released 2012-04-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2012 sales, outlook"
+  },
+  {
+   "id": "OR41",
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2012 sales, outlook"
+  },
+  {
+   "id": "OR42",
+   "published": "2012-08-28",
+   "filed": "released 2012-08-28 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2012 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2012 and H1 2011 results, outlook"
+  },
+  {
+   "id": "OR45",
+   "published": "2012-11-06",
+   "filed": "released 2012-11-06 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2012 sales, outlook"
+  },
+  {
+   "id": "OR43",
+   "published": "2012-10-25",
+   "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR46",
+   "published": "2012-11-26",
+   "filed": "deposited 2012-11-26 08:15 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Urban Decay",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR28",
+   "published": "2011-02-28",
+   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "W0",
+   "published": "2012-11-30",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €104.35 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

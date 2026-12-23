@@ -1,0 +1,241 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2011-01-07",
+ "price_date": "2011-01-07",
+ "price": 83.7,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; 'En 2009, le marché cosmétique mondial résiste bien' (translation: in 2009 the world cosmetics market is holding up well; document de référence 2009); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; 'En 2009, le marché cosmétique mondial résiste bien' (translation: in 2009 the world cosmetics market is holding up well; document de référence 2009); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.85x; +16% to EPP floor; model-vs-market gap +0.73; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.85,
+  "ratio_b_fmt": "0.85x",
+  "epp": 71.82,
+  "epp_gap_pct": 16.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.05,
+  "sca": 0.174,
+  "adj_composite": 3.224,
+  "market_composite": 2.49,
+  "adj_gap": 0.73,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 12.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.99,
+    "pe": 19.5,
+    "price": 58,
+    "desc": "EPS -6.5%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.95,
+    "pe": 24.7,
+    "price": 98,
+    "desc": "EPS +7.4%/yr (Q3 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.1,
+    "pe": 27.9,
+    "price": 114,
+    "desc": "EPS +9.4%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.84,
+    "pe": 39.9,
+    "price": 193,
+    "desc": "EPS +18.9%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.95,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.98,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 2.0,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 16.5,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 12.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2011-01-07) ◎ ACCUMULATE — Ratio B 0.85x (30.7% downside to Bear €58 / +36.2% upside to Bull €114) | Adj composite 3.22 vs market 2.49: gap +0.73 [UNDERVALUED] | +17% above the EPP floor €72 (21x FY10E €3.42) | Conservative 2-yr case: +12.7% total (+6.4%/yr) | At 24.5x FY10E the 15% hurdle price €111 sits between the BASE and BULL cases; sales +14.6% in Q3 2010, forward revenues +5.8% (no FY10 sales objective in numbers, Q3 2010 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR18",
+   "published": "2010-03-23",
+   "filed": "filed with the AMF 2010-03-22, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2009 (AMF D.10-0131)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices"
+  },
+  {
+   "id": "OR17",
+   "published": "2010-02-15",
+   "filed": "released 2010-02-15 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2009 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2009 sales, 2009 results, dividend"
+  },
+  {
+   "id": "OR20",
+   "published": "2010-04-22",
+   "filed": "released 2010-04-22 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2010 sales, outlook"
+  },
+  {
+   "id": "OR22",
+   "published": "2010-07-12",
+   "filed": "released 2010-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2010 sales, outlook"
+  },
+  {
+   "id": "OR23",
+   "published": "2010-08-25",
+   "filed": "released 2010-08-25 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2010 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2010 and H1 2009 results, outlook"
+  },
+  {
+   "id": "OR24",
+   "published": "2010-10-21",
+   "filed": "released 2010-10-21 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2010 sales, outlook"
+  },
+  {
+   "id": "OR26",
+   "published": "2010-12-14",
+   "filed": "deposited 2010-12-13 18:55 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires Peel's Salon Services",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR19",
+   "published": "2010-04-22",
+   "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR25",
+   "published": "2010-12-13",
+   "filed": "deposited 2010-12-13 08:55 Paris time, before the open",
+   "title": "L'Oréal release: Galderma's offer for Q-Med",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "W0",
+   "published": "2011-01-07",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €83.70 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2012 after 2011 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
