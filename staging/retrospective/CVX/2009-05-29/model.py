@@ -101,7 +101,7 @@ SOURCES = [
     {
         "id": "CV23",
         "published": "2009-01-30",
-        "title": "Chevron Q4 2008 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q4 2008 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013409001488/f51310exv99w1.htm",
         "filed": "2009-01-30 09:05 ET, before the open",
         "supports": "Q4 2008 results, operating statistics, capital and exploratory expenditures"
@@ -109,7 +109,7 @@ SOURCES = [
     {
         "id": "CV26",
         "published": "2009-05-01",
-        "title": "Chevron Q1 2009 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q1 2009 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013409009034/f52301exv99w1.htm",
         "filed": "2009-05-01 09:08 ET, before the open",
         "supports": "Q1 2009 results, operating statistics, capital and exploratory expenditures"

@@ -83417,6 +83417,8 @@ Controls and checks (before any outcome):
 - **Firewall:** 0 files changed and no planted text at all 23 cutoffs (2008-01-05, every print, vintage, interim update and dividend
   date of the range, 2009-01-01 and 2010-01-01: 1 to 105 dates each). The price caches parse after the runs.
 - **Regression:** shared code is untouched but for CVX's firewall entries and the three terms.
+- **One text change after scoring:** the ten releases' source titles now say "results" instead of "release", so that `SERIES.md` can name the latest
+  one; no figure or class moved, and validation and the 23 firewall cutoffs were run again.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP on 104 of 105 dates, FAIR on 2008-01-04;** legacy tier BUY 101, ACCUMULATE 4 (January 2008). The class survives all eight robustness

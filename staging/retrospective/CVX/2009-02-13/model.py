@@ -101,7 +101,7 @@ SOURCES = [
     {
         "id": "CV13",
         "published": "2008-02-01",
-        "title": "Chevron Q4 2007 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q4 2007 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408001467/f37574exv99w1.htm",
         "filed": "2008-02-01 09:05 ET, before the open",
         "supports": "Q4 2007 results, operating statistics, capital and exploratory expenditures"
@@ -109,7 +109,7 @@ SOURCES = [
     {
         "id": "CV16",
         "published": "2008-05-02",
-        "title": "Chevron Q1 2008 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q1 2008 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408008271/f40365exv99w1.htm",
         "filed": "2008-05-02 09:05 ET, before the open",
         "supports": "Q1 2008 results, operating statistics, capital and exploratory expenditures"
@@ -117,7 +117,7 @@ SOURCES = [
     {
         "id": "CV19",
         "published": "2008-08-01",
-        "title": "Chevron Q2 2008 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q2 2008 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408013852/f42593exv99w1.htm",
         "filed": "2008-08-01 09:05 ET, before the open",
         "supports": "Q2 2008 results, operating statistics, capital and exploratory expenditures"
@@ -125,7 +125,7 @@ SOURCES = [
     {
         "id": "CV21",
         "published": "2008-10-31",
-        "title": "Chevron Q3 2008 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q3 2008 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408018889/f50298exv99w1.htm",
         "filed": "2008-10-31 09:00 ET, before the open",
         "supports": "Q3 2008 results, operating statistics, capital and exploratory expenditures"
@@ -133,7 +133,7 @@ SOURCES = [
     {
         "id": "CV23",
         "published": "2009-01-30",
-        "title": "Chevron Q4 2008 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q4 2008 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013409001488/f51310exv99w1.htm",
         "filed": "2009-01-30 09:05 ET, before the open",
         "supports": "Q4 2008 results, operating statistics, capital and exploratory expenditures"

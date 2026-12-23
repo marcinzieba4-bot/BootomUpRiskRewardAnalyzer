@@ -93,7 +93,7 @@ SOURCES = [
     {
         "id": "CV10",
         "published": "2007-07-27",
-        "title": "Chevron Q2 2007 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q2 2007 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013407016058/f32236exv99w1.htm",
         "filed": "2007-07-27 09:04 ET, before the open",
         "supports": "Q2 2007 results, operating statistics, capital and exploratory expenditures"
@@ -101,7 +101,7 @@ SOURCES = [
     {
         "id": "CV11",
         "published": "2007-11-02",
-        "title": "Chevron Q3 2007 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q3 2007 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013407022626/f35102exv99w1.htm",
         "filed": "2007-11-02 09:14 ET, before the open",
         "supports": "Q3 2007 results, operating statistics, capital and exploratory expenditures"
@@ -109,7 +109,7 @@ SOURCES = [
     {
         "id": "CV13",
         "published": "2008-02-01",
-        "title": "Chevron Q4 2007 release (8-K, exhibit 99.1)",
+        "title": "Chevron Q4 2007 results (8-K, exhibit 99.1)",
         "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408001467/f37574exv99w1.htm",
         "filed": "2008-02-01 09:05 ET, before the open",
         "supports": "Q4 2007 results, operating statistics, capital and exploratory expenditures"

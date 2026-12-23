@@ -170,7 +170,7 @@ add("CV32", "0000950134-06-001295", "Chevron Q4 2005 release (8-K of 2006-01-27,
 PREL = {q: path("eightk", acc, "EX-99.1__*.rows.txt") for q, _, acc in PRINT_SPEC}
 PINT = {q: path("eightk", acc, "EX-99.1__*.rows.txt") for q, _, acc in INTERIM_SPEC}
 for q, sid, acc in PRINT_SPEC:
-    add(sid, acc, f"Chevron {q} release (8-K, exhibit 99.1)", url(acc, PREL[q]), f"{q} results, operating statistics, capital and exploratory expenditures")
+    add(sid, acc, f"Chevron {q} results (8-K, exhibit 99.1)", url(acc, PREL[q]), f"{q} results, operating statistics, capital and exploratory expenditures")
 for q, sid, acc in INTERIM_SPEC:
     add(sid, acc, f"Chevron interim update for {q} (8-K, exhibit 99.1)", url(acc, PINT[q]), f"the company's words on {q} earnings before the release")
 P10Q = {sid: path("tenq", acc, "10-Q__*.rows.txt") for sid, acc, _ in DIV10Q}
