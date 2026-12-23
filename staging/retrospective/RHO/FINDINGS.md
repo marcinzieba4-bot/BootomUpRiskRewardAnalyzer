@@ -169,3 +169,114 @@ drawdown -16.9 -16.9
 drawdown -16.9 -15.4
 
 Landing at two years: BASE 153, BEAR 56.
+
+# RHO 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 208 models were built, validated, firewalled, committed and pushed (retro/README.md, "RHO 2014-2017"). These are hypotheses to test on other tickers and periods; none may feed the fact sheet, the
+builder, the engine or any rule. Tables: `python3 retro/generators/rho/findings_tables.py 2014,2015,2016,2017` (2-year total returns in Swiss francs, dividends in, against SPY in dollars). The weekly dates overlap heavily: 208 dates hold about two independent two-year periods.
+
+## What happened, in one paragraph
+
+The bearer share closed at CHF 255.25 on 2014-01-10 and at 246.20 on 2017-12-29: four years without a gain in the price. The models said CHEAP on 11 dates, FAIR on 10 and RICH on 187, every date from 2015-02-20 among them. Over two years the median return was +3.6%; 6 dates of 208 cleared the 15%/yr hurdle and 16 beat SPY.
+The call held on 183: 173 of 187 RICH, 8 of 10 FAIR and 2 of 11 CHEAP. The 14 RICH calls that failed all date from 2017-09-29 on.
+
+## Observations (hypotheses)
+
+1. **RICH was right for three years and wrong at the end.** All 135 RICH dates of 2014-2016 held (median +0.2%, 23.8 points behind SPY at the median). From late July 2017 on 14 of 23 beat SPY, with a median return of +22.9%, and the model still said RICH and AVOID. As with CHEAP in 2008-2013, a class that does not change carries no timing.
+2. **The tiers did not rank the returns.** Median two-year return: BUY +5.7% (8 dates), ACCUMULATE +1.3% (31), WATCHLIST +1.0% (34), AVOID +6.1% (135). The AVOID figure comes from 2017; the eight BUY dates lie between January and April 2014.
+3. **CHEAP was wrong when it stood on the window alone.** Nine of the 11 CHEAP dates of early 2014 failed. Before any outcome a five-year window turned all 11 to RICH, and so did weak signals or EPS as reported in every year. It repeats what 2013 suggested: a CHEAP that several one-input changes break deserves less weight.
+   It is the same share and the same months, so not an independent test.
+4. **The firm part of the series was the better one.** No single change of EPS basis, share line or five-year window moved a RICH date after 2015-02-13, and those calls held on 136 of 150 dates (91%). The fragile 58 dates before them held on 47 (81%), a small difference. Worth testing on other tickers: does the count of one-input changes that move a class predict whether it holds?
+5. **Reported growth was not the driver.** Growth in local currencies was 4% to 6% on every print, and the share still went nowhere for three years; EPS on this basis fell from CHF 13.88 (2013) to 12.51 (2015) as InterMune's amortisation came in. The return of 2018-2019 followed prints that looked no different from those before.
+6. **The half-year 2015 results left at the full year 2014 cost nothing visible:** the 27 dates are RICH on either basis, and all held.
+7. **The scenarios landed on BASE on 176 dates, BULL on 30 and XBULL on 2,** never on BEAR; the deepest fall within two years was 22%.
+
+## Tables
+
+### 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2014-01-10 to 2014-04-04) | 5 | -1.9% | -2.7% to +8.4% | 0 | 0 | +0.4% | 0 |
+| class CHEAP, legacy tier BUY (2014-01-17 to 2014-04-11) | 6 | +7.6% | +4.5% to +14.2% | 0 | 2 | +5.6% | 2 |
+| class FAIR, legacy tier ACCUMULATE (2014-02-21 to 2014-10-17) | 5 | +1.1% | -3.6% to +4.0% | 0 | 0 | -0.6% | 3 |
+| class FAIR, legacy tier BUY (2014-04-16 to 2014-04-25) | 2 | +5.6% | +4.9% to +5.6% | 0 | 0 | +3.6% | 2 |
+| class RICH, legacy tier ACCUMULATE (2014-05-09 to 2014-10-10) | 19 | +1.9% | -1.3% to +6.3% | 0 | 0 | -1.1% | 19 |
+| class RICH, legacy tier WATCHLIST (2014-09-12 to 2014-12-30) | 14 | -6.6% | -13.3% to -3.5% | 0 | 0 | -7.8% | 14 |
+| class RICH, legacy tier AVOID (2014-12-05 to 2014-12-05) | 1 | -16.2% | -16.2% to -16.2% | 0 | 0 | -14.0% | 1 |
+| FY13E CHF 13.08 (2014-01-10 to 2014-01-24) | 3 | +8.4% | +7.6% to +14.2% | 0 | 2 | +5.6% | 2 |
+| FY14E CHF 13.88 (2014-01-31 to 2014-12-30) | 49 | +0.2% | -16.2% to +11.5% | 0 | 0 | -1.5% | 39 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-24) | 3 | +8.4% | +7.6% to +14.2% | 0 | 2 | +5.6% | 2 |
+| latest print Q4 2013 (2014-01-31 to 2014-04-11) | 11 | +1.6% | -3.6% to +11.5% | 0 | 0 | +0.4% | 2 |
+| latest print Q1 2014 (2014-04-16 to 2014-07-18) | 14 | +4.4% | -0.7% to +6.3% | 0 | 0 | -0.1% | 14 |
+| latest print Q2 2014 (2014-07-25 to 2014-10-10) | 12 | +0.1% | -5.9% to +4.9% | 0 | 0 | -1.9% | 12 |
+| latest print Q3 2014 (2014-10-17 to 2014-12-30) | 12 | -8.6% | -16.2% to -3.5% | 0 | 0 | -9.0% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -7.7% to +15.7%
+
+1y range -4.6 12.7 excess 2y -30.0 3.2
+
+drawdown -22.3 -15.4
+
+### 2015 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2015-01-09 to 2015-10-09) | 18 | +2.9% | -5.5% to +8.3% | 0 | 0 | -5.5% | 18 |
+| class FAIR, legacy tier ACCUMULATE (2015-01-16 to 2015-01-23) | 2 | +3.6% | -0.0% to +3.6% | 0 | 0 | -0.9% | 2 |
+| class FAIR, legacy tier WATCHLIST (2015-02-13 to 2015-02-13) | 1 | +5.3% | +5.3% to +5.3% | 0 | 0 | -1.1% | 1 |
+| class RICH, legacy tier AVOID (2015-03-20 to 2015-12-30) | 31 | -1.9% | -8.5% to +6.2% | 0 | 0 | -8.7% | 31 |
+| FY14E CHF 13.88 (2015-01-09 to 2015-01-23) | 3 | -0.0% | -5.5% to +3.6% | 0 | 0 | -2.4% | 3 |
+| FY15E CHF 13.75 (2015-01-29 to 2015-12-30) | 49 | +0.7% | -8.5% to +8.3% | 0 | 0 | -7.0% | 49 |
+| latest print Q3 2014 (2015-01-09 to 2015-01-23) | 3 | -0.0% | -5.5% to +3.6% | 0 | 0 | -2.4% | 3 |
+| latest print Q4 2014 (2015-01-29 to 2015-04-17) | 12 | +2.2% | -1.2% to +5.3% | 0 | 0 | -6.4% | 12 |
+| latest print Q1 2015 (2015-04-23 to 2015-07-17) | 13 | +3.8% | -1.5% to +8.3% | 0 | 0 | -7.0% | 13 |
+| latest print Q2 2015 (2015-07-24 to 2015-10-16) | 13 | +0.2% | -4.8% to +4.6% | 0 | 0 | -5.7% | 13 |
+| latest print Q3 2015 (2015-10-23 to 2015-12-30) | 11 | -4.1% | -8.5% to -2.3% | 0 | 0 | -8.8% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -11.0% to +6.5%
+
+1y range -14.2 7.5 excess 2y -42.3 -9.1
+
+drawdown -21.1 -18.8
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 51 | +1.1% | -10.0% to +21.9% | 0 | 0 | -2.8% | 51 |
+| class RICH, legacy tier WATCHLIST (2016-01-15 to 2016-01-15) | 1 | +4.0% | +4.0% to +4.0% | 0 | 0 | -1.9% | 1 |
+| FY15E CHF 13.75 (2016-01-08 to 2016-01-22) | 3 | +2.6% | -2.7% to +4.0% | 0 | 0 | -4.6% | 3 |
+| FY16E CHF 12.51 (2016-01-29 to 2016-12-30) | 49 | +1.1% | -10.0% to +21.9% | 0 | 0 | -2.7% | 49 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +2.6% | -2.7% to +4.0% | 0 | 0 | -4.6% | 3 |
+| latest print Q4 2015 (2016-01-29 to 2016-04-15) | 12 | -3.5% | -8.6% to -0.3% | 0 | 0 | -0.4% | 12 |
+| latest print Q1 2016 (2016-04-20 to 2016-07-15) | 13 | -5.0% | -10.0% to +3.7% | 0 | 0 | -4.6% | 13 |
+| latest print Q2 2016 (2016-07-22 to 2016-10-14) | 13 | +6.1% | +1.1% to +9.0% | 0 | 0 | -3.9% | 13 |
+| latest print Q3 2016 (2016-10-21 to 2016-12-30) | 11 | +13.0% | +6.9% to +21.9% | 0 | 0 | -0.3% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +5.4% to +44.8%
+
+1y range -6.7 15.6 excess 2y -56.3 -3.3
+
+drawdown -22.1 -15.2
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +16.1% | +1.7% to +35.0% | 6 | 14 | +3.0% | 38 |
+| FY16E CHF 12.51 (2017-01-06 to 2017-01-27) | 4 | +12.5% | +8.2% to +15.1% | 0 | 0 | -2.0% | 4 |
+| FY17E CHF 13.49 (2017-02-02 to 2017-12-29) | 48 | +16.5% | +1.7% to +35.0% | 6 | 14 | +4.1% | 34 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +12.5% | +8.2% to +15.1% | 0 | 0 | -2.0% | 4 |
+| latest print Q4 2016 (2017-02-02 to 2017-04-21) | 12 | +13.8% | +9.7% to +17.1% | 0 | 0 | -4.2% | 12 |
+| latest print Q1 2017 (2017-04-28 to 2017-07-21) | 13 | +12.4% | +1.7% to +22.0% | 0 | 0 | -1.5% | 13 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-13) | 12 | +18.2% | +13.9% to +22.9% | 0 | 3 | +5.6% | 9 |
+| latest print Q3 2017 (2017-10-20 to 2017-12-29) | 11 | +32.3% | +27.4% to +35.0% | 6 | 11 | +12.2% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 27 beat SPY; range +21.4% to +48.5%
+
+1y range -14.4 12.2 excess 2y -23.1 11.4
+
+drawdown -22.1 -16.8
+
+Landing at two years: BASE 176, BULL 30, XBULL 2.
