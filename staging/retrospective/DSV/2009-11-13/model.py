@@ -117,11 +117,11 @@ MARGIN_SIGNAL_NAME = 'Margin before special items'
 # ── FACTS: latest print (DV17, published 2009-10-30) and FY09 guide ──
 LATEST          = {'quarter': 'Q3 2009', 'release': 'Oct 30, nine-month report', 'span': 'first nine months of 2009', 'period': '9M 2009', 'sales_b': 26.941, 'sales_pct': 3.2, 'op_margin': 4.71, 'op_margin_bp': -78.0, 'gross_margin': 25.0, 'gross_margin_bp': 341.5, 'road_pct': -35.2, 'airsea_pct': 16.6}
 PREV_SALES      = (4.6, 'first half of 2009')   # revenue growth in the report before
-EPP_TODAY_EPS   = 6.6   # FY2009E: no outlook for reported EPS, FY08's DKK 6.60 stands
-EPS_LABEL       = "FY2009E: no outlook for reported EPS, FY08's DKK 6.60 stands"
+EPP_TODAY_EPS   = 6.6   # FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands
+EPS_LABEL       = "FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands"
 FWD_GUIDE       = (-3.8, -2.5)   # FY09 revenue outlook DKK 36,000-36,500M against DKK 37,435M (DSV nine-month report 2009)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY09 revenue outlook', 'FY09', 'FY09 revenue outlook'
-GUIDE_TEXT      = 'FY09 outlook (DSV nine-month report 2009): revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained'
+GUIDE_TEXT      = 'FY09 outlook (DSV nine-month report 2009): revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M before minority interests (fills no field)'
 MARGIN_GUIDED   = False   # False: the outlook in force states no margin, so no guided step; the signal uses the latest report's change
 FY_MARGIN_BASE  = 5.2
 FY_REVENUE_B    = 36.25
@@ -140,7 +140,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'Falling volumes and freight rates drive the decline; the bear needs them to\n  outrun the vehicles and capacity DSV can hand back.'
-CATALYST_3      = '(3) The FY09 outlook: revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained (DSV nine-month report 2009)'
+CATALYST_3      = '(3) The FY09 outlook: revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M before minority interests (fills no field) (DSV nine-month report 2009)'
 CATALYST_4      = "(4) The divisions — profit before special items Road -35.2%, Air & Sea +16.6% in 9M 2009: Europe's road freight against world trade"
 
 # ═════════════════════════════════════════════════════════════════════════════

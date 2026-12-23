@@ -11,7 +11,8 @@ forwarder's facts. For each as-of date the builder
 The method r2 inputs map as follows (retro/README.md, "DSV"):
   - EPS is diluted EPS as reported, per share of DKK 1; the company's adjusted EPS (which its outlooks use) also removes amortization, which
     recurs, so it fills no field; 2004 is excluded with the years before it, so history and window start with 2005,
-  - current-FY EPS: no outlook gives reported EPS, so the last full year's stands,
+  - current-FY EPS: the outlook's reported net profit for the shareholders over the same report's diluted average shares (the KMI and OKE rule), until a
+    later report withdraws or replaces it; else, and where the outlook is before minority interests with no split, the last full year's stands,
   - forward revenue growth: the budget for the next quarter where DSV publishes one, else the year's revenue outlook, against the year before,
   - guided margin step: only where the outlook in force states the margin before special items,
   - a print is a report; the divisions print the year to date only, so every signal takes the year to date,
@@ -193,8 +194,16 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     assert guides, (as_of, "no outlook for the current year; decide an encoding first")
     ga = guides[-1]
-    eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule)
-    eps_label = f"{fy_e}: no outlook for reported EPS, FY{last_fy % 100:02d}'s DKK {money(eps_now)} stands"
+    eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule), unless a net profit outlook is in force
+    eps_label = f"{fy_e}: no outlook in force for the shareholders' reported profit, FY{last_fy % 100:02d}'s DKK {money(eps_now)} stands"
+    nps = [n for n in facts["np_guides"] if n["published"] <= as_of and n["fy"] == cur_fy]
+    np = nps[-1] if nps else None
+    if np and not any(e["fy"] == cur_fy and np["published"] < e["published"] <= as_of for e in facts["np_ends"]):
+        assert np["eps"] == round(np["shareholders_m"] / np["shares_m"], 3), (np["doc"], "the EPS differs from its figures")
+        eps_now = np["eps"]
+        eps_label = f"{fy_e}: net profit outlook DKK {np['shareholders_m']:,}M for the shareholders / {np['shares_m']:.1f}M diluted shares ({np['doc']})"
+    else:
+        np = None
     gq = ga["quarter"]
     if gq:
         fwd, fwd_period = [gq["pct"]] * 2, gq["name"]
@@ -272,7 +281,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + ([] if not gq else gq["year_ago_from"]) + [n["source"] for n in notes]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + ([np["source"]] if np else []) + ([] if not gq else gq["year_ago_from"]) + [n["source"] for n in notes]
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, DSV.CO (Copenhagen, Danish kroner) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/DSV.CO/history",

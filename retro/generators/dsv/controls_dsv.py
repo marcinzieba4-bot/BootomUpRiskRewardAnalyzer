@@ -5,7 +5,7 @@ does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/rho/controls_dsv.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
-Each print's group profit before special items is raised DKK 100M (its margin re-derived) and its Road profit doubled; each vintage's last-year EPS is
+Each net profit outlook is raised DKK 100M and each of its ends left out. Each print's group profit before special items is raised DKK 100M (its margin re-derived) and its Road profit doubled; each vintage's last-year EPS is
 raised 0.01; each outlook's revenue is raised by a tenth (the year's and the quarter's) and its words replaced; each dated note is replaced.
 It also asserts that every weekly date behind the outlook that was not reached is refused.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
@@ -90,6 +90,12 @@ for i, g in enumerate(facts0["guides"]):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), revenue +10%", g["published"], lambda f, i=i: outlook(f["guides"][i])))
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
+for i, n in enumerate(facts0["np_guides"]):
+    if inside(n):
+        cs.append((f"FY{n['fy']} net profit outlook ({n['doc']}), +100", n["published"], lambda f, i=i: f["np_guides"][i].update(
+            shareholders_m=f["np_guides"][i]["shareholders_m"] + 100, eps=round((f["np_guides"][i]["shareholders_m"] + 100) / f["np_guides"][i]["shares_m"], 3))))
+for i, n in enumerate(facts0["np_ends"]):
+    cs.append((f"FY{n['fy']} net profit outlook's end of {n['published']}, left out", n["published"], lambda f, i=i: f["np_ends"].pop(i)))
 for i, x in enumerate(facts0["notes"]):
     if inside(x):
         cs.append((f"{x['kind']} note of {x['published']}, text replaced", x["published"], lambda f, i=i: f["notes"][i].update(text="CONTROL")))

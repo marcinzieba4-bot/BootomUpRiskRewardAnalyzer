@@ -97,9 +97,21 @@ f = copy.deepcopy(facts0)
 ADJ = {"2005": 3.36, "2006": 4.5, "2007": 5.8, "2008": 6.1}      # the company's adjusted diluted EPS (annual reports 2006 to 2008)
 for v in f["history_vintages"]:
     v["eps_normalized"] = {y: ADJ[y] for y in v["eps_normalized"]}
+f["np_guides"] = []
 V["the company's adjusted EPS, last full year standing"] = (f, engine0, B)
+g_ = copy.deepcopy(facts0)
+g_["np_guides"] = []
+V["the last full year's EPS stands throughout (the first build)"] = (g_, engine0, B)
+g_ = copy.deepcopy(facts0)
+SH = {"2009-07-31": 201.936, "2009-10-30": 200.078}      # the period's diluted average shares of each report
+g_["np_guides"] += [{"fy": 2009, "published": n["published"], "source": n["source"], "doc": "unsplit", "total_m": n["total_m"], "shareholders_m": n["total_m"], "shares_m": SH[n["published"]],
+                     "eps": round(n["total_m"] / SH[n["published"]], 3)} for n in facts0["np_unsplit"]]
+V["the 2009 outlooks before minority interests used too (400M, 300M)"] = (g_, engine0, B)
+g_ = copy.deepcopy(facts0)
+g_["np_guides"] = [n for n in g_["np_guides"] if n["fy"] != 2007]
+V["the 2007 net profit budget ended by the raised outlook of October 2007"] = (g_, engine0, B)
 V["the company's adjusted EPS, with its outlook for the current year (6.1 for 2008, 5.2 for 2009)"] = (f, engine0, variant_module(
-    "    eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule)", "    eps_now = {2008: 6.1, 2009: 5.2}.get(cur_fy, eps_hist[last_fy])"))
+    "    eps_now = eps_hist[last_fy]                    # the last full year's EPS stands (the rollover rule), unless a net profit outlook is in force", "    eps_now = {2008: 6.1, 2009: 5.2}.get(cur_fy, eps_hist[last_fy])"))
 V["a three-year P/E window"] = (facts0, engine0, variant_module(W, "if d > minus_years(as_of, 3)"))
 V["the year's outlook in place of the quarter budgets"] = (fwd(copy.deepcopy(facts0), lambda g: g.update(quarter=None)), engine0, B)
 

@@ -110,8 +110,8 @@ MARGIN_SIGNAL_NAME = 'Margin before special items'
 # ── FACTS: latest print (DV13, published 2008-10-31) and FY08 guide ──
 LATEST          = {'quarter': 'Q3 2008', 'release': 'Oct 31, nine-month report', 'span': 'first nine months of 2008', 'period': '9M 2008', 'sales_b': 26.117, 'sales_pct': 1.1, 'op_margin': 5.49, 'op_margin_bp': 48.8, 'gross_margin': 21.58, 'gross_margin_bp': -71.7, 'road_pct': 10.9, 'airsea_pct': 18.5}
 PREV_SALES      = (2.3, 'first half of 2008')   # revenue growth in the report before
-EPP_TODAY_EPS   = 5.4   # FY2008E: no outlook for reported EPS, FY07's DKK 5.40 stands
-EPS_LABEL       = "FY2008E: no outlook for reported EPS, FY07's DKK 5.40 stands"
+EPP_TODAY_EPS   = 5.4   # FY2008E: no outlook in force for the shareholders' reported profit, FY07's DKK 5.40 stands
+EPS_LABEL       = "FY2008E: no outlook in force for the shareholders' reported profit, FY07's DKK 5.40 stands"
 FWD_GUIDE       = (10.3, 10.3)   # FY08 revenue outlook DKK 38,500M against DKK 34,899M (DSV nine-month report 2008)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY08 revenue outlook', 'FY08', 'FY08 revenue outlook'
 GUIDE_TEXT      = 'FY08 outlook (DSV nine-month report 2008): revenue of DKK 38.5 billion expected in 2008, with ABX from 1 October; the adjusted expectations maintained'

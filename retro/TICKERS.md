@@ -5537,7 +5537,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- DSV notes start -->
   DSV (DSV A/S, Copenhagen, Yahoo DSV.CO, kroner), the hundred-and-fifty-first ticker, sits in `staging/retrospective/DSV` (2008-01-04 to 2009-12-30, 101 dates; 4 of October 2008
   refused: the outlook of 1 October 2008 was not reached). No SEC filings: scanned Danish reports from the business register (`fetch_dsv.py`, OCR; `gen_dsv.py`; `build_dsv.py`). How the list of
-  documents was found is an open question for the owner (README "DSV", Sources). EPS is reported diluted EPS; 2004 (a disposal gain above half its profit) is excluded with the years
+  documents was found is an open question for the owner (README "DSV", Sources). EPS is reported diluted EPS; current-year EPS takes DSV's net profit
+  outlook for the shareholders where one is in force (corrected after the first outcomes), not the 2009 ones before minorities; 2004 (a disposal gain above half its profit) is excluded with the years
   before it, so history and P/E window start with 2005. The 2007 share change was 10:1; Yahoo lists 2:1 but its closes carry all of it. BASE takes DSV's published quarter
   budgets, else its revenue outlook. Score with `retro/generators/dsv/outcome_dsv.py` (it drops a 2009 dividend Yahoo lists and DSV never paid).
 <!-- DSV notes end -->

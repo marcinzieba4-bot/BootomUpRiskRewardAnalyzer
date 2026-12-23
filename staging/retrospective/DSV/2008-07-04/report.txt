@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   DSV  ·  DSV A/S  ·  DKK 104.50  ·  RETROSPECTIVE as of 2008-07-04
-  Signal: ◉ BUY   Ratio B: 0.19x   Adj gap: -0.18  [FAIRLY VALUED]
+  Signal: ◉ BUY   Ratio B: -0.01x   Adj gap: +0.77  [UNDERVALUED]
   Point-in-time: 7 sources, latest published 2008-07-04; latest print Q1 2008 (Apr 29, first-quarter report)
 ════════════════════════════════════════════════════════════════════════
 
@@ -24,10 +24,10 @@
   FY08 outlook (DSV first-quarter report 2008): the annual report's expectations for the last three quarters of 2008 maintained; FY2008 margin before special items budgeted at 5.2%, against 5.4% in 2007
   Special items: the sale of half of Tollpost Globe in Norway closed on 11 March 2008 with a gain of DKK 437M, outside profit before special items
 
-  FY2008E EPS check:  DKK 34.6B × 3.1% net margin ÷ 0.191B diluted shares  =  DKK 5.55  (FY2008E: no outlook for reported EPS, FY07's DKK 5.40 stands)
-  FY2010E BEAR check: DKK 34.6B × 3.1% ÷ 0.178B  =  DKK 5.94  (scenario DKK 5.40)
-  FY2010E BULL check: DKK 52.5B × 3.5% ÷ 0.178B  =  DKK 10.19  (scenario DKK 9.35)
-  Every 1pp of margin before special items ≈ DKK 1.27 EPS ≈ DKK 27/share at the median P/E
+  FY2008E EPS check:  DKK 34.6B × 3.1% net margin ÷ 0.191B diluted shares  =  DKK 5.55  (FY2008E: net profit outlook DKK 1,535M for the shareholders / 197.9M diluted shares (DSV annual report 2007))
+  FY2010E BEAR check: DKK 34.6B × 3.1% ÷ 0.178B  =  DKK 5.94  (scenario DKK 7.76)
+  FY2010E BULL check: DKK 52.5B × 3.5% ÷ 0.178B  =  DKK 10.19  (scenario DKK 13.43)
+  Every 1pp of margin before special items ≈ DKK 1.27 EPS ≈ DKK 26/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -40,12 +40,12 @@
   Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.70 / 4.00
-  Market composite:   1.97 / 4.00  (back-solved from DKK 104 + 15% hurdle)
-  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.79  →  Gap -0.18  [FAIRLY VALUED]
+  Market composite:   1.28 / 4.00  (back-solved from DKK 104 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.05  →  Gap +0.77  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY07 revenue +9.2%, profit before special items +25.1%, EPS +58.8%; Road 63% of revenue; Q1 2008 margin before special items 4.52% (+16.3bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 19.4x FY08E vs a 21.1x 3.5-yr median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
+    +  Multiple: 13.5x FY08E vs a 20.6x 3.5-yr median (10th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q2 2008 budget +4.3% vs a 24.0% 2-yr median  (-0.50 × 20%  =  -0.100)
     +  FY07 year-end net debt DKK 5.12B, cash flow from operations DKK 1.41B, invested net DKK 0.38B, dividend DKK 0.25 a year  (+0.30 × 15%  =  +0.045)
 
@@ -59,7 +59,7 @@
   Gross margin change               -115.9bp  -230.0bp  -114.1bp  Hauliers and carriers raise prices
   Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
-  Bear composite:  1.00  →  Bear scenario price: ~DKK 100  (model)  /  DKK 80 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~DKK 136  (model)  /  DKK 106 (defined)
   Bear probability (proxy model):  36.7%
 
   KEY TRIGGER: revenue growth went from +9.2% (full year 2007) to +0.3% (first quarter of 2008);
@@ -69,13 +69,13 @@
 
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
-  Today's normalized EPS:          DKK 5.40  (FY2008E: no outlook for reported EPS, FY07's DKK 5.40 stands)
-  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2005 12.1x, 2006 22.6x, 2007 17.0x, 2008 16.3x]
+  Today's normalized EPS:          DKK 7.76  (FY2008E: net profit outlook DKK 1,535M for the shareholders / 197.9M diluted shares (DSV annual report 2007))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 12.1x, 2006 22.6x, 2007 17.0x, 2008 11.3x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     DKK 86/share
-  Current DKK 104 vs Updated EPP DKK 86:  +21%  moderate distance to floor
-  Bear DKK 80 vs Updated EPP DKK 86:  -7%  ← bear sits below the floor (multiple-driven)
-  EPP-distance adjustment (v2):    +0.00 on the composite
+  UPDATED EPP:                     DKK 109/share
+  Current DKK 104 vs Updated EPP DKK 109:  -4%  ✓ BELOW panic floor — deep-value zone
+  Bear DKK 106 vs Updated EPP DKK 109:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
@@ -87,16 +87,16 @@
   Gross margin change                       -110.0       +5.9   BASE floor (vs -116 now)
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   DKK 5.40 × (1+1.8%)² = DKK 5.59
-  At 21x P/E (conservative):  DKK 117/share
+  Conservative 2yr EPS:   DKK 7.76 × (1+1.8%)² = DKK 8.03
+  At 20x P/E (conservative):  DKK 161/share
   + Cumul. dividends (2yr):  +DKK 0.52/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     DKK 117  (▲13 from DKK 104)
-  Conservative total return:  +13% over 2yr  = +6%/yr
+  Conservative 2yr price:     DKK 161  (▲56 from DKK 104)
+  Conservative total return:  +54% over 2yr  = +27%/yr
 
-  At 19.4x the multiple is already near its 21x median, so the conservative
-  case is a growth question: breakeven at 21x needs FY2010E EPS of DKK 4.95,
-  i.e. -4.2%/yr — the business, not the multiple, carries the risk.
+  At 13.5x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2010E EPS of DKK 5.20,
+  i.e. -18.1%/yr — the business, not the multiple, carries the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
@@ -107,7 +107,7 @@
   1-sigma range (1yr):  DKK 66  –  DKK 143  (DKK 104 ± 37%)
   2-sigma range (1yr):  DKK 27  –  DKK 182
   ────────────────────────────────────────────────────────────
-  Bear DKK 80 requires:  ~0.6σ price move  (within normal vol range)
+  Bear DKK 106 requires:  ~-0.0σ price move  (within normal vol range)
   A freight forwarder with a 0.5 beta: the stock is +19% off its January
   low while revenue growth went from +9.2% (full year 2007) to +0.3% (first quarter of 2008).
   The rally is in the multiple, not the numbers.
@@ -115,30 +115,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E       DKK   Proxy%   Market%     Gap  Description
-  BEAR        5.40  14.8x        80    36.7%     19.1%   +17.6pp  EPS +0.0%/yr (worst year FY05-FY07, capped at 0%); P/E to its 10th pct
-  BASE        5.81  21.1x       123    47.2%     60.3%   -13.2pp  EPS +3.8%/yr (Q2 2008 budget + margin + buyback); P/E at its 3.5-yr median
-  BULL        9.35  24.7x       231    13.5%     17.3%    -3.8pp  EPS +31.6%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       9.35  29.0x       271     2.6%      3.3%    -0.7pp  EPS +31.6%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct
+  BEAR        7.76  13.6x       106    36.7%     70.2%   -33.5pp  EPS +0.0%/yr (worst year FY05-FY07, capped at 0%); P/E to its 10th pct
+  BASE        8.35  20.6x       172    47.2%     22.2%   +25.0pp  EPS +3.8%/yr (Q2 2008 budget + margin + buyback); P/E at its 3.5-yr median
+  BULL       13.43  24.7x       332    13.5%      6.4%    +7.1pp  EPS +31.6%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.43  29.0x       389     2.6%      1.2%    +1.4pp  EPS +31.6%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): DKK 126  /  Market EV: DKK 138  /  Current: DKK 104
-  Conservative EV (2yr, ④): DKK 117 + DKK 0.52 divs = DKK 118 total value
-  Downside (→ Bear DKK 80): 23.4%   Upside (→ Bull DKK 231): 121.1%   Ratio B 0.19x  →  ◉ BUY
+  Proxy EV (2yr): DKK 175  /  Market EV: DKK 138  /  Current: DKK 104
+  Conservative EV (2yr, ④): DKK 161 + DKK 0.52 divs = DKK 161 total value
+  Downside (→ Bear DKK 106): -1.4%   Upside (→ Bull DKK 332): 217.7%   Ratio B -0.01x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from DKK 104 the market needs DKK 138 in two years —
-  between the BASE and BULL cases. That is a market composite of 1.97 against a model
-  read of 1.79: price and numbers roughly agree.
+  at or below the BASE case. That is a market composite of 1.28 against a model
+  read of 2.05: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.19x     +21%    -0.18  FAIRLY VALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.03x     +21%    +0.25  MODESTLY UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.32x     +21%    -0.45  MODESTLY OVERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.17x     +21%    -0.08  FAIRLY VALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.22x     +21%    -0.25  MODESTLY OVERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.19x     +21%    +0.12  FAIRLY VALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.19x      +2%    -0.18  FAIRLY VALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.19x     +21%    +0.07  FAIRLY VALUED / BUY
+  Main case                                      -0.01x      -4%    +0.77  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.06x      -4%    +0.83  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.04x      -4%    +0.45  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x      -4%    +1.05  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.01x      -4%    +0.71  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.01x      -4%    +1.07  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.01x     -21%    +0.77  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.01x      -4%    +0.95  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -146,7 +146,7 @@
   (2) Margin before special items — +16.3bp in Q1 2008: freight rates and capacity bought against staff and terminal costs
   (3) The FY08 outlook: the annual report's expectations for the last three quarters of 2008 maintained (DSV first-quarter report 2008)
   (4) The divisions — profit before special items Road -0.5%, Air & Sea +27.8% in Q1 2008: Europe's road freight against world trade
-  (5) Capital return at 19x — dividend DKK 0.25 a year: management's own read of the multiple
-  ◉ BUY  |  EPP floor DKK 86  |  ADD below ~DKK 105  |  TRIM above DKK 231
+  (5) Capital return at 13x — dividend DKK 0.25 a year: management's own read of the multiple
+  ◉ BUY  |  EPP floor DKK 109  |  ADD below ~DKK 146  |  TRIM above DKK 332
 ════════════════════════════════════════════════════════════════════════
 

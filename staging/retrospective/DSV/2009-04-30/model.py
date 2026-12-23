@@ -103,8 +103,8 @@ MARGIN_SIGNAL_NAME = 'Margin before special items'
 # ── FACTS: latest print (DV15, published 2009-04-29) and FY09 guide ──
 LATEST          = {'quarter': 'Q1 2009', 'release': 'Apr 29, first-quarter report', 'span': 'first quarter of 2009', 'period': 'Q1 2009', 'sales_b': 9.451, 'sales_pct': 10.9, 'op_margin': 3.79, 'op_margin_bp': -73.1, 'gross_margin': 24.46, 'gross_margin_bp': 342.8, 'road_pct': -29.4, 'airsea_pct': 19.3}
 PREV_SALES      = (7.3, 'full year 2008')   # revenue growth in the report before
-EPP_TODAY_EPS   = 6.6   # FY2009E: no outlook for reported EPS, FY08's DKK 6.60 stands
-EPS_LABEL       = "FY2009E: no outlook for reported EPS, FY08's DKK 6.60 stands"
+EPP_TODAY_EPS   = 6.6   # FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands
+EPS_LABEL       = "FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands"
 FWD_GUIDE       = (17.6, 17.6)   # FY09 revenue outlook DKK 44,014M against DKK 37,435M (DSV first-quarter report 2009)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY09 revenue outlook', 'FY09', 'FY09 revenue outlook'
 GUIDE_TEXT      = "FY09 outlook (DSV first-quarter report 2009): revenue and profit before special items for 2009 maintained; the annual report's other budget details no longer stand as expectations"

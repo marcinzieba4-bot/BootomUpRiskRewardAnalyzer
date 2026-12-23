@@ -8488,6 +8488,9 @@ try:
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        for y in sorted({int(cutoff[:4]) - 1, int(cutoff[:4]), int(cutoff[:4]) + 1}):      # a later net profit outlook, and a later end of the one in force
+            f["np_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "total_m": 1, "shareholders_m": 1, "shares_m": 100.0, "eps": 0.01})
+            f["np_ends"].append({"fy": y, "published": later, "source": last["source"], "why": "PLANTED"})
         for k in ("specials", "abx", "capital"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "what": "PLANTED", "evidence": "PLANTED"})

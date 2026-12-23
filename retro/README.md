@@ -99716,10 +99716,10 @@ not opened). The code is `claude/relaxed-faraday-qj3vi4` at 79d7e1444.
 ```bash
 python3 -I retro/generators/dsv/fetch_dsv.py DIR                      # the 17 scanned reports, OCR'd (tesseract with Danish; about 15 minutes)
 python3 -I retro/generators/dsv/gen_dsv.py DIR                        # -> retro/facts/DSV.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_dsv.json             # 545/545
+python3 -I retro/tools/verbatim.py DIR/checklist_dsv.json             # 552/552
 python3 retro/build_dsv.py --weekly 2008-01-01 2009-12-31             # 105 weekly dates: 101 built, 4 refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DSV/20*/ --no-index
-PART=0/4 python3 retro/generators/dsv/controls_dsv.py                 # 47 controls: 0 change an earlier date (PART=k/n: every nth)
+PART=0/4 python3 retro/generators/dsv/controls_dsv.py                 # 52 controls: 0 change an earlier date (PART=k/n: every nth)
 PART=0/4 python3 retro/generators/dsv/sens_dsv.py SCRATCH             # the calls below, offline; one run per SCRATCH folder
 python3 retro/tools/leak_scan.py DSV --show 9999; python3 retro/tools/forward_refs.py DSV
 python3 -I retro/tools/docs_corpus.py DSV DIR CORPUS; python3 -I retro/tools/selftext.py DSV --filings CORPUS
@@ -99761,7 +99761,7 @@ announcements and annual reports, in Danish. All are on `http://regnskaber.virk.
 - **Not read:** conference calls and slides, the share issue's papers, the annual report 2009 (downloaded with the rest, never opened).
 
 **Reading scans.** Each table column was read on the page image and must add up line by line (revenue, direct costs, gross profit, other costs, staff, depreciation, profit before special items); the generator asserts it for
-every column. 545 strings are checked against the OCR text. **271 figures the OCR cannot read**, most in the reports' shaded columns, rest on the eye and the sums; `by_eye_dsv.json` lists them with their pages. The group's totals are also in words
+every column. 552 strings are checked against the OCR text. **272 figures the OCR cannot read**, most in the reports' shaded columns, rest on the eye and the sums; `by_eye_dsv.json` lists them with their pages. The group's totals are also in words
 on each announcement's first page. In the nine-month report 2008 the division columns are close to illegible: their digits were settled with the sums and with the same figures in the next year's report.
 
 **Dates.** Each interim report prints its day and calls investors for 11.00, 13.00 or 13.30 that day, so it was public before the 17:00 close: the week's date is the next trading day, or the day itself for the four that came on a Friday. The annual reports 2007 and
@@ -99785,9 +99785,24 @@ confirms. The annual reports 2001-2005 carry the register's date, the latest day
   14.5% of its profit. No figure excludes only that gain. **So the history and the P/E window start with 2005**: 3.0 years on the first date, 5.0 on the last. This is the largest call (below). It also leaves out the 17-month
   fiscal period to December 2001, which is not a fiscal year (the BKR rule), and the change from Danish rules to IFRS. BAS excluded only its own 2001; the wording of r2 and the more frequent practice were followed here.
 - **2008 is kept:** its Tollpost Globe gain (DKK 437M) is far below the year's income without it.
-- **Current-year EPS:** no outlook gives reported EPS; the last full year's stands (the rollover rule). It stood at DKK 6.6 through 2009 while DSV expected a net profit of DKK 300M (30 October 2009): **the CHEAP dates of 2009 rest on that.**
+- **Current-year EPS: the outlook's net profit** (the KMI and OKE rule: reported net profit for the shareholders over the diluted average shares of the same report). What the reports in force say of "årets resultat", after special items:
+
+  | Report | The year's net profit | For the shareholders | Diluted average shares | EPS | In force |
+  |---|---|---|---:|---:|---|
+  | Annual report 2006 (budget) | 2007: DKK 922M | 889M | 201.96M | 4.402 | to 2008-02-29 (9 dates) |
+  | Annual report 2007 (budget) | 2008: 1,538M, the Tollpost Globe gain in it | 1,535M | 197.876M | 7.757 | 2008-03-05 to 2008-09-26 (30) |
+  | Annual report 2008 (budget) | 2009: 500M | 493M | 184.955M | 2.666 | 2009-03-25 to 2009-04-24 (5) |
+  | Half-year report 2009 | 2009: 400M ("Årets resultat forventes at udgøre 400 millioner kroner") | not printed | | none | |
+  | Nine-month report 2009 | 2009: 300M ("mod tidligere udmeldt 400 millioner kroner") | not printed | | none | |
+
+  - Each field comes from the latest report that states it. The third-quarter report 2007 raised revenue and profit before special items and says nothing of the net profit, so the budget's stands; the Q1 and half-year reports of 2008 likewise.
+  - An outlook ends when it is replaced or withdrawn: the 2008 budget with the adjusted expectations of October 2008 (the nine-month report prints no net profit), the 2009 budget with the Q1 2009 report. Then the last full year's EPS stands: 5.4 on 21 dates, 6.6 on 36.
+  - **The 400M and 300M fill no field.** They are before minority interests and neither report prints the split; every earlier use of the rule rests on a figure for the shareholders. The coordinating session set that criterion for this correction. **It decides the
+    second half of 2009:** read as the shareholders' (the minorities' part of the 2009 budget was 7M of 500M), the two figures would give about DKK 2.0 and 1.5 a share against the 6.6 that stands, and turn all 23 dates from 2009-07-31 from CHEAP to RICH. The models print both figures in the outlook line. The owner may rule otherwise.
+  - **This rule was applied late.** The first build let the last full year's EPS stand on every date and said that no outlook gives reported EPS: an oversight of a rule older than this series, found by the coordinating session **after the first outcomes had been computed** (commit a4d84f6fe). The correction moved 18 classes
+    (11 RICH and 5 FAIR to CHEAP, 2 CHEAP to FAIR) and 9 tiers (all to BUY). It was made on the rule's wording; nothing else in the build changed.
 - **BASE.** DSV publishes budgets. The next quarter's is used where there is one (Q1-Q3 2008: -5.6%, +4.3%, -0.7%), else the year's revenue outlook against the year before (2007 +10.4%; 2008 with ABX +10.3%; 2009 +17.6%, +1.5%, -3.2%). The 2009 budget holds a full year of ABX: DSV
-  itself states -9.4% without acquisitions and currencies. An outlook in kroner is read as published (the SHW rule); no class depends on it.
+  itself states -9.4% without acquisitions and currencies. An outlook in kroner is read as published (the SHW rule).
 - **Margin step** only where the outlook in force states a margin: 5.2% for 2008 (against 5.4%) from 2008-03-05 to 2008-09-26, 4.5% for 2009 (against 5.2%) from 2009-03-25 to 2009-04-24. The Q1 2009 report says the annual report's other budget details no longer stand. No margin is derived from two guided amounts (the NOV rule).
 - **Net buyback** 3.3-4.6% a year from the annual diluted shares; the share issue of April 2009 is a dated note, not in it.
 - **Dividends:** DKK 0.25, 0.25, then none.
@@ -99806,34 +99821,35 @@ confirms. The annual reports 2001-2005 carry the register's date, the latest day
 - **Text only:** Tollpost Globe, ABX (from the half-year report 2008) and the share issue.
 - **Anachronism:** "DSV Panalpina" (`approx`), dated by the first announcement carrying it in the financial regulator's register.
 
-**Results.** CHEAP on 85 dates, RICH on 11, FAIR on 5; BUY 92, WATCHLIST 6, ACCUMULATE 3. RICH and FAIR alternate to 2008-02-29 (the price was 30.3x the standing EPS on 2008-01-04 against a 28.3x median); CHEAP from 2008-03-05, when 2007's EPS replaced 2006's; RICH on seven dates from 2008-04-30 to
-2008-06-20; CHEAP on every date from 2008-06-27.
+**Results.** CHEAP on 99 dates, FAIR on 2 (2009-04-17 and 04-24), RICH on none; BUY on all 101. The price was 23.1x the budgeted EPS on 2008-01-04 against a median of 24.8x. One class on nearly every date says little about timing within the range. (The first build: CHEAP 85, RICH 11, FAIR 5.)
 
-How far each call moves the classes (offline, before any outcome):
+How far each call moves the classes (offline; this table was redone with the correction, after the first outcomes, and no call was chosen by it):
 
 | Change | Classes | Tiers |
 |---|---:|---:|
-| 2004 kept as reported (5.39), history and window from 2004 | 44 (23 CHEAP to RICH, 16 to FAIR, 5 FAIR to RICH) | 59 |
-| every data signal at BEAR / at XBULL | 27 / 16 | 0 / 0 |
-| the company's adjusted EPS with its outlook (6.1 for 2008, 5.2 for 2009) | 26 (16 CHEAP to FAIR, 1 to RICH, 9 to CHEAP) | 9 |
-| the full history from 1997, without 2004 and the 17 months to 2001 | 19 (11 CHEAP to FAIR, 3 to RICH, 5 FAIR to RICH) | 10 |
-| the adjusted EPS, last full year standing | 12 | 9 |
-| a margin step derived from the two guided amounts | 9 (all to CHEAP) | 9 |
-| BASE at 0% revenue growth; no net buyback | 7; 7 | 9; 4 |
-| no guided margin step; a three-year window | 6; 6 | 0; 2 |
-| the signals on the quarter alone | 4 | 0 |
-| the year's outlook in place of the quarter budgets | 2 | 0 |
-| 2009's revenue at the stated -9.4%; Yahoo's rows without volume | 0; 0 | 0; 1 |
+| 2004 kept as reported (5.39), history and window from 2004 | 54 (50 CHEAP to FAIR, 2 to RICH, 2 FAIR to RICH) | 63 |
+| the company's adjusted EPS with its outlook (6.1 for 2008, 5.2 for 2009) | 26 (16 CHEAP to FAIR, 8 to RICH, 2 to CHEAP) | 0 |
+| **the 2009 outlooks before minority interests used too (400M, 300M)** | **23 (all CHEAP to RICH)** | **23** |
+| the last full year's EPS stands throughout (the first build) | 18 (11 CHEAP to RICH, 5 to FAIR, 2 to CHEAP) | 9 |
+| every data signal at BEAR / at XBULL | 12 / 1 | 0 / 0 |
+| the adjusted EPS, last full year standing | 12 | 0 |
+| the 2007 net profit budget ended by the raised outlook of October 2007 | 9 (4 CHEAP to RICH, 5 to FAIR) | 9 |
+| the full history from 1997, without 2004 and the 17 months to 2001 | 5 | 8 |
+| BASE at 0% revenue growth; no net buyback | 5; 1 | 6; 1 |
+| a three-year window; 2009's revenue at the stated -9.4% | 2; 2 | 0; 0 |
+| no guided margin step; the signals on the quarter alone | 1; 1 | 0; 0 |
+| a derived margin step; the year's outlook in place of the quarter budgets; Yahoo's rows without volume | 0; 0; 0 | 0; 0; 0 |
 
-**Checks.** Verbatim 545/545; point-in-time validation passes on all 101 dates (13 calendar-year warnings, each the share count 0.2019 billion); 47 controls: 45 change dates on or after their publication, 2 inert (the half-year report 2007, superseded before the first date), 0 change an earlier date, and all 4 refused
-dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since April 2007, which the Q1 2008 budget is compared with; positive control 101 of 101); forward references 0; self-text scan 23 misses, all English month and place names against Danish filings. Models of each vintage and season were read by eye.
+**Checks** (all run again after the correction). Verbatim 552/552; point-in-time validation passes on all 101 dates (13 calendar-year warnings, each the share count 0.2019 billion); 52 controls: 50 change dates on or after their publication, 2 inert (the half-year report 2007, superseded before the first date), 0 change an earlier date, and all 4 refused
+dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since April 2007, which the Q1 2008 budget is compared with; positive control 101 of 101); forward references 0; self-text scan 24 misses, all English month and place names against Danish filings. Models of each vintage and season were read by eye.
 **Firewall** (after the models were committed, before any outcome): 0 files changed and no planted text at all 11 cutoffs: 2008-01-04, 03-04, 04-29, 08-01, 10-01 and 10-31, 2009-03-24, 04-29, 07-31 and 10-30, and 2010-01-01 (0 to 101 models). A print planted on 2009-04-14 reaches the model of 2009-04-17 and not that of 2009-04-08.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
-- 2004 excluded with the years before it (44 classes if kept, 19 on the full history), which leaves a short window with high multiples in it;
-- reported rather than adjusted EPS, and the last full year's EPS through 2009 (12 and 26);
-- the quarter budgets for BASE (2), the stated margins only (6 and 9), acquisitions left in the 2009 outlook (0);
-- the two divisions and the gross margin as signals, on the year to date (4); CYCLICAL (label only);
+- 2004 excluded with the years before it (54 classes if kept, 5 on the full history), which leaves a short window with high multiples in it;
+- the net profit outlooks before minority interests left unused in the second half of 2009 (23), and the 2007 budget kept beside a raised outlook (9); both were settled after the first outcomes were known;
+- reported rather than adjusted EPS (12 and 26);
+- the quarter budgets for BASE (0), the stated margins only (1 and 0), acquisitions left in the 2009 outlook (2);
+- the two divisions and the gross margin as signals, on the year to date (1); CYCLICAL (label only);
 - the four refused dates, which fall in the crash of October 2008.
 
 **Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; settle the question under "Sources" first. From 2016 the financial regulator's register (www.finanstilsynet.dk) dates every announcement.

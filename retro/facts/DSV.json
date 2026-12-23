@@ -1172,7 +1172,7 @@
    ],
    "quarter": null,
    "margin": null,
-   "words": "revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered",
+   "words": "revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M before minority interests (fills no field)",
    "margin_words": null
   },
   {
@@ -1191,8 +1191,70 @@
    ],
    "quarter": null,
    "margin": null,
-   "words": "revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained",
+   "words": "revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M before minority interests (fills no field)",
    "margin_words": null
+  }
+ ],
+ "np_guides": [
+  {
+   "fy": 2007,
+   "published": "2007-03-23",
+   "source": "DV6",
+   "doc": "DSV annual report 2006",
+   "total_m": 922,
+   "shareholders_m": 889,
+   "shares_m": 201.96,
+   "eps": 4.402
+  },
+  {
+   "fy": 2008,
+   "published": "2008-03-04",
+   "source": "DV10",
+   "doc": "DSV annual report 2007",
+   "total_m": 1538,
+   "shareholders_m": 1535,
+   "shares_m": 197.876,
+   "eps": 7.757
+  },
+  {
+   "fy": 2009,
+   "published": "2009-03-24",
+   "source": "DV14",
+   "doc": "DSV annual report 2008",
+   "total_m": 500,
+   "shareholders_m": 493,
+   "shares_m": 184.955,
+   "eps": 2.666
+  }
+ ],
+ "np_ends": [
+  {
+   "fy": 2008,
+   "published": "2008-10-31",
+   "source": "DV13",
+   "why": "the adjusted expectations of October 2008 replaced the budget and the nine-month report prints no net profit"
+  },
+  {
+   "fy": 2009,
+   "published": "2009-04-29",
+   "source": "DV15",
+   "why": "the first-quarter report withdrew the budget's other details"
+  }
+ ],
+ "np_unsplit": [
+  {
+   "fy": 2009,
+   "published": "2009-07-31",
+   "source": "DV16",
+   "total_m": 400,
+   "why": "before minority interests, whose share is not printed: fills no field"
+  },
+  {
+   "fy": 2009,
+   "published": "2009-10-30",
+   "source": "DV17",
+   "total_m": 300,
+   "why": "before minority interests, whose share is not printed: fills no field"
   }
  ],
  "dividends": [],
