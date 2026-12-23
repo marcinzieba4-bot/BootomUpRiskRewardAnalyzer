@@ -170,7 +170,9 @@ V = [("the company's adjusted EPS in the guides and the history", edit(guide_adj
      ("BASE on the latest quarter's total revenue growth", facts0, fwd_on("sales_pct")),
      ("FY2024 out (a $278 million tax benefit, under half its net income)", edit(year_out("2024")), engine0),
      ("every signal at its BEAR value", facts0, signals_at(0)),
-     ("every signal at its XBULL value", facts0, signals_at(3))]
+     ("every signal at its XBULL value", facts0, signals_at(3)),
+     ("BEAR held at the seam's rate after the FY2025 10-K drops 2015", facts0, engine0.replace('"BEAR":  min([0.0] + EPS_YOY),', '"BEAR":  1.16 / 2.44 - 1,'))]
+assert V[-1][2] != engine0
 PICK = [int(x) for x in sys.argv[2].split(",")] if len(sys.argv) > 2 else range(len(V))
 base = classify_all(facts0, engine0, f"main{PICK[0]}")
 if 0 in PICK:

@@ -5383,6 +5383,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BEAR is the seam's -52.5%/yr (98-100 classes). EPS and guides are GAAP from the new revenue standard (2018), as the adjusted figure then drops recurring items (68).
   The outlook is withdrawn from 2020-03-11 (FY19's $3.04 stands, BASE on the quarter's fees), the dividend suspended from 2020-04-16, FY2020 out as a loss. The CHEAP dates
   from 2021-07-30 are +220% and +93% fee growth on the 2020 trough. EV and CRYPTO are out of scope. See "HLT 2018-2021".
+  2022-01-07 to 2026-12-18 adds 259 dates: CHEAP 120, RICH 85, FAIR 54; FAIR, tier ACCUMULATE, on the last. GAAP EPS as before, 2021's $1.46 kept (52 classes). From 2022-05-03 the
+  outlook gives EPS, RevPAR and Adjusted EBITDA but no fees, so EPS is its GAAP midpoint and BASE the latest quarter's fee growth. The spin-off seam sets BEAR (-52.5%/yr) until the
+  FY2025 10-K drops 2015 (114 classes); the 32 CHEAP dates from 2026-02-12 rest on that exit (43). Dividend and repurchases resumed 2022-05-03; Nasdaq from 2026-11-05. GENAI and
+  GLP1 are out of scope. See "HLT 2022-2026".
 <!-- HLT notes end -->
 <!-- BKNG notes start -->
   BKNG (in progress)
