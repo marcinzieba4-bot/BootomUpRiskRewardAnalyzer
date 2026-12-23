@@ -96088,7 +96088,8 @@ margin table to the statement, the charges to the company's adjusted operating i
 share count of 1.2071 billion (4). `leak_scan --show 9999`: 0 hits in 18,699 pairs (positive control 105 of 105). `forward_refs`: 0. `selftext`: 0 misses in 332 tokens. Controls: 43, none changes an earlier date, 2 inert (the restaurant
 expenses and the outlook of the superseded Q2 2007 print); a planted print and vintage are seen from their date and a later source is refused. One model of each vintage and release state was read by eye for sentences about later filings.
 
-**Firewall:** run after this section is committed and before any outcome; the result follows here.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): 0 files changed and 0 models hold planted text at all 13 cutoffs above. 2008-01-04 has no model before it; the others have 4, 8, 16, 29, 42,
+56, 60, 68, 81, 94, 101 and 105. The plant is absurd full-year figures and restatements, a vintage, an outlook with an EPS guide, words on a quarter, a dividend, an event and a print. The shared files gain only MCD's entries.
 
 **Judgement calls that could carry hindsight.** The session knew that McDonald's came through 2008-2009 better than most.
 - **2007 at $3.23** (52 classes): the rule, on a figure in the release of 2008-01-28 and in both later 10-Ks. It keeps the $0.26 tax benefit, which the same filings list without giving EPS without it (27 classes).
