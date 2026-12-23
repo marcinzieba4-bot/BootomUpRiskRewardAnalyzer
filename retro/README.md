@@ -99717,8 +99717,9 @@ for c in 2008-02-13 2008-05-14 2008-05-28 2008-08-13 2008-09-02 2008-11-26 2008-
 **Filings read** (CIK 315189; sources `DR1`-`DR28`), in scripted excerpts: the income statements, segment notes, ten-year tables, price tables and quoted sentences of the
 FY1999-FY2009 10-Ks; the ten results releases of Q3 FY2007 to Q4 FY2009 (Exhibit 99.1); the dividend, split, reorganization, separation-cost and goodwill 8-Ks; the Q3 FY2008
 10-Q. The net income sentences of the six 10-Qs and three 10-Ks of the range were compared with the releases': none changes a number. The other 8-Ks from November 2006 to
-January 2010 were read by the opening of their item text and searched for forecasts; they announce monthly retail comments, calls, directors, debt and bylaws. **Not read:** the rest of the 10-Ks and 10-Qs, the
-slides filed beside the releases (Exhibits 99.2 and 99.3), the retail comments (only pointed to) and the conference calls (none is filed).
+January 2010 were read by the opening of their item text and searched for forecasts; they announce monthly retail comments, calls, directors, debt and bylaws. The company outlook pages of the
+slides filed beside the nine releases of the range (Exhibits 99.2 and 99.3) give the same sales and net income figures, and August 2008's gives none for the full year either. **Not read:** the rest of
+the 10-Ks, 10-Qs and slides, the retail comments (only pointed to) and the conference calls (none is filed).
 
 **Dates.** The fiscal year ends October 31, with quarters by calendar month and no 53-week year in these reports. Every release was accepted between 09:00 and 09:06 ET on a
 Wednesday; by the weekly rule its week is dated the next trading day (2008-11-28 and 2009-11-27 in Thanksgiving weeks). The FY2008 10-K was accepted after the close and counts
