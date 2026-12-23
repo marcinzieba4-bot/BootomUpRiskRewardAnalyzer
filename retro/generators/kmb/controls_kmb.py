@@ -9,11 +9,12 @@ changes (a fact that changes nothing is 'inert').
 
 Each print's net sales are raised 10% with every derived field re-derived (a Q4 print's full-year EPS +$0.01 as well), each vintage's
 last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words: their text), and each
-dividend set to $0.99 a quarter; each statement of the spin-off its text, each theme reading its text, the distribution removed. The controls run in four processes.
+dividend set to $0.99 a quarter; each statement of the spin-off its text, each theme reading its text. The controls run in four processes.
 """
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import multiprocessing as mp
@@ -31,6 +32,8 @@ ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 a = ap.parse_args()
+for fn in ("chart", "load_taxonomy"):      # both only read files that no control changes: read them once
+    setattr(B.retro_tool, fn, functools.lru_cache(maxsize=None)(getattr(B.retro_tool, fn)))
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
