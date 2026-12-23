@@ -4799,6 +4799,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   impairments and COVID-19 are text only; ENERGY_TRANSITION stays on the watch list after 2020-08-31 (the Dow evidence names ExxonMobil), EV and CRYPTO not recorded; the
   builder now refuses from GENAI (2022-11-30). RICH 184, CHEAP 23, FAIR 2; the CHEAP dates (from 2021-07-30) come from revenue growth of +178% on the 2020 trough quarter.
   Excluding 2016 decides 79 classes, production growth as BASE 39, GAAP for 2019 18 to 25. Build the range in one `--weekly` call.
+  2022-2026 (`gen_cvx_2022.py` appends, `sens_cvx_2022.py`; 259 dates, 2022-01-07 to 2026-12-18, none refused): EPS without special items and currency effects each year ($8.13, $18.83, $13.13,
+  $10.05, $7.29); the Q4 2021 release recasts FY2020 to $0.09, so the year returns by `restates` from 2022-01-28 (left out: 50 classes) and makes BEAR about $0 and XBULL $14,492 to $3.1M a share on 256 dates,
+  an artefact, uncapped; REG, PDC and Hess are text only, their shares enter with the releases' averages; from Q1 2023 worldwide product sales and refinery inputs are U.S. plus International;
+  GENAI, GLP1 and EV not recorded; CHEAP 214, RICH 34, FAIR 11 (last date FAIR, AVOID). 16 dates to 2022-04-22 rest on growth over 2020 quarters (0% there: 15 to RICH); production growth as
+  BASE moves 76, 2022 excluded 50, a five-year window 108.
 <!-- CVX notes end -->
 <!-- PSX notes start -->
   PSX (in progress)
