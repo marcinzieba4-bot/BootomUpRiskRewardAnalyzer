@@ -15,8 +15,8 @@ as follows (retro/README.md, "HD"):
     prior-year figure it is measured from, and takes the adjusted form once the company gives one,
   - forward revenue growth: the fiscal-year net sales guide in numbers, else the latest quarter's net sales growth as published (without
     the extra week where the release states it),
-  - the fiscal-year operating margin guide in basis points is the guided step, from the prior year's margin on the guide's own basis; words
-    ("flat to slightly up") give no step, and the margin signal then takes the latest quarter's change.
+  - the fiscal-year operating margin guide, in basis points or as a level ("approximately 8 percent"), is the guided step, from the prior
+    year's margin on the guide's own basis; words ("flat to slightly up") give no step, and the margin signal then takes the latest quarter's change.
 Words and one-sided bounds leave the last figure standing. EPS and margins leave out the charges the company itself sets apart, wherever
 it publishes the figure without them. A Q4 print may restate the year before it on a new basis ('restates': continuing operations), until
 the next 10-K vintage carries it. An inventory comparison across the sale of a business is not reported (n/r) and scores BASE.
@@ -74,6 +74,11 @@ def eps_rng(lo, hi):
 
 def pct_level(lo, hi):
     return f"{lo:g}%" if lo == hi else f"{lo:g}-{hi:g}%"
+
+
+def rate(x):
+    """a dividend rate: two decimals, three where the rate has them ($0.945 a year)"""
+    return f"{x:.2f}" if round(x, 2) == round(x, 7) else f"{x:.3f}"
 
 
 def bp_range(lo, hi):
@@ -396,7 +401,7 @@ FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"
 PREV_FY_MARGIN = {prev_margin}   # operating margin, {prev_margin_note}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 NET_INTEREST_B = {h["net_interest_b"]}   # {h["net_interest_note"]}
-CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
+CONS_DIVIDEND = {rate(dividend)}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
 
@@ -418,7 +423,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}% on {comps_fy}, {stores_txt}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"Cash ${latest['cash_b']:.2f}B at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']):.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"Cash ${latest['cash_b']:.2f}B at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']):.2f}B, dividend ${rate(dividend)} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(latest["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

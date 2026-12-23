@@ -96073,7 +96073,7 @@ its basis (the NFLX `on_basis` pattern), at a guide with a field, at a theme bey
 
 <!-- end of TSLA -->
 
-## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2009
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2013
 
 The HD series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/HD.json`), generator (`retro/generators/hd/gen_hd.py`), builder
 (`retro/build_hd.py`) and engine (`retro/templates/hd_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
@@ -96189,6 +96189,103 @@ Judgement calls that could carry hindsight:
 **For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (accepted 2010-03-25 16:38 ET, so from 2010-03-26). Append prints, guides, dividends and vintages in a second
 generator that loads this sheet. Check whether the Q4 release restates fiscal 2008 and whether the 10-year summary is still there. The builder has no encoding yet for next-quarter guides, a
 margin guide given as a level, or events; `withdrawn` is carried over from TGT but unused.
+
+### HD 2010-2013: GAAP guides printed in dollars, a margin guided as a level, five-year summaries, a 53-week year, China closed
+
+The first later range. Everything not named here follows the 2008-2009 rules above.
+
+```bash
+python3 -I retro/generators/hd/gen_hd_2010.py --filings <dir> --check       # the docstring lists the downloads; earlier facts must hash to the 2008-2009 sheet
+python3 retro/build_hd.py --weekly 2010-01-04 2013-12-31                    # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/hd/controls_hd.py 2010-01-01 2013-12-31
+python3 retro/generators/hd/sens_hd_2010.py <scratch>
+```
+
+`gen_hd.py --check` compares with the sheet on disk and so reports DIFFERS since this range was appended; `--out <file>` still writes the 2008-2009 sheet, sha256 `ee0aa30c...`.
+
+Read: the FY2009 to FY2012 10-Ks, the 16 earnings releases, the 10-Qs (dividends, one-offs, outlook words) and every other 8-K of the range, screened by item and first page. 658 strings pass
+`verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. No 10-K or Q4 release of the range restates a year (asserted). Decided on 2026-12-23, before any outcome of
+these dates was computed:
+
+- **Release timing.** All 16 earnings 8-Ks were accepted before the open. The four 10-Ks came after the close: they count from 2010-03-26, 2011-03-25, 2012-03-23 and 2013-04-01 (Good Friday
+  fell in between).
+- **The 10-year summary ends with the FY2009 10-K.** From the FY2010 10-K the table has five years. Each year comes from the latest 10-K whose summary reports it, so 2001-2005 stay with the
+  FY2009 10-K, and the vintage lists every 10-K it uses.
+- **EPS** takes the company's figure without its one-offs: 2009 $1.66 ($1.55 reported; store and business closings, the HD Supply write-down), 2010 $2.03 ($2.01; the $51 million charge for
+  extending an HD Supply loan guarantee), 2012 $3.10 ($3.00; closing seven stores in China). 2011's $2.47 has none. 2008 stays at $1.78. No year is a loss, distorted or excluded. The FY2012 10-K
+  says "There were no adjustments for fiscal 2011 or 2010"; it prints no other figure for 2010, so the published $2.03 stands.
+- **EPS guides.** The releases now print the dollars. The percent change is always from the prior year's reported EPS; the generator asserts that the two agree within 1.5 cents.
+
+  | Fiscal year | EPS guide, by release | Net sales | Operating margin |
+  |---|---|---|---|
+  | 2010 | $1.79, 1.88, 1.90, 1.94 | +2.5, 3.5, 2.6, 2.2% | "approximately 8 percent" |
+  | 2011 | $2.20, 2.24, 2.34, 2.38 | +2.5% all year | +40 bp |
+  | 2012 | $2.79, 2.90, 2.95, 3.03 | +4, 4.6, 4.6, 5.2% | +50 bp |
+  | 2013 | $3.37, 3.52, 3.60, 3.72 | +2, 2.8, 4.5, 5.6% | +65 bp |
+
+  - They are GAAP until a release gives an adjusted figure (the 2009 rule). Only the Q3 FY12 release does: $3.03, against $2.92 reported. The fiscal 2010 guides include the $0.02 loan guarantee
+    charge and those of May and August 2012 a $0.03 benefit. The company gives the size of these items, not a guide without them, so they stay in.
+  - The Q4 FY11 release gives $2.72 before and $2.79 after the planned share repurchases. $2.79 is used: it is the company's forecast of the year. The guides of 2010 and 2011 leave out
+    future repurchases, as published.
+- **A margin guided as a level** (new facts, the builder's `op_margin_guide_pct`). Fiscal 2010's 8% steps from fiscal 2009's reported 7.26%, because the release heads its guidance "based on GAAP
+  results": +74 bp. From the 7.50% without the charges it would be +50 bp. In the same way fiscal 2013's +65 bp runs from the reported 10.39%. Later releases of a year don't repeat the margin
+  guide, so the February figure stands all year.
+- **The 53rd week.** Fiscal 2012 ended 2013-02-03. Its sales guides include the week (about $1 billion) and fiscal 2013's are measured against 53 weeks; both stand as published (the LOW 2011
+  rule). Q4 FY12 sales growth is the release's own +6.3% (+13.9% as reported). The Q1 and Q2 FY13 releases give the calendar shift in dollars only ($574 million, $249 million), so +7.4% and +9.5% stand.
+  Comparable store sales in 2013 are the like-for-like headline figures.
+- **Quarterly margins and EPS** follow the release's adjusted table where it has one: Q4 FY09 to Q1 FY11, Q1, Q3 and Q4 FY12, and the year-ago quarter of Q3 FY13. Net sales growth stays as
+  reported in Q1 FY10 (+4.3%; +5.7% without the closed EXPO stores, in the note).
+- **Dividends** change with the release that declares them: $0.23625 a quarter (2010-02-23), $0.25 (2011-02-22), $0.29 (2011-11-15), $0.39 (2013-02-26). The builder now keeps $0.945 a year; the frozen
+  engine prints it as $0.94.
+- **Themes.** CLOUD goes live on 2012-10-30: neither the 10-Ks nor the 10-Qs or earnings releases of 2010-2013 use the word, so nothing is recorded. ECOMMERCE is not live before 2015. The FY2011 and FY2012
+  10-Ks name "growing competition from online and multichannel retailers"; no model draws on it. DURABLE, risk 2, unchanged.
+- **Adds nothing:** the debt offerings, officer, director, bylaw and voting 8-Ks; the 8-K of 2012-08-07 on buying U.S. Home Systems, which changes no guided number; the investor conferences of December
+  2010, June 2012 and December 2013, which were not filed. The China closing was "previously announced" without a filing and enters with the Q3 FY12 release.
+- **Anachronism list:** no new term.
+
+**Checks.** `run` passes on 209 of 209 dates (warnings: the 2,062 million share count, and "2014" from the release that plans repurchases to fiscal 2014). The 105 earlier models rebuild byte for byte.
+`leak_scan --show 9999`: 6 hits, all prices that equal a later average ticket or margin ($22.52, $34.25, $34.58). `forward_refs`: 1, the same fiscal 2014. `selftext`: 7, five sums from
+the releases' own tables (pre-tax earnings and tax without the charges) and the plural "10-Ks" twice. Controls: 48 altered facts, none changes an earlier date, all 48 change the first weekly date on or
+after publication. Firewall: 0 files changed at 23 cutoffs: 2010-01-04, each source date of the range (16 releases, four 10-Ks), 2012-10-30 (CLOUD) and 2014-01-01.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 18, FAIR 46, RICH 145; BUY 13, ACCUMULATE 26, WATCHLIST 36, AVOID 134.** CHEAP falls between 2010-06-25 and 2010-09-17 (13 dates) and between 2011-08-05 and 2011-09-30 (5). Every date from 2012-06-08 is RICH and AVOID.
+- **The multiple** runs from 13.6x (2011-09-09) to 22.9x (2013-07-12), the 12th to 100th percentile of its own ten years. Its median falls from 16.7x to 15.8x and the 90th percentile from 39x to 19x as 2000-2002 leaves the window.
+- **BASE** turns from -5.3%/yr to +15.5%/yr on 2010-02-24 and stays between +10.9% and +16.5%. It is above the ten-year EPS growth on every date from then on, so BULL takes BASE's rate (its floor).
+- **BEAR** is -21.6%/yr throughout (fiscal 2008). The EPP floor is 13x and the price never reaches it.
+- **All robustness variants agree** on 87 of 209 dates: 2 in 2010 and 2011 together, 32 in 2012, all 53 in 2013.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 65 | 0 |
+| every data signal at its BEAR value | 64 | 0 |
+| a five-year P/E window | 52 (39 FAIR to RICH, 13 CHEAP to FAIR) | 67 |
+| no guided margin step | 47 (32 FAIR to RICH, 15 CHEAP to FAIR) | 68 |
+| the latest quarter's sales growth, not the fiscal-year guide | 21 | 27 |
+| fiscal 2008 at the reported $1.37 | 16 | 52 |
+| every year's EPS as reported | 14 | 48 |
+| the 2010 and 2013 margin guides stepped from the margin without the charges | 8 (3 CHEAP to FAIR, 5 FAIR to RICH; all in 2010 and January 2011) | 19 |
+| the 2012 and 2013 sales guides on equal weeks | 2 | 2 |
+| fiscal 2012 EPS at $2.72 | 1 | 1 |
+| fiscal 2012 EPS without the $0.03 benefit | 1 | 1 |
+| fiscal 2010 at the reported $2.01 | 0 | 1 |
+| fiscal 2012 at the reported $3.00 | 0 | 0 |
+| fiscal 2010 guides with the $0.02 charge added back | 0 | 0 |
+| $2.92 reported from the Q3 FY12 release | 0 | 0 |
+| quarterly growth with the 14th week, without the 2013 calendar shift | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the GAAP base for the 8% margin guide: the larger step keeps 3 dates CHEAP and 5 FAIR in 2010. The builder's rule ("the guide's own basis") is older than this range;
+- the margin step itself, which lifts BASE by 4 to 9 points a year in a recovery that the builder knows lasted;
+- $2.79 rather than $2.72 for fiscal 2012, and the one-off items left in the guides of 2010 and 2012;
+- fiscal 2008 kept at $1.78, which sets BEAR and the P/Es of that year in the window.
+
+**For the next range (2014-2017).** Start with the week of 2014-01-06, the Q4 FY13 release (8-K of 2014-02-25, before the open) and the FY2013 10-K (accepted 2014-03-27 16:14 ET, so from 2014-03-28). Append in a third
+generator. Check: whether the five-year summary survives and which 10-K last reports each older year; whether each percent-change guide is on GAAP; any charge the company sets apart; the 53-week base
+leaving the comparison; ECOMMERCE from 2015-01-01, for which the FY2011 and FY2012 10-Ks' risk factor on online retailers is the first place to look. The builder refuses events until an encoding is decided.
 
 <!-- end of HD -->
 

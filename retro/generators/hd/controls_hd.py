@@ -53,7 +53,7 @@ for i, g in enumerate(facts0["guides"]):
         k = next(k for k in ("eps_guide", "rev_guide") if k in g)
         C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
                   lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if isinstance(f["guides"][i][k], str) else [x + 0.1 for x in f["guides"][i][k]]})))
-        for k in ("op_margin_guide_bp", "rev_words", "margin_words"):
+        for k in ("op_margin_guide_bp", "op_margin_guide_pct", "rev_words", "margin_words"):
             if k in g:
                 C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"], lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if isinstance(f["guides"][i][k], str) else [x + 0.1 for x in f["guides"][i][k]]})))
 for i, d in enumerate(facts0["dividends"]):
