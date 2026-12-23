@@ -86650,9 +86650,113 @@ The hindsight results are in `staging/retrospective/KHC/FINDINGS.md` (computed a
 
 <!-- end of KHC -->
 
-## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2009
 
-<!-- TGT section: in progress -->
+The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
+(`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
+(`retro/templates/tgt_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another
+ticker enters a TGT model, and neither does any 2026 analysis in the repository. Output: `staging/retrospective/TGT/`.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt.py --filings <dir> --check         # the docstring lists the downloads
+python3 retro/build_tgt.py --weekly 2008-01-01 2009-12-31                   # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/20*/ --no-index
+python3 retro/generators/tgt/controls_tgt.py                                # one altered value per dated fact
+python3 retro/generators/tgt/sens_tgt.py <scratch>                          # how far each call moves the classes
+for c in 2008-02-26 2008-03-14 2008-08-19 2009-01-01 2009-02-24 2009-03-13 2009-08-28 2010-01-01; do python3 retro/tools/firewall.py $c TGT; done
+```
+
+Read: the 10-Ks of FY1997 to FY2008 (Dayton Hudson Corporation in the first two; the annual reports are exhibit 13 to FY2005), the 8-Ks and the 10-Qs of August
+2006 to December 2009. The 8-Ks were screened by exhibit and first item; the earnings, sales, receivables and outlook filings were read. `www.sec.gov` served
+every document to the generic client name. Figures come from labelled rows by script; 327 strings pass `verbatim.py`. Yahoo's closes match the FY2006, FY2007 and
+FY2008 10-Ks' quarterly high and low closing prices to the cent. Decided on 2026-12-23, before any TGT outcome was computed:
+
+- **Fiscal calendar.** "Our fiscal year ends on the Saturday nearest January 31", named by the year it starts in: fiscal 2007 ended 2008-02-02. The builder's rule is
+  checked against the year ends the 10-Ks state. Days past the year end keep the old year's EPS until the Q4 release (the ACN rollover rule).
+- **Prices.** The last split is the 2-for-1 of July 2000. Every price is on Yahoo's basis as it stands, and every per-share figure used is on the post-split basis as
+  its own filing prints it.
+- **Release timing.** Nine of the eleven earnings 8-Ks were accepted before the open; Q2 FY08's (10:07 ET) and Q3 FY08's (12:51 ET) during the session. The FY2007 10-K was
+  accepted 2008-03-13 16:24 ET, so it counts from 2008-03-14; the FY2008 10-K on 2009-03-13 12:16 ET, during the session of a weekly date.
+- **Monthly sales releases are text only** (the WMT reading). They are not prints and do not date a week; the signals keep the quarter's comparable-store sales. Target filed
+  only the monthly releases that also speak of earnings, on 8-K. Those enter as dated guides in words. The unfiled ones are not used.
+- **Credit card revenue is in the revenue line.** Total revenues (retail sales plus credit card revenues) are the one line every 10-K reports for all ten years, so they are
+  the revenue history, the growth signal, the forward growth and the base of the inventory gap. Card revenue is about 3% of the total. Gross margin is on retail sales,
+  the company's own rate. The operating margin is earnings before interest and taxes on total revenues, card profit included. Segment figures exist only from
+  Q1 FY08 (an 8-K of 2008-06-06 gives 2005-2007), too short for rule T, so they are not used.
+- **The receivables sale** (47% to JPMorgan Chase, closed 2008-05-19, reported as debt) is text in the Q1 FY08 print. It changes no input.
+- **History: each year from the latest 10-K that reports it.** Fiscal 2000 on is on continuing operations, Target alone: Marshall Field's and Mervyn's, sold in 2004, are
+  discontinued operations from the FY2004 10-K. No filing republishes 1997-1999 without them. The seam stays as published (the LOW and LMT rule): 1999's $1.27 with
+  both chains, 2000's $1.06 without. **It sets BEAR (-16.5%/yr) on every date.**
+- **EPS.** 1997-1999 take the company's figures before unusual items ($0.82, $1.03, $1.27; reported $0.80, $0.99, $1.23), the rule for a published figure without one-offs.
+  2001 stays at the reported $1.21, because the company's 2001 figure is on the older basis. No year is excluded: no year's one-offs come near half its income.
+- **Guides.** No release gives a range.
+  - Fiscal 2007: "$3.60 remains within the range of likely outcomes" (Q2 FY07 release) is a figure. On 2007-10-11 the company said EPS "will be below $3.60".
+    Words leave the last figure standing (the LOW rule of 2007-09-24), so $3.60 holds on the eight dates to 2008-02-22, though it is known to be too high.
+  - Fiscal 2008: the FY2007 10-K expects "sales growth to increase in the 8 to 9 percent range". It drives BASE from 2008-03-14 to 2009-02-20. The later filings turn cautious in
+    words only, while reported growth falls to +1.9%, so the range stands. No EPS figure: "to meet or exceed" $3.33 is a one-sided bound, and FY07's $3.33 stands.
+  - Fiscal 2009: words only, so FY08's $2.86 stands and BASE takes the latest quarter's total revenue growth.
+  - No margin guide in numbers, so no margin step.
+- **The 53rd week.** Fiscal 2006 had 53 weeks. Q4 FY07 growth is the release's own 13-week figure (+6.3%; +0.8% as reported), and rule T takes the company's 52-week growth for 2000
+  (+7.8%). Fiscal 2006's growth stays as reported: no filing gives a 52-week figure.
+- **Reclassification.** From Q1 FY08 distribution costs sit in cost of sales. Each print compares with the year-ago quarter in the same release, so no change mixes bases.
+- **Dividends:** $0.14 a quarter (Q2 FY07 10-Q), $0.16 (Q2 FY08 10-Q, 2008-08-29), $0.17 (Q2 FY09 10-Q, 2009-08-28), each from the first filing found to state it. This can only lag.
+- **Thresholds by rule T** over fiscal 1997-2006, each change from the latest 10-K published by 2008-01-04 that reports both years:
+
+  | Signal | Fiscal 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable-store sales | 4.5, 5.2, 5.1, 2.4, 2.7, 1.1, 4.4, 5.3, 5.6, 4.8 % | -2 / 1 / 5 / 6 % |
+  | gross margin change | 21.6, 30.3, 47.2, -22.5, 4.6, 90.5, 45.8, 52.9, 71.2, 5.0 bp | -80 / -20 / 40 / 90 bp |
+  | total revenue growth | 9.5, 11.5, 9.9, 7.8, 11.0, 13.3, 12.3, 11.5, 12.3, 13.1 % | 4 / 8 / 12 / 13 % |
+  | inventory less revenue | -2.2, -4.6, -0.6, 4.1, -3.4, -3.3, 2.6, 7.4, -3.9, -5.9 pp | 17 / 7 / -3 / -6 pp |
+  | operating margin change | 144.8, 3.5, 53.8, -19.6, 0.2, 70.3, 0.3, 17.1, 52.8, 30.5 bp | -60 / -20 / 20 / 140 bp |
+
+  Two items stay in, with no published margin excluding them: 1996's $134M repositioning charge (about 50 bp of the 1997 change, the XBULL mark) and the 2003 move of
+  vendor income into cost of sales, to which the FY2004 10-K attributes that year's gross margin gain.
+- **Durability: DURABLE, risk 2** (the LOW and WMT precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for a discount retailer before 2015, so the watch
+  list is empty and the builder refuses events. The 10-Ks name Internet retailers among the competitors; ECOMMERCE is not live, so no model draws on it.
+- **Adds nothing:** the monthly receivables-trust reports (item 7.01), the debt-offering, bylaw, officer and director 8-Ks, tax-rate and capital-spending outlooks.
+- **Anachronism list:** six Target names (REDcard Rewards, Zellers, CityTarget, Shipt, Target Circle, Good & Gather), each dated by EDGAR full-text search under Target's CIK. Other
+  tickers' models are outside this checkout and were not searched for them.
+
+**Checks.** `run` passes on 105 of 105 dates, with one kind of warning (the 2009 capital-spending cut announced in November 2008). `leak_scan --show 9999`: 0 hits. `forward_refs`: one, the
+same 2009 spending cut, in the release's own words. `selftext`: 3 misses, all the internal source prefix "TG" in the 1998-2000 filings. Controls: 38 altered facts, none
+changes an earlier date, 35 change the first weekly date on or after publication; the three inert ones were superseded before 2008. Firewall: 0 files changed at
+all eight cutoffs above, with the planted facts, prices and vintage on disk.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all 105 dates.** The multiple sits at the bottom of its own range: 8.9x (2009-02-20) to 17.5x (2009-10-16), the 0th to 24th percentile of a window that holds the
+  multiples of 1998-2002. The median is 20-22x and the EPP floor 17x (16x on 2009-12-31), above the price on all but nine dates.
+- **BASE** is +10.0%/yr on Q3 FY07, +7.2% on Q4 FY07, +9.5% on the 8-9% guide, then +0.3%, +0.5%, +2.3%, -0.5% and +3.2% through 2009. Buyback adds 0.7 to 2.0 points.
+- **The signals are weak throughout:** the proxy composite is 1.30-1.70. Comparable-store sales score BEAR from the Q4 FY07 print on.
+- **The call is thinnest from September 2009.** 14 dates have at least one robustness variant that reads RICH or FAIR (2008-09-12, 2009-05-08 and 12 from 2009-09-18).
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 34 (32 to RICH, 2 to FAIR) | 20 |
+| every data signal at its BEAR value | 19 (from 2009-08-19) | 0 |
+| fiscal 2007 on $3.21, the $3.60 read as withdrawn | 0 | 0 |
+| fiscal 2008 on the latest quarter's growth, not the 8-9% | 0 | 0 |
+| Q4 FY07 growth as reported | 0 | 0 |
+| retail sales only, card revenue out | 0 | 0 |
+| 1997-1999 at reported EPS | 0 | 0 |
+| history and window from fiscal 2000, no seam | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+| fiscal 2008 EPS at $2.90 from 2009-02-05 | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+No encoding choice made for TGT moves a class. The ten-year window, a frozen rule, carries the call.
+
+Judgement calls that could carry hindsight:
+- the signal set and total revenues as the growth line, chosen by a builder who knows how 2008 went for both segments;
+- $3.60 for early 2008 and the 8-9% guide through February 2009, both kept by rule after the company's words had turned;
+- the 1999-2000 seam, which sets BEAR on every date;
+- DURABLE rather than CYCLICAL (the class label only).
+
+**For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (March 2010; a 10-K/A follows). With it the ten years start at fiscal 2000, so the seam and the
+"before unusual items" years leave the history. The first-year share count is 913.0M (FY2002 10-K). Append prints, guides, dividends and a vintage in a second generator that loads this
+sheet. The builder has no encoding yet for next-quarter guides, withdrawals, margin guides or events.
 
 <!-- end of TGT -->
 
