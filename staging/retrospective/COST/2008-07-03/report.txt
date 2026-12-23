@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  COST  ·  Costco Wholesale Corporation  ·  $72.23  ·  RETROSPECTIVE as of 2008-07-03
+  Signal: ◐ WATCHLIST   Ratio B: 1.23x   Adj gap: -0.48  [MODESTLY OVERVALUED]
+  Point-in-time: 12 sources, latest published 2008-07-03; latest print Q3 FY08 (public 2008-05-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E net sales, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $    56.3  $  56.3  $  69.9      +0.0     +13.6
+    +6.3% total revenue in FY07
+  Canada                    $     9.5  $   9.5  $  11.8      +0.0      +2.3
+    +7.4% total revenue in FY07
+  Other International       $     4.5  $   4.5  $   5.6      +0.0      +1.1
+    +16.3% total revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    70.3  $  70.3  $  87.3      +0.0     +17.0
+  FY2008E = FY07 $63.09B × (1 + 11.6%: Q3 FY08 net sales growth applied to the year (no FY08 net sales guide in numbers)); split pro rata to FY07 total revenue by segment (net sales and membership fees)
+  Q3 FY08 (12 weeks; public 2008-05-29): net sales $16.26B +11.6%; comparable sales +8.0% total company;
+  membership fees $351M +10.4%; gross margin 10.54% (+17.9bp); operating margin 2.86% (+21.2bp); EPS $0.67 vs $0.56
+  Comparable sales: U.S. +6%, international +16%, total company +8% ('Excluding this, U.S. comparable sales in the third quarter would have been 4%.' 'On a local currency basis, international comparable sales increased 6% in the third quarter.'); 538 warehouses at the release, Mexico included; growth and margins on the year-ago quarter without its sales returns adjustment ('Excluding the sales returns reserve increase, the net sales increase would have been 12%.'; the lines from the Q3 FY2007 10-Q); net sales +13.4% as reported; EPS the year-ago quarter without the sales returns adjustment ('last year’s third quarter net income would have been $254.3 million, or $.56 per diluted share'; $.49 reported)
+  FY08 guide: no FY08 EPS guide in numbers; no FY08 net sales or margin guide in numbers; openings, display only: 'The Company plans to open an additional nine to ten new warehouses (including the relocation of four warehouses to larger and better-located facilities) prior to the end of its 2008 fiscal year on August 31, 2008.' (CO12)
+
+  FY2008E EPS check:  $70.3B × 2.99% pre-tax × (1−36.7%) ÷ 0.443B  =  $3.00  (FY2008E: no EPS guide in numbers, FY07's $2.63 stands)
+  FY2010E BEAR check: $70.3B × 2.99% ÷ 0.442B  =  $3.01  (scenario $2.40)
+  FY2010E BULL check: $87.3B × 3.39% ÷ 0.442B  =  $4.24  (scenario $3.28)
+  Every 1pp of pre-tax margin ≈ $1.00 EPS ≈ $24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable sales, total company     +1.0%    ≥4.0%    ≥8.0%   ≥11.0%     +8.0%  ▲ BULL  ███░
+  Gross margin change               -30.0bp  ≥-10.0bp   ≥0.0bp  ≥20.0bp   +17.9bp  ▲ BULL  ███░
+  Net sales growth                    +4.0%    ≥8.0%   ≥11.0%   ≥17.0%    +11.6%  ▲ BULL  ███░
+  Membership fee growth               +6.0%    ≥9.0%   ≥13.0%   ≥21.0%    +10.4%  ◦ BASE  ██░░
+  Operating margin change           -70.0bp  ≥-40.0bp   ≥0.0bp  ≥60.0bp   +21.2bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   3.12 / 4.00  (back-solved from $72 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 2.64  →  Gap -0.48  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales +7.8% on comparable sales +6%, 488 warehouses at the year's end (Mexico excluded); Q3 membership fees +10.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.5x FY08E vs a 23.7x 10-yr median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: no FY08 net sales guide in numbers, Q3 FY08 net sales +11.6% vs a 11.3% 9-yr median  (+0.03 × 20%  =  +0.006)
+    +  Balance sheet (FY2007 10-K): cash and short-term investments $3.36B, long-term debt $2.11B, free cash flow $0.69B (operating cash flow less additions to property and equipment), dividend $0.64 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable sales, total company      +8.0%     +1.0%   -7.0%  Members visit less often and spend less
+  Gross margin change                +17.9bp   -30.0bp  -47.9bp  Held prices and markdowns take the ma…
+  Net sales growth                    +11.6%     +4.0%   -7.6%  Comps stall and new warehouses add less
+  Membership fee growth               +10.4%     +6.0%   -4.4%  Renewals and sign-ups slow
+  Operating margin change            +21.2bp   -70.0bp  -91.2bp  Warehouse wages outgrow sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58  (model)  /  $48 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: total comparable sales went from +7.0% (Q2 FY08) to +8.0% (Q3 FY08);
+  the bear case needs members to spend less while gross margin (+17.9bp now)
+  and expense control no longer cover it. Membership fees are most of the operating
+  income: a renewal problem would show there first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.63  (FY2008E: no EPS guide in numbers, FY07's $2.63 stands)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 1998 18.8x, 1999 24.5x, 2000 22.2x, 2001 21.1x, 2002 17.8x, 2003 16.6x, 2004 19.2x, 2005 18.0x, 2006 17.9x, 2007 20.0x, 2008 22.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $50/share
+  Current $72 vs Updated EPP $50:  +45%  ⚠ far above floor — large drawdown room
+  Bear $48 vs Updated EPP $50:  -4%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable sales, total company              4.0       -4.0   BASE floor (vs +8 now)
+  Gross margin change                        -10.0      -27.9   BASE floor (vs +18 now)
+  Net sales growth                             8.0       -3.6   BASE floor (vs +12 now)
+  Membership fee growth                        9.0       -1.4   BASE floor (vs +10 now)
+  Operating margin change                    -40.0      -61.2   BASE floor (vs +21 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.63 × (1+9.7%)² = $3.17
+  At 23x P/E (conservative):  $73/share
+  + Cumul. dividends (2yr):  +$1.32/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $73  (▲1 from $72)
+  Conservative total return:  +3% over 2yr  = +1%/yr
+
+  9.7% EPS growth is what is left once the premium multiple (27.5x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2010E EPS of $3.08,
+  i.e. 8.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.09  –  $75.23  (at 84th pct of range)
+  Annual dividend:      $0.64/share  (yield 0.9%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.88
+  1-sigma range (1yr):  $52  –  $93  ($72 ± 28%)
+  2-sigma range (1yr):  $31  –  $113
+  ────────────────────────────────────────────────────────────
+  Bear $48 requires:  ~1.2σ price move  (within normal vol range)
+  A membership warehouse operator with a 0.9 beta: the stock is +27% off its September
+  low while total comparable sales went from +7.0% (Q2 FY08) to +8.0% (Q3 FY08).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.40  19.8x  $     48     6.0%      4.1%    +1.9pp  EPS -4.4%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        3.28  23.7x  $     78    20.8%     14.2%    +6.6pp  EPS +11.7%/yr (Q3 sales + margin + buyback); P/E at its 10-yr median
+  BULL        3.28  27.9x  $     92    61.6%     49.6%   +12.0pp  EPS +11.7%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.52  32.7x  $    115    11.6%     32.1%   -20.5pp  EPS +15.6%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $89  /  Market EV: $96  /  Current: $72
+  Conservative EV (2yr, ④): $73 + $1.32 divs = $74 total value
+  Downside (→ Bear $48): 33.5%   Upside (→ Bull $92): 27.4%   Ratio B 1.23x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $72 the market needs $96 in two years —
+  above the BULL case. That is a market composite of 3.12 against a model
+  read of 2.64: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.23x     +45%    -0.48  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.61x     +45%    +0.36  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     4.72x     +45%    -1.13  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.07x     +45%    -0.35  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.56x     +45%    -0.61  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.23x     +45%    -0.18  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.23x     +25%    -0.38  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.23x     +45%    +0.04  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY08 results — the next read on comparable sales (+8.0% now) and membership fees (+10.4% now)
+  (2) Gross margin — +17.9bp in Q3 FY08: prices held low by policy, mix and gasoline against merchandise costs
+  (3) FY08 EPS against FY07's $2.63 — the company gives no fiscal-year EPS guide in numbers
+  (4) Operating margin — 2.86% in Q3 FY08 (+21.2bp): where wages and gasoline profits show first
+  (5) Capital return at 27x — 'We repurchased 36.4 million shares of our common stock, expending approximately $1.98 billion at an average cost of $54.39 per share' (FY2007 10-K): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $50  |  ADD below ~$66  |  TRIM above $92
+════════════════════════════════════════════════════════════════════════
+

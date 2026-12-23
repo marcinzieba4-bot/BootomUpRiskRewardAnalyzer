@@ -1067,6 +1067,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      gap_text="PLANTED",                                       # the 2010-2013 print field (FCX 2010-2013)
                      raw=dict(rev_m=4, rev_prior_m=10, pretax_m=-2, pretax_prior_m=5, cu_mlb=4, cu_prior_mlb=10, cost_c=1000, cost_prior_c=1)),
          # <COST plant>
+         "COST": dict(quarter="Q1 2099", fy=2099, q=1, weeks="PLANTED", release_time="PLANTED before the open", extra_sources=[],
+                      raw=dict(ns=2, ns0=198, mf=1, mf0=99, cogs=1, cogs0=1, op=-99, op0=99, eps=0.01, eps0=9.99, shares=1000),
+                      adjust=dict(ns=0, mf=0, cogs=0, op=0), adjust_prior=dict(ns=0, mf=0, cogs=0, op=0), adjust_note="", sales_b=0.0, sales_pct=-99.0,
+                      sales_pct_reported=-99.0, membership_m=0.0, membership_pct=-99.0, gross_margin=50.0, gross_margin_bp=-4949.5,
+                      op_margin=-4950.0, op_margin_bp=-500000.0, comps_pct=-60, comps_us=-60, comps_intl=-60, comps_ex="PLANTED",
+                      warehouses=1, warehouse_plan="PLANTED", eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
+                      note="PLANTED", next_print="PLANTED"),
          # </COST plant>
          # <KO plant>
          "KO": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", volume_pct=-60, volume_quote="PLANTED",
@@ -1378,6 +1385,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "NEM": dict(display="PLANTED", unused="PLANTED"),
                "FCX": dict(display="PLANTED", unused="PLANTED"),
                # <COST guide plant>
+               "COST": dict(eps_quote="PLANTED", sales_guide_pct=[-50, -40], sales_quote="PLANTED", eps_words="PLANTED", note="PLANTED"),
                # </COST guide plant>
                # <KO guide plant>
                "KO": dict(display="PLANTED", unused="PLANTED"),
@@ -6972,6 +6980,29 @@ try:
         e.update(published=later, doc="PLANTED")
         f["events"].append(e)
     # <COST firewall block>
+    if TICKER == "COST":   # a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later vintage whose
+                           # every text and figure the models quote is planted; a later EPS range, sales guide and words for every year guided
+                           # before it and for the cutoff's year and the next two; a later dividend rate; a later split (COST 2008-2009)
+        rep_y = {int(y) for x in f["history_vintages"] if x["published"] < cutoff for y in x["eps_normalized"]}
+        rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=max(rep_y) + 1, q=4, fy_actual={
+            "fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+            "normalization_note": "PLANTED", "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0,
+            "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "comps": -60, "warehouses": 1, "tax_rate": 0.99, "tax_note": "PLANTED"})
+        f["prints"].append(q4)
+        v.update(exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", published_note="PLANTED", fy_label="FY99",
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED",
+                 prev_fy_sales_growth=-60.0, prev_fy_comps=-60, prev_fy_warehouses=1, tax_rate=0.99, tax_note="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", cash_b=99.0, debt_b=99.0, fcf_b=99.0, fcf_note="PLANTED",
+                 cash_return_text="PLANTED", margin_signal_name="PLANTED")
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]) + k for k in (0, 1, 2)}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2], **GUIDE_PLANT})
+        f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"}]
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
     # </COST firewall block>
     # <KO firewall block>
     if TICKER == "KO":     # absurd full-year actuals on a later Q4 print; a later vintage whose every text and figure the models quote is
