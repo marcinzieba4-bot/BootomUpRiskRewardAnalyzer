@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  FCX  ·  Freeport-McMoRan Inc.  ·  $37.29  ·  RETROSPECTIVE as of 2023-09-29
+  Signal: ✕ AVOID   Ratio B: 4.31x   Adj gap: -0.38  [MODESTLY OVERVALUED]
+  Point-in-time: 17 sources, latest published 2023-09-29; latest print Q2 2023 (Jul 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Copper concentrate            $ 10.22  $10.22  $10.60    +0.00    +0.38
+    +10.9% revenue in FY22
+  Copper cathode                $  5.44  $ 5.44  $ 5.64    +0.00    +0.20
+    -13.0% revenue in FY22
+  Rod and other refined copper  $  3.92  $ 3.92  $ 4.06    +0.00    +0.14
+    +9.8% revenue in FY22
+  Purchased copper              $  0.51  $ 0.51  $ 0.53    +0.00    +0.02
+    -36.5% revenue in FY22
+  Gold                          $  3.60  $ 3.60  $ 3.73    +0.00    +0.13
+    +31.7% revenue in FY22
+  Molybdenum                    $  1.50  $ 1.50  $ 1.56    +0.00    +0.06
+    +10.4% revenue in FY22
+  Other, less charges, duties   $ -1.06  $-1.06  $-1.10    +0.00    -0.04
+    -497.2% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.13  $24.13  $25.02    +0.00    +0.89
+  FY2023E = FY22 $22.780B × (1 + 5.9%: the Q2 2023 revenue growth (no revenue guide), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 revenues by product (FY2022 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)
+  Q2 2023 (Jul 20): revenue $5.737B +5.9% YoY; copper sold -5.3%; unit net cash cost 147¢ a pound of copper (+6¢);
+  pre-tax margin 22.10% (-742.1bp); EPS $0.23 vs $0.57 (-59.6%)
+  Revenue: revenues $5,737M vs $5,416M a year earlier; copper sold from the mines 1,029M pounds vs 1,087M, gold 495K ounces vs 476K; consolidated unit net cash cost $1.47 a pound of copper vs $1.41; GAAP diluted EPS from continuing operations $0.23 vs $0.57; diluted shares 1,442M; shown only: the company says 'adjusted net income attributable to common stock totaled $500 million, $0.35 per share' for the quarter
+  FY23 outlook (Q2 2023 release, 2023-07-20, display only): 'Consolidated sales for the year 2023 are expected to approximate 4.0 billion pounds of copper, 1.75 million ounces of gold and 79 million pounds of molybdenum, including 1.0 billion pounds of copper, 420 thousand ounces of gold and 20 million pounds of molybdenum in third-quarter 2023.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q2 2023 revenue growth; cybersecurity incident reported, no input: 'To date, there has been limited impact on production.'
+
+  FY2023E EPS check:  $24.130B × 29.5% pre-tax × (1−33.8%) ÷ 1.442B  =  $3.27  (FY2023E: no EPS guide in numbers, FY22's $2.39 (GAAP) stands)
+  FY2025E BEAR check: $24.130B × 29.5% ÷ 1.559B  =  $3.02  (scenario $1.62)
+  FY2025E BULL check: $25.020B × 29.9% ÷ 1.559B  =  $3.18  (scenario $2.48)
+  Every 1pp of pre-tax margin ≈ $0.111 EPS ≈ $1.46/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Copper sales volume                   -48.0%   ≥-23.0%     ≥1.0%    ≥47.0%     -5.3%  ◦ BASE  ██░░
+  Unit net cash cost per lb            +106.0¢    ≤53.0¢     ≤0.0¢   ≤-33.0¢     +6.0¢  ◦ BASE  ██░░
+  Revenue growth                        -30.0%   ≥-12.0%     ≥6.0%    ≥76.0%     +5.9%  ◦ BASE  ██░░
+  EPS growth                           -135.0%   ≥-57.0%    ≥20.0%   ≥449.0%    -59.6%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1090.0bp  ≥-560.0bp  ≥-20.0bp  ≥2450.0bp  -742.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   2.13 / 4.00  (back-solved from $37.29 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj -0.10  →  Adj composite 1.75  →  Gap -0.38  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 copper sold 4,213M pounds (+10.7%), unit net cash cost 150¢ a pound (+16¢) (FY2022 10-K; the unit cost from the Q4 2022 release); Q2 147¢ (+6¢ YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.6x FY23E vs a 13.2x 10-yr ex-FY14 ex-FY15 ex-FY16 ex-FY19 median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    +  Growth vs own history: Q2 2023 revenue growth (no revenue guide) +5.9% vs a 1.5% 9-yr median  (+0.44 × 20%  =  +0.088)
+    +  Cash and cash equivalents $6.683B, consolidated debt totaled $9.5 billion (Q2 2023), FY22 free cash flow $1.670B (operating cash flow $5,139M less capital expenditures $3,469M (FY2022 10-K)), dividend $0.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Copper sales volume                    -5.3%    -48.0%  -42.7%  Grades, mine sequencing and curtailments
+  Unit net cash cost per lb              +6.0¢   +106.0¢  +100.0¢  Energy, acid and lost by-product credits
+  Revenue growth                         +5.9%    -30.0%  -35.9%  Copper, gold and molybdenum prices fall
+  EPS growth                            -59.6%   -135.0%  -75.4%  Write-downs and costs outrun metal pr…
+  Pre-tax margin change               -742.1bp  -1090.0bp  -347.9bp  Costs and charges outrun metal prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24.85  (model)  /  $15.23 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: copper sold went from -18.8% (Q1 2023) to -5.3% YoY (Q2 2023), revenue +5.9%;
+  the bear case needs unit costs (+6¢ a pound now) rising faster than the metal
+  price, with the pre-tax margin (-742.1bp now) giving way. A copper miner's downturn shows up in the metal price first;
+  the bear needs prices to stop covering costs, debt and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.39  (FY2023E: no EPS guide in numbers, FY22's $2.39 (GAAP) stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 13.5x, 2017 9.3x, 2018 5.5x, 2020 13.0x, 2021 8.9x, 2022 10.5x, 2023 13.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $23.90/share
+  Current $37.29 vs Updated EPP $23.90:  +56%  ⚠ far above floor — large drawdown room
+  Bear $15.23 vs Updated EPP $23.90:  -36%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Copper sales volume                          -23.0      -17.7   BASE floor (vs -5 now)
+  Unit net cash cost per lb                     53.0      +47.0   BASE floor (vs +6 now)
+  Revenue growth                               -12.0      -17.9   BASE floor (vs +6 now)
+  EPS growth                                   -57.0       +2.6   BASE floor (vs -60 now)
+  Pre-tax margin change                       -560.0     +182.1   BASE floor (vs -742 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.39 × (1+0.0%)² = $2.39
+  At 13x P/E (conservative):  $31.07/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $31.07  (▼6.22 from $37.29)
+  Conservative total return:  -13% over 2yr  = -7%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (15.6x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2025E EPS of $2.77,
+  i.e. 7.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.29  –  $46.73  (at 51th pct of range)
+  Annual dividend:      $0.60/share  (yield 1.6%)
+  Realized vol:         41% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.43
+  1-sigma range (1yr):  $22.08  –  $52.50  ($37.29 ± 41%)
+  2-sigma range (1yr):  $6.86  –  $67.72
+  ────────────────────────────────────────────────────────────
+  Bear $15.23 requires:  ~1.4σ price move  (within normal vol range)
+  A copper producer whose revenue follows metal prices: the stock is +36% off its September
+  low (52 weeks) while copper sold went from -18.8% (Q1 2023) to -5.3% YoY (Q2 2023), revenue +5.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.62    9.4x  $  15.23    36.7%     15.8%   +20.9pp  EPS -17.6%/yr (worst year FY13-FY22 ex-FY14 ex-FY15 ex-FY16 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE        2.48   13.2x  $  32.74    47.2%     55.2%    -8.0pp  EPS +1.9%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY15 ex-FY16 ex-FY19 median
+  BULL        2.48   17.1x  $  42.41    13.5%     24.4%   -10.9pp  EPS +1.9%/yr (FY13-FY22 ex-FY14 ex-FY15 ex-FY16 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.93   29.2x  $ 406.76     2.6%      4.6%    -2.1pp  EPS +141.4%/yr (best 2-yr run FY13-FY22 ex-FY14 ex-FY15 ex-FY16 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $37.16  /  Market EV: $49.56  /  Current: $37.29
+  Conservative EV (2yr, ④): $31.07 + $1.24 divs = $32.31 total value
+  Downside (→ Bear $15.23): 59.2%   Upside (→ Bull $42.41): 13.7%   Ratio B 4.31x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $37.29 the market needs $49.32 in two years —
+  above the BULL case. That is a market composite of 2.13 against a model
+  read of 1.75: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.31x     +56%    -0.38  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.55x     +56%    +0.24  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +56%    -0.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.38x     +56%    -0.34  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.83x     +56%    -0.41  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.31x     +56%    -0.08  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.31x     +20%    -0.28  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.31x     +56%    -0.28  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — revenue against the Q2 2023 revenue growth (no revenue guide): +5.9% YoY
+  (2) Unit costs — net cash cost +6¢ a pound of copper in Q2 2023: what must hold if the copper price does not
+  (3) The FY23 outlook — metal sales volumes, not revenue or EPS (Q2 2023 release): metal prices set revenue
+  (4) Volumes — copper sold -5.3% in Q2 2023 against revenue +5.9%: the gap is the price of metals and the gold and molybdenum volumes
+  (5) Capital structure at 16x — dividend $0.60 a year as last declared, half of it variable; '10 As of July 19, 2023, FCX has 1.43 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'
+  ✕ AVOID  |  EPP floor $23.90  |  ADD below ~$27.83  |  TRIM above $42.41
+════════════════════════════════════════════════════════════════════════
+
