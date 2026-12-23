@@ -3795,6 +3795,30 @@
     "note": "Meta's paid verification subscription (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2024 10-K 0001326801-25-000017 filed 2025-01-30; not read beyond the search result; no model of any ticker contains the phrase"
    },
    {
+    "term": "Chloride Group",
+    "first_seen": "2010-05-05",
+    "approx": true,
+    "note": "A British power-supply maker Emerson bid for in 2010 (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0001144204-10-024596 filed 2010-05-05; not read beyond the search result; no EMR model contains the term"
+   },
+   {
+    "term": "Vertiv",
+    "first_seen": "2016-05-03",
+    "approx": true,
+    "note": "The later name of Emerson's Network Power business (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0000032604-16-000082 filed 2016-05-03; not read beyond the search result; no EMR model contains the term"
+   },
+   {
+    "term": "Aventics",
+    "first_seen": "2018-08-07",
+    "approx": true,
+    "note": "A pneumatics maker Emerson bought in 2018 (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0000032604-18-000035 filed 2018-08-07; not read beyond the search result; no EMR model contains the term"
+   },
+   {
+    "term": "AspenTech",
+    "first_seen": "2021-10-12",
+    "approx": true,
+    "note": "The industrial software company Emerson took a majority of in 2022 (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0000950103-21-015731 filed 2021-10-12; not read beyond the search result; no EMR model contains the term"
+   },
+   {
     "term": "Consumer Banking and Lending",
     "first_seen": "2021-01-11",
     "approx": false,
