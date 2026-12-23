@@ -4958,6 +4958,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   operating and the gross margin. DURABLE, no theme in scope. CHEAP and BUY on all 105 dates, on the ten-year window's 1998-2001 multiples (a
   five-year window moves 54 classes). A later range adds its own generator (`gen_cl_2010.py`) and needs a `splits` record for 2013.
   Details: retro/README.md, "CL"; outcomes and FINDINGS.md are hindsight only.
+  2010-2013: 209 more dates (2010-01-08 to 2013-12-31), `gen_cl_2010.py`; none refused. EPS as before ($4.37, $4.84, $5.03, $5.36); from 2013-04-25 the releases'
+  growth ranges are converted on 2012's $5.36. From Q3 2011 the organic figure has its own volume column (Sanex; the volume signal keeps it in). The 2013 split is a
+  dated `splits` record (effective 2013-05-16), so later per-share facts are on the new basis. Two segment recasts (2013-04-25, 2013-10-24) are vintages with
+  `annual_published`. CLOUD is out of scope. RICH 110, CHEAP 93, FAIR 6; tiers BUY 126, WATCHLIST 43, AVOID 32, ACCUMULATE 8. A later range adds
+  `gen_cl_2014.py` and needs a reading for ECOMMERCE, STREAMING and ENERGY_TRANSITION as they go live. Details: retro/README.md, "CL 2010-2013".
 <!-- CL notes end -->
 <!-- KHC notes start -->
   KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2021-12-31, 255 dates): the stock lists on 2015-07-06. 392 dates before it
