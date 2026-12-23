@@ -628,13 +628,14 @@ FACTORS = {dt.datetime.fromtimestamp(v["date"] + _c["meta"]["gmtoffset"], dt.tim
            for v in _c["events"]["splits"].values()}
 assert FACTORS["2019-04-09"] == [1116, 1000]
 DISTRIBUTIONS = [{
-    "published": pub, "effective": "2019-04-09", "yahoo_factor": 1.116, "yahoo_ratio": FACTORS["2019-04-09"], "source": SPIN[0], "completed_source": "NT68",
+    "published": pub, "effective": "2019-04-09", "yahoo_factor": 1.116, "yahoo_ratio": FACTORS["2019-04-09"], "source": SPIN[0],
     "kind": "spin-off", "of": "Alcon Inc.", "business_line": "prescription medicines and generics",
-    "note": f"the spin-off of Alcon Inc., the eye care division: '{Q1_}' 2019-04-09 is the '{Q2_}' ({SPIN[0]}); completed: '{Q3_}' (Q1 2019 release). Yahoo books it as "
+    "note": f"the spin-off of Alcon Inc., the eye care division: '{Q1_}' 2019-04-09 is the '{Q2_}' ({SPIN[0]}). Yahoo books it as "
             "a 1116:1000 split on that day; it is not a split, so from that date its factor is undone for the days before it and prices stay as traded (the SO, HON, WMB "
             "and COP 'distributions' rule; the drop stays in the series); per-share facts are not restated, and the history keeps Alcon until a filing restates it",
     "eps_note": "Alcon was distributed to shareholders on 2019-04-09, and no full year without it is public yet",
-    "groups_note": "Alcon distributed to shareholders on 2019-04-09"}]
+    "groups_note": "Alcon distributed to shareholders on 2019-04-09",
+    "later_notes": [{"published": "2019-04-24", "source": "NT68", "note": f"completed: '{Q3_}' (Q1 2019 release)"}]}]
 fx = retro_tool.split_factor(_c, "2018-12-31")
 ADS = {}
 for fy in ANNUAL:
