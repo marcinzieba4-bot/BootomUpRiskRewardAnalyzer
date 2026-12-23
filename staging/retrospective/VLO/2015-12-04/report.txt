@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VLO  ·  Valero Energy Corporation  ·  $71.39  ·  RETROSPECTIVE as of 2015-12-04
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.06  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2015-12-04; latest print Q3 2015 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining                  $    82.7  $  82.7  $  92.5      +0.0      +9.8
+    -2.4% revenues in FY14
+  Ethanol                   $     3.2  $   3.2  $   3.6      +0.0      +0.4
+    -5.4% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    85.9  $  85.9  $  96.1      +0.0     +10.2
+  FY2015E = FY14 $130.84B × (1 − 34.4%: no Q4 2015 revenue guide, Q3 2015 revenue as reported, applied to the year (no FY15 revenue guide)); split pro rata to FY14 operating revenues from external customers (FY2014 10-K)
+  Q3 2015 (Oct 28): revenues $22.58B -34.4%; throughput +0.3%; throughput margin per barrel +21.8%;
+  refining cost per barrel -0.3%; pre-tax margin 8.99% (+439.0bp); EPS $2.79 vs $2.00
+  Refining: throughput +0.3% (2,823 thousand barrels a day vs 2,814); throughput margin per barrel +21.8% ($14.38 vs $11.81); operating expense per barrel -0.3% ($3.80 vs $3.81); by region, thousand barrels a day and margin per barrel: U.S. Gulf Coast 1,571 at $12.93 ($11.47 a year earlier); U.S. Mid-Continent 470 at $16.74 ($16.24 a year earlier); North Atlantic 507 at $12.78 ($10.02 a year earlier); U.S. West Coast 275 at $21.61 ($9.14 a year earlier); operating revenues $22,579M vs $34,408M
+  FY15: no guide of the year's earnings, revenue or margin in numbers in any filing yet (BASE takes Q3 2015 revenue growth)
+
+  FY2015E EPS check:  $85.9B × 4.2% pre-tax × (1−32.0%) ÷ 0.494B  =  $5.01  (FY2015E: no EPS guide in numbers, FY14's $6.68 stands)
+  FY2017E BEAR check: $85.9B × 4.2% ÷ 0.483B  =  $5.13  (scenario $3.15)
+  FY2017E BULL check: $96.1B × 4.6% ÷ 0.483B  =  $6.28  (scenario $6.66)
+  Every 1pp of pre-tax margin before tax ≈ $1.74 a share
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughput volumes        +11.0%   ≥15.0%   ≥19.0%   ≥59.0%     +0.3%  ⚠ BEAR  █░░░
+  Throughput margin per barrel       -89.0%  ≥-34.0%   ≥21.0%   ≥75.0%    +21.8%  ▲ BULL  ███░
+  Revenue growth                     -51.0%   ≥-4.0%   ≥44.0%   ≥94.0%    -34.4%  ⚠ BEAR  █░░░
+  Refining cost per barrel           +31.0%   ≤19.0%    ≤8.0%  ≤-10.0%     -0.3%  ▲ BULL  ███░
+  Pre-tax margin change             -1300.0bp  ≥-550.0bp  ≥210.0bp  ≥330.0bp  +439.0bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.16 / 4.00  (back-solved from $71 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.10  →  Gap -1.06  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue -5.2%, throughput volumes +3.1% (2,765 thousand barrels a day vs 2,682, FY2014 10-K); Q3 pre-tax margin 8.99% (+439bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 10.7x FY15E vs a 7.9x 10-yr ex-FY09 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q4 2015 revenue guide, Q3 2015 revenue as reported -34.4% vs a 8.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash $5.30B, total debt $7.38B, FY14 free cash flow $1.44B, dividend $2.00 a year, $1,296M of common stock purchases and $554M of dividends paid in FY14  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughput volumes          +0.3%    +11.0%  +10.7%  Run cuts and outages, no new refineries
+  Throughput margin per barrel        +21.8%    -89.0%  -110.8%  Product prices lag crude oil
+  Revenue growth                      -34.4%    -51.0%  -16.6%  Product prices and volumes fall together
+  Refining cost per barrel             -0.3%    +31.0%  +31.3%  Energy and maintenance on fewer barrels
+  Pre-tax margin change             +439.0bp  -1300.0bp  -1739.0bp  Costs stay up while refining margins …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$21  (model)  /  $15 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: the change in throughput margin per barrel went from +39.3% (Q2 2015) to +21.8% (Q3 2015);
+  the bear case needs weak refining margins that the pre-tax margin (+439.0bp now)
+  and throughput (+0.3% now) no longer absorb. Refining margins drive earnings, by the company's own account; the bear needs product
+  prices to lag crude oil, not only lower volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.68  (FY2015E: no EPS guide in numbers, FY14's $6.68 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2005 7.5x, 2006 6.0x, 2007 6.2x, 2008 2.6x, 2010 7.6x, 2011 4.2x, 2012 3.5x, 2013 7.6x, 2014 6.6x, 2015 6.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40/share
+  Current $71 vs Updated EPP $40:  +78%  ⚠ far above floor — large drawdown room
+  Bear $15 vs Updated EPP $40:  -63%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughput volumes                 15.0      +14.7   BASE floor (vs +0 now)
+  Throughput margin per barrel               -34.0      -55.8   BASE floor (vs +22 now)
+  Revenue growth                              -4.0      +30.4   BASE floor (vs -34 now)
+  Refining cost per barrel                    19.0      +19.3   BASE floor (vs -0 now)
+  Pre-tax margin change                     -550.0     -989.0   BASE floor (vs +439 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.68 × (1+0.0%)² = $6.68
+  At 7x P/E (conservative):  $47/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $47  (▼25 from $71)
+  Conservative total return:  -29% over 2yr  = -14%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (10.7x)
+  mean-reverts to 7x. Breakeven at 7x needs FY2017E EPS of $9.61,
+  i.e. 19.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.45  –  $73.88  (at 92th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.8%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $49  –  $94  ($71 ± 31%)
+  2-sigma range (1yr):  $27  –  $116
+  ────────────────────────────────────────────────────────────
+  Bear $15 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A refiner with a 1.1 beta: the stock is +62% off its January
+  low while the change in throughput margin per barrel went from +39.3% (Q2 2015) to +21.8% (Q3 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.15   4.9x  $     15    12.9%      3.9%    +9.1pp  EPS -31.3%/yr (worst year FY05-FY14 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.98   7.9x  $     24    45.2%     13.6%   +31.6pp  EPS -33.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL        6.66   8.9x  $     59    35.2%     47.4%   -12.2pp  EPS +-0.1%/yr (FY05-FY14 ex-FY09 CAGR); P/E holds its 75th pct
+  XBULL      18.10   9.8x  $    177     6.6%     35.1%   -28.5pp  EPS +64.6%/yr (best 2-yr run FY05-FY14 ex-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $45  /  Market EV: $94  /  Current: $71
+  Conservative EV (2yr, ④): $47 + $4.12 divs = $51 total value
+  Downside (→ Bear $15): 79.0%   Upside (→ Bull $59): -17.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $71 the market needs $94 in two years —
+  above the BULL case. That is a market composite of 3.16 against a model
+  read of 2.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +78%    -1.06  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +78%    -0.87  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +78%    -1.16  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +78%    -1.03  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +78%    -1.09  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +78%    -0.76  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +19%    -0.96  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +78%    -0.98  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2015 print (late January) — the next read on the throughput margin per barrel (+21.8% now); no guide of the year to read it against
+  (2) Pre-tax margin — +439.0bp in Q3 2015: refining margins against costs
+  (3) A FY15 guide — none in numbers yet: no filing guides the year's earnings or revenue
+  (4) Capital spending — 'Capital spending was $467 million in the third quarter of 2015, of which $109 million was for turnarounds and catalyst.' (Q3 2015 release): the projects against the cash
+  (5) Capital return at 11x — '$1.1 billion was used to purchase 17.2 million shares of Valero common stock' (Q3 2015 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $40  |  ADD below ~$20  |  TRIM above $59
+════════════════════════════════════════════════════════════════════════
+

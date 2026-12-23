@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VLO",
+ "company": "Valero Energy Corporation",
+ "as_of": "2016-02-19",
+ "price_date": "2016-02-19",
+ "price": 57.05,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Valero: 'Our 15 petroleum refineries are located in the United States (U.S.), Canada, and the United Kingdom (U.K.).'; 'We market branded and unbranded refined products on a wholesale basis in the U.S., Canada, the Caribbean, the U.K., and Ireland through an extensive bulk and rack marketing network and through approximately 7,400 outlets that carry our brand names.'; 'We own 11 ethanol plants with a combined ethanol production capacity of about 1.3 billion gallons per year.' Its first risk factor: 'Our financial results are affected by volatile refining margins, which are dependent upon factors beyond our control, including the price of crude oil and the market price at which we can sell refined products.' 'Historically, refining margins have been volatile, and we believe they will continue to be volatile'; and 'new environmental laws and regulations are continuously being enacted or proposed, such as those relating to greenhouse gas emissions and climate change' (its own FY2014 10-K): earnings that move with refining margins, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names a refiner, and the FY2014 10-K does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the 10-K's words on climate rules, 'Governmental restrictions on greenhouse gas emissions – including so-called “cap-and-trade” programs targeted at reducing carbon dioxide emissions – could result in material increased compliance costs, additional operating restrictions or permitting delays for our business, and an increase in the cost of, and reduction in demand for, the products we produce', put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; shown only, no field: capital spending of 2015: 'Valero expects 2015 capital spending, including turnarounds and catalyst, to be $2.65 billion, as previously guided.' (Q1 2015 release); logistics partnership: 'Valero has completed a total of $1.14 billion of drop-down transactions to VLP in 2015, exceeding its $1 billion goal for the year.' (Q3 2015 release); crude units at Corpus Christi and Houston: 'the company commissioned its new crude unit at the Corpus Christi refinery' (Q4 2015 release); Diamond Pipeline: 'Valero also acquired a 50 percent interest in the Diamond Pipeline that will connect Cushing, OK to Memphis, TN' (Q4 2015 release); alkylation unit at Houston: 'In January 2016, Valero’s Board of Directors approved the construction of a 13,000 barrel per day alkylation unit at the Houston refinery.' (Q4 2015 release); cash returned to stockholders: 'The company is targeting a payout ratio of 75 percent of net income in 2016.' (Q4 2015 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Valero's own FY2014 10-K says 'Governmental restrictions on greenhouse gas emissions – including so-called “cap-and-trade” programs targeted at reducing carbon dioxide emissions – could result in material increased compliance costs, additional operating restrictions or permitting delays for our business, and an increase in the cost of, and reduction in demand for, the products we produce'. The stock trades at 6.2x FY16E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Valero's refining specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Valero: 'Our 15 petroleum refineries are located in the United States (U.S.), Canada, and the United Kingdom (U.K.).'; 'We market branded and unbranded refined products on a wholesale basis in the U.S., Canada, the Caribbean, the U.K., and Ireland through an extensive bulk and rack marketing network and through approximately 7,400 outlets that carry our brand names.'; 'We own 11 ethanol plants with a combined ethanol production capacity of about 1.3 billion gallons per year.' Its first risk factor: 'Our financial results are affected by volatile refining margins, which are dependent upon factors beyond our control, including the price of crude oil and the market price at which we can sell refined products.' 'Historically, refining margins have been volatile, and we believe they will continue to be volatile'; and 'new environmental laws and regulations are continuously being enacted or proposed, such as those relating to greenhouse gas emissions and climate change' (its own FY2014 10-K): earnings that move with refining margins, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names a refiner, and the FY2014 10-K does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the 10-K's words on climate rules, 'Governmental restrictions on greenhouse gas emissions – including so-called “cap-and-trade” programs targeted at reducing carbon dioxide emissions – could result in material increased compliance costs, additional operating restrictions or permitting delays for our business, and an increase in the cost of, and reduction in demand for, the products we produce', put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; shown only, no field: capital spending of 2015: 'Valero expects 2015 capital spending, including turnarounds and catalyst, to be $2.65 billion, as previously guided.' (Q1 2015 release); logistics partnership: 'Valero has completed a total of $1.14 billion of drop-down transactions to VLP in 2015, exceeding its $1 billion goal for the year.' (Q3 2015 release); crude units at Corpus Christi and Houston: 'the company commissioned its new crude unit at the Corpus Christi refinery' (Q4 2015 release); Diamond Pipeline: 'Valero also acquired a 50 percent interest in the Diamond Pipeline that will connect Cushing, OK to Memphis, TN' (Q4 2015 release); alkylation unit at Houston: 'In January 2016, Valero’s Board of Directors approved the construction of a 13,000 barrel per day alkylation unit at the Houston refinery.' (Q4 2015 release); cash returned to stockholders: 'The company is targeting a payout ratio of 75 percent of net income in 2016.' (Q4 2015 release). cyclical (obsolescence risk 2/5); price rich; Ratio B 1.29x; +24% to EPP floor; model-vs-market gap -0.54; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.29,
+  "ratio_b_fmt": "1.29x",
+  "epp": 46.2,
+  "epp_gap_pct": 23.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.138,
+  "adj_composite": 1.938,
+  "market_composite": 2.48,
+  "adj_gap": -0.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 22.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.36,
+    "pe": 4.9,
+    "price": 21,
+    "desc": "EPS -31.3%/yr (worst year FY05-FY15 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.4,
+    "pe": 7.5,
+    "price": 33,
+    "desc": "EPS -31.0%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 9.84,
+    "pe": 8.6,
+    "price": 85,
+    "desc": "EPS +3.2%/yr (FY05-FY15 ex-FY09 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.04,
+    "pe": 9.6,
+    "price": 240,
+    "desc": "EPS +64.6%/yr (best 2-yr run FY05-FY15 ex-FY09); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 22.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.17,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": -22.8,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 23.5,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "VLO (retrospective, 2016-02-19) ◐ WATCHLIST — Ratio B 1.29x (63.2% downside to Bear $21 / +49.0% upside to Bull $85) | Adj composite 1.94 vs market 2.48: gap -0.54 [OVERVALUED] | +23% above the EPP floor $46 (5x FY16E $9.24) | Conservative 2-yr case: +22.0% total (+11.0%/yr) | At 6.2x FY16E the 15% hurdle price $75 sits between the BASE and BULL cases; throughput margin per barrel -2.7% in Q4 2015, forward revenues -32.6% (no Q1 2016 revenue guide, Q4 2015 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "VL73",
+   "published": "2015-02-26",
+   "title": "Valero FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000009/vloform10-kx12312014.htm",
+   "filed": "2015-02-26 14:18 ET, during the session",
+   "supports": "FY2014 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL72",
+   "published": "2015-01-29",
+   "title": "Valero Q4 2014 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000002/vlo4q2014earningsrelease.htm",
+   "filed": "2015-01-29 08:41 ET, before the open",
+   "supports": "Q4 2014 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL67",
+   "published": "2014-02-27",
+   "title": "Valero FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500214000008/vloform10-kx12312013.htm",
+   "filed": "2014-02-27 15:12 ET, during the session",
+   "supports": "FY2013 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL57",
+   "published": "2013-02-28",
+   "title": "Valero FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500213000008/vlo12311210k.htm",
+   "filed": "2013-02-28 14:42 ET, during the session",
+   "supports": "FY2012 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL51",
+   "published": "2012-02-24",
+   "title": "Valero FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500212000008/vlo12311110k.htm",
+   "filed": "2012-02-24 09:40 ET, during the session",
+   "supports": "FY2011 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL43",
+   "published": "2011-02-25",
+   "title": "Valero FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500211000013/vlo12311010k.htm",
+   "filed": "2011-02-25 10:32 ET, during the session",
+   "supports": "FY2010 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL37",
+   "published": "2010-02-26",
+   "title": "Valero FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095012310018097/d70408e10vk.htm",
+   "filed": "2010-02-26 15:55 ET, during the session",
+   "supports": "FY2009 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL36",
+   "published": "2010-01-27",
+   "title": "Valero Q4 2009 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095012310005522/c95046exv99w01.htm",
+   "filed": "2010-01-27 09:19 ET, before the open",
+   "supports": "Q4 2009 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL24",
+   "published": "2009-02-27",
+   "title": "Valero FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013409003971/d66469e10vk.htm",
+   "filed": "2009-02-27 13:06 ET, during the session",
+   "supports": "FY2008 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL17",
+   "published": "2008-02-29",
+   "title": "Valero FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408003802/d54294e10vk.htm",
+   "filed": "2008-02-29 10:30 ET, during the session",
+   "supports": "FY2007 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL16",
+   "published": "2008-01-29",
+   "title": "Valero Q4 2007 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013408001250/d53424exv99w01.htm",
+   "filed": "2008-01-29 10:12 ET, during the session",
+   "supports": "Q4 2007 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL12",
+   "published": "2007-02-01",
+   "title": "Valero Q4 2006 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312507017888/dex991.htm",
+   "filed": "2007-02-01 09:16 ET, before the open",
+   "supports": "2006 net income per share excluding special items"
+  },
+  {
+   "id": "VL74",
+   "published": "2015-04-28",
+   "title": "Valero Q1 2015 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000020/vlo1q2015earningsrelease.htm",
+   "filed": "2015-04-28 09:14 ET, before the open",
+   "supports": "Q1 2015 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL75",
+   "published": "2015-07-30",
+   "title": "Valero Q2 2015 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000049/vloq22015earningsrelease.htm",
+   "filed": "2015-07-30 09:09 ET, before the open",
+   "supports": "Q2 2015 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL76",
+   "published": "2015-10-28",
+   "title": "Valero Q3 2015 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000060/vloq32015earningsrelease.htm",
+   "filed": "2015-10-28 09:00 ET, before the open",
+   "supports": "Q3 2015 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL77",
+   "published": "2016-01-28",
+   "title": "Valero Q4 2015 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500216000066/vloq42015earningsrelease.htm",
+   "filed": "2016-01-28 08:50 ET, before the open",
+   "supports": "Q4 2015 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL9",
+   "published": "2005-03-14",
+   "title": "Valero FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013405004779/d23170e10vk.htm",
+   "filed": "2005-03-11 19:04 ET, after the close",
+   "supports": "2000 EPS and revenue; 2002 diluted shares; the 2004 split; rule T"
+  },
+  {
+   "id": "VL11",
+   "published": "2006-03-02",
+   "title": "Valero FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013406004061/d32462e10vk.htm",
+   "filed": "2006-03-01 17:14 ET, after the close",
+   "supports": "2001 EPS and revenue; 2003 diluted shares; the 2005 split; rule T"
+  },
+  {
+   "id": "VL59",
+   "published": "2013-05-01",
+   "title": "Valero 8-K of 2013-05-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312513190133/d530234d8k.htm",
+   "filed": "2013-05-01 09:02 ET, before the open",
+   "supports": "the distribution of the retail business, its terms and its completion"
+  },
+  {
+   "id": "C0",
+   "published": "2016-02-19",
+   "title": "Yahoo Finance daily prices, VLO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VLO/history",
+   "supports": "close $57.05 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 P/E distribution (days before 2013-05-02 as traded, with the retail business)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
