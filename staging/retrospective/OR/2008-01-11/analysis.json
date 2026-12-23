@@ -1,0 +1,191 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2008-01-11",
+ "price_date": "2008-01-11",
+ "price": 86.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; its document de référence 2006 describes a maker of hair care, hair colour, skin care, make-up and perfumes, sold through salons, mass retail, department stores and pharmacies, and nowhere calls the business cyclical; no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; its document de référence 2006 describes a maker of hair care, hair colour, skin care, make-up and perfumes, sold through salons, mass retail, department stores and pharmacies, and nowhere calls the business cyclical; no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.39x; +22% to EPP floor; model-vs-market gap -0.43; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.39,
+  "ratio_b_fmt": "0.39x",
+  "epp": 71.52,
+  "epp_gap_pct": 21.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.12,
+  "adj_composite": 1.77,
+  "market_composite": 2.2,
+  "adj_gap": -0.43,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 11.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.6,
+    "pe": 23.3,
+    "price": 61,
+    "desc": "EPS -6.5%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.51,
+    "pe": 28.1,
+    "price": 99,
+    "desc": "EPS +8.5%/yr (FY07 like-for-like objective + margin + buyback); P/E at its 8.0-yr median"
+   },
+   "BULL": {
+    "eps": 3.84,
+    "pe": 40.1,
+    "price": 154,
+    "desc": "EPS +13.5%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.45,
+    "pe": 46.3,
+    "price": 206,
+    "desc": "EPS +22.1%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.25,
+   "epp_gap_pct": 21.6,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.33,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 8.1,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 21.6,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2008-01-11) ◉ BUY — Ratio B 0.39x (29.8% downside to Bear €61 / +77.1% upside to Bull €154) | Adj composite 1.77 vs market 2.20: gap -0.43 [MODESTLY OVERVALUED] | +22% above the EPP floor €72 (24x FY07E €2.98) | Conservative 2-yr case: +11.7% total (+5.9%/yr) | At 29.2x FY07E the 15% hurdle price €115 sits between the BASE and BULL cases; sales +7.0% in Q3 2007, forward revenues +7-8% (FY07 like-for-like sales objective (half-year report 2007)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR1",
+   "published": "2007-03-30",
+   "filed": "filed with the AMF 2007-03-29, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2006 (AMF D.07-0241)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table, consolidated accounts, sales by division, share prices"
+  },
+  {
+   "id": "OR2",
+   "published": "2007-09-21",
+   "filed": "official gazette of 2007-09-21, no hour given, so used from the next trading day",
+   "title": "L'Oréal half-year accounts and report to 30 June 2007 (BALO of 2007-09-21)",
+   "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
+   "supports": "H1 2007 and H1 2006 figures, 2007 sales objective"
+  },
+  {
+   "id": "OR3",
+   "published": "2007-11-14",
+   "filed": "official gazette of 2007-11-14, no hour given, so used from the next trading day",
+   "title": "L'Oréal nine-month 2007 sales (BALO of 2007-11-14)",
+   "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
+   "supports": "sales by quarter, 2007 and 2006, like-for-like growth"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-11",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €86.95 as traded on AS_OF, 52-week range, realized vol, beta, the 8.0-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

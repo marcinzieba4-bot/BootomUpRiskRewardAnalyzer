@@ -1130,6 +1130,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                dil_sh_m=1.0, org_pct=-60.0, drivers_pp=[-50.0, -10.0], sales_pct_stated=-60.0)),
          # </MDLZ plant>
          # <OR plant>
+         "OR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, lfl_pct=-99.0,
+                    lfl_basis="PLANTED", weu_pct=-99.0, fwd_note="PLANTED", period="PLANTED", results_new=True, gross_margin=1.0,
+                    gross_margin_bp=-9000.0, op_margin=1.0, op_margin_bp=-9000.0, eps=0.01, eps_prior=1.0, eps_pct=-99.0, shares_m=1.0,
+                    next_print="PLANTED", raw={"rev_m": 2.0, "rev_prior_m": 200.0,
+                                               "results": {"sales": [100.0, 100.0], "gm": [1.0, 91.0], "op": [1.0, 91.0], "eps": [0.01, 1.0]}}),
          # </OR plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -7287,6 +7292,32 @@ try:
         f["prints"].append(q4)
     # </MDLZ firewall block>
     # <OR firewall block>
+    if TICKER == "OR":     # absurd full-year actuals on a later Q4 print for the year after the latest vintage (or annual results) before CUTOFF; a
+                           # later vintage whose every figure and text is planted; a later objective, with a sales range and an EPS sentence, for
+                           # every year guided and the cutoff's and next; a later dividend and dated note of each kind; a later event and
+                           # distribution (OR 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max({int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}) + 1
+        acts = dict(prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", prev_fy_rec_margin=-50.0, prev_fy_sales_growth=-60.0, prev_fy_op_growth=-60.0,
+                    prev_fy_eps_growth=-60.0, tax_rate=0.99, tax_note="PLANTED", fcf_label="PLANTED", cf_b=999.0, fcf_b=999.0, net_debt_b=999.0,
+                    groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=y0, fy_actual={"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "shares_m": 1.0,
+                                                            "normalization_note": "PLANTED", **acts})
+        f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", dividend_annual=9.99, **copy.deepcopy(acts))
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
+            w[k] = {y: x for y in v0[k]}
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED",
+                                "sales_lfl_pct": [90.0, 95.0], "eps_words": "PLANTED", "eps_translation": "PLANTED"})
+        for k in ("sanofi", "ysl"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
+        for k in ("events", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </OR firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
