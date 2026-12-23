@@ -1334,6 +1334,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <TDG plant>
          # </TDG plant>
          # <PH plant>
+         "PH": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0, na_pct=-60.0,
+                    intl_pct=-60.0, segm=-50.0, segm_bp=-10000.0, ptm=-50.0, ptm_bp=-10000.0, orders_pct=-99.0, eps_q=0.01, eps_q_prior=9.99,
+                    diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
+                    cash_note="PLANTED", next_print="PLANTED",
+                    raw=dict(rev_m=4, rev_prior_m=10, na_m=4, na_prior_m=10, intl_m=4, intl_prior_m=10, sp_m=-2, sp_prior_m=5, pti_m=-2,
+                             pti_prior_m=5, eps_printed=0.01, eps_prior_printed=9.99, dil_sh_printed_m=1.0, split_factor=1)),
          # </PH plant>
          # <TT plant>
          # </TT plant>
@@ -1690,6 +1696,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <TDG guide plant>
                # </TDG guide plant>
                # <PH guide plant>
+               "PH": dict(quote="PLANTED", eps_guide_note="PLANTED", seg_guide_doc="PLANTED", seg_base_m={"na": 1.0},
+                          seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]}),
                # </PH guide plant>
                # <TT guide plant>
                # </TT guide plant>
@@ -8480,6 +8488,28 @@ try:
     # <TDG firewall block>
     # </TDG firewall block>
     # <PH firewall block>
+    if TICKER == "PH":     # absurd full-year actuals on the planted print and on a later Q4 print for the year after the latest one public,
+                           # a later vintage whose every text and figure the models quote is planted (kind and window start included), a
+                           # later guide in the builder's own fields for every guided year, and a later listing and event (PH 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "gaap_eps": 0.01, "revenue_usd_b": 0.01,
+                             "diluted_shares_m": 1.0, "sales_growth": -60.0, "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0,
+                             "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "normalization_note": "PLANTED"}
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 FY{(y0 + 1) % 100:02d}", fy=y0 + 1, q=4)
+        f["prints"].append(q4)
+        v.update(company="PLANTED", business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", why="PLANTED", kind="CYCLICAL",
+                 kind_text="PLANTED", fy_label="FY99", pe_window_start="2099-01-01", prev_fy_sales_growth=-60.0, prev_fy_op_margin=-50.0,
+                 prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                 fcf_label="PLANTED", fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED",
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0 + 1, y0 + 2}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], **GUIDE_PLANT})
+        f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </PH firewall block>
     # <TT firewall block>
     # </TT firewall block>
