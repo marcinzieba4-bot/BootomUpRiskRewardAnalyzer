@@ -6477,6 +6477,72 @@
     "first_seen": "2026-07-06",
     "approx": true,
     "note": "A waterproofing-admixture maker Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Geoservices",
+    "first_seen": "2010-04-23",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-090649, accepted 2010-04-23 06:55 ET"
+   },
+   {
+    "term": "PowerDrive Archer",
+    "first_seen": "2010-10-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-234061, accepted 2010-10-22 06:06 ET"
+   },
+   {
+    "term": "ThruBit",
+    "first_seen": "2012-01-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-017658, accepted 2012-01-20 06:15 ET"
+   },
+   {
+    "term": "IsoMetrix",
+    "first_seen": "2012-07-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-308062, accepted 2012-07-20 06:31 ET"
+   },
+   {
+    "term": "Saturn 3D",
+    "first_seen": "2012-10-19",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-427824, accepted 2012-10-19 06:10 ET"
+   },
+   {
+    "term": "OneSubsea",
+    "first_seen": "2013-01-18",
+    "approx": true,
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-13-016649, accepted 2013-01-18 07:05 ET; the search returned 100 of 150 hits, so an upper bound (approx)"
+   },
+   {
+    "term": "Broadband Sequence",
+    "first_seen": "2014-07-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-14-271624, accepted 2014-07-17 16:12 ET"
+   },
+   {
+    "term": "Quanta Geo",
+    "first_seen": "2015-07-17",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-15-254888, accepted 2015-07-16 16:35 ET"
+   },
+   {
+    "term": "DELFI",
+    "first_seen": "2017-10-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-17-314639, accepted 2017-10-20 07:03 ET"
+   },
+   {
+    "term": "Sensia",
+    "first_seen": "2019-04-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-19-109852, accepted 2019-04-18 07:12 ET"
+   },
+   {
+    "term": "Genvia",
+    "first_seen": "2021-01-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-21-014161, accepted 2021-01-22 07:57 ET"
+   },
+   {
+    "term": "Celsius Energy",
+    "first_seen": "2021-01-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-21-014161, accepted 2021-01-22 07:57 ET"
+   },
+   {
+    "term": "Capturi",
+    "first_seen": "2024-10-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-24-239201, accepted 2024-10-18 07:08 ET"
    }
   ]
  }
