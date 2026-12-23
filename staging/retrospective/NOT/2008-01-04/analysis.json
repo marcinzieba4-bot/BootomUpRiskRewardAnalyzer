@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOT",
+ "company": "Novartis AG",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 54.78,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our Pharmaceuticals Division faces increasing competition from lower-cost generic products.' (FY2006 20-F); 'Loss of market exclusivity and the introduction of a generic version of the same or a similar medicine typically results in a significant and sharp reduction in net sales for the relevant product' (FY2006 20-F)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our Pharmaceuticals Division faces increasing competition from lower-cost generic products.' (FY2006 20-F); 'Loss of market exclusivity and the introduction of a generic version of the same or a similar medicine typically results in a significant and sharp reduction in net sales for the relevant product' (FY2006 20-F). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.61x; +3% to EPP floor; model-vs-market gap -0.78; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 53.28,
+  "epp_gap_pct": 2.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 2.28,
+  "adj_gap": -0.78,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 21.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.0,
+    "pe": 18.5,
+    "price": 37,
+    "desc": "EPS -17.7%/yr (worst year FY99-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.34,
+    "pe": 20.5,
+    "price": 68,
+    "desc": "EPS +6.3%/yr (Q3 local-currency growth + margin + buyback); P/E at its 9.0-yr median"
+   },
+   "BULL": {
+    "eps": 3.54,
+    "pe": 23.6,
+    "price": 84,
+    "desc": "EPS +9.4%/yr (FY99-FY06 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.19,
+    "pe": 27.6,
+    "price": 116,
+    "desc": "EPS +19.0%/yr (best 2-yr run FY99-FY06); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -11.9,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 21.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "NVS (retrospective, 2008-01-04) ◉ BUY — Ratio B 0.61x (32.5% downside to Bear $37 / +53.3% upside to Bull $84) | Adj composite 1.50 vs market 2.28: gap -0.78 [OVERVALUED] | +3% above the EPP floor $53 (18x FY07E $2.96) | Conservative 2-yr case: +21.7% total (+10.9%/yr) | At 18.5x FY07E the 15% hurdle price $72 sits between the BASE and BULL cases; US sales -9.3% in Q3 2007, forward revenues +5% (no FY07 sales guide in numbers, Q3 2007 growth in local currencies); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NT1",
+   "published": "2002-03-18",
+   "filed": "2002-03-18 (EDGAR gives the date alone)",
+   "title": "Novartis FY2001 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000091205702010233/a2072042z20-f.htm",
+   "supports": "diluted average shares 1999-2000; the ADS split of 2000-05-11 and the ratio of one ADS to one share from 2001-05-07"
+  },
+  {
+   "id": "NT2",
+   "published": "2004-01-30",
+   "filed": "2004-01-30 12:17 ET, during the session",
+   "title": "Novartis FY2003 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746904002525/a2126544z20-f.htm",
+   "supports": "selected financial data in dollars: 1999; net sales by country 2001-2003; diluted average shares 2001"
+  },
+  {
+   "id": "NT3",
+   "published": "2005-01-28",
+   "filed": "2005-01-28 12:12 ET, during the session",
+   "title": "Novartis FY2004 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746905001778/a2150108z20-f.htm",
+   "supports": "selected financial data: 2000; diluted average shares 2002"
+  },
+  {
+   "id": "NT4",
+   "published": "2006-01-31",
+   "filed": "2006-01-30 16:08 ET, after the close",
+   "title": "Novartis FY2005 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746906001059/a2166684z20-f.htm",
+   "supports": "selected financial data: 2001; net sales by country 2003-2005; diluted average shares 2003"
+  },
+  {
+   "id": "NT5",
+   "published": "2007-01-31",
+   "filed": "2007-01-31 14:22 ET, during the session",
+   "title": "Novartis FY2006 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746907000510/a2175772z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT6",
+   "published": "2007-07-17",
+   "filed": "released 2007-07-17 (dateline 'Basel, July 17, 2007'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2007 results release (July 17, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465907054764/a07-19668_26k.htm",
+   "supports": "Q2 2007 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in local currencies, outlook"
+  },
+  {
+   "id": "NT7",
+   "published": "2007-10-18",
+   "filed": "released 2007-10-18 (dateline 'Basel, October 18, 2007'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2007 results release (October 18, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465907075945/a07-27110_16k.htm",
+   "supports": "Q3 2007 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in local currencies, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-04",
+   "title": "Yahoo Finance daily prices, NVS (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NVS/history",
+   "supports": "close $54.78 as traded on AS_OF, 52-week range, realized vol, beta, the 9.0-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
