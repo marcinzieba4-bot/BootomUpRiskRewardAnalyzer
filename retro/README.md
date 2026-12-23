@@ -70601,6 +70601,14 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a number guided only on a call or in the posted slides would be missed, though every
   release and every 8-K's text was read.
 
+<!-- XEL 2014-2017 part goes here -->
+
+<!-- XEL 2018-2021 part goes here -->
+
+<!-- XEL 2022-2026 part goes here -->
+
+<!-- end of XEL -->
+
 ## IBE (Iberdrola, S.A.): the ninety-third ticker, in staging, 2008-2009
 
 The IBE series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

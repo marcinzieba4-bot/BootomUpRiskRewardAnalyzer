@@ -4183,6 +4183,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (`cloud_reading`, quoted, text only), no "offshore"; nothing added to the anachronism list; RICH 165, FAIR 38, CHEAP 6 of 209 dates (RICH
   on every date from 2011-01-28); the signals at BEAR or XBULL move 44 classes each, no EPS guide 31, the 2008 NRG reading 25, GAAP for
   2009-2012 0 (6 tiers); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "XEL 2010-2013").
+<!-- XEL 2014-2017 notes go here -->
+<!-- XEL 2018-2021 notes go here -->
+<!-- XEL 2022-2026 notes go here -->
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2026-12-11),
   the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
   from the CNMV's register of Iberdrola's filings (NIF A-48010615): relevant-fact notices with their registration date and time (results

@@ -189,3 +189,11 @@ drawdown -14.8 -14.8
 3y (53 dates with one): 34 of 53 cleared, 51 beat SPY; range +37.3% to +74.3%
 1y range 2.6 35.6 excess 2y -20.3 23.3
 drawdown -16.2 -12.1
+
+<!-- XEL 2014-2017 findings go here -->
+
+<!-- XEL 2018-2021 findings go here -->
+
+<!-- XEL 2022-2026 findings go here -->
+
+<!-- XEL all years findings go here -->
