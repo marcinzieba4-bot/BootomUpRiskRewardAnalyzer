@@ -5185,7 +5185,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   other live themes until encoded. `eni_signal_model.py` is a 2026 analysis, never an input (retro/README.md, "ENI").
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
-  SHEL (in progress)
+  SHEL (Royal Dutch Shell plc, Class A ADR, NYSE: RDS.A on these dates; CIK 1306965, before 2005 Royal Dutch Petroleum, CIK 85486), the
+  hundred-and-thirty-eighth ticker, sits in `staging/retrospective/SHEL` (2008-01-04 to 2009-12-31, 105 dates, none refused). SHEL is the series
+  key only; models print `LISTED_SYMBOL`. Every per-share fact is on the ADR (two ordinary shares; one Royal Dutch New York share), and the 20-Fs'
+  New York price tables prove Yahoo's closes on both sides of the unification. The CVX machinery (`build_shel.py`, `shel_engine.py.tmpl`,
+  `retro/generators/shel/`). EPS is diluted from continuing operations: US GAAP 1999-2003, IFRS from 2004; 1999 and 2000 are 60% of the Group's
+  dollars over Royal Dutch's shares; 1998 is excluded, so history and window start in 1999. Current-cost-of-supplies EPS and identified items are
+  shown only. No numeric guide: the last full year's EPS stands and BASE takes the quarter's revenue growth. Dividend: the latest declaration x 4.
+  DURABLE (the 20-Fs' wording), no live theme. CHEAP and BUY on all 105 dates, resting on the long window: five years of prices, or IFRS years
+  only, would move 39-40 classes. Three later names in the anachronism list. For 2010-2013 see the end of the README section "SHEL".
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in

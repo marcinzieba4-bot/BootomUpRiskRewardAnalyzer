@@ -4576,6 +4576,24 @@
     "note": "a P&G product name (Pampers) (PG 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 80424 (from 2001): the filing 0000080424-10-000028; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Prelude FLNG",
+    "first_seen": "2010-03-16",
+    "approx": true,
+    "note": "Shell's floating gas liquefaction project off Australia; the gas discovery itself, Prelude, is in filings of 2009 (SHEL 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 20-F 0000950123-10-024947; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Appomattox",
+    "first_seen": "2010-09-29",
+    "approx": true,
+    "note": "a Shell deep-water field in the Gulf of Mexico (SHEL 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001309014-10-000612; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "LNG Canada",
+    "first_seen": "2012-07-26",
+    "approx": true,
+    "note": "a Shell-led gas liquefaction project (SHEL 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001193125-12-315782; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
     "term": "ProGlide",
     "first_seen": "2010-08-03",
     "approx": true,
