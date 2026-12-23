@@ -5,11 +5,13 @@ after it changes (a fact that changes nothing there is 'inert').
 
     python3 retro/generators/vlo/controls_vlo.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part 1/4]
     python3 retro/generators/vlo/controls_vlo.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --quick     # 2010-2013
+    python3 retro/generators/vlo/controls_vlo.py --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31 --quick     # 2014-2017
 
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its throughput by 10 thousand barrels a day; each Q4
 print's full-year EPS by $0.10 and an earlier year it restates by $0.10; the figure a 10-Q changed by $100M; each vintage's latest and
 earliest EPS by $0.01; the words of each interim update and company matter are replaced; each dividend is set to $0.99 a quarter.
 From 2010: the words on the excluded year and the business line after the distribution of the retail business are replaced too.
+From 2014: a vintage's words on climate rules, which count from its publication or ENERGY_TRANSITION's live date, whichever is later, and its business line.
 --part K/N runs every Nth control only; --quick rebuilds each control up to the first weekly date on or after its publication only: every
 earlier date is still checked, only the count of later dates that change is left out."""
 import argparse
@@ -83,6 +85,12 @@ for i, v in enumerate(facts0["history_vintages"]):
         for y in (max(v["eps_normalized"]), min(v["eps_normalized"])):
             cs.append((f"{v['fy_label']} vintage, its {y} EPS +$0.01", v["published"], lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update(
                 {y: round(f["history_vintages"][i]["eps_normalized"][y] + 0.01, 2)})))
+        if v.get("transition_quote"):
+            live = B.retro_tool.load_taxonomy()["themes"]["ENERGY_TRANSITION"]["live_from"]
+            cs.append((f"{v['fy_label']} vintage, its words on climate rules replaced", max(v["published"], live), lambda f, i=i: f["history_vintages"][i].update(
+                transition_quote="CONTROL")))
+        if v.get("why_theme_tail"):
+            cs.append((f"{v['fy_label']} vintage, its business line replaced", v["published"], lambda f, i=i: f["history_vintages"][i].update(business_line="CONTROL")))
 
 
 def raise_restated(p):
