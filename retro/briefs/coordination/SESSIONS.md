@@ -19,3 +19,7 @@
 - 2026-12-23, DSV: its own filed reports come as scans from the Danish business register (regnskaber.virk.dk). The list came from one query to
   distribution.virk.dk, whose robots.txt (read afterwards, says the session) disallows robots; official terms not verified. Allowed: the named reports,
   slowly; no further query to that host in any range. Tell the owner; drop the source if the owner objects.
+- 2026-12-23, GEV: by method r2 every date is refused (2021-2023 losses; FY2024 $5.58 and FY2025 $17.69 fail the mirror test). The session finishes the gate
+  only. OPEN, for the owner: an exception for FY2024 as anchor (about 100 dates from 2025-01-24 on), as for VRTX 2011. No outcome may be looked at before.
+- 2026-12-23, UBER: about 46 dates (2026-02-06 to 2026-12-18) on FY2025's $4.73, which passes the mirror test narrowly on the release's amounts ($5,011M
+  against $5,042M). The other reading ($620M more, amount only in the 10-K) would refuse nearly all: a switch, disclosed. Told to the owner.
