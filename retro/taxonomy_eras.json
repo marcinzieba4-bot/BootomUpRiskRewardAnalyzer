@@ -1105,6 +1105,42 @@
     "note": "A midstream company Phillips 66 bought; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
    },
    {
+    "term": "PlantBottle",
+    "first_seen": "2010-02-26",
+    "approx": true,
+    "note": "Coca-Cola's plant-based packaging; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Coca-Cola Freestyle",
+    "first_seen": "2010-02-26",
+    "approx": true,
+    "note": "Coca-Cola's fountain dispenser; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Coca-Cola Refreshments",
+    "first_seen": "2010-03-03",
+    "approx": true,
+    "note": "The bottler The Coca-Cola Company formed from Coca-Cola Enterprises' North American business; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Keurig Green Mountain",
+    "first_seen": "2014-03-10",
+    "approx": true,
+    "note": "A company The Coca-Cola Company took a stake in; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Topo Chico",
+    "first_seen": "2017-10-25",
+    "approx": true,
+    "note": "A sparkling water brand Coca-Cola bought; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
+    "term": "Costa Limited",
+    "first_seen": "2018-08-31",
+    "approx": true,
+    "note": "A coffee company Coca-Cola bought; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
+   },
+   {
     "term": "EPIC NGL",
     "first_seen": "2025-01-07",
     "approx": true,
