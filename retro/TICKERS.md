@@ -5592,7 +5592,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   A later range adds a generator file the same way, lets the builder take FY2013 as a gap once FY2014 joins, and tests each year and guide for dividend equivalents.
 <!-- TDG notes end -->
 <!-- PH notes start -->
-  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2013-12-31, 314 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
+  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2017-12-29, 523 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
   `retro/generators/ph/gen_ph.py`, builder `retro/build_ph.py`, engine `retro/templates/ph_engine.py.tmpl`. Fiscal year to 30 June, the company's labels. The
   3-for-2 split of 2007-10-02 is converted in the generator (dates before it are refused). EPS from continuing operations at GAAP, but FY2008 the company's
   $5.61 without the litigation reserve; current-year EPS from the guide midpoint in every release. Sales and margins are guided by segment only and not
@@ -5602,6 +5602,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASE uses them with a guided margin step. The FY2014 EPS guide includes a joint-venture gain until 2013-10-18, when the slides first exclude it ($6.40).
   Climate & Industrial Controls joins the industrial lines from the 8-K of 2013-08-05; the signals take the new line names from the Q1 FY14 print.
   A release accepted during a Friday session dates its own week. CLOUD is out of scope on the 10-Ks' words.
+  2014-2017 (`gen_ph_2014.py`, README "PH 2014-2017"): EPS is the company's adjusted figure wherever published: guides from 2014-01-22, history from the
+  Q4 FY14 release (2014-08-06), which also first restates FY2013 ($6.33). The guided margin step starts from the last year's margin on the same adjusted
+  basis. FY2015 growth ranges are measured on FY2014 sales without the joint venture. Clarcor enters with the Q3 FY17 guide (2017-04-27). Three guidance
+  slides are pictures, read by eye (`IMAGE` in the generator). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope on the 10-Ks' words
+  (`THEME_NOTES` in the builder; later themes need a reading first).
 <!-- PH notes end -->
 <!-- TT notes start -->
   TT (Ingersoll-Rand, NYSE: IR; TT is the series key, never printed as the listing), the hundred-and-fifty-sixth ticker, sits in `staging/retrospective/TT` (2008-01-04 to 2009-12-31, 105 dates,

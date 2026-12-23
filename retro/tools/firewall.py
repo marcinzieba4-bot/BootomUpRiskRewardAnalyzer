@@ -1731,7 +1731,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "PH": dict(quote="PLANTED", eps_guide_note="PLANTED", seg_guide_doc="PLANTED", seg_base_m={"na": 1.0},
                           seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]},
                           total_sales_guide=[-99.0, -98.0], total_margin_guide=[-99.0, -98.0], seg_names={"na": "PLANTED"},   # PH 2010-2013
-                          eps_guide_published=[0.01, 0.02]),
+                          eps_guide_published=[0.01, 0.02], total_note="PLANTED", total_sales_base_b=0.01),   # PH 2014-2017
                # </PH guide plant>
                # <TT guide plant>
                "TT": dict(also_sources=[], quotes=["PLANTED"], also_quotes={}, eps_note="PLANTED", fy_growth=[-50, -40], fy_growth_note="PLANTED",
@@ -8773,7 +8773,8 @@ try:
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "gaap_eps": 0.01, "revenue_usd_b": 0.01,
                              "diluted_shares_m": 1.0, "sales_growth": -60.0, "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0,
-                             "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "normalization_note": "PLANTED"}
+                             "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "normalization_note": "PLANTED",
+                             "eps_restated": {str(y0): 0.02}}   # PH 2014-2017: an earlier year restated by a later release
         q4 = copy.deepcopy(last)
         q4.update(quarter=f"Q4 FY{(y0 + 1) % 100:02d}", fy=y0 + 1, q=4)
         f["prints"].append(q4)
@@ -8782,6 +8783,7 @@ try:
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
                  fcf_label="PLANTED", fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED", cloud_note="PLANTED",
+                 ecommerce_note="PLANTED", streaming_note="PLANTED", transition_note="PLANTED",   # PH 2014-2017
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0 + 1, y0 + 2}):
