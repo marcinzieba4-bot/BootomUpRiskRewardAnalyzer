@@ -40,12 +40,12 @@ The same classes, split by price phase (2-year medians):
   dates before, at 22.8-25.8x with the price 20-36% above the EPP floor, lost a median 6.0%, and none cleared the hurdle. Those
   earlier dates count mostly as hits because SPY fell more. Test on other tickers whether CHEAP far above the floor deserves the same name.
 - **The ranking inside 2008 was right, the level was not.** Before October 2008, CHEAP did better than FAIR and FAIR about as well as RICH, but all three lost money.
-- **RICH at the trough of earnings was wrong every time.** All 14 RICH dates from September 2009 cleared the hurdle and beat SPY. The class turned when fiscal
+- **RICH at the trough of earnings was wrong every time.** All 14 RICH dates from September 2009 cleared the hurdle and beat SPY. Twelve of them came after fiscal
   2009's $2.47 replaced $2.89, which raised the P/E and set the BEAR rate at -14.5% together. For a company without a guide, the rollover rule reads a
   one-year earnings dip twice. Test this on other tickers without EPS guides.
 - **Weak quarters did not mark weak returns.** The proxy composite was lowest (1.15) on the Q2 FY09 print, and every CHEAP date of 2009 H1 met its call.
 - **The July 2008 warning reset the price, not the earnings anchor.** The class moved from RICH (2008-07-18) to CHEAP (2008-07-25) on the fall alone, and that did not
-  pay: the CHEAP dates of August 2008 all missed.
+  pay: three of the four CHEAP dates of August 2008 missed.
 
 ## Not concluded
 
