@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $50.54 | Halliburton Company, Q3 2013 results | 2.20 | -0.41 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.2% | -45.8pp | -18.2% | ✓ |
 | 2013-12-27 | $51.08 | Halliburton Company, Q3 2013 results | 2.20 | -0.43 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.5% | -44.8pp | -19.2% | ✓ |
 | 2013-12-31 | $50.75 | Halliburton Company, Q3 2013 results | 2.20 | -0.42 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.1% | -45.9pp | -18.8% | ✓ |
+| 2014-01-10 | $50.52 | Halliburton Company, Q3 2013 results | 2.20 | -0.41 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.1% | -41.7pp | -18.7% | ✓ |
+| 2014-01-17 | $50.66 | Halliburton Company, Q3 2013 results | 2.20 | -0.42 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.4% | -43.1pp | -19.2% | ✓ |
+| 2014-01-22 | $50.54 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.40 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -37.6% | -45.3pp | -19.4% | ✓ |
+| 2014-01-31 | $49.01 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.33 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -32.4% | -45.6pp | -17.3% | ✓ |
+| 2014-02-07 | $51.97 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.48 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -37.1% | -46.2pp | -22.4% | ✓ |
+| 2014-02-14 | $53.57 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.56 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -43.1% | -48.9pp | -25.2% | ✓ |
+| 2014-02-21 | $55.30 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.64 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -40.8% | -49.6pp | -28.0% | ✓ |
+| 2014-02-28 | $57.00 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.71 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.1% | -49.1pp | -30.5% | ✓ |
+| 2014-03-07 | $56.20 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.68 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.8% | -44.6pp | -29.8% | ✓ |
+| 2014-03-14 | $55.19 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.64 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -33.2% | -47.2pp | -28.8% | ✓ |
+| 2014-03-21 | $58.06 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.76 | 3.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.0% | -49.3pp | -32.5% | ✓ |
+| 2014-03-28 | $59.46 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.80 | 3.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.7% | -52.7pp | -34.3% | ✓ |
+| 2014-04-04 | $59.31 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.80 | 3.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.3% | -55.4pp | -34.4% | ✓ |
+| 2014-04-11 | $57.61 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.74 | 3.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -50.0pp | -32.8% | ✓ |
+| 2014-04-17 | $60.90 | Halliburton Company, Q4 and full-year 2013 results | 2.20 | -0.85 | 4.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.9% | -50.8pp | -36.7% | ✓ |
+| 2014-04-23 | $64.72 | Halliburton Company, Q1 2014 results | 2.00 | -1.26 | 7.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.8% | -50.7pp | -40.6% | ✓ |
+| 2014-05-02 | $63.86 | Halliburton Company, Q1 2014 results | 2.00 | -1.23 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.0% | -47.0pp | -40.1% | ✓ |
+| 2014-05-09 | $63.50 | Halliburton Company, Q1 2014 results | 2.00 | -1.22 | 5.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.9% | -50.8pp | -40.0% | ✓ |
+| 2014-05-16 | $62.85 | Halliburton Company, Q1 2014 results | 2.00 | -1.10 | 5.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.9% | -48.2pp | -39.6% | ✓ |
+| 2014-05-23 | $64.01 | Halliburton Company, Q1 2014 results | 2.00 | -1.23 | 6.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.1% | -45.2pp | -40.9% | ✓ |
+| 2014-05-30 | $64.64 | Halliburton Company, Q1 2014 results | 2.00 | -1.24 | 6.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.7% | -45.1pp | -41.5% | ✓ |
+| 2014-06-06 | $66.98 | Halliburton Company, Q1 2014 results | 2.00 | -1.29 | 9.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.9% | -43.3pp | -43.6% | ✓ |
+| 2014-06-13 | $67.58 | Halliburton Company, Q1 2014 results | 2.00 | -1.30 | 11.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.4% | -44.0pp | -44.1% | ✓ |
+| 2014-06-20 | $70.24 | Halliburton Company, Q1 2014 results | 2.00 | -1.36 | 22.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -46.0pp | -46.3% | ✓ |
+| 2014-06-27 | $70.47 | Halliburton Company, Q1 2014 results | 2.00 | -1.36 | 25.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.6% | -44.8pp | -46.5% | ✓ |
+| 2014-07-03 | $70.97 | Halliburton Company, Q1 2014 results | 2.00 | -1.37 | 31.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.8% | -44.0pp | -46.8% | ✓ |
+| 2014-07-11 | $68.99 | Halliburton Company, Q1 2014 results | 2.00 | -1.33 | 15.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.5% | -46.3pp | -45.2% | ✓ |
+| 2014-07-18 | $70.93 | Halliburton Company, Q1 2014 results | 2.00 | -1.36 | 30.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.7% | -47.4pp | -46.6% | ✓ |
+| 2014-07-22 | $73.29 | Halliburton Company, Q2 2014 results | 2.00 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.3% | -52.1pp | -48.2% | ✓ |
+| 2014-08-01 | $68.72 | Halliburton Company, Q2 2014 results | 2.00 | -1.31 | 14.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.4% | -53.5pp | -44.7% | ✓ |
+| 2014-08-08 | $68.31 | Halliburton Company, Q2 2014 results | 2.00 | -1.30 | 13.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.1% | -50.3pp | -44.3% | ✓ |
+| 2014-08-15 | $68.42 | Halliburton Company, Q2 2014 results | 2.00 | -1.30 | 13.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -49.2pp | -44.4% | ✓ |
+| 2014-08-22 | $67.47 | Halliburton Company, Q2 2014 results | 2.00 | -1.28 | 10.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.1% | -45.0pp | -43.4% | ✓ |
+| 2014-08-29 | $67.61 | Halliburton Company, Q2 2014 results | 2.00 | -1.28 | 11.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.0% | -44.9pp | -43.2% | ✓ |
+| 2014-09-05 | $67.45 | Halliburton Company, Q2 2014 results | 2.00 | -1.28 | 10.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.6% | -46.4pp | -43.0% | ✓ |
+| 2014-09-12 | $65.86 | Halliburton Company, Q2 2014 results | 2.00 | -1.24 | 8.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.4% | -46.3pp | -41.4% | ✓ |
+| 2014-09-19 | $66.51 | Halliburton Company, Q2 2014 results | 2.00 | -1.25 | 9.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.8% | -46.4pp | -41.9% | ✓ |
+| 2014-09-26 | $65.88 | Halliburton Company, Q2 2014 results | 2.00 | -1.24 | 8.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.0% | -47.6pp | -41.2% | ✓ |
+| 2014-10-03 | $61.86 | Halliburton Company, Q2 2014 results | 2.00 | -1.04 | 4.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.1% | -39.2pp | -37.1% | ✓ |
+| 2014-10-10 | $54.29 | Halliburton Company, Q2 2014 results | 2.00 | -0.74 | 2.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -10.3% | -28.2pp | -28.1% | ✓ |
+| 2014-10-17 | $52.60 | Halliburton Company, Q2 2014 results | 2.00 | -0.68 | 2.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -9.2% | -26.4pp | -25.5% | ✓ |
+| 2014-10-22 | $54.43 | Halliburton Company, Q3 2014 results | 2.55 | -0.12 | 2.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -8.4% | -23.9pp | -27.7% | ✓ |
+| 2014-10-31 | $55.14 | Halliburton Company, Q3 2014 results | 2.55 | -0.16 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -12.9% | -22.5pp | -28.3% | ✓ |
+| 2014-11-07 | $53.86 | Halliburton Company, Q3 2014 results | 2.55 | -0.09 | 2.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -9.2% | -18.3pp | -26.3% | ✓ |
+| 2014-11-14 | $55.08 | Halliburton Company, Q3 2014 results | 2.55 | -0.16 | 2.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -10.0% | -20.2pp | -27.5% | ✓ |
+| 2014-11-21 | $50.63 | Halliburton Company, Q3 2014 results | 2.55 | +0.08 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.8% | -8.9pp | -20.7% | ✓ |
+| 2014-11-28 | $42.20 | Halliburton Company, Q3 2014 results | 2.55 | +0.71 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +19.1% | +8.5pp | -4.5% | ✓ |
+| 2014-12-05 | $40.37 | Halliburton Company, Q3 2014 results | 2.55 | +0.81 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +37.1% | +26.7pp | +0.5% | ✓ |
+| 2014-12-12 | $37.93 | Halliburton Company, Q3 2014 results | 2.55 | +0.91 | 0.91x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +47.5% | +30.6pp | +7.8% | ✓ |
+| 2014-12-19 | $40.49 | Halliburton Company, Q3 2014 results | 2.55 | +0.80 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +36.2% | +22.8pp | +1.9% | ✓ |
+| 2014-12-26 | $39.73 | Halliburton Company, Q3 2014 results | 2.55 | +0.83 | 1.01x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +41.7% | +29.2pp | +4.7% | ✓ |
+| 2015-01-02 | $39.49 | Halliburton Company, Q3 2014 results | 2.55 | +0.84 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +40.6% | +27.6pp | +6.1% | ✓ |
+| 2015-01-09 | $39.80 | Halliburton Company, Q3 2014 results | 2.55 | +0.83 | 1.02x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +44.5% | +29.3pp | +6.4% | ✓ |
+| 2015-01-16 | $39.13 | Halliburton Company, Q3 2014 results | 2.55 | +0.86 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +43.1% | +26.1pp | +9.3% | ✓ |
+| 2015-01-21 | $40.69 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.73 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.3% | +26.3pp | +6.0% | ✓ |
+| 2015-01-30 | $39.99 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.95 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +26.4pp | +9.5% | ✓ |
+| 2015-02-06 | $43.36 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.67 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.7% | +17.1pp | +2.1% | ✓ |
+| 2015-02-13 | $44.19 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.65 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +30.7% | +15.6pp | +1.3% | ✓ |
+| 2015-02-20 | $43.36 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.67 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.2% | +11.8pp | +4.2% | ✓ |
+| 2015-02-27 | $42.94 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.68 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.7% | +11.0pp | +6.1% | ✓ |
+| 2015-03-06 | $42.38 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.70 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.3% | +11.6pp | +8.5% | ✓ |
+| 2015-03-13 | $40.18 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.94 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.2% | +10.4pp | +15.2% | ✓ |
+| 2015-03-20 | $42.82 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.69 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.6% | +4.9pp | +8.8% | ✓ |
+| 2015-03-27 | $43.26 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.68 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.8% | -4.1pp | +8.3% | ✗ |
+| 2015-04-02 | $43.96 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.66 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.2% | -3.3pp | +7.1% | ✗ |
+| 2015-04-10 | $46.26 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.61 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.1% | -5.1pp | +2.4% | ✗ |
+| 2015-04-17 | $46.89 | Halliburton Company, Q4 and full-year 2014 results | 2.20 | +0.59 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.2% | -9.8pp | +1.5% | ✗ |
+| 2015-04-22 | $47.11 | Halliburton Company, Q1 2015 results | 2.00 | -0.10 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.0% | -12.6pp | +1.3% | ✓ |
+| 2015-05-01 | $49.11 | Halliburton Company, Q1 2015 results | 2.00 | -0.19 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.9% | -21.3pp | -2.6% | ✗ |
+| 2015-05-08 | $48.11 | Halliburton Company, Q1 2015 results | 2.00 | -0.14 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.7% | -20.2pp | -0.3% | ✗ |
+| 2015-05-15 | $46.70 | Halliburton Company, Q1 2015 results | 2.00 | -0.07 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.7% | -14.6pp | +2.9% | ✓ |
+| 2015-05-22 | $45.91 | Halliburton Company, Q1 2015 results | 2.00 | -0.04 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.8% | -10.8pp | +5.0% | ✓ |
+| 2015-05-29 | $45.40 | Halliburton Company, Q1 2015 results | 2.00 | -0.03 | 1.22x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.0% | -14.7pp | +6.4% | ✓ |
+| 2015-06-05 | $45.73 | Halliburton Company, Q1 2015 results | 2.00 | -0.04 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.3% | -18.3pp | +5.7% | ✗ |
+| 2015-06-12 | $45.48 | Halliburton Company, Q1 2015 results | 2.00 | -0.03 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +1.9% | -18.2pp | +6.2% | ✗ |
+| 2015-06-19 | $43.85 | Halliburton Company, Q1 2015 results | 2.00 | +0.04 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +3.6% | -16.8pp | +10.2% | ✗ |
+| 2015-06-26 | $43.12 | Halliburton Company, Q1 2015 results | 2.00 | +0.07 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +0.0% | -20.2pp | +12.0% | ✗ |
+| 2015-07-02 | $41.91 | Halliburton Company, Q1 2015 results | 2.00 | +0.12 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.3% | -15.6pp | +15.2% | ✗ |
+| 2015-07-10 | $41.33 | Halliburton Company, Q1 2015 results | 2.00 | +0.15 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.9% | -15.3pp | +16.7% | ✗ |
+| 2015-07-17 | $39.99 | Halliburton Company, Q1 2015 results | 2.00 | +0.41 | 0.89x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.9% | -5.9pp | +20.5% | ✗ |
+| 2015-07-21 | $41.86 | Halliburton Company, Q2 2015 results | 1.65 | -0.51 | 0.99x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +9.5% | -11.4pp | +15.1% | ✓ |
+| 2015-07-31 | $41.79 | Halliburton Company, Q2 2015 results | 1.65 | -0.51 | 0.99x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +6.2% | -15.4pp | +15.4% | ✓ |
+| 2015-08-07 | $39.76 | Halliburton Company, Q2 2015 results | 1.65 | -0.26 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.9% | -15.7pp | +21.2% | ✗ |
+| 2015-08-14 | $41.99 | Halliburton Company, Q2 2015 results | 1.65 | -0.51 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -1.5% | -23.5pp | +14.6% | ✓ |
+| 2015-08-21 | $35.69 | Halliburton Company, Q2 2015 results | 1.65 | -0.15 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.6% | -14.8pp | +34.4% | ✗ |
+| 2015-08-28 | $38.59 | Halliburton Company, Q2 2015 results | 1.65 | -0.23 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.2% | -23.0pp | +24.0% | ✗ |
+| 2015-09-04 | $36.85 | Halliburton Company, Q2 2015 results | 1.65 | -0.18 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.5% | -23.9pp | +29.7% | ✗ |
+| 2015-09-11 | $37.20 | Halliburton Company, Q2 2015 results | 1.65 | -0.19 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.1% | -18.2pp | +28.3% | ✗ |
+| 2015-09-18 | $37.38 | Halliburton Company, Q2 2015 results | 1.65 | -0.20 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.9% | -14.6pp | +27.7% | ✗ |
+| 2015-09-25 | $36.70 | Halliburton Company, Q2 2015 results | 1.65 | -0.18 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.7% | -8.2pp | +30.2% | ✗ |
+| 2015-10-02 | $36.80 | Halliburton Company, Q2 2015 results | 1.65 | -0.19 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.6% | -6.5pp | +30.0% | ✗ |
+| 2015-10-09 | $39.65 | Halliburton Company, Q2 2015 results | 1.65 | -0.27 | 0.87x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.9% | -13.8pp | +20.6% | ✗ |
+| 2015-10-16 | $37.81 | Halliburton Company, Q2 2015 results | 1.65 | -0.22 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.8% | -8.3pp | +26.4% | ✗ |
+| 2015-10-20 | $37.68 | Halliburton Company, Q3 2015 results | 1.45 | -0.48 | 0.77x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +18.8% | -12.3pp | +26.6% | ✓ |
+| 2015-10-30 | $38.38 | Halliburton Company, Q3 2015 results | 1.45 | -0.49 | 0.81x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +15.6% | -12.3pp | +24.0% | ✓ |
+| 2015-11-06 | $39.35 | Halliburton Company, Q3 2015 results | 1.45 | -0.52 | 0.86x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +18.2% | -9.4pp | +20.8% | ✓ |
+| 2015-11-13 | $37.39 | Halliburton Company, Q3 2015 results | 1.45 | -0.47 | 0.76x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +22.1% | -10.0pp | +26.9% | ✓ |
+| 2015-11-20 | $38.00 | Halliburton Company, Q3 2015 results | 1.45 | -0.48 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +13.2% | -14.6pp | +24.5% | ✓ |
+| 2015-11-27 | $39.13 | Halliburton Company, Q3 2015 results | 1.45 | -0.51 | 0.84x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +8.6% | -19.9pp | +20.6% | ✓ |
+| 2015-12-04 | $37.90 | Halliburton Company, Q3 2015 results | 1.45 | -0.48 | 0.78x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +19.1% | -11.3pp | +24.0% | ✓ |
+| 2015-12-11 | $36.96 | Halliburton Company, Q3 2015 results | 1.45 | -0.46 | 0.74x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +26.1% | -10.4pp | +26.6% | ✓ |
+| 2015-12-18 | $33.44 | Halliburton Company, Q3 2015 results | 1.45 | -0.38 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +40.3% | +1.6pp | +39.4% | ✓ |
+| 2015-12-24 | $35.15 | Halliburton Company, Q3 2015 results | 1.45 | -0.42 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +40.7% | +6.1pp | +32.2% | ✓ |
+| 2015-12-31 | $34.04 | Halliburton Company, Q3 2015 results | 1.45 | -0.39 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +47.8% | +12.3pp | +36.3% | ✓ |
+| 2016-01-08 | $32.46 | Halliburton Company, Q3 2015 results | 1.45 | -0.35 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +65.5% | +17.9pp | +42.7% | ✓ |
+| 2016-01-15 | $30.85 | Halliburton Company, Q3 2015 results | 1.45 | -0.31 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.9% | +24.0pp | +49.9% | ✓ |
+| 2016-01-22 | $30.19 | Halliburton Company, Q3 2015 results | 1.45 | -0.29 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.6% | +38.3pp | +53.2% | ✓ |
+| 2016-01-27 | $29.06 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -1.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +96.3% | +39.0pp | +58.9% | ✗ |
+| 2016-02-05 | $31.35 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.2% | +18.8pp | +47.2% | ✗ |
+| 2016-02-12 | $29.11 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -1.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +69.6% | +22.4pp | +58.0% | ✗ |
+| 2016-02-19 | $31.37 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.0% | +8.9pp | +46.1% | ✗ |
+| 2016-02-26 | $32.81 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.4% | +4.2pp | +39.5% | ✗ |
+| 2016-03-04 | $34.88 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.6% | -3.3pp | +30.8% | ✗ |
+| 2016-03-11 | $36.12 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.1% | -8.1pp | +25.9% | ✗ |
+| 2016-03-18 | $36.30 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.4% | -8.3pp | +25.1% | ✓ |
+| 2016-03-24 | $35.22 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.9% | +4.3pp | +28.7% | ✗ |
+| 2016-04-01 | $35.09 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.9% | +6.2pp | +29.0% | ✗ |
+| 2016-04-08 | $37.33 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.8% | -1.8pp | +21.1% | ✓ |
+| 2016-04-15 | $38.27 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | +4.3pp | +18.2% | ✗ |
+| 2016-04-22 | $40.84 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.8% | -1.3pp | +10.9% | ✓ |
+| 2016-04-29 | $41.31 | Halliburton Company, Q4 and full-year 2015 results | 1.45 | -2.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.4% | -2.4pp | +9.9% | ✓ |
+| 2016-05-04 | $39.86 | Halliburton Company, Q1 2016 results | 1.45 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.5% | +0.2pp | +14.3% | ✗ |
+| 2016-05-13 | $39.06 | Halliburton Company, Q1 2016 results | 1.45 | -2.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.5% | -0.3pp | +17.0% | ✗ |
+| 2016-05-20 | $40.91 | Halliburton Company, Q1 2016 results | 1.45 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.3% | -0.3pp | +12.0% | ✗ |
+| 2016-05-27 | $42.58 | Halliburton Company, Q1 2016 results | 1.45 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.8% | -13.1pp | +7.9% | ✓ |
+| 2016-06-03 | $42.85 | Halliburton Company, Q1 2016 results | 1.45 | -2.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -17.1pp | +7.4% | ✓ |
+| 2016-06-10 | $44.38 | Halliburton Company, Q1 2016 results | 1.45 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.6% | -25.3pp | +3.8% | ✓ |
+| 2016-06-17 | $44.11 | Halliburton Company, Q1 2016 results | 1.45 | -2.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.9% | -29.9pp | +4.6% | ✓ |
+| 2016-06-24 | $43.92 | Halliburton Company, Q1 2016 results | 1.45 | -2.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.5% | -31.4pp | +5.2% | ✓ |
+| 2016-07-01 | $45.56 | Halliburton Company, Q1 2016 results | 1.45 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.1% | -31.7pp | +1.6% | ✓ |
+| 2016-07-08 | $45.03 | Halliburton Company, Q1 2016 results | 1.45 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -31.0pp | +2.8% | ✓ |
+| 2016-07-15 | $45.46 | Halliburton Company, Q1 2016 results | 1.45 | -2.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.9% | -31.0pp | +2.0% | ✓ |
+| 2016-07-21 | $43.54 | Halliburton Company, Q2 2016 results | 1.15 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.1% | -26.6pp | +6.5% | ✓ |
+| 2016-07-29 | $43.66 | Halliburton Company, Q2 2016 results | 1.15 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -35.0pp | +6.1% | ✓ |
+| 2016-08-05 | $43.71 | Halliburton Company, Q2 2016 results | 1.15 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.5% | -34.9pp | +6.0% | ✓ |
+| 2016-08-12 | $43.84 | Halliburton Company, Q2 2016 results | 1.15 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -35.0pp | +5.7% | ✓ |
+| 2016-08-19 | $46.85 | Halliburton Company, Q2 2016 results | 1.15 | -2.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.6% | -46.4pp | -1.1% | ✓ |
+| 2016-08-26 | $44.56 | Halliburton Company, Q2 2016 results | 1.15 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.2% | -41.9pp | +4.1% | ✓ |
+| 2016-09-02 | $43.32 | Halliburton Company, Q2 2016 results | 1.15 | -2.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.0% | -42.3pp | +7.2% | ✓ |
+| 2016-09-09 | $41.95 | Halliburton Company, Q2 2016 results | 1.15 | -2.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.8% | -48.2pp | +10.5% | ✓ |
+| 2016-09-16 | $41.04 | Halliburton Company, Q2 2016 results | 1.15 | -2.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.4% | -42.7pp | +12.8% | ✓ |
+| 2016-09-23 | $41.84 | Halliburton Company, Q2 2016 results | 1.15 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.7% | -39.0pp | +10.5% | ✓ |
+| 2016-09-30 | $44.88 | Halliburton Company, Q2 2016 results | 1.15 | -2.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.5% | -45.4pp | +2.8% | ✓ |
+| 2016-10-07 | $46.26 | Halliburton Company, Q2 2016 results | 1.15 | -2.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.1% | -44.5pp | -0.4% | ✓ |
+| 2016-10-14 | $46.97 | Halliburton Company, Q2 2016 results | 1.15 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.6% | -46.7pp | -2.1% | ✓ |
+| 2016-10-20 | $48.75 | Halliburton Company, Q3 2016 results | 1.45 | -2.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.0% | -53.8pp | -5.9% | ✓ |
+| 2016-10-28 | $46.58 | Halliburton Company, Q3 2016 results | 1.45 | -2.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.5% | -50.9pp | -1.8% | ✓ |
+| 2016-11-04 | $46.38 | Halliburton Company, Q3 2016 results | 1.45 | -2.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.6% | -56.7pp | -1.7% | ✓ |
+| 2016-11-11 | $48.01 | Halliburton Company, Q3 2016 results | 1.45 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.1% | -57.0pp | -5.4% | ✓ |
+| 2016-11-18 | $49.31 | Halliburton Company, Q3 2016 results | 1.45 | -2.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.3% | -61.0pp | -8.3% | ✓ |
+| 2016-11-25 | $49.51 | Halliburton Company, Q3 2016 results | 1.45 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.1% | -58.3pp | -9.0% | ✓ |
+| 2016-12-02 | $54.17 | Halliburton Company, Q3 2016 results | 1.45 | -2.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.3% | -69.3pp | -17.2% | ✓ |
+| 2016-12-09 | $54.20 | Halliburton Company, Q3 2016 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.6% | -63.3pp | -17.6% | ✓ |
+| 2016-12-16 | $53.99 | Halliburton Company, Q3 2016 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.6% | -63.1pp | -17.8% | ✓ |
+| 2016-12-23 | $54.84 | Halliburton Company, Q3 2016 results | 1.45 | -2.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.2% | -61.3pp | -19.8% | ✓ |
+| 2016-12-30 | $54.09 | Halliburton Company, Q3 2016 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.4% | -63.7pp | -19.4% | ✓ |
+| 2017-01-06 | $56.66 | Halliburton Company, Q3 2016 results | 1.45 | -2.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.3% | -62.7pp | -23.7% | ✓ |
+| 2017-01-13 | $54.54 | Halliburton Company, Q3 2016 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.1% | -59.5pp | -21.6% | ✓ |
+| 2017-01-20 | $56.45 | Halliburton Company, Q3 2016 results | 1.45 | -2.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.3% | -62.2pp | -24.9% | ✓ |
+| 2017-01-24 | $56.62 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.3% | -62.5pp | -25.7% | ✓ |
+| 2017-02-03 | $56.58 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.7% | -62.8pp | -26.7% | ✓ |
+| 2017-02-10 | $56.13 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.5% | -65.6pp | -26.7% | ✓ |
+| 2017-02-17 | $53.71 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.0% | -60.2pp | -24.0% | ✓ |
+| 2017-02-24 | $52.87 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.0% | -60.1pp | -23.3% | ✓ |
+| 2017-03-03 | $53.87 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.2% | -62.0pp | -25.3% | ✓ |
+| 2017-03-10 | $50.91 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.2% | -62.8pp | -21.6% | ✓ |
+| 2017-03-17 | $50.78 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.1% | -65.0pp | -22.1% | ✓ |
+| 2017-03-24 | $49.41 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.9% | -62.7pp | -20.6% | ✓ |
+| 2017-03-31 | $49.21 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.5% | -61.6pp | -21.0% | ✓ |
+| 2017-04-07 | $49.68 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.8% | -61.7pp | -22.4% | ✓ |
+| 2017-04-13 | $48.38 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -32.3% | -61.4pp | -21.0% | ✓ |
+| 2017-04-21 | $47.06 | Halliburton Company, Q4 and full-year 2016 results | 1.80 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.8% | -58.7pp | -19.6% | ✓ |
+| 2017-04-25 | $47.02 | Halliburton Company, Q1 2017 results | 2.20 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.8% | -61.5pp | -20.2% | ✓ |
+| 2017-05-05 | $45.58 | Halliburton Company, Q1 2017 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.9% | -62.8pp | -19.1% | ✓ |
+| 2017-05-12 | $45.14 | Halliburton Company, Q1 2017 results | 2.20 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.6% | -65.4pp | -19.4% | ✓ |
+| 2017-05-19 | $47.78 | Halliburton Company, Q1 2017 results | 2.20 | -1.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.3% | -68.5pp | -25.0% | ✓ |
+| 2017-05-26 | $45.76 | Halliburton Company, Q1 2017 results | 2.20 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.7% | -67.8pp | -23.0% | ✓ |
+| 2017-06-02 | $45.30 | Halliburton Company, Q1 2017 results | 2.20 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.8% | -66.7pp | -23.1% | ✓ |
+| 2017-06-09 | $44.85 | Halliburton Company, Q1 2017 results | 2.20 | -1.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.6% | -70.9pp | -23.6% | ✓ |
+| 2017-06-16 | $44.27 | Halliburton Company, Q1 2017 results | 2.20 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.5% | -71.3pp | -23.7% | ✓ |
+| 2017-06-23 | $41.50 | Halliburton Company, Q1 2017 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.5% | -66.7pp | -19.8% | ✓ |
+| 2017-06-30 | $42.71 | Halliburton Company, Q1 2017 results | 2.20 | -1.29 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.4% | -68.8pp | -23.1% | ✓ |
+| 2017-07-07 | $41.78 | Halliburton Company, Q1 2017 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.4% | -69.0pp | -22.2% | ✓ |
+| 2017-07-14 | $44.22 | Halliburton Company, Q1 2017 results | 2.20 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.0% | -69.7pp | -27.5% | ✓ |
+| 2017-07-21 | $44.38 | Halliburton Company, Q1 2017 results | 2.20 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.7% | -72.3pp | -28.8% | ✓ |
+| 2017-07-26 | $43.32 | Halliburton Company, Q2 2017 results | 3.00 | -0.07 | 10.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.5% | -69.8pp | -27.8% | ✓ |
+| 2017-08-04 | $41.99 | Halliburton Company, Q2 2017 results | 3.00 | -0.02 | 7.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.6% | -69.0pp | -26.5% | ✓ |
+| 2017-08-11 | $40.02 | Halliburton Company, Q2 2017 results | 3.00 | +0.09 | 4.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.6% | -71.3pp | -24.0% | ✓ |
+| 2017-08-18 | $38.99 | Halliburton Company, Q2 2017 results | 3.00 | +0.14 | 3.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.9% | -71.2pp | -23.1% | ✓ |
+| 2017-08-25 | $39.01 | Halliburton Company, Q2 2017 results | 3.00 | +0.14 | 4.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.9% | -71.6pp | -24.3% | ✓ |
+| 2017-09-01 | $38.90 | Halliburton Company, Q2 2017 results | 3.00 | +0.15 | 3.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.3% | -70.5pp | -25.2% | ✓ |
+| 2017-09-08 | $40.29 | Halliburton Company, Q2 2017 results | 3.00 | +0.08 | 4.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.0% | -74.1pp | -28.5% | ✓ |
+| 2017-09-15 | $42.31 | Halliburton Company, Q2 2017 results | 3.00 | -0.01 | 6.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.7% | -73.2pp | -32.8% | ✓ |
+| 2017-09-22 | $44.25 | Halliburton Company, Q2 2017 results | 3.00 | -0.06 | 8.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.6% | -74.3pp | -36.6% | ✓ |
+| 2017-09-29 | $46.03 | Halliburton Company, Q2 2017 results | 3.00 | -0.12 | 14.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -56.2% | -77.9pp | -40.0% | ✓ |
+| 2017-10-06 | $44.75 | Halliburton Company, Q2 2017 results | 3.00 | -0.08 | 9.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -55.3% | -75.2pp | -39.3% | ✓ |
+| 2017-10-13 | $44.72 | Halliburton Company, Q2 2017 results | 3.00 | -0.05 | 7.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -54.4% | -74.7pp | -40.2% | ✓ |
+| 2017-10-20 | $43.33 | Halliburton Company, Q2 2017 results | 3.00 | +0.02 | 5.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -54.1% | -74.1pp | -39.3% | ✓ |
+| 2017-10-24 | $41.37 | Halliburton Company, Q3 2017 results | 3.30 | +0.76 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -48.4% | -69.6pp | -36.9% | ✓ |
+| 2017-11-03 | $43.23 | Halliburton Company, Q3 2017 results | 3.30 | +0.70 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -50.2% | -72.7pp | -40.5% | ✓ |
+| 2017-11-10 | $44.58 | Halliburton Company, Q3 2017 results | 3.30 | +0.65 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -49.0% | -72.8pp | -43.0% | ✓ |
+| 2017-11-17 | $41.77 | Halliburton Company, Q3 2017 results | 3.30 | +0.81 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -47.5% | -72.5pp | -39.7% | ✓ |
+| 2017-11-24 | $41.58 | Halliburton Company, Q3 2017 results | 3.30 | +0.82 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -46.1% | -69.5pp | -39.9% | ✓ |
+| 2017-12-01 | $43.06 | Halliburton Company, Q3 2017 results | 3.30 | +0.76 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -47.9% | -70.7pp | -42.4% | ✓ |
+| 2017-12-08 | $43.99 | Halliburton Company, Q3 2017 results | 3.30 | +0.72 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -46.0% | -68.5pp | -44.0% | ✓ |
+| 2017-12-15 | $44.61 | Halliburton Company, Q3 2017 results | 3.30 | +0.71 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -43.0% | -65.5pp | -45.1% | ✓ |
+| 2017-12-22 | $48.01 | Halliburton Company, Q3 2017 results | 3.30 | +0.54 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.0% | -69.9pp | -49.1% | ✓ |
+| 2017-12-29 | $48.87 | Halliburton Company, Q3 2017 results | 3.30 | +0.53 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.1% | -72.1pp | -50.0% | ✓ |
