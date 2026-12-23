@@ -96206,6 +96206,8 @@ headline comparable sales to the table, and each Q4 release to its 10-K. `retro_
 $83.09 that equals a later margin (positive control 209 of 209). `forward_refs`: 0. `selftext`: 0 misses in 491 tokens. Controls: 63, none changes an earlier date, none inert; the planted print, vintage and later source behave as expected.
 One model of each vintage was read by eye for sentences about later filings.
 
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): 0 files changed and 0 models hold planted text at all 30 cutoffs above, from 105 dates before 2010-01-01 to all 314 before 2014-01-01.
+
 **Judgement calls that could carry hindsight.** The session knew McDonald's later course in outline: growth slowed, and the company recovered in the years after.
 - **2007 at $3.23 and 2001-2002 without charges** (76 and 73 classes): the rule of 2008-2009, unchanged.
 - **2009 and 2010 as reported** (15 and 1): the filings give the size of the items, not EPS without them.
