@@ -7498,6 +7498,11 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
         for k in ("events", "splits"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        if "recasts" in f:         # a later restatement of the latest year and a later statement of every matter (ENI 2010-2013)
+            f["recasts"].append({"fy": y0, "published": later, "source": last["source"], "eps_normalized": 0.01, "revenue_eur_b": 0.01, "normalization_note": "PLANTED",
+                                 "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "eps_basis": "PLANTED"})
+            for k in sorted({m["key"] for m in f["company_matters"]}):
+                f["company_matters"].append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
     # </ENI firewall block>
     # <SHEL firewall block>
     # </SHEL firewall block>
