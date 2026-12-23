@@ -25,14 +25,19 @@ theme, any event, change of name or split is refused until its encoding is decid
   - from Q1 2011 Oilfield Services is the three product groups with the former Smith businesses and WesternGeco; a print then carries the
     year-ago areas as amounts (na_prior_m, intl_prior_m) instead of the release's stated growth. 'area_update' replaces them from its own date,
   - a Q4 print may restate an earlier year ('restates', the XOM and BKR encoding): its EPS and revenue replace the vintage's from the release,
-  - acquired revenue stays in growth as published (the BKR rule); the words on the mergers are display only.
+  - acquired revenue stays in growth as published (the BKR rule); the words on the mergers are display only; from Q2 2016 the
+    Cameron Group is the fourth product group, inside Oilfield Services as the model uses the name,
+  - one filing guides the next quarter's revenue in numbers (the 8-K of 2016-04-12, for Q1 2016: 'revenue_guide'); until that
+    quarter's release BASE and the growth factor take its growth on the year-ago quarter (method r2's own rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day; every release of 2007-2013 came before the open on
-that day (a Friday, or 2011-04-21, the Thursday before Good Friday), so it meets its close.
+that day (a Friday, or 2011-04-21, the Thursday before Good Friday), so it meets its close. From Q2 2014 to Q3 2016 the releases came
+after a Thursday's close and count from the Friday.
 
 Usage
   python3 retro/build_slb.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_slb.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_slb.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
   python3 retro/build_slb.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SLB/20*/ --no-index
 """
@@ -71,8 +76,10 @@ FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "di
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 RESTATE_KEYS = {"eps_normalized", "eps_gaap", "revenue_usd_b", "note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "display"}
+REVENUE_GUIDE_KEYS = {"quarter", "revenue_m", "prior_m", "prior_source"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
 whole = lambda v: float(math.floor(v + 0.5))
+usd = lambda t, v: f"${t}" if v >= 0 else f"$({t.lstrip('-')})"      # a loss per share as the filings print it
 
 
 def num_lit(t, as_of):
@@ -134,7 +141,7 @@ def check_print(p):
         assert abs(p[k] - v) < 0.051 if k.endswith("_bp") else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
         assert all(set(x) == RESTATE_KEYS for x in p["fy_actual"].get("restates", {}).values()), (p["quarter"], "restates")
-        assert p["q"] == 4 and set(p["fy_actual"]) - {"restates"} == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and set(p["fy_actual"]) - {"restates", "shares_note"} == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -179,10 +186,10 @@ def build(as_of, facts, raw, spx, engine, out):
                 for k in ("eps_normalized", "revenue_usd_b"):
                     h[k] = {**h[k], yy: x[k]}
                 h["normalization"] += f"; {x['note']}"
-            h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
+            h.update(shares_note=a.get("shares_note", ""), fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
-                     normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])} before charges and credits, ${money(a["eps_gaap"])} with them',
+                     normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])} before charges and credits, {usd(money(a["eps_gaap"]), a["eps_gaap"])} with them',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
     i = public.index(latest)
@@ -201,11 +208,24 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short = f"no {next_q} revenue guide, {latest['quarter']} revenue as reported", f"{latest['quarter'][:2]} revenue"
     gs = [g for g in facts["guides"] if g["published"] <= as_of]
     for g in gs:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) - {"revenue_guide"} == GUIDE_KEYS and set(g.get("revenue_guide", REVENUE_GUIDE_KEYS)) == REVENUE_GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     gs = [g for g in gs if g["published"] > latest["published"]]          # a statement in words between two releases, display only
     guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
                   f"release's outlook, in words, display only: '{latest['outlook']}'"
                   + "".join(f"; the {g['doc']}, in words, display only: '{g['display']}'" for g in gs))
+    fwd_note = "no revenue guide: the latest quarter's revenue growth, as reported"
+    gq = [g for g in gs if g.get("revenue_guide", {}).get("quarter") == next_q]
+    if gq:                                         # the next quarter's revenue guided in numbers, against the year-ago quarter's release
+        x, doc = gq[-1]["revenue_guide"], gq[-1]["doc"]
+        fwd = [pct(x["prior_m"], x["revenue_m"])] * 2
+        fwd_label, fwd_short = f"{next_q} revenue guide of about ${x['revenue_m'] / 1000:.1f}B against the year-ago ${x['prior_m'] / 1000:.2f}B", f"{next_q[:2]} revenue guide"
+        fwd_note = f"the {next_q} revenue guide ({gq[-1]['source']}) against the year-ago quarter's release ({x['prior_source']})"
+        guide_text = (f"{fy_now}: no EPS or margin guide in numbers; {next_q} revenue of about ${x['revenue_m'] / 1000:.1f}B, {fwd[0]:+.1f}% on the year-ago quarter (BASE takes it), the "
+                      f"{doc}: '{gq[-1]['display']}'; the {latest['quarter']} release's outlook, in words, display only: '{latest['outlook']}'"
+                      + "".join(f"; the {g['doc']}, in words, display only: '{g['display']}'" for g in gs if g is not gq[-1]))
+        a, b = "no revenue or EPS guide to read it against", "the revenue guide is for the total only, and there is no EPS guide"
+        assert engine.count(a) == 1
+        engine = engine.replace(a, b)
 
     d_ = [d for d in facts["dividends"] if d["published"] <= as_of][-1]
     dividend = round(d_["quarterly"] * 4, 4)
@@ -245,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
     why = (f"{h['why']}. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to '{live[0][2]}'"
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     r_ = latest["raw"]
-    chg = "" if latest["charges_note"].startswith("no charges") else f"; with charges and credits ${latest['eps_gaap']:.2f} vs ${latest['eps_gaap_prior']:.2f}"
+    chg = "" if latest["charges_note"].startswith("no charges") else f"; with charges and credits " + " vs ".join(usd(f"{latest[k]:.2f}", latest[k]) for k in ("eps_gaap", "eps_gaap_prior"))
     if "wg_m" not in r_:
         activity = (f"Activity: Oilfield Services revenue ${r_['ofs_m']:,.0f}M vs ${r_['ofs_prior_m']:,.0f}M ({latest['areas_note']}); {latest['segments_note']}"
                     f"; charges: {latest['charges_note']}{chg}; gross margin with any charges {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")
@@ -261,11 +281,12 @@ def build(as_of, facts, raw, spx, engine, out):
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
-        assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        evening = "after the close: counted from the next trading day" in same_day[-1]["release_time"]
+        assert evening or "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        tag = f"(day after the {same_day[-1]['quarter']} print)" if evening else f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs] + latest.get("year_ago_sources", [])
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs] + [g["revenue_guide"]["prior_source"] for g in gq] + latest.get("year_ago_sources", [])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -329,7 +350,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R(eps_hist)}   # {h["normalization"]}
 REVENUE_HIST  = {R(rev)}   # revenue, USD bn
-SHARES_HIST   = {R(shares)}   # average diluted shares, millions, on the share basis after the 2006 split
+SHARES_HIST   = {R(shares)}   # average diluted shares, millions, on the share basis after the 2006 split{"; " + h["shares_note"] if h.get("shares_note") else ""}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pretax margin, {h["prev_fy_pretax_margin_note"]}
 CHECK_PRETAX_MARGIN = PREV_FY_MARGIN
@@ -343,7 +364,7 @@ LATEST          = {R(LATEST)}
 PREV_NA         = {R(prev)}
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's revenue growth, as reported
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(latest["quarter"])}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change
