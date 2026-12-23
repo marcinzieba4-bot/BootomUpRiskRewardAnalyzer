@@ -96470,7 +96470,7 @@ quarter's own release (with the restatements above), each EPS without one-off it
 warnings name the January release due in the next year (38), Q3 2017's margin change of 2,024bp (4) and FY2020 revenue of $19.2078 billion (4). `leak_scan --show 9999`: 0 hits in 77,656 pairs (positive control 209 of 209). `forward_refs`: 0. `selftext`: 0 misses in 584 tokens.
 Controls: 66, none changes an earlier date, none inert; the planted print, vintage and later source behave as expected. Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall:** run after this section was committed; the result is added below in its own commit.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): 0 files changed and 0 models hold planted text at all 31 cutoffs above, from 522 dates before 2018-01-01 to all 731 before 2022-01-01.
 
 **Judgement calls that could carry hindsight.** The session knew the pandemic, the fast recovery and that the shares kept rising.
 - **2020 kept as a normal year** (13 classes): the rule, but it lifts every P/E of 2021. Leaving it out, or taking the last four quarters, gives CHEAP on the 13 dates of the Q2 2021 print, together with that print's +49%.
