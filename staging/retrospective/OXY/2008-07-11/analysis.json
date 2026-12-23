@@ -1,0 +1,311 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OXY",
+ "company": "Occidental Petroleum Corporation",
+ "as_of": "2008-07-11",
+ "price_date": "2008-07-11",
+ "price": 84.05,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); signals of an oil and gas producer with chemicals, with Occidental's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Volatile global commodity pricing strongly affects Occidental’s results of operations.' 'Occidental’s financial results typically correlate closely to the volatile prices it obtains for its commodities.' (the FY2007 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Volatile global commodity pricing strongly affects Occidental’s results of operations.' 'Occidental’s financial results typically correlate closely to the volatile prices it obtains for its commodities.' (the FY2007 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.53x; +129% to EPP floor; model-vs-market gap +0.69; conservative 2yr +23%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.53,
+  "ratio_b_fmt": "1.53x",
+  "epp": 36.75,
+  "epp_gap_pct": 128.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.85,
+  "sca": 0.1,
+  "adj_composite": 2.75,
+  "market_composite": 2.06,
+  "adj_gap": 0.69,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 22.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.31,
+    "pe": 6.4,
+    "price": 21.18,
+    "desc": "EPS -20.6%/yr (worst year FY99-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.48,
+    "pe": 9.0,
+    "price": 103.32,
+    "desc": "EPS +47.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 9.5-yr median"
+   },
+   "BULL": {
+    "eps": 11.48,
+    "pe": 10.9,
+    "price": 125.13,
+    "desc": "EPS +47.9%/yr (FY99-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.49,
+    "pe": 21.7,
+    "price": 553.13,
+    "desc": "EPS +120.3%/yr (best 2-yr run FY99-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.53,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.35,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.53,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.53,
+   "epp_gap_pct": 60.1,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.53,
+   "epp_gap_pct": 128.7,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "OXY (retrospective, 2008-07-11) ◐ WATCHLIST — Ratio B 1.53x (74.8% downside to Bear $21.18 / +48.9% upside to Bull $125.13) | Adj composite 2.75 vs market 2.06: gap +0.69 [UNDERVALUED] | +129% above the EPP floor $36.75 (7x FY08E $5.25) | Conservative 2-yr case: +22.7% total (+11.4%/yr) | At 16.0x FY08E the 15% hurdle price $111.16 sits between the BASE and BULL cases; revenue +49.9% YoY in Q1 2008, forward revenues +49.9% (Q1 2008 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OX11",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-22 14:14 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746808000026/0000797468-08-000026.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "OX23",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 11:30 ET, during the session",
+   "title": "Occidental Q4 2007 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465908005330/0001104659-08-005330.txt",
+   "supports": "Q4 2007: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX20",
+   "published": "2007-01-25",
+   "filed": "accepted 2007-01-25 11:29 ET, during the session",
+   "title": "Occidental Q4 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746807000004/0000797468-07-000004.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2005 and 2006"
+  },
+  {
+   "id": "OX18",
+   "published": "2006-02-07",
+   "filed": "accepted 2006-02-07 11:27 ET, during the session",
+   "title": "Occidental Q4 2005 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746806000007/0000797468-06-000007.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2004"
+  },
+  {
+   "id": "OX17",
+   "published": "2005-01-24",
+   "filed": "accepted 2005-01-24 11:26 ET, during the session",
+   "title": "Occidental Q4 2004 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746805000013/0000797468-05-000013.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2003"
+  },
+  {
+   "id": "OX16",
+   "published": "2004-01-22",
+   "filed": "accepted 2004-01-22 11:11 ET, during the session",
+   "title": "Occidental Q4 2003 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746804000003/0000797468-04-000003.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2002"
+  },
+  {
+   "id": "OX15",
+   "published": "2003-01-29",
+   "filed": "accepted 2003-01-28 21:11 ET, after the close: counts from 2003-01-29",
+   "title": "Occidental Q4 2002 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746803000019/0000797468-03-000019.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2001"
+  },
+  {
+   "id": "OX14",
+   "published": "2002-02-04",
+   "filed": "filed 2002-02-04 (EDGAR gives the date only; counted as before the open)",
+   "title": "Occidental Q4 2001 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746802000002/0000797468-02-000002.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 2000"
+  },
+  {
+   "id": "OX13",
+   "published": "2001-01-24",
+   "filed": "filed 2001-01-24 (EDGAR gives the date only; counted as before the open)",
+   "title": "Occidental Q4 2000 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746801500002/0000797468-01-500002.txt",
+   "supports": "earnings per share before special items / core earnings per share, the year 1999"
+  },
+  {
+   "id": "OX10",
+   "published": "2007-02-27",
+   "filed": "accepted 2007-02-27 13:31 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746807000027/0000797468-07-000027.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006; the dividend; the 'why'"
+  },
+  {
+   "id": "OX9",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-03-01 14:08 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746806000031/0000797468-06-000031.txt",
+   "supports": "rule T: 2002 against 2001 (net sales), 2004 against 2003; net sales 2001; diluted shares 2003"
+  },
+  {
+   "id": "OX8",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-03-01 14:17 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746805000041/0000797468-05-000041.txt",
+   "supports": "rule T: 2001 against 2000 (net sales), 2003 against 2002; net sales 2000; diluted shares 2002"
+  },
+  {
+   "id": "OX7",
+   "published": "2004-03-01",
+   "filed": "accepted 2004-03-01 15:41 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746804000033/0000797468-04-000033.txt",
+   "supports": "rule T: 2000 against 1999 (net sales), 2002 against 2001; net sales 1999; diluted shares 2001"
+  },
+  {
+   "id": "OX6",
+   "published": "2003-03-05",
+   "filed": "accepted 2003-03-04 16:51 ET, after the close: counts from 2003-03-05",
+   "title": "Occidental Petroleum Corporation FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746803000111/0000797468-03-000111.txt",
+   "supports": "rule T: 1999 against 1998 (net sales), 2001 against 2000; diluted shares 2000; core earnings of 1998 and 1999 in dollars"
+  },
+  {
+   "id": "OX5",
+   "published": "2002-03-13",
+   "filed": "filed 2002-03-13 (EDGAR gives the date only; counted as before the open)",
+   "title": "Occidental Petroleum Corporation FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746802000010/0000797468-02-000010.txt",
+   "supports": "rule T: 1998 against 1997 (net sales), 2000 against 1999; diluted shares 1999; the 1997 and 1998 exclusions"
+  },
+  {
+   "id": "OX24",
+   "published": "2008-04-24",
+   "filed": "accepted 2008-04-24 11:29 ET, during the session",
+   "title": "Occidental Q1 2008 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746808000047/0000797468-08-000047.txt",
+   "supports": "Q1 2008: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX32",
+   "published": "2008-05-02",
+   "filed": "accepted 2008-05-02 14:00 ET, during the session",
+   "title": "Occidental 8-K: presentation to the 2008 annual meeting (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746808000056/0000797468-08-000056.txt",
+   "supports": "dividend rate"
+  },
+  {
+   "id": "OX19",
+   "published": "2006-07-21",
+   "filed": "accepted 2006-07-21 13:57 ET, during the session",
+   "title": "Occidental 8-K: dividend increase and 2-for-1 stock split (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465906048194/0001104659-06-048194.txt",
+   "supports": "the split of August 2006"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-07-11",
+   "title": "Yahoo Finance daily prices, OXY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OXY/history",
+   "supports": "close $84.05 as traded on AS_OF, 52-week range, realized vol, beta, the 9.5-yr P/E distribution from 1999-01-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
