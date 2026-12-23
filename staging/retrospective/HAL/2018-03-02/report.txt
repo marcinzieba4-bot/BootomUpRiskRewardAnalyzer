@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $46.03  ·  RETROSPECTIVE as of 2018-03-02
+  Signal: ✕ AVOID   Ratio B: 2.94x   Adj gap: +0.22  [MODESTLY UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2018-03-02; latest print Q4 2017 (2018-01-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $    19.3  $  19.3  $  19.8      +0.0      +0.5
+    +47.2% revenues in FY17
+  Drilling and Evaluation   $    11.1  $  11.1  $  11.4      +0.0      +0.3
+    +7.7% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    30.4  $  30.4  $  31.2      +0.0      +0.8
+  FY2018E = FY17 $20.62B × (1 + 47.7%: no Q1 2018 revenue guide, Q4 2017 revenue as reported, applied to the year); split pro rata to FY17 revenue by segment, $M (HL68)
+  Q4 2017 (2018-01-23): total revenue $5.94B +47.7%; North America +88.7%, outside it +14.5%;
+  segment operating margin 14.19% (+591.0bp); operating margin 12.86% (+599.8bp); EPS $0.53 vs $0.04, continuing operations
+  Activity: outside North America, Latin America +43.7%, Europe/Africa/CIS +14.8%, Middle East/Asia +3.0%; operating income $764M vs $276M, of which the two segments $843M vs $333M; items: EPS and the operating margin as the company states them before a $385M charge on receivables in Venezuela, and EPS before $882M of tax charges, mostly from the United States tax reform ($1,267M after tax in all); the year-ago ones before $169M of impairments and other charges and a $54M class action settlement; EPS as reported $(0.92), operating income as reported $379M, the year-ago one as reported $53M
+  FY18: no EPS, revenue or margin guide in numbers (BASE takes Q4 2017 revenue growth); the Q4 2017 release on its markets, in words, display only: 'The North America completions market is tight, and demand for our completions equipment and our service quality remains strong.'
+
+  FY2018E EPS check:  $30.4B × 3.3% pre-tax × (1−165.8%) ÷ 0.873B  =  $-0.76  (FY2018E: no EPS guide in numbers, FY17's $1.22 from continuing operations stands, before the items the company lists ($(0.51) reported); the check's margin is FY17's as reported, items included)
+  FY2020E BEAR check: $30.4B × 3.3% ÷ 0.864B  =  $-0.77  (scenario $0.18)
+  FY2020E BULL check: $31.2B × 3.7% ÷ 0.864B  =  $-0.88  (scenario $2.68)
+  Every 1pp of pre-tax margin ≈ $-0.23 EPS ≈ $-4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    +88.7%  ★ XBULL  ████
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%    +14.5%  ▲ BULL  ███░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%    +47.7%  ★ XBULL  ████
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp  +591.0bp  ▲ BULL  ███░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  +599.8bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   2.78 / 4.00  (back-solved from $46 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 3.00  →  Gap +0.22  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +29.8%, Completion and Production +47.2%, Drilling and Evaluation +7.7%; Q4 segment operating margin 14.19% (+591bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 37.7x FY18E vs a 15.6x 10-yr ex-FY16 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no Q1 2018 revenue guide, Q4 2017 revenue as reported +47.7% vs a 11.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $8.61B at December 31, 2017 (the debt its release shows less cash and marketable securities), dividend $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               +88.7%    -80.0%  -168.7%  Gas drilling in the US and Canada falls
+  Revenue outside North America       +14.5%    -41.0%  -55.5%  Overseas spending follows oil prices
+  Revenue growth                      +47.7%    -66.0%  -113.7%  Customers cut exploration and drilling
+  Segment margin change             +591.0bp  -1980.0bp  -2571.0bp  Pricing falls faster than costs
+  Operating margin change           +599.8bp  -2030.0bp  -2629.8bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $2 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: North America revenue went from +90.8% (Q3 2017) to +88.7% (Q4 2017);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+14.5% now) and the operating margin (+599.8bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.22  (FY2018E: no EPS guide in numbers, FY17's $1.22 from continuing operations stands, before the items the company lists ($(0.51) reported); the check's margin is FY17's as reported, items included)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2008 4.6x, 2009 11.5x, 2010 10.7x, 2011 8.8x, 2012 8.9x, 2013 11.3x, 2014 9.4x, 2015 21.4x, 2017 31.7x, 2018 37.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $13/share
+  Current $46 vs Updated EPP $13:  +243%  ⚠ far above floor — large drawdown room
+  Bear $2 vs Updated EPP $13:  -85%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0     -120.7   BASE floor (vs +89 now)
+  Revenue outside North America              -18.0      -32.5   BASE floor (vs +14 now)
+  Revenue growth                             -26.0      -73.7   BASE floor (vs +48 now)
+  Segment margin change                     -840.0    -1431.0   BASE floor (vs +591 now)
+  Operating margin change                   -860.0    -1459.8   BASE floor (vs +600 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.22 × (1+46.2%)² = $2.61
+  At 15x P/E (conservative):  $39/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $39  (▼7 from $46)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  46.2% EPS growth is what is left once the premium multiple (37.7x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2020E EPS of $2.97,
+  i.e. 56.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $38.18  –  $57.86  (at 40th pct of range)
+  Annual dividend:      $0.72/share  (yield 1.6%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $35  –  $57  ($46 ± 24%)
+  2-sigma range (1yr):  $23  –  $69
+  ────────────────────────────────────────────────────────────
+  Bear $2 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.1 beta: the stock is +19% off its August
+  low while North America revenue went from +90.8% (Q3 2017) to +88.7% (Q4 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.18  10.9x  $      2     3.7%      5.2%    -1.5pp  EPS -61.2%/yr (worst year FY08-FY17 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.68  15.6x  $     42    12.9%     18.2%    -5.2pp  EPS +48.2%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        2.68  22.9x  $     61    45.1%     63.4%   -18.3pp  EPS +48.2%/yr (FY08-FY17 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.11  35.0x  $    109    38.2%     13.2%   +25.0pp  EPS +59.6%/yr (best 2-yr run FY08-FY17 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $75  /  Market EV: $61  /  Current: $46
+  Conservative EV (2yr, ④): $39 + $1.48 divs = $41 total value
+  Downside (→ Bear $2): 95.7%   Upside (→ Bull $61): 32.5%   Ratio B 2.94x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $46 the market needs $61 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.78 against a model
+  read of 3.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.94x    +243%    +0.22  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.92x    +243%    +0.95  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +243%    -0.59  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.59x    +243%    +0.30  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.15x    +243%    +0.16  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.94x    +243%    +0.52  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.94x    +169%    +0.32  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.94x    +243%    +0.43  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 results (the next quarterly release) — the next read on North America revenue (+88.7% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — +591.0bp in Q4 2017: pricing and utilization against costs
+  (3) A FY18 guide — none in numbers; the Q4 2017 release: 'The North America completions market is tight, and demand for our completions equipment and our service quality remains strong'
+  (4) Capital expenditures — $1,373M in 2017 against $798M a year earlier
+  (5) Capital return at 38x — a dividend of $0.72 a year; the Q4 2017 release names no share repurchase: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $13  |  ADD below ~$36  |  TRIM above $61
+════════════════════════════════════════════════════════════════════════
+
