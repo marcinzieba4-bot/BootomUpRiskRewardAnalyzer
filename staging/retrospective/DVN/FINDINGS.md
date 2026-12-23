@@ -1,6 +1,6 @@
 # DVN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31, all Devon Energy Corporation (NYSE: DVN).
+Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31 (the 209 of 2010-2013 have their own part at the end), all Devon Energy Corporation (NYSE: DVN).
 They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
 point-in-time build, validation outputs, README section and firewall result were committed and pushed (`190976c4b2`), on 2026-12-23.
 The tables come from `retro/generators/dvn/findings_tables.py`. Weekly dates overlap: 105 rows are about one price cycle, not 105 tests.
@@ -55,3 +55,89 @@ The tables come from `retro/generators/dvn/findings_tables.py`. Weekly dates ove
   near its median. RICH held on all 22 dates from August 2009.
 - **The FY2008 exclusion.** With the company's $9.91, 36 of the 2009 RICH dates would have read CHEAP. That would have been right for much of
   the first half and wrong from August. This is not evidence for changing the rule.
+
+## 2010-2013 (209 dates, added on 2026-12-23; hindsight)
+
+Scored only after the range's build, validation outputs, README part and firewall result were committed and pushed (`fc0401bf4c`). The rows
+overlap heavily: 209 weeks are about two price swings, not 209 tests. Labels and hypotheses only, never inputs.
+
+- **The 2-year call held on 108 of 209 dates:** RICH on 101 of 103, CHEAP on 2 of 68, FAIR on 5 of 38.
+- **No date beat SPY over two years.** 9 cleared the 15%/yr hurdle, all between 2012-06-15 and 2012-08-31, and none cleared it over three years.
+- **CHEAP did no better than RICH.** The median 2-year total return was -6.6% after CHEAP and +5.6% after RICH. The 21 CHEAP dates of August to
+  December 2013 came just before oil prices fell (medians of -27.7% and -23.6%); the only 2 CHEAP dates that held are of June and July 2012.
+- **The class follows the quarter's revenue.** At much the same price, the RICH dates after the falling quarters of August 2012 to August 2013 returned a median
+  of +15% to +22% by print, and the CHEAP dates after the rising quarters that followed lost about a quarter. One stock and one cycle: a question about revenue
+  growth as BASE for a commodity producer, to be tested on other tickers and never tuned here.
+- **A high hit rate for RICH is mostly the stock's own weakness against the hurdle,** since nothing beat SPY whatever its class.
+- Two years later the price stood nearest the BEAR scenario on 84 dates, BULL on 64 and BASE on 61.
+
+### 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2010-01-08 to 2010-04-30) | 11 | +5.8% | -13.2% to +20.0% | 0 | 0 | +5.4% | 11 |
+| class RICH, legacy tier WATCHLIST (2010-01-15 to 2010-12-31) | 4 | -11.8% | -33.0% to -6.8% | 0 | 0 | +3.1% | 4 |
+| class RICH, legacy tier ACCUMULATE (2010-01-29 to 2010-02-12) | 3 | -1.7% | -2.9% to -0.9% | 0 | 0 | +11.0% | 3 |
+| class FAIR, legacy tier WATCHLIST (2010-02-18 to 2010-12-17) | 12 | -14.9% | -27.8% to +8.6% | 0 | 0 | -9.1% | 0 |
+| class CHEAP, legacy tier BUY (2010-05-06 to 2010-07-30) | 13 | -5.7% | -16.7% to +1.9% | 0 | 0 | +4.4% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2010-08-13 to 2010-10-29) | 5 | -5.2% | -8.2% to -3.7% | 0 | 0 | -1.2% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2010-08-20 to 2010-09-17) | 4 | +0.7% | -2.8% to +4.2% | 0 | 0 | +2.5% | 0 |
+| FY09E $6.97 (FY07's) (2010-01-08 to 2010-02-12) | 6 | -2.9% | -13.2% to -0.9% | 0 | 0 | +9.8% | 6 |
+| FY10E $6.97 (FY07's) (2010-02-18 to 2010-02-18) | 1 | +8.6% | +8.6% to +8.6% | 0 | 0 | +4.4% | 0 |
+| FY10E $5.50 (FY07's) (2010-02-26 to 2010-12-31) | 45 | -4.7% | -33.0% to +20.0% | 0 | 0 | +1.3% | 12 |
+| latest print Q3 2009 (2010-01-08 to 2010-02-12) | 6 | -2.9% | -13.2% to -0.9% | 0 | 0 | +9.8% | 6 |
+| latest print Q4 2009 (2010-02-18 to 2010-04-30) | 11 | +6.5% | -3.9% to +20.0% | 0 | 0 | +5.4% | 10 |
+| latest print Q1 2010 (2010-05-06 to 2010-07-30) | 13 | -5.7% | -16.7% to +1.9% | 0 | 0 | +4.4% | 0 |
+| latest print Q2 2010 (2010-08-05 to 2010-10-29) | 13 | -4.7% | -12.1% to +4.2% | 0 | 0 | -1.2% | 0 |
+| latest print Q3 2010 (2010-11-04 to 2010-12-31) | 9 | -26.7% | -33.0% to -14.9% | 0 | 0 | -15.2% | 2 |
+
+### 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2011-01-07 to 2011-01-07) | 1 | -28.5% | -28.5% to -28.5% | 0 | 0 | -21.7% | 0 |
+| class RICH, legacy tier AVOID (2011-01-14 to 2011-07-29) | 29 | -31.6% | -40.6% to -25.9% | 0 | 0 | -31.3% | 29 |
+| class CHEAP, legacy tier BUY (2011-08-04 to 2011-12-30) | 22 | -3.6% | -19.7% to +10.5% | 0 | 0 | -11.2% | 0 |
+| FY10E $5.50 (FY07's) (2011-01-07 to 2011-02-11) | 6 | -33.2% | -34.2% to -28.5% | 0 | 0 | -26.8% | 5 |
+| FY11E $5.29 (FY10's) (2011-02-17 to 2011-12-30) | 46 | -25.9% | -40.6% to +10.5% | 0 | 0 | -26.0% | 24 |
+| latest print Q3 2010 (2011-01-07 to 2011-02-11) | 6 | -33.2% | -34.2% to -28.5% | 0 | 0 | -26.8% | 5 |
+| latest print Q4 2010 (2011-02-17 to 2011-04-29) | 11 | -38.0% | -40.6% to -30.3% | 0 | 0 | -34.5% | 11 |
+| latest print Q1 2011 (2011-05-05 to 2011-07-29) | 13 | -28.5% | -31.6% to -25.9% | 0 | 0 | -29.7% | 13 |
+| latest print Q2 2011 (2011-08-04 to 2011-10-28) | 13 | -4.1% | -19.7% to +10.5% | 0 | 0 | -12.5% | 0 |
+| latest print Q3 2011 (2011-11-03 to 2011-12-30) | 9 | -1.2% | -9.0% to +7.9% | 0 | 0 | -11.1% | 0 |
+
+### 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-02-10) | 6 | -4.1% | -7.2% to -3.4% | 0 | 0 | -8.6% | 0 |
+| class RICH, legacy tier AVOID (2012-02-16 to 2012-11-02) | 18 | +12.9% | -15.1% to +38.6% | 2 | 0 | +10.6% | 16 |
+| class FAIR, legacy tier WATCHLIST (2012-03-09 to 2012-05-18) | 10 | +3.5% | -8.7% to +17.8% | 0 | 0 | -12.3% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2012-05-25 to 2012-07-27) | 8 | +36.0% | +23.8% to +41.4% | 5 | 0 | +9.0% | 4 |
+| class CHEAP, legacy tier ACCUMULATE (2012-06-22 to 2012-07-13) | 2 | +45.4% | +42.3% to +45.4% | 2 | 0 | +15.7% | 2 |
+| class RICH, legacy tier WATCHLIST (2012-11-08 to 2012-12-28) | 8 | +22.4% | +5.6% to +29.6% | 0 | 0 | +29.0% | 8 |
+| FY11E $5.29 (FY10's) (2012-01-06 to 2012-02-10) | 6 | -4.1% | -7.2% to -3.4% | 0 | 0 | -8.6% | 0 |
+| FY12E $5.10 (FY11's) (2012-02-16 to 2012-12-28) | 46 | +17.8% | -15.1% to +45.4% | 9 | 0 | +9.7% | 30 |
+| latest print Q3 2011 (2012-01-06 to 2012-02-10) | 6 | -4.1% | -7.2% to -3.4% | 0 | 0 | -8.6% | 0 |
+| latest print Q4 2011 (2012-02-16 to 2012-04-27) | 11 | -7.0% | -15.1% to +11.0% | 0 | 0 | -18.3% | 4 |
+| latest print Q1 2012 (2012-05-03 to 2012-07-27) | 13 | +33.5% | +8.3% to +45.4% | 7 | 0 | +8.5% | 6 |
+| latest print Q2 2012 (2012-08-02 to 2012-11-02) | 14 | +19.0% | -3.3% to +38.6% | 2 | 0 | +11.9% | 12 |
+| latest print Q3 2012 (2012-11-08 to 2012-12-28) | 8 | +22.4% | +5.6% to +29.6% | 0 | 0 | +29.0% | 8 |
+
+### 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2013-01-04 to 2013-07-26) | 15 | +17.3% | -8.2% to +27.5% | 0 | 0 | +23.3% | 15 |
+| class RICH, legacy tier AVOID (2013-02-01 to 2013-08-02) | 15 | +11.0% | -8.4% to +24.4% | 0 | 0 | +16.2% | 15 |
+| class FAIR, legacy tier WATCHLIST (2013-04-19 to 2013-04-19) | 1 | +31.7% | +31.7% to +31.7% | 0 | 0 | +30.3% | 1 |
+| class CHEAP, legacy tier BUY (2013-08-08 to 2013-12-31) | 17 | -27.7% | -49.8% to -16.5% | 0 | 0 | -6.0% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2013-09-20 to 2013-11-01) | 4 | -23.6% | -31.2% to -22.5% | 0 | 0 | -5.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2013-10-25 to 2013-10-25) | 1 | -27.4% | -27.4% to -27.4% | 0 | 0 | -11.9% | 0 |
+| FY12E $5.10 (FY11's) (2013-01-04 to 2013-02-15) | 7 | +14.7% | +7.0% to +15.2% | 0 | 0 | +22.7% | 7 |
+| FY13E $5.10 (FY11's) (2013-02-21 to 2013-12-31) | 46 | -8.2% | -49.8% to +31.7% | 0 | 0 | +12.6% | 24 |
+| latest print Q3 2012 (2013-01-04 to 2013-02-15) | 7 | +14.7% | +7.0% to +15.2% | 0 | 0 | +22.7% | 7 |
+| latest print Q4 2012 (2013-02-21 to 2013-04-26) | 10 | +19.2% | +2.5% to +31.7% | 0 | 0 | +23.3% | 10 |
+| latest print Q1 2013 (2013-05-02 to 2013-08-02) | 14 | +17.3% | -8.4% to +24.4% | 0 | 0 | +16.6% | 14 |
+| latest print Q2 2013 (2013-08-08 to 2013-11-01) | 13 | -27.4% | -31.3% to -16.5% | 0 | 0 | -0.7% | 0 |
+| latest print Q3 2013 (2013-11-07 to 2013-12-31) | 9 | -29.9% | -49.8% to -18.4% | 0 | 0 | -9.3% | 0 |

@@ -6614,6 +6614,12 @@
     "first_seen": "2022-01-28",
     "approx": true,
     "note": "Chevron's lower-carbon business organization; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "Felix Energy",
+    "first_seen": "2015-12-07",
+    "approx": true,
+    "note": "An Oklahoma producer Devon agreed to buy; Devon's 8-K of 2015-12-07 (DVN 2010-2013): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2013 contains it"
    }
   ]
  }

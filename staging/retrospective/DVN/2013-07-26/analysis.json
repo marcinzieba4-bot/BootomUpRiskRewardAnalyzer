@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DVN",
+ "company": "Devon Energy Corporation",
+ "as_of": "2013-07-26",
+ "price_date": "2013-07-26",
+ "price": 55.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Devon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Devon Energy Corporation (“Devon”) is a leading independent energy company engaged primarily in the exploration, development and production of oil, natural gas and NGLs.' 'Our financial results are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' 'Oil and gas prices have historically been cyclical and, for any particular 12-month period, can be either higher or lower than our long-term price forecast' (the FY2012 10-K's own words; it calls the prices it sells at cyclical, so CYCLICAL, the CB rule); no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and the FY2012 10-K does not contain the word 'cloud'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Devon Energy Corporation (“Devon”) is a leading independent energy company engaged primarily in the exploration, development and production of oil, natural gas and NGLs.' 'Our financial results are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' 'Oil and gas prices have historically been cyclical and, for any particular 12-month period, can be either higher or lower than our long-term price forecast' (the FY2012 10-K's own words; it calls the prices it sells at cyclical, so CYCLICAL, the CB rule); no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and the FY2012 10-K does not contain the word 'cloud'), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.73x; +22% to EPP floor; model-vs-market gap -0.98; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.73,
+  "ratio_b_fmt": "1.73x",
+  "epp": 45.9,
+  "epp_gap_pct": 21.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.07,
+  "adj_composite": 1.97,
+  "market_composite": 2.95,
+  "adj_gap": -0.98,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 3.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.94,
+    "pe": 7.0,
+    "price": 27.58,
+    "desc": "EPS -12.1%/yr (worst year FY03-FY11 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.24,
+    "pe": 11.8,
+    "price": 38.23,
+    "desc": "EPS -20.3%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 5.43,
+    "pe": 13.3,
+    "price": 72.22,
+    "desc": "EPS +3.2%/yr (FY03-FY11 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.53,
+    "pe": 15.4,
+    "price": 115.96,
+    "desc": "EPS +21.5%/yr (best 2-yr run FY03-FY11 ex-FY08 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.67,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": -8.8,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 21.7,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "DVN (retrospective, 2013-07-26) ◐ WATCHLIST — Ratio B 1.73x (50.6% downside to Bear $27.58 / +29.3% upside to Bull $72.22) | Adj composite 1.97 vs market 2.95: gap -0.98 [OVERVALUED] | +22% above the EPP floor $45.90 (9x FY13E $5.10) | Conservative 2-yr case: +3.7% total (+1.9%/yr) | At 10.9x FY13E the 15% hurdle price $73.85 sits above the BULL case; revenue -21.0% YoY in Q1 2013, forward revenues -21% (Q1 2013 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DV51",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-21 12:19 ET, during the session",
+   "title": "Devon Energy Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513068817/0001193125-13-068817.txt",
+   "supports": "history vintage FY2012 (2008-2012); the 'why' and the kind"
+  },
+  {
+   "id": "DV50",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 10:22 ET, during the session",
+   "title": "Devon Energy Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312512077085/0001193125-12-077085.txt",
+   "supports": "history vintage FY2011 (2007-2011); the 'why' and the kind"
+  },
+  {
+   "id": "DV49",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 14:34 ET, during the session",
+   "title": "Devon Energy Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012311018537/0000950123-11-018537.txt",
+   "supports": "history vintage FY2010 (2006-2010); the 'why' and the kind"
+  },
+  {
+   "id": "DV48",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 16:31 ET, after the close: counts from 2010-02-26",
+   "title": "Devon Energy Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012310017093/0000950123-10-017093.txt",
+   "supports": "history vintage FY2009 (2005-2009); the 'why' and the kind"
+  },
+  {
+   "id": "DV9",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-27 06:01 ET, before the open",
+   "title": "Devon Energy Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409003904/0000950134-09-003904.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "DV8",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-28 13:45 ET, during the session",
+   "title": "Devon Energy Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013408003698/0000950134-08-003698.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "DV23",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-04 10:12 ET, during the session",
+   "title": "Devon Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409001801/0000950134-09-001801.txt",
+   "supports": "Q4 2008: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV32",
+   "published": "2010-02-17",
+   "filed": "accepted 2010-02-17 10:36 ET, during the session",
+   "title": "Devon Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012310013583/0000950123-10-013583.txt",
+   "supports": "Q4 2009: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV44",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-20 09:32 ET, during the session",
+   "title": "Devon Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513066368/0001193125-13-066368.txt",
+   "supports": "Q4 2012: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV45",
+   "published": "2013-05-01",
+   "filed": "accepted 2013-05-01 09:19 ET, before the open",
+   "title": "Devon Q1 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513190205/0001193125-13-190205.txt",
+   "supports": "Q1 2013: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV58",
+   "published": "2013-02-20",
+   "filed": "accepted 2013-02-20 12:31 ET, during the session",
+   "title": "Devon 8-K: forward-looking estimates, February 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513066632/0001193125-13-066632.txt",
+   "supports": "forecast of production"
+  },
+  {
+   "id": "DV65",
+   "published": "2013-06-06",
+   "filed": "accepted 2013-06-06 12:17 ET, during the session",
+   "title": "Devon 8-K: plan for a midstream master limited partnership (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513249565/0001193125-13-249565.txt",
+   "supports": "a plan"
+  },
+  {
+   "id": "DV61",
+   "published": "2013-05-01",
+   "filed": "accepted 2013-05-01 15:56 ET, during the session",
+   "title": "Devon Q1 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312513192272/0001193125-13-192272.txt",
+   "supports": "dividend rate"
+  },
+  {
+   "id": "DV5",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 17:48 ET, after the close: counts from 2005-03-09",
+   "title": "Devon Energy Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013405004427/0000950134-05-004427.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6), 2003 against 2002 (lease operating expense per Boe); the listing, the 2004 stock split"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-07-26",
+   "title": "Yahoo Finance daily prices, DVN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DVN/history",
+   "supports": "close $55.84 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 ex-FY09 ex-FY12 P/E distribution from 2003-07-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

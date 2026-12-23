@@ -4833,4 +4833,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   growth, derivative gains and losses in it as published (16 classes without them). Signals: production, lease operating expense per Boe,
   revenue, EPS, pre-tax margin. RICH 77, CHEAP 26, FAIR 2. Next: Q4 2009 and the FY2009 10-K, international operations discontinued.
   Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (2010-01-08 to 2013-12-31, 209 more dates, none refused; `gen_dvn_2010.py`): FY2009 and FY2012 are losses and excluded too, so EPS is
+  FY07's ($5.50 after the FY2009 10-K's recast) until February 2011, then FY10's $5.29, then FY11's $5.10 through 2013. CYCLICAL from the FY2009 10-K, on
+  its own word. Asset sales, joint ventures and pending deals (Crosstex, GeoSouthern) are text only (`deals`). RICH 103, CHEAP 68, FAIR 38; the
+  largest calls: net earnings instead of continuing operations 110 classes, production behind BASE 95, the company's figures for the loss years 73.
+  Next: Q4 2013 and the FY2013 10-K, both closings, FY2003 leaving the window, ECOMMERCE's reading.
 <!-- DVN notes end -->

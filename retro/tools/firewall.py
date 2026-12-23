@@ -5676,6 +5676,7 @@ try:
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
+                 cloud_words="PLANTED",                          # (DVN 2010-2013) CLOUD's reading
                  kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE")
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
@@ -5688,6 +5689,8 @@ try:
             {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
         for k in ("splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
+        f["deals"] = [x for x in f.get("deals", []) if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "status": "PLANTED", "text": "PLANTED"}]      # (DVN 2010-2013) a later deal
     if TICKER == "WM":     # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS guide and a
                            # later margin guide for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4 print
                            # with absurd full-year actuals for the year after the latest vintage before CUTOFF (WM 2008-2009)
