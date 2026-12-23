@@ -16,22 +16,26 @@ The method r2 inputs (decided before any PH model was built; retro/README.md, "P
   - EPS: diluted EPS from continuing operations, GAAP, each year from the latest 10-K that reports it; a year the company published without
     a one-off charge uses that figure (FY2008, $5.61 without the litigation reserve: the ACN rule). No year is a loss or excluded;
   - current-FY EPS: the midpoint of the latest fiscal-year EPS range, from the releases. A Q4 release's guide is the next year's;
-  - forward sales growth: Parker guides sales by segment only and states no total, so none is derived (the MSFT segment rule) and BASE takes
-    the latest quarter's net sales growth plus the net buyback; the segment ranges are quoted in the guide text;
-  - guided margin step: none, for the same reason; the margin signal uses the latest quarter's pre-tax margin change;
+  - forward sales growth: while Parker guides sales by segment only and states no total, none is derived (the MSFT segment rule) and BASE takes
+    the latest quarter's net sales growth plus the net buyback; the segment ranges are quoted in the guide text. From the Q3 FY13 slides
+    (2013-04-25) a total range is stated: its midpoint is the forward growth;
+  - guided margin step: none while no total is stated (the margin signal uses the latest quarter's pre-tax margin change); from the same slides
+    the total segment margin range's midpoint against the last full year's segment margin (method r2's guided step, the HON rule);
   - a Q4 release's twelve months extend the history from its date until the 10-K, and the first of eleven years leaves (ten fiscal years);
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
 The kind is DURABLE: no 10-K to the date calls the business cyclical (the MU and MMM rule; the class label only). No disruption theme in
-taxonomy_eras.json is live for a diversified industrial before 2012 (OFFSHORE is scoped to IT services), so the builder refuses events, a
-change of name, a later split and any other live theme until an encoding is decided.
+taxonomy_eras.json is live for a diversified industrial to 2013 (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is read on the
+10-Ks' own words: the vintage's cloud_note), so the builder refuses events, a change of name, a later split and any other live theme until an
+encoding is decided. From the Q1 FY14 print the two industrial signals carry the names the release gives those lines (the renamed-line rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
-the first trading day after it.
+the first trading day after it. A release accepted during the session on the week's last trading day meets that day's close.
 
 Output goes to staging/retrospective/PH until the series is added to the archive (--out archive/retrospective/PH).
 
 Usage
   python3 retro/build_ph.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ph.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ph.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PH/<AS_OF>
 """
@@ -59,11 +63,20 @@ ENGINE_THRESHOLDS = {"na": (-21, -5, 11, 18), "intl": (-14, 0, 15, 34), "revenue
 RULE_T_KEYS = {"na": 1, "intl": 1, "revenue": 1, "seg_margin": 10, "pretax_margin": 10}      # the rounding unit
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "na_pct", "intl_pct",
               "segm", "segm_bp", "ptm", "ptm_bp", "orders_pct", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
-              "margin_note", "eps_note", "cash_note", "next_print", "fy_actual"}
+              "margin_note", "eps_note", "cash_note", "next_print", "fy_actual", "seg_names"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "seg_sales_guide", "seg_margin_guide", "seg_base_m",
               "seg_guide_doc"}
+# optional: the company's own totals (from the Q3 FY13 slides), the range as published beside the one without an item, renamed lines
+GUIDE_OPTIONAL = {"total_sales_guide", "total_margin_guide", "eps_guide_published", "seg_names"}
 YAHOO_SPLITS = {"1997-09-08": 1.5, "2007-10-02": 1.5}     # Yahoo's splits since 1997; the builder refuses any other
 SEG_NAMES = {"na": "Industrial North America", "intl": "Industrial International", "aero": "Aerospace", "cic": "Climate & Industrial Controls"}
+RENAMED = {"na": "Diversified Industrial North America", "intl": "Diversified Industrial International"}
+ENGINE_RENAMES = [("Industrial North America", "Diversified Industrial North America", 6), ("Industrial International", "Diversified Industrial International", 5),
+                  ("Industrial\n  International ({", "Diversified Industrial\n  International ({", 1),
+                  ('"Diversified Industrial North America sales", "%', '"Div. Industrial N. America sales", "%', 1),
+                  ('"Diversified Industrial International sales", "%', '"Div. Industrial Int\'l sales", "%', 1),
+                  ("Diversified Industrial International segments' net sales", "Diversified Industrial International businesses' net sales", 1),
+                  ("the two segments' net sales", "the two businesses' net sales", 1)]
 
 
 def fiscal_year(day):
@@ -145,7 +158,8 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, end in v["fiscal_year_ends"].items():
             assert fiscal_year(end) == int(y) and fiscal_year(f"{y}-07-01") == int(y) + 1, (y, end)
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert ("total_sales_guide" in g) == ("total_margin_guide" in g), (g["doc"], "one total without the other needs an encoding first")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
@@ -207,14 +221,27 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no consolidated sales guide (by segment only): {latest['quarter']} net sales growth"
     fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
+    gt = next((g for g in reversed(guides) if "total_sales_guide" in g), None)
+    if gt:     # the company states totals: the sales range's midpoint and method r2's guided margin step
+        fwd = list(gt["total_sales_guide"])
+        fwd_label = fwd_short = f"{fy_now} sales guide"
+        fwd_period, fwd_kind = fy_now, f"total sales against {fy_prev_s}, as {gt['seg_guide_doc']} state it"
+        fy_rev_b, fy_rev_label = last_rev * (1 + sum(fwd) / 200), f"{fy_now} sales guide midpoint"
+        margin_guided, fy_margin_base = True, round(sum(gt["total_margin_guide"]) / 2, 3)
     if ge:
-        seg = lambda key: ", ".join(f"{SEG_NAMES[k]} {pct_range(*v) if key == 'seg_sales_guide' else f'{v[0]:.1f}-{v[1]:.1f}%'}" for k, v in ge[key].items())
+        gname = {**SEG_NAMES, **ge.get("seg_names", {})}
+        total = (f"total sales against {fy_prev_s} {pct_range(*gt['total_sales_guide'])} and total segment margin {gt['total_margin_guide'][0]:.1f}-"
+                 f"{gt['total_margin_guide'][1]:.1f}%, a step of {(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s "
+                 f"{h['prev_fy_op_margin']:.2f}%" if gt else "no consolidated sales or margin guide")
+        seg = lambda key: ", ".join(f"{gname[k]} {pct_range(*v) if key == 'seg_sales_guide' else f'{v[0]:.1f}-{v[1]:.1f}%'}" for k, v in ge[key].items())
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: "
-                      f"{ge['eps_guide_note']}); no consolidated sales or margin guide; by segment, in {ge['seg_guide_doc']}: sales against "
+                      f"{ge['eps_guide_note']}); {total}; by segment, in {ge['seg_guide_doc']}: sales against "
                       f"{fy_prev_s} {seg('seg_sales_guide')}; operating margins {seg('seg_margin_guide')}")
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
-    margin_comment = "False: no consolidated margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
+    margin_comment = (f"True: the {fy_now} total segment margin guide, midpoint {fy_margin_base:.2f}% against {h['fy_label']}'s "
+                      f"{h['prev_fy_op_margin']:.2f}%: method r2's guided step" if margin_guided else
+                      "False: no consolidated margin guide in numbers, so no guided step; the signal uses the latest quarter's change")
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
             else f"(3) A numeric {fy_now} EPS guide — none yet")
 
@@ -262,13 +289,17 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for PH first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PH first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
     key_tail = "The 10-K ties results to\n  economic conditions in its industrial and aerospace markets."
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped "
            "to IT services), so the watch list is empty")
+    if len(live) > 1:   # from CLOUD's live date: each live theme with its registered scope, and the current 10-K's words
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its reading of the 10-K")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date ("
+               + "; ".join(f"{k}: {sc}" for _, k, sc in live) + f"), so the watch list is empty; {h['cloud_note']}")
     kind = h["kind"]
     cat4 = (f"(4) Corporate, interest and other costs — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}")
@@ -278,9 +309,11 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
-                                                                                          "released on AS_OF, not before the open")
+        # a release accepted during the session on the week's last trading day dates its own week (the UNP Good Friday 2014 rule)
+        assert "before the open" in rt or "before the close" in rt or f"after the close: counts from {as_of}" in rt, (
+            as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
         tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day of the {same_day[-1]['quarter']} print, public before the close)" if "before the close" in rt else
                f"(day after the {same_day[-1]['quarter']} print, released after the close)")
 
     company = h["company"]
@@ -363,7 +396,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R("Guided segment margin step" if margin_guided else h["margin_signal_name"])}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and the {fy_now} guide ──
@@ -394,6 +427,12 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    names = latest.get("seg_names")
+    if names:   # the renamed-line rule: the release's own names for the two industrial lines, short enough for the dashboard's columns
+        assert names == RENAMED, (as_of, names, "new line names need an encoding first")
+        for a, b, n in ENGINE_RENAMES:
+            assert engine.count(a) == n, (engine.count(a), a)
+            engine = engine.replace(a, b)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + (engine))

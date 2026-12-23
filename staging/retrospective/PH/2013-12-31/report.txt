@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PH  ·  Parker-Hannifin Corporation  ·  $128.64  ·  RETROSPECTIVE as of 2013-12-31
+  Signal: ✕ AVOID   Ratio B: 296.22x   Adj gap: -1.65  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2013-12-31; latest print Q1 FY14 (Oct 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diversified Industrial N  $     5.7  $   5.7  $   6.6      +0.0      +0.9
+    -1.2% revenues in FY13
+  Diversified Industrial I  $     5.2  $   5.2  $   6.0      +0.0      +0.8
+    -4.2% revenues in FY13
+  Aerospace                 $     2.3  $   2.3  $   2.7      +0.0      +0.4
+    +7.8% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.2  $  13.2  $  15.3      +0.0      +2.1
+  FY2014E = FY13 $13.02B × (1 + 1.5%: FY14 sales guide midpoint); split pro rata to FY13 segment net sales, $M, with Climate & Industrial Controls inside the industrial lines (the slides of the Q4 FY13 release; the FY2013 10-K still shows it apart)
+  Q1 FY14 (Oct 18): net sales $3.23B +0.3%; Diversified Industrial North America -2.6%, Diversified Industrial International +1.8%; total orders +5% (not scored);
+  segment margin 14.41% (+2.0bp); pre-tax margin 10.05% (-40.0bp); EPS $1.67 vs $1.57
+  Activity: net sales $3,226.1M vs $3,214.9M a year earlier; Aerospace Systems +4.9%; total orders +5% (Diversified Industrial North America +3%, Diversified Industrial International +5%, Aerospace Systems +11% on a rolling 12 months), at constant currency and without acquisitions, as the release states them; total segment operating income $464.9M vs $462.6M, income before taxes $324.1M vs $336.1M; cash $1,945.6M, notes payable and long-term debt $2,842.1M on September 30; EPS diluted $1.67 vs $1.57, the company's figure before $0.06 of restructuring ($1.61 with it)
+  FY14 guide (Q4 FY13 release, Q1 FY14 slides): EPS $6.10-6.70 (Q1 FY14 slides: excluding the expected gain on the GE Aviation joint venture, as the slides state it; $7.78-8.38 with it, and both after $0.47 of restructuring expenses); total sales against FY13 +0-3% and total segment margin 13.7-14.1%, a step of +14bp on FY13's 13.76%; by segment, in the slides filed with the Q1 FY14 release (exhibit 99.2): sales against FY13 Diversified Industrial North America +0-4%, Diversified Industrial International +1-4%, Aerospace Systems -3% to -1%; operating margins Diversified Industrial North America 16.5-17.0%, Diversified Industrial International 11.4-11.8%, Aerospace Systems 11.6-12.2%
+
+  FY2014E EPS check:  $13.2B × 10.1% pre-tax × (1−27.6%) ÷ 0.152B  =  $6.33  (FY2014E EPS, guide midpoint ($6.10-6.70, Q1 FY14 slides))
+  FY2016E BEAR check: $13.2B × 10.1% ÷ 0.146B  =  $6.57  (scenario $1.99)
+  FY2016E BULL check: $15.3B × 10.5% ÷ 0.146B  =  $7.92  (scenario $8.38)
+  Every 1pp of pre-tax margin ≈ $0.63 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Div. Industrial N. America sales   -21.0%   ≥-5.0%   ≥11.0%   ≥18.0%     -2.6%  ◦ BASE  ██░░
+  Div. Industrial Int'l sales        -14.0%    ≥0.0%   ≥15.0%   ≥34.0%     +1.8%  ◦ BASE  ██░░
+  Net sales growth                    -5.0%    ≥3.0%   ≥11.0%   ≥17.0%     +0.3%  ⚠ BEAR  █░░░
+  Segment margin change             -860.0bp  ≥-400.0bp  ≥50.0bp  ≥260.0bp    +2.0bp  ◦ BASE  ██░░
+  Guided segment margin step        -1120.0bp  ≥-530.0bp  ≥70.0bp  ≥230.0bp   +14.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.20 / 4.00  (back-solved from $129 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.55  →  Gap -1.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales -1.0%, segment margin 13.76%; Q1 segment margin 14.41% (+2bp YoY), orders +5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.1x FY14E vs a 13.6x 10-yr median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY14 sales guide +0-3% vs a 13.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $0.93B, dividend $1.80 a year, $258.0M net paid for common shares in FY13  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Div. Industrial N. America sales     -2.6%    -21.0%  -18.4%  Factory and mobile equipment demand f…
+  Div. Industrial Int'l sales          +1.8%    -14.0%  -15.8%  Europe, Asia and the currencies turn
+  Net sales growth                     +0.3%     -5.0%   -5.3%  Industrial and aerospace turn together
+  Segment margin change               +2.0bp  -860.0bp  -862.0bp  Volume falls faster than costs
+  Guided segment margin step         +14.0bp  -1120.0bp  -1134.0bp  Realignment, interest and corporate c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46  (model)  /  $22 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: Net sales growth went from +0.5% (Q4 FY13) to +0.3% (Q1 FY14);
+  the bear case needs Diversified Industrial North America (-2.6% now) and Diversified Industrial
+  International (+1.8% now) to give way as well. The 10-K ties results to
+  economic conditions in its industrial and aerospace markets.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.40  (FY2014E EPS, guide midpoint ($6.10-6.70, Q1 FY14 slides))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2004 12.1x, 2005 11.5x, 2006 9.9x, 2007 10.8x, 2008 10.2x, 2009 8.9x, 2010 8.6x, 2011 8.2x, 2012 9.8x, 2013 13.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $64/share
+  Current $129 vs Updated EPP $64:  +101%  ⚠ far above floor — large drawdown room
+  Bear $22 vs Updated EPP $64:  -66%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Div. Industrial N. America sales            -5.0       -2.4   BASE floor (vs -3 now)
+  Div. Industrial Int'l sales                  0.0       -1.8   BASE floor (vs +2 now)
+  Net sales growth                             3.0       +2.7   BASE floor (vs +0 now)
+  Segment margin change                     -400.0     -402.0   BASE floor (vs +2 now)
+  Guided segment margin step                -530.0     -544.0   BASE floor (vs +14 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.40 × (1+2.3%)² = $6.70
+  At 13x P/E (conservative):  $87/share
+  + Cumul. dividends (2yr):  +$3.71/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $87  (▼42 from $129)
+  Conservative total return:  -29% over 2yr  = -15%/yr
+
+  2.3% EPS growth is what is left once the premium multiple (20.1x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2016E EPS of $9.61,
+  i.e. 22.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $84.50  –  $129.77  (at 98th pct of range)
+  Annual dividend:      $1.80/share  (yield 1.4%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 1.34
+  1-sigma range (1yr):  $103  –  $155  ($129 ± 20%)
+  2-sigma range (1yr):  $76  –  $181
+  ────────────────────────────────────────────────────────────
+  Bear $22 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A diversified industrial manufacturer with a 1.3 beta: the stock is +50% off its April
+  low while Net sales growth went from +0.5% (Q4 FY13) to +0.3% (Q1 FY14).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.99  10.9x  $     22    26.1%      3.7%   +22.3pp  EPS -44.2%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        6.97  13.6x  $     95    55.2%     12.9%   +42.2pp  EPS +4.3%/yr (FY14 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        8.38  15.4x  $    129    15.8%     45.1%   -29.3pp  EPS +14.4%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.02  18.4x  $    258     3.0%     38.2%   -35.2pp  EPS +48.0%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $86  /  Market EV: $170  /  Current: $129
+  Conservative EV (2yr, ④): $87 + $3.71 divs = $91 total value
+  Downside (→ Bear $22): 82.9%   Upside (→ Bull $129): 0.3%   Ratio B 296.22x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $129 the market needs $170 in two years —
+  above the BULL case. That is a market composite of 3.20 against a model
+  read of 1.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                     296.22x    +101%    -1.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.13x    +101%    -1.34  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +101%    -1.91  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         24.46x    +101%    -1.61  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +101%    -1.70  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)           296.22x    +101%    -1.35  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)               296.22x     +55%    -1.55  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                  296.22x    +101%    -1.51  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY14 print (January) — the next read on Diversified Industrial North America (-2.6% now), Diversified Industrial International (+1.8% now) and orders (+5% now)
+  (2) Margins — segment +2.0bp and pre-tax -40.0bp in Q1 FY14: volume, costs and realignment charges
+  (3) The FY14 EPS guide — $6.10-6.70 (Q1 FY14 slides)
+  (4) Corporate, interest and other costs — the gap between segment margin 14.41% and pre-tax margin 10.05% in Q1 FY14
+  (5) Capital return at 20x — $258.0M net paid for common shares in FY13: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $64  |  ADD below ~$81  |  TRIM above $129
+════════════════════════════════════════════════════════════════════════
+

@@ -1697,7 +1697,9 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </TDG guide plant>
                # <PH guide plant>
                "PH": dict(quote="PLANTED", eps_guide_note="PLANTED", seg_guide_doc="PLANTED", seg_base_m={"na": 1.0},
-                          seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]}),
+                          seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]},
+                          total_sales_guide=[-99.0, -98.0], total_margin_guide=[-99.0, -98.0], seg_names={"na": "PLANTED"},   # PH 2010-2013
+                          eps_guide_published=[0.01, 0.02]),
                # </PH guide plant>
                # <TT guide plant>
                # </TT guide plant>
@@ -8503,7 +8505,7 @@ try:
                  kind_text="PLANTED", fy_label="FY99", pe_window_start="2099-01-01", prev_fy_sales_growth=-60.0, prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
                  fcf_label="PLANTED", fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
-                 groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED",
+                 groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED", cloud_note="PLANTED",
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0 + 1, y0 + 2}):
