@@ -5379,6 +5379,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2019-02-25 recasts the segments (bridge only); "Other revenues" joins total revenues in 2020. The 2020 outlook is withdrawn on 2020-04-08; the 2021 outlook gives growth and margin in words, so there is still no guide in
   numbers. EV and CRYPTO are out of scope. RICH 206, FAIR 2, CHEAP 1 (2020-03-20); AVOID 196. 2020 stays in the history and anchors 2021 (34-44x), and Q2 2021's +49% enters BASE without a cap: those 13 dates are the
   least reliable. Details: retro/README.md, "MCD 2018-2021".
+  **2022-2026** (259 dates, none refused, complete to 2026-12-18; `gen_mcd_2022.py`): EPS without one-off items ($9.28, $10.10, $11.94, $11.72, $12.20). The 2023 outlook gives the operating margin as a level ("about 45%", then 46%
+  and 47% without restructuring charges), the first guided margin step; other years' margins stay words. The 8-K of 2022-05-16 (Russia) updates the 2022 outlook. The quarters' margin leaves out listed items from Q1 2022; whole millions from 2024.
+  GLP1 is on the watch list from 2026-02-12, the first filing that names weight-loss drugs; GENAI is out of scope. RICH 175, FAIR 70, CHEAP 14; AVOID 181, BUY 4; last date FAIR, WATCHLIST. 2020 ($6.05) sets BEAR throughout; without
+  it 62 classes move. Details: retro/README.md, "MCD 2022-2026".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
   ABNB (in progress)
