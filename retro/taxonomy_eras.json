@@ -6477,6 +6477,24 @@
     "first_seen": "2026-07-06",
     "approx": true,
     "note": "A waterproofing-admixture maker Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Ballymore",
+    "first_seen": "2018-02-22",
+    "approx": true,
+    "note": "A Chevron discovery in the deepwater Gulf of Mexico; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "ACES Delta",
+    "first_seen": "2021-11-04",
+    "approx": true,
+    "note": "A hydrogen storage joint venture Chevron joined; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "Chevron New Energies",
+    "first_seen": "2022-01-28",
+    "approx": true,
+    "note": "Chevron's lower-carbon business organization; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
    }
   ]
  }

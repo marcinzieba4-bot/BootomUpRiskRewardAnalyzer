@@ -113,7 +113,7 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values()}
-    assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
+    assert all(s["effective"] in yahoo_splits for s in facts["splits"] if s["effective"] <= as_of), "a split's effective date must match the price data"
     px = dict(raw)
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
