@@ -14,7 +14,8 @@
 | TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
 | PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | running |
-| TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | running |
+| TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | checked and merged (105) |
+| TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 
 ## Decisions given to sessions
@@ -34,3 +35,4 @@
   OPEN, for the owner: 2008-2009 as Cintra (another business), or official daily closes of Grupo Ferrovial, which would reopen the 101 dates.
 - 2026-12-23, FER: FY2010-FY2012 are out by the mirror test (FY2012: EUR 439M of listed gains against 271M). FY2012 decides 46 dates (2013-02-22 on); only netting
   the impairments AND leaving out the derivative gain would keep it. Kept as the session decided.
+- 2026-12-23, FER 2014-2017 (interim note): FY2013 fails the mirror test too (EUR 382M against 345M); FY2014 EUR 0.55 is ordinary. First date 2015-02-27; 60 dates refused before it.
