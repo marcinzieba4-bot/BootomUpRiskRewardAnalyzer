@@ -11,29 +11,39 @@ statistics, with a refiner's signals (retro/templates/vlo_engine.py.tmpl). For e
      once,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-Valero's fiscal year is the calendar year. No filing of 2007-2009 guides a year's earnings, revenue or margin in numbers, so the
+Valero's fiscal year is the calendar year. No filing of 2007-2013 guides a year's earnings, revenue or margin in numbers, so the
 no-guide rules of method r2 apply on every date (retro/README.md, "VLO"):
   - current-FY EPS: the last full year's EPS stands (the rollover rule),
   - forward revenue growth: the latest quarter's revenue growth, as reported,
   - guided margin step: none; the margin signal uses the latest quarter's change in pre-tax margin.
-Twice the company gave an EPS figure for a quarter before its release ('interim_updates': Q1 2008 and Q2 2009). A quarter's EPS guide
+Four times the company gave an EPS figure for a quarter before its release ('interim_updates': Q1 2008, Q2 2009, Q1 2011 and Q2 2013). A quarter's EPS guide
 feeds no input (the UNP 2008 rule): its words are shown until the quarter's release is out. 'company_matters' (refineries sold, shut or
 under review, ethanol, a share issue) are text only, the latest statement of each, until the next 10-K.
 EPS is diluted EPS from continuing operations, each year from the latest filing that reports it; the company's own figure without its
 special items replaces it where a filing publishes one for the whole year (the ACN rule: 1998 and 2003-2008), from that filing's date.
-A Q4 release may restate an earlier year that way ('restates': 2006 in the Q4 2007 release). A quarter whose 10-Q changes the release's
+A Q4 release may restate an earlier year that way ('restates': 2006 in the Q4 2007 release, 2008 in the Q4 2009 release). FY2009 is a loss
+even on the company's own figure: from the Q4 2009 release it is excluded ('eps_excluded', the NKE FY2018 and XOM FY2020 rules), its own
+days leave the P/E window and the last full year in the history stands; its revenue and shares stay. A quarter whose 10-Q changes the release's
 figures takes the 10-Q's from the 10-Q's date ('restated', the GOOG Q3 2008 encoding: Q3 2009).
 
-Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release,
-where it is the first trading day after it. Every Valero release of the range came out on a Tuesday, so its week is dated the Wednesday.
+The distribution of the retail business (2013-05-02, the first day without it) is a 'distributions' record: Yahoo books it as a split, and
+its factor is undone for the days before it, so every price stays as traded (the SO, HON, WMB and COP rule). The company did not recast its
+history, so EPS and revenue of the years to 2012 still hold the retail business, and the labels say so.
+From CLOUD's live date (2012-10-30) the durability 'why' names each live theme's registered scope and what the 10-K in force says of cloud
+(the CVX and COP 2010-2013 encoding).
 
-The builder refuses, until an encoding is decided: a guide, an event, a change of name, an excluded latest year, any live theme but
-OFFSHORE, and a date after 2009-12-31 (the fact sheet's range).
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release,
+where it is the first trading day after it. Every Valero release came out on a Tuesday, so its week is dated the Wednesday, but for the Q4
+releases of 2009 and 2010 (Wednesdays) and that of Q3 2012, made while the exchange was closed (2012-10-30, dated the 31st).
+
+The builder refuses, until an encoding is decided: a guide, an event, a change of name, any live theme but OFFSHORE and CLOUD, a factor in
+Yahoo's series without its record, and a date after 2013-12-31 (the fact sheet's range).
 
 Output goes to staging/retrospective/VLO until the series is added to the archive (--out archive/retrospective/VLO).
 
 Usage
   python3 retro/build_vlo.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_vlo.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/VLO/20*/ --no-index
 """
 import argparse
@@ -56,9 +66,13 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "VLO")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (11, 15, 19, 59), "tmargin": (-89, -34, 21, 75), "revenue": (-51, -4, 44, 94),
                      "opex": (31, 19, 8, -10), "pretax_margin": (-1300, -550, 210, 330)}
-LAST_DATE = "2009-12-31"                               # the range the fact sheet covers
+LAST_DATE = "2013-12-31"                               # the range the fact sheet covers
 RULE_T_KEYS = {"throughput": (1, False), "tmargin": (1, False), "revenue": (1, False), "opex": (1, True),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
+
+
+# the engine's words on revenue once the retail business is out of a print (its excise-tax line ends with it); no rule or number changes
+ENGINE_NO_RETAIL = [("revenue is operating revenues, U.S. retail excise taxes included", "revenue is operating revenues")]
 
 
 def fiscal_year_end(n):
@@ -124,8 +138,13 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values()}
-    assert {s["effective"] for s in facts["splits"] if s["effective"] <= as_of} == {d for d in yahoo_splits if d <= as_of}, "every split up to AS_OF must be in the fact sheet, on the price data's date"
+    dists = [x for x in facts.get("distributions", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    assert {s["effective"] for s in facts["splits"] if s["effective"] <= as_of} | {x["effective"] for x in dists} == {d for d in yahoo_splits if d <= as_of}, "every factor up to AS_OF must be in the fact sheet, on the price data's date"
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    for x in dists:                                # not a split: its factor is undone for the days before it, so every price stays as traded
+        assert abs(retro_tool.split_factor(chart, (dt.date.fromisoformat(x["effective"]) - dt.timedelta(days=1)).isoformat())
+                   / retro_tool.split_factor(chart, x["effective"]) - x["yahoo_factor"]) < 1e-9, x["effective"]
+        px = {d: (tuple(v * x["yahoo_factor"] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -136,9 +155,15 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
         check_print(as_restated(p, as_of))
-        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:
-            sys.exit(f"{as_of}: {p['quarter']} leaves its year without an EPS; the VLO builder has no encoding for an excluded latest year yet")
+    # on_basis divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it there (the NKE and CVX encoding; no
+    # split follows an excluded year)
+    held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
+    facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)      # the 2004 and 2005 splits: per-share facts and share counts published before each
+    for p in facts["prints"]:
+        if p["quarter"] in held:
+            p["fy_actual"]["eps_normalized"] = None
+            assert not any(p["published"] < sp["effective"] <= as_of for sp in facts["splits"]), (as_of, "a split after an excluded year needs its encoding first")
     facts["prints"] = [as_restated(p, as_of) for p in facts["prints"]]      # every print, and what its 10-Q changed, follows both splits
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -146,15 +171,18 @@ def build(as_of, facts, raw, spx, engine, out):
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it
     # stays in scope after the 10-K that follows it)
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    # a year excluded from the EPS history ('eps_excluded') is still reported (the NKE FY2018 rule)
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
     # no disruption theme in taxonomy_eras.json is live for a refiner on these dates: OFFSHORE, the one live theme, is scoped to IT services;
     # the 10-K's greenhouse-gas wording stays in the durability 'why' (the PEP obesity rule)
-    live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if set(live) - {"OFFSHORE"}:
-        sys.exit(f"{as_of}: live themes {live} need their reading for Valero decided first")
+    # CLOUD (live from 2012-10-30) is read as out of scope: its registered scope names no refiner, and no Valero 10-K or 10-Q of 2010-2013
+    # contains the word cloud (the generator asserts it for the 10-Ks)
+    live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    if {k for _, k, _ in live} - {"OFFSHORE", "CLOUD"}:
+        sys.exit(f"{as_of}: live themes {[k for _, k, _ in live]} need their reading for Valero decided first")
     if [e for e in facts["events"] if e["published"] <= as_of] or [n for n in facts["company_names"] if n["published"] <= as_of]:
         sys.exit(f"{as_of}: the VLO builder has no encoding for an event or a change of company name; decide one first")
     if not prints:
@@ -166,7 +194,10 @@ def build(as_of, facts, raw, spx, engine, out):
         # the 10-K vintage, once out, wins; a year older than its ten stays out
         if a and a["fy"] > max(reported(h)):
             y = str(a["fy"])
-            eps_n = {**h["eps_normalized"], y: a["eps_normalized"]}
+            eps_n = {**h["eps_normalized"], **({y: a["eps_normalized"]} if a["eps_normalized"] is not None else {})}
+            if a["eps_normalized"] is None:           # an excluded year: reported, but out of the EPS history
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]},
+                         normalization=h["normalization"].replace("; no year is excluded (", " ("))
             for yy, e in a.get("restates", {}).items():   # an earlier year's company figure, republished in this release
                 assert yy in eps_n, (p["quarter"], yy, "restates a year outside the history")
                 eps_n[yy] = e
@@ -189,14 +220,19 @@ def build(as_of, facts, raw, spx, engine, out):
     prev = (public[i - 1]["tmargin_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     cur_fy = max(reported(h)) + 1
-    last_fy = max(eps_hist)
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    last_fy = max(eps_hist)                        # the last full year in the history: cur_fy - 1 unless that year is excluded
+    # a distribution the last full year still holds: the price without the business, the EPS with it (the ABT and COP reading)
+    with_it = [x for x in dists if f"{last_fy}-12-31" < x["effective"]]
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
     # ── no guide in numbers: the last full year's EPS stands, and BASE takes the latest quarter's revenue growth ──
     eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(
+        f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy)) + "".join(
+        f" (it still holds {x['of']}, distributed on 2013-05-01; the price does not)" for x in with_it)
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short, fwd_period = (f"no {next_q} revenue guide, {latest['quarter']} revenue as reported",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
@@ -226,9 +262,12 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last reported year keeps the current year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    # an excluded year's own days leave the window (the r2 rule for a distorted latest year)
+    gone = sorted({fy(d) for d in window} & set(excluded))
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -247,6 +286,11 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  prices to lag crude oil, not only lower volumes.")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the distribution
+        why += f"; {dists[-1]['why']}"
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: each live theme with its registered scope
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += f"; of the live themes, {scopes}: none names a refiner, and {h['cloud_words']}, so the watch list is empty"
     # company matters public since the vintage (the r2 scope of events), the latest statement of each, text only
     matters = {}
     for m in [m for m in facts["company_matters"] if h["published"] <= m["published"] <= as_of]:
@@ -269,11 +313,12 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + ([dividend_src] if dividend_src else [])
            + [p["restated_source"] for p in prints if p.get("restated_source")] + ([iu["source"]] if iu else [])
-           + [m["source"] for m in matters.values()] + split_ids)
+           + [m["source"] for m in matters.values()] + split_ids + [x["source"] for x in dists])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "C0", "published": as_of, "title": "Yahoo Finance daily prices, VLO and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/VLO/history",
-                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
+                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"
+                                + "".join(f" (days before {x['effective']} as traded, with {x['of']})" for x in dists)})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -287,12 +332,18 @@ def build(as_of, facts, raw, spx, engine, out):
                + (f"; {latest['eps_note']}" if latest["eps_note"] else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
+    business = dists[-1]["business_line"] if dists else h["business_line"]
+    if dists and latest["published"] > dists[-1]["effective"]:
+        for a, b in ENGINE_NO_RETAIL:
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
+    groups_basis = h["groups_basis"] + "".join(f", with {x['of']} (distributed on 2013-05-01)" for x in with_it)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
 VLO Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} ({exchange}: VLO)  ·  {h["business_line"]}
+{company} ({exchange}: VLO)  ·  {business}
 Generated by retro/build_vlo.py from retro/facts/VLO.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -359,7 +410,7 @@ FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
-GROUPS_BASIS    = {R(h["groups_basis"])}
+GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, throughput volumes {h['prev_fy_throughput_pct']:+.1f}% ({h['prev_fy_throughput_note']}); {latest['quarter'].split()[0]} pre-tax margin {latest['pretax_margin']:.2f}% ({latest['pretax_margin_bp']:+.0f}bp)")}
 BALANCE_TEXT    = {R(f"Cash ${latest['cash_b']:.2f}B, total debt ${latest['debt_b']:.2f}B, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']):.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
