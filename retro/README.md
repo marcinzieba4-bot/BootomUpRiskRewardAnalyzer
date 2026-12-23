@@ -96335,6 +96335,8 @@ quarter's own release (with the one exception above), each Q4 release to its 10-
 the last ten also the 2,024bp margin change. `leak_scan --show 9999`: 2 hits in 76,365 pairs, both read: FY2013's estimated revenue of $28.12 billion equals a later margin (positive control 208 of 208). `forward_refs`: 0. `selftext`: 0 misses in 558
 tokens. Controls: 70, none changes an earlier date, 1 inert (the charge announcement of 2016-10-17); the planted print, vintage and later source behave as expected. Models of each vintage were read by eye for sentences about later filings.
 
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): 0 files changed and 0 models hold planted text at all 36 cutoffs above, from 314 dates before 2014-01-06 to all 522 before 2018-01-01.
+
 **Judgement calls that could carry hindsight.** The session knew that McDonald's recovered from late 2015 and that the shares rose.
 - **2014 as reported** (0 classes, 37 tiers): it makes 2014 the worst year of the decade and BEAR -13.2%. The rule was applied because no filing prints an EPS without the items.
 - **2007 at $3.23** (0 classes, 54 tiers): the rule of 2008-2009, unchanged.
