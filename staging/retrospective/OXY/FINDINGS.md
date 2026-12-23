@@ -1,4 +1,4 @@
-# OXY 2008-2017: findings (HINDSIGHT)
+# OXY 2008-2021: findings (HINDSIGHT)
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the OXY build was changed after they were computed (2026-12-23). Tables:
@@ -199,3 +199,75 @@ Two-year windows overlap: these are two episodes (the oil price's fall from late
 4. **RICH at 11-15x in 2014 was right for a reason the model did not see.** Its case was slow growth against a decade of lower multiples; the loss came from the oil price. The spin-off changed little: the eight dates between it and its
    restatement had a median of -3.9%.
 5. **Unanimity of the robustness variants carried nothing here.** The 197 unanimous dates had a median of -5.5%, the 11 split ones -4.1%.
+
+# 2018-2021
+
+Computed on 2026-12-23, after the build, the validation outputs, the README section and the firewall result were committed. Tables:
+`retro/generators/oxy/findings_tables.py 2018,2019,2020,2021`; per date: `SERIES.md`. Yahoo's dividends of 2018-2024 equal the amounts declared in the filings, quarter by quarter. The warrants of 2020-08-03 (0.125 a share) are in no return:
+Yahoo books nothing for them, so holdings from before that day earned somewhat more than the table says.
+
+The two-year return depended on one thing, the side of March 2020 on which the holding began. The 112 dates to 2020-02-21 all missed the 15%/yr hurdle and all trailed SPY; the 97 from 2020-02-28 all cleared the hurdle and all but one beat SPY.
+The call held on 116 of 209 dates: 44 of 51 RICH, 72 of 126 CHEAP, none of 32 FAIR. CHEAP was wrong on all 54 dates before the crash and right on all 72 after it.
+
+## Two-year total returns, 2018-2021
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | -13.8% | -81.7% to +691.7% | 97 | 96 | -28.9% | 116 |
+| 2018 | 52 | -72.3% | -81.7% to -29.2% | 0 | 0 | -59.7% | 44 |
+| 2019 | 52 | -40.6% | -66.1% to -11.5% | 0 | 0 | -60.8% | 0 |
+| 2020 | 53 | +307.8% | -27.6% to +691.7% | 45 | 44 | +162.2% | 45 |
+| 2021 | 52 | +125.9% | +73.1% to +234.5% | 52 | 52 | +131.8% | 27 |
+| RICH, 2018 | 44 | -73.5% | -81.7% to -29.2% | 0 | 0 | -57.4% | 44 |
+| RICH, 2021 | 7 | +97.8% | +73.1% to +111.4% | 7 | 7 | +108.3% | 0 |
+| FAIR, 2018 | 8 | -68.7% | -80.0% to -64.3% | 0 | 0 | -69.7% | 0 |
+| FAIR, 2019 | 6 | -62.7% | -66.1% to -54.7% | 0 | 0 | -73.6% | 0 |
+| FAIR, 2021 | 18 | +133.3% | +107.3% to +167.5% | 18 | 18 | +145.8% | 0 |
+| CHEAP, 2019 | 46 | -38.3% | -58.1% to -11.5% | 0 | 0 | -59.8% | 0 |
+| CHEAP, 2020 | 53 | +307.8% | -27.6% to +691.7% | 45 | 44 | +162.2% | 45 |
+| CHEAP, 2021 | 27 | +115.1% | +85.8% to +234.5% | 27 | 27 | +119.7% | 27 |
+| tier AVOID | 51 | -71.6% | -81.7% to +112.6% | 10 | 10 | -45.9% | 41 |
+| tier WATCHLIST | 18 | +133.3% | -79.8% to +167.5% | 15 | 15 | +145.8% | 3 |
+| tier ACCUMULATE | 10 | -40.0% | -48.8% to +214.0% | 4 | 4 | -60.5% | 4 |
+| tier BUY | 130 | +88.2% | -80.0% to +691.7% | 68 | 67 | +85.6% | 68 |
+| Q3 2017 print (2018-01-05 to 2018-02-09) | 6 | -32.5% | -37.5% to -29.4% | 0 | 0 | -31.9% | 6 |
+| Q4 2017 print (2018-02-15 to 2018-05-04) | 12 | -71.2% | -75.6% to -29.2% | 0 | 0 | -31.1% | 12 |
+| Q1 2018 print (2018-05-10 to 2018-08-03) | 13 | -74.1% | -76.4% to -65.0% | 0 | 0 | -58.3% | 13 |
+| Q2 2018 print (2018-08-10 to 2018-11-02) | 13 | -79.1% | -81.7% to -72.1% | 0 | 0 | -65.6% | 13 |
+| Q3 2018 print (2018-11-07 to 2019-02-08) | 14 | -64.6% | -80.0% to -54.7% | 0 | 0 | -70.3% | 0 |
+| Q4 2018 print (2019-02-14 to 2019-05-03) | 12 | -54.0% | -58.1% to -47.5% | 0 | 0 | -74.5% | 0 |
+| Q1 2019 print (2019-05-07 to 2019-07-26) | 12 | -39.5% | -48.8% to -29.0% | 0 | 0 | -61.0% | 0 |
+| Q2 2019 print (2019-08-02 to 2019-11-01) | 14 | -36.8% | -44.9% to -13.3% | 0 | 0 | -49.9% | 0 |
+| Q3 2019 print (2019-11-06 to 2020-02-21) | 16 | -18.6% | -28.6% to +1.2% | 0 | 0 | -31.7% | 0 |
+| Q4 2019 print (2020-02-28 to 2020-05-01) | 10 | +309.6% | +36.2% to +451.7% | 10 | 9 | +137.4% | 10 |
+| Q1 2020 print (2020-05-07 to 2020-08-07) | 14 | +265.9% | +184.1% to +448.7% | 14 | 14 | +155.5% | 14 |
+| Q2 2020 print (2020-08-12 to 2020-11-06) | 13 | +527.1% | +342.7% to +691.7% | 13 | 13 | +371.7% | 13 |
+| Q3 2020 print (2020-11-11 to 2021-02-19) | 15 | +234.5% | +141.1% to +528.3% | 15 | 15 | +206.2% | 13 |
+| Q4 2020 print (2021-02-24 to 2021-05-07) | 11 | +124.2% | +97.8% to +167.5% | 11 | 11 | +133.6% | 0 |
+| Q1 2021 print (2021-05-12 to 2021-07-30) | 12 | +121.2% | +73.1% to +141.3% | 12 | 12 | +133.2% | 0 |
+| Q2 2021 print (2021-08-05 to 2021-10-29) | 13 | +144.5% | +85.8% to +196.0% | 13 | 13 | +134.5% | 13 |
+| Q3 2021 print (2021-11-05 to 2021-12-31) | 9 | +106.2% | +87.6% to +115.1% | 9 | 9 | +112.2% | 9 |
+
+Over three years 118 dates cleared the hurdle and 125 beat SPY. The largest drawdown within two years was -88.8% (from 2018-03-23 on), the smallest -26.2%.
+
+## By distance to the EPP floor on the as-of date, 2018-2021
+
+| Price against the floor | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| at or below the floor | 85 | -3.2% | -55.4% to +691.7% | 40 | 40 | -29.7% | 40 |
+| up to 40% above | 33 | +145.5% | -58.1% to +239.1% | 24 | 24 | +146.5% | 15 |
+| 40% to 100% above | 33 | +110.2% | +36.2% to +160.7% | 33 | 32 | +112.2% | 17 |
+| more than 100% above | 58 | -72.0% | -81.7% to -29.2% | 0 | 0 | -61.4% | 44 |
+
+Two-year windows overlap: this is one episode (the purchase of Anadarko, the slump of 2020 and the recovery), not 209 independent observations.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **CHEAP at the bottom of its own P/E range was a trap while the balance sheet changed.** The 54 dates on FY2018's $5.01 stood at or near the lowest multiples of ten years (percentiles 0-27) and returned a median of -37.1%, 88 points behind SPY. The models
+   quoted the offer for Anadarko from 2019-04-26 and debt of $47.6 billion from 2019-11-06, but no rule of r2 reads debt or a pending purchase. All 54 dates were unanimous in the robustness variants, which move the inputs of r2 and not what it leaves out.
+2. **The same reading was right a few weeks later.** The 50 CHEAP dates on FY2019's $1.45 cleared the hurdle, most with returns above +200%. They held a year's earnings that the quarters of 2020 already contradicted, so the class was right for a price of $9-33 and not for its EPS.
+3. **RICH on trough earnings was right in 2018, as in 2016 and 2017.** The 44 RICH dates of 2018 returned a median of -73.5% at 71-96x (or 568-643x) earnings, although 2018 earned $5.01. The cause was the purchase and the slump, which no input of 2018 held.
+4. **More than 100% above the EPP floor never cleared the hurdle:** 58 dates, median -72.0%. The same group cleared it on 0 of 30 dates in 2008-2009, 4 of 90 in 2010-2013 and 0 of 100 in 2014-2017. At or below the floor the 85 dates split by date, not by distance: 45 missed
+   (to 2020-02-21) and 40 cleared.
+5. **FAIR carried nothing here.** Its 14 dates of the winter of 2018-2019 returned a median of -64.6%, its 18 of 2021 +133.3%; the call failed on all 32.
+6. **Leaving FY2019 out for its marks to market would have scored better in 2021 and is no evidence for it.** That variant turns 25 dates from 2021-02-12 to 07-30 CHEAP; they returned a median of +129.9%, as did every date of the recovery.
