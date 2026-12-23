@@ -36,3 +36,5 @@
 - 2026-12-23, FER: FY2010-FY2012 are out by the mirror test (FY2012: EUR 439M of listed gains against 271M). FY2012 decides 46 dates (2013-02-22 on); only netting
   the impairments AND leaving out the derivative gain would keep it. Kept as the session decided.
 - 2026-12-23, FER 2014-2017 (interim note): FY2013 fails the mirror test too (EUR 382M against 345M); FY2014 EUR 0.55 is ordinary. First date 2015-02-27; 60 dates refused before it.
+- 2026-12-23, DE 2010-2013: found that Deere's slides print full-year EPS without one-offs for FY2006 ($6.47, $3.235 after the split) and FY2009 ($2.84). Told to correct the
+  105 models of 2008-2009 in its own branch as one commit (ACN rule, a fact correction; 0 classes and 0 tiers move by its count). chk.sh must expect changed earlier models.
