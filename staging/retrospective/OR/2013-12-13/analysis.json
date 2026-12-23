@@ -210,14 +210,6 @@
    "supports": "Q4 2011 sales, 2011 results, dividend"
   },
   {
-   "id": "OR43",
-   "published": "2012-10-25",
-   "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
    "id": "OR55",
    "published": "2013-10-18",
    "filed": "deposited 2013-10-17 18:45 Paris time, after the close, so used from the next trading day",
@@ -226,15 +218,7 @@
    "supports": "the transaction as announced"
   },
   {
-   "id": "OR28",
-   "published": "2011-02-28",
-   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
-   "id": "OR58",
+   "id": "OR59",
    "published": "2013-12-13",
    "filed": "deposited 2013-12-13 08:30 Paris time, before the open",
    "title": "L'Oréal release: The Body Shop completes the purchase of 51% of Emporio Body Store",
@@ -246,6 +230,14 @@
    "published": "2013-11-20",
    "filed": "deposited 2013-11-19 18:30 Paris time, after the close, so used from the next trading day",
    "title": "L'Oréal release: the mail-order business Beauté Créateurs is to close",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR58",
+   "published": "2013-12-02",
+   "filed": "deposited 2013-11-29 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: a share buyback of up to €500M",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "the transaction as announced"
   },

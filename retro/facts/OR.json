@@ -525,6 +525,15 @@
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/11/FCCNS121744_20131119.pdf"
   },
   "OR58": {
+   "published": "2013-12-02",
+   "filed": "deposited 2013-11-29 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: a share buyback of up to €500M",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS121905_20131129.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/11/FCCNS121905_20131129.pdf"
+  },
+  "OR59": {
    "published": "2013-12-13",
    "filed": "deposited 2013-12-13 08:30 Paris time, before the open",
    "title": "L'Oréal release: The Body Shop completes the purchase of 51% of Emporio Body Store",
@@ -3534,6 +3543,12 @@
    "text": "L'Oréal USA has acquired the salon distributor C.B. Sullivan (about $50M of 2009 sales)"
   },
   {
+   "kind": "brand",
+   "published": "2010-07-12",
+   "source": "OR22",
+   "text": "L'Oréal USA's acquisition of Essie Cosmetics, nail make-up, took effect on 25 June 2010 ($28M of sales in the last twelve months)"
+  },
+  {
    "kind": "sanofi",
    "published": "2010-08-25",
    "source": "OR23",
@@ -3568,6 +3583,12 @@
    "published": "2011-02-28",
    "source": "OR28",
    "text": "Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered"
+  },
+  {
+   "kind": "qmed",
+   "published": "2011-07-12",
+   "source": "OR31",
+   "text": "Galderma, half owned, acquired Q-Med, a Swedish maker of medical devices, in March 2011"
   },
   {
    "kind": "sanofi",
@@ -3624,6 +3645,12 @@
    "text": "Sanofi: its €313M dividend, received in the first half, is 14% of H1 2012 pre-tax profit before non-recurrent items (€2,205M) and part of the EPS used here"
   },
   {
+   "kind": "buyback",
+   "published": "2012-08-28",
+   "source": "OR42",
+   "text": "The board has decided to buy back up to €500M of shares by 31 December 2012, to be cancelled: no share count is changed for it"
+  },
+  {
    "kind": "salon",
    "published": "2012-10-25",
    "source": "OR43",
@@ -3655,9 +3682,39 @@
   },
   {
    "kind": "brand",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "L'Oréal has completed the acquisitions of Urban Decay (17 December 2012) and of Vogue in Colombia (31 January 2013)"
+  },
+  {
+   "kind": "salon",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "L'Oréal USA has completed the acquisition of the salon distributor Emiliani Enterprises (15 December 2012)"
+  },
+  {
+   "kind": "qmed",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "Galderma, half owned, has agreed to acquire Spirig, a Swiss dermatology company"
+  },
+  {
+   "kind": "buyback",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "The board has decided a new share buyback of €500M in the first half of 2013: no share count is changed for it"
+  },
+  {
+   "kind": "brand",
    "published": "2013-04-15",
    "source": "OR49",
    "text": "L'Oréal acquires the beauty business of Interconsumer Products in Kenya (about €15M of 2012 sales)"
+  },
+  {
+   "kind": "qmed",
+   "published": "2013-04-18",
+   "source": "OR50",
+   "text": "Galderma, half owned, completed the acquisition of Spirig, a Swiss dermatology company, on 27 February 2013"
   },
   {
    "kind": "magic",
@@ -3690,15 +3747,27 @@
    "text": "L'Oréal has made Shiseido an offer for Decléor and Carita (about €100M of 2012 sales) and has exclusive talks"
   },
   {
+   "kind": "salon",
+   "published": "2013-10-30",
+   "source": "OR56",
+   "text": "L'Oréal India has announced the acquisition of Cheryl's Cosmeceuticals, professional skin care (20 September 2013; no price or sales given)"
+  },
+  {
    "kind": "mail",
    "published": "2013-11-20",
    "source": "OR57",
    "text": "L'Oréal intends to close Beauté Créateurs, its mail-order business (€87M of sales in the last twelve months), in the first half of 2014"
   },
   {
+   "kind": "buyback",
+   "published": "2013-12-02",
+   "source": "OR58",
+   "text": "The board has decided to buy back up to €500M of shares by the end of the first quarter of 2014, to be cancelled: no share count is changed for it"
+  },
+  {
    "kind": "retail",
    "published": "2013-12-13",
-   "source": "OR58",
+   "source": "OR59",
    "text": "The Body Shop has completed the purchase of 51% of Emporio Body Store in Brazil"
   }
  ],

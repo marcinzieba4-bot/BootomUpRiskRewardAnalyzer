@@ -77,20 +77,12 @@ SOURCES = [
         "supports": "the transaction as announced"
     },
     {
-        "id": "OR19",
-        "published": "2010-04-22",
-        "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
+        "id": "OR22",
+        "published": "2010-07-12",
+        "filed": "released 2010-07-12 18:00 Paris time, after the close, so used from the next trading day",
+        "title": "L'Oréal first-half 2010 sales release",
         "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
-        "id": "OR28",
-        "published": "2011-02-28",
-        "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
+        "supports": "Q2 and H1 2010 sales, outlook"
     },
     {
         "id": "W0",
@@ -156,7 +148,7 @@ NEXT_PRINT      = 'Q3 2011 print (nine-month sales, autumn)'
 SHARE_GAIN_TEXT = 'Franchise: FY10 sales +11.6%, operating profit +18.6%, EPS before non-recurrent items +17.3%; Consumer Products 49% of sales; H1 2011 operating margin 16.77% (-48.9bp)'
 BALANCE_TEXT    = 'FY10 year-end net debt €0.04B, FY10 cash flow €3.17B, €2.49B after investment, dividend €1.80 a year'
 VOLUMES_TEXT    = 'Sales in Q2 2011: like-for-like sales +4.6% in the quarter as stated (comparable structure and exchange rates); +0.9% as reported in the quarter'
-DATED_NOTES     = ['Sanofi: its €296M dividend, received in the first half, is 15% of H1 2011 pre-tax profit before non-recurrent items (€1,989M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.4% to 2010 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal USA has agreed to acquire Essie Cosmetics, nail make-up ($28M of sales in the last twelve months), subject to antitrust clearance", 'Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered']
+DATED_NOTES     = ['Sanofi: its €296M dividend, received in the first half, is 15% of H1 2011 pre-tax profit before non-recurrent items (€1,989M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.4% to 2010 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal USA's acquisition of Essie Cosmetics, nail make-up, took effect on 25 June 2010 ($28M of sales in the last twelve months)", 'Galderma, half owned, acquired Q-Med, a Swedish maker of medical devices, in March 2011']
 CAPITAL_RETURN  = 'dividend €1.80 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

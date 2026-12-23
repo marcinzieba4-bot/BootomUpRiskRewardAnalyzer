@@ -69,26 +69,10 @@ SOURCES = [
         "supports": "Q4 2011 sales, 2011 results, dividend"
     },
     {
-        "id": "OR43",
-        "published": "2012-10-25",
-        "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
         "id": "OR55",
         "published": "2013-10-18",
         "filed": "deposited 2013-10-17 18:45 Paris time, after the close, so used from the next trading day",
         "title": "L'Oréal release: an offer to Shiseido for Decléor and Carita",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
-        "id": "OR28",
-        "published": "2011-02-28",
-        "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
         "url": "https://www.info-financiere.gouv.fr/",
         "supports": "the transaction as announced"
     },
@@ -164,7 +148,7 @@ NEXT_PRINT      = 'Q3 2013 print (nine-month sales, autumn)'
 SHARE_GAIN_TEXT = 'Franchise: FY12 sales +10.4%, operating profit +12.3%, EPS before non-recurrent items +13.7%; Consumer Products 48% of sales; H1 2013 operating margin 17.40% (+49.1bp)'
 BALANCE_TEXT    = 'FY12 year-end net cash €1.57B, FY12 cash flow €3.66B, €2.71B after investment, dividend €2.30 a year'
 VOLUMES_TEXT    = 'Sales in Q2 2013: like-for-like sales +5.2% in the quarter as stated (comparable structure and exchange rates); +4.2% as reported in the quarter'
-DATED_NOTES     = ['Sanofi: its €328M dividend, received in the first half, is 14% of H1 2013 pre-tax profit before non-recurrent items (€2,352M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.7% to 2012 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has agreed to acquire the salon distribution business of Emiliani Enterprises (New York area; no price or sales given)", "L'Oréal has made Shiseido an offer for Decléor and Carita (about €100M of 2012 sales) and has exclusive talks", 'Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered', "L'Oréal proposes to acquire Magic Holdings (Hong Kong; about €150M of 2012 sales) at HK$6.30 a share, subject to approval by China's commerce ministry", 'The Body Shop has agreed to take 51% of Emporio Body Store in Brazil (about €7M of 2012 sales)']
+DATED_NOTES     = ['Sanofi: its €328M dividend, received in the first half, is 14% of H1 2013 pre-tax profit before non-recurrent items (€2,352M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.7% to 2012 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has completed the acquisition of the salon distributor Emiliani Enterprises (15 December 2012)", "L'Oréal has made Shiseido an offer for Decléor and Carita (about €100M of 2012 sales) and has exclusive talks", 'Galderma, half owned, completed the acquisition of Spirig, a Swiss dermatology company, on 27 February 2013', "L'Oréal proposes to acquire Magic Holdings (Hong Kong; about €150M of 2012 sales) at HK$6.30 a share, subject to approval by China's commerce ministry", 'The Body Shop has agreed to take 51% of Emporio Body Store in Brazil (about €7M of 2012 sales)', 'The board has decided a new share buyback of €500M in the first half of 2013: no share count is changed for it']
 CAPITAL_RETURN  = 'dividend €2.30 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

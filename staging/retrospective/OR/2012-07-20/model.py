@@ -61,12 +61,12 @@ SOURCES = [
         "supports": "the transaction as announced"
     },
     {
-        "id": "OR28",
-        "published": "2011-02-28",
-        "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
+        "id": "OR31",
+        "published": "2011-07-12",
+        "filed": "released 2011-07-12 18:00 Paris time, after the close, so used from the next trading day",
+        "title": "L'Oréal first-half 2011 sales release",
         "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
+        "supports": "Q2 and H1 2011 sales, outlook"
     },
     {
         "id": "W0",
@@ -132,7 +132,7 @@ NEXT_PRINT      = 'Q2 2012 print (first-half sales, July)'
 SHARE_GAIN_TEXT = 'Franchise: FY11 sales +4.3%, operating profit +7.7%, EPS before non-recurrent items +7.7%; Consumer Products 48% of sales; FY 2011 operating margin 16.19% (+50.6bp)'
 BALANCE_TEXT    = 'FY11 year-end net cash €0.50B, FY11 cash flow €3.23B, €2.36B after investment, dividend €2.00 a year'
 VOLUMES_TEXT    = 'Sales in Q1 2012: like-for-like sales +6.4% in the quarter as stated (comparable structure and exchange rates); +9.4% as reported in the quarter'
-DATED_NOTES     = ['Sanofi: its €296M dividend is 8% of FY11 pre-tax profit before non-recurrent items (€3,563M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.6% to 2011 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal has sold the home-care business of Cadum (€17M of 2011 sales)", 'Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered']
+DATED_NOTES     = ['Sanofi: its €296M dividend is 8% of FY11 pre-tax profit before non-recurrent items (€3,563M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.6% to 2011 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal has sold the home-care business of Cadum (€17M of 2011 sales)", 'Galderma, half owned, acquired Q-Med, a Swedish maker of medical devices, in March 2011']
 CAPITAL_RETURN  = 'dividend €2.00 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

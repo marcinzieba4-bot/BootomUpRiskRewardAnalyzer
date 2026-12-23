@@ -6983,7 +6983,7 @@ try:
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED",
                                 "sales_lfl_pct": [90.0, 95.0], "eps_words": "PLANTED", "eps_translation": "PLANTED"})
-        for k in ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail"):      # the last seven from OR 2010-2013
+        for k in ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback"):      # the last eight from OR 2010-2013
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f.setdefault("theme_reads", []).append({"theme": "CLOUD", "published": later, "source": last["source"], "applies": False, "text": "PLANTED"})      # (OR 2010-2013)
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})

@@ -203,14 +203,6 @@
    "supports": "the transaction as announced"
   },
   {
-   "id": "OR19",
-   "published": "2010-04-22",
-   "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
    "id": "W0",
    "published": "2010-09-10",
    "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",

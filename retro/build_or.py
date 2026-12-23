@@ -50,7 +50,7 @@ GUIDE_OPTIONAL = {"sales_lfl_pct",    # the year's like-for-like sales objective
                   "eps_words", "eps_translation"}      # the EPS objective of the same document: shown, never a field
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail")      # 'ysl': what acquisitions add to sales; the rest from 2010
+NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback")      # 'ysl': what acquisitions add to sales; the rest from 2010
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",

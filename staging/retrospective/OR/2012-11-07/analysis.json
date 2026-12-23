@@ -220,12 +220,12 @@
    "supports": "the transaction as announced"
   },
   {
-   "id": "OR28",
-   "published": "2011-02-28",
-   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
+   "id": "OR31",
+   "published": "2011-07-12",
+   "filed": "released 2011-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2011 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
+   "supports": "Q2 and H1 2011 sales, outlook"
   },
   {
    "id": "W0",

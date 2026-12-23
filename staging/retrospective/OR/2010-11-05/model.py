@@ -77,14 +77,6 @@ SOURCES = [
         "supports": "the transaction as announced"
     },
     {
-        "id": "OR19",
-        "published": "2010-04-22",
-        "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
         "id": "W0",
         "published": "2010-11-05",
         "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
@@ -148,7 +140,7 @@ NEXT_PRINT      = 'Q4 2010 print (annual sales and results, February)'
 SHARE_GAIN_TEXT = 'Franchise: FY09 sales -0.4%, operating profit -5.4%, EPS before non-recurrent items -2.0%; Consumer Products 49% of sales; H1 2010 operating margin 17.26% (+159.4bp)'
 BALANCE_TEXT    = 'FY09 year-end net debt €1.96B, FY09 cash flow €2.76B, €2.13B after investment, dividend €1.50 a year'
 VOLUMES_TEXT    = 'Sales in Q3 2010: like-for-like sales +5.8% in the quarter as stated (comparable structure and exchange rates); +14.6% as reported in the quarter'
-DATED_NOTES     = ['Sanofi-Aventis: its €284M dividend, received in the first half, is 15% of H1 2010 pre-tax profit before non-recurrent items (€1,934M) and part of the EPS used here', 'Acquisitions (YSL Beauté, CollaGenex Pharmaceuticals, the rest of Club des Créateurs de Beauté) added 1.9% to 2009 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distributor C.B. Sullivan (about $50M of 2009 sales)", "L'Oréal USA has agreed to acquire Essie Cosmetics, nail make-up ($28M of sales in the last twelve months), subject to antitrust clearance"]
+DATED_NOTES     = ['Sanofi-Aventis: its €284M dividend, received in the first half, is 15% of H1 2010 pre-tax profit before non-recurrent items (€1,934M) and part of the EPS used here', 'Acquisitions (YSL Beauté, CollaGenex Pharmaceuticals, the rest of Club des Créateurs de Beauté) added 1.9% to 2009 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distributor C.B. Sullivan (about $50M of 2009 sales)", "L'Oréal USA's acquisition of Essie Cosmetics, nail make-up, took effect on 25 June 2010 ($28M of sales in the last twelve months)"]
 CAPITAL_RETURN  = 'dividend €1.50 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

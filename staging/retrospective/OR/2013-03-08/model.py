@@ -77,30 +77,6 @@ SOURCES = [
         "supports": "Q4 2012 sales, 2012 results, dividend"
     },
     {
-        "id": "OR43",
-        "published": "2012-10-25",
-        "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
-        "id": "OR46",
-        "published": "2012-11-26",
-        "filed": "deposited 2012-11-26 08:15 Paris time, before the open",
-        "title": "L'Oréal release: L'Oréal agrees to acquire Urban Decay",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
-        "id": "OR28",
-        "published": "2011-02-28",
-        "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
         "id": "W0",
         "published": "2013-03-08",
         "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
@@ -164,7 +140,7 @@ NEXT_PRINT      = 'Q1 2013 print (first-quarter sales, spring)'
 SHARE_GAIN_TEXT = 'Franchise: FY12 sales +10.4%, operating profit +12.3%, EPS before non-recurrent items +13.7%; Consumer Products 48% of sales; FY 2012 operating margin 16.46% (+27.4bp)'
 BALANCE_TEXT    = 'FY12 year-end net cash €1.57B, FY12 cash flow €3.66B, €2.71B after investment, dividend €2.30 a year'
 VOLUMES_TEXT    = 'Sales in Q4 2012: like-for-like sales +5.3% in the quarter as stated (comparable structure and exchange rates); +9.0% as reported in the quarter'
-DATED_NOTES     = ['Sanofi: its €313M dividend is 8% of FY12 pre-tax profit before non-recurrent items (€4,000M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.7% to 2012 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has agreed to acquire the salon distribution business of Emiliani Enterprises (New York area; no price or sales given)", "L'Oréal has agreed to acquire Urban Decay, a U.S. make-up brand ($130M of sales in the year to June 2012)", 'Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered']
+DATED_NOTES     = ['Sanofi: its €313M dividend is 8% of FY12 pre-tax profit before non-recurrent items (€4,000M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.7% to 2012 sales: like-for-like growth leaves them out', 'Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here', "L'Oréal USA has completed the acquisition of the salon distributor Emiliani Enterprises (15 December 2012)", "L'Oréal has completed the acquisitions of Urban Decay (17 December 2012) and of Vogue in Colombia (31 January 2013)", 'Galderma, half owned, has agreed to acquire Spirig, a Swiss dermatology company', 'The board has decided a new share buyback of €500M in the first half of 2013: no share count is changed for it']
 CAPITAL_RETURN  = 'dividend €2.30 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

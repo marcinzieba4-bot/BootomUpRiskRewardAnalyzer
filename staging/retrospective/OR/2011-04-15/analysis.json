@@ -186,12 +186,12 @@
    "supports": "the transaction as announced"
   },
   {
-   "id": "OR19",
-   "published": "2010-04-22",
-   "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
+   "id": "OR22",
+   "published": "2010-07-12",
+   "filed": "released 2010-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2010 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
+   "supports": "Q2 and H1 2010 sales, outlook"
   },
   {
    "id": "OR28",

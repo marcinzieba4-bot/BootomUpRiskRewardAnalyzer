@@ -176,6 +176,7 @@ X16 = deal("FCCNS120916_20131015", "The Body Shop takes 51% of Emporio Body Stor
 X17 = deal("FCCNS120977_20131017", "an offer to Shiseido for Decléor and Carita", "18:45", "Clichy 17 Octobre 2013")
 S313 = release("FCCNS121212_20131030", "nine-month 2013 sales release", "Q3 2013 sales, outlook", "18:00")
 X18 = deal("FCCNS121744_20131119", "the mail-order business Beauté Créateurs is to close", "18:30", "Clichy 19 Novembre 2013")
+X20 = deal("FCCNS121905_20131129", "a share buyback of up to €500M", "17:45", "Clichy, le 29 novembre 2013 à 17h45")
 X19 = deal("FCCNS122179_20131213", "The Body Shop completes the purchase of 51% of Emporio Body Store", "08:30", "13 décembre 2013", late=False)
 
 # ══════════════════════════════════════════════════════════════════
@@ -492,6 +493,8 @@ note("salon", X11, "L'Oréal USA has agreed to acquire the salon distribution bu
      "signe un accord en vue d’acquérir Emiliani Enterprises")
 note("brand", X2, "L'Oréal USA has agreed to acquire Essie Cosmetics, nail make-up ($28M of sales in the last twelve months), subject to antitrust clearance",
      "s’est élevé à 28 millions de dollars au cours des 12 derniers mois")
+note("brand", S210, "L'Oréal USA's acquisition of Essie Cosmetics, nail make-up, took effect on 25 June 2010 ($28M of sales in the last twelve months)",
+     "de 28 millions de dollars au cours des 12 derniers mois. Cette acquisition est devenue effective le 25 juin 2010.")
 note("brand", X7, "L'Oréal USA has agreed to acquire Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices", "la signature d’un accord de fusion entre L’Oréal USA et PBL")
 note("brand", X8, "L'Oréal has completed the acquisition of Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices",
      "la finalisation de l’acquisition de Pacific Bioscience Laboratories")
@@ -499,11 +502,24 @@ note("brand", X9, "L'Oréal has acquired Cadum (€58M of 2011 sales, €49M of 
 note("brand", X10, "L'Oréal has sold the home-care business of Cadum (€17M of 2011 sales)", "un chiffre d’affaires de 17 millions d’euros")
 note("brand", X12, "L'Oréal has agreed to acquire Vogue, a Colombian make-up brand (about €30M of 2011 sales), subject to approvals", "un chiffre d’affaires consolidé d’environ 30 millions d’euros")
 note("brand", X13, "L'Oréal has agreed to acquire Urban Decay, a U.S. make-up brand ($130M of sales in the year to June 2012)", "un chiffre d’affaires de 130 millions de dollars US")
+note("brand", E12, "L'Oréal has completed the acquisitions of Urban Decay (17 December 2012) and of Vogue in Colombia (31 January 2013)", "Cette acquisition a été finalisée le 17 décembre 2012.",
+     "Le 31 octobre 2012, L'Oréal a acquis la marque de maquillage Vogue en Colombie. Cette acquisition a été finalisée le 31 janvier 2013.")
+note("salon", E12, "L'Oréal USA has completed the acquisition of the salon distributor Emiliani Enterprises (15 December 2012)", "SalonCentric, Emiliani Enterprises. Cette acquisition a été finalisée le 15 décembre 2012.")
+note("salon", S313, "L'Oréal India has announced the acquisition of Cheryl's Cosmeceuticals, professional skin care (20 September 2013; no price or sales given)",
+     "L’Oréal India a annoncé l’acquisition de Cheryl’s Cosmeceuticals")
 note("brand", X14, "L'Oréal acquires the beauty business of Interconsumer Products in Kenya (about €15M of 2012 sales)", "Avec un chiffre d’affaires de 15 millions d’euros environ en 2012")
 note("brand", X17, "L'Oréal has made Shiseido an offer for Decléor and Carita (about €100M of 2012 sales) and has exclusive talks", "un chiffre d’affaires d’environ 100 millions d’euros",
      "Shiseido a consenti à L’Oréal une exclusivité de négociation")
 note("qmed", X4, "Galderma, half owned, has launched a friendly offer for Q-Med at 75 Swedish kronor a share", "offre publique amicale d'achat sur Q-Med au prix de 75 Couronnes Suédoise par action")
 note("qmed", X6, "Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered", "Galderma déclare inconditionnelle son offre pour Q-Med et acquerra toutes les actions proposées")
+note("qmed", S211, "Galderma, half owned, acquired Q-Med, a Swedish maker of medical devices, in March 2011", "Q-Med, la société suédoise de dispositifs médicaux acquise en mars 2011")
+note("qmed", E12, "Galderma, half owned, has agreed to acquire Spirig, a Swiss dermatology company", "Galderma Pharma S.A. a signé un accord en vue d’acquérir Spirig Pharma A.G.")
+note("qmed", S113, "Galderma, half owned, completed the acquisition of Spirig, a Swiss dermatology company, on 27 February 2013", "Le 27 février, Galderma a finalisé l’acquisition de Spirig en Suisse")
+note("buyback", H112, "The board has decided to buy back up to €500M of shares by 31 December 2012, to be cancelled: no share count is changed for it",
+     "à des rachats d’actions L’Oréal pour un montant maximum de 500 millions")
+note("buyback", E12, "The board has decided a new share buyback of €500M in the first half of 2013: no share count is changed for it", "nouveau plan de rachat d’actions de 500 millions au")
+note("buyback", X20, "The board has decided to buy back up to €500M of shares by the end of the first quarter of 2014, to be cancelled: no share count is changed for it",
+     "d’ici à la fin du premier trimestre 2014, à des rachats d’actions L’Oréal pour un montant maximum de 500 millions d’euros")
 note("magic", X15, "L'Oréal proposes to acquire Magic Holdings in China", "L’Oréal propose d’acquérir Magic Holdings en Chine")
 note("magic", H113, "L'Oréal proposes to acquire Magic Holdings (Hong Kong; about €150M of 2012 sales) at HK$6.30 a share, subject to approval by China's commerce ministry",
      "Le prix proposé est de 6,30 HK $/action.", "un chiffre d’affaires d’environ 150 millions d’euros", "l’accord préalable du Ministère du Commerce")

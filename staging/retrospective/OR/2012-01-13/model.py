@@ -93,14 +93,6 @@ SOURCES = [
         "supports": "the transaction as announced"
     },
     {
-        "id": "OR28",
-        "published": "2011-02-28",
-        "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-        "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-        "url": "https://www.info-financiere.gouv.fr/",
-        "supports": "the transaction as announced"
-    },
-    {
         "id": "W0",
         "published": "2012-01-13",
         "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
@@ -164,7 +156,7 @@ NEXT_PRINT      = 'Q4 2011 print (annual sales and results, February)'
 SHARE_GAIN_TEXT = 'Franchise: FY10 sales +11.6%, operating profit +18.6%, EPS before non-recurrent items +17.3%; Consumer Products 49% of sales; H1 2011 operating margin 16.77% (-48.9bp)'
 BALANCE_TEXT    = 'FY10 year-end net debt €0.04B, FY10 cash flow €3.17B, €2.49B after investment, dividend €1.80 a year'
 VOLUMES_TEXT    = 'Sales in Q3 2011: like-for-like sales +4.8% in the quarter as stated (comparable structure and exchange rates); +1.8% as reported in the quarter'
-DATED_NOTES     = ['Sanofi: its €296M dividend, received in the first half, is 15% of H1 2011 pre-tax profit before non-recurrent items (€1,989M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.4% to 2010 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal has completed the acquisition of Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices", 'Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered']
+DATED_NOTES     = ['Sanofi: its €296M dividend, received in the first half, is 15% of H1 2011 pre-tax profit before non-recurrent items (€1,989M) and part of the EPS used here', 'Changes in structure (acquisitions) added 0.4% to 2010 sales: like-for-like growth leaves them out', 'A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here', "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)", "L'Oréal has completed the acquisition of Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices", 'Galderma, half owned, acquired Q-Med, a Swedish maker of medical devices, in March 2011']
 CAPITAL_RETURN  = 'dividend €1.80 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

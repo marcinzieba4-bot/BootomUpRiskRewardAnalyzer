@@ -227,14 +227,6 @@
    "supports": "the transaction as announced"
   },
   {
-   "id": "OR28",
-   "published": "2011-02-28",
-   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
    "id": "W0",
    "published": "2012-01-27",
    "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",

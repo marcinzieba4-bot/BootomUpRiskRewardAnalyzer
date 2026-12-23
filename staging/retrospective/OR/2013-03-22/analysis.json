@@ -178,30 +178,6 @@
    "supports": "Q4 2011 sales, 2011 results, dividend"
   },
   {
-   "id": "OR43",
-   "published": "2012-10-25",
-   "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
-   "id": "OR46",
-   "published": "2012-11-26",
-   "filed": "deposited 2012-11-26 08:15 Paris time, before the open",
-   "title": "L'Oréal release: L'Oréal agrees to acquire Urban Decay",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
-   "id": "OR28",
-   "published": "2011-02-28",
-   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
-   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
-   "url": "https://www.info-financiere.gouv.fr/",
-   "supports": "the transaction as announced"
-  },
-  {
    "id": "W0",
    "published": "2013-03-22",
    "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
