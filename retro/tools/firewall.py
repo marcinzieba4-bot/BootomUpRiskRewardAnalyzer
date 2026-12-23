@@ -159,6 +159,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MO           # its 2010-2013 dates (cutoffs at each print, vintage, guide 8-K, dividend and CLOUD)
+    python3 retro/tools/firewall.py 2018-01-01 MO           # its 2014-2017 dates (cutoffs at each source date and theme date)
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
@@ -6995,13 +6996,14 @@ try:
         f["distributions"].append({"published": later, "effective": later, "source": last["source"], "name": "PLANTED", "basis_before": "altria",
                                    "basis_after": "with_kraft", "quote": "PLANTED", "yahoo_cash": 99.0, "last_day_with": "PLANTED"})
         for k_ in ("agreed", "completed"):
-            f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "kind": k_, "quote": "PLANTED"})
-        f["one_off_tests"].append({"fy": 2003, "basis": "altria", "published": later, "source": last["source"], "listed_items_m": 99.0,
-                                   "earnings_m": 1.0, "benefit": False, "distorted": True, "words": "PLANTED"})
+            f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "kind": k_, "words": "PLANTED", "quote": "PLANTED"})
+        for y_ in {2003, y0 - 1, y0}:          # the last two years from MO 2014-2017, which leaves a year distorted by benefits out
+            f["one_off_tests"].append({"fy": y_, "basis": "altria", "published": later, "source": last["source"], "listed_items_m": 99.0,
+                                       "earnings_m": 1.0, "benefit": True, "distorted": True, "words": "PLANTED"})
         # from MO 2010-2013: a later repurchase program, a later reading of each theme on every vintage, a later revision of every print's EPS
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "words": "PLANTED", "quote": "PLANTED"})
         for sid in {x["source"] for x in f["history_vintages"]}:
-            for th in ("CLOUD", "ECOMMERCE", "STREAMING"):
+            for th in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):
                 f.setdefault("theme_reads", []).append({"published": later, "source": sid, "theme": th, "applies": True, "words": "PLANTED"})
         for p in f["prints"]:
             if p["published"] < cutoff and p.get("revised", {"published": later})["published"] >= cutoff:

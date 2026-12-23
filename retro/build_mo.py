@@ -252,11 +252,10 @@ def build(as_of, facts, raw, spx, engine, out):
                       + "; no revenue or margin guide in numbers")
         cat3 = f"(3) The {fy_now} guide — {kind} diluted EPS {rng(g)} ({g['doc']})"
     else:
-        assert full == last_fy, (as_of, "no guide after an excluded year: its label needs an encoding first")
-        eps_now = eps_hist[last_fy]
+        eps_now = eps_hist[full]
         o = year[-1] if year else None
         eps_label = (f"{fy_e}: no guide for the company the share holds" + (f" (the {o['doc']} guides Altria without Philip Morris International)" if o else "")
-                     + f", so {fy_l}'s ${money(eps_now)} stands (the rollover rule)")
+                     + f", so FY{full % 100:02d}'s ${money(eps_now)} stands (the rollover rule)")
         guide_text = (f"{fy_now} guide: " + (f"'{o['eps_quote']}' ({o['doc']}), for Altria without Philip Morris International, whose shares are still "
                       "in the price: shown, not used" if o else "none in numbers"))
         cat3 = f"(3) The announced spin-off of Philip Morris International: the {fy_now} guide is for the company without it"
@@ -392,7 +391,7 @@ def build(as_of, facts, raw, spx, engine, out):
     dist_text = "; ".join(f"{x['name']} distributed {x['last_day_with']}: '{x['quote']}' ({x['source']})" for x in spun)
     ids = sorted({src_t[(b, y)] for b in by_basis for y in by_basis[b]}, key=lambda s: int(s[2:]))
     ids += [h["source"], h["words_source"]] + [p["source"] for p in prints] + [public[i - 1]["source"]] + [x["source"] for x in spun]
-    ids += ([g["source"]] if g else [year[-1]["source"]] if year else []) + [div["source"]] + deal_ids
+    ids += ([g["source"]] if g else [year[-1]["source"]] if year else []) + [div["source"]] + deal_ids + [t["source"] for t in excluded.values()]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, Altria Group, Inc. common stock (NYSE: MO) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/MO/history",
