@@ -5132,7 +5132,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   reported 47. Q1 2025 came out after the close before Good Friday, so it is dated 2025-04-22. GENAI, GLP1 read: neither applies. A later range starts from the 2026 annual results (February 2027).
 <!-- OR notes end -->
 <!-- HAL notes start -->
-  HAL (in progress)
+  HAL (Halliburton Company, NYSE: HAL, CIK 45012), the hundred-and-thirty-third ticker, sits in `staging/retrospective/HAL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch on the SLB machinery (`build_hal.py`, `hal_engine.py.tmpl`, `retro/generators/hal/`). Prices as traded; the 2006 split is inside the window, so earlier per-share figures are halved in
+  the sheet; KBR left by a share exchange in 2007, so no price factor. EPS is GAAP diluted from continuing operations; 1998 (a loss) is excluded, so history and window start with 1999; 2002 is
+  the company's $0.445 before listed items. Recasts enter from the release that prints them (`restates`): 2006 without KBR ($2.07) on 2008-01-30, 2008 at $2.91 instead of $2.17 on 2009-04-22.
+  No guide in numbers: the last full year's EPS stands and BASE takes the latest quarter's revenue growth. Signals: revenue in and outside North America and in total, the segment and the operating
+  margin; rule T over 1997-2006 on the Energy Services Group (no KBR). The 8-Ks follow the releases by a day or more. CYCLICAL; no theme in scope; 11 later names join the anachronism list. CHEAP
+  and BUY on all 105 dates; a three-year window moves 22 classes, a five-year one none. Any HAL profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "HAL").
 <!-- HAL notes end -->
 <!-- OXY notes start -->
   OXY (in progress)
