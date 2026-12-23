@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2011-07-15",
+ "price_date": "2011-07-15",
+ "price": 90.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2010 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2010 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2010 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2010 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.98x; +146% to EPP floor; model-vs-market gap -0.54; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.98,
+  "ratio_b_fmt": "1.98x",
+  "epp": 36.85,
+  "epp_gap_pct": 145.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.1,
+  "adj_composite": 2.25,
+  "market_composite": 2.79,
+  "adj_gap": -0.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 9.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.87,
+    "pe": 11.3,
+    "price": 21.13,
+    "desc": "EPS -18.7%/yr (worst year FY07-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.66,
+    "pe": 18.0,
+    "price": 101.88,
+    "desc": "EPS +41.3%/yr (FY11 guide + margin + buyback); P/E at its 4.8-yr median"
+   },
+   "BULL": {
+    "eps": 5.66,
+    "pe": 22.2,
+    "price": 125.65,
+    "desc": "EPS +41.3%/yr (FY07-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.66,
+    "pe": 27.2,
+    "price": 153.95,
+    "desc": "EPS +41.3%/yr (best 2-yr run FY07-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.98,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 145.8,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.29,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.24,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.98,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.98,
+   "epp_gap_pct": 99.7,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.98,
+   "epp_gap_pct": 145.8,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TDG (retrospective, 2011-07-15) ✕ AVOID — Ratio B 1.98x (76.7% downside to Bear $21.13 / +38.7% upside to Bull $125.65) | Adj composite 2.25 vs market 2.79: gap -0.54 [OVERVALUED] | +146% above the EPP floor $36.85 (13x FY11E $2.83) | Conservative 2-yr case: +9.3% total (+4.7%/yr) | At 32.0x FY11E the 15% hurdle price $119.79 sits between the BASE and BULL cases; organic sales +11.7% and EBITDA As Defined margin -129bp in Q2 FY11, forward net sales +41.6-44% (FY11 sales guide); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD31",
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:57 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260837/0001193125-10-260837.txt",
+   "supports": "the FY2010 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD30",
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:49 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260808/0001193125-10-260808.txt",
+   "supports": "the Q4 FY10 print and the FY2010 figures"
+  },
+  {
+   "id": "TD36",
+   "published": "2011-02-07",
+   "filed": "accepted by EDGAR 2011-02-07 07:40 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511025099/0001193125-11-025099.txt",
+   "supports": "the Q1 FY11 print and the FY2011 guide"
+  },
+  {
+   "id": "TD39",
+   "published": "2011-05-10",
+   "filed": "accepted by EDGAR 2011-05-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511133276/0001193125-11-133276.txt",
+   "supports": "the Q2 FY11 print and the FY2011 guide"
+  },
+  {
+   "id": "TD33",
+   "published": "2010-12-13",
+   "filed": "accepted by EDGAR 2010-12-13 07:12 ET, before the open",
+   "title": "TransDigm Group Incorporated, FY2011 guidance (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510278830/0001193125-10-278830.txt",
+   "supports": "the FY2011 guide"
+  },
+  {
+   "id": "TD32",
+   "published": "2010-11-29",
+   "filed": "accepted by EDGAR 2010-11-29 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Teleflex actuation business agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510269651/0001193125-10-269651.txt",
+   "supports": "the purchase of the actuation business of Teleflex"
+  },
+  {
+   "id": "TD34",
+   "published": "2010-12-15",
+   "filed": "accepted by EDGAR 2010-12-14 18:02 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Notes offering completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510280307/0001193125-10-280307.txt",
+   "supports": "the $1.55 billion of notes and the tender for the older notes"
+  },
+  {
+   "id": "TD35",
+   "published": "2011-01-31",
+   "filed": "accepted by EDGAR 2011-01-31 07:40 ET, before the open",
+   "title": "TransDigm Group Incorporated, Fastener business sale agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511018134/0001193125-11-018134.txt",
+   "supports": "the sale of the fastener business"
+  },
+  {
+   "id": "TD37",
+   "published": "2011-03-09",
+   "filed": "accepted by EDGAR 2011-03-09 10:47 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Fastener business sale completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511060317/0001193125-11-060317.txt",
+   "supports": "the completed sale of the fastener business"
+  },
+  {
+   "id": "TD38",
+   "published": "2011-04-08",
+   "filed": "accepted by EDGAR 2011-04-08 07:39 ET, before the open",
+   "title": "TransDigm Group Incorporated, Aero Quality Sales sold (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511091873/0001193125-11-091873.txt",
+   "supports": "the sale of the distribution business"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-07-15",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $90.58 as traded on AS_OF, 52-week range, realized vol, beta, the 4.8-yr P/E distribution from 2006-10-02 (cash dividends, the special one of October 2009 included, are not adjusted for)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
