@@ -7476,7 +7476,8 @@ try:
                            # before the cutoff; a later vintage whose every text and figure the models quote is planted; a later interim update, a later
                            # statement of every company matter, a later dividend and split; no guide (the builder refuses one) (VLO 2008-2009); a
                            # later vintage excluding other years, its cloud words, and a later distribution (VLO 2010-2013); its words on the
-                           # live themes and on climate rules (VLO 2014-2017); its words on investors, on electric vehicles and on who owns the outlets (VLO 2018-2021)
+                           # live themes and on climate rules (VLO 2014-2017); its words on investors, on electric vehicles and on who owns the outlets (VLO 2018-2021);
+                           # on lenders, artificial intelligence and obesity drugs (VLO 2022-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in {**v0["eps_normalized"], **v0.get("eps_excluded", {})}] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last.pop("restated", None)
@@ -7498,8 +7499,8 @@ try:
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={"2003": "PLANTED", "2010": "PLANTED"}, cloud_words="PLANTED", why_theme_tail=True,
-                 theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO")}, transition_quote="PLANTED", paris_quote="PLANTED",
-                 theme_mentions={"CLOUD": "PLANTED"}, sentiment_quote="PLANTED", outlet_quote="PLANTED", ev_quote="PLANTED", ev_order_quote="PLANTED")
+                 theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO", "GENAI", "GLP1")}, transition_quote="PLANTED", paris_quote="PLANTED",
+                 theme_mentions={"CLOUD": "PLANTED", "GENAI": "PLANTED"}, lenders_quote="PLANTED", sentiment_quote="PLANTED", outlet_quote="PLANTED", ev_quote="PLANTED", ev_order_quote="PLANTED")
         f["interim_updates"].append({"quarter": "PLANTED", "published": later, "source": last["source"], "quote": "PLANTED"})
         for key in dict.fromkeys([m["key"] for m in f["company_matters"]] + ["PLANTED"]):
             f["company_matters"].append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
