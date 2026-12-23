@@ -3522,6 +3522,18 @@
     "note": "the advertising business (TGT 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the ARS 0000027419-23-000019; not read beyond the search result"
    },
    {
+    "term": "Dermstore",
+    "first_seen": "2021-03-10",
+    "approx": true,
+    "note": "the online beauty retailer sold in February 2021 (TGT 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-K 0000027419-21-000010; not read beyond the search result"
+   },
+   {
+    "term": "Target Circle 360",
+    "first_seen": "2024-03-13",
+    "approx": true,
+    "note": "the paid membership (TGT 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-K 0000027419-24-000032; not read beyond the search result"
+   },
+   {
     "term": "Xeon Phi",
     "first_seen": "2013-02-19",
     "approx": true,
