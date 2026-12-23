@@ -1168,6 +1168,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <OXY plant>
          # </OXY plant>
          # <VLO plant>
+         "VLO": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", sales_b=0.001, sales_pct=-99.0,
+                     pretax_margin=-9900.0, pretax_margin_bp=-1000000.0, throughput_pct=-99.0, tmargin_pct=-99.0, opex_pct=9900.0,
+                     eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0, cash_b=99.0, debt_b=99.0, cash_note="PLANTED",
+                     next_print="PLANTED", cash_return_text="PLANTED", sales_note="PLANTED", capex_note="PLANTED", throughput_note="PLANTED",
+                     tmargin_note="PLANTED", opex_note="PLANTED", region_note="PLANTED", pretax_margin_note="PLANTED",
+                     raw=dict(rev_m=1, rev_prior_m=100, pretax_m=-99, pretax_prior_m=100, thr_kbd=1, thr_prior_kbd=100, tm=0.01, tm_prior=1.0,
+                              opex=100.0, opex_prior=1.0)),
          # </VLO plant>
          # <MPC plant>
          # </MPC plant>
@@ -7465,6 +7472,34 @@ try:
     # <OXY firewall block>
     # </OXY firewall block>
     # <VLO firewall block>
+    if TICKER == "VLO":    # a later Q4 print with absurd full-year actuals restating every earlier year; a 10-Q changing the figures of the last print
+                           # before the cutoff; a later vintage whose every text and figure the models quote is planted; a later interim update, a later
+                           # statement of every company matter, a later dividend, split and name; no guide (the builder refuses one) (VLO 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        last.pop("restated", None)
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={
+            "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+            "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "throughput_pct": -60.0, "throughput_note": "PLANTED",
+            "tax_rate": 0.99, "tax_note": "PLANTED", "restates": {y: 0.01 for y in v0["eps_normalized"]}})
+        f["prints"].append(q4)
+        lp = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        if not lp.get("restated") or lp["restated"]["published"] >= cutoff:
+            lp["restated"] = {"published": later, "source": last["source"], "raw": {"pretax_m": -99999.0}, "pretax_margin": -99.0, "pretax_margin_bp": -99999.0,
+                              "eps_q": -99.0, "pretax_margin_note": "PLANTED", "eps_note": "PLANTED"}
+        v.update(source=last["source"], business_line="PLANTED", normalization="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED",
+                 prev_fy_sales_growth=-60.0, prev_fy_throughput_pct=-60.0, prev_fy_throughput_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", fcf_b=99.0,
+                 fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
+                 margin_signal_name="PLANTED", pe_window_start="2099-01-01", dividend_annual=9.99, dividend_note="PLANTED",
+                 eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]},
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        f["interim_updates"].append({"quarter": "PLANTED", "published": later, "source": last["source"], "quote": "PLANTED"})
+        for key in dict.fromkeys([m["key"] for m in f["company_matters"]] + ["PLANTED"]):
+            f["company_matters"].append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
     # </VLO firewall block>
     # <MPC firewall block>
     # </MPC firewall block>
