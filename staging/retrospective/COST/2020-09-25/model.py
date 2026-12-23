@@ -116,7 +116,7 @@ SOURCES = [
         "filed": "accepted 2020-03-05 17:10 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO87",
+        "id": "CO88",
         "published": "2020-05-29",
         "title": "Costco Q3 FY2020 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
@@ -124,7 +124,7 @@ SOURCES = [
         "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO88",
+        "id": "CO89",
         "published": "2020-09-25",
         "title": "Costco Q4 FY2020 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520253502/0001193125-20-253502-index.htm",
@@ -172,19 +172,19 @@ VOL_52W_HIGH    = 363.67
 REF_LOW         = 279.85   # lowest close of the last 52 weeks, 2020-03-12
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (CO39, CO46, CO52, CO59, CO65, CO71, CO76, CO77, CO82, CO83, vintage 2019-10-11, FY20 from CO88 (2020-09-25)) ──
-EPS_NORM      = {2011: 3.3, 2012: 3.89, 2013: 4.63, 2014: 4.65, 2015: 5.37, 2016: 5.33, 2017: 6.08, 2018: 7.09, 2019: 8.26, 2020: 9.02}   # diluted EPS, each year from the latest 10-K that reports it; FY10 to FY19 as reported (FY12 has 53 weeks; FY13 includes a tax benefit of $0.14 a share on that year's special dividend; FY15 includes a tax benefit of '$0.13 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants'; FY17 has 53 weeks and includes a tax benefit of '$0.19 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants' and 'other net benefits of approximately $51, or $0.07 per diluted share, for non-recurring net legal and other matters'; FY18 includes a tax benefit of '$0.09 per diluted share' on stock-based compensation; FY19 includes 'a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items'; no EPS published without any of them); FY20 $9.02 as reported (CO88; the COVID-19 costs of the third and fourth quarters, left in: no EPS is published without them)
+# ── FACTS: company history (CO39, CO46, CO52, CO59, CO65, CO71, CO76, CO77, CO82, CO83, vintage 2019-10-11, FY20 from CO89 (2020-09-25)) ──
+EPS_NORM      = {2011: 3.3, 2012: 3.89, 2013: 4.63, 2014: 4.65, 2015: 5.37, 2016: 5.33, 2017: 6.08, 2018: 7.09, 2019: 8.26, 2020: 9.02}   # diluted EPS, each year from the latest 10-K that reports it; FY10 to FY19 as reported (FY12 has 53 weeks; FY13 includes a tax benefit of $0.14 a share on that year's special dividend; FY15 includes a tax benefit of '$0.13 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants'; FY17 has 53 weeks and includes a tax benefit of '$0.19 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants' and 'other net benefits of approximately $51, or $0.07 per diluted share, for non-recurring net legal and other matters'; FY18 includes a tax benefit of '$0.09 per diluted share' on stock-based compensation; FY19 includes 'a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items'; no EPS published without any of them); FY20 $9.02 as reported (CO89; the COVID-19 costs of the third and fourth quarters, left in: no EPS is published without them)
 REVENUE_HIST  = {2011: 87.048, 2012: 97.062, 2013: 102.87, 2014: 110.212, 2015: 113.666, 2016: 116.073, 2017: 126.172, 2018: 138.434, 2019: 149.351, 2020: 163.22}   # net sales, USD bn
 SHARES_HIST   = {2011: 443.094, 2012: 439.373, 2013: 440.512, 2014: 442.485, 2015: 442.716, 2016: 441.263, 2017: 440.937, 2018: 441.834, 2019: 442.923, 2020: 443.901}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2021E', 'FY21E', 'FY2023E', 'FY20'
-PREV_FY_MARGIN = 3.33   # operating margin, FY20 operating income over net sales (CO88)
-CHECK_PRETAX_MARGIN = 3.29   # for the EPS check (display), FY20 income before income taxes over net sales (CO88)
-TAX_RATE      = 0.2437   # FY20 provision over income before income taxes (CO88)
+PREV_FY_MARGIN = 3.33   # operating margin, FY20 operating income over net sales (CO89)
+CHECK_PRETAX_MARGIN = 3.29   # for the EPS check (display), FY20 income before income taxes over net sales (CO89)
+TAX_RATE      = 0.2437   # FY20 provision over income before income taxes (CO89)
 CONS_DIVIDEND = 2.80   # $0.7 a quarter x4 ('approved a quarterly increase from 65 to 70 cents per share, or $2.80 on an annualized basis', CO86)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (CO88, published 2020-09-25) and FY21 guide ──
+# ── FACTS: latest print (CO89, published 2020-09-25) and FY21 guide ──
 LATEST          = {'quarter': 'Q4 FY20', 'published': '2020-09-25', 'weeks': '16 weeks', 'sales_b': 52.277, 'sales_pct': 12.5, 'comps_pct': 11.4, 'membership_m': 1106.0, 'membership_pct': 5.3, 'gross_margin': 11.24, 'gross_margin_bp': 17.8, 'op_margin': 3.69, 'op_margin_bp': 54.0, 'eps_q': 3.13, 'eps_q_prior': 2.47}
 PREV_COMPS      = (4.8, 'Q3 FY20')
 EPP_TODAY_EPS   = 9.02   # FY2021E: no EPS guide in numbers, FY20's $9.02 stands

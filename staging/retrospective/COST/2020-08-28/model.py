@@ -116,12 +116,20 @@ SOURCES = [
         "filed": "accepted 2020-03-05 17:10 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO87",
+        "id": "CO88",
         "published": "2020-05-29",
         "title": "Costco Q3 FY2020 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
         "supports": "Q3 FY20 results",
         "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
+    },
+    {
+        "id": "CO87",
+        "published": "2020-04-20",
+        "title": "Costco 8-K, notes and COVID-19 statement of April 17, 2020",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520110803/0001193125-20-110803-index.htm",
+        "supports": "operating expenses of the outbreak estimated to 'exceed $250 million' for Q3 FY20 (words)",
+        "filed": "accepted 2020-04-17 17:18 ET (after the close), so dated the next trading day"
     },
     {
         "id": "CO86",
@@ -176,7 +184,7 @@ CONS_DIVIDEND = 2.80   # $0.7 a quarter x4 ('approved a quarterly increase from 
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (CO87, published 2020-05-29) and FY20 guide ──
+# ── FACTS: latest print (CO88, published 2020-05-29) and FY20 guide ──
 LATEST          = {'quarter': 'Q3 FY20', 'published': '2020-05-29', 'weeks': '12 weeks', 'sales_b': 36.451, 'sales_pct': 7.3, 'comps_pct': 4.8, 'membership_m': 815.0, 'membership_pct': 5.0, 'gross_margin': 11.53, 'gross_margin_bp': 54.3, 'op_margin': 3.23, 'op_margin_bp': -6.9, 'eps_q': 1.89, 'eps_q_prior': 2.05}
 PREV_COMPS      = (8.9, 'Q2 FY20')
 EPP_TODAY_EPS   = 8.26   # FY2020E: no EPS guide in numbers, FY19's $8.26 stands

@@ -92,7 +92,7 @@ SOURCES = [
         "filed": "accepted 2019-10-10 18:06 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO87",
+        "id": "CO88",
         "published": "2020-05-29",
         "title": "Costco Q3 FY2020 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
@@ -100,7 +100,7 @@ SOURCES = [
         "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO88",
+        "id": "CO89",
         "published": "2020-09-25",
         "title": "Costco Q4 FY2020 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520253502/0001193125-20-253502-index.htm",
@@ -108,7 +108,7 @@ SOURCES = [
         "filed": "accepted 2020-09-24 17:12 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO89",
+        "id": "CO90",
         "published": "2020-10-07",
         "title": "Costco FY2020 10-K",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983220000017/0000909832-20-000017-index.htm",
@@ -116,7 +116,7 @@ SOURCES = [
         "filed": "accepted 2020-10-06 19:07 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO91",
+        "id": "CO92",
         "published": "2020-12-11",
         "title": "Costco Q1 FY2021 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520314970/0001193125-20-314970-index.htm",
@@ -124,7 +124,7 @@ SOURCES = [
         "filed": "accepted 2020-12-10 16:57 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO92",
+        "id": "CO93",
         "published": "2021-03-05",
         "title": "Costco Q2 FY2021 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521069673/0001193125-21-069673-index.htm",
@@ -132,7 +132,7 @@ SOURCES = [
         "filed": "accepted 2021-03-04 17:01 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO94",
+        "id": "CO95",
         "published": "2021-05-28",
         "title": "Costco Q3 FY2021 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521175491/0001193125-21-175491-index.htm",
@@ -140,7 +140,7 @@ SOURCES = [
         "filed": "accepted 2021-05-27 17:03 ET (after the close), so dated the next trading day"
     },
     {
-        "id": "CO93",
+        "id": "CO94",
         "published": "2021-04-15",
         "title": "Costco 8-K, dividend of April 14, 2021",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521116374/0001193125-21-116374-index.htm",
@@ -180,19 +180,19 @@ VOL_52W_HIGH    = 414.00
 REF_LOW         = 311.42   # lowest close of the last 52 weeks, 2021-03-08
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (CO46, CO52, CO59, CO65, CO71, CO76, CO77, CO82, CO83, CO87, CO88, CO89, vintage 2020-10-07) ──
+# ── FACTS: company history (CO46, CO52, CO59, CO65, CO71, CO76, CO77, CO82, CO83, CO88, CO89, CO90, vintage 2020-10-07) ──
 EPS_NORM      = {2011: 3.3, 2012: 3.89, 2013: 4.63, 2014: 4.65, 2015: 5.37, 2016: 5.33, 2017: 6.08, 2018: 7.09, 2019: 8.26, 2020: 9.02}   # diluted EPS, each year from the latest 10-K that reports it; FY11 to FY20 as reported (FY12 has 53 weeks; FY13 includes a tax benefit of $0.14 a share on that year's special dividend; FY15 includes a tax benefit of '$0.13 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants'; FY17 has 53 weeks and includes a tax benefit of '$0.19 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants' and 'other net benefits of approximately $51, or $0.07 per diluted share, for non-recurring net legal and other matters'; FY18 includes a tax benefit of '$0.09 per diluted share' on stock-based compensation; FY19 includes 'a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items'; FY20 bears incremental wage and sanitation costs of COVID-19 of '47 cents per diluted share' in the third quarter and '$0.47 per diluted share' in the fourth; no EPS published without any of them)
 REVENUE_HIST  = {2011: 87.048, 2012: 97.062, 2013: 102.87, 2014: 110.212, 2015: 113.666, 2016: 116.073, 2017: 126.172, 2018: 138.434, 2019: 149.351, 2020: 163.22}   # net sales, USD bn
 SHARES_HIST   = {2011: 443.094, 2012: 439.373, 2013: 440.512, 2014: 442.485, 2015: 442.716, 2016: 441.263, 2017: 440.937, 2018: 441.834, 2019: 442.923, 2020: 443.901}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2021E', 'FY21E', 'FY2023E', 'FY20'
-PREV_FY_MARGIN = 3.33   # operating margin, FY20 operating income over net sales (CO89)
-CHECK_PRETAX_MARGIN = 3.29   # for the EPS check (display), FY20 income before income taxes over net sales (CO89)
-TAX_RATE      = 0.2437   # FY20 provision over income before income taxes (CO89)
-CONS_DIVIDEND = 3.16   # $0.79 a quarter x4 ('approved a quarterly increase from 70 to 79 cents per share, or $3.16 on an annualized basis', CO93)
+PREV_FY_MARGIN = 3.33   # operating margin, FY20 operating income over net sales (CO90)
+CHECK_PRETAX_MARGIN = 3.29   # for the EPS check (display), FY20 income before income taxes over net sales (CO90)
+TAX_RATE      = 0.2437   # FY20 provision over income before income taxes (CO90)
+CONS_DIVIDEND = 3.16   # $0.79 a quarter x4 ('approved a quarterly increase from 70 to 79 cents per share, or $3.16 on an annualized basis', CO94)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (CO94, published 2021-05-28) and FY21 guide ──
+# ── FACTS: latest print (CO95, published 2021-05-28) and FY21 guide ──
 LATEST          = {'quarter': 'Q3 FY21', 'published': '2021-05-28', 'weeks': '12 weeks', 'sales_b': 44.376, 'sales_pct': 21.7, 'comps_pct': 20.6, 'membership_m': 901.0, 'membership_pct': 10.6, 'gross_margin': 11.18, 'gross_margin_bp': -34.8, 'op_margin': 3.75, 'op_margin_bp': 51.3, 'eps_q': 2.75, 'eps_q_prior': 1.89}
 PREV_COMPS      = (13.0, 'Q2 FY21')
 EPP_TODAY_EPS   = 9.02   # FY2021E: no EPS guide in numbers, FY20's $9.02 stands

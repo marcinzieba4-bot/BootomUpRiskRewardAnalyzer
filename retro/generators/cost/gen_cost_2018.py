@@ -67,17 +67,19 @@ NEW = {
     "CO84": ("0001193125-19-312824", EX, f"Costco Q1 FY2020 {REL}", "Q1 FY20 results"),
     "CO85": ("0001193125-20-063247", EX, f"Costco Q2 FY2020 {REL}", "Q2 FY20 results"),
     "CO86": ("0001193125-20-109082", EX, "Costco 8-K, dividend of April 15, 2020", DIV + "$.70"),
-    "CO87": ("0001193125-20-154276", EX, f"Costco Q3 FY2020 {REL}", "Q3 FY20 results"),
-    "CO88": ("0001193125-20-253502", EX, f"Costco Q4 FY2020 {REL}", "Q4 FY20 and fiscal 2020 results"),
-    "CO89": ("0000909832-20-000017", K, "Costco FY2020 10-K", SEL_.format("2016-2020")),
-    "CO90": ("0001193125-20-296223", EX, "Costco 8-K, special dividend of November 16, 2020", "the special cash dividend of $10 per share"),
-    "CO91": ("0001193125-20-314970", EX, f"Costco Q1 FY2021 {REL}", "Q1 FY21 results"),
-    "CO92": ("0001193125-21-069673", EX, f"Costco Q2 FY2021 {REL}", "Q2 FY21 results"),
-    "CO93": ("0001193125-21-116374", EX, "Costco 8-K, dividend of April 14, 2021", DIV + "$.79"),
-    "CO94": ("0001193125-21-175491", EX, f"Costco Q3 FY2021 {REL}", "Q3 FY21 results"),
-    "CO95": ("0001193125-21-280728", EX, f"Costco Q4 FY2021 {REL}", "Q4 FY21 and fiscal 2021 results"),
-    "CO96": ("0000909832-21-000014", K, "Costco FY2021 10-K", "statement of income, fiscal 2019-2021 (no five-year table); segments, balance sheet, cash flow, business and risk text"),
-    "CO97": ("0001193125-21-352764", EX, f"Costco Q1 FY2022 {REL}", "Q1 FY22 results"),
+    "CO87": ("0001193125-20-110803", "8-K__*.rows.txt", "Costco 8-K, notes and COVID-19 statement of April 17, 2020",
+             "operating expenses of the outbreak estimated to 'exceed $250 million' for Q3 FY20 (words)"),
+    "CO88": ("0001193125-20-154276", EX, f"Costco Q3 FY2020 {REL}", "Q3 FY20 results"),
+    "CO89": ("0001193125-20-253502", EX, f"Costco Q4 FY2020 {REL}", "Q4 FY20 and fiscal 2020 results"),
+    "CO90": ("0000909832-20-000017", K, "Costco FY2020 10-K", SEL_.format("2016-2020")),
+    "CO91": ("0001193125-20-296223", EX, "Costco 8-K, special dividend of November 16, 2020", "the special cash dividend of $10 per share"),
+    "CO92": ("0001193125-20-314970", EX, f"Costco Q1 FY2021 {REL}", "Q1 FY21 results"),
+    "CO93": ("0001193125-21-069673", EX, f"Costco Q2 FY2021 {REL}", "Q2 FY21 results"),
+    "CO94": ("0001193125-21-116374", EX, "Costco 8-K, dividend of April 14, 2021", DIV + "$.79"),
+    "CO95": ("0001193125-21-175491", EX, f"Costco Q3 FY2021 {REL}", "Q3 FY21 results"),
+    "CO96": ("0001193125-21-280728", EX, f"Costco Q4 FY2021 {REL}", "Q4 FY21 and fiscal 2021 results"),
+    "CO97": ("0000909832-21-000014", K, "Costco FY2021 10-K", "statement of income, fiscal 2019-2021 (no five-year table); segments, balance sheet, cash flow, business and risk text"),
+    "CO98": ("0001193125-21-352764", EX, f"Costco Q1 FY2022 {REL}", "Q1 FY22 results"),
 }
 G.SRC.update(NEW)
 for s, (acc, _, title, sup) in NEW.items():
@@ -90,11 +92,11 @@ assert [G.PUB[s] for s in NEW] == sorted(G.PUB[s] for s in NEW), "source ids run
 G.FYE.update({n: G.fye(n) for n in range(2018, 2022)})
 
 # ── history vintages (P0's functions, with this range's 10-Ks); the FY2021 10-K has no five-year table (the ACN rule: Item 6 reserved) ──
-VK = {2018: "CO77", 2019: "CO83", 2020: "CO89", 2021: "CO96"}
+VK = {2018: "CO77", 2019: "CO83", 2020: "CO90", 2021: "CO97"}
 P0.VK.update(VK)
 P1.VK.update(VK)
 P0.TENK.update(VK)
-SEL, LAST = P0.SEL, "CO96"
+SEL, LAST = P0.SEL, "CO97"
 assert SEL not in text(LAST)[0]
 for fy, s in VK.items():
     n = 3 if s == LAST else 5
@@ -144,30 +146,30 @@ def why(s, names):
 
 N18 = "'" + quote("CO77", "Walmart, Target, Kroger, and Amazon.com are among our significant general") + "' merchandise retail competitors."
 N19 = "'" + quote("CO83", "Walmart, Target, Kroger, and Amazon.com are among our significant general merchandise retail competitors.") + "'"
-N20 = "'" + quote("CO89", "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors.") + "'"
-N21 = "'" + quote("CO96", "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.") + "'"
+N20 = "'" + quote("CO90", "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors.") + "'"
+N21 = "'" + quote("CO97", "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.") + "'"
 cash, t13, t15 = P1.cash, P1.t13, P1.t15
 t17 = P1.t17
 t18 = "FY18 includes a tax benefit of '" + quote("CO76", "$0.09 per diluted share") + "' on stock-based compensation"
 t19 = "FY19 includes '" + quote("CO82", "a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items") + "'"
-t20 = ("FY20 bears incremental wage and sanitation costs of COVID-19 of '" + quote("CO87", "47 cents per diluted share") + "' in the third quarter and '" +
-       quote("CO88", "$0.47 per diluted share") + "' in the fourth")
-t21 = ("FY21 bears COVID-19 premium wages of '" + quote("CO91", "$0.35 per diluted share") + "', '" + quote("CO92", "$0.41 per diluted share") + "' and '" +
-       quote("CO94", "$0.09 per diluted share") + "' in the first three quarters, a write-off of information technology assets ('" +
-       quote("CO95", "$0.14 per diluted share") + "') and a tax benefit on the special dividend ('" +
-       quote("CO91", "$0.16 of which was due to the deductibility of the $10 per share special cash dividend") + "')")
+t20 = ("FY20 bears incremental wage and sanitation costs of COVID-19 of '" + quote("CO88", "47 cents per diluted share") + "' in the third quarter and '" +
+       quote("CO89", "$0.47 per diluted share") + "' in the fourth")
+t21 = ("FY21 bears COVID-19 premium wages of '" + quote("CO92", "$0.35 per diluted share") + "', '" + quote("CO93", "$0.41 per diluted share") + "' and '" +
+       quote("CO95", "$0.09 per diluted share") + "' in the first three quarters, a write-off of information technology assets ('" +
+       quote("CO96", "$0.14 per diluted share") + "') and a tax benefit on the special dividend ('" +
+       quote("CO92", "$0.16 of which was due to the deductibility of the $10 per share special cash dividend") + "')")
 NO = "no EPS published without any of them"
 VINT = [
     P1.vintage(2018, f"FY09 to FY18 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {NO})", why("CO77", N18),
                cash("CO77", 2018, "we repurchased 1,756,000 and 2,998,000 shares of common stock, at average prices of $183.13 and $157.87, totaling approximately $322 and $473, respectively")),
     P1.vintage(2019, f"FY10 to FY19 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {t19}; {NO})", why("CO83", N19),
                cash("CO83", 2019, "we repurchased 1,097,000 and 1,756,000 shares of common stock, at average prices of $225.16 and $183.13, respectively, totaling approximately $247 and $322, respectively")),
-    P1.vintage(2020, f"FY11 to FY20 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {t19}; {t20}; {NO})", why("CO89", N20),
-               cash("CO89", 2020, "we repurchased 643,000 and 1,097,000 shares of common stock, at average prices of $308.45 and $225.16, respectively, totaling approximately $198 and $247, respectively")),
-    P1.vintage(2021, f"FY12 to FY21 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {t19}; {t20}; {t21}; {NO})", why("CO96", N21),
-               cash("CO96", 2021, "we repurchased 1,358,000 and 643,000 shares of common stock, at average prices of $364.39 and $308.45, respectively, totaling approximately $495 and $198, respectively")),
+    P1.vintage(2020, f"FY11 to FY20 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {t19}; {t20}; {NO})", why("CO90", N20),
+               cash("CO90", 2020, "we repurchased 643,000 and 1,097,000 shares of common stock, at average prices of $308.45 and $225.16, respectively, totaling approximately $198 and $247, respectively")),
+    P1.vintage(2021, f"FY12 to FY21 as reported (FY12 has 53 weeks; {t13}; {t15}; {t17}; {t18}; {t19}; {t20}; {t21}; {NO})", why("CO97", N21),
+               cash("CO97", 2021, "we repurchased 1,358,000 and 643,000 shares of common stock, at average prices of $364.39 and $308.45, respectively, totaling approximately $495 and $198, respectively")),
 ]
-for v, extra in zip(VINT, (["CO76"], ["CO76", "CO82"], ["CO76", "CO82", "CO87", "CO88"], ["CO76", "CO82", "CO87", "CO88", "CO91", "CO92", "CO94", "CO95"])):
+for v, extra in zip(VINT, (["CO76"], ["CO76", "CO82"], ["CO76", "CO82", "CO88", "CO89"], ["CO76", "CO82", "CO88", "CO89", "CO92", "CO93", "CO95", "CO96"])):
     v["sources"] = sorted({*v["sources"], *extra}, key=lambda x: int(x[2:]))          # the releases the normalization words quote
 
 # the live themes read on each 10-K in force: CLOUD, STREAMING and ENERGY_TRANSITION as before, EV (2020-01-01) and CRYPTO (2020-10-21), all out of scope
@@ -196,8 +198,8 @@ F["events"] += [{"published": G.PUB[s], "source": s, "theme": "ECOMMERCE", "kind
                  "offering_short": f"online sales about {OFF[fy][1]} of fiscal {fy} net sales"} for fy, s in VK.items()]
 quote("CO77", "Sept. 2, 2018 | Sept. 3, 2017 | Aug. 28, 2016 | Aug. 30, 2015 | Aug. 31, 2014")
 quote("CO77", "As of and for the year ended | (52 weeks) | (53 weeks) | (52 weeks) | (52 weeks) | (52 weeks)")
-quote("CO89", "Aug. 30, 2020 | Sept. 1, 2019 | Sept. 2, 2018 | Sept. 3, 2017 | Aug. 28, 2016")
-quote("CO96", "References to 2021, 2020, and 2019 relate to the 52-week fiscal years ended August 29, 2021, August 30, 2020, and September 1, 2019, respectively.")
+quote("CO90", "Aug. 30, 2020 | Sept. 1, 2019 | Sept. 2, 2018 | Sept. 3, 2017 | Aug. 28, 2016")
+quote("CO97", "References to 2021, 2020, and 2019 relate to the 52-week fiscal years ended August 29, 2021, August 30, 2020, and September 1, 2019, respectively.")
 for s in VK.values():
     quote(s, "Our fiscal year ends on the Sunday closest to August 31.")
 
@@ -207,7 +209,7 @@ GF = "excluding the impacts from changes in gasoline prices and foreign exchange
 W606 = "Excluding the impacts from changes in gasoline prices, foreign exchange, and a previously disclosed accounting change concerning revenue recognition (ASC 606)."
 for s in ("CO78", "CO79", "CO81", "CO82"):
     quote(s, W606)
-for s in ("CO84", "CO85", "CO87", "CO88", "CO91", "CO92", "CO94", "CO95", "CO97"):
+for s in ("CO84", "CO85", "CO88", "CO89", "CO92", "CO93", "CO95", "CO96", "CO98"):
     quote(s, "Excluding the impacts from changes in gasoline prices and foreign exchange.")
 P1.row = lambda sid, label, *a, **k: row(sid, "Net Sales" if (sid, label) == ("CO81", "Net sales") else label, *a, **k)      # that release's own capital
 ec = lambda s: f"e-commerce comparable sales {row(s, 'E-commerce')[0]:+g}%"
@@ -227,17 +229,17 @@ P = [
     prt("CO84", 1, 2020, ec("CO84") + "; " + q_("CO84", "Total and comparable sales were negatively impacted by approximately one-half percent due to Thanksgiving occurring a week later this year.",
         "This year’s first quarter reflects a $77 million ($0.17 per diluted share) tax benefit related to stock-based compensation, compared to a $59 million ($0.13 per diluted share) similar benefit last year.") + LB, ex=GF, same_row=True),
     prt("CO85", 2, 2020, ec("CO85") + "; on Thanksgiving a week later: " + q_("CO85", "total and comparable sales were positively impacted by approximately one-half percent"), ex=GF, same_row=True),
-    prt("CO87", 3, 2020, ec("CO87") + "; " + q_("CO87", "negatively impacted by $283 million pretax, or 47 cents per diluted share, from incremental wage and sanitation costs related to COVID-19",
+    prt("CO88", 3, 2020, ec("CO88") + "; " + q_("CO88", "negatively impacted by $283 million pretax, or 47 cents per diluted share, from incremental wage and sanitation costs related to COVID-19",
         "Last year’s reported third quarter net income was $906 million, or $2.05 per diluted share, which included the benefit of a non-recurring tax item of $73 million, or 16 cents per share.") + LB, ex=GF, same_row=True),
-    prt("CO88", 4, 2020, ec("CO88") + "; " + q_("CO88", "This year’s fourth quarter was negatively impacted by incremental expense related to COVID-19 premium wages and sanitation costs of $281 million pretax ($0.47 per diluted share) and a $36 million pretax charge ($0.06 per diluted share) related to the prepayment of $1.5 billion of debt.",
+    prt("CO89", 4, 2020, ec("CO89") + "; " + q_("CO89", "This year’s fourth quarter was negatively impacted by incremental expense related to COVID-19 premium wages and sanitation costs of $281 million pretax ($0.47 per diluted share) and a $36 million pretax charge ($0.06 per diluted share) related to the prepayment of $1.5 billion of debt.",
         "These items were partially offset by an $84 million pretax benefit ($0.15 per diluted share) for the partial reversal of a reserve of $123 million pretax ($0.22 cents per diluted share), related to a product tax assessment taken in the fourth quarter of last year.") + " (all left in)", ex=GF, same_row=True),
-    prt("CO91", 1, 2021, ec("CO91") + "; " + q_("CO91", "This year’s first quarter included tax benefits of $145 million or $0.33 per diluted share, $0.16 of which was due to the deductibility of the $10 per share special cash dividend, to the extent received by the Company’s 401(k) plan participants; and $0.17 cents related to stock-based compensation.",
+    prt("CO92", 1, 2021, ec("CO92") + "; " + q_("CO92", "This year’s first quarter included tax benefits of $145 million or $0.33 per diluted share, $0.16 of which was due to the deductibility of the $10 per share special cash dividend, to the extent received by the Company’s 401(k) plan participants; and $0.17 cents related to stock-based compensation.",
         "This year’s results reflect an expense for COVID-19 premium wages of $212 million pre-tax or $0.35 per diluted share.") + LB, ex=GF, same_row=True),
-    prt("CO92", 2, 2021, ec("CO92") + "; net income " + q_("CO92", "includes $246 million pretax, or $0.41 per diluted share, in costs incurred primarily from COVID-19 premium wages") + LI, ex=GF, same_row=True),
-    prt("CO94", 3, 2021, ec("CO94") + "; net income " + q_("CO94", "included $57 million pretax, or $0.09 per diluted share, in COVID-19 related costs, primarily from $2 per hour premium pay",
+    prt("CO93", 2, 2021, ec("CO93") + "; net income " + q_("CO93", "includes $246 million pretax, or $0.41 per diluted share, in costs incurred primarily from COVID-19 premium wages") + LI, ex=GF, same_row=True),
+    prt("CO95", 3, 2021, ec("CO95") + "; net income " + q_("CO95", "included $57 million pretax, or $0.09 per diluted share, in COVID-19 related costs, primarily from $2 per hour premium pay",
         "Last year’s third quarter net income was $838 million, or $1.89 per diluted share, inclusive of $283 million pretax, or $0.47 per diluted share of COVID related costs.") + LB, ex=GF, same_row=True),
-    prt("CO95", 4, 2021, ec("CO95") + "; " + q_("CO95", "This year’s fourth quarter was negatively impacted by a write-off of certain information technology assets of $84 million pre-tax ($0.14 per diluted share).") + LI, ex=GF, same_row=True),
-    prt("CO97", 1, 2022, ec("CO97") + "; " + q_("CO97", "This year included a tax benefit of $91 million, $0.21 per diluted share, related to stock-based compensation, and a write-off of certain information technology assets of $118 million pre-tax, $0.20 per diluted share.",
+    prt("CO96", 4, 2021, ec("CO96") + "; " + q_("CO96", "This year’s fourth quarter was negatively impacted by a write-off of certain information technology assets of $84 million pre-tax ($0.14 per diluted share).") + LI, ex=GF, same_row=True),
+    prt("CO98", 1, 2022, ec("CO98") + "; " + q_("CO98", "This year included a tax benefit of $91 million, $0.21 per diluted share, related to stock-based compensation, and a write-off of certain information technology assets of $118 million pre-tax, $0.20 per diluted share.",
         "Last year included tax benefits of $145 million, $0.33 per diluted share, and incremental expenses for COVID-19 premium wages of $212 million pre-tax, $0.35 per diluted share.") + " (all left in)", ex=GF, same_row=True),
 ]
 by = {p["quarter"]: p for p in F["prints"] + P}
@@ -261,15 +263,22 @@ for a in range(2018, 2022):          # the four quarters add up to the year (rou
         assert abs(sum(by[f"Q{q} FY{a % 100}"]["raw"][k] for q in (1, 2, 3, 4)) - G.AN[VK[a]][k][a]) <= 2000, (a, k)
 F["prints"] += P
 
+# ── the one forecast of the range: a one-sided bound on one quarter's costs, so words and no field (the rule of the 8-K of 2008-07-23) ──
+F["guides"] += [{"fy": 2020, "published": G.PUB["CO87"], "source": "CO87", "doc": "8-K of 2020-04-17", "quarter": "Q3 FY20", "words_label": "cost words",
+                 "eps_words": quote("CO87", "The outbreak and any preventative or protective actions that governments or we may take in respect of this coronavirus are likely to result in a period of business disruption, "
+                                            "reduced member traffic and reduced sales in certain merchandise categories, and increased operating expenses, which we currently estimate will exceed $250 million "
+                                            "for the fiscal quarter ending May 10, 2020."),
+                 "note": "a one-sided bound on one quarter's costs, so no field"}]
+
 # ── dividends: each rate from its first filing; the special dividend is no rate (the SPGI 2012 rule) ──
 F["dividends"] += [
     {"published": G.PUB["CO74"], "source": "CO74", "quarterly": 0.57, "annual": 2.28, "quote": quote("CO74", "approved a quarterly increase from 50 to 57 cents per share, or $2.28 on an annualized basis")},
     {"published": G.PUB["CO80"], "source": "CO80", "quarterly": 0.65, "annual": 2.6, "quote": quote("CO80", "including a quarterly increase from 57 to 65 cents per share, or $2.60 per share on an annualized basis")},
     {"published": G.PUB["CO86"], "source": "CO86", "quarterly": 0.7, "annual": 2.8, "quote": quote("CO86", "approved a quarterly increase from 65 to 70 cents per share, or $2.80 on an annualized basis")},
-    {"published": G.PUB["CO93"], "source": "CO93", "quarterly": 0.79, "annual": 3.16, "quote": quote("CO93", "approved a quarterly increase from 70 to 79 cents per share, or $3.16 on an annualized basis")}]
+    {"published": G.PUB["CO94"], "source": "CO94", "quarterly": 0.79, "annual": 3.16, "quote": quote("CO94", "approved a quarterly increase from 70 to 79 cents per share, or $3.16 on an annualized basis")}]
 F["special_dividends"] += [
-    {"published": G.PUB["CO90"], "source": "CO90", "amount": 10.0, "quote": quote(
-        "CO90", "declared a special cash dividend on Costco common stock of $10 per share, payable December 11, 2020, to shareholders of record as of the close of business on December 2, 2020")}]
+    {"published": G.PUB["CO91"], "source": "CO91", "amount": 10.0, "quote": quote(
+        "CO91", "declared a special cash dividend on Costco common stock of $10 per share, payable December 11, 2020, to shareholders of record as of the close of business on December 2, 2020")}]
 
 # the FY2018 10-K's quarterly closing highs and lows against Yahoo's closes (the later 10-Ks print none)
 for q, a, b in (("Fourth Quarter", "2018-05-14", "2018-09-02"), ("Second Quarter", "2017-11-27", "2018-02-18")):

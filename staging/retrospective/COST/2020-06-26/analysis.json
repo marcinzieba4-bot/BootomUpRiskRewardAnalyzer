@@ -256,12 +256,20 @@
    "filed": "accepted 2020-03-05 17:10 ET (after the close), so dated the next trading day"
   },
   {
-   "id": "CO87",
+   "id": "CO88",
    "published": "2020-05-29",
    "title": "Costco Q3 FY2020 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
    "supports": "Q3 FY20 results",
    "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO87",
+   "published": "2020-04-20",
+   "title": "Costco 8-K, notes and COVID-19 statement of April 17, 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520110803/0001193125-20-110803-index.htm",
+   "supports": "operating expenses of the outbreak estimated to 'exceed $250 million' for Q3 FY20 (words)",
+   "filed": "accepted 2020-04-17 17:18 ET (after the close), so dated the next trading day"
   },
   {
    "id": "CO86",

@@ -116,6 +116,14 @@ SOURCES = [
         "filed": "accepted 2020-03-05 17:10 ET (after the close), so dated the next trading day"
     },
     {
+        "id": "CO87",
+        "published": "2020-04-20",
+        "title": "Costco 8-K, notes and COVID-19 statement of April 17, 2020",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520110803/0001193125-20-110803-index.htm",
+        "supports": "operating expenses of the outbreak estimated to 'exceed $250 million' for Q3 FY20 (words)",
+        "filed": "accepted 2020-04-17 17:18 ET (after the close), so dated the next trading day"
+    },
+    {
         "id": "CO86",
         "published": "2020-04-16",
         "title": "Costco 8-K, dividend of April 15, 2020",
@@ -175,7 +183,7 @@ EPP_TODAY_EPS   = 8.26   # FY2020E: no EPS guide in numbers, FY19's $8.26 stands
 EPS_LABEL       = "FY2020E: no EPS guide in numbers, FY19's $8.26 stands"
 FWD_GUIDE       = (10.5, 10.5)   # no net sales guide in numbers: Q2 FY20 growth as reported
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY20 net sales guide in numbers, Q2 FY20 net sales', 'Q2 FY20', 'Q2 sales'
-GUIDE_TEXT      = 'FY20 guide: no FY20 EPS guide in numbers; no FY20 net sales or margin guide in numbers'
+GUIDE_TEXT      = "FY20 guide: no FY20 EPS guide in numbers; cost words, no field: 'The outbreak and any preventative or protective actions that governments or we may take in respect of this coronavirus are likely to result in a period of business disruption, reduced member traffic and reduced sales in certain merchandise categories, and increased operating expenses, which we currently estimate will exceed $250 million for the fiscal quarter ending May 10, 2020.' (8-K of 2020-04-17; a one-sided bound on one quarter's costs, so no field); no FY20 net sales or margin guide in numbers"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.17
 FY_REVENUE_B    = 165.03

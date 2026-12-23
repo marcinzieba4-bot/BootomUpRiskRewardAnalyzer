@@ -605,76 +605,83 @@
    "filed": "accepted 2020-04-16 12:59 ET (during market hours)"
   },
   "CO87": {
+   "published": "2020-04-20",
+   "title": "Costco 8-K, notes and COVID-19 statement of April 17, 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520110803/0001193125-20-110803-index.htm",
+   "supports": "operating expenses of the outbreak estimated to 'exceed $250 million' for Q3 FY20 (words)",
+   "filed": "accepted 2020-04-17 17:18 ET (after the close), so dated the next trading day"
+  },
+  "CO88": {
    "published": "2020-05-29",
    "title": "Costco Q3 FY2020 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520154276/0001193125-20-154276-index.htm",
    "supports": "Q3 FY20 results",
    "filed": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day"
   },
-  "CO88": {
+  "CO89": {
    "published": "2020-09-25",
    "title": "Costco Q4 FY2020 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520253502/0001193125-20-253502-index.htm",
    "supports": "Q4 FY20 and fiscal 2020 results",
    "filed": "accepted 2020-09-24 17:12 ET (after the close), so dated the next trading day"
   },
-  "CO89": {
+  "CO90": {
    "published": "2020-10-07",
    "title": "Costco FY2020 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983220000017/0000909832-20-000017-index.htm",
    "supports": "five-year selected data, fiscal 2016-2020; segments, balance sheet, cash flow, business and risk text",
    "filed": "accepted 2020-10-06 19:07 ET (after the close), so dated the next trading day"
   },
-  "CO90": {
+  "CO91": {
    "published": "2020-11-18",
    "title": "Costco 8-K, special dividend of November 16, 2020",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520296223/0001193125-20-296223-index.htm",
    "supports": "the special cash dividend of $10 per share",
    "filed": "accepted 2020-11-17 19:20 ET (after the close), so dated the next trading day"
   },
-  "CO91": {
+  "CO92": {
    "published": "2020-12-11",
    "title": "Costco Q1 FY2021 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312520314970/0001193125-20-314970-index.htm",
    "supports": "Q1 FY21 results",
    "filed": "accepted 2020-12-10 16:57 ET (after the close), so dated the next trading day"
   },
-  "CO92": {
+  "CO93": {
    "published": "2021-03-05",
    "title": "Costco Q2 FY2021 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521069673/0001193125-21-069673-index.htm",
    "supports": "Q2 FY21 results",
    "filed": "accepted 2021-03-04 17:01 ET (after the close), so dated the next trading day"
   },
-  "CO93": {
+  "CO94": {
    "published": "2021-04-15",
    "title": "Costco 8-K, dividend of April 14, 2021",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521116374/0001193125-21-116374-index.htm",
    "supports": "the quarterly dividend raised to $.79",
    "filed": "accepted 2021-04-14 16:44 ET (after the close), so dated the next trading day"
   },
-  "CO94": {
+  "CO95": {
    "published": "2021-05-28",
    "title": "Costco Q3 FY2021 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521175491/0001193125-21-175491-index.htm",
    "supports": "Q3 FY21 results",
    "filed": "accepted 2021-05-27 17:03 ET (after the close), so dated the next trading day"
   },
-  "CO95": {
+  "CO96": {
    "published": "2021-09-24",
    "title": "Costco Q4 FY2021 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521280728/0001193125-21-280728-index.htm",
    "supports": "Q4 FY21 and fiscal 2021 results",
    "filed": "accepted 2021-09-23 16:30 ET (after the close), so dated the next trading day"
   },
-  "CO96": {
+  "CO97": {
    "published": "2021-10-06",
    "title": "Costco FY2021 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983221000014/0000909832-21-000014-index.htm",
    "supports": "statement of income, fiscal 2019-2021 (no five-year table); segments, balance sheet, cash flow, business and risk text",
    "filed": "accepted 2021-10-05 20:49 ET (after the close), so dated the next trading day"
   },
-  "CO97": {
+  "CO98": {
    "published": "2021-12-10",
    "title": "Costco Q1 FY2022 results (8-K earnings release)",
    "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312521352764/0001193125-21-352764-index.htm",
@@ -3448,9 +3455,9 @@
     "CO77",
     "CO82",
     "CO83",
-    "CO87",
     "CO88",
-    "CO89"
+    "CO89",
+    "CO90"
    ],
    "company": "Costco Wholesale Corporation",
    "exchange": "Nasdaq",
@@ -3473,11 +3480,11 @@
     "2013": "CO71",
     "2014": "CO77",
     "2015": "CO83",
-    "2016": "CO89",
-    "2017": "CO89",
-    "2018": "CO89",
-    "2019": "CO89",
-    "2020": "CO89"
+    "2016": "CO90",
+    "2017": "CO90",
+    "2018": "CO90",
+    "2019": "CO90",
+    "2020": "CO90"
    },
    "eps_gaap": {
     "2011": 3.3,
@@ -3523,9 +3530,9 @@
     "2015": "CO71",
     "2016": "CO77",
     "2017": "CO83",
-    "2018": "CO89",
-    "2019": "CO89",
-    "2020": "CO89"
+    "2018": "CO90",
+    "2019": "CO90",
+    "2020": "CO90"
    },
    "normalization": "diluted EPS, each year from the latest 10-K that reports it; FY11 to FY20 as reported (FY12 has 53 weeks; FY13 includes a tax benefit of $0.14 a share on that year's special dividend; FY15 includes a tax benefit of '$0.13 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants'; FY17 has 53 weeks and includes a tax benefit of '$0.19 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants' and 'other net benefits of approximately $51, or $0.07 per diluted share, for non-recurring net legal and other matters'; FY18 includes a tax benefit of '$0.09 per diluted share' on stock-based compensation; FY19 includes 'a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items'; FY20 bears incremental wage and sanitation costs of COVID-19 of '47 cents per diluted share' in the third quarter and '$0.47 per diluted share' in the fourth; no EPS published without any of them)",
    "fiscal_year_ends": {
@@ -3533,15 +3540,15 @@
     "2019": "2019-09-01"
    },
    "prev_fy_op_margin": 3.33,
-   "prev_fy_op_margin_note": "FY20 operating income over net sales (CO89)",
+   "prev_fy_op_margin_note": "FY20 operating income over net sales (CO90)",
    "prev_fy_pretax_margin": 3.29,
-   "prev_fy_pretax_margin_note": "FY20 income before income taxes over net sales (CO89)",
+   "prev_fy_pretax_margin_note": "FY20 income before income taxes over net sales (CO90)",
    "prev_fy_sales_growth": 9.3,
    "prev_fy_comps": 8,
    "prev_fy_warehouses": 795,
    "warehouses_basis": "the Mexico warehouses included",
    "tax_rate": 0.2437,
-   "tax_note": "FY20 provision over income before income taxes (CO89)",
+   "tax_note": "FY20 provision over income before income taxes (CO90)",
    "groups": [
     [
      "United States",
@@ -3609,14 +3616,14 @@
     "CO77",
     "CO82",
     "CO83",
-    "CO87",
     "CO88",
     "CO89",
-    "CO91",
+    "CO90",
     "CO92",
-    "CO94",
+    "CO93",
     "CO95",
-    "CO96"
+    "CO96",
+    "CO97"
    ],
    "company": "Costco Wholesale Corporation",
    "exchange": "Nasdaq",
@@ -3638,12 +3645,12 @@
     "2013": "CO71",
     "2014": "CO77",
     "2015": "CO83",
-    "2016": "CO89",
-    "2017": "CO89",
-    "2018": "CO89",
-    "2019": "CO96",
-    "2020": "CO96",
-    "2021": "CO96"
+    "2016": "CO90",
+    "2017": "CO90",
+    "2018": "CO90",
+    "2019": "CO97",
+    "2020": "CO97",
+    "2021": "CO97"
    },
    "eps_gaap": {
     "2012": 3.89,
@@ -3688,10 +3695,10 @@
     "2015": "CO71",
     "2016": "CO77",
     "2017": "CO83",
-    "2018": "CO89",
-    "2019": "CO96",
-    "2020": "CO96",
-    "2021": "CO96"
+    "2018": "CO90",
+    "2019": "CO97",
+    "2020": "CO97",
+    "2021": "CO97"
    },
    "normalization": "diluted EPS, each year from the latest 10-K that reports it; FY12 to FY21 as reported (FY12 has 53 weeks; FY13 includes a tax benefit of $0.14 a share on that year's special dividend; FY15 includes a tax benefit of '$0.13 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants'; FY17 has 53 weeks and includes a tax benefit of '$0.19 per diluted share, in connection with the special cash dividend paid to the Company's 401(k) Plan participants' and 'other net benefits of approximately $51, or $0.07 per diluted share, for non-recurring net legal and other matters'; FY18 includes a tax benefit of '$0.09 per diluted share' on stock-based compensation; FY19 includes 'a net benefit of $30 million or $0.07 per diluted share from primarily non-recurring items'; FY20 bears incremental wage and sanitation costs of COVID-19 of '47 cents per diluted share' in the third quarter and '$0.47 per diluted share' in the fourth; FY21 bears COVID-19 premium wages of '$0.35 per diluted share', '$0.41 per diluted share' and '$0.09 per diluted share' in the first three quarters, a write-off of information technology assets ('$0.14 per diluted share') and a tax benefit on the special dividend ('$0.16 of which was due to the deductibility of the $10 per share special cash dividend'); no EPS published without any of them)",
    "fiscal_year_ends": {
@@ -3699,15 +3706,15 @@
     "2020": "2020-08-30"
    },
    "prev_fy_op_margin": 3.49,
-   "prev_fy_op_margin_note": "FY21 operating income over net sales (CO96)",
+   "prev_fy_op_margin_note": "FY21 operating income over net sales (CO97)",
    "prev_fy_pretax_margin": 3.48,
-   "prev_fy_pretax_margin_note": "FY21 income before income taxes over net sales (CO96)",
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes over net sales (CO97)",
    "prev_fy_sales_growth": 17.7,
    "prev_fy_comps": 16,
    "prev_fy_warehouses": 815,
    "warehouses_basis": "the Mexico warehouses included",
    "tax_rate": 0.2397,
-   "tax_note": "FY21 provision over income before income taxes (CO96)",
+   "tax_note": "FY21 provision over income before income taxes (CO97)",
    "groups": [
     [
      "United States",
@@ -6955,7 +6962,7 @@
    "q": 3,
    "fy": 2020,
    "published": "2020-05-29",
-   "source": "CO87",
+   "source": "CO88",
    "extra_sources": [],
    "release_time": "accepted 2020-05-28 16:15 ET (after the close), so dated the next trading day",
    "weeks": "12 weeks",
@@ -7015,7 +7022,7 @@
    "q": 4,
    "fy": 2020,
    "published": "2020-09-25",
-   "source": "CO88",
+   "source": "CO89",
    "extra_sources": [],
    "release_time": "accepted 2020-09-24 17:12 ET (after the close), so dated the next trading day",
    "weeks": "16 weeks",
@@ -7075,11 +7082,11 @@
     "eps_normalized": 9.02,
     "revenue_usd_b": 163.22,
     "diluted_shares_m": 443.901,
-    "normalization_note": "FY20 $9.02 as reported (CO88; the COVID-19 costs of the third and fourth quarters, left in: no EPS is published without them)",
+    "normalization_note": "FY20 $9.02 as reported (CO89; the COVID-19 costs of the third and fourth quarters, left in: no EPS is published without them)",
     "op_margin": 3.33,
-    "op_margin_note": "FY20 operating income over net sales (CO88)",
+    "op_margin_note": "FY20 operating income over net sales (CO89)",
     "pretax_margin": 3.29,
-    "pretax_margin_note": "FY20 income before income taxes over net sales (CO88)",
+    "pretax_margin_note": "FY20 income before income taxes over net sales (CO89)",
     "sales_growth": 9.3,
     "comps": 7.7,
     "warehouses": null,
@@ -7092,7 +7099,7 @@
    "q": 1,
    "fy": 2021,
    "published": "2020-12-11",
-   "source": "CO91",
+   "source": "CO92",
    "extra_sources": [],
    "release_time": "accepted 2020-12-10 16:57 ET (after the close), so dated the next trading day",
    "weeks": "12 weeks",
@@ -7152,7 +7159,7 @@
    "q": 2,
    "fy": 2021,
    "published": "2021-03-05",
-   "source": "CO92",
+   "source": "CO93",
    "extra_sources": [],
    "release_time": "accepted 2021-03-04 17:01 ET (after the close), so dated the next trading day",
    "weeks": "12 weeks",
@@ -7212,7 +7219,7 @@
    "q": 3,
    "fy": 2021,
    "published": "2021-05-28",
-   "source": "CO94",
+   "source": "CO95",
    "extra_sources": [],
    "release_time": "accepted 2021-05-27 17:03 ET (after the close), so dated the next trading day",
    "weeks": "12 weeks",
@@ -7272,7 +7279,7 @@
    "q": 4,
    "fy": 2021,
    "published": "2021-09-24",
-   "source": "CO95",
+   "source": "CO96",
    "extra_sources": [],
    "release_time": "accepted 2021-09-23 16:30 ET (after the close), so dated the next trading day",
    "weeks": "16 weeks",
@@ -7332,11 +7339,11 @@
     "eps_normalized": 11.27,
     "revenue_usd_b": 192.052,
     "diluted_shares_m": 444.346,
-    "normalization_note": "FY21 $11.27 as reported (CO95; the COVID-19 premium wages, the asset write-off and the tax benefits, left in: no EPS is published without them)",
+    "normalization_note": "FY21 $11.27 as reported (CO96; the COVID-19 premium wages, the asset write-off and the tax benefits, left in: no EPS is published without them)",
     "op_margin": 3.49,
-    "op_margin_note": "FY21 operating income over net sales (CO95)",
+    "op_margin_note": "FY21 operating income over net sales (CO96)",
     "pretax_margin": 3.48,
-    "pretax_margin_note": "FY21 income before income taxes over net sales (CO95)",
+    "pretax_margin_note": "FY21 income before income taxes over net sales (CO96)",
     "sales_growth": 17.7,
     "comps": 16.0,
     "warehouses": null,
@@ -7349,7 +7356,7 @@
    "q": 1,
    "fy": 2022,
    "published": "2021-12-10",
-   "source": "CO97",
+   "source": "CO98",
    "extra_sources": [],
    "release_time": "accepted 2021-12-09 17:07 ET (after the close), so dated the next trading day",
    "weeks": "12 weeks",
@@ -7413,6 +7420,16 @@
    "doc": "8-K of 2008-07-23",
    "eps_words": "Currently, earnings per share for the fourth quarter are expected to be well below the current First Call consensus earnings per share estimate of $1.00.",
    "note": "a one-sided bound on one quarter, so no field"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-20",
+   "source": "CO87",
+   "doc": "8-K of 2020-04-17",
+   "quarter": "Q3 FY20",
+   "words_label": "cost words",
+   "eps_words": "The outbreak and any preventative or protective actions that governments or we may take in respect of this coronavirus are likely to result in a period of business disruption, reduced member traffic and reduced sales in certain merchandise categories, and increased operating expenses, which we currently estimate will exceed $250 million for the fiscal quarter ending May 10, 2020.",
+   "note": "a one-sided bound on one quarter's costs, so no field"
   }
  ],
  "dividends": [
@@ -7516,7 +7533,7 @@
   },
   {
    "published": "2021-04-15",
-   "source": "CO93",
+   "source": "CO94",
    "quarterly": 0.79,
    "annual": 3.16,
    "quote": "approved a quarterly increase from 70 to 79 cents per share, or $3.16 on an annualized basis"
@@ -7592,7 +7609,7 @@
   },
   {
    "published": "2020-10-07",
-   "source": "CO89",
+   "source": "CO90",
    "theme": "ECOMMERCE",
    "kind": "ecommerce_company_acknowledged",
    "doc": "FY2020 10-K",
@@ -7603,7 +7620,7 @@
   },
   {
    "published": "2021-10-06",
-   "source": "CO96",
+   "source": "CO97",
    "theme": "ECOMMERCE",
    "kind": "ecommerce_company_acknowledged",
    "doc": "FY2021 10-K",
@@ -7634,7 +7651,7 @@
   },
   {
    "published": "2020-11-18",
-   "source": "CO90",
+   "source": "CO91",
    "amount": 10.0,
    "quote": "declared a special cash dividend on Costco common stock of $10 per share, payable December 11, 2020, to shareholders of record as of the close of business on December 2, 2020"
   }
