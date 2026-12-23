@@ -99693,6 +99693,60 @@ The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses
 
 <!-- end of CMG -->
 
+## DE (Deere & Company): the hundred-and-forty-ninth ticker, in staging
+
+<!-- DE section: in progress -->
+
+<!-- end of DE -->
+
+## UBER (Uber Technologies, Inc.): the hundred-and-fiftieth ticker, in staging, from its 2019 listing
+
+<!-- UBER section: in progress -->
+
+<!-- end of UBER -->
+
+## DSV (DSV A/S): the hundred-and-fifty-first ticker, in staging
+
+<!-- DSV section: in progress -->
+
+<!-- end of DSV -->
+
+## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging
+
+<!-- FER section: in progress -->
+
+<!-- end of FER -->
+
+## EMR (Emerson Electric Co.): the hundred-and-fifty-third ticker, in staging
+
+<!-- EMR section: in progress -->
+
+<!-- end of EMR -->
+
+## TDG (TransDigm Group Incorporated): the hundred-and-fifty-fourth ticker, in staging
+
+<!-- TDG section: in progress -->
+
+<!-- end of TDG -->
+
+## PH (Parker-Hannifin Corporation): the hundred-and-fifty-fifth ticker, in staging
+
+<!-- PH section: in progress -->
+
+<!-- end of PH -->
+
+## TT (Ingersoll-Rand Company Limited, later Ingersoll-Rand plc and Trane Technologies plc): the hundred-and-fifty-sixth ticker, in staging
+
+<!-- TT section: in progress -->
+
+<!-- end of TT -->
+
+## GEV (GE Vernova Inc.): the hundred-and-fifty-seventh ticker, in staging, from its 2024 spin-off
+
+<!-- GEV section: in progress -->
+
+<!-- end of GEV -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

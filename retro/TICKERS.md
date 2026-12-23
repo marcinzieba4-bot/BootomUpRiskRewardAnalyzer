@@ -5528,3 +5528,30 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GENAI and GLP1 read on each 10-K: out of scope. FY2016's $0.77 is the first of the ten years from 2026-02-05 (BULL +61.8% a year), so the tier is BUY throughout 2026 and says nothing.
   RICH 102, FAIR 83, CHEAP 74; AVOID 108, BUY 71, WATCHLIST 59, ACCUMULATE 21. Last date 2026-12-18: CHEAP, BUY. With FY2026's figures FY2016 leaves the history.
 <!-- CMG notes end -->
+<!-- DE notes start -->
+  DE (in progress)
+<!-- DE notes end -->
+<!-- UBER notes start -->
+  UBER (in progress)
+<!-- UBER notes end -->
+<!-- DSV notes start -->
+  DSV (in progress)
+<!-- DSV notes end -->
+<!-- FER notes start -->
+  FER (in progress)
+<!-- FER notes end -->
+<!-- EMR notes start -->
+  EMR (in progress)
+<!-- EMR notes end -->
+<!-- TDG notes start -->
+  TDG (in progress)
+<!-- TDG notes end -->
+<!-- PH notes start -->
+  PH (in progress)
+<!-- PH notes end -->
+<!-- TT notes start -->
+  TT (in progress)
+<!-- TT notes end -->
+<!-- GEV notes start -->
+  GEV (in progress)
+<!-- GEV notes end -->

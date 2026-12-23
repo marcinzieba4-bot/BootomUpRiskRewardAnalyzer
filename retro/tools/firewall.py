@@ -192,6 +192,15 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 HLT          # the HLT series (Hilton Worldwide Holdings Inc.) in staging/retrospective (from its 2013 listing)
     python3 retro/tools/firewall.py 2009-01-01 BKNG         # the BKNG series (priceline.com Incorporated) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CMG          # the CMG series (Chipotle Mexican Grill, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 DE           # the DE series (Deere & Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 UBER         # the UBER series (Uber Technologies, Inc.) in staging/retrospective (from its 2019 listing)
+    python3 retro/tools/firewall.py 2009-01-01 DSV          # the DSV series (DSV A/S) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 FER          # the FER series (Grupo Ferrovial, S.A.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 EMR          # the EMR series (Emerson Electric Co.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TDG          # the TDG series (TransDigm Group Incorporated) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 PH           # the PH series (Parker-Hannifin Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TT           # the TT series (Ingersoll-Rand Company Limited) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 GEV          # the GEV series (GE Vernova Inc.) in staging/retrospective (from its 2024 spin-off)
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -700,6 +709,15 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "HLT": "staging/retrospective/HLT",
           "BKNG": "staging/retrospective/BKNG",
           "CMG": "staging/retrospective/CMG",
+          "DE": "staging/retrospective/DE",
+          "UBER": "staging/retrospective/UBER",
+          "DSV": "staging/retrospective/DSV",
+          "FER": "staging/retrospective/FER",
+          "EMR": "staging/retrospective/EMR",
+          "TDG": "staging/retrospective/TDG",
+          "PH": "staging/retrospective/PH",
+          "TT": "staging/retrospective/TT",
+          "GEV": "staging/retrospective/GEV",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1303,6 +1321,24 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      food_pct=90.0, food_pct_prior=0.0, labor_pct=90.0, labor_pct_prior=0.0, driver="PLANTED",
                      outlook={str(y): ["PLANTED"] for y in range(2006, 2030)}, note="PLANTED", next_print="PLANTED"),
          # </CMG plant>
+         # <DE plant>
+         # </DE plant>
+         # <UBER plant>
+         # </UBER plant>
+         # <DSV plant>
+         # </DSV plant>
+         # <FER plant>
+         # </FER plant>
+         # <EMR plant>
+         # </EMR plant>
+         # <TDG plant>
+         # </TDG plant>
+         # <PH plant>
+         # </PH plant>
+         # <TT plant>
+         # </TT plant>
+         # <GEV plant>
+         # </GEV plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1641,6 +1677,24 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </BKNG guide plant>
                # <CMG guide plant>
                # </CMG guide plant>
+               # <DE guide plant>
+               # </DE guide plant>
+               # <UBER guide plant>
+               # </UBER guide plant>
+               # <DSV guide plant>
+               # </DSV guide plant>
+               # <FER guide plant>
+               # </FER guide plant>
+               # <EMR guide plant>
+               # </EMR guide plant>
+               # <TDG guide plant>
+               # </TDG guide plant>
+               # <PH guide plant>
+               # </PH guide plant>
+               # <TT guide plant>
+               # </TT guide plant>
+               # <GEV guide plant>
+               # </GEV guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -8413,6 +8467,24 @@ try:
                             "approved": {"source": last["source"], "published": later, "quote": "PLANTED"}})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </CMG firewall block>
+    # <DE firewall block>
+    # </DE firewall block>
+    # <UBER firewall block>
+    # </UBER firewall block>
+    # <DSV firewall block>
+    # </DSV firewall block>
+    # <FER firewall block>
+    # </FER firewall block>
+    # <EMR firewall block>
+    # </EMR firewall block>
+    # <TDG firewall block>
+    # </TDG firewall block>
+    # <PH firewall block>
+    # </PH firewall block>
+    # <TT firewall block>
+    # </TT firewall block>
+    # <GEV firewall block>
+    # </GEV firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

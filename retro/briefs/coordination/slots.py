@@ -61,6 +61,7 @@ ALSO
 - Let each vintage's sentences and the engine template's comments (copied into every model) speak only for reports public on the date: no "from the later 10-K", no hint of a later restatement, sale, split or name. A sentence about a run of reports ends at the vintage's own year ("no 10-K to date", not "no 10-K of FY2006-FY2008" in a 2008 model), and a quotation names the report it comes from, not the newest fiscal-year label that a Q4 release moves on. 1,715 older models had to be corrected for this; leak_scan and forward_refs don't catch it, and the older templates you copy may still carry such sentences, so read a few models of each vintage by eye.
 - In the loop where a Q4 release extends the annual history, a year older than the vintage's ten years must stay out: test `a["fy"] > max(reported(h))`, not only "not in the history".
 - Only days to the last complete week are built, and validation outputs that change only in the "generated" day stamp are not committed.
+- A rebuild across the seam between two ranges can leave a stray `model.py` in a date folder (that happened in the last batch): before the last commit, list the date folders that do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at the same time: they pollute the price cache.
 - Outcomes use completed closes only: a price cache written while the market is open holds an unfinished bar of that day. Drop it from the cache before scoring dates whose windows are still open.
 
 FINISHING
@@ -76,6 +77,11 @@ FINISHING
 import subprocess
 lr = subprocess.run(["git", "-C", R, "show", "869d369bc6:retro/briefs/LATER_RANGES.md"], capture_output=True, text=True, check=True).stdout
 lr = lr.replace("session_01XUZFMjDXUJ2hFYyFgeHeq9", ME)
+lr = lr.rstrip("\n") + """
+
+SEAM. A rebuild across the seam between two ranges can leave a stray model.py in a date folder: before the last commit, list T's date folders that
+do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at once.
+"""
 open(os.path.join(b, "LATER_RANGES.md"), "w").write(lr)
 
 def sub(path, old, new, count=1):
