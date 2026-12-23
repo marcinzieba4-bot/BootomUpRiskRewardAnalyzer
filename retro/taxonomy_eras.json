@@ -2759,9 +2759,15 @@
    },
    {
     "term": "Ferrovial International SE",
-    "first_seen": "2023-02-28",
+    "first_seen": "2019-03-04",
     "approx": true,
-    "note": "the subsidiary into which Ferrovial, S.A. merged; first in its notice to the CNMV of 2023-02-28 (inside information no. 1790), an upper bound"
+    "note": "the subsidiary into which Ferrovial, S.A. merged; first read in the FY2018 annual accounts (CNMV register no. 17880, public 2019-03-01), an upper bound"
+   },
+   {
+    "term": "IRB Infrastructure",
+    "first_seen": "2021-10-26",
+    "approx": true,
+    "note": "the Indian toll-road company Ferrovial's Cintra bid for; first in a Ferrovial notice to the CNMV of 2021-10-26 (inside information no. 1111), an upper bound"
    },
    {
     "term": "Cyramza",

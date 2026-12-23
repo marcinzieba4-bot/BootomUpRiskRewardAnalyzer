@@ -100143,7 +100143,7 @@ The hindsight results are in `staging/retrospective/UBER/FINDINGS.md` (computed 
 
 <!-- end of DSV -->
 
-## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, 2015-02-26 to 2017-12-29 (2008 to 2015-02-20: every date refused)
+## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, 2015-02-26 to 2021-12-30 (2008 to 2015-02-20: every date refused)
 
 ### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up)
 
@@ -100346,6 +100346,94 @@ calendars, the accounts' own dates). `selftext`: 4 misses, the adjective "Austra
 sheet unchanged. FY2017's own table lists EUR 173M of net one-offs in EUR 454M: run the test line by line, because a second usable year switches on BEAR, BULL and the growth of EPS. Then move `GATE_RANGES`, `LAST_READ`, the
 interim presentation ids in `build()` and `WINDOW_GAPS`, and read EV and CRYPTO when they go live in 2020. The CNMV's relevant-fact list ends on 2020-02-08; the lists of inside information and other relevant information follow.
 The hindsight results are in `staging/retrospective/FER/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### FER 2018-2021: 209 dates from 2018-01-05 to 2021-12-30, none refused; FY2017 joins the EPS history, FY2018 returns from continuing operations, FY2019 and FY2020 stay out
+
+```bash
+# DIR: the earlier generators' documents, the 50 new ones as <file>.pdf (names and links: the fact sheet's sources), 18775.xhtml and urls_2018.json
+python3 retro/generators/fer/gen_fer_2018.py DIR --prepare                  # pdftotext; the FY2020 accounts are the register's ESEF XHTML
+python3 -I retro/generators/fer/gen_fer.py DIR && python3 -I retro/generators/fer/gen_fer_2014.py DIR && python3 -I retro/generators/fer/gen_fer_2018.py DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_fer_2018.json              # 297/297
+python3 retro/build_fer.py --weekly 2018-01-01 2021-12-31                   # 209 dates, every one built
+python3 retro/build_fer.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FER/20*/ --no-index
+python3 retro/generators/fer/controls_fer_2018.py --gate; python3 retro/generators/fer/controls_fer_2018.py --part 1/2      # ... 2/2
+python3 retro/generators/fer/sens_fer_1821.py SCRATCH --part 1/2            # ... 2/2: the sensitivity below
+python3 retro/tools/firewall.py 2022-01-01 FER                              # and the 79 other cutoffs named below, one at a time in one checkout
+```
+
+The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_2018.json`, each with its quotation.
+
+**The four full years** (EUR million after tax, line by line from each year's own audited accounts; the test of 2010-2016, on the gains alone):
+
+| Year | EPS | Result | One-off gains listed | Without them | Verdict |
+|---|---|---|---|---|---|
+| 2017 | 0.62 | 454 | 220: Norte Litoral 56, HAH's derivatives 48, Algarve 42, US tax rate 31, derivatives 26, Azores 17 | 234 | **in** |
+| 2018 | -0.61 | -448 | a loss: EUR 774M of provision on Amey, with Services discontinued | - | **out** to 2020-02-28 |
+| 2018, continuing | 0.61 | 449 | 145: Greek toll roads 80, tax 39, derivatives 21, others 5 | 304 | **in** from 2020-03-05 |
+| 2019 | 0.35 (0.61 continuing) | 268 (448) | 545: Ausol 473, HAH 31, derivatives 27, tax 14 | a loss | **out** |
+| 2020 | -0.57 (-0.50 continuing) | -410 | a loss | - | **out** |
+
+- **2017 is decided by EUR 14M.** It was tested before any class was seen. Note 2.5's lines add to 4 less than the accounts' summary; with those 4 counted as gains it still stays in (224 against 230). As
+  the second usable year it switches on a CAGR for BULL (+4.1%/yr, later +2.6%; above BASE on 84 of the 201 dates from 2018-03-02) and moves the anchor from EUR 0.55 to 0.62; BEAR stays at the 0% cap, because 2016 is missing beside it.
+- **Which EPS a year uses.** The UNP and LOW rule: continuing operations where a filing prints that line, else the group's. The FY2018 form and accounts print the group's EPS and the discontinued part (-1.17), but no
+  EPS from continuing operations, and none is derived. **The FY2019 accounts are the first that print it, EUR 0.61 for both 2019 and 2018.** So 2018 returns from their date (D 2012, AMD FY2017, CVX FY2020).
+- **The seam.** No document prints 2014 or 2017 without Services, so they keep the group's EPS beside 2018's (the UNP trucking rule). The handover note asked for one basis for neighbouring years; the filings do not
+  allow it. 2018 against 2017 then sets BEAR at -1.6%/yr from 2020-03-05. The two other readings are in the sensitivity.
+- **The printed 0.61 is before minority interests** (2018: 403 attributable, 449 used). It is kept as the company prints it.
+
+**Encodings (decided before any class was seen, and before any outcome).**
+
+- **The FY2019 accounts count from 2020-03-05,** because their PDF was modified on 2020-03-04 (the FY2015 rule). No weekly date lies between the two readings of that date.
+- **Sales, margins and the bridge** are without Services from the FY2018 results on (2017 restated by the same form, 2014-2016 as first reported). The 2016-2017 step (-52%) is a seam as published; it
+  does not move the median growth much, but it makes the bridge's bull line fall below its bear line. The bridge is display only.
+- **Q4 2018 has no quarter.** The form restates the year, not the nine months, and its own second half is the restated year less an unrestated first half (sales of EUR -198M). The year stands for the quarter: 2019-03-01 to 05-03.
+- **Like-for-like growth** in 2018 is the reports' figure before the Birmingham provision (0.0, 3.1, 3.3%). The nine months of 2019 state none, so the growth as reported (-0.2%) stands on the weekly dates 2019-11-01 to 2020-02-21; the results
+  of 2018 and 2019 state none either, until the accounts (one weekly date each).
+- **EBITDA of 2019** is before IFRS 16, the pair that each report sets against 2018. Birmingham's provision (Q1 2018) and that of three US contracts (Q1 2019, EUR 345M) stay in the margins.
+- **Flexible dividend:** 0.314, 0.407, 0.311, 0.408, 0.312, 0.200, 0.197, 0.305. Yahoo's eight amounts and dates equal the company's guaranteed prices and ex-dates.
+- **Guides:** none for group sales, EPS or margin in numbers. The 2020-2024 plan (2020-01-29) gives multi-year ambitions and is not used.
+- **Themes:** EV (from 2020-01-01) and CRYPTO (from 2020-10-21) read on the accounts, out of scope like the rest: electric vehicles are named as a source of business, crypto-assets not at all.
+- **Text only:** the provisions, the sales of Services' parts and of toll roads, the purchase in IRB, and the four buyback programmes.
+- **Trading days are Yahoo's.** It has no bar for 2021-12-24 and 2021-12-31, so those weeks end on 12-23 and 12-30.
+- **Anachronisms:** "IRB Infrastructure" (2021-10-26) added; "Ferrovial International SE" moved from 2023-02-28 to 2019-03-04, since the FY2018 accounts already name it.
+
+**Results, point in time.** RICH on all 209 dates; 181 hold on all eight robustness variants. Tiers: AVOID 132, BUY 45, WATCHLIST 17, ACCUMULATE 15.
+- **RICH and BUY sit together on 45 dates,** nearly all in 2018, as in the troughs of 2016-2017: the price is near BEAR, while the 15% hurdle asks for more than XBULL. Read the class and the tier apart.
+- **The nearest to a change is 2020-10-30** (EUR 18.58): at least five of the cases below move that date.
+- **From March 2020 the anchor is a pre-pandemic year,** EUR 0.61, because 2019 and 2020 are both out. The multiple says little about earnings on those dates.
+
+**Sensitivity** (each call changed alone, the 209 dates rebuilt and classified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| every signal at its XBULL value | 77 (48 to CHEAP, 29 to FAIR) | 0 |
+| FY2016 kept at EUR 0.51 | **18 (16 to CHEAP, 2 to FAIR)** | 58 |
+| BASE and the sales signal on the year to date's growth as reported | 18 (to CHEAP, 2018-01-05 to 2018-05-04) | 20 |
+| BASE and the sales signal on the quarter's growth as reported | 2 | 30 |
+| FY2017 at EUR 0.51, its group EPS less the discontinued 0.11, from 2020-03-05 | 2 (to CHEAP) | 45 |
+| FY2017 out | 1 (to FAIR) | **73** |
+| FY2018 out throughout (the group's EPS on every date) | 1 (to CHEAP) | 21 |
+| FY2019 kept, at EUR 0.35 and then 0.61 | 1 (to CHEAP) | 32 |
+| FY2015 and FY2016 both kept | 0 | 77 |
+| the accounts' like-for-like growth on the results' own day | 0 | 1 |
+| 2019's EBITDA after IFRS 16; no net share change in BASE; every signal at BEAR | 0 each | 0 each |
+
+**Checks.** Verbatim 297/297; the 2008-2017 sheet regenerates byte for byte and is asserted unchanged; the 149 earlier models rebuild byte for byte. `retro_tool run` passes on all 209 dates; its 104 warnings are digits
+inside figures (sales of 12.2082) read as years. Controls: 12/12 on the gate, 188 on the models, none changing an earlier date (2 inert). `leak_scan`: 3 hits, read and cleared (a year's sales, already in the interim form, repeated by the accounts).
+`forward_refs`: 11, the ex-dates and accounts' dates that the facts carry of themselves. `selftext`: 1 miss, the adjective "Greek".
+**Firewall:** 80 cutoffs (every source date of the whole series, the theme dates, 2018-01-01 and 2022-01-01), run in four separate copies of the checkout: 0 refusals changed, 0 files changed, no planted text. The plant now carries the fields
+that this range added.
+
+**Judgement calls that could carry hindsight,** made by a builder who knows the later years:
+- FY2017's test, EUR 14M from the other side (1 class, 73 tiers), and FY2016's from the range before, which moves 18 classes here;
+- the UNP and LOW rule for 2018, with 2017 left on the other basis (1 or 2 classes);
+- like-for-like instead of reported growth (18 classes);
+- the year in place of Q4 2018's quarter, and 2019's EBITDA before IFRS 16 (no class).
+
+**Ready to extend (2022-2026).** Start with the FY2021 results of 2022-02-24 (form in other relevant information no. 14319, report 14323) and accounts (19225, an ESEF package). FY2021 carries the gain on the environment business, so test it on
+both lines and use continuing operations where printed. Then move `GATE_RANGES`, `LAST_READ`, `WINDOW_GAPS`. From June 2023 the CNMV lists a new parent (Ferrovial SE): name, ISIN and symbol need their encoding first.
+EPS from continuing operations of 2017 and earlier would close the seam only if a filing prints it.
 
 <!-- end of FER -->
 

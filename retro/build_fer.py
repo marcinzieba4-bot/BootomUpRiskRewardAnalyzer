@@ -4,6 +4,7 @@ FER (Ferrovial, S.A., Madrid) retrospective builder: the buildability gate, then
 
     python3 retro/build_fer.py --weekly 2008-01-01 2013-12-31      # 314 dates, every one refused
     python3 retro/build_fer.py --weekly 2014-01-01 2017-12-31      # 209 dates: 60 refused (2014-01-03 .. 2015-02-20), 149 built
+    python3 retro/build_fer.py --weekly 2018-01-01 2021-12-31      # 209 dates, every one built
     python3 retro/build_fer.py --gate-md                           # rewrite staging/retrospective/FER/GATE.md
     python3 retro/build_fer.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_fer.py 2015-02-26                          # one date
@@ -24,7 +25,9 @@ with 2014's first session. A later year that fails the test leaves the EPS histo
 count. EPS is IFRS basic EPS (equal to the diluted) as first reported. No report guides group sales, EPS or a margin in numbers, so current-FY
 EPS is the last year in the history's and there is no margin step. BASE is the like-for-like sales growth that the latest report states for the
 year to date (the SGO and OR rule), or the growth as reported while no document states one, plus the net share change.
-Reports are cumulative: a quarter is its period less the one before it, each as its own document prints it (the IBE rule).
+Reports are cumulative: a quarter is its period less the one before it, each as its own document prints it (the IBE rule). The Q4 2018 release
+restates the year without Services, a discontinued operation, and no document of that day restates the nine months: the year stands for the quarter.
+A year's EPS is the group's until a document prints that year's EPS from continuing operations (the UNP and LOW rule).
 Weekly dates: the last trading day of each ISO week on Madrid's trading days, except, from the week of the first model on, in a week with
 a results release, where it is the first trading day after its 'published' date (the KHC rule). Ferrovial releases after the close, so
 'published' is the next trading day; a release dated a Friday is met by that Friday's close.
@@ -46,19 +49,20 @@ FACTS = os.path.join(HERE, "facts", "FER.json")
 OUT = os.path.join(ROOT, "staging", "retrospective", "FER")
 SYMBOL = "FER.MC"
 LISTING = "2009-12-07"     # the fact sheet's first session of the merged share must agree
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
-LAST_READ = "2017-12-31"   # the documents were read to this day: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_READ = "2021-12-31"   # the documents were read to this day: later dates need their facts first
 PRE_PRINT_END = "2015-02-22"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 ENGINE = os.path.join(HERE, "templates", "fer_engine.py.tmpl")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"comparable": (-4, -1, 3, 9), "traffic": (-2, 0, 1, 6), "order_book": (-24, -13, -2, 16), "rbe_margin": (-400, -230, -50, 110),
                      "re_margin": (-310, -180, -50, 80)}
 RULE_T_UNITS = {"comparable": 1, "traffic": 1, "order_book": 1, "rbe_margin": 10, "re_margin": 10}
-RAW_KEYS = {"months", "sales_ytd", "rbe_ytd", "re_ytd", "np_ytd", "order_book", "order_book_prior", "traffic_pct", "comparable_pct", "before"}
-PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "next_print", "fy_actual", "accounts_later"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # the live themes (OFFSHORE names IT services)
-WINDOW_GAPS = {2015, 2016}     # the years out of the EPS history whose days leave the P/E window
-NOTE_KINDS = {"offer"}         # text only
+RAW_KEYS = {"months", "sales_ytd", "rbe_ytd", "re_ytd", "np_ytd", "order_book", "order_book_prior", "traffic_pct", "comparable_pct", "before", "whole_year"}
+PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "next_print", "fy_actual", "accounts_later", "also_sources"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes (OFFSHORE names IT services)
+WINDOW_GAPS = {2015, 2016, 2018, 2019, 2020}     # the years out of the EPS history whose days leave the P/E window
+DISCONTINUED = ("; from 2017 on without Services, a discontinued operation: a seam, as no report restates the years before")
+NOTE_KINDS = {"offer", "charge", "review", "sale", "purchase"}         # text only
 
 
 def market():
@@ -175,7 +179,7 @@ def derived(p, as_of):
     """A print's quarter from its cumulative figures, and the figures it states for the year to date, as public on AS_OF."""
     r = p["raw"]
     assert set(p) <= PRINT_KEYS and set(r) <= RAW_KEYS, (p["quarter"], "a field with no encoding yet; decide one first")
-    assert r["months"] == 3 * p["q"] and (p["q"] == 1) == ("before" not in r), p["quarter"]
+    assert r["months"] == 3 * p["q"] and (p["q"] == 1 or r.get("whole_year", False)) == ("before" not in r), p["quarter"]
     qv = lambda f, i: r[f + "_ytd"][i] - (r["before"][f + "_ytd"][i] if "before" in r else 0)
     s, s0 = qv("sales", 0), qv("sales", 1)
     m = lambda f, i: qv(f, i) / (s, s0)[i] * 100
@@ -217,6 +221,13 @@ def history(as_of, facts):
             assert note, (p["quarter"], "an excluded year needs its words")
             h["eps_excluded"][y] = note
         h["revenue_b"][y] = round(a["revenue_m"] / 1000, 4)          # the share count comes with the accounts
+        if a.get("restates_revenue"):                                # the form restates the year before without the discontinued operation
+            h["revenue_b"].update(a["restates_revenue"])
+            h["revenue_note"] += DISCONTINUED
+            h["discontinued"] = True
+            h["prev_fy_pretax_margin"], h["tax_rate"] = a["restates_margin"]
+        if a.get("groups"):
+            h.update(groups=a["groups"], groups_basis=a["groups_basis"])
         h.update(prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{a['fy'] % 100:02d}")
         h["extended"] += f"; FY{a['fy'] % 100:02d} from the {p['quarter']} release ({p['source']}, {p['published']})"
     last = max(reported())
@@ -249,6 +260,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert all(y in excluded for y in range(last_fy + 1, cur_fy)), (as_of, "a year missing from the history")
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     per, src_doc = latest["quarter"], f"{latest['quarter']} release"
+    per = f"FY{latest['fy']}" if latest["raw"].get("whole_year") else per
 
     # ── current-FY EPS: no guide in numbers, so the last full year's EPS stands (the rollover rule) ──
     eps_now = eps_hist[last_fy]
@@ -339,7 +351,9 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = [h["source"]] + h["also_sources"] + [p["source"] for p in prints] + [p["source"] for p in year_ago] + [prev["source"]]
     ids += [latest["raw"]["before"]["source"]] if "before" in latest["raw"] else []
     ids += [ls] if ls else []
-    if not latest["raw"]["comparable_pct"] and latest["q"] == 4:
+    if latest.get("also_sources"):
+        ids += latest["also_sources"]
+    elif not latest["raw"]["comparable_pct"] and latest["q"] == 4:
         ids += {"FR20": ["FR21"], "FR26": ["FR27"], "FR32": ["FR33"]}[latest["source"]]       # the day's presentation: the order book
     ids += [s for y, s in facts["rule_t"]["comparable"]["sources"].items()] + [facts["listing"]["source"], two[0]["source"], two[1]["source"], program["source"]]
     ids += [n["source"] for n in notes]
@@ -359,6 +373,13 @@ def build(as_of, facts, raw, spx, engine, out):
     franchise = (f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% as reported; {D['span']} 407 ETR traffic "
                  + (f"{D['traffic_pct']:+.1f}%" if D["traffic_pct"] is not None else "n/r") + f", construction order book {D['order_pct']:+.1f}%")
     sh_y = max(shares)
+    activity = "The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins"
+    if h.get("discontinued") or latest["fy"] > 2018:           # from the FY2018 results on
+        activity += ". Services is a discontinued operation: its result is in net profit too"
+    if latest["fy"] == 2019:
+        activity += ". EBITDA is before IFRS 16, as the reports set it against 2018"
+    if latest["raw"].get("whole_year"):
+        activity += ". The figures above are the year's: no report restates the first nine months without Services"
     R = repr
     excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year since 2014 is excluded"
     head = f"""#!/usr/bin/env python3
@@ -441,7 +462,7 @@ GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(franchise)}
 BALANCE_TEXT    = {R(balance)}
-ACTIVITY_TEXT   = {R("The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins")}
+ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(capital_return)}
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"

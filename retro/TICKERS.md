@@ -5565,6 +5565,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2015 and FY2016 fail the test; FY2016 is the close call (0 classes). BASE is the stated like-for-like sales growth, year to date (54 classes against growth as
   reported). Signals: like-for-like sales, 407 ETR traffic, construction order book, EBITDA and EBIT margins. Yahoo's scrip values equal the company's
   guaranteed prices. `gen_fer.py` then `gen_fer_2014.py`; the firewall needs `ln -sfn FER.MC.json retro/.cache/FER.json`. The next range tests FY2017 first.
+  2018-2021: 209 dates, all RICH, none refused. FY2017 (EUR 0.62) passes the one-off test by EUR 14M (1 class, 73 tiers). Services is discontinued from the FY2018 results:
+  FY2018 is a loss until the FY2019 accounts (2020-03-05) first print EPS from continuing operations, EUR 0.61; FY2019 (Ausol) and FY2020 (a loss) stay out. FY2014 and FY2017 keep
+  the group's EPS, a seam. Q4 2018 uses the whole year. FY2016's exclusion moves 18 classes here. Run `gen_fer_2018.py` after the other two. Next: FY2021, then the change of parent in 2023.
 <!-- FER notes end -->
 <!-- EMR notes start -->
   EMR (Emerson Electric Co., NYSE: EMR, CIK 32604), the hundred-and-fifty-third ticker, sits in `staging/retrospective/EMR/`: 105 weekly dates, 2008-01-04 to 2009-12-31, none
