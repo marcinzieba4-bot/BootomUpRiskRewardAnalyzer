@@ -4797,6 +4797,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   taxes from 2018 against 2017 with them, as reported. From Q4 2018 CPChem's volumes come from the 10-Q (a Q4's are not reported: BASE). EV is on
   the watch list from the FY2020 10-K (text only). From 2021-08-04 BASE is +95 to +152%/yr, the price rebound from 2020: read those 22 CHEAP
   dates with care. GAAP EPS moves 81 classes. The Phillips 66 Partners merger is pending text in the last models.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18; CHEAP 144, RICH 100, FAIR 15): appended by gen_psx_2226.py. Adjusted EPS 2021 $5.70, 2022 $18.79, 2023
+  $15.81, 2024 $6.15, 2025 $6.44. BASE is still measured against 2020 to 2022-04-22 (16 CHEAP dates). The Q3 2022 release prints no sales: they enter
+  on 2022-11-09, so 2022-11-02 reads Q2's. Sales consolidate DCP Midstream from August 2022, production all of WRB from October 2025, as reported. Deals
+  are text. GENAI and GLP1 are out of scope. In 2026 2025's $6.44 stands while quarters reach $14.08, so all dates from 2025-01-31 read RICH.
+  GAAP EPS moves 92 classes, BASE on production growth 53.
 <!-- PSX notes end -->
 <!-- COP notes start -->
   COP (in progress)
