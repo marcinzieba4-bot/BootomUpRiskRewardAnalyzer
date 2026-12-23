@@ -423,7 +423,7 @@ Tables: `findings_tables.py 2022,2023,2024`.
 
 - **88 of 155 calls held:** CHEAP 11 of 11, FAIR 34 of 44, RICH 43 of 100. In 2008-2009 it was 88 of 105, in 2010-2013 173 of 209, in 2014-2017 105 of 208 and in
   2018-2021 150 of 209.
-- **The class ordered the returns for the first time in this series with more than one CHEAP date:** two-year medians of +75.5% (CHEAP), +56.9% (FAIR) and +28.4% (RICH). Every
+- **The class ordered the returns:** two-year medians of +75.5% (CHEAP), +56.9% (FAIR) and +28.4% (RICH). Every
   CHEAP and FAIR date cleared the +32.2% hurdle and beat SPY, so a FAIR here was worth buying: its ten misses are all returns of +45% or more.
 - **The RICH calls failed at the low and after the recovery began, and held at both ends.** January to 11 February 2022: 6 of 6. Then 0 of 10 to April 2022 (+20% to +44%), and 0 of 39 from
   May 2023 to February 2024 (+35% to +68%), when the P/E sat on 2022's $4.49 because no 2023 range existed and EPS then rose 16% and 28%. From 2024-02-14, on dollar
@@ -439,7 +439,8 @@ Tables: `findings_tables.py 2022,2023,2024`.
 untested. AVOID alone held on 43 of 99 dates (145 of 170 before): it does not carry over.
 
 **A testable use for the live model** (a hypothesis from one ticker, with overlapping windows, so far fewer than 155 independent observations): treat a RICH as weak evidence when the
-year has no EPS range and last year's EPS was depressed, and size on CHEAP and FAIR dates when prices and volumes are rising while EPS still falls on costs. Test both on other tickers first.
+year has no EPS range and last year's EPS was depressed, and read a FAIR as a buy candidate when sales grow at
+double-digit rates while margins are still falling on costs (April 2022 to April 2023). Test both on other tickers first.
 
 ## 2022 (52 dates)
 
