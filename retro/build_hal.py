@@ -17,13 +17,16 @@ The method r2 inputs (decided before any HAL model was built; retro/README.md, "
     window start with 1999 (the ACN FY02 and BKR 1998 rule),
   - each year from the latest filing public on the date that reports it. A quarterly release that prints an earlier year on a new
     basis ('restates') replaces it from its own date: 2005 and 2006 revenue without KBR (Q3 2007 release), 2006 EPS without KBR
-    (Q4 2007), 2007 and 2008 under the accounting standards adopted on 2009-01-01 (Q1 2009),
+    (Q4 2007), 2007 and 2008 under the accounting standards adopted on 2009-01-01 (Q1 2009). The FY2009 10-K does the same for 2005 and
+    2006, and with its figures 1999 leaves the ten years and the window's fixed start no longer binds,
   - current-FY EPS: the last full year's (the rollover rule): no filing guides EPS, revenue or a margin in numbers,
   - forward revenue growth: the latest quarter's total revenue growth, as reported (the UNP, XOM, BKR and SLB rule),
   - guided margin step: none; the margin signal uses the latest quarter's change,
   - the sentence on markets and the 20% growth target for revenue outside North America (a region's, not the company's) are display only.
-The kind is CYCLICAL on the 10-K's own words. OFFSHORE, the one live theme of 2008-2009, is scoped to IT services; any other live
-theme, any event, guide, change of name or split is refused until its encoding is decided.
+The margins are the release's own without items, for the quarter and, where the same table prints it, for the year-ago quarter
+('seg_prior_adj_m', 'op_prior_adj_m'; from Q3 2010). An item booked in corporate costs moves the operating margin alone ('corp_items_m').
+The kind is CYCLICAL on the 10-K's own words. OFFSHORE is scoped to IT services; a later theme (CLOUD, live from 2012-10-30) needs its
+reading on the 10-K then current ('theme_reads'). Any other live theme, any event, guide, change of name or split is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. The
 8-Ks that carry the releases were accepted on a Tuesday, a Wednesday or a Thursday, one or more days after the release itself (one to four by
@@ -31,6 +34,7 @@ the calendar), so each is used late, never early.
 
 Usage
   python3 retro/build_hal.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_hal.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_hal.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/HAL/20*/ --no-index
 """
@@ -59,6 +63,7 @@ ENGINE_THRESHOLDS = {"na_rev": (-80, -32, 17, 41), "intl_rev": (-41, -18, 6, 23)
                      "seg_margin": (-1980, -840, 300, 670), "op_margin": (-2030, -860, 300, 670)}
 RULE_T_UNITS = {"na_rev": 1, "intl_rev": 1, "revenue": 1, "seg_margin": 10, "op_margin": 10}
 RAW_KEYS = {k + s for k in ("rev", "na", "seg", "op", "pt") for s in ("_m", "_prior_m")} | {"seg_adj_m", "op_adj_m"}
+RAW_OPTIONAL = {"seg_prior_adj_m", "op_prior_adj_m", "corp_items_m", "corp_items_prior_m"}      # from Q3 2010: the year-ago quarter without items; items in corporate costs
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "na_pct", "intl_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
               "areas_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "outlook", "buyback_quote", "next_print",
@@ -99,13 +104,15 @@ def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
-    assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
+    assert RAW_KEYS <= set(r) <= RAW_KEYS | RAW_OPTIONAL, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
     m = lambda x, r_: x / r_ * 100
-    assert r["seg_adj_m"] - r["seg_m"] == r["op_adj_m"] - r["op_m"], (p["quarter"], "the company's own adjustment")
+    assert r["seg_adj_m"] - r["seg_m"] + r.get("corp_items_m", 0) == r["op_adj_m"] - r["op_m"], (p["quarter"], "the company's own adjustment")
+    ago = {k: r.get(f"{k}_prior_adj_m", r[f"{k}_prior_m"]) for k in ("seg", "op")}
+    assert ago["seg"] - r["seg_prior_m"] + r.get("corp_items_prior_m", 0) == ago["op"] - r["op_prior_m"], (p["quarter"], "the company's own adjustment, the year-ago quarter")
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "na_pct": pct(r["na_prior_m"], r["na_m"]),
             "intl_pct": pct(r["rev_prior_m"] - r["na_prior_m"], r["rev_m"] - r["na_m"])}
     for k in ("seg", "op"):
-        a, b = m(r[k + "_adj_m"], r["rev_m"]), m(r[k + "_prior_m"], r["rev_prior_m"])
+        a, b = m(r[k + "_adj_m"], r["rev_m"]), m(ago[k], r["rev_prior_m"])
         want.update({k + "_margin": round(a, 2), k + "_margin_bp": round((a - b) * 100 + 0.0, 1)})
     for k, v in want.items():
         assert abs(p[k] - v) < 0.051 if k.endswith("_bp") else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
@@ -224,9 +231,11 @@ def build(as_of, facts, raw, spx, engine, out):
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     r_ = latest["raw"]
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS as reported {usd(latest['eps_gaap'])}"
-    chg += "" if r_["op_adj_m"] == r_["op_m"] else f", operating income as reported ${r_['op_m']:,.0f}M"
-    activity = (f"Activity: outside North America, {latest['areas_note']}; operating income ${r_['op_adj_m']:,.0f}M vs ${r_['op_prior_m']:,.0f}M, "
-                f"of which the two segments ${r_['seg_adj_m']:,.0f}M vs ${r_['seg_prior_m']:,.0f}M; items: {latest['items_note']}{chg}")
+    chg += "" if r_["op_adj_m"] == r_["op_m"] else f", operating income as reported {'$(' + format(-r_['op_m'], ',.0f') + 'M)' if r_['op_m'] < 0 else '$' + format(r_['op_m'], ',.0f') + 'M'}"
+    seg0, op0 = r_.get("seg_prior_adj_m", r_["seg_prior_m"]), r_.get("op_prior_adj_m", r_["op_prior_m"])
+    chg += "" if op0 == r_["op_prior_m"] else f", the year-ago one as reported ${r_['op_prior_m']:,.0f}M"
+    activity = (f"Activity: outside North America, {latest['areas_note']}; operating income ${r_['op_adj_m']:,.0f}M vs ${op0:,.0f}M, "
+                f"of which the two segments ${r_['seg_adj_m']:,.0f}M vs ${seg0:,.0f}M; items: {latest['items_note']}{chg}")
     bought = f"'{latest['buyback_quote'].rstrip('.')}'" if latest["buyback_quote"] else f"the {latest['quarter']} release names no share repurchase"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]

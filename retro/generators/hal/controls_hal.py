@@ -3,6 +3,7 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/hal/controls_hal.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
+    python3 retro/generators/hal/controls_hal.py --start 2010-01-04 --end 2013-12-31 --from 2009-10-01 --to 2013-12-31      # the 2010-2013 range
 
 A print's control raises total and North America revenue by a tenth of the total (the rates re-derived, as the builder checks them), its text control
 changes the sentence on markets; full-year actuals raise EPS $0.10; each restatement raises its last year's revenue; each vintage's last-year EPS and
@@ -55,7 +56,7 @@ def bump_print(p):
     p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=B.pct(r["rev_prior_m"], r["rev_m"]), na_pct=B.pct(r["na_prior_m"], r["na_m"]),
              intl_pct=B.pct(r["rev_prior_m"] - r["na_prior_m"], r["rev_m"] - r["na_m"]))
     for k in ("seg", "op"):
-        a_, b_ = m(r[k + "_adj_m"], r["rev_m"]), m(r[k + "_prior_m"], r["rev_prior_m"])
+        a_, b_ = m(r[k + "_adj_m"], r["rev_m"]), m(r.get(k + "_prior_adj_m", r[k + "_prior_m"]), r["rev_prior_m"])
         p.update({k + "_margin": round(a_, 2), k + "_margin_bp": round((a_ - b_) * 100 + 0.0, 1)})
 
 
