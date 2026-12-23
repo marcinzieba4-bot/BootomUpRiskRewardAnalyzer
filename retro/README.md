@@ -91167,7 +91167,7 @@ Seen in the build (method behaviour, not tuned):
   median of 19.1-20.2x), mixed to 2012-07-20, RICH on every date from 2012-07-27.
 - **The turn is the 2012 guide.** On 2012-01-26 BASE falls from +12.9% to +0.3%/yr as "in line with 2011" replaces a quarter with Alcon in it, and BEAR from -2.8% to
   -11.3% (2011 on 2010). The weak quarterly signals and a price up from $54 to $80 do the rest.
-- **BASE of +12% to +21%/yr in 2010-2011** is acquired growth (Alcon) and pandemic flu vaccine sales, not a rate the company guided. BULL then equals BASE on nearly every date.
+- **BASE of +12% to +21%/yr in 2010-2011** is acquired growth (Alcon) and pandemic flu vaccine sales, not a rate the company guided. BULL then equals BASE on most dates.
 - The negative BASE of 2013 prints as "+-0.2%/yr", a display quirk of the frozen engine.
 - One verdict holds in all eight robustness variants on 127 dates.
 

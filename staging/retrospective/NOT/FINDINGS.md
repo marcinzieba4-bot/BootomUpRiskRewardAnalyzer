@@ -129,7 +129,7 @@ Over three years none of the 53 dates cleared the hurdle and 2 beat SPY (range -
 - **Much of that is the date again.** CHEAP covers 2010 and 2011, RICH all of 2013. From 2012-04-25 to 2012-07-20, where the classes alternate, CHEAP's 8 dates had a median
   of +79.6%, RICH's 4 of +74.0% and the one FAIR date +63.6%: no useful difference.
 - **CHEAP needed the market or time.** None of 2010's 52 CHEAP dates cleared the hurdle and 6 beat SPY, while all 24 CHEAP dates of 2012 cleared it.
-- **RICH rested on reported EPS and weak quarters.** The price rose from about $59 to $80 on a standing EPS of $3.78-3.89, so the multiple rose rather than the earnings: 80 of the 80 RICH dates
+- **RICH rested on reported EPS and weak quarters.** The price rose from about $55 to $80 on a standing EPS of $3.78-3.89, so the multiple rose rather than the earnings: 80 of the 80 RICH dates
   ended in the BULL or XBULL scenario band. This is a hypothesis about amortization after a large acquisition, not a reason to switch the EPS basis.
 - **The last RICH dates were right in the end.** No 2013 date cleared the three-year hurdle, and 2 beat SPY.
 - **Limits.** One ticker, four years, overlapping horizons and a rising market: far fewer than 209 independent observations.
