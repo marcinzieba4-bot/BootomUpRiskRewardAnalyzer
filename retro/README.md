@@ -86554,6 +86554,7 @@ before any outcome of these dates was computed:
 **Checks.** `run` passes on 209 of 209 dates (its year warnings are a tax rate of 0.2029 and the repurchases expected in 2021). The 522 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`:
 7, six year ends the 10-Ks state and the repurchases "in 2021" of the Q3 FY20 release. `selftext`: 0 misses. Controls: 49 altered facts, none changes an earlier date, all 49 change the first weekly date on or after
 publication. Firewall: 0 files changed at 26 cutoffs, the source dates of the range, its first day, the theme dates and 2022-01-01, with a withdrawal and a recast vintage among the planted facts.
+After the correction every check ran again (the controls on the facts to April 2018, the firewall at the seven cutoffs of 2018) with the same results.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 191, CHEAP 14, FAIR 4; AVOID 148, WATCHLIST 23, BUY 20, ACCUMULATE 18.** The 18 other dates are 2018-03-07 to 2018-05-11 (ten), 2018-12-07 to 2019-01-04, 2020-04-03, 2021-03-03 and 2021-03-12.
