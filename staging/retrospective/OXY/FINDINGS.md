@@ -1,4 +1,4 @@
-# OXY 2008-2013: findings (HINDSIGHT)
+# OXY 2008-2017: findings (HINDSIGHT)
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the OXY build was changed after they were computed (2026-12-23). Tables:
@@ -133,3 +133,69 @@ Two-year windows overlap: these are two or three episodes (the peak of spring 20
 4. **Agreement of the robustness variants carried information on the dear side only.** The 119 unanimous dates had a median of -5.4% (109 calls held), the 90 split ones +12.4% (38 held). All
    unanimous dates are RICH; every FAIR and CHEAP date depended on one input or another.
 5. **The tier was the better label here.** ACCUMULATE returned a median of +20.7%, WATCHLIST +12.4%, AVOID -4.2%. The bull scenarios no longer rest on 1999.
+
+# 2014-2017
+
+Computed on 2026-12-23, after the build, the validation outputs, the README section and the firewall result were committed. Tables:
+`retro/generators/oxy/findings_tables.py 2014,2015,2016,2017`; per date: `SERIES.md`. The California Resources shares of 2014 and 2016 count at Yahoo's factors, as if turned into Occidental shares on the
+day.
+
+The stock returned a median of -5.4% over two years; no date cleared the 15%/yr hurdle and none beat SPY (the closest, 2017-03-03, trailed it by 8 points). So the call held on all 208 dates: 207 RICH and
+1 FAIR. That is a poor test of the model. Any label that said "will lag" would have scored 100%, and 100 of the 208 calls are one reading repeated (a price over earnings of $0.12).
+
+## Two-year total returns, 2014-2017
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 208 | -5.4% | -38.0% to +31.8% | 0 | 0 | -8.0% | 208 |
+| 2014 | 51 | -15.1% | -23.5% to +4.4% | 0 | 0 | -21.9% | 51 |
+| 2015 | 53 | -5.4% | -16.8% to +18.1% | 0 | 0 | -8.4% | 53 |
+| 2016 | 52 | +13.4% | -8.3% to +31.8% | 0 | 0 | -4.9% | 52 |
+| 2017 | 52 | -6.7% | -38.0% to +17.8% | 0 | 0 | +8.3% | 52 |
+| RICH, 2014 | 50 | -15.2% | -23.5% to -2.7% | 0 | 0 | -22.0% | 50 |
+| RICH, 2015 | 53 | -5.4% | -16.8% to +18.1% | 0 | 0 | -8.4% | 53 |
+| RICH, 2016 | 52 | +13.4% | -8.3% to +31.8% | 0 | 0 | -4.9% | 52 |
+| RICH, 2017 | 52 | -6.7% | -38.0% to +17.8% | 0 | 0 | +8.3% | 52 |
+| FAIR, 2014 | 1 | +4.4% | +4.4% to +4.4% | 0 | 0 | -3.2% | 1 |
+| tier AVOID | 207 | -5.4% | -38.0% to +31.8% | 0 | 0 | -8.0% | 207 |
+| tier WATCHLIST | 1 | +4.4% | +4.4% to +4.4% | 0 | 0 | -3.2% | 1 |
+| Q3 2013 print (2014-01-10 to 2014-01-24) | 3 | -21.1% | -23.5% to -17.6% | 0 | 0 | -15.0% | 3 |
+| Q4 2013 print (2014-01-31 to 2014-05-02) | 14 | -17.6% | -20.8% to -9.2% | 0 | 0 | -21.0% | 14 |
+| Q1 2014 print (2014-05-06 to 2014-07-25) | 12 | -15.4% | -19.3% to -10.2% | 0 | 0 | -26.2% | 12 |
+| Q2 2014 print (2014-08-01 to 2014-10-17) | 12 | -15.5% | -20.1% to -7.4% | 0 | 0 | -23.8% | 12 |
+| Q3 2014 print (2014-10-24 to 2015-01-23) | 14 | -5.1% | -13.6% to +4.4% | 0 | 0 | -11.8% | 14 |
+| Q4 2014 print (2015-01-30 to 2015-05-01) | 14 | -8.6% | -16.8% to -4.0% | 0 | 0 | -8.9% | 14 |
+| Q1 2015 print (2015-05-07 to 2015-07-24) | 12 | -13.1% | -16.5% to -4.2% | 0 | 0 | -9.2% | 12 |
+| Q2 2015 print (2015-07-31 to 2015-10-23) | 13 | -3.4% | -9.1% to +7.0% | 0 | 0 | -5.5% | 13 |
+| Q3 2015 print (2015-10-29 to 2016-01-29) | 14 | +14.6% | -3.9% to +31.8% | 0 | 0 | -6.6% | 14 |
+| Q4 2015 print (2016-02-05 to 2016-04-29) | 13 | +5.1% | -1.1% to +17.8% | 0 | 0 | -7.3% | 13 |
+| Q1 2016 print (2016-05-06 to 2016-07-29) | 13 | +18.8% | +10.2% to +22.1% | 0 | 0 | -8.7% | 13 |
+| Q2 2016 print (2016-08-04 to 2016-10-28) | 13 | +13.5% | +0.6% to +23.2% | 0 | 0 | +1.2% | 13 |
+| Q3 2016 print (2016-11-02 to 2017-02-03) | 14 | +6.1% | -8.3% to +22.7% | 0 | 0 | +7.8% | 14 |
+| Q4 2016 print (2017-02-10 to 2017-04-28) | 12 | +11.3% | +3.9% to +17.8% | 0 | 0 | +16.6% | 12 |
+| Q1 2017 print (2017-05-05 to 2017-07-28) | 13 | -5.5% | -11.4% to +6.2% | 0 | 0 | +15.3% | 13 |
+| Q2 2017 print (2017-08-04 to 2017-10-27) | 13 | -17.5% | -28.7% to -7.6% | 0 | 0 | -0.1% | 13 |
+| Q3 2017 print (2017-11-03 to 2017-12-29) | 9 | -35.4% | -38.0% to -28.9% | 0 | 0 | -22.1% | 9 |
+
+Over three years no date cleared the hurdle and none beat SPY. The largest drawdown within two years was -56.8% (from 2017-12-15 on), the smallest -21.5%.
+
+## By distance to the EPP floor on the as-of date, 2014-2017
+
+| Price against the floor | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| up to 40% above | 17 | +4.4% | -6.0% to +31.8% | 0 | 0 | -3.2% | 17 |
+| 40% to 100% above | 91 | -12.6% | -23.5% to +14.5% | 0 | 0 | -13.3% | 91 |
+| more than 100% above | 100 | +5.2% | -38.0% to +23.2% | 0 | 0 | +2.2% | 100 |
+
+Two-year windows overlap: these are two episodes (the oil price's fall from late 2014 to early 2016, and the fall from late 2018 through 2019), not 208 independent observations.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A positive but tiny core EPS says nothing about value, yet the label was right.** The 100 dates on $0.12 returned a median of +5.2% (-38.0% to +23.2%) and trailed SPY by a median of 24 points; the 108 before them returned
+   -10.4% and trailed by 28. The class could not tell the +23% dates of 2016 from the -38% dates of December 2017: all 100 are RICH with no upside in the bull case.
+2. **Leaving FY2015 out would have looked better argued and scored worse.** That variant turns 31 dates between 2017-05-05 and 2017-12-08 CHEAP or FAIR; the 32 dates of that span returned a median of -14.8% and all trailed SPY.
+   One episode, and no evidence for either reading.
+3. **The distance to the EPP floor ordered the returns again while earnings were real.** The 17 dates within 40% of the floor had a median of +4.4%, the 91 from 40% to 100% above it -12.6%. Beyond that the $0.12 dates carry no order.
+4. **RICH at 11-15x in 2014 was right for a reason the model did not see.** Its case was slow growth against a decade of lower multiples; the loss came from the oil price. The spin-off changed little: the eight dates between it and its
+   restatement had a median of -3.9%.
+5. **Unanimity of the robustness variants carried nothing here.** The 197 unanimous dates had a median of -5.5%, the 11 split ones -4.1%.
