@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $413.05 | L'Oréal first-half 2021 results release | 3.35 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | +5.9pp | -3.0% | ✗ |
 | 2021-12-24 | $422.35 | L'Oréal first-half 2021 results release | 3.35 | -0.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.5% | +5.1pp | -4.6% | ✗ |
 | 2021-12-31 | $416.95 | L'Oréal first-half 2021 results release | 3.35 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | +7.9pp | -2.9% | ✗ |
+| 2022-01-07 | $409.55 | L'Oréal first-half 2021 results release | 3.35 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | +5.5pp | -0.8% | ✗ |
+| 2022-01-14 | $379.40 | L'Oréal first-half 2021 results release | 3.35 | -0.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.2% | +14.9pp | +7.5% | ✗ |
+| 2022-01-21 | $375.50 | L'Oréal first-half 2021 results release | 3.35 | -0.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.4% | +3.3pp | +8.8% | ✗ |
+| 2022-01-28 | $368.10 | L'Oréal first-half 2021 results release | 3.35 | -0.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | +10.6pp | +11.3% | ✗ |
+| 2022-02-04 | $367.75 | L'Oréal first-half 2021 results release | 3.35 | -0.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | +11.6pp | +11.7% | ✗ |
+| 2022-02-10 | $364.00 | L'Oréal 2021 annual results release | 2.80 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | +3.6pp | +13.3% | ✗ |
+| 2022-02-18 | $360.75 | L'Oréal 2021 annual results release | 2.80 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | +7.6pp | +14.5% | ✗ |
+| 2022-02-25 | $353.95 | L'Oréal 2021 annual results release | 2.80 | -0.95 | 171.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | +11.3pp | +17.1% | ✗ |
+| 2022-03-04 | $336.40 | L'Oréal 2021 annual results release | 2.80 | -0.95 | 8.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.1% | +13.5pp | +23.6% | ✗ |
+| 2022-03-11 | $338.20 | L'Oréal 2021 annual results release | 2.80 | -0.95 | 9.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.7% | +10.9pp | +23.4% | ✗ |
+| 2022-03-18 | $362.70 | L'Oréal 2021 annual results release | 2.80 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.7% | +6.4pp | +15.4% | ✗ |
+| 2022-03-25 | $349.35 | L'Oréal 2021 annual results release | 2.80 | -0.97 | 20.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.7% | +10.0pp | +20.1% | ✗ |
+| 2022-04-01 | $367.70 | L'Oréal 2021 annual results release | 2.80 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | +4.0pp | +14.2% | ✗ |
+| 2022-04-08 | $367.85 | L'Oréal 2021 annual results release | 2.80 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.7% | -4.1pp | +14.2% | ✓ |
+| 2022-04-14 | $361.45 | L'Oréal 2021 annual results release | 2.80 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.7% | -2.0pp | +16.2% | ✓ |
+| 2022-04-20 | $353.65 | L'Oréal 2021 annual results release | 3.00 | -0.93 | 8.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.9% | +14.6pp | +18.8% | ✗ |
+| 2022-04-29 | $348.90 | L'Oréal 2021 annual results release | 3.00 | -0.77 | 6.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.7% | +1.7pp | +20.4% | ✗ |
+| 2022-05-06 | $316.00 | L'Oréal 2021 annual results release | 3.00 | -0.45 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.2% | +15.4pp | +33.0% | ✗ |
+| 2022-05-13 | $332.45 | L'Oréal 2021 annual results release | 3.00 | -0.71 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.8% | +7.9pp | +26.6% | ✗ |
+| 2022-05-20 | $307.80 | L'Oréal 2021 annual results release | 3.00 | -0.31 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +49.9% | +10.5pp | +37.0% | ✗ |
+| 2022-05-27 | $324.80 | L'Oréal 2021 annual results release | 3.00 | -0.57 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.2% | +11.6pp | +30.0% | ✗ |
+| 2022-06-03 | $327.90 | L'Oréal 2021 annual results release | 3.00 | -0.62 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.9% | +9.1pp | +29.0% | ✗ |
+| 2022-06-10 | $314.75 | L'Oréal 2021 annual results release | 3.00 | -0.41 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +47.8% | +7.0pp | +34.8% | ✗ |
+| 2022-06-17 | $307.65 | L'Oréal 2021 annual results release | 3.00 | -0.29 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.4% | -3.4pp | +38.1% | ✓ |
+| 2022-06-24 | $336.85 | L'Oréal 2021 annual results release | 3.00 | -0.77 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.0% | -7.6pp | +26.3% | ✗ |
+| 2022-07-01 | $329.40 | L'Oréal 2021 annual results release | 3.00 | -0.64 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.0% | -17.6pp | +29.2% | ✓ |
+| 2022-07-08 | $330.45 | L'Oréal 2021 annual results release | 3.00 | -0.65 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.5% | -19.8pp | +28.8% | ✓ |
+| 2022-07-15 | $340.40 | L'Oréal 2021 annual results release | 3.00 | -0.80 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.1% | -26.2pp | +25.0% | ✓ |
+| 2022-07-22 | $353.60 | L'Oréal 2021 annual results release | 3.00 | -0.80 | 4.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.3% | -24.4pp | +20.3% | ✓ |
+| 2022-07-29 | $368.10 | L'Oréal first-half 2022 results release | 3.05 | -0.75 | 9.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | -25.4pp | +15.5% | ✓ |
+| 2022-08-05 | $358.15 | L'Oréal first-half 2022 results release | 3.05 | -0.75 | 5.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.0% | -17.4pp | +18.5% | ✓ |
+| 2022-08-12 | $359.95 | L'Oréal first-half 2022 results release | 3.05 | -0.88 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.1% | -19.8pp | +17.8% | ✓ |
+| 2022-08-19 | $362.15 | L'Oréal first-half 2022 results release | 3.05 | -0.88 | 6.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.0% | -25.7pp | +17.0% | ✓ |
+| 2022-08-26 | $352.75 | L'Oréal first-half 2022 results release | 3.05 | -0.85 | 4.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.6% | -26.0pp | +20.0% | ✓ |
+| 2022-09-02 | $344.80 | L'Oréal first-half 2022 results release | 3.05 | -0.85 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.3% | -28.8pp | +22.7% | ✓ |
+| 2022-09-09 | $345.30 | L'Oréal first-half 2022 results release | 3.05 | -0.85 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -22.9pp | +22.5% | ✓ |
+| 2022-09-16 | $339.05 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.6% | -37.4pp | +24.5% | ✓ |
+| 2022-09-23 | $325.80 | L'Oréal first-half 2022 results release | 3.05 | -0.44 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +16.8% | -41.7pp | +29.4% | ✓ |
+| 2022-09-30 | $330.25 | L'Oréal first-half 2022 results release | 3.05 | -0.51 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.6% | -38.9pp | +27.7% | ✓ |
+| 2022-10-07 | $328.15 | L'Oréal first-half 2022 results release | 3.05 | -0.47 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.1% | -36.2pp | +28.5% | ✓ |
+| 2022-10-14 | $326.35 | L'Oréal first-half 2022 results release | 3.05 | -0.43 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.8% | -43.3pp | +29.2% | ✓ |
+| 2022-10-21 | $310.10 | L'Oréal first-half 2022 results release | 3.05 | -0.52 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +21.3% | -38.2pp | +35.9% | ✓ |
+| 2022-10-28 | $314.25 | L'Oréal first-half 2022 results release | 3.05 | -0.61 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.4% | -34.4pp | +33.9% | ✓ |
+| 2022-11-04 | $321.40 | L'Oréal first-half 2022 results release | 3.05 | -0.87 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.1% | -43.9pp | +30.6% | ✓ |
+| 2022-11-11 | $346.80 | L'Oréal first-half 2022 results release | 3.05 | -0.88 | 6.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.8% | -52.8pp | +20.6% | ✓ |
+| 2022-11-18 | $348.10 | L'Oréal first-half 2022 results release | 3.05 | -0.88 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.0% | -55.0pp | +19.7% | ✓ |
+| 2022-11-25 | $350.25 | L'Oréal first-half 2022 results release | 3.05 | -0.88 | 7.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.1% | -53.0pp | +18.4% | ✓ |
+| 2022-12-02 | $360.75 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 11.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -55.7pp | +14.4% | ✓ |
+| 2022-12-09 | $355.00 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 7.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -55.1pp | +15.6% | ✓ |
+| 2022-12-16 | $335.75 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.5% | -55.9pp | +21.7% | ✓ |
+| 2022-12-23 | $333.25 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.2% | -53.7pp | +22.0% | ✓ |
+| 2022-12-30 | $333.60 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.9% | -52.5pp | +21.4% | ✓ |
+| 2023-01-06 | $358.60 | L'Oréal first-half 2022 results release | 3.05 | -0.72 | 7.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.2% | -59.2pp | +12.5% | ✓ |
+| 2023-01-13 | $373.90 | L'Oréal first-half 2022 results release | 3.05 | -0.70 | 22.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.8% | -58.1pp | +7.4% | ✓ |
+| 2023-01-20 | $380.40 | L'Oréal first-half 2022 results release | 3.05 | -0.72 | 74.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -61.5pp | +5.1% | ✓ |
+| 2023-01-27 | $378.45 | L'Oréal first-half 2022 results release | 3.05 | -0.72 | 34.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.7% | -51.8pp | +5.2% | ✓ |
+| 2023-02-03 | $384.40 | L'Oréal first-half 2022 results release | 3.05 | -0.72 | 327.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -53.0pp | +3.1% | ✓ |
+| 2023-02-10 | $375.60 | L'Oréal 2022 annual results release | 2.65 | -0.39 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -5.5% | -57.1pp | +5.0% | ✓ |
+| 2023-02-17 | $384.60 | L'Oréal 2022 annual results release | 2.65 | -0.46 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.5% | -60.6pp | +2.1% | ✓ |
+| 2023-02-24 | $372.95 | L'Oréal 2022 annual results release | 2.65 | -0.37 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -3.4% | -57.5pp | +4.7% | ✓ |
+| 2023-03-03 | $379.85 | L'Oréal 2022 annual results release | 2.65 | -0.42 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.2% | -50.0pp | +2.3% | ✓ |
+| 2023-03-10 | $373.80 | L'Oréal 2022 annual results release | 2.65 | -0.36 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.9% | -47.9pp | +3.6% | ✓ |
+| 2023-03-17 | $380.25 | L'Oréal 2022 annual results release | 2.65 | -0.42 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.1% | -49.7pp | +1.3% | ✓ |
+| 2023-03-24 | $398.05 | L'Oréal 2022 annual results release | 2.65 | -0.63 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.1% | -57.7pp | -3.6% | ✓ |
+| 2023-03-31 | $411.25 | L'Oréal 2022 annual results release | 2.65 | -0.71 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.0% | -52.1pp | -7.0% | ✓ |
+| 2023-04-06 | $410.10 | L'Oréal 2022 annual results release | 2.65 | -0.71 | 5.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.7% | -38.5pp | -7.1% | ✓ |
+| 2023-04-14 | $420.65 | L'Oréal 2022 annual results release | 2.65 | -0.77 | 8.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.6% | -47.7pp | -9.8% | ✓ |
+| 2023-04-20 | $429.55 | L'Oréal 2022 annual results release | 2.65 | -0.71 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.5% | -48.7pp | -11.9% | ✓ |
+| 2023-04-28 | $432.75 | L'Oréal 2022 annual results release | 2.65 | -0.73 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.8% | -46.6pp | -12.9% | ✓ |
+| 2023-05-05 | $424.45 | L'Oréal 2022 annual results release | 2.65 | -0.67 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.9% | -44.9pp | -11.4% | ✓ |
+| 2023-05-12 | $421.10 | L'Oréal 2022 annual results release | 2.65 | -0.64 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.1% | -48.1pp | -11.0% | ✓ |
+| 2023-05-19 | $421.60 | L'Oréal 2022 annual results release | 2.65 | -0.64 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.0% | -52.4pp | -11.4% | ✓ |
+| 2023-05-26 | $411.00 | L'Oréal 2022 annual results release | 2.65 | -0.56 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.7% | -46.9pp | -9.5% | ✓ |
+| 2023-06-02 | $407.80 | L'Oréal 2022 annual results release | 2.65 | -0.54 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -5.7% | -47.4pp | -9.1% | ✓ |
+| 2023-06-09 | $402.20 | L'Oréal 2022 annual results release | 2.65 | -0.49 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -2.4% | -45.1pp | -8.2% | ✓ |
+| 2023-06-16 | $414.95 | L'Oréal 2022 annual results release | 2.65 | -0.59 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.5% | -47.4pp | -11.4% | ✓ |
+| 2023-06-23 | $406.40 | L'Oréal 2022 annual results release | 2.65 | -0.52 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -8.3% | -50.1pp | -9.9% | ✓ |
+| 2023-06-30 | $427.10 | L'Oréal 2022 annual results release | 2.65 | -0.67 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.8% | -54.3pp | -14.6% | ✓ |
+| 2023-07-07 | $402.65 | L'Oréal 2022 annual results release | 2.65 | -0.48 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.0% | -48.8pp | -9.6% | ✓ |
+| 2023-07-14 | $421.60 | L'Oréal 2022 annual results release | 2.65 | -0.63 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.3% | -50.5pp | -13.8% | ✓ |
+| 2023-07-21 | $411.15 | L'Oréal 2022 annual results release | 2.65 | -0.55 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -8.5% | -50.6pp | -11.8% | ✓ |
+| 2023-07-28 | $420.85 | L'Oréal first-half 2023 results release | 2.80 | -0.45 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.0% | -50.5pp | -14.0% | ✓ |
+| 2023-08-04 | $411.85 | L'Oréal first-half 2023 results release | 2.80 | -0.38 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.5% | -48.9pp | -12.1% | ✓ |
+| 2023-08-11 | $412.30 | L'Oréal first-half 2023 results release | 2.80 | -0.38 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.4% | -50.3pp | -12.3% | ✓ |
+| 2023-08-18 | $398.20 | L'Oréal first-half 2023 results release | 2.80 | -0.25 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.2% | -48.4pp | -9.1% | ✗ |
+| 2023-08-25 | $401.45 | L'Oréal first-half 2023 results release | 2.80 | -0.28 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.3% | -46.9pp | -9.8% | ✗ |
+| 2023-09-01 | $405.20 | L'Oréal first-half 2023 results release | 2.80 | -0.31 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.3% | -44.8pp | -10.6% | ✗ |
+| 2023-09-08 | $404.25 | L'Oréal first-half 2023 results release | 2.80 | -0.30 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.8% | -45.9pp | -10.3% | ✗ |
+| 2023-09-15 | $410.00 | L'Oréal first-half 2023 results release | 2.80 | -0.35 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -1.9% | -53.8pp | -11.5% | ✓ |
+| 2023-09-22 | $398.35 | L'Oréal first-half 2023 results release | 2.80 | -0.24 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -5.7% | -64.0pp | -8.9% | ✗ |
+| 2023-09-29 | $393.20 | L'Oréal first-half 2023 results release | 2.80 | -0.07 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.7% | -62.3pp | -7.8% | ✗ |
+| 2023-10-06 | $394.20 | L'Oréal first-half 2023 results release | 2.80 | -0.17 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.7% | -61.3pp | -8.2% | ✗ |
+| 2023-10-13 | $384.65 | L'Oréal first-half 2023 results release | 2.80 | +0.06 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.3% | -57.2pp | -6.0% | ✗ |
+| 2023-10-20 | $380.25 | L'Oréal first-half 2023 results release | 2.60 | -0.23 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.5% | -55.2pp | -4.9% | ✗ |
+| 2023-10-27 | $390.55 | L'Oréal first-half 2023 results release | 2.60 | -0.34 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.3% | -70.7pp | -7.3% | ✗ |
+| 2023-11-03 | $403.70 | L'Oréal first-half 2023 results release | 2.60 | -0.56 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -7.0% | -67.5pp | -10.2% | ✓ |
+| 2023-11-10 | $414.25 | L'Oréal first-half 2023 results release | 2.60 | -0.64 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.3% | -69.2pp | -12.4% | ✓ |
+| 2023-11-17 | $423.95 | L'Oréal first-half 2023 results release | 2.60 | -0.71 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.2% | -64.0pp | -14.3% | ✓ |
+| 2023-11-24 | $431.45 | L'Oréal first-half 2023 results release | 2.60 | -0.77 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.2% | -62.2pp | -15.6% | ✓ |
+| 2023-12-01 | $436.15 | L'Oréal first-half 2023 results release | 2.60 | -0.80 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.2% | -61.5pp | -16.4% | ✓ |
+| 2023-12-08 | $441.95 | L'Oréal first-half 2023 results release | 2.60 | -0.84 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.3% | -65.9pp | -17.3% | ✓ |
+| 2023-12-15 | $446.55 | L'Oréal first-half 2023 results release | 2.60 | -0.86 | 4.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.4% | -61.1pp | -18.1% | ✓ |
+| 2023-12-22 | $447.55 | L'Oréal first-half 2023 results release | 2.60 | -0.86 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.1% | -62.7pp | -18.1% | ✓ |
+| 2023-12-29 | $450.65 | L'Oréal first-half 2023 results release | 2.60 | -0.88 | 4.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.9% | -63.7pp | -18.6% | ✓ |
+| 2024-01-05 | $434.25 | L'Oréal first-half 2023 results release | 2.60 | -0.76 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.2% | -63.2pp | -15.4% | ✓ |
+| 2024-01-12 | $445.40 | L'Oréal first-half 2023 results release | 2.60 | -0.84 | 4.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.8% | -57.7pp | -17.4% | ✓ |
+| 2024-01-19 | $426.20 | L'Oréal first-half 2023 results release | 2.60 | -0.70 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.4% | -53.8pp | -13.4% | ✓ |
+| 2024-01-26 | $445.10 | L'Oréal first-half 2023 results release | 2.60 | -0.83 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.5% | -55.5pp | -16.9% | ✓ |
+| 2024-02-02 | $447.65 | L'Oréal first-half 2023 results release | 2.60 | -0.84 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.1% | -53.7pp | -17.3% | ✓ |
+| 2024-02-09 | $418.80 | L'Oréal 2023 annual results release | 2.60 | -0.58 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -45.4pp | -11.4% | ✓ |
+| 2024-02-16 | $442.40 | L'Oréal 2023 annual results release | 2.60 | -0.82 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.9% | -49.2pp | -15.9% | ✓ |
+| 2024-02-23 | $450.20 | L'Oréal 2023 annual results release | 2.60 | -0.87 | 4.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.8% | -46.0pp | -17.1% | ✓ |
+| 2024-03-01 | $441.95 | L'Oréal 2023 annual results release | 2.60 | -0.82 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.0% | -43.6pp | -15.4% | ✓ |
+| 2024-03-08 | $449.00 | L'Oréal 2023 annual results release | 2.60 | -0.86 | 4.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.4% | -48.6pp | -16.7% | ✓ |
+| 2024-03-15 | $446.15 | L'Oréal 2023 annual results release | 2.60 | -0.84 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.7% | -50.1pp | -16.1% | ✓ |
+| 2024-03-22 | $432.65 | L'Oréal 2023 annual results release | 2.60 | -0.76 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.5% | -43.7pp | -13.5% | ✓ |
+| 2024-03-28 | $438.65 | L'Oréal 2023 annual results release | 2.60 | -0.79 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.1% | -41.1pp | -14.7% | ✓ |
+| 2024-04-05 | $412.70 | L'Oréal 2023 annual results release | 2.60 | -0.52 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -9.9% | -39.2pp | -9.3% | ✓ |
+| 2024-04-12 | $414.50 | L'Oréal 2023 annual results release | 2.60 | -0.52 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -10.1% | -46.0pp | -9.6% | ✓ |
+| 2024-04-19 | $444.95 | L'Oréal 2023 annual results release | 2.80 | -0.55 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.8% | -63.1pp | -15.8% | ✓ |
+| 2024-04-26 | $435.65 | L'Oréal 2023 annual results release | 2.80 | -0.49 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.8% | -55.1pp | -14.0% | ✓ |
+| 2024-05-03 | $440.90 | L'Oréal 2023 annual results release | 2.80 | -0.53 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.8% | -57.5pp | -15.1% | ✓ |
+| 2024-05-10 | $453.45 | L'Oréal 2023 annual results release | 2.80 | -0.60 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.8% | -61.2pp | -17.5% | ✓ |
+| 2024-05-17 | $447.60 | L'Oréal 2023 annual results release | 2.80 | -0.56 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.0% | -59.4pp | -16.6% | ✓ |
+| 2024-05-24 | $447.35 | L'Oréal 2023 annual results release | 2.80 | -0.56 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.0% | -59.6pp | -16.6% | ✓ |
+| 2024-05-31 | $452.10 | L'Oréal 2023 annual results release | 2.80 | -0.59 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.2% | -58.4pp | -17.5% | ✓ |
+| 2024-06-07 | $455.35 | L'Oréal 2023 annual results release | 2.80 | -0.61 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.4% | -55.3pp | -18.1% | ✓ |
+| 2024-06-14 | $440.45 | L'Oréal 2023 annual results release | 2.80 | -0.51 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.2% | -47.5pp | -15.3% | ✓ |
+| 2024-06-21 | $440.65 | L'Oréal 2023 annual results release | 2.80 | -0.51 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.5% | -50.4pp | -15.2% | ✓ |
+| 2024-06-28 | $410.05 | L'Oréal 2023 annual results release | 2.80 | -0.16 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.9% | -38.6pp | -8.8% | ✗ |
+| 2024-07-05 | $410.05 | L'Oréal 2023 annual results release | 2.80 | -0.16 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -3.3% | -40.2pp | -8.7% | ✗ |
+| 2024-07-12 | $412.60 | L'Oréal 2023 annual results release | 2.80 | -0.18 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.2% | -41.7pp | -9.2% | ✗ |
+| 2024-07-19 | $404.45 | L'Oréal 2023 annual results release | 2.80 | -0.10 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.1% | -40.2pp | -7.3% | ✗ |
+| 2024-07-26 | $398.80 | L'Oréal 2023 annual results release | 2.80 | -0.03 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.5% | -40.9pp | -6.0% | ✗ |
+| 2024-07-31 | $400.65 | L'Oréal first-half 2024 results release | 2.30 | -0.69 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +1.9% | -35.4pp | -6.4% | ✓ |
+| 2024-08-09 | $382.75 | L'Oréal first-half 2024 results release | 2.30 | -0.49 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +4.5% | -43.3pp | -2.0% | ✗ |
+| 2024-08-16 | $385.35 | L'Oréal first-half 2024 results release | 2.30 | -0.52 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +2.2% | -40.5pp | -2.7% | ✓ |
+| 2024-08-23 | $394.40 | L'Oréal first-half 2024 results release | 2.30 | -0.63 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +1.6% | -37.2pp | -5.0% | ✓ |
+| 2024-08-30 | $396.60 | L'Oréal first-half 2024 results release | 2.30 | -0.65 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +1.5% | -37.6pp | -5.6% | ✓ |
+| 2024-09-06 | $382.80 | L'Oréal first-half 2024 results release | 2.30 | -0.47 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +4.0% | -41.3pp | -2.3% | ✗ |
+| 2024-09-13 | $366.65 | L'Oréal first-half 2024 results release | 2.30 | -0.23 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.5% | -31.1pp | +2.0% | ✗ |
+| 2024-09-20 | $370.50 | L'Oréal first-half 2024 results release | 2.30 | -0.29 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +5.3% | -31.3pp | +1.0% | ✗ |
+| 2024-09-27 | $405.95 | L'Oréal first-half 2024 results release | 2.30 | -0.74 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -2.4% | -40.0pp | -7.8% | ✓ |
+| 2024-10-04 | $393.35 | L'Oréal first-half 2024 results release | 2.30 | -0.61 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -1.6% | -38.5pp | -4.8% | ✓ |
+| 2024-10-11 | $394.60 | L'Oréal first-half 2024 results release | 2.30 | -0.62 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +0.2% | -36.7pp | -5.1% | ✓ |
+| 2024-10-18 | $372.70 | L'Oréal first-half 2024 results release | 2.30 | -0.31 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +13.1% | -20.0pp | +0.6% | ✗ |
+| 2024-10-23 | $358.10 | L'Oréal first-half 2024 results release | 2.30 | -0.19 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.8% | -8.2pp | +4.8% | ✗ |
+| 2024-11-01 | $346.50 | L'Oréal first-half 2024 results release | 2.30 | -0.04 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.2% | -4.7pp | +8.7% | ✗ |
+| 2024-11-08 | $334.70 | L'Oréal first-half 2024 results release | 2.30 | +0.12 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.6% | +13.2pp | +13.0% | ✓ |
+| 2024-11-15 | $327.20 | L'Oréal first-half 2024 results release | 2.30 | +0.21 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.2% | +10.9pp | +16.2% | ✓ |
+| 2024-11-22 | $329.05 | L'Oréal first-half 2024 results release | 2.30 | +0.19 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.5% | +18.2pp | +16.0% | ✓ |
+| 2024-11-29 | $328.65 | L'Oréal first-half 2024 results release | 2.30 | +0.20 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.4% | +16.0pp | +16.6% | ✓ |
+| 2024-12-06 | $343.60 | L'Oréal first-half 2024 results release | 2.30 | -0.00 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.1% | +16.9pp | +12.0% | ✓ |
+| 2024-12-13 | $343.35 | L'Oréal first-half 2024 results release | 2.30 | +0.00 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.5% | +19.3pp | +12.6% | ✓ |
+| 2024-12-20 | $336.95 | L'Oréal first-half 2024 results release | 2.30 | +0.09 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | +12.6pp | +15.2% | ✓ |
+| 2024-12-27 | $344.50 | L'Oréal first-half 2024 results release | 2.30 | -0.01 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +13.0% | - |
+| 2025-01-03 | $332.00 | L'Oréal first-half 2024 results release | 2.30 | +0.16 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +17.4% | - |
+| 2025-01-10 | $327.40 | L'Oréal first-half 2024 results release | 2.30 | +0.21 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +19.2% | - |
+| 2025-01-17 | $343.45 | L'Oréal first-half 2024 results release | 2.30 | +0.00 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +13.6% | - |
+| 2025-01-24 | $358.45 | L'Oréal first-half 2024 results release | 2.30 | -0.20 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.9% | - |
+| 2025-01-31 | $358.50 | L'Oréal first-half 2024 results release | 2.30 | -0.20 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.9% | - |
+| 2025-02-07 | $340.60 | L'Oréal 2024 annual results release | 2.30 | +0.19 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +14.6% | - |
+| 2025-02-14 | $343.35 | L'Oréal 2024 annual results release | 2.30 | +0.16 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +13.7% | - |
+| 2025-02-21 | $346.10 | L'Oréal 2024 annual results release | 2.30 | +0.12 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +12.8% | - |
+| 2025-02-28 | $353.00 | L'Oréal 2024 annual results release | 2.30 | +0.04 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +10.5% | - |
+| 2025-03-07 | $359.55 | L'Oréal 2024 annual results release | 2.30 | -0.05 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.6% | - |
+| 2025-03-14 | $366.90 | L'Oréal 2024 annual results release | 2.30 | -0.14 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.7% | - |
+| 2025-03-21 | $352.75 | L'Oréal 2024 annual results release | 2.30 | +0.05 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +11.2% | - |
+| 2025-03-28 | $345.10 | L'Oréal 2024 annual results release | 2.30 | +0.14 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +14.0% | - |
+| 2025-04-04 | $349.70 | L'Oréal 2024 annual results release | 2.30 | +0.08 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +12.8% | - |
+| 2025-04-11 | $347.60 | L'Oréal 2024 annual results release | 2.30 | +0.11 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +13.7% | - |
+| 2025-04-17 | $341.85 | L'Oréal 2024 annual results release | 2.30 | +0.18 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +15.9% | - |
+| 2025-04-23 | $374.50 | L'Oréal 2024 annual results release | 2.30 | -0.20 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.1% | - |
+| 2025-05-02 | $393.30 | L'Oréal 2024 annual results release | 2.30 | -0.46 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +1.2% | - |
+| 2025-05-09 | $383.20 | L'Oréal 2024 annual results release | 2.30 | -0.32 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +4.1% | - |
+| 2025-05-16 | $373.85 | L'Oréal 2024 annual results release | 2.30 | -0.19 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +7.1% | - |
+| 2025-05-23 | $372.95 | L'Oréal 2024 annual results release | 2.30 | -0.18 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +7.7% | - |
+| 2025-05-30 | $372.40 | L'Oréal 2024 annual results release | 2.30 | -0.17 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.1% | - |
+| 2025-06-06 | $381.35 | L'Oréal 2024 annual results release | 2.30 | -0.28 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +5.8% | - |
+| 2025-06-13 | $371.05 | L'Oréal 2024 annual results release | 2.30 | -0.15 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.9% | - |
+| 2025-06-20 | $364.95 | L'Oréal 2024 annual results release | 2.30 | -0.07 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +10.9% | - |
+| 2025-06-27 | $355.15 | L'Oréal 2024 annual results release | 2.30 | +0.06 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +14.2% | - |
+| 2025-07-04 | $369.95 | L'Oréal 2024 annual results release | 2.30 | -0.13 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +9.9% | - |
+| 2025-07-11 | $373.85 | L'Oréal 2024 annual results release | 2.30 | -0.19 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +9.1% | - |
+| 2025-07-18 | $362.55 | L'Oréal 2024 annual results release | 2.30 | -0.03 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +12.8% | - |
+| 2025-07-25 | $374.70 | L'Oréal 2024 annual results release | 2.30 | -0.20 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +9.5% | - |
+| 2025-07-30 | $388.55 | L'Oréal first-half 2025 results release | 2.00 | -0.73 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +5.9% | - |
+| 2025-08-08 | $384.35 | L'Oréal first-half 2025 results release | 2.00 | -0.67 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +7.4% | - |
+| 2025-08-15 | $392.90 | L'Oréal first-half 2025 results release | 2.00 | -0.79 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +5.5% | - |
+| 2025-08-22 | $399.00 | L'Oréal first-half 2025 results release | 2.00 | -0.86 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +4.4% | - |
+| 2025-08-29 | $397.90 | L'Oréal first-half 2025 results release | 2.00 | -0.85 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +5.1% | - |
+| 2025-09-05 | $402.65 | L'Oréal first-half 2025 results release | 2.00 | -0.90 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +4.4% | - |
+| 2025-09-12 | $381.05 | L'Oréal first-half 2025 results release | 2.00 | -0.61 | 0.69x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +11.0% | - |
+| 2025-09-19 | $369.65 | L'Oréal first-half 2025 results release | 2.00 | -0.46 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +15.3% | - |
+| 2025-09-26 | $366.90 | L'Oréal first-half 2025 results release | 2.00 | -0.42 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +17.0% | - |
+| 2025-10-03 | $376.55 | L'Oréal first-half 2025 results release | 2.00 | -0.55 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +15.2% | - |
+| 2025-10-10 | $369.65 | L'Oréal first-half 2025 results release | 2.00 | -0.46 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +18.9% | - |
+| 2025-10-17 | $390.65 | L'Oréal first-half 2025 results release | 2.00 | -0.75 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +13.6% | - |
+| 2025-10-22 | $371.35 | L'Oréal first-half 2025 results release | 2.15 | -0.26 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +20.5% | - |
+| 2025-10-31 | $362.65 | L'Oréal first-half 2025 results release | 2.15 | -0.14 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +24.1% | - |
+| 2025-11-07 | $354.45 | L'Oréal first-half 2025 results release | 2.15 | -0.03 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +27.2% | - |
+| 2025-11-14 | $359.00 | L'Oréal first-half 2025 results release | 2.15 | -0.09 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +25.7% | - |
+| 2025-11-21 | $361.50 | L'Oréal first-half 2025 results release | 2.15 | -0.12 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +25.4% | - |
+| 2025-11-28 | $375.60 | L'Oréal first-half 2025 results release | 2.15 | -0.32 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +21.6% | - |
+| 2025-12-05 | $372.75 | L'Oréal first-half 2025 results release | 2.15 | -0.28 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +22.7% | - |
+| 2025-12-12 | $370.05 | L'Oréal first-half 2025 results release | 2.15 | -0.24 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +22.7% | - |
+| 2025-12-19 | $371.00 | L'Oréal first-half 2025 results release | 2.15 | -0.25 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +21.7% | - |
+| 2025-12-24 | $363.80 | L'Oréal first-half 2025 results release | 2.15 | -0.15 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $364.70 | L'Oréal first-half 2025 results release | 2.15 | -0.16 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $385.85 | L'Oréal first-half 2025 results release | 2.15 | -0.46 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-01-16 | $384.85 | L'Oréal first-half 2025 results release | 2.15 | -0.45 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-01-23 | $386.25 | L'Oréal first-half 2025 results release | 2.15 | -0.47 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-01-30 | $387.00 | L'Oréal first-half 2025 results release | 2.15 | -0.48 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-02-06 | $394.05 | L'Oréal first-half 2025 results release | 2.15 | -0.59 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-02-13 | $372.35 | L'Oréal 2025 annual results release | 2.15 | -0.19 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $401.15 | L'Oréal 2025 annual results release | 2.15 | -0.63 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-02-27 | $397.40 | L'Oréal 2025 annual results release | 2.15 | -0.58 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-03-06 | $370.90 | L'Oréal 2025 annual results release | 2.15 | -0.16 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $353.65 | L'Oréal 2025 annual results release | 2.15 | +0.09 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $347.70 | L'Oréal 2025 annual results release | 2.15 | +0.17 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $350.00 | L'Oréal 2025 annual results release | 2.15 | +0.14 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $358.20 | L'Oréal 2025 annual results release | 2.15 | +0.03 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $358.90 | L'Oréal 2025 annual results release | 2.15 | +0.02 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $356.75 | L'Oréal 2025 annual results release | 2.15 | +0.05 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-23 | $375.85 | L'Oréal 2025 annual results release | 2.15 | -0.16 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-30 | $366.05 | L'Oréal 2025 annual results release | 2.15 | -0.01 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $363.00 | L'Oréal 2025 annual results release | 2.15 | +0.05 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $357.10 | L'Oréal 2025 annual results release | 2.15 | +0.14 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $361.65 | L'Oréal 2025 annual results release | 2.15 | +0.07 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $382.55 | L'Oréal 2025 annual results release | 2.15 | -0.27 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $375.50 | L'Oréal 2025 annual results release | 2.15 | -0.15 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $390.25 | L'Oréal 2025 annual results release | 2.15 | -0.39 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-19 | $380.10 | L'Oréal 2025 annual results release | 2.15 | -0.22 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $388.00 | L'Oréal 2025 annual results release | 2.15 | -0.35 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-03 | $382.45 | L'Oréal 2025 annual results release | 2.15 | -0.26 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $381.00 | L'Oréal 2025 annual results release | 2.15 | -0.23 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $381.75 | L'Oréal 2025 annual results release | 2.15 | -0.25 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $374.70 | L'Oréal 2025 annual results release | 2.15 | -0.13 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-30 | $394.00 | L'Oréal first-half 2026 results release | 2.05 | -0.63 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-08-07 | $385.90 | L'Oréal first-half 2026 results release | 2.05 | -0.49 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-08-14 | $379.50 | L'Oréal first-half 2026 results release | 2.05 | -0.39 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $386.60 | L'Oréal first-half 2026 results release | 2.05 | -0.51 | 0.71x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-08-28 | $388.50 | L'Oréal first-half 2026 results release | 2.05 | -0.54 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-09-04 | $383.90 | L'Oréal first-half 2026 results release | 2.05 | -0.46 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-09-11 | $379.85 | L'Oréal first-half 2026 results release | 2.05 | -0.39 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $376.05 | L'Oréal first-half 2026 results release | 2.05 | -0.33 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $381.85 | L'Oréal first-half 2026 results release | 2.05 | -0.42 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $372.75 | L'Oréal first-half 2026 results release | 2.05 | -0.27 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $381.20 | L'Oréal first-half 2026 results release | 2.05 | -0.41 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $407.40 | L'Oréal first-half 2026 results release | 2.05 | -0.80 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-10-23 | $436.30 | L'Oréal first-half 2026 results release | 2.35 | -0.74 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $436.95 | L'Oréal first-half 2026 results release | 2.35 | -0.74 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $449.80 | L'Oréal first-half 2026 results release | 2.35 | -0.94 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $451.20 | L'Oréal first-half 2026 results release | 2.35 | -0.95 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $435.00 | L'Oréal first-half 2026 results release | 2.35 | -0.72 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $443.80 | L'Oréal first-half 2026 results release | 2.35 | -0.79 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $463.90 | L'Oréal first-half 2026 results release | 2.35 | -1.02 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $461.25 | L'Oréal first-half 2026 results release | 2.35 | -1.00 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $451.65 | L'Oréal first-half 2026 results release | 2.35 | -0.84 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

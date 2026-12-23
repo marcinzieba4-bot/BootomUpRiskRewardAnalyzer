@@ -1,0 +1,295 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2023-07-28",
+ "price_date": "2023-07-28",
+ "price": 420.85,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market: 'particulièrement solide et démontrant sa forte capacité de résilience' (translation: particularly solid and showing its strong capacity for resilience; document d'enregistrement universel 2022); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the document d'enregistrement universel 2022 names cloud services only as tools the company itself uses; ECOMMERCE to physical retail and distribution: the document d'enregistrement universel 2022 names e-commerce only as a growing way to sell its brands, never as a risk to them; STREAMING to linear television: the document d'enregistrement universel 2022 nowhere names streaming; ENERGY_TRANSITION to oil, gas and coal: the document d'enregistrement universel 2022 names the energy transition and the Paris agreement only for its own commitments and costs; EV to combustion cars and their parts and fuel: the document d'enregistrement universel 2022 names electric vehicles only for its own deliveries; CRYPTO to payment networks, banks and exchanges: the document d'enregistrement universel 2022 nowhere names cryptocurrencies; GENAI to software, IT services, professional information and content work: the document d'enregistrement universel 2022 nowhere names generative AI), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market: 'particulièrement solide et démontrant sa forte capacité de résilience' (translation: particularly solid and showing its strong capacity for resilience; document d'enregistrement universel 2022); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the document d'enregistrement universel 2022 names cloud services only as tools the company itself uses; ECOMMERCE to physical retail and distribution: the document d'enregistrement universel 2022 names e-commerce only as a growing way to sell its brands, never as a risk to them; STREAMING to linear television: the document d'enregistrement universel 2022 nowhere names streaming; ENERGY_TRANSITION to oil, gas and coal: the document d'enregistrement universel 2022 names the energy transition and the Paris agreement only for its own commitments and costs; EV to combustion cars and their parts and fuel: the document d'enregistrement universel 2022 names electric vehicles only for its own deliveries; CRYPTO to payment networks, banks and exchanges: the document d'enregistrement universel 2022 nowhere names cryptocurrencies; GENAI to software, IT services, professional information and content work: the document d'enregistrement universel 2022 nowhere names generative AI), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.30x; +50% to EPP floor; model-vs-market gap -0.45; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.3,
+  "ratio_b_fmt": "2.30x",
+  "epp": 281.5,
+  "epp_gap_pct": 49.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.8,
+  "sca": 0.1,
+  "adj_composite": 2.8,
+  "market_composite": 3.25,
+  "adj_gap": -0.45,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -1.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.02,
+    "pe": 24.1,
+    "price": 241,
+    "desc": "EPS -5.7%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.91,
+    "pe": 28.6,
+    "price": 426,
+    "desc": "EPS +15.1%/yr (Q2 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.91,
+    "pe": 33.5,
+    "price": 499,
+    "desc": "EPS +15.1%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 17.37,
+    "pe": 38.9,
+    "price": 676,
+    "desc": "EPS +24.2%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": 49.5,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -1.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 36.28,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.83,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 33.5,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 49.5,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2023-07-28) ✕ AVOID — Ratio B 2.30x (42.7% downside to Bear €241 / +18.6% upside to Bull €499) | Adj composite 2.80 vs market 3.25: gap -0.45 [MODESTLY OVERVALUED] | +50% above the EPP floor €282 (25x FY23E €11.26) | Conservative 2-yr case: -1.3% total (-0.6%/yr) | At 37.4x FY23E the 15% hurdle price €557 sits above the BULL case; sales +9.5% in Q2 2023, forward revenues +13.7% (no FY23 sales objective in numbers, Q2 2023 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR144",
+   "published": "2023-03-17",
+   "filed": "filed with the AMF 2023-03-16, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2022 (AMF D.23-0098)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices"
+  },
+  {
+   "id": "OR143",
+   "published": "2023-02-09",
+   "filed": "released 2023-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2022 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2022 sales, 2022 results, dividend"
+  },
+  {
+   "id": "OR146",
+   "published": "2023-04-19",
+   "filed": "released 2023-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2023 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2023 sales, outlook"
+  },
+  {
+   "id": "OR147",
+   "published": "2023-07-27",
+   "filed": "released 2023-07-27 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2023 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2023 sales, H1 2023 results, outlook"
+  },
+  {
+   "id": "OR36",
+   "published": "2012-02-13",
+   "filed": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2011 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2011 sales, 2011 results, dividend"
+  },
+  {
+   "id": "OR95",
+   "published": "2017-05-02",
+   "filed": "deposited 2017-05-02 08:30 Paris time, before the open",
+   "title": "L'Oréal release: SalonCentric acquires assets of Four Star Salon Services",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR145",
+   "published": "2023-04-04",
+   "filed": "deposited 2023-04-04 00:00 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Aesop",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR69",
+   "published": "2014-07-09",
+   "filed": "deposited 2014-07-08 19:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the strategic transaction with Nestlé is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR65",
+   "published": "2014-04-08",
+   "filed": "deposited 2014-04-08 09:30 Paris time, before the close",
+   "title": "L'Oréal release: the acquisition of Magic Holdings is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR99",
+   "published": "2017-09-08",
+   "filed": "deposited 2017-09-08 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the sale of The Body Shop is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR57",
+   "published": "2013-11-20",
+   "filed": "deposited 2013-11-19 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the mail-order business Beauté Créateurs is to close",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR137",
+   "published": "2022-02-09",
+   "filed": "released 2022-02-09 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2021 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2021 sales, 2021 results, dividend"
+  },
+  {
+   "id": "OR73",
+   "published": "2014-11-28",
+   "filed": "deposited 2014-11-27 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the joint venture Innéov is to end",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR74",
+   "published": "2014-12-18",
+   "filed": "deposited 2014-12-18 12:50 Paris time, before the close",
+   "title": "L'Oréal release: the French competition authority's decision",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR124",
+   "published": "2020-06-30",
+   "filed": "deposited 2020-06-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the sale of Roger & Gallet is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR115",
+   "published": "2019-09-23",
+   "filed": "deposited 2019-09-20 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: an agreement with the French tax administration",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "W0",
+   "published": "2023-07-28",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €420.85 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

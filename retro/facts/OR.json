@@ -1234,6 +1234,321 @@
    "supports": "the transaction as announced",
    "file": "FCMKW132827_20211208.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2021/12/FCMKW132827_20211208.pdf"
+  },
+  "OR137": {
+   "published": "2022-02-09",
+   "filed": "released 2022-02-09 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2021 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2021 sales, 2021 results, dividend",
+   "file": "FCMKW133846_20220209.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2022/02/FCMKW133846_20220209.pdf"
+  },
+  "OR138": {
+   "published": "2022-03-18",
+   "filed": "filed with the AMF 2022-03-17, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2021 (AMF D.22-0118)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.22-0118.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2022/D.22-0118/5BA3A0AD388BB48EA16A91189661241817FFBA10F23B9C4736A34142DF34F409.xhtml"
+  },
+  "OR139": {
+   "published": "2022-04-19",
+   "filed": "released 2022-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2022 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2022 sales, outlook",
+   "file": "FCMKW137744_20220419.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2022/04/FCMKW137744_20220419.pdf"
+  },
+  "OR140": {
+   "published": "2022-07-28",
+   "filed": "released 2022-07-28 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2022 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2022 sales, H1 2022 results, outlook",
+   "file": "FCMKW136989_20220728.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2022/07/FCMKW136989_20220728.pdf"
+  },
+  "OR141": {
+   "published": "2022-09-23",
+   "filed": "deposited 2022-09-23 08:00 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Skinbetter Science",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW137010_20220923.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2022/09/FCMKW137010_20220923.pdf"
+  },
+  "OR142": {
+   "published": "2022-10-20",
+   "filed": "released 2022-10-20 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2022 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2022 sales, outlook",
+   "file": "FCMKW132085_20221020.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2022/10/FCMKW132085_20221020.pdf"
+  },
+  "OR143": {
+   "published": "2023-02-09",
+   "filed": "released 2023-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2022 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2022 sales, 2022 results, dividend",
+   "file": "FCMKW131827_20230209.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/02/FCMKW131827_20230209.pdf"
+  },
+  "OR144": {
+   "published": "2023-03-17",
+   "filed": "filed with the AMF 2023-03-16, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2022 (AMF D.23-0098)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.23-0098.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2023/D.23-0098/BEC969B6D48E39ECEF9D95FF9997A6DFAE10D36D12EC2C846EE04C88100F80BF.xhtml"
+  },
+  "OR145": {
+   "published": "2023-04-04",
+   "filed": "deposited 2023-04-04 00:00 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Aesop",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW132074_20230403.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/04/FCMKW132074_20230403.pdf"
+  },
+  "OR146": {
+   "published": "2023-04-19",
+   "filed": "released 2023-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2023 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2023 sales, outlook",
+   "file": "FCMKW134881_20230419.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/04/FCMKW134881_20230419.pdf"
+  },
+  "OR147": {
+   "published": "2023-07-27",
+   "filed": "released 2023-07-27 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2023 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2023 sales, H1 2023 results, outlook",
+   "file": "FCMKW131926_20230727.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/07/FCMKW131926_20230727.pdf"
+  },
+  "OR148": {
+   "published": "2023-08-31",
+   "filed": "deposited 2023-08-30 23:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of Aesop is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW137200_20230830.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/08/FCMKW137200_20230830.pdf"
+  },
+  "OR149": {
+   "published": "2023-10-19",
+   "filed": "released 2023-10-19 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2023 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2023 sales, outlook",
+   "file": "FCMKW134974_20231019.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2023/10/FCMKW134974_20231019.pdf"
+  },
+  "OR150": {
+   "published": "2024-02-08",
+   "filed": "released 2024-02-08 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2023 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2023 sales, 2023 results, dividend",
+   "file": "FCMKW132823_20240208.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2024/02/FCMKW132823_20240208.pdf"
+  },
+  "OR151": {
+   "published": "2024-03-20",
+   "filed": "filed with the AMF 2024-03-19, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2023 (AMF D.24-0139)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.24-0139.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2024/D.24-0139/1C33035C671B357B962FD7B59C2C8A17DD020695ACBD7AFAF17999421B9F5AE2.xhtml"
+  },
+  "OR152": {
+   "published": "2024-04-18",
+   "filed": "released 2024-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2024 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2024 sales, outlook",
+   "file": "FCMKW135562_20240418.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2024/04/FCMKW135562_20240418.pdf"
+  },
+  "OR153": {
+   "published": "2024-07-30",
+   "filed": "released 2024-07-30 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2024 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2024 sales, H1 2024 results, outlook",
+   "file": "FCMKW134112_20240730.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2024/07/FCMKW134112_20240730.pdf"
+  },
+  "OR154": {
+   "published": "2024-08-05",
+   "filed": "deposited 2024-08-05 07:15 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal takes 10% of Galderma",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW134956_20240805.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2024/08/FCMKW134956_20240805.pdf"
+  },
+  "OR155": {
+   "published": "2024-10-22",
+   "filed": "released 2024-10-22 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2024 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2024 sales, outlook",
+   "file": "FCMKW138870_20241022.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2024/10/FCMKW138870_20241022.pdf"
+  },
+  "OR156": {
+   "published": "2025-02-03",
+   "filed": "deposited 2025-02-03 07:30 Paris time, before the open",
+   "title": "L'Oréal release: Sanofi is to buy back 2.3% of its shares from L'Oréal",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW136223_20250203.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/02/FCMKW136223_20250203.pdf"
+  },
+  "OR157": {
+   "published": "2025-02-06",
+   "filed": "released 2025-02-06 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2024 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2024 sales, 2024 results, dividend",
+   "file": "FCMKW137159_20250206.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/02/FCMKW137159_20250206.pdf"
+  },
+  "OR158": {
+   "published": "2025-03-25",
+   "filed": "filed with the AMF 2025-03-24, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2024 (AMF D.25-0138)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.25-0138.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2025/D.25-0138/4F6A1FA7F60E9CCF2E75A020F42858EF6939BB248DE427B1A24F305C7F4617B6.XHTML"
+  },
+  "OR159": {
+   "published": "2025-04-22",
+   "filed": "released 2025-04-17 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2025 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2025 sales, outlook",
+   "file": "FCMKW131019_20250417.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/04/FCMKW131019_20250417.pdf"
+  },
+  "OR160": {
+   "published": "2025-07-29",
+   "filed": "released 2025-07-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2025 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2025 sales, H1 2025 results, outlook",
+   "file": "FCMKW130301_20250729.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/07/FCMKW130301_20250729.pdf"
+  },
+  "OR161": {
+   "published": "2025-10-20",
+   "filed": "deposited 2025-10-19 23:57 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: an alliance with Kering in beauty",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW133884_20251019.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/10/FCMKW133884_20251019.pdf"
+  },
+  "OR162": {
+   "published": "2025-10-21",
+   "filed": "released 2025-10-21 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2025 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2025 sales, outlook",
+   "file": "FCMKW134278_20251021.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/10/FCMKW134278_20251021.pdf"
+  },
+  "OR163": {
+   "published": "2025-12-08",
+   "filed": "deposited 2025-12-08 07:05 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal is to raise its stake in Galderma to 20%",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW133482_20251208.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2025/12/FCMKW133482_20251208.pdf"
+  },
+  "OR164": {
+   "published": "2026-02-12",
+   "filed": "released 2026-02-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2025 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2025 sales, 2025 results, dividend",
+   "file": "FCMKW134530_20260212.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/02/FCMKW134530_20260212.pdf"
+  },
+  "OR165": {
+   "published": "2026-03-19",
+   "filed": "filed with the AMF 2026-03-18, no hour given, so used from the next trading day",
+   "title": "L'Oréal document d'enregistrement universel 2025 (AMF D.26-0105)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.26-0105.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2026/D.26-0105/1DF6DADA80E88CA237A06FBF70690D79EC4614FB9DDE78784A87ABE144E4A1EC.zip"
+  },
+  "OR166": {
+   "published": "2026-04-01",
+   "filed": "deposited 2026-03-31 18:10 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of Kering Beauté is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW133480_20260331.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/03/FCMKW133480_20260331.pdf"
+  },
+  "OR167": {
+   "published": "2026-04-22",
+   "filed": "released 2026-04-22 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2026 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2026 sales, outlook",
+   "file": "FCMKW137362_20260422.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/04/FCMKW137362_20260422.pdf"
+  },
+  "OR168": {
+   "published": "2026-06-18",
+   "filed": "deposited 2026-06-18 08:32 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire a majority of Innovist",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW138400_20260618.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/06/FCMKW138400_20260618.pdf"
+  },
+  "OR169": {
+   "published": "2026-07-08",
+   "filed": "deposited 2026-07-07 22:17 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: a 50-year licence for Gucci beauty",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCMKW131727_20260707.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/07/FCMKW131727_20260707.pdf"
+  },
+  "OR170": {
+   "published": "2026-07-29",
+   "filed": "released 2026-07-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2026 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2026 sales, H1 2026 results, outlook",
+   "file": "FCMKW135054_20260729.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/07/FCMKW135054_20260729.pdf"
+  },
+  "OR171": {
+   "published": "2026-10-22",
+   "filed": "released 2026-10-22 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2026 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2026 sales, outlook",
+   "file": "FCMKW139433_20261022.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/2026/10/FCMKW139433_20261022.pdf"
   }
  },
  "history_vintages": [
@@ -3382,6 +3697,521 @@
    "kind": "DURABLE",
    "why": "the cosmetics market: 'C’est un marché particulièrement solide', which 'a montré une certaine résilience pendant la crise actuelle' (translation: a particularly solid market, which has shown a certain resilience in the present crisis; document d'enregistrement universel 2020)",
    "pe_window_start": "2011-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
+  },
+  {
+   "published": "2022-03-18",
+   "sources": [
+    "OR138",
+    "OR137"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY21",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2012": 4.73,
+    "2013": 4.99,
+    "2014": 5.34,
+    "2015": 6.08,
+    "2016": 6.41,
+    "2017": 6.65,
+    "2018": 7.08,
+    "2019": 7.74,
+    "2020": 7.3,
+    "2021": 8.82
+   },
+   "eps_reported": {
+    "2012": 4.74,
+    "2013": 4.87,
+    "2014": 8.39,
+    "2015": 5.84,
+    "2016": 5.5,
+    "2017": 6.36,
+    "2018": 6.92,
+    "2019": 6.66,
+    "2020": 6.34,
+    "2021": 8.21
+   },
+   "revenue_eur_b": {
+    "2012": 21.6384,
+    "2013": 22.1242,
+    "2014": 22.532,
+    "2015": 24.2902,
+    "2016": 24.9163,
+    "2017": 26.0237,
+    "2018": 26.9374,
+    "2019": 29.8736,
+    "2020": 27.9921,
+    "2021": 32.2876
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2012": 605.305,
+    "2013": 608.001,
+    "2014": 585.239,
+    "2015": 564.891,
+    "2016": 564.509,
+    "2017": 563.529,
+    "2018": 563.099,
+    "2019": 562.813,
+    "2020": 561.636,
+    "2021": 559.792
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 19.08,
+   "prev_fy_op_margin_note": "FY21 operating profit €6,160M / sales €32,288M",
+   "prev_fy_rec_margin": 15.3,
+   "prev_fy_sales_growth": 15.3,
+   "prev_fy_op_growth": 18.3,
+   "prev_fy_eps_growth": 20.8,
+   "tax_rate": 0.237,
+   "tax_note": "FY21 income tax €1,536M / pre-tax profit €6,479M, both before non-recurrent items",
+   "fcf_label": "FY21",
+   "cf_b": 6.6404,
+   "fcf_b": 5.5652,
+   "net_debt_b": 3.586,
+   "groups": [
+    [
+     "Professional Products",
+     3.7839,
+     24.8
+    ],
+    [
+     "Consumer Products",
+     12.2335,
+     5.6
+    ],
+    [
+     "L'Oréal Luxe",
+     12.3462,
+     20.9
+    ],
+    [
+     "Active Cosmetics",
+     3.924,
+     31.8
+    ]
+   ],
+   "groups_basis": "FY21 sales by division, growth at comparable structure and exchange rates",
+   "dividend_annual": 4.8,
+   "dividend_note": "the dividend for 2021",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', which 'a montré une certaine résilience pendant la crise' (translation: a particularly solid market, which has shown a certain resilience during the crisis; document d'enregistrement universel 2021)",
+   "pe_window_start": "2012-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
+  },
+  {
+   "published": "2023-03-17",
+   "sources": [
+    "OR144",
+    "OR143"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY22",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2013": 4.99,
+    "2014": 5.34,
+    "2015": 6.08,
+    "2016": 6.41,
+    "2017": 6.65,
+    "2018": 7.08,
+    "2019": 7.74,
+    "2020": 7.3,
+    "2021": 8.82,
+    "2022": 11.26
+   },
+   "eps_reported": {
+    "2013": 4.87,
+    "2014": 8.39,
+    "2015": 5.84,
+    "2016": 5.5,
+    "2017": 6.36,
+    "2018": 6.92,
+    "2019": 6.66,
+    "2020": 6.34,
+    "2021": 8.21,
+    "2022": 10.61
+   },
+   "revenue_eur_b": {
+    "2013": 22.1242,
+    "2014": 22.532,
+    "2015": 24.2902,
+    "2016": 24.9163,
+    "2017": 26.0237,
+    "2018": 26.9374,
+    "2019": 29.8736,
+    "2020": 27.9921,
+    "2021": 32.2876,
+    "2022": 38.2606
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2013": 608.001,
+    "2014": 585.239,
+    "2015": 564.891,
+    "2016": 564.509,
+    "2017": 563.529,
+    "2018": 563.099,
+    "2019": 562.813,
+    "2020": 561.636,
+    "2021": 559.792,
+    "2022": 537.658
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 19.49,
+   "prev_fy_op_margin_note": "FY22 operating profit €7,457M / sales €38,261M",
+   "prev_fy_rec_margin": 15.82,
+   "prev_fy_sales_growth": 18.5,
+   "prev_fy_op_growth": 21.0,
+   "prev_fy_eps_growth": 27.7,
+   "tax_rate": 0.2284,
+   "tax_note": "FY22 income tax €1,793M / pre-tax profit €7,852M, both before non-recurrent items",
+   "fcf_label": "FY22",
+   "cf_b": 7.2896,
+   "fcf_b": 5.9464,
+   "net_debt_b": 3.033,
+   "groups": [
+    [
+     "Professional Products",
+     4.4768,
+     10.1
+    ],
+    [
+     "Consumer Products",
+     14.0213,
+     8.3
+    ],
+    [
+     "L'Oréal Luxe",
+     14.6381,
+     10.2
+    ],
+    [
+     "Active Cosmetics",
+     5.1245,
+     21.9
+    ]
+   ],
+   "groups_basis": "FY22 sales by division, growth at comparable structure and exchange rates",
+   "dividend_annual": 6.0,
+   "dividend_note": "the dividend for 2022",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'particulièrement solide et démontrant sa forte capacité de résilience' (translation: particularly solid and showing its strong capacity for resilience; document d'enregistrement universel 2022)",
+   "pe_window_start": "2013-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
+  },
+  {
+   "published": "2024-03-20",
+   "sources": [
+    "OR151",
+    "OR150"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY23",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2014": 5.34,
+    "2015": 6.08,
+    "2016": 6.41,
+    "2017": 6.65,
+    "2018": 7.08,
+    "2019": 7.74,
+    "2020": 7.3,
+    "2021": 8.82,
+    "2022": 11.26,
+    "2023": 12.08
+   },
+   "eps_reported": {
+    "2014": 8.39,
+    "2015": 5.84,
+    "2016": 5.5,
+    "2017": 6.36,
+    "2018": 6.92,
+    "2019": 6.66,
+    "2020": 6.34,
+    "2021": 8.21,
+    "2022": 10.61,
+    "2023": 11.52
+   },
+   "revenue_eur_b": {
+    "2014": 22.532,
+    "2015": 24.2902,
+    "2016": 24.9163,
+    "2017": 26.0237,
+    "2018": 26.9374,
+    "2019": 29.8736,
+    "2020": 27.9921,
+    "2021": 32.2876,
+    "2022": 38.2606,
+    "2023": 41.1825
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2014": 585.239,
+    "2015": 564.891,
+    "2016": 564.509,
+    "2017": 563.529,
+    "2018": 563.099,
+    "2019": 562.813,
+    "2020": 561.636,
+    "2021": 559.792,
+    "2022": 537.658,
+    "2023": 537.021
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 19.77,
+   "prev_fy_op_margin_note": "FY23 operating profit €8,143M / sales €41,182M",
+   "prev_fy_rec_margin": 15.75,
+   "prev_fy_sales_growth": 7.6,
+   "prev_fy_op_growth": 9.2,
+   "prev_fy_eps_growth": 7.3,
+   "tax_rate": 0.2317,
+   "tax_note": "FY23 income tax €1,958M / pre-tax profit €8,451M, both before non-recurrent items",
+   "fcf_label": "FY23",
+   "cf_b": 7.9995,
+   "fcf_b": 6.5108,
+   "net_debt_b": 4.404,
+   "groups": [
+    [
+     "Professional Products",
+     4.6539,
+     7.6
+    ],
+    [
+     "Consumer Products",
+     15.1727,
+     12.6
+    ],
+    [
+     "L'Oréal Luxe",
+     14.924,
+     4.5
+    ],
+    [
+     "Dermatological Beauty",
+     6.432,
+     28.4
+    ]
+   ],
+   "groups_basis": "FY23 sales by division, growth at comparable structure and exchange rates",
+   "dividend_annual": 6.6,
+   "dividend_note": "the dividend for 2023",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'prouve sa robustesse et sa capacité à s'adapter et à prospérer malgré les turbulences géopolitiques et économiques' (translation: proves its robustness and its capacity to adapt and prosper despite geopolitical and economic turbulence; document d'enregistrement universel 2023)",
+   "pe_window_start": "2014-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
+  },
+  {
+   "published": "2025-03-25",
+   "sources": [
+    "OR158",
+    "OR157"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY24",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2015": 6.08,
+    "2016": 6.41,
+    "2017": 6.65,
+    "2018": 7.08,
+    "2019": 7.74,
+    "2020": 7.3,
+    "2021": 8.82,
+    "2022": 11.26,
+    "2023": 12.08,
+    "2024": 12.66
+   },
+   "eps_reported": {
+    "2015": 5.84,
+    "2016": 5.5,
+    "2017": 6.36,
+    "2018": 6.92,
+    "2019": 6.66,
+    "2020": 6.34,
+    "2021": 8.21,
+    "2022": 10.61,
+    "2023": 11.52,
+    "2024": 11.95
+   },
+   "revenue_eur_b": {
+    "2015": 24.2902,
+    "2016": 24.9163,
+    "2017": 26.0237,
+    "2018": 26.9374,
+    "2019": 29.8736,
+    "2020": 27.9921,
+    "2021": 32.2876,
+    "2022": 38.2606,
+    "2023": 41.1825,
+    "2024": 43.4868
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2015": 564.891,
+    "2016": 564.509,
+    "2017": 563.529,
+    "2018": 563.099,
+    "2019": 562.813,
+    "2020": 561.636,
+    "2021": 559.792,
+    "2022": 537.658,
+    "2023": 537.021,
+    "2024": 536.078
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 19.98,
+   "prev_fy_op_margin_note": "FY24 operating profit €8,688M / sales €43,487M",
+   "prev_fy_rec_margin": 15.61,
+   "prev_fy_sales_growth": 5.6,
+   "prev_fy_op_growth": 6.7,
+   "prev_fy_eps_growth": 4.8,
+   "tax_rate": 0.234,
+   "tax_note": "FY24 income tax €2,075M / pre-tax profit €8,871M, both before non-recurrent items",
+   "fcf_label": "FY24",
+   "cf_b": 8.5126,
+   "fcf_b": 6.8709,
+   "net_debt_b": 4.443,
+   "groups": [
+    [
+     "Professional Products",
+     4.8862,
+     5.3
+    ],
+    [
+     "Consumer Products",
+     15.9824,
+     5.4
+    ],
+    [
+     "L'Oréal Luxe",
+     15.5911,
+     2.7
+    ],
+    [
+     "Dermatological Beauty",
+     7.0271,
+     9.8
+    ]
+   ],
+   "groups_basis": "FY24 sales by division, growth at comparable structure and exchange rates",
+   "dividend_annual": 7.0,
+   "dividend_note": "the dividend for 2024",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'prouve sa robustesse et sa capacité à s’adapter et à prospérer malgré les turbulences géopolitiques et économiques' (translation: proves its robustness and its capacity to adapt and prosper despite geopolitical and economic turbulence; document d'enregistrement universel 2024)",
+   "pe_window_start": "2015-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
+  },
+  {
+   "published": "2026-03-19",
+   "sources": [
+    "OR165",
+    "OR164"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY25",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2016": 6.41,
+    "2017": 6.65,
+    "2018": 7.08,
+    "2019": 7.74,
+    "2020": 7.3,
+    "2021": 8.82,
+    "2022": 11.26,
+    "2023": 12.08,
+    "2024": 12.66,
+    "2025": 12.71
+   },
+   "eps_reported": {
+    "2016": 5.5,
+    "2017": 6.36,
+    "2018": 6.92,
+    "2019": 6.66,
+    "2020": 6.34,
+    "2021": 8.21,
+    "2022": 10.61,
+    "2023": 11.52,
+    "2024": 11.95,
+    "2025": 11.44
+   },
+   "revenue_eur_b": {
+    "2016": 24.9163,
+    "2017": 26.0237,
+    "2018": 26.9374,
+    "2019": 29.8736,
+    "2020": 27.9921,
+    "2021": 32.2876,
+    "2022": 38.2606,
+    "2023": 41.1825,
+    "2024": 43.4868,
+    "2025": 44.052
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2016": 564.509,
+    "2017": 563.529,
+    "2018": 563.099,
+    "2019": 562.813,
+    "2020": 561.636,
+    "2021": 559.792,
+    "2022": 537.658,
+    "2023": 537.021,
+    "2024": 536.078,
+    "2025": 535.367
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 20.19,
+   "prev_fy_op_margin_note": "FY25 operating profit €8,892M / sales €44,052M",
+   "prev_fy_rec_margin": 15.45,
+   "prev_fy_sales_growth": 1.3,
+   "prev_fy_op_growth": 2.4,
+   "prev_fy_eps_growth": 0.4,
+   "tax_rate": 0.2428,
+   "tax_note": "FY25 income tax €2,187M / pre-tax profit €9,008M, both before non-recurrent items",
+   "fcf_label": "FY25",
+   "cf_b": 8.3295,
+   "fcf_b": 6.8342,
+   "net_debt_b": 2.051,
+   "groups": [
+    [
+     "Professional Products",
+     5.163,
+     7.5
+    ],
+    [
+     "Consumer Products",
+     16.0897,
+     3.5
+    ],
+    [
+     "L'Oréal Luxe",
+     15.5951,
+     2.8
+    ],
+    [
+     "Dermatological Beauty",
+     7.2041,
+     5.5
+    ]
+   ],
+   "groups_basis": "FY25 sales by division, growth at comparable structure and exchange rates",
+   "dividend_annual": 7.2,
+   "dividend_note": "the dividend for 2025",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'prouve sa robustesse et sa capacité à s'adapter et à prospérer malgré les turbulences géopolitiques et économiques' (translation: proves its robustness and its capacity to adapt and prosper despite geopolitical and economic turbulence; document d'enregistrement universel 2025)",
+   "pe_window_start": "2016-01-01",
    "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); from 2015 also without The Body Shop (sold to Natura in September 2017)"
   }
  ],
@@ -7146,6 +7976,1201 @@
    "shares_m": 561.833554,
    "next_print": "Q4 2021 print (annual sales and results, February)",
    "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-09",
+   "source": "OR137",
+   "release": "Feb 9, annual sales and results",
+   "release_time": "released 2022-02-09 18:30 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9094.4,
+    "rev_prior_m": 7878.8,
+    "results": {
+     "sales": [
+      32287.6,
+      27992.1
+     ],
+     "gm": [
+      23854.3,
+      20459.8
+     ],
+     "op": [
+      6160.3,
+      5209.0
+     ],
+     "eps": [
+      8.82,
+      7.3
+     ]
+    }
+   },
+   "sales_b": 9.0944,
+   "sales_pct": 15.4,
+   "lfl_pct": 11.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 9.5,
+   "fwd_note": "like-for-like sales +11.2% in the quarter as stated (comparable structure and exchange rates); +15.4% as reported in the quarter",
+   "period": "FY 2021",
+   "results_new": true,
+   "gross_margin": 73.88,
+   "gross_margin_bp": 78.9,
+   "op_margin": 19.08,
+   "op_margin_bp": 47.1,
+   "eps": 8.82,
+   "eps_prior": 7.3,
+   "eps_pct": 20.9,
+   "shares_m": 559.791545,
+   "next_print": "Q1 2022 print (first-quarter sales, spring)",
+   "weu_name": "Europe (new zone)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 8.82,
+    "revenue_eur_b": 32.2876,
+    "shares_m": 559.792,
+    "prev_fy_op_margin": 19.08,
+    "prev_fy_op_margin_note": "FY21 operating profit €6,160M / sales €32,288M",
+    "prev_fy_rec_margin": 15.3,
+    "prev_fy_sales_growth": 15.3,
+    "prev_fy_op_growth": 18.3,
+    "prev_fy_eps_growth": 20.8,
+    "tax_rate": 0.237,
+    "tax_note": "FY21 income tax €1,536M / pre-tax profit €6,479M, both before non-recurrent items",
+    "fcf_label": "FY21",
+    "cf_b": 6.6404,
+    "fcf_b": 5.5652,
+    "net_debt_b": 3.586,
+    "groups": [
+     [
+      "Professional Products",
+      3.7839,
+      24.8
+     ],
+     [
+      "Consumer Products",
+      12.2335,
+      5.6
+     ],
+     [
+      "L'Oréal Luxe",
+      12.3462,
+      20.9
+     ],
+     [
+      "Active Cosmetics",
+      3.924,
+      31.8
+     ]
+    ],
+    "groups_basis": "FY21 sales by division, growth at comparable structure and exchange rates",
+    "normalization_note": "FY21 from the annual results release (€8.82 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-19",
+   "source": "OR139",
+   "release": "Apr 19, first-quarter sales",
+   "release_time": "released 2022-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9060.5,
+    "rev_prior_m": 7614.5,
+    "results": {
+     "sales": [
+      32287.6,
+      27992.1
+     ],
+     "gm": [
+      23854.3,
+      20459.8
+     ],
+     "op": [
+      6160.3,
+      5209.0
+     ],
+     "eps": [
+      8.82,
+      7.3
+     ]
+    }
+   },
+   "sales_b": 9.0605,
+   "sales_pct": 19.0,
+   "lfl_pct": 13.5,
+   "lfl_basis": "quarter",
+   "weu_pct": 16.4,
+   "fwd_note": "like-for-like sales +13.5% in the quarter as stated (comparable structure and exchange rates); +19.0% as reported in the quarter",
+   "period": "FY 2021",
+   "results_new": false,
+   "gross_margin": 73.88,
+   "gross_margin_bp": 78.9,
+   "op_margin": 19.08,
+   "op_margin_bp": 47.1,
+   "eps": 8.82,
+   "eps_prior": 7.3,
+   "eps_pct": 20.9,
+   "shares_m": 559.791545,
+   "next_print": "Q2 2022 print (first-half sales and results, July)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-28",
+   "source": "OR140",
+   "release": "Jul 28, first-half sales and results",
+   "release_time": "released 2022-07-28 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9305.8,
+    "rev_prior_m": 7582.1,
+    "results": {
+     "sales": [
+      18366.3,
+      15196.6
+     ],
+     "gm": [
+      13430.6,
+      11327.1
+     ],
+     "op": [
+      3745.5,
+      2988.1
+     ],
+     "eps": [
+      6.05,
+      4.63
+     ]
+    }
+   },
+   "sales_b": 9.3058,
+   "sales_pct": 22.7,
+   "lfl_pct": 13.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 12.0,
+   "fwd_note": "like-for-like sales +13.4% in the quarter as stated (comparable structure and exchange rates); +22.7% as reported in the quarter",
+   "period": "H1 2022",
+   "results_new": true,
+   "gross_margin": 73.13,
+   "gross_margin_bp": -141.1,
+   "op_margin": 20.39,
+   "op_margin_bp": 73.0,
+   "eps": 6.05,
+   "eps_prior": 4.63,
+   "eps_pct": 30.8,
+   "shares_m": 537.541538,
+   "next_print": "Q3 2022 print (nine-month sales, autumn)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-20",
+   "source": "OR142",
+   "release": "Oct 20, nine-month sales",
+   "release_time": "released 2022-10-20 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9575.2,
+    "rev_prior_m": 7996.6,
+    "results": {
+     "sales": [
+      18366.3,
+      15196.6
+     ],
+     "gm": [
+      13430.6,
+      11327.1
+     ],
+     "op": [
+      3745.5,
+      2988.1
+     ],
+     "eps": [
+      6.05,
+      4.63
+     ]
+    }
+   },
+   "sales_b": 9.5752,
+   "sales_pct": 19.7,
+   "lfl_pct": 9.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 10.5,
+   "fwd_note": "like-for-like sales +9.1% in the quarter as stated (comparable structure and exchange rates); +19.7% as reported in the quarter",
+   "period": "H1 2022",
+   "results_new": false,
+   "gross_margin": 73.13,
+   "gross_margin_bp": -141.1,
+   "op_margin": 20.39,
+   "op_margin_bp": 73.0,
+   "eps": 6.05,
+   "eps_prior": 4.63,
+   "eps_pct": 30.8,
+   "shares_m": 537.541538,
+   "next_print": "Q4 2022 print (annual sales and results, February)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-09",
+   "source": "OR143",
+   "release": "Feb 9, annual sales and results",
+   "release_time": "released 2023-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10319.1,
+    "rev_prior_m": 9094.4,
+    "results": {
+     "sales": [
+      38260.6,
+      32287.6
+     ],
+     "gm": [
+      27683.3,
+      23854.3
+     ],
+     "op": [
+      7456.9,
+      6160.3
+     ],
+     "eps": [
+      11.26,
+      8.82
+     ]
+    }
+   },
+   "sales_b": 10.3191,
+   "sales_pct": 13.5,
+   "lfl_pct": 8.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 8.1,
+   "fwd_note": "like-for-like sales +8.1% in the quarter as stated (comparable structure and exchange rates); +13.5% as reported in the quarter",
+   "period": "FY 2022",
+   "results_new": true,
+   "gross_margin": 72.35,
+   "gross_margin_bp": -152.6,
+   "op_margin": 19.49,
+   "op_margin_bp": 41.0,
+   "eps": 11.26,
+   "eps_prior": 8.82,
+   "eps_pct": 27.6,
+   "shares_m": 537.657548,
+   "next_print": "Q1 2023 print (first-quarter sales, spring)",
+   "weu_name": "Europe (new zone)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 11.26,
+    "revenue_eur_b": 38.2606,
+    "shares_m": 537.658,
+    "prev_fy_op_margin": 19.49,
+    "prev_fy_op_margin_note": "FY22 operating profit €7,457M / sales €38,261M",
+    "prev_fy_rec_margin": 15.82,
+    "prev_fy_sales_growth": 18.5,
+    "prev_fy_op_growth": 21.0,
+    "prev_fy_eps_growth": 27.7,
+    "tax_rate": 0.2284,
+    "tax_note": "FY22 income tax €1,793M / pre-tax profit €7,852M, both before non-recurrent items",
+    "fcf_label": "FY22",
+    "cf_b": 7.2896,
+    "fcf_b": 5.9464,
+    "net_debt_b": 3.033,
+    "groups": [
+     [
+      "Professional Products",
+      4.4768,
+      10.1
+     ],
+     [
+      "Consumer Products",
+      14.0213,
+      8.3
+     ],
+     [
+      "L'Oréal Luxe",
+      14.6381,
+      10.2
+     ],
+     [
+      "Active Cosmetics",
+      5.1245,
+      21.9
+     ]
+    ],
+    "groups_basis": "FY22 sales by division, growth at comparable structure and exchange rates",
+    "normalization_note": "FY22 from the annual results release (€11.26 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-19",
+   "source": "OR146",
+   "release": "Apr 19, first-quarter sales",
+   "release_time": "released 2023-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10380.4,
+    "rev_prior_m": 9060.5,
+    "results": {
+     "sales": [
+      38260.6,
+      32287.6
+     ],
+     "gm": [
+      27683.3,
+      23854.3
+     ],
+     "op": [
+      7456.9,
+      6160.3
+     ],
+     "eps": [
+      11.26,
+      8.82
+     ]
+    }
+   },
+   "sales_b": 10.3804,
+   "sales_pct": 14.6,
+   "lfl_pct": 13.0,
+   "lfl_basis": "quarter",
+   "weu_pct": 16.0,
+   "fwd_note": "like-for-like sales +13.0% in the quarter as stated (comparable structure and exchange rates); +14.6% as reported in the quarter",
+   "period": "FY 2022",
+   "results_new": false,
+   "gross_margin": 72.35,
+   "gross_margin_bp": -152.6,
+   "op_margin": 19.49,
+   "op_margin_bp": 41.0,
+   "eps": 11.26,
+   "eps_prior": 8.82,
+   "eps_pct": 27.6,
+   "shares_m": 537.657548,
+   "next_print": "Q2 2023 print (first-half sales and results, July)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-27",
+   "source": "OR147",
+   "release": "Jul 27, first-half sales and results",
+   "release_time": "released 2023-07-27 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10193.7,
+    "rev_prior_m": 9305.8,
+    "results": {
+     "sales": [
+      20574.1,
+      18366.3
+     ],
+     "gm": [
+      15282.6,
+      13430.6
+     ],
+     "op": [
+      4258.8,
+      3745.5
+     ],
+     "eps": [
+      6.73,
+      6.05
+     ]
+    }
+   },
+   "sales_b": 10.1937,
+   "sales_pct": 9.5,
+   "lfl_pct": 13.7,
+   "lfl_basis": "quarter",
+   "weu_pct": 20.8,
+   "fwd_note": "like-for-like sales +13.7% in the quarter as stated (comparable structure and exchange rates); +9.5% as reported in the quarter",
+   "period": "H1 2023",
+   "results_new": true,
+   "gross_margin": 74.28,
+   "gross_margin_bp": 115.4,
+   "op_margin": 20.7,
+   "op_margin_bp": 30.6,
+   "eps": 6.73,
+   "eps_prior": 6.05,
+   "eps_pct": 11.2,
+   "shares_m": 537.136456,
+   "next_print": "Q3 2023 print (nine-month sales, autumn)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-19",
+   "source": "OR149",
+   "release": "Oct 19, nine-month sales",
+   "release_time": "released 2023-10-19 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10003.1,
+    "rev_prior_m": 9575.2,
+    "results": {
+     "sales": [
+      20574.1,
+      18366.3
+     ],
+     "gm": [
+      15282.6,
+      13430.6
+     ],
+     "op": [
+      4258.8,
+      3745.5
+     ],
+     "eps": [
+      6.73,
+      6.05
+     ]
+    }
+   },
+   "sales_b": 10.0031,
+   "sales_pct": 4.5,
+   "lfl_pct": 11.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 16.2,
+   "fwd_note": "like-for-like sales +11.1% in the quarter as stated (comparable structure and exchange rates); +4.5% as reported in the quarter",
+   "period": "H1 2023",
+   "results_new": false,
+   "gross_margin": 74.28,
+   "gross_margin_bp": 115.4,
+   "op_margin": 20.7,
+   "op_margin_bp": 30.6,
+   "eps": 6.73,
+   "eps_prior": 6.05,
+   "eps_pct": 11.2,
+   "shares_m": 537.136456,
+   "next_print": "Q4 2023 print (annual sales and results, February)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-08",
+   "source": "OR150",
+   "release": "Feb 8, annual sales and results",
+   "release_time": "released 2024-02-08 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10605.3,
+    "rev_prior_m": 10319.1,
+    "results": {
+     "sales": [
+      41182.5,
+      38260.6
+     ],
+     "gm": [
+      30415.5,
+      27683.3
+     ],
+     "op": [
+      8143.3,
+      7456.9
+     ],
+     "eps": [
+      12.08,
+      11.26
+     ]
+    }
+   },
+   "sales_b": 10.6053,
+   "sales_pct": 2.8,
+   "lfl_pct": 6.9,
+   "lfl_basis": "quarter",
+   "weu_pct": 11.6,
+   "fwd_note": "like-for-like sales +6.9% in the quarter as stated (comparable structure and exchange rates); +2.8% as reported in the quarter",
+   "period": "FY 2023",
+   "results_new": true,
+   "gross_margin": 73.86,
+   "gross_margin_bp": 150.1,
+   "op_margin": 19.77,
+   "op_margin_bp": 28.4,
+   "eps": 12.08,
+   "eps_prior": 11.26,
+   "eps_pct": 7.3,
+   "shares_m": 537.021039,
+   "next_print": "Q1 2024 print (first-quarter sales, spring)",
+   "weu_name": "Europe (new zone)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 12.08,
+    "revenue_eur_b": 41.1825,
+    "shares_m": 537.021,
+    "prev_fy_op_margin": 19.77,
+    "prev_fy_op_margin_note": "FY23 operating profit €8,143M / sales €41,182M",
+    "prev_fy_rec_margin": 15.75,
+    "prev_fy_sales_growth": 7.6,
+    "prev_fy_op_growth": 9.2,
+    "prev_fy_eps_growth": 7.3,
+    "tax_rate": 0.2317,
+    "tax_note": "FY23 income tax €1,958M / pre-tax profit €8,451M, both before non-recurrent items",
+    "fcf_label": "FY23",
+    "cf_b": 7.9995,
+    "fcf_b": 6.5108,
+    "net_debt_b": 4.404,
+    "groups": [
+     [
+      "Professional Products",
+      4.6539,
+      7.6
+     ],
+     [
+      "Consumer Products",
+      15.1727,
+      12.6
+     ],
+     [
+      "L'Oréal Luxe",
+      14.924,
+      4.5
+     ],
+     [
+      "Dermatological Beauty",
+      6.432,
+      28.4
+     ]
+    ],
+    "groups_basis": "FY23 sales by division, growth at comparable structure and exchange rates",
+    "normalization_note": "FY23 from the annual results release (€12.08 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-18",
+   "source": "OR152",
+   "release": "Apr 18, first-quarter sales",
+   "release_time": "released 2024-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11245.0,
+    "rev_prior_m": 10380.4,
+    "results": {
+     "sales": [
+      41182.5,
+      38260.6
+     ],
+     "gm": [
+      30415.5,
+      27683.3
+     ],
+     "op": [
+      8143.3,
+      7456.9
+     ],
+     "eps": [
+      12.08,
+      11.26
+     ]
+    }
+   },
+   "sales_b": 11.245,
+   "sales_pct": 8.3,
+   "lfl_pct": 9.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 12.6,
+   "fwd_note": "like-for-like sales +9.4% in the quarter as stated (comparable structure and exchange rates); +8.3% as reported in the quarter; +8.1% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "FY 2023",
+   "results_new": false,
+   "gross_margin": 73.86,
+   "gross_margin_bp": 150.1,
+   "op_margin": 19.77,
+   "op_margin_bp": 28.4,
+   "eps": 12.08,
+   "eps_prior": 11.26,
+   "eps_pct": 7.3,
+   "shares_m": 537.021039,
+   "next_print": "Q2 2024 print (first-half sales and results, July)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-30",
+   "source": "OR153",
+   "release": "Jul 30, first-half sales and results",
+   "release_time": "released 2024-07-30 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10875.8,
+    "rev_prior_m": 10193.7,
+    "results": {
+     "sales": [
+      22120.8,
+      20574.1
+     ],
+     "gm": [
+      16552.1,
+      15282.6
+     ],
+     "op": [
+      4599.1,
+      4258.8
+     ],
+     "eps": [
+      6.98,
+      6.73
+     ]
+    }
+   },
+   "sales_b": 10.8758,
+   "sales_pct": 6.7,
+   "lfl_pct": 5.3,
+   "lfl_basis": "quarter",
+   "weu_pct": 9.7,
+   "fwd_note": "like-for-like sales +5.3% in the quarter as stated (comparable structure and exchange rates); +6.7% as reported in the quarter",
+   "period": "H1 2024",
+   "results_new": true,
+   "gross_margin": 74.83,
+   "gross_margin_bp": 54.5,
+   "op_margin": 20.79,
+   "op_margin_bp": 9.1,
+   "eps": 6.98,
+   "eps_prior": 6.73,
+   "eps_pct": 3.7,
+   "shares_m": 536.38797,
+   "next_print": "Q3 2024 print (nine-month sales, autumn)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-22",
+   "source": "OR155",
+   "release": "Oct 22, nine-month sales",
+   "release_time": "released 2024-10-22 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10284.9,
+    "rev_prior_m": 10003.1,
+    "results": {
+     "sales": [
+      22120.8,
+      20574.1
+     ],
+     "gm": [
+      16552.1,
+      15282.6
+     ],
+     "op": [
+      4599.1,
+      4258.8
+     ],
+     "eps": [
+      6.98,
+      6.73
+     ]
+    }
+   },
+   "sales_b": 10.2849,
+   "sales_pct": 2.8,
+   "lfl_pct": 3.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 5.6,
+   "fwd_note": "like-for-like sales +3.4% in the quarter as stated (comparable structure and exchange rates); +2.8% as reported in the quarter",
+   "period": "H1 2024",
+   "results_new": false,
+   "gross_margin": 74.83,
+   "gross_margin_bp": 54.5,
+   "op_margin": 20.79,
+   "op_margin_bp": 9.1,
+   "eps": 6.98,
+   "eps_prior": 6.73,
+   "eps_pct": 3.7,
+   "shares_m": 536.38797,
+   "next_print": "Q4 2024 print (annual sales and results, February)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-06",
+   "source": "OR157",
+   "release": "Feb 6, annual sales and results",
+   "release_time": "released 2025-02-06 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11081.1,
+    "rev_prior_m": 10605.3,
+    "results": {
+     "sales": [
+      43486.8,
+      41182.5
+     ],
+     "gm": [
+      32259.8,
+      30415.5
+     ],
+     "op": [
+      8687.5,
+      8143.3
+     ],
+     "eps": [
+      12.66,
+      12.08
+     ]
+    }
+   },
+   "sales_b": 11.0811,
+   "sales_pct": 4.5,
+   "lfl_pct": 2.5,
+   "lfl_basis": "quarter",
+   "weu_pct": 5.2,
+   "fwd_note": "like-for-like sales +2.5% in the quarter as stated (comparable structure and exchange rates); +4.5% as reported in the quarter",
+   "period": "FY 2024",
+   "results_new": true,
+   "gross_margin": 74.18,
+   "gross_margin_bp": 32.8,
+   "op_margin": 19.98,
+   "op_margin_bp": 20.4,
+   "eps": 12.66,
+   "eps_prior": 12.08,
+   "eps_pct": 4.8,
+   "shares_m": 536.078431,
+   "next_print": "Q1 2025 print (first-quarter sales, spring)",
+   "weu_name": "Europe (new zone)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 12.66,
+    "revenue_eur_b": 43.4868,
+    "shares_m": 536.078,
+    "prev_fy_op_margin": 19.98,
+    "prev_fy_op_margin_note": "FY24 operating profit €8,688M / sales €43,487M",
+    "prev_fy_rec_margin": 15.61,
+    "prev_fy_sales_growth": 5.6,
+    "prev_fy_op_growth": 6.7,
+    "prev_fy_eps_growth": 4.8,
+    "tax_rate": 0.234,
+    "tax_note": "FY24 income tax €2,075M / pre-tax profit €8,871M, both before non-recurrent items",
+    "fcf_label": "FY24",
+    "cf_b": 8.5126,
+    "fcf_b": 6.8709,
+    "net_debt_b": 4.443,
+    "groups": [
+     [
+      "Professional Products",
+      4.8862,
+      5.3
+     ],
+     [
+      "Consumer Products",
+      15.9824,
+      5.4
+     ],
+     [
+      "L'Oréal Luxe",
+      15.5911,
+      2.7
+     ],
+     [
+      "Dermatological Beauty",
+      7.0271,
+      9.8
+     ]
+    ],
+    "groups_basis": "FY24 sales by division, growth at comparable structure and exchange rates",
+    "normalization_note": "FY24 from the annual results release (€12.66 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-22",
+   "source": "OR159",
+   "release": "Apr 17, first-quarter sales",
+   "release_time": "released 2025-04-17 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11734.7,
+    "rev_prior_m": 11245.0,
+    "results": {
+     "sales": [
+      43486.8,
+      41182.5
+     ],
+     "gm": [
+      32259.8,
+      30415.5
+     ],
+     "op": [
+      8687.5,
+      8143.3
+     ],
+     "eps": [
+      12.66,
+      12.08
+     ]
+    }
+   },
+   "sales_b": 11.7347,
+   "sales_pct": 4.4,
+   "lfl_pct": 3.5,
+   "lfl_basis": "quarter",
+   "weu_pct": 4.3,
+   "fwd_note": "like-for-like sales +3.5% in the quarter as stated (comparable structure and exchange rates); +4.4% as reported in the quarter",
+   "period": "FY 2024",
+   "results_new": false,
+   "gross_margin": 74.18,
+   "gross_margin_bp": 32.8,
+   "op_margin": 19.98,
+   "op_margin_bp": 20.4,
+   "eps": 12.66,
+   "eps_prior": 12.08,
+   "eps_pct": 4.8,
+   "shares_m": 536.078431,
+   "next_print": "Q2 2025 print (first-half sales and results, July)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-29",
+   "source": "OR160",
+   "release": "Jul 29, first-half sales and results",
+   "release_time": "released 2025-07-29 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10738.6,
+    "rev_prior_m": 10875.8,
+    "results": {
+     "sales": [
+      22473.3,
+      22120.8
+     ],
+     "gm": [
+      16780.7,
+      16552.1
+     ],
+     "op": [
+      4740.1,
+      4599.1
+     ],
+     "eps": [
+      7.07,
+      6.98
+     ]
+    }
+   },
+   "sales_b": 10.7386,
+   "sales_pct": -1.3,
+   "lfl_pct": 2.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.4,
+   "fwd_note": "like-for-like sales +2.4% in the quarter as stated (comparable structure and exchange rates); -1.3% as reported in the quarter; +3.7% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "H1 2025",
+   "results_new": true,
+   "gross_margin": 74.67,
+   "gross_margin_bp": -15.6,
+   "op_margin": 21.09,
+   "op_margin_bp": 30.1,
+   "eps": 7.07,
+   "eps_prior": 6.98,
+   "eps_pct": 1.2,
+   "shares_m": 535.438599,
+   "next_print": "Q3 2025 print (nine-month sales, autumn)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-21",
+   "source": "OR162",
+   "release": "Oct 21, nine-month sales",
+   "release_time": "released 2025-10-21 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10333.7,
+    "rev_prior_m": 10284.9,
+    "results": {
+     "sales": [
+      22473.3,
+      22120.8
+     ],
+     "gm": [
+      16780.7,
+      16552.1
+     ],
+     "op": [
+      4740.1,
+      4599.1
+     ],
+     "eps": [
+      7.07,
+      6.98
+     ]
+    }
+   },
+   "sales_b": 10.3337,
+   "sales_pct": 0.5,
+   "lfl_pct": 4.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 4.1,
+   "fwd_note": "like-for-like sales +4.2% in the quarter as stated (comparable structure and exchange rates); +0.5% as reported in the quarter; +4.9% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "H1 2025",
+   "results_new": false,
+   "gross_margin": 74.67,
+   "gross_margin_bp": -15.6,
+   "op_margin": 21.09,
+   "op_margin_bp": 30.1,
+   "eps": 7.07,
+   "eps_prior": 6.98,
+   "eps_pct": 1.2,
+   "shares_m": 535.438599,
+   "next_print": "Q4 2025 print (annual sales and results, February)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-12",
+   "source": "OR164",
+   "release": "Feb 12, annual sales and results",
+   "release_time": "released 2026-02-12 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11245.0,
+    "rev_prior_m": 11081.1,
+    "results": {
+     "sales": [
+      44052.0,
+      43486.8
+     ],
+     "gm": [
+      32738.6,
+      32259.8
+     ],
+     "op": [
+      8891.9,
+      8687.5
+     ],
+     "eps": [
+      12.71,
+      12.66
+     ]
+    }
+   },
+   "sales_b": 11.245,
+   "sales_pct": 1.5,
+   "lfl_pct": 6.0,
+   "lfl_basis": "quarter",
+   "weu_pct": 6.6,
+   "fwd_note": "like-for-like sales +6.0% in the quarter as stated (comparable structure and exchange rates); +1.5% as reported in the quarter",
+   "period": "FY 2025",
+   "results_new": true,
+   "gross_margin": 74.32,
+   "gross_margin_bp": 13.5,
+   "op_margin": 20.19,
+   "op_margin_bp": 20.8,
+   "eps": 12.71,
+   "eps_prior": 12.66,
+   "eps_pct": 0.4,
+   "shares_m": 535.366634,
+   "next_print": "Q1 2026 print (first-quarter sales, spring)",
+   "weu_name": "Europe (new zone)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 12.71,
+    "revenue_eur_b": 44.052,
+    "shares_m": 535.367,
+    "prev_fy_op_margin": 20.19,
+    "prev_fy_op_margin_note": "FY25 operating profit €8,892M / sales €44,052M",
+    "prev_fy_rec_margin": 15.45,
+    "prev_fy_sales_growth": 1.3,
+    "prev_fy_op_growth": 2.4,
+    "prev_fy_eps_growth": 0.4,
+    "tax_rate": 0.2428,
+    "tax_note": "FY25 income tax €2,187M / pre-tax profit €9,008M, both before non-recurrent items",
+    "fcf_label": "FY25",
+    "cf_b": 8.3295,
+    "fcf_b": 6.8342,
+    "net_debt_b": 2.051,
+    "groups": [
+     [
+      "Professional Products",
+      5.163,
+      7.5
+     ],
+     [
+      "Consumer Products",
+      16.0897,
+      3.5
+     ],
+     [
+      "L'Oréal Luxe",
+      15.5951,
+      2.8
+     ],
+     [
+      "Dermatological Beauty",
+      7.2041,
+      5.5
+     ]
+    ],
+    "groups_basis": "FY25 sales by division, growth at comparable structure and exchange rates",
+    "normalization_note": "FY25 from the annual results release (€12.71 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-22",
+   "source": "OR167",
+   "release": "Apr 22, first-quarter sales",
+   "release_time": "released 2026-04-22 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 12152.3,
+    "rev_prior_m": 11734.7,
+    "results": {
+     "sales": [
+      44052.0,
+      43486.8
+     ],
+     "gm": [
+      32738.6,
+      32259.8
+     ],
+     "op": [
+      8891.9,
+      8687.5
+     ],
+     "eps": [
+      12.71,
+      12.66
+     ]
+    }
+   },
+   "sales_b": 12.1523,
+   "sales_pct": 3.6,
+   "lfl_pct": 7.6,
+   "lfl_basis": "quarter",
+   "weu_pct": 10.3,
+   "fwd_note": "like-for-like sales +7.6% in the quarter as stated (comparable structure and exchange rates); +3.6% as reported in the quarter; +6.7% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "FY 2025",
+   "results_new": false,
+   "gross_margin": 74.32,
+   "gross_margin_bp": 13.5,
+   "op_margin": 20.19,
+   "op_margin_bp": 20.8,
+   "eps": 12.71,
+   "eps_prior": 12.66,
+   "eps_pct": 0.4,
+   "shares_m": 535.366634,
+   "next_print": "Q2 2026 print (first-half sales and results, July)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "OR170",
+   "release": "Jul 29, first-half sales and results",
+   "release_time": "released 2026-07-29 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11623.9,
+    "rev_prior_m": 10738.6,
+    "results": {
+     "sales": [
+      23776.1,
+      22473.3
+     ],
+     "gm": [
+      17777.4,
+      16780.7
+     ],
+     "op": [
+      5063.0,
+      4740.1
+     ],
+     "eps": [
+      7.4,
+      7.07
+     ]
+    }
+   },
+   "sales_b": 11.6239,
+   "sales_pct": 8.2,
+   "lfl_pct": 6.0,
+   "lfl_basis": "quarter",
+   "weu_pct": 0.8,
+   "fwd_note": "like-for-like sales +6.0% in the quarter as stated (comparable structure and exchange rates); +8.2% as reported in the quarter; +6.3% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "H1 2026",
+   "results_new": true,
+   "gross_margin": 74.77,
+   "gross_margin_bp": 10.1,
+   "op_margin": 21.29,
+   "op_margin_bp": 20.2,
+   "eps": 7.4,
+   "eps_prior": 7.07,
+   "eps_pct": 4.8,
+   "shares_m": 534.722682,
+   "next_print": "Q3 2026 print (nine-month sales, autumn)",
+   "weu_name": "Europe (new zone)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-22",
+   "source": "OR171",
+   "release": "Oct 22, nine-month sales",
+   "release_time": "released 2026-10-22 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11561.4,
+    "rev_prior_m": 10333.7,
+    "results": {
+     "sales": [
+      23776.1,
+      22473.3
+     ],
+     "gm": [
+      17777.4,
+      16780.7
+     ],
+     "op": [
+      5063.0,
+      4740.1
+     ],
+     "eps": [
+      7.4,
+      7.07
+     ]
+    }
+   },
+   "sales_b": 11.5614,
+   "sales_pct": 11.9,
+   "lfl_pct": 7.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 9.9,
+   "fwd_note": "like-for-like sales +7.2% in the quarter as stated (comparable structure and exchange rates); +11.9% as reported in the quarter; +7.7% like-for-like once adjusted for orders shifted by changes of IT systems",
+   "period": "H1 2026",
+   "results_new": false,
+   "gross_margin": 74.77,
+   "gross_margin_bp": 10.1,
+   "op_margin": 21.29,
+   "op_margin_bp": 20.2,
+   "eps": 7.4,
+   "eps_prior": 7.07,
+   "eps_pct": 4.8,
+   "shares_m": 534.722682,
+   "next_print": "Q4 2026 print (annual sales and results, February)",
+   "weu_name": "Europe (new zone)"
   }
  ],
  "guides": [
@@ -7678,6 +9703,166 @@
    "doc": "nine-month 2021 sales release",
    "words": "surperformer le marché et réaliser une année de croissance du chiffre d’affaires et des résultats",
    "translation": "outperform the market and achieve a year of growth in sales and profits"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-09",
+   "source": "OR137",
+   "doc": "annual results release 2021",
+   "words": "surperformer le marché en 2022 et à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-19",
+   "source": "OR139",
+   "doc": "first-quarter 2022 sales release",
+   "words": "surperformer le marché pour réaliser, en 2022, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-28",
+   "source": "OR140",
+   "doc": "first-half results release 2022",
+   "words": "surperformer le marché pour réaliser, en 2022, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-20",
+   "source": "OR142",
+   "doc": "nine-month 2022 sales release",
+   "words": "surperformer le marché pour réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats en 2022",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-09",
+   "source": "OR143",
+   "doc": "annual results release 2022",
+   "words": "surperformer à nouveau le marché et à réaliser, en 2023, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-19",
+   "source": "OR146",
+   "doc": "first-quarter 2023 sales release",
+   "words": "surperformer à nouveau le marché et à réaliser, en 2023, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "OR147",
+   "doc": "first-half results release 2023",
+   "words": "surperformer à nouveau le marché et à réaliser, en 2023, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-19",
+   "source": "OR149",
+   "doc": "nine-month 2023 sales release",
+   "words": "surperformer le marché et à réaliser en 2023 une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-08",
+   "source": "OR150",
+   "doc": "annual results release 2023",
+   "words": "le surperformer pour réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-18",
+   "source": "OR152",
+   "doc": "first-quarter 2024 sales release",
+   "words": "le surperformer à nouveau pour réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-30",
+   "source": "OR153",
+   "doc": "first-half results release 2024",
+   "words": "continuer à le surperformer pour réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-22",
+   "source": "OR155",
+   "doc": "nine-month 2024 sales release",
+   "words": "réaliser une nouvelle année de croissance du chiffre d’affaires et du résultat d’exploitation",
+   "translation": "achieve another year of growth in sales and operating profit"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-06",
+   "source": "OR157",
+   "doc": "annual results release 2024",
+   "words": "le surperformer à nouveau pour réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats. Nous prévoyons une accélération progressive de la croissance",
+   "translation": "outperform the market and achieve another year of growth in sales and profits; a gradual acceleration of growth is expected"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-22",
+   "source": "OR159",
+   "doc": "first-quarter 2025 sales release",
+   "words": "réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats. Nous prévoyons une accélération progressive de la croissance",
+   "translation": "achieve another year of growth in sales and profits; a gradual acceleration of growth is expected"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-29",
+   "source": "OR160",
+   "doc": "first-half results release 2025",
+   "words": "réaliser une nouvelle année de croissance de notre chiffre d’affaires ainsi qu’une progression de notre rentabilité",
+   "translation": "achieve another year of growth in sales and raise profitability"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-21",
+   "source": "OR162",
+   "doc": "nine-month 2025 sales release",
+   "words": "réaliser une nouvelle année de croissance du chiffre d'affaires et une progression de notre rentabilité",
+   "translation": "achieve another year of growth in sales and raise profitability"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-12",
+   "source": "OR164",
+   "doc": "annual results release 2025",
+   "words": "réaliser une nouvelle année de croissance du chiffre d'affaires et des résultats",
+   "translation": "achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-22",
+   "source": "OR167",
+   "doc": "first-quarter 2026 sales release",
+   "words": "continuer de surperformer et à réaliser une nouvelle année de croissance du chiffre d'affaires et des résultats",
+   "translation": "keep outperforming and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-29",
+   "source": "OR170",
+   "doc": "first-half results release 2026",
+   "words": "continuer à surperformer le marché et de réaliser malgré le contexte une nouvelle année de croissance de notre chiffre d’affaires ainsi qu’une progression de notre rentabilité",
+   "translation": "keep outperforming the market and achieve another year of growth in sales and raise profitability"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-22",
+   "source": "OR171",
+   "doc": "nine-month 2026 sales release",
+   "words": "réaliser une nouvelle année de croissance de notre chiffre d’affaires et de progression de notre rentabilité",
+   "translation": "achieve another year of growth in sales and raise profitability"
   }
  ],
  "dividends": [
@@ -7770,6 +9955,36 @@
    "source": "OR129",
    "annual": 4.0,
    "note": "the dividend for 2020 the board proposed"
+  },
+  {
+   "published": "2022-02-09",
+   "source": "OR137",
+   "annual": 4.8,
+   "note": "the dividend for 2021 the board proposed"
+  },
+  {
+   "published": "2023-02-09",
+   "source": "OR143",
+   "annual": 6.0,
+   "note": "the dividend for 2022 the board proposed"
+  },
+  {
+   "published": "2024-02-08",
+   "source": "OR150",
+   "annual": 6.6,
+   "note": "the dividend for 2023 the board proposed"
+  },
+  {
+   "published": "2025-02-06",
+   "source": "OR157",
+   "annual": 7.0,
+   "note": "the dividend for 2024 the board proposed"
+  },
+  {
+   "published": "2026-02-12",
+   "source": "OR164",
+   "annual": 7.2,
+   "note": "the dividend for 2025 the board proposed"
   }
  ],
  "notes": [
@@ -8594,6 +10809,324 @@
    "published": "2021-12-09",
    "source": "OR136",
    "text": "L'Oréal has agreed to acquire Youth to the People, a U.S. skin-care brand (over $50M of sales expected for 2021)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2022-02-09",
+   "source": "OR137",
+   "text": "Sanofi: its €378M dividend is 6% of FY21 pre-tax profit before non-recurrent items (€6,479M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2022-02-09",
+   "source": "OR137",
+   "text": "Changes in structure added 0.8% to 2021 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "nestle",
+   "published": "2022-02-09",
+   "source": "OR137",
+   "text": "The board cancelled the 22,260,000 shares bought back from Nestlé (4% of the capital) with effect from 10 February 2022: the average share count follows only as the reports show it"
+  },
+  {
+   "kind": "brand",
+   "published": "2022-02-09",
+   "source": "OR137",
+   "text": "L'Oréal has completed the acquisition of Youth to the People, a U.S. skin-care brand (29 December 2021)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2022-04-19",
+   "source": "OR139",
+   "text": "Changes in structure added 0.4% to first-quarter 2022 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2022-07-28",
+   "source": "OR140",
+   "text": "Sanofi: its €468M dividend, received in the first half, is 11% of H1 2022 pre-tax profit before non-recurrent items (€4,197M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2022-07-28",
+   "source": "OR140",
+   "text": "Changes in structure added 0.4% to first-half 2022 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2022-07-28",
+   "source": "OR140",
+   "text": "The board has decided to buy back up to €500M and 2 million shares in the second half of 2022, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "brand",
+   "published": "2022-09-23",
+   "source": "OR141",
+   "text": "L'Oréal has agreed to acquire Skinbetter Science, a U.S. skin-care brand sold by physicians (over $95M of sales in the twelve months to July 2022)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2022-10-20",
+   "source": "OR142",
+   "text": "Changes in structure added 0.4% to nine-month 2022 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2022-10-20",
+   "source": "OR142",
+   "text": "L'Oréal has completed the acquisition of Skinbetter Science, a U.S. skin-care brand sold by physicians (14 October 2022)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2023-02-09",
+   "source": "OR143",
+   "text": "Sanofi: its €468M dividend is 6% of FY22 pre-tax profit before non-recurrent items (€7,852M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2023-02-09",
+   "source": "OR143",
+   "text": "Changes in structure added 0.4% to 2022 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2023-04-04",
+   "source": "OR145",
+   "text": "L'Oréal has agreed to acquire the Australian luxury cosmetics brand Aesop from Natura (enterprise value $2.525B, $537M of 2022 sales)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2023-04-19",
+   "source": "OR146",
+   "text": "Changes in structure added 1.0% to first-quarter 2023 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2023-07-27",
+   "source": "OR147",
+   "text": "Sanofi: its €421M dividend, received in the first half, is 9% of H1 2023 pre-tax profit before non-recurrent items (€4,634M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2023-07-27",
+   "source": "OR147",
+   "text": "Changes in structure added 1.1% to first-half 2023 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2023-07-27",
+   "source": "OR147",
+   "text": "The board has decided to buy back up to €500M and 2 million shares in the second half of 2023, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "brand",
+   "published": "2023-08-31",
+   "source": "OR148",
+   "text": "L'Oréal has completed the acquisition of the luxury cosmetics brand Aesop (30 August 2023)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2023-10-19",
+   "source": "OR149",
+   "text": "Changes in structure added 1.4% to nine-month 2023 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2024-02-08",
+   "source": "OR150",
+   "text": "Sanofi: its €421M dividend is 5% of FY23 pre-tax profit before non-recurrent items (€8,451M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2024-02-08",
+   "source": "OR150",
+   "text": "Changes in structure added 1.6% to 2023 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "ysl",
+   "published": "2024-04-18",
+   "source": "OR152",
+   "text": "Changes in structure added 2.4% to first-quarter 2024 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2024-07-30",
+   "source": "OR153",
+   "text": "Sanofi: its €444M dividend, received in the first half, is 9% of H1 2024 pre-tax profit before non-recurrent items (€4,913M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2024-07-30",
+   "source": "OR153",
+   "text": "Changes in structure added 2.5% to first-half 2024 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2024-07-30",
+   "source": "OR153",
+   "text": "The board has decided to buy back up to €500M and 2 million shares in the second half of 2024, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "qmed",
+   "published": "2024-08-05",
+   "source": "OR154",
+   "text": "L'Oréal has bought 10% of Galderma, the dermatology company it half owned until 2014 (amount not disclosed)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2024-10-22",
+   "source": "OR155",
+   "text": "Changes in structure added 2.1% to nine-month 2024 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "sold",
+   "published": "2025-02-03",
+   "source": "OR156",
+   "text": "L'Oréal is to sell about 29.6M Sanofi shares back to Sanofi at €101.50 each (€3B) and will keep 7.2% of its capital: less Sanofi dividend in later EPS, for which no figure is changed"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2025-02-06",
+   "source": "OR157",
+   "text": "Sanofi: its €444M dividend is 5% of FY24 pre-tax profit before non-recurrent items (€8,871M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2025-02-06",
+   "source": "OR157",
+   "text": "Changes in structure added 1.7% to 2024 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2025-02-06",
+   "source": "OR157",
+   "text": "L'Oréal has agreed to acquire Gowoonsesang Cosmetics, owner of the Korean skin-care brand Dr.G, from Migros (December 2024; no price or sales given)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2025-04-22",
+   "source": "OR159",
+   "text": "Changes in structure added 0.5% to first-quarter 2025 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2025-04-22",
+   "source": "OR159",
+   "text": "L'Oréal is buying back up to €500M and 2 million shares by 30 June 2025, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2025-07-29",
+   "source": "OR160",
+   "text": "Sanofi: its €348M dividend, received in the first half, is 7% of H1 2025 pre-tax profit before non-recurrent items (€4,986M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2025-07-29",
+   "source": "OR160",
+   "text": "Changes in structure added 0.5% to first-half 2025 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2025-07-29",
+   "source": "OR160",
+   "text": "L'Oréal has agreed to acquire a majority of Medik8, a British skin-care brand, and Color Wow, a U.S. hair-care brand (June 2025; no price or sales given)"
+  },
+  {
+   "kind": "brand",
+   "published": "2025-10-20",
+   "source": "OR161",
+   "text": "L'Oréal and Kering have agreed that L'Oréal acquires the perfume house Creed and 50-year beauty licences of Kering's brands for €4B in cash, to be completed in the first half of 2026"
+  },
+  {
+   "kind": "ysl",
+   "published": "2025-10-21",
+   "source": "OR162",
+   "text": "Changes in structure added 0.6% to nine-month 2025 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "qmed",
+   "published": "2025-12-08",
+   "source": "OR163",
+   "text": "L'Oréal is to buy another 10% of Galderma, to hold 20% (amount not disclosed; to be completed in the first quarter of 2026, then accounted for at equity)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2026-02-12",
+   "source": "OR164",
+   "text": "Sanofi: its dividend, printed with all dividends received (€352M, 4% of FY25 pre-tax profit before non-recurrent items of €9,008M), is part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2026-02-12",
+   "source": "OR164",
+   "text": "Changes in structure added 0.9% to 2025 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "qmed",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "text": "L'Oréal completed the purchase of another 10% of Galderma on 10 February 2026 (€4.2B): it holds 20%, accounted for at equity from that day"
+  },
+  {
+   "kind": "tax",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "text": "The exceptional French tax contribution cost L'Oréal €253M in 2025, booked among the non-recurrent items and so outside the EPS used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2026-04-01",
+   "source": "OR166",
+   "text": "L'Oréal has completed the acquisition of Kering Beauté, with the perfume house Creed and 50-year licences for Bottega Veneta and Balenciaga (31 March 2026)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2026-04-22",
+   "source": "OR167",
+   "text": "Changes in structure added 1.5% to first-quarter 2026 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2026-04-22",
+   "source": "OR167",
+   "text": "L'Oréal is buying back up to €500M or 2 million shares by 30 June 2026, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "brand",
+   "published": "2026-06-18",
+   "source": "OR168",
+   "text": "L'Oréal has agreed to acquire a majority of Innovist, an Indian group of beauty brands sold online (no price or sales given)"
+  },
+  {
+   "kind": "brand",
+   "published": "2026-07-08",
+   "source": "OR169",
+   "text": "L'Oréal and Kering have signed the 50-year licence for Gucci beauty, in force from 1 July 2027"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2026-07-29",
+   "source": "OR170",
+   "text": "Sanofi: its dividend, printed with all dividends received in the first half (€366M, 7% of H1 2026 pre-tax profit before non-recurrent items of €5,242M), is part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2026-07-29",
+   "source": "OR170",
+   "text": "Changes in structure added 1.8% to first-half 2026 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "ysl",
+   "published": "2026-10-22",
+   "source": "OR171",
+   "text": "Changes in structure added 2.0% to nine-month 2026 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2026-10-22",
+   "source": "OR171",
+   "text": "L'Oréal has completed the acquisition of a majority of Innovist, an Indian group of beauty brands sold online"
   }
  ],
  "events": [],
@@ -9376,6 +11909,326 @@
    "applies": false,
    "text": "the document d'enregistrement universel 2020 nowhere names cryptocurrencies",
    "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 names cloud services only as tools the company itself uses",
+   "searched": "cloud, informatique en nuage, infonuagique: every passage read"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 names the energy transition and the Paris agreement only for its own commitments and costs",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 names electric vehicles only for its own deliveries",
+   "searched": "véhicule électrique, voiture électrique, électromobilité"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 nowhere names cryptocurrencies",
+   "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 nowhere names generative AI",
+   "searched": "GenAI, IA générative, intelligence artificielle générative, ChatGPT; every passage on intelligence artificielle that names a risk"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2022-03-18",
+   "source": "OR138",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 nowhere names weight-loss drugs",
+   "searched": "GLP-1, sémaglutide, amaigrissant, perte de poids; obésité only in a list of staff health campaigns"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 names cloud services only as tools the company itself uses",
+   "searched": "cloud, informatique en nuage, infonuagique: every passage read"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 names the energy transition and the Paris agreement only for its own commitments and costs",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "EV",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 names electric vehicles only for its own deliveries",
+   "searched": "véhicule électrique, voiture électrique, électromobilité"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 nowhere names cryptocurrencies",
+   "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 nowhere names generative AI",
+   "searched": "GenAI, IA générative, intelligence artificielle générative, ChatGPT; every passage on intelligence artificielle that names a risk"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2023-03-17",
+   "source": "OR144",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 nowhere names weight-loss drugs",
+   "searched": "GLP-1, sémaglutide, amaigrissant, perte de poids; obésité only in a list of staff health campaigns"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names cloud services only as tools the company itself uses",
+   "searched": "cloud, informatique en nuage, infonuagique: every passage read"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names the energy transition and the Paris agreement only for its own commitments and costs",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "EV",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names electric vehicles only for its own deliveries",
+   "searched": "véhicule électrique, voiture électrique, électromobilité"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 nowhere names cryptocurrencies",
+   "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names generative AI only as a tool the company uses in advertising, advice to consumers and staff training",
+   "searched": "GenAI, IA générative, intelligence artificielle générative, ChatGPT; every passage on intelligence artificielle that names a risk"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2024-03-20",
+   "source": "OR151",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 nowhere names weight-loss drugs",
+   "searched": "GLP-1, sémaglutide, amaigrissant, perte de poids; obésité only in a list of staff health campaigns"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 names cloud services only as tools the company itself uses",
+   "searched": "cloud, informatique en nuage, infonuagique: every passage read"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 names the energy transition and the Paris agreement only for its own commitments and costs",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "EV",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 nowhere names electric vehicles",
+   "searched": "véhicule électrique, voiture électrique, électromobilité"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 nowhere names cryptocurrencies",
+   "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 names generative AI as a tool the company uses, with risks of false information and to intellectual property, never as a substitute for its products",
+   "searched": "GenAI, IA générative, intelligence artificielle générative, ChatGPT; every passage on intelligence artificielle that names a risk"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-03-25",
+   "source": "OR158",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 nowhere names weight-loss drugs",
+   "searched": "GLP-1, sémaglutide, amaigrissant, perte de poids; obésité only in a list of staff health campaigns"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names cloud services only as tools the company itself uses",
+   "searched": "cloud, informatique en nuage, infonuagique: every passage read"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names the energy transition and the Paris agreement only for its own commitments and costs",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "EV",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 nowhere names electric vehicles",
+   "searched": "véhicule électrique, voiture électrique, électromobilité"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names cryptocurrencies only in a list of tools for its finance staff",
+   "searched": "crypto, bitcoin, blockchain"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names generative AI as a tool the company uses, with risks of false information and to intellectual property, never as a substitute for its products",
+   "searched": "GenAI, IA générative, intelligence artificielle générative, ChatGPT; every passage on intelligence artificielle that names a risk"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-03-19",
+   "source": "OR165",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 nowhere names weight-loss drugs",
+   "searched": "GLP-1, sémaglutide, amaigrissant, perte de poids; obésité only in a list of staff health campaigns"
   }
  ],
  "one_off_tests_2010_2013": {
@@ -9530,6 +12383,84 @@
    "eps_reported": 6.34,
    "eps_before_non_recurrent": 7.3,
    "source": "OR129",
+   "kept": true
+  }
+ },
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/or/gen_or_2022.py (retro/README.md, 'OR 2022-2026').",
+ "price_basis_2022_2026": {
+  "years": {
+   "2021": {
+    "source": "OR138",
+    "high_low_close": [
+     433.65,
+     290.1,
+     416.95
+    ]
+   },
+   "2022": {
+    "source": "OR144",
+    "high_low_close": [
+     431.95,
+     300.45,
+     333.6
+    ]
+   },
+   "2023": {
+    "source": "OR151",
+    "high_low_close": [
+     460.0,
+     334.3,
+     450.65
+    ]
+   },
+   "2024": {
+    "source": "OR158",
+    "high_low_close": [
+     461.85,
+     316.3,
+     341.85
+    ]
+   },
+   "2025": {
+    "source": "OR165",
+    "high_low_close": [
+     408.35,
+     323.7,
+     366.6
+    ]
+   }
+  },
+  "note": "each year's high, low and last price on Euronext Paris as the annual documents print them"
+ },
+ "one_off_tests_2022_2026": {
+  "2021": {
+   "eps_reported": 8.21,
+   "eps_before_non_recurrent": 8.82,
+   "source": "OR137",
+   "kept": true
+  },
+  "2022": {
+   "eps_reported": 10.61,
+   "eps_before_non_recurrent": 11.26,
+   "source": "OR143",
+   "kept": true
+  },
+  "2023": {
+   "eps_reported": 11.52,
+   "eps_before_non_recurrent": 12.08,
+   "source": "OR150",
+   "kept": true
+  },
+  "2024": {
+   "eps_reported": 11.95,
+   "eps_before_non_recurrent": 12.66,
+   "source": "OR157",
+   "kept": true
+  },
+  "2025": {
+   "eps_reported": 11.44,
+   "eps_before_non_recurrent": 12.71,
+   "source": "OR164",
    "kept": true
   }
  }

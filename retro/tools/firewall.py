@@ -7404,7 +7404,7 @@ try:
         for k in ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback",      # the last eight from OR 2010-2013
                   "nestle", "inneov", "antitrust", "sold", "tax"):      # (OR 2014-2017; the last two from OR 2018-2021)
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
-        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # (CLOUD from OR 2010-2013, EV and CRYPTO from OR 2018-2021)
+        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):      # (CLOUD from OR 2010-2013, EV and CRYPTO from OR 2018-2021, GENAI and GLP1 from OR 2022-2026)
             f.setdefault("theme_reads", []).append({"theme": k, "published": later, "source": last["source"], "applies": False, "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "distributions"):

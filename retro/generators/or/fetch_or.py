@@ -16,6 +16,7 @@ The company's own site is not used: its robots.txt reserves the content against 
 Later ranges append to the lists below.
 """
 import html
+import io
 import json
 import os
 import re
@@ -23,6 +24,7 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "retro-research/1.0"}
@@ -182,6 +184,47 @@ URLS = {
     "bn_20180726": "https://www.bnains.org/archives/communiques/L_Oreal/20180726_Communique_resultats_semestriels_2018_L_Oreal.pdf",
     "bn_20190207": "https://www.bnains.org/archives/communiques/L_Oreal/20190207_Communique_resultats_annuels_2018_L_Oreal.pdf",
     "bn_20190730": "https://www.bnains.org/archives/communiques/L_Oreal/20190730_Communique_resultats_semestriels_2019_L_Oreal.pdf",
+    # 2022-2026: from the 2021 document on, the AMF holds the filing slip as a PDF and the document as an XHTML page (the 2025 one inside a ZIP package)
+    "D.22-0118-fiche": AMF + "2022/D.22-0118/EA9B3490EC9D80EDF1B1E88492071411D4C18BCAB00709B5AD71ACE5F66540CB.pdf",
+    "D.22-0118": AMF + "2022/D.22-0118/5BA3A0AD388BB48EA16A91189661241817FFBA10F23B9C4736A34142DF34F409.xhtml",
+    "D.23-0098-fiche": AMF + "2023/D.23-0098/72BEAFFE52DE31CF849B97579C372B7718FE18891332DF4E867DD7759990B8C7.pdf",
+    "D.23-0098": AMF + "2023/D.23-0098/BEC969B6D48E39ECEF9D95FF9997A6DFAE10D36D12EC2C846EE04C88100F80BF.xhtml",
+    "D.24-0139-fiche": AMF + "2024/D.24-0139/9D257BF7A051F679ABD467295364F1D03E787DF3AA650DFE51468D48585B27A1.pdf",
+    "D.24-0139": AMF + "2024/D.24-0139/1C33035C671B357B962FD7B59C2C8A17DD020695ACBD7AFAF17999421B9F5AE2.xhtml",
+    "D.25-0138-fiche": AMF + "2025/D.25-0138/56EFC18E965EA1248FBBC0F24AE0D38A039D4EF48F02C6700F8560F09A27DC39.pdf",
+    "D.25-0138": AMF + "2025/D.25-0138/4F6A1FA7F60E9CCF2E75A020F42858EF6939BB248DE427B1A24F305C7F4617B6.XHTML",
+    "D.26-0105-fiche": AMF + "2026/D.26-0105/E063BE724E30B917DDECEA7E1A90A51EDB7309A56A91DDC1202B431E8213D7D2.pdf",
+    "D.26-0105": AMF + "2026/D.26-0105/1DF6DADA80E88CA237A06FBF70690D79EC4614FB9DDE78784A87ABE144E4A1EC.zip",
+    "FCMKW133846_20220209": REG_MKW + "2022/02/FCMKW133846_20220209.pdf",
+    "FCMKW137744_20220419": REG_MKW + "2022/04/FCMKW137744_20220419.pdf",
+    "FCMKW136989_20220728": REG_MKW + "2022/07/FCMKW136989_20220728.pdf",
+    "FCMKW137010_20220923": REG_MKW + "2022/09/FCMKW137010_20220923.pdf",
+    "FCMKW132085_20221020": REG_MKW + "2022/10/FCMKW132085_20221020.pdf",
+    "FCMKW131827_20230209": REG_MKW + "2023/02/FCMKW131827_20230209.pdf",
+    "FCMKW132074_20230403": REG_MKW + "2023/04/FCMKW132074_20230403.pdf",
+    "FCMKW134881_20230419": REG_MKW + "2023/04/FCMKW134881_20230419.pdf",
+    "FCMKW131926_20230727": REG_MKW + "2023/07/FCMKW131926_20230727.pdf",
+    "FCMKW137200_20230830": REG_MKW + "2023/08/FCMKW137200_20230830.pdf",
+    "FCMKW134974_20231019": REG_MKW + "2023/10/FCMKW134974_20231019.pdf",
+    "FCMKW132823_20240208": REG_MKW + "2024/02/FCMKW132823_20240208.pdf",
+    "FCMKW135562_20240418": REG_MKW + "2024/04/FCMKW135562_20240418.pdf",
+    "FCMKW134112_20240730": REG_MKW + "2024/07/FCMKW134112_20240730.pdf",
+    "FCMKW134956_20240805": REG_MKW + "2024/08/FCMKW134956_20240805.pdf",
+    "FCMKW138870_20241022": REG_MKW + "2024/10/FCMKW138870_20241022.pdf",
+    "FCMKW136223_20250203": REG_MKW + "2025/02/FCMKW136223_20250203.pdf",
+    "FCMKW137159_20250206": REG_MKW + "2025/02/FCMKW137159_20250206.pdf",
+    "FCMKW131019_20250417": REG_MKW + "2025/04/FCMKW131019_20250417.pdf",
+    "FCMKW130301_20250729": REG_MKW + "2025/07/FCMKW130301_20250729.pdf",
+    "FCMKW133884_20251019": REG_MKW + "2025/10/FCMKW133884_20251019.pdf",
+    "FCMKW134278_20251021": REG_MKW + "2025/10/FCMKW134278_20251021.pdf",
+    "FCMKW133482_20251208": REG_MKW + "2025/12/FCMKW133482_20251208.pdf",
+    "FCMKW134530_20260212": REG_MKW + "2026/02/FCMKW134530_20260212.pdf",
+    "FCMKW133480_20260331": REG_MKW + "2026/03/FCMKW133480_20260331.pdf",
+    "FCMKW137362_20260422": REG_MKW + "2026/04/FCMKW137362_20260422.pdf",
+    "FCMKW138400_20260618": REG_MKW + "2026/06/FCMKW138400_20260618.pdf",
+    "FCMKW131727_20260707": REG_MKW + "2026/07/FCMKW131727_20260707.pdf",
+    "FCMKW135054_20260729": REG_MKW + "2026/07/FCMKW135054_20260729.pdf",
+    "FCMKW139433_20261022": REG_MKW + "2026/10/FCMKW139433_20261022.pdf",
 }
 # the company's releases as France Bourse reprints them (web pages, tags stripped)
 PAGES = {f"fb_{n}": f"https://www.francebourse.com/fiche_news_{n}.fb" for n in (22761, 23729, 26030, 28990, 49168, 128259)}      # the last: nine-month 2017 sales
@@ -214,11 +257,35 @@ def overprinted(p):
     return "\n".join(out)
 
 
+def xhtml_text(b):
+    """The text of an annual document published as an XHTML page (inline XBRL): images and styles dropped, inline tags joined, every other tag a line break."""
+    t = b.decode("utf-8")
+    t = re.sub(r"data:[a-z/+-]+;base64,[A-Za-z0-9+/=\s]+", "", t[t.index("<body"):])
+    t = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", t)
+    t = re.sub(r"</?(?:span|a|b|i|sup|sub|em|strong|ix:[A-Za-z]+)\b[^>]*>", "", t)
+    t = html.unescape(re.sub(r"(?s)<[^>]+>", "\n", t))
+    return re.sub(r"[ \t\u00a0\u202f\u2009]+", " ", re.sub(r"\s*\n\s*", "\n", t)).strip() + "\n"
+
+
 def main(d):
     os.makedirs(d, exist_ok=True)
 
+    def page_or_package(name, url):              # the annual documents from 2021: an XHTML page, or a ZIP with one inside (read in memory)
+        p = os.path.join(d, name + ".txt")
+        if not os.path.exists(p):
+            b = get(url)
+            if url.endswith(".zip"):
+                with zipfile.ZipFile(io.BytesIO(b)) as z:
+                    inner = [n for n in z.namelist() if n.endswith(".xhtml")]
+                    assert len(inner) == 1, (name, inner)
+                    b = z.read(inner[0])
+            with open(p, "w", encoding="utf-8") as fh:
+                fh.write(xhtml_text(b))
+
     def pdf(x):
         name, url = x
+        if url.lower().endswith((".xhtml", ".zip")):
+            return page_or_package(name, url)
         p = os.path.join(d, name + ".pdf")
         if not os.path.exists(p):
             b = get(url)
