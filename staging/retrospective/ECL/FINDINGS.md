@@ -193,7 +193,7 @@ its 1-, 2- and 3-year horizons. Tables: `findings_tables.py 2014,2015,2016,2017`
 - **105 of 208 calls held, close to a coin toss:** RICH 90 of 160, FAIR 5 of 7, CHEAP 10 of 41. In 2008-2009 it was 88 of 105 and in 2010-2013 173 of 209.
 - **CHEAP failed.** None of the 41 dates cleared the 15%/yr hurdle (+32.2%), and only 10 beat SPY: -2.8% to +31.0% over two years.
 - **The Champion CHEAPs were the worst.** On the 23 dates from 2014-02-21 to 2014-07-25 acquired sales lifted growth to about 18% and BASE to about
-  +16.5%/yr; 3 held, returning -2.8% to +14.0%. On the releases' own +5% to +6% excluding acquisitions, only 8 of them stop being CHEAP
+  +16.5%/yr; 3 held, returning -2.8% to +14.0%. On the releases' own +5% to +6% excluding acquisitions, only 7 of them stop being CHEAP
   (`sens_ecl_2014.py`): the multiple against the stock's own history did the rest.
 - **RICH was right until October 2016 and then wrong every time.** Before 2016-10-28 it held on 90 of 98 dates (+0.9% to +36.5%, mostly behind SPY). From
   2016-10-28 all 62 dates are RICH and none held: +23.9% to +61.6%, all ahead of SPY, 54 over the hurdle. Growth near zero (energy, currency,
