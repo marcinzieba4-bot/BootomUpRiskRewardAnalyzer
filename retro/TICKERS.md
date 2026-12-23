@@ -4802,4 +4802,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   its own word. Asset sales, joint ventures and pending deals (Crosstex, GeoSouthern) are text only (`deals`). RICH 103, CHEAP 68, FAIR 38; the
   largest calls: net earnings instead of continuing operations 110 classes, production behind BASE 95, the company's figures for the loss years 73.
   Next: Q4 2013 and the FY2013 10-K, both closings, FY2003 leaving the window, ECOMMERCE's reading.
+  2014-2017 (2014-01-03 to 2017-12-29, 209 more dates, none refused; `gen_dvn_2014.py`): FY2013, FY2015 and FY2016 are losses and excluded, so EPS is
+  FY11's $5.10 until February 2015, then FY14's $3.91 through 2017 (kept on a close reading of the one-off test, 19 classes). BASE takes revenue as
+  published, with EnLink's marketing, derivatives and, from Q3 2016, asset sale gains in it. ENERGY_TRANSITION on the watch list from 2015-12-18. CHEAP
+  159, RICH 49, FAIR 1; the largest calls: the company's figures for the loss years 97 classes, production behind BASE 84, product sales 63.
+  Next: Q4 2017 and the FY2017 10-K (test for one-offs, look for a change of accounting method), FY2007 leaving the window, EV's and CRYPTO's readings.
 <!-- DVN notes end -->
