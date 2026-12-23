@@ -16,13 +16,16 @@ The method r2 inputs map as follows (retro/README.md, "SGO"):
   - forward revenue growth: no sales guide, so the latest quarter's like-for-like growth where its document states one, else its
     reported growth,
   - guided margin step: none; the margin signal takes the latest half's operating margin change,
-  - prices are as traded and per-share figures as published: the rights issue of February 2009 restates neither.
+  - prices are as traded and per-share figures as published: the rights issue of February 2009 restates neither,
+  - from the 2013 results EPS is recurring net income over the shares in issue at year-end, the basis of the company's own ten-year table
+    (last printed in the 2013 document); the count comes from its notice of capital and voting rights.
 
 Output goes to staging/retrospective/SGO until the series is added to the archive (--out archive/retrospective/SGO).
 
 Usage
   python3 retro/build_sgo.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_sgo.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_sgo.py --weekly 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SGO/20*/ --no-index
 """
 import argparse
@@ -52,12 +55,13 @@ ENGINE_THRESHOLDS = {"sales": (-14, -2, 9, 29), "op_margin": (-120, -70, -30, 80
 RULE_T_KEYS = {"sales": (1, False), "op_margin": (10, False), "op": (1, False), "rec": (1, False), "cf": (1, False)}  # (unit, lower is better)
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "released", "release", "release_time", "raw", "sales_b", "sales_pct", "lfl_pct",
               "lfl_quote", "lfl_translation", "fwd_pct", "fwd_note", "half", "results_new", "op_margin", "op_margin_bp", "op_pct", "rec_pct",
-              "rec_m", "rec_prior_m", "cf_pct", "shares_m", "next_print", "fy_actual"}
+              "rec_m", "rec_prior_m", "cf_pct", "shares_m", "next_print", "fy_actual", "shares_source"}      # the last from the Q4 2013 print
+GUIDE_OPTIONAL = {"measure", "range_pct"}      # a numeric range for a figure the method has no field for (SGO 2014-2017)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
-NOTE_KINDS = ("fine", "rights", "shares", "packaging")      # the last two from 2010 (retro/README.md, "SGO 2010-2013")
+NOTE_KINDS = ("fine", "rights", "shares", "packaging", "basis", "sika", "cyber")      # shares and packaging from 2010, the last three from 2014
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth",
                "prev_fy_rec_growth", "tax_rate", "tax_note", "fcf_label", "cf_b", "fcf_b", "net_debt_b", "groups", "groups_basis")
 
@@ -117,12 +121,13 @@ def check_price_basis(facts, px, as_of):
         dd = sorted(d for d in px if d[:4] == y)
         have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
         assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
-    pb = facts["price_basis_2010_2013"]                # (SGO 2010-2013) highs and lows: Yahoo lacks the last session of 2010 and 2012
-    for y, want in pb["yearly_high_low"].items():
-        if facts["sources"][pb["sources"][y]]["published"] <= as_of:
-            dd = [d for d in px if d[:4] == y]
-            have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd)]
-            assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
+    for k in ("price_basis_2010_2013", "price_basis_2014_2017"):      # highs and lows: Yahoo lacks the last session of 2010, 2012 and 2015
+        pb = facts[k]
+        for y, want in pb["yearly_high_low"].items():
+            if facts["sources"][pb["sources"][y]]["published"] <= as_of:
+                dd = [d for d in px if d[:4] == y]
+                have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd)]
+                assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -184,10 +189,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── objectives for the current fiscal year: words or one-sided figures, so none gives a field (the UNP 2016 and UNH rules) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
+        assert set(g) - GUIDE_OPTIONAL == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet")
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]                    # the last full year's recurring EPS stands (the rollover rule)
-    eps_label = (f"{fy_e}: " + ("the objectives are words or a floor, no figure" if ga else "no objective for the year yet")
+    # (SGO 2014-2017) a range for the operating result is not EPS, sales or a margin: it fills no field either
+    ranged = f"the objective is a range for {ga['measure']}, not EPS" if ga and ga.get("measure") else ""
+    eps_label = (f"{fy_e}: " + (ranged or "the objectives are words or a floor, no figure" if ga else "no objective for the year yet")
                  + f", FY{last_fy % 100:02d}'s recurring €{money(eps_now)} stands")
     # no sales guide: the latest quarter's like-for-like growth where its document states one, else the reported growth
     q2 = latest["quarter"][:2]
@@ -199,12 +206,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_kind = f"no sales guide: {latest['quarter']} {latest['fwd_note']}"
     fy_rev_b = last_rev * (1 + g_now / 100)
     fy_rev_label = f"{latest['quarter']} {basis} sales growth, applied to the year"
-    guide_text = (f"{fy_now} objective ({ga['doc']}): '{ga['words']}' (translation: {ga['translation']}); no figure to use" if ga
+    guide_text = (f"{fy_now} objective ({ga['doc']}): '{ga['words']}' (translation: {ga['translation']}); " + (f"{ranged}, sales or a margin: no field" if ranged else "no figure to use") if ga
                   else f"{fy_now}: no objective yet")
     margin_guided = False                          # no operating margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
     # the latest dated note of each kind: the European Commission's glass fines, the 2009 rights issue; from 2010 the shares paid as
-    # dividend or cancelled, and the packaging division's listing and sale
+    # dividend or cancelled, and the packaging division's listing and sale; from 2014 the basis of EPS, Sika and the cyber-attack
     kinds = {}
     for n in facts["notes"]:
         assert set(n) == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
@@ -253,14 +260,34 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # (SGO 2010-2013) CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
     reads = {t["theme"]: t for t in facts["theme_reads"] if t["published"] == h["published"]}
-    assert all(k == "OFFSHORE" or (k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+    assert all(k == "OFFSHORE" or (k in reads and (reads[k]["applies"] is False or k == "ECOMMERCE")) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "OFFSHORE is scoped to IT services"
     if any(k == "CLOUD" for _, k, _ in live):
         scoped = (f"of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; {reads['CLOUD']['text']}")
+    empty = "so the watch list is empty"
+    ec = reads["ECOMMERCE"] if any(k == "ECOMMERCE" for _, k, _ in live) else None
+    if ec:                                             # (SGO 2014-2017) live 2015-01-01, STREAMING 2015-08-04, ENERGY_TRANSITION 2015-12-12
+        others = [reads[k]["text"] for _, k, _ in live if k in ("STREAMING", "ENERGY_TRANSITION")]
+        scoped = "; ".join(["of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases",
+                            reads["CLOUD"]["text"], *others, ec["text"]])
+    if ec and ec["applies"]:
+        # the LOW and ACN CLOUD rule: the company names online trade itself, no dated evidence of a market read: the watch list, a factor
+        # pair that nets to zero and the theme signal left at 2/4, so only text changes
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage, empty = "ecommerce", "so ECOMMERCE is on the watch list, for the distribution division"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Saint-Gobain's own {ec['doc']} says that online trade '{ec['quote']}' (translation: {ec['translation']}). At the same "
+                             f"time {ec['offering']}. The stock trades at {close / eps_now:.1f}x {fy_e_s}: {val_word}. Re-file as "
+                             "DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of its building "
+                             "distribution specifically.")}]
+        factors = [(f"Online sales: {ec['offering']}", 0.2, 0.10), (f"Online competition ({ec['doc']}): lower barriers to entry", -0.2, 0.10)]
+        sig_name = "E-commerce: effect on distribution"
+        trigger = "Online sellers take building distribution"
+        theme_summary = "e-commerce is live and named by the company; no dated evidence ties the multiple to it"
     why = ("glass, building materials and their distribution, sold mostly to construction and renovation; " + h["why"]
-           + "; no disruption theme in the registry is live for a building-materials company on this date (" + scoped
-           + "), so the watch list is empty")
+           + ("; online trade is the one live theme in the registry that touches the group (" if watch else
+              "; no disruption theme in the registry is live for a building-materials company on this date (") + scoped + "), " + empty)
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
     cat4 = (f"(4) Recurring net income — €{latest['rec_m']:,.0f}M in {latest['half']} ({latest['rec_pct']:+.1f}%): what is left after "
             "interest and restructuring")
@@ -275,7 +302,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     groups = [tuple(g) for g in h["groups"]]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+    ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], p.get("shares_source")) if x] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes])
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
@@ -341,7 +368,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, EUR bn
-SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # in issue at year-end, millions (recurring net income / recurring EPS)
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # in issue at year-end, millions ({h.get("shares_note", "recurring net income / recurring EPS")})
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # operating margin, {h["prev_fy_op_margin_note"]}
 CHECK_REC_MARGIN = {h["prev_fy_rec_margin"]}   # recurring net income / sales, %, for the EPS check

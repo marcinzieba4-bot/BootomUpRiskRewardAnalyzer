@@ -406,6 +406,483 @@
    "supports": "nine-month and Q3 2013 sales, 2013 objectives",
    "file": "FCECO031578_20131024.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2013/10/FCECO031578_20131024.pdf"
+  },
+  "SG46": {
+   "published": "2014-01-10",
+   "filed": "released 2014-01-10 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2013",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,176,790 shares in issue",
+   "file": "FCECO032228_20140110.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/01/FCECO032228_20140110.pdf"
+  },
+  "SG47": {
+   "published": "2014-02-19",
+   "filed": "released 2014-02-19 17:56 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2013 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2013 figures, 2012 restated for IAS 19, sales by division, dividend, 2014 objectives",
+   "file": "FCECO032562_20140219.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/02/FCECO032562_20140219.pdf"
+  },
+  "SG48": {
+   "published": "2014-03-27",
+   "filed": "released 2014-03-27 09:50 Paris time, during the session",
+   "title": "Saint-Gobain release on the EU General Court's car-glass ruling",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the fine cut from €880M to €715M",
+   "file": "FCECO032943_20140327.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/03/FCECO032943_20140327.pdf"
+  },
+  "SG49": {
+   "published": "2014-03-31",
+   "filed": "announced available 2014-03-31 16:13 Paris time, during the session",
+   "title": "Saint-Gobain document de référence 2013 (AMF D.14-0224)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision",
+   "file": "2014-022400.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2014/D.14-0224/CD101B8F709DFC94B1377AECF3D07070463AEF56634A3F26C6D03A58F588DA66.pdf"
+  },
+  "SG50": {
+   "published": "2014-04-08",
+   "filed": "released 2014-04-08 20:43 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "556,528,132 shares in issue",
+   "file": "FCECO033102_20140408.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/04/FCECO033102_20140408.pdf"
+  },
+  "SG51": {
+   "published": "2014-04-11",
+   "filed": "released 2014-04-11 18:42 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed sale of Verallia North America",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale to Ardagh",
+   "file": "FCECO033143_20140411.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/04/FCECO033143_20140411.pdf"
+  },
+  "SG52": {
+   "published": "2014-04-29",
+   "filed": "released 2014-04-29 18:37 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2014 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2014 sales, 2014 objectives",
+   "file": "FCECO033341_20140429.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/04/FCECO033341_20140429.pdf"
+  },
+  "SG53": {
+   "published": "2014-07-02",
+   "filed": "released 2014-07-02 18:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the 2013 dividend paid in shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "567.8 million shares in issue",
+   "file": "FCECO033991_20140702.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/07/FCECO033991_20140702.pdf"
+  },
+  "SG54": {
+   "published": "2014-07-30",
+   "filed": "released 2014-07-30 18:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2014 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2014 figures, H1 2013 restated, sales by quarter, 2014 objectives",
+   "file": "FCECO034290_20140730.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/07/FCECO034290_20140730.pdf"
+  },
+  "SG55": {
+   "published": "2014-10-08",
+   "filed": "released 2014-10-08 15:44 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "567,980,904 shares in issue",
+   "file": "FCECO034823_20141008.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/10/FCECO034823_20141008.pdf"
+  },
+  "SG56": {
+   "published": "2014-10-23",
+   "filed": "released 2014-10-23 18:36 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2014 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2014 sales, a range for the 2014 operating result",
+   "file": "FCECO034925_20141023.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/10/FCECO034925_20141023.pdf"
+  },
+  "SG57": {
+   "published": "2014-11-27",
+   "filed": "released 2014-11-27 18:06 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 6.1 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,734,621 shares in issue",
+   "file": "FCECO035287_20141127.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/11/FCECO035287_20141127.pdf"
+  },
+  "SG58": {
+   "published": "2014-12-08",
+   "filed": "released 2014-12-08 06:54 Paris time, before the open",
+   "title": "Saint-Gobain release on the planned acquisition of control of Sika and sale of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the Sika project, the sale process of Verallia",
+   "file": "FCECO035355_20141208.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2014/12/FCECO035355_20141208.pdf"
+  },
+  "SG59": {
+   "published": "2015-01-12",
+   "filed": "released 2015-01-12 18:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,895,566 shares in issue",
+   "file": "FCECO035636_20150112.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/01/FCECO035636_20150112.pdf"
+  },
+  "SG60": {
+   "published": "2015-02-25",
+   "filed": "released 2015-02-25 17:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2014 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2014 figures, 2013 restated for IFRS 10 and 11, sales by division, dividend, 2015 objectives",
+   "file": "FCECO036011_20150225.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/02/FCECO036011_20150225.pdf"
+  },
+  "SG61": {
+   "published": "2015-04-03",
+   "filed": "released 2015-04-03 18:01 Paris time, not a trading day, so used from the next one",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "562,171,222 shares in issue",
+   "file": "FCECO036400_20150403.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/04/FCECO036400_20150403.pdf"
+  },
+  "SG62": {
+   "published": "2015-04-14",
+   "filed": "released 2015-04-14 22:23 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the Sika shareholders' meeting",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "voting rights of the holding company cut, contract extended",
+   "file": "FCECO036536_20150414.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/04/FCECO036536_20150414.pdf"
+  },
+  "SG63": {
+   "published": "2015-04-24",
+   "filed": "announced available 2015-04-23 17:54 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2014 (AMF D.15-0389)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2014 and restated 2013 figures, share prices, end of the car-glass case, online trade",
+   "file": "2015-038900.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2015/D.15-0389/46D942D62F23B9B7BEA2F5CCBF3D0EE52FC1E3BBE334437B5BCF93F2AA5A6126.pdf"
+  },
+  "SG64": {
+   "published": "2015-04-28",
+   "filed": "released 2015-04-28 18:48 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2015 sales, 2015 objectives",
+   "file": "FCECO036696_20150428.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/04/FCECO036696_20150428.pdf"
+  },
+  "SG65": {
+   "published": "2015-06-08",
+   "filed": "released 2015-06-08 08:59 Paris time, before the open",
+   "title": "Saint-Gobain release on exclusive talks with Apollo over Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "a firm offer of €2,945M",
+   "file": "FCECO037229_20150608.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/06/FCECO037229_20150608.pdf"
+  },
+  "SG66": {
+   "published": "2015-07-07",
+   "filed": "released 2015-07-07 19:23 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "566,891,611 shares in issue",
+   "file": "FCECO037504_20150707.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/07/FCECO037504_20150707.pdf"
+  },
+  "SG67": {
+   "published": "2015-07-23",
+   "filed": "released 2015-07-23 13:50 Paris time, during the session",
+   "title": "Saint-Gobain release on the European Commission's clearance of the Sika project",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "clearance without conditions",
+   "file": "FCECO037633_20150723.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/07/FCECO037633_20150723.pdf"
+  },
+  "SG68": {
+   "published": "2015-07-29",
+   "filed": "released 2015-07-29 18:42 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2015 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2015 figures and H1 2014 restated without packaging, sales by quarter, 2015 objectives",
+   "file": "FCECO037712_20150729.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/07/FCECO037712_20150729.pdf"
+  },
+  "SG69": {
+   "published": "2015-10-05",
+   "filed": "released 2015-10-05 18:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 9 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "564.9 million shares in issue",
+   "file": "FCECO038243_20151005.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/10/FCECO038243_20151005.pdf"
+  },
+  "SG70": {
+   "published": "2015-10-07",
+   "filed": "released 2015-10-07 20:40 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "573,882,456 shares in issue",
+   "file": "FCECO038274_20151007.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/10/FCECO038274_20151007.pdf"
+  },
+  "SG71": {
+   "published": "2015-10-28",
+   "filed": "released 2015-10-28 17:59 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2015 sales, 2015 objectives",
+   "file": "FCECO038435_20151028.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/10/FCECO038435_20151028.pdf"
+  },
+  "SG72": {
+   "published": "2015-10-29",
+   "filed": "released 2015-10-29 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed sale of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale to Apollo and BPI France",
+   "file": "FCECO038448_20151029.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/10/FCECO038448_20151029.pdf"
+  },
+  "SG73": {
+   "published": "2015-11-26",
+   "filed": "released 2015-11-26 18:56 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 4 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "560.9 million shares in issue",
+   "file": "FCECO038664_20151126.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2015/11/FCECO038664_20151126.pdf"
+  },
+  "SG74": {
+   "published": "2016-01-08",
+   "filed": "released 2016-01-08 12:06 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "560,943,439 shares in issue",
+   "file": "FCECO038985_20160108.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/01/FCECO038985_20160108.pdf"
+  },
+  "SG75": {
+   "published": "2016-02-25",
+   "filed": "released 2016-02-25 17:48 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2015 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2015 figures and 2014 restated without packaging, sales by division, dividend, 2016 objectives",
+   "file": "FCECO039381_20160225.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/02/FCECO039381_20160225.pdf"
+  },
+  "SG76": {
+   "published": "2016-03-12",
+   "filed": "released 2016-03-12 12:03 Paris time, not a trading day, so used from the next one",
+   "title": "Saint-Gobain release extending the Sika contract to June 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the contract extended",
+   "file": "FCECO039521_20160312.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/03/FCECO039521_20160312.pdf"
+  },
+  "SG77": {
+   "published": "2016-04-05",
+   "filed": "announced available 2016-04-04 18:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2015 (AMF D.16-0265)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2015 and restated 2014 figures, share prices, online trade",
+   "file": "2016-026500.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2016/D.16-0265/50D311AA59CC84B508961BFDFA621567E02A65780E4E26E056B84816BDA13F22.pdf"
+  },
+  "SG78": {
+   "published": "2016-04-06",
+   "filed": "released 2016-04-06 13:18 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,148,047 shares in issue",
+   "file": "FCECO039743_20160406.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/04/FCECO039743_20160406.pdf"
+  },
+  "SG79": {
+   "published": "2016-04-27",
+   "filed": "released 2016-04-27 18:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2016 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2016 sales, 2016 objectives",
+   "file": "FCECO039980_20160427.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/04/FCECO039980_20160427.pdf"
+  },
+  "SG80": {
+   "published": "2016-05-25",
+   "filed": "released 2016-05-25 18:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 11 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "554.9 million shares in issue",
+   "file": "FCECO040342_20160525.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/05/FCECO040342_20160525.pdf"
+  },
+  "SG81": {
+   "published": "2016-07-06",
+   "filed": "released 2016-07-06 18:13 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "554,898,752 shares in issue",
+   "file": "FCECO040684_20160706.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/07/FCECO040684_20160706.pdf"
+  },
+  "SG82": {
+   "published": "2016-07-28",
+   "filed": "released 2016-07-28 18:46 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2016 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2016 figures, sales by quarter, 2016 objectives",
+   "file": "FCECO040893_20160728.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/07/FCECO040893_20160728.pdf"
+  },
+  "SG83": {
+   "published": "2016-10-06",
+   "filed": "released 2016-10-06 18:59 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "554,962,779 shares in issue",
+   "file": "FCECO041434_20161006.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/10/FCECO041434_20161006.pdf"
+  },
+  "SG84": {
+   "published": "2016-10-27",
+   "filed": "dated 2016-10-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain nine-month 2016 sales release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "nine-month and Q3 2016 sales, 2016 objectives",
+   "file": "cp_ca_9mois_2016_vf.txt",
+   "document_url": "https://www.wendelgroup.com/sites/default/files/pdfs/presse/cp_ca_9mois_2016_vf.pdf"
+  },
+  "SG85": {
+   "published": "2016-10-28",
+   "filed": "released 2016-10-28 21:28 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the ruling of the cantonal court of Zug",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the ruling in the Sika case",
+   "file": "FCECO041603_20161028.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2016/10/FCECO041603_20161028.pdf"
+  },
+  "SG86": {
+   "published": "2017-01-05",
+   "filed": "released 2017-01-05 14:22 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,280,358 shares in issue",
+   "file": "FCECO042088_20170105.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/01/FCECO042088_20170105.pdf"
+  },
+  "SG87": {
+   "published": "2017-02-23",
+   "filed": "dated 2017-02-23, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain 2016 results release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "2016 figures, sales by division, dividend, 2017 objectives",
+   "file": "sgo_cp_resultats_2016_vf.txt",
+   "document_url": "https://www.wendelgroup.com/sites/default/files/pdfs/presse/sgo_cp_resultats_2016_vf.pdf"
+  },
+  "SG88": {
+   "published": "2017-03-16",
+   "filed": "announced available 2017-03-15 18:21 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2016 (AMF D.17-0171)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2016 and 2015 figures, share prices, online trade",
+   "file": "2017-017100.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0171/1C051448DF2D1986D723670A342F96CB909FD1039FF47425A98CFCE7F52D3947.pdf"
+  },
+  "SG89": {
+   "published": "2017-04-05",
+   "filed": "released 2017-04-05 16:15 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,489,431 shares in issue",
+   "file": "FCECO042886_20170405.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/04/FCECO042886_20170405.pdf"
+  },
+  "SG90": {
+   "published": "2017-04-06",
+   "filed": "released 2017-04-06 08:16 Paris time, before the open",
+   "title": "Saint-Gobain release extending the Sika contract to December 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the contract extended",
+   "file": "FCECO042901_20170406.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/04/FCECO042901_20170406.pdf"
+  },
+  "SG91": {
+   "published": "2017-04-26",
+   "filed": "released 2017-04-26 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2017 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2017 sales, 2017 objectives",
+   "file": "FCECO043139_20170426.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/04/FCECO043139_20170426.pdf"
+  },
+  "SG92": {
+   "published": "2017-07-03",
+   "filed": "released 2017-07-03 19:26 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cyber-attack of 27 June 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "systems cut off, recovery under way",
+   "file": "FCECO043870_20170703.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/07/FCECO043870_20170703.pdf"
+  },
+  "SG93": {
+   "published": "2017-07-06",
+   "filed": "released 2017-07-06 16:06 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "560,297,573 shares in issue",
+   "file": "FCECO043931_20170706.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/07/FCECO043931_20170706.pdf"
+  },
+  "SG94": {
+   "published": "2017-07-27",
+   "filed": "dated 2017-07-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain first-half 2017 results release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "H1 2017 figures, sales by quarter, cost of the cyber-attack, 2017 objectives",
+   "file": "resultats_du_1er_semestre_2017.txt",
+   "document_url": "https://www.wendelgroup.com/sites/default/files/pdfs/presse/resultats_du_1er_semestre_2017.pdf"
+  },
+  "SG95": {
+   "published": "2017-09-29",
+   "filed": "released 2017-09-29 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 5 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555.4 million shares in issue",
+   "file": "FCECO044710_20170929.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/09/FCECO044710_20170929.pdf"
+  },
+  "SG96": {
+   "published": "2017-10-04",
+   "filed": "released 2017-10-04 17:31 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,414,943 shares in issue",
+   "file": "FCECO044746_20171004.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/10/FCECO044746_20171004.pdf"
+  },
+  "SG97": {
+   "published": "2017-10-26",
+   "filed": "dated 2017-10-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain nine-month 2017 sales release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "nine-month and Q3 2017 sales, 2017 objectives",
+   "file": "chiffre_daffaires_des_9_premiers_mois_2017.txt",
+   "document_url": "https://www.wendelgroup.com/sites/default/files/pdfs/presse/chiffre_daffaires_des_9_premiers_mois_2017.pdf"
+  },
+  "SG98": {
+   "published": "2017-11-30",
+   "filed": "released 2017-11-30 17:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 2 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "553.5 million shares in issue",
+   "file": "FCECO045229_20171130.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2017/11/FCECO045229_20171130.pdf"
   }
  },
  "history_vintages": [
@@ -1433,6 +1910,425 @@
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2012, risk factors)",
    "pe_window_start": "2003-01-01",
    "normalization": "the company's recurring EPS (bénéfice net courant par action): recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; French GAAP to 2003, IFRS from 2004; 2009 to 2012 on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2014-03-31",
+   "sources": [
+    "SG49",
+    "SG47",
+    "SG46"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY13",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2004": 3.78,
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24,
+    "2012": 1.98,
+    "2013": 1.85
+   },
+   "eps_reported": {
+    "2004": 3.63,
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4,
+    "2012": 1.3,
+    "2013": 1.07
+   },
+   "revenue_eur_b": {
+    "2004": 32.172,
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116,
+    "2012": 43.198,
+    "2013": 42.025
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2004": 341.0,
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8,
+    "2012": 531.1,
+    "2013": 555.2
+   },
+   "shares_note": "to 2012 recurring net income / recurring EPS, from 2013 the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 6.58,
+   "prev_fy_op_margin_note": "FY13 operating result €2,764M / sales €42,025M",
+   "prev_fy_rec_margin": 2.44,
+   "prev_fy_sales_growth": -2.7,
+   "prev_fy_op_growth": -3.5,
+   "prev_fy_rec_growth": -2.5,
+   "tax_rate": 0.4343,
+   "tax_note": "FY13 income tax €476M / (operating income €1,891M less net financial expense €795M)",
+   "fcf_label": "FY13",
+   "cf_b": 2.537,
+   "fcf_b": 1.183,
+   "net_debt_b": 7.521,
+   "dividend_annual": 1.24,
+   "dividend_note": "the dividend for 2013 (2013 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.07,
+     -0.7
+    ],
+    [
+     "Construction Products",
+     11.525,
+     1.9
+    ],
+    [
+     "Building Distribution",
+     18.773,
+     -1.4
+    ],
+    [
+     "Packaging",
+     3.616,
+     -1.8
+    ]
+   ],
+   "groups_basis": "FY13 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2013, risk factors)",
+   "pe_window_start": "2004-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; as the ten-year table of the document de référence 2013 prints it; IFRS throughout; 2012 restated for IAS 19; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2015-04-24",
+   "sources": [
+    "SG63",
+    "SG60",
+    "SG49",
+    "SG46",
+    "SG59"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY14",
+   "business_line": "glass, high-performance materials, construction products, building distribution and packaging",
+   "eps_normalized": {
+    "2005": 3.72,
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24,
+    "2012": 1.98,
+    "2013": 1.85,
+    "2014": 1.96
+   },
+   "eps_reported": {
+    "2005": 3.66,
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4,
+    "2012": 1.3,
+    "2013": 1.07,
+    "2014": 1.7
+   },
+   "revenue_eur_b": {
+    "2005": 35.11,
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116,
+    "2012": 43.198,
+    "2013": 41.761,
+    "2014": 41.054
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2005": 345.2,
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8,
+    "2012": 531.1,
+    "2013": 555.2,
+    "2014": 561.9
+   },
+   "shares_note": "to 2012 recurring net income / recurring EPS, from 2013 the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 6.81,
+   "prev_fy_op_margin_note": "FY14 operating result €2,797M / sales €41,054M",
+   "prev_fy_rec_margin": 2.69,
+   "prev_fy_sales_growth": -1.7,
+   "prev_fy_op_growth": 1.6,
+   "prev_fy_rec_growth": 7.4,
+   "tax_rate": 0.3391,
+   "tax_note": "FY14 income tax €513M / (operating income €2,209M less net financial expense €696M)",
+   "fcf_label": "FY14",
+   "cf_b": 2.51,
+   "fcf_b": 1.073,
+   "net_debt_b": 7.221,
+   "dividend_annual": 1.24,
+   "dividend_note": "the dividend for 2014 (2014 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.115,
+     3.9
+    ],
+    [
+     "Construction Products",
+     11.361,
+     2.9
+    ],
+    [
+     "Building Distribution",
+     18.806,
+     0.8
+    ],
+    [
+     "Packaging",
+     2.705,
+     1.6
+    ]
+   ],
+   "groups_basis": "FY14 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2014, risk factors)",
+   "pe_window_start": "2005-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; to 2012 as the ten-year table of the document de référence 2013 prints it, from 2013 computed on the company's share counts; IFRS throughout; 2012 restated for IAS 19, 2013 for IFRS 10 and 11; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2016-04-05",
+   "sources": [
+    "SG77",
+    "SG75",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY15",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2006": 4.62,
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24,
+    "2012": 1.98,
+    "2013": 1.85,
+    "2014": 1.73,
+    "2015": 2.08
+   },
+   "eps_reported": {
+    "2006": 4.44,
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4,
+    "2012": 1.3,
+    "2013": 1.07,
+    "2014": 1.7,
+    "2015": 2.31
+   },
+   "revenue_eur_b": {
+    "2006": 41.596,
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116,
+    "2012": 43.198,
+    "2013": 41.761,
+    "2014": 38.349,
+    "2015": 39.623
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2006": 368.4,
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8,
+    "2012": 531.1,
+    "2013": 555.2,
+    "2014": 561.9,
+    "2015": 560.9
+   },
+   "shares_note": "to 2012 recurring net income / recurring EPS, from 2013 the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 6.65,
+   "prev_fy_op_margin_note": "FY15 operating result €2,636M / sales €39,623M",
+   "prev_fy_rec_margin": 2.94,
+   "prev_fy_sales_growth": 3.3,
+   "prev_fy_op_growth": 4.5,
+   "prev_fy_rec_growth": 19.7,
+   "tax_rate": 0.3729,
+   "tax_note": "FY15 income tax €248M / (operating income €1,294M less net financial expense €629M)",
+   "fcf_label": "FY15",
+   "cf_b": 2.562,
+   "fcf_b": 1.216,
+   "net_debt_b": 4.797,
+   "dividend_annual": 1.24,
+   "dividend_note": "the dividend for 2015 (2015 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.703,
+     2.2
+    ],
+    [
+     "Construction Products",
+     12.012,
+     0.5
+    ],
+    [
+     "Building Distribution",
+     18.849,
+     -0.6
+    ]
+   ],
+   "groups_basis": "FY15 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2015, risk factors)",
+   "pe_window_start": "2006-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; to 2012 as the ten-year table of the document de référence 2013 prints it, from 2013 computed on the company's share counts; IFRS throughout; 2012 restated for IAS 19, 2013 for IFRS 10 and 11, 2014 and 2015 without the packaging division sold in October 2015; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
+  },
+  {
+   "published": "2017-03-16",
+   "sources": [
+    "SG88",
+    "SG87",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY16",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2007": 5.65,
+    "2008": 5.0,
+    "2009": 1.2,
+    "2010": 2.51,
+    "2011": 3.24,
+    "2012": 1.98,
+    "2013": 1.85,
+    "2014": 1.73,
+    "2015": 2.08,
+    "2016": 2.52
+   },
+   "eps_reported": {
+    "2007": 3.97,
+    "2008": 3.6,
+    "2009": 0.39,
+    "2010": 2.13,
+    "2011": 2.4,
+    "2012": 1.3,
+    "2013": 1.07,
+    "2014": 1.7,
+    "2015": 2.31,
+    "2016": 2.36
+   },
+   "revenue_eur_b": {
+    "2007": 43.421,
+    "2008": 43.8,
+    "2009": 37.786,
+    "2010": 40.119,
+    "2011": 42.116,
+    "2012": 43.198,
+    "2013": 41.761,
+    "2014": 38.349,
+    "2015": 39.623,
+    "2016": 39.093
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2007": 374.2,
+    "2008": 382.8,
+    "2009": 514.2,
+    "2010": 531.9,
+    "2011": 535.8,
+    "2012": 531.1,
+    "2013": 555.2,
+    "2014": 561.9,
+    "2015": 560.9,
+    "2016": 555.3
+   },
+   "shares_note": "to 2012 recurring net income / recurring EPS, from 2013 the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 7.21,
+   "prev_fy_op_margin_note": "FY16 operating result €2,818M / sales €39,093M",
+   "prev_fy_rec_margin": 3.58,
+   "prev_fy_sales_growth": -1.3,
+   "prev_fy_op_growth": 6.9,
+   "prev_fy_rec_growth": 20.0,
+   "tax_rate": 0.236,
+   "tax_note": "FY16 income tax €416M / (operating income €2,304M less net financial expense €541M)",
+   "fcf_label": "FY16",
+   "cf_b": 2.749,
+   "fcf_b": 1.379,
+   "net_debt_b": 5.644,
+   "dividend_annual": 1.26,
+   "dividend_note": "the dividend for 2016 (2016 results release)",
+   "groups": [
+    [
+     "Innovative Materials",
+     9.857,
+     4.5
+    ],
+    [
+     "Construction Products",
+     11.921,
+     1.4
+    ],
+    [
+     "Building Distribution",
+     18.248,
+     2.7
+    ]
+   ],
+   "groups_basis": "FY16 sales by division before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2016, risk factors)",
+   "pe_window_start": "2007-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions (the glass-cartel fines among them); restructuring and asbestos costs stay in; to 2012 as the ten-year table of the document de référence 2013 prints it, from 2013 computed on the company's share counts; IFRS throughout; 2012 restated for IAS 19, 2013 for IFRS 10 and 11, the years from 2014 without the packaging division sold in October 2015; 2009 and later on the shares after the capital increase of early 2009, earlier years on those before it"
   }
  ],
  "prints": [
@@ -2998,6 +3894,984 @@
    "cf_pct": -19.2,
    "shares_m": 552.8,
    "next_print": "Q4 2013 print (full-year results, 19 February)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-19",
+   "source": "SG47",
+   "released": "2014-02-19",
+   "release": "Feb 19, annual results (H2 2012 restated for IAS 19)",
+   "release_time": "released 2014-02-19 17:56 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10452.0,
+    "rev_prior_m": 10657.0,
+    "half": {
+     "sales": [
+      21254.0,
+      21608.0
+     ],
+     "op": [
+      1504.0,
+      1369.0
+     ],
+     "rec": [
+      605.0,
+      445.0
+     ],
+     "cf": [
+      1391.0,
+      1299.0
+     ]
+    }
+   },
+   "sales_b": 10.452,
+   "sales_pct": -1.9,
+   "lfl_pct": 2.1,
+   "lfl_quote": "Total Groupe 10 657 10 452 -1,9% -1,8% +2,1%",
+   "lfl_translation": "(table row) group total: -1.9% as reported, +2.1% at comparable structure and exchange rates",
+   "fwd_pct": 2.1,
+   "fwd_note": "like-for-like sales +2.1% as stated (comparable structure and exchange rates); -1.9% as reported",
+   "half": "H2 2013",
+   "results_new": true,
+   "op_margin": 7.08,
+   "op_margin_bp": 74.1,
+   "op_pct": 9.9,
+   "rec_pct": 36.0,
+   "rec_m": 605.0,
+   "rec_prior_m": 445.0,
+   "cf_pct": 7.1,
+   "shares_m": 555.2,
+   "shares_source": "SG46",
+   "next_print": "Q1 2014 print (first-quarter sales, 29 April)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 1.85,
+    "revenue_eur_b": 42.025,
+    "shares_m": 555.2,
+    "prev_fy_op_margin": 6.58,
+    "prev_fy_rec_margin": 2.44,
+    "prev_fy_sales_growth": -2.7,
+    "prev_fy_op_growth": -3.5,
+    "prev_fy_rec_growth": -2.5,
+    "tax_rate": 0.4343,
+    "tax_note": "FY13 income tax €476M / (operating income €1,891M less net financial expense €795M)",
+    "fcf_label": "FY13",
+    "cf_b": 2.537,
+    "fcf_b": 1.183,
+    "net_debt_b": 7.521,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.07,
+      -0.7
+     ],
+     [
+      "Construction Products",
+      11.525,
+      1.9
+     ],
+     [
+      "Building Distribution",
+      18.773,
+      -1.4
+     ],
+     [
+      "Packaging",
+      3.616,
+      -1.8
+     ]
+    ],
+    "groups_basis": "FY13 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY13 operating result €2,764M / sales €42,025M",
+    "normalization_note": "FY13 from the Q4 2013 release (recurring net income €1,027M over the 555.2M shares in issue at year-end: €1.85)"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-29",
+   "source": "SG52",
+   "released": "2014-04-29",
+   "release": "Apr 29, first-quarter sales (Q1 2013 restated for IFRS 11)",
+   "release_time": "released 2014-04-29 18:37 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9874.0,
+    "rev_prior_m": 9622.0,
+    "half": {
+     "sales": [
+      21254.0,
+      21608.0
+     ],
+     "op": [
+      1504.0,
+      1369.0
+     ],
+     "rec": [
+      605.0,
+      445.0
+     ],
+     "cf": [
+      1391.0,
+      1299.0
+     ]
+    }
+   },
+   "sales_b": 9.874,
+   "sales_pct": 2.6,
+   "lfl_pct": 6.8,
+   "lfl_quote": "Croissance interne de +6,8%, en partie tirée par une météo favorable en Europe",
+   "lfl_translation": "like-for-like growth of +6.8%, partly driven by favourable weather in Europe",
+   "fwd_pct": 6.8,
+   "fwd_note": "like-for-like sales +6.8% as stated (comparable structure and exchange rates; prices +1.2%); +2.6% as reported",
+   "half": "H2 2013",
+   "results_new": false,
+   "op_margin": 7.08,
+   "op_margin_bp": 74.1,
+   "op_pct": 9.9,
+   "rec_pct": 36.0,
+   "rec_m": 605.0,
+   "rec_prior_m": 445.0,
+   "cf_pct": 7.1,
+   "shares_m": 556.5,
+   "shares_source": "SG50",
+   "next_print": "Q2 2014 print (half-year results, 30 July)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-30",
+   "source": "SG54",
+   "released": "2014-07-30",
+   "release": "Jul 30, half-year results (H1 2013 restated for IFRS 10 and 11 and IFRIC 21)",
+   "release_time": "released 2014-07-30 18:51 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10572.0,
+    "rev_prior_m": 11029.0,
+    "half": {
+     "sales": [
+      20446.0,
+      20651.0
+     ],
+     "op": [
+      1330.0,
+      1224.0
+     ],
+     "rec": [
+      511.0,
+      402.0
+     ],
+     "cf": [
+      1198.0,
+      1118.0
+     ]
+    }
+   },
+   "sales_b": 10.572,
+   "sales_pct": -4.1,
+   "lfl_pct": 1.6,
+   "lfl_quote": "un deuxième trimestre à +1,6%, dont +0,5% en volumes (incluant -0,9% d’effet jours ouvrés) et +1,1% en prix",
+   "lfl_translation": "a second quarter at +1.6%, of which +0.5% volumes (including a working-day effect of -0.9%) and +1.1% prices",
+   "fwd_pct": 1.6,
+   "fwd_note": "like-for-like sales +1.6% as stated (comparable structure and exchange rates; prices +1.1%, volumes +0.5%); -4.1% as reported",
+   "half": "H1 2014",
+   "results_new": true,
+   "op_margin": 6.5,
+   "op_margin_bp": 57.8,
+   "op_pct": 8.7,
+   "rec_pct": 27.1,
+   "rec_m": 511.0,
+   "rec_prior_m": 402.0,
+   "cf_pct": 7.2,
+   "shares_m": 567.8,
+   "shares_source": "SG53",
+   "next_print": "Q3 2014 print (nine-month sales, 23 October)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-23",
+   "source": "SG56",
+   "released": "2014-10-23",
+   "release": "Oct 23, nine-month sales (Q3 2013 restated for IFRS 11)",
+   "release_time": "released 2014-10-23 18:36 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10370.0,
+    "rev_prior_m": 10728.0,
+    "half": {
+     "sales": [
+      20446.0,
+      20651.0
+     ],
+     "op": [
+      1330.0,
+      1224.0
+     ],
+     "rec": [
+      511.0,
+      402.0
+     ],
+     "cf": [
+      1198.0,
+      1118.0
+     ]
+    }
+   },
+   "sales_b": 10.37,
+   "sales_pct": -3.3,
+   "lfl_pct": 0.0,
+   "lfl_quote": "Croissance interne de +2,7% avec un 3ème trimestre stable",
+   "lfl_translation": "like-for-like growth of +2.7% [over nine months] with a stable third quarter",
+   "fwd_pct": 0.0,
+   "fwd_note": "like-for-like sales +0.0% as stated (comparable structure and exchange rates; prices +0.5%, volumes -0.5%); -3.3% as reported",
+   "half": "H1 2014",
+   "results_new": false,
+   "op_margin": 6.5,
+   "op_margin_bp": 57.8,
+   "op_pct": 8.7,
+   "rec_pct": 27.1,
+   "rec_m": 511.0,
+   "rec_prior_m": 402.0,
+   "cf_pct": 7.2,
+   "shares_m": 568.0,
+   "shares_source": "SG55",
+   "next_print": "Q4 2014 print (full-year results, 25 February)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-25",
+   "source": "SG60",
+   "released": "2015-02-25",
+   "release": "Feb 25, annual results (H2 2013 restated for IFRS 10 and 11 and IFRIC 21)",
+   "release_time": "released 2015-02-25 17:50 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10238.0,
+    "rev_prior_m": 10382.0,
+    "half": {
+     "sales": [
+      20608.0,
+      21110.0
+     ],
+     "op": [
+      1467.0,
+      1530.0
+     ],
+     "rec": [
+      592.0,
+      625.0
+     ],
+     "cf": [
+      1312.0,
+      1402.0
+     ]
+    }
+   },
+   "sales_b": 10.238,
+   "sales_pct": -1.4,
+   "lfl_pct": 0.5,
+   "lfl_quote": "Total Groupe 10 382 10 238 -1,4% +1,3% +0,5%",
+   "lfl_translation": "(table row) group total: -1.4% as reported, +0.5% at comparable structure and exchange rates",
+   "fwd_pct": 0.5,
+   "fwd_note": "like-for-like sales +0.5% as stated (comparable structure and exchange rates); -1.4% as reported",
+   "half": "H2 2014",
+   "results_new": true,
+   "op_margin": 7.12,
+   "op_margin_bp": -12.9,
+   "op_pct": -4.1,
+   "rec_pct": -5.3,
+   "rec_m": 592.0,
+   "rec_prior_m": 625.0,
+   "cf_pct": -6.4,
+   "shares_m": 561.9,
+   "shares_source": "SG59",
+   "next_print": "Q1 2015 print (first-quarter sales, 28 April)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 1.96,
+    "revenue_eur_b": 41.054,
+    "shares_m": 561.9,
+    "prev_fy_op_margin": 6.81,
+    "prev_fy_rec_margin": 2.69,
+    "prev_fy_sales_growth": -1.7,
+    "prev_fy_op_growth": 1.6,
+    "prev_fy_rec_growth": 7.4,
+    "tax_rate": 0.3391,
+    "tax_note": "FY14 income tax €513M / (operating income €2,209M less net financial expense €696M)",
+    "fcf_label": "FY14",
+    "cf_b": 2.51,
+    "fcf_b": 1.073,
+    "net_debt_b": 7.221,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.115,
+      3.9
+     ],
+     [
+      "Construction Products",
+      11.361,
+      2.9
+     ],
+     [
+      "Building Distribution",
+      18.806,
+      0.8
+     ],
+     [
+      "Packaging",
+      2.705,
+      1.6
+     ]
+    ],
+    "groups_basis": "FY14 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY14 operating result €2,797M / sales €41,054M",
+    "normalization_note": "FY14 from the Q4 2014 release (recurring net income €1,103M over the 561.9M shares in issue at year-end: €1.96)"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-28",
+   "source": "SG64",
+   "released": "2015-04-28",
+   "release": "Apr 28, first-quarter sales",
+   "release_time": "released 2015-04-28 18:48 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9859.0,
+    "rev_prior_m": 9874.0,
+    "half": {
+     "sales": [
+      20608.0,
+      21110.0
+     ],
+     "op": [
+      1467.0,
+      1530.0
+     ],
+     "rec": [
+      592.0,
+      625.0
+     ],
+     "cf": [
+      1312.0,
+      1402.0
+     ]
+    }
+   },
+   "sales_b": 9.859,
+   "sales_pct": -0.2,
+   "lfl_pct": -1.2,
+   "lfl_quote": "Croissance interne à -1,2% sur une base de comparaison élevée en volume, effet prix de +0,3%",
+   "lfl_translation": "like-for-like growth of -1.2% against a high volume base, price effect of +0.3%",
+   "fwd_pct": -1.2,
+   "fwd_note": "like-for-like sales -1.2% as stated (comparable structure and exchange rates; prices +0.3%); -0.2% as reported",
+   "half": "H2 2014",
+   "results_new": false,
+   "op_margin": 7.12,
+   "op_margin_bp": -12.9,
+   "op_pct": -4.1,
+   "rec_pct": -5.3,
+   "rec_m": 592.0,
+   "rec_prior_m": 625.0,
+   "cf_pct": -6.4,
+   "shares_m": 562.2,
+   "shares_source": "SG61",
+   "next_print": "Q2 2015 print (half-year results, 29 July)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-29",
+   "source": "SG68",
+   "released": "2015-07-29",
+   "release": "Jul 29, half-year results (2014 restated: the packaging division left out of both years)",
+   "release_time": "released 2015-07-29 18:42 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10551.0,
+    "rev_prior_m": 9894.0,
+    "half": {
+     "sales": [
+      19860.0,
+      18946.0
+     ],
+     "op": [
+      1275.0,
+      1183.0
+     ],
+     "rec": [
+      552.0,
+      441.0
+     ],
+     "cf": [
+      1195.0,
+      1045.0
+     ]
+    }
+   },
+   "sales_b": 10.551,
+   "sales_pct": 6.6,
+   "lfl_pct": 2.1,
+   "lfl_quote": "Total Groupe 9 894 10 551 +6,6% +6,9% +2,1%",
+   "lfl_translation": "(table row) group total: +6.6% as reported, +2.1% at comparable structure and exchange rates",
+   "fwd_pct": 2.1,
+   "fwd_note": "like-for-like sales +2.1% as stated (comparable structure and exchange rates; volumes +1.5%); +6.6% as reported",
+   "half": "H1 2015",
+   "results_new": true,
+   "op_margin": 6.42,
+   "op_margin_bp": 17.6,
+   "op_pct": 7.8,
+   "rec_pct": 25.2,
+   "rec_m": 552.0,
+   "rec_prior_m": 441.0,
+   "cf_pct": 14.4,
+   "shares_m": 566.9,
+   "shares_source": "SG66",
+   "next_print": "Q3 2015 print (nine-month sales, 28 October)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-28",
+   "source": "SG71",
+   "released": "2015-10-28",
+   "release": "Oct 28, nine-month sales (packaging left out of both years)",
+   "release_time": "released 2015-10-28 17:59 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9966.0,
+    "rev_prior_m": 9755.0,
+    "half": {
+     "sales": [
+      19860.0,
+      18946.0
+     ],
+     "op": [
+      1275.0,
+      1183.0
+     ],
+     "rec": [
+      552.0,
+      441.0
+     ],
+     "cf": [
+      1195.0,
+      1045.0
+     ]
+    }
+   },
+   "sales_b": 9.966,
+   "sales_pct": 2.2,
+   "lfl_pct": 0.2,
+   "lfl_quote": "le trimestre affiche une croissance interne de +0,2% avec des volumes à -0,3%",
+   "lfl_translation": "the quarter shows like-for-like growth of +0.2% with volumes at -0.3%",
+   "fwd_pct": 0.2,
+   "fwd_note": "like-for-like sales +0.2% as stated (comparable structure and exchange rates; volumes -0.3%); +2.2% as reported",
+   "half": "H1 2015",
+   "results_new": false,
+   "op_margin": 6.42,
+   "op_margin_bp": 17.6,
+   "op_pct": 7.8,
+   "rec_pct": 25.2,
+   "rec_m": 552.0,
+   "rec_prior_m": 441.0,
+   "cf_pct": 14.4,
+   "shares_m": 573.9,
+   "shares_source": "SG70",
+   "next_print": "Q4 2015 print (full-year results, 25 February)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-25",
+   "source": "SG75",
+   "released": "2016-02-25",
+   "release": "Feb 25, annual results (packaging left out of both years)",
+   "release_time": "released 2016-02-25 17:48 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9797.0,
+    "rev_prior_m": 9649.0,
+    "half": {
+     "sales": [
+      19763.0,
+      19403.0
+     ],
+     "op": [
+      1361.0,
+      1339.0
+     ],
+     "rec": [
+      613.0,
+      532.0
+     ],
+     "cf": [
+      1367.0,
+      1162.0
+     ]
+    }
+   },
+   "sales_b": 9.797,
+   "sales_pct": 1.5,
+   "lfl_pct": 0.4,
+   "lfl_quote": "Total Groupe 9 649 9 797 +1,5% +1,4% +0,4%",
+   "lfl_translation": "(table row) group total: +1.5% as reported, +0.4% at comparable structure and exchange rates",
+   "fwd_pct": 0.4,
+   "fwd_note": "like-for-like sales +0.4% as stated (comparable structure and exchange rates); +1.5% as reported",
+   "half": "H2 2015",
+   "results_new": true,
+   "op_margin": 6.89,
+   "op_margin_bp": -1.4,
+   "op_pct": 1.6,
+   "rec_pct": 15.2,
+   "rec_m": 613.0,
+   "rec_prior_m": 532.0,
+   "cf_pct": 17.6,
+   "shares_m": 560.9,
+   "shares_source": "SG74",
+   "next_print": "Q1 2016 print (first-quarter sales, 27 April)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 2.08,
+    "revenue_eur_b": 39.623,
+    "shares_m": 560.9,
+    "prev_fy_op_margin": 6.65,
+    "prev_fy_rec_margin": 2.94,
+    "prev_fy_sales_growth": 3.3,
+    "prev_fy_op_growth": 4.5,
+    "prev_fy_rec_growth": 19.7,
+    "tax_rate": 0.3729,
+    "tax_note": "FY15 income tax €248M / (operating income €1,294M less net financial expense €629M)",
+    "fcf_label": "FY15",
+    "cf_b": 2.562,
+    "fcf_b": 1.216,
+    "net_debt_b": 4.797,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.703,
+      2.2
+     ],
+     [
+      "Construction Products",
+      12.012,
+      0.5
+     ],
+     [
+      "Building Distribution",
+      18.849,
+      -0.6
+     ]
+    ],
+    "groups_basis": "FY15 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY15 operating result €2,636M / sales €39,623M",
+    "normalization_note": "FY15 from the Q4 2015 release (recurring net income €1,165M over the 560.9M shares in issue at year-end: €2.08), without the packaging division"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-27",
+   "source": "SG79",
+   "released": "2016-04-27",
+   "release": "Apr 27, first-quarter sales",
+   "release_time": "released 2016-04-27 18:49 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9136.0,
+    "rev_prior_m": 9309.0,
+    "half": {
+     "sales": [
+      19763.0,
+      19403.0
+     ],
+     "op": [
+      1361.0,
+      1339.0
+     ],
+     "rec": [
+      613.0,
+      532.0
+     ],
+     "cf": [
+      1367.0,
+      1162.0
+     ]
+    }
+   },
+   "sales_b": 9.136,
+   "sales_pct": -1.9,
+   "lfl_pct": 1.8,
+   "lfl_quote": "croissance interne de +1,8%",
+   "lfl_translation": "like-for-like growth of +1.8%",
+   "fwd_pct": 1.8,
+   "fwd_note": "like-for-like sales +1.8% as stated (comparable structure and exchange rates; prices -0.5%, volumes +2.3%); -1.9% as reported",
+   "half": "H2 2015",
+   "results_new": false,
+   "op_margin": 6.89,
+   "op_margin_bp": -1.4,
+   "op_pct": 1.6,
+   "rec_pct": 15.2,
+   "rec_m": 613.0,
+   "rec_prior_m": 532.0,
+   "cf_pct": 17.6,
+   "shares_m": 561.1,
+   "shares_source": "SG78",
+   "next_print": "Q2 2016 print (half-year results, 28 July)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-28",
+   "source": "SG82",
+   "released": "2016-07-28",
+   "release": "Jul 28, half-year results",
+   "release_time": "released 2016-07-28 18:46 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 10413.0,
+    "rev_prior_m": 10551.0,
+    "half": {
+     "sales": [
+      19549.0,
+      19860.0
+     ],
+     "op": [
+      1368.0,
+      1275.0
+     ],
+     "rec": [
+      624.0,
+      552.0
+     ],
+     "cf": [
+      1260.0,
+      1195.0
+     ]
+    }
+   },
+   "sales_b": 10.413,
+   "sales_pct": -1.3,
+   "lfl_pct": 3.8,
+   "lfl_quote": "Total Groupe 10 551 10 413 -1,3% -0,1% +3,8%",
+   "lfl_translation": "(table row) group total: -1.3% as reported, +3.8% at comparable structure and exchange rates",
+   "fwd_pct": 3.8,
+   "fwd_note": "like-for-like sales +3.8% as stated (comparable structure and exchange rates); -1.3% as reported",
+   "half": "H1 2016",
+   "results_new": true,
+   "op_margin": 7.0,
+   "op_margin_bp": 57.8,
+   "op_pct": 7.3,
+   "rec_pct": 13.0,
+   "rec_m": 624.0,
+   "rec_prior_m": 552.0,
+   "cf_pct": 5.4,
+   "shares_m": 554.9,
+   "shares_source": "SG81",
+   "next_print": "Q3 2016 print (nine-month sales, 27 October)"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-27",
+   "source": "SG84",
+   "released": "2016-10-27",
+   "release": "Oct 27, nine-month sales",
+   "release_time": "dated 2016-10-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "raw": {
+    "rev_m": 9757.0,
+    "rev_prior_m": 9966.0,
+    "half": {
+     "sales": [
+      19549.0,
+      19860.0
+     ],
+     "op": [
+      1368.0,
+      1275.0
+     ],
+     "rec": [
+      624.0,
+      552.0
+     ],
+     "cf": [
+      1260.0,
+      1195.0
+     ]
+    }
+   },
+   "sales_b": 9.757,
+   "sales_pct": -2.1,
+   "lfl_pct": 2.1,
+   "lfl_quote": "GROUPE 9 966 9 757 -2,1% -0,5% 2,1%",
+   "lfl_translation": "(table row) group total: -2.1% as reported, +2.1% at comparable structure and exchange rates",
+   "fwd_pct": 2.1,
+   "fwd_note": "like-for-like sales +2.1% as stated (comparable structure and exchange rates; prices +0.5%, volumes +1.6%); -2.1% as reported",
+   "half": "H1 2016",
+   "results_new": false,
+   "op_margin": 7.0,
+   "op_margin_bp": 57.8,
+   "op_pct": 7.3,
+   "rec_pct": 13.0,
+   "rec_m": 624.0,
+   "rec_prior_m": 552.0,
+   "cf_pct": 5.4,
+   "shares_m": 555.0,
+   "shares_source": "SG83",
+   "next_print": "Q4 2016 print (full-year results, 23 February)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-23",
+   "source": "SG87",
+   "released": "2017-02-23",
+   "release": "Feb 23, annual results",
+   "release_time": "dated 2017-02-23, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "raw": {
+    "rev_m": 9787.0,
+    "rev_prior_m": 9797.0,
+    "half": {
+     "sales": [
+      19544.0,
+      19763.0
+     ],
+     "op": [
+      1450.0,
+      1361.0
+     ],
+     "rec": [
+      774.0,
+      613.0
+     ],
+     "cf": [
+      1489.0,
+      1367.0
+     ]
+    }
+   },
+   "sales_b": 9.787,
+   "sales_pct": -0.1,
+   "lfl_pct": 2.6,
+   "lfl_quote": "Total Groupe 9 797 9 787 -0,1% +0,6% +2,6%",
+   "lfl_translation": "(table row) group total: -0.1% as reported, +2.6% at comparable structure and exchange rates",
+   "fwd_pct": 2.6,
+   "fwd_note": "like-for-like sales +2.6% as stated (comparable structure and exchange rates); -0.1% as reported",
+   "half": "H2 2016",
+   "results_new": true,
+   "op_margin": 7.42,
+   "op_margin_bp": 53.3,
+   "op_pct": 6.5,
+   "rec_pct": 26.3,
+   "rec_m": 774.0,
+   "rec_prior_m": 613.0,
+   "cf_pct": 8.9,
+   "shares_m": 555.3,
+   "shares_source": "SG86",
+   "next_print": "Q1 2017 print (first-quarter sales, 26 April)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 2.52,
+    "revenue_eur_b": 39.093,
+    "shares_m": 555.3,
+    "prev_fy_op_margin": 7.21,
+    "prev_fy_rec_margin": 3.58,
+    "prev_fy_sales_growth": -1.3,
+    "prev_fy_op_growth": 6.9,
+    "prev_fy_rec_growth": 20.0,
+    "tax_rate": 0.236,
+    "tax_note": "FY16 income tax €416M / (operating income €2,304M less net financial expense €541M)",
+    "fcf_label": "FY16",
+    "cf_b": 2.749,
+    "fcf_b": 1.379,
+    "net_debt_b": 5.644,
+    "groups": [
+     [
+      "Innovative Materials",
+      9.857,
+      4.5
+     ],
+     [
+      "Construction Products",
+      11.921,
+      1.4
+     ],
+     [
+      "Building Distribution",
+      18.248,
+      2.7
+     ]
+    ],
+    "groups_basis": "FY16 sales by division before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY16 operating result €2,818M / sales €39,093M",
+    "normalization_note": "FY16 from the Q4 2016 release (recurring net income €1,398M over the 555.3M shares in issue at year-end: €2.52)"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-26",
+   "source": "SG91",
+   "released": "2017-04-26",
+   "release": "Apr 26, first-quarter sales",
+   "release_time": "released 2017-04-26 18:30 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 9937.0,
+    "rev_prior_m": 9136.0,
+    "half": {
+     "sales": [
+      19544.0,
+      19763.0
+     ],
+     "op": [
+      1450.0,
+      1361.0
+     ],
+     "rec": [
+      774.0,
+      613.0
+     ],
+     "cf": [
+      1489.0,
+      1367.0
+     ]
+    }
+   },
+   "sales_b": 9.937,
+   "sales_pct": 8.8,
+   "lfl_pct": 7.6,
+   "lfl_quote": "Croissance interne soutenue de +7,6%",
+   "lfl_translation": "sustained like-for-like growth of +7.6%",
+   "fwd_pct": 7.6,
+   "fwd_note": "like-for-like sales +7.6% as stated (comparable structure and exchange rates; prices +1.6%, volumes +6.0%, helped by about 3 points of extra working days); +8.8% as reported",
+   "half": "H2 2016",
+   "results_new": false,
+   "op_margin": 7.42,
+   "op_margin_bp": 53.3,
+   "op_pct": 6.5,
+   "rec_pct": 26.3,
+   "rec_m": 774.0,
+   "rec_prior_m": 613.0,
+   "cf_pct": 8.9,
+   "shares_m": 555.5,
+   "shares_source": "SG89",
+   "next_print": "Q2 2017 print (half-year results, 27 July)"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-27",
+   "source": "SG94",
+   "released": "2017-07-27",
+   "release": "Jul 27, half-year results",
+   "release_time": "dated 2017-07-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "raw": {
+    "rev_m": 10472.0,
+    "rev_prior_m": 10413.0,
+    "half": {
+     "sales": [
+      20409.0,
+      19549.0
+     ],
+     "op": [
+      1465.0,
+      1368.0
+     ],
+     "rec": [
+      751.0,
+      624.0
+     ],
+     "cf": [
+      1407.0,
+      1260.0
+     ]
+    }
+   },
+   "sales_b": 10.472,
+   "sales_pct": 0.6,
+   "lfl_pct": -0.1,
+   "lfl_quote": "Total Groupe 10 413 10 472 +0,6% -0,3% -0,1%",
+   "lfl_translation": "(table row) group total: +0.6% as reported, -0.1% at comparable structure and exchange rates",
+   "fwd_pct": -0.1,
+   "fwd_note": "like-for-like sales -0.1% as stated (comparable structure and exchange rates); +0.6% as reported",
+   "half": "H1 2017",
+   "results_new": true,
+   "op_margin": 7.18,
+   "op_margin_bp": 18.0,
+   "op_pct": 7.1,
+   "rec_pct": 20.4,
+   "rec_m": 751.0,
+   "rec_prior_m": 624.0,
+   "cf_pct": 11.7,
+   "shares_m": 560.3,
+   "shares_source": "SG93",
+   "next_print": "Q3 2017 print (nine-month sales, 26 October)"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-26",
+   "source": "SG97",
+   "released": "2017-10-26",
+   "release": "Oct 26, nine-month sales",
+   "release_time": "dated 2017-10-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "raw": {
+    "rev_m": 10161.0,
+    "rev_prior_m": 9757.0,
+    "half": {
+     "sales": [
+      20409.0,
+      19549.0
+     ],
+     "op": [
+      1465.0,
+      1368.0
+     ],
+     "rec": [
+      751.0,
+      624.0
+     ],
+     "cf": [
+      1407.0,
+      1260.0
+     ]
+    }
+   },
+   "sales_b": 10.161,
+   "sales_pct": 4.1,
+   "lfl_pct": 5.6,
+   "lfl_quote": "Total Groupe 9 757 10 161 4,1% 3,4% 5,6%",
+   "lfl_translation": "(table row) group total: +4.1% as reported, +5.6% at comparable structure and exchange rates",
+   "fwd_pct": 5.6,
+   "fwd_note": "like-for-like sales +5.6% as stated (comparable structure and exchange rates; prices +2.0%, volumes +3.6%); +4.1% as reported",
+   "half": "H1 2017",
+   "results_new": false,
+   "op_margin": 7.18,
+   "op_margin_bp": 18.0,
+   "op_pct": 7.1,
+   "rec_pct": 20.4,
+   "rec_m": 751.0,
+   "rec_prior_m": 624.0,
+   "cf_pct": 11.7,
+   "shares_m": 555.4,
+   "shares_source": "SG96",
+   "next_print": "Q4 2017 print (full-year results, 22 February)"
   }
  ],
  "guides": [
@@ -3192,6 +5066,139 @@
    "doc": "Q3 2013 document",
    "words": "un redressement du résultat d’exploitation au 2nd semestre après un point bas atteint au 1er semestre 2013, à un niveau qui montrera une progression par rapport au 2nd semestre 2012",
    "translation": "a recovery in the operating result in the second half after a low point in the first half of 2013, to a level that will show progress on the second half of 2012"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-19",
+   "source": "SG47",
+   "doc": "Q4 2013 document",
+   "words": "une nette amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a clear improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-29",
+   "source": "SG52",
+   "doc": "Q1 2014 document",
+   "words": "nous confirmons notre objectif de nette amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "we confirm our objective of a clear improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-30",
+   "source": "SG54",
+   "doc": "Q2 2014 document",
+   "words": "le résultat d’exploitation devrait marquer une nette amélioration à structure et taux de change comparables",
+   "translation": "the operating result should show a clear improvement at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-23",
+   "source": "SG56",
+   "doc": "Q3 2014 document",
+   "words": "une nette progression de son résultat d’exploitation attendue entre 5% et 10% à structure et taux de change comparables hors Verallia North America",
+   "translation": "a clear rise in its operating result, expected between 5% and 10% at comparable structure and exchange rates without Verallia North America",
+   "measure": "the operating result at comparable structure",
+   "range_pct": [
+    5,
+    10
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-25",
+   "source": "SG60",
+   "doc": "Q4 2014 document",
+   "words": "une nouvelle amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-28",
+   "source": "SG64",
+   "doc": "Q1 2015 document",
+   "words": "une nouvelle amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-29",
+   "source": "SG68",
+   "doc": "Q2 2015 document",
+   "words": "une nouvelle amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-28",
+   "source": "SG71",
+   "doc": "Q3 2015 document",
+   "words": "au moins le maintien de son résultat d’exploitation à structure et taux de change comparables",
+   "translation": "at least an unchanged operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-25",
+   "source": "SG75",
+   "doc": "Q4 2015 document",
+   "words": "une nouvelle amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "SG79",
+   "doc": "Q1 2016 document",
+   "words": "une nouvelle amélioration du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further improvement in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-28",
+   "source": "SG82",
+   "doc": "Q2 2016 document",
+   "words": "anticipe pour le second semestre une amélioration du résultat d’exploitation à structure et taux de change comparables par rapport au second semestre 2015",
+   "translation": "expects for the second half an improvement in the operating result at comparable structure and exchange rates against the second half of 2015"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-27",
+   "source": "SG84",
+   "doc": "Q3 2016 document",
+   "words": "attend pour le second semestre une amélioration du résultat d’exploitation à structure et taux de change comparables par rapport au second semestre 2015",
+   "translation": "expects for the second half an improvement in the operating result at comparable structure and exchange rates against the second half of 2015"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-23",
+   "source": "SG87",
+   "doc": "Q4 2016 document",
+   "words": "une nouvelle progression du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further rise in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-26",
+   "source": "SG91",
+   "doc": "Q1 2017 document",
+   "words": "une nouvelle progression du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "a further rise in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-27",
+   "source": "SG94",
+   "doc": "Q2 2017 document",
+   "words": "son objectif pour l’année 2017 d’une progression du résultat d’exploitation à structure et taux de change comparables",
+   "translation": "its objective for 2017 of a rise in the operating result at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-26",
+   "source": "SG97",
+   "doc": "Q3 2017 document",
+   "words": "anticipe pour le second semestre 2017 une progression à structure et taux de change comparables supérieure à celle enregistrée au premier semestre",
+   "translation": "expects for the second half of 2017 a rise [in the operating result] at comparable structure and exchange rates above the first half's"
   }
  ],
  "dividends": [
@@ -3224,6 +5231,30 @@
    "source": "SG39",
    "annual": 1.24,
    "note": "the dividend for 2012 the board proposes ('de distribuer un dividende de 1,24 euro par action, inchangé par rapport à l’an dernier'), in cash or in shares at the shareholder's choice"
+  },
+  {
+   "published": "2014-02-19",
+   "source": "SG47",
+   "annual": 1.24,
+   "note": "the dividend for 2013 the board proposes ('de distribuer un dividende de 1,24 euro par action, avec versement de 50% en espèces'), half in cash, half in cash or in shares at the shareholder's choice"
+  },
+  {
+   "published": "2015-02-25",
+   "source": "SG60",
+   "annual": 1.24,
+   "note": "the dividend for 2014 the board proposes ('de distribuer un dividende de 1,24 euro par action, avec versement de 50% en espèces'), half in cash, half in cash or in shares at the shareholder's choice"
+  },
+  {
+   "published": "2016-02-25",
+   "source": "SG75",
+   "annual": 1.24,
+   "note": "the dividend for 2015 the board proposes ('intégralement en espèces avec un dividende stable à 1,24 euro par action'), in cash"
+  },
+  {
+   "published": "2017-02-23",
+   "source": "SG87",
+   "annual": 1.26,
+   "note": "the dividend for 2016 the board proposes ('de distribuer en espèces un dividende en hausse à 1,26 euro par action'), in cash"
   }
  ],
  "notes": [
@@ -3346,6 +5377,180 @@
    "published": "2013-07-04",
    "source": "SG43",
    "text": "72.5% of the dividend for 2012 is paid in shares: 16.9M new shares, which makes 552.7M in issue"
+  },
+  {
+   "kind": "basis",
+   "published": "2014-02-20",
+   "source": "SG47",
+   "text": "2013's recurring EPS of €1.85 is the published recurring net income (€1,027M) over the 555.2M shares in issue at year-end, the basis of the earlier years; the release itself prints €1.86, on the shares in circulation, and restates 2012's recurring net income to €1,053M for IAS 19 (€1,126M as first published)"
+  },
+  {
+   "kind": "fine",
+   "published": "2014-03-27",
+   "source": "SG48",
+   "text": "European Commission car-glass fine: the EU General Court has cut it from €880M to €715M; the first amount and its interest are fully provided"
+  },
+  {
+   "kind": "fine",
+   "published": "2014-03-31",
+   "source": "SG49",
+   "text": "European Commission car-glass fine: €1,119M provided at the end of 2013, before the EU General Court cut the fine from €880M to €715M on 27 March 2014"
+  },
+  {
+   "kind": "basis",
+   "published": "2014-03-31",
+   "source": "SG49",
+   "text": "2013's recurring EPS (€1.85) and 2012's (€1.98 restated for IAS 19, €2.12 as first published) are those of the ten-year table, on the shares in issue at year-end"
+  },
+  {
+   "kind": "packaging",
+   "published": "2014-04-14",
+   "source": "SG51",
+   "text": "Packaging: Verallia North America was sold to Ardagh on 11 April 2014 for $1,694M, which cuts net debt by about €925M"
+  },
+  {
+   "kind": "shares",
+   "published": "2014-07-03",
+   "source": "SG53",
+   "text": "71.8% of the rights to the half of the 2013 dividend payable in shares were exercised, which makes 567.8M shares in issue from 4 July 2014"
+  },
+  {
+   "kind": "shares",
+   "published": "2014-11-28",
+   "source": "SG57",
+   "text": "6.1M treasury shares are cancelled on 28 November 2014, which leaves 561.7M in issue"
+  },
+  {
+   "kind": "sika",
+   "published": "2014-12-08",
+   "source": "SG58",
+   "text": "Sika: Saint-Gobain plans to buy, for CHF 2.75B (about €2.3B), the holding company with 16.1% of Sika's capital and 52.4% of its votes; Sika's sales were CHF 5,142M in 2013"
+  },
+  {
+   "kind": "packaging",
+   "published": "2014-12-08",
+   "source": "SG58",
+   "text": "Packaging: a competitive sale process for the rest of the division, Verallia, was announced on 8 December 2014"
+  },
+  {
+   "kind": "basis",
+   "published": "2015-02-26",
+   "source": "SG60",
+   "text": "2014's recurring EPS of €1.96 is the published recurring net income (€1,103M) over the 561.9M shares in issue at year-end, the basis of the earlier years; the release itself prints €1.97, on the shares in circulation"
+  },
+  {
+   "kind": "sika",
+   "published": "2015-04-15",
+   "source": "SG62",
+   "text": "Sika: its shareholders' meeting of 14 April 2015 was held with the holding company's votes cut by Sika's board, which Saint-Gobain calls a breach of its rights; the purchase contract (CHF 2.75B) now runs to June 2016"
+  },
+  {
+   "kind": "fine",
+   "published": "2015-04-24",
+   "source": "SG63",
+   "text": "European Commission car-glass fine: €715M and interest were paid in 2014, the rest of the provision was released, and the case is closed"
+  },
+  {
+   "kind": "packaging",
+   "published": "2015-06-08",
+   "source": "SG65",
+   "text": "Packaging: exclusive talks since 8 June 2015 with Apollo, whose firm offer values Verallia at €2,945M (2014 sales of €2,391M without North America)"
+  },
+  {
+   "kind": "sika",
+   "published": "2015-07-23",
+   "source": "SG67",
+   "text": "Sika: the European Commission cleared the purchase of control without conditions on 22 July 2015; the holding company's votes stay in dispute"
+  },
+  {
+   "kind": "basis",
+   "published": "2015-07-30",
+   "source": "SG68",
+   "text": "The packaging division is out of sales and the operating result from this release on, for 2014 and 2015 alike, as a business being sold (IFRS 5); the last full year's EPS (€1.96 for 2014) still counts it"
+  },
+  {
+   "kind": "shares",
+   "published": "2015-10-06",
+   "source": "SG69",
+   "text": "9M treasury shares were cancelled on 5 October 2015, which leaves 564.9M in issue"
+  },
+  {
+   "kind": "packaging",
+   "published": "2015-10-30",
+   "source": "SG72",
+   "text": "Packaging: Verallia was sold on 29 October 2015 to funds managed by Apollo and to BPI France at a value of €2,945M, which cuts net debt by about €2.5B"
+  },
+  {
+   "kind": "shares",
+   "published": "2015-11-27",
+   "source": "SG73",
+   "text": "4M more treasury shares are cancelled on 30 November 2015, which leaves 560.9M in issue"
+  },
+  {
+   "kind": "basis",
+   "published": "2016-02-26",
+   "source": "SG75",
+   "text": "2015's recurring EPS of €2.08 is the published recurring net income of the continuing businesses (€1,165M) over the 560.9M shares in issue at year-end; the release itself prints €2.09, on the shares in circulation. It leaves packaging out, and so does the release's restated 2014 (€973M); 2014's €1.96 still counts it"
+  },
+  {
+   "kind": "sika",
+   "published": "2016-03-14",
+   "source": "SG76",
+   "text": "Sika: the purchase contract was extended on 12 March 2016 to 30 June 2017, with an option to 31 December 2018; the holding company's votes stay in dispute"
+  },
+  {
+   "kind": "basis",
+   "published": "2016-04-05",
+   "source": "SG77",
+   "text": "The history leaves packaging out from 2014 on, as the company's restated accounts do: 2014's recurring EPS is €1.73 (€973M over the 561.9M shares in issue) and 2015's €2.08; 2013 and earlier years still count it"
+  },
+  {
+   "kind": "shares",
+   "published": "2016-05-26",
+   "source": "SG80",
+   "text": "11.0M treasury shares are cancelled on 30 May 2016, 10M of them bought from Wendel, which leaves 554.9M in issue"
+  },
+  {
+   "kind": "sika",
+   "published": "2016-10-31",
+   "source": "SG85",
+   "text": "Sika: the cantonal court of Zug ruled on 28 October 2016 against the holding company, which will appeal; the purchase contract runs to June 2017, with an option to December 2018"
+  },
+  {
+   "kind": "basis",
+   "published": "2017-02-24",
+   "source": "SG87",
+   "text": "2016's recurring EPS of €2.52 is the published recurring net income (€1,398M) over the 555.3M shares in issue at year-end, the basis of the earlier years; the release itself prints €2.53, on the shares in circulation"
+  },
+  {
+   "kind": "sika",
+   "published": "2017-04-06",
+   "source": "SG90",
+   "text": "Sika: the purchase contract was extended on 6 April 2017 to 31 December 2017, with an option to 31 December 2018; the dispute over the holding company's votes is before the Swiss courts"
+  },
+  {
+   "kind": "cyber",
+   "published": "2017-07-04",
+   "source": "SG92",
+   "text": "A cyber-attack on 27 June 2017 cut off the information systems; most businesses were running normally again by 3 July"
+  },
+  {
+   "kind": "cyber",
+   "published": "2017-07-28",
+   "source": "SG94",
+   "text": "The cyber-attack of 27 June 2017 cost the first half about €220M of sales (1.1%)"
+  },
+  {
+   "kind": "shares",
+   "published": "2017-10-02",
+   "source": "SG95",
+   "text": "5M treasury shares were cancelled on 29 September 2017, which leaves 555.4M in issue"
+  },
+  {
+   "kind": "shares",
+   "published": "2017-12-01",
+   "source": "SG98",
+   "text": "2M more treasury shares were cancelled on 30 November 2017, which leaves 553.5M in issue"
   }
  ],
  "events": [],
@@ -3875,6 +6080,130 @@
    "applies": false,
    "text": "the document de référence 2012 nowhere names cloud computing",
    "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2014-03-31",
+   "source": "SG49",
+   "applies": false,
+   "text": "the document de référence 2013 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2014-03-31",
+   "source": "SG49",
+   "applies": false,
+   "searched": "e-commerce, commerce en ligne, vente en ligne, commerce électronique, barrières à l’entrée",
+   "text": "the document de référence 2013 names e-commerce only as a sales channel that the distribution brands develop themselves"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2015-04-24",
+   "source": "SG63",
+   "applies": false,
+   "text": "the document de référence 2014 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2015-04-24",
+   "source": "SG63",
+   "applies": true,
+   "searched": "e-commerce, commerce en ligne, vente en ligne, commerce électronique, barrières à l’entrée",
+   "text": "the document de référence 2014 says that online trade has lowered the barriers to entry",
+   "doc": "document de référence 2014",
+   "quote": "a réduit les barrières à l’entrée",
+   "translation": "[the low investment needed to launch an online trading platform] has lowered the barriers to entry",
+   "offering": "the distribution brands develop e-commerce services of their own"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2015-04-24",
+   "source": "SG63",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2015-04-24",
+   "source": "SG63",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2016-04-05",
+   "source": "SG77",
+   "applies": false,
+   "text": "the document de référence 2015 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2016-04-05",
+   "source": "SG77",
+   "applies": true,
+   "searched": "e-commerce, commerce en ligne, vente en ligne, commerce électronique, barrières à l’entrée",
+   "text": "the document de référence 2015 says that online trade has lowered the barriers to entry",
+   "doc": "document de référence 2015",
+   "quote": "a réduit les barrières à l’entrée",
+   "translation": "[the low investment needed to launch an online trading platform] has lowered the barriers to entry",
+   "offering": "the distribution brands develop e-commerce services of their own"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2016-04-05",
+   "source": "SG77",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2016-04-05",
+   "source": "SG77",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2017-03-16",
+   "source": "SG88",
+   "applies": false,
+   "text": "the document de référence 2016 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2017-03-16",
+   "source": "SG88",
+   "applies": true,
+   "searched": "e-commerce, commerce en ligne, vente en ligne, commerce électronique, barrières à l’entrée",
+   "text": "the document de référence 2016 says that online trade has lowered the barriers to entry",
+   "doc": "document de référence 2016",
+   "quote": "a réduit les barrières à l’entrée",
+   "translation": "[the low investment needed to launch an online trading platform] has lowered the barriers to entry",
+   "offering": "the distribution brands develop e-commerce services of their own"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2017-03-16",
+   "source": "SG88",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2017-03-16",
+   "source": "SG88",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
   }
  ],
  "one_off_tests_2010_2013": {
@@ -3912,6 +6241,69 @@
    "eps_recurring": 2.12,
    "eps_reported": 1.44,
    "disposals_and_write_downs_m": -390.0,
+   "reported_under_half": false,
+   "reported_over_double": false
+  }
+ },
+ "_doc_2014_2017": "2014-2017 appended by retro/generators/sgo/gen_sgo_2014.py from the French registers and four copies on Wendel's site (retro/README.md, 'SGO 2014-2017'). Method r2. Do not edit by hand.",
+ "price_basis_2014_2017": {
+  "yahoo_symbol": "SGO.PA",
+  "yearly_high_low": {
+   "2013": [
+    40.325,
+    27.105
+   ],
+   "2014": [
+    46.395,
+    29.51
+   ],
+   "2015": [
+    44.84,
+    32.36
+   ],
+   "2016": [
+    44.255,
+    31.47
+   ]
+  },
+  "sources": {
+   "2013": "SG49",
+   "2014": "SG63",
+   "2015": "SG77",
+   "2016": "SG88"
+  },
+  "note": "each year's high and low on Euronext Paris as the documents de référence print them; Yahoo's match to the cent, and its last closes too but for 2015: it has no bar for 2015-12-31, a session the 2015 document quotes (39.85)"
+ },
+ "one_off_tests_2014_2017": {
+  "2013": {
+   "published": "2014-02-19",
+   "source": "SG47",
+   "eps_recurring": 1.85,
+   "eps_reported": 1.07,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2014": {
+   "published": "2015-02-25",
+   "source": "SG60",
+   "eps_recurring": 1.96,
+   "eps_reported": 1.7,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2015": {
+   "published": "2016-02-25",
+   "source": "SG75",
+   "eps_recurring": 2.08,
+   "eps_reported": 2.31,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2016": {
+   "published": "2017-02-23",
+   "source": "SG87",
+   "eps_recurring": 2.52,
+   "eps_reported": 2.36,
    "reported_under_half": false,
    "reported_over_double": false
   }
