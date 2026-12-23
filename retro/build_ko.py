@@ -33,6 +33,14 @@ than OFFSHORE until an encoding is decided.
     filing it comes from (the NVDA helper); the builder refuses a split in the price data that the sheet does not encode;
   - a completed deal's text leaves with the next history vintage; CLOUD (live 2012-10-30) is read on the 10-Ks' own words.
 
+2014-2017 (retro/README.md, "KO 2014-2017"; decided before any model of the range was built or scored):
+  - GAAP EPS and margins stand, as every release's items include economic hedges;
+  - numeric outlooks appear for comparable EPS (from 2015-10-21) and organic revenue (from 2016-02-09). Comparable EPS is on the basis the
+    core rule sets aside, and organic revenue leaves out acquisitions and divestitures, so both are display only ('off_basis', the PEP rule):
+    the last full year's EPS and the latest quarter's growth excluding currency still stand;
+  - two segment recasts are vintages of their own ('recast'); a completed deal leaves with the next annual report, not with a recast;
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_notes'): none is in scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
@@ -68,6 +76,7 @@ ENGINE_THRESHOLDS = {"volume": (0, 2, 4, 9), "gross": (-440, -190, 70, 430), "re
                      "margin": (-1330, -670, -10, 920)}
 RULE_T_KEYS = {"volume": (1, False), "gross": (10, False), "revenue": (1, False), "sga_gap": (1, True), "margin": (10, False)}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "display", "unused"}      # display only: no guide field has an encoding
+OFF_BASIS = "off_basis"          # (2014-2017) a guide's optional key: what its numeric outlook measures, a measure the method does not use
 
 
 def fiscal_year_end(n):
@@ -203,7 +212,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     assert not [g for g in facts.get("eps_guides", []) if g["published"] <= as_of], "an EPS guide with a field needs its encoding first"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:   # a guide public on AS_OF: display only
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
+        assert set(g) - {OFF_BASIS} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -282,8 +291,16 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now}: no outlook sentence in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes "
                       f"{latest['quarter']} net revenue growth excluding currency)")
     cat3 = f"(3) A numeric {fy_now} guide — none in scope: Coca-Cola gives no revenue, EPS or margin outlook in numbers"
+    if guides and guides[-1].get(OFF_BASIS):       # (2014-2017) a numeric outlook, of measures the method does not use
+        g = guides[-1]
+        guide_text = guide_text.replace("no revenue, EPS or margin guide in numbers; the latest outlook sentence", "no guide on the model's measures; the latest outlook")
+        cat3 = f"(3) The {fy_now} outlook ({g['doc']}) — {g[OFF_BASIS]} (display only)"
+        eps_label = eps_label.replace("no EPS guide in numbers", "no GAAP EPS guide")
+        if "organic" in g[OFF_BASIS]:
+            fwd_label = fwd_label.replace("(no revenue guide)", "(the outlook is for organic revenue)")
     deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # pending or lapsed deals: text only
-    if deals and deals[-1]["status"] == "completed" and h["published"] > deals[-1]["published"]:
+    annual = max(v["published"] for v in vintages if not v.get("recast"))
+    if deals and deals[-1]["status"] == "completed" and annual > deals[-1]["published"]:
         deals = []                                 # (2010-2013) closed, and a later annual report is out: no longer news
     if deals:
         guide_text += f"; deals ({deals[-1]['published']}, text only): {deals[-1]['text']}"
@@ -344,10 +361,16 @@ def build(as_of, facts, raw, spx, engine, out):
         assert h.get("cloud_note"), (as_of, "the vintage needs its CLOUD reading")
         why += (f"; no live disruption theme covers a beverage company (OFFSHORE is scoped to '{live[0][2]}', CLOUD to '{live[1][2]}'; {h['cloud_note']}), so the "
                 "watch list is empty")
+    elif len(live) > 2:            # (2014-2017) from ECOMMERCE's live date: each live theme's registered scope with its reading on the vintage 10-K's words
+        notes = {"OFFSHORE": "an IT-services theme", "CLOUD": h.get("cloud_note"), **h.get("theme_notes", {})}
+        assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, (as_of, "a live theme needs its scope reading first", live)
+        assert all(notes.get(k) for _, k, _ in live), (as_of, "the vintage needs a reading of each live theme")
+        why += ("; no live disruption theme covers a beverage company (" + "; ".join(f"{k} is scoped to '{sc}': {notes[k]}" for _, k, sc in live)
+                + "), so the watch list is empty")
     else:
         assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for a beverage company first", live)
     cat4 = (f"(4) Price, mix, currency and bottlers bought or sold — unit case volume {latest['volume_pct']:+d}% in {latest['quarter']} against net "
-            f"revenue {latest['sales_pct']:+.1f}%: " + (f"structural changes {latest['structural_pts']:+d} points" if latest["structural_pts"] is not None else
+            f"revenue {latest['sales_pct']:+.1f}%: " + (f"{latest.get('structural_label', 'structural changes')} {latest['structural_pts']:+d} points" if latest["structural_pts"] is not None else
                                                       "no figure stated for structural changes"))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
