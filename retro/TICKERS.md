@@ -4931,7 +4931,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   text only. CHEAP on every date rests on the ten-year window (a five-year one moves 44 classes). Next range: README, "KO", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
-  KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2009-12-31 (105 weekly dates) in staging; the PG builder and engine with a
+  KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2013-12-31 (314 weekly dates) in staging; the PG builder and engine with a
   calendar fiscal year. EPS is the company's adjusted figure (the 2005-2008 strategic cost reduction plan read as one dated one-off; 1997-1999
   excluding unusual items; 2000-2004 as reported from continuing operations, Neenah Paper out). Current-FY EPS is the latest range's midpoint;
   2009's ranges include the severance costs, as published. BASE is the fiscal year's organic sales range, else the latest quarter's net sales
@@ -4939,6 +4939,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   until it is encoded; no model of an earlier date may name it. The 8-K of 2008-07-14 is a guide, not a print. The classes barely vary in this
   range (CHEAP on 104 dates). Generators in `retro/generators/kmb/`; details in retro/README.md, "KMB". `FINDINGS.md` and `outcome.json` are
   hindsight only.
+  2010-2013 (209 dates, `gen_kmb_2010.py`): 2009 EPS as reported (severance in), 2010-2012 the company's adjusted figures; organic growth also leaves
+  out the table's acquired and restructuring volume; the gross margin is as reported to Q4 2011 and adjusted from Q1 2012, the first release that
+  states it so (11 classes hang on this). CLOUD is read as out of the business. The Health Care spin-off study of 2013-11-15 is in no model. The classes
+  go from CHEAP to RICH in September 2011.
 <!-- KMB notes end -->
 <!-- CL notes start -->
   CL (Colgate-Palmolive Company, NYSE: CL, CIK 21665), the hundred-and-twenty-seventh ticker, sits in `staging/retrospective/CL`: 105 weekly dates,

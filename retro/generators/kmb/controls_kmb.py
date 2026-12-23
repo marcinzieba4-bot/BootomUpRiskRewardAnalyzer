@@ -4,6 +4,7 @@ the range, and require that no model dated before the fact's publication changes
 changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/kmb/controls_kmb.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    (2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31)
 
 Each print's net sales are raised 10% with every derived field re-derived (a Q4 print's full-year EPS +$0.01 as well), each vintage's
 last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words: their text), and each
@@ -51,7 +52,7 @@ def bump_print(p):
     sp = round((r["sales_m"] / r["sales_prior_m"] - 1) * 100 + 0.0, 1)
     r["table_total"] = sp
     gm, opm = mg(r["gross_m"], r["sales_m"]), mg(r["op_m"], r["sales_m"])
-    p.update(sales_b=round(r["sales_m"] / 1000, 4), sales_pct=sp, org_pct=round(sp - r["currency"], 1), gm=gm,
+    p.update(sales_b=round(r["sales_m"] / 1000, 4), sales_pct=sp, org_pct=round(sp - r["currency"] - r.get("acq_exit", 0.0) + 0.0, 1), gm=gm,
              gm_bp=round((gm - mg(r["gross_prior_m"], r["sales_prior_m"])) * 100, 1), opm=opm,
              opm_bp=round((opm - mg(r["op_prior_m"], r["sales_prior_m"])) * 100, 1))
 

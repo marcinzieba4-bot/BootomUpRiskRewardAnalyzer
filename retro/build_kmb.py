@@ -22,12 +22,13 @@ The method r2 inputs map as follows (retro/README.md, "KMB"; decided before any 
     release's own table); words keep the last range (the ACN words rule);
   - no filing states an operating margin range, so there is no guided step and the margin signal is the latest quarter's change;
   - dividend: the latest quarterly rate, from the first filing read that states it.
-The kind is DURABLE (each 10-K uses 'cyclical' of its fiber markets only; label only). No theme in the registry is live for a health and
+The kind is DURABLE (each 10-K uses 'cyclical' of its fiber markets only, or not at all; label only). No theme in the registry is live for a health and
 hygiene products company on these dates: the watch list is empty; the builder refuses events, a change of name and any other live theme
 until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
-the first trading day after it. Every earnings 8-K of 2008-2009 was accepted before the open.
+the first trading day after it. Every earnings 8-K of 2008-2013 was accepted before the open or during the session
+(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), so a Friday release's own close is after it.
 
 Output goes to staging/retrospective/KMB until the series is added to the archive (--out archive/retrospective/KMB).
 
@@ -66,6 +67,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "period", 
               "sales_note", "org_note", "margin_note", "eps_note", "fy_actual"}
 RAW_KEYS = {"sales_m", "sales_prior_m", "gross_m", "gross_prior_m", "op_m", "op_prior_m", "op_reported_m", "table_total", "volume", "price",
             "mix", "currency", "eps_q", "eps_q_prior", "dil_sh_m"}
+# from Q4 2009: the table's points of acquired or restructuring volume; from Q1 2012: gross profit as reported beside the adjusted one used
+RAW_OPTIONAL = {"acq_exit", "gross_reported_m"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "pretax_margin",
                   "pretax_note", "tax_rate", "tax_note", "sales_growth", "note", "rows"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
@@ -74,9 +77,15 @@ GUIDE_KINDS = {"eps": ({"eps_guide", "basis"}, {"note"}), "fy_org": ({"org_pct"}
                "fy_sales": ({"sales_pct"}, {"for_base"}), "op_words": ({"why"}, set())}
 EPS_BASIS = {"adjusted": "adjusted EPS", "reported": "EPS"}
 # the registry themes live by the last date built and Kimberly-Clark's reading of each (retro/README.md, "KMB"): out of its business
-THEMES_READ = ["OFFSHORE"]
+THEMES_READ = ["OFFSHORE", "CLOUD"]
 # Yahoo's factors. The two splits precede the P/E window and every per-share fact (the 'splits' records); the third is after the range
 YAHOO_FACTORS = {"1992-01-03": 2.0, "1997-04-03": 2.0, "2014-11-03": 1.043}
+
+
+# comment text of the engine, replaced in the models whose latest print has another basis
+ENGINE_ORG, ENGINE_ORG_ALSO = ("sales growth less the currency points of the release's table)",
+                               "sales growth less the currency and the acquired or restructuring volume points of the release's table)")
+ENGINE_GROSS, ENGINE_GROSS_ADJ = "the gross margin as reported and\n", "the company's adjusted gross margin and\n"
 
 
 def fiscal_year_end(n):
@@ -122,11 +131,11 @@ def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
-    assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
+    assert RAW_KEYS <= set(r) <= RAW_KEYS | RAW_OPTIONAL, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
     mg = lambda x, s: round(x / s * 100 + 0.0, 2)
     gm, opm = mg(r["gross_m"], r["sales_m"]), mg(r["op_m"], r["sales_m"])
     want = {"sales_b": round(r["sales_m"] / 1000, 4), "sales_pct": round((r["sales_m"] / r["sales_prior_m"] - 1) * 100 + 0.0, 1),
-            "org_pct": round(r["table_total"] - r["currency"], 1), "vol_pct": r["volume"], "price_pct": r["price"],
+            "org_pct": round(r["table_total"] - r["currency"] - r.get("acq_exit", 0.0) + 0.0, 1), "vol_pct": r["volume"], "price_pct": r["price"],
             "gm": gm, "gm_bp": round((gm - mg(r["gross_prior_m"], r["sales_prior_m"])) * 100, 1),
             "opm": opm, "opm_bp": round((opm - mg(r["op_prior_m"], r["sales_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
@@ -359,7 +368,7 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE is the one theme live on these dates, scoped to IT services ──
+    # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are live, neither scoped to its business ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, "a live theme needs its scope reading for KMB first", live)
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
@@ -381,10 +390,10 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1]["release_time"]
-        assert f"after the close: counts from {as_of}" in rt or "public before that day's open" in rt, \
-            (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        assert f"after the close: counts from {as_of}" in rt or "public before that day's open" in rt or "during the session" in rt, \
+            (as_of, same_day[-1]["quarter"], "released on AS_OF, not before its close")
         tag = (f"(first close after the {same_day[-1]['quarter']} release, accepted after the prior close)" if "after the close" in rt
-               else f"(day of the {same_day[-1]['quarter']} release, public before the open)")
+               else f"(day of the {same_day[-1]['quarter']} release, public before the {'close' if 'during the session' in rt else 'open'})")
 
     company = h["company"]
     ids = (list(h["sources"]) + fy_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
@@ -408,6 +417,11 @@ def build(as_of, facts, raw, spx, engine, out):
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
+    # the engine's comment on the signals names each value's basis: say so where a print's table or gross profit has another one
+    for old, new, on in ((ENGINE_ORG, ENGINE_ORG_ALSO, latest["raw"].get("acq_exit")),
+                         (ENGINE_GROSS, ENGINE_GROSS_ADJ, "gross_reported_m" in latest["raw"])):
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new) if on else engine
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
