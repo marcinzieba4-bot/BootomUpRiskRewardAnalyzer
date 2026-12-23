@@ -102,3 +102,47 @@ Returns are on the Class A ADR (NYSE: RDS.A) in dollars, dividends included.
    the range, the right one inside every year, because the anchor jumps between years).
 4. **RICH in 2013 held on 27 of 27, but so would RICH on any date of 2013.** The dates from late 2013 end in the oil-price fall that began in 2014, which nothing in the inputs foresaw.
 5. **These are few independent observations:** 209 weekly dates of overlapping two-year returns, four EPS anchors, one stock and one oil price.
+
+# SHEL 2014-2017: findings (HINDSIGHT)
+
+**Labels and hypotheses only, as above.** Computed on 2026-12-23, after the 208 models, the README part and the firewall result were committed
+and pushed; nothing in the build was changed afterwards. Tables: `retro/generators/shel/findings_tables.py 2014,2015,2016,2017`; per date: `SERIES.md`.
+Returns are on the Class A ADR (NYSE: RDS.A) in dollars, dividends included.
+
+All 208 dates (2014-01-10 to 2017-12-29) were RICH and AVOID, so neither the class nor the tier separates anything.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 208 | +15.0% | -33.9% to +100.3% | 75 | 93 | +4.2% | 114 |
+| 2014 | 51 | -24.6% | -33.9% to -2.2% | 0 | 0 | -31.5% | 51 |
+| 2015 | 53 | +6.2% | -9.2% to +65.6% | 12 | 12 | -9.8% | 41 |
+| 2016 | 52 | +46.6% | +18.6% to +100.3% | 47 | 52 | +28.1% | 0 |
+| 2017 | 52 | +26.6% | -0.1% to +39.5% | 16 | 29 | +17.2% | 22 |
+
+- **RICH held on 114 of 208 dates (55%),** and by year on all, most, none and under half. All 94 misses lie between 2015-09-25 and 2017-07-28.
+- **Over three years** 20 dates cleared the hurdle and 41 beat SPY. The largest drawdown within two years was -55.6%, the smallest -13.5%.
+- **Landing:** the price two years on was nearest to the BULL scenario on 191 dates, to BASE on 14 and to BEAR on 3. The scenarios were too low here, as they were too
+  high in 2008-2009.
+
+## By price on the as-of date
+
+| Price of the ADR | Dates | Median 2-yr return | Cleared 15%/yr | Beat SPY | Call held |
+|---|---|---|---|---|---|
+| under $45 | 8 | +78.3% | 8 | 8 | 0 |
+| $45 to $55 | 86 | +39.4% | 64 | 78 | 8 |
+| $55 to $65 | 56 | +6.6% | 3 | 7 | 48 |
+| $65 and above | 58 | -23.6% | 0 | 0 | 58 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A permanent RICH says nothing about timing.** The three weeks of January 2016 at $39-41 returned +90% to +100% in two years and carried the same label as the $80 weeks of
+   2014. The rules need earnings that move with the price, and these did not: the history's CAGR turned negative with 2013 and stayed so.
+2. **Entry price ranked the returns, as in 2010-2013.** Rank correlation with the two-year return: price -0.96 (negative in each year), P/E percentile -0.61, Ratio B -0.64 and distance to
+   the EPP floor -0.51 (each with the right sign over the range; Ratio B the wrong one in 2014 and infinite throughout 2017), adjusted gap +0.47, proxy composite +0.13 (wrong sign in 2014 and 2016).
+   With the EPS anchor fixed for a year, these measures mostly restate the price.
+3. **A P/E on trough earnings misleads for an oil company.** The 13 dates after the Q4 2016 release, at 44-47x 2016's $1.16, returned a median +34.4% and all beat SPY: the same
+   pattern as the Q4 2009 release.
+4. **RICH was right in 2014 for a reason the inputs did not hold.** The two-year windows end in the oil-price fall. No rule, print or filing before it pointed there.
+5. **These are few independent observations:** 208 weekly dates of overlapping two-year returns, four EPS anchors, one stock and one oil-price cycle.
