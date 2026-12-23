@@ -5367,7 +5367,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ABNB (in progress)
 <!-- ABNB notes end -->
 <!-- AMZN notes start -->
-  AMZN (in progress)
+  AMZN (Amazon.com, Inc., Nasdaq: AMZN, CIK 1018724), the hundred-and-forty-fifth ticker, sits in `staging/retrospective/AMZN` (2008-01-04 to 2009-12-31,
+  105 dates, none refused), a full-data batch: the NFLX builder with the MU and NVDA signal set (`build_amzn.py`, `amzn_engine.py.tmpl`, `retro/generators/amzn/`).
+  Prices as traded. EPS is GAAP diluted before cumulative effects; 1997-2002 are losses and FY2003 is excluded by the mirror of the AAPL FY2002 test (a $36M currency
+  gain in $35.3M of net income), so the history and the P/E window start with FY2004, whose $245M tax benefit falls short of the test and stays (it sets BEAR). No filing
+  guides EPS, so the last full year stands; BASE is the next-quarter net sales guide in dollars against the year-ago quarter; the operating income ranges are display only
+  and no margin is derived from them; no dividend. Signals: net sales, gross margin, expenses and inventories against net sales, operating margin, under rule T over
+  1997-2006 (start-up years in). DURABLE, no live theme. The FY2008 10-K and the Q4 2008 release count from the same day (2009-01-30). CHEAP 46, FAIR 33, RICH 26;
+  FY2003 kept moves 59 classes, FY2004 out 33, the guides' low end 37, the signals at BEAR 73. CLOUD needs a reading from 2012-10-30: the company sells the service
+  (retro/README.md, "AMZN").
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
   HLT (in progress)
