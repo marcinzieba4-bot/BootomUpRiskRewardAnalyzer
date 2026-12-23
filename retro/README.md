@@ -96274,6 +96274,10 @@ Judgement calls that could carry hindsight:
 **For the range after 2017.** The next prints are the Q4 2017 release (accepted 2018-02-01 16:15 ET, counting from 2018-02-02) and the FY2017 10-K (accepted 2018-02-01 20:41 ET, the same date). FY2017 needs the
 one-off tests on its own 10-K. Inventories are no longer in the metrics table. The builder stops at the next live theme (EV, about 2020) and still refuses events, dividends, an EPS guide and a split after the first fact.
 
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 22 cutoffs: 2014-01-06, every print and
+10-K date of the range, 2015-01-01 (ECOMMERCE), 2015-08-04 (STREAMING), 2015-12-12 (ENERGY_TRANSITION) and 2018-01-01 (314 to 522 dates each). The planted guides and vintage now also carry a
+currency effect and words on the three themes.
+
 <!-- end of AMZN -->
 
 ## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
