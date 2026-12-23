@@ -2,7 +2,7 @@
 """
 Build BKNG retrospective models from the dated fact sheet (retro/facts/BKNG.json).
 
-priceline.com Incorporated, The Priceline Group Inc. from 2014-04-01, Nasdaq: PCLN (CIK 1075531), an online travel company.
+priceline.com Incorporated, The Priceline Group Inc. from 2014-04-01, Booking Holdings Inc. from 2018-02-21, Nasdaq: PCLN, BKNG from 2018-02-27 (CIK 1075531), an online travel company.
 BKNG is only the series key (TICKER, the folder, the symbol under which the price history is served): each model prints the name and symbol the stock had on its date, from the vintage's own
 10-K. The NFLX sibling (build_nflx.py) with priceline.com's fields: the same frozen rules (retro method r2), the same weekly dates and
 market statistics, with its operating metrics as signals (gross bookings, hotel room nights, the gross margin, advertising growth against
@@ -19,12 +19,18 @@ The method r2 inputs map as follows (retro/README.md, "BKNG"; decided before any
   - current-FY EPS: the midpoint of the latest fiscal-year GAAP EPS range a release states; a release that guides only the next quarter
     leaves the last range standing; with no range for the year, the last full year's EPS stands (the rollover rule);
   - forward revenue growth: the next-quarter guide, which the releases state as a year-over-year percentage of dollar revenues; from the
-    Q3 2016 release they guide gross profit and no revenue, so the latest quarter's revenue growth stands in (the UNP rule);
+    Q3 2016 release they guide gross profit and no revenue, so the latest quarter's revenue growth stands in (the UNP rule); from the
+    Q4 2017 release they guide revenue at constant currency too, which method r2 takes (its local-currency guide); the 8-K of
+    2020-03-09 withdraws the Q1 2020 guide (a withdrawal voids the quarter's earlier guides, the RCL and MAR rule) and none follows;
+  - from the Q1 2018 release no cost of revenues or gross profit: the gross margin signal has no value and scores BASE ("n/r"), advertising
+    is set against total revenues, and 2018's growth rates and margin changes compare with 2017's gross profit, as the releases do;
+    for such prints the builder swaps the engine's lines that read a gross margin (NO_GROSS_MARGIN; no rule changes);
+  - a distorted latest year (FY2020) leaves the history and the P/E window alone (eps_excluded; the NKE FY2018 rule);
   - no margin guide: no guided step; the signal uses the latest quarter's year-on-year change;
   - no fiscal-year revenue guide: the segment bridge's total is the last year's revenues at the forward growth rate (display);
   - dividend: none.
 The kind is DURABLE: no 10-K of the range calls the business cyclical. No disruption theme in taxonomy_eras.json is live for an online
-travel company on these dates: OFFSHORE is scoped to IT services, and CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each
+travel company on these dates: OFFSHORE is scoped to IT services, and CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO are read on each
 vintage 10-K's own words (theme_reads) and are out of scope. A change of the registrant's name applies from its filing's date
 (company_names). The builder refuses events, a dividend and a distribution until an encoding is decided, and any other live theme.
 
@@ -35,7 +41,7 @@ trading day has no later day in its week and meets that day's close (release_tim
 Output goes to staging/retrospective/BKNG until the series is added to the archive (--out archive/retrospective/BKNG).
 
 Usage
-  python3 retro/build_bkng.py --weekly 2008-01-01 2017-12-31
+  python3 retro/build_bkng.py --weekly 2018-01-01 2021-12-31      # one range at a time: a rebuild across a seam between ranges adds a stray folder
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BKNG/<AS_OF>
 """
 import argparse
@@ -56,11 +62,20 @@ FACTS = os.path.join(HERE, "facts", "BKNG.json")
 with open(os.path.join(HERE, "taxonomy_eras.json"), encoding="utf-8") as _fh:
     TAXO = json.load(_fh)
 ENGINE = os.path.join(HERE, "templates", "bkng_engine.py.tmpl")
+# (from the Q1 2018 release) a latest print without a gross margin: the engine's lines that read it, with the ones that take its place;
+# score_signal gives a missing value BASE, and no rule, threshold or weight changes
+NO_GROSS_MARGIN = [
+    ('float(LATEST["gross_margin_bp"])', "None"),                    # no cost of revenues or gross profit is published: scored BASE
+    ('f"BASE floor (vs {s[6]:+.0f} now)")', 'f"BASE floor (vs {s[6]:+.0f} now)" if s[6] is not None else "BASE floor (n/r now)")'),
+    ("against gross profit {L['gp_pct']:+.1f}% (gap", "against total revenues {L['gp_pct']:+.1f}% (gap"),
+    ("gross margin {L['gross_margin']:.2f}% ({L['gross_margin_bp']:+.1f}bp);", "gross margin n/r (no cost of revenues or gross profit is published);"),
+    ("{_now(bv - cv, u):>6}", "{_now(None if cv is None else bv - cv, u):>6}"),
+    ("{sval-sig[6]:>+9.1f}", "{'n/r' if sig[6] is None else format(sval - sig[6], '+.1f'):>9}")]
 OUT = os.path.join(ROOT, "staging", "retrospective", "BKNG")
 SYMBOL = "BKNG"         # the series key and the symbol of the price history; the models print the listing of their date
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "growth_stated", "yoy_pct", "quote", "eps_guide", "eps_quote",
-              "eps_guide_note", "note", "display"}
+              "eps_guide_note", "note", "display", "basis", "withdrawn"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"bookings": (-52, -5, 41, 52), "nights": (22, 37, 51, 240), "gross_margin": (-550, -70, 420, 1560),
                      "adv_gap": (18, 13, 9, -167), "op_margin": (-510, -110, 280, 19410)}
@@ -113,19 +128,22 @@ def check_print(p):
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     if "nights_stated_pct" in r:      # (2010-2013) a release that rounds its levels: the growth rates are the ones it states
         for k in ("bookings", "nights"):
-            unit = {"bookings": 1000, "nights": 100}[k]       # $1 million; 0.1 million nights
+            unit = {"bookings": 1000, "nights": r.get("nights_unit_k", 100)}[k]       # $1 million; 0.1 million nights (1 million from Q4 2018)
+            unit *= 2 if "nights_unit_k" in r else 1          # (2018-2021) within one unit: a total can be cut, not rounded
             a, b, g = r[f"{k}_prior_k"], r[f"{k}_k"], r[f"{k}_stated_pct"]
             assert (b - unit / 2) / (a + unit / 2) - 1.0006 <= g / 100 <= (b + unit / 2) / (a - unit / 2) - 0.9994, (p["quarter"], k, g)
-    gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
+    new = r["gross_profit_k"] is None             # (from Q1 2018) no gross profit: no gross margin, and advertising against total revenues
+    gm, gm0 = (0, 0) if new else (r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100)
+    base = r["sales_k"] / r["sales_prior_k"] if new else r["gross_profit_k"] / r["gross_profit_prior_k"]
     om, om0 = r["op_income_k"] / r["sales_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
     want = dict(sales_b=round(r["sales_k"] / 1e6, 4), sales_pct=pct(r["sales_prior_k"], r["sales_k"]),
                 seq_pct=pct(r["sales_prev_q_k"], r["sales_k"]), bookings_b=round(r["bookings_k"] / 1e6, 4),
                 bookings_pct=r.get("bookings_stated_pct", pct(r["bookings_prior_k"], r["bookings_k"])), nights_m=round(r["nights_k"] / 1000, 3),
-                nights_pct=r.get("nights_stated_pct", pct(r["nights_prior_k"], r["nights_k"])), gross_margin=round(gm + 0.0, 2),
-                gross_margin_bp=round((gm - gm0) * 100 + 0.0, 1),
-                adv_gap=round((r["advertising_k"] / r["advertising_prior_k"] - r["gross_profit_k"] / r["gross_profit_prior_k"]) * 100 + 0.0, 1),
+                nights_pct=r.get("nights_stated_pct", pct(r["nights_prior_k"], r["nights_k"])), gross_margin=None if new else round(gm + 0.0, 2),
+                gross_margin_bp=None if new else round((gm - gm0) * 100 + 0.0, 1),
+                adv_gap=round((r["advertising_k"] / r["advertising_prior_k"] - base) * 100 + 0.0, 1),
                 op_margin=round(om + 0.0, 2), op_margin_bp=round((om - om0) * 100 + 0.0, 1),
-                cash_b=round((r["cash_k"] + r["sti_k"]) / 1e6, 4), debt_b=round((r["convertible_debt_k"] + r.get("long_term_debt_k", 0)) / 1e6, 4))
+                cash_b=round((r["cash_k"] + r["sti_k"]) / 1e6, 4), debt_b=round((r["convertible_debt_k"] + r.get("short_term_debt_k", 0) + r.get("long_term_debt_k", 0)) / 1e6, 4))
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
 
@@ -133,6 +151,8 @@ def check_print(p):
 def check_guide(g):
     if g.get("growth_stated"):     # the next quarter's revenue growth, a percentage the release states
         assert g["yoy_pct"][0] <= g["yoy_pct"][1], (g["doc"], g["yoy_pct"])
+    if g.get("withdrawn"):         # it voids the quarter's earlier guides and states nothing itself
+        assert g.get("quarter") and not any(k in g for k in ("yoy_pct", "growth_stated", "eps_guide")), g["doc"]
     if g.get("eps_guide") is not None:
         assert g["eps_guide"][0] <= g["eps_guide"][1], g["doc"]
 
@@ -204,8 +224,11 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
+            assert (a["eps_normalized"] is None) == ("excluded_note" in a), (p["quarter"], "an excluded year carries its note and no EPS")
+            if a["eps_normalized"] is None:       # (FY2020) a distorted latest year: its revenue, shares and margins only (the NKE FY2018 rule)
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
             h.update(fy_label=a["fy_label"],
-                     eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+                     eps_normalized={**h["eps_normalized"], **({} if a["eps_normalized"] is None else {y: a["eps_normalized"]})},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -245,13 +268,19 @@ def build(as_of, facts, raw, spx, engine, out):
                        else eps_label)
     # ── forward revenue growth: the latest numeric guide for the quarter after the latest print, as growth on the year-ago quarter;
     # with none in scope, the latest quarter's revenue growth (the UNP rule) ──
-    qg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("growth_stated")]
+    nqg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q]
+    wd = max((i for i, g in enumerate(nqg) if g.get("withdrawn")), default=None)       # a withdrawal voids every earlier guide for the quarter
+    withdrawal = nqg[wd] if wd is not None else None
+    nqg = nqg[wd + 1:] if wd is not None else nqg
+    qg = [g for g in nqg if g.get("growth_stated")]
     if qg:
         g = qg[-1]
         fwd = list(g["yoy_pct"])
         fwd_label = f"{next_q} revenue guide ({g['doc']})"
         fwd_short, fwd_period = f"{next_q} guide YoY", next_q
-        q_text = (f"{next_q} revenue {_range(fwd)} YoY, the growth the release states ('{g['quote']}'); display only: {g['display']}"
+        if g.get("basis"):         # (from the Q4 2017 release) the release's constant-currency row, method r2's local-currency guide
+            fwd_label = f"{next_q} revenue guide ({g['doc']}, {g['basis']})"
+        q_text = (f"{next_q} revenue {_range(fwd)} YoY{' at ' + g['basis'] if g.get('basis') else ''}, the growth the release states ('{g['quote']}'); display only: {g['display']}"
                   + (f"; {g['note']}" if g.get("note") else ""))
         guide_ids = [g["source"]]
     else:
@@ -261,7 +290,12 @@ def build(as_of, facts, raw, spx, engine, out):
         q_text = f"{next_q}: no revenue guide in numbers; the latest quarter's revenue growth stands in (the UNP rule)"
         guide_ids = []
         # (2016-2017) a release that guides the next quarter's gross profit and no revenue: display only, never BASE (the UNP rule)
-        dg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q]
+        dg = nqg
+        if withdrawal and not dg:      # (2020) the release's guide withdrawn by a later 8-K: the no-guide rule
+            fwd_label = f"{latest['quarter']} revenue growth ({next_q} guide withdrawn)"
+            q_text = (f"{next_q}: guidance withdrawn ({withdrawal['doc']}: '{withdrawal['quote']}'); the latest quarter's revenue growth stands in "
+                      "(the UNP rule)")
+            guide_ids = [withdrawal["source"]]
         if dg:
             g = dg[-1]
             label, lo, hi = (x.strip() for x in g["quote"].split("|"))
@@ -284,6 +318,8 @@ def build(as_of, facts, raw, spx, engine, out):
     pol = [x for x in facts.get("guidance_policy", []) if x["published"] <= as_of and cur_fy - int(x["published"][:4]) < 1]
     if pol and not fy_guides:
         bits += [f"the releases guide the next quarter only: '{pol[-1]['quote']}' ({pol[-1]['doc']})"]
+    elif not fy_guides and not [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q]:      # (from Q1 2020)
+        bits += [f"the {latest['quarter']} release gives no guide in numbers"]
     elif not fy_guides:
         bits += [f"the {latest['quarter']} release guides the next quarter only"]
     guide_text = (f"{next_q} outlook: {q_text}; {fy_now} guide" + (f" ({', '.join(dict.fromkeys(g['doc'] for g in fy_guides))})" if fy_guides else "")
@@ -299,6 +335,8 @@ def build(as_of, facts, raw, spx, engine, out):
     debt_text = f"convertible senior notes ${latest['debt_b']:.3f}B on the balance sheet"
     if latest["raw"].get("long_term_debt_k"):      # (from the Q3 2014 release) other senior notes beside the convertible ones
         debt_text = f"convertible and other senior notes ${latest['debt_b']:.3f}B on the balance sheet"
+    if latest["raw"].get("short_term_debt_k"):     # (from the Q1 2021 release) the current part under its own name
+        debt_text = f"short-term and long-term debt (senior and convertible notes) ${latest['debt_b']:.3f}B on the balance sheet"
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -351,12 +389,12 @@ def build(as_of, facts, raw, spx, engine, out):
                f"and CLOUD (live from {cl['live_from']}) to '{cl['scope']}', where {group} sells travel reservations and "
                f"{reads['CLOUD']}; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not "
                "a theme")
-    elif set(live) > {"CLOUD", "OFFSHORE"}:   # (2015-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION too: each read on the vintage 10-K's own words
-        assert set(live) <= {"CLOUD", "OFFSHORE", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, (as_of, live, "a theme with no encoding is live")
+    elif set(live) > {"CLOUD", "OFFSHORE"}:   # (2015-2021) ECOMMERCE, STREAMING and ENERGY_TRANSITION too, EV from 2020-01-01, CRYPTO from 2020-10-21: each read on the vintage 10-K's own words
+        assert set(live) <= {"CLOUD", "OFFSHORE", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, (as_of, live, "a theme with no encoding is live")
         reads = h.get("theme_reads", {})
         assert set(live) - {"OFFSHORE"} <= set(reads), (as_of, live, "a live theme needs the vintage 10-K's reading")
         parts = [f"{k} (live from {TAXO['themes'][k]['live_from']}) to '{TAXO['themes'][k]['scope']}': {reads[k]}"
-                 for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION") if k in live]
+                 for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") if k in live]
         why = (h["why"] + "; the disruption themes live in taxonomy_eras.json on this date are out of scope for a seller of online travel "
                "reservations: OFFSHORE is scoped to IT services, " + "; ".join(parts) + "; so the watch list is empty; the travel-demand and "
                "competition words are a cycle and a competitive field, not a theme")
@@ -365,7 +403,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme "
                "live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a "
                "competitive field, not a theme")
-    cat4 = (f"(4) Advertising — {latest['adv_pct']:+.1f}% YoY in {latest['quarter']} against gross profit {latest['gp_pct']:+.1f}%: "
+    cat4 = (f"(4) Advertising — {latest['adv_pct']:+.1f}% YoY in {latest['quarter']} against {'total revenues' if latest['gross_margin'] is None else 'gross profit'} {latest['gp_pct']:+.1f}%: "
             "what the traffic costs")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -404,15 +442,20 @@ def build(as_of, facts, raw, spx, engine, out):
         old = "(international {L['intl_pct']:+.1f}%, {L['intl_lc_pct']:+.1f}% excluding currency)"
         assert engine.count(old) == 1
         engine = engine.replace(old, "({L['total_lc_pct']:+.1f}% excluding currency)")
+    if latest["gross_margin"] is None:
+        for old, new in NO_GROSS_MARGIN:
+            assert engine.count(old) <= 1, old
+            engine = engine.replace(old, new)
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['volume_note']}; {latest['adv_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
-    share_gain = (f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, gross bookings {h['prev_fy_bookings_growth']:+.1f}%, "
-                  f"gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} gross bookings {latest['bookings_pct']:+.1f}% "
+    share_gain = (f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, gross bookings {h['prev_fy_bookings_growth']:+.1f}%"
+                  f"{'' if h['prev_fy_gross_margin'] is None else ', gross margin %.1f%%' % h['prev_fy_gross_margin']}; {latest['quarter'].split()[0]} gross bookings {latest['bookings_pct']:+.1f}% "
                   f"YoY, room-nights {latest['nights_pct']:+.1f}%")
+    where = lambda x: x.get("doc") or f"the company's press release, 8-K of {x['published']}"
     cash_return = h["cash_return_text"] + "".join(
-        f"; since then: '{x['quote']}' (the company's press release, 8-K of {x['published']})" for x in bb)
+        f"; since then: '{x['quote']}' ({where(x)})" for x in bb)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
