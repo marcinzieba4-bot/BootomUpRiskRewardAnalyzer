@@ -96367,6 +96367,11 @@ Judgement calls that could carry hindsight:
 **For the range after 2021.** The next print is the Q4 2021 release. FY2021 needs the one-off tests on its own 10-K. FY2012 leaves the ten years with the FY2022 vintage. The 10-K tables may change: Item 6 is no longer required, so find the five-year rows' replacement
 in the statements. The builder stops at the next live theme (GENAI, 2022-11-30, then GLP1) and still refuses events, dividends, an EPS guide and a split after the first fact.
 
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 20 cutoffs: 2018-01-01, every print and
+10-K date of the range, 2020-01-01 (EV), 2020-10-21 (CRYPTO) and 2022-01-01 (522 to 731 dates each). The planted vintage now also carries words on EV, CRYPTO and the physical stores. A first attempt ran two
+cutoffs at once by mistake: the tool's backup then held the other run's tenfold prices and put them back in the local price cache. The cache was deleted and downloaded again, all 731 models rebuilt byte for byte from it, and
+every cutoff from 2019-10-25 was run again, one at a time. Never run this tool twice at once, and compare the checksums of `retro/.cache` before and after.
+
 <!-- end of AMZN -->
 
 ## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
