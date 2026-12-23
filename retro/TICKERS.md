@@ -4894,4 +4894,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   items and each restated basis, excludes FY17 and FY18; FY19 and FY20 are losses. EPS is FY11's $5.10 in 2018, FY18's $1.52 in 2019 and FY11's again from 2020-02-20, so CHEAP there rests on an
   old year. Continuing operations: EnLink, Canada and Barnett out as each release restates; WPX in from Q1 2021. The rate is the fixed dividend. DURABLE. CHEAP 172, RICH 35, FAIR 2; the largest
   calls: a five-year window 115 classes, core figures 81, FY18 kept 49, the test without fair value changes 41. Next: FY2011 leaves with the FY2021 10-K: test FY2021 or refuse.
+  2022-2026 (2022-01-07 to 2026-12-18, 259 more dates, none refused; `gen_dvn_2022.py`): FY2011 leaves with the FY2021 10-K, and FY2021 to FY2025 all pass the one-off test (1.19 to 0.95 times), so EPS is the last
+  full year's: FY11 6 dates, FY21 52, FY22 54, FY23 51, FY24 52, FY25 44. The window holds only days from 2021. Grayson Mill and Coterra (closed 2026-05-07) are text until a print has them. DURABLE; GENAI and GLP1 out of scope.
+  CHEAP 127, RICH 76, FAIR 56; last date CHEAP, BUY. The largest calls: the test without fair value changes 132 classes (FY17 and FY18 back in), core figures from FY2021 66, production behind BASE 79. From August 2026
+  CHEAP rests on Coterra's revenue without its shares: on revenue a share all 20 dates are RICH. Next: test FY2026 for one-offs, the Eagle Ford sale's closing.
 <!-- DVN notes end -->

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DVN  ·  Devon Energy Corporation  ·  $46.58  ·  RETROSPECTIVE as of 2026-11-13
+  Signal: ◉ BUY   Ratio B: 0.67x   Adj gap: +1.08  [UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2026-11-13; latest print Q3 2026 (Nov 5)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $ 14.11  $14.11  $18.52    +0.00    +4.41
+    -4.9% revenue in FY25
+  Gas                           $  1.33  $ 1.33  $ 1.75    +0.00    +0.42
+    +111.6% revenue in FY25
+  Natural gas liquids           $  2.34  $ 2.34  $ 3.07    +0.00    +0.73
+    +4.6% revenue in FY25
+  Marketing, midstream and der  $  9.45  $ 9.45  $12.40    +0.00    +2.95
+    +25.2% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 27.23  $27.23  $35.74    +0.00    +8.51
+  FY2026E = FY25 $17.188B × (1 + 58.4%: the Q3 2026 revenue growth (no revenue guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 revenues by product (FY2025 10-K)
+  Q3 2026 (Nov 5): revenue $6.860B +58.4% YoY; production +95.5%; lease operating expense $4.98 a Boe (-18.8%);
+  pre-tax margin 18.25% (-280.7bp); EPS $0.88 vs $1.09 (-19.3%)
+  Revenue: revenues $6,860M vs $4,331M a year earlier, with oil and gas derivatives of $(914)M vs $80M in them; Coterra is in the figures from the merger of May 7, 2026, and not in the year-ago quarter; production 153.5 MMBoe vs 78.5 (1668 vs 853 MBoe a day); lease operating expenses $764M, $4.98 a Boe vs $6.13; GAAP diluted EPS from continuing operations $0.88 vs $1.09; diluted shares 1,146M; shown only: the company's figure without the items it says analysts exclude, $1.42 per diluted share for the quarter
+  FY26 forecast (Q3 2026 release's guidance table, MBoe a day, low and high for the fourth quarter, 2026-11-06, display only): 'Total oil equivalent (MBoe/d) | 1,660 | 1,700' — a volume forecast, no input of method r2 (the XOM production rule); BASE takes Q3 2026 revenue growth; asset sales and deals (2026-11-06, text only): pending, the assets still in every figure shown: 'agreed to sell the Eagle Ford assets for $4.2 billion in cash; closing expected in early 2027'; 'Devon acquired a 25% interest in the Solitude Pipeline System'
+
+  FY2026E EPS check:  $27.230B × 20.2% pre-tax × (1−22.7%) ÷ 1.146B  =  $3.71  (FY2026E: no EPS guide in numbers, FY25's $4.17 (GAAP) stands)
+  FY2028E BEAR check: $27.230B × 20.2% ÷ 1.200B  =  $3.54  (scenario $1.71)
+  FY2028E BULL check: $35.740B × 20.6% ÷ 1.200B  =  $4.74  (scenario $10.16)
+  Every 1pp of pre-tax margin ≈ $0.184 EPS ≈ $1.54/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -34.0%    ≥-9.0%    ≥15.0%    ≥49.0%    +95.5%  ★ XBULL  ████
+  Lease operating expense per Boe       +27.0%    ≤17.0%     ≤8.0%   ≤-14.0%    -18.8%  ★ XBULL  ████
+  Revenue growth                        -81.0%   ≥-30.0%    ≥21.0%   ≥127.0%    +58.4%  ▲ BULL  ███░
+  EPS growth                             -4.0%     ≥2.0%     ≥7.0%    ≥42.0%    -19.3%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -12430.0bp  ≥-6200.0bp   ≥30.0bp  ≥6360.0bp  -280.7bp  ◦ BASE  ██░░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $46.58 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.80  →  Gap +1.08  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 production 307 MMBoe (+13.7%), lease operating expense $6.27 a Boe (+7.5%) (FY2025 10-K); Q3 $4.98 (-18.8% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.2x FY26E vs a 8.4x 5.9-yr ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2026 revenue growth (no revenue guide) +58.4% vs a 7.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and short-term investments $0.352B, total debt $10.636B (Q3 2026), FY25 free cash flow $3.119B (operating cash flow $6,711M less capital expenditures $3,592M (FY2025 10-K)), dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production             +95.5%    -34.0%  -129.5%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe       -18.8%    +27.0%  +45.8%  Field services, power and currency
+  Revenue growth                        +58.4%    -81.0%  -139.4%  Oil and gas prices fall
+  EPS growth                            -19.3%     -4.0%  +15.3%  Write-downs and costs outrun prices
+  Pre-tax margin change               -280.7bp  -12430.0bp  -12149.3bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$32.41  (model)  /  $10.43 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: production went from +61.6% (Q2 2026) to +95.5% YoY (Q3 2026), revenue +58.4%;
+  the bear case needs unit costs (-18.8% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (-280.7bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.17  (FY2026E: no EPS guide in numbers, FY25's $4.17 (GAAP) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2021 3.8x, 2022 5.0x, 2023 7.3x, 2024 6.7x, 2025 6.4x, 2026 8.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25.02/share
+  Current $46.58 vs Updated EPP $25.02:  +86%  ⚠ far above floor — large drawdown room
+  Bear $10.43 vs Updated EPP $25.02:  -58%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -9.0     -104.5   BASE floor (vs +96 now)
+  Lease operating expense per Boe               17.0      +35.8   BASE floor (vs -19 now)
+  Revenue growth                               -30.0      -88.4   BASE floor (vs +58 now)
+  EPS growth                                     2.0      +21.3   BASE floor (vs -19 now)
+  Pre-tax margin change                      -6200.0    -5919.3   BASE floor (vs -281 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.17 × (1+54.1%)² = $9.90
+  At 8x P/E (conservative):  $79.21/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79.21  (▲32.63 from $46.58)
+  Conservative total return:  +76% over 2yr  = +38%/yr
+
+  54.1% EPS growth is what is left once the premium multiple (11.2x)
+  mean-reverts to 8x. Breakeven at 8x needs FY2028E EPS of $5.49,
+  i.e. 14.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $34.23  –  $52.71  (at 67th pct of range)
+  Annual dividend:      $1.28/share  (yield 2.7%)
+  Realized vol:         36% annualized (1-yr daily log returns)
+  Beta vs broad market: -0.62
+  1-sigma range (1yr):  $29.76  –  $63.40  ($46.58 ± 36%)
+  2-sigma range (1yr):  $12.95  –  $80.21
+  ────────────────────────────────────────────────────────────
+  Bear $10.43 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An oil and gas producer whose revenue follows prices: the stock is +35% off its January
+  low (52 weeks) while production went from +61.6% (Q2 2026) to +95.5% YoY (Q3 2026), revenue +58.4%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.71    6.1x  $  10.43     5.2%     35.2%   -30.1pp  EPS -36.0%/yr (worst year FY21-FY25, capped at 0%); P/E to its 10th pct
+  BASE       10.16    8.4x  $  85.34    18.0%     48.3%   -30.3pp  EPS +56.1%/yr (Q3 revenue YoY + margin + buyback); P/E at its 5.9-yr ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median
+  BULL       10.16    9.9x  $ 100.58    62.8%     13.8%   +49.0pp  EPS +56.1%/yr (FY21-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.16   10.9x  $ 110.74    14.0%      2.6%   +11.4pp  EPS +56.1%/yr (best 2-yr run FY21-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $94.61  /  Market EV: $61.74  /  Current: $46.58
+  Conservative EV (2yr, ④): $79.21 + $2.64 divs = $81.85 total value
+  Downside (→ Bear $10.43): 77.6%   Upside (→ Bull $100.58): 115.9%   Ratio B 0.67x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $46.58 the market needs $61.60 in two years —
+  at or below the BASE case. That is a market composite of 1.72 against a model
+  read of 2.80: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.67x     +86%    +1.08  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.53x     +86%    +1.22  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.96x     +86%    +0.92  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.63x     +86%    +1.11  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.71x     +86%    +1.05  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.67x     +86%    +1.38  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.67x     +24%    +1.18  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.67x     +86%    +1.17  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (mid-February) — revenue against the Q3 2026 revenue growth (no revenue guide): +58.4% YoY
+  (2) Unit costs — lease operating expense -18.8% a Boe in Q3 2026: what must hold if prices do not
+  (3) The FY26 forecast — oil, gas and NGL production, not revenue or EPS (Q3 2026 release's guidance table, MBoe a day, low and high for the fourth quarter): prices set revenue
+  (4) Volumes — production +95.5% in Q3 2026 against revenue +58.4%: the gap is oil and gas prices, derivatives and marketing
+  (5) Capital structure at 11x — fixed dividend $0.32 a quarter; 'During the third quarter, the company repurchased 8.9 million shares for $414 million' of an $8.0 billion program
+  ◉ BUY  |  EPP floor $25.02  |  ADD below ~$72.54  |  TRIM above $100.58
+════════════════════════════════════════════════════════════════════════
+
