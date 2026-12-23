@@ -4934,6 +4934,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   charge exceeds the year's income), so FY16's $1.49 stands through 2018; then GAAP $1.57 (continuing operations; $1.50 from the recast of 2019-06-28), $2.07, $1.79. The 2019 outlooks guide net
   revenues with acquisitions in: a `revenue_guide`. Organic and comparable outlooks stay display only. Every CHEAP date rests on one quarter's growth carried forward (+18% in 2020, +37% against the
   lockdowns in 2021). All themes are out of scope, EV and CRYPTO included. Next range: README, "KO 2018-2021", "Ready to extend".
+  2022-2026 built, 259 dates (2022-01-07 to 2026-12-18), none refused (`gen_ko_2022.py`, `sens_ko_2022.py`): RICH 188, FAIR 37, CHEAP 34; RICH and AVOID on the last date. GAAP throughout (FY21-FY25 $2.25,
+  $2.19, $2.47, $2.46, $3.04), FY2017 still out; every outlook is for organic revenue and comparable EPS, display only (taken as the current EPS it moves 183 classes, the range's deciding call). One segment
+  recast is a vintage (2025-03-28, Global Ventures ends). GLP1 joins the watch list from the FY2023 10-K (`glp1_company_acknowledged`, text only); GENAI and ECOMMERCE are out of scope. The class turns on one quarter's
+  growth carried forward (+20% in 2022, +4% to +9% from 2024). The African bottler's sale (agreed 2025-10-21) is pending on the last date. Extending past 2026: README, "KO 2022-2026", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
   KMB (in progress)
