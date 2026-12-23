@@ -5300,6 +5300,41 @@
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-23-000094, accepted 2023-10-17 07:33 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"
    },
    {
+    "term": "Essie Cosmetics",
+    "first_seen": "2010-04-22",
+    "note": "a nail-care brand L'Oréal USA agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2010-04-21 16:30 UTC (after the Paris close, so the next trading day); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Maly's Midwest",
+    "first_seen": "2010-01-05",
+    "note": "a hair-salon distributor L'Oréal USA bought; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2010-01-04 23:30 UTC (so the next trading day); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Clarisonic",
+    "first_seen": "2011-11-10",
+    "note": "a skin-care device brand L'Oréal USA agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2011-11-10 07:11 UTC (before the open); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Urban Decay",
+    "first_seen": "2012-11-26",
+    "note": "a make-up brand L'Oréal agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2012-11-26 07:15 UTC (before the open); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Takami",
+    "first_seen": "2020-12-23",
+    "note": "a Japanese skin-care brand L'Oréal agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2020-12-23 07:00 UTC (before the open); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Youth to the People",
+    "first_seen": "2021-12-09",
+    "note": "a skin-care brand L'Oréal agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2021-12-08 21:18 UTC (so the next trading day); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
+    "term": "Skinbetter",
+    "first_seen": "2022-09-23",
+    "note": "a medical skin-care brand L'Oréal agreed to buy; earliest title with the name in the French register of regulated information under ISIN FR0000120321, deposited 2022-09-23 06:00 UTC (before the open); the name is older than L'Oréal's deal; not read beyond the title; no model of any ticker contains it (OR 2008-2009)"
+   },
+   {
     "term": "Lazcluze",
     "first_seen": "2024-10-15",
     "note": "a Johnson & Johnson product name; first in a filing under CIK 200406 in the 8-K 0000200406-24-000088, accepted 2024-10-15 07:37 ET (before the open); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result; no model of any ticker contains it (JNJ 2008-2009)"

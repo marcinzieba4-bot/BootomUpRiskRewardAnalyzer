@@ -516,7 +516,7 @@
    "eps_prior": 1.76,
    "eps_pct": 10.7,
    "shares_m": 607.695515,
-   "next_print": "Q3 2007 print (nine-month sales, autumn; the half-year results come before it, late August)"
+   "next_print": "Q3 2007 print (nine-month sales, autumn)"
   },
   {
    "quarter": "Q3 2007",
@@ -809,7 +809,7 @@
    "eps_prior": 2.98,
    "eps_pct": 13.0,
    "shares_m": 606.012471,
-   "next_print": "Q3 2008 print (nine-month sales, autumn; the half-year results come before it, late August)"
+   "next_print": "Q3 2008 print (nine-month sales, autumn)"
   },
   {
    "quarter": "Q3 2008",
@@ -1054,7 +1054,7 @@
    "eps_prior": 3.36,
    "eps_pct": 3.8,
    "shares_m": 590.920078,
-   "next_print": "Q3 2009 print (nine-month sales, autumn; the half-year results come before it, late August)"
+   "next_print": "Q3 2009 print (nine-month sales, autumn)"
   },
   {
    "quarter": "Q2 2009",
@@ -1164,7 +1164,9 @@
    "sales_lfl_pct": [
     7.0,
     8.0
-   ]
+   ],
+   "eps_words": "une nouvelle année de progression à deux chiffres du bénéfice net par action en 2007",
+   "eps_translation": "another year of double-digit growth in net earnings per share in 2007"
   },
   {
    "fy": 2007,
@@ -1220,7 +1222,9 @@
    "sales_lfl_pct": [
     4.0,
     4.0
-   ]
+   ],
+   "eps_words": "BNPA(1) en croissance de l’ordre de +7% à +8% à taux de change constants",
+   "eps_translation": "net earnings per share growing by about +7% to +8% at constant exchange rates"
   },
   {
    "fy": 2009,
@@ -1306,7 +1310,7 @@
    "kind": "ysl",
    "published": "2008-07-17",
    "source": "OR8",
-   "text": "YSL Beauté is consolidated from 30 June 2008, so like-for-like growth leaves it out and reported growth holds it"
+   "text": "YSL Beauté is consolidated from 30 June 2008: like-for-like growth leaves it out, reported growth holds it in its first four quarters"
   }
  ],
  "events": [],

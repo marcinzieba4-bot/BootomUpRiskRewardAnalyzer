@@ -389,14 +389,14 @@ assert [SALES[k]["lfl"] for k in ("Q4 2007", "Q1 2008", "Q2 2008", "Q3 2008", "Q
 assert [SALES[k]["weu"] for k in ("Q4 2007", "Q1 2008", "Q2 2008", "Q3 2008", "Q4 2008", "Q1 2009", "Q2 2009", "Q3 2009")] == [5.3, 2.3, 0.4, -1.8, -1.9, -9.3, -6.6, -2.4]
 
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-NEXT = {1: "Q2 {y} print (first-half sales, July)", 2: "Q3 {y} print (nine-month sales, autumn; the half-year results come before it, late August)",
+NEXT = {1: "Q2 {y} print (first-half sales, July)", 2: "Q3 {y} print (nine-month sales, autumn)",
         3: "Q4 {y} print (annual sales and results, January to February)", 4: "Q1 {n} print (first-quarter sales, spring)"}
 WHAT = [("Q2 2007", H107, "half-year accounts in the official gazette", "H1 2007"), ("Q3 2007", S307, "nine-month sales in the official gazette", "H1 2007"),
         ("Q4 2007", S407, "annual sales", "H1 2007"), ("Q4 2007", E07, "annual results", "FY 2007"), ("Q1 2008", S108, "first-quarter sales", "FY 2007"),
         ("Q2 2008", S208, "first-half sales", "FY 2007"), ("Q3 2008", S308, "nine-month sales", "FY 2007"), ("Q4 2008", E08, "annual sales and results", "FY 2008"),
         ("Q1 2009", S109, "first-quarter sales", "FY 2008"), ("Q2 2009", S209, "first-half sales", "FY 2008"), ("Q2 2009", H109, "half-year results", "H1 2009"),
         ("Q3 2009", S309, "nine-month sales", "H1 2009")]
-NEXT_AT = {S407: "Q4 2007 results print (annual results, mid-February)", H109: "Q3 2009 print (nine-month sales, autumn)"}
+NEXT_AT = {S407: "Q4 2007 results print (annual results, mid-February)"}
 PRINTS = []
 for quarter, f, what, per in WHAT:
     qn, y, s, r = int(quarter[1]), int(quarter[3:]), SALES[quarter], RES[per]
@@ -423,14 +423,17 @@ for quarter, f, what, per in WHAT:
 GUIDES = []
 
 
-def guide(fy, f, what, fr, en, sales=None):
+def guide(fy, f, what, fr, en, sales=None, eps=None):
     quote(f, fr)
-    GUIDES.append({"fy": fy, "published": PUB(f), "source": SID[f], "doc": what, "words": fr, "translation": en, **({"sales_lfl_pct": sales} if sales else {})})
+    if eps:
+        quote(f, eps[0])
+    GUIDES.append({"fy": fy, "published": PUB(f), "source": SID[f], "doc": what, "words": fr, "translation": en, **({"sales_lfl_pct": sales} if sales else {}),
+                   **({"eps_words": eps[0], "eps_translation": eps[1]} if eps else {})})
 
 
 guide(2007, H107, "half-year report 2007", "relever notre objectif de chiffre d’affaires à données comparables dans une fourchette de + 7 % à + 8 %",
-      "raise our like-for-like sales objective to a range of +7% to +8%", [7.0, 8.0])
-quote(H107, "une nouvelle année de progression à deux chiffres du bénéfice net par action en 2007")
+      "raise our like-for-like sales objective to a range of +7% to +8%", [7.0, 8.0],
+      ("une nouvelle année de progression à deux chiffres du bénéfice net par action en 2007", "another year of double-digit growth in net earnings per share in 2007"))
 guide(2007, S407, "annual sales release 2007", "nous confirmons notre objectif de croissance à deux chiffres du bénéfice net par action",
       "we confirm our objective of double-digit growth in net earnings per share")
 guide(2008, E07, "annual results release 2007", "une croissance du chiffre d'affaires dans la fourchette de nos objectifs de +6 à +8% à données comparables",
@@ -440,8 +443,8 @@ guide(2008, S108, "first-quarter 2008 sales release", "confirmer notre objectif 
 guide(2008, S208, "first-half 2008 sales release", "viser une croissance du chiffre d'affaires comparable de +6%", "aim for like-for-like sales growth of +6%", [6.0, 6.0])
 quote(S208, "très proches de cet objectif")
 guide(2008, S308, "nine-month 2008 sales release", "une croissance du chiffre d’affaires à données comparables proche du niveau atteint à 9 mois, c'est-à-dire de l’ordre de +4%",
-      "like-for-like sales growth close to the level reached at nine months, that is of about +4%", [4.0, 4.0])
-quote(S308, "BNPA(1) en croissance de l’ordre de +7% à +8% à taux de change constants")
+      "like-for-like sales growth close to the level reached at nine months, that is of about +4%", [4.0, 4.0],
+      ("BNPA(1) en croissance de l’ordre de +7% à +8% à taux de change constants", "net earnings per share growing by about +7% to +8% at constant exchange rates"))
 guide(2009, E08, "annual results release 2008", "Nous abordons l’année 2009 avec réalisme, confiance et volontarisme", "we approach 2009 with realism, confidence and determination")
 guide(2009, S109, "first-quarter 2009 sales release", "devrait améliorer graduellement ses performances au cours de l’année 2009", "should gradually improve its performance during 2009")
 guide(2009, S209, "first-half 2009 sales release", "Nous confirmons notre confiance dans l'amélioration graduelle de la performance au cours de l'année 2009",
@@ -465,7 +468,7 @@ note("sanofi", E07, "Sanofi-Aventis: its €250M dividend is 9% of FY07 pre-tax 
 note("sanofi", E08, "Sanofi-Aventis: its €245M dividend is 9% of FY08 pre-tax profit before non-recurrent items (€2,788M) and part of the EPS used here", "244,7")
 note("sanofi", H109, "Sanofi-Aventis: its €260M dividend, received in the first half, is 16% of H1 2009 pre-tax profit before non-recurrent items (€1,582M) and part of the EPS "
      "used here", "Dividendes Sanofi-Aventis 244,8 244,7 260,1", "Résultat avant impôt hors éléments non récurrents 1 672,6 2 787,9 1 581,5")
-note("ysl", S208, "YSL Beauté is consolidated from 30 June 2008, so like-for-like growth leaves it out and reported growth holds it", "YSL Beauté est consolidée depuis le 30 juin 2008")
+note("ysl", S208, "YSL Beauté is consolidated from 30 June 2008: like-for-like growth leaves it out, reported growth holds it in its first four quarters", "YSL Beauté est consolidée depuis le 30 juin 2008")
 
 # ══════════════════════════════════════════════════════════════════
 # 7. The closes as traded against the prices the company prints (Euronext Paris)
