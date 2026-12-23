@@ -5219,6 +5219,8 @@ try:
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "status": "PLANTED", "label": "PLANTED", "text": "PLANTED"}]   # (FCX 2010-2013)
+        before = [p for p in f["prints"] if p["published"] < cutoff]
+        f["prints"].append({**copy.deepcopy(last), "corrects": before[-1]["source"]})     # a later revision of the latest print (FCX 2018-2021)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
