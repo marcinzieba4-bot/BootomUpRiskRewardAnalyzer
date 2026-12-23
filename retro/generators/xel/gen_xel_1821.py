@@ -154,7 +154,7 @@ g1 = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) 
 mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
 usd = lambda x: f"${x:.2f}" if x >= 0 else f"$({-x:.2f})"
 
-# ── the earnings releases (the prints). Fifteen of the sixteen 8-Ks were accepted after the close (17:41-19:29 ET), so they count from the
+# ── the earnings releases (the prints). Fifteen of the sixteen 8-Ks were accepted after the close (17:41-19:08 ET), so they count from the
 # next trading day; the Q3 2019 release (2019-10-24) was accepted before the open and counts from its own day; none counts from a Friday.
 # The next print's season is the one the same quarter's release had a year earlier (never the date it later had) ─────────────────────
 REL = [("XE67", "0000072903-18-000006", "Q4 2017", 2017, 4, "Feb 7", "Q1 print (late April)"),
