@@ -3,12 +3,14 @@
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
 | DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | running |
-| UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | running |
+| UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | running |
 | FER | 2008-2013 (was 2008-2009; same branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | running |
-| TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | running |
-| PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | running |
+| TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | checked and merged (105) |
+| TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | running |
+| PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
+| PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 

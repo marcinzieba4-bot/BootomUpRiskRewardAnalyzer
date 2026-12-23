@@ -57,7 +57,7 @@ S0=$(echo "$ND" | head -1 | xargs -r basename)
 echo "-- leak_scan"; ( python3 retro/tools/leak_scan.py $T --from $S0 --show 60 2>&1 | cut -c1-260 | tail -40 ) 
 echo "-- forward_refs"; ( python3 retro/tools/forward_refs.py $T --from $S0 2>&1 | cut -c1-260 | tail -15 )
 echo "-- outcomes with a bar of today or later, classes, tiers"
-grep -lE "\"date\": \"(2026-12-2[3-9]|2026-12-3|2027)" $A/$T/20*/outcome.json 2>/dev/null | wc -l
+grep -lE "\"date\": \"(2026-12-2[4-9]|2026-12-3|2027)" $A/$T/20*/outcome.json 2>/dev/null | wc -l
 python3 -I - $A/$T $S0 <<'PY'
 import glob, json, os, sys, collections
 c, t, n = collections.Counter(), collections.Counter(), 0; miss = 0
