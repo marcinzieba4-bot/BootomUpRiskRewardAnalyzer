@@ -5009,6 +5009,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   adjusted EPS also leaves out the Canadian Segment, an operation; EPS guides are the GAAP ranges, from 2011-08-17. No sales guide in numbers, so BASE takes the latest
   quarter's total revenues, the 14-week Q4 FY12 included. The card receivables' sale enters from its 8-Ks as words. The December 2013 breach is in no filing of the range.
   CHEAP 171, FAIR 3, RICH 35 (every date from 2013-05-23); the adjusted EPS would move 26 classes, a five-year P/E window 108. Next: Q4 FY13 and the FY2013 10-K.
+  2014-2017 (208 dates to 2017-12-29, none refused; `gen_tgt_2014.py`, "TGT 2014-2017"): the EPS rule now takes the company's adjusted EPS, which leaves out one-offs only: from the
+  fiscal 2014 guide (Canada included) and, from the Q4 FY14 release, on continuing operations; fiscal 2013 stays at the reported $3.07 until the FY2014 10-K and sets BEAR at -32.1%/yr. Sales growth stays as
+  reported through the pharmacy sale (December 2015). ECOMMERCE is on the watch list from 2015-01-02 (the WMT encoding). The unfiled guidance cut of January 18, 2017 is in no model until 2017-02-28 (six CHEAP
+  dates). RICH 195, CHEAP 9, FAIR 4; reported EPS would move 9 classes, a five-year P/E window 10. Next: Q4 FY17 (14 weeks) and the FY2017 10-K.
 <!-- TGT notes end -->
 <!-- MO notes start -->
   MO (Altria Group, Inc., NYSE: MO, CIK 764180), the hundred-and-thirtieth ticker, sits in `staging/retrospective/MO` (105 dates, 2008-01-04 to

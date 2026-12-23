@@ -54,6 +54,10 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, e in enumerate(facts0["events"]):          # a 10-K's words on online retailing: no change before the theme's live date (TGT 2014-2017)
+    if inside(e):
+        C.append((f"{e['doc']} event, its wording", max(e["published"], "2015-01-01"),
+                  lambda f, i=i: f["events"][i].update(risk_short=f["events"][i]["risk_short"] + " CTRL")))
 base = build_all(facts0)
 
 
