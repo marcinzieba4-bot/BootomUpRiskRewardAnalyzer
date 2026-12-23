@@ -182,7 +182,7 @@ REF_LOW_LABEL   = 'December'
 
 # ── FACTS: company history (FR22, vintage 2015-02-26) ──
 EPS_NORM      = {2014: 0.55}   # IFRS basic EPS, equal to the diluted, as first reported; the history starts after 2013, the last of the years out before it (2009 a loss; 2010 to 2013 fail the one-off test on listed gains)
-EPS_EXCLUDED  = []   # no year from the first in the history on is excluded
+EPS_EXCLUDED  = []   # no year since 2014 is excluded
 REVENUE_HIST  = {2014: 8.802}   # EUR bn; importe neto de la cifra de negocios, each year from its own interim form
 SHARES_HIST   = {2014: 733.719}   # average shares for basic EPS, millions, less treasury shares; no dilution
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2015E', 'FY15E', 'FY2017E', 'FY14'

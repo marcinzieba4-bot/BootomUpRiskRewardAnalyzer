@@ -186,7 +186,7 @@ def derived(p, as_of):
     span = {3: f"Q1 {p['fy']}", 6: f"H1 {p['fy']}", 9: f"9M {p['fy']}", 12: f"FY{p['fy'] % 100:02d}"}[r["months"]]
     ytd = round((r["sales_ytd"][0] / r["sales_ytd"][1] - 1) * 100, 1)
     return {"sales_b": round(s / 1000, 4), "sales_pct": round((s / s0 - 1) * 100, 1), "lfl_pct": lfl if lfl is not None else ytd,
-            "lfl_basis": span if lfl is not None else f"{span}, as reported: no like-for-like figure public yet", "lfl_stated": lfl is not None, "span": span,
+            "lfl_basis": span if lfl is not None else f"{span}, as reported: no like-for-like figure public", "lfl_stated": lfl is not None, "span": span,
             "traffic_pct": traffic, "order_b": round(r["order_book"] / 1000, 4), "order_pct": round((r["order_book"] / r["order_book_prior"] - 1) * 100, 1)
             if r["order_book_prior"] else None,      # no report of the year before in the sheet (2014's quarters)
             "rbe_margin": round(m("rbe", 0), 2), "rbe_bp": round((m("rbe", 0) - m("rbe", 1)) * 100, 1),
@@ -261,7 +261,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_period = latest["next_print"].split(" results")[0]
     ls = latest["source"] if latest["raw"]["comparable_pct"] is not None else (latest["accounts_later"]["source"] if D["lfl_stated"] else None)
     fwd_comment = (f"no sales guide in numbers: the growth 'en términos comparables' that the {D['span']} report states for the period ({ls})" if D["lfl_stated"] else
-                   f"no sales guide in numbers, and no document public yet states {D['span']}'s like-for-like growth: the growth as reported ({latest['source']})")
+                   f"no sales guide in numbers, and no document public on this date states {D['span']}'s like-for-like growth: the growth as reported ({latest['source']})")
 
     # ── market statistics, prices truncated at AS_OF, from the merged share's first session ──
     days = sorted(d for d in px if d <= as_of)
@@ -360,7 +360,7 @@ def build(as_of, facts, raw, spx, engine, out):
                  + (f"{D['traffic_pct']:+.1f}%" if D["traffic_pct"] is not None else "n/r") + f", construction order book {D['order_pct']:+.1f}%")
     sh_y = max(shares)
     R = repr
-    excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year from the first in the history on is excluded"
+    excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year since 2014 is excluded"
     head = f"""#!/usr/bin/env python3
 \"\"\"
 FER Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)

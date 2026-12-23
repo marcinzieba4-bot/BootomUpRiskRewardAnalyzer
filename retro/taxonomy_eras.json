@@ -2697,6 +2697,18 @@
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2012-01-31 (ex.99), EDGAR full-text search"
    },
    {
+    "term": "Broadspectrum",
+    "first_seen": "2015-12-07",
+    "approx": true,
+    "note": "the Australian company Ferrovial bid for, Transfield Services until late 2015; first in a Ferrovial notice to the CNMV of 2015-12-06 (no. 232050), an upper bound"
+   },
+   {
+    "term": "Ferrovial International SE",
+    "first_seen": "2023-02-28",
+    "approx": true,
+    "note": "the subsidiary into which Ferrovial, S.A. merged; first in its notice to the CNMV of 2023-02-28 (inside information no. 1790), an upper bound"
+   },
+   {
     "term": "Cyramza",
     "first_seen": "2014-04-24",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2014-04-24 (ex.99), EDGAR full-text search"

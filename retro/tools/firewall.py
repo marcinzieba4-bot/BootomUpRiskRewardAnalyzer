@@ -8481,8 +8481,12 @@ try:
     if TICKER == "FER":    # (retro/README.md, "FER") the gate's test (the KHC encoding), in memory: the later full year planted above, with a
                            # positive EPS and nothing against it, a later rewriting of every earlier year as an ordinary one, and every price
                            # from the cutoff on times 10. Every weekly date before CUTOFF must keep its exact refusal, and every date with a
-                           # close of the merged share from the plant on must pass. No model exists to 2013-12-31: a range that builds one
-                           # adds the model test here
+                           # close of the merged share from the plant on that the real facts refuse must pass. Then the models (FER
+                           # 2014-2017): on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a Q4
+                           # print with its year and its accounts' later figures, accounts that rewrite every year, flexible dividends,
+                           # buyback programmes, notes that replace each earlier one, readings of every theme, and the lists the builder
+                           # refuses until encoded), and every price of FER.MC and the S&P 500 from the cutoff on times 10; every model
+                           # dated before the cutoff must rebuild byte for byte with no planted text
         sys.path.insert(0, os.path.join(ROOT, "retro"))
         import build_fer
         with open(FACTS, encoding="utf-8") as fh:
@@ -8492,16 +8496,67 @@ try:
         days, px = build_fer.market()
         px1 = {d: c * (10 if d >= cutoff else 1) for d, c in px.items()}
         g = lambda d, x, q: build_fer.gate(d, x, {k: c for k, c in q.items() if k <= d})
-        before = build_fer.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), days)
-        after = [d for d in build_fer.weekly_dates(max(later, build_fer.LISTING), "2013-12-31", days) if g(d, f0, px)]
+        before = build_fer.weeks("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), days, f0)
+        after = [d for d in build_fer.weeks(max(later, build_fer.LISTING), build_fer.LAST_READ, days, f0) if later <= build_fer.LAST_READ
+                 and g(d, f0, px)] if later <= build_fer.LAST_READ else []
         gchanged = [d for d in before if g(d, f0, px) != g(d, f, px1)]
         moved = [d for d in after if not g(d, f, px1)]
         print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals changed by the planted later facts; "
               f"control: {len(moved)} of {len(after)} refused dates after {later} pass")
-        if dates:
-            sys.exit("FER has models before the cutoff and no model test here yet: add it")
-        print(f"0 models before {cutoff}: the model test does not apply")
-        sys.exit(1 if gchanged or len(moved) != len(after) else 0)
+        gate_bad = bool(gchanged) or len(moved) != len(after)
+        if not dates:
+            print(f"0 models before {cutoff}: the model test does not apply")
+            sys.exit(1 if gate_bad else 0)
+        f, k = copy.deepcopy(f0), last["source"]
+        test = dict(benefits_m=0, charges_m=0, income_without_benefits_m=9.0, kept=True)
+        two = {x + "_ytd": [0.01, 9999.0] for x in ("sales", "rbe", "re", "np")}
+        for fy, kept in ((2098, False), (2099, True)):         # a later year that leaves the EPS history, then one that stays
+            f["prints"].append({
+                "quarter": f"Q4 {fy}", "fy": fy, "q": 4, "published": later, "source": k, "release": later, "release_time": "PLANTED", "next_print": "PLANTED",
+                "raw": {"months": 12, **two, "before": {**{x: [0.001, 1.0] for x in two}, "source": k}, "order_book": 1.0, "order_book_prior": 9999.0,
+                        "traffic_pct": -99.0, "comparable_pct": None},
+                "accounts_later": {"published": later, "source": k, "comparable_pct": -99.0, "traffic_pct": -99.0},
+                "fy_actual": {"fy": fy, "eps": 99.99, "net_income_m": 9.0, "accounts": k, "accounts_published": later, "benefits_m": {}, "charges_m": {},
+                              "one_off_test": {**test, "kept": kept}, "release_test": {**test, "kept": kept}, "excluded": not kept, "excluded_note": "PLANTED",
+                              "excluded_note_release": "PLANTED", "revenue_m": 1.0, "sales_growth": -99.0, "pretax_margin": -99.0, "tax_rate": 0.99, "quotes": []}})
+        for x in f["prints"]:       # and later accounts' figures for each print whose own accounts are not public at the cutoff
+            if x["published"] < cutoff and x.get("accounts_later", {}).get("published", "") >= cutoff:
+                x["accounts_later"].update(comparable_pct=-99.0, traffic_pct=-99.0, source=k)
+        ys = [str(y) for y in range(2009, 2027)]
+        v = copy.deepcopy(f0["history_vintages"][-1])
+        v.update(published=later, source=k, also_sources=[k], kind="FY2099 PLANTED", eps_normalized={y: 0.01 for y in ys}, eps_excluded={"2008": "PLANTED"},
+                 one_off_tests={y: test for y in ys}, revenue_b={y: 0.01 for y in ys}, shares_m={y: 1.0 for y in ys}, groups=[["PLANTED", 1, -99]],
+                 why_quotes=["PLANTED"], fy_label="FY99", **{x: "PLANTED" for x in ("normalization", "revenue_note", "shares_note", "groups_basis", "words_from", "ocf_label")},
+                 **{x: 99.0 for x in ("prev_fy_sales_growth", "prev_fy_pretax_margin", "tax_rate", "ocf_b", "net_cash_b")})
+        f["history_vintages"].append(v)
+        f["dividends"].append({"published": later, "source": k, "amount": 9.99, "ex_date": later, "annual": 99.9, "quote": "PLANTED", "note": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": k, "text": "PLANTED", "quote": "PLANTED"})
+        for x in f0["notes"] or [{"source": k}]:
+            f["notes"].append({"published": later, "source": k, "kind": "offer", "text": "PLANTED", "quote": "PLANTED", "replaces": x["source"]})
+        for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": k, "doc": "PLANTED", "reading": "PLANTED"})
+        for x in ("events", "company_names", "restatements", "guides", "splits"):
+            f[x].append({"published": later, "source": k, "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for n, ts in enumerate(rr["timestamp"]):
+                            if ts >= ts_cut and arr[n] is not None:
+                                arr[n] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *dates], check=True, capture_output=True)
+        changed = [x for x in git("status", "--porcelain", OUTDIR).splitlines() if x.strip()]
+        planted = [d for d in dates if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(dates)} models before {cutoff}: {len(changed)} files changed, {len(planted)} models contain planted text")
+        sys.exit(1 if gate_bad or changed or planted else 0)
     # </FER firewall block>
     # <EMR firewall block>
     # </EMR firewall block>

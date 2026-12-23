@@ -20,6 +20,7 @@ import build_fer as B  # noqa: E402
 
 with open(B.FACTS, encoding="utf-8") as fh:
     F = json.load(fh)
+F["prints"] = F["prints"][:4]          # the full years of this gate-only range: 2009 to 2012 (controls_fer_2014.py tests the later facts)
 DAYS, PX = B.market()
 WEEKS = B.weekly_dates(*B.GATE_RANGES[0], DAYS)
 
@@ -75,7 +76,7 @@ g = copy.deepcopy(F)
 g["prints"] = g["prints"][:-1]
 v = verdicts(g)
 check("FY2012 removed: reasons before its publication unchanged", all(v[d] == BASE[d] for d in WEEKS if d < F["prints"][-1]["published"]))
-every = [d for d in PX if d <= B.LAST_READ]
+every = [d for d in PX if d <= B.GATE_RANGES[0][1]]
 daily = {d: B.gate(d, F, {k: c for k, c in PX.items() if k <= d}) for d in every}
 check(f"every trading day from the listing, not only the weekly dates, has a verdict from public documents ({len(every)} days, none passes)", all(daily.values()))
 check("no date passes", not [d for d in WEEKS if not BASE[d]])

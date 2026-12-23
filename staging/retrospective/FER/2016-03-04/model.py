@@ -195,11 +195,11 @@ MARGIN_SIGNAL_NAME = "EBIT margin change"
 KIND_TEXT     = "An infrastructure group"
 
 # ── FACTS: latest print (FR26, published 2016-02-26) and FY16 outlook ──
-LATEST          = {'quarter': 'Q4 2015', 'release': '2016-02-26', 'sales_b': 2.4675, 'sales_pct': 6.6, 'lfl_pct': 10.2, 'lfl_basis': 'FY15, as reported: no like-for-like figure public yet', 'traffic_pct': 3.3, 'order_b': 8.731, 'order_pct': 7.9, 'rbe_margin': 8.58, 'rbe_bp': -359.6, 're_margin': 6.54, 're_bp': -324.2, 'np_m': 237.0, 'np_prior_m': 132.0}
+LATEST          = {'quarter': 'Q4 2015', 'release': '2016-02-26', 'sales_b': 2.4675, 'sales_pct': 6.6, 'lfl_pct': 10.2, 'lfl_basis': 'FY15, as reported: no like-for-like figure public', 'traffic_pct': 3.3, 'order_b': 8.731, 'order_pct': 7.9, 'rbe_margin': 8.58, 'rbe_bp': -359.6, 're_margin': 6.54, 're_bp': -324.2, 'np_m': 237.0, 'np_prior_m': 132.0}
 PREV_SEG        = (4.2, '9M 2015')
 EPP_TODAY_EPS   = 0.55   # FY2016E: no EPS guide in the company's reports (Q4 2015 release), so FY14's €0.55 stands (the rollover rule); FY15 is excluded: €483M of listed one-off gains after tax in a net result of €720M (€0.98 a share), €237M without them
 EPS_LABEL       = "FY2016E: no EPS guide in the company's reports (Q4 2015 release), so FY14's €0.55 stands (the rollover rule); FY15 is excluded: €483M of listed one-off gains after tax in a net result of €720M (€0.98 a share), €237M without them"
-FWD_GUIDE       = (10.2, 10.2)   # no sales guide in numbers, and no document public yet states FY15's like-for-like growth: the growth as reported (FR26)
+FWD_GUIDE       = (10.2, 10.2)   # no sales guide in numbers, and no document public on this date states FY15's like-for-like growth: the growth as reported (FR26)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY15 sales growth as reported', 'Q1 2016', 'FY15 sales growth as reported'
 GUIDE_TEXT      = 'FY16 outlook (Q4 2015 release): no group sales, EPS or margin guide in numbers'
 MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the latest quarter's change
