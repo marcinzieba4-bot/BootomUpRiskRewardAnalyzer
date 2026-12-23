@@ -5538,7 +5538,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   DSV (in progress)
 <!-- DSV notes end -->
 <!-- FER notes start -->
-  FER (in progress)
+  FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, gate only): 2008-01-04 to 2013-12-31, 314 weekly dates, all
+  refused, no model; see its GATE.md. Yahoo's closes from 2004-10-27 to 2009-12-04 are Cintra's, not Grupo Ferrovial's, and must never be read; the
+  series starts with the merged share on 2009-12-07. FY2009 is a loss; FY2010, FY2011 and FY2012 fail the mirror of the AAPL FY2002 test (one-off
+  gains larger than the rest of the year). 2012 is the close call: 46 dates pass only if impairments are netted and the listed derivative gain is
+  left out. The next range starts with the FY2013 results of February 2014 and writes the engine with the first date that passes. Open to the
+  owner: Grupo Ferrovial's official closes, or 2008-2009 as Cintra. Method, checks and calls: retro/README.md, "FER".
 <!-- FER notes end -->
 <!-- EMR notes start -->
   EMR (in progress)

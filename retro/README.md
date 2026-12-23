@@ -99711,9 +99711,9 @@ The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses
 
 <!-- end of DSV -->
 
-## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging
+## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, from the merged share's listing, 2009-12-07 (2008 to 2013: every date refused)
 
-### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up; no model is built yet)
+### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up)
 
 Yahoo's FER.MC lists no factor. Its closes belong to two companies in turn, each checked against closes that company printed:
 
@@ -99738,10 +99738,78 @@ Yahoo's FER.MC lists no factor. Its closes belong to two companies in turn, each
 environment, and www.ferrovial.com's investor pages answered the browser with 403 and were left alone. The company's reports and the merger document
 print year-ends, an average and single days, not a weekly series.
 
-**Consequence (data reachability).** Of the 105 weekly dates of 2008-2009, counted by last trading day of the week, the 101 from 2008-01-04 to 2009-12-04 have no price of the company
-whose accounts the series follows. 2009-12-11 is the first weekly date with a close of the merged share; 2009-12-18, 12-23 and 12-30 follow. Whether
-those four pass the EPS and P/E-window rules is not decided here: the last full year published by then is a loss (FY2008, EUR -6.04), the positive
-years are per Grupo Ferrovial share (four new shares each), and the P/E window has no Grupo Ferrovial closes for five years.
+**Consequence (data reachability).** The 101 weekly dates from 2008-01-04 to 2009-12-04 have no price of the company whose accounts the series follows.
+2009-12-11 is the first with a close of the merged share.
+
+### FER 2008-2013: every weekly date refused, no model
+
+```bash
+# DIR: the thirteen documents as <file>.txt (names and urls: the fact sheet's sources; pdftotext -layout), and urls.json (four of their links)
+python3 -I retro/generators/fer/gen_fer.py DIR && python3 -I retro/tools/verbatim.py DIR/checklist_fer.json      # 15/15
+python3 retro/build_fer.py --weekly 2008-01-01 2013-12-31                 # 314 dates, 314 refused
+python3 retro/build_fer.py --gate-md                                      # staging/retrospective/FER/GATE.md
+python3 retro/generators/fer/controls_fer.py                              # 14 controls and the other readings below
+ln -sfn FER.MC.json retro/.cache/FER.json                                 # once: firewall.py looks for the cache under the ticker's name
+for c in 2009-12-07 2010-02-23 2010-03-03 2011-02-23 2011-02-25 2012-02-24 2012-02-27 2013-02-20 2013-02-21 2013-12-01; do \
+         python3 retro/tools/firewall.py $c FER; done
+```
+
+**What was asked.** The owner asked for 2008-2009. Once the price finding above showed that no date of those years could be built, the coordinating
+session settled the shape by the existing listing rule and extended the range to 2013. The series is the share FER.MC holds **and** whose accounts it follows, so it
+starts with the merged share's first session, 2009-12-07 (the TMUS, KHC, PSX, CTVA and DOW rule: no predecessor's price or EPS is substituted).
+
+| Weekly dates | Count | Why refused |
+|---|---|---|
+| 2008-01-04 to 2009-12-04 | 101 | data reachability: no close of Grupo Ferrovial, whose accounts the series would follow; Yahoo holds Cintra's |
+| 2009-12-11 to 2010-02-19 | 11 | a close, but no full year reported on the merged share |
+| 2010-02-26 to 2013-12-31 | 202 | a close, but no usable full year of positive EPS |
+
+2008-2009 alone is 105 dates: the 101, and 2009-12-11, 12-18, 12-23 and 12-30.
+
+**The four full years** (after tax, in EUR million, from each year's own audited accounts; EPS as first reported, in the interim form registered with the
+results):
+
+| Year | EPS | Net result | One-off gains listed | Without them | Verdict |
+|---|---|---|---|---|---|
+| 2009 | -0.16 | -92 | - | - | a loss |
+| 2010 | 3.67, then 2.95 | 2,163 | 2,779 (407 ETR 2,471, Chilean toll roads 274) | -616 | **out** |
+| 2011 | 1.73, then 1.69 | 1,269 | 1,074 (BAA 847, Swissport 200, Trados 45 27) | 195 | **out** |
+| 2012 | 0.97 | 710 | 439 (Heathrow stake 186, Edinburgh 98, UK tax rate cut 90, derivatives at Heathrow 65) | 271 | **out** |
+
+- **The test** is the mirror of the AAPL FY2002 test as r2 writes it, on the benefits alone (KHC 2024, ABNB 2023). No document gives an EPS without the one-offs, so
+  nothing stands in for an excluded year, and nothing is derived.
+- **2012 is the close call, and it decides whether 46 dates exist** (2013-02-22 to 2013-12-31). Netting the year's EUR 40M of impairments (the PFE 2017, AMD FY2020 and IBE
+  FY2013 reading) leaves it out too: 399 against 311. Leaving out the derivatives alone does as well: 374 against 336. Only both together keep it: 334 against 376. The
+  derivatives stay in because the accounts name them among the 'impactos positivos no recurrentes' and the results report among the 'extraordinarios'.
+- **2010 and 2011 fail on every reading.** 2010's EPS moved from 3.67 to 2.95 without a change in profit: the first figure divides by an average of 589.8 million shares, the
+  second by the 733.5 million outstanding.
+
+**Encodings and safeguards.**
+- **No Cintra close is read.** `market()` takes only the dates of the earlier trading days and no close before 2009-12-07, and asserts it; no later range may put
+  one in a multiple, a return or a volatility.
+- **Dating.** A document registered after the 17:35 close counts from the next trading day; audited accounts, whose register gives a day without a time, from the trading day
+  after it, or after the PDF's last modification if later (FY2009's: 2010-03-02). Between a year's results and its accounts the results report's own list is used.
+- **Weekly dates** are each ISO week's last trading day in Madrid; the earnings-week shift starts with the first model (the KHC rule).
+
+**Checks.** Verbatim 15/15; the year totals re-add to the accounts' own; 14 of 14 controls (Cintra's closes multiplied by 1000 or removed change nothing; each year, made
+ordinary, opens exactly the dates from its publication; each of the 1,040 trading days from the listing has a verdict from documents public that day); firewall: 10 cutoffs, 0
+refusals changed, and the planted year opens every refused date after it. The shared code needs a history record before the cutoff, so none earlier than 2009-12-07 is run.
+Not applicable with no model: `retro_tool run`, `leak_scan`, `forward_refs`, `selftext`, the anachronism list, sensitivities, outcomes, SERIES.md and FINDINGS.md. No outcome was computed.
+
+**Considered, not used.** The four dates of December 2009 on Grupo Ferrovial's FY2007 EPS (EUR 5.23) divided by the four shares exchanged for each: that is another share's EPS,
+against a P/E window of its 2000-2004 closes with a five-year hole, the substitution that the listing rule refuses.
+
+**Open to the owner.**
+- Official daily closes of Grupo Ferrovial for 2004-10-27 to 2009-12-03 would reopen the 101 dates.
+- 2008-2009 could be built as **Cintra**, its own price on its own accounts (the BKR/BHI route: Ferrovial, S.A. is the renamed Cintra, the same legal entity and ISIN). That
+  changes which company the series is. Cintra's earnings years were not tested and no outcome was looked at.
+
+**Judgement calls that could carry hindsight,** made by a builder who knows the later years: the 2012 test (46 dates, above), and the listing rule for 2009's four dates.
+
+**Ready to extend (2014-2017).** Start with the FY2013 results and accounts of February 2014: append them to `gen_fer.py`, run both one-off tests, and move `GATE_RANGES` and `LAST_READ`.
+The builder stops when a date passes, because FER has no engine yet: the range that finds it writes the quarters, signals, rule T, engine, model test and anachronisms (IBE for the CNMV and
+Madrid; KHC for a short history and its bounds rule). The days of 2009-2012 then stay out of the P/E window. The CNMV's lists answer the headless browser and its documents answer curl;
+the accounts from FY2009 have a text layer.
 
 <!-- end of FER -->
 
