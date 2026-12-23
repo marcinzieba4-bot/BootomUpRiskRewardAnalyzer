@@ -468,3 +468,16 @@ No date of 2025 has a two-year horizon yet (the one-year results of December 202
 ### 2026
 
 No date of 2026 has a two-year horizon yet (the one-year results of December 2024 to November 2025 are in the observations above).
+
+# WMB December 2026 (hindsight)
+
+Added on 2026-12-23 with the three dates 2026-12-04 to 2026-12-18, after they were built, validated and passed the firewall (8906e89002). The three have no horizon yet. The later price
+data completes horizons of older dates, whose `outcome.json` and `SERIES.md` rows were filled in; no value that existed before changed. The tables above still count 152 dates with two years.
+
+| Date | Class | 2-yr total return | Against SPY | Call held |
+|---|---|---|---|---|
+| 2024-12-06 | RICH | +35.7% | +13.5pp | no |
+| 2024-12-13 | FAIR | +33.6% | +14.5pp | yes |
+| 2024-12-20 | FAIR | +42.5% | +16.9pp | no |
+
+All three cleared the 15%/yr hurdle (+32.2%). Labels only, never inputs.
