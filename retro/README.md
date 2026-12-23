@@ -96132,7 +96132,10 @@ Controls and checks (before any outcome):
 - **Controls** (`controls_bkng.py`, in memory): 30 controls, none changes a model dated before its publication; 29 change from the first
   weekly date on or after it, 1 is inert (the Q3 2007 revenue guide of the Q2 2007 release, superseded before the first date).
 - **Regression:** the shared code is untouched (the firewall tool gains its BKNG entries, `taxonomy_eras.json` the two terms).
-- **Firewall:** FIREWALL_RESULT As positive controls (in memory), a planted print dated 2008-07-01 with its own source reaches 2008-07-03 and
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): its first run
+  stopped at the builder: the split check consulted a planted split dated after AS_OF. The check now reads only facts public on the date (no
+  model changed). It then passes at all 12 cutoffs above (every print and vintage date of the range, 2008-01-11 and 2010-01-01: 1 to 105
+  dates each), 0 files changed and no planted text. As positive controls (in memory), a planted print dated 2008-07-01 with its own source reaches 2008-07-03 and
   leaves 2008-06-27 byte-identical; the same print citing a source published after AS_OF stops at the builder's source check.
 
 Seen in the build (method behaviour, not tuned):
