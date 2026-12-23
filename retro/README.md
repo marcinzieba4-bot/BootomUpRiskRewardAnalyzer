@@ -86641,6 +86641,7 @@ at 29 cutoffs, the 25 source dates of the range, its first day, the GENAI and GL
 Seen in the build (method behaviour, not tuned):
 - **RICH 201, FAIR 44, CHEAP 14; AVOID 147, WATCHLIST 45, BUY 41, ACCUMULATE 26.** 2022: RICH 43, FAIR 9. 2023 and 2024: RICH on all 104 dates. 2025: FAIR 22, RICH 21, CHEAP 9. 2026: RICH 33, FAIR 13, CHEAP 5.
   CHEAP is 2025-04-04 to 2025-05-16, 2025-09-26, 2025-10-10 and the last five dates, from 2026-11-19.
+- **The calls sit near a line** on 149 dates (33, 15, 25, 35 and 41 by year), where at least one robustness variant gives another class.
 - **RICH next to BUY, 2022-05-19 to 2023-02-24.** On $13.56 the multiple is at the bottom of its range (10.3x on 2022-06-17) and the BULL and BEAR prices favour the buyer, while the margin step puts BASE at -33% a year.
 - **The multiple** runs from 10.0x (2025-04-11) to 24.5x (2022-01-07) against a median of 14.5x to 15.9x. The price is at or below the EPP floor on 32 dates, all in 2022 and 2025.
 - **The last date, 2026-12-18: CHEAP, ACCUMULATE,** at 15.1x $11.03, with BASE at +34.6% a year: +6% sales, the margin from 4.6% to 6.2% and buybacks. The tariff refunds are in both the EPS and the margin.
