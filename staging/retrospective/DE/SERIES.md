@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $90.08 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.28 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -11.6% | -26.2pp | -3.9% | ✗ |
 | 2013-12-27 | $90.70 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.26 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -8.6% | -24.8pp | -4.7% | ✗ |
 | 2013-12-31 | $91.33 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.25 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -10.0% | -25.8pp | -5.5% | ✗ |
+| 2014-01-10 | $89.76 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.29 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -12.6% | -21.2pp | -4.2% | ✗ |
+| 2014-01-17 | $89.35 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.29 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -12.9% | -19.5pp | -4.0% | ✗ |
+| 2014-01-24 | $85.55 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.37 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.3% | -18.3pp | -0.1% | ✗ |
+| 2014-01-31 | $85.96 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.37 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -4.9% | -18.2pp | -0.8% | ✗ |
+| 2014-02-07 | $86.56 | Deere & Company, Q4 and full-year FY2013 results | 2.30 | +0.35 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -4.0% | -13.0pp | -1.8% | ✗ |
+| 2014-02-13 | $85.85 | Deere & Company, Q1 FY2014 results | 2.00 | +0.05 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.3% | -9.7pp | -1.2% | ✗ |
+| 2014-02-21 | $84.69 | Deere & Company, Q1 FY2014 results | 2.00 | +0.07 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.5% | -12.3pp | -0.1% | ✗ |
+| 2014-02-28 | $85.93 | Deere & Company, Q1 FY2014 results | 2.00 | +0.04 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.0% | -11.1pp | -1.8% | ✗ |
+| 2014-03-07 | $88.80 | Deere & Company, Q1 FY2014 results | 2.00 | -0.01 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +1.8% | -9.0pp | -5.2% | ✗ |
+| 2014-03-14 | $87.20 | Deere & Company, Q1 FY2014 results | 2.00 | +0.02 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.7% | -14.7pp | -3.6% | ✗ |
+| 2014-03-21 | $89.84 | Deere & Company, Q1 FY2014 results | 2.00 | -0.03 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -2.7% | -17.0pp | -6.6% | ✗ |
+| 2014-03-28 | $88.75 | Deere & Company, Q1 FY2014 results | 2.00 | -0.01 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -4.9% | -19.0pp | -5.6% | ✗ |
+| 2014-04-04 | $91.83 | Deere & Company, Q1 FY2014 results | 2.00 | -0.07 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.1% | -27.2pp | -9.0% | ✗ |
+| 2014-04-11 | $92.01 | Deere & Company, Q1 FY2014 results | 2.00 | -0.08 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.5% | -29.4pp | -9.4% | ✗ |
+| 2014-04-17 | $93.40 | Deere & Company, Q1 FY2014 results | 2.00 | -0.12 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.9% | -27.9pp | -11.0% | ✗ |
+| 2014-04-25 | $93.14 | Deere & Company, Q1 FY2014 results | 2.00 | -0.11 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.4% | -22.8pp | -10.9% | ✗ |
+| 2014-05-02 | $92.92 | Deere & Company, Q1 FY2014 results | 2.00 | -0.10 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.1% | -19.1pp | -10.8% | ✗ |
+| 2014-05-09 | $94.34 | Deere & Company, Q1 FY2014 results | 2.00 | -0.15 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -9.5% | -23.4pp | -12.3% | ✗ |
+| 2014-05-15 | $91.21 | Deere & Company, Q2 FY2014 results | 2.00 | -0.02 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -4.3% | -18.0pp | -9.4% | ✗ |
+| 2014-05-23 | $89.98 | Deere & Company, Q2 FY2014 results | 2.00 | +0.00 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -8.1% | -20.3pp | -8.4% | ✗ |
+| 2014-05-30 | $91.17 | Deere & Company, Q2 FY2014 results | 2.00 | -0.02 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -6.4% | -19.8pp | -9.8% | ✗ |
+| 2014-06-06 | $92.30 | Deere & Company, Q2 FY2014 results | 2.00 | -0.05 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.0% | -12.4pp | -11.1% | ✓ |
+| 2014-06-13 | $90.47 | Deere & Company, Q2 FY2014 results | 2.00 | +0.00 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -0.4% | -12.0pp | -9.4% | ✗ |
+| 2014-06-20 | $92.04 | Deere & Company, Q2 FY2014 results | 2.00 | -0.04 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.8% | -12.2pp | -11.1% | ✓ |
+| 2014-06-27 | $90.82 | Deere & Company, Q2 FY2014 results | 2.00 | -0.01 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -6.7% | -12.9pp | -10.2% | ✗ |
+| 2014-07-03 | $91.38 | Deere & Company, Q2 FY2014 results | 2.00 | -0.02 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -6.2% | -16.4pp | -11.0% | ✗ |
+| 2014-07-11 | $88.53 | Deere & Company, Q2 FY2014 results | 2.00 | +0.03 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.1% | -15.9pp | -8.5% | ✗ |
+| 2014-07-18 | $87.63 | Deere & Company, Q2 FY2014 results | 2.00 | +0.05 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.1% | -12.6pp | -7.8% | ✗ |
+| 2014-07-25 | $86.17 | Deere & Company, Q2 FY2014 results | 2.00 | +0.08 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -4.0% | -17.8pp | -6.6% | ✗ |
+| 2014-08-01 | $84.96 | Deere & Company, Q2 FY2014 results | 2.00 | +0.10 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.9% | -20.0pp | -5.6% | ✗ |
+| 2014-08-08 | $86.98 | Deere & Company, Q2 FY2014 results | 2.00 | +0.06 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.7% | -20.9pp | -8.2% | ✗ |
+| 2014-08-14 | $84.89 | Deere & Company, Q3 FY2014 results | 2.20 | +0.16 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -3.6% | -19.5pp | -6.3% | ✗ |
+| 2014-08-22 | $84.76 | Deere & Company, Q3 FY2014 results | 2.20 | +0.16 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +9.4% | -4.5pp | -6.4% | ✗ |
+| 2014-08-29 | $84.09 | Deere & Company, Q3 FY2014 results | 2.20 | +0.17 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.1% | -3.9pp | -5.5% | ✗ |
+| 2014-09-05 | $82.79 | Deere & Company, Q3 FY2014 results | 2.20 | +0.20 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.3% | -5.4pp | -3.9% | ✗ |
+| 2014-09-12 | $81.95 | Deere & Company, Q3 FY2014 results | 2.20 | +0.21 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.2% | -5.6pp | -2.9% | ✗ |
+| 2014-09-19 | $83.64 | Deere & Company, Q3 FY2014 results | 2.20 | +0.18 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.9% | -6.7pp | -4.8% | ✗ |
+| 2014-09-26 | $82.83 | Deere & Company, Q3 FY2014 results | 2.20 | +0.20 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.0% | -6.6pp | -3.7% | ✗ |
+| 2014-10-03 | $82.16 | Deere & Company, Q3 FY2014 results | 2.20 | +0.21 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.7% | -4.4pp | -2.7% | ✗ |
+| 2014-10-10 | $80.98 | Deere & Company, Q3 FY2014 results | 2.20 | +0.23 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.0% | -4.0pp | -1.1% | ✗ |
+| 2014-10-17 | $83.29 | Deere & Company, Q3 FY2014 results | 2.20 | +0.19 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.6% | -7.6pp | -3.6% | ✗ |
+| 2014-10-24 | $85.43 | Deere & Company, Q3 FY2014 results | 2.20 | +0.15 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.1% | -6.6pp | -5.8% | ✗ |
+| 2014-10-31 | $85.54 | Deere & Company, Q3 FY2014 results | 2.20 | +0.15 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.5% | -2.1pp | -5.8% | ✗ |
+| 2014-11-07 | $88.66 | Deere & Company, Q3 FY2014 results | 2.20 | +0.08 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.8% | -3.2pp | -8.8% | ✓ |
+| 2014-11-14 | $87.52 | Deere & Company, Q3 FY2014 results | 2.20 | +0.10 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.2% | -0.1pp | -7.3% | ✓ |
+| 2014-11-21 | $87.07 | Deere & Company, Q3 FY2014 results | 2.20 | +0.11 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +11.5% | +0.9pp | -6.4% | ✓ |
+| 2014-11-28 | $86.62 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.05 | 7.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | +12.4pp | -5.5% | ✗ |
+| 2014-12-05 | $89.73 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.10 | 11.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.2% | +7.9pp | -8.3% | ✗ |
+| 2014-12-12 | $86.41 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.05 | 7.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | +7.2pp | -4.2% | ✗ |
+| 2014-12-19 | $90.10 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.11 | 12.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | +5.4pp | -7.6% | ✗ |
+| 2014-12-26 | $90.24 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.11 | 12.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | +7.1pp | -7.3% | ✗ |
+| 2015-01-02 | $88.34 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.08 | 9.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +9.0pp | -4.9% | ✗ |
+| 2015-01-09 | $85.65 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.04 | 6.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | +13.3pp | -1.2% | ✗ |
+| 2015-01-16 | $87.30 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.06 | 7.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +9.7pp | -2.4% | ✗ |
+| 2015-01-23 | $88.35 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.08 | 9.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +12.1pp | -2.9% | ✗ |
+| 2015-01-30 | $85.19 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.02 | 5.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | +12.8pp | +1.5% | ✗ |
+| 2015-02-06 | $88.98 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.08 | 8.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +11.2pp | -2.1% | ✗ |
+| 2015-02-13 | $90.04 | Deere & Company, Q4 and full-year FY2014 results | 2.20 | -1.09 | 10.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | +13.2pp | -2.6% | ✗ |
+| 2015-02-20 | $92.43 | Deere & Company, Q1 FY2015 results | 2.05 | -1.30 | 47.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | +9.1pp | -4.6% | ✗ |
+| 2015-02-27 | $90.60 | Deere & Company, Q1 FY2015 results | 2.05 | -1.27 | 21.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.2% | +9.5pp | -2.0% | ✗ |
+| 2015-03-06 | $90.26 | Deere & Company, Q1 FY2015 results | 2.05 | -1.26 | 19.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | +9.3pp | -1.0% | ✗ |
+| 2015-03-13 | $89.49 | Deere & Company, Q1 FY2015 results | 2.05 | -1.25 | 15.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | +8.4pp | +0.4% | ✗ |
+| 2015-03-20 | $89.18 | Deere & Company, Q1 FY2015 results | 2.05 | -1.24 | 12.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | +13.0pp | +1.4% | ✗ |
+| 2015-03-27 | $87.46 | Deere & Company, Q1 FY2015 results | 2.05 | -1.21 | 9.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | +9.5pp | +4.0% | ✗ |
+| 2015-04-02 | $87.98 | Deere & Company, Q1 FY2015 results | 2.05 | -1.21 | 9.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.2% | +10.7pp | +4.0% | ✗ |
+| 2015-04-10 | $89.07 | Deere & Company, Q1 FY2015 results | 2.05 | -1.23 | 11.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | +12.2pp | +3.5% | ✗ |
+| 2015-04-17 | $87.51 | Deere & Company, Q1 FY2015 results | 2.05 | -1.20 | 8.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | +12.8pp | +6.0% | ✗ |
+| 2015-04-24 | $88.39 | Deere & Company, Q1 FY2015 results | 2.05 | -1.21 | 9.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | +13.9pp | +5.5% | ✗ |
+| 2015-05-01 | $91.39 | Deere & Company, Q1 FY2015 results | 2.05 | -1.26 | 15.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | +10.3pp | +2.7% | ✗ |
+| 2015-05-08 | $89.89 | Deere & Company, Q1 FY2015 results | 2.05 | -1.24 | 11.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.6% | +13.2pp | +5.1% | ✗ |
+| 2015-05-15 | $89.13 | Deere & Company, Q1 FY2015 results | 2.05 | -1.22 | 10.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | +15.8pp | +6.6% | ✗ |
+| 2015-05-22 | $93.35 | Deere & Company, Q2 FY2015 results | 1.85 | -1.40 | 6.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +18.9pp | +2.5% | ✗ |
+| 2015-05-29 | $93.68 | Deere & Company, Q2 FY2015 results | 1.85 | -1.41 | 7.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +17.5pp | +3.0% | ✗ |
+| 2015-06-05 | $92.13 | Deere & Company, Q2 FY2015 results | 1.85 | -1.38 | 6.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.2% | +20.7pp | +5.5% | ✗ |
+| 2015-06-12 | $92.56 | Deere & Company, Q2 FY2015 results | 1.85 | -1.39 | 6.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +21.2pp | +5.9% | ✗ |
+| 2015-06-19 | $92.56 | Deere & Company, Q2 FY2015 results | 1.85 | -1.39 | 6.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.4% | +22.1pp | +6.8% | ✗ |
+| 2015-06-26 | $96.44 | Deere & Company, Q2 FY2015 results | 1.85 | -1.44 | 8.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | +12.0pp | +3.3% | ✗ |
+| 2015-07-02 | $96.35 | Deere & Company, Q2 FY2015 results | 1.85 | -1.44 | 8.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | +12.3pp | +4.2% | ✗ |
+| 2015-07-10 | $95.17 | Deere & Company, Q2 FY2015 results | 1.85 | -1.42 | 7.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.7% | +18.5pp | +6.3% | ✗ |
+| 2015-07-17 | $96.97 | Deere & Company, Q2 FY2015 results | 1.85 | -1.44 | 8.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +15.0pp | +5.2% | ✗ |
+| 2015-07-24 | $92.42 | Deere & Company, Q2 FY2015 results | 1.85 | -1.37 | 5.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.1% | +19.1pp | +11.3% | ✗ |
+| 2015-07-31 | $94.57 | Deere & Company, Q2 FY2015 results | 1.85 | -1.40 | 6.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +19.8pp | +9.8% | ✗ |
+| 2015-08-07 | $95.85 | Deere & Company, Q2 FY2015 results | 1.85 | -1.42 | 7.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.6% | +17.1pp | +9.5% | ✗ |
+| 2015-08-14 | $94.34 | Deere & Company, Q2 FY2015 results | 1.85 | -1.39 | 6.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +19.3pp | +12.3% | ✗ |
+| 2015-08-21 | $83.29 | Deere & Company, Q3 FY2015 results | 1.85 | -1.24 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +18.3pp | +28.2% | ✗ |
+| 2015-08-28 | $82.47 | Deere & Company, Q3 FY2015 results | 1.85 | -1.23 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | +19.2pp | +30.2% | ✗ |
+| 2015-09-04 | $79.22 | Deere & Company, Q3 FY2015 results | 1.85 | -1.13 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.7% | +19.3pp | +36.3% | ✗ |
+| 2015-09-11 | $79.25 | Deere & Company, Q3 FY2015 results | 1.85 | -1.13 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.9% | +23.6pp | +36.9% | ✗ |
+| 2015-09-18 | $79.54 | Deere & Company, Q3 FY2015 results | 1.85 | -1.14 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.8% | +24.3pp | +37.3% | ✗ |
+| 2015-09-25 | $75.81 | Deere & Company, Q3 FY2015 results | 1.85 | -1.02 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.6% | +35.7pp | +45.1% | ✗ |
+| 2015-10-02 | $73.57 | Deere & Company, Q3 FY2015 results | 1.85 | -0.94 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +79.5% | +45.4pp | +50.7% | ✗ |
+| 2015-10-09 | $79.87 | Deere & Company, Q3 FY2015 results | 1.85 | -1.14 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.1% | +36.4pp | +39.8% | ✗ |
+| 2015-10-16 | $76.00 | Deere & Company, Q3 FY2015 results | 1.85 | -1.02 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.4% | +44.2pp | +48.0% | ✗ |
+| 2015-10-23 | $80.26 | Deere & Company, Q3 FY2015 results | 1.85 | -1.16 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.4% | +39.6pp | +41.2% | ✗ |
+| 2015-10-30 | $78.00 | Deere & Company, Q3 FY2015 results | 1.85 | -1.09 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.8% | +47.9pp | +46.5% | ✗ |
+| 2015-11-06 | $77.51 | Deere & Company, Q3 FY2015 results | 1.85 | -1.07 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +80.8% | +53.1pp | +48.6% | ✗ |
+| 2015-11-13 | $74.65 | Deere & Company, Q3 FY2015 results | 1.85 | -0.97 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.1% | +51.0pp | +55.4% | ✗ |
+| 2015-11-20 | $75.48 | Deere & Company, Q3 FY2015 results | 1.85 | -1.00 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.8% | +60.0pp | +54.8% | ✗ |
+| 2015-11-27 | $79.09 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +94.2% | +65.6pp | +48.7% | ✗ |
+| 2015-12-04 | $79.59 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.7% | +65.3pp | +49.0% | ✗ |
+| 2015-12-11 | $77.16 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.3% | +65.9pp | +54.9% | ✗ |
+| 2015-12-18 | $74.97 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.9% | +73.1pp | +60.8% | ✗ |
+| 2015-12-24 | $78.79 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.0% | +71.4pp | +54.1% | ✗ |
+| 2015-12-31 | $76.27 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.5% | +76.0pp | +60.3% | ✗ |
+| 2016-01-08 | $73.76 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.65 | 244.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +124.9% | +77.3pp | +67.2% | ✗ |
+| 2016-01-15 | $73.12 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.64 | 66.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +138.1% | +85.1pp | +70.1% | ✗ |
+| 2016-01-22 | $74.61 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.8% | +81.5pp | +68.3% | ✗ |
+| 2016-01-29 | $77.01 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +125.9% | +74.1pp | +64.6% | ✗ |
+| 2016-02-05 | $78.42 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.4% | +61.0pp | +63.1% | ✗ |
+| 2016-02-12 | $78.27 | Deere & Company, Q4 and full-year FY2015 results | 1.65 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +109.5% | +62.4pp | +64.7% | ✗ |
+| 2016-02-19 | $77.00 | Deere & Company, Q1 FY2016 results | 1.80 | -1.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +126.3% | +79.2pp | +68.6% | ✗ |
+| 2016-02-26 | $79.47 | Deere & Company, Q1 FY2016 results | 1.80 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +116.8% | +69.5pp | +64.7% | ✗ |
+| 2016-03-04 | $84.88 | Deere & Company, Q1 FY2016 results | 1.80 | -1.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.3% | +47.4pp | +55.2% | ✗ |
+| 2016-03-11 | $82.95 | Deere & Company, Q1 FY2016 results | 1.80 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +108.2% | +66.1pp | +60.0% | ✗ |
+| 2016-03-18 | $82.63 | Deere & Company, Q1 FY2016 results | 1.80 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.1% | +65.4pp | +61.9% | ✗ |
+| 2016-03-24 | $80.24 | Deere & Company, Q1 FY2016 results | 1.80 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.4% | +58.8pp | +67.8% | ✗ |
+| 2016-04-01 | $76.50 | Deere & Company, Q1 FY2016 results | 1.80 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +109.3% | +77.6pp | +77.1% | ✗ |
+| 2016-04-08 | $76.31 | Deere & Company, Q1 FY2016 results | 1.80 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.8% | +65.2pp | +78.6% | ✗ |
+| 2016-04-15 | $77.44 | Deere & Company, Q1 FY2016 results | 1.80 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.9% | +67.7pp | +76.8% | ✗ |
+| 2016-04-22 | $82.80 | Deere & Company, Q1 FY2016 results | 1.80 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.3% | +51.2pp | +66.4% | ✗ |
+| 2016-04-29 | $84.11 | Deere & Company, Q1 FY2016 results | 1.80 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.3% | +35.5pp | +64.4% | ✗ |
+| 2016-05-06 | $81.45 | Deere & Company, Q1 FY2016 results | 1.80 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.5% | +40.6pp | +70.4% | ✗ |
+| 2016-05-13 | $82.47 | Deere & Company, Q1 FY2016 results | 1.80 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.5% | +46.6pp | +69.0% | ✗ |
+| 2016-05-20 | $77.74 | Deere & Company, Q2 FY2016 results | 2.00 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +105.9% | +69.3pp | +80.2% | ✗ |
+| 2016-05-27 | $80.50 | Deere & Company, Q2 FY2016 results | 2.00 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.5% | +69.6pp | +74.9% | ✗ |
+| 2016-06-03 | $85.57 | Deere & Company, Q2 FY2016 results | 2.00 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.9% | +50.3pp | +65.0% | ✗ |
+| 2016-06-10 | $85.67 | Deere & Company, Q2 FY2016 results | 2.00 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.0% | +52.1pp | +65.6% | ✗ |
+| 2016-06-17 | $86.00 | Deere & Company, Q2 FY2016 results | 2.00 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.5% | +39.7pp | +65.5% | ✗ |
+| 2016-06-24 | $81.72 | Deere & Company, Q2 FY2016 results | 2.00 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.1% | +41.2pp | +74.7% | ✗ |
+| 2016-07-01 | $80.90 | Deere & Company, Q2 FY2016 results | 2.00 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.9% | +45.1pp | +76.9% | ✗ |
+| 2016-07-08 | $80.97 | Deere & Company, Q2 FY2016 results | 2.00 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.9% | +44.9pp | +77.0% | ✗ |
+| 2016-07-15 | $83.41 | Deere & Company, Q2 FY2016 results | 2.00 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +70.8% | +36.8pp | +72.2% | ✗ |
+| 2016-07-22 | $80.12 | Deere & Company, Q2 FY2016 results | 2.00 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.3% | +44.2pp | +79.6% | ✗ |
+| 2016-07-29 | $77.71 | Deere & Company, Q2 FY2016 results | 2.00 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.5% | +53.5pp | +85.4% | ✗ |
+| 2016-08-05 | $78.34 | Deere & Company, Q2 FY2016 results | 2.00 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.2% | +54.9pp | +84.3% | ✗ |
+| 2016-08-12 | $77.00 | Deere & Company, Q2 FY2016 results | 2.00 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.3% | +50.3pp | +87.8% | ✗ |
+| 2016-08-19 | $87.32 | Deere & Company, Q3 FY2016 results | 2.10 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.6% | +31.8pp | +65.9% | ✗ |
+| 2016-08-26 | $86.74 | Deere & Company, Q3 FY2016 results | 2.10 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.5% | +35.8pp | +67.6% | ✗ |
+| 2016-09-02 | $84.05 | Deere & Company, Q3 FY2016 results | 2.10 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.9% | +39.6pp | +73.7% | ✗ |
+| 2016-09-09 | $82.23 | Deere & Company, Q3 FY2016 results | 2.10 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.5% | +46.2pp | +78.1% | ✗ |
+| 2016-09-16 | $81.95 | Deere & Company, Q3 FY2016 results | 2.10 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.3% | +46.0pp | +79.4% | ✗ |
+| 2016-09-23 | $83.34 | Deere & Company, Q3 FY2016 results | 2.10 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.2% | +49.5pp | +77.1% | ✗ |
+| 2016-09-30 | $85.35 | Deere & Company, Q3 FY2016 results | 2.10 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.0% | +43.0pp | +73.6% | ✗ |
+| 2016-10-07 | $86.30 | Deere & Company, Q3 FY2016 results | 2.10 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.0% | +48.6pp | +72.3% | ✗ |
+| 2016-10-14 | $86.40 | Deere & Company, Q3 FY2016 results | 2.10 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.5% | +43.5pp | +72.6% | ✗ |
+| 2016-10-21 | $86.43 | Deere & Company, Q3 FY2016 results | 2.10 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.6% | +40.9pp | +73.0% | ✗ |
+| 2016-10-28 | $87.17 | Deere & Company, Q3 FY2016 results | 2.10 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +28.8pp | +71.7% | ✗ |
+| 2016-11-04 | $88.06 | Deere & Company, Q3 FY2016 results | 2.10 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.6% | +31.5pp | +70.0% | ✗ |
+| 2016-11-11 | $91.10 | Deere & Company, Q3 FY2016 results | 2.10 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.4% | +31.6pp | +64.6% | ✗ |
+| 2016-11-18 | $91.96 | Deere & Company, Q3 FY2016 results | 2.10 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.2% | +36.5pp | +63.3% | ✗ |
+| 2016-11-25 | $103.92 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | +19.0pp | +44.5% | ✗ |
+| 2016-12-02 | $101.50 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.5% | +27.6pp | +48.0% | ✗ |
+| 2016-12-09 | $103.62 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.9% | +26.2pp | +45.0% | ✗ |
+| 2016-12-16 | $101.76 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | +31.8pp | +47.6% | ✗ |
+| 2016-12-23 | $103.12 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.64 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.5% | +32.5pp | +45.5% | ✗ |
+| 2016-12-30 | $103.04 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | +30.7pp | +45.4% | ✗ |
+| 2017-01-06 | $106.49 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +31.8pp | +40.5% | ✗ |
+| 2017-01-13 | $105.79 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.5% | +36.1pp | +41.3% | ✗ |
+| 2017-01-20 | $106.74 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.0% | +37.1pp | +39.9% | ✗ |
+| 2017-01-27 | $107.99 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.3% | +33.9pp | +38.1% | ✗ |
+| 2017-02-03 | $107.99 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +34.4pp | +37.9% | ✗ |
+| 2017-02-10 | $110.24 | Deere & Company, Q4 and full-year FY2016 results | 2.15 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.3% | +31.2pp | +35.2% | ✗ |
+| 2017-02-17 | $110.27 | Deere & Company, Q1 FY2017 results | 2.15 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | +26.6pp | +35.2% | ✗ |
+| 2017-02-24 | $108.62 | Deere & Company, Q1 FY2017 results | 2.15 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.5% | +35.4pp | +37.2% | ✗ |
+| 2017-03-03 | $110.83 | Deere & Company, Q1 FY2017 results | 2.15 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.0% | +30.2pp | +34.5% | ✗ |
+| 2017-03-10 | $109.92 | Deere & Company, Q1 FY2017 results | 2.15 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.3% | +29.7pp | +35.6% | ✗ |
+| 2017-03-17 | $110.45 | Deere & Company, Q1 FY2017 results | 2.15 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.8% | +24.9pp | +34.9% | ✗ |
+| 2017-03-24 | $108.98 | Deere & Company, Q1 FY2017 results | 2.15 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.8% | +24.1pp | +36.8% | ✗ |
+| 2017-03-31 | $108.86 | Deere & Company, Q1 FY2017 results | 2.15 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.7% | +27.6pp | +37.1% | ✗ |
+| 2017-04-07 | $109.32 | Deere & Company, Q1 FY2017 results | 2.15 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.8% | +28.8pp | +36.7% | ✗ |
+| 2017-04-13 | $108.00 | Deere & Company, Q1 FY2017 results | 2.15 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.4% | +25.3pp | +38.7% | ✗ |
+| 2017-04-21 | $107.54 | Deere & Company, Q1 FY2017 results | 2.15 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.1% | +34.2pp | +39.5% | ✗ |
+| 2017-04-28 | $111.61 | Deere & Company, Q1 FY2017 results | 2.15 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.6% | +25.1pp | +34.9% | ✗ |
+| 2017-05-05 | $113.11 | Deere & Company, Q1 FY2017 results | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.3% | +25.4pp | +33.6% | ✗ |
+| 2017-05-12 | $113.11 | Deere & Company, Q1 FY2017 results | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.6% | +17.9pp | +33.9% | ✗ |
+| 2017-05-19 | $120.90 | Deere & Company, Q2 FY2017 results | 2.60 | -0.43 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.9% | -8.3pp | +25.2% | ✓ |
+| 2017-05-26 | $122.79 | Deere & Company, Q2 FY2017 results | 2.60 | -0.47 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.5% | -3.7pp | +22.9% | ✓ |
+| 2017-06-02 | $124.91 | Deere & Company, Q2 FY2017 results | 2.60 | -0.50 | 4.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -0.4pp | +20.6% | ✓ |
+| 2017-06-09 | $125.95 | Deere & Company, Q2 FY2017 results | 2.60 | -0.52 | 4.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | -0.0pp | +19.5% | ✗ |
+| 2017-06-16 | $127.90 | Deere & Company, Q2 FY2017 results | 2.60 | -0.55 | 5.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | -0.3pp | +17.6% | ✓ |
+| 2017-06-23 | $123.60 | Deere & Company, Q2 FY2017 results | 2.60 | -0.47 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +12.0pp | +22.0% | ✗ |
+| 2017-06-30 | $123.59 | Deere & Company, Q2 FY2017 results | 2.60 | -0.47 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +13.0pp | +22.4% | ✗ |
+| 2017-07-07 | $126.64 | Deere & Company, Q2 FY2017 results | 2.60 | -0.52 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +5.8pp | +19.8% | ✗ |
+| 2017-07-14 | $125.47 | Deere & Company, Q2 FY2017 results | 2.60 | -0.50 | 4.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +9.5pp | +21.2% | ✗ |
+| 2017-07-21 | $125.75 | Deere & Company, Q2 FY2017 results | 2.60 | -0.50 | 4.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | +11.5pp | +21.4% | ✗ |
+| 2017-07-28 | $128.91 | Deere & Company, Q2 FY2017 results | 2.60 | -0.56 | 5.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | +9.9pp | +18.8% | ✗ |
+| 2017-08-04 | $129.75 | Deere & Company, Q2 FY2017 results | 2.60 | -0.57 | 5.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +4.1pp | +18.4% | ✗ |
+| 2017-08-11 | $126.70 | Deere & Company, Q2 FY2017 results | 2.60 | -0.51 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +2.8pp | +21.4% | ✗ |
+| 2017-08-18 | $117.31 | Deere & Company, Q3 FY2017 results | 2.85 | +0.19 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | +8.6pp | +31.3% | ✗ |
+| 2017-08-25 | $115.84 | Deere & Company, Q3 FY2017 results | 2.85 | +0.23 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.6% | +10.9pp | +33.1% | ✗ |
+| 2017-09-01 | $116.14 | Deere & Company, Q3 FY2017 results | 2.85 | +0.22 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.1% | +15.9pp | +32.9% | ✗ |
+| 2017-09-08 | $117.30 | Deere & Company, Q3 FY2017 results | 2.85 | +0.19 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.1% | +13.0pp | +31.7% | ✗ |
+| 2017-09-15 | $119.01 | Deere & Company, Q3 FY2017 results | 2.85 | +0.15 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.6% | +19.1pp | +30.1% | ✗ |
+| 2017-09-22 | $123.75 | Deere & Company, Q3 FY2017 results | 2.85 | +0.01 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +13.2pp | +25.3% | ✗ |
+| 2017-09-29 | $125.59 | Deere & Company, Q3 FY2017 results | 2.85 | -0.05 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | +15.1pp | +23.7% | ✗ |
+| 2017-10-06 | $128.13 | Deere & Company, Q3 FY2017 results | 2.85 | -0.12 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +15.4pp | +21.4% | ✗ |
+| 2017-10-13 | $127.91 | Deere & Company, Q3 FY2017 results | 2.85 | -0.11 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.0% | +17.7pp | +21.9% | ✗ |
+| 2017-10-20 | $129.15 | Deere & Company, Q3 FY2017 results | 2.85 | -0.14 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | +19.0pp | +21.1% | ✗ |
+| 2017-10-27 | $133.25 | Deere & Company, Q3 FY2017 results | 2.85 | -0.23 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | +13.0pp | +17.9% | ✗ |
+| 2017-11-03 | $135.03 | Deere & Company, Q3 FY2017 results | 2.85 | -0.26 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | +12.1pp | +16.9% | ✗ |
+| 2017-11-10 | $132.23 | Deere & Company, Q3 FY2017 results | 2.85 | -0.20 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | +15.4pp | +19.9% | ✗ |
+| 2017-11-17 | $135.77 | Deere & Company, Q3 FY2017 results | 2.85 | -0.27 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | +7.7pp | +17.2% | ✗ |
+| 2017-11-24 | $145.50 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.66 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.4% | +0.9pp | +9.8% | ✗ |
+| 2017-12-01 | $149.94 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.57 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.8% | -7.0pp | +6.8% | ✓ |
+| 2017-12-08 | $151.58 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.53 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.7% | -9.8pp | +5.7% | ✓ |
+| 2017-12-15 | $150.87 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.55 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.1% | -4.4pp | +6.5% | ✓ |
+| 2017-12-22 | $157.53 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.43 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -9.5pp | +2.4% | ✓ |
+| 2017-12-29 | $156.51 | Deere & Company, Q4 and full-year FY2017 results | 2.85 | +0.44 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.5% | -9.5pp | +3.4% | ✓ |
