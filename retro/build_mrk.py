@@ -212,6 +212,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
@@ -428,7 +429,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # pharmaceutical business, and no Merck 10-K of FY2009-FY2012 contains the word cloud); from its live date the 'why' quotes every
     # live theme's scope (the AMGN, LLY, NEM and ABT wording)
     # (MRK 2014-2017) a vintage that reads the live themes on its own 10-K's words (theme_reads) wins over the sheet's readings
-    readings = h.get("theme_reads") or facts.get("theme_readings", {})
+    readings = h.get("theme_reads") or {k: v.replace("{tenk}", tenk) for k, v in facts.get("theme_readings", {}).items()}
     assert all(k == "OFFSHORE" or k in readings for _, k, _ in live), (as_of, "a live theme needs its scope reading for Merck first", live)
     why = h["why"]
     if [k for _, k, _ in live] != ["OFFSHORE"]:

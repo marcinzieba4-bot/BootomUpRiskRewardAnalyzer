@@ -1000,7 +1000,7 @@
    "margin_signal_name": "EPS growth (GAAP)",
    "kind": "DURABLE",
    "kind_text": "A utility services holding company (merchant nuclear generation with regulated electric and gas delivery)",
-   "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2006 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2006 10-K's own words; no Exelon 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "in millions, except for per share data | 2006 | 2005 | 2004 | 2003 | 2002",
     "Operating revenues | 15,655 | 15,357 | 14,133 | 15,148 | 14,060",
@@ -1089,7 +1089,7 @@
    "margin_signal_name": "EPS growth (GAAP)",
    "kind": "DURABLE",
    "kind_text": "A utility services holding company (merchant nuclear generation with regulated electric and gas delivery)",
-   "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "in millions, except for per share data | 2007 | 2006 | 2005 | 2004 | 2003",
     "Operating revenues | 18,916 | 15,655 | 15,357 | 14,133 | 15,148",

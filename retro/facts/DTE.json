@@ -1235,7 +1235,7 @@
    ],
    "groups_basis": "FY06 operating revenues: the Electric Utility segment (MD&A) and the rest of the consolidated total",
    "margin_signal_name": "Operating margin change",
-   "why": "'DTE Energy is a diversified energy company with 2006 revenues in excess of $9 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2006 10-K's own words; no DTE 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'DTE Energy is a diversified energy company with 2006 revenues in excess of $9 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2006 10-K's own words; no DTE 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Net cash from operating activities | 1,456 | 1,001 | 995",
     "Plant and equipment expenditures – utility | (1,126) | (850) | (815)",
@@ -1404,7 +1404,7 @@
    ],
    "groups_basis": "FY07 operating revenues: the Electric Utility segment (MD&A) and the rest of the consolidated total",
    "margin_signal_name": "Operating margin change",
-   "why": "'DTE Energy is a diversified energy company with 2007 operating revenues in excess of $8 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2007 10-K's own words; no DTE 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'DTE Energy is a diversified energy company with 2007 operating revenues in excess of $8 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2007 10-K's own words; no DTE 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Net cash from operating activities | 1,125 | 1,456 | 1,001",
     "Plant and equipment expenditures — utility | (1,035) | (1,126) | (850)",

@@ -3407,7 +3407,7 @@
      -14.1
     ]
    ],
-   "groups_basis": "FY19 segment sales and other operating revenues, intersegment sales included (FY2019 10-K; all other not shown)",
+   "groups_basis": "FY19 segment sales and other operating revenues, after intersegment eliminations (FY2019 10-K; all other not shown)",
    "eps_excluded": {
     "2016": "a net loss of $0.27 a share, diluted, with no company figure excluding its items, FY2019 10-K"
    },
@@ -3565,7 +3565,7 @@
      -36.9
     ]
    ],
-   "groups_basis": "FY20 segment sales and other operating revenues, intersegment sales included (FY2020 10-K; all other not shown)",
+   "groups_basis": "FY20 segment sales and other operating revenues, after intersegment eliminations (FY2020 10-K; all other not shown)",
    "eps_excluded": {
     "2016": "a net loss of $0.27 a share, diluted, with no company figure excluding its items, FY2020 10-K",
     "2020": "a net loss of $2.96 a share, diluted, and a loss of $0.20 on the company's figure excluding special items and foreign currency effects (Q4 2020 release), FY2020 10-K"

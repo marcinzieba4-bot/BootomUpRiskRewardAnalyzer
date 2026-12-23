@@ -449,7 +449,7 @@ def why(f10k, lead, price):
     assert "cyclical" not in lo, (f10k, "a 10-K that calls the business cyclical")   # DURABLE needs the company not to (the MU rule)
     q = [quote(D[f10k], lead), quote(D[f10k], price)]
     label = {"F2006": "FY2006", "F2007": "FY2007", "F2008": "FY2008"}[f10k]
-    return " ".join(f"'{x}'" for x in q) + (f" (the {label} 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, "
+    return " ".join(f"'{x}'" for x in q) + (f" (the {label} 10-K's own words; no Williams 10-K of FY2006{'' if label == 'FY2006' else '-' + label} uses the word cyclical, "
                                             "so DURABLE, the MU rule)")
 
 

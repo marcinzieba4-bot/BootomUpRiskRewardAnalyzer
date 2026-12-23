@@ -939,7 +939,7 @@
    "margin_signal_name": "EPS growth (core)",
    "kind": "DURABLE",
    "kind_text": "An electric utility holding company with a competitive generation business",
-   "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2006 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2006 10-K's own words; no Edison International 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Operating revenue | 12,622 | 11,852 | 10,199 | 10,732 | 10,451",
     "Continuing operations | 3.28 | 3.38 | 0.69 | 2.01 | 3.24",
@@ -1076,7 +1076,7 @@
    "margin_signal_name": "EPS growth (core)",
    "kind": "DURABLE",
    "kind_text": "An electric utility holding company with a competitive generation business",
-   "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Operating revenue | 13,113 | 12,622 | 11,852 | 10,199 | 10,732",
     "Continuing operations | 3.34 | 3.28 | 3.38 | 0.69 | 2.01",

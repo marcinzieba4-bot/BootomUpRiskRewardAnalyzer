@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+  "why": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +21% to EPP floor; model-vs-market gap +0.76; conservative 2yr +20%.",
+  "quality_note": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +21% to EPP floor; model-vs-market gap +0.76; conservative 2yr +20%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -210,5 +210,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-01"
+ "generated": "2026-12-23"
 }

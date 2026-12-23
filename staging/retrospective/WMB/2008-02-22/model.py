@@ -89,7 +89,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'We are a natural gas company originally incorporated under the laws of the state of Nevada in 1949 and reincorporated under the laws of the state of Delaware in 1987.' 'Prices for electricity, natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2006 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+    "why": "'We are a natural gas company originally incorporated under the laws of the state of Nevada in 1949 and reincorporated under the laws of the state of Delaware in 1987.' 'Prices for electricity, natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2006 10-K's own words; no Williams 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
     "theme_watch": [],
     "evidence": [],
 }

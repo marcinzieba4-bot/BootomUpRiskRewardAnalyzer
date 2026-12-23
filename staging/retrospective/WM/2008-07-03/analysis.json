@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2007 10-K's own words; no WM 10-K of FY2006-FY2008 calls the business cyclical, so DURABLE, the MU rule)",
+  "why": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2007 10-K's own words; no WM 10-K of FY2006-FY2007 calls the business cyclical, so DURABLE, the MU rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2007 10-K's own words; no WM 10-K of FY2006-FY2008 calls the business cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.53x; +3% to EPP floor; model-vs-market gap +0.50; conservative 2yr +37%.",
+  "quality_note": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2007 10-K's own words; no WM 10-K of FY2006-FY2007 calls the business cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.53x; +3% to EPP floor; model-vs-market gap +0.50; conservative 2yr +37%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -226,5 +226,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-11-30"
+ "generated": "2026-12-23"
 }

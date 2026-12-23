@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
+  "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "FAIR",
-  "quality_note": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.76x; +8% to EPP floor; model-vs-market gap +0.70; conservative 2yr +31%.",
+  "quality_note": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.76x; +8% to EPP floor; model-vs-market gap +0.70; conservative 2yr +31%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -252,5 +252,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

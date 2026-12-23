@@ -113,7 +113,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+    "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

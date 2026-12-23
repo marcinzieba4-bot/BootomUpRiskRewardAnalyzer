@@ -137,7 +137,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.",
+    "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2007.",
     "theme_watch": [],
     "evidence": [],
 }

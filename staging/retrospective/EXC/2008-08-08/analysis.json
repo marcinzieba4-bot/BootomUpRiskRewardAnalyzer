@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; +6% to EPP floor; model-vs-market gap +0.94; conservative 2yr +17%.",
+  "quality_note": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; +6% to EPP floor; model-vs-market gap +0.94; conservative 2yr +17%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -210,5 +210,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

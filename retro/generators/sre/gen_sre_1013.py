@@ -309,10 +309,10 @@ def vintage(fy, sid, p, k, rk, over, label, note, recast=False):
          "kind": "DURABLE",
          "kind_text": prev["kind_text"],
          "why": (f"'{hold}' '{risk}' (the FY{fy} 10-K's own words" + ("; the holding company sentence from the 8-K of 2012-05-11's "
-                 "recast Item 7" if recast else "") + "; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, "
+                 "recast Item 7" if recast else "") + f"; no Sempra Energy 10-K or annual report of FY2006-FY{fy} uses the word cyclical, "
                  "so DURABLE, the MU, SO, NEE, EIX and PCG rule)"),
          "listing_quote": LISTING,
-         "theme_quotes": {"CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud"},
+         "theme_quotes": {"CLOUD_absent": f"no Sempra Energy 10-K or annual report of FY2009{'' if fy == 2009 else f'-FY{fy}'} contains the word cloud"},
          "rows": [rcont, rrev5, rut, rgl, rtrev, rpti, rtax, rsh, rocf, rcapex, rdivp, rrep]}
     YR.clear()
     YR.update({y: ys[y] for y in ys})

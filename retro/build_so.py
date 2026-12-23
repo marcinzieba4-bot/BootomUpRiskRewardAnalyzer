@@ -161,6 +161,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     # a year excluded from the EPS history (eps_excluded: a distorted year, the r2 rule as encoded for NKE FY2018 and XOM FY2020; SO
     # FY2017) is still a reported year: the prints in scope, the current year and the rollover follow every reported year
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
@@ -305,7 +306,7 @@ def build(as_of, facts, raw, spx, engine, out):
         val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
         stage = "transition"
         watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                  "reason": (f"Live: Southern Company's own FY20{h['fy_label'][2:]} 10-K says '{h['reserves_quote']}' and, "
+                  "reason": (f"Live: Southern Company's own {tenk} 10-K says '{h['reserves_quote']}' and, "
                              + h.get("transition_intro", "of the EPA's CO2 rules for fossil fuel-fired units,")
                              + f" '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
                              f"{val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market "
@@ -325,7 +326,7 @@ def build(as_of, facts, raw, spx, engine, out):
         trigger = "No live disruption theme is in scope for an electric utility"
         theme_summary = "ENERGY_TRANSITION is live but out of scope: the 10-K names no coal reserves for the company's plants"
         why = h["why"] + (f"; ENERGY_TRANSITION is live (from {et['live_from']}) but out of scope: Southern Company's own "
-                          f"FY20{h['fy_label'][2:]} 10-K no longer says it owns coal reserves for its plants, and the one mine it names "
+                          f"{tenk} 10-K no longer says it owns coal reserves for its plants, and the one mine it names "
                           f"('{h['mine_quote']}') served the abandoned Kemper IGCC ('{h['reclaim_quote']}'), so it holds no reserves for "
                           "decarbonisation to strand; no other live theme's scope names what an electric utility sells, so the watch list "
                           f"is empty and its risk factor '{h['transition_quote']}' stays here (the PEP obesity rule)")

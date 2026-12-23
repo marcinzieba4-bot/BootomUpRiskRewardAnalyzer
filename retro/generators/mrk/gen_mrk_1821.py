@@ -746,8 +746,11 @@ for q in ("Q4 2017", "Q4 2018", "Q4 2019", "Q4 2020"):
     a = PQ[q]["fy_actual"]
     y = a["fy"]
     if y == 2017:
-        a["excluded"] = EXCL17
-        a["normalization_note"] = "FY17 excluded: " + EXCL17.split("; as the latest year")[0]
+        x17 = EXCL17.replace("(Q4 2017 release; $0.87 in the FY2017 10-K, the verubecestat impairment added)", "(the Q4 2017 release)")
+        x17 = x17.replace(f" (${SEL[2017][2017]['ni']:,.0f}M in the 10-K)", "")     # the 10-K's figures are not public yet
+        assert "10-K" not in x17
+        a["excluded"] = x17
+        a["normalization_note"] = "FY17 excluded: " + x17.split("; as the latest year")[0]
         a["eps_normalized"] = a["eps_gaap"]      # unused: the excluded branch wins (as for 2007, 2009 and 2010)
         continue
     assert TESTS[y]["verdict"] is None
@@ -837,7 +840,8 @@ def vintage(fy):
          "pe_window_start": "2011-01-01", "eps_first_excluded": copy.deepcopy(V16["eps_first_excluded"]),
          "note_sources": V16["note_sources"] + [SID[TESTS[y]["q"]] for y in range(2017, fy + 1)],
          "theme_reads": THEMES[fy],
-         "normalization": NORM_HEAD + "; ".join(["2011 to 2016: kept as the FY2016 vintage tested them",
+         "normalization": (NORM_HEAD if fy == 2020 else NORM_HEAD.replace("; the FY2020 10-K's statement of income", ""))
+                          + "; ".join(["2011 to 2016: kept as the FY2016 vintage tested them",
                                                  "2017: " + EXCL17_V(fy).split("; as the latest year")[0]] + kept)}
     return v
 

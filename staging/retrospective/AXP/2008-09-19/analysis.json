@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a leading global payments and travel company.' 'Our business depends heavily upon the overall level of spending using our credit and charge Cards, and we are not insulated from the effects of economic cycles.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants who accept our cards for payment for goods and services.' (FY2007 10-K); DURABLE, risk 2: the 10-K ties results to card spending, credit and the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2008 calls its own business cyclical (the JPM, SCHW and MMM reading); no theme in taxonomy_eras.json is live for a card issuer and network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "why": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a leading global payments and travel company.' 'Our business depends heavily upon the overall level of spending using our credit and charge Cards, and we are not insulated from the effects of economic cycles.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants who accept our cards for payment for goods and services.' (FY2007 10-K); DURABLE, risk 2: the 10-K ties results to card spending, credit and the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2007 calls its own business cyclical (the JPM, SCHW and MMM reading); no theme in taxonomy_eras.json is live for a card issuer and network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a leading global payments and travel company.' 'Our business depends heavily upon the overall level of spending using our credit and charge Cards, and we are not insulated from the effects of economic cycles.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants who accept our cards for payment for goods and services.' (FY2007 10-K); DURABLE, risk 2: the 10-K ties results to card spending, credit and the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2008 calls its own business cyclical (the JPM, SCHW and MMM reading); no theme in taxonomy_eras.json is live for a card issuer and network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; -30% to EPP floor; model-vs-market gap +0.75; conservative 2yr +117%.",
+  "quality_note": "'American Express Company, together with its consolidated subsidiaries (“American Express,” the “Company,” “we,” “us” or “our”), is a leading global payments and travel company.' 'Our business depends heavily upon the overall level of spending using our credit and charge Cards, and we are not insulated from the effects of economic cycles.' 'We face increasingly intense competitive pressure that may impact the prices we charge merchants who accept our cards for payment for goods and services.' (FY2007 10-K); DURABLE, risk 2: the 10-K ties results to card spending, credit and the economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2007 calls its own business cyclical (the JPM, SCHW and MMM reading); no theme in taxonomy_eras.json is live for a card issuer and network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; -30% to EPP floor; model-vs-market gap +0.75; conservative 2yr +117%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -234,5 +234,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-11-30"
+ "generated": "2026-12-23"
 }
