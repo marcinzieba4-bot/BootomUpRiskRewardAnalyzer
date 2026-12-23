@@ -91020,7 +91020,7 @@ from 2007-02-28, 2008-02-22 (a Friday, accepted 12:46 ET, so it meets that day's
 | 2009-07-24 to 10-16 (13) | Q2 2009 | $2.91 | $22-30 | 7.6-10.4x (7-13) | 17-18x | -24% to +5% | -22.4% |
 | 2009-10-21 to 12-31 (11) | Q3 2009 | $2.91 | $28-31 | 9.6-10.7x (10-15) | 17x | -4% to +7% | -26.4% |
 
-- The window holds 1999, 2000, 2003 and 2004 at 23-110 times small earnings, so its median and upper percentiles are high (the 90th near 100x). That, more than the business, makes every date CHEAP.
+- The window holds 1999 and 2000 at 72-132 times small earnings and 2003-2004 at 17-49 times, so its median and upper percentiles are high (the 90th is 89-105x). That, more than the business, makes every date CHEAP.
 - BULL is the EPS CAGR from $0.195 (31-41%/yr) and XBULL 2003-2005 (143%, then 104%/yr): both start in a trough (the BKR pattern). BEAR is 2002 (-30.5%/yr).
 - The anchor is the last full year: $2.91 stands to the end of 2009, while the last four quarters fall to $1.90.
 
@@ -91044,7 +91044,9 @@ How far each call moves the classes (`sens_hal.py`; no outcome consulted):
 that quarters add to the year, and that each year agrees between the release and the 10-K. `retro_tool run` passes on all 105 with no warning. Controls: 29, none changes an earlier date, 1 inert (the sentence of the superseded Q2 2007 print).
 `leak_scan`: 1 hit, read and false (the close of $17.07 on 2009-02-20 equals a later margin); positive control 105 of 105. `forward_refs`: 0. `selftext`: 0 misses in 444 tokens. Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall:** run after this section is committed; the result is added here.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the other 11 cutoffs 0 files changed and
+0 models hold planted text: 4, 7, 16, 29, 42, 56, 59, 68, 81, 94 and 105 models before 2008-01-30, 2008-02-22, 2008-04-23, 2008-07-23, 2008-10-21, 2009-01-27, 2009-02-18, 2009-04-22, 2009-07-23,
+2009-10-20 and 2010-01-01. Positive controls: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only HAL's entries; no shared code changes.
 
