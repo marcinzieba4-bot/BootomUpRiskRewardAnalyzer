@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the documents behind retro/facts/RHO.json (2008-2021) and convert each to DIR/<name>.txt.
+Download the documents behind retro/facts/RHO.json (2008-2026) and convert each to DIR/<name>.txt.
 
     python3 retro/generators/rho/fetch_rho.py DIR
 
@@ -85,6 +85,21 @@ URLS.update({
     "novartis3": UPD + "2021-12-06c",
 })
 
+# 2022-2026 (gen_rho_2022.py). The Half-Year Report 2024 and the update on the 2024 results are the company's own files at OTC Markets, where its US certificates trade;
+# the tables of 2025 and 2026 came with its releases to Ritzau; the Finance Report 2024 is East Money's copy. Each site's robots.txt was read first
+CW2, OTC, RIT = "https://assets.cwp.roche.com/f/176343/", "https://www.otcmarkets.com/", "https://via.ritzau.dk/files/90446/"
+URLS.update({
+    "fr2021": CWP + "x/8df367bf68/fb21e.pdf", "fr2022": CWP + "x/8971737b76/fb22e.pdf", "hy2022": CWP + "x/e50d5b8b6a/hy22e.pdf", "hy2023": CW2 + "x/40d59063c5/hy23e.pdf",
+    "hy2024": OTC + "file/company/financial-report/407926/content", "i2024fy": OTC + "news-otcapi/news/document/content/id?id=79947", "fr2024": "https://pdf.dfcfw.com/pdf/H2_AN202505191675304172_1.pdf",
+    "t2025h1": RIT + "14504417/254269/en", "t2025fy": RIT + "14772413/335015/en", "t2026h1": RIT + "15059076/472943/en",
+    "fy2021": RCH + "2022-02-03", "q12022": RCH + "2022-04-25", "h12022": RCH + "2022-07-21", "9m2022": RCH + "2022-10-18", "fy2022": RCH + "2023-02-02", "q12023": RCH + "2023-04-26",
+    "h12023": RCH + "2023-07-27", "9m2023": RCH + "2023-10-19", "fy2023": RCH + "2024-02-01", "q12024": RCH + "2024-04-24", "h12024": RCH + "2024-07-25", "9m2024": RCH + "2024-10-23",
+    "fy2024": RCH + "2025-01-30", "q12025": RCH + "2025-04-24", "h12025": RCH + "2025-07-24", "9m2025": RCH + "2025-10-23", "fy2025": RCH + "2026-01-29", "q12026": RCH + "2026-04-23",
+    "h12026": RCH + "2026-07-23", "9m2026": RCH + "2026-10-22",
+    "telavant": RCH + "2023-10-23", "carmot": RCH + "2023-12-04", "lumira1": RCH + "2023-12-29", "poseida2": RCH + "2025-01-08", "zealand": RCH + "2025-03-12", "usinvest": RCH + "2025-04-22",
+    "certificates": RCH + "2025-07-22", "bio89a": RCH + "2025-09-18", "bio89b": RCH + "2025-10-30", "agm2026": RCH + "2026-03-10", "pathai": RCH + "2026-05-07",
+})
+
 
 def page_text(raw):
     t = re.sub(r"(?s)<(script|style).*?</\1>", "", raw)
@@ -106,7 +121,7 @@ def fetch(name, d):
             if getattr(e, "code", None) in (401, 403, 404, 410) or i == 3:      # a refusal is final: no way round it
                 return f"{name}: FAILED {e}"
             time.sleep(2 ** i)
-    if url.endswith(".pdf"):
+    if url.endswith(".pdf") or body[:4] == b"%PDF":
         pdf = os.path.join(d, name + ".pdf")
         with open(pdf, "wb") as fh:
             fh.write(body)

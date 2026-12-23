@@ -394,3 +394,159 @@ drawdown -22.5 -16.2
 drawdown -42.9 -20.8
 
 Landing at two years: BULL 84, BASE 60, XBULL 48, BEAR 17.
+
+# RHO 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 207 models were built, validated, firewalled, committed and pushed (retro/README.md, "RHO 2022-2026"). These are hypotheses to test on other tickers and periods; none may feed the fact sheet, the
+builder, the engine or any rule. Tables: `python3 retro/generators/rho/findings_tables.py 2022,2023,2024,2025,2026` (2-year total returns in Swiss francs, dividends in, against SPY in dollars). Only the 108 dates to 2024-01-26 have a two-year result; they overlap heavily and hold about one
+independent two-year period. The 99 dates from 2025-01-31 on wait for their horizon.
+The 52 dates from 2024-02-02 to 2025-01-24 were refused: the amortisation of 2023, which EPS on this basis needs, is in no permitted document before the Finance Report 2024 (30 January 2025), and a year standing at 2022's figures would carry the wrong name.
+The returns count CHF 10.799 in March 2026, what a holder of the bearer share received in cash: the dividend of CHF 9.80 and CHF 0.999 of par value repaid. Yahoo's figure is right.
+
+## What happened, in one paragraph
+
+The bearer share closed at CHF 404.20 on 2022-01-07, peaked at 433.00 on 2022-04-08, fell to 231.60 on 2024-04-05 and stood at 410.80 on 2026-12-18. The models said RICH to February 2023, mostly CHEAP from then to January 2024 and from April to November 2025, and RICH since. Over two years the
+108 scored dates returned -12.9% at the median; 8 cleared the 15%/yr hurdle and none beat SPY. The call held on 79: all 71 RICH, 8 of 32 CHEAP and none of 5 FAIR.
+
+## Observations (hypotheses)
+
+1. **RICH had its best stretch.** All 71 scored dates held, with a median return of -21.0%, 57 points behind SPY. With 2021 that makes 117 of 123. The multiple of 2021 and early 2022 rested on test sales that the company itself said would fall.
+2. **CHEAP was right about the price and wrong against the index.** Its 32 scored dates returned +20.1% at the median, between -4.2% and +42.6%, but only 8 cleared 15% a year and none beat SPY, which was 30 points ahead at the median. The franc's rise against the dollar is part of that gap.
+3. **It came early.** The first CHEAP date (2023-02-10, CHF 307.00) was followed by another fall of about a quarter. All eight dates that cleared the hurdle lie between 2023-11-24 and 2024-01-26, near the low.
+4. **Class and tier disagreed in 2023.** Between May and September 14 RICH dates carried ACCUMULATE or BUY: the P/E sat just above the line while the EPP gap was already small. They returned -6.5% to +9.1%, so RICH was the better word there.
+5. **The gap sits where the shares were cheapest.** The lowest close of the range, CHF 231.60, falls among the 52 refused dates. Results for CHEAP in this range are therefore incomplete, and probably look worse than a full series would: the shares stood at 293.00 on the last refused date.
+6. **An early look at 2025.** The one-year view of the 29 CHEAP dates is +29.2% at the median and that of the 19 RICH dates with one is +23.7%: a rising share lifted both, and CHEAP by a little more. One year is not the horizon the call is judged on.
+7. **The CHEAP dates rest on leaving impairments out of EPS** (41 of the 61 change with EPS as reported). Nothing here says which basis is better: only 32 of them have a result.
+
+## Tables
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 50 | -22.7% | -41.8% to -13.3% | 0 | 0 | -29.6% | 50 |
+| class RICH, legacy tier WATCHLIST (2022-05-13 to 2022-06-17) | 2 | -16.1% | -23.3% to -16.1% | 0 | 0 | -23.7% | 2 |
+| FY21E CHF 17.70 (2022-01-07 to 2022-01-28) | 4 | -26.6% | -28.0% to -25.3% | 0 | 0 | -26.8% | 4 |
+| FY22E CHF 18.25 (2022-02-04 to 2022-12-30) | 48 | -22.3% | -41.8% to -13.3% | 0 | 0 | -29.7% | 48 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-28) | 4 | -26.6% | -28.0% to -25.3% | 0 | 0 | -26.8% | 4 |
+| latest print Q4 2021 (2022-02-04 to 2022-04-22) | 12 | -32.0% | -41.8% to -27.1% | 0 | 0 | -28.8% | 12 |
+| latest print Q1 2022 (2022-04-26 to 2022-07-15) | 12 | -23.0% | -32.3% to -16.1% | 0 | 0 | -28.7% | 12 |
+| latest print Q2 2022 (2022-07-22 to 2022-10-14) | 13 | -18.2% | -23.1% to -13.3% | 0 | 0 | -32.0% | 13 |
+| latest print Q3 2022 (2022-10-19 to 2022-12-30) | 11 | -21.5% | -23.1% to -18.6% | 0 | 0 | -28.0% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -32.1% to +1.6%
+
+1y range -35.2 -7.1 excess 2y -86.8 -31.2
+
+drawdown -46.5 -36.1
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-01-27) | 4 | -12.5% | -17.9% to -7.5% | 0 | 0 | -22.1% | 4 |
+| class RICH, legacy tier WATCHLIST (2023-02-03 to 2023-02-03) | 1 | -0.6% | -0.6% to -0.6% | 0 | 0 | -16.7% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2023-02-10 to 2023-02-10) | 1 | +7.1% | +7.1% to +7.1% | 0 | 0 | -10.8% | 0 |
+| class CHEAP, legacy tier BUY (2023-02-17 to 2023-12-29) | 27 | +19.3% | -4.2% to +37.2% | 5 | 0 | +5.9% | 5 |
+| class FAIR, legacy tier BUY (2023-04-27 to 2023-10-13) | 5 | +0.4% | -2.7% to +18.5% | 0 | 0 | -2.4% | 0 |
+| class RICH, legacy tier ACCUMULATE (2023-05-05 to 2023-06-09) | 6 | -4.1% | -6.5% to +0.9% | 0 | 0 | -7.5% | 6 |
+| class RICH, legacy tier BUY (2023-06-16 to 2023-09-15) | 8 | +4.7% | -2.9% to +9.1% | 0 | 0 | +2.4% | 8 |
+| FY22E CHF 18.25 (2023-01-06 to 2023-01-27) | 4 | -12.5% | -17.9% to -7.5% | 0 | 0 | -22.1% | 4 |
+| FY23E CHF 19.25 (2023-02-03 to 2023-12-29) | 48 | +6.7% | -6.5% to +37.2% | 5 | 0 | +1.8% | 20 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-27) | 4 | -12.5% | -17.9% to -7.5% | 0 | 0 | -22.1% | 4 |
+| latest print Q4 2022 (2023-02-03 to 2023-04-21) | 12 | +15.0% | -4.2% to +22.4% | 0 | 0 | -2.6% | 1 |
+| latest print Q1 2023 (2023-04-27 to 2023-07-21) | 13 | -0.6% | -6.5% to +3.3% | 0 | 0 | -3.9% | 7 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-13) | 12 | +6.0% | -2.9% to +20.4% | 0 | 0 | +4.4% | 7 |
+| latest print Q3 2023 (2023-10-20 to 2023-12-29) | 11 | +27.5% | +15.2% to +37.2% | 5 | 0 | +12.7% | 5 |
+
+3y (51 dates with one): 10 of 52 cleared, 6 beat SPY; range +2.4% to +75.2%
+
+1y range -21.6 26.2 excess 2y -74.8 -10.5
+
+drawdown -35.1 -24.7
+
+### 2024 (4 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-01-26) | 4 | +41.7% | +29.5% to +42.6% | 3 | 0 | +11.8% | 3 |
+| FY23E CHF 19.25 (2024-01-05 to 2024-01-26) | 4 | +41.7% | +29.5% to +42.6% | 3 | 0 | +11.8% | 3 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-26) | 4 | +41.7% | +29.5% to +42.6% | 3 | 0 | +11.8% | 3 |
+
+3y: none yet
+
+1y range 3.6 14.8 excess 2y -20.5 -2.5
+
+drawdown -24.7 -24.7
+
+Landing at two years: BEAR 65, BASE 43. The dates of 2025 and 2026 have no two-year result yet.
+
+
+# RHO across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py RHO` from the archived models and outcomes; nothing was rebuilt. Labels and hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a
+label adds information only above it. The 813 scored dates overlap heavily: they span about eight separate two-year periods, so small differences mean nothing. Returns are in Swiss francs, the index (SPY) in dollars. 78 dates are missing (26 of 2008-2009, 52 of 2024-2025: data
+reachability), both times around a low of the price.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 335 | 152 (45%) | 34% | +22.7% | -6.0 | 41% |
+| FAIR | 47 | 22 (47%) | 39% | +26.7% | -16.5 | 9% |
+| RICH | 431 | 322 (75%) | 66% | +4.3% | -17.1 | 19% |
+| All | 813 | 496 (61%) |  | +13.4% | -13.4 | 28% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 155.20-225.00 | 39/0/0 | -9.7% | -10.7 | 0 | 12 of 39 |
+| 2009 | 133.50-181.00 | 40/0/0 | +1.3% | -44.9 | 0 | 0 of 40 |
+| 2010 | 138.50-189.70 | 52/0/0 | +18.2% | -11.7 | 15 | 17 of 52 |
+| 2011 | 131.90-166.60 | 52/0/0 | +64.8% | +30.5 | 52 | 52 of 52 |
+| 2012 | 159.00-189.60 | 52/0/0 | +58.9% | +13.3 | 52 | 52 of 52 |
+| 2013 | 191.80-254.00 | 53/0/0 | +20.5% | -8.3 | 2 | 6 of 53 |
+| 2014 | 243.00-289.00 | 11/7/34 | +0.7% | -12.4 | 0 | 41 of 52 |
+| 2015 | 246.90-277.75 | 0/3/49 | +0.6% | -20.8 | 0 | 52 of 52 |
+| 2016 | 224.60-263.75 | 0/0/52 | +1.9% | -34.1 | 0 | 52 of 52 |
+| 2017 | 231.20-270.00 | 0/0/52 | +16.1% | -6.6 | 6 | 38 of 52 |
+| 2018 | 211.60-257.20 | 1/0/51 | +43.0% | +25.8 | 45 | 6 of 52 |
+| 2019 | 248.80-312.20 | 1/31/20 | +36.8% | -13.4 | 34 | 15 of 52 |
+| 2020 | 277.40-352.20 | 2/1/50 | +25.7% | -5.9 | 10 | 28 of 53 |
+| 2021 | 303.80-409.60 | 0/0/52 | -18.0% | -23.1 | 0 | 46 of 52 |
+| 2022 | 346.20-433.00 | 0/0/52 | -22.9% | -60.3 | 0 | 52 of 52 |
+| 2023 | 251.00-357.00 | 28/5/19 | +5.7% | -40.6 | 5 | 24 of 52 |
+| 2024 | 263.40-272.20 | 4/0/0 | +38.8% | -8.8 | 3 | 3 of 4 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 340 | +20.9% | -7.7 | 41% |
+| tier ACCUMULATE | 70 | +6.0% | -11.9 | 16% |
+| tier WATCHLIST | 97 | +27.7% | -14.2 | 30% |
+| tier AVOID | 306 | +2.5% | -22.3 | 15% |
+| price below the EPP floor | 282 | +22.8% | -3.5 | 46% |
+| price above the EPP floor | 531 | +9.7% | -14.7 | 18% |
+| CHEAP on a lower EPS | 335 | +22.7% | -6.0 | 41% |
+| label holds in every robustness variant | 515 | +11.5% | -11.1 | 34% |
+| label changes in some variant | 298 | +14.8% | -14.6 | 16% |
+
+**Two rows need care.** The tool cannot read the EPS in use from RHO's summaries (it expects a price without a blank, and these say "CHF 282"), so "CHEAP on the highest EPS" shows no date and "CHEAP on a lower EPS" simply repeats all CHEAP dates. Read from the models' own fields instead:
+
+| Call and the EPS it stands on | dates | right | median 2y return | beat SPY |
+|---|---|---|---|---|
+| CHEAP, the highest EPS of the history | 243 | 102 (42%) | +20.8% | 90 |
+| CHEAP, a lower EPS | 92 | 50 (54%) | +49.3% | 49 |
+| RICH, the highest EPS of the history | 171 | 82 (48%) | +27.7% | 62 |
+| RICH, a lower EPS | 260 | 240 (92%) | -1.9% | 20 |
+
+- **Both labels added information.** CHEAP was right on 45% of its dates against 34% for calling every date CHEAP, RICH on 75% against 66%. FAIR was right on 47% against 39%, on 47 dates.
+- **Each label was a few long calls, not many decisions.** CHEAP stood on every built date from January 2008 to February 2014, RICH on 172 dates to June 2018 and on 149 from April 2020 to February 2023. CHEAP failed in 2008-2010 and 2013 and was right on all 104 dates of 2011 and 2012.
+  RICH mostly held in 2014-2017 and 2021-2023 and mostly failed in 2018 and 2019. The year decided more than the label did.
+- **RICH worked when earnings stood below their peak:** right on 240 of 260 dates, against 82 of 171 when the EPS in use was the highest of the history. Nearly all of the first group is 2015-2017 and 2021-2022, two episodes in which EPS on this basis stalled at a high multiple.
+- **Which signals ranked the returns** (Spearman over all dates): the entry price (-0.49, the right sign in 15 of 16 years), the EPP gap (-0.45, 16 of 16), the P/E percentile (-0.42, 16 of 16) and Ratio B (-0.39, 15 of 16). The adjusted gap is weaker (+0.29, 12 of 16). The proxy composite has the
+  wrong sign (-0.12, wrong in 9 years): good quarterly numbers did not come before good returns.
+- **Below the EPP floor 130 of 282 dates beat SPY, above it 95 of 531.** Nearly all the wins below it are 2011 and 2012 (102 of 104); in 2009, 2023 and 2024 none of 87 beat SPY.
+- **The tiers separate only the ends:** BUY beat SPY on 41% of its dates and AVOID on 15%, with ACCUMULATE (16%) and WATCHLIST (30%) out of order between them. WATCHLIST has the best median return (+27.7%), because it fell on 2018 and 2019.
+- **Against the index the share lost most of the time:** 28% of all dates beat SPY over two years, and 28% cleared 15% a year.
+- **Labels that hold in every robustness variant were right more often than the others** (67% against 51%).
+- **The kind** is DURABLE throughout; no disruption theme ever applied.
+- **Not scored yet:** the 48 dates from 2025-01-31 to 2025-12-23 have a one-year view (CHEAP +29.2%, RICH +23.7% at the median); the 51 of 2025-12-30 to 2026-12-18 have none. The last, 2026-12-18, is RICH, AVOID at CHF 410.80.
+- **Hypotheses, to test elsewhere and never to fold into RHO's method:** (1) RICH is worth acting on when the EPS in use is below its peak, and worth little on record EPS; (2) the distance to the EPP floor ranks entries within a year better than the class does; (3) a
+  ten-year median that rests on an older regime (the bearer share's premium of 1998-2003, the multiples of 2004-2007) makes CHEAP last for years without a payoff.

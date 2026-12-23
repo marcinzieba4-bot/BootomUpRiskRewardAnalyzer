@@ -5313,7 +5313,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   every CHEAP and FAIR date is in 2019-04-12 to 2020-01-24 and turns RICH without the joint-venture gain.
 <!-- NOT notes end -->
 <!-- RHO notes start -->
-  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2021. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
+  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2026. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
   of the annual reports, reprinted releases (worldpharmanews.com, pharmanews.eu, swiss-press.com), two files of assets.cwp.roche.com, tender offer exhibits on EDGAR. Never assets.roche.com (ai-train=no),
   annualreports.com's PDFs or yumpu.com. Refused: 2008-04-18 to 07-18 (Q1 2008 sales not reached) and 2009-07-24 to 10-09 (H1 2009 results not reached); the gate is `unreached_prints` in the sheet.
   EPS is diluted before the one-offs the company lists, amortisation kept: CHF 9.03, 11.16, 10.28 for 2006-2008, ten years back to 1997; Core EPS is not used. BASE is the latest growth in local currencies,
@@ -5329,5 +5329,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021: 209 dates, none refused (README "RHO 2018-2021", `gen_rho_2018.py`). EPS as before: CHF 13.99, 16.86, 18.57, 17.70 for 2017-2020; the lower US tax stays in. The half-year 2019 results stand at the full year 2018 (report not
   reached). Six themes read (EV and CRYPTO new), none applies. The repurchase from Novartis (4 November 2021) is text only: no share count of the range leaves the shares out. CHEAP on 4, FAIR on 32, RICH on 173 (every date from
   2020-04-03). The 36 dates off RICH sit near the median and most changes of basis move them; a five-year window moves 83, to spring 2020. The Finance and Half-Year Reports are on assets.cwp.roche.com (search limited to that host).
-  Next (2022-2026): the 2021 report and release of 2022-02-03; README, end of the RHO section.
+  2022-2026: 207 dates, 52 refused (README "RHO 2022-2026", `gen_rho_2022.py`): 2024-02-02 to 2025-01-24, because the amortisation of 2023 is in no permitted document before the Finance Report 2024. EPS as before: CHF 18.25, 19.25, 17.74, 17.90,
+  18.77 for 2021-2025. Eight themes read (GENAI and GLP1 new), none applies. CHEAP on 61, FAIR on 5, RICH on 141 (every date from 2025-11-14). The CHEAP dates rest on impairments staying out of EPS (as reported 62 classes move). The repurchase enters the count
+  with the 2022 results. Yahoo's 10.799 of March 2026 is right: CHF 9.80 and CHF 0.999 of par value repaid. New sources: otcmarkets.com and via.ritzau.dk (the company's own files), pdf.dfcfw.com. Complete to 2026-12-18.
 <!-- RHO notes end -->

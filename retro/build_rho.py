@@ -15,11 +15,13 @@ The method r2 inputs map as follows (retro/README.md, "RHO"):
   - forward revenue growth: outlooks are words, so the latest sales growth in local currencies, for the months of the year so far,
   - a print is a release or report; each carries the latest results on hand at its day, a half or a year,
   - guided margin step: none; the margin signal takes the latest results' operating margin change,
-  - a date whose latest published print was not reached is refused (UNREACHED, from the fact sheet's 'unreached_prints'),
+  - a date whose latest published print was not reached is refused (UNREACHED, from the fact sheet's 'unreached_prints'); one with
+    an 'until' stays refused until a later document gives the figures,
   - Yahoo's closes before 8 June 2000 are put back to the price as traded (the Givaudan spin-off, a factor Yahoo does not list),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
-  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31 (2014-2017: --weekly 2014-01-06 2017-12-31; 2018-2021: --weekly 2018-01-01 2021-12-31)
+  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31 (2014-2017: --weekly 2014-01-06 2017-12-31; 2018-2021: --weekly 2018-01-01 2021-12-31;
+  2022-2026: --weekly 2022-01-03 2026-12-18)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHO/20*/ --no-index
 """
 import argparse
@@ -51,10 +53,12 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta",
-              "taxreform", "flatiron", "spark", "covid", "genmark", "novartis")      # "programme" and "illumina" from 2010, the next four from 2014, the last six from 2018
+              "taxreform", "flatiron", "spark", "covid", "genmark", "novartis",      # "programme" and "illumina" from 2010, the next four from 2014, the last six from 2018
+              "telavant", "carmot", "lumiradx", "poseida", "zealand", "usinvest", "certificates", "bio89", "pathai")      # from 2022
 THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
                 "ENERGY_TRANSITION": "fossil fuel reserves and refining", "EV": "combustion engines, their parts and fuel",
-                "CRYPTO": "payment networks, banks and exchanges"}      # what each live theme displaces: none sells medicines or tests
+                "CRYPTO": "payment networks, banks and exchanges", "GENAI": "software seats, IT services and professional information",
+                "GLP1": "snacks, drinks and devices for conditions tied to obesity"}      # what each live theme displaces: none sells medicines or tests
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
 
 
@@ -73,9 +77,10 @@ def load_series(symbol):
 
 
 def unreached(facts, as_of):
-    """The print that makes AS_OF unbuildable: the latest one published by then, if its document was not reached."""
+    """The print that makes AS_OF unbuildable: the latest one published by then, if its document was not reached
+    (or an earlier one whose figures the year's history needs, until a document gives them)."""
     known = max((p["published"] for p in facts["prints"] if p["published"] <= as_of), default="")
-    return next((u for u in facts["unreached_prints"] if known < u["published"] <= as_of), None)
+    return next((u for u in facts["unreached_prints"] if known < u["published"] <= as_of or u["published"] <= as_of < u.get("until", "")), None)
 
 
 def weekly_dates(start, end, trading_days, prints):
@@ -297,6 +302,7 @@ def build(as_of, facts, raw, spx, engine, out):
     lead_name, lead_v = max(((n, v) for n, v, _ in groups), key=lambda x: x[1])
     lead = lead_v / sum(v for _, v, _ in groups) * 100
     debt = f"net debt CHF {h['net_debt_b']:.2f}B" if h["net_debt_b"] >= 0 else f"net cash CHF {-h['net_debt_b']:.2f}B"
+    nonvoting = ([n["text"] for n in facts.get("nonvoting_names", []) if n["published"] <= as_of] or ["the non-voting equity security trades beside it as ROG"])[-1]
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -312,7 +318,7 @@ Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
 
 # ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
 TICKER      = "RHO"
-LISTED_SYMBOL = {R(listed)}          # {exchange}, the bearer share; the non-voting equity security trades beside it as ROG
+LISTED_SYMBOL = {R(listed)}          # {exchange}, the bearer share; {nonvoting}
 YAHOO_SYMBOL = "RO.SW"
 COMPANY     = {R(company)}
 AS_OF       = "{as_of}"

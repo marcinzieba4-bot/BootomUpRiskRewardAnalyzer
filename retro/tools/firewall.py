@@ -7845,12 +7845,14 @@ try:
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
-        for k in ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta", "taxreform", "flatiron", "spark", "covid", "genmark", "novartis"):
+        for k in ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta", "taxreform", "flatiron", "spark", "covid", "genmark", "novartis",
+                  "telavant", "carmot", "lumiradx", "poseida", "zealand", "usinvest", "certificates", "bio89", "pathai"):      # (the last nine from RHO 2022-2026)
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
-        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # a later reading of the themes (RHO 2010-2021)
+        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):      # a later reading of the themes (RHO 2010-2021; the last two from RHO 2022-2026)
             f.setdefault("theme_reads", []).append({"theme": t, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "what": "PLANTED", "evidence": "PLANTED"})
+        f.setdefault("nonvoting_names", []).append({"published": later, "source": last["source"], "symbol": "PLANTED", "text": "PLANTED"})      # (RHO 2022-2026)
         for k in ("events", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </RHO firewall block>
