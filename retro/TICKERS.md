@@ -4960,13 +4960,17 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: retro/README.md, "CL"; outcomes and FINDINGS.md are hindsight only.
 <!-- CL notes end -->
 <!-- KHC notes start -->
-  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2017-12-29, 46 dates): the stock lists on 2015-07-06. 392 dates before it
+  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2021-12-31, 255 dates): the stock lists on 2015-07-06. 392 dates before it
   have no share, and 84 after it no full year of positive EPS (2014 and 2015 are losses; pro forma and predecessor figures unused). The Q4 2016
   release prints the first, $2.81. EPS is GAAP (Adjusted EPS removes restructuring and hedge marks, which recur); the history and the P/E window start with
   2016, so BULL and XBULL take BASE's rate (the bounds rule). No guide in numbers: BASE is the quarter's stated growth less currency, and EPS stays 2016's.
   Signals: volume/mix, price, organic growth, gross and operating margin (rule T on two years). ECOMMERCE on the watch list from the FY2016 10-K.
   RICH 46 of 46, but the pro forma 2015 EPS would make them CHEAP: that one call decides the range. `sens_khc.py` measures each call.
-  Next (2018-2021): the Q4 2017 release (8-K of 2018-02-16), FY2017's one-off tests (tax law), two share counts for a buyback, EV's and CRYPTO's readings.
+  2018-2021 (209 dates, none refused): GAAP stays the basis; FY2017 (tax reform benefit) and FY2018 (a loss) are out of the EPS history, FY2019 is GAAP $1.58
+  and FY2020 the company's $2.88, which that year removes only one-offs. 2016's $2.81 ($2.78 restated) anchors to 2020-02-07. CHEAP 193, RICH 16, tier BUY
+  throughout; the window's 2016 multiples of 25-32x carry the CHEAP calls, and FY2018 at Adjusted EPS would move 61. Recast vintages: 8-Ks of 2018-03-27 and
+  2020-11-13; the FY2018 10-K came late (2019-06-10) with the restatement and is the first filing to state the dividend cut. `sens_khc_1821.py` measures each call.
+  Next (2022-2026): the Q4 2021 release (8-K of 2022-02-16) and the FY2021 10-K (2022-02-17, after the close); test each year by what its Adjusted EPS removes.
 <!-- KHC notes end -->
 <!-- TGT notes start -->
   TGT (Target Corporation, NYSE: TGT, CIK 27419), the hundred-and-twenty-ninth ticker, sits in `staging/retrospective/TGT` (2008-01-04 to 2009-12-31, 105 dates,
