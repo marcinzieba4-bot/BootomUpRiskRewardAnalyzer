@@ -1,0 +1,231 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2011-10-14",
+ "price_date": "2011-10-14",
+ "price": 15.65,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'is engaged in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oil field services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2010): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: Libya: 'From April 2011, Eni production in Libya has been flowing at a level of 50-55 kboe/d' (Q1 2011 release); international gas pipelines: 'Eni and Fluxys G have signed purchase agreements involving the sale to Fluxys Europe of Eni’s participations in the Transitgas (Switzerland) and TENP (Germany) gas pipelines' (press release of 2011-09-22)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'is engaged in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oil field services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2010): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: Libya: 'From April 2011, Eni production in Libya has been flowing at a level of 50-55 kboe/d' (Q1 2011 release); international gas pipelines: 'Eni and Fluxys G have signed purchase agreements involving the sale to Fluxys Europe of Eni’s participations in the Transitgas (Switzerland) and TENP (Germany) gas pipelines' (press release of 2011-09-22). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.18x; +12% to EPP floor; model-vs-market gap -0.74; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.18,
+  "ratio_b_fmt": "2.18x",
+  "epp": 13.92,
+  "epp_gap_pct": 12.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.7,
+  "sca": 0.132,
+  "adj_composite": 1.832,
+  "market_composite": 2.57,
+  "adj_gap": -0.74,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 26.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.43,
+    "pe": 8.3,
+    "price": 4,
+    "desc": "EPS -50.2%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.04,
+    "pe": 9.4,
+    "price": 19,
+    "desc": "EPS +8.3%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.04,
+    "pe": 10.2,
+    "price": 21,
+    "desc": "EPS +8.3%/yr (FY01-FY10 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.75,
+    "pe": 13.5,
+    "price": 37,
+    "desc": "EPS +25.7%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.94,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.78,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.18,
+   "epp_gap_pct": -18.2,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2011-10-14) ✕ AVOID — Ratio B 2.18x (74.4% downside to Bear €4 / +34.2% upside to Bull €21) | Adj composite 1.83 vs market 2.57: gap -0.74 [OVERVALUED] | +12% above the EPP floor €14 (8x FY11E €1.74) | Conservative 2-yr case: +26.1% total (+13.1%/yr) | At 9.0x FY11E the 15% hurdle price €21 sits between the BASE and BULL cases; oil-equivalent production -15.3% in Q2 2011, forward revenues +7.4% (no Q3 2011 sales guide, Q2 2011 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN33",
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN25",
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN17",
+   "published": "2009-05-15",
+   "title": "Eni 20-F for FY2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000006/sj0509en20f.htm",
+   "filed": "accepted by EDGAR 2009-05-14 18:55 Milan time, after the 17:30 close",
+   "supports": "FY2008 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN4",
+   "published": "2005-06-24",
+   "title": "Eni 20-F for FY2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143505000018/sj0605en20f2.htm",
+   "filed": "accepted by EDGAR 2005-06-24 16:13 Milan time, before the close",
+   "supports": "2000-2003 EPS and revenue, the last year under Italian GAAP; rule T"
+  },
+  {
+   "id": "EN30",
+   "published": "2011-02-16",
+   "title": "Eni Q4 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000002/sj0211en6k.htm",
+   "filed": "dated 2011-02-16",
+   "supports": "Q4 2010 results, operating data, outlook"
+  },
+  {
+   "id": "EN34",
+   "published": "2011-04-27",
+   "title": "Eni Q1 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000009/sj0411iien6k.htm",
+   "filed": "dated 2011-04-27",
+   "supports": "Q1 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN36",
+   "published": "2011-07-29",
+   "title": "Eni Q2 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000012/sj0711en6k.htm",
+   "filed": "dated 2011-07-29",
+   "supports": "Q2 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN37",
+   "published": "2011-09-23",
+   "title": "Eni, sale of the Transitgas and TENP interests (press release of 2011-09-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000015/sj0911en6k.htm",
+   "filed": "dated 2011-09-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2011-10-14",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €15.65 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

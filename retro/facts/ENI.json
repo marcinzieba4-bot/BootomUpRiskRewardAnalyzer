@@ -148,6 +148,293 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143507000012/sj0507en6k.htm",
    "filed": "6-K accepted 2007-06-05 18:11 Milan time",
    "supports": "Eni's own ten-year tables, 1997-2006, across the change from Italian GAAP to IFRS; rule T"
+  },
+  "EN22": {
+   "published": "2010-02-12",
+   "title": "Eni Q4 2009 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000003/sj0210en6k.htm",
+   "filed": "dated 2010-02-12",
+   "supports": "Q4 2009 results, operating data, outlook"
+  },
+  "EN23": {
+   "published": "2010-03-12",
+   "title": "Eni, consolidated financial statements for 2009 (press release of 2010-03-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000004/sj0310en6k.htm",
+   "filed": "dated 2010-03-11, no hour given: used from the next trading day",
+   "supports": "FY2009 as approved by the Board"
+  },
+  "EN24": {
+   "published": "2010-03-15",
+   "title": "Eni, strategic plan (press release of 2010-03-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000004/sj0310en6k.htm",
+   "filed": "dated 2010-03-12, no hour given: used from the next trading day",
+   "supports": "the year's production target"
+  },
+  "EN25": {
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN26": {
+   "published": "2010-04-23",
+   "title": "Eni Q1 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000006/sj0410en6k.htm",
+   "filed": "dated 2010-04-23",
+   "supports": "Q1 2010 results, operating data, outlook"
+  },
+  "EN27": {
+   "published": "2010-07-08",
+   "title": "Eni, agreement of Snamprogetti Netherlands BV with the U.S. Department of Justice (press release of 2010-07-07)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000009/sj0710en6k.htm",
+   "filed": "dated 2010-07-07, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN28": {
+   "published": "2010-07-28",
+   "title": "Eni Q2 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000009/sj0710en6k.htm",
+   "filed": "dated 2010-07-28",
+   "supports": "Q2 2010 results, operating data, outlook"
+  },
+  "EN29": {
+   "published": "2010-10-28",
+   "title": "Eni Q3 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000013/sj1010en6k.htm",
+   "filed": "dated 2010-10-28",
+   "supports": "Q3 2010 results, operating data, outlook"
+  },
+  "EN30": {
+   "published": "2011-02-16",
+   "title": "Eni Q4 2010 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000002/sj0211en6k.htm",
+   "filed": "dated 2011-02-16",
+   "supports": "Q4 2010 results, operating data, outlook"
+  },
+  "EN31": {
+   "published": "2011-02-23",
+   "title": "Eni, activities in Libya (press release of 2011-02-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000002/sj0211en6k.htm",
+   "filed": "dated 2011-02-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN32": {
+   "published": "2011-03-11",
+   "title": "Eni, consolidated financial statements for 2010 (press release of 2011-03-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000004/sj0311en6k.htm",
+   "filed": "dated 2011-03-10, no hour given: used from the next trading day",
+   "supports": "FY2010 as approved by the Board"
+  },
+  "EN33": {
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN34": {
+   "published": "2011-04-27",
+   "title": "Eni Q1 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000009/sj0411iien6k.htm",
+   "filed": "dated 2011-04-27",
+   "supports": "Q1 2011 results, operating data, outlook"
+  },
+  "EN35": {
+   "published": "2011-06-13",
+   "title": "Eni, sale of Trans Gasleitung Austria (press release of 2011-06-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000011/sj0611en6k.htm",
+   "filed": "dated 2011-06-10, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN36": {
+   "published": "2011-07-29",
+   "title": "Eni Q2 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000012/sj0711en6k.htm",
+   "filed": "dated 2011-07-29",
+   "supports": "Q2 2011 results, operating data, outlook"
+  },
+  "EN37": {
+   "published": "2011-09-23",
+   "title": "Eni, sale of the Transitgas and TENP interests (press release of 2011-09-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000015/sj0911en6k.htm",
+   "filed": "dated 2011-09-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN38": {
+   "published": "2011-10-27",
+   "title": "Eni Q3 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000016/sj1011en6k.htm",
+   "filed": "dated 2011-10-27",
+   "supports": "Q3 2011 results, operating data, outlook"
+  },
+  "EN39": {
+   "published": "2011-12-01",
+   "title": "Eni, sale of the Transitgas and TENP interests completed (press release of 2011-11-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000017/sj1111en6k.htm",
+   "filed": "dated 2011-11-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN40": {
+   "published": "2011-12-23",
+   "title": "Eni, sale of Trans Gasleitung Austria completed (press release of 2011-12-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000001/sj1211en6k.htm",
+   "filed": "dated 2011-12-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN41": {
+   "published": "2012-02-15",
+   "title": "Eni Q4 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000003/sj0212en6k.htm",
+   "filed": "dated 2012-02-15",
+   "supports": "Q4 2011 results, operating data, outlook"
+  },
+  "EN42": {
+   "published": "2012-03-16",
+   "title": "Eni, consolidated financial statements for 2011 (press release of 2012-03-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000004/sj0312en6k.htm",
+   "filed": "dated 2012-03-15, no hour given: used from the next trading day",
+   "supports": "FY2011 as approved by the Board"
+  },
+  "EN43": {
+   "published": "2012-03-30",
+   "title": "Eni, agreements on the interest in Galp Energia (press release of 2012-03-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000004/sj0312en6k.htm",
+   "filed": "dated 2012-03-29, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN44": {
+   "published": "2012-04-10",
+   "title": "Eni 20-F for FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000005/sj0412en20f2011.htm",
+   "filed": "accepted by EDGAR 2012-04-05 17:56 Milan time, after the 17:30 close",
+   "supports": "FY2011 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN45": {
+   "published": "2012-04-27",
+   "title": "Eni Q1 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000007/sj0412en6k.htm",
+   "filed": "dated 2012-04-27",
+   "supports": "Q1 2012 results, operating data, outlook"
+  },
+  "EN46": {
+   "published": "2012-05-28",
+   "title": "Eni, decree on the interest in Snam (press release of 2012-05-25)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000009/sj0512en6k.htm",
+   "filed": "dated 2012-05-25, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN47": {
+   "published": "2012-05-31",
+   "title": "Eni, sale of an interest in Snam (press release of 2012-05-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000008/sj053012en6k.htm",
+   "filed": "dated 2012-05-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN48": {
+   "published": "2012-05-31",
+   "title": "Eni, cancellation of treasury shares and buyback program (press release of 2012-05-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000008/sj053012en6k.htm",
+   "filed": "dated 2012-05-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN49": {
+   "published": "2012-07-23",
+   "title": "Eni, sale of 5% of Galp Energia (press release of 2012-07-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000013/sj0712en6k.htm",
+   "filed": "dated 2012-07-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN50": {
+   "published": "2012-08-01",
+   "title": "Eni Q2 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000012/sj080112en6k.htm",
+   "filed": "dated 2012-08-01",
+   "supports": "Q2 2012 results, operating data, outlook"
+  },
+  "EN51": {
+   "published": "2012-09-04",
+   "title": "Eni interim consolidated report at June 30, 2012 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000014/sj0812en6k.htm",
+   "filed": "6-K accepted 2012-09-04 12:34 Milan time",
+   "supports": "FY2011 with Snam as a discontinued operation"
+  },
+  "EN52": {
+   "published": "2012-10-16",
+   "title": "Eni, sale of an interest in Snam completed (press release of 2012-10-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000018/sj1012en6k.htm",
+   "filed": "dated 2012-10-15, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN53": {
+   "published": "2012-10-30",
+   "title": "Eni Q3 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000018/sj1012en6k.htm",
+   "filed": "dated 2012-10-30",
+   "supports": "Q3 2012 results, operating data, outlook"
+  },
+  "EN54": {
+   "published": "2013-02-15",
+   "title": "Eni Q4 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000002/sj0213en6k.htm",
+   "filed": "dated 2013-02-15",
+   "supports": "Q4 2012 results, operating data, outlook"
+  },
+  "EN55": {
+   "published": "2013-03-15",
+   "title": "Eni, consolidated financial statements for 2012 (press release of 2013-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000003/sj0313en6k.htm",
+   "filed": "dated 2013-03-14, no hour given: used from the next trading day",
+   "supports": "FY2012 as approved by the Board"
+  },
+  "EN56": {
+   "published": "2013-03-15",
+   "title": "Eni, sale of an interest in Area 4, Mozambique (press release of 2013-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000003/sj0313en6k.htm",
+   "filed": "dated 2013-03-14, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN57": {
+   "published": "2013-04-09",
+   "title": "Eni 20-F for FY2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000004/sj0413eni20f2012.htm",
+   "filed": "accepted by EDGAR 2013-04-09 17:23 Milan time, before the close",
+   "supports": "FY2012 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN58": {
+   "published": "2013-04-24",
+   "title": "Eni Q1 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000006/sj0413en6k.htm",
+   "filed": "dated 2013-04-24",
+   "supports": "Q1 2013 results, operating data, outlook"
+  },
+  "EN59": {
+   "published": "2013-07-29",
+   "title": "Eni, sale of an interest in Area 4, Mozambique, completed (press release of 2013-07-26)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000009/sj0713en6k.htm",
+   "filed": "dated 2013-07-26, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN60": {
+   "published": "2013-08-01",
+   "title": "Eni Q2 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000010/sj080213en6k.htm",
+   "filed": "dated 2013-08-01",
+   "supports": "Q2 2013 results, operating data, outlook"
+  },
+  "EN61": {
+   "published": "2013-10-30",
+   "title": "Eni Q3 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000014/sj1013en6k.htm",
+   "filed": "dated 2013-10-30",
+   "supports": "Q3 2013 results, operating data, outlook"
+  },
+  "EN62": {
+   "published": "2013-11-21",
+   "title": "Eni, sale of the interest in Arctic Russia (press release of 2013-11-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000015/sj1113en6k.htm",
+   "filed": "dated 2013-11-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
   }
  },
  "history_vintages": [
@@ -550,6 +837,541 @@
    "groups_basis": "FY08 net sales from operations, inter-segment sales included (20-F for FY2008; other activities, corporate and eliminations not shown)",
    "dividend_annual": 1.3,
    "dividend_note": "the FY2008 dividend, €1.30 (20-F for FY2008)"
+  },
+  {
+   "published": "2010-04-27",
+   "source": "EN25",
+   "sources": [
+    "EN25",
+    "EN17",
+    "EN4"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY09",
+   "why": "Eni 'is engaged in the oil and gas, power generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2009): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "eps_normalized": {
+    "2000": 1.44,
+    "2001": 1.98,
+    "2002": 1.2,
+    "2003": 1.48,
+    "2004": 1.87,
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.43,
+    "2009": 1.21
+   },
+   "eps_sources": {
+    "2000": "EN4",
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN25",
+    "2007": "EN25",
+    "2008": "EN25",
+    "2009": "EN25"
+   },
+   "revenue_eur_b": {
+    "2000": 47.938,
+    "2001": 48.925,
+    "2002": 47.922,
+    "2003": 51.487,
+    "2004": 57.545,
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 108.082,
+    "2009": 83.227
+   },
+   "revenue_sources": {
+    "2000": "EN4",
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN25",
+    "2007": "EN25",
+    "2008": "EN25",
+    "2009": "EN25"
+   },
+   "diluted_shares_m": {
+    "2000": 3994.0,
+    "2001": 3912.0,
+    "2002": 3827.0,
+    "2003": 3778.0,
+    "2004": 3775.0,
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0
+   },
+   "shares_sources": {
+    "2000": "EN4",
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN25",
+    "2007": "EN25",
+    "2008": "EN25",
+    "2009": "EN25"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 14.51,
+   "prev_fy_pretax_margin_note": "FY09 profit before income taxes €12,073M / net sales from operations €83,227M (20-F for FY2009)",
+   "prev_fy_sales_growth": -23.0,
+   "prev_fy_production_pct": -1.8,
+   "prev_fy_production_note": "1,716 thousand barrels of oil equivalent a day available for sale vs 1,748, 20-F for FY2009",
+   "tax_rate": 0.5596,
+   "tax_note": "FY09 effective rate: income taxes €6,756M / profit before income taxes €12,073M (20-F for FY2009)",
+   "fcf_b": -2.56,
+   "fcf_label": "FY09",
+   "fcf_note": "operating cash flow €11,136M less capital expenditures €13,695M",
+   "cash_b": 1.608,
+   "cash_return_text": "no net purchase of treasury shares and €4,166M of dividends paid to Eni's shareholders in FY09",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Petrochemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it: Italian GAAP for 2000-2003 and IFRS from 2004, as published (a seam); years before 2001 on the shares after the grouping of two into one of 2001-06-18; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded",
+   "groups": [
+    [
+     "Exploration & Production",
+     23.801,
+     -28.0
+    ],
+    [
+     "Gas & Power",
+     30.447,
+     -17.8
+    ],
+    [
+     "Refining & Marketing",
+     31.769,
+     -29.4
+    ],
+    [
+     "Petrochemicals",
+     4.203,
+     -33.3
+    ],
+    [
+     "Engineering & Construction",
+     9.664,
+     5.3
+    ]
+   ],
+   "groups_basis": "FY09 net sales from operations, inter-segment sales included (20-F for FY2009; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.0,
+   "dividend_note": "the FY2009 dividend, €1.00 (20-F for FY2009)"
+  },
+  {
+   "published": "2011-04-08",
+   "source": "EN33",
+   "sources": [
+    "EN33",
+    "EN25",
+    "EN17",
+    "EN4"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY10",
+   "why": "Eni 'is engaged in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oil field services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2010): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "eps_normalized": {
+    "2001": 1.98,
+    "2002": 1.2,
+    "2003": 1.48,
+    "2004": 1.87,
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.43,
+    "2009": 1.21,
+    "2010": 1.74
+   },
+   "eps_sources": {
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN33",
+    "2008": "EN33",
+    "2009": "EN33",
+    "2010": "EN33"
+   },
+   "revenue_eur_b": {
+    "2001": 48.925,
+    "2002": 47.922,
+    "2003": 51.487,
+    "2004": 57.545,
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 108.082,
+    "2009": 83.227,
+    "2010": 98.523
+   },
+   "revenue_sources": {
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN33",
+    "2008": "EN33",
+    "2009": "EN33",
+    "2010": "EN33"
+   },
+   "diluted_shares_m": {
+    "2001": 3912.0,
+    "2002": 3827.0,
+    "2003": 3778.0,
+    "2004": 3775.0,
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0
+   },
+   "shares_sources": {
+    "2001": "EN4",
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN33",
+    "2008": "EN33",
+    "2009": "EN33",
+    "2010": "EN33"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 16.79,
+   "prev_fy_pretax_margin_note": "FY10 profit before income taxes €16,540M / net sales from operations €98,523M (20-F for FY2010)",
+   "prev_fy_sales_growth": 18.4,
+   "prev_fy_production_pct": 2.4,
+   "prev_fy_production_note": "1,757 thousand barrels of oil equivalent a day available for sale vs 1,716, 20-F for FY2010",
+   "tax_rate": 0.5536,
+   "tax_note": "FY10 effective rate: income taxes €9,157M / profit before income taxes €16,540M (20-F for FY2010)",
+   "fcf_b": 0.82,
+   "fcf_label": "FY10",
+   "fcf_note": "operating cash flow €14,694M less capital expenditures €13,870M",
+   "cash_b": 1.549,
+   "cash_return_text": "no net purchase of treasury shares and €3,622M of dividends paid to Eni's shareholders in FY10",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Petrochemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it: Italian GAAP for 2001-2003 and IFRS from 2004, as published (a seam); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded",
+   "groups": [
+    [
+     "Exploration & Production",
+     29.497,
+     23.9
+    ],
+    [
+     "Gas & Power",
+     29.576,
+     -2.9
+    ],
+    [
+     "Refining & Marketing",
+     43.19,
+     36.0
+    ],
+    [
+     "Petrochemicals",
+     6.141,
+     46.1
+    ],
+    [
+     "Engineering & Construction",
+     10.581,
+     9.5
+    ]
+   ],
+   "groups_basis": "FY10 net sales from operations, inter-segment sales included (20-F for FY2010; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.0,
+   "dividend_note": "the FY2010 dividend, €1.00 (20-F for FY2010)"
+  },
+  {
+   "published": "2012-04-10",
+   "source": "EN44",
+   "sources": [
+    "EN44",
+    "EN33",
+    "EN25",
+    "EN17",
+    "EN4"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY11",
+   "why": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2011): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "eps_normalized": {
+    "2002": 1.2,
+    "2003": 1.48,
+    "2004": 1.87,
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.43,
+    "2009": 1.21,
+    "2010": 1.74,
+    "2011": 1.89
+   },
+   "eps_sources": {
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN44",
+    "2009": "EN44",
+    "2010": "EN44",
+    "2011": "EN44"
+   },
+   "revenue_eur_b": {
+    "2002": 47.922,
+    "2003": 51.487,
+    "2004": 57.545,
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 108.082,
+    "2009": 83.227,
+    "2010": 98.523,
+    "2011": 109.589
+   },
+   "revenue_sources": {
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN44",
+    "2009": "EN44",
+    "2010": "EN44",
+    "2011": "EN44"
+   },
+   "diluted_shares_m": {
+    "2002": 3827.0,
+    "2003": 3778.0,
+    "2004": 3775.0,
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0
+   },
+   "shares_sources": {
+    "2002": "EN4",
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN44",
+    "2009": "EN44",
+    "2010": "EN44",
+    "2011": "EN44"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 16.86,
+   "prev_fy_pretax_margin_note": "FY11 profit before income taxes €18,477M / net sales from operations €109,589M (20-F for FY2011)",
+   "prev_fy_sales_growth": 11.2,
+   "prev_fy_production_pct": -13.3,
+   "prev_fy_production_note": "1,523 thousand barrels of oil equivalent a day available for sale vs 1,757, 20-F for FY2011",
+   "tax_rate": 0.5777,
+   "tax_note": "FY11 effective rate: income taxes €10,674M / profit before income taxes €18,477M (20-F for FY2011)",
+   "fcf_b": 0.94,
+   "fcf_label": "FY11",
+   "fcf_note": "operating cash flow €14,382M less capital expenditures €13,438M",
+   "cash_b": 1.5,
+   "cash_return_text": "no net purchase of treasury shares and €3,695M of dividends paid to Eni's shareholders in FY11",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Petrochemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it: Italian GAAP for 2002-2003 and IFRS from 2004, as published (a seam); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded",
+   "groups": [
+    [
+     "Exploration & Production",
+     29.121,
+     -1.3
+    ],
+    [
+     "Gas & Power",
+     34.731,
+     17.4
+    ],
+    [
+     "Refining & Marketing",
+     51.219,
+     18.6
+    ],
+    [
+     "Petrochemicals",
+     6.491,
+     5.7
+    ],
+    [
+     "Engineering & Construction",
+     11.834,
+     11.8
+    ]
+   ],
+   "groups_basis": "FY11 net sales from operations, inter-segment sales included (20-F for FY2011; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.04,
+   "dividend_note": "the FY2011 dividend, €1.04 (20-F for FY2011)"
+  },
+  {
+   "published": "2013-04-09",
+   "source": "EN57",
+   "sources": [
+    "EN57",
+    "EN44",
+    "EN33",
+    "EN25",
+    "EN17",
+    "EN4"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY12",
+   "why": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, power generation, chemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2012): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "eps_normalized": {
+    "2003": 1.48,
+    "2004": 1.87,
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.9,
+    "2012": 1.16
+   },
+   "eps_sources": {
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN57",
+    "2010": "EN57",
+    "2011": "EN57",
+    "2012": "EN57"
+   },
+   "revenue_eur_b": {
+    "2003": 51.487,
+    "2004": 57.545,
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 107.69,
+    "2012": 127.22
+   },
+   "revenue_sources": {
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN57",
+    "2010": "EN57",
+    "2011": "EN57",
+    "2012": "EN57"
+   },
+   "diluted_shares_m": {
+    "2003": 3778.0,
+    "2004": 3775.0,
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3623.0,
+    "2011": 3623.0,
+    "2012": 3623.0
+   },
+   "shares_sources": {
+    "2003": "EN4",
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN57",
+    "2010": "EN57",
+    "2011": "EN57",
+    "2012": "EN57"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 13.05,
+   "prev_fy_pretax_margin_note": "FY12 profit before income taxes €16,600M / net sales from operations €127,220M (20-F for FY2012)",
+   "prev_fy_sales_growth": 18.1,
+   "prev_fy_production_pct": 7.1,
+   "prev_fy_production_note": "1,631 thousand barrels of oil equivalent a day available for sale vs 1,523, 20-F for FY2012",
+   "tax_rate": 0.7023,
+   "tax_note": "FY12 effective rate: income taxes €11,659M / profit before income taxes €16,600M (20-F for FY2012)",
+   "fcf_b": -1.15,
+   "fcf_label": "FY12",
+   "fcf_note": "operating cash flow €12,371M less capital expenditures €13,517M, discontinued operations included",
+   "cash_b": 7.765,
+   "cash_return_text": "no net purchase of treasury shares and €3,840M of dividends paid to Eni's shareholders in FY12",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Chemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it: Italian GAAP for 2003 and IFRS from 2004, as published (a seam); 2008-2012 from continuing operations (€1.16 for 2012; €2.15 with the discontinued operations, Snam and the gains on it), 2004-2007 before Snam was a discontinued operation; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded",
+   "groups": [
+    [
+     "Exploration & Production",
+     35.881,
+     23.2
+    ],
+    [
+     "Gas & Power",
+     36.2,
+     9.4
+    ],
+    [
+     "Refining & Marketing",
+     62.656,
+     22.3
+    ],
+    [
+     "Chemicals",
+     6.418,
+     -1.1
+    ],
+    [
+     "Engineering & Construction",
+     12.771,
+     7.9
+    ]
+   ],
+   "groups_basis": "FY12 net sales from operations, inter-segment sales included (20-F for FY2012; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.08,
+   "dividend_note": "the FY2012 dividend, €1.08 (20-F for FY2012)"
   }
  ],
  "prints": [
@@ -952,6 +1774,666 @@
    "production_pct": -4.9,
    "gas_pct": 11.7,
    "refining_pct": 1.9
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-12",
+   "source": "EN22",
+   "release": "Feb 12",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non trading hours)' (financial calendar of 2009-12-17)",
+   "raw": {
+    "rev_m": 22190.0,
+    "rev_prior_m": 24550.0,
+    "pretax_m": 2576.0,
+    "pretax_prior_m": 116.0,
+    "oe_kbd": 1886.0,
+    "oe_prior_kbd": 1854.0,
+    "gas_bcm": 28.39,
+    "gas_prior_bcm": 30.99,
+    "ref_mt": 8.61,
+    "ref_prior_mt": 9.07
+   },
+   "sales_note": "net sales from operations €22,190M vs €24,550M",
+   "pretax_margin_note": "profit before income taxes €2,576M vs €116M",
+   "production_note": "1,886 vs 1,854 thousand barrels of oil equivalent a day",
+   "eps_q": 0.18,
+   "eps_q_prior": -0.24,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.38 vs €0.54, shown only",
+   "diluted_shares_m": 3622.4,
+   "capex_note": "€3,894M vs €4,691M",
+   "next_print": "Q1 2010 print (late April)",
+   "sales_b": 22.19,
+   "sales_pct": -9.6,
+   "pretax_margin": 11.61,
+   "pretax_margin_bp": 1113.6,
+   "production_pct": 1.7,
+   "gas_pct": -8.4,
+   "refining_pct": -5.1,
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 1.27,
+    "revenue_eur_b": 83.34,
+    "diluted_shares_m": 3622.4,
+    "normalization_note": "FY09 €1.27 net profit per share, fully diluted, from the Q4 2009 release",
+    "pretax_margin": 14.79,
+    "pretax_margin_note": "FY09 profit before income taxes €12,323M / net sales from operations €83,340M (Q4 2009 release)",
+    "sales_growth": -22.9,
+    "production_pct": -1.6,
+    "production_note": "1,769 thousand barrels of oil equivalent a day vs 1,797, Q4 2009 release",
+    "tax_rate": 0.5482,
+    "tax_note": "FY09 effective rate: income taxes €6,756M / profit before income taxes €12,323M"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-23",
+   "source": "EN26",
+   "release": "Apr 23",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non trading hours)' (financial calendar of 2009-12-17)",
+   "raw": {
+    "rev_m": 24804.0,
+    "rev_prior_m": 23741.0,
+    "pretax_m": 4827.0,
+    "pretax_prior_m": 4081.0,
+    "oe_kbd": 1816.0,
+    "oe_prior_kbd": 1779.0,
+    "gas_bcm": 30.51,
+    "gas_prior_bcm": 32.35,
+    "ref_mt": 8.14,
+    "ref_prior_mt": 8.33
+   },
+   "sales_note": "net sales from operations €24,804M vs €23,741M",
+   "pretax_margin_note": "profit before income taxes €4,827M vs €4,081M",
+   "production_note": "1,816 vs 1,779 thousand barrels of oil equivalent a day",
+   "eps_q": 0.61,
+   "eps_q_prior": 0.53,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.50 vs €0.49, shown only",
+   "diluted_shares_m": 3622.4,
+   "capex_note": "€2,779M vs €3,147M",
+   "next_print": "Q2 2010 print (late July)",
+   "sales_b": 24.804,
+   "sales_pct": 4.5,
+   "pretax_margin": 19.46,
+   "pretax_margin_bp": 227.1,
+   "production_pct": 2.1,
+   "gas_pct": -5.7,
+   "refining_pct": -2.3
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-28",
+   "source": "EN28",
+   "release": "Jul 28",
+   "release_time": "at the end of the Board's meeting, in trading hours (financial calendar of 2009-12-17); used from the next trading day",
+   "raw": {
+    "rev_m": 22902.0,
+    "rev_prior_m": 18267.0,
+    "pretax_m": 4396.0,
+    "pretax_prior_m": 2430.0,
+    "oe_kbd": 1732.0,
+    "oe_prior_kbd": 1733.0,
+    "gas_bcm": 19.19,
+    "gas_prior_bcm": 20.46,
+    "ref_mt": 8.73,
+    "ref_prior_mt": 8.32
+   },
+   "sales_note": "net sales from operations €22,902M vs €18,267M",
+   "pretax_margin_note": "profit before income taxes €4,396M vs €2,430M",
+   "production_note": "1,758 vs 1,733 thousand barrels of oil equivalent a day; 1,732 net of updating the natural gas conversion rate, the basis of the change",
+   "eps_q": 0.5,
+   "eps_q_prior": 0.23,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.45 vs €0.25, shown only",
+   "diluted_shares_m": 3622.4,
+   "capex_note": "€4,328M vs €3,697M",
+   "next_print": "Q3 2010 print (late October)",
+   "sales_b": 22.902,
+   "sales_pct": 25.4,
+   "pretax_margin": 19.19,
+   "pretax_margin_bp": 589.2,
+   "production_pct": -0.1,
+   "gas_pct": -6.2,
+   "refining_pct": 4.9
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-28",
+   "source": "EN29",
+   "release": "Oct 28",
+   "release_time": "at the end of the Board's meeting, in trading hours (financial calendar of 2009-12-17); used from the next trading day",
+   "raw": {
+    "rev_m": 22704.0,
+    "rev_prior_m": 19142.0,
+    "pretax_m": 4341.0,
+    "pretax_prior_m": 3236.0,
+    "oe_kbd": 1679.0,
+    "oe_prior_kbd": 1678.0,
+    "gas_bcm": 18.6,
+    "gas_prior_bcm": 22.52,
+    "ref_mt": 8.95,
+    "ref_prior_mt": 9.29
+   },
+   "sales_note": "net sales from operations €22,704M vs €19,142M",
+   "pretax_margin_note": "profit before income taxes €4,341M vs €3,236M",
+   "production_note": "1,705 vs 1,678 thousand barrels of oil equivalent a day; 1,679 net of updating the natural gas conversion rate, the basis of the change",
+   "eps_q": 0.48,
+   "eps_q_prior": 0.34,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.47 vs €0.32, shown only",
+   "diluted_shares_m": 3622.5,
+   "capex_note": "€2,851M vs €2,957M",
+   "next_print": "Q4 2010 print (mid-February)",
+   "sales_b": 22.704,
+   "sales_pct": 18.6,
+   "pretax_margin": 19.12,
+   "pretax_margin_bp": 221.5,
+   "production_pct": 0.1,
+   "gas_pct": -17.4,
+   "refining_pct": -3.7
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-16",
+   "source": "EN30",
+   "release": "Feb 16",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2011-01-20); used from the next trading day",
+   "raw": {
+    "rev_m": 27950.0,
+    "rev_prior_m": 22077.0,
+    "pretax_m": 2976.0,
+    "pretax_prior_m": 2326.0,
+    "oe_kbd": 1924.0,
+    "oe_prior_kbd": 1886.0,
+    "gas_bcm": 28.76,
+    "gas_prior_bcm": 28.39,
+    "ref_mt": 8.98,
+    "ref_prior_mt": 8.61
+   },
+   "sales_note": "net sales from operations €27,950M vs €22,077M",
+   "pretax_margin_note": "profit before income taxes €2,976M vs €2,326M",
+   "production_note": "1,954 vs 1,886 thousand barrels of oil equivalent a day; 1,924 net of updating the natural gas conversion rate, the basis of the change",
+   "eps_q": 0.15,
+   "eps_q_prior": 0.11,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.48 vs €0.38, shown only",
+   "diluted_shares_m": 3622.5,
+   "capex_note": "€3,912M vs €3,894M",
+   "next_print": "Q1 2011 print (late April)",
+   "sales_b": 27.95,
+   "sales_pct": 26.6,
+   "pretax_margin": 10.65,
+   "pretax_margin_bp": 11.2,
+   "production_pct": 2.0,
+   "gas_pct": 1.3,
+   "refining_pct": 4.3,
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 1.74,
+    "revenue_eur_b": 98.36,
+    "diluted_shares_m": 3622.5,
+    "normalization_note": "FY10 €1.74 net profit per share, fully diluted, from the Q4 2010 release",
+    "pretax_margin": 16.82,
+    "pretax_margin_note": "FY10 profit before income taxes €16,540M / net sales from operations €98,360M (Q4 2010 release)",
+    "sales_growth": 18.2,
+    "production_pct": 1.1,
+    "production_note": "1,789 thousand barrels of oil equivalent a day vs 1,769, net of updating the natural gas conversion rate, Q4 2010 release",
+    "tax_rate": 0.5536,
+    "tax_note": "FY10 effective rate: income taxes €9,157M / profit before income taxes €16,540M"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-27",
+   "source": "EN34",
+   "release": "Apr 27",
+   "release_time": "at the end of the Board's meeting, in trading hours (financial calendar of 2011-01-20); used from the next trading day",
+   "raw": {
+    "rev_m": 28779.0,
+    "rev_prior_m": 24804.0,
+    "pretax_m": 5846.0,
+    "pretax_prior_m": 4827.0,
+    "oe_kbd": 1684.0,
+    "oe_prior_kbd": 1842.0,
+    "gas_bcm": 32.33,
+    "gas_prior_bcm": 30.51,
+    "ref_mt": 8.14,
+    "ref_prior_mt": 8.14
+   },
+   "sales_note": "net sales from operations €28,779M vs €24,804M",
+   "pretax_margin_note": "profit before income taxes €5,846M vs €4,827M",
+   "production_note": "1,684 vs 1,842 thousand barrels of oil equivalent a day",
+   "eps_q": 0.7,
+   "eps_q_prior": 0.61,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.61 vs €0.50, shown only",
+   "diluted_shares_m": 3622.5,
+   "capex_note": "€2,875M vs €2,779M",
+   "next_print": "Q2 2011 print (late July)",
+   "sales_b": 28.779,
+   "sales_pct": 16.0,
+   "pretax_margin": 20.31,
+   "pretax_margin_bp": 85.3,
+   "production_pct": -8.6,
+   "gas_pct": 6.0,
+   "refining_pct": 0.0
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-29",
+   "source": "EN36",
+   "release": "Jul 29",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non trading hours)' (financial calendar of 2011-01-20)",
+   "raw": {
+    "rev_m": 24596.0,
+    "rev_prior_m": 22902.0,
+    "pretax_m": 3946.0,
+    "pretax_prior_m": 4396.0,
+    "oe_kbd": 1489.0,
+    "oe_prior_kbd": 1758.0,
+    "gas_bcm": 21.0,
+    "gas_prior_bcm": 19.19,
+    "ref_mt": 7.63,
+    "ref_prior_mt": 8.73
+   },
+   "sales_note": "net sales from operations €24,596M vs €22,902M",
+   "pretax_margin_note": "profit before income taxes €3,946M vs €4,396M",
+   "production_note": "1,489 vs 1,758 thousand barrels of oil equivalent a day",
+   "eps_q": 0.35,
+   "eps_q_prior": 0.5,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.40 vs €0.46, shown only",
+   "diluted_shares_m": 3622.6,
+   "capex_note": "€3,740M vs €4,328M",
+   "next_print": "Q3 2011 print (late October)",
+   "sales_b": 24.596,
+   "sales_pct": 7.4,
+   "pretax_margin": 16.04,
+   "pretax_margin_bp": -315.2,
+   "production_pct": -15.3,
+   "gas_pct": 9.4,
+   "refining_pct": -12.6
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-27",
+   "source": "EN38",
+   "release": "Oct 27",
+   "release_time": "at the end of the Board's meeting, in trading hours (financial calendar of 2011-01-20); used from the next trading day",
+   "raw": {
+    "rev_m": 26112.0,
+    "rev_prior_m": 22704.0,
+    "pretax_m": 4308.0,
+    "pretax_prior_m": 4341.0,
+    "oe_kbd": 1473.0,
+    "oe_prior_kbd": 1705.0,
+    "gas_bcm": 17.96,
+    "gas_prior_bcm": 18.6,
+    "ref_mt": 8.46,
+    "ref_prior_mt": 8.95
+   },
+   "sales_note": "net sales from operations €26,112M vs €22,704M",
+   "pretax_margin_note": "profit before income taxes €4,308M vs €4,341M",
+   "production_note": "1,473 vs 1,705 thousand barrels of oil equivalent a day",
+   "eps_q": 0.49,
+   "eps_q_prior": 0.48,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.50 vs €0.46, shown only",
+   "diluted_shares_m": 3622.7,
+   "capex_note": "€2,929M vs €2,851M",
+   "next_print": "Q4 2011 print (mid-February)",
+   "sales_b": 26.112,
+   "sales_pct": 15.0,
+   "pretax_margin": 16.5,
+   "pretax_margin_bp": -262.2,
+   "production_pct": -13.6,
+   "gas_pct": -3.4,
+   "refining_pct": -5.5
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-15",
+   "source": "EN41",
+   "release": "Feb 15",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2011-12-22); used from the next trading day",
+   "raw": {
+    "rev_m": 30102.0,
+    "rev_prior_m": 28113.0,
+    "pretax_m": 4428.0,
+    "pretax_prior_m": 2976.0,
+    "oe_kbd": 1678.0,
+    "oe_prior_kbd": 1954.0,
+    "gas_bcm": 25.47,
+    "gas_prior_bcm": 28.76,
+    "ref_mt": 7.73,
+    "ref_prior_mt": 8.98
+   },
+   "sales_note": "net sales from operations €30,102M vs €28,113M",
+   "pretax_margin_note": "profit before income taxes €4,428M vs €2,976M",
+   "production_note": "1,678 vs 1,954 thousand barrels of oil equivalent a day",
+   "eps_q": 0.36,
+   "eps_q_prior": 0.15,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.43 vs €0.47, shown only",
+   "diluted_shares_m": 3622.7,
+   "capex_note": "€3,894M vs €3,912M",
+   "next_print": "Q1 2012 print (late April)",
+   "sales_b": 30.102,
+   "sales_pct": 7.1,
+   "pretax_margin": 14.71,
+   "pretax_margin_bp": 412.4,
+   "production_pct": -14.1,
+   "gas_pct": -11.4,
+   "refining_pct": -13.9,
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 1.9,
+    "revenue_eur_b": 109.589,
+    "diluted_shares_m": 3622.6,
+    "normalization_note": "FY11 €1.90 net profit per share, fully diluted, from the Q4 2011 release",
+    "pretax_margin": 16.91,
+    "pretax_margin_note": "FY11 profit before income taxes €18,528M / net sales from operations €109,589M (Q4 2011 release)",
+    "sales_growth": 11.2,
+    "production_pct": -12.9,
+    "production_note": "1,581 thousand barrels of oil equivalent a day vs 1,815, Q4 2011 release",
+    "tax_rate": 0.5772,
+    "tax_note": "FY11 effective rate: income taxes €10,694M / profit before income taxes €18,528M"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-27",
+   "source": "EN45",
+   "release": "Apr 27",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non trading hours)' (financial calendar of 2011-12-22)",
+   "raw": {
+    "rev_m": 33475.0,
+    "rev_prior_m": 28779.0,
+    "pretax_m": 7644.0,
+    "pretax_prior_m": 5846.0,
+    "oe_kbd": 1674.0,
+    "oe_prior_kbd": 1684.0,
+    "gas_bcm": 30.61,
+    "gas_prior_bcm": 32.33,
+    "ref_mt": 7.17,
+    "ref_prior_mt": 8.14
+   },
+   "sales_note": "net sales from operations €33,475M vs €28,779M",
+   "pretax_margin_note": "profit before income taxes €7,644M vs €5,846M",
+   "production_note": "1,674 vs 1,684 thousand barrels of oil equivalent a day",
+   "eps_q": 1.0,
+   "eps_q_prior": 0.7,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.68 vs €0.61, shown only",
+   "diluted_shares_m": 3622.7,
+   "capex_note": "€2,871M vs €2,875M",
+   "next_print": "Q2 2012 print (late July)",
+   "sales_b": 33.475,
+   "sales_pct": 16.3,
+   "pretax_margin": 22.83,
+   "pretax_margin_bp": 252.2,
+   "production_pct": -0.6,
+   "gas_pct": -5.3,
+   "refining_pct": -11.9
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-08-01",
+   "source": "EN50",
+   "release": "Aug 1",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2011-12-22); used from the next trading day",
+   "raw": {
+    "rev_m": 30063.0,
+    "rev_prior_m": 24118.0,
+    "pretax_m": 2761.0,
+    "pretax_prior_m": 3719.0,
+    "oe_kbd": 1647.0,
+    "oe_prior_kbd": 1489.0,
+    "gas_bcm": 20.15,
+    "gas_prior_bcm": 21.0,
+    "ref_mt": 7.1,
+    "ref_prior_mt": 7.63
+   },
+   "sales_note": "net sales from operations €30,063M vs €24,118M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €2,761M vs €3,719M",
+   "production_note": "1,647 vs 1,489 thousand barrels of oil equivalent a day",
+   "eps_q": 0.04,
+   "eps_q_prior": 0.33,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.38 vs €0.38, shown only; €0.06 vs €0.35 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,015M vs €3,343M",
+   "next_print": "Q3 2012 print (late October)",
+   "sales_b": 30.063,
+   "sales_pct": 24.6,
+   "pretax_margin": 9.18,
+   "pretax_margin_bp": -623.6,
+   "production_pct": 10.6,
+   "gas_pct": -4.0,
+   "refining_pct": -6.9
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-30",
+   "source": "EN53",
+   "release": "Oct 30",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2011-12-22); used from the next trading day",
+   "raw": {
+    "rev_m": 31494.0,
+    "rev_prior_m": 25516.0,
+    "pretax_m": 5204.0,
+    "pretax_prior_m": 4028.0,
+    "oe_kbd": 1709.0,
+    "oe_prior_kbd": 1473.0,
+    "gas_bcm": 19.48,
+    "gas_prior_bcm": 17.96,
+    "ref_mt": 8.12,
+    "ref_prior_mt": 8.46
+   },
+   "sales_note": "net sales from operations €31,494M vs €25,516M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €5,204M vs €4,028M",
+   "production_note": "1,718 vs 1,473 thousand barrels of oil equivalent a day; 1,709 net of updating the natural gas conversion rate, the basis of the change",
+   "eps_q": 0.68,
+   "eps_q_prior": 0.49,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.49 vs €0.48, shown only; €0.69 vs €0.49 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,224M vs €2,568M",
+   "next_print": "Q4 2012 print (mid-February)",
+   "sales_b": 31.494,
+   "sales_pct": 23.4,
+   "pretax_margin": 16.52,
+   "pretax_margin_bp": 73.8,
+   "production_pct": 16.0,
+   "gas_pct": 8.5,
+   "refining_pct": -4.0
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-15",
+   "source": "EN54",
+   "release": "Feb 15",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non trading hours)' (financial calendar of 2012-12-14)",
+   "raw": {
+    "rev_m": 32574.0,
+    "rev_prior_m": 29648.0,
+    "pretax_m": 1305.0,
+    "pretax_prior_m": 4260.0,
+    "oe_kbd": 1738.0,
+    "oe_prior_kbd": 1678.0,
+    "gas_bcm": 25.08,
+    "gas_prior_bcm": 25.47,
+    "ref_mt": 7.62,
+    "ref_prior_mt": 7.73
+   },
+   "sales_note": "net sales from operations €32,574M vs €29,648M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €1,305M vs €4,260M",
+   "production_note": "1,747 vs 1,678 thousand barrels of oil equivalent a day; 1,738 net of updating the natural gas conversion rate, the basis of the change",
+   "eps_q": -0.54,
+   "eps_q_prior": 0.36,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.42 vs €0.43, shown only; €0.40 vs €0.35 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,890M vs €3,383M",
+   "next_print": "Q1 2013 print (late April)",
+   "sales_b": 32.574,
+   "sales_pct": 9.9,
+   "pretax_margin": 4.01,
+   "pretax_margin_bp": -1036.2,
+   "production_pct": 3.6,
+   "gas_pct": -1.5,
+   "refining_pct": -1.4,
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 1.16,
+    "revenue_eur_b": 127.271,
+    "diluted_shares_m": 3622.8,
+    "normalization_note": "FY12 €1.16 net profit per share from continuing operations, fully diluted, from the Q4 2012 release; FY11 €1.90 on the same basis",
+    "pretax_margin": 13.04,
+    "pretax_margin_note": "FY12 profit before income taxes €16,600M / net sales from operations €127,271M (Q4 2012 release)",
+    "sales_growth": 18.2,
+    "production_pct": 7.0,
+    "production_note": "1,692 thousand barrels of oil equivalent a day vs 1,581, net of updating the natural gas conversion rate, Q4 2012 release",
+    "tax_rate": 0.7023,
+    "tax_note": "FY12 effective rate: income taxes €11,659M / profit before income taxes €16,600M",
+    "eps_basis": "from continuing operations",
+    "restates": {
+     "2011": {
+      "eps_normalized": 1.9,
+      "revenue_eur_b": 107.69,
+      "diluted_shares_m": 3622.6
+     }
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-24",
+   "source": "EN58",
+   "release": "Apr 24",
+   "release_time": "no hour in the financial calendar of 2012-12-14; used from the next trading day",
+   "raw": {
+    "rev_m": 31165.0,
+    "rev_prior_m": 33140.0,
+    "pretax_m": 3815.0,
+    "pretax_prior_m": 7331.0,
+    "oe_kbd": 1600.0,
+    "oe_prior_kbd": 1683.0,
+    "gas_bcm": 30.22,
+    "gas_prior_bcm": 30.61,
+    "ref_mt": 6.96,
+    "ref_prior_mt": 7.17
+   },
+   "sales_note": "net sales from operations €31,165M vs €33,140M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €3,815M vs €7,331M",
+   "production_note": "1,600 vs 1,683 thousand barrels of oil equivalent a day",
+   "eps_q": 0.43,
+   "eps_q_prior": 0.98,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.40 vs €0.68, shown only; €0.43 vs €1.00 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,119M vs €2,632M",
+   "next_print": "Q2 2013 print (late July)",
+   "sales_b": 31.165,
+   "sales_pct": -6.0,
+   "pretax_margin": 12.24,
+   "pretax_margin_bp": -988.0,
+   "production_pct": -4.9,
+   "gas_pct": -1.3,
+   "refining_pct": -2.9
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-08-01",
+   "source": "EN60",
+   "release": "Aug 1",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2012-12-14); used from the next trading day",
+   "raw": {
+    "rev_m": 28111.0,
+    "rev_prior_m": 30063.0,
+    "pretax_m": 1551.0,
+    "pretax_prior_m": 2762.0,
+    "oe_kbd": 1648.0,
+    "oe_prior_kbd": 1656.0,
+    "gas_bcm": 19.04,
+    "gas_prior_bcm": 20.15,
+    "ref_mt": 6.8,
+    "ref_prior_mt": 7.1
+   },
+   "sales_note": "net sales from operations €28,111M vs €30,063M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €1,551M vs €2,762M",
+   "production_note": "1,648 vs 1,656 thousand barrels of oil equivalent a day",
+   "eps_q": 0.07,
+   "eps_q_prior": 0.04,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.16 vs €0.38, shown only; €0.07 vs €0.06 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€2,812M vs €3,015M",
+   "next_print": "Q3 2013 print (late October)",
+   "sales_b": 28.111,
+   "sales_pct": -6.5,
+   "pretax_margin": 5.52,
+   "pretax_margin_bp": -367.0,
+   "production_pct": -0.5,
+   "gas_pct": -5.5,
+   "refining_pct": -4.2
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-30",
+   "source": "EN61",
+   "release": "Oct 30",
+   "release_time": "'issued in the morning (non trading hours)' (financial calendar of 2012-12-14); used from the next trading day",
+   "raw": {
+    "rev_m": 29423.0,
+    "rev_prior_m": 31494.0,
+    "pretax_m": 6808.0,
+    "pretax_prior_m": 5206.0,
+    "oe_kbd": 1653.0,
+    "oe_prior_kbd": 1718.0,
+    "gas_bcm": 18.35,
+    "gas_prior_bcm": 19.48,
+    "ref_mt": 7.12,
+    "ref_prior_mt": 8.12
+   },
+   "sales_note": "net sales from operations €29,423M vs €31,494M (continuing operations: Snam is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €6,808M vs €5,206M",
+   "production_note": "1,653 vs 1,718 thousand barrels of oil equivalent a day",
+   "eps_q": 1.1,
+   "eps_q_prior": 0.68,
+   "eps_note": "the company's adjusted net profit per share of continuing operations (before inventory holding gains or losses and special items) €0.32 vs €0.49, shown only; €1.10 vs €0.69 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,053M vs €3,224M",
+   "next_print": "Q4 2013 print (mid-February)",
+   "sales_b": 29.423,
+   "sales_pct": -6.6,
+   "pretax_margin": 23.14,
+   "pretax_margin_bp": 660.8,
+   "production_pct": -3.8,
+   "gas_pct": -5.8,
+   "refining_pct": -12.3
   }
  ],
  "guides": [
@@ -1031,6 +2513,125 @@
    "source": "EN19",
    "doc": "Q3 2009 release",
    "production_quote": "the Company guides for a production level roughly in line with the volume of 1.797 kboe/d achieved in 2008, when excluding the impact of OPEC cuts"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-12",
+   "source": "EN22",
+   "doc": "Q4 2009 release",
+   "production_quote": "Production of liquids and natural gas is forecast to achieve a level no less than in 2009"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-03-15",
+   "source": "EN24",
+   "doc": "strategic plan of 2010-03-12",
+   "production_quote": "in 2010 hydrocarbon production will be in line with 2009 (assuming the same level of OPEC cuts and planned disposals)"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-23",
+   "source": "EN26",
+   "doc": "Q1 2010 release",
+   "production_quote": "Production of liquids and natural gas is forecast to slightly increase compared to 2009 (production in 2009 was 1.769 million boe/d)"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-28",
+   "source": "EN28",
+   "doc": "Q2 2010 release",
+   "production_quote": "Production of liquids and natural gas is forecast to be in line with 2009 (production in 2009 was 1.769 million boe/d)"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-28",
+   "source": "EN29",
+   "doc": "Q3 2010 release",
+   "production_quote": "Production of liquids and natural gas is forecast to be in line with 2009 (production in 2009 was 1.769 million boe/d)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-16",
+   "source": "EN30",
+   "doc": "Q4 2010 release",
+   "production_quote": "Production of liquids and natural gas is forecast to slightly increase compared to 2010 (1.815 million boe/d was the actual level in 2010)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-27",
+   "source": "EN34",
+   "doc": "Q1 2011 release",
+   "production_quote": "Production of liquids and natural gas is forecast to decline from 2010 (1.815 million boe/d was the actual level in 2010 at 80 $/bbl)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-29",
+   "source": "EN36",
+   "doc": "Q2 2011 release",
+   "production_quote": "Production of liquids and natural gas is forecast to decline from 2010 (1.815 million boe/d was the actual level in 2010 at 80 $/bbl)"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-27",
+   "source": "EN38",
+   "doc": "Q3 2011 release",
+   "production_quote": "Production of liquids and natural gas: is forecast to decline from the level achieved in 2010 (1.815 million boe/d at 80 $/bbl)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-15",
+   "source": "EN41",
+   "doc": "Q4 2011 release",
+   "production_quote": "production is expected to grow compared to 2011 (in 2011 hydrocarbons production was reported at 1.58 million boe/d)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-27",
+   "source": "EN45",
+   "doc": "Q1 2012 release",
+   "production_quote": "production is expected to grow compared to 2011 (in 2011 hydrocarbons production was reported at 1.58 million boe/d)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-01",
+   "source": "EN50",
+   "doc": "Q2 2012 release",
+   "production_quote": "production is expected to grow compared to 2011 (in 2011 hydrocarbons production was reported at 1.58 million boe/d)"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-30",
+   "source": "EN53",
+   "doc": "Q3 2012 release",
+   "production_quote": "production is expected to grow compared to 2011 (in 2011 hydrocarbons production was reported at 1.58 million boe/d)"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-15",
+   "source": "EN54",
+   "doc": "Q4 2012 release",
+   "production_quote": "production is expected to grow compared to 2012 (1.701 million boe/day for 2012)"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-24",
+   "source": "EN58",
+   "doc": "Q1 2013 release",
+   "production_quote": "yearly average production is expected to grow compared to 2012"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-01",
+   "source": "EN60",
+   "doc": "Q2 2013 release",
+   "production_quote": "full-year production is expected to remain in line with 2012"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-30",
+   "source": "EN61",
+   "doc": "Q3 2013 release",
+   "production_quote": "full-year production is expected to be lower compared to 2012 due to the impact of geopolitical factors, in particular in Nigeria and Libya"
   }
  ],
  "dividends": [
@@ -1045,6 +2646,30 @@
    "source": "EN15",
    "annual": 1.3,
    "note": "the FY2008 dividend the Board proposes (Q4 2008 release: 'distributing a cash dividend of euro 1.30 per share')"
+  },
+  {
+   "published": "2010-02-12",
+   "source": "EN22",
+   "annual": 1.0,
+   "note": "the FY2009 dividend the Board proposes (Q4 2009 release: 'distributing a cash dividend of euro 1.00 per share')"
+  },
+  {
+   "published": "2011-02-16",
+   "source": "EN30",
+   "annual": 1.0,
+   "note": "the FY2010 dividend the Board proposes (Q4 2010 release: 'distributing a cash dividend of euro 1.00 per share')"
+  },
+  {
+   "published": "2012-02-15",
+   "source": "EN41",
+   "annual": 1.04,
+   "note": "the FY2011 dividend the Board proposes (Q4 2011 release: 'distributing a cash dividend of euro 1.04 per share')"
+  },
+  {
+   "published": "2013-02-15",
+   "source": "EN54",
+   "annual": 1.08,
+   "note": "the FY2012 dividend the Board proposes (Q4 2012 release: 'distributing a cash dividend of euro 1.08 per share')"
   }
  ],
  "interim_dividends": [
@@ -1068,6 +2693,34 @@
    "fy": 2009,
    "interim": 0.5,
    "quote": "Interim dividend proposal of euro 0.50 per share"
+  },
+  {
+   "published": "2010-07-28",
+   "source": "EN28",
+   "fy": 2010,
+   "interim": 0.5,
+   "quote": "Interim dividend proposal of euro 0.50 per share"
+  },
+  {
+   "published": "2011-07-29",
+   "source": "EN36",
+   "fy": 2011,
+   "interim": 0.52,
+   "quote": "Interim dividend proposal of euro 0.52 per share"
+  },
+  {
+   "published": "2012-08-01",
+   "source": "EN50",
+   "fy": 2012,
+   "interim": 0.54,
+   "quote": "Interim dividend proposal of euro 0.54 per share"
+  },
+  {
+   "published": "2013-08-01",
+   "source": "EN60",
+   "fy": 2013,
+   "interim": 0.55,
+   "quote": "Interim dividend proposal of euro 0.55 per share"
   }
  ],
  "adjusted_net_profit_m": {
@@ -1087,7 +2740,11 @@
   "2002": -330,
   "2006": -1162,
   "2007": 42,
-  "2008": -653.0
+  "2008": -653.0,
+  "2009": -781.0,
+  "2010": -1161.0,
+  "2011": -802.0,
+  "2012": -2953.0
  },
  "price_basis": {
   "yahoo_symbol": "ENI.MI",
@@ -1135,6 +2792,22 @@
    "2008": [
     26.93,
     13.798
+   ],
+   "2009": [
+    18.35,
+    12.3
+   ],
+   "2010": [
+    18.56,
+    14.61
+   ],
+   "2011": [
+    18.42,
+    12.17
+   ],
+   "2012": [
+    18.7,
+    15.25
    ]
   },
   "sources": {
@@ -1148,7 +2821,11 @@
    "2005": "EN17",
    "2006": "EN17",
    "2007": "EN17",
-   "2008": "EN17"
+   "2008": "EN17",
+   "2009": "EN25",
+   "2010": "EN33",
+   "2011": "EN44",
+   "2012": "EN57"
   },
   "note": "each year's highest and lowest reference price on Borsa Italiana's Telematico as the 20-Fs print them; the highest and lowest closes used lie within 0.3% from 2002, within 1.25% before"
  },
@@ -1534,6 +3211,308 @@
   "EN18": "2009-08-05 17:06 Milan time",
   "EN19": "2009-11-02 15:48 Milan time",
   "EN10": "2008-03-04 12:04 Milan time",
-  "EN20": "2009-03-03 16:51 Milan time"
- }
+  "EN20": "2009-03-03 16:51 Milan time",
+  "EN22": "2010-03-01 14:26 Milan time",
+  "EN26": "2010-05-06 12:28 Milan time",
+  "EN28": "2010-08-02 17:15 Milan time",
+  "EN29": "2010-11-02 12:49 Milan time",
+  "EN30": "2011-03-01 14:17 Milan time",
+  "EN34": "2011-05-03 12:24 Milan time",
+  "EN36": "2011-08-03 12:13 Milan time",
+  "EN38": "2011-11-02 17:08 Milan time",
+  "EN41": "2012-03-02 19:13 Milan time",
+  "EN45": "2012-05-04 17:47 Milan time",
+  "EN50": "2012-08-02 12:11 Milan time",
+  "EN53": "2012-11-05 12:17 Milan time",
+  "EN54": "2013-03-04 13:37 Milan time",
+  "EN58": "2013-05-03 12:56 Milan time",
+  "EN60": "2013-08-05 12:26 Milan time",
+  "EN61": "2013-11-04 18:08 Milan time",
+  "EN23": "2010-04-06 12:20 Milan time",
+  "EN24": "2010-04-06 12:20 Milan time",
+  "EN27": "2010-08-02 17:15 Milan time",
+  "EN31": "2011-03-01 14:17 Milan time",
+  "EN32": "2011-04-04 14:48 Milan time",
+  "EN35": "2011-07-05 16:14 Milan time",
+  "EN37": "2011-10-03 12:53 Milan time",
+  "EN39": "2011-12-01 15:36 Milan time",
+  "EN40": "2012-01-03 12:52 Milan time",
+  "EN42": "2012-04-03 14:39 Milan time",
+  "EN43": "2012-04-03 14:39 Milan time",
+  "EN46": "2012-06-04 16:21 Milan time",
+  "EN47": "2012-05-30 19:53 Milan time",
+  "EN48": "2012-05-30 19:53 Milan time",
+  "EN49": "2012-08-02 12:14 Milan time",
+  "EN52": "2012-11-05 12:17 Milan time",
+  "EN55": "2013-04-03 13:44 Milan time",
+  "EN56": "2013-04-03 13:44 Milan time",
+  "EN59": "2013-08-01 15:43 Milan time",
+  "EN62": "2013-12-02 17:45 Milan time",
+  "EN51": "2012-09-04 12:34 Milan time"
+ },
+ "recasts": [
+  {
+   "fy": 2009,
+   "published": "2010-03-12",
+   "source": "EN23",
+   "eps_normalized": 1.21,
+   "revenue_eur_b": 83.227,
+   "normalization_note": "FY09 €1.21 net profit per share, as approved by the Board (consolidated financial statements for 2009)",
+   "pretax_margin": 14.51,
+   "pretax_margin_note": "FY09 profit before income taxes €12,073M / net sales from operations €83,227M (consolidated financial statements for 2009)",
+   "tax_rate": 0.5596,
+   "tax_note": "FY09 effective rate: income taxes €6,756M / profit before income taxes €12,073M (consolidated financial statements for 2009)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2010,
+   "published": "2011-03-11",
+   "source": "EN32",
+   "eps_normalized": 1.74,
+   "revenue_eur_b": 98.523,
+   "normalization_note": "FY10 €1.74 net profit per share, as approved by the Board (consolidated financial statements for 2010)",
+   "pretax_margin": 16.79,
+   "pretax_margin_note": "FY10 profit before income taxes €16,540M / net sales from operations €98,523M (consolidated financial statements for 2010)",
+   "tax_rate": 0.5536,
+   "tax_note": "FY10 effective rate: income taxes €9,157M / profit before income taxes €16,540M (consolidated financial statements for 2010)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2011,
+   "published": "2012-03-16",
+   "source": "EN42",
+   "eps_normalized": 1.89,
+   "revenue_eur_b": 109.589,
+   "normalization_note": "FY11 €1.89 net profit per share, as approved by the Board (consolidated financial statements for 2011)",
+   "pretax_margin": 16.86,
+   "pretax_margin_note": "FY11 profit before income taxes €18,477M / net sales from operations €109,589M (consolidated financial statements for 2011)",
+   "tax_rate": 0.5777,
+   "tax_note": "FY11 effective rate: income taxes €10,674M / profit before income taxes €18,477M (consolidated financial statements for 2011)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2011,
+   "published": "2012-09-04",
+   "source": "EN51",
+   "eps_normalized": 1.91,
+   "revenue_eur_b": 107.69,
+   "normalization_note": "FY11 €1.91 net profit per share from continuing operations, Snam a discontinued operation (interim consolidated report at June 30, 2012)",
+   "pretax_margin": 16.51,
+   "pretax_margin_note": "FY11 profit before income taxes €17,780M / net sales from operations €107,690M (interim consolidated report at June 30, 2012)",
+   "tax_rate": 0.557,
+   "tax_note": "FY11 effective rate: income taxes €9,903M / profit before income taxes €17,780M (interim consolidated report at June 30, 2012)",
+   "eps_basis": "from continuing operations"
+  },
+  {
+   "fy": 2012,
+   "published": "2013-03-15",
+   "source": "EN55",
+   "eps_normalized": 1.16,
+   "revenue_eur_b": 127.22,
+   "normalization_note": "FY12 €1.16 net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2012)",
+   "pretax_margin": 13.05,
+   "pretax_margin_note": "FY12 profit before income taxes €16,600M / net sales from operations €127,220M (consolidated financial statements for 2012)",
+   "tax_rate": 0.7023,
+   "tax_note": "FY12 effective rate: income taxes €11,659M / profit before income taxes €16,600M (consolidated financial statements for 2012)",
+   "eps_basis": "from continuing operations"
+  }
+ ],
+ "total_eps": {
+  "2008": 2.43,
+  "2009": 1.21,
+  "2010": 1.74,
+  "2011": 1.89,
+  "2012": 2.15
+ },
+ "company_matters": [
+  {
+   "key": "international gas pipelines",
+   "published": "2010-02-12",
+   "source": "EN22",
+   "doc": "Q4 2009 release",
+   "quote": "With prior agreement from its partners, Eni has committed to dispose of its interests in both the German TENP gas pipeline and in Switzerland’s Transitgas pipeline"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2010-04-27",
+   "source": "EN25",
+   "doc": "20-F for FY2009",
+   "quote": "With prior agreement from its partners, Eni committed to dispose of its interests in the German TENP, the Swiss Transitgas and the Austrian TAG gas pipelines"
+  },
+  {
+   "key": "Bonny Island, Nigeria",
+   "published": "2010-07-08",
+   "source": "EN27",
+   "doc": "press release of 2010-07-07",
+   "quote": "Snamprogetti Netherlands BV will pay a criminal penalty of $240 million"
+  },
+  {
+   "key": "Libya",
+   "published": "2011-02-23",
+   "source": "EN31",
+   "doc": "press release of 2011-02-22",
+   "quote": "certain oil and gas activities in the country have been temporarily suspended in precautionary way"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2011-04-08",
+   "source": "EN33",
+   "doc": "20-F for FY2010",
+   "quote": "Procedures for divesting Eni’s interests in the German TENP, the Swiss Transitgas and the Austrian TAG gas transport pipelines and carrier companies are progressing and the Company targets to finalize the divestiture in 2011"
+  },
+  {
+   "key": "Libya",
+   "published": "2011-04-08",
+   "source": "EN33",
+   "doc": "20-F for FY2010",
+   "quote": "Eni’s production in Libya as of end of March 2011, was flowing at a rate ranging from 70 to 75 KBOE/d compared to an expected level for 2011 of approximately 280 KBOE/d"
+  },
+  {
+   "key": "Libya",
+   "published": "2011-04-27",
+   "source": "EN34",
+   "doc": "Q1 2011 release",
+   "quote": "From April 2011, Eni production in Libya has been flowing at a level of 50-55 kboe/d"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2011-06-13",
+   "source": "EN35",
+   "doc": "press release of 2011-06-10",
+   "quote": "Eni signed a purchase agreement with Cassa depositi e prestiti SpA (CDP) for the sale of 89% of the existing shares, corresponding to 94% of the economic rights held in Trans Gasleitung Austria GmbH"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2011-09-23",
+   "source": "EN37",
+   "doc": "press release of 2011-09-22",
+   "quote": "Eni and Fluxys G have signed purchase agreements involving the sale to Fluxys Europe of Eni’s participations in the Transitgas (Switzerland) and TENP (Germany) gas pipelines"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2011-12-01",
+   "source": "EN39",
+   "doc": "press release of 2011-11-30",
+   "quote": "Eni has finalized the agreements signed with Fluxys G and announced on September 22 for the sale of its participations in Transitgas and TENP gas pipelines"
+  },
+  {
+   "key": "international gas pipelines",
+   "published": "2011-12-23",
+   "source": "EN40",
+   "doc": "press release of 2011-12-22",
+   "quote": "Today Eni has finalized the agreement signed with Cassa depositi e prestiti (CDP) and announced on June 10, 2011 for the sale of 89% of the existing shares in Trans Gasleitung Austria GmbH"
+  },
+  {
+   "key": "Galp Energia",
+   "published": "2012-03-30",
+   "source": "EN43",
+   "doc": "press release of 2012-03-29",
+   "quote": "it will sell 5% of Galp Energia SGPS, S.A. (\"Galp Energia\") to Amorim Energia and, following the sale, will cease to be bound by the shareholders agreement currently in place between the three companies"
+  },
+  {
+   "key": "Libya",
+   "published": "2012-04-10",
+   "source": "EN44",
+   "doc": "20-F for FY2011",
+   "quote": "Currently, Eni’s production in Libya is flowing near pre-crisis levels"
+  },
+  {
+   "key": "Galp Energia",
+   "published": "2012-04-10",
+   "source": "EN44",
+   "doc": "20-F for FY2011",
+   "quote": "Amorim Energia has agreed to purchase the 5% interest in Galp Energia within 150 days"
+  },
+  {
+   "key": "Snam",
+   "published": "2012-05-28",
+   "source": "EN46",
+   "doc": "press release of 2012-05-25",
+   "quote": "Eni notes the Decree of the President of the Council of Ministers issued today which sets out the guidelines for the divestment of its stake in Snam"
+  },
+  {
+   "key": "Snam",
+   "published": "2012-05-31",
+   "source": "EN47",
+   "doc": "press release of 2012-05-30",
+   "quote": "The Board of Directors of Eni SpA (\"Eni\") today approved the sale of 30% less one share of the outstanding shares of Snam SpA (\"Snam\") to Cassa Depositi e Prestiti SpA"
+  },
+  {
+   "key": "share buyback",
+   "published": "2012-05-31",
+   "source": "EN48",
+   "doc": "press release of 2012-05-30",
+   "quote": "the Board has introduced a new share buyback program"
+  },
+  {
+   "key": "Galp Energia",
+   "published": "2012-07-23",
+   "source": "EN49",
+   "doc": "press release of 2012-07-20",
+   "quote": "it has concluded with Amorim Energia BV (\"Amorim Energia\") the sale of 41,462,532 shares, at the price of 14.25 euro per share, equal to 5% of the share capital of Galp Energia"
+  },
+  {
+   "key": "Snam",
+   "published": "2012-10-16",
+   "source": "EN52",
+   "doc": "press release of 2012-10-15",
+   "quote": "has completed the sale of 1,013,619,522 shares of Snam S.p.A. (\"Snam\"), equal to a 30% minus one share of the voting share capital of the company, to Cassa Depositi e Prestiti"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2013-03-15",
+   "source": "EN56",
+   "doc": "press release of 2013-03-14",
+   "quote": "signed an agreement in Beijing for Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of the 70% interest in Area 4, in Mozambique"
+  },
+  {
+   "key": "Snam",
+   "published": "2013-04-09",
+   "source": "EN57",
+   "doc": "20-F for FY2012",
+   "quote": "Eni lost control over the entity in October 2012 as part of a transaction to divest 30% interest less one share in Snam to an Italian entity, Cassa Depositi e Prestiti"
+  },
+  {
+   "key": "Galp Energia",
+   "published": "2013-04-09",
+   "source": "EN57",
+   "doc": "20-F for FY2012",
+   "quote": "we sold a 5% interest in Galp Energia to Amorim Energia"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2013-04-09",
+   "source": "EN57",
+   "doc": "20-F for FY2012",
+   "quote": "Eni signed an agreement with CNPC/Petrochina to sell 28.57% of the share capital of the subsidiary Eni East Africa SpA, which currently owns 70% interest in Area 4 for an agreed price equal to $4,210 million"
+  },
+  {
+   "key": "share buyback",
+   "published": "2013-04-09",
+   "source": "EN57",
+   "doc": "20-F for FY2012",
+   "quote": "In 2013, management would consider the activation of the buyback program, provided oil prices remain at current levels and Eni makes good progress on its business and cash flow targets"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2013-07-29",
+   "source": "EN59",
+   "doc": "press release of 2013-07-26",
+   "quote": "have today concluded Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of a 70% interest in Area 4, located off the coast of Mozambique"
+  },
+  {
+   "key": "share buyback",
+   "published": "2013-10-30",
+   "source": "EN61",
+   "doc": "Q3 2013 release",
+   "quote": "The Board of Directors has approved the measures to carry out the program of share repurchases by designating certain financial intermediaries in order to commence the purchases over the next weeks"
+  },
+  {
+   "key": "Arctic Russia",
+   "published": "2013-11-21",
+   "source": "EN62",
+   "doc": "press release of 2013-11-20",
+   "quote": "Eni signed an agreement to sell its 60% stake in Arctic Russia to Yamal Development, a joint venture equally owned by Novatek and GazpromNeft"
+  }
+ ]
 }
