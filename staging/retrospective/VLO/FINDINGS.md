@@ -1,6 +1,6 @@
 # VLO retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the VLO weekly dates: 105 from 2008-01-04 to 2009-12-31, 209 from 2010-01-08 to 2013-12-31 and 208 from 2014-01-10 to 2017-12-29 (both below), Valero Energy Corporation (NYSE: VLO). They are
+Patterns seen in `outcome.json` for the VLO weekly dates: 105 from 2008-01-04 to 2009-12-31, 209 from 2010-01-08 to 2013-12-31, 208 from 2014-01-10 to 2017-12-29 and 209 from 2018-01-05 to 2021-12-31 (all three below), Valero Energy Corporation (NYSE: VLO). They are
 **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its point-in-time build,
 validation outputs, README section and firewall result were committed and pushed (698df5860), on 2026-12-23. The one-line 2026 profile that
 `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today CYCLICAL, risk 2, as in the models) was first seen there. Every date of 2008-2009
@@ -249,3 +249,108 @@ Scored on 2026-12-23, only after the range's build, validation outputs, README p
 Hypotheses for other tickers and periods, not for this archive: for a refiner, the tier and the gap to the floor may carry more than the class, whose RICH side is reached too easily when BASE follows a falling product price; and a two-year
 hurdle near the end of the ten-year window is mostly a bet on the cycle. The dates overlap heavily, so 208 dates are about two episodes, 2014-2015 and 2016-2017, not 208 tests. Over all 522 dates the class
 ranked the returns in this range only, and here on seven dates.
+
+# 2018-2021 (209 dates)
+
+Scored on 2026-12-23, only after the range's build, validation outputs, README part and firewall result were committed and pushed (fba8dcded). Every date has its
+6-month, 1-, 2- and 3-year horizons (the latest ends 2024-12-31). Yahoo's 29 dividends from February 2018 to January 2025 were compared, for the labels only, with the amounts a share in the company's XBRL facts:
+every quarter from 2018 to 2024 agrees. Tables from `retro/generators/vlo/findings_tables.py 2018,2019,2020,2021`.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-11-30) | 47 | -42.2% | -57.0% to +7.2% | 0 | 0 | -28.9% | 47 |
+| class RICH, legacy tier WATCHLIST (2018-11-23 to 2018-12-28) | 5 | -14.1% | -17.4% to -11.9% | 0 | 0 | -19.4% | 5 |
+| FY17E $3.72 (2018-01-05 to 2018-01-26) | 4 | +4.6% | -2.7% to +7.2% | 0 | 0 | -11.4% | 4 |
+| FY18E $4.96 (2018-02-02 to 2018-12-28) | 48 | -42.1% | -57.0% to +3.0% | 0 | 0 | -28.9% | 48 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +4.6% | -2.7% to +7.2% | 0 | 0 | -11.4% | 4 |
+| latest print Q4 2017 (2018-02-02 to 2018-04-20) | 12 | -30.7% | -56.6% to +3.0% | 0 | 0 | -8.2% | 12 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | -40.4% | -43.7% to -30.9% | 0 | 0 | -30.9% | 13 |
+| latest print Q2 2018 (2018-07-27 to 2018-10-19) | 13 | -49.1% | -57.0% to -43.3% | 0 | 0 | -36.9% | 13 |
+| latest print Q3 2018 (2018-10-26 to 2018-12-28) | 10 | -17.4% | -48.6% to -11.9% | 0 | 0 | -20.2% | 10 |
+
+3-year, all 52 dates: 0 of 52 cleared, 0 beat SPY; range -36.5% to +17.0%
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2019-01-04 to 2019-10-04) | 27 | -5.2% | -17.9% to +20.9% | 0 | 0 | -24.6% | 27 |
+| class RICH, legacy tier AVOID (2019-01-11 to 2019-12-27) | 23 | -14.3% | -25.2% to -2.8% | 0 | 0 | -31.4% | 23 |
+| class FAIR, legacy tier WATCHLIST (2019-03-08 to 2019-03-08) | 1 | +10.5% | +10.5% to +10.5% | 0 | 0 | -31.0% | 0 |
+| class RICH, legacy tier ACCUMULATE (2019-05-31 to 2019-05-31) | 1 | +25.1% | +25.1% to +25.1% | 0 | 0 | -14.6% | 1 |
+| FY18E $4.96 (2019-01-04 to 2019-01-25) | 4 | -17.9% | -20.3% to -15.7% | 0 | 0 | -26.9% | 4 |
+| FY19E $7.37 (2019-02-01 to 2019-12-27) | 48 | -6.5% | -25.2% to +25.1% | 0 | 0 | -26.3% | 47 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | -17.9% | -20.3% to -15.7% | 0 | 0 | -26.9% | 4 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-18) | 12 | -5.6% | -25.2% to +10.5% | 0 | 0 | -34.0% | 11 |
+| latest print Q1 2019 (2019-04-26 to 2019-07-19) | 13 | +4.8% | -16.8% to +25.1% | 0 | 0 | -25.5% | 13 |
+| latest print Q2 2019 (2019-07-26 to 2019-10-18) | 13 | -7.0% | -14.6% to -2.0% | 0 | 0 | -22.6% | 13 |
+| latest print Q3 2019 (2019-10-25 to 2019-12-27) | 10 | -15.4% | -20.4% to -8.9% | 0 | 0 | -26.3% | 10 |
+
+3-year, all 52 dates: 15 of 52 cleared, 35 beat SPY; range +11.2% to +109.7%
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-06-05) | 11 | +14.1% | -8.3% to +109.6% | 3 | 2 | -12.0% | 8 |
+| class RICH, legacy tier WATCHLIST (2020-03-06 to 2020-12-31) | 17 | +107.5% | +48.7% to +158.3% | 17 | 16 | +52.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2020-03-13 to 2020-04-24) | 4 | +117.7% | +99.4% to +121.7% | 4 | 4 | +50.6% | 0 |
+| class CHEAP, legacy tier BUY (2020-03-20 to 2020-11-06) | 7 | +181.6% | +133.3% to +257.8% | 7 | 7 | +139.2% | 7 |
+| class RICH, legacy tier ACCUMULATE (2020-07-10 to 2020-12-18) | 11 | +136.3% | +114.1% to +186.2% | 11 | 11 | +84.2% | 0 |
+| class FAIR, legacy tier BUY (2020-09-25 to 2020-10-09) | 2 | +178.7% | +146.8% to +178.7% | 2 | 2 | +125.1% | 0 |
+| class RICH, legacy tier BUY (2020-10-23 to 2020-10-23) | 1 | +223.0% | +223.0% to +223.0% | 1 | 1 | +137.7% | 0 |
+| FY19E $7.37 (2020-01-03 to 2020-01-24) | 4 | -3.2% | -8.3% to +2.0% | 0 | 0 | -20.5% | 4 |
+| FY20E $5.7 (2020-01-31 to 2020-12-31) | 49 | +121.7% | +5.9% to +257.8% | 45 | 43 | +67.3% | 11 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-24) | 4 | -3.2% | -8.3% to +2.0% | 0 | 0 | -20.5% | 4 |
+| latest print Q4 2019 (2020-01-31 to 2020-04-24) | 13 | +99.4% | +5.9% to +170.5% | 9 | 7 | +48.9% | 7 |
+| latest print Q1 2020 (2020-04-30 to 2020-07-24) | 13 | +102.7% | +88.4% to +132.6% | 13 | 13 | +35.1% | 0 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-16) | 12 | +140.2% | +110.9% to +203.2% | 12 | 12 | +97.0% | 2 |
+| latest print Q3 2020 (2020-10-23 to 2020-12-31) | 11 | +158.3% | +107.5% to +257.8% | 11 | 11 | +97.9% | 2 |
+
+3-year, all 53 dates: 51 of 53 cleared, 53 beat SPY; range +44.0% to +272.7%
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2021-01-08 to 2021-02-12) | 6 | +146.9% | +126.1% to +167.7% | 6 | 6 | +92.2% | 0 |
+| class RICH, legacy tier AVOID (2021-02-19 to 2021-07-23) | 23 | +69.9% | +40.8% to +105.5% | 23 | 23 | +59.7% | 0 |
+| class CHEAP, legacy tier BUY (2021-07-30 to 2021-12-31) | 23 | +95.5% | +70.1% to +136.6% | 23 | 23 | +82.9% | 23 |
+| FY20E $5.7 (2021-01-08 to 2021-01-22) | 3 | +146.9% | +134.6% to +153.3% | 3 | 3 | +92.2% | 0 |
+| FY21E $5.7 (2021-01-29 to 2021-12-31) | 49 | +87.6% | +40.8% to +167.7% | 49 | 49 | +69.4% | 23 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-22) | 3 | +146.9% | +134.6% to +153.3% | 3 | 3 | +92.2% | 0 |
+| latest print Q4 2020 (2021-01-29 to 2021-04-16) | 12 | +92.7% | +69.9% to +167.7% | 12 | 12 | +66.0% | 0 |
+| latest print Q1 2021 (2021-04-23 to 2021-07-23) | 14 | +60.4% | +40.8% to +105.5% | 14 | 14 | +59.2% | 0 |
+| latest print Q2 2021 (2021-07-30 to 2021-10-15) | 12 | +118.8% | +70.4% to +136.6% | 12 | 12 | +86.1% | 12 |
+| latest print Q3 2021 (2021-10-22 to 2021-12-31) | 11 | +84.5% | +70.1% to +98.8% | 11 | 11 | +77.2% | 11 |
+
+3-year, all 52 dates: 52 of 52 cleared, 52 beat SPY; range +75.6% to +166.3%
+
+## What stands out, 2018-2021
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| CHEAP | 30 | +103.9% | +70.1% to +257.8% | 30 | 30 |
+| FAIR | 7 | +117.7% | +10.5% to +178.7% | 6 | 6 |
+| RICH | 172 | -2.8% | -57.0% to +223.0% | 61 | 59 |
+| tier BUY | 33 | +110.2% | +70.1% to +257.8% | 33 | 33 |
+| tier ACCUMULATE | 16 | +128.2% | +25.1% to +186.2% | 15 | 15 |
+| tier WATCHLIST | 56 | +6.8% | -17.9% to +167.7% | 23 | 22 |
+| tier AVOID | 104 | -14.1% | -57.0% to +109.6% | 26 | 25 |
+
+- **RICH was right for two years and wrong for the next two.** On the 103 dates of 2018 and 2019 it held every time: none cleared the 15%/yr hurdle or beat SPY (median -15.4%). On the 69 of 2020 and 2021 it held on 8,
+  and the median return was +95.9%. The label did not change; the cycle did.
+- **CHEAP held on 30 of 30 dates, but 23 of them are not evidence.** Those of the second half of 2021 come from a revenue growth of +87% to +167% against the shut-down quarters, an artefact named in the README part before
+  scoring. RICH dates of the same year did as well (all 29 cleared the hurdle). The seven of 2020 (2020-03-20 to 2020-04-03 and four from 2020-10-02 to 2020-11-06) are real lows in the P/E, with a median of +181.6%.
+- **The gap to the floor ordered the returns better than the class:** below the EPP floor +246.6% (3 dates), 0 to 25% above it +169.1% (10), 25 to 50% +117.7% (47), 50 to 100% +7.0% (89), more than 100% -38.2% (60, none cleared
+  the hurdle).
+- **Leaving 2020 out helped here.** With 2019's $5.70 as the anchor the low P/E of 2020 was measured on earnings that came back. In 2009 the same rule kept 2008's figure through a loss year, and the class said CHEAP then too.
+- **The weak BASE of the 2020 prints pointed the wrong way:** on the 26 dates of the Q2 and Q3 2020 prints (BASE -60.5% and -38.4%) every date cleared the hurdle (median +143.5%), while the label was RICH on 20 of them.
+- **Three years on, 2019 looks different:** 15 of its 52 dates cleared the hurdle and 35 beat SPY, because the horizon reaches 2022.
+- **Unanimous robustness again added nothing:** 68 of the 157 dates with one class in all eight variants cleared the hurdle, 29 of the 52 others.
+
+Hypotheses for other tickers and periods, not for this archive: for a refiner, the distance to the floor may carry more than the class; a reported-revenue BASE is a contrary signal at the turn of a cycle; and growth measured on a shut-down
+quarter should not be read at all. The dates overlap heavily, so 209 dates are about two episodes, the fall of 2018 to 2020 and the rebound after it. Over all 731 dates the tiers do not rank the medians (BUY +45.1%, ACCUMULATE
++121.7%, WATCHLIST +83.9%, AVOID +28.6%), and CHEAP (+42.9%) is close to RICH (+33.8%).

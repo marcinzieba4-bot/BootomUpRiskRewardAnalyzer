@@ -5198,7 +5198,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
   throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
   its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
-  refuses dates after 2017, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  refuses dates after 2021, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
   every outcome.json are hindsight.
   2010-2013 (209 dates to 2013-12-31, none refused; RICH 99, CHEAP 85, FAIR 25): FY2009 is a loss on the company's own figure ($0.10) and excluded with its days
   from 2010-01-28, so 2008's republished $5.35 stands until FY10's $1.62 (2011-01-27); 2010-2012 are GAAP ($1.62, $3.69, $3.75), no filing giving a figure without their items.
@@ -5209,6 +5209,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $4.41; $6.68; $9.24; $3.72). The Aruba refinery leaves 2010-2012 with the FY2014 10-K of 2015-02-26 ($2.07, $4.11, $5.61, GAAP); 2009 stays out. BASE is negative from the Q3 2014
   to the Q3 2016 print, because revenue follows the oil price. ENERGY_TRANSITION is on the watch list from 2015-12-18 (its scope names refining; text only); ECOMMERCE and STREAMING are
   out of scope. Inventory write-downs stay in the pre-tax margin and out of EPS. The VLP segment (2017) is text until a 10-K gives a year with it. Start the build on 2014-01-06.
+  2018-2021 (209 dates to 2021-12-31, none refused; RICH 172, CHEAP 30, FAIR 7): 2017-2019 are the company's figures without special items ($4.96, without the tax-law benefit; $7.37, then $7.55 from 2020-01-30;
+  $5.70). FY2020 is a loss on the company's own figure ($3.12) and excluded from 2021-01-28, so 2019's $5.70 stands through 2021. The 23 CHEAP dates from 2021-07-30 are an artefact: BASE takes a quarter's +167% and +87% revenue
+  rebound. 2008 leaves with the FY2018 10-K, 2009 with FY2019's. VLP has no revenue from customers, so no bridge line; renewable diesel has one from the FY2019 10-K. ENERGY_TRANSITION is not re-filed after 2020-08-31. EV is on the
+  watch list from the FY2020 10-K (2021-02-23), CRYPTO out of scope. The 8-K of 2020-04-13 gives Q1 2020 in dollars only and feeds nothing.
 <!-- VLO notes end -->
 <!-- MPC notes start -->
   MPC (Marathon Petroleum Corporation, NYSE: MPC, CIK 1510295), the hundred-and-thirty-sixth ticker, sits in `staging/retrospective/MPC`

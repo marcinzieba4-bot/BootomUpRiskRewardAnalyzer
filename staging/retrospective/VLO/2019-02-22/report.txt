@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VLO  ·  Valero Energy Corporation  ·  $85.32  ·  RETROSPECTIVE as of 2019-02-22
+  Signal: ✕ AVOID   Ratio B: 2.22x   Adj gap: -0.51  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2019-02-22; latest print Q4 2018 (Jan 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining                  $   122.9  $ 122.9  $ 125.2      +0.0      +2.3
+    +26.0% revenues in FY17
+  Ethanol                   $     4.5  $   4.5  $   4.6      +0.0      +0.1
+    -9.9% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   127.4  $ 127.4  $ 129.8      +0.0      +2.4
+  FY2019E = FY18 $117.03B × (1 + 8.9%: no Q1 2019 revenue guide, Q4 2018 revenue as reported, applied to the year (no FY19 revenue guide)); split pro rata to FY17 operating revenues from external customers (FY2017 10-K); the VLP segment sells to the other segments only
+  Q4 2018 (Jan 31): revenues $28.73B +8.9%; throughput +0.1%; throughput margin per barrel +25.7%;
+  refining cost per barrel +9.5%; pre-tax margin 4.27% (+137.2bp); EPS $2.24 vs $5.42
+  Refining: throughput +0.1% (3,013 thousand barrels a day vs 3,009); throughput margin per barrel +25.7% ($11.00 vs $8.75, the release's refining margin per barrel); operating expense per barrel +9.5% ($3.92 vs $3.58); by region, thousand barrels a day and margin per barrel: U.S. Gulf Coast 1,797 at $8.67 ($8.63 a year earlier); U.S. Mid-Continent 450 at $15.13 ($10.72 a year earlier); North Atlantic 500 at $15.91 ($8.84 a year earlier); U.S. West Coast 266 at $10.47 ($6.27 a year earlier); operating revenues $28,730M vs $26,392M; the release says of its own items: 'adjusted net income attributable to Valero stockholders was $900 million, or $2.12 per share, for the fourth quarter of 2018'
+  FY19: no guide of the year's earnings, revenue or margin in numbers in any filing yet (BASE takes Q4 2018 revenue growth)
+
+  FY2019E EPS check:  $127.4B × 3.6% pre-tax × (1−20.8%) ÷ 0.422B  =  $8.66  (FY2019E: no EPS guide in numbers, FY18's $7.37 stands)
+  FY2021E BEAR check: $127.4B × 3.6% ÷ 0.405B  =  $9.02  (scenario $1.19)
+  FY2021E BULL check: $129.8B × 4.0% ÷ 0.405B  =  $10.21  (scenario $9.07)
+  Every 1pp of pre-tax margin before tax ≈ $3.02 a share
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughput volumes        +11.0%   ≥15.0%   ≥19.0%   ≥59.0%     +0.1%  ⚠ BEAR  █░░░
+  Throughput margin per barrel       -89.0%  ≥-34.0%   ≥21.0%   ≥75.0%    +25.7%  ▲ BULL  ███░
+  Revenue growth                     -51.0%   ≥-4.0%   ≥44.0%   ≥94.0%     +8.9%  ◦ BASE  ██░░
+  Refining cost per barrel           +31.0%   ≤19.0%    ≤8.0%  ≤-10.0%     +9.5%  ◦ BASE  ██░░
+  Pre-tax margin change             -1300.0bp  ≥-550.0bp  ≥210.0bp  ≥330.0bp  +137.2bp  ◦ BASE  ██░░
+  Energy transition: refined product demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.49 / 4.00  (back-solved from $85 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.98  →  Gap -0.51  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +24.5%, throughput volumes +1.6% (2,986 thousand barrels a day vs 2,940, Q4 2018 release); Q4 pre-tax margin 4.27% (+137bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.6x FY19E vs a 8.5x 9.1-yr ex-FY09 median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
+    +  Growth vs own history: no Q1 2019 revenue guide, Q4 2018 revenue as reported +8.9% vs a 7.3% 10-yr median  (+0.16 × 20%  =  +0.032)
+    +  Cash $2.98B, total debt $9.11B, FY17 free cash flow $3.58B, dividend $3.60 a year, $1,372M of common stock purchases and $1,242M of dividends paid in FY17  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughput volumes          +0.1%    +11.0%  +10.9%  Run cuts and outages, no new refineries
+  Throughput margin per barrel        +25.7%    -89.0%  -114.7%  Product prices lag crude oil
+  Revenue growth                       +8.9%    -51.0%  -59.9%  Product prices and volumes fall together
+  Refining cost per barrel             +9.5%    +31.0%  +21.5%  Energy and maintenance on fewer barrels
+  Pre-tax margin change             +137.2bp  -1300.0bp  -1437.2bp  Costs stay up while refining margins …
+  Energy transition: refined product demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise refining costs an…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31  (model)  /  $6 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: the change in throughput margin per barrel went from -8.6% (Q3 2018) to +25.7% (Q4 2018);
+  the bear case needs weak refining margins that the pre-tax margin (+137.2bp now)
+  and throughput (+0.1% now) no longer absorb. Refining margins drive earnings, by the company's own account; the bear needs product
+  prices to lag crude oil, not only lower volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.37  (FY2019E: no EPS guide in numbers, FY18's $7.37 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2010 7.6x, 2011 4.2x, 2012 3.5x, 2013 7.6x, 2014 6.6x, 2015 4.8x, 2016 12.7x, 2017 12.4x, 2018 9.4x, 2019 10.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52/share
+  Current $85 vs Updated EPP $52:  +65%  ⚠ far above floor — large drawdown room
+  Bear $6 vs Updated EPP $52:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughput volumes                 15.0      +14.9   BASE floor (vs +0 now)
+  Throughput margin per barrel               -34.0      -59.7   BASE floor (vs +26 now)
+  Revenue growth                              -4.0      -12.9   BASE floor (vs +9 now)
+  Refining cost per barrel                    19.0       +9.5   BASE floor (vs +10 now)
+  Pre-tax margin change                     -550.0     -687.2   BASE floor (vs +137 now)
+  Energy transition: refined product demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.37 × (1+8.9%)² = $8.75
+  At 8x P/E (conservative):  $70/share
+  + Cumul. dividends (2yr):  +$7.42/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $70  (▼15 from $85)
+  Conservative total return:  -9% over 2yr  = -5%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (11.6x)
+  mean-reverts to 8x. Breakeven at 8x needs FY2021E EPS of $9.74,
+  i.e. 14.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.81  –  $126.98  (at 28th pct of range)
+  Annual dividend:      $3.60/share  (yield 4.2%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $59  –  $111  ($85 ± 30%)
+  2-sigma range (1yr):  $33  –  $137
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A refiner with a 1.0 beta: the stock is +24% off its December
+  low while the change in throughput margin per barrel went from -8.6% (Q3 2018) to +25.7% (Q4 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.19   5.2x  $      6    17.6%      9.5%    +8.2pp  EPS -59.7%/yr (worst year FY08-FY18 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        9.07   8.5x  $     77    61.5%     33.0%   +28.5pp  EPS +10.9%/yr (Q4 revenue + margin + buyback); P/E at its 9.1-yr ex-FY09 median
+  BULL        9.07  13.3x  $    121    17.6%     48.4%   -30.8pp  EPS +10.9%/yr (FY08-FY18 ex-FY09 CAGR); P/E holds its 75th pct
+  XBULL      19.97  15.6x  $    312     3.3%      9.1%    -5.8pp  EPS +64.6%/yr (best 2-yr run FY08-FY18 ex-FY09); P/E at its 90th pct
+
+  Proxy EV (2yr): $80  /  Market EV: $113  /  Current: $85
+  Conservative EV (2yr, ④): $70 + $7.42 divs = $77 total value
+  Downside (→ Bear $6): 93.0%   Upside (→ Bull $121): 41.8%   Ratio B 2.22x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $85 the market needs $113 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.49 against a model
+  read of 1.98: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.22x     +65%    -0.51  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.39x     +65%    -0.01  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +65%    -0.99  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.05x     +65%    -0.47  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.50x     +65%    -0.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.22x     +65%    -0.21  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.22x     +16%    -0.41  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.22x     +65%    -0.38  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2019 print (late April) — the next read on the throughput margin per barrel (+25.7% now); no guide of the year to read it against
+  (2) Pre-tax margin — +137.2bp in Q4 2018: refining margins against costs
+  (3) A FY19 guide — none in numbers yet: no filing guides the year's earnings or revenue
+  (4) Capital spending — 'Capital investments totaled $771 million in the fourth quarter of 2018, of which $254 million was for turnarounds and catalyst.' (Q4 2018 release): the projects against the cash
+  (5) Capital return at 12x — '$627 million was for the purchase of 7.7 million shares of its common stock' (Q4 2018 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $52  |  ADD below ~$65  |  TRIM above $121
+════════════════════════════════════════════════════════════════════════
+
