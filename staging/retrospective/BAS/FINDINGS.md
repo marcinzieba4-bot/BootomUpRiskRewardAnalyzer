@@ -413,3 +413,94 @@ drawdown -46.5 -28.0
 1y range -33.5 12.5 excess 2y -30.2 -12.4
 
 drawdown -46.5 -43.4
+
+# BAS 2022-2026: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 259 models were built, validated, firewalled, committed and pushed (retro/README.md, "BAS 2022-2026"). These are hypotheses for the live
+model, to be tested on other tickers and periods; none may feed a fact sheet, a builder, the engine or any rule. Tables: `python3 retro/generators/bas/findings_tables.py 2022,2023,2024,2025,2026`
+(2-year total returns in euros, dividends in). The benchmark is SPY in dollars, so excess returns mix in the exchange rate. Weekly dates overlap heavily: 259 dates are far fewer independent observations.
+155 dates have a two-year outcome (to 2024-12-20); the 104 after them do not, all 42 RICH dates among them.
+
+## What happened, in one paragraph
+
+The share fell from €68.69 (2022-02-11) to a €39.60 weekly close on 2022-09-30 and stood at €49.44 on 2026-12-18. Over two years, dividends in, the dates of 2022 returned -26.0% to +37.3%, those of 2023
+-7.8% to +32.0% and those of 2024 -2.0% to +36.2%. Six of 155 dates cleared the 15%/yr hurdle and seven beat SPY, all seven in late 2024. The call check held on 11 of 155 dates: 11 of 148 CHEAP and none of 7 FAIR.
+
+## Observations (hypotheses)
+
+1. **CHEAP mostly failed again: 137 of 148 dates missed.** The median two-year return was +14.6% (2022), +7.1% (2023) and +18.5% (2024): positive, and far from the hurdle. The dividend did much of that work, since the median
+   average price of months 12 to 24 was about where each date started.
+2. **The class rested on one old year.** €6.05 (2021) stood for four years while the company's own adjusted EPS fell to €2.78 (2023). A multiple of 7-8x on it said nothing about what BASF was earning. When several years in a row are
+   left out as distorted, "one-off" describes them badly. The same pattern as late 2018 (observation 1 of 2018-2021): a standing EPS after a peak makes a cyclical look cheap.
+3. **What worked was the entry price, not the class.** CHEAP covers every date from February 2022 to February 2026, so it could not tell September 2022 (€39.60) from February 2024. The few dates that cleared the hurdle are in the range's
+   dips: autumn 2022 and the second half of 2024.
+4. **FAIR lost most:** the seven dates of January and February 2022, just before the invasion of Ukraine, returned -26.0% to -18.9%.
+5. **2025 looks better so far, on one year only:** 51 CHEAP dates have a one-year outcome, median +20.0%, 34 above one year's hurdle and 22 ahead of SPY. The two-year check is still open.
+6. **The switch to RICH on 2026-03-03 is not a market signal.** The price barely moved; the standing EPS went from €6.05 to €1.63. The 16 RICH dates with a six-month outcome returned +1.5% at the median. Too short to judge.
+7. **The largest calls before outcomes were the years left out (52 to 105 classes toward RICH if kept).** RICH from 2024 on would have passed the call check more often than CHEAP did. This is an outcome-derived remark. It played no part in
+   the choice, which was made and committed before, and it is no argument for changing the rule on this ticker.
+8. **All of this is one path,** in one cycle, for one company.
+
+## Tables
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2022-01-07 to 2022-02-18) | 3 | -20.6% | -22.8% to -18.9% | 0 | 0 | -31.0% | 0 |
+| class FAIR, legacy tier AVOID (2022-01-14 to 2022-02-11) | 4 | -24.3% | -26.0% to -23.4% | 0 | 0 | -31.7% | 0 |
+| class CHEAP, legacy tier WATCHLIST (2022-02-25 to 2022-02-25) | 1 | -11.6% | -11.6% to -11.6% | 0 | 0 | -24.5% | 0 |
+| class CHEAP, legacy tier BUY (2022-03-01 to 2022-12-30) | 44 | +14.7% | -1.3% to +37.3% | 2 | 0 | -0.2% | 2 |
+| FY21E €2.72 (2022-01-07 to 2022-02-25) | 8 | -22.8% | -26.0% to -11.6% | 0 | 0 | -31.0% | 0 |
+| FY22E €6.05 (2022-03-01 to 2022-12-30) | 44 | +14.7% | -1.3% to +37.3% | 2 | 0 | -0.2% | 2 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-25) | 8 | -22.8% | -26.0% to -11.6% | 0 | 0 | -31.0% | 0 |
+| latest print Q4 2021 (2022-03-01 to 2022-04-29) | 9 | +13.1% | -1.3% to +18.1% | 0 | 0 | -11.9% | 0 |
+| latest print Q1 2022 (2022-05-03 to 2022-07-22) | 12 | +17.6% | +5.2% to +25.5% | 0 | 0 | +2.2% | 0 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-21) | 13 | +21.7% | +8.2% to +37.3% | 2 | 0 | +6.8% | 2 |
+| latest print Q3 2022 (2022-10-28 to 2022-12-30) | 10 | +6.3% | +0.4% to +16.2% | 0 | 0 | -0.9% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -22.6% to +37.8%
+
+1y range -20.4 21.6 excess 2y -52.9 -0.7
+
+drawdown -43.4 -24.9
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 52 | +7.4% | -7.8% to +32.0% | 0 | 0 | -2.8% | 0 |
+| FY22E €6.05 (2023-01-06 to 2023-02-24) | 8 | +1.7% | -7.8% to +16.1% | 0 | 0 | -12.4% | 0 |
+| FY23E €6.05 (2023-02-28 to 2023-12-29) | 44 | +8.3% | -2.5% to +32.0% | 0 | 0 | -1.7% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-24) | 8 | +1.7% | -7.8% to +16.1% | 0 | 0 | -12.4% | 0 |
+| latest print Q4 2022 (2023-02-28 to 2023-04-21) | 8 | +15.5% | -1.8% to +32.0% | 0 | 0 | -4.2% | 0 |
+| latest print Q1 2023 (2023-04-28 to 2023-07-28) | 14 | +4.2% | +1.3% to +11.1% | 0 | 0 | -2.6% | 0 |
+| latest print Q2 2023 (2023-08-01 to 2023-10-27) | 13 | +12.3% | -2.5% to +20.6% | 0 | 0 | +1.0% | 0 |
+| latest print Q3 2023 (2023-11-02 to 2023-12-29) | 9 | +8.9% | +1.7% to +16.5% | 0 | 0 | -0.2% | 0 |
+
+3y (50 dates with one): 0 of 52 cleared, 0 beat SPY; range +0.4% to +47.7%
+
+1y range -11.5 23.5 excess 2y -64.0 -16.6
+
+drawdown -27.7 -25.6
+
+### 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-12-20) | 51 | +18.5% | -2.0% to +36.2% | 4 | 7 | +2.9% | 9 |
+| FY23E €6.05 (2024-01-05 to 2024-02-23) | 8 | +17.0% | +5.9% to +23.4% | 0 | 0 | -0.4% | 0 |
+| FY24E €6.05 (2024-02-27 to 2024-12-20) | 43 | +18.9% | -2.0% to +36.2% | 4 | 7 | +3.7% | 9 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-23) | 8 | +17.0% | +5.9% to +23.4% | 0 | 0 | -0.4% | 0 |
+| latest print Q4 2023 (2024-02-27 to 2024-04-19) | 8 | +9.5% | -2.0% to +16.8% | 0 | 0 | -10.9% | 0 |
+| latest print Q1 2024 (2024-04-26 to 2024-07-26) | 14 | +16.6% | +14.3% to +21.3% | 0 | 0 | +2.9% | 0 |
+| latest print Q2 2024 (2024-07-30 to 2024-10-25) | 13 | +24.4% | +12.8% to +35.4% | 2 | 0 | +5.5% | 2 |
+| latest print Q3 2024 (2024-11-01 to 2024-12-20) | 8 | +27.2% | +20.6% to +36.2% | 2 | 7 | +14.8% | 7 |
+
+3y: none yet
+
+1y range -16.6 16.9 excess 2y -44.2 10.1
+
+drawdown -27.7 -27.2
+
+2025 (52 dates) and 2026 (51 dates): no two-year outcome yet, nor for 2024-12-27.
