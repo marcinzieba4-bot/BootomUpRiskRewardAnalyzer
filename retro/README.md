@@ -83508,6 +83508,8 @@ Judgement calls that could carry hindsight:
 Later ranges need, before 2010-2013 can be built: Q4 2009 and the FY2009 10-K (another write-down year, by the first quarter's figures), the international
 operations as discontinued, a new vintage of the thresholds' basis only if the method asks for one, and the names, themes and deals as they come.
 
+The hindsight results are in `staging/retrospective/DVN/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of DVN -->
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
