@@ -4198,6 +4198,48 @@
     "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001260221-25-000037; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
    },
    {
+    "term": "Schneller Holdings",
+    "first_seen": "2011-08-05",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-11-212246, read, among the company's filings of 2006-2013 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "AmSafe Global",
+    "first_seen": "2012-01-23",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-12-020476, read, among the company's filings of 2006-2013 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "Aerosonic Corporation",
+    "first_seen": "2013-04-22",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-13-164118, read, among the company's filings of 2006-2013 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "Arkwin Industries",
+    "first_seen": "2013-05-15",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-13-220960, read, among the company's filings of 2006-2013 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "Airborne Systems",
+    "first_seen": "2013-12-02",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-13-458539, read, among the company's filings of 2006-2013 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "Elektro-Metall",
+    "first_seen": "2014-03-06",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (2001-2016): the 8-K 0001193125-14-086745; not read beyond the search result; no fact sheet, builder, template or generator of any ticker contains it (TDG 2010-2013)"
+   },
+   {
+    "term": "Pexco Aerospace",
+    "first_seen": "2015-05-01",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (2001-2016): the 8-K 0001193125-15-163302; not read beyond the search result; no fact sheet, builder, template or generator of any ticker contains it (TDG 2010-2013)"
+   },
+   {
     "term": "Gulf of America",
     "first_seen": "2025-02-25",
     "approx": true,

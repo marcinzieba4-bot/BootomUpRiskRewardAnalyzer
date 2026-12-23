@@ -22,8 +22,16 @@ The method r2 inputs map as follows (retro/README.md, "TDG"; decided before any 
   - guided margin step: none. EBITDA As Defined is guided in dollars, and no margin is derived from two guided figures;
   - dividend: none regular. The special dividend of October 2009 is not a rate; it is text ('capital') from its announcement.
 The kind is CYCLICAL: each 10-K says 'Our sales to manufacturers of [large] aircraft are cyclical' (the class label only). No disruption theme
-in taxonomy_eras.json is live for an aircraft components maker in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses
-events, dividends, splits, an excluded year and any other live theme until an encoding is decided.
+in taxonomy_eras.json is live for an aircraft components maker (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, is read as out of
+scope on the 10-Ks' words: 'theme_readings'), so the builder refuses events, dividends, splits and any other live theme until an encoding is
+decided.
+
+2010-2013 (retro/README.md, "TDG 2010-2013"), each by a rule that existed before:
+  - the FY2009 10-K/A of 2010-02-10 (two-class EPS) is a vintage of its own; the capital events keep running from the FY2009 10-K ('capital_from');
+  - EPS is from continuing operations where a filing prints that line (the UNP and LOW rule);
+  - a year distorted by one-offs as the latest year (FY2013) leaves the EPS history and its own days leave the P/E window (the NKE FY2018 rule);
+  - a guide that fails the same test on its own figures ('eps_void', the Q3 FY13 release) gives no EPS, and the last full year stands (the MRK 2007 rule);
+  - 'organic_later': a quarter whose release words its organic growth without a figure takes the 10-Q's, from the 10-Q's own date.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K was accepted before the open but Q1 FY08's (Thursday 2008-02-07 after the close, so
@@ -31,6 +39,7 @@ dated Friday 2008-02-08, which leaves no later day in its week: public before th
 
 Usage
   python3 retro/build_tdg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_tdg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tdg.py 2008-05-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TDG/<AS_OF> --no-index
 """
@@ -58,9 +67,10 @@ ENGINE_THRESHOLDS = {"organic": (-15, -2, 11, 14), "ebitda": (-720, -240, 240, 3
 RULE_T_KEYS = {"organic": (1, False), "ebitda": (10, False), "sales": (1, False), "gm": (10, False), "interest": (10, True)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_m", "sales_pct", "organic_pct",
               "organic_quote", "ebitda_m", "ebitda_bp", "gm", "gm_bp", "int_share", "int_bp", "eps_q", "eps_q_prior", "diluted_shares_m",
-              "sales_note", "margin_note", "cash_note", "eps_note", "outlook_quote", "next_print", "fy_actual"}
+              "sales_note", "margin_note", "cash_note", "eps_note", "outlook_quote", "next_print", "fy_actual", "organic_later"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "display", "adj_eps_guide"}
-STOP = "2010-01-01"     # the filings of 2010 are not in the fact sheet: a later date needs them first
+VOID_KEYS = {"eps_void", "eps_as_published"}     # a guide distorted by one-offs: the reason, and the range as published
+STOP = "2014-01-01"     # the filings of 2014 are not in the fact sheet: a later date needs them first
 
 
 def fiscal_year(day):
@@ -139,10 +149,10 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year(end) == int(y) and end.endswith("-09-30"), (y, end)
-        assert not v.get("eps_excluded"), (v["fy_label"], "an excluded year needs an encoding first")
+        assert set(v.get("eps_excluded", {})) <= {max(v["fiscal_year_ends"])}, (v["fy_label"], "an excluded year that is not the latest one needs an encoding first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first",
-                                                                    set(g) ^ GUIDE_KEYS)
+        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert ("eps_void" in g) <= (g["eps_guide"] is None), (g["doc"], "a guide set aside gives no EPS")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
@@ -160,8 +170,12 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):           # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            assert a["eps_normalized"] > 0, (p["quarter"], "a loss year needs an encoding first")
-            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+            assert a["eps_normalized"] is None or a["eps_normalized"] > 0, (p["quarter"], "a loss year needs an encoding first")
+            if a["eps_normalized"] is None:            # a year distorted by one-offs: reported, but not in the EPS history
+                h["eps_excluded"] = {**h["eps_excluded"], y: a["excluded_note"]}
+            else:
+                h["eps_normalized"] = {**h["eps_normalized"], y: a["eps_normalized"]}
+            h.update(fy_label=a["fy_label"],
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -169,11 +183,16 @@ def build(as_of, facts, raw, spx, engine, out):
                      check_pretax_margin=a["pretax_margin"], check_pretax_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
-    assert len(h["eps_normalized"]) <= 10, (as_of, "the ten-year cut needs an encoding first")
+    assert len(reported(h)) <= 10, (as_of, "the ten-year cut needs an encoding first")
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
+    later = latest.get("organic_later")
+    if later and later["published"] <= as_of:          # the 10-Q's figure for a growth the release only words
+        latest = {**latest, "organic_pct": later["pct"], "sales_note": f"{latest['sales_note']} ({later['pct']:+.1f}% in the 10-Q)"}
+    else:
+        later = None
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
@@ -186,7 +205,13 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
-    if ge:
+    void = next((g for g in reversed(guides) if g.get("eps_guide") is not None or g.get("eps_void")), {}).get("eps_void")
+    if void:                   # the latest range is distorted by one-offs: it gives no EPS and it replaced the ranges before it
+        ge = None
+        eps_now = eps_hist[last_fy]
+        eps_label = f"{fy_e}: no usable EPS guide ({guides[-1]['doc']}: {void}), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        eps_label_short = f"{fy_e}: no usable EPS guide ({guides[-1]['doc']}), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    elif ge:
         eps_now = round(sum(ge["eps_guide"]) / 2, 4)
         eps_label = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']}: {ge['eps_guide_note']})"
         eps_label_short = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']})"
@@ -206,7 +231,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     fy_margin_base = h["prev_fy_op_margin"]            # no margin guide: EBITDA As Defined is guided in dollars, and none is derived
     if guides:
-        bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else ["no EPS range in numbers"]) + \
+        bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else [void] if void else ["no EPS range in numbers"]) + \
                ([f"net sales {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev * 1000:.1f}M; {gr['doc']})"]
                 if gr else ["no sales guide in numbers"]) + \
                ["no margin guide"] + [g["display"] for g in guides[-1:]]
@@ -214,12 +239,14 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
+            else f"(3) The {fy_now} EPS range — read as no guide ({guides[-1]['doc']}: after dividend equivalents to option holders)" if void
             else f"(3) A numeric {fy_now} EPS guide — none yet")
 
     # ── dividend: no regular one ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     # ── capital events since the vintage (text only): purchases, the repurchase program, the special dividend ──
-    capital = [c for c in facts["capital"] if h["published"] <= c["published"] <= as_of]
+    # (an amended 10-K that restates EPS only does not replace the sentences of the 10-K it amends: 'capital_from')
+    capital = [c for c in facts["capital"] if h.get("capital_from", h["published"]) <= c["published"] <= as_of]
     capital_text = h["debt_text"] + ("; since then " + "; ".join(f"{c['text']} ({c['published']})" for c in capital) if capital else "")
 
     # ── listing (display): NYSE: TDG ──
@@ -242,9 +269,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     # the window: up to ten years, from the first day of FY2007 (FY2006, the year of the listing, is distorted)
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
+    excluded = {int(k) for k in h["eps_excluded"]}
+    gone = sorted({fy(d) for d in window} & excluded)  # an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -258,14 +288,17 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an aircraft components maker on these
     # dates (OFFSHORE is scoped to IT services) ──
-    live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    assert live == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for TDG first", live)
+    live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    live = [k for _, k in live]
+    read = {r["theme"] for r in facts.get("theme_readings", []) if r["published"] <= as_of}
+    assert live in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and set(live[1:]) <= read, (as_of, "a live theme needs its scope reading for TDG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers aircraft components"
     theme_summary = "no theme in the registry is live for an aircraft components maker on this date; none has dated evidence"
-    key_tail = ("The aftermarket, about 60% of net\n  sales, follows flight hours; new aircraft follow OEM build rates.")
+    key_tail = (f"The aftermarket, about {h.get('aftermarket_pct', 60)}% of net\n  sales, follows flight hours; new aircraft follow OEM build rates.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is "
-           "scoped to IT services), so the watch list is empty")
+           "scoped to IT services" + ("; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no "
+                                      "cloud computing" if "CLOUD" in live else "") + "), so the watch list is empty")
     kind = h["kind"]
     cat4 = (f"(4) Debt and purchases — net interest at {latest['int_share']:.2f}% of net sales in {latest['quarter']}; every purchase and "
             "refinancing moves it")
@@ -282,26 +315,28 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
-           + [c["source"] for c in capital] + [listing[-1]["source"]])
+           + [c["source"] for c in capital] + ([later["source"]] if later else []) + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
+    special = [x["month"] for x in facts.get("special_dividends", []) if x["published"] <= as_of]
+    special = "" if not special else (f" (cash dividends, the special one of {special[0]} included, are not adjusted for)" if len(special) == 1 else
+                                      f" (cash dividends, the special ones of {', '.join(special[:-1])} and {special[-1]} included, are not adjusted for)")
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}"
-                                + (" (cash dividends, the special one of October 2009 included, are not adjusted for)"
-                                   if any(c["source"] == "TD20" for c in facts["capital"] if c["published"] <= as_of) else "")})
+                                f"distribution from {window[0]}" + special})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
     latest_keys = ("quarter", "release", "sales_m", "sales_pct", "organic_pct", "ebitda_m", "ebitda_bp", "gm", "gm_bp", "int_share",
                    "int_bp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
-    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items(), reverse=True))
+    first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted({**h.get("eps_first_excluded", {}), **h["eps_excluded"]}.items(), reverse=True))
     activity = (f"Activity: {latest['sales_note']}; {latest['margin_note']}; {latest['cash_note']}; EPS {latest['eps_note']}; "
                 f"the release: '{latest['outlook_quote']}'")
+    organic = "worded only" if latest["organic_pct"] is None else f"{latest['organic_pct']:+.1f}%"
     franchise_q = (f"{latest['quarter'].split()[0]} EBITDA As Defined margin {latest['ebitda_m']:.2f}% ({latest['ebitda_bp']:+.0f}bp YoY), "
-                   f"organic sales {latest['organic_pct']:+.1f}%")
+                   f"organic sales {organic}")
     fcf_text = f"${h['fcf_m']:.0f}M"
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr

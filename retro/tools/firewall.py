@@ -8684,9 +8684,10 @@ try:
     # <TDG firewall block>
     if TICKER == "TDG":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF; a later vintage whose
                            # every text and figure the models quote is planted; a later guide with every field for every year guided before CUTOFF,
-                           # the cutoff's year and the next two; a later capital event (TDG 2008-2009)
+                           # the cutoff's year and the next two; a later capital event (TDG 2008-2009); a later excluded year, a guide set aside,
+                           # a 10-Q organic figure, a special dividend and a CLOUD reading (TDG 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {int(y) for y in v0["eps_excluded"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
         last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.001, "diluted_shares_m": 1.0,
                              "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99,
                              "tax_note": "PLANTED", "sales_growth": -60.0, "normalization_note": "PLANTED"}
@@ -8696,12 +8697,17 @@ try:
                  groups=[["PLANTED", 1]], groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", why="PLANTED",
                  pe_window_start="2099-01-01", kind="DURABLE", eps_first_excluded={"2097": "PLANTED"},
                  eps_normalized={**v["eps_normalized"], "2099": 0.01}, revenue_usd_b={**v["revenue_usd_b"], "2099": 0.001},
-                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0}, eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, aftermarket_pct=99,
+                 capital_from="1900-01-01")
+        last["organic_later"] = {"published": later, "source": last["source"], "pct": 99.0, "quote": "PLANTED"}
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         y0 = int(cutoff[:4])
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0, y0 + 1, y0 + 2}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "eps_guide": [0.01, 0.02],
                                 "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.001, 0.002], "display": "PLANTED", "adj_eps_guide": [0.01, 0.02]})
+            f["guides"].append({**f["guides"][-1], "eps_guide": None, "eps_void": "PLANTED", "eps_as_published": [0.01, 0.02]})
+        f.setdefault("special_dividends", []).append({"published": later, "source": last["source"], "amount": 99.0, "month": "PLANTED"})
+        f.setdefault("theme_readings", []).append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED", "why": "PLANTED"})
         f["capital"].append({"published": later, "filed": "PLANTED", "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
     # </TDG firewall block>
     # <PH firewall block>

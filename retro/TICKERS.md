@@ -5575,6 +5575,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: organic and total net sales, the EBITDA As Defined and gross margins, net interest as a share of net sales; rule T over FY2002-FY2007 (organic FY2004-FY2007). CYCLICAL; no theme in scope; seven
   later names join the anachronism list. CHEAP 94, FAIR 4, RICH 7 (from 2009-11-20, when the FY2010 guide of $2.38 replaces $3.21); adjusted EPS throughout moves 7 classes, no EPS guide 41. A later range
   starts with the amended FY2009 filings of February 2010 (read them first: never an input before their date) and the Q1 FY10 release. Any TDG profile in the repository is a 2026 analysis, never an input.
+  **2010-2013** (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_tdg_2010.py`, README "TDG 2010-2013"): the two-class EPS of the FY2009 10-K/A from 2010-02-10 ($1.75, $2.56, $3.10); EPS from continuing
+  operations (FY2011 $2.80); FY2013's $2.39 excluded, distorted by $3.11 of dividend equivalents, and the guide of 2013-08-06 set aside by the same test (FY2012's $5.97 stands on 14 dates); special dividends of $12.85 and $22.00
+  as text; CLOUD out of scope. RICH 150, CHEAP 37, FAIR 22: the CHEAP dates (2011-11-18 to 2012-11-09) rest on sales guides that include purchases (none stays CHEAP on organic growth); adjusted EPS throughout moves 77 classes.
+  A later range adds a generator file the same way, lets the builder take FY2013 as a gap once FY2014 joins, and tests each year and guide for dividend equivalents.
 <!-- TDG notes end -->
 <!-- PH notes start -->
   PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2013-12-31, 314 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from

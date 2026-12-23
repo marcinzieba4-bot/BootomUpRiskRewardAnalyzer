@@ -3,7 +3,8 @@
 of the range, and require that no model dated before the fact's publication changes; report whether the first weekly date on or
 after it changes (a fact that changes nothing is 'inert').
 
-    python3 retro/generators/hon/controls_tdg.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/tdg/controls_tdg.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/tdg/controls_tdg.py --from 2010-01-01 --to 2013-12-31 --start 2009-01-01 --end 2013-12-31 --shard 1/4    # .. 4/4
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.01, each vintage's last-year EPS
 and net sales, each guide's EPS range by $0.10 and its net sales guide by $50M (each field alone), and each capital event's text is changed.
@@ -28,6 +29,7 @@ ap.add_argument("--from", dest="frm", default="2007-06-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--shard", default="1/1", help="i/n: every nth control, starting with the ith (parallel parts)")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -61,7 +63,12 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, net sales +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("organic_later"):
+            cs.append((f"{p['quarter']} organic growth from the 10-Q, +5 points", p["organic_later"]["published"],
+                       lambda f, i=i: f["prints"][i]["organic_later"].update(pct=f["prints"][i]["organic_later"]["pct"] + 5)))
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:
+            cs.append((f"{p['quarter']} print, the reason its year is excluded", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="ALTERED")))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -77,9 +84,13 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g["rev_guide_usd_b"]:
         cs.append((f"FY{g['fy']} sales guide of {g['published']} ({g['doc']}), +$50M", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[x + 0.05 for x in f["guides"][i]["rev_guide_usd_b"]])))
+    if inside(g) and g.get("eps_void"):
+        cs.append((f"FY{g['fy']} EPS guide of {g['published']} ({g['doc']}), the reason it is set aside", g["published"], lambda f, i=i: f["guides"][i].update(eps_void="ALTERED")))
 for i, c in enumerate(facts0["capital"]):
     if inside(c):
         cs.append((f"capital event: {c['text'][:45]}...", c["published"], lambda f, i=i: f["capital"][i].update(text="ALTERED")))
+k, n = map(int, a.shard.split("/"))
+cs = cs[k - 1::n]
 try:
     base = build_all(facts0)
     bad = live = 0
