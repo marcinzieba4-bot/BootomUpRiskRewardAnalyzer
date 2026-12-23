@@ -5153,6 +5153,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   gas sales, revenue, refining throughputs, pre-tax margin. CYCLICAL, no live theme; CHEAP 80, RICH 17, FAIR 8. Adjusted EPS moves 15 classes, IFRS
   years only 16, BASE on production 23. The firewall needs the link `retro/.cache/ENI.json` to ENI.MI.json. The builder refuses events, splits, renames and
   other live themes until encoded. `eni_signal_model.py` is a 2026 analysis, never an input (retro/README.md, "ENI").
+  2010-2013 (209 dates to 2013-12-30, none refused; `gen_eni_2010.py`): from the Q2 2012 release Snam is a discontinued operation, and sales, margins and EPS are those of
+  continuing operations (FY2012 €1.16; €2.15 in total, 1 class). The Board's March statements change the Q4 releases' year (`recasts`; FY2009 €1.27 to €1.21). Production
+  growth is the company's row net of new gas conversion rates. Matters are text only; CLOUD is out of scope. RICH 121, FAIR 71, CHEAP 17: the EPS anchor falls in
+  February 2010 and February 2013. BASE on production moves 83 classes, adjusted EPS 49. The next session needs readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION.
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
   SHEL (in progress)
