@@ -10,7 +10,7 @@ statistics, with Chevron's signals (retro/templates/cvx_engine.py.tmpl). For eac
      restates the per-share facts published before it),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-Chevron's fiscal year is the calendar year. No filing of 2007-2021 gives earnings, revenue or margin guidance in numbers, so the
+Chevron's fiscal year is the calendar year. No filing of 2007-2026 gives earnings, revenue or margin guidance in numbers, so the
 no-guide rules of method r2 apply on every date (retro/README.md, "CVX"):
   - current-FY EPS: the last full year's EPS stands (the rollover rule),
   - forward revenue growth: the latest quarter's revenue growth, as reported (no filing states a currency effect on revenue),
@@ -26,7 +26,8 @@ reports it; the company's earnings per share excluding special items and merger 
 the P/E window alone with its own days (the NKE FY2018 rule): FY2016, a net loss with no company figure excluding its items, and
 FY2020, a loss even on the company's adjusted figure (the XOM FY2020 rule); none before them. The release of 2020-01-31 is the first to
 publish full-year earnings per share excluding special items and foreign currency effects: they replace GAAP from that date for the two
-years it gives (2019, and 2018 by the print's 'restates', the XOM encoding), never before it.
+years it gives (2019, and 2018 by the print's 'restates', the XOM encoding), never before it; each Q4 release after it does the same for its
+year (2021 to 2025). The Q4 2021 release recasts 2020's figure to $0.09, so FY2020 returns to the history from its date (an excluded year 'restates' names comes back).
 From 2010 (gen_cvx_2010.py) the durability 'why' also quotes the company's own words on a deal, a disposal, an accident or a
 judgment ('company_matters'), text only: from the first filing that states them until the next 10-K, the latest statement of each
 matter (the r2 scope of events). From CLOUD's live date (2012-10-30) it names every live theme's registered scope and what the
@@ -35,10 +36,13 @@ live date (2015-12-12) the greenhouse-gas risk factor of the 10-K in force puts 
 XOM 2013-2017 encoding); it stays there after the theme's market-pricing date (2020-08-31), whose evidence names ExxonMobil and not
 Chevron (the KMI and SO reading). From FY2017 the 10-Ks use the word cloud of their own computer systems ('theme_own_words'). EV
 (2020-01-01) names fuel retail, but no 10-K in force names electric vehicles, so it is not recorded; CRYPTO (2020-10-21) is read like
-CLOUD. The builder refuses a date on which any other theme is live.
+CLOUD. From the FY2022 10-K electric vehicles are among the climate-policy effects in its demand forecasts ('ev_words'): the risk ENERGY_TRANSITION
+already covers, so EV is still not recorded apart (the XOM 2021-2023 reading). GENAI (2022-11-30) and GLP1 (2023-08-08) are read like CLOUD on the
+words of the 10-K in force; from FY2023 it speaks of artificial intelligence as a tool of its own operations. The builder refuses a date on which
+any other theme is live.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release,
-where it is the first trading day after it. Every Chevron release of 2007-2021 came before the open on a Friday, the week's last
+where it is the first trading day after it. Every Chevron release of 2007-2026 came before the open on a Friday, the week's last
 trading day, so it meets that day's close (release_time; the AAPL 2011 rule).
 
 Output goes to staging/retrospective/CVX until the series is added to the archive (--out archive/retrospective/CVX).
@@ -48,6 +52,7 @@ Usage
   python3 retro/build_cvx.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_cvx.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_cvx.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_cvx.py --weekly 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CVX/20*/ --no-index
 """
 import argparse
@@ -171,10 +176,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # force). ENERGY_TRANSITION (2015-12-12) names oil, gas and refining: the 10-K's own greenhouse-gas risk factor puts it on the watch
     # list, company-acknowledged, no market read (the XOM 2013-2017 encoding)
     # EV (2020-01-01) names fuel retail, a part of Chevron's Downstream, but no 10-K in force names electric vehicles: not recorded (the XOM
-    # 2021-2023 and F 2018-2020 readings). CRYPTO (2020-10-21) names no oil and gas producer
+    # 2021-2023 and F 2018-2020 readings). CRYPTO (2020-10-21) names no oil and gas producer, nor do GENAI (2022-11-30) and GLP1 (2023-08-08)
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted((t["live_from"], k, t["scope"]) for k, t in themes.items() if t["live_from"] <= as_of)
-    if {k for _, k, _ in live} - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}:
+    if {k for _, k, _ in live} - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}:
         sys.exit(f"{as_of}: live themes {[k for _, k, _ in live]} need their reading for Chevron decided first")
     # a 10-K's words on a theme hold until the next 10-K and count from the theme's live date
     events = [e for e in facts["events"] if h["published"] <= e["published"] <= as_of]
@@ -196,8 +201,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]},
                          normalization=h["normalization"].replace("; no year is excluded", ""))
             for yy, e in a.get("restates", {}).items():   # an earlier year's company figure, first published in this release (XOM 2021-2023)
-                assert yy in eps_n, (p["quarter"], yy, "restates a year outside the history")
+                gone_yy = h.get("eps_excluded", {})
+                assert yy in eps_n or yy in gone_yy, (p["quarter"], yy, "restates a year outside the history")
+                if yy in gone_yy:                     # an excluded year returns once the company's figure for it is no loss (CVX FY2020)
+                    assert e > 0, (p["quarter"], yy, "a year returns on a positive figure only")
+                    h["eps_excluded"] = {k: x for k, x in gone_yy.items() if k != yy}
                 eps_n[yy] = e
+            eps_n = dict(sorted(eps_n.items(), key=lambda kv: int(kv[0])))
             h.update(fy_label=a["fy_label"],
                      eps_normalized=eps_n,
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
@@ -294,7 +304,8 @@ def build(as_of, facts, raw, spx, engine, out):
             ws = [h["theme_words"][k] for k, _ in out_of_scope if k != "OFFSHORE" and k not in own]
             tenk = "the last 10-K" if h["extended"] else f"the FY20{h['fy_label'][2:]} 10-K"
             words_say = f"{tenk} does not contain the word{'s' if len(ws) > 1 else ''} " + (", ".join(ws[:-1]) + " or " if len(ws) > 1 else "") + ws[-1]
-            words_say += "".join(f" and uses the word {w} only of its own computer systems ('{q}')" for w, q in own.values())
+            live_own = [own[k] for k, _ in out_of_scope if k in own]     # [word, its words] or [word, its words, what it speaks of] (2022-2026)
+            words_say += "".join(f" and uses the word{'s' if ' ' in w else ''} {w} {of[0] if of else 'only of its own computer systems'} ('{q}')" for w, q, *of in live_own)
         else:
             assert h.get("cloud_words") and len(out_of_scope) == 2, (as_of, "a theme's reading states what the vintage's 10-K says of it")
             words_say = h["cloud_words"]
@@ -302,6 +313,11 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; of the live themes, {scopes}: none names an oil and gas producer, and {words_say}"
                 + ("" if events else ", so the watch list is empty"))
         for sc in [sc for _, k, sc in live if k == "EV"]:
+            if h.get("ev_words"):                  # from the FY2022 10-K
+                why += (f"; EV is scoped to '{sc}', and Chevron sells fuel at retail ('{h['fuel_retail_words']}'), but {tenk} names electric vehicles only among "
+                        f"the effects its long-range price and demand forecasts reflect ('{h['ev_words']}'), so EV is not recorded apart: that demand risk is what "
+                        "ENERGY_TRANSITION already covers")
+                continue
             why += (f"; EV is scoped to '{sc}', and Chevron sells fuel at retail ('{h['fuel_retail_words']}'), but {tenk} does not contain the words "
                     "electric vehicle, so EV is not recorded: what the 10-K says of demand for its fuels is under ENERGY_TRANSITION")
     for e in events[-1:]:
@@ -336,7 +352,7 @@ def build(as_of, facts, raw, spx, engine, out):
     kind, pit_risk = "CYCLICAL", 2
     cat3 = (f"(3) The {fy_now} production outlook — '{gp['production_quote']}' ({gp['doc']}; display only): no earnings or revenue guide"
             if gp else f"(3) A {fy_now} guide — none in numbers yet: no filing gives earnings or revenue guidance")
-    cat4 = f"(4) Capital and exploratory expenditures — {latest['capex_note']} in {latest['quarter']}: the projects the volumes need"
+    cat4 = f"(4) {latest.get('capex_name', 'Capital and exploratory expenditures')} — {latest['capex_note']} in {latest['quarter']}: the projects the volumes need"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
