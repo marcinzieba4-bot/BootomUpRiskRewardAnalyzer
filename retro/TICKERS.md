@@ -4938,5 +4938,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MDLZ (in progress)
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
-  OR (in progress)
+  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2009, 105 dates). No SEC filings;
+  its own site reserves its content against AI training, so facts come from the AMF database, info-financiere.gouv.fr, the BALO and, for five releases, reprints on
+  francebourse.com (`retro/generators/or/fetch_or.py`; README "OR"). EPS is diluted before non-recurrent items (€2.98, €3.36, €3.49 for 2006-2008; as reported €3.35, €4.38,
+  €3.30); French GAAP to 2003, IFRS from 2004: that seam (-6.5%) sets BEAR on every date. BASE takes the year's like-for-like sales objective (7-8% for 2007; 6-8%, 6%,
+  then 4% for 2008), in 2009 the latest quarter's like-for-like growth. Sales and results come in separate releases, six documents a year; the results signals hold
+  the latest published half or year. The H1 2008 results release was not reached: 2007's results stand from 2008-08-29 to 2009-02-13 (no class moves).
+  CHEAP 101, FAIR 1, RICH 3; BUY on all. A three-year window would move 23 classes, a five-year one 22, IFRS years only 18, EPS as reported 18.
+  For the firewall, link `retro/.cache/OR.json` to `OR.PA.json` first. Next: the 2009 results of 2010-02-15 (INFO `CNS/2010/02/FCCNS025389_20100215.pdf`) and the
+  2009 document (AMF D.10-0131); exchange gains and losses moved into gross margin in 2009.
 <!-- OR notes end -->
