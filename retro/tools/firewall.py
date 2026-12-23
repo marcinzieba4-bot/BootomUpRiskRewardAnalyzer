@@ -5531,6 +5531,19 @@ try:
             {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
         for k in ("splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
+        # (COP 2010-2013) the later distribution with every text a model quotes, a later separation or disposal text, a later quarterly print
+        # restating the history's last year, a later Q4 print restating revenue and the business line, and what a later vintage says of cloud
+        f["distributions"][-1].update(kind="PLANTED", of="PLANTED", business_line="PLANTED", why="PLANTED", eps_note="PLANTED")
+        f["deals"] = [x for x in f.get("deals", []) if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "label": "PLANTED", "text": "PLANTED"}]
+        new = {"groups": [["PLANTED", 0.01, None]], "groups_basis": "PLANTED", "business_line": "PLANTED"}
+        rst = copy.deepcopy(last)
+        rst.update(quarter=f"Q2 {max(rep_y) + 1}", fy=max(rep_y) + 1, q=2, fy_restated={"fy": max(rep_y), **fya, "eps": 0.01, **new})
+        rst.pop("fy_actual", None)
+        f["prints"].append(rst)
+        next(p for p in f["prints"] if (p.get("fy_actual") or {}).get("restates") and p["published"] == later)["fy_actual"].update(
+            restates_revenue={str(max(rep_y)): 0.02}, **new)
+        v["cloud_words"] = "PLANTED"
     if TICKER == "WM":     # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS guide and a
                            # later margin guide for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4 print
                            # with absurd full-year actuals for the year after the latest vintage before CUTOFF (WM 2008-2009)
