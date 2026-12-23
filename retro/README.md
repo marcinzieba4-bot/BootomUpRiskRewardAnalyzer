@@ -70601,7 +70601,145 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a number guided only on a call or in the posted slides would be missed, though every
   release and every 8-K's text was read.
 
-<!-- XEL 2014-2017 part goes here -->
+### XEL 2014-2017: the FY2013-FY2016 vintages, the company's ongoing 2013 and 2015, the narrowed ranges, three themes read
+
+Built and written up in two sessions. The first (branch `claude/xel-retro-2014-2017`, e580cb6e85, on 2026-12-18) read the filings, wrote the
+fact sheet, the generator and the builder's theme readings, and built, validated and firewalled the 208 models; a safety check stopped it before
+this part was written. The second (2026-12-23, branch `claude/xel-retro-2014-2017-writeup`; "Find newest code. Finish the retrospective analysis for
+XEL (Xcel Energy Inc.), 2014-2017. Same rules as before.") changed no model, fact, generator or builder line: it read models of each vintage
+by eye, fetched the filings again, reran every figure quoted below unless the text names the first session, and wrote this part before it computed
+or opened any outcome of 2014-2017. Any XEL profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*` and any live model
+at the repository root are 2026 analyses and were not opened by the second session.
+
+```bash
+python3 retro/tools/edgar.py index 72903 <dir>
+python3 retro/tools/edgar.py fetch 72903 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A       # 120 filings
+git show 845b258c58^:retro/facts/XEL.json > <scratch>/XEL0813.json                                                 # the 2008-2013 sheet
+python3 -I retro/generators/xel/gen_xel_1417.py --filings <dir> --facts-in <scratch>/XEL0813.json                    # -> retro/facts/XEL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_xel_1417.json                                                    # 245/245
+python3 retro/build_xel.py --weekly 2014-01-06 2017-12-31                                                           # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/XEL/201[4-7]-*/ --no-index
+python3 retro/generators/xel/controls_xel.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/xel/sens_xel_1417.py <scratch>
+for c in 2014-01-11 2016-02-19 2018-01-01; do python3 retro/tools/firewall.py $c XEL; done
+```
+
+**A full-data batch.** `www.sec.gov` (Archives) and `data.sec.gov` served every document to `retro/tools/edgar.py`'s generic client name (no contact
+address), and Yahoo answered without a 429. The generator, rerun on the second session's own downloads, writes a sheet byte-equal to the committed
+one.
+
+Read: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K exhibit 99.01: the reconciliations, the statements of income, the sales growth
+tables, the guidance and objective lines); the selected data (Item 6), the statements of income and cash flows and the words of Items 1, 1A and 5 of the
+FY2013-FY2016 10-Ks that the generator asserts; the 8-K of 2017-12-19 on the listing. The second session also went through the other 8-Ks of the
+four years by item, opening words and their guidance and charge sentences (rate cases, investor-meeting notices, debt, officers, directors,
+annual meetings; excerpts, not whole filings), among them those of February and March 2015 on Monticello. **Not read:** the 10-Qs, the rate-case
+8-Ks' tables, the rest of the 10-Ks, the subsidiaries' own filings, the proxy statements, the conference calls and the slides the investor-meeting 8-Ks point to
+(not filed). Sources `XE46`-`XE66`: 21 new, with 4 vintages, 16 prints, 12 guides, 16 dividend records and 1 listing record.
+
+- **The company and its listing.** Xcel Energy Inc., NYSE: XEL, on every date (the 10-Ks' Item 5). The 8-K of 2017-12-19 (before the open) moves
+  the listing to Nasdaq "effective as of the opening of trading on January 2, 2018": it is in the sheet with that effective date, and no model of
+  the range names Nasdaq. Yahoo's series records no factor after 1998.
+- **Release timing.** Every earnings 8-K from the Q4 2013 release was accepted **after the close** (17:38-19:42 ET), so it counts from the next
+  trading day and the week's model is the first trading day after that: a Friday, except 2016-05-10 (Q1 2016, accepted on Friday 2016-05-06, counted
+  from Monday 2016-05-09) and 2016-08-04. The 10-Ks: FY2013 accepted 2014-02-21 16:07 ET, so 2014-02-24; FY2014 2015-02-20 16:02 ET, so 2015-02-23;
+  FY2015 2016-02-19 15:17 ET and FY2016 2017-02-24 14:47 ET, during the session, so each counts that day. **Each Q4 print extends the history**
+  until its 10-K (`fy_actual`): FY2013 on 2014-01-31 to 2014-02-21 and FY2014 on 2015-01-30 to 2015-02-20 (4 dates each), FY2015 on 2016-01-29 to
+  2016-02-12 and FY2016 on 2017-02-03 to 2017-02-17 (3 each).
+- **EPS: diluted, at the company's ongoing figure where every item the year's reconciliation lists is a one-off,** as decided in 2008. From the
+  FY2013 10-K the selected data print EPS on net income only, no business being discontinued; 2009 and 2010 keep their EPS from continuing operations as the
+  last filing to report it, a cent from the net figure. No year is restated.
+
+  | Year | Used | GAAP | The Q4 release's reconciling item |
+  |---|---|---|---|
+  | 2013 | **$1.95** | $1.91 | $(0.04), a potential SPS customer refund on FERC orders of August 2013, for earlier periods |
+  | 2014 | $2.03 | $2.03 | none |
+  | 2015 | **$2.09** | $1.94 | $(0.16), the loss on the Monticello life cycle management/extended power uprate project |
+  | 2016 | $2.21 | $2.21 | none |
+
+  Monticello entered in steps: the 8-K of 2015-02-03 says a disallowance, if ordered, "would be excluded from ongoing earnings", the Item
+  2.06 8-K of 2015-03-12 estimates "approximately $125 million", and the Q1 2015 release prints the $0.16. No model's text names the loss before
+  2016-01-29, the first after the Q4 2015 release. The items are far under the one-off tests, so the history is the ten fiscal years to the latest one (2004-2013 in the FY2013 vintage, 2007-2016
+  in the FY2016 vintage) and the P/E window the full ten years. BEAR is 2005's -4.8%/yr to 2015-01-23 and the 0% cap from the FY2014 extension
+  (2015-01-30), as no later year's EPS falls; XBULL is +7.1%/yr but for the 13 dates on Q1 2014's print, where BASE's floor lifts it to +13.3%.
+- **The prints' EPS:** the release's ongoing diluted EPS where it prints a reconciliation (Q4 2013, Q3 and Q4 2014, every quarter of 2015 and 2016), else the
+  statement's (Q1 and Q2 2014, Q1-Q3 2017, no item in either quarter). The two bases differ in Q3 2014 (the year-ago $0.77 against $0.73), Q1 2015
+  ($0.46 against $0.30) and Q1 2016 (the year-ago $0.46 against $0.30). The margins stay the statement's GAAP lines, so Q1 2015's operating margin
+  change (-358bp) and Q1 2016's (+583bp) hold the Monticello loss.
+- **Current-FY EPS: the midpoint of the latest range.** Each year's range opens in the Q3 release a year ahead, is reaffirmed in the Q4 release and,
+  new in this range, is **narrowed in numbers by the next Q3 release**, every year:
+
+  | Year | Opened | Midpoint, dates | Narrowed | Midpoint, dates |
+  |---|---|---|---|---|
+  | FY2013 | $1.85-1.95 (Q3 2012 release) | $1.90, 3 in January 2014 | never | |
+  | FY2014 | $1.90-2.05 (Q3 2013 release) | $1.975, 39 | $1.95-2.05 (2014-10-30) | $2.00, 13 |
+  | FY2015 | $2.00-2.15 (Q3 2014 release) | $2.075, 39 | $2.05-2.15 (2015-10-29) | $2.10, 13 |
+  | FY2016 | $2.12-2.27 (Q3 2015 release) | $2.195, 53 | $2.17-2.22 (2016-10-27) | $2.195, unchanged |
+  | FY2017 | $2.25-2.35 (Q3 2016 release) | $2.30, 38 | $2.27-2.32 (2017-10-26) | $2.295, 10 |
+  | FY2018 | $2.37-2.47 (Q3 2017 release) | never current here | | |
+
+  The measure is 'ongoing earnings guidance' to 2016 and 'GAAP and ongoing' in the Q3 2017 release (the 8-K of 2017-05-12 uses the same words); the two are one
+  figure while no item is listed, so each range is used as published. The other 8-Ks only reaffirm a range in force. Words change nothing: the "upper
+  half" of 2014's result and "solidly within" for 2016. The long-term objectives (EPS growth of 4 to 6 percent, 5 to 6 percent from the Q3 2017 release;
+  dividend growth of 4 to 6 percent, 5 to 7 percent from the Q1 2015 release) and the growth scenarios of the 8-K of 2015-12-02 are multi-year and add nothing.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's revenue growth plus the buyback term (dilution of -1.7% to -1.9%/yr): from
+  +13.3%/yr (Q1 2014, a cold winter's fuel and gas costs passed through) to -11.5%/yr (Q4 2015).
+- **Dividends:** the latest release's declared quarterly rate, x4: $0.28, then $0.30 (Q1 2014 release), $0.32 (Q1 2015), $0.34 (Q1 2016) and $0.36 (Q1 2017).
+- **Signals and thresholds unchanged** (frozen in 2008). Retail electric sales is the actual column for Xcel Energy as a whole; from the Q1 2014 release the table has
+  one column a subsidiary, in varying order, so the generator finds the column by its header.
+- **Durability: DURABLE, risk 2,** as before: no FY2013-FY2016 10-K uses the word cyclical (asserted).
+- **Live themes** (`theme_reads`, each on the vintage's own 10-K, all out of scope, so the watch list stays empty). CLOUD: the only 'cloud' words are
+  St. Cloud, Minnesota (to FY2014) and 'cloud cover' in a weather note. ECOMMERCE (live from 2015-01-01) and STREAMING (2015-08-04): none of their words.
+  ENERGY_TRANSITION (2015-12-12): its scope is oil, gas and coal reserves and refining, and no 10-K names any of the company's own; the FY2015 10-K's
+  natural gas reserves are a proposal awaiting the Colorado commission, text only. The climate risk factor is quoted as text.
+- **Anachronism list:** nothing added; "Steel for Fuel" and "Rush Creek" are not in any model.
+
+Controls and checks (before any outcome; second session unless named):
+- **`retro_tool run`** on a copy of the 208 dates: 0 failures, 0 warnings, and every field of `analysis.json` but the day stamp equal to the committed one.
+- **Verbatim** 245/245. **Forward references** 0 in 70 dated facts. **Self-text** 742 tokens, 16 misses, four phrases in each of the four vintages (NRG
+  Energy, PSR Investments, Nonregulated, TV: carried or registry words); 0 with them allowed.
+- **Leak scan** from 2014 on: 0 hits in 75,328 (model, later token) pairs. Over all 522 models: 17 hits, each read, all equal numbers and no leak: the year's
+  revenue estimate of $11.92B on 14 dates of October 2008 to January 2009 (Q4 2013's 11.92% operating margin), 2010-04-09's $21.63 close (as in 2010-2013) and the
+  52-week low close of $17.67 on two dates of June 2010 (Q1 2016's 17.67% margin). The latest print shows a token of its own in all 522.
+- **Controls:** 53; 0 change a model dated before its publication, 48 change dates after it, 5 are inert (the opening ranges of FY2015-FY2018, each
+  reaffirmed before its year is current or never current, and the Nasdaq record).
+- **Regression:** all 522 models of 2008-2017 rebuild byte for byte (each range built by its own command).
+- **Firewall:** 0 files changed and no planted text at 2014-01-11 (315 dates), 2016-02-19 (424) and 2018-01-01 (522). The first session reported 0
+  changes at 26 cutoffs.
+- **By eye:** models of each vintage and of each Q4 extension were read whole or as differences from the one before. No sentence or comment hints at something
+  not yet public. **One hint sits in the fact sheet only:** the `one_off_tests` note for 2013 calls the item "four or sixteen cents a share" in the
+  vintages of 2014-02-24 and 2015-02-23, and the sixteen cents is 2015's Monticello loss, a per-share figure first printed on 2015-04-30. The builder never prints that field, no model
+  holds the words, and no number, class or tier rests on them. It was reported to the coordinating session and left as it is.
+
+Seen in the build (method behaviour, not tuned). The median P/E stays at 14.3-14.8x and the EPP floor at 13x on every date, while the current-FY P/E climbs from 14.5x to
+22.4x at closes of $28.06 to $51.36:
+- **Totals: RICH 208 of 208** (2014 51, 2015 53, 2016 52, 2017 52). Legacy tiers: AVOID 186, WATCHLIST 15, ACCUMULATE 7.
+- **2014** (51 dates): 14.5-18.3x, the 56th to 100th percentile. The 7 ACCUMULATE dates and 6 of the WATCHLIST ones are the 13 on Q1 2014's print, whose
+  +15.1% revenue growth sets BASE, BULL and XBULL alike at +13.3%/yr; the class stays RICH.
+- **2015** (53): 15.5-18.9x, the 74th to 100th percentile; WATCHLIST on 4 dates (2015-06-05 to 2015-09-04), at the year's low P/Es.
+- **2016** (52) at 17.2-20.4x and **2017** (52) at 18.0-22.4x: AVOID on all, the 89th to 100th percentile. From January 2016 the P/E is above the window's 75th percentile on every
+  date.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline, `sens_xel_1417.py`; no outcome consulted):
+
+| Changed | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 22 (RICH to FAIR 21, RICH to CHEAP 1; 2014-01-10 to 2015-09-04) | 0 |
+| every data signal at its BEAR value | 0 | 0 |
+| a five-year P/E window | 0 | 13 |
+| no EPS guide (the last full year's EPS on every date) | 0 | 7 |
+| GAAP for 2013 and 2015 ($1.91, $1.94) | 0 | 4 |
+| the Q4 prints' full years unused before each 10-K | 0 | 2 |
+| the narrowed ranges unused (each year's first range stands) | 0 | 0 |
+| the prints' EPS at GAAP | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the ongoing EPS for 2013 and 2015: the SPS refund and the Monticello loss read as one-offs by builders who know that XEL's later earnings rose (GAAP: 0 classes, 4
+  tiers). Monticello is the larger call, 8% of the year; the company had said in February 2015, before the order, that it would exclude it;
+- the ten-year window, frozen in r2: 208 RICH dates in a row say that the stock left its own past range, not that the class picks among dates;
+- the signals as frozen in 2008 (0 classes at BEAR, 22 at XBULL), and BASE on one quarter's pass-through revenue;
+- DURABLE, risk 2, and the three new themes read as out of scope, ENERGY_TRANSITION above all: its registered scope is reserves and refining, not a
+  utility's coal plants, and a builder who knows the later plant retirements could read it either way (no field but text depends on it);
+- the parts of the filings listed above as not read: a figure given only in a 10-Q, on a call or in slides would be missed.
 
 <!-- XEL 2018-2021 part goes here -->
 
