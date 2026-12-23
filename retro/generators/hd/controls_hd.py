@@ -5,7 +5,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/hd/controls_hd.py                              # facts of 2007-2009
 
 A print's control alters its comparable store sales and its quarter EPS (build_hd.py's check_print re-derives every rate from the raw
-figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, or its words; a dividend's its rate; an event's its quotation.
+figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, or its words (a withdrawal's its quotation); a dividend's its rate; an event's its quotation.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -50,7 +50,7 @@ for i, v in enumerate(facts0["history_vintages"]):
                   lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
-        k = next(k for k in ("eps_guide", "rev_guide") if k in g)
+        k = next(k for k in ("eps_guide", "rev_guide", "withdrawn_quote", "fy_words") if k in g)
         C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
                   lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if isinstance(f["guides"][i][k], str) else [x + 0.1 for x in f["guides"][i][k]]})))
         for k in ("op_margin_guide_bp", "op_margin_guide_pct", "rev_words", "margin_words"):

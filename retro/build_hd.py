@@ -217,7 +217,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     # a guide may withdraw fields of its year ('withdrawn': the Q1 FY20 release, the WMT, LOW and RCL rule): each is void in every earlier
-    # guide for that year, and so are earlier words about it, so only a later guide can state it again
+    # guide for that year, and so are earlier words about it, so only a later guide can state it again (first used in HD 2018-2021)
     wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)
     void = {k: wd["published"] for k in wd["withdrawn"] + ["fy_words"]} if wd else {}
     stated = lambda k: next((g for g in reversed(guides) if k in g and g["published"] >= void.get(k, "")), None)
@@ -359,6 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
            + ([dividend_src] if dividend_src else []) + split_ids + [n["source"] for n in renames] + [public[i - 1]["source"]]
            + [p["inventory_source"] for p in [latest] if p.get("inventory_source")]
+           + [i for p in prints for i in p.get("extra_sources", [])]      # a second filing a print's text rests on (HD 2018-2021)
            + [g["base_source"] for g in guides if g.get("base_source")])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "HD0P", "published": as_of, "title": "Yahoo Finance daily prices, HD and S&P 500, truncated at AS_OF",

@@ -1,0 +1,260 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HD",
+ "company": "The Home Depot, Inc.",
+ "as_of": "2020-03-20",
+ "price_date": "2020-03-20",
+ "price": 152.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); home-improvement-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2018 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailers puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Home Depot",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Home Depot's own FY2018 10-K says 'Further, online and multichannel retailers are increasingly focusing on delivery services, with customers seeking faster, guaranteed delivery times and low-price or free shipping.' At the same time it sells online itself: online sales were 7.9% of fiscal 2018 net sales, up 26.2%. The stock trades at 14.6x FY20E — a discount to its own history. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no home improvement retailer. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Home Depot's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2018 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailers puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Home Depot. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.04x; -9% to EPP floor; model-vs-market gap +0.98; conservative 2yr +49%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.04,
+  "ratio_b_fmt": "-0.04x",
+  "epp": 167.2,
+  "epp_gap_pct": -9.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.05,
+  "sca": 0.202,
+  "adj_composite": 2.452,
+  "market_composite": 1.47,
+  "adj_gap": 0.98,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 48.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.45,
+    "pe": 15.1,
+    "price": 158,
+    "desc": "Flat EPS (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.7,
+    "pe": 19.8,
+    "price": 232,
+    "desc": "EPS +5.8%/yr (FY20 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.98,
+    "pe": 21.0,
+    "price": 315,
+    "desc": "EPS +19.7%/yr (FY10-FY19 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.96,
+    "pe": 22.1,
+    "price": 353,
+    "desc": "EPS +23.6%/yr (best 2-yr run FY10-FY19); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.04,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.15,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.06,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.04,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.04,
+   "epp_gap_pct": -23.4,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.04,
+   "epp_gap_pct": -9.0,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "HD (retrospective, 2020-03-20) ◉ BUY — Ratio B -0.04x (-3.8% downside to Bear $158 / +107.0% upside to Bull $315) | Adj composite 2.45 vs market 1.47: gap +0.98 [UNDERVALUED] | -9% above the EPP floor $167 (16x FY20E $10.45) | Conservative 2-yr case: +48.7% total (+24.4%/yr) | At 14.6x FY20E the 15% hurdle price $201 sits at or below the BASE case; comparable store sales +5.2% in Q4 FY19, forward sales +3.5-4% (FY20 sales growth guide); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "HD69",
+   "published": "2019-03-29",
+   "filed": "accepted 2019-03-28 16:42 ET, after the close: counts from 2019-03-29",
+   "title": "The Home Depot, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000010/0000354950-19-000010.txt",
+   "supports": "history vintage FY2018: 2014-2018; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD46",
+   "published": "2014-03-28",
+   "filed": "accepted 2014-03-27 16:14 ET, after the close: counts from 2014-03-28",
+   "title": "The Home Depot, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495014000008/0000354950-14-000008.txt",
+   "supports": "history vintage FY2013: 2009-2013; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD47",
+   "published": "2015-03-27",
+   "filed": "accepted 2015-03-26 16:03 ET, after the close: counts from 2015-03-27",
+   "title": "The Home Depot, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495015000008/0000354950-15-000008.txt",
+   "supports": "history vintage FY2014: 2010-2014; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD48",
+   "published": "2016-03-28",
+   "filed": "accepted 2016-03-24 16:05 ET, after the close: counts from 2016-03-28",
+   "title": "The Home Depot, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495016000060/0000354950-16-000060.txt",
+   "supports": "history vintage FY2015: 2011-2015; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD49",
+   "published": "2017-03-24",
+   "filed": "accepted 2017-03-23 16:29 ET, after the close: counts from 2017-03-24",
+   "title": "The Home Depot, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495017000005/0000354950-17-000005.txt",
+   "supports": "history vintage FY2016: 2012-2016; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD68",
+   "published": "2018-03-23",
+   "filed": "accepted 2018-03-22 16:56 ET, after the close: counts from 2018-03-23",
+   "title": "The Home Depot, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000019/0000354950-18-000019.txt",
+   "supports": "history vintage FY2017: 2013-2017; the 'why'; the dividend; online competition"
+  },
+  {
+   "id": "HD77",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 06:14 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY18 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000003/0000354950-19-000003.txt",
+   "supports": "Q4 FY18: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook, the full year"
+  },
+  {
+   "id": "HD78",
+   "published": "2019-05-21",
+   "filed": "accepted 2019-05-21 06:08 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000020/0000354950-19-000020.txt",
+   "supports": "Q1 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  {
+   "id": "HD79",
+   "published": "2019-08-20",
+   "filed": "accepted 2019-08-20 06:10 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000054/0000354950-19-000054.txt",
+   "supports": "Q2 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  {
+   "id": "HD80",
+   "published": "2019-11-19",
+   "filed": "accepted 2019-11-19 06:19 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000061/0000354950-19-000061.txt",
+   "supports": "Q3 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  {
+   "id": "HD81",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-25 06:05 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000010/0000354950-20-000010.txt",
+   "supports": "Q4 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2020 outlook, the full year"
+  },
+  {
+   "id": "HD0P",
+   "published": "2020-03-20",
+   "title": "Yahoo Finance daily prices, HD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HD/history",
+   "supports": "close $152.15 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
