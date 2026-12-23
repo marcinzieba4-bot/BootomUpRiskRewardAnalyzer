@@ -4184,7 +4184,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   on every date from 2011-01-28); the signals at BEAR or XBULL move 44 classes each, no EPS guide 31, the 2008 NRG reading 25, GAAP for
   2009-2012 0 (6 tiers); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "XEL 2010-2013").
 <!-- XEL 2014-2017 notes go here -->
-<!-- XEL 2018-2021 notes go here -->
+  From 2018 (a full-data batch, `gen_xel_1821.py`): 209 dates, 2018-01-05 to 2021-12-31, none refused, Nasdaq: XEL on all; the FY2017-FY2020
+  10-Ks are four more vintages in whole millions; EPS the ongoing $2.30 for 2017 (the Tax Act's five cents out; GAAP $2.25), GAAP $2.47,
+  $2.64 and $2.79 after it, equal to ongoing; the ranges raised or narrowed in numbers each used from its release; dividends at the 10-Ks'
+  exact rates where the releases round them; EV and CRYPTO read, out of scope; RICH 194, FAIR 13, CHEAP 2, all 15 on 2021's +26.0% and
+  +18.6% revenue growth, a fuel cost pass-through (at 0% growth all RICH) (retro/README.md, "XEL 2018-2021").
 <!-- XEL 2022-2026 notes go here -->
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2026-12-11),
   the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
