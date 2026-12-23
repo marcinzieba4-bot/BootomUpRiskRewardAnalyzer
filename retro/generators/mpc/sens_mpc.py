@@ -128,7 +128,7 @@ for n in (0, 1):
 FWD = "FWD_MID           = sum(FWD_GUIDE) / 2 / 100"
 assert engine0.count(FWD) == 1
 V = {"GAAP EPS in every year": (edit(gaap), engine0),
-     "the years before the spin-off year left out from 2012-02-01 (2011 on; the first history keeps 2010)": (edit(
+     "the years before 2011 left out once a 10-K reports 2011 (before it, 2010 on)": (edit(
          lambda f: (keep_from("2010")(f), [v["eps_normalized"].pop("2010") for v in f["history_vintages"][2:]])), engine0),
      "2006-2009 left out of the EPS history": (edit(keep_from("2010")), engine0),
      "2009, the trough, left out of the EPS history": (edit(no_2009), engine0),

@@ -90946,9 +90946,141 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 <!-- end of VLO -->
 
-## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging
+## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2013-12-31 (2008 to 2011-09-16: every date refused)
 
-<!-- MPC section: in progress -->
+The MPC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/MPC.json`, generated from the filings by `retro/generators/mpc/gen_mpc.py`), builder (`retro/build_mpc.py`, the PSX new-listing
+builder with its gate) and engine (`retro/templates/mpc_engine.py.tmpl`, one volume signal per segment). The method is still r2. No fact,
+parameter, outcome or finding of another ticker enters an MPC model, and Marathon Oil's prices and per-share history are never substituted.
+The 2026 analyses in the repository were not read. Outputs go to `staging/retrospective/MPC/`.
+
+```bash
+python3 retro/tools/edgar.py index 1510295 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1510295 <dir> --from 2011-01-01 --to 2013-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 424B3 S-3ASR
+python3 -I retro/generators/mpc/gen_mpc.py --filings <dir>                  # retro/facts/MPC.json and <dir>/checklist_mpc.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_mpc.json                 # 188/188
+python3 retro/build_mpc.py --weekly 2011-07-01 2013-12-31                   # 12 refused (2011-07-01 .. 2011-09-16), 120 built
+python3 retro/build_mpc.py --gate-md                                        # staging/retrospective/MPC/GATE.md: 314 dates, 194 refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MPC/20*/ --no-index
+python3 retro/generators/mpc/controls_mpc.py                                # 90 controls (--part k/4 to share the work)
+python3 retro/generators/mpc/sens_mpc.py <scratch>                          # the sensitivity below
+python3 retro/tools/firewall.py <cutoff> MPC                                # the 17 cutoffs below, one at a time
+```
+
+**What could be built.** The first buildable date is **2011-09-23**; this batch builds the 120 weekly dates to 2013-12-31. The 194 earlier
+weekly dates from 2008-01-04 are refused, each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2011-06-24 (182 dates): no regular-way close.** Marathon Petroleum was Marathon Oil's refining, marketing and
+  transportation business until its shares were distributed on 2011-06-30. Its stock "began trading 'regular-way' on the NYSE" on 2011-07-01
+  (the FY2011 10-K's words, used here to check the date only). Yahoo's when-issued days from 2011-06-24 are not read (the CTVA, PYPL, PM,
+  DOW and PSX rule).
+- **2011-07-01 to 2011-09-16 (12 dates): a close, but no full year of MPC's own EPS.** The Form 10 (No. 5) prints no historical EPS, only a
+  pro forma 2010 figure ($1.51, on Marathon Oil's share count): unused (the CTVA, DOW, ABBV and PSX rule). The Q2 2011 release and 10-Q
+  print quarters and half years.
+- **2011-09-23 is the first date that passes.** The S-4 for the exchange of the notes (accepted 2011-09-21 16:21 ET, so public on 2011-09-22)
+  prints in its selected data the diluted EPS of 2006-2010, $8.15, $6.32, $3.39, $1.25 and $1.74, on the 358 million diluted shares of the
+  spin-off date. That is a company's own pre-separation years on its distributed shares, as its filing publishes them (the PSX, PYPL, PM
+  and ABBV reading).
+
+**A full-data batch.** SEC served every document to `edgar.py`'s generic client name on 2026-12-23 (the owner's email was not used). Read: the
+Form 10's information statement, the S-4, the ten earnings releases, the FY2011 and FY2012 10-Ks, and the 10-Qs and other 8-Ks by item text
+and by search for guides, EPS, dividends and repurchases. The 10-Ks' figures were asserted equal to the S-4's and the releases' for
+every shared year. Source ids `MPC1`-`MPC18`, in date order. Decided on 2026-12-23, before any outcome was computed:
+
+- **EPS: the company's adjusted figure where it is published for the whole year, GAAP otherwise (the PSX, XOM and ACN rule).** Adjusted: 2010
+  $1.87 (GAAP $1.74) and 2011 $6.72 (GAAP $6.67) from the Q4 2011 release, 2012 $9.79 (GAAP $9.89) from the Q4 2012 release. They remove
+  named one-offs only (impairments, pension settlements, tax law changes, the Minnesota assets settlement gain). To 2012-01-27 2010 is GAAP.
+- **No year is excluded.** Every year passes both one-off tests on the items the filings list. No filing discusses 2006 or 2007.
+- **No guide in numbers.** No filing guides a year's revenue, EPS or margin. So current-FY EPS is the last full year's (the rollover
+  rule), and BASE is the latest quarter's revenue growth as reported plus the net buyback, with no margin step (the PSX, XOM and LYB rule).
+  Planned capital spending is shown only.
+- **Statements about one quarter are not guides** and add nothing: "a small loss" for Q4 2011 (8-K 2012-01-11), Q2 2012 throughput and cost
+  estimates (8-K 2012-07-03), Q2 2013 EPS of $1.75 to $1.85 (8-K 2013-07-15). The investor day slides (8-K 2013-12-04) give outlooks for
+  MPLX, Speedway and capital spending only.
+- **Revenue is sales and other operating revenues plus sales to related parties,** excise taxes in. That is the "Revenues" line of the
+  S-4's and 10-Ks' five-year tables, the only one that reaches 2006; 2008's related-party sales were $2.0B.
+- **Net buyback from 2013-01-31.** Every year to 2010 carries assumed shares, which is not a count. 2011 is the first count (its first half
+  still assumed, as in PSX's 2012); 2011's 357 million and 2012's 342 million give +4.4% a year.
+- **Signals**, one volume per segment as the releases report it, each against the year-ago quarter of the same release: refinery throughputs
+  (0.20), Speedway's gasoline and distillate gallons (0.20), revenue growth (0.15), pipeline volumes (0.15), the pre-tax margin change
+  (0.15), the theme slot at 2/4.
+- **Thresholds by rule T** over the years the Form 10 and the S-4 report:
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | refinery throughputs | 2009-2010: 0.17, 15.78 % | -8 / 0 / 8 / 16 % |
+  | Speedway gallons | 2009-2010: 0.53, 2.10 % | 0 / 1 / 1 / 2 % |
+  | revenue | 2007-2010: -1.29, 18.06, -29.89, 37.24 % | -68 / -30 / 8 / 37 % |
+  | pipeline volumes | 2009-2010: -5.06, 5.13 % | -10 / -5 / 0 / 5 % |
+  | pre-tax margin change | 2009-2010: -139.8, 13.3 bp | -220 / -140 / -60 / 10 bp |
+
+- **Purchases and sales stay in the growth rates, as reported,** with a note in each model: the year-ago quarters of 2011 hold the Minnesota
+  refinery and stores sold in December 2010; the quarters of 2013 hold the Galveston Bay refinery bought on 2013-02-01.
+- **Deals are text only:** BP's Texas City refinery (agreed 2012-10-09; closed from the FY2012 10-K) and the MPLX unit offering.
+- **Durability: CYCLICAL, risk 2,** on the filings' own word: "Market conditions in the oil and gas industry are cyclical". The themes live by
+  2013-12-31 (OFFSHORE, CLOUD) do not cover the business, so the watch list is empty.
+- **Dividends:** $0.20 a quarter (Q2 2011 10-Q), $0.25 (Q3 2011 release, "25 percent increase"), $0.35 (Q2 2012 release, "increased 40
+  percent"), $0.42 (Q2 2013 release). The two derived rates were checked against the 10-Qs that print them.
+- **Prices as traded.** Yahoo scales its whole series by a 2:1 split of 2015-06-11. The builder undoes it (`retro_tool.split_factor`), and no model
+  or fact mentions it. The quarterly highs and lows then equal the 10-Ks' price tables in all ten quarters from Q3 2011 to Q4 2013, but for one
+  cent on Q2 2012's low ($33.65 against $33.66). The FY2013 10-K, filed later, was read for this check only.
+- **Release timing.** All ten releases came before the open, on a Tuesday to a Thursday, so each such week is dated the next trading day.
+- **Names:** "MPLX" and "Galveston Bay refinery" join the anachronism list. None of the 29,760 models dated before February 2013 holds them.
+
+Controls and checks (before any outcome):
+- **Controls:** 90 of 90, each changing the first weekly date on or after its fact and none before.
+- **Leak scan:** 14,077 pairs, 8 hits, read and cleared: 2011's $78.638B and 2012's $82.243B come from the Q4 releases, before the 10-Ks repeat
+  them. `forward_refs.py`: 2, both expiry years of repurchase authorizations the releases state. `selftext.py`: 1 miss, "BP Texas City",
+  this sheet's short name for the refinery.
+- **Read by eye:** one model of each vintage. This caught one real leak the scans had missed: the early 2012 models named the Minnesota
+  settlement gain, first reported in Q3 2012. Each year's list now holds only the items of its own release.
+- **`retro_tool run`:** passes on all 120 dates; 49 warnings, all for those two expiry years (2014 and 2015).
+- **Firewall:** passes at 2011-07-01, 08-02, 09-22, 11-01, 2012-02-01, 02-08, 02-29, 05-01, 07-31, 10-09, 11-01, 2013-01-30, 03-01, 04-30, 08-01,
+  10-31 and 2014-01-01: 0 refusals and 0 files changed, no planted text. The planted vintage changes 9 of 9 and 6 of 6 refused dates.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 82, FAIR 21, CHEAP 17; tiers AVOID 84, WATCHLIST 18, ACCUMULATE 15, BUY 3.** All eight robustness variants agree on 84 dates.
+- **The 2009 trough sets the tails.** BEAR is 2008 to 2009's -63.1%/yr on all 120 dates (a BEAR price of $4 to $5), and from 2012-02-02 XBULL is 2009 to
+  2011's +131.9%/yr. Ratio B therefore measures a near-total loss as the downside.
+- **The first anchor is a poor year.** To 2012-01-27 EPS is 2010's $1.74 while 2011's first nine months had already earned $6.88, so P/Es near 20x
+  and floors of $26 to $28 say little about the business. The multiple then falls to 6.3x in one week, on 2012-02-02.
+- **From 2013-08-02 BASE is +29% to +31%/yr,** mostly the Galveston Bay purchase and the buyback. That produces the 5 CHEAP and 10 FAIR
+  dates of 2013 while quarterly earnings were falling; read them with care.
+
+Sensitivity (each call changed alone, the 120 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2006-2009 left out of the EPS history | 91 (cheaper) | 117 |
+| the years before 2011 left out once a 10-K reports 2011 (before it, 2010 on) | 47 (cheaper) | 87 |
+| BASE on refinery throughput growth instead of revenue growth | 39 (both ways) | 45 |
+| 2013's revenue growth held at Q4 2012's, the last quarter before the purchase | 15 (richer) | 15 |
+| 2009 alone left out | 7 | 13 |
+| no net buyback in BASE | 3 | 6 |
+| GAAP EPS in every year | 2 | 1 |
+| the when-issued days in the P/E window | 1 | 1 |
+| every signal at its BEAR value | 34 (richer) | 0 |
+| every signal at its XBULL value | 5 (cheaper) | 0 |
+
+The gate: counting the pro forma 2010 EPS would add 12 dates (2011-07-01 to 2011-09-16); not counting the S-4's combined years as the company's
+own would refuse 19 built ones (2011-09-23 to 2012-01-27).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- the combined years 2006-2009 in the EPS history beside the listed company's (91 classes: the call that matters most);
+- the S-4's selected data as the first anchor (19 dates rest on it), and the pro forma figure left out (12 dates);
+- revenue growth as BASE for a company whose earnings follow margins (39 classes), with the 2013 purchase left in as reported (15);
+- 2011 read as a share count though half of it is assumed (3 classes), and adjusted EPS (2 classes);
+- the choice of signals, with thresholds from only two annual values for four of the five;
+- CYCLICAL rather than DURABLE (the label only), and the non-earnings filings read for guided numbers only.
+
+**Ready to extend.** The sheet's lists are in date order; the builder refuses any guide in numbers, excluded year without its encoding, split inside
+the built range, event, new theme, release after the open or date after 2013-12-31. A 2014-2017 batch starts with the Q4 2013 release
+(2014-01-29) and the FY2013 10-K, appended by a `gen_mpc_1417.py` that asserts this sheet unchanged. It must encode the split of
+2015-06-11 (per-share facts published before it), read ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015), and decide the Hess
+retail and MarkWest purchases and any recast of the segments.
+
+The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of MPC -->
 
