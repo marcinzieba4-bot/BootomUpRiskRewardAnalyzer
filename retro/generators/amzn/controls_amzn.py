@@ -4,9 +4,12 @@ the range, and require that no model dated before the fact's publication changes
 changes (a fact that changes nothing is 'inert'). Four processes.
 
     python3 retro/generators/amzn/controls_amzn.py [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/amzn/controls_amzn.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.10, each vintage's last-year
-EPS by $0.01 and revenue by $0.5B, each quarter guide by 5% (its growth re-derived) and each full-year guide by 5%.
+EPS by $0.01 and revenue by $0.5B, each quarter guide by 5% (its growth re-derived) and each full-year guide by 5%. A Q4 print whose year is
+excluded has its operating margin raised by a point, an excluded year's note and a vintage's cloud words are replaced. --from and --end
+bound the publication dates of the facts altered.
 """
 import argparse
 import contextlib
@@ -26,6 +29,7 @@ import build_amzn as B  # noqa: E402
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--from", dest="since", default="")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -62,7 +66,13 @@ def alter(kind, i):
     if kind == "print":
         bump_print(f["prints"][i])
     elif kind == "fy":
-        f["prints"][i]["fy_actual"]["eps_normalized"] += 0.10
+        x = f["prints"][i]["fy_actual"]
+        x.update({"eps_normalized": x["eps_normalized"] + 0.10} if x["eps_normalized"] is not None else {"op_margin": x["op_margin"] + 1})
+    elif kind == "excluded":
+        v = f["history_vintages"][i]
+        v["eps_excluded"] = {y: "CONTROL" for y in v["eps_excluded"]}
+    elif kind == "cloud":
+        f["history_vintages"][i]["cloud_quote"] = "CONTROL"
     elif kind == "vintage":
         v = f["history_vintages"][i]
         y = max(v["eps_normalized"])
@@ -87,6 +97,12 @@ for i, v in enumerate(facts0["history_vintages"]):
     CS.append(("vintage", i, f"{v['fy_label']} vintage, last-year EPS and revenue", v["published"]))
 for i, g in enumerate(facts0["guides"]):
     CS.append(("guide", i, f"{g.get('quarter') or 'FY' + str(g['fy'])} guide ({g['doc']}), +5%", g["published"]))
+for i, v in enumerate(facts0["history_vintages"]):
+    if v["eps_excluded"]:
+        CS.append(("excluded", i, f"{v['fy_label']} vintage, the excluded year's note", v["published"]))
+    if v.get("cloud_quote"):
+        CS.append(("cloud", i, f"{v['fy_label']} vintage, cloud words", max(v["published"], B.TAXO["themes"]["CLOUD"]["live_from"])))
+CS = [c for c in CS if not c[3] or a.since <= c[3] <= a.end]
 
 
 def run(c):
