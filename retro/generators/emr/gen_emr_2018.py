@@ -355,21 +355,21 @@ def guide(sid, fy, doc, quotes, **k):
 s20 = STM["EM99"][2020]
 e20 = s20["pt"] + s20["int"] + 304                                  # the release's $304M of restructuring and related actions, cost of sales included
 B20 = dict(op_margin_base=[round(m(e20, s20["sales"]), 2), f"FY20's: ${s20['pt']:,.0f}M of pre-tax earnings, ${s20['int']:,.0f}M of net interest and $304M of restructuring and related costs, on ${s20['sales']:,.0f}M"],
-           margin_name="adjusted EBIT margin without restructuring and first-year acquisition accounting charges")
+           margin_name="Adjusted EBIT margin without restructuring and first-year acquisition accounting charges")
 GP = "full-year GAAP earnings per share"
-T18 = GP + ", {} of tax-law benefits in it; no range without them is printed"
+T18 = GP + ", with {} in it; no range without {} is printed"
 A20, A21 = "the company's figure without restructuring costs and discrete tax items", "the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain"
 nq = lambda q, lo, hi: {"quarter": q, "pct": [lo, hi]}
 GUIDES = [
     guide("EM81", 2018, "Q1 FY18 release", ["Total Emerson net sales are now expected to be up 11 to 13 percent with underlying sales up 5 to 7 percent", "We are increasing our GAAP earnings per share guidance to $3.05 to $3.15 from prior guidance of $2.66 to $2.86."],
-          eps_guide=[3.05, 3.15], eps_note=T18.format("$0.07 of one-time and $0.15 of lasting"), underlying=[5, 7], reported=[11, 13]),
+          eps_guide=[3.05, 3.15], eps_note=T18.format("$0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges", "them"), underlying=[5, 7], reported=[11, 13]),
     guide("EM82", 2018, "Q1 FY18 10-Q", ["Consolidated net sales are expected to be up 11 to 13 percent, with underlying sales up 5 to 7 percent", "Earnings per share are expected to be $3.05 to $3.15",
           "For the second quarter of 2018, consolidated net sales are expected to be up approximately 18 percent, with underlying sales up approximately 7 percent"],
-          eps_guide=[3.05, 3.15], eps_note=T18.format("$0.07 of one-time and $0.15 of lasting"), underlying=[5, 7], reported=[11, 13], q_underlying=nq("Q2 FY18", 7, 7)),
+          eps_guide=[3.05, 3.15], eps_note=T18.format("$0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges", "them"), underlying=[5, 7], reported=[11, 13], q_underlying=nq("Q2 FY18", 7, 7)),
     guide("EM83", 2018, "Q2 FY18 release", ["Total Emerson net sales growth is now expected to be approximately 13 percent", "expected to be approximately 7 percent, with Automation Solutions up 8 percent", "The GAAP earnings per share guidance range is increased to $3.10 to $3.20 from prior guidance of $3.05 to $3.15."],
-          eps_guide=[3.10, 3.20], eps_note=T18.format("the same items"), underlying=[7, 7], reported=[13, 13]),
+          eps_guide=[3.10, 3.20], eps_note=T18.format("the first quarter's one-time tax-law benefit and charges", "them"), underlying=[7, 7], reported=[13, 13]),
     guide("EM84", 2018, "Q3 FY18 release", ["Total Emerson net sales growth is now expected to be approximately 14 percent", "total Emerson underlying sales growth is expected to be approximately 7.5 percent", "GAAP earnings per share guidance is increased to $3.30 to $3.40 from prior guidance of $3.10 to $3.20."],
-          eps_guide=[3.30, 3.40], eps_note=T18.format("a further $0.24 one-time benefit and the earlier ones"), underlying=[7.5, 7.5], reported=[14, 14]),
+          eps_guide=[3.30, 3.40], eps_note=T18.format("a further $0.24 one-time tax-law benefit", "it"), underlying=[7.5, 7.5], reported=[14, 14]),
     guide("EM85", 2019, "Q4 FY18 release", ["Net Sales Growth | 6 – 9% | GAAP EPS | $3.55 – $3.70", "Underlying Sales Growth | 4 – 7%"], eps_guide=[3.55, 3.70], eps_note=GP, underlying=[4, 7], reported=[6, 9]),
     guide("EM86", 2019, "FY2018 10-K", ["Consolidated net sales are expected to be up 6 to 9 percent, with underlying sales up 4 to 7 percent", "Reported earnings per share are expected to be $3.55 to $3.70"], eps_guide=[3.55, 3.70], eps_note=GP, underlying=[4, 7], reported=[6, 9]),
     guide("EM87", 2019, "Q1 FY19 release", ["GAAP earnings per share range is increased 5 cents to $3.60 to $3.75", "Net Sales Growth | 7 – 10%", "Underlying Sales Growth | 4 – 7%"], eps_guide=[3.60, 3.75], eps_note=GP, underlying=[4, 7], reported=[7, 10]),
@@ -418,7 +418,7 @@ deal("EM85", "EM85", "The agreed purchase of GE Intelligent Platforms", "does no
 deal("EM88", "EM88", "The purchase of Intelligent Platforms, completed", "On January 31, 2019, the Company completed the acquisition of Intelligent Platforms, a division of General Electric, for approximately $160 net of cash acquired.", ends=True)
 deal("EM97", "EM97", "The agreed purchase of Open Systems International", "today announced it has agreed to acquire Open Systems International, Inc. (OSI Inc.) for $1.6 billion in an all cash transaction.")
 deal("EM98", "EM98", "The purchase of Open Systems International, completed", "Note 1: OSI Inc. closed on Oct. 1, 2020.", ends=True)
-deal("EM103", "EM103", "The agreed AspenTech transaction: Emerson puts in two of its software businesses and $6.0 billion for 55% of a new listed company", "As a result of the Transactions, Emerson and Emerson Sub will collectively own 55% of the outstanding shares of Newco Stock (calculated on a fully diluted basis) as of the Closing")
+deal("EM103", "EM103", "The agreed AspenTech transaction: Emerson puts in businesses of its own and $6.0 billion for 55% of a new listed company", "As a result of the Transactions, Emerson and Emerson Sub will collectively own 55% of the outstanding shares of Newco Stock (calculated on a fully diluted basis) as of the Closing")
 need("EM103", "Emerson will contribute $6,014,000,000 in cash")
 NOTES.sort(key=lambda x: x["published"])
 sheet["notes"] += NOTES

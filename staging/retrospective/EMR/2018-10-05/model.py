@@ -195,8 +195,8 @@ MARGIN_SIGNAL_NAME = 'Operating margin change'
 # ── FACTS: latest print (EM84, published 2018-08-07) and FY18 guide ──
 LATEST          = {'quarter': 'Q3 FY18', 'release': '2018-08-07', 'sales_b': 4.456, 'sales_pct': 10.3, 'underlying_pct': 8, 'op_margin': 20.09, 'op_margin_bp': 159.1, 'pt_margin': 17.24, 'pt_margin_bp': 186.0, 'eps_q': 0.88, 'eps_q_prior': 0.63, 'eps_pct': 39.7}
 PREV_UND        = (8, 'Q2 FY18')
-EPP_TODAY_EPS   = 3.35   # FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, a further $0.24 one-time benefit and the earlier ones of tax-law benefits in it; no range without them is printed), midpoint $3.35
-EPS_LABEL       = "FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, a further $0.24 one-time benefit and the earlier ones of tax-law benefits in it; no range without them is printed), midpoint $3.35"
+EPP_TODAY_EPS   = 3.35   # FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, with a further $0.24 one-time tax-law benefit in it; no range without it is printed), midpoint $3.35
+EPS_LABEL       = "FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, with a further $0.24 one-time tax-law benefit in it; no range without it is printed), midpoint $3.35"
 FWD_GUIDE       = (7.5, 7.5)   # the Q3 FY18 release's range for the year, without currency and deals (no next-quarter guide)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY18 underlying sales guide', 'FY18', 'FY18 underlying guide'
 GUIDE_TEXT      = 'FY18 guide: EPS $3.30-3.40 (Q3 FY18 release); underlying sales 7.5% (Q3 FY18 release); reported sales 14% (Q3 FY18 release), the segment bridge only'

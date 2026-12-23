@@ -193,12 +193,12 @@ EPS_NORM      = {2011: 3.24, 2012: 3.39, 2013: 3.54, 2014: 3.11, 2015: 2.81, 201
 REVENUE_HIST  = {2011: 24.222, 2012: 17.349, 2013: 17.935, 2014: 17.733, 2015: 16.249, 2016: 14.522, 2017: 15.264, 2018: 17.408, 2019: 18.372, 2020: 16.785}   # net sales, USD bn
 SHARES_HIST   = {2011: 753.5, 2012: 734.6, 2013: 722.9, 2014: 704.1, 2015: 676.5, 2016: 646.8, 2017: 643.4, 2018: 635.3, 2019: 620.6, 2020: 606.6}   # average diluted shares, millions, on the share basis after the 2006 split
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2021E', 'FY21E', 'FY2023E', 'FY20'
-PREV_FY_MARGIN = 16.65   # adjusted EBIT margin without restructuring and first-year acquisition accounting charges, the guide's base: FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M
+PREV_FY_MARGIN = 16.65   # Adjusted EBIT margin without restructuring and first-year acquisition accounting charges, the guide's base: FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M
 CHECK_PRETAX_MARGIN = 15.68   # FY20 pretax margin, earnings before income taxes, restructuring costs and special advisory fees, $2,632M on $16,785M of net sales
 TAX_RATE      = 0.1478   # $345M on reported earnings before income taxes of $2,335M (EM99)
 CONS_DIVIDEND = 2.02   # $0.505 a quarter, raised in November 2020 (EM99)
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = 'adjusted EBIT margin, guided step'
+MARGIN_SIGNAL_NAME = 'Adjusted EBIT margin, guided step'
 
 # ── FACTS: latest print (EM101, published 2021-05-05) and FY21 guide ──
 LATEST          = {'quarter': 'Q2 FY21', 'release': '2021-05-05', 'sales_b': 4.431, 'sales_pct': 6.5, 'underlying_pct': 2, 'op_margin': 18.24, 'op_margin_bp': -19.3, 'pt_margin': 17.02, 'pt_margin_bp': -28.3, 'eps_q': 0.97, 'eps_q_prior': 0.89, 'eps_pct': 9.0}
@@ -207,7 +207,7 @@ EPP_TODAY_EPS   = 3.9   # FY2021E: the Q2 FY21 release's $3.85-3.95 (the company
 EPS_LABEL       = "FY2021E: the Q2 FY21 release's $3.85-3.95 (the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain), midpoint $3.90"
 FWD_GUIDE       = (3, 6)   # the Q2 FY21 release's range for the year, without currency and deals (no next-quarter guide)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY21 underlying sales guide', 'FY21', 'FY21 underlying guide'
-GUIDE_TEXT      = 'FY21 guide: EPS $3.85-3.95 (Q2 FY21 release); underlying sales 3% to 6% (Q2 FY21 release); reported sales 6% to 9% (Q2 FY21 release), the segment bridge only; adjusted EBIT margin without restructuring and first-year acquisition accounting charges 17.5% (Q2 FY21 release), against 16.65%'
+GUIDE_TEXT      = 'FY21 guide: EPS $3.85-3.95 (Q2 FY21 release); underlying sales 3% to 6% (Q2 FY21 release); reported sales 6% to 9% (Q2 FY21 release), the segment bridge only; Adjusted EBIT margin without restructuring and first-year acquisition accounting charges 17.5% (Q2 FY21 release), against 16.65%'
 MARGIN_GUIDED   = True
 FY_MARGIN_BASE  = 17.5   # midpoint of 17.5% (Q2 FY21 release)
 FY_REVENUE_B    = 18.04

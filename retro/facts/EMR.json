@@ -10523,7 +10523,7 @@
     3.05,
     3.15
    ],
-   "eps_note": "full-year GAAP earnings per share, $0.07 of one-time and $0.15 of lasting of tax-law benefits in it; no range without them is printed",
+   "eps_note": "full-year GAAP earnings per share, with $0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges in it; no range without them is printed",
    "underlying": [
     5,
     7
@@ -10543,7 +10543,7 @@
     3.05,
     3.15
    ],
-   "eps_note": "full-year GAAP earnings per share, $0.07 of one-time and $0.15 of lasting of tax-law benefits in it; no range without them is printed",
+   "eps_note": "full-year GAAP earnings per share, with $0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges in it; no range without them is printed",
    "underlying": [
     5,
     7
@@ -10570,7 +10570,7 @@
     3.1,
     3.2
    ],
-   "eps_note": "full-year GAAP earnings per share, the same items of tax-law benefits in it; no range without them is printed",
+   "eps_note": "full-year GAAP earnings per share, with the first quarter's one-time tax-law benefit and charges in it; no range without them is printed",
    "underlying": [
     7,
     7
@@ -10590,7 +10590,7 @@
     3.3,
     3.4
    ],
-   "eps_note": "full-year GAAP earnings per share, a further $0.24 one-time benefit and the earlier ones of tax-law benefits in it; no range without them is printed",
+   "eps_note": "full-year GAAP earnings per share, with a further $0.24 one-time tax-law benefit in it; no range without it is printed",
    "underlying": [
     7.5,
     7.5
@@ -10894,7 +10894,7 @@
     16.65,
     "FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M"
    ],
-   "margin_name": "adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
+   "margin_name": "Adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
   },
   {
    "fy": 2021,
@@ -10923,7 +10923,7 @@
     16.65,
     "FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M"
    ],
-   "margin_name": "adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
+   "margin_name": "Adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
   },
   {
    "fy": 2021,
@@ -12142,7 +12142,7 @@
    "published": "2021-10-12",
    "source": "EM103",
    "topic": "deal",
-   "text": "The agreed AspenTech transaction: Emerson puts in two of its software businesses and $6.0 billion for 55% of a new listed company",
+   "text": "The agreed AspenTech transaction: Emerson puts in businesses of its own and $6.0 billion for 55% of a new listed company",
    "quote": "As a result of the Transactions, Emerson and Emerson Sub will collectively own 55% of the outstanding shares of Newco Stock (calculated on a fully diluted basis) as of the Closing"
   }
  ],
