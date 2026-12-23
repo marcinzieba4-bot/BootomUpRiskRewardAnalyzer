@@ -109,6 +109,8 @@ def goodwill(f):
     f["guides"].insert(len(f["guides"]) - 1, g)               # in date order: before the Q4 FY09 release
 
 
+for _k in ("prints", "guides", "history_vintages", "dividends", "notes"):      # the facts of this range only
+    facts0[_k] = [x for x in facts0[_k] if x["published"] <= "2009-12-31"]
 SH = {2007: 455.0, 2008: 436.3, 2009: 424.4}                 # the last full year's diluted shares
 q = {p["quarter"]: p["eps_q"] for p in facts0["prints"]}
 q.update({"Q4 FY06": 0.60, "Q1 FY07": 0.52, "Q2 FY07": 1.36})      # the year-ago columns of the Q4 FY07, Q1 and Q2 FY08 releases
@@ -128,10 +130,10 @@ V = [
     ("2001 excluded: the history and the window from fiscal 2002", facts_with(lambda f: start(f, 2002)), engine0, [(WIN, "d > max(minus_years(as_of, 10), '2001-10-31')]")], None),
     ("2002 at GAAP ($0.61)", facts_with(lambda f: set_eps(f, "2002", 0.61)), engine0, [], None),
     ("2001 and 2002 less the health care business ($0.28 and $0.705, derived)", facts_with(lambda f: (set_eps(f, "2001", 0.28), set_eps(f, "2002", 0.705))), engine0, [], None),
-    ("FY2009 without the goodwill and separation charges ($2.84, derived)", facts_with(lambda f: set_eps(f, "2009", 2.84)), engine0, [], None),
+    ("2006 and 2009 at GAAP ($3.08, $2.06), as first built", facts_with(lambda f: (set_eps(f, "2006", 3.08), set_eps(f, "2009", 2.06))), engine0, [], None),
     ("BASE on the outlook as reported, currency in", facts_with(lambda f: guides(f, lambda g: g.update(q_currency_pp=None))), engine0, [], None),
-    ("BASE on the full-year sales outlook without currency", facts0, engine0, [('    fwd = [g_["q_sales_lc"]] * 2\n', '    fwd = [g_["fy_sales_pct"] - (g_["fy_currency_pp"] or 0)] * 2\n')], None),
-    ("BASE on the latest quarter's equipment sales growth, no outlook", facts0, engine0, [('    fwd = [g_["q_sales_lc"]] * 2\n', '    fwd = [latest["sales_pct"]] * 2\n')], None),
+    ("BASE on the full-year sales outlook without currency", facts0, engine0, [('    fwd = [x - (g_["q_currency_pp"] or 0) for x in g_.get("q_sales_range", [g_["q_sales_pct"]] * 2)]\n', '    fwd = [g_["fy_sales_pct"] - (g_["fy_currency_pp"] or 0)] * 2\n')], None),
+    ("BASE on the latest quarter's equipment sales growth, no outlook", facts0, engine0, [('    fwd = [x - (g_["q_currency_pp"] or 0) for x in g_.get("q_sales_range", [g_["q_sales_pct"]] * 2)]\n', '    fwd = [latest["sales_pct"]] * 2\n')], None),
     ("a five-year P/E window", facts0, engine0, [(WIN, "d > minus_years(as_of, 5)]")], None),
     ("a three-year P/E window", facts0, engine0, [(WIN, "d > minus_years(as_of, 3)]")], None),
     ("no net buyback in BASE", facts0, sub(engine0, [("BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))", "BUYBACK           = 0.0")]), [], None),

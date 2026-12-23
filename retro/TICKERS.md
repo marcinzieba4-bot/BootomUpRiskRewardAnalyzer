@@ -5530,12 +5530,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- CMG notes end -->
 <!-- DE notes start -->
   DE (Deere & Company, NYSE: DE, CIK 315189), the hundred-and-forty-ninth ticker, sits in `staging/retrospective/DE` (2008-01-04 to 2009-12-31, 105 dates,
-  none refused), a full-data batch. Fiscal year to October 31. EPS history: GAAP continuing operations from each 10-K's ten-year table, with 2001 and 2002 at the
-  company's own figures without special items. Current-year EPS is the release's outlook for consolidated GAAP net income over its diluted shares (the KMI and OKE
+  none refused), a full-data batch. Fiscal year to October 31. EPS history: GAAP continuing operations from each 10-K's ten-year table, with 2001, 2002, 2006
+  and 2009 at the company's own figures without special items. Current-year EPS is the release's outlook for consolidated GAAP net income over its diluted shares (the KMI and OKE
   rule); a release without a full-year figure leaves the last one standing (August 2008). BASE is the outlook for the next quarter's equipment net sales less the
   currency effect it states. Signals: farm division, construction and forestry and equipment net sales, equipment and pretax margin changes. The split of
   2007-12-04 is halved once in the fact sheet. "Agriculture and turf" replaces the farm line from the Q3 FY2009 release. DURABLE, no theme in scope. Details, tables
   and sensitivities: `retro/README.md`, "DE". `FINDINGS.md` and every `outcome.json` are hindsight labels.
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_de_2010.py`): the company's own figures without one-offs for 2006 ($3.235) and 2009 ($2.84) were found
+  in the results slides (Exhibit 99.3) and also corrected in the 2008-2009 models (0 classes, 0 tiers moved). A sales outlook given
+  as a range is read at its midpoint; two currency effects come from the slides. August 2010 has no full-year net income outlook again, so May's stands. CLOUD read on each
+  10-K: does not apply. CHEAP 174, FAIR 9, RICH 26; BUY 147, ACCUMULATE 22, WATCHLIST 20, AVOID 20. Details: `retro/README.md`, "DE 2010-2013".
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no

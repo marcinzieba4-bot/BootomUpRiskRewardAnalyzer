@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DE  ·  Deere & Company  ·  $37.30  ·  RETROSPECTIVE as of 2009-04-03
   Signal: ◉ BUY   Ratio B: 0.28x   Adj gap: +0.65  [UNDERVALUED]
-  Point-in-time: 6 sources, latest published 2009-04-03; latest print Q1 FY09 (2009-02-18)
+  Point-in-time: 7 sources, latest published 2009-04-03; latest print Q1 FY09 (2009-02-18)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2009E net sales and revenues, USD bn  →  FY2011E BEAR / BULL)
@@ -48,7 +48,7 @@
 
   Structural factors:
     +  Franchise: FY08 net sales and revenues +18.1%, agricultural equipment +36.7%, commercial and consumer +1.8%, construction and forestry -4.3%; Q1 equipment operating margin 6.73% (-335bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 10.5x FY09E vs a 16.6x 10-yr median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 10.5x FY09E vs a 16.6x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: Q2 FY09 equipment sales outlook (about -9% as reported, currency -6 points) -3% vs a 10.3% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Equipment operations: net debt $1.44B at January 31, 2009 (borrowings less cash and marketable securities); the finance arm carries $22.5B of borrowings; dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
 
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.54  (FY2009E: net income outlook of about $1.5B over 423.7M diluted shares, Q1 FY09 release)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.9x, 2006 10.6x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.4x, 2006 10.5x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $35/share
   Current $37 vs Updated EPP $35:  +5%  moderate distance to floor
@@ -118,7 +118,7 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.36  11.1x  $      4    17.6%     53.1%   -35.5pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BEAR        0.36  10.9x  $      4    17.6%     53.1%   -35.5pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
   BASE        3.39  16.6x  $     56    61.5%     35.0%   +26.5pp  EPS -2.2%/yr (Q2 sales outlook + margin + buyback); P/E at its 10-yr median
   BULL        5.88  26.5x  $    156    17.6%     10.0%    +7.6pp  EPS +28.9%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
   XBULL      14.05  46.1x  $    648     3.3%      1.9%    +1.4pp  EPS +99.2%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct

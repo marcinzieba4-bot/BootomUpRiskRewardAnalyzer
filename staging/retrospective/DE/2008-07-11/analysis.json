@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2007 Form 10-K says 'Sales of agricultural equipment, particularly in the United States and Canada, are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and the amount and timing of government payments' and 'General economic conditions can affect the demand for the Company’s equipment as well'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.46x; +18% to EPP floor; model-vs-market gap +1.60; conservative 2yr +76%.",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2007 Form 10-K says 'Sales of agricultural equipment, particularly in the United States and Canada, are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and the amount and timing of government payments' and 'General economic conditions can affect the demand for the Company’s equipment as well'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.46x; +18% to EPP floor; model-vs-market gap +1.59; conservative 2yr +76%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -33,16 +33,16 @@
   "epp_gap_pct": 18.0,
   "epp_adj": 0.0,
   "proxy_composite": 2.85,
-  "sca": 0.3,
-  "adj_composite": 3.15,
+  "sca": 0.295,
+  "adj_composite": 3.145,
   "market_composite": 1.55,
-  "adj_gap": 1.6,
+  "adj_gap": 1.59,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 76.3,
   "scenarios": {
    "BEAR": {
     "eps": 0.27,
-    "pe": 11.2,
+    "pe": 11.1,
     "price": 3,
     "desc": "EPS -76.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
    },
@@ -71,7 +71,7 @@
    "variant": "Main case",
    "ratio_b": 0.46,
    "epp_gap_pct": 18.0,
-   "adj_gap": 1.6,
+   "adj_gap": 1.59,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 76.3,
@@ -81,7 +81,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.25,
    "epp_gap_pct": 18.0,
-   "adj_gap": 1.86,
+   "adj_gap": 1.85,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 76.3,
@@ -101,7 +101,7 @@
    "variant": "Scenario EPS +1.5pp/yr",
    "ratio_b": 0.43,
    "epp_gap_pct": 18.0,
-   "adj_gap": 1.62,
+   "adj_gap": 1.61,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 76.3,
@@ -111,7 +111,7 @@
    "variant": "Scenario EPS -1.5pp/yr",
    "ratio_b": 0.48,
    "epp_gap_pct": 18.0,
-   "adj_gap": 1.59,
+   "adj_gap": 1.58,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 76.3,
@@ -151,7 +151,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "DE (retrospective, 2008-07-11) ◉ BUY — Ratio B 0.46x (95.4% downside to Bear $3 / +209.3% upside to Bull $201) | Adj composite 3.15 vs market 1.55: gap +1.60 [UNDERVALUED] | +18% above the EPP floor $55 (11x FY08E $5.00) | Conservative 2-yr case: +76.3% total (+38.1%/yr) | At 13.0x FY08E the 15% hurdle price $86 sits at or below the BASE case; agricultural equipment sales +34.4% and construction and forestry sales -7.2% in Q2 FY08, forward sales +16% (Q3 FY08 equipment sales outlook (about +20% as reported, currency +4 points)); no disruption theme has dated evidence.",
+ "summary": "DE (retrospective, 2008-07-11) ◉ BUY — Ratio B 0.46x (95.4% downside to Bear $3 / +209.3% upside to Bull $201) | Adj composite 3.15 vs market 1.55: gap +1.59 [UNDERVALUED] | +18% above the EPP floor $55 (11x FY08E $5.00) | Conservative 2-yr case: +76.3% total (+38.1%/yr) | At 13.0x FY08E the 15% hurdle price $86 sits at or below the BASE case; agricultural equipment sales +34.4% and construction and forestry sales -7.2% in Q2 FY08, forward sales +16% (Q3 FY08 equipment sales outlook (about +20% as reported, currency +4 points)); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "DR13",
@@ -168,6 +168,14 @@
    "title": "Deere & Company, FY2002 Form 10-K (accession 0000940180-02-001741)",
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000094018002001741/d10k.htm",
    "supports": "2001 and 2002 EPS without special items; rule T's 2001 changes"
+  },
+  {
+   "id": "DR29",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-21 09:40 ET, before the close",
+   "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+   "supports": "2006 EPS without special items"
   },
   {
    "id": "DR12",

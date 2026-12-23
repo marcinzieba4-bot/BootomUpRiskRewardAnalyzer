@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DE  ·  Deere & Company  ·  $29.65  ·  RETROSPECTIVE as of 2009-03-13
   Signal: ◉ BUY   Ratio B: 0.20x   Adj gap: +0.99  [UNDERVALUED]
-  Point-in-time: 6 sources, latest published 2009-03-13; latest print Q1 FY09 (2009-02-18)
+  Point-in-time: 7 sources, latest published 2009-03-13; latest print Q1 FY09 (2009-02-18)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2009E net sales and revenues, USD bn  →  FY2011E BEAR / BULL)
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.54  (FY2009E: net income outlook of about $1.5B over 423.7M diluted shares, Q1 FY09 release)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.9x, 2006 10.6x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.4x, 2006 10.5x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $35/share
   Current $30 vs Updated EPP $35:  -16%  ✓ BELOW panic floor — deep-value zone
@@ -118,7 +118,7 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.36  11.2x  $      4    17.6%     64.3%   -46.7pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BEAR        0.36  11.0x  $      4    17.6%     64.3%   -46.7pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
   BASE        3.39  16.8x  $     57    61.5%     26.6%   +34.9pp  EPS -2.2%/yr (Q2 sales outlook + margin + buyback); P/E at its 10-yr median
   BULL        5.88  27.3x  $    161    17.6%      7.6%   +10.0pp  EPS +28.9%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
   XBULL      14.05  46.1x  $    648     3.3%      1.4%    +1.9pp  EPS +99.2%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct

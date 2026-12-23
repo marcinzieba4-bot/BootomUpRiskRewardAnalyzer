@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   DE  ·  Deere & Company  ·  $42.88  ·  RETROSPECTIVE as of 2009-05-01
   Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +0.51  [UNDERVALUED]
-  Point-in-time: 7 sources, latest published 2009-05-01; latest print Q1 FY09 (2009-02-18)
+  Point-in-time: 8 sources, latest published 2009-05-01; latest print Q1 FY09 (2009-02-18)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2009E net sales and revenues, USD bn  →  FY2011E BEAR / BULL)
@@ -48,7 +48,7 @@
 
   Structural factors:
     +  Franchise: FY08 net sales and revenues +18.1%, agricultural equipment +36.7%, commercial and consumer +1.8%, construction and forestry -4.3%; Q1 equipment operating margin 6.73% (-335bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 12.1x FY09E vs a 16.5x 10-yr median (26th percentile of its own range)  (+0.40 × 25%  =  +0.100)
+    +  Multiple: 12.1x FY09E vs a 16.5x 10-yr median (28th percentile of its own range)  (+0.37 × 25%  =  +0.092)
     -  Growth vs own history: Q2 FY09 equipment sales outlook (about -9% as reported, currency -6 points) -3% vs a 10.3% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Equipment operations: net debt $1.44B at January 31, 2009 (borrowings less cash and marketable securities); the finance arm carries $22.5B of borrowings; dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
 
@@ -73,7 +73,7 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $3.54  (FY2009E: net income outlook of about $1.5B over 423.7M diluted shares, Q1 FY09 release)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.9x, 2006 10.6x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 18.0x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.4x, 2006 10.5x, 2007 11.4x, 2008 6.4x, 2009 7.0x]
   ────────────────────────────────────────────────────────────
   UPDATED EPP:                     $35/share
   Current $43 vs Updated EPP $35:  +21%  moderate distance to floor
@@ -118,7 +118,7 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.36  11.1x  $      4    17.6%     44.0%   -26.3pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BEAR        0.36  10.9x  $      4    17.6%     44.0%   -26.3pp  EPS -68.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
   BASE        3.39  16.5x  $     56    61.5%     41.8%   +19.7pp  EPS -2.2%/yr (Q2 sales outlook + margin + buyback); P/E at its 10-yr median
   BULL        5.88  24.0x  $    141    17.6%     12.0%    +5.6pp  EPS +28.9%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
   XBULL      14.05  45.6x  $    641     3.3%      2.3%    +1.1pp  EPS +99.2%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
@@ -136,11 +136,11 @@
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                       0.40x     +21%    +0.51  UNDERVALUED / BUY
   Multiples one band richer (p25/p75/p90/max)     0.17x     +21%    +0.78  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.72x     +21%    +0.08  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.72x     +21%    +0.07  FAIRLY VALUED / BUY
   Scenario EPS +1.5pp/yr                          0.38x     +21%    +0.53  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.41x     +21%    +0.49  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.41x     +21%    +0.48  MODESTLY UNDERVALUED / BUY
   Structural read +0.30 (bullish SCA)             0.40x     +21%    +0.81  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.40x      -7%    +0.72  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x      -7%    +0.71  UNDERVALUED / BUY
   Hurdle 10%/yr instead of 15%                    0.40x     +21%    +0.57  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2011-11-04",
+ "price_date": "2011-11-04",
+ "price": 75.39,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2010 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and governmental policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2010 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and governmental policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.42x; +18% to EPP floor; model-vs-market gap +1.26; conservative 2yr +51%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.42,
+  "ratio_b_fmt": "0.42x",
+  "epp": 63.98,
+  "epp_gap_pct": 17.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.343,
+  "adj_composite": 2.893,
+  "market_composite": 1.63,
+  "adj_gap": 1.26,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 50.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.34,
+    "pe": 11.1,
+    "price": 26,
+    "desc": "EPS -39.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.78,
+    "pe": 13.6,
+    "price": 119,
+    "desc": "EPS +17.1%/yr (Q4 sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.43,
+    "pe": 16.9,
+    "price": 193,
+    "desc": "EPS +33.6%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.39,
+    "pe": 23.4,
+    "price": 594,
+    "desc": "EPS +99.2%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.25,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.46,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -9.4,
+   "adj_gap": 1.46,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 17.8,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 50.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DE (retrospective, 2011-11-04) ◉ BUY — Ratio B 0.42x (65.5% downside to Bear $26 / +156.0% upside to Bull $193) | Adj composite 2.89 vs market 1.63: gap +1.26 [UNDERVALUED] | +18% above the EPP floor $64 (10x FY11E $6.40) | Conservative 2-yr case: +50.7% total (+25.3%/yr) | At 11.8x FY11E the 15% hurdle price $100 sits at or below the BASE case; agriculture and turf sales +22.1% and construction and forestry sales +34.2% in Q3 FY11, forward sales +16% (Q4 FY11 equipment sales outlook (about +20% as reported, currency +4 points)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR39",
+   "published": "2010-12-17",
+   "filed": "accepted 2010-12-17 11:19 ET, before the close",
+   "title": "Deere & Company, FY2010 Form 10-K (accession 0001104659-10-063219)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465910063219/a10-17745_110k.htm",
+   "supports": "the FY2010 history vintage: 2001-2010; the business and demand sentences"
+  },
+  {
+   "id": "DR4",
+   "published": "2002-12-20",
+   "filed": "accepted 2002-12-19 17:48 ET, after the close: counted from the next trading day",
+   "title": "Deere & Company, FY2002 Form 10-K (accession 0000940180-02-001741)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000094018002001741/d10k.htm",
+   "supports": "2001 and 2002 EPS without special items; rule T's 2001 changes"
+  },
+  {
+   "id": "DR29",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-21 09:40 ET, before the close",
+   "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+   "supports": "2006 EPS without special items"
+  },
+  {
+   "id": "DR30",
+   "published": "2009-11-25",
+   "filed": "accepted 2009-11-25 09:06 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2009 results slides (8-K, Exhibit 99.3) (accession 0001104659-09-066992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465909066992/a09-34111_1ex99d3.htm",
+   "supports": "2009 EPS without the goodwill impairment and voluntary separations"
+  },
+  {
+   "id": "DR37",
+   "published": "2010-11-24",
+   "filed": "accepted 2010-11-24 09:00 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2010 results (8-K, Exhibit 99.1) (accession 0001104659-10-059901)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465910059901/a10-21636_18k.htm",
+   "supports": "the Q4 FY2010 print, the FY2010 figures and the FY2011 outlook"
+  },
+  {
+   "id": "DR40",
+   "published": "2011-02-16",
+   "filed": "accepted 2011-02-16 09:00 ET, before the open",
+   "title": "Deere & Company, Q1 FY2011 results (8-K, Exhibit 99.1) (accession 0001104659-11-007707)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465911007707/a11-5858_18k.htm",
+   "supports": "the Q1 FY2011 print and the outlook"
+  },
+  {
+   "id": "DR41",
+   "published": "2011-05-18",
+   "filed": "accepted 2011-05-18 09:00 ET, before the open",
+   "title": "Deere & Company, Q2 FY2011 results (8-K, Exhibit 99.1) (accession 0001104659-11-029784)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465911029784/a11-12458_18k.htm",
+   "supports": "the Q2 FY2011 print and the outlook"
+  },
+  {
+   "id": "DR43",
+   "published": "2011-08-17",
+   "filed": "accepted 2011-08-17 09:00 ET, before the open",
+   "title": "Deere & Company, Q3 FY2011 results (8-K, Exhibit 99.1) (accession 0001104659-11-047329)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465911047329/a11-24414_18k.htm",
+   "supports": "the Q3 FY2011 print and the outlook"
+  },
+  {
+   "id": "DR42",
+   "published": "2011-05-24",
+   "filed": "accepted 2011-05-24 08:08 ET, before the open",
+   "title": "Deere & Company, dividend increase (8-K) (accession 0001104659-11-030968)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465911030968/a11-12458_28k.htm",
+   "supports": "the quarterly dividend of 41 cents"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-11-04",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $75.39 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

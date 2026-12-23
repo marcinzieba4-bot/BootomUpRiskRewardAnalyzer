@@ -33,8 +33,8 @@
   "epp_gap_pct": 29.7,
   "epp_adj": 0.0,
   "proxy_composite": 2.85,
-  "sca": 0.275,
-  "adj_composite": 3.125,
+  "sca": 0.27,
+  "adj_composite": 3.12,
   "market_composite": 1.61,
   "adj_gap": 1.51,
   "valuation": "UNDERVALUED",
@@ -42,7 +42,7 @@
   "scenarios": {
    "BEAR": {
     "eps": 0.27,
-    "pe": 11.2,
+    "pe": 11.1,
     "price": 3,
     "desc": "EPS -76.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
    },
@@ -111,7 +111,7 @@
    "variant": "Scenario EPS -1.5pp/yr",
    "ratio_b": 0.55,
    "epp_gap_pct": 29.7,
-   "adj_gap": 1.5,
+   "adj_gap": 1.49,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 60.5,
@@ -169,6 +169,14 @@
    "title": "Deere & Company, FY2002 Form 10-K (accession 0000940180-02-001741)",
    "url": "https://www.sec.gov/Archives/edgar/data/315189/000094018002001741/d10k.htm",
    "supports": "2001 and 2002 EPS without special items; rule T's 2001 changes"
+  },
+  {
+   "id": "DR29",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-21 09:40 ET, before the close",
+   "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+   "supports": "2006 EPS without special items"
   },
   {
    "id": "DR12",
