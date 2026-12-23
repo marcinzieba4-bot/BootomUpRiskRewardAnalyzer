@@ -86193,9 +86193,131 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
-## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2009
 
-<!-- COST section: in progress -->
+The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
+by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
+layout with Costco's signals and thresholds). The method is r2. No fact, parameter, outcome or finding of another ticker enters a COST
+model, and no 2026 analysis was read. Outputs go to `staging/retrospective/COST/`. 105 dates, 2008-01-04 to 2009-12-31, none refused.
+
+```bash
+python3 retro/tools/edgar.py index 909832 DIR
+python3 retro/tools/edgar.py fetch 909832 DIR --from 1996-01-01 --to 2006-08-31 --forms 10-K 10-K405 10-K/A
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2006-09-01 --to 2010-01-31 --forms 8-K 10-K 10-Q 10-K/A
+python3 -I retro/generators/cost/gen_cost.py --filings DIR     # writes the sheet and DIR/checklist_cost.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost.json     # 264/264
+python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31     # 53 dates, 2008-01-04 .. 2008-12-31
+python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31     # 52 dates, 2009-01-09 .. 2009-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/20*/ --no-index
+python3 retro/generators/cost/controls_cost.py                 # 27 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH             # the calls below
+for c in 2008-01-04 2008-03-05 2008-04-30 2008-05-29 2008-07-23 2008-10-08 2008-10-17 2008-12-11 2009-03-04 2009-04-30 2009-05-28 \
+         2009-10-16 2009-12-10 2010-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+Read: the earnings releases of Q4 FY06 to Q1 FY10 (all but Q4 FY09, below); every other 8-K of September 2006 to January 2010 by its press
+release or item; the selected data, unusual-items tables, segment note, quarterly table, balance sheet, cash flow, dividend, competition
+and risk passages of the FY2007 to FY2009 10-Ks; the selected data and comparable-sales sentences of the FY1998 to FY2006 10-Ks; the
+unusual-items tables of the Q2 and Q3 FY2007 10-Qs. The other 10-Qs were searched for forecasts only (none). **Not read:** the proxy
+statements, the conference calls and the August 30, 2006 release the filings point to (not filed), the monthly sales releases (not filed).
+Source ids are `CO1`-`CO22` (`CO0` the prices), dated from EDGAR's acceptance time. Decided on 2026-12-23, before any COST outcome was computed:
+
+- **Fiscal calendar.** Fiscal year n ends on the Sunday nearest August 31 of calendar year n; the builder computes it and checks it against the year
+  ends the 10-Ks state. Quarters have 12, 12, 12 and 16 weeks (17 in a 53-week year: fiscal 2000 and 2006). A quarter is read against the
+  year-ago quarter the same filing prints, whatever the weeks, and an annual change with its extra week left in, as published (the LOW, WMT and
+  SBUX reading). No quarter used as the latest print of 2008-2009 compares unequal weeks. Days after a year end keep the last year's EPS until the
+  Q4 figures are public (the rollover rule).
+- **Share basis.** The last split, two for one on 2000-01-14 (Yahoo's date), lies inside the ten-year window but before every filing the per-share
+  figures come from, so nothing is restated; the builder checks this. Yahoo's closes equal the 10-K's quarterly closing highs and lows to the cent.
+- **Monthly sales releases are neither prints nor events** (the WMT rule). Most are not filed. The September and February figures inside the Q4 and
+  Q2 releases are left out, and a monthly release never moves a weekly date.
+- **Q4 FY09 is read from the FY2009 10-K.** The company's results release of early October 2009 is not on EDGAR, so the first filing with the quarter is the
+  10-K, accepted on Friday 2009-10-16 at 12:41 ET. It is both print and vintage from that day's close. One date (2009-10-09) therefore still
+  rests on Q3 FY09. The 10-K gives no comparable sales for the quarter: n/r, scored at BASE.
+- **Release timing.** The other releases came before the open, except Q4 FY08 (2008-10-08, 12:37 ET). Each dates its week the next trading day. The Q4
+  FY08 release extends the history on one date (2008-10-09); the FY2008 10-K, accepted after the close, is dated 2008-10-17.
+- **History:** diluted EPS and net sales, each year from the latest 10-K that reports it: fiscal 1998-2007, then 1999-2008, then 2000-2009.
+- **EPS at the company's figure without listed non-recurring items** (the ACN rule): fiscal 1999 $1.18 (reported $0.86, or $1.11 before the
+  cumulative effect of the membership fee accounting change), 2005 $2.04 (reported $2.18), 2007 $2.63 (reported $2.37).
+- **Fiscal 2008 stays at the reported $2.89.** The Q4 FY08 release says EPS would have been $.07 higher without a LIFO charge and a litigation settlement. LIFO
+  is Costco's own inventory method, so that figure removes a recurring item (the AVGO, PFE and SYK reading), and the release does not call the items
+  non-recurring. Fiscal 2009's $27 million membership litigation charge stays in: no figure without it is published. No year is excluded.
+- **No guide in numbers.** No filing of the range gives a fiscal-year EPS, sales or margin range. Current-FY EPS is the last full year's: $2.63 to 2008-10-03,
+  $2.89 to 2009-10-09, $2.47 after. The 8-K of 2008-07-23 ("well below the current First Call consensus earnings per share estimate of
+  $1.00" for Q4 FY08) is a one-sided bound on one quarter: shown from 2008-07-25, no field. Warehouse opening plans are display only.
+- **BASE growth is the latest quarter's net sales growth** (the LOW, WMT and SHW rule) plus the decade's net buyback. For Q2 and Q3 FY08 the
+  year-ago quarter is taken without the sales returns adjustment, as the releases do (+10.6% and +11.6%; +12.2% and +13.4% reported). The releases
+  give currency and gasoline effects on comparable sales, not on net sales, so nothing is converted (the WMT rule).
+- **Dividends** from the first filing that states each rate: $0.58 a year (8-K of 2007-04-11), $0.64 (2008-04-30), $0.72 (2009-04-30).
+- **Signals,** with ACN's weights: total company comparable sales as reported, gasoline and currency included (0.20; the figures without them are
+  shown), gross margin change (0.20), net sales growth (0.15), membership fee growth (0.15), operating margin change (0.15) and the theme slot at
+  2/4. Membership fees take the place of LOW's inventory signal, because Costco's releases carry no balance sheet. Margins are over net sales, as Costco
+  states them. The unusual items of fiscal 2007 are taken out of the year-ago quarters line by line, from the 10-Qs and 10-K public before each print.
+- **Thresholds by rule T** over fiscal 1998-2007, the decade of the vintage public on 2008-01-04; fiscal 2007 at the 10-K's adjusted
+  figures. The builder re-derives every value.
+
+  | Signal | Fiscal 1998-2007 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable sales | 8, 10, 11, 4, 6, 5, 10, 7, 8, 6 % | 1 / 4 / 8 / 11 % |
+  | gross margin change | 18.5, 11.9, 2.9, -6.5, 18.8, 13.7, 3.0, -6.1, -11.8, 3.7 bp | -30 / -10 / 0 / 20 bp |
+  | net sales growth | 10.92, 13.2, 17.22, 7.96, 11.3, 9.74, 13.08, 10.03, 13.66, 7.76 % | 4 / 8 / 11 / 17 % |
+  | membership fee growth | 12.61, 9.12, 13.34, 21.42, 16.57, 10.85, 12.71, 11.64, 10.71, 15.21 % | 6 / 9 / 13 / 21 % |
+  | operating margin change | 60.1, -11.5, 9.2, -37.4, 7.2, -20.4, 16.5, -9.7, -8.5, 7.2 bp | -70 / -40 / 0 / 60 bp |
+
+- **Durability: DURABLE, risk 2** (the LOW and WMT precedent), with each 10-K's own words on its concept, competition and demand risk. OFFSHORE, the one
+  theme live in 2008-2009, is scoped to IT services. ECOMMERCE is not live, so the electronic commerce competitors the 10-Ks name (Amazon by name in
+  the FY2009 10-K) stay in the "why".
+- **Adds nothing:** the dividend 8-Ks that repeat a rate, the debt offering of 2007-02-20, the officer, director, bylaw and pay 8-Ks, and the two
+  10-K/As (2007-12-21 corrects dates in the auditor's report; 2008-10-20 corrects a short-term borrowings presentation).
+- **Anachronism list:** Costco Anywhere, Innovel, Costco Next and Costco Logistics join `taxonomy_eras.json`, dated from the first Costco filing EDGAR's
+  full-text search returns. GitHub code search returned no other use, but it may not index every model, and the sparse checkout did not allow a full search.
+
+Checks, all before any outcome: `retro_tool run` passes on 105 of 105 dates, with 12 year warnings, all fiscal labels in quoted words ("First quarter 2009
+results", "new warehouses in 2010"). Verbatim 264/264, and the generator regenerates the sheet byte for byte. Leak scan: 0 hits in 22,178 pairs
+(positive control 105 of 105). `forward_refs.py`: one hit, the FY2009 10-K's own opening plan for 2010. `selftext.py`: 0 misses in 166 tokens.
+Controls: 27, none changes an earlier date, 26 change the first date on or after publication; the other (the membership fees of Q4 FY07) is never the latest
+print. **Firewall:** 0 files changed and no planted text at all 14 cutoffs. Shared code is untouched apart from COST's reserved places.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: CHEAP 71, RICH 21, FAIR 13** (2008: 36, 7, 10; 2009: 35, 14, 3). Tiers: BUY 71, ACCUMULATE 13, WATCHLIST 12, AVOID 9.
+- **2008** follows the price around the window's median of 23-24x: RICH on 2008-04-18 to 2008-05-23 and 2008-07-18, CHEAP again from the July warning.
+- **From October 2008 to September 2009** the price is 13.7-20.1x the last full year's EPS, mostly in the lowest tenth of the window and often below the 18-19x
+  floor, so every date to 2009-09-04 reads CHEAP while the quarters worsen. With no guide, the P/E stays on fiscal 2008's $2.89 until the 10-K.
+- **From 2009-10-16 every date reads RICH.** EPS steps down to $2.47, which moves the P/E from the 25th to the 64th percentile overnight, and the
+  -14.5% of fiscal 2009 becomes the BEAR rate.
+- The proxy composite is 2.70 and 2.35 to October 2008, 2.00-2.05 to February 2009, 1.15 on Q2 FY09, 1.75 on Q3, 2.25 on Q4 and 1.50 on Q1 FY10.
+- Robustness is 8 of 8 on 46 dates, 7 on 27, 6 on 19 and lower on 13.
+
+How far each call moves the classes (the 105 dates rebuilt with one encoding changed; no outcome consulted; `sens_cost.py`):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| EPS as reported in fiscal 1999, 2005 and 2007 | 32 | 40 |
+| fiscal 2007 alone as reported ($2.37) | 30 | 39 |
+| fiscal 2005 alone as reported ($2.18) | 7 | 5 |
+| fiscal 1999 alone as reported ($1.11) | 2 | 1 |
+| fiscal 2008 without LIFO charge and settlement ($2.96) | 4 | 3 |
+| quarters as reported | 9 | 9 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 5 | 0 |
+| comparable sales without currency and gasoline as the signal from Q1 FY09 | 0 | 0 |
+| Q4 FY09 comparable sales at BEAR instead of n/r | 0 | 0 |
+| BASE growth 3 points lower / higher | 8 / 11 | 3 / 16 |
+| a five-year P/E window | 39 | 43 |
+| every data signal at BEAR / at XBULL | 41 / 25 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- fiscal 2007 at $2.63, the largest encoding call (30 classes): the rule, on a figure published in October 2007 and repeated in both later 10-Ks;
+- fiscal 2008 at the reported $2.89 (4 classes);
+- membership fees as the fourth signal, chosen by a builder who knows how that income developed; rule T then sets its thresholds;
+- the missing October 2009 release: a reader on 2009-10-09 knew results these models do not (one date);
+- the July 2008 warning read as words, and BASE without a currency conversion (5 classes);
+- DURABLE rather than CYCLICAL (the class label only), and the unread documents listed above.
+
+For the next range (2010-2013): add filings to `SRC` in the generator, a `vintage()` for each 10-K and a `prt()` for each release, and move `CUT`. Releases are in
+$ millions from Q1 FY10 and report net income after noncontrolling interests. Fiscal 2012 is a 53-week year. CLOUD goes live on 2012-10-30, and
+the builder refuses dates from then until it is read. Check whether each Q4 release is on EDGAR.
+
+The hindsight results are in `staging/retrospective/COST/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of COST -->
 

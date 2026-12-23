@@ -4914,7 +4914,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP rests on Coterra's revenue without its shares: on revenue a share all 20 dates are RICH. Next: test FY2026 for one-offs, the Eagle Ford sale's closing.
 <!-- DVN notes end -->
 <!-- COST notes start -->
-  COST (in progress)
+  COST (Costco Wholesale Corporation, Nasdaq: COST, CIK 909832), the hundred-and-twenty-fourth ticker, sits in `staging/retrospective/COST`
+  (2008-01-04 to 2009-12-31 so far, 105 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
+  - No fiscal-year guide in numbers: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+  - EPS at the company's figure without listed non-recurring items: FY99 $1.18, FY05 $2.04, FY07 $2.63 (the largest call, 30 classes); FY08 as reported.
+  - The fiscal year ends on the Sunday nearest August 31 (quarters of 12, 12, 12 and 16-17 weeks). Monthly sales releases are never prints.
+  - The Q4 FY09 release is not on EDGAR: that print is the FY2009 10-K of 2009-10-16, with comparable sales n/r.
+  - Signals: comparable sales, gross margin, net sales, membership fees, operating margin; rule T over fiscal 1998-2007. DURABLE, risk 2.
 <!-- COST notes end -->
 <!-- KO notes start -->
   KO (in progress)
