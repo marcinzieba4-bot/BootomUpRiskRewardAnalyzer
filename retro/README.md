@@ -96330,9 +96330,164 @@ The hindsight results are in `staging/retrospective/MCD/FINDINGS.md`: hypotheses
 
 <!-- end of MCD -->
 
-## ABNB (Airbnb, Inc.): the hundred-and-forty-fourth ticker, in staging, from its 2020 listing
+## ABNB (Airbnb, Inc.): the hundred-and-forty-fourth ticker, in staging, from its 2020 listing, 2023-02-16 to 2026-12-18 (2008 to 2023-02-10: every date refused)
 
-<!-- ABNB section: in progress -->
+The ABNB series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/ABNB.json`, generated from the filings by `retro/generators/abnb/gen_abnb.py`), builder (`retro/build_abnb.py`, the KHC
+new-listing builder with its gate) and engine (`retro/templates/abnb_engine.py.tmpl`, with travel marketplace signals). The method is still r2.
+Other tickers' sections were read for method encodings only; none of their facts, outcomes or findings enters an ABNB model, and the 2026
+analyses in the repository were not read. Outputs go to `staging/retrospective/ABNB/`. One session built the whole history.
+
+```bash
+python3 retro/tools/edgar.py index 1559720 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1559720 <dir> --from 2020-11-01 --to 2026-12-22 --forms 8-K 8-K/A 10-Q 10-K S-1 424B4
+python3 -I retro/generators/abnb/gen_abnb.py --filings <dir>                # retro/facts/ABNB.json and <dir>/checklist_abnb.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_abnb.json                # 430/430
+python3 retro/build_abnb.py --weekly 2008-01-01 2026-12-18                  # 990 dates: 789 refused, 201 built
+python3 retro/build_abnb.py --gate-md                                       # staging/retrospective/ABNB/GATE.md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ABNB/20*/ --no-index
+python3 retro/generators/abnb/controls_abnb.py --after 6 --part 1/4         # ... 4/4: 249 controls
+python3 retro/generators/abnb/sens_abnb.py <scratch>                        # the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 ABNB                             # and the 29 other cutoffs named below
+```
+
+### ABNB 2008-2026: 201 dates, 2023-02-16 to 2026-12-18; every date before refused; FY2023 out of the EPS history
+
+**What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2023-02-16**. The 789
+earlier weekly dates are refused, each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2020-12-04 (675 dates): no ABNB share traded.** "Our Class A common stock has been listed on the Nasdaq Global Select Market
+  under the symbol “ABNB” since December 10, 2020." (FY2020 10-K). No price of the private company stands in.
+- **2020-12-11 to 2023-02-10 (114 dates): a close, but no full year of positive EPS.** Every full year the filings report to then is a loss
+  per share: 2015 $(0.54), 2016 $(0.95), 2017 $(0.27), 2018 $(0.07), 2019 $(2.59) (the prospectus), 2020 $(16.12), 2021 $(0.57). The profitable
+  quarters of 2021 and 2022 are interim periods, not years (the CTVA 2017 and MRNA rule); a trailing-twelve-month anchor is a new rule.
+- **2023-02-16 is the first date that passes.** The Q4 2022 letter (8-K accepted 2023-02-14 16:02 ET, after the close, so public 2023-02-15)
+  prints 2022's GAAP diluted EPS, **$2.79**, the first positive full year.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-23. Read by the
+session's model, with no delegated transcription: the prospectus's tables, the six 10-Ks, the nineteen letters used here (Q4 2020, Q4 2021, Q3 2022
+and the sixteen from Q4 2022), twelve 10-Qs and every other 8-K by its item text. The letters are laid-out pages whose text runs a table's figures
+together, so the generator reads runs of figures after a label and asserts each quarter's revenue, cost of revenue, operating income, net income,
+EPS and diluted shares against that quarter's 10-Q. In the Q2 2026 letter the converted text scrambles the per-share columns; those two figures come
+from the 10-Q of the same evening. Source ids `AB1`-`AB29`. Decided on 2026-12-23, before any ABNB class was computed:
+
+- **EPS is GAAP diluted EPS, each full year tested** by the AAPL FY2002 test and its mirror. Adjusted EBITDA, the company's usual measure, also removes
+  stock-based compensation and is shown in words only.
+
+  | Year | GAAP | Listed one-offs | In the history |
+  |---|---|---|---|
+  | 2022 | $2.79 | $89M of restructuring against $1,893M of net income | GAAP |
+  | 2023 | $7.24 | a $2.8 billion tax benefit (the valuation allowance released); about $1 billion of host withholding tax and lodging tax reserves | **out** |
+  | 2024 | $4.11 | none listed | GAAP |
+  | 2025 | $4.03 | a $213M valuation allowance charge, a $60M benefit, against $2,511M | GAAP |
+
+  - **2023 fails the mirror test as r2 writes it:** listed one-off benefits ($2.8 billion; $2.9 billion in the 10-K) larger than the year's income without
+    them ($2.0 billion). **This is the series' largest call, and a close one.** PFE's section nets the year's charges first; on that reading $4,792M against
+    about $2,992M is 1.6 times and 2023 stays. The benefit-only reading is r2's own text and KHC 2024's.
+  - **The company's figure does not stand in.** Its Adjusted Net Income for 2023 ("$2.9B") removes only those items, but no filing gives it per share, and
+    the fourth quarter's also applies "our anticipated long-term effective tax rate of 21%". Nothing is derived (the UNH 2017 rule). The $4.38 it implies is tested below.
+  - As the latest year 2023 leaves alone (the NKE FY2018 rule): its days leave the P/E window ("ex-FY23") and its revenue and share count stay.
+- **The history starts with 2022,** revenue and share counts included (the MU, DOW and MRNA rule); the P/E window starts on 2022-01-03.
+- **The anchor.** No filing guides EPS, so the last kept year stands (the rollover rule): 2022's $2.79 to 2025-02-07 (two years, since 2023 is out),
+  2024's $4.11 from 2025-02-14, 2025's $4.03 from 2026-02-13. 2022 was taxed at 4.8%, 2024 at 20.5%: the low rate is as reported, not a listed one-off.
+- **The bounds rule.** One year of EPS until 2025-02-07: BEAR flat, BULL and XBULL at BASE's rate. From 2025-02-14 2022 to 2024 (+21.4% a year) gives
+  BULL's floor and XBULL; from 2026-02-13 2024 to 2025 (-1.9%) is BEAR. One share count and no revenue change until the Q4 2023 letter.
+- **BASE is the letter's next-quarter revenue guide,** r2's first choice, on every date: the growth range that the letter states, without currency effects where
+  it gives them **in numbers**. Two letters state a second range (Q1 2023 18-23%, Q1 2025 7-9%); four state points, taken off (Q1, Q2 and Q3 2026 three
+  points, Q4 2026 two). Where the letter speaks of currency only in words ("a few points lower", "modest"), or not at all, the stated range stands:
+
+  | Guided quarter | Range | Guided quarter | Range |
+  |---|---|---|---|
+  | Q1 2023 | 18-23% (16-21% as reported) | Q1 2025 | 7-9% (4-6%) |
+  | Q2 2023 | 12-16% | Q2 2025 | 9-11% |
+  | Q3 2023 | 14-18% | Q3 2025 | 8-10% |
+  | Q4 2023 | 12-14% | Q4 2025 | 7-10% |
+  | Q1 2024 | 12-14% | Q1 2026 | 11-13% (14-16%) |
+  | Q2 2024 | 8-10% | Q2 2026 | 11-13% (14-16%) |
+  | Q3 2024 | 8-10% | Q3 2026 | 12-14% (15-17%) |
+  | Q4 2024 | 8-10% | Q4 2026 | 14-16% (16-18%) |
+
+  Each stated range is asserted within a point of the dollar range over the year-ago quarter. The letters' growth without calendar effects (Q1 2025) is not
+  used, the year's revenue words of 2026 ("at least low double digits" to "in the high teens") are shown only, and there is no margin step.
+- **Signals:** nights booked (0.20), the average daily rate (0.20), revenue growth (0.15), the GAAP gross margin change (0.15) and the GAAP operating margin
+  change (0.15), with the theme slot at 2/4. Growth is at reported rates, as the annual values are.
+- **Thresholds by rule T** over the seven annual changes that the filings public on 2023-02-16 report:
+
+  | Signal | 2016 to 2022 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | nights booked | 73.6, 47.8, 34.7, 30.6, -40.9, 55.6, 31.0 % | -116 / -41 / 35 / 74 % |
+  | average daily rate | -0.5, 1.9, 4.2, -1.3, 6.5, 26.1, 2.9 % | -5 / -1 / 3 / 26 % |
+  | revenue | 80.1, 54.7, 42.6, 31.6, -29.7, 77.4, 40.2 % | -102 / -30 / 43 / 80 % |
+  | gross margin change | -29.7, -35.3, 162.4, -123.7, -103.6, 664.2, 144.3 bp | -220 / -120 / -30 / 660 bp |
+  | operating margin change | 542.6, 485.7, 368.9, -1,095.1, -9,583.7, 11,343.9, 1,429.0 bp | -19,650 / -9,580 / 490 / 11,340 bp |
+
+  The start-up years and the pandemic stay in (the CRM, META and MRNA rule), so the bands are wide: nights and revenue score BASE on every date, and only the
+  daily rate and the margins move.
+- **Durability: DURABLE, risk 2.** No 10-K uses the word "cyclical"; each says "Our business is seasonal" and depends on travel, both quoted.
+- **Themes, read on each 10-K.** **GENAI** joins the watch list from the FY2024 10-K (2025-02-14), the first to count "internet search engines, such as Google
+  and those powered by AI" among its competitors and to say that it "may risk losing traffic to competitors" if travellers search elsewhere (the PEP and KHC
+  rule: text and label only). To the FY2023 10-K artificial intelligence is a tool. CRYPTO, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and GLP1 are out of scope.
+- **Release timing.** Every letter came after the close; those of a Thursday are dated the Friday, which meets them (the PYPL rule).
+- **Vintages:** the FY2022 to FY2025 10-Ks (2023-02-21, 2024-02-20, 2025-02-14, 2026-02-13), Item 6 reserved in each; none restates an earlier year.
+- **No dividend** (each 10-K). Repurchase programs of $2 billion, $2.5 billion, $6 billion, a further $6 billion and a further $12 billion are text; BASE's share term is
+  the history's: +2.7% a year from the Q4 2023 letter, +2.6% from the Q4 2024 one, +3.0% from the Q4 2025 one.
+- **Text notes:** the Italian withholding tax claim (8-K of 2023-11-07) and its settlement (2023-12-13), and the $2.5 billion of senior notes (2026-03-16).
+- **A renamed line:** Nights and Experiences Booked becomes Nights and Seats Booked from the Q2 2025 letter.
+- **Adds nothing:** officer, director and vote 8-Ks, the 2021 convertible notes, a resale prospectus. The list is in the fact sheet.
+- **Names:** "Co-Host Network" and "Nights and Seats Booked" join the anachronism list. This checkout is a partial clone without the other tickers' models, so
+  earlier use was checked on what the models are made from: no other fact sheet, builder, template or generator contains either term.
+
+Controls and checks (before any outcome):
+- **Controls:** 249, none changing an earlier date; 5 are inert (four Q4 full-year figures behind the 10-K of the same day, one superseded theme reading).
+- **Scans:** `leak_scan.py` 3 hits in 53,212 pairs, read and cleared (2022's and 2023's revenue, from the Q4 letters before the 10-Ks; a share price of $134.40);
+  `forward_refs.py` 16, each the quarter that a letter guides; `selftext.py` 5 misses, all the theme name GLP1.
+- **`retro_tool run`:** passes on all 201 dates; 12 carry a false calendar-year warning (the display figure 11.2062, revenue in billions, read as the year 2062).
+- **Firewall:** passes at 30 cutoffs: 0 refusals changed, 0 files changed, no planted text. The cutoffs are every source date from 2021-02-26, 2022-11-30,
+  2023-02-17, 2023-08-08 and 2026-12-19. The planted vintage opens every refused date after the first six.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 116, RICH 71, FAIR 14; tiers BUY 136, WATCHLIST 28, ACCUMULATE 25, AVOID 12.**
+
+  | Year | CHEAP | FAIR | RICH |
+  |---|---|---|---|
+  | 2023 (46) | 17 | 11 | 18 |
+  | 2024 (52) | 16 | 2 | 34 |
+  | 2025 (52) | 51 | 1 | 0 |
+  | 2026 (51) | 32 | 0 | 19 |
+
+- **RICH from 2023-12-01 to 2024-07-19 rests on the anchor.** 2022's $2.79 stands while the company earns more, so the P/E reads 48-60x.
+- **CHEAP from 2025-01-10 to 2026-07-31** (82 dates running): from 2025-02-14 the anchor is $4.11, then $4.03, the P/E 26-39x, and BULL's floor +21.4%.
+- **The last date, 2026-12-18: RICH, tier WATCHLIST,** at $184.37: 45.7x $4.03, the 89th percentile, 63% above the EPP floor of $113, adjusted gap -1.05. The first
+  nine months of 2026 already earned $4.77 a share, which a rule on full years does not see.
+- **Robustness:** the class holds in all eight variants on 94 dates.
+
+Sensitivity (each call changed alone, the 201 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| **2023 kept at GAAP ($7.24), the net reading of the mirror test** | **105** (54 CHEAP to FAIR, 20 to RICH; 28 RICH to CHEAP, 3 FAIR to CHEAP) | 111 |
+| BASE on the latest quarter's reported growth, no guide | 42 (toward CHEAP) | 49 |
+| 2023 at the $4.38 that the Adjusted Net Income implies | 40 (28 RICH to CHEAP, 3 FAIR to CHEAP; 5 CHEAP to FAIR, 4 to RICH) | 48 |
+| rule T without 2020 and 2021 | 25 (toward RICH) | 0 |
+| no net buyback in BASE | 16 (toward RICH) | 38 |
+| BASE at reported rates, no currency effect taken out | 4 (RICH to FAIR, October and November 2026) | 8 |
+| BASE on the dollar range over the year-ago quarter | 3 (RICH to FAIR) | 8 |
+| every signal at its BEAR / XBULL value | 90 / 74 | 0 / 0 |
+
+On 2026-12-18 the class is RICH under every line but the last, which makes it FAIR with every signal at XBULL.
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **2023 out of the history (105 classes),** on the written benefit-only test where another section nets the charges. The owner may want one reading for all tickers;
+- its derived $4.38 not used (40 classes);
+- the guide without currency effects only where a number is given (4 classes);
+- the pandemic years kept in rule T (25 classes), and the signals themselves;
+- the trailing-twelve-month anchor not adopted, which leaves the profitable quarters of 2022 unread;
+- GENAI on the watch list from the FY2024 10-K, and DURABLE for a travel company whose filings never say "cyclical" (labels only).
+
+**The last range is built.** The builder refuses dates after 2026-12-18 until `LAST_BUILT` moves, and any EPS guide, dividend, split or new gap year until it is encoded.
+A next batch starts with the Q4 2026 letter and the FY2026 10-K, appended by its own generator that asserts this sheet unchanged.
+
+The hindsight results are in `staging/retrospective/ABNB/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of ABNB -->
 
