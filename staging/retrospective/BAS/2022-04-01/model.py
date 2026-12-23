@@ -192,7 +192,7 @@ EPP_TODAY_EPS   = 6.05   # FY2022E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2022E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (-5.9, -2.0)   # the BASF Report 2021: 'Forecast sales of between €74 billion and €77 billion' against FY21's €78.60B
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY22 sales outlook', 'FY22', 'FY22 sales outlook'
-GUIDE_TEXT      = "FY22 outlook (BASF Report 2021): 'Forecast sales of between €74 billion and €77 billion', used for BASE; 'The BASF Group is expected to generate sales of between' — words, no figure"
+GUIDE_TEXT      = "FY22 outlook (BASF Report 2021): 'Forecast sales of between €74 billion and €77 billion', used for BASE; 'We expect global economic growth to be somewhat more moderate in 2022 following the very strong recovery in 2021.' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 9.48
 FY_REVENUE_B    = 75.50
@@ -210,7 +210,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY22 outlook in words: 'The BASF Group is expected to generate sales of between' (BASF Report 2021)"
+CATALYST_3      = "(3) The FY22 outlook in words: 'We expect global economic growth to be somewhat more moderate in 2022 following the very strong recovery in 2021.' (BASF Report 2021)"
 CATALYST_4      = '(4) Pre-tax margin — 6.24% in Q4 2021 (+29.1bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

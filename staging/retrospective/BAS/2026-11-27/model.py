@@ -256,7 +256,7 @@ EPP_TODAY_EPS   = 1.63   # FY2026E: no EPS outlook, FY25's €1.63 stands
 EPS_LABEL       = "FY2026E: no EPS outlook, FY25's €1.63 stands"
 FWD_GUIDE       = (12.5, 12.5)   # no sales figure in the outlook: Q3 2026 sales +14.2% as reported less +1.7 points of currencies
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY26 sales figure, Q3 2026 sales growth ex-currency', 'Q3 2026', 'Q3 sales growth'
-GUIDE_TEXT      = "FY26 outlook (BASF Quarterly Statement 3rd Quarter 2026): 'Given the continuing uncertainty surrounding further geopolitical and global economic developments, we' — words, no figure"
+GUIDE_TEXT      = "FY26 outlook (BASF Quarterly Statement 3rd Quarter 2026): 'Given the continuing uncertainty surrounding further geopolitical and global economic developments, we maintain the macroeconomic assumptions published in the Half-Year Financial Report 2026' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 4.1
 FY_REVENUE_B    = 67.11
@@ -274,7 +274,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY26 outlook in words: 'Given the continuing uncertainty surrounding further geopolitical and global economic developments, we' (BASF Quarterly Statement 3rd Quarter 2026)"
+CATALYST_3      = "(3) The FY26 outlook in words: 'Given the continuing uncertainty surrounding further geopolitical and global economic developments, we maintain the macroeconomic assumptions published in the Half-Year Financial Report 2026' (BASF Quarterly Statement 3rd Quarter 2026)"
 CATALYST_4      = '(4) Pre-tax margin — -0.25% in Q3 2026 (-122.8bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

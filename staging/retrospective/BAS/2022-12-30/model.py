@@ -232,7 +232,7 @@ EPP_TODAY_EPS   = 6.05   # FY2022E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2022E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (9.4, 13.2)   # the BASF Quarterly Statement 3rd Quarter 2022: 'Sales of between €86 billion and €89 billion' against FY21's €78.60B
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY22 sales outlook', 'FY22', 'FY22 sales outlook'
-GUIDE_TEXT      = "FY22 outlook (BASF Quarterly Statement 3rd Quarter 2022): 'Sales of between €86 billion and €89 billion', used for BASE; 'Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022' — words, no figure"
+GUIDE_TEXT      = "FY22 outlook (BASF Quarterly Statement 3rd Quarter 2022): 'Sales of between €86 billion and €89 billion', used for BASE; 'Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022 business year published in the Half-Year Financial Report 2022 remains unchanged' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 9.48
 FY_REVENUE_B    = 87.50
@@ -250,7 +250,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY22 outlook in words: 'Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022' (BASF Quarterly Statement 3rd Quarter 2022)"
+CATALYST_3      = "(3) The FY22 outlook in words: 'Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022 business year published in the Half-Year Financial Report 2022 remains unchanged' (BASF Quarterly Statement 3rd Quarter 2022)"
 CATALYST_4      = '(4) Pre-tax margin — 5.65% in Q3 2022 (-338.9bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

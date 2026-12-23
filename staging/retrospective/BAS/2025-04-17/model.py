@@ -224,7 +224,7 @@ EPP_TODAY_EPS   = 6.05   # FY2025E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2025E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (-0.1, -0.1)   # no sales figure in the outlook: Q4 2024 sales -0.1% as reported: the report states the currency effect for the year only
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY25 sales figure, Q4 2024 sales growth as reported', 'Q4 2024', 'Q4 sales growth'
-GUIDE_TEXT      = "FY25 outlook (BASF Report 2024): 'Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial' — words, no figure"
+GUIDE_TEXT      = "FY25 outlook (BASF Report 2024): 'Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial production.' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.17
 FY_REVENUE_B    = 65.19
@@ -242,7 +242,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY25 outlook in words: 'Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial' (BASF Report 2024)"
+CATALYST_3      = "(3) The FY25 outlook in words: 'Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial production.' (BASF Report 2024)"
 CATALYST_4      = '(4) Pre-tax margin — -4.23% in Q4 2024 (+410.4bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

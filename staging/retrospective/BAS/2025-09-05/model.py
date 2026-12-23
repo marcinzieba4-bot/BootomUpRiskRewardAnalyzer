@@ -248,7 +248,7 @@ EPP_TODAY_EPS   = 6.05   # FY2025E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2025E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (1.6, 1.6)   # no sales figure in the outlook: Q2 2025 sales -2.1% as reported less -3.7 points of currencies
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY25 sales figure, Q2 2025 sales growth ex-currency', 'Q2 2025', 'Q2 sales growth'
-GUIDE_TEXT      = "FY25 outlook (BASF Half-Year Financial Report 2025): 'Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for' — words, no figure"
+GUIDE_TEXT      = "FY25 outlook (BASF Half-Year Financial Report 2025): 'Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for the full year 2025.' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.17
 FY_REVENUE_B    = 66.30
@@ -266,7 +266,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY25 outlook in words: 'Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for' (BASF Half-Year Financial Report 2025)"
+CATALYST_3      = "(3) The FY25 outlook in words: 'Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for the full year 2025.' (BASF Half-Year Financial Report 2025)"
 CATALYST_4      = '(4) Pre-tax margin — 2.00% in Q2 2025 (-46.6bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

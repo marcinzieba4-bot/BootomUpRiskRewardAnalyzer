@@ -208,7 +208,7 @@ EPP_TODAY_EPS   = 6.05   # FY2024E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2024E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (-17.9, -17.9)   # no sales figure in the outlook: Q4 2023 sales -17.9% as reported: the report states the currency effect for the year only
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY24 sales figure, Q4 2023 sales growth as reported', 'Q4 2023', 'Q4 sales growth'
-GUIDE_TEXT      = "FY24 outlook (BASF Report 2023): 'remain uncertain against the backdrop of high interest rates and the' — words, no figure"
+GUIDE_TEXT      = "FY24 outlook (BASF Report 2023): 'We expect the weakness in global economic momentum from 2023 to continue in the first half of 2024.' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 2.06
 FY_REVENUE_B    = 56.57
@@ -226,7 +226,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY24 outlook in words: 'remain uncertain against the backdrop of high interest rates and the' (BASF Report 2023)"
+CATALYST_3      = "(3) The FY24 outlook in words: 'We expect the weakness in global economic momentum from 2023 to continue in the first half of 2024.' (BASF Report 2023)"
 CATALYST_4      = '(4) Pre-tax margin — -8.34% in Q4 2023 (+1539.2bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

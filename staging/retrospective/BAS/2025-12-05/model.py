@@ -264,7 +264,7 @@ EPP_TODAY_EPS   = 6.05   # FY2025E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2025E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (0.6, 0.6)   # no sales figure in the outlook: Q3 2025 sales -3.3% as reported less -3.9 points of currencies
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY25 sales figure, Q3 2025 sales growth ex-currency', 'Q3 2025', 'Q3 sales growth'
-GUIDE_TEXT      = "FY25 outlook (BASF Quarterly Statement 3rd Quarter 2025): 'Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025' — words, no figure"
+GUIDE_TEXT      = "FY25 outlook (BASF Quarterly Statement 3rd Quarter 2025): 'Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025 unchanged' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.03
 FY_REVENUE_B    = 61.81
@@ -282,7 +282,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY25 outlook in words: 'Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025' (BASF Quarterly Statement 3rd Quarter 2025)"
+CATALYST_3      = "(3) The FY25 outlook in words: 'Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025 unchanged' (BASF Quarterly Statement 3rd Quarter 2025)"
 CATALYST_4      = '(4) Pre-tax margin — 0.98% in Q3 2025 (-250.6bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

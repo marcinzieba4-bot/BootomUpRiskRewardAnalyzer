@@ -9271,7 +9271,7 @@
    "published": "2022-02-28",
    "source": "BF84",
    "doc": "BASF Report 2021",
-   "words": "The BASF Group is expected to generate sales of between",
+   "words": "We expect global economic growth to be somewhat more moderate in 2022 following the very strong recovery in 2021.",
    "sales_b": 75.5,
    "sales_growth": -3.9,
    "sales_word": "between",
@@ -9297,7 +9297,7 @@
    "published": "2022-05-02",
    "source": "BF86",
    "doc": "BASF Quarterly Statement 1st Quarter 2022",
-   "words": "We are maintaining the sales and earnings forecast for the",
+   "words": "We are maintaining the sales and earnings forecast for the BASF Group made in the BASF Report 2021",
    "sales_b": 75.5,
    "sales_growth": -3.9,
    "sales_word": "between",
@@ -9323,7 +9323,7 @@
    "published": "2022-07-28",
    "source": "BF88",
    "doc": "BASF Half-Year Financial Report 2022",
-   "words": "Based on the very positive business development in the first half of",
+   "words": "Based on the very positive business development in the first half of 2022 and the above assumptions, the forecast for the BASF Group for the 2022 business year was adjusted",
    "sales_b": 87.5,
    "sales_growth": 11.3,
    "sales_word": "between",
@@ -9349,7 +9349,7 @@
    "published": "2022-10-27",
    "source": "BF90",
    "doc": "BASF Quarterly Statement 3rd Quarter 2022",
-   "words": "Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022",
+   "words": "Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022 business year published in the Half-Year Financial Report 2022 remains unchanged",
    "sales_b": 87.5,
    "sales_growth": 11.3,
    "sales_word": "between",
@@ -9443,7 +9443,7 @@
    "published": "2023-07-31",
    "source": "BF96",
    "doc": "BASF Half-Year Financial Report 2023",
-   "words": "Based on the adjusted expectations for further development in the",
+   "words": "Based on the adjusted expectations for further development in the second half of the year, the forecast for the BASF Group for the 2023 business year was adjusted",
    "sales_b": 74.5,
    "sales_growth": -14.7,
    "sales_word": "between",
@@ -9462,7 +9462,7 @@
    "published": "2023-11-01",
    "source": "BF97",
    "doc": "BASF Quarterly Statement 3rd Quarter 2023",
-   "words": "There was still very little momentum in the global economy in the",
+   "words": "There was still very little momentum in the global economy in the third quarter of 2023.",
    "sales_b": 74.5,
    "sales_growth": -14.7,
    "sales_word": "between",
@@ -9492,7 +9492,7 @@
    "published": "2024-02-26",
    "source": "BF99",
    "doc": "BASF Report 2023",
-   "words": "remain uncertain against the backdrop of high interest rates and the"
+   "words": "We expect the weakness in global economic momentum from 2023 to continue in the first half of 2024."
   },
   {
    "fy": 2024,
@@ -9506,14 +9506,14 @@
    "published": "2024-07-29",
    "source": "BF101",
    "doc": "BASF Half-Year Financial Report 2024",
-   "words": "The BASF Group’s forecast for the 2024 business year published"
+   "words": "The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged"
   },
   {
    "fy": 2024,
    "published": "2024-10-31",
    "source": "BF102",
    "doc": "BASF Quarterly Statement 3rd Quarter 2024",
-   "words": "The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains"
+   "words": "The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged"
   },
   {
    "fy": 2024,
@@ -9538,7 +9538,7 @@
    "published": "2025-03-24",
    "source": "BF106",
    "doc": "BASF Report 2024",
-   "words": "Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial"
+   "words": "Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial production."
   },
   {
    "fy": 2025,
@@ -9559,14 +9559,14 @@
    "published": "2025-07-31",
    "source": "BF109",
    "doc": "BASF Half-Year Financial Report 2025",
-   "words": "Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for"
+   "words": "Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for the full year 2025."
   },
   {
    "fy": 2025,
    "published": "2025-10-30",
    "source": "BF110",
    "doc": "BASF Quarterly Statement 3rd Quarter 2025",
-   "words": "Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025"
+   "words": "Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025 unchanged"
   },
   {
    "fy": 2025,
@@ -9612,7 +9612,7 @@
    "published": "2026-10-29",
    "source": "BF117",
    "doc": "BASF Quarterly Statement 3rd Quarter 2026",
-   "words": "Given the continuing uncertainty surrounding further geopolitical and global economic developments, we"
+   "words": "Given the continuing uncertainty surrounding further geopolitical and global economic developments, we maintain the macroeconomic assumptions published in the Half-Year Financial Report 2026"
   }
  ],
  "dividends": [],

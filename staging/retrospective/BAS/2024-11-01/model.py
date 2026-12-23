@@ -224,7 +224,7 @@ EPP_TODAY_EPS   = 6.05   # FY2024E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2024E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (2.6, 2.6)   # no sales figure in the outlook: Q3 2024 sales +0.0% as reported less -2.6 points of currencies
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY24 sales figure, Q3 2024 sales growth ex-currency', 'Q3 2024', 'Q3 sales growth'
-GUIDE_TEXT      = "FY24 outlook (BASF Quarterly Statement 3rd Quarter 2024): 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains' — words, no figure"
+GUIDE_TEXT      = "FY24 outlook (BASF Quarterly Statement 3rd Quarter 2024): 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 2.06
 FY_REVENUE_B    = 70.69
@@ -242,7 +242,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY24 outlook in words: 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains' (BASF Quarterly Statement 3rd Quarter 2024)"
+CATALYST_3      = "(3) The FY24 outlook in words: 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged' (BASF Quarterly Statement 3rd Quarter 2024)"
 CATALYST_4      = '(4) Pre-tax margin — 3.62% in Q3 2024 (+386.3bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

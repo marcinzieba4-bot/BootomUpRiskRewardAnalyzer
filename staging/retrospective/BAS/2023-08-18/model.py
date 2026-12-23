@@ -224,7 +224,7 @@ EPP_TODAY_EPS   = 6.05   # FY2023E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2023E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (-16.4, -13.0)   # the BASF Half-Year Financial Report 2023: 'Sales of between €73 billion and €76 billion' against FY22's €87.33B
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY23 sales outlook', 'FY23', 'FY23 sales outlook'
-GUIDE_TEXT      = "FY23 outlook (BASF Half-Year Financial Report 2023): 'Sales of between €73 billion and €76 billion', used for BASE; 'Based on the adjusted expectations for further development in the' — words, no figure"
+GUIDE_TEXT      = "FY23 outlook (BASF Half-Year Financial Report 2023): 'Sales of between €73 billion and €76 billion', used for BASE; 'Based on the adjusted expectations for further development in the second half of the year, the forecast for the BASF Group for the 2023 business year was adjusted' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 1.36
 FY_REVENUE_B    = 74.50
@@ -242,7 +242,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY23 outlook in words: 'Based on the adjusted expectations for further development in the' (BASF Half-Year Financial Report 2023)"
+CATALYST_3      = "(3) The FY23 outlook in words: 'Based on the adjusted expectations for further development in the second half of the year, the forecast for the BASF Group for the 2023 business year was adjusted' (BASF Half-Year Financial Report 2023)"
 CATALYST_4      = '(4) Pre-tax margin — 4.92% in Q2 2023 (-665.2bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════

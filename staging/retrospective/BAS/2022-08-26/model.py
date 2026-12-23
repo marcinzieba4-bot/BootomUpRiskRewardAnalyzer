@@ -216,7 +216,7 @@ EPP_TODAY_EPS   = 6.05   # FY2022E: no EPS outlook, FY21's €6.05 stands
 EPS_LABEL       = "FY2022E: no EPS outlook, FY21's €6.05 stands"
 FWD_GUIDE       = (9.4, 13.2)   # the BASF Half-Year Financial Report 2022: 'Sales growth to between €86 billion and €89 billion' against FY21's €78.60B
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY22 sales outlook', 'FY22', 'FY22 sales outlook'
-GUIDE_TEXT      = "FY22 outlook (BASF Half-Year Financial Report 2022): 'Sales growth to between €86 billion and €89 billion', used for BASE; 'Based on the very positive business development in the first half of' — words, no figure"
+GUIDE_TEXT      = "FY22 outlook (BASF Half-Year Financial Report 2022): 'Sales growth to between €86 billion and €89 billion', used for BASE; 'Based on the very positive business development in the first half of 2022 and the above assumptions, the forecast for the BASF Group for the 2022 business year was adjusted' — words, no figure"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 9.48
 FY_REVENUE_B    = 87.50
@@ -234,7 +234,7 @@ THEME_SIGNAL_NAME    = 'EV shift: automotive catalysts only'
 THEME_SIGNAL_TRIGGER = 'Electric cars displace catalysts faster than planned'
 THEME_SUMMARY        = 'EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = "BASF's Report 2017 still set out to reduce the cyclicality of its\n  earnings; the bear needs the steadier businesses to stop covering for it."
-CATALYST_3      = "(3) The FY22 outlook in words: 'Based on the very positive business development in the first half of' (BASF Half-Year Financial Report 2022)"
+CATALYST_3      = "(3) The FY22 outlook in words: 'Based on the very positive business development in the first half of 2022 and the above assumptions, the forecast for the BASF Group for the 2022 business year was adjusted' (BASF Half-Year Financial Report 2022)"
 CATALYST_4      = '(4) Pre-tax margin — 11.57% in Q2 2022 (+48.8bp): where restructuring costs and interest land'
 
 # ═════════════════════════════════════════════════════════════════════════════
