@@ -96364,7 +96364,9 @@ Controls and checks (before any outcome):
   rounded forms of the statements ("$8,442.0M" for 8,441,971).
 - **Controls:** 45, none changes a model dated before its publication; 41 change from the first weekly date, 4 are inert (the Q4 releases'
   full-year EPS, superseded by the 10-K of the same day).
-- **Firewall:** FIREWALL_RESULT
+- **Firewall:** passes at 24 cutoffs (every source date of the range, 2014-01-10, the three theme dates and 2018-01-01: 314 to 522 dates each), 0 files
+  changed, no planted text. Its BKNG plants gain a gross profit guide and the new theme readings. In memory, a planted print dated 2016-06-15 reaches
+  2016-06-17 and leaves 2016-06-10 as it was; citing a later source, it stops at the builder.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 96, FAIR 108, CHEAP 4 of 208; legacy tier BUY 155, AVOID 43, ACCUMULATE 8, WATCHLIST 2.** By year (RICH/FAIR/CHEAP): 2014 13/38/0, 2015
