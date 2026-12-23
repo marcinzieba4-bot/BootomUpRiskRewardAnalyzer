@@ -3,6 +3,7 @@
 Build MO (Altria Group, Inc.) retrospective models from the dated fact sheet (retro/facts/MO.json).
 
     python3 retro/build_mo.py --weekly 2008-01-01 2009-12-31        # 105 dates, 2008-01-04 .. 2009-12-31
+    python3 retro/build_mo.py --weekly 2010-01-04 2013-12-31        # 209 dates, 2010-01-08 .. 2013-12-31
     python3 retro/build_mo.py 2008-04-04                            # one date
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MO/<AS_OF> --no-index
 
@@ -25,7 +26,9 @@ the series, while each later filing restates earlier years without the business 
      last distribution (display only).
 EPS is GAAP diluted EPS from continuing operations; the year's guide is the reported range where a filing gives one, else the company's
 adjusted range, the only number guided (the PM rule). BASE is the latest quarter's net revenue growth without excise taxes and currency
-(no filing guides revenue or a margin in numbers) plus the net buyback.
+(no filing guides revenue or a margin in numbers) plus the net buyback; a charge booked in net revenues that the release's own segment
+reconciliation takes out (the leveraged lease charge of the quarter to June 2011) is left out of that growth, never out of the figures as
+published. From the Q1 2012 print the two segment signals read the smokeable products segment (cigarettes and cigars, both years recast).
 """
 import argparse
 import datetime as dt
@@ -45,7 +48,7 @@ FACTS = os.path.join(HERE, "facts", "MO.json")
 ENGINE = os.path.join(HERE, "templates", "mo_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MO")
 SYMBOL = "MO"
-LAST_BUILT = "2009-12-31"      # the facts were read to this day: a later range needs its own facts first
+LAST_BUILT = "2013-12-31"      # the facts were read to this day: a later range needs its own facts first
 YAHOO_FACTORS = {"1997-04-11": 3.0}                             # the 3-for-1 split of 1997, before every P/E window
 BASES = ("with_kraft", "with_pmi", "altria")                    # in the order the shares traded on them
 BASIS_TEXT = {"with_kraft": "with Kraft Foods and Philip Morris International", "with_pmi": "with Philip Morris International, without Kraft Foods",
@@ -55,7 +58,8 @@ ENGINE_THRESHOLDS = {"volume": (-15, -9, -2, 2), "cig_revenue": (-27, -12, 3, 7)
                      "op_margin": (-790, -350, 100, 530)}
 DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "cig_pct", "oci_pct", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "basis", "raw", "next_print", "scope_note", "xc_note",
-              "fy_actual", *DERIVED}
+              "fy_actual", "segment", "revised", *DERIVED}
+TENK_YEAR = {"MO6": "FY2006", "MO13": "FY2007", "MO23": "FY2008", "MO31": "FY2009", "MO37": "FY2010", "MO45": "FY2011", "MO55": "FY2012"}
 INTERNATIONAL = ("European Union", "Eastern Europe, Middle East and Africa", "Asia", "Latin America")
 # options of sens_mo.py, never changed in a build
 OPT = {"history": "like", "guide": "reported", "growth": "linked", "dividend": "announced", "window": 10, "q1_print": "published"}
@@ -79,7 +83,8 @@ def derived(r):
     pct = lambda a, c: round((c / a - 1) * 100, 1)
     nx, n0 = r["nr_m"] - r["ex_m"], r["nr_prior_m"] - r["ex_prior_m"]
     cx, c0 = r["cig_nr_m"] - r["cig_ex_m"], r["cig_nr_prior_m"] - r["cig_ex_prior_m"]
-    return {"sales_b": round(nx / 1000, 4), "sales_pct": pct(n0, nx), "sales_xc_pct": pct(n0, nx - r["fx_m"]), "vol_pct": r["vol_stated_pct"],
+    return {"sales_b": round(nx / 1000, 4), "sales_pct": pct(n0, nx),
+            "sales_xc_pct": pct(n0 - r.get("one_off_prior_m", 0), nx - r["fx_m"] - r.get("one_off_m", 0)), "vol_pct": r["vol_stated_pct"],
             "cig_pct": pct(c0, cx), "oci_pct": pct(r["cig_oci_prior_m"], r["cig_oci_m"]), "op_margin": round(r["oi_m"] / nx * 100, 2),
             "op_margin_bp": round((r["oi_m"] / nx - r["oi_prior_m"] / n0) * 10000, 1)}
 
@@ -134,6 +139,31 @@ def linked(tab, upto):
         k = out[y0] / tab[b][y0]
         out.update({y: v * k for y, v in tab[b].items() if y < y0})
     return out
+
+
+def engine_text(engine, latest, h):
+    """The frozen engine with the words of the segment and of the one-off the latest print reports; no rule, number or threshold changes."""
+    def sub(e, pairs):
+        for a, b, n in pairs:
+            assert e.count(a) == n, (a, "the engine's wording changed")
+            e = e.replace(a, b)
+        return e
+    if latest.get("segment"):
+        engine = sub(engine, [
+            ("PM USA revenues excl. excise", "Smokeable revenues excl. excise", 2), ("PM USA operating income", "Smokeable operating income", 1),
+            ("pricing (PM USA revenues without excise taxes", "pricing (smokeable products revenues without excise taxes", 1),
+            ("its revenues without excise taxes and its operating companies income, then",
+             "the revenues without excise taxes and the operating\n# companies income of its segment, smokeable products (cigarettes and cigars, combined from the Q1 2012 print), then", 1),
+            ("domestic cigarette shipment volume (as stated), its net revenues without excise taxes, its operating\n# companies income (charges in)",
+             "domestic cigarette shipment volume (as stated), the smokeable products segment's net revenues without excise taxes\n"
+             "# and its operating companies income (charges in; both quarters recast by the release)", 1)])
+    r = latest["raw"]
+    if r.get("one_off_m") or r.get("one_off_prior_m"):
+        engine = sub(engine, [("% excl. currency); PM USA volume", "% excl. currency and the leveraged lease charge); PM USA volume", 1),
+                              ("% without excise taxes and currency in", "% without excise taxes, currency and the leveraged lease charge in", 1)])
+    if any(n == "Financial services" and g is None for n, _, g in h["groups"]):
+        engine = sub(engine, [('f"new in {GROUPS_BASIS.split()[0]} (no prior year)"', '"no growth rate: FY11 net revenues were negative after the leveraged lease charge"', 1)])
+    return engine
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -280,13 +310,19 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── durability and themes, from the vintage's own words ──
     k_ = h["words_source"]
-    ten_k = {"MO6": "FY2006", "MO13": "FY2007", "MO23": "FY2008"}.get(k_, h["fy_label"])
+    ten_k = TENK_YEAR[k_]
     why = (f"{ten_k} 10-K ({k_}): '{h['business_quote']}' '{h['competition_quote']}' Risk factors: '{h['litigation_quote']}' '{h['regulation_quote']}' "
            f"The kind is DURABLE: the {ten_k} 10-K does not call the business cyclical")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its reading for Altria first", live)
-    why += (f"; the live disruption theme, OFFSHORE, is scoped to '{live[0][2]}', and no theme in the registry covers smoking restrictions, excise "
-            "taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty")
+    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["source"] == h["source"] and t["published"] <= as_of}
+    assert live[0][1] == "OFFSHORE" and all(k in reads and not reads[k]["applies"] for _, k, _ in live[1:]), (as_of, "a live theme needs its reading for Altria first", live)
+    none = ("no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the "
+            "watch list is empty")
+    if len(live) == 1:
+        why += f"; the live disruption theme, OFFSHORE, is scoped to '{live[0][2]}', and {none}"
+    else:
+        why += ("; the live disruption themes are scoped to " + " and ".join(f"'{t}' ({k})" for _, k, t in live) + "; "
+                + "; ".join(reads[k]["words"] for _, k, _ in live[1:]) + f"; {none}")
     if now_b == "altria":
         key_tail = ("Excise taxes, litigation and regulation are the\n  company's own named risks; the bear needs volume and pricing to fail together.")
     else:
@@ -300,11 +336,18 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {p['quarter']} print, public before the close)"
 
     deal, deal_ids = "", []
-    for x in [d for d in facts["deals"] if d["published"] <= as_of][-1:]:
+    for x in [d for d in facts["deals"] if d["published"] <= as_of and latest["fy"] <= 2009][-1:]:     # from the Q1 2010 print both years hold UST
         deal = f"; {x['deal']}: '{x['quote']}' ({x['source']}, {x['published']}; " + (
             "pending: text only)" if x["kind"] == "agreed" else "completed: in the figures from the Q1 2009 print)" if as_of >= "2009-04-22" else
             "completed: not yet in a print)")
         deal_ids.append(x["source"])
+    for x in [d for d in facts.get("buyback_programs", []) if d["published"] <= as_of][-1:]:
+        deal += f"; share repurchases: {x['words']}, '{x['quote']}' ({x['source']}, {x['published']})"
+        deal_ids.append(x["source"])
+    rv = latest.get("revised")
+    rv = rv if rv and rv["published"] <= as_of else None
+    if rv:
+        deal_ids.append(rv["source"])
     spun = [x for x in dists]
     dist_text = "; ".join(f"{x['name']} distributed {x['last_day_with']}: '{x['quote']}' ({x['source']})" for x in spun)
     ids = sorted({src_t[(b, y)] for b in by_basis for y in by_basis[b]}, key=lambda s: int(s[2:]))
@@ -319,7 +362,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     LATEST = {k: latest[k] for k in ("quarter", "release", *DERIVED)}
     r_ = latest["raw"]
-    LATEST["eps_q"], LATEST["eps_q_prior"] = r_["eps_q"], r_["eps_q_prior"]
+    LATEST["eps_q"], LATEST["eps_q_prior"] = rv["eps_q"] if rv else r_["eps_q"], r_["eps_q_prior"]
     groups, gb = [tuple(x) for x in h["groups"]], h["groups_basis"]
     if now_b == "altria" and h["basis"] == "with_pmi":         # the shares no longer hold the international segments
         groups = [x for x in groups if x[0] not in INTERNATIONAL]
@@ -332,9 +375,11 @@ def build(as_of, facts, raw, spx, engine, out):
     ext = f"; FY{q4_src['fy'] % 100:02d} from the {q4_src['quarter']} release ({q4_src['source']}, {q4_src['published']})" if a4 else ""
     norm = ("GAAP diluted EPS from continuing operations, like for like: " + "; ".join(
             f"{'FY%02d' % (min(v) % 100)}-{'FY%02d' % (max(v) % 100)} {BASIS_TEXT[b]}" for b, v in list(by_basis.items())[::-1])
-            + "; years before the newest basis scaled by the two bases' ratio in their first common year, so each year's change is a published one" + ext)
+            + ("; years before the newest basis scaled by the two bases' ratio in their first common year, so each year's change is a published one"
+               if min(eps_hist) < min(by_basis[now_b]) else "; every year of this history is a published figure of the newest basis") + ext)
     activity = (f"Activity: PM USA cigarette volume {r_['vol_b']:.1f} vs {r_['vol_prior_b']:.1f} billion units; net revenues ${r_['nr_m']:,.0f}M less excise taxes "
-                f"${r_['ex_m']:,.0f}M; EPS GAAP, continuing operations; {latest['scope_note']}")
+                f"${r_['ex_m']:,.0f}M; EPS GAAP, continuing operations"
+                + (f", as revised (the company '{rv['quote']}', {rv['source']}, {rv['published']})" if rv else "") + f"; {latest['scope_note']}")
     cat2 = ("(2) Currency — revenues " + f"{latest['sales_pct']:+.1f}% as reported against {xc:+.1f}% excluding currency in {ql}: Philip Morris International's sales are abroad"
             if latest["basis"] == "with_pmi" else "(2) Excise taxes — federal and state increases move volume and trade inventories from quarter to quarter")
     rev_last = rev[last_fy]
@@ -420,7 +465,7 @@ SHARES_DIL_B    = {round(r_["dil_sh_m"] / 1000, 5)!r}   # diluted shares, bn ({q
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(gb)}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {fy_l} net revenues excl. excise {sg:+.1f}% ({BASIS_TEXT[note_b]}); {ql.split()[0]} PM USA volume {latest['vol_pct']:+.1f}%, its revenues excl. excise {latest['cig_pct']:+.1f}%")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {fy_l} net revenues excl. excise {sg:+.1f}% ({BASIS_TEXT[note_b]}); {ql.split()[0]} PM USA volume {latest['vol_pct']:+.1f}%, {'smokeable products' if latest.get('segment') else 'its'} revenues excl. excise {latest['cig_pct']:+.1f}%")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({BASIS_TEXT[h['basis']]}), dividend ${annual:.2f} a year; net share change in BASE{deal}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(f"a dividend of ${annual:.2f} a year (${div['quarterly']:.2f} a quarter)")}
@@ -435,7 +480,7 @@ CATALYST_4      = {R(f"(4) Tobacco litigation — the {ten_k} 10-K: '{h['litigat
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + "\n" + engine)
+        fh.write(head + "\n" + engine_text(engine, latest, h))
     return tag, ql, now_b
 
 
