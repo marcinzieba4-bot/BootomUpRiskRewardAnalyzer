@@ -4,11 +4,12 @@ Download the L'Oréal documents (session scratchpad, never committed) and conver
 
     python3 retro/generators/or/fetch_or.py DIR
 
-Three official French registers and one financial site that reprinted the company's releases; a generic client name, no contact address:
+Three official French registers and two sites that reprinted the company's releases; a generic client name, no contact address:
   - bdif.amf-france.org, the AMF's own database (issuer RS00001556): the documents de référence and the older releases;
   - info-financiere.gouv.fr, the register of regulated information (dataset flux-amf-new-prod, ISIN FR0000120321): releases from October 2008;
   - journal-officiel.gouv.fr, the BALO, the official gazette of compulsory legal notices (SIREN 632 012 100);
-  - francebourse.com, whose pages reprint five releases of 2008-2009 that none of the registers holds.
+  - francebourse.com, whose pages reprint five releases of 2008-2009 and one of 2017 that none of the registers holds;
+  - bnains.org, an archive of listed companies' releases, for two of 2017 that none of the registers holds.
 The company's own site is not used: its robots.txt reserves the content against AI training ("ai-train=no"), and this archive is training data.
 Later ranges append to the lists below.
 """
@@ -88,9 +89,56 @@ URLS = {
     "FCCNS121744_20131119": REG + "2013/11/FCCNS121744_20131119.pdf",
     "FCCNS121905_20131129": REG + "2013/11/FCCNS121905_20131129.pdf",
     "FCCNS122179_20131213": REG + "2013/12/FCCNS122179_20131213.pdf",
+    # 2014-2017
+    "D.14-0136-fiche": AMF + "2014/D.14-0136/B6FFBD4EC72FAACFB586B1B610B6385963438F0F0D633382C54326C3556753A4.pdf",
+    "D.14-0136": AMF + "2014/D.14-0136/4ABA63FABC95B78B236A144566CCB7496A7095FB1FE280AF9465AD33BE8BC4D3.pdf",
+    "D.15-0145-fiche": AMF + "2015/D.15-0145/DB46FECC2F504EE7484AB159C03C5F33964EB7151BEEA4B28584E2E06A7C1994.pdf",
+    "D.15-0145": AMF + "2015/D.15-0145/8423A9371142858AD24A0834BC7987A57B17F1577071142E1C3382AECA4989EB.pdf",
+    "D.16-0137-fiche": AMF + "2016/D.16-0137/2B3898D2F3D298333EF79184C685C05BDFD0278707B2CC68FB0D14593E79F9D1.pdf",
+    "D.16-0137": AMF + "2016/D.16-0137/DAF0B865065BBA3BD9CAB1774847F93956380E568C5C79537D14A20AB1083609.pdf",
+    "D.17-0168-fiche": AMF + "2017/D.17-0168/5A3BF7A8C733B73ACA98C0D0C6CA5F3437F9A332E198713D6CEF84993C491A24.pdf",
+    "D.17-0168": AMF + "2017/D.17-0168/C9BBB7866D7A02C60DE5ED31E6F38BEFD531A4F9DF53B29461308EEB875EAC35.pdf",
+    "FCCNS123208_20140210": REG + "2014/02/FCCNS123208_20140210.pdf",
+    "FCCNS123215_20140211": REG + "2014/02/FCCNS123215_20140211.pdf",
+    "FCCNS123503_20140220": REG + "2014/02/FCCNS123503_20140220.pdf",
+    "FCCNS124146_20140324": REG + "2014/03/FCCNS124146_20140324.pdf",
+    "FCCNS124610_20140408": REG + "2014/04/FCCNS124610_20140408.pdf",
+    "FCCNS124800_20140414": REG + "2014/04/FCCNS124800_20140414.pdf",
+    "FCCNS125378_20140430": REG + "2014/04/FCCNS125378_20140430.pdf",
+    "FCCNS126696_20140618": REG + "2014/06/FCCNS126696_20140618.pdf",
+    "FCCNS127193_20140708": REG + "2014/07/FCCNS127193_20140708.pdf",
+    "FCCNS127936_20140731": REG + "2014/07/FCCNS127936_20140731.pdf",
+    "FCCNS128752_20140908": REG + "2014/09/FCCNS128752_20140908.pdf",
+    "FCCNS130030_20141103": REG + "2014/11/FCCNS130030_20141103.pdf",
+    "FCCNS130683_20141127": REG + "2014/11/FCCNS130683_20141127.pdf",
+    "FCCNS131158_20141218": REG + "2014/12/FCCNS131158_20141218.pdf",
+    "FCCNS132341_20150212": REG + "2015/02/FCCNS132341_20150212.pdf",
+    "FCCNS133579_20150331": REG + "2015/03/FCCNS133579_20150331.pdf",
+    "FCCNS134175_20150420": REG + "2015/04/FCCNS134175_20150420.pdf",
+    "FCCNS137302_20150730": REG + "2015/07/FCCNS137302_20150730.pdf",
+    "FCCNS139445_20151029": REG + "2015/10/FCCNS139445_20151029.pdf",
+    "FCCNS140847_20160104": REG + "2016/01/FCCNS140847_20160104.pdf",
+    "FCCNS141954_20160211": REG + "2016/02/FCCNS141954_20160211.pdf",
+    "FCCNS143788_20160418": REG + "2016/04/FCCNS143788_20160418.pdf",
+    "FCCNS145965_20160630": REG + "2016/06/FCCNS145965_20160630.pdf",
+    "FCCNS146673_20160722": REG + "2016/07/FCCNS146673_20160722.pdf",
+    "FCCNS146937_20160728": REG + "2016/07/FCCNS146937_20160728.pdf",
+    "FCCNS147603_20160831": REG + "2016/08/FCCNS147603_20160831.pdf",
+    "FCCNS149305_20161103": REG + "2016/11/FCCNS149305_20161103.pdf",
+    "FCCNS150887_20170110": REG + "2017/01/FCCNS150887_20170110.pdf",
+    "FCCNS152263_20170306": REG + "2017/03/FCCNS152263_20170306.pdf",
+    "FCCNS153583_20170418": REG + "2017/04/FCCNS153583_20170418.pdf",
+    "FCCNS154146_20170502": REG + "2017/05/FCCNS154146_20170502.pdf",
+    "FCCNS155266_20170609": REG + "2017/06/FCCNS155266_20170609.pdf",
+    "FCCNS155636_20170627": REG + "2017/06/FCCNS155636_20170627.pdf",
+    "FCCNS156952_20170803": REG + "2017/08/FCCNS156952_20170803.pdf",
+    "FCCNS157619_20170908": REG + "2017/09/FCCNS157619_20170908.pdf",
+    # on no register: the releases of 9 February and 27 July 2017 in the archive of bnains.org
+    "bn_20170209": "https://www.bnains.org/archives/communiques/L_Oreal/20170209_Communique_resultats_annuels_2016_L_Oreal.pdf",
+    "bn_20170727": "https://www.bnains.org/archives/communiques/L_Oreal/20170727_Communique_resultats_semestriels_2017_L_Oreal.pdf",
 }
 # the company's releases as France Bourse reprints them (web pages, tags stripped)
-PAGES = {f"fb_{n}": f"https://www.francebourse.com/fiche_news_{n}.fb" for n in (22761, 23729, 26030, 28990, 49168)}
+PAGES = {f"fb_{n}": f"https://www.francebourse.com/fiche_news_{n}.fb" for n in (22761, 23729, 26030, 28990, 49168, 128259)}      # the last: nine-month 2017 sales
 BALO = ["2005021682595", "200708060712404", "200709210714509", "200711140717083", "200802080800929", "200805140806146", "200808130811405"]
 balo_url = lambda n: f"https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/{n[:4]}/{n[4:8]}/{n}.pdf"
 

@@ -5066,7 +5066,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   AVOID. The builder refuses dates after `LAST_BUILT` (2017-12-31). Details: `retro/README.md`, "MDLZ 2014-2017".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
-  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2013, 314 dates). No SEC filings;
+  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2017, 523 dates). No SEC filings;
   its own site reserves its content against AI training, so facts come from the AMF database, info-financiere.gouv.fr, the BALO and, for five releases, reprints on
   francebourse.com (`retro/generators/or/fetch_or.py`; README "OR"). EPS is diluted before non-recurrent items (€2.98, €3.36, €3.49 for 2006-2008; as reported €3.35, €4.38,
   €3.30); French GAAP to 2003, IFRS from 2004: that seam (-6.5%) sets BEAR on every date. BASE takes the year's like-for-like sales objective (7-8% for 2007; 6-8%, 6%,
@@ -5079,4 +5079,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   numbers, so BASE is the latest quarter's like-for-like growth throughout. CHEAP 117, FAIR 6, RICH 86 (RICH from 2012-07-27 on). A three-year window moves 123 classes, EPS as reported 119,
   a five-year one 93. Deals, buybacks and the higher dividend of registered holders are dated notes. Yahoo lacks 24 and 31 December of 2010 and 2012. CLOUD read: not named.
   Next: the releases of 2014-02-10 and 2014-02-11 (INFO `2014/02/FCCNS123208_20140210.pdf`, `FCCNS123215_20140211.pdf`), the 2013 document (AMF D.14-0136), ECOMMERCE.
+  2014-2017 (209 dates, README "OR 2014-2017", `gen_or_2014.py`): RICH on all (AVOID 182, WATCHLIST 23, ACCUMULATE 4). EPS €5.13, €5.34, €6.18, €6.46 for 2013-2016, with recast vintages from the first release that
+  prints each restated year: 2013 without Galderma €4.99 (sales 2014-04-14, EPS 2014-07-31), 2012 €4.73 (2015-02-12), 2016 without The Body Shop €6.41 (2017-07-27). EPS as reported moves 45 classes (2014's €8.39).
+  Three releases of 2017 are on no register: reprints on bnains.org and francebourse.com. H2 2017 is measured without The Body Shop in either year. ECOMMERCE, STREAMING, ENERGY_TRANSITION read: none applies.
+  Next: the 2017 annual results (February 2018), the 2017 document (AMF D.18-0124); look for reprints where the register has gaps.
 <!-- OR notes end -->

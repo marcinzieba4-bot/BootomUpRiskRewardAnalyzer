@@ -541,6 +541,375 @@
    "supports": "the transaction as announced",
    "file": "FCCNS122179_20131213.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/12/FCCNS122179_20131213.pdf"
+  },
+  "OR60": {
+   "published": "2014-02-10",
+   "filed": "released 2014-02-10 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2013 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2013 sales, 2013 results, dividend",
+   "file": "FCCNS123208_20140210.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/02/FCCNS123208_20140210.pdf"
+  },
+  "OR61": {
+   "published": "2014-02-11",
+   "filed": "deposited 2014-02-11 06:02 Paris time, before the open",
+   "title": "L'Oréal release: a strategic transaction with Nestlé",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS123215_20140211.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/02/FCCNS123215_20140211.pdf"
+  },
+  "OR62": {
+   "published": "2014-02-20",
+   "filed": "deposited 2014-02-20 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the contracts for Decléor and Carita are signed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS123503_20140220.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/02/FCCNS123503_20140220.pdf"
+  },
+  "OR63": {
+   "published": "2014-03-13",
+   "filed": "filed with the AMF 2014-03-12, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2013 (AMF D.14-0136)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.14-0136.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2014/D.14-0136/4ABA63FABC95B78B236A144566CCB7496A7095FB1FE280AF9465AD33BE8BC4D3.pdf"
+  },
+  "OR64": {
+   "published": "2014-03-24",
+   "filed": "deposited 2014-03-24 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the contract to sell the stake in Galderma is signed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS124146_20140324.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/03/FCCNS124146_20140324.pdf"
+  },
+  "OR65": {
+   "published": "2014-04-08",
+   "filed": "deposited 2014-04-08 09:30 Paris time, before the close",
+   "title": "L'Oréal release: the acquisition of Magic Holdings is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS124610_20140408.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/04/FCCNS124610_20140408.pdf"
+  },
+  "OR66": {
+   "published": "2014-04-14",
+   "filed": "released 2014-04-14 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2014 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2014 sales, 2013 sales restated, outlook",
+   "file": "FCCNS124800_20140414.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/04/FCCNS124800_20140414.pdf"
+  },
+  "OR67": {
+   "published": "2014-05-01",
+   "filed": "deposited 2014-04-30 18:42 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of Decléor and Carita is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS125378_20140430.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/04/FCCNS125378_20140430.pdf"
+  },
+  "OR68": {
+   "published": "2014-06-19",
+   "filed": "deposited 2014-06-18 18:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal agrees to acquire NYX Cosmetics",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS126696_20140618.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/06/FCCNS126696_20140618.pdf"
+  },
+  "OR69": {
+   "published": "2014-07-09",
+   "filed": "deposited 2014-07-08 19:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the strategic transaction with Nestlé is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS127193_20140708.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/07/FCCNS127193_20140708.pdf"
+  },
+  "OR70": {
+   "published": "2014-07-31",
+   "filed": "released 2014-07-31 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2014 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2014 sales, H1 2014 results, 2013 results restated, outlook",
+   "file": "FCCNS127936_20140731.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/07/FCCNS127936_20140731.pdf"
+  },
+  "OR71": {
+   "published": "2014-09-08",
+   "filed": "deposited 2014-09-08 09:31 Paris time, before the close",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Niely Cosmeticos in Brazil",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS128752_20140908.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/09/FCCNS128752_20140908.pdf"
+  },
+  "OR72": {
+   "published": "2014-11-03",
+   "filed": "released 2014-11-03 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2014 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2014 sales, outlook",
+   "file": "FCCNS130030_20141103.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/11/FCCNS130030_20141103.pdf"
+  },
+  "OR73": {
+   "published": "2014-11-28",
+   "filed": "deposited 2014-11-27 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the joint venture Innéov is to end",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS130683_20141127.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/11/FCCNS130683_20141127.pdf"
+  },
+  "OR74": {
+   "published": "2014-12-18",
+   "filed": "deposited 2014-12-18 12:50 Paris time, before the close",
+   "title": "L'Oréal release: the French competition authority's decision",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS131158_20141218.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2014/12/FCCNS131158_20141218.pdf"
+  },
+  "OR75": {
+   "published": "2015-02-12",
+   "filed": "released 2015-02-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2014 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2014 sales, 2014 results, 2012 results restated, dividend",
+   "file": "FCCNS132341_20150212.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2015/02/FCCNS132341_20150212.pdf"
+  },
+  "OR76": {
+   "published": "2015-03-18",
+   "filed": "filed with the AMF 2015-03-17, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2014 (AMF D.15-0145)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.15-0145.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2015/D.15-0145/8423A9371142858AD24A0834BC7987A57B17F1577071142E1C3382AECA4989EB.pdf"
+  },
+  "OR77": {
+   "published": "2015-04-01",
+   "filed": "deposited 2015-03-31 19:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of Niely Cosmeticos is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS133579_20150331.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2015/03/FCCNS133579_20150331.pdf"
+  },
+  "OR78": {
+   "published": "2015-04-20",
+   "filed": "released 2015-04-20 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2015 sales, outlook",
+   "file": "FCCNS134175_20150420.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2015/04/FCCNS134175_20150420.pdf"
+  },
+  "OR79": {
+   "published": "2015-07-30",
+   "filed": "released 2015-07-30 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2015 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2015 sales, H1 2015 results, outlook",
+   "file": "FCCNS137302_20150730.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2015/07/FCCNS137302_20150730.pdf"
+  },
+  "OR80": {
+   "published": "2015-10-29",
+   "filed": "released 2015-10-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2015 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2015 sales, outlook",
+   "file": "FCCNS139445_20151029.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2015/10/FCCNS139445_20151029.pdf"
+  },
+  "OR81": {
+   "published": "2016-01-05",
+   "filed": "deposited 2016-01-04 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires the assets of Raylon Corporation",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS140847_20160104.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/01/FCCNS140847_20160104.pdf"
+  },
+  "OR82": {
+   "published": "2016-02-11",
+   "filed": "released 2016-02-11 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2015 sales, 2015 results, dividend, buyback",
+   "file": "FCCNS141954_20160211.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/02/FCCNS141954_20160211.pdf"
+  },
+  "OR83": {
+   "published": "2016-03-16",
+   "filed": "filed with the AMF 2016-03-15, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2015 (AMF D.16-0137)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.16-0137.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2016/D.16-0137/DAF0B865065BBA3BD9CAB1774847F93956380E568C5C79537D14A20AB1083609.pdf"
+  },
+  "OR84": {
+   "published": "2016-04-18",
+   "filed": "released 2016-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2016 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2016 sales, outlook",
+   "file": "FCCNS143788_20160418.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/04/FCCNS143788_20160418.pdf"
+  },
+  "OR85": {
+   "published": "2016-07-01",
+   "filed": "deposited 2016-06-30 19:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Atelier Cologne",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS145965_20160630.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/06/FCCNS145965_20160630.pdf"
+  },
+  "OR86": {
+   "published": "2016-07-25",
+   "filed": "deposited 2016-07-22 20:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal agrees to acquire IT Cosmetics",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS146673_20160722.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/07/FCCNS146673_20160722.pdf"
+  },
+  "OR87": {
+   "published": "2016-07-28",
+   "filed": "released 2016-07-28 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2016 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2016 sales, H1 2016 results, outlook",
+   "file": "FCCNS146937_20160728.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/07/FCCNS146937_20160728.pdf"
+  },
+  "OR88": {
+   "published": "2016-09-01",
+   "filed": "deposited 2016-08-31 19:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of IT Cosmetics is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS147603_20160831.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/08/FCCNS147603_20160831.pdf"
+  },
+  "OR89": {
+   "published": "2016-11-03",
+   "filed": "released 2016-11-03 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2016 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2016 sales, outlook",
+   "file": "FCCNS149305_20161103.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2016/11/FCCNS149305_20161103.pdf"
+  },
+  "OR90": {
+   "published": "2017-01-10",
+   "filed": "deposited 2017-01-10 08:32 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire CeraVe and two other brands",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS150887_20170110.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/01/FCCNS150887_20170110.pdf"
+  },
+  "OR91": {
+   "published": "2017-02-09",
+   "filed": "released 2017-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2016 annual results release (reprinted by bnains.org)",
+   "url": "https://www.bnains.org/",
+   "supports": "Q4 2016 sales, 2016 results, dividend, buyback",
+   "file": "bn_20170209.txt",
+   "document_url": "https://www.bnains.org/archives/communiques/L_Oreal/20170209_Communique_resultats_annuels_2016_L_Oreal.pdf"
+  },
+  "OR92": {
+   "published": "2017-03-06",
+   "filed": "deposited 2017-03-06 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the acquisition of CeraVe, AcneFree and Ambi is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS152263_20170306.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/03/FCCNS152263_20170306.pdf"
+  },
+  "OR93": {
+   "published": "2017-03-15",
+   "filed": "filed with the AMF 2017-03-14, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2016 (AMF D.17-0168)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.17-0168.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2017/D.17-0168/C9BBB7866D7A02C60DE5ED31E6F38BEFD531A4F9DF53B29461308EEB875EAC35.pdf"
+  },
+  "OR94": {
+   "published": "2017-04-18",
+   "filed": "released 2017-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2017 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2017 sales, outlook",
+   "file": "FCCNS153583_20170418.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/04/FCCNS153583_20170418.pdf"
+  },
+  "OR95": {
+   "published": "2017-05-02",
+   "filed": "deposited 2017-05-02 08:30 Paris time, before the open",
+   "title": "L'Oréal release: SalonCentric acquires assets of Four Star Salon Services",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS154146_20170502.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/05/FCCNS154146_20170502.pdf"
+  },
+  "OR96": {
+   "published": "2017-06-09",
+   "filed": "deposited 2017-06-09 08:30 Paris time, before the open",
+   "title": "L'Oréal release: exclusive talks with Natura about The Body Shop",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS155266_20170609.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/06/FCCNS155266_20170609.pdf"
+  },
+  "OR97": {
+   "published": "2017-06-27",
+   "filed": "deposited 2017-06-27 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the contract to sell The Body Shop is signed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS155636_20170627.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/06/FCCNS155636_20170627.pdf"
+  },
+  "OR98": {
+   "published": "2017-07-27",
+   "filed": "released 2017-07-27 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2017 results release (reprinted by bnains.org)",
+   "url": "https://www.bnains.org/",
+   "supports": "Q2 2017 sales, H1 2017 results, 2016 results restated, outlook",
+   "file": "bn_20170727.txt",
+   "document_url": "https://www.bnains.org/archives/communiques/L_Oreal/20170727_Communique_resultats_semestriels_2017_L_Oreal.pdf"
+  },
+  "OR99": {
+   "published": "2017-09-08",
+   "filed": "deposited 2017-09-08 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the sale of The Body Shop is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced",
+   "file": "FCCNS157619_20170908.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2017/09/FCCNS157619_20170908.pdf"
+  },
+  "OR100": {
+   "published": "2017-11-02",
+   "filed": "released 2017-11-02 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2017 sales release (reprinted by France Bourse)",
+   "url": "https://www.francebourse.com/fiche_news_128259.fb",
+   "supports": "Q3 2017 sales, outlook",
+   "file": "fb_128259.txt",
+   "document_url": "https://www.francebourse.com/fiche_news_128259.fb"
   }
  },
  "history_vintages": [
@@ -1305,6 +1674,874 @@
    "why": "the cosmetics market shows 'un développement régulier, tout en étant très résistant dans les' moments économiques les plus difficiles (translation: steady growth, while being very resilient in the hardest economic times; document de référence 2012)",
    "pe_window_start": "2003-01-01",
    "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2014-03-13",
+   "sources": [
+    "OR63",
+    "OR60"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY13",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop; half of Galderma (dermatology)",
+   "eps_normalized": {
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.91,
+    "2013": 5.13
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87
+   },
+   "revenue_eur_b": {
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 22.4627,
+    "2013": 22.9766
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.86,
+   "prev_fy_op_margin_note": "FY13 operating profit €3,875M / sales €22,977M",
+   "prev_fy_rec_margin": 13.57,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 4.8,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.2498,
+   "tax_note": "FY13 income tax €1,039M / pre-tax profit €4,160M, both before non-recurrent items",
+   "fcf_label": "FY13",
+   "cf_b": 3.906,
+   "fcf_b": 2.8455,
+   "net_debt_b": -2.215,
+   "groups": [
+    [
+     "Professional Products",
+     2.9738,
+     2.1
+    ],
+    [
+     "Consumer Products",
+     10.8732,
+     4.9
+    ],
+    [
+     "L'Oréal Luxe",
+     5.8652,
+     6.8
+    ],
+    [
+     "Active Cosmetics",
+     1.6024,
+     7.8
+    ],
+    [
+     "The Body Shop",
+     0.8358,
+     1.2
+    ],
+    [
+     "Dermatology",
+     0.8263,
+     3.9
+    ]
+   ],
+   "groups_basis": "FY13 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.5,
+   "dividend_note": "the dividend for 2013",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans les' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2013)",
+   "pe_window_start": "2004-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2014-04-14",
+   "sources": [
+    "OR63",
+    "OR60",
+    "OR66"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY13",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.91,
+    "2013": 5.13
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87
+   },
+   "revenue_eur_b": {
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 22.4627,
+    "2013": 22.1242
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.86,
+   "prev_fy_op_margin_note": "FY13 operating profit €3,875M / sales €22,977M",
+   "prev_fy_rec_margin": 13.57,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 4.8,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.2498,
+   "tax_note": "FY13 income tax €1,039M / pre-tax profit €4,160M, both before non-recurrent items",
+   "fcf_label": "FY13",
+   "cf_b": 3.906,
+   "fcf_b": 2.8455,
+   "net_debt_b": -2.215,
+   "groups": [
+    [
+     "Professional Products",
+     2.9738,
+     2.1
+    ],
+    [
+     "Consumer Products",
+     10.8732,
+     4.9
+    ],
+    [
+     "L'Oréal Luxe",
+     5.8652,
+     6.8
+    ],
+    [
+     "Active Cosmetics",
+     1.6024,
+     7.8
+    ],
+    [
+     "The Body Shop",
+     0.8358,
+     1.2
+    ]
+   ],
+   "groups_basis": "FY13 sales by division and The Body Shop, without dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.5,
+   "dividend_note": "the dividend for 2013",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans les' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2013)",
+   "pe_window_start": "2004-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; 2013 sales restated without Galderma, whose sale to Nestlé was announced in February 2014, the EPS not yet"
+  },
+  {
+   "published": "2014-07-31",
+   "sources": [
+    "OR63",
+    "OR66",
+    "OR70"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY13",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.91,
+    "2013": 4.99
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87
+   },
+   "revenue_eur_b": {
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 22.4627,
+    "2013": 22.1242
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 17.0,
+   "prev_fy_op_margin_note": "FY13 operating profit €3,760M / sales €22,124M, restated without Galderma",
+   "prev_fy_rec_margin": 13.71,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 4.8,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.251,
+   "tax_note": "FY13 income tax €1,018M / pre-tax profit €4,057M, both before non-recurrent items, restated without Galderma",
+   "fcf_label": "FY13",
+   "cf_b": 3.7579,
+   "fcf_b": 2.7391,
+   "net_debt_b": -2.215,
+   "groups": [
+    [
+     "Professional Products",
+     2.9738,
+     2.1
+    ],
+    [
+     "Consumer Products",
+     10.8732,
+     4.9
+    ],
+    [
+     "L'Oréal Luxe",
+     5.8652,
+     6.8
+    ],
+    [
+     "Active Cosmetics",
+     1.6024,
+     7.8
+    ],
+    [
+     "The Body Shop",
+     0.8358,
+     1.2
+    ]
+   ],
+   "groups_basis": "FY13 sales by division and The Body Shop, without dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.5,
+   "dividend_note": "the dividend for 2013",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans les' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2013)",
+   "pe_window_start": "2004-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; 2013 restated without Galderma, whose sale to Nestlé was announced in February 2014"
+  },
+  {
+   "published": "2015-02-12",
+   "sources": [
+    "OR63",
+    "OR70",
+    "OR75"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY13",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.73,
+    "2013": 4.99
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87
+   },
+   "revenue_eur_b": {
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 21.6384,
+    "2013": 22.1242
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 17.0,
+   "prev_fy_op_margin_note": "FY13 operating profit €3,760M / sales €22,124M, restated without Galderma",
+   "prev_fy_rec_margin": 13.71,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 4.8,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.251,
+   "tax_note": "FY13 income tax €1,018M / pre-tax profit €4,057M, both before non-recurrent items, restated without Galderma",
+   "fcf_label": "FY13",
+   "cf_b": 3.7579,
+   "fcf_b": 2.7391,
+   "net_debt_b": -2.215,
+   "groups": [
+    [
+     "Professional Products",
+     2.9738,
+     2.1
+    ],
+    [
+     "Consumer Products",
+     10.8732,
+     4.9
+    ],
+    [
+     "L'Oréal Luxe",
+     5.8652,
+     6.8
+    ],
+    [
+     "Active Cosmetics",
+     1.6024,
+     7.8
+    ],
+    [
+     "The Body Shop",
+     0.8358,
+     1.2
+    ]
+   ],
+   "groups_basis": "FY13 sales by division and The Body Shop, without dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.5,
+   "dividend_note": "the dividend for 2013",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans les' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2013)",
+   "pe_window_start": "2004-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014)"
+  },
+  {
+   "published": "2015-03-18",
+   "sources": [
+    "OR76",
+    "OR75"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY14",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.73,
+    "2013": 4.99,
+    "2014": 5.34
+   },
+   "eps_reported": {
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87,
+    "2014": 8.39
+   },
+   "revenue_eur_b": {
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 21.6384,
+    "2013": 22.1242,
+    "2014": 22.532
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001,
+    "2014": 585.239
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 17.27,
+   "prev_fy_op_margin_note": "FY14 operating profit €3,891M / sales €22,532M",
+   "prev_fy_rec_margin": 13.87,
+   "prev_fy_sales_growth": 1.8,
+   "prev_fy_op_growth": 3.5,
+   "prev_fy_eps_growth": 7.0,
+   "tax_rate": 0.2548,
+   "tax_note": "FY14 income tax €1,070M / pre-tax profit €4,198M, both before non-recurrent items",
+   "fcf_label": "FY14",
+   "cf_b": 3.8082,
+   "fcf_b": 2.8,
+   "net_debt_b": 0.671,
+   "groups": [
+    [
+     "Professional Products",
+     3.0324,
+     2.6
+    ],
+    [
+     "Consumer Products",
+     10.7675,
+     1.6
+    ],
+    [
+     "L'Oréal Luxe",
+     6.1979,
+     7.1
+    ],
+    [
+     "Active Cosmetics",
+     1.6604,
+     8.7
+    ],
+    [
+     "The Body Shop",
+     0.8738,
+     1.6
+    ]
+   ],
+   "groups_basis": "FY14 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.7,
+   "dividend_note": "the dividend for 2014",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'connaît un développement régulier, tout en étant très résistant' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2014)",
+   "pe_window_start": "2005-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014)"
+  },
+  {
+   "published": "2016-03-16",
+   "sources": [
+    "OR83",
+    "OR82"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY15",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.73,
+    "2013": 4.99,
+    "2014": 5.34,
+    "2015": 6.18
+   },
+   "eps_reported": {
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87,
+    "2014": 8.39,
+    "2015": 5.84
+   },
+   "revenue_eur_b": {
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 21.6384,
+    "2013": 22.1242,
+    "2014": 22.532,
+    "2015": 25.2574
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001,
+    "2014": 585.239,
+    "2015": 564.891
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 17.37,
+   "prev_fy_op_margin_note": "FY15 operating profit €4,388M / sales €25,257M",
+   "prev_fy_rec_margin": 13.82,
+   "prev_fy_sales_growth": 12.1,
+   "prev_fy_op_growth": 12.8,
+   "prev_fy_eps_growth": 15.7,
+   "tax_rate": 0.2589,
+   "tax_note": "FY15 income tax €1,220M / pre-tax profit €4,711M, both before non-recurrent items",
+   "fcf_label": "FY15",
+   "cf_b": 4.3995,
+   "fcf_b": 3.2274,
+   "net_debt_b": -0.618,
+   "groups": [
+    [
+     "Professional Products",
+     3.3997,
+     3.4
+    ],
+    [
+     "Consumer Products",
+     11.8442,
+     2.5
+    ],
+    [
+     "L'Oréal Luxe",
+     7.23,
+     6.1
+    ],
+    [
+     "Active Cosmetics",
+     1.8163,
+     7.8
+    ],
+    [
+     "The Body Shop",
+     0.9672,
+     -0.9
+    ]
+   ],
+   "groups_basis": "FY15 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+   "dividend_annual": 3.1,
+   "dividend_note": "the dividend for 2015",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'connaît un développement régulier, tout en étant très résistant' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2015)",
+   "pe_window_start": "2006-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014)"
+  },
+  {
+   "published": "2017-03-15",
+   "sources": [
+    "OR93",
+    "OR91"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY16",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop",
+   "eps_normalized": {
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.73,
+    "2013": 4.99,
+    "2014": 5.34,
+    "2015": 6.18,
+    "2016": 6.46
+   },
+   "eps_reported": {
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87,
+    "2014": 8.39,
+    "2015": 5.84,
+    "2016": 5.5
+   },
+   "revenue_eur_b": {
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 21.6384,
+    "2013": 22.1242,
+    "2014": 22.532,
+    "2015": 25.2574,
+    "2016": 25.8371
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001,
+    "2014": 585.239,
+    "2015": 564.891,
+    "2016": 564.509
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 17.57,
+   "prev_fy_op_margin_note": "FY16 operating profit €4,540M / sales €25,837M",
+   "prev_fy_rec_margin": 14.12,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 3.5,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.25,
+   "tax_note": "FY16 income tax €1,217M / pre-tax profit €4,867M, both before non-recurrent items",
+   "fcf_label": "FY16",
+   "cf_b": 4.7173,
+   "fcf_b": 3.3308,
+   "net_debt_b": -0.481,
+   "groups": [
+    [
+     "Professional Products",
+     3.3997,
+     1.8
+    ],
+    [
+     "Consumer Products",
+     11.9934,
+     4.4
+    ],
+    [
+     "L'Oréal Luxe",
+     7.6624,
+     6.9
+    ],
+    [
+     "Active Cosmetics",
+     1.8607,
+     5.7
+    ],
+    [
+     "The Body Shop",
+     0.9208,
+     0.6
+    ]
+   ],
+   "groups_basis": "FY16 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+   "dividend_annual": 3.3,
+   "dividend_note": "the dividend for 2016",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2016)",
+   "pe_window_start": "2007-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014)"
+  },
+  {
+   "published": "2017-07-27",
+   "sources": [
+    "OR93",
+    "OR91",
+    "OR98"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY16",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes",
+   "eps_normalized": {
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.73,
+    "2013": 4.99,
+    "2014": 5.34,
+    "2015": 6.18,
+    "2016": 6.41
+   },
+   "eps_reported": {
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74,
+    "2013": 4.87,
+    "2014": 8.39,
+    "2015": 5.84,
+    "2016": 5.5
+   },
+   "revenue_eur_b": {
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 21.6384,
+    "2013": 22.1242,
+    "2014": 22.532,
+    "2015": 25.2574,
+    "2016": 24.9163
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305,
+    "2013": 608.001,
+    "2014": 585.239,
+    "2015": 564.891,
+    "2016": 564.509
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 18.08,
+   "prev_fy_op_margin_note": "FY16 operating profit €4,506M / sales €24,916M, restated without The Body Shop",
+   "prev_fy_rec_margin": 14.52,
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_growth": 3.5,
+   "prev_fy_eps_growth": 4.5,
+   "tax_rate": 0.25,
+   "tax_note": "FY16 income tax €1,217M / pre-tax profit €4,867M, both before non-recurrent items, as first published",
+   "fcf_label": "FY16",
+   "cf_b": 4.6564,
+   "fcf_b": 3.3215,
+   "net_debt_b": -0.481,
+   "groups": [
+    [
+     "Professional Products",
+     3.3997,
+     1.8
+    ],
+    [
+     "Consumer Products",
+     11.9934,
+     4.4
+    ],
+    [
+     "L'Oréal Luxe",
+     7.6624,
+     6.9
+    ],
+    [
+     "Active Cosmetics",
+     1.8607,
+     5.7
+    ]
+   ],
+   "groups_basis": "FY16 sales by division, without The Body Shop, growth at comparable structure and exchange rates",
+   "dividend_annual": 3.3,
+   "dividend_note": "the dividend for 2016",
+   "kind": "DURABLE",
+   "why": "the cosmetics market: 'C’est un marché particulièrement solide', with 'un développement régulier, tout en étant très résistant dans' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2016)",
+   "pe_window_start": "2007-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share; from 2012 the continuing operations, without Galderma (sold to Nestlé in July 2014); 2016 restated without The Body Shop, whose sale to Natura was signed in June 2017"
   }
  ],
  "prints": [
@@ -3161,6 +4398,971 @@
    "eps_pct": 7.1,
    "shares_m": 607.829132,
    "next_print": "Q4 2013 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-10",
+   "source": "OR60",
+   "release": "Feb 10, annual sales and results",
+   "release_time": "released 2014-02-10 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5763.4,
+    "rev_prior_m": 5730.2,
+    "results": {
+     "sales": [
+      22976.6,
+      22462.7
+     ],
+     "gm": [
+      16374.8,
+      15875.0
+     ],
+     "op": [
+      3874.8,
+      3697.3
+     ],
+     "eps": [
+      5.13,
+      4.91
+     ]
+    }
+   },
+   "sales_b": 5.7634,
+   "sales_pct": 0.6,
+   "lfl_pct": 5.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.6,
+   "fwd_note": "like-for-like sales +5.4% in the quarter as stated (comparable structure and exchange rates); +0.6% as reported in the quarter",
+   "period": "FY 2013",
+   "results_new": true,
+   "gross_margin": 71.27,
+   "gross_margin_bp": 59.5,
+   "op_margin": 16.86,
+   "op_margin_bp": 40.4,
+   "eps": 5.13,
+   "eps_prior": 4.91,
+   "eps_pct": 4.4,
+   "shares_m": 608.001407,
+   "next_print": "Q1 2014 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 5.13,
+    "revenue_eur_b": 22.976599999999998,
+    "shares_m": 608.001,
+    "prev_fy_op_margin": 16.86,
+    "prev_fy_op_margin_note": "FY13 operating profit €3,875M / sales €22,977M",
+    "prev_fy_rec_margin": 13.57,
+    "prev_fy_sales_growth": 2.3,
+    "prev_fy_op_growth": 4.8,
+    "prev_fy_eps_growth": 4.5,
+    "tax_rate": 0.2498,
+    "tax_note": "FY13 income tax €1,039M / pre-tax profit €4,160M, both before non-recurrent items",
+    "fcf_label": "FY13",
+    "cf_b": 3.906,
+    "fcf_b": 2.8455,
+    "net_debt_b": -2.215,
+    "groups": [
+     [
+      "Professional Products",
+      2.9738,
+      2.1
+     ],
+     [
+      "Consumer Products",
+      10.8732,
+      4.9
+     ],
+     [
+      "L'Oréal Luxe",
+      5.8652,
+      6.8
+     ],
+     [
+      "Active Cosmetics",
+      1.6024,
+      7.8
+     ],
+     [
+      "The Body Shop",
+      0.8358,
+      1.2
+     ],
+     [
+      "Dermatology",
+      0.8263,
+      3.9
+     ]
+    ],
+    "groups_basis": "FY13 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+    "normalization_note": "FY13 from the annual results release (€5.13 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-14",
+   "source": "OR66",
+   "release": "Apr 14, first-quarter sales",
+   "release_time": "released 2014-04-14 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5638.6,
+    "rev_prior_m": 5765.5,
+    "results": {
+     "sales": [
+      22976.6,
+      22462.7
+     ],
+     "gm": [
+      16374.8,
+      15875.0
+     ],
+     "op": [
+      3874.8,
+      3697.3
+     ],
+     "eps": [
+      5.13,
+      4.91
+     ]
+    }
+   },
+   "sales_b": 5.6386,
+   "sales_pct": -2.2,
+   "lfl_pct": 3.5,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.8,
+   "fwd_note": "like-for-like sales +3.5% in the quarter as stated (comparable structure and exchange rates); -2.2% as reported in the quarter",
+   "period": "FY 2013",
+   "results_new": false,
+   "gross_margin": 71.27,
+   "gross_margin_bp": 59.5,
+   "op_margin": 16.86,
+   "op_margin_bp": 40.4,
+   "eps": 5.13,
+   "eps_prior": 4.91,
+   "eps_pct": 4.4,
+   "shares_m": 608.001407,
+   "next_print": "Q2 2014 print (first-half sales, July)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-31",
+   "source": "OR70",
+   "release": "Jul 31, first-half sales and results",
+   "release_time": "released 2014-07-31 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5536.0,
+    "rev_prior_m": 5576.9,
+    "results": {
+     "sales": [
+      11174.6,
+      11342.4
+     ],
+     "gm": [
+      8023.4,
+      8129.7
+     ],
+     "op": [
+      2029.0,
+      2025.9
+     ],
+     "eps": [
+      2.92,
+      2.92
+     ]
+    }
+   },
+   "sales_b": 5.536,
+   "sales_pct": -0.7,
+   "lfl_pct": 4.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.8,
+   "fwd_note": "like-for-like sales +4.1% in the quarter as stated (comparable structure and exchange rates); -0.7% as reported in the quarter",
+   "period": "H1 2014",
+   "results_new": true,
+   "gross_margin": 71.8,
+   "gross_margin_bp": 12.5,
+   "op_margin": 18.16,
+   "op_margin_bp": 29.6,
+   "eps": 2.92,
+   "eps_prior": 2.92,
+   "eps_pct": 0.0,
+   "shares_m": 607.667507,
+   "next_print": "Q3 2014 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-11-03",
+   "source": "OR72",
+   "release": "Nov 3, nine-month sales",
+   "release_time": "released 2014-11-03 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5391.1,
+    "rev_prior_m": 5283.1,
+    "results": {
+     "sales": [
+      11174.6,
+      11342.4
+     ],
+     "gm": [
+      8023.4,
+      8129.7
+     ],
+     "op": [
+      2029.0,
+      2025.9
+     ],
+     "eps": [
+      2.92,
+      2.92
+     ]
+    }
+   },
+   "sales_b": 5.3911,
+   "sales_pct": 2.0,
+   "lfl_pct": 2.3,
+   "lfl_basis": "quarter",
+   "weu_pct": -0.4,
+   "fwd_note": "like-for-like sales +2.3% in the quarter as stated (comparable structure and exchange rates); +2.0% as reported in the quarter",
+   "period": "H1 2014",
+   "results_new": false,
+   "gross_margin": 71.8,
+   "gross_margin_bp": 12.5,
+   "op_margin": 18.16,
+   "op_margin_bp": 29.6,
+   "eps": 2.92,
+   "eps_prior": 2.92,
+   "eps_pct": 0.0,
+   "shares_m": 607.667507,
+   "next_print": "Q4 2014 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-12",
+   "source": "OR75",
+   "release": "Feb 12, annual sales and results",
+   "release_time": "released 2015-02-12 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5966.4,
+    "rev_prior_m": 5498.7,
+    "results": {
+     "sales": [
+      22532.0,
+      22124.2
+     ],
+     "gm": [
+      16031.3,
+      15744.8
+     ],
+     "op": [
+      3890.7,
+      3760.4
+     ],
+     "eps": [
+      5.34,
+      4.99
+     ]
+    }
+   },
+   "sales_b": 5.9664,
+   "sales_pct": 8.5,
+   "lfl_pct": 4.9,
+   "lfl_basis": "quarter",
+   "weu_pct": 4.3,
+   "fwd_note": "like-for-like sales +4.9% in the quarter as stated (comparable structure and exchange rates); +8.5% as reported in the quarter",
+   "period": "FY 2014",
+   "results_new": true,
+   "gross_margin": 71.15,
+   "gross_margin_bp": -1.6,
+   "op_margin": 17.27,
+   "op_margin_bp": 27.1,
+   "eps": 5.34,
+   "eps_prior": 4.99,
+   "eps_pct": 7.1,
+   "shares_m": 585.238674,
+   "next_print": "Q1 2015 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 5.34,
+    "revenue_eur_b": 22.532,
+    "shares_m": 585.239,
+    "prev_fy_op_margin": 17.27,
+    "prev_fy_op_margin_note": "FY14 operating profit €3,891M / sales €22,532M",
+    "prev_fy_rec_margin": 13.87,
+    "prev_fy_sales_growth": 1.8,
+    "prev_fy_op_growth": 3.5,
+    "prev_fy_eps_growth": 7.0,
+    "tax_rate": 0.2548,
+    "tax_note": "FY14 income tax €1,070M / pre-tax profit €4,198M, both before non-recurrent items",
+    "fcf_label": "FY14",
+    "cf_b": 3.8082,
+    "fcf_b": 2.8,
+    "net_debt_b": 0.671,
+    "groups": [
+     [
+      "Professional Products",
+      3.0324,
+      2.6
+     ],
+     [
+      "Consumer Products",
+      10.7675,
+      1.6
+     ],
+     [
+      "L'Oréal Luxe",
+      6.1979,
+      7.1
+     ],
+     [
+      "Active Cosmetics",
+      1.6604,
+      8.7
+     ],
+     [
+      "The Body Shop",
+      0.8738,
+      1.6
+     ]
+    ],
+    "groups_basis": "FY14 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+    "normalization_note": "FY14 from the annual results release (€5.34 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-20",
+   "source": "OR78",
+   "release": "Apr 20, first-quarter sales",
+   "release_time": "released 2015-04-20 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6436.3,
+    "rev_prior_m": 5638.6,
+    "results": {
+     "sales": [
+      22532.0,
+      22124.2
+     ],
+     "gm": [
+      16031.3,
+      15744.8
+     ],
+     "op": [
+      3890.7,
+      3760.4
+     ],
+     "eps": [
+      5.34,
+      4.99
+     ]
+    }
+   },
+   "sales_b": 6.4363,
+   "sales_pct": 14.1,
+   "lfl_pct": 4.0,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.3,
+   "fwd_note": "like-for-like sales +4.0% in the quarter as stated (comparable structure and exchange rates); +14.1% as reported in the quarter",
+   "period": "FY 2014",
+   "results_new": false,
+   "gross_margin": 71.15,
+   "gross_margin_bp": -1.6,
+   "op_margin": 17.27,
+   "op_margin_bp": 27.1,
+   "eps": 5.34,
+   "eps_prior": 4.99,
+   "eps_pct": 7.1,
+   "shares_m": 585.238674,
+   "next_print": "Q2 2015 print (first-half sales and results, July)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-30",
+   "source": "OR79",
+   "release": "Jul 30, first-half sales and results",
+   "release_time": "released 2015-07-30 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6382.6,
+    "rev_prior_m": 5536.0,
+    "results": {
+     "sales": [
+      12818.9,
+      11174.6
+     ],
+     "gm": [
+      9188.6,
+      8023.4
+     ],
+     "op": [
+      2323.0,
+      2029.0
+     ],
+     "eps": [
+      3.47,
+      2.92
+     ]
+    }
+   },
+   "sales_b": 6.3826,
+   "sales_pct": 15.3,
+   "lfl_pct": 3.6,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.6,
+   "fwd_note": "like-for-like sales +3.6% in the quarter as stated (comparable structure and exchange rates); +15.3% as reported in the quarter",
+   "period": "H1 2015",
+   "results_new": true,
+   "gross_margin": 71.68,
+   "gross_margin_bp": -12.0,
+   "op_margin": 18.12,
+   "op_margin_bp": -3.6,
+   "eps": 3.47,
+   "eps_prior": 2.92,
+   "eps_pct": 18.9,
+   "shares_m": 564.094688,
+   "next_print": "Q3 2015 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-29",
+   "source": "OR80",
+   "release": "Oct 29, nine-month sales",
+   "release_time": "released 2015-10-29 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5937.5,
+    "rev_prior_m": 5391.1,
+    "results": {
+     "sales": [
+      12818.9,
+      11174.6
+     ],
+     "gm": [
+      9188.6,
+      8023.4
+     ],
+     "op": [
+      2323.0,
+      2029.0
+     ],
+     "eps": [
+      3.47,
+      2.92
+     ]
+    }
+   },
+   "sales_b": 5.9375,
+   "sales_pct": 10.1,
+   "lfl_pct": 3.7,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.5,
+   "fwd_note": "like-for-like sales +3.7% in the quarter as stated (comparable structure and exchange rates); +10.1% as reported in the quarter",
+   "period": "H1 2015",
+   "results_new": false,
+   "gross_margin": 71.68,
+   "gross_margin_bp": -12.0,
+   "op_margin": 18.12,
+   "op_margin_bp": -3.6,
+   "eps": 3.47,
+   "eps_prior": 2.92,
+   "eps_pct": 18.9,
+   "shares_m": 564.094688,
+   "next_print": "Q4 2015 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-11",
+   "source": "OR82",
+   "release": "Feb 11, annual sales and results",
+   "release_time": "released 2016-02-11 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6501.0,
+    "rev_prior_m": 5966.4,
+    "results": {
+     "sales": [
+      25257.4,
+      22532.0
+     ],
+     "gm": [
+      17980.0,
+      16031.3
+     ],
+     "op": [
+      4387.7,
+      3890.7
+     ],
+     "eps": [
+      6.18,
+      5.34
+     ]
+    }
+   },
+   "sales_b": 6.501,
+   "sales_pct": 9.0,
+   "lfl_pct": 4.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.7,
+   "fwd_note": "like-for-like sales +4.2% in the quarter as stated (comparable structure and exchange rates); +9.0% as reported in the quarter",
+   "period": "FY 2015",
+   "results_new": true,
+   "gross_margin": 71.19,
+   "gross_margin_bp": 3.8,
+   "op_margin": 17.37,
+   "op_margin_bp": 10.4,
+   "eps": 6.18,
+   "eps_prior": 5.34,
+   "eps_pct": 15.7,
+   "shares_m": 564.891388,
+   "next_print": "Q1 2016 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 6.18,
+    "revenue_eur_b": 25.2574,
+    "shares_m": 564.891,
+    "prev_fy_op_margin": 17.37,
+    "prev_fy_op_margin_note": "FY15 operating profit €4,388M / sales €25,257M",
+    "prev_fy_rec_margin": 13.82,
+    "prev_fy_sales_growth": 12.1,
+    "prev_fy_op_growth": 12.8,
+    "prev_fy_eps_growth": 15.7,
+    "tax_rate": 0.2589,
+    "tax_note": "FY15 income tax €1,220M / pre-tax profit €4,711M, both before non-recurrent items",
+    "fcf_label": "FY15",
+    "cf_b": 4.3995,
+    "fcf_b": 3.2274,
+    "net_debt_b": -0.618,
+    "groups": [
+     [
+      "Professional Products",
+      3.3997,
+      3.4
+     ],
+     [
+      "Consumer Products",
+      11.8442,
+      2.5
+     ],
+     [
+      "L'Oréal Luxe",
+      7.23,
+      6.1
+     ],
+     [
+      "Active Cosmetics",
+      1.8163,
+      7.8
+     ],
+     [
+      "The Body Shop",
+      0.9672,
+      -0.9
+     ]
+    ],
+    "groups_basis": "FY15 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+    "normalization_note": "FY15 from the annual results release (€6.18 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-18",
+   "source": "OR84",
+   "release": "Apr 18, first-quarter sales",
+   "release_time": "released 2016-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6552.4,
+    "rev_prior_m": 6436.3,
+    "results": {
+     "sales": [
+      25257.4,
+      22532.0
+     ],
+     "gm": [
+      17980.0,
+      16031.3
+     ],
+     "op": [
+      4387.7,
+      3890.7
+     ],
+     "eps": [
+      6.18,
+      5.34
+     ]
+    }
+   },
+   "sales_b": 6.5524,
+   "sales_pct": 1.8,
+   "lfl_pct": 4.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.0,
+   "fwd_note": "like-for-like sales +4.2% in the quarter as stated (comparable structure and exchange rates); +1.8% as reported in the quarter",
+   "period": "FY 2015",
+   "results_new": false,
+   "gross_margin": 71.19,
+   "gross_margin_bp": 3.8,
+   "op_margin": 17.37,
+   "op_margin_bp": 10.4,
+   "eps": 6.18,
+   "eps_prior": 5.34,
+   "eps_pct": 15.7,
+   "shares_m": 564.891388,
+   "next_print": "Q2 2016 print (first-half sales and results, July)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-28",
+   "source": "OR87",
+   "release": "Jul 28, first-half sales and results",
+   "release_time": "released 2016-07-28 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6342.2,
+    "rev_prior_m": 6382.6,
+    "results": {
+     "sales": [
+      12894.6,
+      12818.9
+     ],
+     "gm": [
+      9333.4,
+      9188.6
+     ],
+     "op": [
+      2363.6,
+      2323.0
+     ],
+     "eps": [
+      3.59,
+      3.47
+     ]
+    }
+   },
+   "sales_b": 6.3422,
+   "sales_pct": -0.6,
+   "lfl_pct": 4.3,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.4,
+   "fwd_note": "like-for-like sales +4.3% in the quarter as stated (comparable structure and exchange rates); -0.6% as reported in the quarter",
+   "period": "H1 2016",
+   "results_new": true,
+   "gross_margin": 72.38,
+   "gross_margin_bp": 70.2,
+   "op_margin": 18.33,
+   "op_margin_bp": 20.8,
+   "eps": 3.59,
+   "eps_prior": 3.47,
+   "eps_pct": 3.4,
+   "shares_m": 564.258226,
+   "next_print": "Q3 2016 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-11-03",
+   "source": "OR89",
+   "release": "Nov 3, nine-month sales",
+   "release_time": "released 2016-11-03 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6153.2,
+    "rev_prior_m": 5937.5,
+    "results": {
+     "sales": [
+      12894.6,
+      12818.9
+     ],
+     "gm": [
+      9333.4,
+      9188.6
+     ],
+     "op": [
+      2363.6,
+      2323.0
+     ],
+     "eps": [
+      3.59,
+      3.47
+     ]
+    }
+   },
+   "sales_b": 6.1532,
+   "sales_pct": 3.6,
+   "lfl_pct": 5.6,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.2,
+   "fwd_note": "like-for-like sales +5.6% in the quarter as stated (comparable structure and exchange rates); +3.6% as reported in the quarter",
+   "period": "H1 2016",
+   "results_new": false,
+   "gross_margin": 72.38,
+   "gross_margin_bp": 70.2,
+   "op_margin": 18.33,
+   "op_margin_bp": 20.8,
+   "eps": 3.59,
+   "eps_prior": 3.47,
+   "eps_pct": 3.4,
+   "shares_m": 564.258226,
+   "next_print": "Q4 2016 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-09",
+   "source": "OR91",
+   "release": "Feb 9, annual sales and results",
+   "release_time": "released 2017-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6789.3,
+    "rev_prior_m": 6501.0,
+    "results": {
+     "sales": [
+      25837.1,
+      25257.4
+     ],
+     "gm": [
+      18495.4,
+      17980.0
+     ],
+     "op": [
+      4539.9,
+      4387.7
+     ],
+     "eps": [
+      6.46,
+      6.18
+     ]
+    }
+   },
+   "sales_b": 6.7893,
+   "sales_pct": 4.4,
+   "lfl_pct": 4.8,
+   "lfl_basis": "quarter",
+   "weu_pct": 4.6,
+   "fwd_note": "like-for-like sales +4.8% in the quarter as stated (comparable structure and exchange rates); +4.4% as reported in the quarter",
+   "period": "FY 2016",
+   "results_new": true,
+   "gross_margin": 71.58,
+   "gross_margin_bp": 39.8,
+   "op_margin": 17.57,
+   "op_margin_bp": 19.9,
+   "eps": 6.46,
+   "eps_prior": 6.18,
+   "eps_pct": 4.6,
+   "shares_m": 564.509135,
+   "next_print": "Q1 2017 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 6.46,
+    "revenue_eur_b": 25.8371,
+    "shares_m": 564.509,
+    "prev_fy_op_margin": 17.57,
+    "prev_fy_op_margin_note": "FY16 operating profit €4,540M / sales €25,837M",
+    "prev_fy_rec_margin": 14.12,
+    "prev_fy_sales_growth": 2.3,
+    "prev_fy_op_growth": 3.5,
+    "prev_fy_eps_growth": 4.5,
+    "tax_rate": 0.25,
+    "tax_note": "FY16 income tax €1,217M / pre-tax profit €4,867M, both before non-recurrent items",
+    "fcf_label": "FY16",
+    "cf_b": 4.7173,
+    "fcf_b": 3.3308,
+    "net_debt_b": -0.481,
+    "groups": [
+     [
+      "Professional Products",
+      3.3997,
+      1.8
+     ],
+     [
+      "Consumer Products",
+      11.9934,
+      4.4
+     ],
+     [
+      "L'Oréal Luxe",
+      7.6624,
+      6.9
+     ],
+     [
+      "Active Cosmetics",
+      1.8607,
+      5.7
+     ],
+     [
+      "The Body Shop",
+      0.9208,
+      0.6
+     ]
+    ],
+    "groups_basis": "FY16 sales by division and The Body Shop, growth at comparable structure and exchange rates",
+    "normalization_note": "FY16 from the annual results release (€6.46 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-18",
+   "source": "OR94",
+   "release": "Apr 18, first-quarter sales",
+   "release_time": "released 2017-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 7045.0,
+    "rev_prior_m": 6552.4,
+    "results": {
+     "sales": [
+      25837.1,
+      25257.4
+     ],
+     "gm": [
+      18495.4,
+      17980.0
+     ],
+     "op": [
+      4539.9,
+      4387.7
+     ],
+     "eps": [
+      6.46,
+      6.18
+     ]
+    }
+   },
+   "sales_b": 7.045,
+   "sales_pct": 7.5,
+   "lfl_pct": 4.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.8,
+   "fwd_note": "like-for-like sales +4.2% in the quarter as stated (comparable structure and exchange rates); +7.5% as reported in the quarter",
+   "period": "FY 2016",
+   "results_new": false,
+   "gross_margin": 71.58,
+   "gross_margin_bp": 39.8,
+   "op_margin": 17.57,
+   "op_margin_bp": 19.9,
+   "eps": 6.46,
+   "eps_prior": 6.18,
+   "eps_pct": 4.6,
+   "shares_m": 564.509135,
+   "next_print": "Q2 2017 print (first-half sales and results, July)"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-27",
+   "source": "OR98",
+   "release": "Jul 27, first-half sales and results",
+   "release_time": "released 2017-07-27 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6564.2,
+    "rev_prior_m": 6143.6,
+    "results": {
+     "sales": [
+      13411.9,
+      12496.0
+     ],
+     "gm": [
+      9631.4,
+      9048.3
+     ],
+     "op": [
+      2530.4,
+      2385.7
+     ],
+     "eps": [
+      3.88,
+      3.63
+     ]
+    }
+   },
+   "sales_b": 6.5642,
+   "sales_pct": 6.8,
+   "lfl_pct": 4.3,
+   "lfl_basis": "quarter",
+   "weu_pct": 3.1,
+   "fwd_note": "like-for-like sales +4.3% in the quarter as stated (comparable structure and exchange rates); +6.8% as reported in the quarter without The Body Shop in either year, +3.5% with it in 2016",
+   "period": "H1 2017",
+   "results_new": true,
+   "gross_margin": 71.81,
+   "gross_margin_bp": -59.7,
+   "op_margin": 18.87,
+   "op_margin_bp": -22.5,
+   "eps": 3.88,
+   "eps_prior": 3.63,
+   "eps_pct": 6.9,
+   "shares_m": 563.423701,
+   "next_print": "Q3 2017 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-11-02",
+   "source": "OR100",
+   "release": "Nov 2, nine-month sales",
+   "release_time": "released 2017-11-02 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 6097.9,
+    "rev_prior_m": 5952.2,
+    "results": {
+     "sales": [
+      13411.9,
+      12496.0
+     ],
+     "gm": [
+      9631.4,
+      9048.3
+     ],
+     "op": [
+      2530.4,
+      2385.7
+     ],
+     "eps": [
+      3.88,
+      3.63
+     ]
+    }
+   },
+   "sales_b": 6.0979,
+   "sales_pct": 2.4,
+   "lfl_pct": 5.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.6,
+   "fwd_note": "like-for-like sales +5.1% in the quarter as stated (comparable structure and exchange rates); +2.4% as reported in the quarter without The Body Shop in either year, -0.9% with it in 2016",
+   "period": "H1 2017",
+   "results_new": false,
+   "gross_margin": 71.81,
+   "gross_margin_bp": -59.7,
+   "op_margin": 18.87,
+   "op_margin_bp": -22.5,
+   "eps": 3.88,
+   "eps_prior": 3.63,
+   "eps_pct": 6.9,
+   "shares_m": 563.423701,
+   "next_print": "Q4 2017 print (annual sales and results, February)"
   }
  ],
  "guides": [
@@ -3435,6 +5637,134 @@
    "doc": "nine-month 2013 sales release",
    "words": "Nous confirmons nos objectifs pour 2013 et notre ambition de réaliser une nouvelle année de croissance du chiffre d’affaires, des résultats et de la rentabilité",
    "translation": "we confirm our objectives for 2013 and our ambition of achieving another year of growth in sales, profits and profitability"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-10",
+   "source": "OR60",
+   "doc": "annual results release 2013",
+   "words": "surperformer de nouveau le marché en 2014 et à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market again in 2014 and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-14",
+   "source": "OR66",
+   "doc": "first-quarter 2014 sales release",
+   "words": "surperformer de nouveau le marché en 2014 et à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market again in 2014 and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-31",
+   "source": "OR70",
+   "doc": "first-half results release 2014",
+   "words": "surperformer de nouveau le marché en 2014 et à réaliser une nouvelle année de croissance du chiffre d’affaires à données comparables, d’amélioration de la rentabilité, et de progression du bénéfice net par action",
+   "translation": "outperform the market again in 2014 and achieve another year of like-for-like sales growth, better profitability and higher earnings per share"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-11-03",
+   "source": "OR72",
+   "doc": "nine-month 2014 sales release",
+   "words": "une surperformance, sans doute légère, par rapport au marché cosmétique mondial, une amélioration de la rentabilité d’exploitation, et une progression du bénéfice net par action",
+   "translation": "outperform the world cosmetics market, probably slightly, with better operating profitability and higher earnings per share"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-12",
+   "source": "OR75",
+   "doc": "annual results release 2014",
+   "words": "réaliser en 2015 une année de surperformance par rapport au marché, de croissance du chiffre d’affaires et des résultats",
+   "translation": "make 2015 a year of outperforming the market and of growth in sales and profits"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-20",
+   "source": "OR78",
+   "doc": "first-quarter 2015 sales release",
+   "words": "nous confirmons notre confiance en une nouvelle année de surperformance par rapport au marché, de croissance du chiffre d’affaires et des résultats",
+   "translation": "we confirm our confidence in another year of outperforming the market and of growth in sales and profits"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-30",
+   "source": "OR79",
+   "doc": "first-half results release 2015",
+   "words": "surperformer le marché cosmétique et à réaliser une année de croissance significative du chiffre d’affaires et des résultats",
+   "translation": "outperform the cosmetics market and achieve a year of significant growth in sales and profits"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-29",
+   "source": "OR80",
+   "doc": "nine-month 2015 sales release",
+   "words": "Nous confirmons ainsi notre ambition de surperformer à nouveau le marché cosmétique en 2015 et de réaliser une croissance significative de notre chiffre d'affaires et de nos résultats",
+   "translation": "we confirm our ambition of outperforming the cosmetics market again in 2015 and of achieving significant growth in sales and profits"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-11",
+   "source": "OR82",
+   "doc": "annual results release 2015",
+   "words": "l’ambition de surperformer le marché cosmétique et de réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "the ambition of outperforming the cosmetics market and achieving another year of growth in sales and profits"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-18",
+   "source": "OR84",
+   "doc": "first-quarter 2016 sales release",
+   "words": "Nous confirmons notre ambition de réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "we confirm our ambition of achieving another year of growth in sales and profits"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-28",
+   "source": "OR87",
+   "doc": "first-half results release 2016",
+   "words": "surperformer son marché et à réaliser en 2016 une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform its market and achieve in 2016 another year of growth in sales and profits"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-11-03",
+   "source": "OR89",
+   "doc": "nine-month 2016 sales release",
+   "words": "réaliser, en 2016, une nouvelle année de progression du chiffre d’affaires et des résultats",
+   "translation": "achieve in 2016 another year of growth in sales and profits"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-09",
+   "source": "OR91",
+   "doc": "annual results release 2016",
+   "words": "surperformer de nouveau le marché de la beauté en 2017 et à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the beauty market again in 2017 and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-18",
+   "source": "OR94",
+   "doc": "first-quarter 2017 sales release",
+   "words": "réaliser, en 2017, une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "achieve in 2017 another year of growth in sales and profits"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-27",
+   "source": "OR98",
+   "doc": "first-half results release 2017",
+   "words": "surperformer à nouveau le marché cosmétique en 2017 et à faire progresser notre chiffre d'affaires et nos résultats",
+   "translation": "outperform the cosmetics market again in 2017 and increase our sales and profits"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-11-02",
+   "source": "OR100",
+   "doc": "nine-month 2017 sales release",
+   "words": "surperformer à nouveau le marché cosmétique en 2017 et à faire progresser notre chiffre d'affaires et nos résultats",
+   "translation": "outperform the cosmetics market again in 2017 and increase our sales and profits"
   }
  ],
  "dividends": [
@@ -3473,6 +5803,30 @@
    "source": "OR47",
    "annual": 2.3,
    "note": "the dividend for 2012 the board proposed"
+  },
+  {
+   "published": "2014-02-10",
+   "source": "OR60",
+   "annual": 2.5,
+   "note": "the dividend for 2013 the board proposed"
+  },
+  {
+   "published": "2015-02-12",
+   "source": "OR75",
+   "annual": 2.7,
+   "note": "the dividend for 2014 the board proposed"
+  },
+  {
+   "published": "2016-02-11",
+   "source": "OR82",
+   "annual": 3.1,
+   "note": "the dividend for 2015 the board proposed"
+  },
+  {
+   "published": "2017-02-09",
+   "source": "OR91",
+   "annual": 3.3,
+   "note": "the dividend for 2016 the board proposed"
   }
  ],
  "notes": [
@@ -3769,6 +6123,264 @@
    "published": "2013-12-13",
    "source": "OR59",
    "text": "The Body Shop has completed the purchase of 51% of Emporio Body Store in Brazil"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2014-02-10",
+   "source": "OR60",
+   "text": "Sanofi: its €328M dividend is 8% of FY13 pre-tax profit before non-recurrent items (€4,160M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2014-02-10",
+   "source": "OR60",
+   "text": "Changes in structure (acquisitions) added 1.0% to 2013 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "nestle",
+   "published": "2014-02-11",
+   "source": "OR61",
+   "text": "L'Oréal is to buy back 48.5M of its shares (8% of the capital) from Nestlé at €124.48 each, paid with its half of Galderma (€2.6B) and €3.4B in cash, and to cancel them, subject to antitrust clearance; the company expects over 5% more recurring EPS in a full year: no share count is changed for it"
+  },
+  {
+   "kind": "qmed",
+   "published": "2014-02-11",
+   "source": "OR61",
+   "text": "Galderma, half owned, is to go to Nestlé in the transaction announced on 11 February 2014"
+  },
+  {
+   "kind": "brand",
+   "published": "2014-02-20",
+   "source": "OR62",
+   "text": "L'Oréal has signed the contracts to acquire Decléor and Carita from Shiseido, subject to antitrust clearance"
+  },
+  {
+   "kind": "nestle",
+   "published": "2014-03-24",
+   "source": "OR64",
+   "text": "L'Oréal has signed the sale of its half of Galderma to Nestlé, on which its buyback of 48.5M shares (8% of the capital) depends; both await antitrust clearance: no share count is changed for it"
+  },
+  {
+   "kind": "magic",
+   "published": "2014-04-08",
+   "source": "OR65",
+   "text": "L'Oréal has completed the acquisition of Magic Holdings in China (about €166M of 2013 sales), its largest in the Chinese beauty market"
+  },
+  {
+   "kind": "brand",
+   "published": "2014-05-01",
+   "source": "OR67",
+   "text": "L'Oréal has completed the acquisition of Decléor and Carita (30 April 2014)"
+  },
+  {
+   "kind": "brand",
+   "published": "2014-06-19",
+   "source": "OR68",
+   "text": "L'Oréal has agreed to acquire NYX Cosmetics, a U.S. make-up brand ($93M of sales in the twelve months to May 2014)"
+  },
+  {
+   "kind": "nestle",
+   "published": "2014-07-09",
+   "source": "OR69",
+   "text": "L'Oréal has bought back 48.5M of its shares (8% of the capital) from Nestlé, cancelled them and sold it its half of Galderma (8 July 2014); the company expects over 5% more EPS in a full year: the average share count falls only as the reports show it"
+  },
+  {
+   "kind": "qmed",
+   "published": "2014-07-09",
+   "source": "OR69",
+   "text": "Galderma, half owned until 8 July 2014, now belongs to Nestlé"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2014-07-31",
+   "source": "OR70",
+   "text": "Sanofi: its €331M dividend, received in the first half, is 14% of H1 2014 pre-tax profit before non-recurrent items (€2,352M) and part of the EPS used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2014-09-08",
+   "source": "OR71",
+   "text": "L'Oréal has agreed to acquire Niely Cosmeticos, hair care in Brazil (about €140M of 2013 sales)"
+  },
+  {
+   "kind": "inneov",
+   "published": "2014-11-28",
+   "source": "OR73",
+   "text": "27 November 2014: L'Oréal and Nestlé plan to end their food-supplement joint venture Innéov in the first quarter of 2015 (€52M of 2013 sales)"
+  },
+  {
+   "kind": "antitrust",
+   "published": "2014-12-18",
+   "source": "OR74",
+   "text": "18 December 2014: the French competition authority has fined makers of household and hygiene products, L'Oréal among them, for conduct in the early 2000s; the company will appeal"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2015-02-12",
+   "source": "OR75",
+   "text": "Sanofi: its €331M dividend is 8% of FY14 pre-tax profit before non-recurrent items (€4,198M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2015-02-12",
+   "source": "OR75",
+   "text": "Changes in structure (acquisitions) added 0.4% to 2014 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2015-04-01",
+   "source": "OR77",
+   "text": "L'Oréal has completed the acquisition of Niely Cosmeticos, hair care in Brazil (about €130M of 2014 sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2015-07-30",
+   "source": "OR79",
+   "text": "Sanofi: its €337M dividend, received in the first half, is 13% of H1 2015 pre-tax profit before non-recurrent items (€2,650M) and part of the EPS used here"
+  },
+  {
+   "kind": "buyback",
+   "published": "2015-07-30",
+   "source": "OR79",
+   "text": "The board cancelled the 2,905,000 shares bought back under its decision of 29 November 2013 (22 April 2015)"
+  },
+  {
+   "kind": "salon",
+   "published": "2016-01-05",
+   "source": "OR81",
+   "text": "L'Oréal USA has agreed to acquire the assets of the salon distributor Raylon Corporation (no price or sales given)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2016-02-11",
+   "source": "OR82",
+   "text": "Sanofi: its €337M dividend is 7% of FY15 pre-tax profit before non-recurrent items (€4,711M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2016-02-11",
+   "source": "OR82",
+   "text": "Changes in structure (acquisitions) added 1.0% to 2015 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2016-02-11",
+   "source": "OR82",
+   "text": "The board has decided to buy back up to €500M of shares in the first half of 2016, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "buyback",
+   "published": "2016-04-18",
+   "source": "OR84",
+   "text": "L'Oréal bought back 3,202,500 shares, to be cancelled, between 15 February and 18 March 2016: no share count is changed for it"
+  },
+  {
+   "kind": "brand",
+   "published": "2016-07-01",
+   "source": "OR85",
+   "text": "L'Oréal has agreed to acquire Atelier Cologne, a niche perfume house (no price or sales given)"
+  },
+  {
+   "kind": "brand",
+   "published": "2016-07-25",
+   "source": "OR86",
+   "text": "L'Oréal has agreed to acquire IT Cosmetics, a U.S. brand, for $1.2B in cash ($182M of sales in the last twelve months)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2016-07-28",
+   "source": "OR87",
+   "text": "Sanofi: its €346M dividend, received in the first half, is 13% of H1 2016 pre-tax profit before non-recurrent items (€2,712M) and part of the EPS used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2016-09-01",
+   "source": "OR88",
+   "text": "L'Oréal has completed the acquisition of IT Cosmetics, a U.S. brand ($182M of sales in the last twelve months)"
+  },
+  {
+   "kind": "brand",
+   "published": "2017-01-10",
+   "source": "OR90",
+   "text": "L'Oréal has agreed to acquire the skin-care brands CeraVe, AcneFree and Ambi from Valeant for $1.3B in cash (about $168M of yearly sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2017-02-09",
+   "source": "OR91",
+   "text": "Sanofi: its €346M dividend is 7% of FY16 pre-tax profit before non-recurrent items (€4,867M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2017-02-09",
+   "source": "OR91",
+   "text": "Changes in structure (acquisitions) added 0.4% to 2016 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2017-02-09",
+   "source": "OR91",
+   "text": "The board has decided to buy back up to €500M of shares in the first half of 2017, to be cancelled: no share count is changed for it"
+  },
+  {
+   "kind": "retail",
+   "published": "2017-02-09",
+   "source": "OR91",
+   "text": "L'Oréal is to explore every strategic option for the capital of The Body Shop; nothing is decided"
+  },
+  {
+   "kind": "brand",
+   "published": "2017-03-06",
+   "source": "OR92",
+   "text": "L'Oréal has completed the acquisition of the skin-care brands CeraVe, AcneFree and Ambi from Valeant (6 March 2017)"
+  },
+  {
+   "kind": "salon",
+   "published": "2017-05-02",
+   "source": "OR95",
+   "text": "L'Oréal USA's SalonCentric acquires assets of the salon distributor Four Star Salon Services (no price or sales given)"
+  },
+  {
+   "kind": "retail",
+   "published": "2017-06-09",
+   "source": "OR96",
+   "text": "L'Oréal has a firm offer from Natura Cosméticos for The Body Shop (€1.0B of enterprise value, €921M of 2016 sales) and has exclusive talks"
+  },
+  {
+   "kind": "retail",
+   "published": "2017-06-27",
+   "source": "OR97",
+   "text": "L'Oréal has signed the sale of The Body Shop to Natura, subject to antitrust clearance"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2017-07-27",
+   "source": "OR98",
+   "text": "Sanofi: its €350M dividend, received in the first half, is 12% of H1 2017 pre-tax profit before non-recurrent items (€2,870M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2017-07-27",
+   "source": "OR98",
+   "text": "Acquisitions added 1.0% to first-half 2017 sales and the sale of The Body Shop took 3.1% off them: like-for-like growth leaves both out"
+  },
+  {
+   "kind": "buyback",
+   "published": "2017-07-27",
+   "source": "OR98",
+   "text": "L'Oréal cancelled 2,846,604 shares bought back under the board's decision of 9 February 2017 (31 May 2017)"
+  },
+  {
+   "kind": "retail",
+   "published": "2017-09-08",
+   "source": "OR99",
+   "text": "L'Oréal has completed the sale of The Body Shop to Natura (7 September 2017)"
+  },
+  {
+   "kind": "ysl",
+   "published": "2017-11-02",
+   "source": "OR100",
+   "text": "Acquisitions added 1.0% to nine-month 2017 sales and the sale of The Body Shop took 3.2% off them: like-for-like growth leaves both out"
   }
  ],
  "events": [],
@@ -4231,6 +6843,134 @@
    "applies": false,
    "text": "the document de référence 2012 nowhere names cloud computing",
    "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2014-03-13",
+   "source": "OR63",
+   "applies": false,
+   "text": "the document de référence 2013 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2014-03-13",
+   "source": "OR63",
+   "applies": false,
+   "text": "the document de référence 2013 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2014-03-13",
+   "source": "OR63",
+   "applies": false,
+   "text": "the document de référence 2013 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2014-03-13",
+   "source": "OR63",
+   "applies": false,
+   "text": "the document de référence 2013 nowhere names an energy transition",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2015-03-18",
+   "source": "OR76",
+   "applies": false,
+   "text": "the document de référence 2014 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2015-03-18",
+   "source": "OR76",
+   "applies": false,
+   "text": "the document de référence 2014 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2015-03-18",
+   "source": "OR76",
+   "applies": false,
+   "text": "the document de référence 2014 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2015-03-18",
+   "source": "OR76",
+   "applies": false,
+   "text": "the document de référence 2014 nowhere names an energy transition",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2016-03-16",
+   "source": "OR83",
+   "applies": false,
+   "text": "the document de référence 2015 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2016-03-16",
+   "source": "OR83",
+   "applies": false,
+   "text": "the document de référence 2015 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2016-03-16",
+   "source": "OR83",
+   "applies": false,
+   "text": "the document de référence 2015 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2016-03-16",
+   "source": "OR83",
+   "applies": false,
+   "text": "the document de référence 2015 names the Paris climate conference only for its own commitments",
+   "searched": "transition énergétique, accord de Paris, COP21"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2017-03-15",
+   "source": "OR93",
+   "applies": false,
+   "text": "the document de référence 2016 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2017-03-15",
+   "source": "OR93",
+   "applies": false,
+   "text": "the document de référence 2016 names e-commerce only as a growing way to sell its brands, never as a risk to them",
+   "searched": "e-commerce, vente en ligne, ventes en ligne, Amazon: every passage read"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2017-03-15",
+   "source": "OR93",
+   "applies": false,
+   "text": "the document de référence 2016 nowhere names streaming",
+   "searched": "streaming"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2017-03-15",
+   "source": "OR93",
+   "applies": false,
+   "text": "the document de référence 2016 names the Paris climate conference only for its own commitments",
+   "searched": "transition énergétique, accord de Paris, COP21"
   }
  ],
  "one_off_tests_2010_2013": {
@@ -4256,6 +6996,71 @@
    "eps_reported": 4.74,
    "eps_before_non_recurrent": 4.91,
    "source": "OR47",
+   "kept": true
+  }
+ },
+ "_doc_2014_2017": "2014-2017 appended by retro/generators/or/gen_or_2014.py (retro/README.md, 'OR 2014-2017').",
+ "price_basis_2014_2017": {
+  "years": {
+   "2013": {
+    "source": "OR63",
+    "high_low_close": [
+     137.85,
+     103.65,
+     127.7
+    ]
+   },
+   "2014": {
+    "source": "OR76",
+    "high_low_close": [
+     140.4,
+     114.55,
+     139.3
+    ]
+   },
+   "2015": {
+    "source": "OR83",
+    "high_low_close": [
+     181.3,
+     133.4,
+     155.3
+    ],
+    "series_ends": "2015-12-30"
+   },
+   "2016": {
+    "source": "OR93",
+    "high_low_close": [
+     177.9,
+     142.65,
+     173.4
+    ]
+   }
+  },
+  "note": "each year's high, low and last price on Euronext Paris as the documents de référence print them; Yahoo's series has no session on 24 and 31 December 2015, so that last price is not compared"
+ },
+ "one_off_tests_2014_2017": {
+  "2013": {
+   "eps_reported": 4.87,
+   "eps_before_non_recurrent": 5.13,
+   "source": "OR60",
+   "kept": true
+  },
+  "2014": {
+   "eps_reported": 8.39,
+   "eps_before_non_recurrent": 5.34,
+   "source": "OR75",
+   "kept": true
+  },
+  "2015": {
+   "eps_reported": 5.84,
+   "eps_before_non_recurrent": 6.18,
+   "source": "OR82",
+   "kept": true
+  },
+  "2016": {
+   "eps_reported": 5.5,
+   "eps_before_non_recurrent": 6.46,
+   "source": "OR91",
    "kept": true
   }
  }

@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2017-03-10",
+ "price_date": "2017-03-10",
+ "price": 177.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market: 'C’est un marché particulièrement solide', with 'connaît un développement régulier, tout en étant très résistant' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2015); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the document de référence 2015 nowhere names cloud computing; ECOMMERCE to physical retail and distribution: the document de référence 2015 names e-commerce only as a growing way to sell its brands, never as a risk to them; STREAMING to linear television: the document de référence 2015 nowhere names streaming; ENERGY_TRANSITION to oil, gas and coal: the document de référence 2015 names the Paris climate conference only for its own commitments), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market: 'C’est un marché particulièrement solide', with 'connaît un développement régulier, tout en étant très résistant' (translation: a particularly solid market, with steady growth while being very resilient in hard times; document de référence 2015); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the document de référence 2015 nowhere names cloud computing; ECOMMERCE to physical retail and distribution: the document de référence 2015 names e-commerce only as a growing way to sell its brands, never as a risk to them; STREAMING to linear television: the document de référence 2015 nowhere names streaming; ENERGY_TRANSITION to oil, gas and coal: the document de référence 2015 names the Paris climate conference only for its own commitments), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.32x; +37% to EPP floor; model-vs-market gap -1.59; conservative 2yr -10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.32,
+  "ratio_b_fmt": "5.32x",
+  "epp": 129.2,
+  "epp_gap_pct": 37.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.04,
+  "adj_composite": 2.34,
+  "market_composite": 3.93,
+  "adj_gap": -1.59,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -10.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.2,
+    "pe": 17.8,
+    "price": 110,
+    "desc": "EPS -2.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.2,
+    "pe": 22.5,
+    "price": 162,
+    "desc": "EPS +5.6%/yr (Q4 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.47,
+    "pe": 25.4,
+    "price": 190,
+    "desc": "EPS +7.5%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.16,
+    "pe": 26.8,
+    "price": 219,
+    "desc": "EPS +12.4%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.32,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.44,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.59,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 10.58,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.32,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.32,
+   "epp_gap_pct": 19.4,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.32,
+   "epp_gap_pct": 37.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2017-03-10) ✕ AVOID — Ratio B 5.32x (38.0% downside to Bear €110 / +7.1% upside to Bull €190) | Adj composite 2.34 vs market 3.93: gap -1.59 [OVERVALUED] | +37% above the EPP floor €129 (20x FY17E €6.46) | Conservative 2-yr case: -10.2% total (-5.1%/yr) | At 27.5x FY17E the 15% hurdle price €235 sits above the BULL case; sales +4.4% in Q4 2016, forward revenues +4.8% (no FY17 sales objective in numbers, Q4 2016 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR83",
+   "published": "2016-03-16",
+   "filed": "filed with the AMF 2016-03-15, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2015 (AMF D.16-0137)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices"
+  },
+  {
+   "id": "OR82",
+   "published": "2016-02-11",
+   "filed": "released 2016-02-11 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2015 sales, 2015 results, dividend, buyback"
+  },
+  {
+   "id": "OR84",
+   "published": "2016-04-18",
+   "filed": "released 2016-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2016 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2016 sales, outlook"
+  },
+  {
+   "id": "OR87",
+   "published": "2016-07-28",
+   "filed": "released 2016-07-28 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2016 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 2016 sales, H1 2016 results, outlook"
+  },
+  {
+   "id": "OR89",
+   "published": "2016-11-03",
+   "filed": "released 2016-11-03 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2016 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2016 sales, outlook"
+  },
+  {
+   "id": "OR91",
+   "published": "2017-02-09",
+   "filed": "released 2017-02-09 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2016 annual results release (reprinted by bnains.org)",
+   "url": "https://www.bnains.org/",
+   "supports": "Q4 2016 sales, 2016 results, dividend, buyback"
+  },
+  {
+   "id": "OR36",
+   "published": "2012-02-13",
+   "filed": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2011 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2011 sales, 2011 results, dividend"
+  },
+  {
+   "id": "OR81",
+   "published": "2016-01-05",
+   "filed": "deposited 2016-01-04 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires the assets of Raylon Corporation",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR92",
+   "published": "2017-03-06",
+   "filed": "deposited 2017-03-06 08:30 Paris time, before the open",
+   "title": "L'Oréal release: the acquisition of CeraVe, AcneFree and Ambi is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR69",
+   "published": "2014-07-09",
+   "filed": "deposited 2014-07-08 19:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the strategic transaction with Nestlé is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR65",
+   "published": "2014-04-08",
+   "filed": "deposited 2014-04-08 09:30 Paris time, before the close",
+   "title": "L'Oréal release: the acquisition of Magic Holdings is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "OR57",
+   "published": "2013-11-20",
+   "filed": "deposited 2013-11-19 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the mail-order business Beauté Créateurs is to close",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR73",
+   "published": "2014-11-28",
+   "filed": "deposited 2014-11-27 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the joint venture Innéov is to end",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR74",
+   "published": "2014-12-18",
+   "filed": "deposited 2014-12-18 12:50 Paris time, before the close",
+   "title": "L'Oréal release: the French competition authority's decision",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the matter as announced"
+  },
+  {
+   "id": "W0",
+   "published": "2017-03-10",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €177.35 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
