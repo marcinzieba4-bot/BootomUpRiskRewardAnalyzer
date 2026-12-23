@@ -1074,7 +1074,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     gross_bp=-4000.0, sga_pct=900.0, sga_gap=960.0, op_margin=-50.0, op_margin_prior=50.0, margin_bp=-10000.0,
                     eps_q=0.01, eps_q_prior=9.99, eps_q_gaap=0.01, eps_q_gaap_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, cash_b=99.0,
                     debt_note="PLANTED", rev_note="PLANTED", volume_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
-                    next_print="PLANTED", rows=["PLANTED"], basis="GAAP", cash_label="PLANTED",
+                    next_print="PLANTED", rows=["PLANTED"], basis="GAAP", cash_label="PLANTED", structural_label="PLANTED",
                     raw=dict(rev_m=4, rev_prior_m=10, cogs_m=2, cogs_prior_m=1, sga_m=10, sga_prior_m=1, oi_m=-2, oi_prior_m=5,
                              oi_gaap_m=-2, oi_gaap_prior_m=5, stated_growth=-60, stated_currency=0)),
          # </KO plant>
@@ -6971,14 +6971,15 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE", cloud_note="PLANTED",
                  eps_basis={y: "GAAP" for y in v["eps_normalized"]}, eps_company={y: 0.01 for y in v["eps_normalized"]},
-                 eps_company_sources=dict(v["eps_sources"]))
+                 eps_company_sources=dict(v["eps_sources"]),
+                 theme_notes={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, recast=False)      # (2014-2017)
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["listings"] = [x for x in f["listings"] if x["published"] < cutoff] + [
             {"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"}]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "off_basis": "PLANTED organic", **GUIDE_PLANT})
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "rate_source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"}
             for q in (9.99, 0.0)]
