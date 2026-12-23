@@ -23,11 +23,16 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
     ('excluded_note' on the Q4 print, 'eps_excluded' in the vintage: the NKE FY2018 and XOM FY2020 encoding); its net sales, shares and
     margins stay, and the last full year in the history stands for the current one.
   - CLOUD (live from 2012-10-30, scoped to public cloud displacing on-premise systems) is out of scope: the 10-K's own words put the company
-    on the side that sells the service ('cloud_quote', text only).
+    on the side that sells the service ('cloud_quote', text only). So are ECOMMERCE, STREAMING and ENERGY_TRANSITION from their live dates in
+    2015: the company runs the online shop and the streaming service, and names energy only as a cost (text only).
+  - a guide that states the guided quarter's own currency effect ('fx_bp') enters BASE and the growth factor without it, method r2's local
+    currency; the segment bridge keeps the reported growth.
+  - a segment change that moves no consolidated figure is a vintage of its own from its filing (the segment lines only).
 
     python3 retro/build_amzn.py 2008-07-03 [...] [--out DIR]
     python3 retro/build_amzn.py --weekly 2008-01-01 2009-12-31
     python3 retro/build_amzn.py --weekly 2010-01-04 2013-12-31
+    python3 retro/build_amzn.py --weekly 2014-01-01 2017-12-31
 """
 import argparse
 import copy
@@ -52,7 +57,8 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "AMZN")
 SYMBOL = "AMZN"
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "prior_label", "prior_sales_m", "prior_source",
-              "prior_row", "yoy_pct", "quote", "rev_guide_usd_b", "rev_quote", "op_income_m", "op_income_quote", "note", "note_source"}
+              "prior_row", "yoy_pct", "quote", "rev_guide_usd_b", "rev_quote", "op_income_m", "op_income_quote", "note", "note_source",
+              "fx_bp", "fx_quote", "yoy_lc_pct"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-7, 13, 33, 839), "gross_margin": (-790, -420, -50, 600), "opex_gap": (143, 61, -20, -328),
                      "inventory_gap": (1252, 633, 13, -89), "op_margin": (-4200, -1910, 380, 1890)}
@@ -117,6 +123,8 @@ def check_guide(g):
         lv = g["level_m"]
         assert lv[0] <= lv[1], (g["doc"], lv)
         assert [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in lv] == g["yoy_pct"], (g["doc"], "yoy")
+        if g.get("fx_bp") is not None:       # the guided quarter's currency effect, favorable above zero: growth without it
+            assert [round((x / g["prior_sales_m"] - 1) * 100 - g["fx_bp"] / 100 + 0.0, 1) for x in lv] == g["yoy_lc_pct"], (g["doc"], "yoy_lc")
 
 
 def check_splits(facts, as_of, yahoo_splits):
@@ -233,8 +241,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = list(g["yoy_pct"])
     fwd_label = f"{next_q} net sales guide ({g['doc']})"
     fwd_short, fwd_period = f"{next_q} guide YoY", next_q
+    fx_text = fwd_note = ""
+    if g.get("fx_bp") is not None:       # the release states the guided quarter's currency effect: local-currency growth (method r2)
+        fwd = list(g["yoy_lc_pct"])
+        fwd_label = f"{next_q} net sales guide excluding the currency effect it states ({g['doc']})"
+        fwd_short, fwd_note = f"{next_q} guide YoY ex-FX", ", less the currency effect it states"
+        fx_text = f", {_range(fwd)} excluding the currency effect ('{g['fx_quote']}')"
     q_text = (f"{next_q} net sales {_usd_m(g['level_m'])} ('{g['quote']}') against {g['prior_label']}'s ${g['prior_sales_m']:,.0f}M: "
-              f"{_range(fwd)} YoY; operating income {_usd_m(g['op_income_m'])}, display only ('{g['op_income_quote']}')"
+              f"{_range(g['yoy_pct'])} YoY{fx_text}; operating income {_usd_m(g['op_income_m'])}, display only ('{g['op_income_quote']}')"
               + (f"; {g['note']}" if g.get("note") else ""))
     guide_ids = [g["source"], g["prior_source"]]
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
@@ -246,8 +260,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    f"{_usd_m(gr['op_income_m'])}, display only" + (f"; {gr['note']}" if gr.get("note") else ""))
         cat3 = f"(3) The {fy_now} operating income guide — {_usd_m(gr['op_income_m'])} ({gr['doc']})"
     else:
-        fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
-        fy_rev_label = f"the {fwd_label}, YoY, applied to the year (no {fy_now} net sales guide)"
+        fy_rev_b = last_rev * (1 + sum(g["yoy_pct"]) / 2 / 100)       # dollars, so the guide's growth as reported
+        fy_rev_label = f"the {next_q} net sales guide ({g['doc']}), YoY, applied to the year (no {fy_now} net sales guide)"
         fy_text = f"{fy_now}: no full-year guide in numbers"
         cat3 = f"(3) The {next_q} operating income guide — {_usd_m(g['op_income_m'])} ({g['doc']})"
     guide_text = f"{next_q} outlook: {q_text}; {fy_text}; no EPS guide; no margin guide (none is derived from two guided figures)"
@@ -295,13 +309,25 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  costs reach the margins first; the EPS follows.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is "
            "scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     if len(live) > 1:      # CLOUD, read on the 10-K's own words: the company sells the service the theme says displaces others' systems
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live against an online retailer on this date: OFFSHORE is scoped to IT services, and "
                f"CLOUD, live from {live[1][0]}, to '{live[1][2]}', where the 10-K puts the company on the side that sells the service ('{h['cloud_quote']}', the "
                f"{h['cloud_doc']}). So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
+    if len(live) > 2:      # from 2015: every live theme with its registered scope, each read on the 10-K's own words
+        keys = [k for _, k, _ in live]
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        reads = [f"'{h['cloud_quote']}' puts the company on the side that sells the cloud service",
+                 f"'{h['ecommerce_quote']}' puts it on the side of online retail, which displaces physical retail"]
+        if "STREAMING" in keys:
+            reads.append(f"'{h['streaming_quote']}' names its own streaming service, the displacing side")
+        if "ENERGY_TRANSITION" in keys:
+            reads.append(f"the filing names fuel and energy as a cost ('{h['energy_quote']}'), not as reserves or refining it owns")
+        why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, {scopes}). In the "
+               f"{h['cloud_doc']}, " + "; ".join(reads) + ". So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): what growth, "
             "lower prices and technology spending leave")
 
@@ -316,6 +342,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + guide_src
+    ids += [latest["inventories_prior_source"]] if latest.get("inventories_prior_source") else []      # the year-ago balance sheet
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/AMZN/history",
@@ -333,6 +360,12 @@ def build(as_of, facts, raw, spx, engine, out):
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     share_gain = (f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; "
                   f"{latest['quarter'].split()[0]} net sales {latest['sales_pct']:+.1f}% YoY ({latest['sales_lc_pct']:+.0f}% excluding exchange rates)")
+    first_year = min(eps_hist)
+    pe_from = "the P/E window from FY2004" if window[0] < "2005" else "the P/E window over ten years"
+    if first_year > 2004:       # the ten years no longer reach the first year of the history: the engine's comment says so (no rule changes)
+        old = ("Amazon.com's history\n# starts with FY2004 (1997-2002 are losses and FY2003 is distorted by a one-off gain and takes them with it).")
+        assert engine.count(old) == 1, "the engine's history comment moved"
+        engine = engine.replace(old, f"Amazon.com's history\n# holds the ten fiscal years to the latest one, from FY{first_year}, without its loss years.")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -353,7 +386,7 @@ AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
 METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
                "derived from dated facts by frozen rules (retro/README.md); online retail signals with "
-               "Amazon.com's rule-T thresholds; the P/E window from FY2004")
+               "Amazon.com's rule-T thresholds; {pe_from}")
 SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
@@ -398,7 +431,7 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # the next-quarter net sales guide as growth on the year-ago quarter
+FWD_GUIDE       = {R(tuple(fwd))}   # the next-quarter net sales guide as growth on the year-ago quarter{fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change

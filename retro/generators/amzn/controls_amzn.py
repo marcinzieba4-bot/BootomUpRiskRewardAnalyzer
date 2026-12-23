@@ -5,10 +5,12 @@ changes (a fact that changes nothing is 'inert'). Four processes.
 
     python3 retro/generators/amzn/controls_amzn.py [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/amzn/controls_amzn.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01
+    python3 retro/generators/amzn/controls_amzn.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.10, each vintage's last-year
 EPS by $0.01 and revenue by $0.5B, each quarter guide by 5% (its growth re-derived) and each full-year guide by 5%. A Q4 print whose year is
-excluded has its operating margin raised by a point, an excluded year's note and a vintage's cloud words are replaced. --from and --end
+excluded has its operating margin raised by a point, an excluded year's note and a vintage's words on each live theme are
+replaced, and a guide's stated currency effect is raised by 100bp. --from and --end
 bound the publication dates of the facts altered.
 """
 import argparse
@@ -61,6 +63,12 @@ def bump_print(p):
              inventory_gap_pp=r1(pct("inventories_m", "inventories_prior_m") - s), op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100))
 
 
+def lc(g, step=0):      # a guide with a stated currency effect: its growth without it, re-derived
+    if g.get("fx_bp") is not None:
+        g["fx_bp"] += step
+        g["yoy_lc_pct"] = [round((x / g["prior_sales_m"] - 1) * 100 - g["fx_bp"] / 100 + 0.0, 1) for x in g["level_m"]]
+
+
 def alter(kind, i):
     f = copy.deepcopy(facts0)
     if kind == "print":
@@ -71,8 +79,10 @@ def alter(kind, i):
     elif kind == "excluded":
         v = f["history_vintages"][i]
         v["eps_excluded"] = {y: "CONTROL" for y in v["eps_excluded"]}
-    elif kind == "cloud":
-        f["history_vintages"][i]["cloud_quote"] = "CONTROL"
+    elif kind.endswith("_quote"):
+        f["history_vintages"][i][kind] = "CONTROL"
+    elif kind == "fx":
+        lc(f["guides"][i], 100)
     elif kind == "vintage":
         v = f["history_vintages"][i]
         y = max(v["eps_normalized"])
@@ -83,6 +93,7 @@ def alter(kind, i):
         if g.get("level_stated"):
             g["level_m"] = [round(x * 1.05, 3) for x in g["level_m"]]
             g["yoy_pct"] = [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]]
+            lc(g)
         else:
             g["rev_guide_usd_b"] = [round(x * 1.05, 4) for x in g["rev_guide_usd_b"]]
     return f
@@ -100,8 +111,12 @@ for i, g in enumerate(facts0["guides"]):
 for i, v in enumerate(facts0["history_vintages"]):
     if v["eps_excluded"]:
         CS.append(("excluded", i, f"{v['fy_label']} vintage, the excluded year's note", v["published"]))
-    if v.get("cloud_quote"):
-        CS.append(("cloud", i, f"{v['fy_label']} vintage, cloud words", max(v["published"], B.TAXO["themes"]["CLOUD"]["live_from"])))
+    for q, th in (("cloud_quote", "CLOUD"), ("ecommerce_quote", "ECOMMERCE"), ("streaming_quote", "STREAMING"), ("energy_quote", "ENERGY_TRANSITION")):
+        if v.get(q):
+            CS.append((q, i, f"{v['fy_label']} vintage, {th} words", max(v["published"], B.TAXO["themes"][th]["live_from"])))
+for i, g in enumerate(facts0["guides"]):
+    if g.get("fx_bp") is not None:
+        CS.append(("fx", i, f"{g['quarter']} guide ({g['doc']}), currency effect +100bp", g["published"]))
 CS = [c for c in CS if not c[3] or a.since <= c[3] <= a.end]
 
 

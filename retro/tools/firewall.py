@@ -7943,7 +7943,7 @@ try:
                  "op_income_quote": "PLANTED"}
             if g.get("level_stated"):
                 x.update(level_m=[0.5, 0.6], yoy_pct=[-99.9, -99.9], quote="PLANTED", prior_label="PLANTED", prior_sales_m=500.0,
-                         prior_row="PLANTED")
+                         prior_row="PLANTED", fx_bp=9999.0, fx_quote="PLANTED", yoy_lc_pct=[-199.9, -199.9])
             else:
                 x.update(rev_guide_usd_b=[0.1, 0.2], rev_quote="PLANTED")
             f["guides"].append(x)
@@ -7960,7 +7960,8 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", dividend_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED",
-                 eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED", cloud_doc="PLANTED")
+                 eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED", cloud_doc="PLANTED",
+                 ecommerce_quote="PLANTED", streaming_quote="PLANTED", energy_quote="PLANTED")
     # </AMZN firewall block>
     # <HLT firewall block>
     # </HLT firewall block>
