@@ -19,6 +19,8 @@ Target's fiscal year N ends on the Saturday nearest January 31 of N+1 (fiscal 20
 Total revenues (retail sales and credit card revenues together) are the revenue line of the history, the growth signal and the forward
 growth; the gross margin is on retail sales, the company's own rate; the operating margin is earnings before interest and taxes on total
 revenues. A monthly sales release is not a print: one filed with words on earnings is a dated guide in words, text only.
+From 2015 (retro/README.md, "TGT 2014-2017"): ECOMMERCE, live from 2015-01-01, joins the watch list in the words of the latest 10-K's risk
+factor on online retailing (the WMT encoding); the factor pair nets to zero and the theme signal stays at 2/4.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -28,6 +30,7 @@ Output goes to staging/retrospective/TGT until the series is added to the archiv
 Usage
   python3 retro/build_tgt.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_tgt.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_tgt.py 2008-02-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/<AS_OF>
 """
@@ -143,11 +146,15 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a discount retailer in this range (ECOMMERCE, scoped to physical retail, from
-    # 2015-01-01; OFFSHORE is scoped to IT services), so the watch list is empty and an event needs its encoding decided first
-    events = [e for e in facts["events"] if e["published"] <= as_of]
-    if events:
+    # no disruption theme in taxonomy_eras.json is live for a discount retailer before 2015 (ECOMMERCE, scoped to physical retail, from
+    # 2015-01-01). The one encoding decided (retro/README.md, "TGT 2014-2017"; the WMT rule): each 10-K's risk factor on the move of retailing
+    # online (ecommerce_company_acknowledged) puts ECOMMERCE on the watch list from the theme's live date, a 10-K's wording replaced by the
+    # next 10-K's. Any other event kind needs its encoding decided first
+    events = [e for e in facts["events"] if e["published"] <= as_of and (h["published"] <= e["published"] or "doc" not in e)]
+    if any(e["kind"] != "ecommerce_company_acknowledged" for e in events):
         sys.exit(f"{as_of}: the TGT builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    themes = retro_tool.load_taxonomy()["themes"]
+    events = [e for e in events if themes[e["theme"]]["live_from"] <= as_of]      # a theme counts only from its live date
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -264,6 +271,30 @@ def build(as_of, facts, raw, spx, engine, out):
         engine = engine.replace(CARD_TRIGGER, '"Expense deleverage"')
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if h.get("why_theme_tail"):                    # from the FY2013 vintage the theme clause follows the theme's status on AS_OF
+        why += "; no disruption theme is live for it"
+    for e in events[-1:]:
+        # the latest 10-K's risk factor puts ECOMMERCE on the watch list (company-acknowledged, no market read). The factor pair nets to zero
+        # and the theme signal stays at 2/4, so only text changes. The registry's market-pricing event (2017-06-16) names no company, so it is
+        # quoted from its date and re-files nothing (the WMT, LOW and PEP reading)
+        mp = [x for x in themes[e["theme"]]["pit_evidence"] if x["date"] <= as_of]
+        mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
+                  "names no company." if mp else "")
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Target's own {e['doc']} says '{e['risk_quote']}' At the same time {e['offering']}. "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}.{mp_txt} Re-file as DISRUPTION_EXPOSED "
+                             "(ECOMMERCE) only if dated evidence shows the market pricing online substitution of Target's store "
+                             "sales specifically.")}]
+        factors = [(f"Digital channels: {e['offering_short']} — Target sells online itself", 0.2, 0.10),
+                   (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "E-commerce: net effect on store sales"
+        trigger = "Online rivals take share faster than Target's own digital sales grow"
+        theme_summary = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        assert h.get("why_theme_tail"), "a vintage before FY2013 states that no theme is live"
+        why = h["why"] + ("; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: "
+                          "company-acknowledged, with no dated evidence that the market prices it for Target")
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
             f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "

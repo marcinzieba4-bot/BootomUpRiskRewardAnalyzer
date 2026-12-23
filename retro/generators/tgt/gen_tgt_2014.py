@@ -207,8 +207,8 @@ vint(2013, [OFFER.format("both "), COMP, MACRO], "a discount-store chain in the 
      "operation and not a one-off, so the reported figures stand; " + NOX,
      (("2011", "Fiscal 2011 ended January 28, 2012", "2012-01-28"), E[2012], E[2013], W(2014, "January 31, 2015", "2015-01-31")), " in the United States and 124 in Canada")
 quote(K[2013][1], "including 124 stores opened during 2013")
-vint(2014, [OFFER.format(""), COMP, MACRO], "a discount-store chain in the United States that left Canada in January 2015",
-     "no open-market share repurchases since the first half of 2013", "No shares were repurchased through open market transactions since the first half of 2013.",
+vint(2014, [OFFER.format(""), COMP, MACRO], "a discount-store chain in the United States that announced its exit from Canada in January 2015",
+     "no open-market share repurchases in 2014", "No shares were repurchased through open market transactions since the first half of 2013.",
      "Target stores in the United States, and Target.com", one_line,
      "2009-2014: the company's adjusted EPS from continuing operations, each year from the latest 10-K that publishes it; Canada is a discontinued operation from this 10-K, so what the adjusted figures leave out "
      "besides it is one-offs (2014: $4.27 against $3.83 as reported; 2013: $4.38 against $4.20; 2012: $4.76 against $5.00); 2005-2008: " + GA + ", no adjusted figure published; the fiscal 2014 net loss "
@@ -351,7 +351,7 @@ prt("TG80", "0000027419-14-000006", 4, 2013, "2014-02-01", "no shares repurchase
     om=("includes $17M of net data breach expense", "The Company incurred $17 million of net expense in the fourth quarter"),
     extra=(("the quarter has 13 weeks against 14", "The three- and twelve-month periods ended February 1, 2014 were 13- and 52-week periods, respectively, compared with 14- and 53- week periods ended February 2, 2013."),),
     canada=(329, "the Canadian Segment generated sales of $623 million and EBIT of $(329) million"))
-prt("TG81", "0000027419-14-000018", 1, 2014, "2014-05-03", "no shares repurchased in the quarter", [NOREP], leaves=f"{BR} and {BIA}, and no longer the Canadian Segment",
+prt("TG81", "0000027419-14-000018", 1, 2014, "2014-05-03", "no shares repurchased in the quarter", [NOREP], leaves=f"{BR}, {BIA} and card conversion costs, and no longer the Canadian Segment",
     om=("compares with a year-ago quarter that included the $391M gain on the receivables", "Gain on receivables transaction | — | (391) | (100.0)"),
     canada=(211, "Segment EBIT was $(211) million in the first quarter 2014"))
 prt("TG82", "0000027419-14-000025", 2, 2014, "2014-08-02", "no open-market share repurchases in the quarter", ["Beyond this settlement, Target did not repurchase additional shares of its common stock."],
@@ -379,12 +379,12 @@ prt("TG89", "0000027419-16-000048", 1, 2016, "2016-04-30", "$893 million of shar
     ["the Company repurchased 11.4 million shares of common stock at an average price of $78.37, for a total investment of $893 million"], leaves=f"{DEBT}, costs of the pharmacy sale and {TX}",
     extra=((PH, "as a 1.2 percent increase in comparable sales was more than offset by the impact of the sale of the pharmacy and clinic businesses"),))
 prt("TG90", "0000027419-16-000056", 2, 2016, "2016-07-30", "$1,350 million of shares repurchased in the quarter",
-    ["Repurchasing 19.0 million shares of common stock at an average price of $70.91, for a total investment of $1,350 million."], leaves=DEBT,
+    ["Repurchasing 19.0 million shares of common stock at an average price of $70.91, for a total investment of $1,350 million."], leaves=f"{DEBT} and items of the pharmacy sale",
     extra=((PH, "reflecting a 1.1 percent decrease in comparable sales combined with the removal of pharmacy and clinic revenues from this year’s results"),))
 prt("TG91", "0000027419-16-000063", 3, 2016, "2016-10-29", "$878 million of shares repurchased in the quarter; a new $5 billion program authorized in September 2016",
     ["Share repurchases totaling $878 million", "In September 2016, Target’s Board of Directors authorized a new $5 billion share repurchase program."], leaves=f"{TX} and items of the pharmacy sale",
     extra=((PH, "reflecting a 0.2 percent decline in comparable sales combined with the removal of pharmacy and clinic sales from this year’s results"),))
-prt("TG92", "0000027419-17-000004", 4, 2016, "2017-01-28", "$565 million of shares repurchased in the quarter", ["Share repurchases totaling $565 million"], leaves=f"{TX} and items of the pharmacy sale",
+prt("TG92", "0000027419-17-000004", 4, 2016, "2017-01-28", "$565 million of shares repurchased in the quarter", ["Share repurchases totaling $565 million"], leaves="items of the pharmacy sale",
     om=("compares with a year-ago quarter that included the $620M gain on the pharmacy and clinic sale", "Gain on sale | — | (620) | (100.0)"),
     extra=((PH, "reflecting a 1.5 percent decline in comparable sales combined with the removal of pharmacy and clinic sales from this year’s results"),))
 prt("TG93", "0000027419-17-000011", 1, 2017, "2017-04-29", "$305 million of shares repurchased in the quarter",

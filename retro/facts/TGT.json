@@ -2287,7 +2287,7 @@
    "company": "Target Corporation",
    "exchange": "NYSE",
    "fy_label": "FY14",
-   "why": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2014 10-K's own words): a discount-store chain in the United States that left Canada in January 2015, whose demand follows consumer spending by its own account",
+   "why": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2014 10-K's own words): a discount-store chain in the United States that announced its exit from Canada in January 2015, whose demand follows consumer spending by its own account",
    "why_theme_tail": true,
    "fiscal_year_ends": {
     "2012": "2013-02-02",
@@ -2380,7 +2380,7 @@
    "fcf_label": "FY14",
    "fcf_note": "cash provided by operations (continuing) $5,131M less expenditures for property and equipment $1,786M",
    "cash_b": 2.21,
-   "cash_return_text": "no open-market share repurchases since the first half of 2013",
+   "cash_return_text": "no open-market share repurchases in 2014",
    "capital_quote": "No shares were repurchased through open market transactions since the first half of 2013.",
    "business_line": "Target stores in the United States, and Target.com",
    "groups": [
@@ -4791,7 +4791,7 @@
    "cash_b": 0.715,
    "cash_return_text": "no shares repurchased in the quarter",
    "next_print": "Q2 FY14 print (mid-to-late August)",
-   "eps_note": "the company's adjusted figure, $0.66 as reported; it leaves out the data breach costs and the reduction of the beneficial interest asset, and no longer the Canadian Segment",
+   "eps_note": "the company's adjusted figure, $0.66 as reported; it leaves out the data breach costs, the reduction of the beneficial interest asset and card conversion costs, and no longer the Canadian Segment",
    "quotes": [
     "Target did not repurchase any shares of its common stock during the quarter",
     "Segment EBIT was $(211) million in the first quarter 2014",
@@ -5447,7 +5447,7 @@
    "cash_b": 1.48,
    "cash_return_text": "$1,350 million of shares repurchased in the quarter",
    "next_print": "Q3 FY16 print (mid-to-late November)",
-   "eps_note": "the company's adjusted figure, $1.07 as reported from continuing operations; it leaves out the loss on early retirement of debt",
+   "eps_note": "the company's adjusted figure, $1.07 as reported from continuing operations; it leaves out the loss on early retirement of debt and items of the pharmacy sale",
    "quotes": [
     "Repurchasing 19.0 million shares of common stock at an average price of $70.91, for a total investment of $1,350 million.",
     "reflecting a 1.1 percent decrease in comparable sales combined with the removal of pharmacy and clinic revenues from this year’s results"
@@ -5578,7 +5578,7 @@
    "cash_b": 2.512,
    "cash_return_text": "$565 million of shares repurchased in the quarter",
    "next_print": "Q1 FY17 print (late May)",
-   "eps_note": "the company's adjusted figure, $1.46 as reported from continuing operations; it leaves out tax items and items of the pharmacy sale",
+   "eps_note": "the company's adjusted figure, $1.46 as reported from continuing operations; it leaves out items of the pharmacy sale",
    "quotes": [
     "Share repurchases totaling $565 million",
     "reflecting a 1.5 percent decline in comparable sales combined with the removal of pharmacy and clinic sales from this year’s results",
