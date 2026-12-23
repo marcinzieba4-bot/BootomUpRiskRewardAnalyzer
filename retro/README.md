@@ -86217,7 +86217,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of CL -->
 
-## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2021-12-31 (2008 to 2017-02-10: every date refused)
+## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2026-12-18 (2008 to 2017-02-10: every date refused)
 
 The KHC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/KHC.json`, generated from the filings by `retro/generators/khc/gen_khc.py`), builder (`retro/build_khc.py`, the PSX
@@ -86380,7 +86380,7 @@ the FY2017-FY2020 10-Ks, the recast 8-Ks and the other 8-Ks by item. Source ids 
   | 2020 | $0.29 | $2.88 | $2.59 of impairment losses: distorted | **$2.88** |
 
   - **2017 and 2018** leave as the latest year when each is first reported (the NKE FY2018 and BMY rule) and stay a gap: their own days leave the
-    P/E window ("ex-FY17 ex-FY18"), their net sales and share counts stay. The brief lets a loss year out only while the company's own
+    P/E window ("ex-FY17 ex-FY18"), their net sales and share counts stay. Method r2 ("A loss even on the company's figure") lets a loss year out only while the company's own
     figure without its one-offs is a loss; $3.53 is not a loss, but it is not such a figure either (BMY 2020, CTVA 2018, MAR 2020). A close call.
   - **2020 at $2.88:** in that year the release prints restructuring and hedge marks as "—", so to the cent the figure removes only impairments, debt
     extinguishment costs, a tax benefit and business sales. A published figure excluding only the one-offs exists, so the year is not dropped (the ACN
@@ -86455,6 +86455,105 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 it is encoded. A 2022-2026 batch starts with the Q4 2021 release (8-K of 2022-02-16) and the FY2021 10-K (2022-02-17, after the close).
 
 The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2018-2021" (computed after the firewall): hypotheses, never inputs.
+
+### KHC 2022-2026: 259 dates, 2022-01-07 to 2026-12-18, none refused; FY2021, FY2024 and FY2025 out of the EPS history, organic sales guides as BASE
+
+```bash
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2026-12-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3 "NT 10-K" "NT 10-Q"
+python3 -I retro/generators/khc/gen_khc_2226.py --filings <dir>             # after gen_khc.py and gen_khc_1821.py; asserts every earlier fact unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc_2226.json            # 468/468
+python3 retro/build_khc.py --weekly 2022-01-01 2026-12-18                   # 259 dates, 0 refused
+python3 retro/generators/khc/controls_khc.py --facts-from 2022-01-01 --to 2026-12-18 --after 6 --part 1/4   # ... 4/4: 365 controls
+python3 retro/generators/khc/sens_khc_2226.py <scratch>                     # the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 KHC                              # and the 37 other cutoffs named below
+```
+
+A full-data batch: `www.sec.gov` served every document to the generic client name. The session's model read the twenty releases, the FY2021-FY2025 10-Ks,
+the two segment recasts and the other 8-Ks by item. Source ids `KHC41`-`KHC73`. Decided on 2026-12-23, before any class of the range was computed;
+signals, thresholds and engine are unchanged, and the 255 earlier models rebuild byte for byte.
+
+- **EPS stays GAAP, each year tested on its own Q4 release** with the two tests as the 2018-2021 generator encodes them:
+
+  | Year | GAAP | Adjusted | Test | In the history |
+  |---|---|---|---|---|
+  | 2021 | $0.82 | $2.93 | $2.11 of charges (impairment $1.07, debt extinguishment $0.59): 28% of the year without them | **out** |
+  | 2022 | $1.91 | $2.78 | $0.93 of charges, $0.06 of benefits: 69% | GAAP |
+  | 2023 | $2.31 | $2.98 | $0.68 of charges, $0.01 of benefits: 78% | GAAP |
+  | 2024 | $2.26 | $3.06 | $1.84 of discrete tax benefits, more than the $0.41 without the year's benefits | **out** |
+  | 2025 | $(4.93) | $2.60 | a loss, with $7.31 of impairment losses | **out** |
+
+  - **The company's figure stands in for none of them.** In 2021 ($0.05 and $0.01), 2024 ($0.01 and $(0.01)) and 2025 ($0.02 and $0.02) it also removes restructuring and hedge marks,
+    unlike 2020's. 2025 is the FY2018 reading: a loss with no published figure that excludes only the one-offs.
+  - **2024 is a close call.** The mirror test is written on the benefits alone, and this section already applied it so. Some tickers net the charges first (PFE 2017, AMD FY2020);
+    on that reading $2.26 against $3.06 passes. It moves no class and no tier.
+- **The anchor.** 2020's $2.88 to 2023-02-10, 2022's $1.91 from 2023-02-16, 2023's **$2.31 from 2024-02-15 to the end**, almost three years, while the company's own guides fell from
+  $3.01-3.07 to $2.07-2.13. No filing guides GAAP EPS. The Adjusted EPS ranges (from the Q4 2022 release) are on the company's basis, so they are shown only (the PEP core rule).
+- **New: BASE on the year's organic net sales range** from the Q4 2022 release, the first in numbers (the MMM, SYK and PG organic rule, r2's own order: a guide before the last quarter's
+  growth): 4 to 6% three times, about 4% (Q3 2023), 0 to 2% twice, -2 to 0% twice, -2.5 to 0%, -3.5 to -1.5% twice, -3.5 to -3%, -3.5 to -1.5% twice, -2 to -0.5%, -1.25 to -0.5%. The Q3 2024 release says
+  "at the low end" in words, so the range stands (the ACN rule). The 2022 outlooks are words, so BASE stays the stated growth less currency: -3.4%, -4.4%, +0.8%, +5.2%.
+  Adjusted Operating Income and Adjusted Gross Profit Margin guides are not GAAP margins: no margin step.
+- **Vintages:** the five 10-Ks (2022-02-18, 2023-02-16, 2024-02-15, 2025-02-13, 2026-02-12), each with Item 6 reserved, so each supplies three years and the earlier ones stand; no year is
+  restated. Two recasts for new segments, neither of which changes a consolidated figure: the 8-Ks of **2024-04-17** (public 2024-04-18) and **2026-10-07** (public 2026-10-08; its growth is computed
+  from the stated organic net sales).
+- **The window.** The days of 2015 leave it on 2026-01-02 and those of 2016 week by week through 2026. By 2026-12-18 it holds 1,258 trading days: nine of 2016, then 2019, 2020, 2022, 2023 and 2026.
+- **Repurchase program:** up to $3 billion through December 26, 2026 (8-K of 2023-11-27). Text only; BASE's share term is the history's. The dividend stays at $1.60 a year (asserted on every 10-K and 10-Q).
+- **The exchange:** the 8-K of 2026-08-26 moves the common stock to the New York Stock Exchange from 2026-09-14. A text note until then, and the models read NYSE from 2026-09-18.
+- **Text notes, each from its own filing:** the natural cheese sale closed (Q4 2021 release, FY2021 10-K), the chief executives named on 2023-08-14 and 2025-12-16, the evaluation of
+  strategic transactions (Q2 2025 release), the plan to separate (2025-09-02), Berkshire Hathaway's shares registered for resale (2026-01-20), the pause of the separation (FY2025 10-K).
+- **Themes, read on each 10-K:** GENAI (live 2022-11-30) out of scope: artificial intelligence is named as a tool and a cybersecurity risk. **GLP1** (2023-08-08) joins the watch list from
+  the FY2024 10-K, the first to name "weight-loss drugs" (the PEP rule); text and label only. ECOMMERCE stays; the others stay out of scope. DURABLE, risk 2: no 10-K says "cyclical".
+- **Adds nothing:** long-term targets at conferences, the investor day of 2026-11-12 (milestones to 2029 and "initial contours" for 2027), debt, officer and vote 8-Ks. The list is in the fact sheet.
+
+Controls and checks (before any outcome):
+- **Controls:** 365, none changing an earlier date; 9 are inert, each behind a fact public by the same weekly date (eight Q4 full-year figures behind the 10-K) or a newer reading (GLP1's of the FY2021 10-K).
+- **Scans:** `leak_scan.py` 6 hits in 82,094 pairs, read and cleared (four trading-day counts, a close of $34.37, and 2021's net sales the day after the Q4 release); `forward_refs.py` 4, all dates
+  that the filings themselves announce (the program's end, two chief executives' first days, the first NYSE day); `selftext.py` 10 misses, all theme names (ENERGY_TRANSITION, GLP1).
+- **`retro_tool run`:** passes on all 259 dates; 124 carry a warning for the same announced dates.
+- **Firewall:** passes at 38 cutoffs, every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08, 2026-09-14 and 2026-12-19: 0 files changed, no planted text. It now also plants an organic
+  guide, a repurchase program and a move of the listing.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 200, FAIR 36, RICH 23; tiers BUY 186, ACCUMULATE 43, WATCHLIST 23, AVOID 7.** CHEAP on every date of 2022, 2025 and 2026 and from 2024-11-15 on; FAIR and RICH only from
+  2023-02-16 to 2024-11-08, when the anchor is $1.91 or $2.31 and the price $31-41.
+- **The last date, 2026-12-18: CHEAP, tier BUY,** at $23.49: 10.2x $2.31, the 12th percentile, below the EPP floor of $32, adjusted gap +0.57. All eight robustness variants agree on CHEAP.
+- **CHEAP in 2025-2026 rests on 2023's EPS.** The falling Adjusted EPS guides reach the models as text only. Read the class as "cheap on the last undistorted GAAP year".
+- **Robustness:** the class holds in all eight variants on 106 dates; it moves in at least one on all of 2023, 49 dates of 2024, 35 of 2025, 13 of 2022 and 4 of 2026.
+- **EPP floor:** 11-14x of $2.88 ($32-40), 16-17x of $1.91 ($31-32), 13-15x of $2.31 ($30-35). The price is at or below it on 123 dates.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| the company's Adjusted EPS every year, its guides as the current year's | **122** (47 CHEAP to RICH, 16 to FAIR; 59 to CHEAP) | 135 |
+| 2020 excluded | 112 (53 CHEAP to RICH, 59 to CHEAP) | 116 |
+| 2018 at Adjusted EPS ($3.53) | 106 (all toward RICH) | 249 |
+| 2020 at GAAP ($0.29) | 106 (58 CHEAP to RICH, 40 to CHEAP) | 107 |
+| a five-year P/E window | 99 (all toward RICH) | 89 |
+| 2021 at GAAP ($0.82) | 88 | 122 |
+| 2021 alone at Adjusted EPS ($2.93) | 80 (all toward RICH) | 150 |
+| 2021, 2024 and 2025 at Adjusted EPS | 76 (all toward RICH) | 101 |
+| the company's Adjusted EPS every year, no guide | 66 (59 to CHEAP) | 98 |
+| 2017 and 2018 at Adjusted EPS | 66 | 226 |
+| the Adjusted EPS guides on the GAAP history; 2022 and 2023 at Adjusted EPS | 59; 59 (all to CHEAP) | 73; 73 |
+| BASE on the quarter's growth, the organic ranges unread (the PEP reading) | 35 | 34 |
+| the operating margin signal at BASE | 18 | 0 |
+| Q3 2023's range 4-6% rather than its point; Q3 2024 at its low end | 2; 1 | 1; 0 |
+| **2024 kept at GAAP**; 2024 alone, or 2025 alone, at Adjusted EPS; 2022's BASE on reported or organic growth; loss years' share counts, or excluded years' net sales, left out | 0 | 0 |
+| every signal at its BEAR / XBULL value | 113 / 46 | 0 / 0 |
+
+On 2026-12-18 the class is CHEAP under every line but the first, which makes it RICH (tier WATCHLIST, gap -0.87).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **GAAP with the last undistorted year standing, against the company's Adjusted basis and guides** (122 classes, the last date among them): decided for this ticker in 2017 and applied as written;
+- **2021 out although its Adjusted EPS of $2.93 differs from 2020's kept figure only by $0.06 of recurring items** (80 classes): the per-year test to the cent, as in 2020;
+- the organic ranges read as r2's year guide, where PEP's section reads none (35 classes);
+- 2024 out on the benefit alone, and Q3 2023's point (0 and 2 classes); GLP1 on the watch list from the FY2024 10-K (label only).
+
+**The last range is built.** The builder refuses dates after 2026-12-18 until `LAST_BUILT` moves. A next batch starts with the Q4 2026 release and the FY2026 10-K, which must run both tests on
+FY2026 (impairment losses again: $(3.47) a share over nine months), and the program ends on December 26, 2026.
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2022-2026" and "Across all years" (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of KHC -->
 

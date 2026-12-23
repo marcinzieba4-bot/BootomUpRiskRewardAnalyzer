@@ -4926,7 +4926,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CL (in progress)
 <!-- CL notes end -->
 <!-- KHC notes start -->
-  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2021-12-31, 255 dates): the stock lists on 2015-07-06. 392 dates before it
+  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq, NYSE from 2026-09-14; in staging, 2017-02-17 to 2026-12-18, 514 dates): the stock lists on 2015-07-06. 392 dates before it
   have no share, and 84 after it no full year of positive EPS (2014 and 2015 are losses; pro forma and predecessor figures unused). The Q4 2016
   release prints the first, $2.81. EPS is GAAP (Adjusted EPS removes restructuring and hedge marks, which recur); the history and the P/E window start with
   2016, so BULL and XBULL take BASE's rate (the bounds rule). No guide in numbers: BASE is the quarter's stated growth less currency, and EPS stays 2016's.
@@ -4936,7 +4936,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and FY2020 the company's $2.88, which that year removes only one-offs. 2016's $2.81 ($2.78 restated) anchors to 2020-02-07. CHEAP 193, RICH 16, tier BUY
   throughout; the window's 2016 multiples of 25-32x carry the CHEAP calls, and FY2018 at Adjusted EPS would move 61. Recast vintages: 8-Ks of 2018-03-27 and
   2020-11-13; the FY2018 10-K came late (2019-06-10) with the restatement and is the first filing to state the dividend cut. `sens_khc_1821.py` measures each call.
-  Next (2022-2026): the Q4 2021 release (8-K of 2022-02-16) and the FY2021 10-K (2022-02-17, after the close); test each year by what its Adjusted EPS removes.
+  2022-2026 (259 dates, none refused): FY2021, FY2024 (a tax benefit) and FY2025 (a loss) are out, FY2022 $1.91 and FY2023 $2.31 GAAP; $2.31 anchors from 2024-02-15 to the end.
+  New: the year's organic net sales range is BASE from the Q4 2022 release; Adjusted EPS guides are shown only. CHEAP 200, FAIR 36, RICH 23; 2026-12-18 is CHEAP, tier BUY, but RICH
+  on the company's Adjusted basis with its guides. Recast vintages: 8-Ks of 2024-04-17 and 2026-10-07. GLP1 on the watch list from the FY2024 10-K. `sens_khc_2226.py` measures each call.
+  Next: the Q4 2026 release and the FY2026 10-K, with the one-off tests on FY2026 (impairments again).
 <!-- KHC notes end -->
 <!-- TGT notes start -->
   TGT (in progress)
