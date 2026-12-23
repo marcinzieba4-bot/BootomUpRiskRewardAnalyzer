@@ -4681,6 +4681,18 @@
     "note": "Shell's US pipeline partnership (SHEL 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001309014-14-000421; not read beyond the search result; no SHEL model dated before contains it"
    },
    {
+    "term": "net carbon footprint",
+    "first_seen": "2017-11-28",
+    "approx": true,
+    "note": "Shell's ambition for the emissions of its energy products (SHEL 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001193125-17-353195, read; no SHEL model dated before contains it"
+   },
+   {
+    "term": "NewMotion",
+    "first_seen": "2018-03-15",
+    "approx": true,
+    "note": "Shell's electric-vehicle charging company (SHEL 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the FY2017 20-F 0001564590-18-005735; not read; no SHEL model of 2008-2017 contains it"
+   },
+   {
     "term": "ProGlide",
     "first_seen": "2010-08-03",
     "approx": true,

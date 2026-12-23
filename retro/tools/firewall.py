@@ -7742,6 +7742,7 @@ try:
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last["capex_name"] = "PLANTED"
+        last.pop("corrected", None)                # a planted print carries no correction of the print it was copied from (Q4 2014)
         for k, extra in enumerate(({"eps_normalized": 0.01}, {"eps_normalized": None, "excluded_note": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
@@ -7765,6 +7766,15 @@ try:
         # SHEL 2010-2013: a later statement of every company matter known before the cutoff, and a new one
         for k in sorted({m["key"] for m in f.get("company_matters", [])}) + ["PLANTED"]:
             f.setdefault("company_matters", []).append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+        # SHEL 2014-2017: a later correction of every print known before the cutoff, a later report's words on the energy transition, and theme texts
+        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING")})
+        for p in f["prints"]:
+            if p["published"] < cutoff:
+                p["corrected"] = [c for c in p.get("corrected", []) if c["published"] < cutoff] + [
+                    {"published": later, "source": last["source"], "eps_q": 0.01, "eps_note": "PLANTED", "sales_note": "PLANTED",
+                     **({"fy_actual": {"eps_normalized": 0.01, "normalization_note": "PLANTED"}} if p.get("fy_actual") else {})}]
+        f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
+                            **{k: "PLANTED" for k in ("heading", "risk_quote", "risk_short", "offering", "offering_short")}})
     # </SHEL firewall block>
     # <NOT firewall block>
     if TICKER == "NOT":    # (the AZN block) absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4

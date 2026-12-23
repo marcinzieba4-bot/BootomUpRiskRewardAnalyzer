@@ -5259,6 +5259,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2012 stays as first reported (the revised IAS 19 restates only quarters). Deals are text only (`company_matters`); CLOUD out of scope.
   CHEAP 132, RICH 53, FAIR 24: BASE follows one quarter's revenue growth and often sets BULL too; IFRS years only would move 109 classes.
   For 2014-2017 see the end of the README part "SHEL 2010-2013".
+  **2014-2017** (`gen_shel_2014.py`, 208 dates, 2014-01-10 to 2017-12-29, none refused): same encodings. EPS $5.20, $4.72, FY2015 excluded as distorted
+  ($6.8B of identified items against $1.9B of income), $1.16. 2012 is $8.52 from 2014-01-30 (revised IAS 19). The Q4 2014 release was corrected on 2015-01-30 and
+  2015-02-02 (`corrected` in the print). BG and the other deals are text only; ENERGY_TRANSITION on the watch list from 2015-12-18, ECOMMERCE and STREAMING out of
+  scope. RICH and AVOID on all 208 dates: the EPS history falls, so BULL lies below the price. Excluding 2016 too would move 24 classes. Build in one --weekly call (a
+  build by calendar year adds 2014-12-31). For 2018-2021 see the end of the README part "SHEL 2014-2017".
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
