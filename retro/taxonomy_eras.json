@@ -5892,6 +5892,24 @@
     "note": "Boston Scientific's transcatheter aortic valve system (BSX); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 47 hits, all returned); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Zelboraf",
+    "first_seen": "2011-08-18",
+    "approx": true,
+    "note": "Roche's melanoma medicine (RHO); the date of the first Roche release naming it in the archive of worldpharmanews.com; an upper bound, so approx; no ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Perjeta",
+    "first_seen": "2012-06-13",
+    "approx": true,
+    "note": "Roche's breast cancer medicine (RHO); the date of the first Roche release naming it in the archive of worldpharmanews.com; an upper bound, so approx; no ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Kadcyla",
+    "first_seen": "2013-02-24",
+    "approx": true,
+    "note": "Roche's breast cancer medicine (RHO); the date of the first Roche release naming it in the archive of worldpharmanews.com; an upper bound, so approx; no ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "FARAPULSE",
     "first_seen": "2020-10-28",
     "approx": true,
