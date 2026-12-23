@@ -42,6 +42,7 @@ def main():
     ap.add_argument("--from", dest="start", default="2011-08-01")
     ap.add_argument("--to", dest="end", default="2013-12-31")
     ap.add_argument("--part", default="1/1", help="run the k-th of n shares of the controls, so that n processes can share the work")
+    ap.add_argument("--match", default="", help="only the controls whose name holds this text")
     a = ap.parse_args()
     part, parts = (int(x) for x in a.part.split("/"))
     with open(B.FACTS, encoding="utf-8") as fh:
@@ -101,8 +102,8 @@ def main():
     live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
     for k, r in enumerate(facts["theme_reads"]):
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
-                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
-    ctl = [c for c in ctl if dates[0] <= c[1] <= dates[-1] or a.start <= c[1] <= a.end][part - 1::parts]
+                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL", transition_quote="CONTROL")))   # ENERGY_TRANSITION's
+    ctl = [c for c in ctl if a.match in c[0] and (dates[0] <= c[1] <= dates[-1] or a.start <= c[1] <= a.end)][part - 1::parts]
     bad = inert = 0
     for name, pub, fn in ctl:
         f = copy.deepcopy(facts)
