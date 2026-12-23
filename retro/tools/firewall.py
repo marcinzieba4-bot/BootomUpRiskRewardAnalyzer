@@ -1632,6 +1632,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                             note="PLANTED"),
                # </AMZN guide plant>
                # <HLT guide plant>
+               "HLT": dict(fy=2100, eps=[0.01, 0.02], fees=[-99.0, -98.0], revpar=[-99.0, -98.0], quarter="Q1 2100", q_eps=[0.01, 0.02],
+                           q_fees=[-99.0, -98.0], q_revpar=[-99.0, -98.0], q_fees_quote="PLANTED"),
                # </HLT guide plant>
                # <BKNG guide plant>
                "BKNG": dict(eps_quote="PLANTED", eps_guide_note="PLANTED", note="PLANTED", display="PLANTED"),
@@ -8135,6 +8137,86 @@ try:
                  eps_first_excluded={"1990": "PLANTED"})
     # </AMZN firewall block>
     # <HLT firewall block>
+    if TICKER == "HLT":    # (retro/README.md, "HLT") first the gate's test (the PSX encoding): in memory, a later history vintage with a
+                           # positive year; every weekly date before CUTOFF must keep its exact refusal or pass, and the planted vintage must
+                           # change the gate's result on the dates after it that the real facts refuse. Then the models: on disk, every kind of
+                           # fact the builder reads planted after the cutoff with absurd values (a Q4 print with its guides, its full year and a
+                           # restatement of every earlier year, a vintage with an excluded year, a dividend, a repurchase program, deals and the
+                           # closing of every real one, a 7-for-1 split, a spin-off with a reverse split, theme readings, and the lists the builder
+                           # refuses until encoded), and every price of HLT and the S&P 500 from the cutoff on times 10; every model dated before
+                           # the cutoff must rebuild byte for byte with no planted text
+        sys.path.insert(0, os.path.join(ROOT, "retro"))
+        import build_hlt
+        with open(FACTS, encoding="utf-8") as fh:
+            f0 = json.load(fh)
+        f1 = copy.deepcopy(f0)
+        hltp, spx = build_hlt.trading_days("HLT"), build_hlt.trading_days("^GSPC")
+        g = lambda d, x: build_hlt.gate(d, x, {k: c for k, c in hltp.items() if k <= d})
+        whole = {"2099": {"issuer": "PLANTED", "start": "2099-01-01", "end": "2099-12-31", "months": 12, "revenue_m": 0.01, "net_income_m": 99.99,
+                          "eps_diluted": 99.99, "eps_pro_forma": None}}
+        f1["history_vintages"].append({**copy.deepcopy(f0["history_vintages"][-1]), "published": later, "source": "PLANTED", "periods": whole})
+        before = build_hlt.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+        after = [d for d in build_hlt.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+                 if g(d, f0) and "EPS" in g(d, f0)[0]]              # the dates the real facts refuse for want of a year of EPS
+        gchanged = [d for d in before if g(d, f0) != g(d, f1)]
+        moved = [d for d in after if g(d, f0) != g(d, f1)]
+        print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals changed by the planted later facts; "
+              f"control: {len(moved)} of {len(after)} refused dates after {later} changed")
+        gate_bad = bool(gchanged) or len(moved) != len(after)
+        if not dates:
+            print(f"0 models before {cutoff}: the model test does not apply")
+            sys.exit(1 if gate_bad else 0)
+        f = copy.deepcopy(f0)
+        r = {k: 1.0 for k in f0["prints"][0]["raw"]}
+        r.update(rev_m=5.0, rev_prior_m=400.0, fees_m=5.0, fees_prior_m=400.0, revpar_pct=-99.0, occupancy_pts=-99.0, aebitda_m=-99.0, eps_adj=0.01, eps_adj_prior=9.99)
+        years = sorted({y for v in f0["history_vintages"] for y in v["eps_gaap"]})
+        f["prints"].append({
+            "quarter": "Q4 2099", "fy": 2099, "q": 4, "published": later, "source": last["source"], "release": later,
+            "release_time": "PLANTED (before the open)", "raw": r, "shares_note": "PLANTED", "shares_source": last["source"], "next_print": "PLANTED",
+            "comparison_note": "PLANTED", "prior_quarter": {"quarter": "PLANTED", "revpar_pct": -99.0}, **build_hlt.derived(r), "guide": copy.deepcopy(GUIDE_PLANT),
+            "fy_actual": {"fy": 2099, "eps": 99.99, "eps_gaap": 99.99, "revenue_m": 1.0, "diluted_shares_m": 1.0, "adj_net_margin": -99.0,
+                          "pretax_margin": -99.0, "sales_growth": -99.0, "one_off_test": {"kept": True}, "excluded": False,
+                          "restates_eps": {y: 0.01 for y in years}, "note": "PLANTED"}})
+        v = copy.deepcopy(f0["history_vintages"][-1])
+        v.update(published=later, source=last["source"], fy_label="FY99", periods=whole, eps_normalized={y: 0.01 for y in years[1:]},
+                 eps_gaap={y: 0.01 for y in years}, eps_excluded={years[0]: "PLANTED"}, also_sources=[], revenue_usd_b={y: 0.01 for y in years},
+                 diluted_shares_m={y: 1.0 for y in years}, groups=[["PLANTED", 1, -99]], why_quotes=["PLANTED"],
+                 one_off_tests={y: {"kept": y != years[0]} for y in years},
+                 **{k: "PLANTED" for k in ("kind", "normalization", "revenue_note", "shares_note", "words_from", "ota_quote", "sharing_quote", "groups_basis",
+                                            "fcf_label", "fcf_note")},
+                 **{k: -99.0 for k in ("prev_fy_pretax_margin", "adj_net_margin", "fcf_b", "prev_fy_sales_growth")})
+        f["history_vintages"].append(v)
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED", "note": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
+        f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "agreed", "quote": "PLANTED"})
+        for deal in sorted({x["deal"] for x in f0["deals"]}):
+            f["deals"].append({"published": later, "source": last["source"], "deal": deal, "status": "closed", "quote": "PLANTED"})
+        f["splits"].append({"published": later, "source": last["source"], "ratio": 7, "ratio_text": "PLANTED", "effective": later, "quote": "PLANTED"})
+        f["distributions"].append({**copy.deepcopy(f0["distributions"][-1]), "published": later, "effective": later, "name": "PLANTED", "split_ratio": 7})
+        for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED"})
+        for k in ("guides", "guide_words", "restatements", "events", "company_names"):
+            f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(rr["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *dates], check=True, capture_output=True)
+        changed = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        planted = [d for d in dates if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(dates)} models before {cutoff}: {len(changed)} files changed, {len(planted)} models contain planted text")
+        sys.exit(1 if gate_bad or changed or planted else 0)
     # </HLT firewall block>
     # <BKNG firewall block>
     if TICKER == "BKNG":   # (the NFLX plants) a later guide for every quarter and fiscal year guided before CUTOFF with absurd values,

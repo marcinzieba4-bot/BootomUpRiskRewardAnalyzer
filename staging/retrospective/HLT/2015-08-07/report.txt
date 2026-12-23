@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  HLT  ·  Hilton Worldwide Holdings Inc.  ·  $25.91  ·  RETROSPECTIVE as of 2015-08-07
+  Signal: ◉ BUY   Ratio B: -0.00x   Adj gap: +1.63  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2015-08-07; latest print Q2 2015 (2015-07-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Management and franchise  $   1.629  $ 1.629  $ 1.835    +0.000    +0.206
+    +15.5% revenues in 2014
+  Ownership                 $   4.739  $ 4.739  $ 5.339    +0.000    +0.600
+    +4.8% revenues in 2014
+  Timeshare                 $   1.299  $ 1.299  $ 1.464    +0.000    +0.165
+    +5.6% revenues in 2014
+  Hotel cost reimbursement  $   4.095  $ 4.095  $ 4.614    +0.000    +0.519
+    +8.4% revenues in 2014
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  11.762  $11.762  $13.252    +0.000    +1.490
+  FY2015E = FY14 $10.502B × (1 + 12.0%: the FY15 guide of management and franchise fees, +11% to +13%, applied to total revenues (display)); split pro rata to 2014 revenues by segment, and the cost reimbursements of managed and franchised hotels (FY2014 10-K); fees between segments are in
+  Q2 2015 (2015-07-29): revenues $2.922B +9.6%; fees and other +15.0%; system-wide RevPAR +5.2%;
+  occupancy 79.2% (+130bp); Adjusted EBITDA margin 41.8% (+317bp);
+  EPS $0.25 vs $0.21 adjusted for special items (GAAP $0.16 vs $0.21)
+  Activity: fees and other revenues $407M against $354M, Adjusted EBITDA $777M against $674M, system-wide RevPAR $112.82 at comparable hotels in constant currency
+  FY15 guide (Q2 2015 release): EPS $0.80-0.84 adjusted for special items, management and franchise fees +11% to +13%, system-wide RevPAR +5% to +7%; Q3 2015: EPS $0.21-0.23, fees +10% to +12%, RevPAR +4.5% to +6.5%
+
+  FY2015E EPS check:  $11.762B × 6.5% adjusted net margin ÷ 0.989B  =  $0.77  (FY2015E EPS adjusted for special items, guide midpoint of $0.80-0.84)
+  FY2017E BEAR check: $11.762B × 6.5% ÷ 1.034B  =  $0.74  (scenario $0.82)
+  FY2017E BULL check: $13.252B × 6.9% ÷ 1.034B  =  $0.89  (scenario $1.53)
+  Every 1pp of net margin ≈ $0.12 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  System-wide RevPAR change           +5.0%    ≥5.0%    ≥6.0%    ≥6.0%     +5.2%  ◦ BASE  ██░░
+  Fee and other revenue growth       -29.0%  ≥-10.0%    ≥8.0%   ≥13.0%    +15.0%  ★ XBULL  ████
+  Total revenue growth               -35.0%  ≥-15.0%    ≥6.0%    ≥9.0%     +9.6%  ★ XBULL  ████
+  Occupancy change                  +70.0bp  ≥130.0bp  ≥190.0bp  ≥210.0bp  +130.0bp  ◦ BASE  ██░░
+  Adjusted EBITDA margin change     +40.0bp  ≥110.0bp  ≥190.0bp  ≥310.0bp  +317.1bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $26 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 3.35  →  Gap +1.63  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenues +7.9%; Q2 system-wide RevPAR +5.2%, fees and other +15.0%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 31.6x FY15E vs a 34.5x 1.7-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q3 2015 fee guide +10-12% vs a 5.6% 3-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY14 free cash flow $1.10B, dividend $0.28 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  System-wide RevPAR change            +5.2%     +5.0%   -0.2%  Room rates cut as travel demand falls
+  Fee and other revenue growth        +15.0%    -29.0%  -44.0%  Room openings slow and RevPAR falls
+  Total revenue growth                 +9.6%    -35.0%  -44.6%  Owned-hotel sales and reimbursements …
+  Occupancy change                  +130.0bp   +70.0bp  -60.0bp  New supply outruns demand for rooms
+  Adjusted EBITDA margin change     +317.1bp   +40.0bp  -277.1bp  Fixed hotel costs meet falling revenues
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a hot…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$30  (model)  /  $26 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: system-wide RevPAR growth went from +6.6% (Q1 2015) to +5.2% (Q2 2015);
+  the bear case needs fees (+15.0% now) and the Adjusted EBITDA
+  margin (+317bp now) to give way as well. RevPAR sets the cycle; one
+  quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.82  (FY2015E EPS adjusted for special items, guide midpoint of $0.80-0.84)
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2013 40.6x, 2014 30.1x, 2015 30.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25/share
+  Current $26 vs Updated EPP $25:  +5%  moderate distance to floor
+  Bear $26 vs Updated EPP $25:  +6%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  System-wide RevPAR change                    5.0       -0.2   BASE floor (vs +5 now)
+  Fee and other revenue growth               -10.0      -25.0   BASE floor (vs +15 now)
+  Total revenue growth                       -15.0      -24.6   BASE floor (vs +10 now)
+  Occupancy change                           130.0       +0.0   BASE floor (vs +130 now)
+  Adjusted EBITDA margin change              110.0     -207.1   BASE floor (vs +317 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.82 × (1+6.8%)² = $0.93
+  At 34x P/E (conservative):  $32/share
+  + Cumul. dividends (2yr):  +$0.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $32  (▲6 from $26)
+  Conservative total return:  +25% over 2yr  = +12%/yr
+
+  At 31.6x the multiple is already near its 34x median, so the conservative
+  case is a growth question: breakeven at 34x needs FY2017E EPS of $0.75,
+  i.e. -4.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $20.72  –  $31.60  (at 48th pct of range)
+  Annual dividend:      $0.28/share  (yield 1.1%)
+  Realized vol:         22% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $20  –  $32  ($26 ± 22%)
+  2-sigma range (1yr):  $14  –  $37
+  ────────────────────────────────────────────────────────────
+  Bear $26 requires:  ~-0.0σ price move  (within normal vol range)
+  A hotel company with a 1.2 beta: the stock is +20% off its October
+  low while system-wide RevPAR growth went from +6.6% (Q1 2015) to +5.2% (Q2 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.82  31.5x  $     26     4.6%     35.2%   -30.7pp  EPS +0.0%/yr (worst year FY11-FY14, capped at 0%); P/E to its 10th pct
+  BASE        0.97  34.5x  $     33    15.9%     48.3%   -32.4pp  EPS +8.8%/yr (Q3 fee guide + margin + buyback); P/E at its 1.7-yr median
+  BULL        1.53  36.0x  $     55    55.5%     13.8%   +41.6pp  EPS +36.7%/yr (FY11-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.61  37.2x  $     60    24.1%      2.6%   +21.5pp  EPS +40.1%/yr (best 2-yr run FY11-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $51  /  Market EV: $34  /  Current: $26
+  Conservative EV (2yr, ④): $32 + $0.58 divs = $32 total value
+  Downside (→ Bear $26): -0.3%   Upside (→ Bull $55): 112.3%   Ratio B -0.00x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $26 the market needs $34 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.72 against a model
+  read of 3.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.00x      +5%    +1.63  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x      +5%    +1.75  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.00x      +5%    +1.46  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.04x      +5%    +1.74  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.03x      +5%    +1.50  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.00x      +5%    +1.93  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.00x      -4%    +1.83  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.00x      +5%    +1.91  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2015 results (the release date was not yet public) — the next read on system-wide RevPAR (+5.2% now), against the quarter's guide (+4.5% to +6.5%)
+  (2) Adjusted EBITDA margin — +317bp in Q2 2015: the mix of fees against owned hotels moves it
+  (3) The FY15 EPS guide — $0.80-0.84 adjusted for special items (Q2 2015 release)
+  (4) Free cash flow — FY14 $1.10B: operating cash flow less capital expenditures for property and equipment
+  (5) Capital return at 32x — a dividend of $0.28 a year ($0.07 a quarter): management's own read of the multiple
+  ◉ BUY  |  EPP floor $25  |  ADD below ~$28  |  TRIM above $55
+════════════════════════════════════════════════════════════════════════
+
