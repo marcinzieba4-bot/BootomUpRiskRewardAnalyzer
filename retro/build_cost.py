@@ -41,11 +41,15 @@ to zero, the theme signal at 2/4, text only), while the other live themes are na
 Other International comparable sales are shown apart from the first release that splits them (Q4 FY15); and a print accepted after the close,
 so dated the next trading day, may meet that day's close when it is the week's last (the MU rule).
 
+2018-2021 adds no encoding: EV (2020-01-01, its scope names fuel retail) and CRYPTO (2020-10-21) are read on each 10-K in force ('theme_reads')
+and stay out of scope, because no 10-K names electric vehicles or crypto; a theme put on the watch list needs the company's own words (the WMT rule).
+
 Usage
   python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_cost.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/<AS_OF>
 """
 import argparse
@@ -76,8 +80,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quot
 ENGINE_THRESHOLDS = {"comps": (1, 4, 8, 11), "gross_margin": (-30, -10, 0, 20), "sales": (4, 8, 11, 17), "membership": (6, 9, 13, 21),
                      "op_margin": (-70, -40, 0, 60)}
 RULE_T_KEYS = {"comps": 1, "gross_margin": 10, "sales": 1, "membership": 1, "op_margin": 10}       # rounding unit
-# the live themes this builder has read for a membership-warehouse retailer (the last three in 2014-2017)
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+# the live themes this builder has read for a membership-warehouse retailer (ECOMMERCE to ENERGY_TRANSITION in 2014-2017, EV and CRYPTO in 2018-2021)
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
 
 
 def fiscal_year_end(n):
