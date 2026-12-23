@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $12.05 | Eni Q3 2021 results | 2.90 | +2.45 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | +32.8pp | +16.2% | ✓ |
 | 2021-12-23 | $12.24 | Eni Q3 2021 results | 2.90 | +2.45 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.4% | +36.0pp | +14.7% | ✓ |
 | 2021-12-30 | $12.22 | Eni Q3 2021 results | 2.90 | +2.45 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.2% | +37.6pp | +15.0% | ✓ |
+| 2022-01-07 | $12.79 | Eni Q3 2021 results | 2.90 | +1.95 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.4% | +32.2pp | +10.2% | ✓ |
+| 2022-01-14 | $13.16 | Eni Q3 2021 results | 2.90 | +1.93 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.8% | +22.5pp | +7.2% | ✓ |
+| 2022-01-21 | $13.11 | Eni Q3 2021 results | 2.90 | +1.93 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | +10.7pp | +7.6% | ✓ |
+| 2022-01-28 | $13.57 | Eni Q3 2021 results | 2.90 | +1.90 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.8% | +8.6pp | +4.0% | ✓ |
+| 2022-02-04 | $13.48 | Eni Q3 2021 results | 2.90 | +1.90 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.4% | +8.3pp | +4.8% | ✓ |
+| 2022-02-11 | $13.53 | Eni Q3 2021 results | 2.90 | +1.90 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.8% | +2.1pp | +4.5% | ✓ |
+| 2022-02-18 | $13.47 | Eni Q4 2021 results | 2.35 | +1.80 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.3% | +0.3pp | +4.9% | ✓ |
+| 2022-02-25 | $13.78 | Eni Q4 2021 results | 2.35 | +1.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.4% | -2.6pp | +2.6% | ✗ |
+| 2022-03-04 | $12.85 | Eni Q4 2021 results | 2.35 | +1.80 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.8% | +4.2pp | +10.2% | ✓ |
+| 2022-03-11 | $13.04 | Eni Q4 2021 results | 2.35 | +1.80 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.3% | +0.5pp | +8.8% | ✓ |
+| 2022-03-18 | $12.73 | Eni Q4 2021 results | 2.35 | +1.80 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.6% | +9.2pp | +11.7% | ✓ |
+| 2022-03-25 | $13.46 | Eni Q4 2021 results | 2.35 | +1.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.1% | +5.4pp | +6.0% | ✓ |
+| 2022-04-01 | $13.41 | Eni Q4 2021 results | 2.35 | +1.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.3% | +6.1pp | +6.6% | ✓ |
+| 2022-04-08 | $13.82 | Eni Q4 2021 results | 2.35 | +1.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.9% | +8.1pp | +3.7% | ✓ |
+| 2022-04-14 | $14.20 | Eni Q4 2021 results | 2.35 | +1.79 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.0% | +5.3pp | +1.1% | ✓ |
+| 2022-04-22 | $13.58 | Eni Q4 2021 results | 2.35 | +1.80 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.8% | +7.4pp | +6.0% | ✓ |
+| 2022-04-29 | $13.39 | Eni Q1 2022 results | 2.60 | +2.15 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.2% | +2.2pp | +7.7% | ✓ |
+| 2022-05-06 | $13.60 | Eni Q1 2022 results | 2.60 | +2.14 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.0% | -4.7pp | +6.3% | ✗ |
+| 2022-05-13 | $13.64 | Eni Q1 2022 results | 2.60 | +2.14 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.5% | -6.4pp | +6.2% | ✗ |
+| 2022-05-20 | $13.89 | Eni Q1 2022 results | 2.60 | +2.14 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.7% | -17.7pp | +4.5% | ✗ |
+| 2022-05-27 | $14.19 | Eni Q1 2022 results | 2.60 | +2.14 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.6% | -15.1pp | +2.5% | ✗ |
+| 2022-06-03 | $14.26 | Eni Q1 2022 results | 2.60 | +2.13 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.9% | -17.9pp | +2.2% | ✗ |
+| 2022-06-10 | $13.24 | Eni Q1 2022 results | 2.60 | +2.15 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.3% | -20.5pp | +10.2% | ✗ |
+| 2022-06-17 | $12.01 | Eni Q1 2022 results | 2.60 | +2.15 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.8% | -24.9pp | +21.6% | ✗ |
+| 2022-06-24 | $11.67 | Eni Q1 2022 results | 2.60 | +2.15 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | -5.9pp | +25.3% | ✓ |
+| 2022-07-01 | $11.23 | Eni Q1 2022 results | 2.60 | +2.15 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.6% | -0.9pp | +30.5% | ✓ |
+| 2022-07-08 | $11.23 | Eni Q1 2022 results | 2.60 | +2.15 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.6% | -2.7pp | +30.7% | ✓ |
+| 2022-07-15 | $10.84 | Eni Q1 2022 results | 2.60 | +2.15 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | -1.1pp | +35.6% | ✓ |
+| 2022-07-22 | $10.97 | Eni Q1 2022 results | 2.60 | +2.15 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.9% | +1.1pp | +34.1% | ✓ |
+| 2022-07-29 | $11.72 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.4% | +4.9pp | +25.6% | ✓ |
+| 2022-08-05 | $11.46 | Eni Q2 2022 results | 2.35 | +1.89 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.5% | +9.2pp | +28.6% | ✓ |
+| 2022-08-12 | $11.63 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.9% | +12.0pp | +26.7% | ✓ |
+| 2022-08-19 | $11.77 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.7% | +3.9pp | +25.3% | ✓ |
+| 2022-08-26 | $12.32 | Eni Q2 2022 results | 2.35 | +1.89 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.4% | -7.2pp | +19.8% | ✓ |
+| 2022-09-02 | $12.09 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | -10.4pp | +22.1% | ✓ |
+| 2022-09-09 | $11.68 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.1% | -1.6pp | +26.3% | ✓ |
+| 2022-09-16 | $11.44 | Eni Q2 2022 results | 2.35 | +1.89 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.2% | -9.8pp | +28.7% | ✓ |
+| 2022-09-23 | $10.80 | Eni Q2 2022 results | 2.35 | +1.89 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.7% | -10.8pp | +36.2% | ✓ |
+| 2022-09-30 | $10.91 | Eni Q2 2022 results | 2.35 | +1.89 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.4% | -22.1pp | +34.5% | ✓ |
+| 2022-10-07 | $11.84 | Eni Q2 2022 results | 2.35 | +1.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.1% | -22.1pp | +23.9% | ✓ |
+| 2022-10-14 | $11.78 | Eni Q2 2022 results | 2.35 | +1.90 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.5% | -29.6pp | +24.4% | ✓ |
+| 2022-10-21 | $12.06 | Eni Q2 2022 results | 2.35 | +1.90 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.6% | -26.0pp | +21.2% | ✓ |
+| 2022-10-28 | $13.14 | Eni Q3 2022 results | 2.20 | +1.72 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.1% | -30.6pp | +11.1% | ✗ |
+| 2022-11-04 | $14.01 | Eni Q3 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.3% | -41.7pp | +4.0% | ✗ |
+| 2022-11-11 | $14.28 | Eni Q3 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.1% | -42.6pp | +1.9% | ✗ |
+| 2022-11-18 | $14.19 | Eni Q3 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.7% | -39.2pp | +2.4% | ✗ |
+| 2022-11-25 | $14.30 | Eni Q3 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.2% | -42.6pp | +1.4% | ✗ |
+| 2022-12-02 | $13.89 | Eni Q3 2022 results | 2.20 | +1.71 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.6% | -42.1pp | +4.2% | ✗ |
+| 2022-12-09 | $13.53 | Eni Q3 2022 results | 2.20 | +1.72 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.7% | -43.5pp | +6.7% | ✗ |
+| 2022-12-16 | $12.90 | Eni Q3 2022 results | 2.20 | +1.73 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.1% | -45.3pp | +11.7% | ✗ |
+| 2022-12-23 | $13.48 | Eni Q3 2022 results | 2.20 | +1.72 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.2% | -50.7pp | +6.6% | ✗ |
+| 2022-12-30 | $13.29 | Eni Q3 2022 results | 2.20 | +1.73 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.7% | -44.7pp | +7.9% | ✗ |
+| 2023-01-06 | $13.84 | Eni Q3 2022 results | 2.20 | +1.71 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.2% | -44.8pp | +3.4% | ✗ |
+| 2023-01-13 | $14.42 | Eni Q3 2022 results | 2.20 | +1.49 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.2% | -40.1pp | -0.9% | ✗ |
+| 2023-01-20 | $14.46 | Eni Q3 2022 results | 2.20 | +1.49 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.1% | -45.3pp | -1.3% | ✗ |
+| 2023-01-27 | $14.29 | Eni Q3 2022 results | 2.20 | +1.69 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.0% | -44.1pp | -0.3% | ✗ |
+| 2023-02-03 | $13.84 | Eni Q3 2022 results | 2.20 | +1.71 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -36.3pp | +2.8% | ✗ |
+| 2023-02-10 | $14.75 | Eni Q3 2022 results | 2.20 | +1.48 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.9% | -44.7pp | -3.6% | ✗ |
+| 2023-02-17 | $14.30 | Eni Q3 2022 results | 2.20 | +1.69 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.6% | -41.5pp | -0.6% | ✗ |
+| 2023-02-24 | $13.19 | Eni Q4 2022 results | 1.60 | +0.93 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.6% | -33.5pp | +7.7% | ✗ |
+| 2023-03-03 | $13.43 | Eni Q4 2022 results | 1.60 | +0.93 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -30.7pp | +5.7% | ✗ |
+| 2023-03-10 | $13.43 | Eni Q4 2022 results | 1.60 | +0.93 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.5% | -33.3pp | +5.6% | ✗ |
+| 2023-03-17 | $12.16 | Eni Q4 2022 results | 1.60 | +1.15 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.8% | -17.8pp | +16.4% | ✗ |
+| 2023-03-24 | $12.17 | Eni Q4 2022 results | 1.60 | +1.15 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.2% | -17.4pp | +16.3% | ✗ |
+| 2023-03-31 | $12.91 | Eni Q4 2022 results | 1.60 | +1.15 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.6% | -13.5pp | +9.6% | ✗ |
+| 2023-04-06 | $13.54 | Eni Q4 2022 results | 1.60 | +1.15 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.5% | -16.4pp | +4.4% | ✗ |
+| 2023-04-14 | $13.80 | Eni Q4 2022 results | 1.60 | +1.15 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.8% | -34.9pp | +1.8% | ✗ |
+| 2023-04-21 | $13.77 | Eni Q4 2022 results | 1.60 | +1.15 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.0% | -25.0pp | +1.7% | ✗ |
+| 2023-04-28 | $13.75 | Eni Q1 2023 results | 1.60 | +0.57 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.4% | -29.4pp | +1.4% | ✗ |
+| 2023-05-05 | $13.57 | Eni Q1 2023 results | 1.60 | +0.58 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.7% | -33.2pp | +2.5% | ✗ |
+| 2023-05-12 | $13.39 | Eni Q1 2023 results | 1.60 | +0.58 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.4% | -31.6pp | +3.6% | ✗ |
+| 2023-05-19 | $13.45 | Eni Q1 2023 results | 1.60 | +0.58 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.3% | -32.1pp | +2.8% | ✗ |
+| 2023-05-26 | $13.19 | Eni Q1 2023 results | 1.60 | +0.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.7% | -28.5pp | +4.6% | ✗ |
+| 2023-06-02 | $13.14 | Eni Q1 2023 results | 1.60 | +0.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.0% | -26.8pp | +4.8% | ✗ |
+| 2023-06-09 | $12.98 | Eni Q1 2023 results | 1.60 | +0.60 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.8% | -25.0pp | +6.0% | ✗ |
+| 2023-06-16 | $12.98 | Eni Q1 2023 results | 1.60 | +0.60 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.8% | -17.2pp | +6.0% | ✗ |
+| 2023-06-23 | $12.80 | Eni Q1 2023 results | 1.60 | +0.60 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.3% | -15.4pp | +7.5% | ✗ |
+| 2023-06-30 | $13.18 | Eni Q1 2023 results | 1.60 | +0.59 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.1% | -23.4pp | +4.3% | ✗ |
+| 2023-07-07 | $13.05 | Eni Q1 2023 results | 1.60 | +0.59 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.0% | -23.7pp | +5.3% | ✗ |
+| 2023-07-14 | $13.43 | Eni Q1 2023 results | 1.60 | +0.58 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.2% | -22.0pp | +2.3% | ✗ |
+| 2023-07-21 | $13.64 | Eni Q1 2023 results | 1.60 | +0.57 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.0% | -24.1pp | +0.7% | ✗ |
+| 2023-07-28 | $13.66 | Eni Q2 2023 results | 1.15 | -0.02 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +22.2% | -20.3pp | +0.6% | ✗ |
+| 2023-08-04 | $13.72 | Eni Q2 2023 results | 1.15 | -0.03 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.0% | -23.4pp | +0.2% | ✗ |
+| 2023-08-11 | $14.05 | Eni Q2 2023 results | 1.15 | -0.05 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.0% | -26.9pp | -2.0% | ✗ |
+| 2023-08-18 | $14.03 | Eni Q2 2023 results | 1.15 | -0.05 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.3% | -30.3pp | -1.8% | ✗ |
+| 2023-08-25 | $14.15 | Eni Q2 2023 results | 1.15 | -0.07 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.4% | -27.8pp | -2.6% | ✗ |
+| 2023-09-01 | $14.54 | Eni Q2 2023 results | 1.15 | -0.09 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +18.7% | -27.4pp | -5.1% | ✗ |
+| 2023-09-08 | $14.80 | Eni Q2 2023 results | 1.15 | -0.11 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.4% | -36.4pp | -6.7% | ✗ |
+| 2023-09-15 | $15.34 | Eni Q2 2023 results | 1.15 | -0.14 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.5% | -42.3pp | -9.9% | ✗ |
+| 2023-09-22 | $15.24 | Eni Q2 2023 results | 1.15 | -0.14 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.6% | -49.6pp | -9.2% | ✗ |
+| 2023-09-29 | $15.26 | Eni Q2 2023 results | 1.15 | -0.14 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.7% | -46.9pp | -9.1% | ✗ |
+| 2023-10-06 | $14.64 | Eni Q2 2023 results | 1.15 | -0.10 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +16.6% | -43.1pp | -5.2% | ✗ |
+| 2023-10-13 | $15.50 | Eni Q2 2023 results | 1.15 | -0.15 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.3% | -47.7pp | -10.3% | ✗ |
+| 2023-10-20 | $15.40 | Eni Q2 2023 results | 1.15 | -0.14 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.3% | -53.4pp | -9.7% | ✗ |
+| 2023-10-27 | $15.51 | Eni Q3 2023 results | 1.65 | +0.31 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.4% | -54.9pp | -10.1% | ✗ |
+| 2023-11-03 | $15.37 | Eni Q3 2023 results | 1.65 | +0.33 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.6% | -43.9pp | -9.1% | ✗ |
+| 2023-11-10 | $15.00 | Eni Q3 2023 results | 1.65 | +0.35 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.7% | -37.1pp | -6.6% | ✗ |
+| 2023-11-17 | $15.01 | Eni Q3 2023 results | 1.65 | +0.34 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.2% | -27.6pp | -6.3% | ✗ |
+| 2023-11-24 | $15.07 | Eni Q3 2023 results | 1.65 | +0.34 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.5% | -32.5pp | -6.4% | ✗ |
+| 2023-12-01 | $15.25 | Eni Q3 2023 results | 1.65 | +0.31 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.1% | -32.1pp | -7.2% | ✗ |
+| 2023-12-08 | $15.01 | Eni Q3 2023 results | 1.65 | +0.33 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.3% | -31.3pp | -5.3% | ✗ |
+| 2023-12-15 | $14.81 | Eni Q3 2023 results | 1.65 | +0.34 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.6% | -27.1pp | -3.7% | ✗ |
+| 2023-12-22 | $15.29 | Eni Q3 2023 results | 1.65 | +0.23 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.0% | -29.6pp | -6.3% | ✗ |
+| 2023-12-29 | $15.35 | Eni Q3 2023 results | 1.65 | +0.23 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -30.7pp | -6.5% | ✗ |
+| 2024-01-05 | $15.54 | Eni Q3 2023 results | 1.65 | +0.20 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.6% | -30.4pp | -7.4% | ✗ |
+| 2024-01-12 | $15.04 | Eni Q3 2023 results | 1.65 | +0.24 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.1% | -28.7pp | -4.1% | ✗ |
+| 2024-01-19 | $14.45 | Eni Q3 2023 results | 1.65 | +0.29 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.7% | -18.6pp | +0.2% | ✗ |
+| 2024-01-26 | $14.76 | Eni Q3 2023 results | 1.65 | +0.26 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.2% | -17.9pp | -1.5% | ✗ |
+| 2024-02-02 | $14.59 | Eni Q3 2023 results | 1.65 | +0.28 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.7% | -11.9pp | +0.1% | ✗ |
+| 2024-02-09 | $14.29 | Eni Q3 2023 results | 1.65 | +0.30 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | -2.4pp | +2.8% | ✓ |
+| 2024-02-16 | $14.15 | Eni Q4 2023 results | 1.95 | -0.35 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.3% | +2.9pp | +4.4% | ✓ |
+| 2024-02-23 | $14.26 | Eni Q4 2023 results | 1.95 | -0.36 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.0% | +7.8pp | +4.2% | ✓ |
+| 2024-03-01 | $14.33 | Eni Q4 2023 results | 1.95 | -0.37 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.1% | +14.5pp | +4.3% | ✓ |
+| 2024-03-08 | $14.70 | Eni Q4 2023 results | 1.95 | -0.40 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.1% | +18.9pp | +2.6% | ✗ |
+| 2024-03-15 | $14.51 | Eni Q4 2023 results | 1.95 | -0.39 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.8% | +35.4pp | +5.0% | ✗ |
+| 2024-03-22 | $14.35 | Eni Q4 2023 results | 1.95 | -0.39 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +76.7% | +49.5pp | +7.4% | ✗ |
+| 2024-03-28 | $14.65 | Eni Q4 2023 results | 1.95 | -0.42 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +77.1% | +53.0pp | +6.4% | ✗ |
+| 2024-04-05 | $15.51 | Eni Q4 2023 results | 1.95 | -0.49 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +72.1% | +42.8pp | +1.7% | ✗ |
+| 2024-04-12 | $15.73 | Eni Q4 2023 results | 1.95 | -0.52 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +65.0% | +29.2pp | +1.6% | ✗ |
+| 2024-04-19 | $15.26 | Eni Q4 2023 results | 1.95 | -0.48 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +55.8% | +9.4pp | +6.1% | ✓ |
+| 2024-04-25 | $15.25 | Eni Q1 2024 results | 2.05 | -0.35 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.6% | +18.9pp | +7.4% | ✗ |
+| 2024-05-03 | $14.71 | Eni Q1 2024 results | 2.05 | -0.30 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +76.8% | +33.0pp | +12.5% | ✗ |
+| 2024-05-10 | $15.18 | Eni Q1 2024 results | 2.05 | -0.35 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.2% | +18.8pp | +10.4% | ✗ |
+| 2024-05-17 | $14.83 | Eni Q1 2024 results | 2.05 | -0.35 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +72.2% | +29.8pp | +14.4% | ✗ |
+| 2024-05-24 | $14.38 | Eni Q1 2024 results | 2.05 | -0.42 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.2% | +32.6pp | +19.5% | ✗ |
+| 2024-05-31 | $14.50 | Eni Q1 2024 results | 2.05 | -0.44 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +69.6% | +23.4pp | +19.8% | ✗ |
+| 2024-06-07 | $13.99 | Eni Q1 2024 results | 2.05 | -0.18 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +83.0% | +42.1pp | +25.6% | ✓ |
+| 2024-06-14 | $13.51 | Eni Q1 2024 results | 2.05 | -0.33 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +87.1% | +47.7pp | +31.5% | ✗ |
+| 2024-06-21 | $13.94 | Eni Q1 2024 results | 2.05 | -0.38 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +70.0% | +30.2pp | +28.5% | ✗ |
+| 2024-06-28 | $14.35 | Eni Q1 2024 results | 2.05 | -0.44 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.1% | +18.5pp | +25.8% | ✗ |
+| 2024-07-05 | $14.45 | Eni Q1 2024 results | 2.05 | -0.46 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.6% | +18.7pp | +25.9% | ✗ |
+| 2024-07-12 | $14.29 | Eni Q1 2024 results | 2.05 | -0.43 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +59.5% | +22.1pp | +28.2% | ✗ |
+| 2024-07-19 | $14.08 | Eni Q1 2024 results | 2.05 | -0.40 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +68.3% | +30.2pp | +31.1% | ✗ |
+| 2024-07-26 | $14.49 | Eni Q2 2024 results | 1.80 | -0.30 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +72.6% | +34.2pp | +28.5% | ✗ |
+| 2024-08-02 | $14.22 | Eni Q2 2024 results | 1.80 | -0.25 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +83.1% | +40.2pp | +32.1% | ✗ |
+| 2024-08-09 | $14.30 | Eni Q2 2024 results | 1.80 | -0.26 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +77.1% | +29.3pp | +32.6% | ✗ |
+| 2024-08-16 | $14.50 | Eni Q2 2024 results | 1.80 | -0.31 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +77.6% | +34.9pp | +31.9% | ✗ |
+| 2024-08-23 | $14.60 | Eni Q2 2024 results | 1.80 | -0.32 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +79.4% | +40.6pp | +32.2% | ✗ |
+| 2024-08-30 | $14.67 | Eni Q2 2024 results | 1.80 | -0.33 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +69.3% | +30.2pp | +32.6% | ✗ |
+| 2024-09-06 | $13.99 | Eni Q2 2024 results | 1.80 | -0.19 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +79.6% | +34.4pp | +40.3% | ✗ |
+| 2024-09-13 | $14.01 | Eni Q2 2024 results | 1.80 | -0.20 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +86.0% | +47.4pp | +41.3% | ✗ |
+| 2024-09-20 | $14.28 | Eni Q2 2024 results | 1.80 | -0.26 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +82.0% | +45.4pp | +40.0% | ✗ |
+| 2024-09-27 | $13.67 | Eni Q2 2024 results | 1.80 | -0.14 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +91.4% | +53.8pp | +47.5% | ✗ |
+| 2024-10-04 | $14.32 | Eni Q2 2024 results | 1.80 | -0.28 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +83.3% | +46.4pp | +42.1% | ✗ |
+| 2024-10-11 | $14.32 | Eni Q2 2024 results | 1.80 | -0.28 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +90.5% | +53.6pp | +43.4% | ✗ |
+| 2024-10-18 | $14.10 | Eni Q2 2024 results | 1.80 | -0.23 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +98.7% | +65.6pp | +47.2% | ✗ |
+| 2024-10-25 | $14.43 | Eni Q3 2024 results | 1.30 | -1.07 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +106.0% | +72.2pp | +45.3% | ✗ |
+| 2024-11-01 | $14.03 | Eni Q3 2024 results | 1.30 | -1.00 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +108.1% | +73.2pp | +51.0% | ✗ |
+| 2024-11-08 | $13.93 | Eni Q3 2024 results | 1.30 | -1.01 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +94.7% | +69.3pp | +53.5% | ✗ |
+| 2024-11-15 | $14.10 | Eni Q3 2024 results | 1.30 | -1.08 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +99.0% | +67.6pp | +52.9% | ✗ |
+| 2024-11-22 | $13.92 | Eni Q3 2024 results | 1.30 | -1.05 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +86.7% | +68.3pp | +56.1% | ✗ |
+| 2024-11-29 | $13.41 | Eni Q3 2024 results | 1.30 | -0.98 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +98.2% | +74.9pp | +63.3% | ✗ |
+| 2024-12-06 | $13.42 | Eni Q3 2024 results | 1.30 | -0.99 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +100.3% | +78.1pp | +64.4% | ✗ |
+| 2024-12-13 | $13.30 | Eni Q3 2024 results | 1.30 | -0.96 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.7% | +76.6pp | +67.2% | ✗ |
+| 2024-12-20 | $12.72 | Eni Q3 2024 results | 1.30 | -0.89 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +105.8% | +80.1pp | +75.9% | ✗ |
+| 2024-12-27 | $12.95 | Eni Q3 2024 results | 1.30 | -0.92 | 1.08x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +73.3% | - |
+| 2025-01-03 | $13.47 | Eni Q3 2024 results | 1.30 | -0.99 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.2% | - |
+| 2025-01-10 | $13.74 | Eni Q3 2024 results | 1.30 | -1.04 | 1.24x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +64.8% | - |
+| 2025-01-17 | $14.09 | Eni Q3 2024 results | 1.30 | -1.10 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +61.7% | - |
+| 2025-01-24 | $13.41 | Eni Q3 2024 results | 1.30 | -0.98 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +70.9% | - |
+| 2025-01-31 | $13.70 | Eni Q3 2024 results | 1.30 | -1.03 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.2% | - |
+| 2025-02-07 | $13.86 | Eni Q3 2024 results | 1.30 | -1.06 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.1% | - |
+| 2025-02-14 | $14.04 | Eni Q3 2024 results | 1.30 | -1.09 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +65.8% | - |
+| 2025-02-21 | $13.96 | Eni Q3 2024 results | 1.30 | -1.07 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.6% | - |
+| 2025-02-28 | $13.85 | Eni Q4 2024 results | 1.70 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +69.7% | - |
+| 2025-03-07 | $13.54 | Eni Q4 2024 results | 1.70 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +74.1% | - |
+| 2025-03-14 | $13.72 | Eni Q4 2024 results | 1.70 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +72.2% | - |
+| 2025-03-21 | $14.38 | Eni Q4 2024 results | 1.70 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +64.4% | - |
+| 2025-03-28 | $14.30 | Eni Q4 2024 results | 1.70 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +65.4% | - |
+| 2025-04-04 | $13.05 | Eni Q4 2024 results | 1.70 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +81.1% | - |
+| 2025-04-11 | $11.50 | Eni Q4 2024 results | 1.70 | -2.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +105.4% | - |
+| 2025-04-17 | $12.27 | Eni Q4 2024 results | 1.70 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +92.6% | - |
+| 2025-04-25 | $12.76 | Eni Q1 2025 results | 1.45 | -2.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +85.4% | - |
+| 2025-05-02 | $12.66 | Eni Q1 2025 results | 1.45 | -2.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +86.9% | - |
+| 2025-05-09 | $13.00 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +82.1% | - |
+| 2025-05-16 | $13.39 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +76.9% | - |
+| 2025-05-23 | $12.76 | Eni Q1 2025 results | 1.45 | -2.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +85.6% | - |
+| 2025-05-30 | $12.97 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +82.8% | - |
+| 2025-06-06 | $13.35 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +77.7% | - |
+| 2025-06-13 | $14.00 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +69.5% | - |
+| 2025-06-20 | $14.31 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +66.4% | - |
+| 2025-06-27 | $13.83 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +73.0% | - |
+| 2025-07-04 | $13.92 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +72.9% | - |
+| 2025-07-11 | $14.29 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +69.4% | - |
+| 2025-07-18 | $14.16 | Eni Q1 2025 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +71.8% | - |
+| 2025-07-25 | $14.66 | Eni Q2 2025 results | 1.60 | -2.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +66.6% | - |
+| 2025-08-01 | $14.70 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +66.6% | - |
+| 2025-08-08 | $14.80 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +65.9% | - |
+| 2025-08-14 | $14.97 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +64.2% | - |
+| 2025-08-22 | $15.23 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +61.6% | - |
+| 2025-08-29 | $15.24 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +62.2% | - |
+| 2025-09-05 | $14.63 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +69.4% | - |
+| 2025-09-12 | $14.88 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.1% | - |
+| 2025-09-19 | $14.79 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.4% | - |
+| 2025-09-26 | $15.35 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +62.9% | - |
+| 2025-10-03 | $14.91 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.1% | - |
+| 2025-10-10 | $14.95 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.0% | - |
+| 2025-10-17 | $14.84 | Eni Q2 2025 results | 1.60 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.8% | - |
+| 2025-10-24 | $15.84 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +57.1% | - |
+| 2025-10-31 | $15.94 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +54.4% | - |
+| 2025-11-07 | $15.93 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +53.4% | - |
+| 2025-11-14 | $16.47 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.4% | - |
+| 2025-11-21 | $16.10 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.8% | - |
+| 2025-11-28 | $16.13 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.7% | - |
+| 2025-12-05 | $16.10 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.8% | - |
+| 2025-12-12 | $15.94 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +46.9% | - |
+| 2025-12-19 | $15.90 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +53.1% | - |
+| 2025-12-23 | $15.96 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $16.36 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $16.07 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $16.57 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $16.79 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $17.23 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $17.84 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $18.18 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $18.58 | Eni Q3 2025 results | 2.10 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $19.66 | Eni Q4 2025 results | 2.15 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $20.52 | Eni Q4 2025 results | 2.15 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $22.35 | Eni Q4 2025 results | 2.15 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $23.62 | Eni Q4 2025 results | 2.15 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $23.92 | Eni Q4 2025 results | 2.15 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $24.68 | Eni Q4 2025 results | 2.15 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $23.95 | Eni Q4 2025 results | 2.15 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $21.76 | Eni Q4 2025 results | 2.15 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $22.95 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-30 | $24.00 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $22.77 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $23.52 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $23.30 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $22.53 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $23.55 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $23.22 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-19 | $21.64 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $20.22 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-03 | $20.44 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $20.75 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $21.65 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $22.96 | Eni Q1 2026 results | 2.45 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-30 | $23.90 | Eni Q2 2026 results | 2.90 | -1.00 | 21.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $23.28 | Eni Q2 2026 results | 2.90 | -1.00 | 13.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $23.69 | Eni Q2 2026 results | 2.90 | -1.00 | 18.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $24.14 | Eni Q2 2026 results | 2.90 | -1.00 | 28.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $22.79 | Eni Q2 2026 results | 2.90 | -1.00 | 10.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $23.08 | Eni Q2 2026 results | 2.90 | -1.00 | 12.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $24.00 | Eni Q2 2026 results | 2.90 | -1.00 | 24.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $23.95 | Eni Q2 2026 results | 2.90 | -1.00 | 22.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $24.09 | Eni Q2 2026 results | 2.90 | -1.00 | 26.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $24.19 | Eni Q2 2026 results | 2.90 | -1.00 | 29.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $25.21 | Eni Q2 2026 results | 2.90 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $25.95 | Eni Q2 2026 results | 2.90 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $27.65 | Eni Q3 2026 results | 2.85 | -1.05 | 79.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $27.14 | Eni Q3 2026 results | 2.85 | -1.05 | 31.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $25.05 | Eni Q3 2026 results | 2.85 | -1.00 | 8.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $25.98 | Eni Q3 2026 results | 2.85 | -1.00 | 12.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $24.16 | Eni Q3 2026 results | 2.85 | -0.84 | 6.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $24.49 | Eni Q3 2026 results | 2.85 | -0.81 | 6.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $24.79 | Eni Q3 2026 results | 2.85 | -0.78 | 7.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $23.48 | Eni Q3 2026 results | 2.85 | -0.51 | 5.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $23.63 | Eni Q3 2026 results | 2.85 | -0.49 | 5.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
