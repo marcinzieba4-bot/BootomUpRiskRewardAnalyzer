@@ -523,11 +523,12 @@ reachability), both times around a low of the price.
 | tier AVOID | 306 | +2.5% | -22.3 | 15% |
 | price below the EPP floor | 282 | +22.8% | -3.5 | 46% |
 | price above the EPP floor | 531 | +9.7% | -14.7 | 18% |
-| CHEAP on a lower EPS | 335 | +22.7% | -6.0 | 41% |
+| CHEAP on the highest EPS of the history | 243 | +20.8% | -7.1 | 37% |
+| CHEAP on a lower EPS | 92 | +49.3% | +3.8 | 53% |
 | label holds in every robustness variant | 515 | +11.5% | -11.1 | 34% |
 | label changes in some variant | 298 | +14.8% | -14.6 | 16% |
 
-**Two rows need care.** The tool cannot read the EPS in use from RHO's summaries (it expects a price without a blank, and these say "CHF 282"), so "CHEAP on the highest EPS" shows no date and "CHEAP on a lower EPS" simply repeats all CHEAP dates. Read from the models' own fields instead:
+The same split for both labels, read from the models' own fields:
 
 | Call and the EPS it stands on | dates | right | median 2y return | beat SPY |
 |---|---|---|---|---|
