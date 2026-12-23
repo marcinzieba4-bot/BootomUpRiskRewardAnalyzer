@@ -7,6 +7,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/mdlz/controls_mdlz.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31     # 2010-2013
     python3 retro/generators/mdlz/controls_mdlz.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31     # 2014-2017
     python3 retro/generators/mdlz/controls_mdlz.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31     # 2018-2021
+    python3 retro/generators/mdlz/controls_mdlz.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18     # 2022-2026
 
 Each print's net revenues are raised 10% with every derived field re-derived (and a Q4 print's fiscal-year EPS +0.01), each vintage's
 last-year EPS and net revenues are raised, each restatement's EPS +0.01 and net revenues +0.5, each guide's numbers moved (an EPS figure +$0.10,

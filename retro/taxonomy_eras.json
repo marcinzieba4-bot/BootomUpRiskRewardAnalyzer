@@ -4687,6 +4687,24 @@
     "note": "a later product name (MDLZ 2008-2009): the earliest of the 4 hits of EDGAR full-text search under CIK 1103982 (2001-2016); no fact sheet, builder or engine of any ticker contains it"
    },
    {
+    "term": "Ricolino",
+    "first_seen": "2022-04-26",
+    "approx": true,
+    "note": "a later acquisition of the MDLZ series (MDLZ 2022-2026): the Q1 FY22 release, the first filing read that names it; no fact sheet or builder of another ticker contains it"
+   },
+   {
+    "term": "Evirth",
+    "first_seen": "2024-10-29",
+    "approx": true,
+    "note": "a later acquisition (MDLZ 2022-2026): the Q3 FY24 release, the first filing read that names it"
+   },
+   {
+    "term": "Undercover Snacks",
+    "first_seen": "2026-10-29",
+    "approx": true,
+    "note": "a later acquisition (MDLZ 2022-2026): the Q3 FY26 release, the first filing read that names it"
+   },
+   {
     "term": "DataCash",
     "first_seen": "2010-08-19",
     "approx": true,
