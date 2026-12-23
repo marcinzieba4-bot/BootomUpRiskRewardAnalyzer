@@ -99847,6 +99847,8 @@ Models of each vintage were read by eye.
 equivalents (the two-class method), so read them first; year-ago quarters recast in later releases (the generator's equality check will stop); FY2010's distortion test; later special dividends (Yahoo lists the next in October 2012), each text and never a rate; discontinued
 operations; the ten-year cut, refused until encoded; and the themes live from 2012-10-30, each refused until it is read.
 
+The hindsight results are in `staging/retrospective/TDG/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of TDG -->
 
 ## PH (Parker-Hannifin Corporation): the hundred-and-fifty-fifth ticker, in staging
