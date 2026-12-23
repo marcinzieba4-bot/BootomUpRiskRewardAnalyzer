@@ -83450,6 +83450,8 @@ positive control 105 of 105. `forward_refs`: the same two quotations. `selftext`
 0 models hold planted text: 2, 6, 15, 28, 41, 48, 55, 58, 68, 81, 94 and 105 models before 2008-01-18, 2008-02-13, 2008-04-18, 2008-07-18, 2008-10-17, 2008-12-03, 2009-01-23, 2009-02-11,
 2009-04-24, 2009-07-24, 2009-10-23 and 2010-01-01.
 
+**Regression.** The shared files gain only SLB's entries. BKR's 53 models of 2008 rebuild byte for byte, and its firewall at 2009-01-01 still reports 0 files changed.
+
 **Judgement calls that could carry hindsight.** The session knew that drilling collapsed in 2009.
 - The signals: North America apart from the rest follows BKR, and the Oilfield Services margin instead of the gross margin was chosen on the rule-T values (0 classes).
 - EPS before charges from 2003 beside GAAP before it (0).
