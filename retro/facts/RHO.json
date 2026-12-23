@@ -1009,6 +1009,334 @@
    "url": "https://www.roche.com/investors/updates/inv-update-2021-12-06c",
    "supports": "repurchase completed",
    "file": "novartis3.txt"
+  },
+  "RH127": {
+   "published": "2022-02-03",
+   "filed": "released 2022-02-03 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2021 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/8df367bf68/fb21e.pdf",
+   "supports": "2021 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2021.txt"
+  },
+  "RH128": {
+   "published": "2022-02-03",
+   "filed": "released 2022-02-03, so used from the next trading day",
+   "title": "Roche full-year 2021 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2022-02-03",
+   "supports": "2022 outlook",
+   "file": "fy2021.txt"
+  },
+  "RH129": {
+   "published": "2022-04-25",
+   "filed": "released 2022-04-25, so used from the next trading day",
+   "title": "Roche first-quarter 2022 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2022-04-25",
+   "supports": "Q1 2022 sales growth, outlook",
+   "file": "q12022.txt"
+  },
+  "RH130": {
+   "published": "2022-07-21",
+   "filed": "released 2022-07-21, so used from the next trading day",
+   "title": "Roche half-year 2022 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2022-07-21",
+   "supports": "H1 2022 sales growth, outlook",
+   "file": "h12022.txt"
+  },
+  "RH131": {
+   "published": "2022-07-21",
+   "filed": "released 2022-07-21, so used from the next trading day",
+   "title": "Roche Half-Year Report 2022 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/e50d5b8b6a/hy22e.pdf",
+   "supports": "H1 2022 and H1 2021 Core results reconciled to IFRS",
+   "file": "hy2022.txt"
+  },
+  "RH132": {
+   "published": "2022-10-18",
+   "filed": "released 2022-10-18, so used from the next trading day",
+   "title": "Roche nine-month 2022 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2022-10-18",
+   "supports": "nine-month 2022 sales growth, outlook",
+   "file": "9m2022.txt"
+  },
+  "RH133": {
+   "published": "2023-02-02",
+   "filed": "released 2023-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2022 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/8971737b76/fb22e.pdf",
+   "supports": "2022 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2022.txt"
+  },
+  "RH134": {
+   "published": "2023-02-02",
+   "filed": "released 2023-02-02, so used from the next trading day",
+   "title": "Roche full-year 2022 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-02-02",
+   "supports": "2023 outlook",
+   "file": "fy2022.txt"
+  },
+  "RH135": {
+   "published": "2023-04-26",
+   "filed": "released 2023-04-26, so used from the next trading day",
+   "title": "Roche first-quarter 2023 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-04-26",
+   "supports": "Q1 2023 sales growth, outlook",
+   "file": "q12023.txt"
+  },
+  "RH136": {
+   "published": "2023-07-27",
+   "filed": "released 2023-07-27, so used from the next trading day",
+   "title": "Roche half-year 2023 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-07-27",
+   "supports": "H1 2023 sales growth, outlook",
+   "file": "h12023.txt"
+  },
+  "RH137": {
+   "published": "2023-07-27",
+   "filed": "released 2023-07-27, so used from the next trading day",
+   "title": "Roche Half-Year Report 2023 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/176343/x/40d59063c5/hy23e.pdf",
+   "supports": "H1 2023 and H1 2022 Core results reconciled to IFRS",
+   "file": "hy2023.txt"
+  },
+  "RH138": {
+   "published": "2023-10-19",
+   "filed": "released 2023-10-19, so used from the next trading day",
+   "title": "Roche nine-month 2023 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-10-19",
+   "supports": "nine-month 2023 sales growth, outlook",
+   "file": "9m2023.txt"
+  },
+  "RH139": {
+   "published": "2023-10-24",
+   "filed": "released 2023-10-23, so used from the next trading day",
+   "title": "Roche release on its agreement to buy Telavant (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-10-23",
+   "supports": "Telavant price",
+   "file": "telavant.txt"
+  },
+  "RH140": {
+   "published": "2023-12-05",
+   "filed": "released 2023-12-04, so used from the next trading day",
+   "title": "Roche release on its agreement to buy Carmot Therapeutics (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-12-04",
+   "supports": "Carmot price and medicines",
+   "file": "carmot.txt"
+  },
+  "RH141": {
+   "published": "2024-01-03",
+   "filed": "released 2023-12-29, so used from the next trading day",
+   "title": "Roche release on its agreement to buy parts of LumiraDx (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2023-12-29",
+   "supports": "LumiraDx price",
+   "file": "lumira1.txt"
+  },
+  "RH142": {
+   "published": "2024-02-01",
+   "filed": "released 2024-02-01, so used from the next trading day",
+   "title": "Roche full-year 2023 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2024-02-01",
+   "supports": "2023 dividend; no amortisation, so no EPS on this basis",
+   "file": "fy2023.txt"
+  },
+  "RH143": {
+   "published": "2024-04-24",
+   "filed": "released 2024-04-24, so used from the next trading day",
+   "title": "Roche first-quarter 2024 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2024-04-24",
+   "supports": "Q1 2024 sales growth, outlook",
+   "file": "q12024.txt"
+  },
+  "RH144": {
+   "published": "2024-07-25",
+   "filed": "released 2024-07-25, so used from the next trading day",
+   "title": "Roche half-year 2024 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2024-07-25",
+   "supports": "H1 2024 sales growth, outlook",
+   "file": "h12024.txt"
+  },
+  "RH145": {
+   "published": "2024-07-25",
+   "filed": "released 2024-07-25, so used from the next trading day",
+   "title": "Roche Half-Year Report 2024 (the company's file at OTC Markets)",
+   "url": "https://www.otcmarkets.com/file/company/financial-report/407926/content",
+   "supports": "H1 2024 and H1 2023 Core results reconciled to IFRS",
+   "file": "hy2024.txt"
+  },
+  "RH146": {
+   "published": "2024-10-23",
+   "filed": "released 2024-10-23, so used from the next trading day",
+   "title": "Roche nine-month 2024 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2024-10-23",
+   "supports": "nine-month 2024 sales growth, outlook",
+   "file": "9m2024.txt"
+  },
+  "RH147": {
+   "published": "2025-01-09",
+   "filed": "released 2025-01-08, so used from the next trading day",
+   "title": "Roche release on the completed offer for Poseida Therapeutics (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-01-08",
+   "supports": "Poseida shares accepted for payment",
+   "file": "poseida2.txt"
+  },
+  "RH148": {
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2024 (the company's report, copy of East Money)",
+   "url": "https://pdf.dfcfw.com/pdf/H2_AN202505191675304172_1.pdf",
+   "supports": "2024 and 2023 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2024.txt"
+  },
+  "RH149": {
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30, so used from the next trading day",
+   "title": "Roche full-year 2024 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-01-30",
+   "supports": "2025 outlook",
+   "file": "fy2024.txt"
+  },
+  "RH150": {
+   "published": "2025-01-30",
+   "filed": "released 2025-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche investor update on the 2024 results (the company's file at OTC Markets)",
+   "url": "https://www.otcmarkets.com/news-otcapi/news/document/content/id?id=79947",
+   "supports": "2024 Core results reconciled to IFRS, balance sheet",
+   "file": "i2024fy.txt"
+  },
+  "RH151": {
+   "published": "2025-03-13",
+   "filed": "released 2025-03-12, so used from the next trading day",
+   "title": "Roche release on its agreement with Zealand Pharma (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-03-12",
+   "supports": "petrelintide payments",
+   "file": "zealand.txt"
+  },
+  "RH152": {
+   "published": "2025-04-23",
+   "filed": "released 2025-04-22, so used from the next trading day",
+   "title": "Roche release on its investments in the United States (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-04-22",
+   "supports": "size and term of the programme",
+   "file": "usinvest.txt"
+  },
+  "RH153": {
+   "published": "2025-04-24",
+   "filed": "released 2025-04-24, so used from the next trading day",
+   "title": "Roche first-quarter 2025 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-04-24",
+   "supports": "Q1 2025 sales growth, outlook",
+   "file": "q12025.txt"
+  },
+  "RH154": {
+   "published": "2025-07-23",
+   "filed": "released 2025-07-22, so used from the next trading day",
+   "title": "Roche release on its non-voting equity securities (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-07-22",
+   "supports": "exchange for participation certificates, par value repaid on the bearer share",
+   "file": "certificates.txt"
+  },
+  "RH155": {
+   "published": "2025-07-24",
+   "filed": "released 2025-07-24, so used from the next trading day",
+   "title": "Roche half-year 2025 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-07-24",
+   "supports": "H1 2025 sales growth, outlook",
+   "file": "h12025.txt"
+  },
+  "RH156": {
+   "published": "2025-07-24",
+   "filed": "released 2025-07-24, so used from the next trading day",
+   "title": "Roche appendix tables on the half-year 2025 results (the company's file at Ritzau)",
+   "url": "https://via.ritzau.dk/files/90446/14504417/254269/en",
+   "supports": "H1 2025 Core results reconciled to IFRS",
+   "file": "t2025h1.txt"
+  },
+  "RH157": {
+   "published": "2025-09-19",
+   "filed": "released 2025-09-18, so used from the next trading day",
+   "title": "Roche release on its agreement to buy 89bio (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-09-18",
+   "supports": "89bio price",
+   "file": "bio89a.txt"
+  },
+  "RH158": {
+   "published": "2025-10-23",
+   "filed": "released 2025-10-23, so used from the next trading day",
+   "title": "Roche nine-month 2025 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-10-23",
+   "supports": "nine-month 2025 sales growth, outlook",
+   "file": "9m2025.txt"
+  },
+  "RH159": {
+   "published": "2025-10-31",
+   "filed": "released 2025-10-30, so used from the next trading day",
+   "title": "Roche release on the completed offer for 89bio (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2025-10-30",
+   "supports": "89bio shares accepted for payment",
+   "file": "bio89b.txt"
+  },
+  "RH160": {
+   "published": "2026-01-29",
+   "filed": "released 2026-01-29 with the annual results, so used from the next trading day",
+   "title": "Roche appendix tables on the 2025 results (the company's file at Ritzau)",
+   "url": "https://via.ritzau.dk/files/90446/14772413/335015/en",
+   "supports": "2025 Core results reconciled to IFRS, balance sheet, cash flows",
+   "file": "t2025fy.txt"
+  },
+  "RH161": {
+   "published": "2026-01-29",
+   "filed": "released 2026-01-29, so used from the next trading day",
+   "title": "Roche full-year 2025 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-01-29",
+   "supports": "2026 outlook",
+   "file": "fy2025.txt"
+  },
+  "RH162": {
+   "published": "2026-03-11",
+   "filed": "released 2026-03-10, so used from the next trading day",
+   "title": "Roche release on its Annual General Meeting 2026 (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-03-10",
+   "supports": "par value of the bearer share cut, exchange approved, new ticker symbol",
+   "file": "agm2026.txt"
+  },
+  "RH163": {
+   "published": "2026-04-23",
+   "filed": "released 2026-04-23, so used from the next trading day",
+   "title": "Roche first-quarter 2026 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-04-23",
+   "supports": "Q1 2026 sales growth, outlook",
+   "file": "q12026.txt"
+  },
+  "RH164": {
+   "published": "2026-05-08",
+   "filed": "released 2026-05-07, so used from the next trading day",
+   "title": "Roche release on its agreement to buy PathAI (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-05-07",
+   "supports": "PathAI price",
+   "file": "pathai.txt"
+  },
+  "RH165": {
+   "published": "2026-07-23",
+   "filed": "released 2026-07-23, so used from the next trading day",
+   "title": "Roche half-year 2026 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-07-23",
+   "supports": "H1 2026 sales growth, outlook",
+   "file": "h12026.txt"
+  },
+  "RH166": {
+   "published": "2026-07-23",
+   "filed": "released 2026-07-23, so used from the next trading day",
+   "title": "Roche appendix tables on the half-year 2026 results (the company's file at Ritzau)",
+   "url": "https://via.ritzau.dk/files/90446/15059076/472943/en",
+   "supports": "H1 2026 Core results reconciled to IFRS",
+   "file": "t2026h1.txt"
+  },
+  "RH167": {
+   "published": "2026-10-22",
+   "filed": "released 2026-10-22, so used from the next trading day",
+   "title": "Roche nine-month 2026 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-10-22",
+   "supports": "nine-month 2026 sales growth, outlook",
+   "file": "9m2026.txt"
   }
  },
  "history_vintages": [
@@ -2604,6 +2932,412 @@
    "why": "'The new medicines (launched since 2012) continued their strong growth' (release on the 2020 results); the Finance Report 2020 nowhere calls the business cyclical",
    "pe_window_start": "2011-01-01",
    "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
+  },
+  {
+   "published": "2022-02-03",
+   "sources": [
+    "RH127",
+    "RH128",
+    "RH116",
+    "RH109",
+    "RH102",
+    "RH91",
+    "RH84",
+    "RH77",
+    "RH67",
+    "RH55"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY21",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2012": 13.08,
+    "2013": 13.88,
+    "2014": 13.75,
+    "2015": 12.51,
+    "2016": 13.49,
+    "2017": 13.99,
+    "2018": 16.86,
+    "2019": 18.57,
+    "2020": 17.7,
+    "2021": 18.25
+   },
+   "eps_reported": {
+    "2012": 11.03,
+    "2013": 12.93,
+    "2014": 10.81,
+    "2015": 10.28,
+    "2016": 11.13,
+    "2017": 10.04,
+    "2018": 12.21,
+    "2019": 15.62,
+    "2020": 16.52,
+    "2021": 16.2
+   },
+   "revenue_chf_b": {
+    "2012": 45.499,
+    "2013": 46.78,
+    "2014": 47.462,
+    "2015": 48.145,
+    "2016": 50.576,
+    "2017": 53.299,
+    "2018": 56.846,
+    "2019": 61.466,
+    "2020": 58.323,
+    "2021": 62.801
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2012": 855.0,
+    "2013": 863.0,
+    "2014": 863.0,
+    "2015": 862.0,
+    "2016": 860.0,
+    "2017": 860.0,
+    "2018": 860.0,
+    "2019": 864.0,
+    "2020": 865.0,
+    "2021": 860.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 32.39,
+   "prev_fy_op_margin_note": "FY21 core operating profit less the amortisation of intangible assets CHF 20,341M / sales CHF 62,801M",
+   "prev_fy_rec_margin": 24.99,
+   "prev_fy_sales_growth": 7.7,
+   "prev_fy_op_growth": 2.8,
+   "prev_fy_eps_growth": 3.1,
+   "tax_rate": 0.1416,
+   "tax_note": "FY21 income taxes CHF 2,463M / profit before taxes CHF 17,398M",
+   "fcf_label": "FY21",
+   "cf_b": 20.976,
+   "fcf_b": 16.427,
+   "net_debt_b": 18.167,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     45.041,
+     3.1
+    ],
+    [
+     "Diagnostics",
+     17.76,
+     29.5
+    ]
+   ],
+   "groups_basis": "FY21 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 9.3,
+   "dividend_note": "the dividend for 2021, as proposed",
+   "kind": "DURABLE",
+   "why": "'continued strong demand for newly launched medicines more than offsets impact of biosimilars' (release on the 2021 results); the Finance Report 2021 nowhere calls the business cyclical",
+   "pe_window_start": "2012-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
+  },
+  {
+   "published": "2023-02-02",
+   "sources": [
+    "RH133",
+    "RH134",
+    "RH127",
+    "RH116",
+    "RH109",
+    "RH102",
+    "RH91",
+    "RH84",
+    "RH77",
+    "RH67",
+    "RH55"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY22",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2013": 13.88,
+    "2014": 13.75,
+    "2015": 12.51,
+    "2016": 13.49,
+    "2017": 13.99,
+    "2018": 16.86,
+    "2019": 18.57,
+    "2020": 17.7,
+    "2021": 18.25,
+    "2022": 19.25
+   },
+   "eps_reported": {
+    "2013": 12.93,
+    "2014": 10.81,
+    "2015": 10.28,
+    "2016": 11.13,
+    "2017": 10.04,
+    "2018": 12.21,
+    "2019": 15.62,
+    "2020": 16.52,
+    "2021": 16.2,
+    "2022": 15.37
+   },
+   "revenue_chf_b": {
+    "2013": 46.78,
+    "2014": 47.462,
+    "2015": 48.145,
+    "2016": 50.576,
+    "2017": 53.299,
+    "2018": 56.846,
+    "2019": 61.466,
+    "2020": 58.323,
+    "2021": 62.801,
+    "2022": 63.281
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2013": 863.0,
+    "2014": 863.0,
+    "2015": 862.0,
+    "2016": 860.0,
+    "2017": 860.0,
+    "2018": 860.0,
+    "2019": 864.0,
+    "2020": 865.0,
+    "2021": 860.0,
+    "2022": 808.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 33.56,
+   "prev_fy_op_margin_note": "FY22 core operating profit less the amortisation of intangible assets CHF 21,240M / sales CHF 63,281M",
+   "prev_fy_rec_margin": 24.58,
+   "prev_fy_sales_growth": 0.8,
+   "prev_fy_op_growth": 4.4,
+   "prev_fy_eps_growth": 5.5,
+   "tax_rate": 0.1713,
+   "tax_note": "FY22 income taxes CHF 2,796M / profit before taxes CHF 16,327M",
+   "fcf_label": "FY22",
+   "cf_b": 18.415,
+   "fcf_b": 13.863,
+   "net_debt_b": 15.584,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     45.551,
+     2.1
+    ],
+    [
+     "Diagnostics",
+     17.73,
+     2.5
+    ]
+   ],
+   "groups_basis": "FY22 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 9.5,
+   "dividend_note": "the dividend for 2022, as proposed",
+   "kind": "DURABLE",
+   "why": "'continued strong growth of newer medicines more than compensating for the impact of biosimilars' (release on the 2022 results); the Finance Report 2022 nowhere calls the business cyclical",
+   "pe_window_start": "2013-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: from 2009 Core EPS with the amortisation of intangible assets put back"
+  },
+  {
+   "published": "2025-01-30",
+   "sources": [
+    "RH148",
+    "RH149",
+    "RH150",
+    "RH133",
+    "RH127",
+    "RH116",
+    "RH109",
+    "RH102",
+    "RH91",
+    "RH84",
+    "RH77"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY24",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2015": 12.51,
+    "2016": 13.49,
+    "2017": 13.99,
+    "2018": 16.86,
+    "2019": 18.57,
+    "2020": 17.7,
+    "2021": 18.25,
+    "2022": 19.25,
+    "2023": 17.74,
+    "2024": 17.9
+   },
+   "eps_reported": {
+    "2015": 10.28,
+    "2016": 11.13,
+    "2017": 10.04,
+    "2018": 12.21,
+    "2019": 15.62,
+    "2020": 16.52,
+    "2021": 16.2,
+    "2022": 15.37,
+    "2023": 14.31,
+    "2024": 10.31
+   },
+   "revenue_chf_b": {
+    "2015": 48.145,
+    "2016": 50.576,
+    "2017": 53.299,
+    "2018": 56.846,
+    "2019": 61.466,
+    "2020": 58.323,
+    "2021": 62.801,
+    "2022": 63.281,
+    "2023": 58.716,
+    "2024": 60.495
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2015": 862.0,
+    "2016": 860.0,
+    "2017": 860.0,
+    "2018": 860.0,
+    "2019": 864.0,
+    "2020": 865.0,
+    "2021": 860.0,
+    "2022": 808.0,
+    "2023": 804.0,
+    "2024": 802.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 33.2,
+   "prev_fy_op_margin_note": "FY24 core operating profit less the amortisation of intangible assets CHF 20,087M / sales CHF 60,495M",
+   "prev_fy_rec_margin": 23.74,
+   "prev_fy_sales_growth": 3.0,
+   "prev_fy_op_growth": 8.4,
+   "prev_fy_eps_growth": 0.9,
+   "tax_rate": 0.221,
+   "tax_note": "FY24 income taxes CHF 2,606M / profit before taxes CHF 11,793M",
+   "fcf_label": "FY24",
+   "cf_b": 20.094,
+   "fcf_b": 15.085,
+   "net_debt_b": 17.337,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     46.171,
+     8.2
+    ],
+    [
+     "Diagnostics",
+     14.324,
+     3.5
+    ]
+   ],
+   "groups_basis": "FY24 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 9.7,
+   "dividend_note": "the dividend for 2024, as proposed",
+   "kind": "DURABLE",
+   "why": "'The fourth quarter was the third consecutive quarter of 9% sales growth' (release on the 2024 results); the Finance Report 2024 nowhere calls the business cyclical",
+   "pe_window_start": "2015-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: from 2009 Core EPS with the amortisation of intangible assets put back"
+  },
+  {
+   "published": "2026-01-29",
+   "sources": [
+    "RH160",
+    "RH161",
+    "RH148",
+    "RH133",
+    "RH127",
+    "RH116",
+    "RH109",
+    "RH102",
+    "RH91",
+    "RH84"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY25",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2016": 13.49,
+    "2017": 13.99,
+    "2018": 16.86,
+    "2019": 18.57,
+    "2020": 17.7,
+    "2021": 18.25,
+    "2022": 19.25,
+    "2023": 17.74,
+    "2024": 17.9,
+    "2025": 18.77
+   },
+   "eps_reported": {
+    "2016": 11.13,
+    "2017": 10.04,
+    "2018": 12.21,
+    "2019": 15.62,
+    "2020": 16.52,
+    "2021": 16.2,
+    "2022": 15.37,
+    "2023": 14.31,
+    "2024": 10.31,
+    "2025": 16.04
+   },
+   "revenue_chf_b": {
+    "2016": 50.576,
+    "2017": 53.299,
+    "2018": 56.846,
+    "2019": 61.466,
+    "2020": 58.323,
+    "2021": 62.801,
+    "2022": 63.281,
+    "2023": 58.716,
+    "2024": 60.495,
+    "2025": 61.516
+   },
+   "revenue_label": "Group sales as reported in each year",
+   "shares_m": {
+    "2016": 860.0,
+    "2017": 860.0,
+    "2018": 860.0,
+    "2019": 864.0,
+    "2020": 865.0,
+    "2021": 860.0,
+    "2022": 808.0,
+    "2023": 804.0,
+    "2024": 802.0,
+    "2025": 803.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 34.4,
+   "prev_fy_op_margin_note": "FY25 core operating profit less the amortisation of intangible assets CHF 21,164M / sales CHF 61,516M",
+   "prev_fy_rec_margin": 24.5,
+   "prev_fy_sales_growth": 1.7,
+   "prev_fy_op_growth": 5.4,
+   "prev_fy_eps_growth": 4.9,
+   "tax_rate": 0.187,
+   "tax_note": "FY25 income taxes CHF 3,174M / profit before taxes CHF 16,973M",
+   "fcf_label": "FY25",
+   "cf_b": 18.852,
+   "fcf_b": 13.073,
+   "net_debt_b": 16.16,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     47.669,
+     9.0
+    ],
+    [
+     "Diagnostics",
+     13.847,
+     2.0
+    ]
+   ],
+   "groups_basis": "FY25 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 9.8,
+   "dividend_note": "the dividend for 2025, as proposed",
+   "kind": "DURABLE",
+   "why": "'driven by higher sales and efficiency gains' (release on the 2025 results); the release and its tables nowhere call the business cyclical",
+   "pe_window_start": "2016-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: from 2009 Core EPS with the amortisation of intangible assets put back"
   }
  ],
  "prints": [
@@ -5215,6 +5949,955 @@
    "eps_pct": 1.5,
    "shares_m": 862.0,
    "next_print": "Q4 2021 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-03",
+   "source": "RH127",
+   "also": [
+    "RH128"
+   ],
+   "release": "Feb 3, annual results",
+   "release_time": "released 2022-02-03 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      62801.0,
+      58323.0
+     ],
+     "op": [
+      20341.0,
+      19786.0
+     ],
+     "eps": [
+      18.25,
+      17.7
+     ]
+    }
+   },
+   "span": "full year 2021",
+   "sales_b": 62.801,
+   "sales_pct": 7.7,
+   "lc_pct": 9.3,
+   "pharma_pct": 3.1,
+   "diag_pct": 29.5,
+   "fwd_note": "sales in local currencies +9.3% in the full year 2021, as stated at constant exchange rates; +7.7% in Swiss francs",
+   "period": "FY 2021",
+   "results_new": true,
+   "op_margin": 32.39,
+   "op_margin_bp": -153.5,
+   "eps": 18.25,
+   "eps_prior": 17.7,
+   "eps_pct": 3.1,
+   "shares_m": 860.0,
+   "next_print": "Q1 2022 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-25",
+   "source": "RH129",
+   "also": [],
+   "release": "Apr 25, first-quarter sales",
+   "release_time": "released 2022-04-25, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      62801.0,
+      58323.0
+     ],
+     "op": [
+      20341.0,
+      19786.0
+     ],
+     "eps": [
+      18.25,
+      17.7
+     ]
+    }
+   },
+   "span": "first quarter of 2022",
+   "sales_b": 16.445,
+   "sales_pct": 10.0,
+   "lc_pct": 11.0,
+   "pharma_pct": 6.0,
+   "diag_pct": 24.0,
+   "fwd_note": "sales in local currencies +11% in the first quarter of 2022, as stated at constant exchange rates; +10% in Swiss francs",
+   "period": "FY 2021",
+   "results_new": false,
+   "op_margin": 32.39,
+   "op_margin_bp": -153.5,
+   "eps": 18.25,
+   "eps_prior": 17.7,
+   "eps_pct": 3.1,
+   "shares_m": 860.0,
+   "next_print": "Q2 2022 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-21",
+   "source": "RH130",
+   "also": [
+    "RH131"
+   ],
+   "release": "Jul 21, half-year results",
+   "release_time": "released 2022-07-21, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      32295.0,
+      30713.0
+     ],
+     "op": [
+      12200.0,
+      10822.0
+     ],
+     "eps": [
+      11.24,
+      9.74
+     ],
+     "core_op": [
+      12668.0,
+      11652.0
+     ],
+     "amortisation": [
+      468.0,
+      830.0
+     ],
+     "core_eps": [
+      11.76,
+      10.56
+     ]
+    }
+   },
+   "span": "first half of 2022",
+   "sales_b": 32.295,
+   "sales_pct": 5.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 3.0,
+   "diag_pct": 11.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2022, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "H1 2022",
+   "results_new": true,
+   "op_margin": 37.78,
+   "op_margin_bp": 254.1,
+   "eps": 11.24,
+   "eps_prior": 9.74,
+   "eps_pct": 15.4,
+   "shares_m": 810.0,
+   "next_print": "Q3 2022 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-18",
+   "source": "RH132",
+   "also": [],
+   "release": "Oct 18, nine-month sales",
+   "release_time": "released 2022-10-18, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      32295.0,
+      30713.0
+     ],
+     "op": [
+      12200.0,
+      10822.0
+     ],
+     "eps": [
+      11.24,
+      9.74
+     ],
+     "core_op": [
+      12668.0,
+      11652.0
+     ],
+     "amortisation": [
+      468.0,
+      830.0
+     ],
+     "core_eps": [
+      11.76,
+      10.56
+     ]
+    }
+   },
+   "span": "first nine months of 2022",
+   "sales_b": 47.037,
+   "sales_pct": 1.0,
+   "lc_pct": 2.0,
+   "pharma_pct": 0.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +2% in the first nine months of 2022, as stated at constant exchange rates; +1% in Swiss francs",
+   "period": "H1 2022",
+   "results_new": false,
+   "op_margin": 37.78,
+   "op_margin_bp": 254.1,
+   "eps": 11.24,
+   "eps_prior": 9.74,
+   "eps_pct": 15.4,
+   "shares_m": 810.0,
+   "next_print": "Q4 2022 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-02",
+   "source": "RH133",
+   "also": [
+    "RH134"
+   ],
+   "release": "Feb 2, annual results",
+   "release_time": "released 2023-02-02 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      63281.0,
+      62801.0
+     ],
+     "op": [
+      21240.0,
+      20341.0
+     ],
+     "eps": [
+      19.25,
+      18.25
+     ]
+    }
+   },
+   "span": "full year 2022",
+   "sales_b": 63.281,
+   "sales_pct": 0.8,
+   "lc_pct": 2.2,
+   "pharma_pct": 2.1,
+   "diag_pct": 2.5,
+   "fwd_note": "sales in local currencies +2.2% in the full year 2022, as stated at constant exchange rates; +0.8% in Swiss francs",
+   "period": "FY 2022",
+   "results_new": true,
+   "op_margin": 33.56,
+   "op_margin_bp": 117.5,
+   "eps": 19.25,
+   "eps_prior": 18.25,
+   "eps_pct": 5.5,
+   "shares_m": 808.0,
+   "next_print": "Q1 2023 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-26",
+   "source": "RH135",
+   "also": [],
+   "release": "Apr 26, first-quarter sales",
+   "release_time": "released 2023-04-26, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      63281.0,
+      62801.0
+     ],
+     "op": [
+      21240.0,
+      20341.0
+     ],
+     "eps": [
+      19.25,
+      18.25
+     ]
+    }
+   },
+   "span": "first quarter of 2023",
+   "sales_b": 15.322,
+   "sales_pct": -7.0,
+   "lc_pct": -3.0,
+   "pharma_pct": 9.0,
+   "diag_pct": -28.0,
+   "fwd_note": "sales in local currencies -3% in the first quarter of 2023, as stated at constant exchange rates; -7% in Swiss francs",
+   "period": "FY 2022",
+   "results_new": false,
+   "op_margin": 33.56,
+   "op_margin_bp": 117.5,
+   "eps": 19.25,
+   "eps_prior": 18.25,
+   "eps_pct": 5.5,
+   "shares_m": 808.0,
+   "next_print": "Q2 2023 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-27",
+   "source": "RH136",
+   "also": [
+    "RH137"
+   ],
+   "release": "Jul 27, half-year results",
+   "release_time": "released 2023-07-27, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      29779.0,
+      32295.0
+     ],
+     "op": [
+      10553.0,
+      12200.0
+     ],
+     "eps": [
+      9.68,
+      11.24
+     ],
+     "core_op": [
+      10911.0,
+      12668.0
+     ],
+     "amortisation": [
+      358.0,
+      468.0
+     ],
+     "core_eps": [
+      10.1,
+      11.76
+     ]
+    }
+   },
+   "span": "first half of 2023",
+   "sales_b": 29.779,
+   "sales_pct": -8.0,
+   "lc_pct": -2.0,
+   "pharma_pct": 8.0,
+   "diag_pct": -23.0,
+   "fwd_note": "sales in local currencies -2% in the first half of 2023, as stated at constant exchange rates; -8% in Swiss francs",
+   "period": "H1 2023",
+   "results_new": true,
+   "op_margin": 35.44,
+   "op_margin_bp": -233.9,
+   "eps": 9.68,
+   "eps_prior": 11.24,
+   "eps_pct": -13.9,
+   "shares_m": 804.0,
+   "next_print": "Q3 2023 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-19",
+   "source": "RH138",
+   "also": [],
+   "release": "Oct 19, nine-month sales",
+   "release_time": "released 2023-10-19, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      29779.0,
+      32295.0
+     ],
+     "op": [
+      10553.0,
+      12200.0
+     ],
+     "eps": [
+      9.68,
+      11.24
+     ],
+     "core_op": [
+      10911.0,
+      12668.0
+     ],
+     "amortisation": [
+      358.0,
+      468.0
+     ],
+     "core_eps": [
+      10.1,
+      11.76
+     ]
+    }
+   },
+   "span": "first nine months of 2023",
+   "sales_b": 44.053,
+   "sales_pct": -6.0,
+   "lc_pct": 1.0,
+   "pharma_pct": 9.0,
+   "diag_pct": -18.0,
+   "fwd_note": "sales in local currencies +1% in the first nine months of 2023, as stated at constant exchange rates; -6% in Swiss francs",
+   "period": "H1 2023",
+   "results_new": false,
+   "op_margin": 35.44,
+   "op_margin_bp": -233.9,
+   "eps": 9.68,
+   "eps_prior": 11.24,
+   "eps_pct": -13.9,
+   "shares_m": 804.0,
+   "next_print": "Q4 2023 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-24",
+   "source": "RH143",
+   "also": [],
+   "release": "Apr 24, first-quarter sales",
+   "release_time": "released 2024-04-24, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      29779.0,
+      32295.0
+     ],
+     "op": [
+      10553.0,
+      12200.0
+     ],
+     "eps": [
+      9.68,
+      11.24
+     ],
+     "core_op": [
+      10911.0,
+      12668.0
+     ],
+     "amortisation": [
+      358.0,
+      468.0
+     ],
+     "core_eps": [
+      10.1,
+      11.76
+     ]
+    }
+   },
+   "span": "first quarter of 2024",
+   "sales_b": 14.399,
+   "sales_pct": -6.0,
+   "lc_pct": 2.0,
+   "pharma_pct": 2.0,
+   "diag_pct": 2.0,
+   "fwd_note": "sales in local currencies +2% in the first quarter of 2024, as stated at constant exchange rates; -6% in Swiss francs",
+   "period": "H1 2023",
+   "results_new": false,
+   "op_margin": 35.44,
+   "op_margin_bp": -233.9,
+   "eps": 9.68,
+   "eps_prior": 11.24,
+   "eps_pct": -13.9,
+   "shares_m": 804.0,
+   "next_print": "Q2 2024 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-25",
+   "source": "RH144",
+   "also": [
+    "RH145"
+   ],
+   "release": "Jul 25, half-year results",
+   "release_time": "released 2024-07-25, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      29848.0,
+      29779.0
+     ],
+     "op": [
+      10938.0,
+      10553.0
+     ],
+     "eps": [
+      9.82,
+      9.68
+     ],
+     "core_op": [
+      11293.0,
+      10911.0
+     ],
+     "amortisation": [
+      355.0,
+      358.0
+     ],
+     "core_eps": [
+      10.23,
+      10.1
+     ]
+    }
+   },
+   "span": "first half of 2024",
+   "sales_b": 29.848,
+   "sales_pct": 0.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 5.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2024, as stated at constant exchange rates; +0% in Swiss francs",
+   "period": "H1 2024",
+   "results_new": true,
+   "op_margin": 36.65,
+   "op_margin_bp": 120.8,
+   "eps": 9.82,
+   "eps_prior": 9.68,
+   "eps_pct": 1.4,
+   "shares_m": 802.0,
+   "next_print": "Q3 2024 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-23",
+   "source": "RH146",
+   "also": [],
+   "release": "Oct 23, nine-month sales",
+   "release_time": "released 2024-10-23, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      29848.0,
+      29779.0
+     ],
+     "op": [
+      10938.0,
+      10553.0
+     ],
+     "eps": [
+      9.82,
+      9.68
+     ],
+     "core_op": [
+      11293.0,
+      10911.0
+     ],
+     "amortisation": [
+      355.0,
+      358.0
+     ],
+     "core_eps": [
+      10.23,
+      10.1
+     ]
+    }
+   },
+   "span": "first nine months of 2024",
+   "sales_b": 44.984,
+   "sales_pct": 2.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 7.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +6% in the first nine months of 2024, as stated at constant exchange rates; +2% in Swiss francs",
+   "period": "H1 2024",
+   "results_new": false,
+   "op_margin": 36.65,
+   "op_margin_bp": 120.8,
+   "eps": 9.82,
+   "eps_prior": 9.68,
+   "eps_pct": 1.4,
+   "shares_m": 802.0,
+   "next_print": "Q4 2024 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-30",
+   "source": "RH148",
+   "also": [
+    "RH149",
+    "RH150"
+   ],
+   "release": "Jan 30, annual results",
+   "release_time": "released 2025-01-30 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      60495.0,
+      58716.0
+     ],
+     "op": [
+      20087.0,
+      18529.0
+     ],
+     "eps": [
+      17.9,
+      17.74
+     ]
+    }
+   },
+   "span": "full year 2024",
+   "sales_b": 60.495,
+   "sales_pct": 3.0,
+   "lc_pct": 7.0,
+   "pharma_pct": 8.2,
+   "diag_pct": 3.5,
+   "fwd_note": "sales in local currencies +7% in the full year 2024, as stated at constant exchange rates; +3% in Swiss francs",
+   "period": "FY 2024",
+   "results_new": true,
+   "op_margin": 33.2,
+   "op_margin_bp": 164.7,
+   "eps": 17.9,
+   "eps_prior": 17.74,
+   "eps_pct": 0.9,
+   "shares_m": 802.0,
+   "next_print": "Q1 2025 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-24",
+   "source": "RH153",
+   "also": [],
+   "release": "Apr 24, first-quarter sales",
+   "release_time": "released 2025-04-24, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      60495.0,
+      58716.0
+     ],
+     "op": [
+      20087.0,
+      18529.0
+     ],
+     "eps": [
+      17.9,
+      17.74
+     ]
+    }
+   },
+   "span": "first quarter of 2025",
+   "sales_b": 15.44,
+   "sales_pct": 7.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 8.0,
+   "diag_pct": 0.0,
+   "fwd_note": "sales in local currencies +6% in the first quarter of 2025, as stated at constant exchange rates; +7% in Swiss francs",
+   "period": "FY 2024",
+   "results_new": false,
+   "op_margin": 33.2,
+   "op_margin_bp": 164.7,
+   "eps": 17.9,
+   "eps_prior": 17.74,
+   "eps_pct": 0.9,
+   "shares_m": 802.0,
+   "next_print": "Q2 2025 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-24",
+   "source": "RH155",
+   "also": [
+    "RH156"
+   ],
+   "release": "Jul 24, half-year results",
+   "release_time": "released 2025-07-24, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      30944.0,
+      29848.0
+     ],
+     "op": [
+      11662.0,
+      10938.0
+     ],
+     "eps": [
+      10.72,
+      9.82
+     ],
+     "core_op": [
+      12010.0,
+      11293.0
+     ],
+     "amortisation": [
+      348.0,
+      355.0
+     ],
+     "core_eps": [
+      11.08,
+      10.23
+     ]
+    }
+   },
+   "span": "first half of 2025",
+   "sales_b": 30.944,
+   "sales_pct": 4.0,
+   "lc_pct": 7.0,
+   "pharma_pct": 10.0,
+   "diag_pct": 0.0,
+   "fwd_note": "sales in local currencies +7% in the first half of 2025, as stated at constant exchange rates; +4% in Swiss francs",
+   "period": "H1 2025",
+   "results_new": true,
+   "op_margin": 37.69,
+   "op_margin_bp": 104.2,
+   "eps": 10.72,
+   "eps_prior": 9.82,
+   "eps_pct": 9.2,
+   "shares_m": 803.0,
+   "next_print": "Q3 2025 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-23",
+   "source": "RH158",
+   "also": [],
+   "release": "Oct 23, nine-month sales",
+   "release_time": "released 2025-10-23, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      30944.0,
+      29848.0
+     ],
+     "op": [
+      11662.0,
+      10938.0
+     ],
+     "eps": [
+      10.72,
+      9.82
+     ],
+     "core_op": [
+      12010.0,
+      11293.0
+     ],
+     "amortisation": [
+      348.0,
+      355.0
+     ],
+     "core_eps": [
+      11.08,
+      10.23
+     ]
+    }
+   },
+   "span": "first nine months of 2025",
+   "sales_b": 45.862,
+   "sales_pct": 2.0,
+   "lc_pct": 7.0,
+   "pharma_pct": 9.0,
+   "diag_pct": 1.0,
+   "fwd_note": "sales in local currencies +7% in the first nine months of 2025, as stated at constant exchange rates; +2% in Swiss francs",
+   "period": "H1 2025",
+   "results_new": false,
+   "op_margin": 37.69,
+   "op_margin_bp": 104.2,
+   "eps": 10.72,
+   "eps_prior": 9.82,
+   "eps_pct": 9.2,
+   "shares_m": 803.0,
+   "next_print": "Q4 2025 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-29",
+   "source": "RH160",
+   "also": [
+    "RH161"
+   ],
+   "release": "Jan 29, annual results",
+   "release_time": "released 2026-01-29 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      61516.0,
+      60495.0
+     ],
+     "op": [
+      21164.0,
+      20087.0
+     ],
+     "eps": [
+      18.77,
+      17.9
+     ]
+    }
+   },
+   "span": "full year 2025",
+   "sales_b": 61.516,
+   "sales_pct": 1.7,
+   "lc_pct": 7.0,
+   "pharma_pct": 9.0,
+   "diag_pct": 2.0,
+   "fwd_note": "sales in local currencies +7% in the full year 2025, as stated at constant exchange rates; +1.7% in Swiss francs",
+   "period": "FY 2025",
+   "results_new": true,
+   "op_margin": 34.4,
+   "op_margin_bp": 120.0,
+   "eps": 18.77,
+   "eps_prior": 17.9,
+   "eps_pct": 4.9,
+   "shares_m": 803.0,
+   "next_print": "Q1 2026 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-23",
+   "source": "RH163",
+   "also": [],
+   "release": "Apr 23, first-quarter sales",
+   "release_time": "released 2026-04-23, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      61516.0,
+      60495.0
+     ],
+     "op": [
+      21164.0,
+      20087.0
+     ],
+     "eps": [
+      18.77,
+      17.9
+     ]
+    }
+   },
+   "span": "first quarter of 2026",
+   "sales_b": 14.722,
+   "sales_pct": -5.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 7.0,
+   "diag_pct": 3.0,
+   "fwd_note": "sales in local currencies +6% in the first quarter of 2026, as stated at constant exchange rates; -5% in Swiss francs",
+   "period": "FY 2025",
+   "results_new": false,
+   "op_margin": 34.4,
+   "op_margin_bp": 120.0,
+   "eps": 18.77,
+   "eps_prior": 17.9,
+   "eps_pct": 4.9,
+   "shares_m": 803.0,
+   "next_print": "Q2 2026 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-23",
+   "source": "RH165",
+   "also": [
+    "RH166"
+   ],
+   "release": "Jul 23, half-year results",
+   "release_time": "released 2026-07-23, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      30364.0,
+      30944.0
+     ],
+     "op": [
+      11465.0,
+      11662.0
+     ],
+     "eps": [
+      10.46,
+      10.72
+     ],
+     "core_op": [
+      11856.0,
+      12010.0
+     ],
+     "amortisation": [
+      391.0,
+      348.0
+     ],
+     "core_eps": [
+      10.85,
+      11.08
+     ]
+    }
+   },
+   "span": "first half of 2026",
+   "sales_b": 30.364,
+   "sales_pct": -2.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 6.0,
+   "diag_pct": 3.0,
+   "fwd_note": "sales in local currencies +6% in the first half of 2026, as stated at constant exchange rates; -2% in Swiss francs",
+   "period": "H1 2026",
+   "results_new": true,
+   "op_margin": 37.76,
+   "op_margin_bp": 7.1,
+   "eps": 10.46,
+   "eps_prior": 10.72,
+   "eps_pct": -2.4,
+   "shares_m": 806.0,
+   "next_print": "Q3 2026 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-22",
+   "source": "RH167",
+   "also": [],
+   "release": "Oct 22, nine-month sales",
+   "release_time": "released 2026-10-22, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      30364.0,
+      30944.0
+     ],
+     "op": [
+      11465.0,
+      11662.0
+     ],
+     "eps": [
+      10.46,
+      10.72
+     ],
+     "core_op": [
+      11856.0,
+      12010.0
+     ],
+     "amortisation": [
+      391.0,
+      348.0
+     ],
+     "core_eps": [
+      10.85,
+      11.08
+     ]
+    }
+   },
+   "span": "first nine months of 2026",
+   "sales_b": 46.493,
+   "sales_pct": 1.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 7.0,
+   "diag_pct": 4.0,
+   "fwd_note": "sales in local currencies +6% in the first nine months of 2026, as stated at constant exchange rates; +1% in Swiss francs",
+   "period": "H1 2026",
+   "results_new": false,
+   "op_margin": 37.76,
+   "op_margin_bp": 7.1,
+   "eps": 10.46,
+   "eps_prior": 10.72,
+   "eps_pct": -2.4,
+   "shares_m": 806.0,
+   "next_print": "Q4 2026 print (annual results, late January or early February)"
   }
  ],
  "unreached_prints": [
@@ -5229,6 +6912,13 @@
    "published": "2009-07-23",
    "what": "half-year 2009 results",
    "evidence": "news item of 23 July 2009 (Associated Press)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "published": "2024-02-01",
+   "until": "2025-01-30",
+   "what": "Core tables of the annual results 2023, with the amortisation that EPS on this basis needs,",
+   "evidence": "the release of 1 February 2024 gives Core EPS (CHF 18.57) and no amortisation; the Finance Report 2023 and the tables are only on assets.roche.com, closed to this archive"
   }
  ],
  "guides": [
@@ -5623,6 +7313,146 @@
    "source": "RH123",
    "doc": "nine-month 2021 sales release",
    "words": "raised: mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-03",
+   "source": "RH128",
+   "doc": "release on the 2021 results",
+   "words": "stable sales or low-single-digit growth at constant exchange rates, with COVID-19 sales down by about CHF 2 billion to around CHF 5 billion; Core EPS to grow in the low- to mid-single digits, the share repurchase included"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-25",
+   "source": "RH129",
+   "doc": "first-quarter 2022 sales release",
+   "words": "confirmed: stable sales or low-single-digit growth at constant exchange rates, with COVID-19 sales down by about CHF 2 billion to around CHF 5 billion; Core EPS to grow in the low- to mid-single digits, the share repurchase included"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-21",
+   "source": "RH130",
+   "doc": "half-year 2022 release",
+   "words": "confirmed: stable sales or low-single-digit growth at constant exchange rates, with COVID-19 sales down by about CHF 2 billion to around CHF 5 billion; Core EPS to grow in the low- to mid-single digits, the share repurchase included"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-18",
+   "source": "RH132",
+   "doc": "nine-month 2022 sales release",
+   "words": "confirmed: stable sales or low-single-digit growth at constant exchange rates; Core EPS to grow in the low- to mid-single digits"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-02",
+   "source": "RH134",
+   "doc": "release on the 2022 results",
+   "words": "sales to decline in the low single digits at constant exchange rates, as COVID-19 sales fall by about CHF 5 billion, with solid growth without them; Core EPS to develop broadly in line with sales"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-26",
+   "source": "RH135",
+   "doc": "first-quarter 2023 sales release",
+   "words": "confirmed: sales to decline in the low single digits at constant exchange rates, as COVID-19 sales fall by about CHF 5 billion, with solid growth without them; Core EPS to develop broadly in line with sales"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "RH136",
+   "doc": "half-year 2023 release",
+   "words": "confirmed: sales to decline in the low single digits at constant exchange rates, as COVID-19 sales fall by about CHF 5 billion, with solid growth without them; Core EPS to develop broadly in line with sales"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-19",
+   "source": "RH138",
+   "doc": "nine-month 2023 sales release",
+   "words": "confirmed: sales to decline in the low single digits at constant exchange rates, as COVID-19 sales fall by about CHF 4.5 billion, with strong growth without them; Core EPS to develop broadly in line with sales"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-01",
+   "source": "RH142",
+   "doc": "release on the 2023 results",
+   "words": "mid-single-digit sales growth at constant exchange rates; Core EPS to develop broadly in line with sales, leaving out the tax disputes resolved in 2023"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-24",
+   "source": "RH143",
+   "doc": "first-quarter 2024 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to develop broadly in line with sales, leaving out the tax disputes resolved in 2023"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-25",
+   "source": "RH144",
+   "doc": "half-year 2024 release",
+   "words": "raised: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits, leaving out the tax disputes resolved in 2023"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-23",
+   "source": "RH146",
+   "doc": "nine-month 2024 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits, leaving out the tax disputes resolved in 2023"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-30",
+   "source": "RH149",
+   "doc": "release on the 2024 results",
+   "words": "mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-24",
+   "source": "RH153",
+   "doc": "first-quarter 2025 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-24",
+   "source": "RH155",
+   "doc": "half-year 2025 release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-23",
+   "source": "RH158",
+   "doc": "nine-month 2025 sales release",
+   "words": "earnings outlook raised: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single to low double digits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-29",
+   "source": "RH161",
+   "doc": "release on the 2025 results",
+   "words": "mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-23",
+   "source": "RH163",
+   "doc": "first-quarter 2026 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-23",
+   "source": "RH165",
+   "doc": "half-year 2026 release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-22",
+   "source": "RH167",
+   "doc": "nine-month 2026 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow in the high single digits"
   }
  ],
  "dividends": [
@@ -5709,6 +7539,36 @@
    "source": "RH116",
    "annual": 9.1,
    "note": "the dividend for 2020 the board proposed"
+  },
+  {
+   "published": "2022-02-03",
+   "source": "RH127",
+   "annual": 9.3,
+   "note": "the dividend for 2021 the board proposed"
+  },
+  {
+   "published": "2023-02-02",
+   "source": "RH133",
+   "annual": 9.5,
+   "note": "the dividend for 2022 the board proposed"
+  },
+  {
+   "published": "2024-02-01",
+   "source": "RH142",
+   "annual": 9.6,
+   "note": "the dividend for 2023 the board proposed"
+  },
+  {
+   "published": "2025-01-30",
+   "source": "RH148",
+   "annual": 9.7,
+   "note": "the dividend for 2024 the board proposed"
+  },
+  {
+   "published": "2026-01-29",
+   "source": "RH161",
+   "annual": 9.8,
+   "note": "the dividend for 2025 the board proposed"
   }
  ],
  "notes": [
@@ -6401,6 +8261,228 @@
    "published": "2021-12-07",
    "source": "RH126",
    "text": "Share repurchase: the purchase of 53,309,000 bearer shares from Novartis, about CHF 19 billion financed with debt, was completed on 6 December 2021; the shares are to be cancelled and no share count published so far leaves them out"
+  },
+  {
+   "kind": "results",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "text": "Results: the full year 2021, Core EPS (CHF 19.81) with amortisation put back; as reported diluted EPS was CHF 16.20 (16.52)"
+  },
+  {
+   "kind": "biosimilars",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "text": "Biosimilars: sales of MabThera/Rituxan, Herceptin and Avastin fell by CHF 4.5 billion at constant exchange rates to CHF 8.3 billion in 2021; Roche expects to lose about CHF 2.5 billion to biosimilars in 2022"
+  },
+  {
+   "kind": "covid",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "text": "COVID-19: tests for the virus brought CHF 4.7 billion of sales in 2021 (2.6); Roche expects its COVID-19 sales, medicines included, to fall by about CHF 2 billion to around CHF 5 billion in 2022"
+  },
+  {
+   "kind": "novartis",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "text": "Share repurchase: the 53.3 million bearer shares bought from Novartis on 6 December 2021 for CHF 19.0 billion are treasury shares at the end of 2021 and are to be cancelled early in 2022; net debt rose to CHF 18.2 billion"
+  },
+  {
+   "kind": "results",
+   "published": "2022-07-21",
+   "source": "RH131",
+   "text": "Results: the first half of 2022, Core EPS (CHF 11.76) with amortisation put back; as reported diluted EPS was CHF 10.54 (9.05)"
+  },
+  {
+   "kind": "covid",
+   "published": "2022-07-21",
+   "source": "RH130",
+   "text": "COVID-19: the portfolio brought CHF 3.1 billion of sales in the first half of 2022 (2.5); Roche says demand for the tests is likely to decrease"
+  },
+  {
+   "kind": "covid",
+   "published": "2022-10-18",
+   "source": "RH132",
+   "text": "COVID-19: demand for tests for the virus declined sharply in the third quarter of 2022, to CHF 0.6 billion of sales (1.0)"
+  },
+  {
+   "kind": "results",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "text": "Results: the full year 2022, Core EPS (CHF 20.30) with amortisation put back; as reported diluted EPS was CHF 15.37 (16.20) after impairments of intangible assets of CHF 2.8 billion in Pharmaceuticals"
+  },
+  {
+   "kind": "biosimilars",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "text": "Biosimilars: sales of MabThera/Rituxan, Herceptin and Avastin fell by CHF 1.9 billion at constant exchange rates in 2022, less than in the years before"
+  },
+  {
+   "kind": "covid",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "text": "COVID-19: tests for the virus brought CHF 4.1 billion of sales in 2022 (4.7); Roche expects sales of COVID-19 products to fall by roughly CHF 5 billion in 2023"
+  },
+  {
+   "kind": "novartis",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "text": "Share repurchase: the 53.3 million bearer shares bought from Novartis in December 2021 were cancelled in February 2022 and the loan that paid for them was repaid by May 2022"
+  },
+  {
+   "kind": "covid",
+   "published": "2023-04-26",
+   "source": "RH135",
+   "text": "COVID-19: sales of tests for the virus dropped to CHF 0.3 billion in the first quarter of 2023 (1.9)"
+  },
+  {
+   "kind": "results",
+   "published": "2023-07-27",
+   "source": "RH137",
+   "text": "Results: the first half of 2023, Core EPS (CHF 10.10) with amortisation put back; as reported diluted EPS was CHF 8.87 (10.54)"
+  },
+  {
+   "kind": "covid",
+   "published": "2023-07-27",
+   "source": "RH136",
+   "text": "COVID-19: tests for the virus brought CHF 0.4 billion of sales in the first half of 2023 (3.1)"
+  },
+  {
+   "kind": "covid",
+   "published": "2023-10-19",
+   "source": "RH138",
+   "text": "COVID-19: without COVID-19 products Group sales grew 9% at constant exchange rates in the first nine months of 2023; Roche now expects those products to lose roughly CHF 4.5 billion of sales in the year"
+  },
+  {
+   "kind": "telavant",
+   "published": "2023-10-24",
+   "source": "RH139",
+   "text": "Telavant: on 23 October 2023 Roche agreed to pay $7.1 billion, and $150 million at a near-term milestone, for the rights in the US and Japan to a medicine in trials for inflammatory bowel disease"
+  },
+  {
+   "kind": "carmot",
+   "published": "2023-12-05",
+   "source": "RH140",
+   "text": "Carmot Therapeutics: on 4 December 2023 Roche agreed to buy the maker of obesity and diabetes medicines in trials for $2.7 billion at closing and up to $400 million in milestones"
+  },
+  {
+   "kind": "lumiradx",
+   "published": "2024-01-03",
+   "source": "RH141",
+   "text": "LumiraDx: on 29 December 2023 Roche agreed to buy its technology for tests at the point of care for $295 million"
+  },
+  {
+   "kind": "poseida",
+   "published": "2025-01-09",
+   "source": "RH147",
+   "text": "Poseida Therapeutics: Roche accepted the shares tendered at $9.00 each, plus up to $4.00 in contingent payments, on 8 January 2025; the developer of cell therapies is bought"
+  },
+  {
+   "kind": "results",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Results: the full year 2024, Core EPS (CHF 18.80) with amortisation put back; as reported diluted EPS was CHF 10.31 (14.31) after goodwill of CHF 3.2 billion written off at Flatiron Health and Spark Therapeutics"
+  },
+  {
+   "kind": "taxreform",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Taxes: tax disputes resolved in 2023 had lifted Core EPS that year; they took about 5 points off its growth in 2024"
+  },
+  {
+   "kind": "biosimilars",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Biosimilars and generics: sales of Avastin, Herceptin, MabThera/Rituxan, Esbriet, Lucentis and Actemra/RoActemra fell by CHF 1.0 billion at constant exchange rates in 2024"
+  },
+  {
+   "kind": "covid",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "COVID-19: tests for the virus brought CHF 0.2 billion of sales in 2024; without COVID-19 products Diagnostics grew 8% at constant exchange rates"
+  },
+  {
+   "kind": "telavant",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Telavant: bought on 14 December 2023 for $7.1 billion in cash; its medicine for inflammatory bowel disease is in trials"
+  },
+  {
+   "kind": "carmot",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Carmot Therapeutics: bought on 26 January 2024; its medicines for obesity and diabetes are in clinical trials"
+  },
+  {
+   "kind": "lumiradx",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "LumiraDx: the technology for tests at the point of care was bought on 26 July 2024 for $0.4 billion"
+  },
+  {
+   "kind": "poseida",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "text": "Poseida Therapeutics: the developer of cell therapies was bought in January 2025 for about $1.0 billion, and up to $1.5 billion with milestones"
+  },
+  {
+   "kind": "zealand",
+   "published": "2025-03-13",
+   "source": "RH151",
+   "text": "Zealand Pharma: on 12 March 2025 Roche agreed to develop and sell its obesity medicine petrelintide together, for $1.65 billion in upfront payments and more on milestones"
+  },
+  {
+   "kind": "usinvest",
+   "published": "2025-04-23",
+   "source": "RH152",
+   "text": "United States: on 22 April 2025 Roche announced investments of $50 billion there over five years, among them a plant for weight loss medicines"
+  },
+  {
+   "kind": "certificates",
+   "published": "2025-07-23",
+   "source": "RH154",
+   "text": "Capital structure: the board proposes to the general meeting of March 2026 to exchange the non-voting equity securities for participation certificates with the same economic rights, and to repay CHF 0.999 of par value on each bearer share"
+  },
+  {
+   "kind": "results",
+   "published": "2025-07-24",
+   "source": "RH156",
+   "text": "Results: the first half of 2025, Core EPS (CHF 11.08) with amortisation put back; as reported diluted EPS was CHF 9.23 (7.80)"
+  },
+  {
+   "kind": "bio89",
+   "published": "2025-09-19",
+   "source": "RH157",
+   "text": "89bio: on 18 September 2025 Roche agreed to buy the developer of a liver disease medicine for $14.50 a share, about $2.4 billion, plus up to $6.00 a share on milestones"
+  },
+  {
+   "kind": "bio89",
+   "published": "2025-10-31",
+   "source": "RH159",
+   "text": "89bio: Roche accepted the shares tendered at $14.50 each on 30 October 2025; the developer of a liver disease medicine is bought"
+  },
+  {
+   "kind": "results",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "text": "Results: the full year 2025, Core EPS (CHF 19.46) with amortisation put back; as reported diluted EPS was CHF 16.04 (10.31, after the goodwill written off in 2024)"
+  },
+  {
+   "kind": "certificates",
+   "published": "2026-03-11",
+   "source": "RH162",
+   "text": "Capital structure: the general meeting of 10 March 2026 approved the exchange of the non-voting equity securities for participation certificates, to trade as ROP from 17 March 2026, and the cut of each bearer share's par value from CHF 1.00 to CHF 0.001, repaid in cash beside the dividend"
+  },
+  {
+   "kind": "pathai",
+   "published": "2026-05-08",
+   "source": "RH164",
+   "text": "PathAI: on 7 May 2026 Roche agreed to buy the maker of software that reads tissue images for $750 million and up to $300 million on milestones"
+  },
+  {
+   "kind": "results",
+   "published": "2026-07-23",
+   "source": "RH166",
+   "text": "Results: the first half of 2026, Core EPS (CHF 10.85, -2% in francs and +9% at constant exchange rates) with amortisation put back; as reported diluted EPS was CHF 8.52 (9.23)"
   }
  ],
  "events": [],
@@ -7164,6 +9246,254 @@
    "applies": false,
    "text": "the Finance Report 2020 and the release on the 2020 results nowhere name cryptocurrencies",
    "searched": "(?i)\\bcrypto|\\bbitcoin|\\bblockchain|\\bdigital currenc|decentrali[sz]ed finance"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results name the cloud only as where a Roche platform for laboratories runs",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name electric vehicles",
+   "searched": "(?i)electric (?:vehicle|car|mobility)|\\be-mobility|battery[- ]electric"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name cryptocurrencies",
+   "searched": "(?i)\\bcrypto|\\bbitcoin|\\bblockchain|\\bdigital currenc|decentrali[sz]ed finance"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2022-02-03",
+   "source": "RH127",
+   "applies": false,
+   "text": "the Finance Report 2021 and the release on the 2021 results nowhere name artificial intelligence",
+   "searched": "(?i:artificial intelligence|\\bgenerative|machine learning|large language)|\\bAI\\b"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name cloud computing",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name electric vehicles",
+   "searched": "(?i)electric (?:vehicle|car|mobility)|\\be-mobility|battery[- ]electric"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name cryptocurrencies",
+   "searched": "(?i)\\bcrypto|\\bbitcoin|\\bblockchain|\\bdigital currenc|decentrali[sz]ed finance"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name artificial intelligence",
+   "searched": "(?i:artificial intelligence|\\bgenerative|machine learning|large language)|\\bAI\\b"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2023-02-02",
+   "source": "RH133",
+   "applies": false,
+   "text": "the Finance Report 2022 and the release on the 2022 results nowhere name obesity medicines",
+   "searched": "(?i)\\bGLP-?1|\\bobes|\\bincretin|weight[- ]loss|semaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results name the cloud only as something Roche spends on",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results nowhere name electric vehicles",
+   "searched": "(?i)electric (?:vehicle|car|mobility)|\\be-mobility|battery[- ]electric"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results nowhere name cryptocurrencies",
+   "searched": "(?i)\\bcrypto|\\bbitcoin|\\bblockchain|\\bdigital currenc|decentrali[sz]ed finance"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results name artificial intelligence only as something Roche spends on, not as a rival to its medicines or tests",
+   "searched": "(?i:artificial intelligence|\\bgenerative|machine learning|large language)|\\bAI\\b"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-01-30",
+   "source": "RH148",
+   "applies": false,
+   "text": "the Finance Report 2024 and the release on the 2024 results name obesity medicines only as medicines of Roche's own in trials, not as a threat to its sales",
+   "searched": "(?i)\\bGLP-?1|\\bobes|\\bincretin|weight[- ]loss|semaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name cloud computing",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name electric vehicles",
+   "searched": "(?i)electric (?:vehicle|car|mobility)|\\be-mobility|battery[- ]electric"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name cryptocurrencies",
+   "searched": "(?i)\\bcrypto|\\bbitcoin|\\bblockchain|\\bdigital currenc|decentrali[sz]ed finance"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables nowhere name artificial intelligence",
+   "searched": "(?i:artificial intelligence|\\bgenerative|machine learning|large language)|\\bAI\\b"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-01-29",
+   "source": "RH160",
+   "applies": false,
+   "text": "the release on the 2025 results and its tables name obesity medicines only as medicines of Roche's own in trials, not as a threat to its sales",
+   "searched": "(?i)\\bGLP-?1|\\bobes|\\bincretin|weight[- ]loss|semaglutide"
   }
  ],
  "release_dates_2010_2013": {
@@ -7396,5 +9726,118 @@
   "RH124": "the page is dated November 04, 2021",
   "RH125": "the page is dated November 26, 2021",
   "RH126": "the page is dated December 06, 2021"
- }
+ },
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/rho/gen_rho_2022.py (retro/README.md, 'RHO 2022-2026').",
+ "price_basis_2022_2026": {
+  "years": {
+   "2021": {
+    "source": "RH127",
+    "high_low_close": [
+     420.0,
+     303.8,
+     408.8
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2022": {
+    "source": "RH133",
+    "high_low_close": [
+     433.0,
+     343.0,
+     358.4
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2023": {
+    "source": "RH148",
+    "high_low_close": [
+     362.2,
+     247.2,
+     261.4
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2024": {
+    "source": "RH148",
+    "high_low_close": [
+     312.0,
+     231.6,
+     270.6
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   }
+  },
+  "note": "each year's highest, lowest and last closing price of the bearer share as the finance reports print them, the opening price (the last close of the year before) counted; the series equals all twelve"
+ },
+ "release_dates_2022_2026": {
+  "RH127": "the file was closed on 2 February 2022, published with the results",
+  "RH128": "the page is dated February 03, 2022",
+  "RH129": "the page is dated April 25, 2022",
+  "RH130": "the page is dated July 21, 2022",
+  "RH131": "the file was closed on 19 July 2022, published with the release",
+  "RH132": "the page is dated October 18, 2022",
+  "RH133": "the file was closed on 1 February 2023, published with the results",
+  "RH134": "the page is dated February 02, 2023",
+  "RH135": "the page is dated April 26, 2023",
+  "RH136": "the page is dated July 27, 2023",
+  "RH137": "this copy was saved in the afternoon of 27 July 2023, the results day; the release of the day prints the same sales, Core operating profit and Core EPS",
+  "RH138": "the page is dated October 19, 2023",
+  "RH139": "the page is dated October 23, 2023",
+  "RH140": "the page is dated December 04, 2023",
+  "RH141": "the page is dated December 29, 2023",
+  "RH142": "the page is dated February 01, 2024",
+  "RH143": "the page is dated April 24, 2024",
+  "RH144": "the page is dated July 25, 2024",
+  "RH145": "this copy was saved on 25 July 2024, the results day; the release of the day prints the same sales, Core operating profit and Core EPS",
+  "RH146": "the page is dated October 23, 2024",
+  "RH147": "the page is dated January 08, 2025",
+  "RH148": "this copy was saved on 30 January 2025, the results day; the investor update of the day prints the same Core table for 2024; the address carries the date of its upload there, 19 May 2025",
+  "RH149": "the page is dated January 30, 2025",
+  "RH150": "the update is dated Basel, 30 January 2025",
+  "RH151": "the page is dated March 12, 2025",
+  "RH152": "the page is dated April 22, 2025",
+  "RH153": "the page is dated April 24, 2025",
+  "RH154": "the page is dated July 22, 2025",
+  "RH155": "the page is dated July 24, 2025",
+  "RH156": "attached to the release that Ritzau dates 24 July 2025",
+  "RH157": "the page is dated September 18, 2025",
+  "RH158": "the page is dated October 23, 2025",
+  "RH159": "the page is dated October 30, 2025",
+  "RH160": "attached to the release that Ritzau dates 29 January 2026",
+  "RH161": "the page is dated January 29, 2026",
+  "RH162": "the page is dated March 10, 2026",
+  "RH163": "the page is dated April 23, 2026",
+  "RH164": "the page is dated May 07, 2026",
+  "RH165": "the page is dated July 23, 2026",
+  "RH166": "attached to the release that Ritzau dates 23 July 2026",
+  "RH167": "the page is dated October 22, 2026"
+ },
+ "nonvoting_names": [
+  {
+   "published": "2026-03-17",
+   "source": "RH162",
+   "symbol": "ROP",
+   "text": "the participation certificate, without a vote, trades beside it as ROP"
+  }
+ ]
 }
