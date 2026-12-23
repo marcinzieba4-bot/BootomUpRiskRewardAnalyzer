@@ -433,6 +433,294 @@
    "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-10-17-e.pdf",
    "supports": "nine-month 2013 sales growth in francs and by division, outlook",
    "file": "r20139m.txt"
+  },
+  "RH55": {
+   "published": "2014-01-30",
+   "filed": "released 2014-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2013 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/x/2e7a72c005/fb13e.pdf",
+   "supports": "2012 and 2013 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2013.txt"
+  },
+  "RH56": {
+   "published": "2014-01-30",
+   "filed": "released 2014-01-30, so used from the next trading day",
+   "title": "Roche full-year 2013 release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2688-roche-delivers-strong-2013-results",
+   "supports": "2013 results",
+   "file": "fy2013.txt"
+  },
+  "RH57": {
+   "published": "2014-01-30",
+   "filed": "released 2014-01-30, so used from the next trading day",
+   "title": "Roche full-year 2013 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-01-30-e.pdf",
+   "supports": "2014 outlook",
+   "file": "r2013fy.txt"
+  },
+  "RH58": {
+   "published": "2014-04-15",
+   "filed": "released 2014-04-15, so used from the next trading day",
+   "title": "Roche first-quarter 2014 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2755-roche-with-good-start-in-2014",
+   "supports": "Q1 2014 sales growth, outlook",
+   "file": "q12014.txt"
+  },
+  "RH59": {
+   "published": "2014-04-15",
+   "filed": "released 2014-04-15, so used from the next trading day",
+   "title": "Roche first-quarter 2014 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-04-15-e.pdf",
+   "supports": "Q1 2014 sales growth in francs and by division",
+   "file": "r2014q1.txt"
+  },
+  "RH60": {
+   "published": "2014-07-24",
+   "filed": "released 2014-07-24, so used from the next trading day",
+   "title": "Roche half-year 2014 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-07-24-e.pdf",
+   "supports": "H1 2014 sales growth, outlook",
+   "file": "r2014h1.txt"
+  },
+  "RH61": {
+   "published": "2014-07-24",
+   "filed": "released 2014-07-24, so used from the next trading day",
+   "title": "Roche half-year 2014 investor update (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/inv-update-2014-07-24-e.pdf",
+   "supports": "H1 2014 Core results reconciled to IFRS",
+   "file": "i2014h1.txt"
+  },
+  "RH62": {
+   "published": "2014-08-25",
+   "filed": "released 2014-08-24, so used from the next trading day",
+   "title": "Roche release on its agreement to buy InterMune (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2868-roche-and-intermune-reach-definitive-merger-agreement",
+   "supports": "InterMune price",
+   "file": "intermune1.txt"
+  },
+  "RH63": {
+   "published": "2014-09-30",
+   "filed": "filed with the SEC on 2014-09-29, so used from the next trading day",
+   "title": "Schedule TO amendment on the completed offer for InterMune (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1087432/000095010314006680/dp49715_sctota-4.htm",
+   "supports": "InterMune shares accepted for payment",
+   "file": "intermune2.txt"
+  },
+  "RH64": {
+   "published": "2014-10-16",
+   "filed": "released 2014-10-16, so used from the next trading day",
+   "title": "Roche nine-month 2014 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2922-roche-delivers-solid-sales-growth-for-the-first-nine-months-of-2014",
+   "supports": "nine-month 2014 sales growth",
+   "file": "9m2014.txt"
+  },
+  "RH65": {
+   "published": "2014-10-16",
+   "filed": "released 2014-10-16, so used from the next trading day",
+   "title": "Roche nine-month 2014 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2014-10-16-e.pdf",
+   "supports": "nine-month 2014 sales growth in francs and by division, outlook",
+   "file": "r20149m.txt"
+  },
+  "RH66": {
+   "published": "2015-01-13",
+   "filed": "released 2015-01-12, so used from the next trading day",
+   "title": "Roche release on its agreement with Foundation Medicine (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2984-roche-enters-a-broad-strategic-collaboration-with-foundation-medicine-in-the-field-of-molecular-information-in-oncology",
+   "supports": "Foundation Medicine stake and price",
+   "file": "foundation1.txt"
+  },
+  "RH67": {
+   "published": "2015-01-28",
+   "filed": "released 2015-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2014",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2014-Roche-fb14e.pdf",
+   "supports": "2014 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2014.txt"
+  },
+  "RH68": {
+   "published": "2015-01-28",
+   "filed": "released 2015-01-28, so used from the next trading day",
+   "title": "Roche full-year 2014 investor update (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/101762",
+   "supports": "2015 outlook",
+   "file": "fy2014.txt"
+  },
+  "RH69": {
+   "published": "2015-01-28",
+   "filed": "released 2015-01-28, so used from the next trading day",
+   "title": "Roche full-year 2014 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2015-01-28-e.pdf",
+   "supports": "2014 Core results reconciled to IFRS, as first published",
+   "file": "r2014fy.txt"
+  },
+  "RH70": {
+   "published": "2015-04-08",
+   "filed": "filed with the SEC on 2015-04-07, so used from the next trading day",
+   "title": "Schedule TO amendment on the completed offer for Foundation Medicine (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1488613/000095010315002789/dp55110_sctota-6.htm",
+   "supports": "Foundation Medicine shares accepted for payment",
+   "file": "foundation2.txt"
+  },
+  "RH71": {
+   "published": "2015-04-22",
+   "filed": "released 2015-04-22, so used from the next trading day",
+   "title": "Roche first-quarter 2015 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/3071-roche-reports-strong-sales-growth-in-the-first-quarter-of-2015",
+   "supports": "Q1 2015 sales growth",
+   "file": "q12015.txt"
+  },
+  "RH72": {
+   "published": "2015-04-22",
+   "filed": "released 2015-04-22, so used from the next trading day",
+   "title": "Roche first-quarter 2015 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2015-04-22-e.pdf",
+   "supports": "Q1 2015 sales growth in francs and by division, outlook",
+   "file": "r2015q1.txt"
+  },
+  "RH73": {
+   "published": "2015-07-23",
+   "filed": "released 2015-07-23, so used from the next trading day",
+   "title": "Roche half-year 2015 release (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/127392",
+   "supports": "H1 2015 sales growth, Core EPS, outlook",
+   "file": "h12015.txt"
+  },
+  "RH74": {
+   "published": "2015-10-22",
+   "filed": "released 2015-10-22, so used from the next trading day",
+   "title": "Roche nine-month 2015 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/3244-roche-delivers-strong-sales-growth-in-the-first-nine-months-of-2015",
+   "supports": "nine-month 2015 sales growth",
+   "file": "9m2015.txt"
+  },
+  "RH75": {
+   "published": "2015-10-22",
+   "filed": "released 2015-10-22, so used from the next trading day",
+   "title": "Roche nine-month 2015 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2015-10-22-e.pdf",
+   "supports": "nine-month 2015 sales growth in francs and by division, outlook",
+   "file": "r20159m.txt"
+  },
+  "RH76": {
+   "published": "2015-11-13",
+   "filed": "released 2015-11-12, so used from the next trading day",
+   "title": "Roche release on its manufacturing network (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/3273-roche-to-restructure-its-manufacturing-network-for-small-molecules",
+   "supports": "four sites to be left, jobs",
+   "file": "network.txt"
+  },
+  "RH77": {
+   "published": "2016-01-28",
+   "filed": "released 2016-01-28 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2015",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2015-Roche-fb15e.pdf",
+   "supports": "2015 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2015.txt"
+  },
+  "RH78": {
+   "published": "2016-01-28",
+   "filed": "released 2016-01-28, so used from the next trading day",
+   "title": "Roche full-year 2015 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2016-01-28",
+   "supports": "2016 outlook",
+   "file": "fy2015.txt"
+  },
+  "RH79": {
+   "published": "2016-01-28",
+   "filed": "released 2016-01-28, so used from the next trading day",
+   "title": "Roche full-year 2015 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2016-01-28-e.pdf",
+   "supports": "2015 Core results reconciled to IFRS, as first published",
+   "file": "r2015fy.txt"
+  },
+  "RH80": {
+   "published": "2016-04-19",
+   "filed": "released 2016-04-19, so used from the next trading day",
+   "title": "Roche first-quarter 2016 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2016-04-19",
+   "supports": "Q1 2016 sales growth, outlook",
+   "file": "q12016.txt"
+  },
+  "RH81": {
+   "published": "2016-07-21",
+   "filed": "released 2016-07-21, so used from the next trading day",
+   "title": "Roche half-year 2016 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2016-07-21",
+   "supports": "H1 2016 sales growth, outlook",
+   "file": "h12016.txt"
+  },
+  "RH82": {
+   "published": "2016-07-21",
+   "filed": "released 2016-07-21, so used from the next trading day",
+   "title": "Roche Half-Year Report 2016 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/edbd6590d4/hy16e.pdf",
+   "supports": "H1 2016 and H1 2015 Core results reconciled to IFRS",
+   "file": "hy2016.txt"
+  },
+  "RH83": {
+   "published": "2016-10-20",
+   "filed": "released 2016-10-20, so used from the next trading day",
+   "title": "Roche nine-month 2016 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2016-10-20",
+   "supports": "nine-month 2016 sales growth, outlook",
+   "file": "9m2016.txt"
+  },
+  "RH84": {
+   "published": "2017-02-01",
+   "filed": "released 2017-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2016",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2016-Roche-fb16e.pdf",
+   "supports": "2016 Core results reconciled to IFRS, ten-year overview, dividend, share prices, patents",
+   "file": "fr2016.txt"
+  },
+  "RH85": {
+   "published": "2017-02-01",
+   "filed": "released 2017-02-01, so used from the next trading day",
+   "title": "Roche full-year 2016 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2017-02-01",
+   "supports": "2017 outlook",
+   "file": "fy2016.txt"
+  },
+  "RH86": {
+   "published": "2017-04-27",
+   "filed": "released 2017-04-27, so used from the next trading day",
+   "title": "Roche first-quarter 2017 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2017-04-27",
+   "supports": "Q1 2017 sales growth, outlook",
+   "file": "q12017.txt"
+  },
+  "RH87": {
+   "published": "2017-07-27",
+   "filed": "released 2017-07-27, so used from the next trading day",
+   "title": "Roche half-year 2017 release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2017-07-27",
+   "supports": "H1 2017 sales growth, outlook",
+   "file": "h12017.txt"
+  },
+  "RH88": {
+   "published": "2017-07-27",
+   "filed": "released 2017-07-27, so used from the next trading day",
+   "title": "Roche half-year 2017 investor update (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/inv-update-2017-07-27-e.pdf",
+   "supports": "H1 2017 Core results reconciled to IFRS",
+   "file": "i2017h1.txt"
+  },
+  "RH89": {
+   "published": "2017-10-19",
+   "filed": "released 2017-10-19, so used from the next trading day",
+   "title": "Roche nine-month 2017 sales release (www.roche.com)",
+   "url": "https://www.roche.com/media/releases/med-cor-2017-10-19",
+   "supports": "nine-month 2017 sales growth, outlook",
+   "file": "9m2017.txt"
+  },
+  "RH90": {
+   "published": "2017-12-27",
+   "filed": "released 2017-12-22, so used from the next trading day",
+   "title": "Roche release on its agreement to buy Ignyta (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/4241-roche-and-ignyta-reach-definitive-merger-agreement",
+   "supports": "Ignyta price",
+   "file": "ignyta.txt"
   }
  },
  "history_vintages": [
@@ -1226,6 +1514,406 @@
    "why": "'We met our financial targets, grew faster than the market' (release on the 2012 results); the Finance Report 2012 nowhere calls the business cyclical",
    "pe_window_start": "2003-01-01",
    "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; years before the 100-for-1 split of 2001 divided by 100; 2012 as restated on 21 March 2013 for IAS 19 revised (CHF 0.13 less), the years before it not restated"
+  },
+  {
+   "published": "2014-01-30",
+   "sources": [
+    "RH55",
+    "RH56",
+    "RH57",
+    "RH34",
+    "RH28",
+    "RH12",
+    "RH9",
+    "RH6",
+    "RH5"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY13",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.08,
+    "2013": 13.88
+   },
+   "eps_reported": {
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.03,
+    "2013": 12.93
+   },
+   "revenue_chf_b": {
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499,
+    "2013": 46.78
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0,
+    "2013": 863.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 37.2,
+   "prev_fy_op_margin_note": "FY13 core operating profit less the amortisation of intangible assets CHF 17,401M / sales CHF 46,780M",
+   "prev_fy_rec_margin": 25.61,
+   "prev_fy_sales_growth": 2.8,
+   "prev_fy_op_growth": 4.6,
+   "prev_fy_eps_growth": 6.1,
+   "tax_rate": 0.2251,
+   "tax_note": "FY13 income taxes CHF 3,304M / profit before taxes CHF 14,677M",
+   "fcf_label": "FY13",
+   "cf_b": 15.772,
+   "fcf_b": 12.918,
+   "net_debt_b": 6.708,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     36.304,
+     6.7
+    ],
+    [
+     "Diagnostics",
+     10.476,
+     4.3
+    ]
+   ],
+   "groups_basis": "FY13 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 7.8,
+   "dividend_note": "the dividend for 2013, as proposed",
+   "kind": "DURABLE",
+   "why": "'strong demand for Roche's biologic medicines' (release on the 2013 results); the Finance Report 2013 nowhere calls the business cyclical",
+   "pe_window_start": "2004-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
+  },
+  {
+   "published": "2015-01-28",
+   "sources": [
+    "RH67",
+    "RH68",
+    "RH69",
+    "RH55",
+    "RH34",
+    "RH28",
+    "RH12",
+    "RH9",
+    "RH6"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY14",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.08,
+    "2013": 13.88,
+    "2014": 13.75
+   },
+   "eps_reported": {
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.03,
+    "2013": 12.93,
+    "2014": 10.81
+   },
+   "revenue_chf_b": {
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499,
+    "2013": 46.78,
+    "2014": 47.462
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0,
+    "2013": 863.0,
+    "2014": 863.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 35.67,
+   "prev_fy_op_margin_note": "FY14 core operating profit less the amortisation of intangible assets CHF 16,930M / sales CHF 47,462M",
+   "prev_fy_rec_margin": 24.99,
+   "prev_fy_sales_growth": 1.5,
+   "prev_fy_op_growth": -2.7,
+   "prev_fy_eps_growth": -0.9,
+   "tax_rate": 0.2381,
+   "tax_note": "FY14 income taxes CHF 2,980M / profit before taxes CHF 12,515M",
+   "fcf_label": "FY14",
+   "cf_b": 15.93,
+   "fcf_b": 12.596,
+   "net_debt_b": 14.011,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     36.696,
+     4.5
+    ],
+    [
+     "Diagnostics",
+     10.766,
+     6.4
+    ]
+   ],
+   "groups_basis": "FY14 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 8.0,
+   "dividend_note": "the dividend for 2014, as proposed",
+   "kind": "DURABLE",
+   "why": "'solid growth in both divisions driven by our newly launched medicines and diagnostic tests' (release on the 2014 results); the Finance Report 2014 nowhere calls the business cyclical",
+   "pe_window_start": "2005-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 2005-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
+  },
+  {
+   "published": "2016-01-28",
+   "sources": [
+    "RH77",
+    "RH78",
+    "RH79",
+    "RH67",
+    "RH55",
+    "RH34",
+    "RH28",
+    "RH12",
+    "RH9"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY15",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holdings in Chugai and Foundation Medicine, consolidated",
+   "eps_normalized": {
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.08,
+    "2013": 13.88,
+    "2014": 13.75,
+    "2015": 12.51
+   },
+   "eps_reported": {
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.03,
+    "2013": 12.93,
+    "2014": 10.81,
+    "2015": 10.28
+   },
+   "revenue_chf_b": {
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499,
+    "2013": 46.78,
+    "2014": 47.462,
+    "2015": 48.145
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0,
+    "2013": 863.0,
+    "2014": 863.0,
+    "2015": 862.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 32.96,
+   "prev_fy_op_margin_note": "FY15 core operating profit less the amortisation of intangible assets CHF 15,870M / sales CHF 48,145M",
+   "prev_fy_rec_margin": 22.39,
+   "prev_fy_sales_growth": 1.4,
+   "prev_fy_op_growth": -6.3,
+   "prev_fy_eps_growth": -9.0,
+   "tax_rate": 0.2445,
+   "tax_note": "FY15 income taxes CHF 2,931M / profit before taxes CHF 11,987M",
+   "fcf_label": "FY15",
+   "cf_b": 15.251,
+   "fcf_b": 11.141,
+   "net_debt_b": 14.08,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     37.331,
+     5.1
+    ],
+    [
+     "Diagnostics",
+     10.814,
+     5.9
+    ]
+   ],
+   "groups_basis": "FY15 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 8.1,
+   "dividend_note": "the dividend for 2015, as proposed",
+   "kind": "DURABLE",
+   "why": "'strong business results in both Pharmaceuticals and Diagnostics, driven by our newly launched medicines and diagnostic platforms' (release on the 2015 results); the Finance Report 2015 nowhere calls the business cyclical",
+   "pe_window_start": "2006-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 2006-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
+  },
+  {
+   "published": "2017-02-01",
+   "sources": [
+    "RH84",
+    "RH85",
+    "RH77",
+    "RH67",
+    "RH55",
+    "RH34",
+    "RH28",
+    "RH12",
+    "RH9"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY16",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holdings in Chugai and Foundation Medicine, consolidated",
+   "eps_normalized": {
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.08,
+    "2013": 13.88,
+    "2014": 13.75,
+    "2015": 12.51,
+    "2016": 13.49
+   },
+   "eps_reported": {
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.03,
+    "2013": 12.93,
+    "2014": 10.81,
+    "2015": 10.28,
+    "2016": 11.13
+   },
+   "revenue_chf_b": {
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499,
+    "2013": 46.78,
+    "2014": 47.462,
+    "2015": 48.145,
+    "2016": 50.576
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0,
+    "2013": 863.0,
+    "2014": 863.0,
+    "2015": 862.0,
+    "2016": 860.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 32.9,
+   "prev_fy_op_margin_note": "FY16 core operating profit less the amortisation of intangible assets CHF 16,637M / sales CHF 50,576M",
+   "prev_fy_rec_margin": 22.96,
+   "prev_fy_sales_growth": 5.0,
+   "prev_fy_op_growth": 4.8,
+   "prev_fy_eps_growth": 7.8,
+   "tax_rate": 0.2517,
+   "tax_note": "FY16 income taxes CHF 3,274M / profit before taxes CHF 13,007M",
+   "fcf_label": "FY16",
+   "cf_b": 15.001,
+   "fcf_b": 9.856,
+   "net_debt_b": 13.248,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     39.103,
+     3.3
+    ],
+    [
+     "Diagnostics",
+     11.473,
+     6.5
+    ]
+   ],
+   "groups_basis": "FY16 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 8.2,
+   "dividend_note": "the dividend for 2016, as proposed",
+   "kind": "DURABLE",
+   "why": "'we have again reached all our financial targets' (release on the 2016 results); the Finance Report 2016 nowhere calls the business cyclical",
+   "pe_window_start": "2007-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 2007 and 2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; 2012 as restated for IAS 19 revised"
   }
  ],
  "prints": [
@@ -2310,6 +2998,775 @@
    "eps_pct": 10.8,
    "shares_m": 864.0,
    "next_print": "Q4 2013 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-30",
+   "source": "RH55",
+   "also": [
+    "RH56",
+    "RH57"
+   ],
+   "release": "Jan 30, annual results",
+   "release_time": "released 2014-01-30 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      46780.0,
+      45499.0
+     ],
+     "op": [
+      17401.0,
+      16630.0
+     ],
+     "eps": [
+      13.88,
+      13.08
+     ]
+    }
+   },
+   "span": "full year 2013",
+   "sales_b": 46.78,
+   "sales_pct": 2.8,
+   "lc_pct": 6.2,
+   "pharma_pct": 6.7,
+   "diag_pct": 4.3,
+   "fwd_note": "sales in local currencies +6.2% in the full year 2013, as stated at constant exchange rates; +2.8% in Swiss francs",
+   "period": "FY 2013",
+   "results_new": true,
+   "op_margin": 37.2,
+   "op_margin_bp": 64.7,
+   "eps": 13.88,
+   "eps_prior": 13.08,
+   "eps_pct": 6.1,
+   "shares_m": 863.0,
+   "next_print": "Q1 2014 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-15",
+   "source": "RH58",
+   "also": [
+    "RH59"
+   ],
+   "release": "Apr 15, first-quarter sales",
+   "release_time": "released 2014-04-15, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      46780.0,
+      45499.0
+     ],
+     "op": [
+      17401.0,
+      16630.0
+     ],
+     "eps": [
+      13.88,
+      13.08
+     ]
+    }
+   },
+   "span": "first quarter of 2014",
+   "sales_b": 11.496,
+   "sales_pct": -1.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 7.0,
+   "fwd_note": "sales in local currencies +5% in the first quarter of 2014, as stated at constant exchange rates; -1% in Swiss francs",
+   "period": "FY 2013",
+   "results_new": false,
+   "op_margin": 37.2,
+   "op_margin_bp": 64.7,
+   "eps": 13.88,
+   "eps_prior": 13.08,
+   "eps_pct": 6.1,
+   "shares_m": 863.0,
+   "next_print": "Q2 2014 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-24",
+   "source": "RH60",
+   "also": [
+    "RH61"
+   ],
+   "release": "Jul 24, half-year results",
+   "release_time": "released 2014-07-24, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      22974.0,
+      23295.0
+     ],
+     "op": [
+      9168.0,
+      9235.0
+     ],
+     "eps": [
+      7.38,
+      7.39
+     ],
+     "core_op": [
+      9410.0,
+      9488.0
+     ],
+     "amortisation": [
+      242.0,
+      253.0
+     ],
+     "core_eps": [
+      7.57,
+      7.58
+     ]
+    }
+   },
+   "span": "first half of 2014",
+   "sales_b": 22.974,
+   "sales_pct": -1.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2014, as stated at constant exchange rates; -1% in Swiss francs",
+   "period": "H1 2014",
+   "results_new": true,
+   "op_margin": 39.91,
+   "op_margin_bp": 26.2,
+   "eps": 7.38,
+   "eps_prior": 7.39,
+   "eps_pct": -0.1,
+   "shares_m": 863.0,
+   "next_print": "Q3 2014 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-16",
+   "source": "RH64",
+   "also": [
+    "RH65"
+   ],
+   "release": "Oct 16, nine-month sales",
+   "release_time": "released 2014-10-16, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      22974.0,
+      23295.0
+     ],
+     "op": [
+      9168.0,
+      9235.0
+     ],
+     "eps": [
+      7.38,
+      7.39
+     ],
+     "core_op": [
+      9410.0,
+      9488.0
+     ],
+     "amortisation": [
+      242.0,
+      253.0
+     ],
+     "core_eps": [
+      7.57,
+      7.58
+     ]
+    }
+   },
+   "span": "first nine months of 2014",
+   "sales_b": 34.757,
+   "sales_pct": 0.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +5% in the first nine months of 2014, as stated at constant exchange rates; +0% in Swiss francs",
+   "period": "H1 2014",
+   "results_new": false,
+   "op_margin": 39.91,
+   "op_margin_bp": 26.2,
+   "eps": 7.38,
+   "eps_prior": 7.39,
+   "eps_pct": -0.1,
+   "shares_m": 863.0,
+   "next_print": "Q4 2014 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-28",
+   "source": "RH67",
+   "also": [
+    "RH68",
+    "RH69"
+   ],
+   "release": "Jan 28, annual results",
+   "release_time": "released 2015-01-28 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47462.0,
+      46780.0
+     ],
+     "op": [
+      16930.0,
+      17401.0
+     ],
+     "eps": [
+      13.75,
+      13.88
+     ]
+    }
+   },
+   "span": "full year 2014",
+   "sales_b": 47.462,
+   "sales_pct": 1.5,
+   "lc_pct": 4.9,
+   "pharma_pct": 4.5,
+   "diag_pct": 6.4,
+   "fwd_note": "sales in local currencies +4.9% in the full year 2014, as stated at constant exchange rates; +1.5% in Swiss francs",
+   "period": "FY 2014",
+   "results_new": true,
+   "op_margin": 35.67,
+   "op_margin_bp": -152.7,
+   "eps": 13.75,
+   "eps_prior": 13.88,
+   "eps_pct": -0.9,
+   "shares_m": 863.0,
+   "next_print": "Q1 2015 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-22",
+   "source": "RH71",
+   "also": [
+    "RH72"
+   ],
+   "release": "Apr 22, first-quarter sales",
+   "release_time": "released 2015-04-22, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47462.0,
+      46780.0
+     ],
+     "op": [
+      16930.0,
+      17401.0
+     ],
+     "eps": [
+      13.75,
+      13.88
+     ]
+    }
+   },
+   "span": "first quarter of 2015",
+   "sales_b": 11.833,
+   "sales_pct": 3.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +5% in the first quarter of 2015, as stated at constant exchange rates; +3% in Swiss francs",
+   "period": "FY 2014",
+   "results_new": false,
+   "op_margin": 35.67,
+   "op_margin_bp": -152.7,
+   "eps": 13.75,
+   "eps_prior": 13.88,
+   "eps_pct": -0.9,
+   "shares_m": 863.0,
+   "next_print": "Q2 2015 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-23",
+   "source": "RH73",
+   "also": [],
+   "release": "Jul 23, half-year sales and Core results",
+   "release_time": "released 2015-07-23, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47462.0,
+      46780.0
+     ],
+     "op": [
+      16930.0,
+      17401.0
+     ],
+     "eps": [
+      13.75,
+      13.88
+     ]
+    }
+   },
+   "span": "first half of 2015",
+   "sales_b": 23.585,
+   "sales_pct": 3.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 5.0,
+   "diag_pct": 7.0,
+   "fwd_note": "sales in local currencies +6% in the first half of 2015, as stated at constant exchange rates; +3% in Swiss francs",
+   "period": "FY 2014",
+   "results_new": false,
+   "op_margin": 35.67,
+   "op_margin_bp": -152.7,
+   "eps": 13.75,
+   "eps_prior": 13.88,
+   "eps_pct": -0.9,
+   "shares_m": 863.0,
+   "next_print": "Q3 2015 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-22",
+   "source": "RH74",
+   "also": [
+    "RH75"
+   ],
+   "release": "Oct 22, nine-month sales",
+   "release_time": "released 2015-10-22, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47462.0,
+      46780.0
+     ],
+     "op": [
+      16930.0,
+      17401.0
+     ],
+     "eps": [
+      13.75,
+      13.88
+     ]
+    }
+   },
+   "span": "first nine months of 2015",
+   "sales_b": 35.525,
+   "sales_pct": 2.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 6.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +6% in the first nine months of 2015, as stated at constant exchange rates; +2% in Swiss francs",
+   "period": "FY 2014",
+   "results_new": false,
+   "op_margin": 35.67,
+   "op_margin_bp": -152.7,
+   "eps": 13.75,
+   "eps_prior": 13.88,
+   "eps_pct": -0.9,
+   "shares_m": 863.0,
+   "next_print": "Q4 2015 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-01-28",
+   "source": "RH77",
+   "also": [
+    "RH78",
+    "RH79"
+   ],
+   "release": "Jan 28, annual results",
+   "release_time": "released 2016-01-28 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      48145.0,
+      47462.0
+     ],
+     "op": [
+      15870.0,
+      16930.0
+     ],
+     "eps": [
+      12.51,
+      13.75
+     ]
+    }
+   },
+   "span": "full year 2015",
+   "sales_b": 48.145,
+   "sales_pct": 1.4,
+   "lc_pct": 5.3,
+   "pharma_pct": 5.1,
+   "diag_pct": 5.9,
+   "fwd_note": "sales in local currencies +5.3% in the full year 2015, as stated at constant exchange rates; +1.4% in Swiss francs",
+   "period": "FY 2015",
+   "results_new": true,
+   "op_margin": 32.96,
+   "op_margin_bp": -270.8,
+   "eps": 12.51,
+   "eps_prior": 13.75,
+   "eps_pct": -9.0,
+   "shares_m": 862.0,
+   "next_print": "Q1 2016 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-19",
+   "source": "RH80",
+   "also": [],
+   "release": "Apr 19, first-quarter sales",
+   "release_time": "released 2016-04-19, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      48145.0,
+      47462.0
+     ],
+     "op": [
+      15870.0,
+      16930.0
+     ],
+     "eps": [
+      12.51,
+      13.75
+     ]
+    }
+   },
+   "span": "first quarter of 2016",
+   "sales_b": 12.414,
+   "sales_pct": 5.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +4% in the first quarter of 2016, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "FY 2015",
+   "results_new": false,
+   "op_margin": 32.96,
+   "op_margin_bp": -270.8,
+   "eps": 12.51,
+   "eps_prior": 13.75,
+   "eps_pct": -9.0,
+   "shares_m": 862.0,
+   "next_print": "Q2 2016 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-21",
+   "source": "RH81",
+   "also": [
+    "RH82"
+   ],
+   "release": "Jul 21, half-year results",
+   "release_time": "released 2016-07-21, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      25022.0,
+      23585.0
+     ],
+     "op": [
+      8958.0,
+      8436.0
+     ],
+     "eps": [
+      7.05,
+      6.61
+     ],
+     "core_op": [
+      9854.0,
+      9236.0
+     ],
+     "amortisation": [
+      896.0,
+      800.0
+     ],
+     "core_eps": [
+      7.74,
+      7.22
+     ]
+    }
+   },
+   "span": "first half of 2016",
+   "sales_b": 25.022,
+   "sales_pct": 6.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2016, as stated at constant exchange rates; +6% in Swiss francs",
+   "period": "H1 2016",
+   "results_new": true,
+   "op_margin": 35.8,
+   "op_margin_bp": 3.2,
+   "eps": 7.05,
+   "eps_prior": 6.61,
+   "eps_pct": 6.7,
+   "shares_m": 861.0,
+   "next_print": "Q3 2016 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-20",
+   "source": "RH83",
+   "also": [],
+   "release": "Oct 20, nine-month sales",
+   "release_time": "released 2016-10-20, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      25022.0,
+      23585.0
+     ],
+     "op": [
+      8958.0,
+      8436.0
+     ],
+     "eps": [
+      7.05,
+      6.61
+     ],
+     "core_op": [
+      9854.0,
+      9236.0
+     ],
+     "amortisation": [
+      896.0,
+      800.0
+     ],
+     "core_eps": [
+      7.74,
+      7.22
+     ]
+    }
+   },
+   "span": "first nine months of 2016",
+   "sales_b": 37.5,
+   "sales_pct": 6.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 7.0,
+   "fwd_note": "sales in local currencies +4% in the first nine months of 2016, as stated at constant exchange rates; +6% in Swiss francs",
+   "period": "H1 2016",
+   "results_new": false,
+   "op_margin": 35.8,
+   "op_margin_bp": 3.2,
+   "eps": 7.05,
+   "eps_prior": 6.61,
+   "eps_pct": 6.7,
+   "shares_m": 861.0,
+   "next_print": "Q4 2016 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-01",
+   "source": "RH84",
+   "also": [
+    "RH85"
+   ],
+   "release": "Feb 1, annual results",
+   "release_time": "released 2017-02-01 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      50576.0,
+      48145.0
+     ],
+     "op": [
+      16637.0,
+      15870.0
+     ],
+     "eps": [
+      13.49,
+      12.51
+     ]
+    }
+   },
+   "span": "full year 2016",
+   "sales_b": 50.576,
+   "sales_pct": 5.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 3.3,
+   "diag_pct": 6.5,
+   "fwd_note": "sales in local currencies +4% in the full year 2016, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "FY 2016",
+   "results_new": true,
+   "op_margin": 32.9,
+   "op_margin_bp": -6.8,
+   "eps": 13.49,
+   "eps_prior": 12.51,
+   "eps_pct": 7.8,
+   "shares_m": 860.0,
+   "next_print": "Q1 2017 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-27",
+   "source": "RH86",
+   "also": [],
+   "release": "Apr 27, first-quarter sales",
+   "release_time": "released 2017-04-27, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      50576.0,
+      48145.0
+     ],
+     "op": [
+      16637.0,
+      15870.0
+     ],
+     "eps": [
+      13.49,
+      12.51
+     ]
+    }
+   },
+   "span": "first quarter of 2017",
+   "sales_b": 12.9,
+   "sales_pct": 4.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 3.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +4% in the first quarter of 2017, as stated at constant exchange rates; +4% in Swiss francs",
+   "period": "FY 2016",
+   "results_new": false,
+   "op_margin": 32.9,
+   "op_margin_bp": -6.8,
+   "eps": 13.49,
+   "eps_prior": 12.51,
+   "eps_pct": 7.8,
+   "shares_m": 860.0,
+   "next_print": "Q2 2017 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-27",
+   "source": "RH87",
+   "also": [
+    "RH88"
+   ],
+   "release": "Jul 27, half-year results",
+   "release_time": "released 2017-07-27, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      26344.0,
+      25022.0
+     ],
+     "op": [
+      9229.0,
+      8958.0
+     ],
+     "eps": [
+      7.47,
+      7.05
+     ],
+     "core_op": [
+      10135.0,
+      9854.0
+     ],
+     "amortisation": [
+      906.0,
+      896.0
+     ],
+     "core_eps": [
+      8.23,
+      7.74
+     ]
+    }
+   },
+   "span": "first half of 2017",
+   "sales_b": 26.344,
+   "sales_pct": 5.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 5.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2017, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "H1 2017",
+   "results_new": true,
+   "op_margin": 35.03,
+   "op_margin_bp": -76.8,
+   "eps": 7.47,
+   "eps_prior": 7.05,
+   "eps_pct": 6.0,
+   "shares_m": 860.0,
+   "next_print": "Q3 2017 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-19",
+   "source": "RH89",
+   "also": [],
+   "release": "Oct 19, nine-month sales",
+   "release_time": "released 2017-10-19, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      26344.0,
+      25022.0
+     ],
+     "op": [
+      9229.0,
+      8958.0
+     ],
+     "eps": [
+      7.47,
+      7.05
+     ],
+     "core_op": [
+      10135.0,
+      9854.0
+     ],
+     "amortisation": [
+      906.0,
+      896.0
+     ],
+     "core_eps": [
+      8.23,
+      7.74
+     ]
+    }
+   },
+   "span": "first nine months of 2017",
+   "sales_b": 39.4,
+   "sales_pct": 5.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 5.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +5% in the first nine months of 2017, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "H1 2017",
+   "results_new": false,
+   "op_margin": 35.03,
+   "op_margin_bp": -76.8,
+   "eps": 7.47,
+   "eps_prior": 7.05,
+   "eps_pct": 6.0,
+   "shares_m": 860.0,
+   "next_print": "Q4 2017 print (annual results, late January or early February)"
   }
  ],
  "unreached_prints": [
@@ -2494,6 +3951,118 @@
    "source": "RH54",
    "doc": "nine-month 2013 sales release",
    "words": "confirmed: sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-01-30",
+   "source": "RH57",
+   "doc": "release on the 2013 results",
+   "words": "low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-15",
+   "source": "RH58",
+   "doc": "first-quarter 2014 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-24",
+   "source": "RH60",
+   "doc": "half-year 2014 release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-16",
+   "source": "RH65",
+   "doc": "nine-month 2014 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-01-28",
+   "source": "RH68",
+   "doc": "investor update on the 2014 results",
+   "words": "low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales (without the 2014 gain on the filgrastim rights)"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-22",
+   "source": "RH72",
+   "doc": "first-quarter 2015 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales (without the 2014 gain on the filgrastim rights)"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-23",
+   "source": "RH73",
+   "doc": "half-year 2015 release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales (without the 2014 gain on the filgrastim rights)"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-22",
+   "source": "RH75",
+   "doc": "nine-month 2015 sales release",
+   "words": "raised: mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-01-28",
+   "source": "RH78",
+   "doc": "release on the 2015 results",
+   "words": "low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-19",
+   "source": "RH80",
+   "doc": "first-quarter 2016 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-21",
+   "source": "RH81",
+   "doc": "half-year 2016 release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-20",
+   "source": "RH83",
+   "doc": "nine-month 2016 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-01",
+   "source": "RH85",
+   "doc": "release on the 2016 results",
+   "words": "low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-27",
+   "source": "RH86",
+   "doc": "first-quarter 2017 sales release",
+   "words": "confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-27",
+   "source": "RH87",
+   "doc": "half-year 2017 release",
+   "words": "raised: mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-19",
+   "source": "RH89",
+   "doc": "nine-month 2017 sales release",
+   "words": "confirmed: mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales"
   }
  ],
  "dividends": [
@@ -2532,6 +4101,30 @@
    "source": "RH46",
    "annual": 7.35,
    "note": "the dividend for 2012 the board proposed"
+  },
+  {
+   "published": "2014-01-30",
+   "source": "RH55",
+   "annual": 7.8,
+   "note": "the dividend for 2013 the board proposed"
+  },
+  {
+   "published": "2015-01-28",
+   "source": "RH67",
+   "annual": 8.0,
+   "note": "the dividend for 2014 the board proposed"
+  },
+  {
+   "published": "2016-01-28",
+   "source": "RH77",
+   "annual": 8.1,
+   "note": "the dividend for 2015 the board proposed"
+  },
+  {
+   "published": "2017-02-01",
+   "source": "RH84",
+   "annual": 8.2,
+   "note": "the dividend for 2016 the board proposed"
   }
  ],
  "notes": [
@@ -2828,6 +4421,162 @@
    "published": "2013-07-25",
    "source": "RH52",
    "text": "Results: the first half of 2013, Core EPS (CHF 7.58) with amortisation put back, against 2012 restated for IAS 19 revised; as reported diluted EPS was CHF 6.88 (4.93)"
+  },
+  {
+   "kind": "results",
+   "published": "2014-01-30",
+   "source": "RH55",
+   "text": "Results: the full year 2013, Core EPS (CHF 14.27) with amortisation put back; as reported diluted EPS was CHF 12.93 (11.03)"
+  },
+  {
+   "kind": "genentech",
+   "published": "2014-01-30",
+   "source": "RH55",
+   "text": "Genentech: fully owned since March 2009; 67% of the debt raised for it had been repaid by the end of 2013, when net debt was CHF 6.7 billion"
+  },
+  {
+   "kind": "results",
+   "published": "2014-07-24",
+   "source": "RH61",
+   "text": "Results: the first half of 2014, Core EPS (CHF 7.57) with amortisation put back; as reported diluted EPS was CHF 6.41 (6.88) after impairments of CHF 0.6 billion"
+  },
+  {
+   "kind": "ventana",
+   "published": "2014-07-24",
+   "source": "RH60",
+   "text": "Ventana: bought in February 2008, the Tissue Diagnostics business of Diagnostics; the first half of 2014 holds impairments of CHF 414 million on it"
+  },
+  {
+   "kind": "intermune",
+   "published": "2014-08-25",
+   "source": "RH62",
+   "text": "InterMune: on 24 August 2014 Roche agreed to buy the maker of the lung medicine Esbriet for $74.00 a share, $8.3 billion in cash"
+  },
+  {
+   "kind": "intermune",
+   "published": "2014-09-30",
+   "source": "RH63",
+   "text": "InterMune: Roche accepted the shares tendered at $74.00 each on 29 September 2014; the maker of the lung medicine Esbriet is bought"
+  },
+  {
+   "kind": "foundation",
+   "published": "2015-01-13",
+   "source": "RH66",
+   "text": "Foundation Medicine: on 12 January 2015 Roche agreed to take a majority of the cancer genome testing company at $50 a share"
+  },
+  {
+   "kind": "results",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "text": "Results: the full year 2014, Core EPS (CHF 14.29) with amortisation put back; as reported diluted EPS was CHF 10.81 (12.93) after impairments of CHF 1.9 billion. A gain of CHF 428 million on selling the filgrastim rights stays in, as the company leaves it in Core EPS"
+  },
+  {
+   "kind": "genentech",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "text": "Genentech: fully owned since March 2009; 74% of the debt raised for it had been repaid by the end of 2014"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "text": "Tamiflu: sales rose 54% in 2014 on a severe influenza season in the US"
+  },
+  {
+   "kind": "intermune",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "text": "InterMune: bought in September 2014; paying for it raised net debt by CHF 7.3 billion to CHF 14.0 billion at the end of 2014"
+  },
+  {
+   "kind": "foundation",
+   "published": "2015-04-08",
+   "source": "RH70",
+   "text": "Foundation Medicine: Roche accepted 15.6 million shares tendered at $50 on 7 April 2015 and holds a majority"
+  },
+  {
+   "kind": "results",
+   "published": "2015-07-23",
+   "source": "RH73",
+   "text": "Results: they stand at the full year 2014. The half-year 2015 release gives Core EPS (CHF 7.22, was 7.57) but no amortisation, so EPS on this basis is not known for the half"
+  },
+  {
+   "kind": "programme",
+   "published": "2015-11-13",
+   "source": "RH76",
+   "text": "Manufacturing: on 12 November 2015 Roche announced it would leave four sites that make small-molecule medicines"
+  },
+  {
+   "kind": "results",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "text": "Results: the full year 2015, Core EPS (CHF 13.49) with amortisation put back, which rose to CHF 1.7 billion with InterMune; as reported diluted EPS was CHF 10.28 (10.81)"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "text": "Tamiflu: sales fell in 2015 on a mild influenza season"
+  },
+  {
+   "kind": "intermune",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "text": "InterMune: bought in September 2014; its medicine Esbriet is amortised over the years to come (CHF 6.8 billion left at the end of 2015); net debt was CHF 14.1 billion"
+  },
+  {
+   "kind": "foundation",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "text": "Foundation Medicine: a 61.3% holding since 7 April 2015, bought for $1.0 billion"
+  },
+  {
+   "kind": "results",
+   "published": "2016-07-21",
+   "source": "RH82",
+   "text": "Results: the first half of 2016, Core EPS (CHF 7.74) with amortisation put back; as reported diluted EPS was CHF 6.24 (5.98)"
+  },
+  {
+   "kind": "results",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "text": "Results: the full year 2016, Core EPS (CHF 14.53) with amortisation put back; as reported diluted EPS was CHF 11.13 (10.28). Income of CHF 426 million from changes to the Swiss pension plans stays in, as the company leaves it in Core EPS"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "text": "Tamiflu: sales fell 14% in 2016 on a weaker influenza season"
+  },
+  {
+   "kind": "intermune",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "text": "InterMune: bought in September 2014; CHF 5.8 billion of its medicine Esbriet was left to amortise at the end of 2016; net debt was CHF 13.2 billion"
+  },
+  {
+   "kind": "biosimilars",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "text": "Biosimilars: the Finance Report 2016 says the first copies of the biologic medicines whose EU patents have expired, Herceptin among them, could come to market in Europe from 2017 on, and that the US patents of MabThera/Rituxan begin to expire around mid-2018"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2017-04-27",
+   "source": "RH86",
+   "text": "Tamiflu: sales fell in the first quarter of 2017 as generics compete"
+  },
+  {
+   "kind": "results",
+   "published": "2017-07-27",
+   "source": "RH88",
+   "text": "Results: the first half of 2017, Core EPS (CHF 8.23) with amortisation put back; as reported diluted EPS was CHF 6.37 (6.24) after impairments of CHF 1.5 billion"
+  },
+  {
+   "kind": "ignyta",
+   "published": "2017-12-27",
+   "source": "RH90",
+   "text": "Ignyta: on 22 December 2017 Roche agreed to buy the cancer medicine developer for $27.00 a share, $1.7 billion in cash"
   }
  ],
  "events": [],
@@ -3311,6 +5060,118 @@
    "applies": false,
    "text": "the Finance Report 2012 and the release on the 2012 results nowhere name cloud computing",
    "searched": "cloud"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2014-01-30",
+   "source": "RH55",
+   "applies": false,
+   "text": "the Finance Report 2013 and the release on the 2013 results nowhere name cloud computing",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2014-01-30",
+   "source": "RH55",
+   "applies": false,
+   "text": "the Finance Report 2013 and the release on the 2013 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "applies": false,
+   "text": "the Finance Report 2014 and the release on the 2014 results name the cloud only as something a blood glucose meter connects to",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "applies": false,
+   "text": "the Finance Report 2014 and the release on the 2014 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "applies": false,
+   "text": "the Finance Report 2014 and the release on the 2014 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2015-01-28",
+   "source": "RH67",
+   "applies": false,
+   "text": "the Finance Report 2014 and the release on the 2014 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "applies": false,
+   "text": "the Finance Report 2015 and the release on the 2015 results nowhere name cloud computing",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "applies": false,
+   "text": "the Finance Report 2015 and the release on the 2015 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "applies": false,
+   "text": "the Finance Report 2015 and the release on the 2015 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2016-01-28",
+   "source": "RH77",
+   "applies": false,
+   "text": "the Finance Report 2015 and the release on the 2015 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "applies": false,
+   "text": "the Finance Report 2016 and the release on the 2016 results nowhere name cloud computing",
+   "searched": "(?i)\\bcloud"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "applies": false,
+   "text": "the Finance Report 2016 and the release on the 2016 results nowhere name online retail",
+   "searched": "(?i)\\be-?commerce|\\bamazon\\b|\\bonline (?:retail|pharmac|sale|shop)|mail-order"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "applies": false,
+   "text": "the Finance Report 2016 and the release on the 2016 results nowhere name streaming",
+   "searched": "(?i)\\bstreaming|cord[- ]cutt|linear (?:tv|television)"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2017-02-01",
+   "source": "RH84",
+   "applies": false,
+   "text": "the Finance Report 2016 and the release on the 2016 results nowhere name the energy transition",
+   "searched": "(?i)energy transition|decarboni[sz]|stranded|fossil|low[- ]carbon"
   }
  ],
  "release_dates_2010_2013": {
@@ -3345,5 +5206,103 @@
   "RH52": "the file was closed on 24 July 2013, published with the release",
   "RH53": "the reprint's date and the company's own copy",
   "RH54": "dated Basel, 17 October 2013"
+ },
+ "_doc_2014_2017": "2014-2017 appended by retro/generators/rho/gen_rho_2014.py (retro/README.md, 'RHO 2014-2017').",
+ "price_basis_2014_2017": {
+  "years": {
+   "2013": {
+    "source": "RH55",
+    "high_low_close": [
+     258.5,
+     186.9,
+     247.4
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2014": {
+    "source": "RH67",
+    "high_low_close": [
+     289.0,
+     239.4,
+     267.75
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2015": {
+    "source": "RH77",
+    "high_low_close": [
+     284.5,
+     244.4,
+     276.75
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     0.011,
+     0.011
+    ]
+   },
+   "2016": {
+    "source": "RH84",
+    "high_low_close": [
+     276.75,
+     223.5,
+     238.0
+    ],
+    "from_opening": true,
+    "tolerance": [
+     0.011,
+     1.11,
+     0.011
+    ]
+   }
+  },
+  "note": "each year's highest, lowest and last closing price of the bearer share as the finance reports print them, the opening price (the last close of the year before) counted: it is the low of 2013 and the high of 2016; the series equals eleven of the twelve; the low of 2016 is CHF 223.50 in the report and 224.60 (2 December) in the series"
+ },
+ "release_dates_2014_2017": {
+  "RH55": "the file was closed on 30 January 2014; released with the annual results of 30 January 2014, whose release prints the same Core table",
+  "RH56": "the company's own copy is dated Basel, 30 January 2014; the reprint is dated 31 January 2014",
+  "RH57": "dated Basel, 30 January 2014",
+  "RH58": "the reprint's date and the company's own copy",
+  "RH59": "dated Basel, 15 April 2014",
+  "RH60": "dated Basel, 24 July 2014",
+  "RH61": "the file was closed on 23 July 2014, published with the release",
+  "RH62": "the company's own copy is dated Basel, 24 August 2014, a Sunday; the reprint 25 August 2014",
+  "RH64": "the company's own copy is dated Basel, 16 October 2014; the reprint 19 October 2014",
+  "RH65": "dated Basel, 16 October 2014",
+  "RH66": "the reprint's date and the company's own copy",
+  "RH67": "this copy was saved again in February 2016; released with the annual results of 28 January 2015, whose release prints the same Core table",
+  "RH68": "the reprint is stamped 28 January 2015, 07:16",
+  "RH69": "dated Basel, 28 January 2015",
+  "RH71": "the company's own copy is dated Basel, 22 April 2015; the reprint 23 April 2015",
+  "RH72": "dated Basel, 22 April 2015",
+  "RH73": "the reprint is stamped 23 July 2015, 07:00",
+  "RH74": "the company's own copy is dated Basel, 22 October 2015; the reprint 26 October 2015",
+  "RH75": "dated Basel, 22 October 2015",
+  "RH76": "the Finance Report 2015 and the company's own copy name 12 November 2015; the reprint is dated 18 November 2015",
+  "RH77": "this copy was saved again on 2 February 2016; released with the annual results of 28 January 2016, whose release prints the same Core table",
+  "RH78": "the page is dated January 28, 2016",
+  "RH79": "dated Basel, 28 January 2016",
+  "RH80": "the page is dated April 19, 2016",
+  "RH81": "the page is dated July 21, 2016",
+  "RH82": "the file was closed on 19 July 2016, published with the release",
+  "RH83": "the page is dated October 20, 2016",
+  "RH84": "the file was closed on 1 February 2017",
+  "RH85": "the page is dated February 1, 2017",
+  "RH86": "the page is dated April 27, 2017",
+  "RH87": "the page is dated July 27, 2017",
+  "RH88": "the file was closed on 26 July 2017, published with the release",
+  "RH89": "the page is dated October 19, 2017",
+  "RH90": "the reprint's date"
  }
 }
