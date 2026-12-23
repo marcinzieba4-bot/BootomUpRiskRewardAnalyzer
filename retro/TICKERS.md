@@ -5551,6 +5551,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (`gen_emr_2010.py`): 209 more dates, 2010-01-08 to 2013-12-31, none refused; CHEAP 97, RICH 74, FAIR 38. 2009 is recast in November 2010 (the motors businesses leave).
   2012 ($3.39) and 2013 ($3.54) are the company's figures without goodwill impairments and a tax on repatriated cash; pre-tax margins of the charged periods are taken before the impairment.
   The FY2013 margin guide is an EBIT margin. FY2010's reported-EPS range of 2010-09-09 and the reported-sales range for Q1 FY12 are not used. CLOUD is read on each 10-K: it does not apply.
+  2014-2017 (`gen_emr_2014.py`): 208 more dates, 2014-01-10 to 2017-12-29, none refused; RICH 162, CHEAP 34, FAIR 12. The FY2015 EPS ranges hold a $0.75-0.77 divestiture gain and are used as
+  published (no range without it): 33 of the CHEAP dates rest on them. 2014 ($3.75), 2015 ($3.17) and 2017 ($2.64) are the company's figures without one-offs. Network Power and the motors, drives and
+  power generation businesses leave the figures on 2016-11-01; from the FY2016 10-K 2014 is $3.11 and 2015 $2.81, while 2012 and 2013 stay at $3.39 and $3.54. Next-quarter sales ranges feed BASE in
+  2015-2016. New segments from 2016-12-19. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each 10-K: none applies.
 <!-- EMR notes end -->
 <!-- TDG notes start -->
   TDG (in progress)
