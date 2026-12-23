@@ -7223,7 +7223,7 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", net_interest_b=99.0, net_interest_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED",
                  dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
-                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0}, card_business=not v.get("card_business", True))
     # </TGT firewall block>
     # <MO firewall block>
     if TICKER == "MO":     # on every basis the shares have traded on: a later filing whose five-year review restates every year, a later Q4

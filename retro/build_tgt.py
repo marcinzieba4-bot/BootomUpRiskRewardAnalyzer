@@ -27,6 +27,7 @@ Output goes to staging/retrospective/TGT until the series is added to the archiv
 
 Usage
   python3 retro/build_tgt.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tgt.py 2008-02-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/<AS_OF>
 """
@@ -52,6 +53,8 @@ ENGINE_THRESHOLDS = {"comps": (-2, 1, 5, 6), "gross_margin": (-80, -20, 40, 90),
                      "inventory_gap": (17, 7, -3, -6), "op_margin": (-60, -20, 20, 140)}
 RULE_T_KEYS = {"comps": (1, False), "gross_margin": (10, False), "revenue": (1, False), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
+
+CARD_TRIGGER = '"Expense deleverage and card write-offs"'      # the engine's trigger text while Target owned its credit card receivables
 
 
 def fiscal_year_end(n):
@@ -253,14 +256,18 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: which disruption theme has dated evidence on AS_OF ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
+    card = h.get("card_business", True)            # False from the first 10-K after the credit card receivables were sold: no card losses to watch
     key_tail = ("Consumer spending drives demand, by the company's own account; the bear\n"
-                "  needs markdowns and card losses to rise while comparable-store sales fall.")
+                f"  needs markdowns {'and card losses ' if card else ''}to rise while comparable-store sales fall.")
+    if not card:
+        assert engine.count(CARD_TRIGGER) == 1, "the engine's operating-margin trigger changed"
+        engine = engine.replace(CARD_TRIGGER, '"Expense deleverage"')
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
             f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
-            "where expense deleverage and card losses show first")
+            f"where expense deleverage {'and card losses show' if card else 'shows'} first")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
