@@ -1636,7 +1636,6 @@
    "prev_fy_sales_growth": 9.1,
    "prev_fy_comps": 7,
    "prev_fy_warehouses": 540,
-   "warehouses_basis": "Mexico excluded",
    "tax_rate": 0.3559,
    "tax_note": "FY10 provision over income before income taxes (CO27)",
    "groups": [
@@ -1786,7 +1785,7 @@
    "prev_fy_sales_growth": 14.2,
    "prev_fy_comps": 10,
    "prev_fy_warehouses": 592,
-   "warehouses_basis": "Mexico included",
+   "warehouses_basis": "the Mexico warehouses included",
    "tax_rate": 0.3529,
    "tax_note": "FY11 provision over income before income taxes (CO33)",
    "groups": [
@@ -1937,7 +1936,7 @@
    "prev_fy_sales_growth": 11.5,
    "prev_fy_comps": 7,
    "prev_fy_warehouses": 608,
-   "warehouses_basis": "Mexico included",
+   "warehouses_basis": "the Mexico warehouses included",
    "tax_rate": 0.3614,
    "tax_note": "FY12 provision over income before income taxes (CO39)",
    "groups": [
@@ -2092,7 +2091,7 @@
    "prev_fy_sales_growth": 6.0,
    "prev_fy_comps": 6,
    "prev_fy_warehouses": 634,
-   "warehouses_basis": "Mexico included",
+   "warehouses_basis": "the Mexico warehouses included",
    "tax_rate": 0.3245,
    "tax_note": "FY13 provision over income before income taxes (CO46)",
    "groups": [

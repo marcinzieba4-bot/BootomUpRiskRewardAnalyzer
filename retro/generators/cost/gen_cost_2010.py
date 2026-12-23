@@ -156,7 +156,7 @@ def vintage(fy, reported_words, why, cash):
         "prev_fy_op_margin": r2(base["op"] / base["ns"] * 100), "prev_fy_op_margin_note": f"{f2} operating income over net sales ({s})",
         "prev_fy_pretax_margin": r2(pt / base["ns"] * 100), "prev_fy_pretax_margin_note": f"{f2} income before income taxes over net sales ({s})",
         "prev_fy_sales_growth": r1(pct(a["ns"][fy - 1], base["ns"])), "prev_fy_comps": tenk_comps(s), "prev_fy_warehouses": end[0],
-        "warehouses_basis": "Mexico excluded" if fy == 2010 else "Mexico included",
+        **({} if fy == 2010 else {"warehouses_basis": "the Mexico warehouses included"}),      # unset: the builder's 'Mexico excluded'
         "tax_rate": round(tax / pt, 4), "tax_note": f"{f2} provision over income before income taxes ({s})",
         "groups": [[n, round(x * u / 1e6, 3), r1(pct(x0, x))] for n, x, x0 in zip(G.GN.values(), seg[:3], seg0[:3])],
         "groups_basis": f"{f2} total revenue by segment (net sales and membership fees)",
