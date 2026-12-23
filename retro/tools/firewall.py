@@ -8476,6 +8476,94 @@ try:
     # <DE firewall block>
     # </DE firewall block>
     # <UBER firewall block>
+    if TICKER == "UBER":   # (retro/README.md, "UBER") first the gate's test (the KHC encoding): in memory, a later history vintage with a
+                           # positive year; every weekly date before CUTOFF must keep its exact refusal or pass, and the planted vintage must
+                           # change the gate's result on the dates after it that the real facts refuse. Then the models: on disk, every kind of
+                           # fact the builder reads planted after the cutoff with absurd values (two Q4 prints with their full years, one of them
+                           # excluded, with a next-quarter guide, a vintage that rewrites every year, a no-dividend statement, a repurchase
+                           # program, notes, readings of every theme, and the lists the builder refuses until encoded), and every price of UBER
+                           # and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild byte for byte with
+                           # no planted text
+        sys.path.insert(0, os.path.join(ROOT, "retro"))
+        import build_uber
+        with open(FACTS, encoding="utf-8") as fh:
+            f0 = json.load(fh)
+        f1 = copy.deepcopy(f0)
+        uberp, spx = build_uber.trading_days("UBER"), build_uber.trading_days("^GSPC")
+        g = lambda d, x: build_uber.gate(d, x, {k: c for k, c in uberp.items() if k <= d})
+        whole = {"2099": {"issuer": "PLANTED", "start": "2099-01-01", "end": "2099-12-31", "months": 12, "eps_diluted": 99.99}}
+        f1["history_vintages"].append({**copy.deepcopy(f0["history_vintages"][-1]), "published": later, "source": "PLANTED", "periods": whole,
+                                       "eps_normalized": {"2099": 99.99}, "why_out": {}})
+        before = build_uber.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+        after = [d for d in build_uber.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+                 if len(g(d, f0)) == 1 and "EPS" in g(d, f0)[0]]    # refused by the real facts for want of a usable year alone
+        gchanged = [d for d in before if g(d, f0) != g(d, f1)]
+        moved = [d for d in after if not g(d, f1)]
+        print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals changed by the planted later facts; "
+              f"control: {len(moved)} of {len(after)} refused dates after {later} pass")
+        gate_bad = bool(gchanged) or len(moved) != len(after)
+        if not dates:
+            print(f"0 models before {cutoff}: the model test does not apply")
+            sys.exit(1 if gate_bad else 0)
+        f = copy.deepcopy(f0)
+        r = {k: 1.0 for k in f0["prints"][0]["raw"]}
+        r.update(rev_m=5.0, rev_prior_m=400.0, cor_m=99.0, cor_prior_m=1.0, oi_m=-99.0, oi_prior_m=99.0, eps_q=0.01, eps_q_prior=9.99, trips_m=0.1,
+                 trips_prior_m=99.9, bookings_m=1.11, bookings_prior_m=999.99, revenue_cc=-99.0, cash_b=99999.0, ttm_fcf_m=99999.0)
+        words = {k: "PLANTED" for k in ("revenue_note", "shares_note", "normalization", "note", "eps_holds")}
+        f["prints"].append({
+            "quarter": "Q4 2099", "fy": 2099, "q": 4, "published": later, "source": last["source"], "release": later, "release_time": "PLANTED",
+            "raw": r, "shares_note": "PLANTED", "next_print": "PLANTED", "eps_item": "PLANTED", "model_change_quote": "PLANTED", "model_change_points": 99.0, **build_uber.derived(r),
+            "prior_quarter": {"quarter": "PLANTED", "source": last["source"], "trips_pct": -99.0},
+            "guide": {"fy": 2100, "eps": None, "none_given": "PLANTED", "period": "PLANTED", "bookings_usd_b": [0.01, 0.02], "bookings_cc": [-99, -98],
+                      "bookings_quote": "PLANTED", "adj_eps": [0.01, 0.02], "adj_eps_quote": "PLANTED"},
+            "fy_actual": {"fy": 2099, "eps": 99.99, "eps_gaap": 99.99, "revenue_m": 1.0, "net_income_m": 9.0, "diluted_shares_m": 1.0,
+                          "pretax_margin": -99.0, "tax_rate": 0.99, "revenue_growth": -99.0, "one_off_test": {"kept": True}, "excluded": False, **words}})
+        x = copy.deepcopy(f["prints"][-1])     # and a later Q4 print whose year leaves the EPS history
+        x.update(quarter="Q4 2098", fy=2098)
+        x["guide"].update(fy=2099)
+        x["fy_actual"].update(fy=2098, eps=None, eps_gaap=-9.99, one_off_test={"kept": False}, excluded=True, excluded_note="PLANTED")
+        f["prints"].insert(-1, x)
+        f["q4_years"].append({"fy": 2099, "eps": -99.99, "published": later, "source": "PLANTED", "kept": False, "why_out": "PLANTED"})
+        years = tuple(str(y) for y in range(2020, 2027))
+        v = copy.deepcopy(f0["history_vintages"][-1])
+        v.update(published=later, source=last["source"], fy_label="FY99", periods=whole, eps_normalized={y: 0.01 for y in years},
+                 eps_gaap={y: 0.01 for y in years}, eps_excluded={"2019": "PLANTED"}, why_out={"2019": "PLANTED"}, revenue_usd_b={y: 0.01 for y in years},
+                 diluted_shares_m={y: 1.0 for y in years}, groups=[["PLANTED", 1, -99]], why_quotes=["PLANTED"],
+                 one_off_tests={y: {"kept": True} for y in years},
+                 kind="PLANTED 10-K", **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "eps_holds", "words_from", "groups_basis")},
+                 **{k: 99.0 for k in ("prev_fy_pretax_margin", "tax_rate", "prev_fy_revenue_growth")})
+        f["history_vintages"].append(v)
+        f["no_dividend"].append({"published": later, "source": last["source"], "quote": "PLANTED"})
+        for kind in sorted(build_uber.NOTE_KINDS):
+            f["notes"].append({"published": later, "source": last["source"], "kind": kind, "text": "PLANTED", "quote": "PLANTED"})
+        for n in f0["notes"]:      # and a later note that replaces each earlier one
+            f["notes"].append({"published": later, "source": last["source"], "kind": n["kind"], "text": "PLANTED", "quote": "PLANTED", "replaces": n["source"]})
+        for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED",
+                                     "risk_quote": "PLANTED", "effect_quote": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
+        for k in ("guides", "guide_words", "restatements", "events", "company_names", "dividends"):
+            f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(rr["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *dates], check=True, capture_output=True)
+        changed = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        planted = [d for d in dates if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(dates)} models before {cutoff}: {len(changed)} files changed, {len(planted)} models contain planted text")
+        sys.exit(1 if gate_bad or changed or planted else 0)
     # </UBER firewall block>
     # <DSV firewall block>
     # </DSV firewall block>
