@@ -42,13 +42,20 @@ on or after a Yahoo factor without its record until an encoding is decided.
     encoding); ENERGY_TRANSITION (2015-12-12), scoped to oil and gas reserves, goes on the watch list, company-acknowledged, with no market read;
   - the kind follows the 10-K's own words (the MU rule): CYCLICAL from the FY2016 10-K, the first to call the business cyclical.
 
+2018-2021 (retro/README.md, "COP 2018-2021"):
+  - FY2017's adjusted earnings are positive and end FY2014's stand as current EPS; FY2020 is a loss on the adjusted figure too and excluded, so
+    FY2019 stands from the Q4 2020 print on;
+  - the FY2019 statements filed again on new segments (8-K of 2020-11-16) are a vintage of their own, in which only the split of revenue differs;
+  - EV (2020-01-01) and CRYPTO (2020-10-21) are read on the words of the 10-K in force like the other live themes ('theme_reads');
+  - the tax law, the arbitration settlement, the Cenovus shares, disposals, curtailments and acquisitions are text ('deals').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/COP until the series is added to the archive (--out archive/retrospective/COP).
 
 Usage
-  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
+  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COP/<AS_OF>
 """
 import argparse
@@ -371,7 +378,7 @@ def build(as_of, facts, raw, spx, engine, out):
                     "  prices first; the bear needs them to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil company first", live)
     why = h["why"]
     if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the separation
@@ -380,7 +387,7 @@ def build(as_of, facts, raw, spx, engine, out):
         rd = h["theme_reads"]
         k10 = vintages[-1]["fy_label"].replace("FY", "FY20")       # the 10-K in force (a Q4 print's extension relabels the history)
         why += f"; the live themes, each with its registered scope, read on the {k10} 10-K's own words: " + "; ".join(f"{k} ('{sc}'): {rd[k]}" for _, k, sc in live)
-        if live[-1][1] == "ENERGY_TRANSITION":       # scoped to oil, gas and coal reserves: company-acknowledged, no market read, no factor pair, the signal stays at 2/4
+        if "ENERGY_TRANSITION" in [k for _, k, _ in live]:       # scoped to oil, gas and coal reserves: company-acknowledged, no market read, no factor pair, the signal stays at 2/4
             assert rd["ENERGY_TRANSITION"].startswith("in scope") and h["transition_quote"], (as_of, "the watch list's own words")
             val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
             stage = "transition"

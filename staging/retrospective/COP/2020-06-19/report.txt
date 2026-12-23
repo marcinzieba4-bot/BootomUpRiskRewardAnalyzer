@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  COP  ·  ConocoPhillips  ·  $43.70  ·  RETROSPECTIVE as of 2020-06-19
+  Signal: ✕ AVOID   Ratio B: 3.16x   Adj gap: +0.05  [FAIRLY VALUED]
+  Point-in-time: 20 sources, latest published 2020-06-19; latest print Q1 2020 (Apr 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Alaska                        $  3.69  $ 3.69  $ 3.27    +0.00    -0.42
+    -4.5% revenue in FY19
+  Lower 48                      $ 10.41  $10.41  $ 9.22    +0.00    -1.19
+    -9.0% revenue in FY19
+  Canada                        $  1.19  $ 1.19  $ 1.05    +0.00    -0.14
+    -12.6% revenue in FY19
+  Europe and North Africa       $  3.43  $ 3.43  $ 3.04    +0.00    -0.39
+    -23.1% revenue in FY19
+  Asia Pacific and Middle East  $  3.05  $ 3.05  $ 2.70    +0.00    -0.35
+    -6.9% revenue in FY19
+  Corporate and Other           $  0.15  $ 0.15  $ 0.13    +0.00    -0.02
+    +31.5% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.92  $21.92  $19.41    +0.00    -2.51
+  FY2020E = FY19 $32.567B × (1 − 32.7%: the Q1 2020 revenue growth (no revenue guide), YoY, applied to the year (no FY20 revenue guide)); split pro rata to FY19 sales and other operating revenues by segment after intersegment eliminations (FY2019 10-K)
+  Q1 2020 (Apr 30): revenue $6.158B -32.7% YoY; E&P production 1,289 MBOE/D (-5.3%); petroleum products sales n/r;
+  pre-tax margin -25.38% (-5474.8bp); EPS $0.45 vs $1.00 (-55.0%)
+  Revenue: sales and other operating revenues $6,158M vs $9,150M a year earlier; production 1,289 thousand BOE a day (equity affiliates in) vs 1,361; petroleum products sales no longer reported (Phillips 66 separated); diluted EPS on the company's adjusted earnings, $0.45 vs $1.00 (GAAP $(1.60) vs $1.60); diluted shares 1,085M
+  FY20 outlook (Q1 2020 release, 2020-04-30, display only): 'Given ongoing uncertainty, continued market volatility, and production curtailments over the coming months, the company recently announced that its original 2020 guidance items should not be relied upon and that further guidance has been temporarily suspended.' — the production outlook withdrawn; it was no input of method r2; BASE takes Q1 2020 revenue growth; disposals and curtailments: 'The company also generated $0.5 billion in disposition proceeds from the sale of the Lower 48 Niobrara and Waddell assets.' and 'The company recently announced that it expects to voluntarily curtail production due to weak prices.' (the curtailments in no reported quarter yet)
+
+  FY2020E EPS check:  $21.920B × 29.2% pre-tax × (1−23.8%) ÷ 1.085B  =  $4.50  (FY2020E: no EPS guide in numbers, FY19's $3.59 (the company's adjusted earnings; GAAP $6.40) stands)
+  FY2022E BEAR check: $21.920B × 29.2% ÷ 1.016B  =  $4.81  (scenario $2.24)
+  FY2022E BULL check: $19.410B × 29.6% ÷ 1.016B  =  $4.31  (scenario $3.11)
+  Every 1pp of pre-tax margin ≈ $0.154 EPS ≈ $2.05/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  E&P production                        -15.0%    ≥-3.0%     ≥9.0%    ≥49.0%     -5.3%  ⚠ BEAR  █░░░
+  Petroleum products sales               -8.0%    ≥-2.0%     ≥3.0%   ≥129.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                        -63.0%   ≥-20.0%    ≥23.0%   ≥128.0%    -32.7%  ⚠ BEAR  █░░░
+  EPS growth                           -218.0%   ≥-76.0%    ≥66.0%   ≥204.0%    -55.0%  ◦ BASE  ██░░
+  Pre-tax margin change               -2090.0bp  ≥-920.0bp  ≥240.0bp  ≥890.0bp  -5474.8bp  ⚠ BEAR  █░░░
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   1.54 / 4.00  (back-solved from $43.70 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.59  →  Gap +0.05  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY19 E&P production 1,348 thousand BOE a day (+5.1%) (FY2019 10-K); Q1 1,289 (-5.3% YoY); petroleum products sales no longer reported  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.2x FY20E vs a 13.3x 10-yr ex-FY15 ex-FY16 median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
+    -  Growth vs own history: Q1 2020 revenue growth (no revenue guide) -32.7% vs a -6.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $3.908B, total debt $14.973B (Q1 2020), FY19 free cash flow $4.468B (operating cash flow $11,104M less capital expenditures and investments $6,636M (FY2019 10-K)), dividend $1.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  E&P production                         -5.3%    -15.0%   -9.7%  Decline, downtime and lost concessions
+  Petroleum products sales                 n/r     -8.0%     n/r  Not reported since the separation
+  Revenue growth                        -32.7%    -63.0%  -30.3%  Oil and gas prices fall
+  EPS growth                            -55.0%   -218.0%  -163.0%  Oil and gas prices fall
+  Pre-tax margin change               -5474.8bp  -2090.0bp  +3384.8bp  Costs, taxes and impairments outrun p…
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42.16  (model)  /  $22.62 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: E&P production went from -1.7% (Q4 2019) to -5.3% YoY (Q1 2020), revenue -32.7%;
+  the bear case needs revenue (-32.7% now) falling faster than costs and taxes,
+  with the pre-tax margin (-5474.8bp now) giving way. An oil and gas producer's downturn shows up in oil and gas
+  prices first; the bear needs them to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.59  (FY2020E: no EPS guide in numbers, FY19's $3.59 (the company's adjusted earnings; GAAP $6.40) stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2010 7.1x, 2011 10.6x, 2012 9.5x, 2013 10.0x, 2014 11.6x, 2017 70.8x, 2018 11.5x, 2019 14.0x, 2020 6.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35.90/share
+  Current $43.70 vs Updated EPP $35.90:  +22%  moderate distance to floor
+  Bear $22.62 vs Updated EPP $35.90:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  E&P production                                -3.0       +2.3   BASE floor (vs -5 now)
+  Petroleum products sales                      -2.0        n/r   BASE floor (n/r now)
+  Revenue growth                               -20.0      +12.7   BASE floor (vs -33 now)
+  EPS growth                                   -76.0      -21.0   BASE floor (vs -55 now)
+  Pre-tax margin change                       -920.0    +4554.8   BASE floor (vs -5475 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.59 × (1+0.0%)² = $3.59
+  At 13x P/E (conservative):  $46.67/share
+  + Cumul. dividends (2yr):  +$3.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $46.67  (▲2.97 from $43.70)
+  Conservative total return:  +15% over 2yr  = +7%/yr
+
+  At 12.2x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2022E EPS of $3.10,
+  i.e. -7.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $20.84  –  $67.13  (at 49th pct of range)
+  Annual dividend:      $1.68/share  (yield 3.8%)
+  Realized vol:         67% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.47
+  1-sigma range (1yr):  $14.42  –  $72.98  ($43.70 ± 67%)
+  2-sigma range (1yr):  $-14.86  –  $102.26
+  ────────────────────────────────────────────────────────────
+  Bear $22.62 requires:  ~0.7σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows oil and gas prices: the stock is +93% off its March
+  low (52 weeks) while E&P production went from -1.7% (Q4 2019) to -5.3% YoY (Q1 2020), revenue -32.7%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.24   10.1x  $  22.62    53.1%     49.8%    +3.3pp  EPS -20.9%/yr (worst year FY10-FY19 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.78   13.3x  $  23.67    35.0%     37.5%    -2.5pp  EPS -29.5%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 median
+  BULL        3.11   16.2x  $  50.38    10.0%     10.7%    -0.7pp  EPS -7.0%/yr (FY10-FY19 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.48   74.5x  $1,600.26     1.9%      2.0%    -0.1pp  EPS +144.6%/yr (best 2-yr run FY10-FY19 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $55.65  /  Market EV: $57.99  /  Current: $43.70
+  Conservative EV (2yr, ④): $46.67 + $3.46 divs = $50.13 total value
+  Downside (→ Bear $22.62): 48.2%   Upside (→ Bull $50.38): 15.3%   Ratio B 3.16x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $43.70 the market needs $57.79 in two years —
+  above the BULL case. That is a market composite of 1.54 against a model
+  read of 1.59: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.16x     +22%    +0.05  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.10x     +22%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +22%    -0.86  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.49x     +22%    +0.08  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.20x     +22%    +0.02  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.16x     +22%    +0.35  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.16x      -6%    +0.25  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.16x     +22%    +0.15  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — revenue against the Q1 2020 revenue growth (no revenue guide): -32.7% YoY
+  (2) Pre-tax margin — -5475bp in Q1 2020: what must hold if oil and gas prices do not
+  (3) The FY20 outlook — production volumes, not revenue or EPS (Q1 2020 release): oil and gas prices set revenue
+  (4) Volumes — E&P production -5.3% in Q1 2020 against revenue -32.7%: the gap is price, mix and purchased volumes
+  (5) Capital structure at 12x — 'We suspended our share repurchase program for the remainder of 2020, further reducing cash outlays by approximately $2.3 billion in 2020.'; dividend $0.42 a quarter
+  ✕ AVOID  |  EPP floor $35.90  |  ADD below ~$20.12  |  TRIM above $50.38
+════════════════════════════════════════════════════════════════════════
+
