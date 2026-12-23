@@ -121,7 +121,7 @@ The classes, split by the EPS anchor in force (medians):
   +7.9% in two years, 26.5 points behind SPY; 75 of 209 cleared the 15%/yr hurdle and 83 beat SPY.
 - **CHEAP failed on peak earnings.** On all 51 dates anchored on 2018's $11.71 the two-year call was wrong: 7-10x a record year was not cheap. The
   pandemic did most of the damage, and nothing in a filing of 2019 could show it.
-- **RICH failed after the fall.** On 26 of the 27 dates from 2020-05-29 to 2021-04-23 the call was wrong. Collapsed sales growth, not the price, made them RICH.
+- **RICH failed after the fall.** On 26 of the 27 dates from 2020-05-29 to 2021-04-23 the call was wrong. The signals and BASE carried the collapse of 2020's volumes and sales, while the price had already fallen.
 - **CHEAP worked where the price was low:** 39 of 41 dates in 2020 and 2021, at $47 to $83. The 2021 block rested on a BASE of +95 to +152%/yr, so it was right for a poor reason.
 - **AVOID was right on all 42 dates, BUY on 37 of 90.** All 42 AVOID dates cost $87 or more.
 
@@ -130,7 +130,8 @@ The classes, split by the EPS anchor in force (medians):
    before trusting CHEAP.
 2. Year-on-year sales growth misleads for about four quarters after a shock, first down and then up. A two-year comparison would cancel most of it.
 3. When the latest year is excluded as a loss, the class rests on an old anchor and on the growth input alone: give it less weight, whichever way it points.
-4. Entry price against the stock's own multi-year range separated the outcomes better than the class did.
+4. The stock's own P/E percentile separated the dates more than the class did: a median +32.2% in two years on the 150 dates in the lower half of its
+   range, -29.9% on the 52 between the 51st and 85th percentile. The same direction as in 2014-2017, but CHEAP's 51 failures are in the lower half too.
 
 **Limits.** Four years of one stock are about two independent two-year spans, and one event, the pandemic, drives most of these results. The split by EPS
 anchor was made after looking at the outcomes. The seven blocks are closer to three observations than to 209.
