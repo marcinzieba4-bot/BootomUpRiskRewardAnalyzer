@@ -5529,7 +5529,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RICH 102, FAIR 83, CHEAP 74; AVOID 108, BUY 71, WATCHLIST 59, ACCUMULATE 21. Last date 2026-12-18: CHEAP, BUY. With FY2026's figures FY2016 leaves the history.
 <!-- CMG notes end -->
 <!-- DE notes start -->
-  DE (in progress)
+  DE (Deere & Company, NYSE: DE, CIK 315189), the hundred-and-forty-ninth ticker, sits in `staging/retrospective/DE` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch. Fiscal year to October 31. EPS history: GAAP continuing operations from each 10-K's ten-year table, with 2001 and 2002 at the
+  company's own figures without special items. Current-year EPS is the release's outlook for consolidated GAAP net income over its diluted shares (the KMI and OKE
+  rule); a release without a full-year figure leaves the last one standing (August 2008). BASE is the outlook for the next quarter's equipment net sales less the
+  currency effect it states. Signals: farm division, construction and forestry and equipment net sales, equipment and pretax margin changes. The split of
+  2007-12-04 is halved once in the fact sheet. "Agriculture and turf" replaces the farm line from the Q3 FY2009 release. DURABLE, no theme in scope. Details, tables
+  and sensitivities: `retro/README.md`, "DE". `FINDINGS.md` and every `outcome.json` are hindsight labels.
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no
