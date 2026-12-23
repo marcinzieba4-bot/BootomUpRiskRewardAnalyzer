@@ -2,11 +2,11 @@
 """Controls for the MO models (retro/README.md, "MO"): alter one value of each dated fact, rebuild every built date into a scratch folder,
 and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2009-12-31]
+    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2013-12-31] [--since 2010-01-01] [--part K/N]
 
 One control per fact: each print's cigarette volume, each print's net revenues (raw and derived), each Q4 print's full-year EPS and the
 year it states on another basis, each annual record's last year of EPS and of revenues, each guide, each dividend, each spin-off's words,
-each deal's words. "inert": no built date reads the fact, because a later fact replaces it before any (or it is on a basis no date trades
+each deal's words, each repurchase program's and theme reading's words, each revision of a quarter's EPS and each one-off in net revenues. "inert": no built date reads the fact, because a later fact replaces it before any (or it is on a basis no date trades
 on); each is explained in the README. Nothing on disk changes: the fact sheet is altered in memory.
 """
 import argparse
@@ -66,7 +66,20 @@ def controls(facts):
     for key, w in (("distributions", "name"), ("deals", "kind")):
         for k, d in enumerate(facts[key]):
             c.append((f"{key[:-1]} {d[w]}", d["published"], lambda f, key=key, k=k: f[key][k].update(quote="CONTROL")))
-    return c
+    for key, w in (("buyback_programs", "words"), ("theme_reads", "theme")):
+        for k, d in enumerate(facts.get(key, [])):
+            c.append((f"{key[:-1]} {d[w]} ({d['source']})", max(d["published"], "2012-10-30") if key == "theme_reads" else d["published"],
+                      lambda f, key=key, k=k: f[key][k].update({"words": "CONTROL"})))
+    for i, p in enumerate(facts["prints"]):
+        if "revised" in p:
+            c.append((f"{p['quarter']} EPS revision", p["revised"]["published"], lambda f, i=i: f["prints"][i]["revised"].update(eps_q=9.99)))
+        if p["raw"].get("one_off_m") or p["raw"].get("one_off_prior_m"):
+            def one_off(f, i=i):
+                x = f["prints"][i]
+                x["raw"]["one_off_m"] -= 200
+                x.update(B.derived(x["raw"]))
+            c.append((f"{p['quarter']} one-off in net revenues", p["published"], one_off))
+    return [x for x in c if x[1] >= a.since]
 
 
 def one(j):
@@ -81,13 +94,15 @@ def one(j):
 ap = argparse.ArgumentParser()
 ap.add_argument("--from", dest="start", default="2008-01-01")
 ap.add_argument("--to", dest="end", default=B.LAST_BUILT)
+ap.add_argument("--since", default="", help="only the controls of facts public from this day on (every date before them is still rebuilt)")
+ap.add_argument("--part", default="0/1", help="K/N: every Nth control from the Kth, so that parts can run at the same time")
 a = ap.parse_args()
 FACTS = json.load(open(B.FACTS, encoding="utf-8"))
 ENGINE = open(B.ENGINE, encoding="utf-8").read()
 RAW, SPX = load_series("MO"), load_series("^GSPC")
 DATES = weekly_dates(a.start, a.end, sorted(RAW), FACTS["prints"])
 BASE = models(FACTS)
-CTL = controls(FACTS)
+CTL = controls(FACTS)[int(a.part.split("/")[0])::int(a.part.split("/")[1])]
 if __name__ == "__main__":
     bad = inert_n = 0
     with mp.get_context("fork").Pool(4) as pool:

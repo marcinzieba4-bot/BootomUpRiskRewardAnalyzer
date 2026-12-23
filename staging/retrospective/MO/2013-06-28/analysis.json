@@ -1,0 +1,281 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MO",
+ "company": "Altria Group, Inc.",
+ "as_of": "2013-06-28",
+ "price_date": "2013-06-28",
+ "price": 34.99,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2012 10-K (MO55): 'PM USA is the largest cigarette company in the United States, with total cigarette shipment volume in the United States of approximately 134.9 billion units in 2012, a decrease of 0.2% from 2011.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband shipments,' 'Our tobacco subsidiaries face significant governmental action, including efforts aimed at reducing the incidence of tobacco use' The kind is DURABLE: the FY2012 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD); the word 'cloud' is not in the FY2012 10-K; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2012 10-K (MO55): 'PM USA is the largest cigarette company in the United States, with total cigarette shipment volume in the United States of approximately 134.9 billion units in 2012, a decrease of 0.2% from 2011.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband shipments,' 'Our tobacco subsidiaries face significant governmental action, including efforts aimed at reducing the incidence of tobacco use' The kind is DURABLE: the FY2012 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD); the word 'cloud' is not in the FY2012 10-K; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.55x; +26% to EPP floor; model-vs-market gap -0.82; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.55,
+  "ratio_b_fmt": "1.55x",
+  "epp": 27.83,
+  "epp_gap_pct": 25.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.027,
+  "adj_composite": 2.478,
+  "market_composite": 3.3,
+  "adj_gap": -0.82,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.95,
+    "pe": 10.6,
+    "price": 21,
+    "desc": "EPS -12.3%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.51,
+    "pe": 13.5,
+    "price": 34,
+    "desc": "EPS -0.4%/yr (Q1 growth (excl. excise, FX) + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.9,
+    "pe": 15.3,
+    "price": 44,
+    "desc": "EPS +7.0%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.2,
+    "pe": 16.5,
+    "price": 53,
+    "desc": "EPS +12.4%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.92,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 4.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.74,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.87,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": -1.2,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MO (retrospective, 2013-06-28) ◐ WATCHLIST — Ratio B 1.55x (40.0% downside to Bear $21 / +25.8% upside to Bull $44) | Adj composite 2.48 vs market 3.30: gap -0.82 [OVERVALUED] | +26% above the EPP floor $28 (11x FY13E $2.53) | Conservative 2-yr case: +4.4% total (+2.2%/yr) | At 13.8x FY13E the 15% hurdle price $46 sits above the BULL case; PM USA cigarette volume -5.2% and revenues -0.5% without excise taxes and currency in Q1 2013, forward revenues -0.5% (Q1 2013 net revenue growth excluding excise taxes and currency (the release states no currency effect: the business sells in the United States; the same businesses in both quarters; smokeable products are cigarettes and cigars, both quarters recast)); no theme in the registry is live for a tobacco company on this date.",
+ "sources": [
+  {
+   "id": "MO6",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 16:00 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2006 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312507044345/0001193125-07-044345-index.htm",
+   "supports": "five-year review 2002-2006 with Kraft Foods, business and risk factors"
+  },
+  {
+   "id": "MO13",
+   "published": "2008-02-28",
+   "filed": "2008-02-28 15:08 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2007 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508041586/0001193125-08-041586-index.htm",
+   "supports": "five-year review 2003-2007 with Philip Morris International, business and risk factors"
+  },
+  {
+   "id": "MO17",
+   "published": "2008-06-06",
+   "filed": "2008-06-05 16:40 ET, after the close",
+   "title": "Altria Group, Inc. Form 8-K revising the fiscal 2007 Form 10-K for the Philip Morris International distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508128830/0001193125-08-128830-index.htm",
+   "supports": "five-year review 2003-2007 without PMI, segments"
+  },
+  {
+   "id": "MO23",
+   "published": "2009-03-02",
+   "filed": "2009-02-27 16:24 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2008 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312509041005/0001193125-09-041005-index.htm",
+   "supports": "five-year review 2004-2008, business and risk factors"
+  },
+  {
+   "id": "MO31",
+   "published": "2010-02-25",
+   "filed": "2010-02-24 17:24 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2009 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312510039027/0001193125-10-039027-index.htm",
+   "supports": "five-year review 2005-2009, business and risk factors, $0.35 quarterly dividend"
+  },
+  {
+   "id": "MO37",
+   "published": "2011-02-25",
+   "filed": "2011-02-24 19:01 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2010 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312511045778/0001193125-11-045778-index.htm",
+   "supports": "five-year review 2006-2010, business and risk factors"
+  },
+  {
+   "id": "MO45",
+   "published": "2012-02-16",
+   "filed": "2012-02-16 10:53 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2011 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312512064660/0001193125-12-064660-index.htm",
+   "supports": "five-year review 2007-2011, business and risk factors"
+  },
+  {
+   "id": "MO55",
+   "published": "2013-02-27",
+   "filed": "2013-02-27 15:37 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000024/0000764180-13-000024-index.htm",
+   "supports": "five-year review 2008-2012, business and risk factors"
+  },
+  {
+   "id": "MO54",
+   "published": "2013-01-31",
+   "filed": "2013-01-31 07:07 ET, before the open",
+   "title": "Altria Group, Inc. Q4 2012 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000009/0000764180-13-000009-index.htm",
+   "supports": "quarter and year to 2012-12-31, FY2013 EPS guidance"
+  },
+  {
+   "id": "MO56",
+   "published": "2013-04-25",
+   "filed": "2013-04-25 07:08 ET, before the open",
+   "title": "Altria Group, Inc. Q1 2013 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000034/0000764180-13-000034-index.htm",
+   "supports": "quarter to 2013-03-31, FY2013 reported EPS guidance raised, $300 million share repurchase program"
+  },
+  {
+   "id": "MO7",
+   "published": "2007-04-05",
+   "filed": "2007-04-05 09:33 ET, during the session",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Kraft Foods distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312507075015/0001193125-07-075015-index.htm",
+   "supports": "0.692024 of a Kraft share for each Altria share, distributed 2007-03-30"
+  },
+  {
+   "id": "MO14",
+   "published": "2008-03-31",
+   "filed": "2008-03-28 17:22 ET, after the close",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Philip Morris International distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508069389/0001193125-08-069389-index.htm",
+   "supports": "one PMI share for each Altria share, distributed 2008-03-28"
+  },
+  {
+   "id": "MO57",
+   "published": "2013-06-11",
+   "filed": "2013-06-11 09:07 ET, before the open",
+   "title": "Altria Group, Inc. Form 8-K, investor day remarks of 2013-06-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000048/0000764180-13-000048-index.htm",
+   "supports": "FY2013 reported EPS guidance raised"
+  },
+  {
+   "id": "MO52",
+   "published": "2012-09-05",
+   "filed": "2012-09-05 10:55 ET, during the session",
+   "title": "Altria Group, Inc. Form 8-K, investor conference remarks of 2012-09-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418012000021/0000764180-12-000021-index.htm",
+   "supports": "FY2012 reported EPS guidance raised, $1.76 annual dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-06-28",
+   "title": "Yahoo Finance daily prices, Altria Group, Inc. common stock (NYSE: MO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MO/history",
+   "supports": "close $34.99 as traded on AS_OF, price range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2024, 2038, 2063, 2064, 2071, 2079, 2084 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
