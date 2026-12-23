@@ -242,9 +242,17 @@ DEBT = {y: grab(FR[y], r"Net debt # #")[0] for y in FR}
 bal = [grab(T25, lab + " # # #") for lab in ("Long-term debt", "Short-term debt", "Marketable securities", "Cash and cash equivalents")]
 assert sum(b[1] for b in bal) == DEBT[2024], "net debt is not debt less marketable securities and cash"      # the report's own definition, on 2024
 DEBT[2025] = sum(b[0] for b in bal)
+# 2024: the company's own update at OTC Markets prints the same statements, so its figures are the ones read; the copy of the Finance Report must equal them
+own = {"PRE": trow(I24, "Full Year 2024", "Profit before taxes")[0], "TAX": trow(I24, "Full Year 2024", "Income taxes")[0], "CF": grab(I24, r"Total cash flows from operating activities # #")[0],
+       "CX": [grab(I24, r"Purchase of property, plant and equipment # #")[0], grab(I24, r"Purchase of intangible assets # #")[0]],
+       "DEBT": sum(grab(I24, lab + " # # #")[0] for lab in ("Long-term debt", "Short-term debt", "Marketable securities", "Cash and cash equivalents"))}
+assert own == {"PRE": PRE[2024], "TAX": TAX[2024], "CF": CF[2024], "CX": CX[2024], "DEBT": DEBT[2024]}, ("the copy differs from the company's update", own)
+PRE[2024], TAX[2024], CF[2024], CX[2024], DEBT[2024] = (own[k] for k in ("PRE", "TAX", "CF", "CX", "DEBT"))
+assert (SALES[2024], CORE[2024]) == (grab(Y24, r"Group sales # 58,716 7 3"), grab(Y24, r"Core EPS – diluted \(CHF\) # 18.57 7 1")), "the copy differs from the release of 30 January 2025"
 DIV = {2021: 9.3, 2022: 9.5, 2024: 9.7, 2025: 9.8}
 for y in FR:
     assert grab(FR[y], r"Dividend per share \(CHF\) # ?a\) #")[0] == DIV[y], y
+assert DIV[2024] == grab(Y24, r"Board proposes dividend increase to CHF #\."), "the copy differs from the release of 30 January 2025"
 assert CF == {2021: 20976, 2022: 18415, 2024: 20094, 2025: 18852} and CX == {2021: [-3693, -856], 2022: [-3449, -1103], 2024: [-3529, -1480], 2025: [-3748, -2031]}, (CF, CX)
 assert DEBT == {2021: -18167, 2022: -15584, 2024: -17337, 2025: -16160}, DEBT
 DV = {y: [grab(YR[y], rf"{g} Division # [\d,]+ -?\d+ -?\d+") for g in ("Pharmaceuticals", "Diagnostics")] for y in YEARS}

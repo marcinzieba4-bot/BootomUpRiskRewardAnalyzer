@@ -91374,7 +91374,7 @@ the Finance Report 2024. Everything of 2008-2021 stands: its facts are asserted 
 ```bash
 python3 retro/generators/rho/fetch_rho.py DIR                         # also the 41 documents below
 python3 -I retro/generators/rho/gen_rho_2022.py DIR                   # appends to the sheet (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_rho_2022.json        # 322/322
+python3 -I retro/tools/verbatim.py DIR/checklist_rho_2022.json        # 332/332
 python3 retro/build_rho.py --weekly 2022-01-03 2026-12-18             # 259 weekly dates: 207 built, 52 refused
 PART=0/4 python3 retro/generators/rho/controls_rho.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18
 PART=0/4 python3 retro/generators/rho/sens_rho_2022.py SCRATCH        # the calls below, offline
@@ -91392,6 +91392,9 @@ PART=0/4 python3 retro/generators/rho/sens_rho_2022.py SCRATCH        # the call
 
 - **Not reached: the Finance Report 2023** and the tables of 1 February 2024. Roche's pages link them on `assets.roche.com` only, which is closed to this archive (`www.roche.com/fb23e.pdf` redirects there and was not followed). The half-year reports 2025 and 2026 and the Finance
   Report 2025 are there too; the tables at Ritzau hold what the models need.
+  The company's posts of early 2024 were looked for where the 2024 and 2025 tables turned up: searches limited to OTC Markets and to Ritzau list none, and Ritzau's sitemap goes back to January 2025 only.
+- **What rests on East Money's copy.** It is an unofficial upload, used for what no other permitted document prints: the Core table of 2023 (amortisation, EPS 17.74), the diluted counts of 2023 and 2024 (804 and 802 million), reported EPS of 2023, the growth of 2024 with a decimal, the share prices of 2023 and 2024,
+  and the passages on themes, taxes, biosimilars, COVID-19 tests and closed purchases. The accounts of 2024 are read from the company's own update of 30 January 2025, and the generator asserts that the copy equals them, and that its sales, Core EPS and dividend equal the release of that day.
 - **Refused by their sites or their terms, not worked around:** financialfilings.com (`ai-train=no`), sustainabilityreports.com (a browser challenge), `a.storyblok.com` (its robots.txt answers 403), backend.otcmarkets.com (403). Not used, as before: `assets.roche.com`,
   annualreports.com's PDFs, yumpu.com, fiercepharma.com, manufacturing.net, fiercebiotech.com, pharmabiz.net, GlobeNewswire.
 - **Search summaries showed two figures of the closed report** (the amortisation of 2023) while other copies were looked for. They are not used: the Finance Report 2024 gives the figure, and it enters on that report's day.
@@ -91442,7 +91445,7 @@ CHF 410.80 is 21.9x the standing EPS, the 97th percentile of its ten years.
 
 **What is firm:** RICH from 2026-07-24 on, which no change moves. **What is not:** the 61 CHEAP dates. The P/E stands between the 1st and the 37th percentile of its range there, and the class depends on leaving the impairments of 2022-2024 out of EPS: with EPS as reported 41 of them change.
 
-**Checks.** Verbatim 322/322; point-in-time validation passes on all 207 dates (its only warning, the year 2026 on 24 dates of 2025, is the general meeting the release of 22 July 2025 announces); 136 controls, 125 change dates on or after their publication, 11 inert (facts of 2024 that fall among the refused
+**Checks.** Verbatim 332/332; point-in-time validation passes on all 207 dates (its only warning, the year 2026 on 24 dates of 2025, is the general meeting the release of 22 July 2025 announces); 136 controls, 125 change dates on or after their publication, 11 inert (facts of 2024 that fall among the refused
 dates), 0 change an earlier date; all 52 refused dates refuse; leak scan 0 hits in 49,921 pairs (positive control 207 of 207); forward references 2, that same meeting and the gate's own `until`, which no model prints; self-text scan 4 misses, all the theme's name "ENERGY". Models of each vintage were read by eye.
 **Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 36 cutoffs: 2022-01-01, the 31 source dates of the range, 2022-11-30, 2023-08-08, 2026-03-17 (the new symbol) and 2026-12-19 (705 to 912 models). Four separate copies
 of the checkout ran them, one run at a time in each. A print planted on 2026-06-01 reaches the model of 2026-06-05 and not that of 2026-05-29, and one whose source is dated after AS_OF is refused. The price files are unchanged after the runs.

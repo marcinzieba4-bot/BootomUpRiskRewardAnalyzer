@@ -399,7 +399,9 @@ Landing at two years: BULL 84, BASE 60, XBULL 48, BEAR 17.
 
 **Everything below is hindsight.** It was written after the 207 models were built, validated, firewalled, committed and pushed (retro/README.md, "RHO 2022-2026"). These are hypotheses to test on other tickers and periods; none may feed the fact sheet, the
 builder, the engine or any rule. Tables: `python3 retro/generators/rho/findings_tables.py 2022,2023,2024,2025,2026` (2-year total returns in Swiss francs, dividends in, against SPY in dollars). Only the 108 dates to 2024-01-26 have a two-year result; they overlap heavily and hold about one
-independent two-year period. The 52 dates from 2024-02-02 to 2025-01-24 were refused (data reachability), and the 99 from 2025-01-31 on wait for their horizon.
+independent two-year period. The 99 dates from 2025-01-31 on wait for their horizon.
+The 52 dates from 2024-02-02 to 2025-01-24 were refused: the amortisation of 2023, which EPS on this basis needs, is in no permitted document before the Finance Report 2024 (30 January 2025), and a year standing at 2022's figures would carry the wrong name.
+The returns count CHF 10.799 in March 2026, what a holder of the bearer share received in cash: the dividend of CHF 9.80 and CHF 0.999 of par value repaid. Yahoo's figure is right.
 
 ## What happened, in one paragraph
 
