@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "OR",
+ "as_of": "2024-08-23",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (OR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-02-21",
+   "price": 346.1,
+   "dividends": 0,
+   "total_return_pct": -12.2,
+   "benchmark_total_return_pct": 7.4,
+   "excess_pct": -19.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-08-22",
+   "price": 399.0,
+   "dividends": 7.0,
+   "total_return_pct": 2.9,
+   "benchmark_total_return_pct": 16.1,
+   "excess_pct": -13.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-08-21",
+   "price": 386.6,
+   "dividends": 14.2,
+   "total_return_pct": 1.6,
+   "benchmark_total_return_pct": 38.8,
+   "excess_pct": -37.2,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-09-26",
+   "price": 408.65
+  },
+  "low": {
+   "date": "2024-11-20",
+   "price": 320.2
+  },
+  "max_drawdown_pct": -21.6,
+  "return_to_avg_price_m12_m24_pct": -5.0
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "L'Oréal: beauty leader, record margins",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
