@@ -23,7 +23,7 @@ The method r2 inputs map as follows (retro/README.md, "TDG"; decided before any 
   - dividend: none regular. The special dividend of October 2009 is not a rate; it is text ('capital') from its announcement.
 The kind is CYCLICAL: each 10-K says 'Our sales to manufacturers of [large] aircraft are cyclical' (the class label only). No disruption theme
 in taxonomy_eras.json is live for an aircraft components maker (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, is read as out of
-scope on the 10-Ks' words: 'theme_readings'), so the builder refuses events, dividends, splits and any other live theme until an encoding is
+scope on the 10-Ks' words: 'theme_readings', as the later ones are), so the builder refuses events, dividends, splits and any other live theme until an encoding is
 decided.
 
 2010-2013 (retro/README.md, "TDG 2010-2013"), each by a rule that existed before:
@@ -33,6 +33,12 @@ decided.
   - a guide that fails the same test on its own figures ('eps_void', the Q3 FY13 release) gives no EPS, and the last full year stands (the MRK 2007 rule);
   - 'organic_later': a quarter whose release words its organic growth without a figure takes the 10-Q's, from the 10-Q's own date.
 
+2014-2017 (retro/README.md, "TDG 2014-2017"), each by a rule that existed before:
+  - FY2014 fails the one-off test as FY2013 did; a year excluded as the latest one stays a gap once later years follow it (the NKE FY2018,
+    XOM FY2020 and PFE 2023 rule), and only such a year may be a gap;
+  - a Q4 print's year that would make eleven fiscal years drops the first (the HON rule; first met with FY2017);
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope on the 10-Ks' words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K was accepted before the open but Q1 FY08's (Thursday 2008-02-07 after the close, so
 dated Friday 2008-02-08, which leaves no later day in its week: public before that day's open).
@@ -40,6 +46,7 @@ dated Friday 2008-02-08, which leaves no later day in its week: public before th
 Usage
   python3 retro/build_tdg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tdg.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_tdg.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_tdg.py 2008-05-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TDG/<AS_OF> --no-index
 """
@@ -70,7 +77,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "sales_note", "margin_note", "cash_note", "eps_note", "outlook_quote", "next_print", "fy_actual", "organic_later"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "display", "adj_eps_guide"}
 VOID_KEYS = {"eps_void", "eps_as_published"}     # a guide distorted by one-offs: the reason, and the range as published
-STOP = "2014-01-01"     # the filings of 2014 are not in the fact sheet: a later date needs them first
+STOP = "2018-01-01"     # the filings of 2018 are not in the fact sheet: a later date needs them first
 
 
 def fiscal_year(day):
@@ -149,7 +156,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year(end) == int(y) and end.endswith("-09-30"), (y, end)
-        assert set(v.get("eps_excluded", {})) <= {max(v["fiscal_year_ends"])}, (v["fy_label"], "an excluded year that is not the latest one needs an encoding first")
+        # an excluded year is the vintage's latest, or a gap: a year that its own Q4 print, public before the vintage, excluded as the latest one
+        gaps = {str(p["fy"]) for p in facts["prints"] if p["published"] <= v["published"] and p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None}
+        assert set(v.get("eps_excluded", {})) <= {max(v["fiscal_year_ends"])} | gaps, (v["fy_label"], "an excluded year that was never the latest one needs an encoding first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
         assert ("eps_void" in g) <= (g["eps_guide"] is None), (g["doc"], "a guide set aside gives no EPS")
@@ -183,7 +192,12 @@ def build(as_of, facts, raw, spx, engine, out):
                      check_pretax_margin=a["pretax_margin"], check_pretax_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
-    assert len(reported(h)) <= 10, (as_of, "the ten-year cut needs an encoding first")
+    ys = sorted(reported(h))
+    if len(ys) > 10:           # the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
+        assert len(ys) == 11 and h["extended"], (as_of, "a vintage holds at most ten fiscal years")
+        cut = lambda d: {k: v for k, v in d.items() if int(k) > ys[-1] - 10}
+        h.update(eps_normalized=cut(h["eps_normalized"]), eps_excluded=cut(h["eps_excluded"]), revenue_usd_b=cut(h["revenue_usd_b"]),
+                 diluted_shares_m=cut(h["diluted_shares_m"]), eps_first_excluded={}, extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -291,14 +305,18 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     live = [k for _, k in live]
     read = {r["theme"] for r in facts.get("theme_readings", []) if r["published"] <= as_of}
-    assert live in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and set(live[1:]) <= read, (as_of, "a live theme needs its scope reading for TDG first", live)
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert live and live == order[:len(live)] and set(live[1:]) <= read, (as_of, "a live theme needs its scope reading for TDG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers aircraft components"
     theme_summary = "no theme in the registry is live for an aircraft components maker on this date; none has dated evidence"
     key_tail = (f"The aftermarket, about {h.get('aftermarket_pct', 60)}% of net\n  sales, follows flight hours; new aircraft follow OEM build rates.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is "
            "scoped to IT services" + ("; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no "
-                                      "cloud computing" if "CLOUD" in live else "") + "), so the watch list is empty")
+                                      "cloud computing" if "CLOUD" in live else "")
+           + ("; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce" if "ECOMMERCE" in live else "")
+           + ("; STREAMING to television networks and pay-TV, which the 10-K does not name" if "STREAMING" in live else "")
+           + ("; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none" if "ENERGY_TRANSITION" in live else "") + "), so the watch list is empty")
     kind = h["kind"]
     cat4 = (f"(4) Debt and purchases — net interest at {latest['int_share']:.2f}% of net sales in {latest['quarter']}; every purchase and "
             "refinancing moves it")
