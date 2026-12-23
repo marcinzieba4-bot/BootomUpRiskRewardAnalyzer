@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "CVX",
+ "as_of": "2010-11-19",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (CVX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-05-19",
+   "price": 103.87,
+   "dividends": 1.5,
+   "total_return_pct": 25.5,
+   "benchmark_total_return_pct": 13.0,
+   "excess_pct": 12.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2011-11-18",
+   "price": 97.88,
+   "dividends": 3.09,
+   "total_return_pct": 20.3,
+   "benchmark_total_return_pct": 3.4,
+   "excess_pct": 16.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2012-11-19",
+   "price": 104.35,
+   "dividends": 6.6,
+   "total_return_pct": 32.2,
+   "benchmark_total_return_pct": 20.1,
+   "excess_pct": 12.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2013-11-19",
+   "price": 122.06,
+   "dividends": 10.5,
+   "total_return_pct": 57.9,
+   "benchmark_total_return_pct": 56.1,
+   "excess_pct": 1.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2012-10-02",
+   "price": 117.96
+  },
+  "low": {
+   "date": "2010-11-30",
+   "price": 80.97
+  },
+  "max_drawdown_pct": -18.0,
+  "return_to_avg_price_m12_m24_pct": 27.5
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Chevron: integrated major; oil price, Hess synergies",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

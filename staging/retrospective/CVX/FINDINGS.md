@@ -55,3 +55,96 @@ hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should cl
 Hypotheses for other tickers and periods, not for this archive: for a commodity producer, a CHEAP built on the last full year's EPS near a price
 peak needs a check on where that year stands in the cycle; and BASE from reported revenue growth may work as a contrary sign at extremes. The dates
 overlap heavily (weekly starts, two-year horizons), so 105 dates are about one oil-price cycle, not 105 tests.
+
+# 2010-2013 (209 dates)
+
+Scored only after the build, checks, README section and firewall result of 2010-2013 were committed and pushed. The earlier findings above were not
+opened before that. The same rules hold: labels and hypotheses, never inputs. Every date has its 3-year horizon (the latest ends 2016-12-31), so the
+last dates run into the oil-price fall of 2014-2015. Tables from `retro/generators/cvx/findings_tables.py 2010,2011,2012,2013`.
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-01-22) | 3 | +43.8% | +41.4% to +51.3% | 3 | 3 | +28.1% | 3 |
+| class RICH, legacy tier AVOID (2010-01-29 to 2010-12-31) | 25 | +40.9% | +23.9% to +59.3% | 18 | 25 | +29.4% | 0 |
+| class FAIR, legacy tier WATCHLIST (2010-04-30 to 2010-10-15) | 19 | +50.9% | +38.3% to +58.5% | 19 | 19 | +33.6% | 1 |
+| class CHEAP, legacy tier WATCHLIST (2010-06-04 to 2010-07-16) | 3 | +54.1% | +44.2% to +58.1% | 3 | 3 | +43.7% | 3 |
+| class CHEAP, legacy tier ACCUMULATE (2010-06-25 to 2010-07-02) | 2 | +66.5% | +50.3% to +66.5% | 2 | 2 | +52.6% | 2 |
+| FY09E $11.7 (2010-01-08 to 2010-01-22) | 3 | +43.8% | +41.4% to +51.3% | 3 | 3 | +28.1% | 3 |
+| FY10E $5.24 (2010-01-29 to 2010-12-31) | 49 | +47.8% | +23.9% to +66.5% | 42 | 49 | +33.6% | 6 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-22) | 3 | +43.8% | +41.4% to +51.3% | 3 | 3 | +28.1% | 3 |
+| latest print Q4 2009 (2010-01-29 to 2010-04-23) | 13 | +53.0% | +31.2% to +59.3% | 12 | 13 | +38.4% | 0 |
+| latest print Q1 2010 (2010-04-30 to 2010-07-23) | 13 | +44.2% | +38.3% to +66.5% | 13 | 13 | +39.0% | 6 |
+| latest print Q2 2010 (2010-07-30 to 2010-10-22) | 13 | +52.3% | +40.9% to +58.5% | 13 | 13 | +32.6% | 0 |
+| latest print Q3 2010 (2010-10-29 to 2010-12-31) | 10 | +31.5% | +23.9% to +42.4% | 4 | 10 | +25.9% | 0 |
+
+3-year, all 52 dates: 46 of 52 cleared, 47 beat SPY; range +46.1% to +91.8%
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2011-01-07 to 2011-04-21) | 9 | +18.9% | +13.5% to +29.9% | 0 | 3 | +3.7% | 6 |
+| class FAIR, legacy tier WATCHLIST (2011-01-28 to 2011-12-30) | 20 | +23.3% | +16.9% to +31.3% | 0 | 7 | +10.7% | 11 |
+| class CHEAP, legacy tier WATCHLIST (2011-04-29 to 2011-10-14) | 4 | +28.0% | +17.1% to +28.3% | 0 | 1 | +11.3% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2011-05-06 to 2011-11-25) | 18 | +32.4% | +26.4% to +47.5% | 9 | 2 | +20.3% | 11 |
+| class FAIR, legacy tier ACCUMULATE (2011-11-18 to 2011-11-18) | 1 | +30.7% | +30.7% to +30.7% | 0 | 0 | +21.0% | 0 |
+| FY10E $5.24 (2011-01-07 to 2011-01-21) | 3 | +28.7% | +27.6% to +29.9% | 0 | 3 | +15.9% | 0 |
+| FY11E $9.48 (2011-01-28 to 2011-12-30) | 49 | +26.4% | +13.5% to +47.5% | 9 | 10 | +11.4% | 29 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-21) | 3 | +28.7% | +27.6% to +29.9% | 0 | 3 | +15.9% | 0 |
+| latest print Q4 2010 (2011-01-28 to 2011-04-21) | 13 | +19.8% | +13.5% to +31.3% | 0 | 7 | +6.2% | 13 |
+| latest print Q1 2011 (2011-04-29 to 2011-07-22) | 13 | +26.5% | +17.1% to +30.1% | 0 | 3 | +8.9% | 7 |
+| latest print Q2 2011 (2011-07-29 to 2011-10-21) | 13 | +32.5% | +20.4% to +47.5% | 8 | 0 | +21.0% | 8 |
+| latest print Q3 2011 (2011-10-28 to 2011-12-30) | 10 | +25.4% | +16.9% to +42.1% | 1 | 0 | +14.5% | 1 |
+
+3-year, all 52 dates: 0 of 52 cleared, 0 beat SPY; range +12.4% to +49.3%
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2012-01-06 to 2012-12-21) | 17 | +13.5% | +5.6% to +22.5% | 0 | 0 | +9.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2012-01-27 to 2012-12-28) | 25 | +18.0% | +2.5% to +32.3% | 1 | 0 | +13.5% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2012-04-05 to 2012-06-22) | 8 | +29.2% | +20.7% to +39.5% | 2 | 0 | +19.3% | 2 |
+| class CHEAP, legacy tier BUY (2012-05-18 to 2012-06-01) | 2 | +35.4% | +33.0% to +35.4% | 2 | 0 | +25.0% | 2 |
+| FY11E $9.48 (2012-01-06 to 2012-01-20) | 3 | +19.4% | +18.5% to +21.3% | 0 | 0 | +13.0% | 0 |
+| FY12E $13.4 (2012-01-27 to 2012-12-28) | 49 | +19.1% | +2.5% to +39.5% | 5 | 0 | +13.1% | 5 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-20) | 3 | +19.4% | +18.5% to +21.3% | 0 | 0 | +13.0% | 0 |
+| latest print Q4 2011 (2012-01-27 to 2012-04-20) | 13 | +13.5% | +10.4% to +28.1% | 0 | 0 | +13.1% | 0 |
+| latest print Q1 2012 (2012-04-27 to 2012-07-20) | 13 | +30.9% | +23.9% to +39.5% | 5 | 0 | +16.2% | 5 |
+| latest print Q2 2012 (2012-07-27 to 2012-10-26) | 14 | +18.7% | +5.6% to +29.4% | 0 | 0 | +8.2% | 0 |
+| latest print Q3 2012 (2012-11-02 to 2012-12-28) | 9 | +14.0% | +2.5% to +21.5% | 0 | 0 | +13.5% | 0 |
+
+3-year, all 52 dates: 0 of 52 cleared, 0 beat SPY; range -25.0% to +20.6%
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2013-01-04 to 2013-02-15) | 7 | +1.8% | -5.0% to +9.2% | 0 | 0 | +3.9% | 0 |
+| class RICH, legacy tier AVOID (2013-02-22 to 2013-12-31) | 46 | -16.7% | -32.2% to +1.3% | 0 | 0 | -10.1% | 46 |
+| FY12E $13.4 (2013-01-04 to 2013-01-25) | 4 | +4.1% | -1.7% to +9.2% | 0 | 0 | +7.5% | 0 |
+| FY13E $13.3 (2013-02-01 to 2013-12-31) | 49 | -15.9% | -32.2% to +5.3% | 0 | 0 | -9.6% | 46 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-25) | 4 | +4.1% | -1.7% to +9.2% | 0 | 0 | +7.5% | 0 |
+| latest print Q4 2012 (2013-02-01 to 2013-04-19) | 12 | -3.4% | -8.2% to +5.3% | 0 | 0 | +1.5% | 9 |
+| latest print Q1 2013 (2013-04-26 to 2013-07-26) | 14 | -9.6% | -22.4% to -1.6% | 0 | 0 | -5.3% | 14 |
+| latest print Q2 2013 (2013-08-02 to 2013-10-25) | 13 | -24.8% | -32.2% to -16.7% | 0 | 0 | -13.7% | 13 |
+| latest print Q3 2013 (2013-11-01 to 2013-12-31) | 10 | -19.7% | -21.4% to -15.5% | 0 | 0 | -19.9% | 10 |
+
+3-year, all 53 dates: 0 of 53 cleared, 0 beat SPY; range -19.7% to +8.6%
+
+## What stands out in 2010-2013
+
+- **The class sorted 2011-2013 but not 2010.** In 2010 every date beat SPY and 45 of 52 cleared the hurdle; the 25 RICH dates did so 18 times, so no
+  RICH call held. In 2011-2013 the 55 RICH dates never cleared it, while CHEAP cleared it 13 times in 32.
+- **An anchor on a trough year errs the other way.** The Q4 2009 print cut the anchor from $11.67 to $5.24 and turned CHEAP into RICH; the 13 dates on
+  that print returned a median +53.0%. This is the mirror of 2008, when a peak-year anchor read CHEAP before the worst returns.
+- **2013 was the best RICH call.** All 46 RICH dates from 2013-02-22 held: median -16.7%, none cleared, none beat SPY.
+- **Time explains more than class.** The median two-year return falls every year, from +47.8% (2010) through +26.5% (2011) and +19.4% (2012) to
+  -13.5% (2013). No date of 2012 or 2013 beat SPY over two years, and none of 2011-2013 over three.
+- **All classes pooled:** CHEAP +32.5% median, 21 of 40 cleared, FAIR +21.1% median, 20 of 89 cleared, RICH -4.0% median, 18 of 80 cleared.
+
+Hypotheses for other tickers and periods, not for this archive: for a commodity producer the last full year's EPS misleads at both turns (a peak
+reads CHEAP, a trough reads RICH), so a class that flips on one print's change of anchor deserves less weight; and a RICH after several years
+of high EPS was more useful than one just after a trough. The weekly starts overlap heavily: 209 dates are about two or three independent tests, not 209.
