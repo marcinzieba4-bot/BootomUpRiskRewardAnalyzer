@@ -799,7 +799,20 @@
    "prev_fy_pretax_margin": 11.15,
    "check_year": 2025,
    "tax_rate": -0.7493,
-   "prev_fy_revenue_growth": 18.3
+   "prev_fy_revenue_growth": 18.3,
+   "other_reading": {
+    "item": "tax benefit on a loss on subsidiary stock",
+    "amount_m": 620.0,
+    "benefits_m": 5631.0,
+    "income_without_benefits_m": 4422.0,
+    "listed_charges_m": {
+     "legal, tax and regulatory reserve changes and settlements": 564.0,
+     "net revaluation of equity investments (pre-tax)": 97.0
+    },
+    "release_words": "tax effects from a stock loss in Q1 2025",
+    "release_source": "UB17",
+    "tenk_row": "Loss on subsidiary stock | (620) | (10.7)"
+   }
   }
  ],
  "restatements": [],

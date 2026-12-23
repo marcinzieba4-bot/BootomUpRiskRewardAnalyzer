@@ -6,6 +6,7 @@ UBER (Uber Technologies, Inc.) retrospective builder: the buildability gate, the
     python3 retro/build_uber.py --gate-md                          # rewrite staging/retrospective/UBER/GATE.md
     python3 retro/build_uber.py --check START END --json           # the dates that pass the gate as JSON
     python3 retro/build_uber.py 2026-02-05                         # one date
+    python3 retro/build_uber.py --stock-loss-one-off --check 2026-02-01 2026-12-18     # 2025 on its other reading: 44 of the 46 dates refused
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/UBER/<AS_OF> --no-index
 
 The gate. Method r2 needs, on each as-of date, (1) a close of the stock as traded, and (2) the stock's own P/E: at least one full fiscal
@@ -49,6 +50,9 @@ PRE_PRINT_END = "2026-02-01"   # the last Sunday before the first usable release
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"trips": (-78, -27, 24, 106), "bookings": (-49, -11, 28, 79), "revenue": (-71, -14, 42, 303),
                      "gross_margin": (-1660, -810, 40, 2440), "op_margin": (-9030, -3710, 1620, 6300)}
+# the other reading of 2025 (retro/README.md, "UBER"): True counts the tax benefit on a loss on subsidiary stock as a listed one-off from the 10-K
+# that first gives its amount, and 2025 then fails the mirror test. The archive is built with False; --stock-loss-one-off sets it for a check
+STOCK_LOSS_ONE_OFF = False
 RULE_T_KEYS = {"trips": (1, False), "bookings": (1, False), "revenue": (1, False), "gross_margin": (10, False), "op_margin": (10, False)}
 DERIVED = ("revenue_b", "revenue_pct", "trips_pct", "bookings_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "shares_note", "next_print", "guide",
@@ -83,6 +87,10 @@ def gate(as_of, facts, px):
         return why
     v = vs[-1]
     q4 = [x for x in facts["q4_years"] if v["published"] < x["published"] <= as_of]
+    o = v.get("other_reading")
+    if STOCK_LOSS_ONE_OFF and o:
+        assert o["benefits_m"] > o["income_without_benefits_m"]
+        return why + [f"2025 is out on the other reading: ${o['benefits_m']:,.0f}M of listed benefits with the {o['item']}, against ${o['income_without_benefits_m']:,.0f}M without them"]
     if v["eps_normalized"] or any(x["kept"] for x in q4):
         return why
     usd = lambda e: f"$({-e:.2f})" if e < 0 else f"${e:.2f}"
@@ -461,8 +469,13 @@ def main():
     ap.add_argument("--check", nargs=2, metavar=("START", "END"), help="report which weekly dates pass the gate")
     ap.add_argument("--json", action="store_true", help="with --check: print the passing dates as a JSON list only")
     ap.add_argument("--gate-md", action="store_true", help="write GATE.md: the gate's result on every weekly date of each range")
+    ap.add_argument("--stock-loss-one-off", action="store_true", help="with --check: 2025 on its other reading (STOCK_LOSS_ONE_OFF)")
     ap.add_argument("--out", default=OUT)
     a = ap.parse_args()
+    if a.stock_loss_one_off:
+        global STOCK_LOSS_ONE_OFF
+        assert a.check, "the other reading is a check of the gate: nothing is built with it"
+        STOCK_LOSS_ONE_OFF = True
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:

@@ -399,6 +399,11 @@ for k, kind, ys in (("S1", "S-1", range(2014, 2019)), ("PROS", "prospectus", ran
                  check_year=2025, tax_rate=a["tax_rate"], prev_fy_revenue_growth=a["revenue_growth"], revenue_note=a["revenue_note"], shares_note=a["shares_note"],
                  normalization=NORM + f"; 2025's GAAP ${f['eps']:.2f} passes the one-off test narrowly: the $5,011M release of a tax valuation allowance against $5,042M of net income without it; "
                  "the 10-K's tax table also shows a $620M benefit from a loss on subsidiary stock, which is not among the items it says net income includes")
+        # the other reading of 2025, a switch in the builder: the subsidiary stock loss as a listed one-off benefit from the filing that first gives its amount
+        v["other_reading"] = {"item": "tax benefit on a loss on subsidiary stock", "amount_m": stock25, "benefits_m": va25k + stock25,
+                              "income_without_benefits_m": f["ni"] - va25k - stock25, "listed_charges_m": T25K["listed_charges_m"],
+                              "release_words": quote(P["Q425"], "tax effects from a stock loss in Q1 2025"), "release_source": SID["Q425"],
+                              "tenk_row": next(x for x in lines(P["K25"]) if x.startswith("Loss on subsidiary stock |"))}
     vint.append(v)
 
 # ── no dividend, repurchases, text notes ─────────────────────────────────────
