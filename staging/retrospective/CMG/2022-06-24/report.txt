@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $1,329.02  ·  RETROSPECTIVE as of 2022-06-24
+  Signal: ◐ WATCHLIST   Ratio B: 1.30x   Adj gap: -0.37  [MODESTLY OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 13 sources, latest published 2022-06-24; latest print Q1 2022 (public 2022-04-27)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2022E revenue, USD m  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Food and beverage revenue     $  8650.3  $8650.3  $10842.4      +0.0    +2192.1
+    +26.0% in FY21
+  Delivery service revenue      $   104.3  $ 104.3  $ 130.7      +0.0     +26.4
+    +40.3% in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  8754.6  $8754.6  $10973.1      +0.0    +2218.5
+  FY2022E = FY21 $7,547.1M × (1 + 16.0%: Q1 2022 revenue growth applied to the year (no FY22 revenue guide in numbers)); split pro rata to FY21 revenue by line of the statement of income
+  Q1 2022 (public 2022-04-27): revenue $2020.5M +16.0%; comparable restaurant sales +9.0%; 3014 restaurants (+7.5%);
+  restaurant level margin 20.73% (-158.8bp); operating margin 9.41% (+14.4bp); diluted EPS $5.70 vs $5.36
+  'The increase in total revenue was driven by a 9.0% increase in comparable restaurant sales and new restaurant openings.'; average restaurant sales $2.684M over twelve months; EPS is the company's adjusted figure, without the one-offs the release lists; as reported $5.59 against $4.45: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, legal proceedings, stock-based compensation modification expense, and certain other costs.'
+  No FY22 EPS, revenue or margin guide in numbers. Outlook (CG93), components, no field: 2022: 'Second quarter comparable restaurant sales growth, assuming current sales trends continue, in the 10% to 12% range', 'Between 235 to 250 new restaurant openings (including 5 to 10 relocations to add a Chipotlane), which assumes construction and permit delays don’t worsen', 'An estimated underlying effective full year tax rate between 25% and 27% before discrete items'
+
+  FY2022E EPS check:  $8,754.6M × 10.77% pre-tax × (1−19.7%) ÷ 28.30M  =  $26.77  (FY2022E: no EPS guide in numbers, FY21's $25.42 stands)
+  FY2024E BEAR check: $8,754.6M × 10.77% ÷ 27.62M  =  $27.43  (scenario $0.07)
+  FY2024E BULL check: $10,973.1M × 11.17% ÷ 27.62M  =  $35.66  (scenario $34.93)
+  Every 1pp of pre-tax margin ≈ $2.49 EPS ≈ $126/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     +9.0%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  -158.8bp  ⚠ BEAR  █░░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%    +16.0%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%     +7.5%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp   +14.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $1,329 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 1.18  →  Gap -0.37  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +26.1% on comparable restaurant sales +19.3%, 2966 company-operated restaurants at the year's end; Q1 restaurants +7.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 52.3x FY22E vs a 50.7x 10-yr median (54th percentile of its own range)  (-0.07 × 25%  =  -0.018)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q1 2022 revenue +16% vs a 14.7% 9-yr median  (+0.13 × 20%  =  +0.026)
+    +  Balance sheet (FY2021 10-K): cash and marketable investments $1307.4M, deemed landlord financing $1.5M, free cash flow $839.6M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          +9.0%     +7.0%   -2.0%  Customer visits fall faster than pric…
+  Restaurant level margin change    -158.8bp   -60.0bp  +98.8bp  Food and labor costs outrun menu prices
+  Revenue growth                      +16.0%    +11.0%   -5.0%  Openings slow and comparable sales stall
+  Restaurants in operation             +7.5%    +13.0%   +5.5%  Fewer openings from a larger base
+  Operating margin change            +14.4bp   +20.0bp  +5.6bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$952  (model)  /  $2 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: comparable restaurant sales went from +15.2% (Q4 2021) to +9.0% (Q1 2022);
+  the bear case needs fewer customer visits while the restaurant level margin (-158.8bp now)
+  and new restaurants no longer cover it. The release: 'The increase in total revenue was driven by a 9.0% increase in comparable restaurant sales and new restaurant openings.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $25.42  (FY2022E: no EPS guide in numbers, FY21's $25.42 stands)
+  Min viable P/E at panic:          33x  [median of calendar-year P/E lows: 2012 27.0x, 2013 26.8x, 2014 33.7x, 2015 31.8x, 2016 467.4x, 2017 39.5x, 2018 27.7x, 2019 31.3x, 2020 43.4x, 2021 51.4x, 2022 47.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $839/share
+  Current $1,329 vs Updated EPP $839:  +58%  ⚠ far above floor — large drawdown room
+  Bear $2 vs Updated EPP $839:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0       +1.0   BASE floor (vs +9 now)
+  Restaurant level margin change              90.0     +248.8   BASE floor (vs -159 now)
+  Revenue growth                              31.0      +15.0   BASE floor (vs +16 now)
+  Restaurants in operation                    19.0      +11.5   BASE floor (vs +8 now)
+  Operating margin change                    260.0     +245.6   BASE floor (vs +14 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $25.42 × (1+15.2%)² = $33.74
+  At 50x P/E (conservative):  $1,687/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,687  (▲358 from $1,329)
+  Conservative total return:  +27% over 2yr  = +13%/yr
+
+  At 52.3x the multiple is not more than a tenth above its 50x median, so the
+  conservative case is a growth question: breakeven at 50x needs FY2024E EPS of $26.58,
+  i.e. 2.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1,196.28  –  $1,958.55  (at 17th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   36% annualized
+  Beta vs broad market: 1.30
+  1-sigma range (1yr):  $845  –  $1,813  ($1,329 ± 36%)
+  2-sigma range (1yr):  $361  –  $2,297
+  ────────────────────────────────────────────────────────────
+  Bear $2 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A fast-casual restaurant company with a 1.3 beta: the stock is +10% off its June
+  low while comparable restaurant sales went from +15.2% (Q4 2021) to +9.0% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.07  35.1x  $      2    72.2%     48.9%   +23.3pp  EPS -94.9%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       34.93  50.7x  $  1,771    20.7%     38.1%   -17.4pp  EPS +17.2%/yr (Q1 revenue + buyback); P/E at its 10-yr median
+  BULL       34.93  67.2x  $  2,347     5.9%     10.9%    -5.0pp  EPS +17.2%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     299.10  132.9x  $ 39,750     1.1%      2.1%    -0.9pp  EPS +243.0%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $952  /  Market EV: $1,751  /  Current: $1,329
+  Conservative EV (2yr, ④): $1,687 + $0.00 divs = $1,687 total value
+  Downside (→ Bear $2): 99.8%   Upside (→ Bull $2347): 76.6%   Ratio B 1.30x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $1,329 the market needs $1,758 in two years —
+  at or below the BASE case. That is a market composite of 1.55 against a model
+  read of 1.18: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.30x     +58%    -0.37  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.40x     +58%    -0.04  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.00x     +58%    -0.72  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.22x     +58%    -0.35  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.40x     +58%    -0.39  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.30x     +58%    -0.07  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.30x     +45%    -0.37  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.30x     +58%    -0.32  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 results — the next read on comparable restaurant sales (+9.0% now) and customer visits
+  (2) Restaurant level margin — -158.8bp in Q1 2022: menu prices against food, labor and occupancy costs
+  (3) FY22 EPS against FY21's $25.42 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 31.0% of revenue in Q1 2022 against 30.0% a year before; labor 26.3% against 24.9%
+  (5) Capital return at 52x — 'our Board of Directors approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q1 2022 release); no dividend
+  ◐ WATCHLIST  |  EPP floor $839  |  ADD below ~$1,505  |  TRIM above $2,347
+════════════════════════════════════════════════════════════════════════
+

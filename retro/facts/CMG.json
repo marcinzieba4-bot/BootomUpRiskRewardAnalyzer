@@ -631,6 +631,223 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000044/0001058090-21-000044-index.htm",
    "supports": "Q3 2021 results; outlook for 2021; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
    "filed": "accepted 2021-10-21 16:40 ET (after the close), so dated the next trading day"
+  },
+  "CG91": {
+   "published": "2022-02-09",
+   "title": "Chipotle Q4 2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000005/0001058090-22-000005-index.htm",
+   "supports": "Q4 2021 and full-year 2021 results; outlook for 2022; an additional $200 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2022-02-08 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG92": {
+   "published": "2022-02-11",
+   "title": "Chipotle FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000011/0001058090-22-000011-index.htm",
+   "supports": "statements of income, 2019-2021; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2022-02-11 15:36 ET (during market hours)"
+  },
+  "CG93": {
+   "published": "2022-04-27",
+   "title": "Chipotle Q1 2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000023/0001058090-22-000023-index.htm",
+   "supports": "Q1 2022 results; outlook for 2022; an additional $300 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2022-04-26 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG94": {
+   "published": "2022-07-27",
+   "title": "Chipotle Q2 2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000033/0001058090-22-000033-index.htm",
+   "supports": "Q2 2022 results; outlook for 2022; an additional $300 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2022-07-26 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG95": {
+   "published": "2022-10-26",
+   "title": "Chipotle Q3 2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809022000041/0001058090-22-000041-index.htm",
+   "supports": "Q3 2022 results; outlook for 2022 and 2023; an additional $200 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2022-10-25 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG96": {
+   "published": "2023-02-08",
+   "title": "Chipotle Q4 2022 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809023000005/0001058090-23-000005-index.htm",
+   "supports": "Q4 2022 and full-year 2022 results; outlook for 2023; an additional $200 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2023-02-07 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG97": {
+   "published": "2023-02-09",
+   "title": "Chipotle FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809023000010/0001058090-23-000010-index.htm",
+   "supports": "statements of income, 2020-2022; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2023-02-08 20:00 ET (after the close), so dated the next trading day"
+  },
+  "CG98": {
+   "published": "2023-04-26",
+   "title": "Chipotle Q1 2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809023000015/0001058090-23-000015-index.htm",
+   "supports": "Q1 2023 results; outlook for 2023; EPS without the company's listed one-offs",
+   "filed": "accepted 2023-04-25 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG99": {
+   "published": "2023-07-27",
+   "title": "Chipotle Q2 2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809023000026/0001058090-23-000026-index.htm",
+   "supports": "Q2 2023 results; outlook for 2023; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2023-07-26 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG100": {
+   "published": "2023-10-27",
+   "title": "Chipotle Q3 2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809023000039/0001058090-23-000039-index.htm",
+   "supports": "Q3 2023 results; outlook for 2023 and 2024; an additional $300 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2023-10-26 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG101": {
+   "published": "2024-02-07",
+   "title": "Chipotle Q4 2023 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809024000006/0001058090-24-000006-index.htm",
+   "supports": "Q4 2023 and full-year 2023 results; outlook for 2024; an additional $200 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2024-02-06 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG102": {
+   "published": "2024-02-08",
+   "title": "Chipotle FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000156276224000023/0001562762-24-000023-index.htm",
+   "supports": "statements of income, 2021-2023; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2024-02-07 18:24 ET (after the close), so dated the next trading day"
+  },
+  "CG103": {
+   "published": "2024-03-20",
+   "title": "Chipotle 8-K, 50-for-one stock split approved by the Board, March 19, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312524071595/0001193125-24-071595-index.htm",
+   "supports": "the 50-for-one split, subject to shareholder approval; trading on the new basis expected from June 26, 2024",
+   "filed": "accepted 2024-03-19 18:06 ET (after the close), so dated the next trading day"
+  },
+  "CG104": {
+   "published": "2024-04-25",
+   "title": "Chipotle Q1 2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809024000012/0001058090-24-000012-index.htm",
+   "supports": "Q1 2024 results; outlook for 2024; EPS without the company's listed one-offs",
+   "filed": "accepted 2024-04-24 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG105": {
+   "published": "2024-06-07",
+   "title": "Chipotle 8-K, annual meeting of June 6, 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809024000024/0001058090-24-000024-index.htm",
+   "supports": "shareholders approve the charter amendment for the 50-for-one split",
+   "filed": "accepted 2024-06-07 11:40 ET (during market hours)"
+  },
+  "CG106": {
+   "published": "2024-07-25",
+   "title": "Chipotle Q2 2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809024000030/0001058090-24-000030-index.htm",
+   "supports": "Q2 2024 results, on the new share basis; outlook for 2024; an additional $400 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2024-07-24 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG107": {
+   "published": "2024-10-30",
+   "title": "Chipotle Q3 2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809024000048/0001058090-24-000048-index.htm",
+   "supports": "Q3 2024 results; outlook for 2024 and 2025; an additional $900 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2024-10-29 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG108": {
+   "published": "2025-02-05",
+   "title": "Chipotle Q4 2024 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000008/0001058090-25-000008-index.htm",
+   "supports": "Q4 2024 and full-year 2024 results, with 2023 on the new share basis; outlook for 2025; an additional $300 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2025-02-04 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG109": {
+   "published": "2025-02-06",
+   "title": "Chipotle FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000014/0001058090-25-000014-index.htm",
+   "supports": "statements of income, 2022-2024; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2025-02-05 16:24 ET (after the close), so dated the next trading day"
+  },
+  "CG110": {
+   "published": "2025-04-24",
+   "title": "Chipotle Q1 2025 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000028/0001058090-25-000028-index.htm",
+   "supports": "Q1 2025 results; outlook for 2025; an additional $400 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2025-04-23 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG111": {
+   "published": "2025-07-24",
+   "title": "Chipotle Q2 2025 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000055/0001058090-25-000055-index.htm",
+   "supports": "Q2 2025 results; outlook for 2025; an additional $400 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2025-07-23 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG112": {
+   "published": "2025-09-16",
+   "title": "Chipotle 8-K, repurchase authorization of September 3, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000075/0001058090-25-000075-index.htm",
+   "supports": "an additional $500 million of share repurchases",
+   "filed": "accepted 2025-09-15 16:16 ET (after the close), so dated the next trading day"
+  },
+  "CG113": {
+   "published": "2025-10-30",
+   "title": "Chipotle Q3 2025 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000086/0001058090-25-000086-index.htm",
+   "supports": "Q3 2025 results; outlook for 2025 and 2026; EPS without the company's listed one-offs",
+   "filed": "accepted 2025-10-29 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG114": {
+   "published": "2025-12-08",
+   "title": "Chipotle 8-K, repurchase authorization of December 4, 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000101/0001058090-25-000101-index.htm",
+   "supports": "an additional $1.8 billion of share repurchases",
+   "filed": "accepted 2025-12-08 09:15 ET (before the open)"
+  },
+  "CG115": {
+   "published": "2026-02-04",
+   "title": "Chipotle Q4 2025 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000007/0001058090-26-000007-index.htm",
+   "supports": "Q4 2025 and full-year 2025 results; outlook for 2026; EPS without the company's listed one-offs",
+   "filed": "accepted 2026-02-03 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG116": {
+   "published": "2026-02-05",
+   "title": "Chipotle FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/0001058090-26-000009-index.htm",
+   "supports": "statements of income, 2023-2025; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2026-02-04 16:51 ET (after the close), so dated the next trading day"
+  },
+  "CG117": {
+   "published": "2026-04-30",
+   "title": "Chipotle Q1 2026 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000027/0001058090-26-000027-index.htm",
+   "supports": "Q1 2026 results; outlook for 2026; EPS without the company's listed one-offs",
+   "filed": "accepted 2026-04-29 16:25 ET (after the close), so dated the next trading day"
+  },
+  "CG118": {
+   "published": "2026-07-30",
+   "title": "Chipotle Q2 2026 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000063/0001058090-26-000063-index.htm",
+   "supports": "Q2 2026 results; outlook for 2026; an additional $1.3 billion of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2026-07-29 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG119": {
+   "published": "2026-08-05",
+   "title": "Chipotle 8-K, food safety statement of August 5, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000069/0001058090-26-000069-index.htm",
+   "supports": "what the 2026 outlook of July 29 leaves out",
+   "filed": "accepted 2026-08-05 08:55 ET (before the open)"
+  },
+  "CG120": {
+   "published": "2026-10-29",
+   "title": "Chipotle Q3 2026 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000103/0001058090-26-000103-index.htm",
+   "supports": "Q3 2026 results; outlook for 2026 and 2027; EPS without the company's listed one-offs",
+   "filed": "accepted 2026-10-28 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG121": {
+   "published": "2026-12-15",
+   "title": "Chipotle 8-K, repurchase authorization of December 11, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000112/0001058090-26-000112-index.htm",
+   "supports": "an additional $1.3 billion of share repurchases",
+   "filed": "accepted 2026-12-14 21:40 ET (after the close), so dated the next trading day"
   }
  },
  "rule_t": {
@@ -2774,6 +2991,750 @@
     "ENERGY_TRANSITION": "the FY2020 10-K names climate change as a risk to its ingredients ('including related to global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining",
     "EV": "the FY2020 10-K names no electric vehicle",
     "CRYPTO": "the FY2020 10-K names no cryptocurrency or blockchain"
+   }
+  },
+  {
+   "published": "2022-02-11",
+   "published_note": "FY2021 10-K",
+   "fy_label": "FY21",
+   "sources": [
+    "CG64",
+    "CG72",
+    "CG77",
+    "CG82",
+    "CG87",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG91",
+    "CG92"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73,
+    "2021": 25.42
+   },
+   "eps_gaap": {
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52,
+    "2021": 22.9
+   },
+   "eps_sources": {
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86",
+    "2021": "CG91"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634,
+    "2021": 7547.061
+   },
+   "diluted_shares_m": {
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416,
+    "2021": 28.511
+   },
+   "shares_sources": {
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG87",
+    "2018": "CG87",
+    "2019": "CG92",
+    "2020": "CG92",
+    "2021": "CG92"
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY19 from the FY2016, FY2017, FY2018, FY2019 and FY2020 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); FY21 $25.42 without the one-offs the Q4 2021 release lists (reported $22.90); the ten years to FY21",
+   "prev_fy_op_margin": 10.67,
+   "prev_fy_op_margin_note": "FY21 income from operations over total revenue (CG92)",
+   "prev_fy_pretax_margin": 10.77,
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes over total revenue (CG92)",
+   "prev_fy_growth": 26.1,
+   "prev_fy_comps": 19.3,
+   "prev_fy_restaurants": 2966,
+   "tax_rate": 0.1966,
+   "tax_note": "FY21 provision over income before income taxes (CG92)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     7457.169,
+     26.0
+    ],
+    [
+     "Delivery service revenue",
+     89.892,
+     40.3
+    ]
+   ],
+   "groups_basis": "FY21 revenue by line of the statement of income",
+   "cash_m": 1307.4,
+   "debt_m": 1.5,
+   "fcf_m": 839.6,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2021 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), quesadillas, tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The restaurant industry is highly competitive with respect to taste preferences, price, food quality and selection, customer service'. Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are beyond our control.' On the pandemic: 'The COVID-19 pandemic has adversely affected and could continue to adversely affect our financial results, operations and outlook for an extended period of time.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 7547061,
+     "food": 2308631,
+     "labor": 1917761,
+     "occupancy": 416606,
+     "other": 1197054,
+     "op": 804943
+    },
+    "pretax": 812763,
+    "tax": 159779,
+    "cfo": 1282081,
+    "capex": 442475
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2021 10-K does not contain the word cloud",
+    "ECOMMERCE": "the FY2021 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from food delivery services, which promote a wide variety of restaurant options on their sites, also has increased in recent years, particularly during the COVID-19 pandemic.'), and its online words are its own ordering ('Digital sales, which includes delivery and customer pick-up, represented 45.6% of our total revenue in 2021')",
+    "STREAMING": "the FY2021 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2021 10-K names climate change as a weather risk ('Climate change and volatile adverse weather conditions could adversely affect our restaurant sales or results of operations.'), and no reserves or refining",
+    "EV": "the FY2021 10-K names no electric vehicle",
+    "CRYPTO": "the FY2021 10-K names no cryptocurrency or blockchain",
+    "GENAI": "the FY2021 10-K does not mention artificial intelligence"
+   }
+  },
+  {
+   "published": "2023-02-09",
+   "published_note": "FY2022 10-K",
+   "fy_label": "FY22",
+   "sources": [
+    "CG72",
+    "CG77",
+    "CG82",
+    "CG87",
+    "CG92",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG91",
+    "CG96",
+    "CG97"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73,
+    "2021": 25.42,
+    "2022": 32.78
+   },
+   "eps_gaap": {
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52,
+    "2021": 22.9,
+    "2022": 32.04
+   },
+   "eps_sources": {
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86",
+    "2021": "CG91",
+    "2022": "CG96"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634,
+    "2021": 7547.061,
+    "2022": 8634.652
+   },
+   "diluted_shares_m": {
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416,
+    "2021": 28.511,
+    "2022": 28.062
+   },
+   "shares_sources": {
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG87",
+    "2018": "CG87",
+    "2019": "CG92",
+    "2020": "CG97",
+    "2021": "CG97",
+    "2022": "CG97"
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY20 from the FY2017, FY2018, FY2019, FY2020 and FY2021 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); FY21 $25.42 without the one-offs the Q4 2021 release lists (reported $22.90); FY22 $32.78 without the one-offs the Q4 2022 release lists (reported $32.04); the ten years to FY22",
+   "prev_fy_op_margin": 13.44,
+   "prev_fy_op_margin_note": "FY22 income from operations over total revenue (CG97)",
+   "prev_fy_pretax_margin": 13.68,
+   "prev_fy_pretax_margin_note": "FY22 income before income taxes over total revenue (CG97)",
+   "prev_fy_growth": 14.4,
+   "prev_fy_comps": 8.0,
+   "prev_fy_restaurants": 3187,
+   "tax_rate": 0.239,
+   "tax_note": "FY22 provision over income before income taxes (CG97)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     8558.001,
+     14.8
+    ],
+    [
+     "Delivery service revenue",
+     76.651,
+     -14.7
+    ]
+   ],
+   "groups_basis": "FY22 revenue by line of the statement of income",
+   "cash_m": 1231.4,
+   "debt_m": 1.2,
+   "fcf_m": 844.0,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2022 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), quesadillas, tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The restaurant industry is highly competitive with respect to taste preferences, price, food quality and selection, customer service'. Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are beyond our control.' On food safety: 'Food safety and food-borne illness concerns may have an adverse effect on our business by decreasing sales and increasing costs.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 8634652,
+     "food": 2602245,
+     "labor": 2197958,
+     "occupancy": 460425,
+     "other": 1311905,
+     "op": 1160403
+    },
+    "pretax": 1181531,
+    "tax": 282430,
+    "cfo": 1323179,
+    "capex": 479164
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2022 10-K does not contain the word cloud",
+    "ECOMMERCE": "the FY2022 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from food delivery services, which promote a wide variety of restaurant options on their sites, also has increased in recent years, particularly during the COVID-19 pandemic.'), and its online words are its own ordering ('In 2022, 39.4% of our food and beverage revenue was derived from digital orders')",
+    "STREAMING": "the FY2022 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2022 10-K names climate change as a weather risk ('Climate change and volatile adverse weather conditions could adversely affect our restaurant sales or results of operations.'), and no reserves or refining",
+    "EV": "the FY2022 10-K names no electric vehicle",
+    "CRYPTO": "the FY2022 10-K names no cryptocurrency or blockchain",
+    "GENAI": "the FY2022 10-K does not mention artificial intelligence",
+    "GLP1": "the FY2022 10-K names no obesity drug, weight loss or appetite"
+   }
+  },
+  {
+   "published": "2024-02-08",
+   "published_note": "FY2023 10-K",
+   "fy_label": "FY23",
+   "sources": [
+    "CG77",
+    "CG82",
+    "CG87",
+    "CG92",
+    "CG97",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG91",
+    "CG96",
+    "CG101",
+    "CG102"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73,
+    "2021": 25.42,
+    "2022": 32.78,
+    "2023": 44.86
+   },
+   "eps_gaap": {
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52,
+    "2021": 22.9,
+    "2022": 32.04,
+    "2023": 44.34
+   },
+   "eps_sources": {
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86",
+    "2021": "CG91",
+    "2022": "CG96",
+    "2023": "CG101"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634,
+    "2021": 7547.061,
+    "2022": 8634.652,
+    "2023": 9871.649
+   },
+   "diluted_shares_m": {
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416,
+    "2021": 28.511,
+    "2022": 28.062,
+    "2023": 27.71
+   },
+   "shares_sources": {
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG87",
+    "2018": "CG87",
+    "2019": "CG92",
+    "2020": "CG97",
+    "2021": "CG102",
+    "2022": "CG102",
+    "2023": "CG102"
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY21 from the FY2018, FY2019, FY2020, FY2021 and FY2022 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); FY21 $25.42 without the one-offs the Q4 2021 release lists (reported $22.90); FY22 $32.78 without the one-offs the Q4 2022 release lists (reported $32.04); FY23 $44.86 without the one-offs the Q4 2023 release lists (reported $44.34); the ten years to FY23",
+   "prev_fy_op_margin": 15.78,
+   "prev_fy_op_margin_note": "FY23 income from operations over total revenue (CG102)",
+   "prev_fy_pretax_margin": 16.42,
+   "prev_fy_pretax_margin_note": "FY23 income before income taxes over total revenue (CG102)",
+   "prev_fy_growth": 14.3,
+   "prev_fy_comps": 7.9,
+   "prev_fy_restaurants": 3437,
+   "tax_rate": 0.2418,
+   "tax_note": "FY23 provision over income before income taxes (CG102)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     9804.124,
+     14.6
+    ],
+    [
+     "Delivery service revenue",
+     67.525,
+     -11.9
+    ]
+   ],
+   "groups_basis": "FY23 revenue by line of the statement of income",
+   "cash_m": 1784.5,
+   "debt_m": 0.8,
+   "fcf_m": 1222.7,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2023 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), quesadillas, tacos, and salads') whose regions are reported as one segment ('aggregate our operations to one reportable segment'). 'The restaurant industry is highly competitive with respect to taste preferences, price, food quality and selection, customer service'. Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are beyond our control.' On food safety: 'Food safety and food-borne illness concerns may have an adverse effect on our business by decreasing sales and increasing costs.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 9871649,
+     "food": 2912564,
+     "labor": 2440982,
+     "occupancy": 503264,
+     "other": 1428747,
+     "op": 1557813
+    },
+    "pretax": 1620506,
+    "tax": 391769,
+    "cfo": 1783477,
+    "capex": 560731
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2023 10-K names the cloud only for the systems it uses ('Many of our information technology systems (whether cloud-based or hosted in proprietary servers)'), not as a rival",
+    "ECOMMERCE": "the FY2023 10-K names no online retailer as a rival; it names companies that deliver meals ('meal kit delivery services, and “ghost” or “dark” kitchens, where meals are prepared at separate takeaway premises rather than a restaurant'), and its online words are its own ordering ('In 2023, 37.4% of our food and beverage revenue was derived from digital orders')",
+    "STREAMING": "the FY2023 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2023 10-K names climate change as a weather risk ('Climate change and volatile adverse weather conditions could adversely affect our restaurant sales or results of operations.'), and no reserves or refining",
+    "EV": "the FY2023 10-K names no electric vehicle",
+    "CRYPTO": "the FY2023 10-K names no cryptocurrency or blockchain",
+    "GENAI": "the FY2023 10-K names artificial intelligence as a tool or a security risk ('The rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks.'), not as a substitute for its meals",
+    "GLP1": "the FY2023 10-K names no obesity drug, weight loss or appetite"
+   }
+  },
+  {
+   "published": "2025-02-06",
+   "published_note": "FY2024 10-K",
+   "fy_label": "FY24",
+   "sources": [
+    "CG82",
+    "CG87",
+    "CG92",
+    "CG97",
+    "CG102",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG91",
+    "CG96",
+    "CG108",
+    "CG109"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73,
+    "2021": 25.42,
+    "2022": 32.78,
+    "2023": 0.9,
+    "2024": 1.12
+   },
+   "eps_gaap": {
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52,
+    "2021": 22.9,
+    "2022": 0.64,
+    "2023": 0.89,
+    "2024": 1.11
+   },
+   "eps_sources": {
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86",
+    "2021": "CG91",
+    "2022": "CG96",
+    "2023": "CG108",
+    "2024": "CG108"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634,
+    "2021": 7547.061,
+    "2022": 8634.652,
+    "2023": 9871.649,
+    "2024": 11313.853
+   },
+   "diluted_shares_m": {
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416,
+    "2021": 28.511,
+    "2022": 1403.077,
+    "2023": 1385.5,
+    "2024": 1376.555
+   },
+   "shares_sources": {
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG87",
+    "2018": "CG87",
+    "2019": "CG92",
+    "2020": "CG97",
+    "2021": "CG102",
+    "2022": "CG109",
+    "2023": "CG109",
+    "2024": "CG109"
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY22 from the FY2019, FY2020, FY2021, FY2022 and FY2023 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); FY21 $25.42 without the one-offs the Q4 2021 release lists (reported $22.90); FY22 $32.78 without the one-offs the Q4 2022 release lists (reported $32.04); FY23 $0.90 without the one-offs the Q4 2024 release lists (reported $0.89); FY24 $1.12 without the one-offs the Q4 2024 release lists (reported $1.11); the ten years to FY24",
+   "prev_fy_op_margin": 16.94,
+   "prev_fy_op_margin_note": "FY24 income from operations over total revenue (CG109)",
+   "prev_fy_pretax_margin": 17.77,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes over total revenue (CG109)",
+   "prev_fy_growth": 14.6,
+   "prev_fy_comps": 7.4,
+   "prev_fy_restaurants": 3726,
+   "tax_rate": 0.2368,
+   "tax_note": "FY24 provision over income before income taxes (CG109)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     11247.384,
+     14.7
+    ],
+    [
+     "Delivery service revenue",
+     66.469,
+     -1.6
+    ]
+   ],
+   "groups_basis": "FY24 revenue by line of the statement of income",
+   "cash_m": 2205.7,
+   "debt_m": 0.0,
+   "debt_text": "'no outstanding borrowings under the credit facility'",
+   "fcf_m": 1511.5,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2024 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), quesadillas, tacos, and salads') whose regions are reported as one segment ('aggregate our operations to one reportable segment'). 'The restaurant industry is highly competitive with respect to taste preferences, price, food quality and selection, customer service'. Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are beyond our control.' On food safety: 'Food safety and food-borne illness concerns may have an adverse effect on our business by negatively impacting our brand, decreasing sales and increasing costs.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 11313853,
+     "food": 3374516,
+     "labor": 2789789,
+     "occupancy": 563374,
+     "other": 1568482,
+     "op": 1916333
+    },
+    "pretax": 2010230,
+    "tax": 476120,
+    "cfo": 2105076,
+    "capex": 593603
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2024 10-K names the cloud only for the systems it uses ('Many of our information technology systems (whether cloud-based or hosted in proprietary servers)'), not as a rival",
+    "ECOMMERCE": "the FY2024 10-K names no online retailer as a rival; it names companies that deliver meals ('with delivery aggregators and food delivery services, which provide consumers with convenient access to a broad range of competing restaurant chains and food retailers'), and its online words are its own ordering ('Digital sales represented 35.1% of food and beverage revenue in 2024')",
+    "STREAMING": "the FY2024 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2024 10-K names climate change as a weather risk ('Climate change and volatile adverse weather conditions could adversely affect our restaurant sales or results of operations.'), and no reserves or refining",
+    "EV": "the FY2024 10-K names no electric vehicle",
+    "CRYPTO": "the FY2024 10-K names no cryptocurrency or blockchain",
+    "GENAI": "the FY2024 10-K names artificial intelligence as a tool or a security risk ('The rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks.'), not as a substitute for its meals",
+    "GLP1": "the FY2024 10-K names no obesity drug, weight loss or appetite"
+   }
+  },
+  {
+   "published": "2026-02-05",
+   "published_note": "FY2025 10-K",
+   "fy_label": "FY25",
+   "sources": [
+    "CG87",
+    "CG92",
+    "CG97",
+    "CG102",
+    "CG109",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG91",
+    "CG96",
+    "CG108",
+    "CG115",
+    "CG116"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73,
+    "2021": 25.42,
+    "2022": 32.78,
+    "2023": 0.9,
+    "2024": 1.12,
+    "2025": 1.17
+   },
+   "eps_gaap": {
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52,
+    "2021": 22.9,
+    "2022": 0.64,
+    "2023": 0.89,
+    "2024": 1.11,
+    "2025": 1.14
+   },
+   "eps_sources": {
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86",
+    "2021": "CG91",
+    "2022": "CG96",
+    "2023": "CG108",
+    "2024": "CG108",
+    "2025": "CG115"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634,
+    "2021": 7547.061,
+    "2022": 8634.652,
+    "2023": 9871.649,
+    "2024": 11313.853,
+    "2025": 11925.601
+   },
+   "diluted_shares_m": {
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416,
+    "2021": 28.511,
+    "2022": 1403.077,
+    "2023": 1385.5,
+    "2024": 1376.555,
+    "2025": 1342.616
+   },
+   "shares_sources": {
+    "2016": "CG87",
+    "2017": "CG87",
+    "2018": "CG87",
+    "2019": "CG92",
+    "2020": "CG97",
+    "2021": "CG102",
+    "2022": "CG109",
+    "2023": "CG116",
+    "2024": "CG116",
+    "2025": "CG116"
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY23 from the FY2020, FY2021, FY2022, FY2023 and FY2024 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); FY21 $25.42 without the one-offs the Q4 2021 release lists (reported $22.90); FY22 $32.78 without the one-offs the Q4 2022 release lists (reported $32.04); FY23 $0.90 without the one-offs the Q4 2024 release lists (reported $0.89); FY24 $1.12 without the one-offs the Q4 2024 release lists (reported $1.11); FY25 $1.17 without the one-offs the Q4 2025 release lists (reported $1.14); the ten years to FY25",
+   "prev_fy_op_margin": 16.23,
+   "prev_fy_op_margin_note": "FY25 income from operations over total revenue (CG116)",
+   "prev_fy_pretax_margin": 16.85,
+   "prev_fy_pretax_margin_note": "FY25 income before income taxes over total revenue (CG116)",
+   "prev_fy_growth": 5.4,
+   "prev_fy_comps": -1.7,
+   "prev_fy_restaurants": 4042,
+   "tax_rate": 0.2358,
+   "tax_note": "FY25 provision over income before income taxes (CG116)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     11866.051,
+     5.5
+    ],
+    [
+     "Delivery service revenue",
+     59.55,
+     -10.4
+    ]
+   ],
+   "groups_basis": "FY25 revenue by line of the statement of income",
+   "cash_m": 1140.3,
+   "debt_m": 0.0,
+   "debt_text": "'no outstanding borrowings under the credit facility'",
+   "fcf_m": 1447.6,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2025 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), quesadillas, tacos, and salads') whose regions are reported as one segment ('aggregate our operations to one reportable segment'). 'The restaurant industry is highly competitive on factors such as taste, price, food quality and selection, customer service'. Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by macroeconomic conditions that are beyond our control.' On food safety: 'Food safety and food-borne illness concerns may have an adverse effect on our business by negatively impacting our brand, decreasing sales and increasing costs.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 11925601,
+     "food": 3526992,
+     "labor": 2991680,
+     "occupancy": 624898,
+     "other": 1755824,
+     "op": 1935798
+    },
+    "pretax": 2009519,
+    "tax": 473758,
+    "cfo": 2113926,
+    "capex": 666336
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2025 10-K names the cloud only for the systems it uses ('Many of our information technology systems and the systems of our third-party business partners (whether cloud-based or hosted in proprietary servers)'), not as a rival",
+    "ECOMMERCE": "the FY2025 10-K names no online retailer as a rival; it names companies that deliver meals ('Delivery aggregators and food delivery services, which provide consumers with convenient access to a broad range of competing restaurant chains and food retailers'), and its online words are its own ordering ('Digital sales represented 36.7% of food and beverage revenue in 2025')",
+    "STREAMING": "the FY2025 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2025 10-K names climate change as a weather risk ('Climate change and volatile adverse weather conditions could adversely affect our restaurant sales or results of operations.'), and no reserves or refining",
+    "EV": "the FY2025 10-K names no electric vehicle",
+    "CRYPTO": "the FY2025 10-K names no cryptocurrency or blockchain",
+    "GENAI": "the FY2025 10-K names artificial intelligence as a tool or a security risk ('We continue to invest in and utilize emerging technologies that have potential to make business tasks easier, more efficient and less labor intensive, including artificial intelligence and machine learning.'), not as a substitute for its meals",
+    "GLP1": "the FY2025 10-K names no obesity drug, weight loss or appetite"
    }
   }
  ],
@@ -6384,6 +7345,1308 @@
    },
    "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $7.18 against $2.82: 'Diluted earnings per share was $7.18, a 154.6% increase from $2.82'",
    "next_print": "Q4 2021 results"
+  },
+  {
+   "quarter": "Q4 2021",
+   "q": 4,
+   "fy": 2021,
+   "published": "2022-02-09",
+   "source": "CG91",
+   "release_time": "accepted 2022-02-08 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1960633,
+     "food": 620150,
+     "labor": 516829,
+     "occupancy": 107184,
+     "other": 320452,
+     "op": 158296
+    },
+    "prior": {
+     "rev": 1607710,
+     "food": 498450,
+     "labor": 408364,
+     "occupancy": 99213,
+     "other": 288456,
+     "op": 116886
+    },
+    "restaurants": 2966,
+    "restaurants0": 2768,
+    "eps": [
+     4.69,
+     6.69
+    ]
+   },
+   "revenue_m": 1960.633,
+   "revenue_pct": 22.0,
+   "comps_pct": 15.2,
+   "comps_prior": 5.7,
+   "rl_margin": 20.2,
+   "rl_margin_bp": 71.6,
+   "op_margin": 8.07,
+   "op_margin_bp": 80.3,
+   "restaurants": 2966,
+   "restaurants_pct": 7.2,
+   "avg_sales_k": 2641,
+   "eps_q": 5.58,
+   "eps_q_prior": 3.48,
+   "diluted_shares_m": 28.485,
+   "food_pct": 31.6,
+   "food_pct_prior": 31.0,
+   "labor_pct": 26.4,
+   "labor_pct_prior": 25.4,
+   "driver": "Comparable restaurant sales were fairly consistent in each month of the fourth quarter due to a combination of factors including healthy demand for Smoked Brisket, strength in digital sales, and the benefit of menu price increases.",
+   "outlook": {
+    "2022": [
+     "First quarter comparable restaurant sales growth in the mid to high single digits range",
+     "Between 235 to 250 new restaurant openings (including 5 to 10 relocations to add a Chipotlane), which assumes construction and permit delays related to COVID-19 don’t worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $4.69 against $6.69: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, legal proceedings, stock-based compensation modification expense, and certain other costs.'",
+   "next_print": "Q1 2022 results",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 25.42,
+    "revenue_usd_m": 7547.061,
+    "diluted_shares_m": 28.511,
+    "normalization_note": "FY21 $25.42 without the one-offs the release lists, reported $22.90 (CG91)",
+    "op_margin": 10.67,
+    "op_margin_note": "FY21 income from operations over total revenue (CG91)",
+    "pretax_margin": 10.77,
+    "pretax_margin_note": "FY21 income before income taxes over total revenue (CG91)",
+    "growth": 26.1,
+    "comps": 19.3,
+    "restaurants": 2966,
+    "tax_rate": 0.1966,
+    "tax_note": "FY21 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "q": 1,
+   "fy": 2022,
+   "published": "2022-04-27",
+   "source": "CG93",
+   "release_time": "accepted 2022-04-26 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2020539,
+     "food": 626926,
+     "labor": 531940,
+     "occupancy": 112032,
+     "other": 330695,
+     "op": 190221
+    },
+    "prior": {
+     "rev": 1741575,
+     "food": 522671,
+     "labor": 433669,
+     "occupancy": 101769,
+     "other": 294710,
+     "op": 161442
+    },
+    "restaurants": 3014,
+    "restaurants0": 2803,
+    "eps": [
+     5.59,
+     4.45
+    ]
+   },
+   "revenue_m": 2020.539,
+   "revenue_pct": 16.0,
+   "comps_pct": 9.0,
+   "comps_prior": 17.2,
+   "rl_margin": 20.73,
+   "rl_margin_bp": -158.8,
+   "op_margin": 9.41,
+   "op_margin_bp": 14.4,
+   "restaurants": 3014,
+   "restaurants_pct": 7.5,
+   "avg_sales_k": 2684,
+   "eps_q": 5.7,
+   "eps_q_prior": 5.36,
+   "diluted_shares_m": 28.301,
+   "food_pct": 31.0,
+   "food_pct_prior": 30.0,
+   "labor_pct": 26.3,
+   "labor_pct_prior": 24.9,
+   "driver": "The increase in total revenue was driven by a 9.0% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2022": [
+     "Second quarter comparable restaurant sales growth, assuming current sales trends continue, in the 10% to 12% range",
+     "Between 235 to 250 new restaurant openings (including 5 to 10 relocations to add a Chipotlane), which assumes construction and permit delays don’t worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $5.59 against $4.45: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, legal proceedings, stock-based compensation modification expense, and certain other costs.'",
+   "next_print": "Q2 2022 results"
+  },
+  {
+   "quarter": "Q2 2022",
+   "q": 2,
+   "fy": 2022,
+   "published": "2022-07-27",
+   "source": "CG94",
+   "release_time": "accepted 2022-07-26 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2213339,
+     "food": 673928,
+     "labor": 549926,
+     "occupancy": 113919,
+     "other": 317481,
+     "op": 337598
+    },
+    "prior": {
+     "rev": 1892538,
+     "food": 574478,
+     "labor": 464506,
+     "occupancy": 103430,
+     "other": 287242,
+     "op": 245525
+    },
+    "restaurants": 3052,
+    "restaurants0": 2853,
+    "eps": [
+     9.25,
+     6.6
+    ]
+   },
+   "revenue_m": 2213.339,
+   "revenue_pct": 17.0,
+   "comps_pct": 10.1,
+   "comps_prior": 31.2,
+   "rl_margin": 25.21,
+   "rl_margin_bp": 75.6,
+   "op_margin": 15.25,
+   "op_margin_bp": 228.0,
+   "restaurants": 3052,
+   "restaurants_pct": 7.0,
+   "avg_sales_k": 2747,
+   "eps_q": 9.3,
+   "eps_q_prior": 7.46,
+   "diluted_shares_m": 28.092,
+   "food_pct": 30.4,
+   "food_pct_prior": 30.4,
+   "labor_pct": 24.8,
+   "labor_pct_prior": 24.5,
+   "driver": "The increase in total revenue was driven by a 10.1% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2022": [
+     "Third quarter comparable restaurant sales growth, including planned price increases in August, in the mid to high-single digits.",
+     "Between 235 to 250 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes construction, permit and material supply delays don’t worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $9.25 against $6.60: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, and certain other costs.'",
+   "next_print": "Q3 2022 results"
+  },
+  {
+   "quarter": "Q3 2022",
+   "q": 3,
+   "fy": 2022,
+   "published": "2022-10-26",
+   "source": "CG95",
+   "release_time": "accepted 2022-10-25 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2220175,
+     "food": 662540,
+     "labor": 557178,
+     "occupancy": 115826,
+     "other": 322085,
+     "op": 336253
+    },
+    "prior": {
+     "rev": 1952315,
+     "food": 591332,
+     "labor": 502757,
+     "occupancy": 104223,
+     "other": 294650,
+     "op": 239680
+    },
+    "restaurants": 3090,
+    "restaurants0": 2892,
+    "eps": [
+     9.2,
+     7.18
+    ]
+   },
+   "revenue_m": 2220.175,
+   "revenue_pct": 13.7,
+   "comps_pct": 7.6,
+   "comps_prior": 15.1,
+   "rl_margin": 25.34,
+   "rl_margin_bp": 180.9,
+   "op_margin": 15.15,
+   "op_margin_bp": 286.9,
+   "restaurants": 3090,
+   "restaurants_pct": 6.8,
+   "avg_sales_k": 2796,
+   "eps_q": 9.51,
+   "eps_q_prior": 7.02,
+   "diluted_shares_m": 27.956,
+   "food_pct": 29.8,
+   "food_pct_prior": 30.3,
+   "labor_pct": 25.1,
+   "labor_pct_prior": 25.8,
+   "driver": "The increase in total revenue was driven by a 7.6% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2022": [
+     "Fourth quarter comparable restaurant sales growth in the mid to high-single digits",
+     "Between 235 to 250 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes construction, permit and material supply delays don’t worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ],
+    "2023": [
+     "255 to 285 new restaurant openings"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $9.20 against $7.18: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, and certain other costs.'",
+   "next_print": "Q4 2022 results"
+  },
+  {
+   "quarter": "Q4 2022",
+   "q": 4,
+   "fy": 2022,
+   "published": "2023-02-08",
+   "source": "CG96",
+   "release_time": "accepted 2023-02-07 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2180599,
+     "food": 638851,
+     "labor": 558914,
+     "occupancy": 118648,
+     "other": 341644,
+     "op": 296331
+    },
+    "prior": {
+     "rev": 1960633,
+     "food": 620150,
+     "labor": 516829,
+     "occupancy": 107184,
+     "other": 320452,
+     "op": 158296
+    },
+    "restaurants": 3187,
+    "restaurants0": 2966,
+    "eps": [
+     8.02,
+     4.69
+    ]
+   },
+   "revenue_m": 2180.599,
+   "revenue_pct": 11.2,
+   "comps_pct": 5.6,
+   "comps_prior": 15.2,
+   "rl_margin": 23.96,
+   "rl_margin_bp": 376.5,
+   "op_margin": 13.59,
+   "op_margin_bp": 551.6,
+   "restaurants": 3187,
+   "restaurants_pct": 7.5,
+   "avg_sales_k": 2824,
+   "eps_q": 8.29,
+   "eps_q_prior": 5.58,
+   "diluted_shares_m": 27.899,
+   "food_pct": 29.3,
+   "food_pct_prior": 31.6,
+   "labor_pct": 25.6,
+   "labor_pct_prior": 26.4,
+   "driver": "The increase in total revenue was driven by a 5.6% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2023": [
+     "Based on January comparable restaurant sales growth in the low-double-digits, we anticipate first quarter comparable restaurant sales growth in the high-single-digits",
+     "255 to 285 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes utility, construction, permit and material supply delays do not worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $8.02 against $4.69: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, and certain other costs.'",
+   "next_print": "Q1 2023 results",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 32.78,
+    "revenue_usd_m": 8634.652,
+    "diluted_shares_m": 28.062,
+    "normalization_note": "FY22 $32.78 without the one-offs the release lists, reported $32.04 (CG96)",
+    "op_margin": 13.44,
+    "op_margin_note": "FY22 income from operations over total revenue (CG96)",
+    "pretax_margin": 13.68,
+    "pretax_margin_note": "FY22 income before income taxes over total revenue (CG96)",
+    "growth": 14.4,
+    "comps": 8.0,
+    "restaurants": 3187,
+    "tax_rate": 0.239,
+    "tax_note": "FY22 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "q": 1,
+   "fy": 2023,
+   "published": "2023-04-26",
+   "source": "CG98",
+   "release_time": "accepted 2023-04-25 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2368580,
+     "food": 692559,
+     "labor": 583794,
+     "occupancy": 121931,
+     "other": 363206,
+     "op": 367606
+    },
+    "prior": {
+     "rev": 2020539,
+     "food": 626926,
+     "labor": 531940,
+     "occupancy": 112032,
+     "other": 330695,
+     "op": 190221
+    },
+    "restaurants": 3224,
+    "restaurants0": 3014,
+    "eps": [
+     10.5,
+     5.59
+    ]
+   },
+   "revenue_m": 2368.58,
+   "revenue_pct": 17.2,
+   "comps_pct": 10.9,
+   "comps_prior": 9.0,
+   "rl_margin": 25.63,
+   "rl_margin_bp": 489.7,
+   "op_margin": 15.52,
+   "op_margin_bp": 610.6,
+   "restaurants": 3224,
+   "restaurants_pct": 7.0,
+   "avg_sales_k": 2892,
+   "eps_q": 10.5,
+   "eps_q_prior": 5.7,
+   "diluted_shares_m": 27.788,
+   "food_pct": 29.2,
+   "food_pct_prior": 31.0,
+   "labor_pct": 24.6,
+   "labor_pct_prior": 26.3,
+   "driver": "The increase in total revenue was driven by a 10.9% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2023": [
+     "Second quarter and full year comparable restaurant sales growth in the mid to high-single digit range",
+     "255 to 285 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes utility, construction, permit and material supply delays do not worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $10.50 against $5.59: 'Adjusted net income is net income excluding expenses related to restaurant asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, and certain other costs.'",
+   "next_print": "Q2 2023 results"
+  },
+  {
+   "quarter": "Q2 2023",
+   "q": 2,
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "CG99",
+   "release_time": "accepted 2023-07-26 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2514801,
+     "food": 738664,
+     "labor": 611678,
+     "occupancy": 123897,
+     "other": 349707,
+     "op": 431810
+    },
+    "prior": {
+     "rev": 2213339,
+     "food": 673928,
+     "labor": 549926,
+     "occupancy": 113919,
+     "other": 317481,
+     "op": 337598
+    },
+    "restaurants": 3268,
+    "restaurants0": 3052,
+    "eps": [
+     12.32,
+     9.25
+    ]
+   },
+   "revenue_m": 2514.801,
+   "revenue_pct": 13.6,
+   "comps_pct": 7.4,
+   "comps_prior": 10.1,
+   "rl_margin": 27.47,
+   "rl_margin_bp": 225.7,
+   "op_margin": 17.17,
+   "op_margin_bp": 191.8,
+   "restaurants": 3268,
+   "restaurants_pct": 7.1,
+   "avg_sales_k": 2941,
+   "eps_q": 12.65,
+   "eps_q_prior": 9.3,
+   "diluted_shares_m": 27.747,
+   "food_pct": 29.4,
+   "food_pct_prior": 30.4,
+   "labor_pct": 24.3,
+   "labor_pct_prior": 24.8,
+   "driver": "The increase in total revenue was driven by a 7.4% increase in comparable restaurant sales and new restaurant openings.",
+   "outlook": {
+    "2023": [
+     "Third quarter comparable restaurant sales growth in the low to mid-single digit range",
+     "Full year comparable restaurant sales growth in the mid to high-single digit range",
+     "255 to 285 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes utility, construction, permit and material supply delays do not worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $12.32 against $9.25: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, and certain other costs.'",
+   "next_print": "Q3 2023 results"
+  },
+  {
+   "quarter": "Q3 2023",
+   "q": 3,
+   "fy": 2023,
+   "published": "2023-10-27",
+   "source": "CG100",
+   "release_time": "accepted 2023-10-26 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2471948,
+     "food": 734186,
+     "labor": 616282,
+     "occupancy": 126269,
+     "other": 345368,
+     "op": 394950
+    },
+    "prior": {
+     "rev": 2220175,
+     "food": 662540,
+     "labor": 557178,
+     "occupancy": 115826,
+     "other": 322085,
+     "op": 336253
+    },
+    "restaurants": 3321,
+    "restaurants0": 3090,
+    "eps": [
+     11.32,
+     9.2
+    ]
+   },
+   "revenue_m": 2471.948,
+   "revenue_pct": 11.3,
+   "comps_pct": 5.0,
+   "comps_prior": 7.6,
+   "rl_margin": 26.29,
+   "rl_margin_bp": 95.1,
+   "op_margin": 15.98,
+   "op_margin_bp": 83.2,
+   "restaurants": 3321,
+   "restaurants_pct": 7.5,
+   "avg_sales_k": 2972,
+   "eps_q": 11.36,
+   "eps_q_prior": 9.51,
+   "diluted_shares_m": 27.681,
+   "food_pct": 29.7,
+   "food_pct_prior": 29.8,
+   "labor_pct": 24.9,
+   "labor_pct_prior": 25.1,
+   "driver": "The increase in total revenue was driven by new restaurant openings, and a 5.0% increase in comparable restaurant sales attributable to higher transactions and, to a lesser extent, an increase in average check.",
+   "outlook": {
+    "2023": [
+     "Fourth quarter and full year comparable restaurant sales growth in the mid to high-single digit range",
+     "255 to 285 new restaurant openings (including 10 to 15 relocations to add a Chipotlane), which assumes utility, construction, permit and inspection delays do not worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ],
+    "2024": [
+     "285 to 315 new restaurant openings, which assumes utility, construction, permit and inspection delays do not worsen"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $11.32 against $9.20: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, and certain other costs.'",
+   "next_print": "Q4 2023 results"
+  },
+  {
+   "quarter": "Q4 2023",
+   "q": 4,
+   "fy": 2023,
+   "published": "2024-02-07",
+   "source": "CG101",
+   "release_time": "accepted 2024-02-06 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2516320,
+     "food": 747155,
+     "labor": 629228,
+     "occupancy": 131167,
+     "other": 370466,
+     "op": 363447
+    },
+    "prior": {
+     "rev": 2180599,
+     "food": 638851,
+     "labor": 558914,
+     "occupancy": 118648,
+     "other": 341644,
+     "op": 296331
+    },
+    "restaurants": 3437,
+    "restaurants0": 3187,
+    "eps": [
+     10.21,
+     8.02
+    ]
+   },
+   "revenue_m": 2516.32,
+   "revenue_pct": 15.4,
+   "comps_pct": 8.4,
+   "comps_prior": 5.6,
+   "rl_margin": 25.37,
+   "rl_margin_bp": 140.3,
+   "op_margin": 14.44,
+   "op_margin_bp": 85.4,
+   "restaurants": 3437,
+   "restaurants_pct": 7.8,
+   "avg_sales_k": 3018,
+   "eps_q": 10.36,
+   "eps_q_prior": 8.29,
+   "diluted_shares_m": 27.621,
+   "food_pct": 29.7,
+   "food_pct_prior": 29.3,
+   "labor_pct": 25.0,
+   "labor_pct_prior": 25.6,
+   "driver": "The increase in total revenue was driven by an 8.4% increase in comparable restaurant sales attributable to higher transactions of 7.4% and an increase in average check of 1.0%, and to a lesser extent, new restaurant openings.",
+   "outlook": {
+    "2024": [
+     "Full year comparable restaurant sales growth in the mid-single digit range",
+     "285 to 315 new restaurant openings, which assumes developer, permit, inspection, and utility delays do not worsen",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $10.21 against $8.02: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, corporate restructuring, certain legal proceedings, stock-based compensation modification expense, unrealized gains on equity investments, separation costs, accelerated depreciation and certain other costs.'",
+   "next_print": "Q1 2024 results",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 44.86,
+    "revenue_usd_m": 9871.649,
+    "diluted_shares_m": 27.71,
+    "normalization_note": "FY23 $44.86 without the one-offs the release lists, reported $44.34 (CG101)",
+    "op_margin": 15.78,
+    "op_margin_note": "FY23 income from operations over total revenue (CG101)",
+    "pretax_margin": 16.42,
+    "pretax_margin_note": "FY23 income before income taxes over total revenue (CG101)",
+    "growth": 14.3,
+    "comps": 7.9,
+    "restaurants": 3437,
+    "tax_rate": 0.2418,
+    "tax_note": "FY23 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "q": 1,
+   "fy": 2024,
+   "published": "2024-04-25",
+   "source": "CG104",
+   "release_time": "accepted 2024-04-24 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2701848,
+     "food": 779076,
+     "labor": 659450,
+     "occupancy": 135699,
+     "other": 385773,
+     "op": 441292
+    },
+    "prior": {
+     "rev": 2368580,
+     "food": 692559,
+     "labor": 583794,
+     "occupancy": 121931,
+     "other": 363206,
+     "op": 367606
+    },
+    "restaurants": 3479,
+    "restaurants0": 3224,
+    "eps": [
+     13.01,
+     10.5
+    ]
+   },
+   "revenue_m": 2701.848,
+   "revenue_pct": 14.1,
+   "comps_pct": 7.0,
+   "comps_prior": 10.9,
+   "rl_margin": 27.46,
+   "rl_margin_bp": 182.6,
+   "op_margin": 16.33,
+   "op_margin_bp": 81.3,
+   "restaurants": 3479,
+   "restaurants_pct": 7.9,
+   "avg_sales_k": 3082,
+   "eps_q": 13.37,
+   "eps_q_prior": 10.5,
+   "diluted_shares_m": 27.624,
+   "food_pct": 28.8,
+   "food_pct_prior": 29.2,
+   "labor_pct": 24.4,
+   "labor_pct_prior": 24.6,
+   "driver": "The increase in total revenue was driven by new restaurant openings and a 7.0% increase in comparable restaurant sales due to higher transactions of 5.4% and a 1.6% increase in average check.",
+   "outlook": {
+    "2024": [
+     "Full year comparable restaurant sales growth in the mid to high-single digit range",
+     "285 to 315 new restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $13.01 against $10.50: 'Adjusted net income is net income excluding expenses related to certain legal proceedings.'",
+   "next_print": "Q2 2024 results"
+  },
+  {
+   "quarter": "Q2 2024",
+   "q": 2,
+   "fy": 2024,
+   "published": "2024-07-25",
+   "source": "CG106",
+   "release_time": "accepted 2024-07-24 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2973117,
+     "food": 873673,
+     "labor": 716627,
+     "occupancy": 138663,
+     "other": 384754,
+     "op": 586053
+    },
+    "prior": {
+     "rev": 2514801,
+     "food": 738664,
+     "labor": 611678,
+     "occupancy": 123897,
+     "other": 349707,
+     "op": 431810
+    },
+    "restaurants": 3530,
+    "restaurants0": 3268,
+    "eps": [
+     0.33,
+     0.25
+    ]
+   },
+   "revenue_m": 2973.117,
+   "revenue_pct": 18.2,
+   "comps_pct": 11.1,
+   "comps_prior": 7.4,
+   "rl_margin": 28.91,
+   "rl_margin_bp": 143.4,
+   "op_margin": 19.71,
+   "op_margin_bp": 254.1,
+   "restaurants": 3530,
+   "restaurants_pct": 8.0,
+   "avg_sales_k": 3146,
+   "eps_q": 0.34,
+   "eps_q_prior": 0.25,
+   "diluted_shares_m": 1381.518,
+   "food_pct": 29.4,
+   "food_pct_prior": 29.4,
+   "labor_pct": 24.1,
+   "labor_pct_prior": 24.3,
+   "driver": "The increase in total revenue was driven by new restaurant openings and an 11.1% increase in comparable restaurant sales due to higher transactions of 8.7% and a 2.4% increase in average check.",
+   "outlook": {
+    "2024": [
+     "Full year comparable restaurant sales growth in the mid to high-single digit range",
+     "285 to 315 new restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.33 against $0.25: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, corporate restructuring, certain legal proceedings, and loss on investments.'",
+   "next_print": "Q3 2024 results"
+  },
+  {
+   "quarter": "Q3 2024",
+   "q": 3,
+   "fy": 2024,
+   "published": "2024-10-30",
+   "source": "CG107",
+   "release_time": "accepted 2024-10-29 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2793576,
+     "food": 855515,
+     "labor": 696847,
+     "occupancy": 142570,
+     "other": 386463,
+     "op": 473256
+    },
+    "prior": {
+     "rev": 2471948,
+     "food": 734186,
+     "labor": 616282,
+     "occupancy": 126269,
+     "other": 345368,
+     "op": 394950
+    },
+    "restaurants": 3615,
+    "restaurants0": 3321,
+    "eps": [
+     0.28,
+     0.23
+    ]
+   },
+   "revenue_m": 2793.576,
+   "revenue_pct": 13.0,
+   "comps_pct": 6.0,
+   "comps_prior": 5.0,
+   "rl_margin": 25.49,
+   "rl_margin_bp": -79.5,
+   "op_margin": 16.94,
+   "op_margin_bp": 96.4,
+   "restaurants": 3615,
+   "restaurants_pct": 8.9,
+   "avg_sales_k": 3184,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.23,
+   "diluted_shares_m": 1374.605,
+   "food_pct": 30.6,
+   "food_pct_prior": 29.7,
+   "labor_pct": 24.9,
+   "labor_pct_prior": 24.9,
+   "driver": "The increase in total revenue was driven by new restaurant openings and a 6.0% increase in comparable restaurant sales due to higher transactions of 3.3% and a 2.7% increase in average check.",
+   "outlook": {
+    "2024": [
+     "Full year comparable restaurant sales growth in the mid to high-single digit range",
+     "285 to 315 new company-operated restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 24% and 26% before discrete items"
+    ],
+    "2025": [
+     "315 to 345 new company-operated restaurant openings with over 80% having a Chipotlane"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.28 against $0.23: 'Adjusted net income is net income excluding expenses related to software asset impairment, corporate restructuring, stock-based compensation forfeiture, stock-based compensation retention grants, and investments.'",
+   "next_print": "Q4 2024 results"
+  },
+  {
+   "quarter": "Q4 2024",
+   "q": 4,
+   "fy": 2024,
+   "published": "2025-02-05",
+   "source": "CG108",
+   "release_time": "accepted 2025-02-04 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2845310,
+     "food": 866252,
+     "labor": 716865,
+     "occupancy": 146442,
+     "other": 411490,
+     "op": 415732
+    },
+    "prior": {
+     "rev": 2516320,
+     "food": 747155,
+     "labor": 629228,
+     "occupancy": 131167,
+     "other": 370466,
+     "op": 363447
+    },
+    "restaurants": 3726,
+    "restaurants0": 3437,
+    "eps": [
+     0.24,
+     0.2
+    ]
+   },
+   "revenue_m": 2845.31,
+   "revenue_pct": 13.1,
+   "comps_pct": 5.4,
+   "comps_prior": 8.4,
+   "rl_margin": 24.75,
+   "rl_margin_bp": -61.5,
+   "op_margin": 14.61,
+   "op_margin_bp": 16.8,
+   "restaurants": 3726,
+   "restaurants_pct": 8.4,
+   "avg_sales_k": 3213,
+   "eps_q": 0.25,
+   "eps_q_prior": 0.21,
+   "diluted_shares_m": 1368.923,
+   "food_pct": 30.4,
+   "food_pct_prior": 29.7,
+   "labor_pct": 25.2,
+   "labor_pct_prior": 25.0,
+   "driver": "The increase in total revenue was driven by new restaurant openings and a 5.4% increase in comparable restaurant sales due to higher transactions of 4.0% and a 1.4% increase in average check.",
+   "outlook": {
+    "2025": [
+     "Full year comparable restaurant sales growth in the low to mid-single digit range",
+     "315 to 345 new company-owned restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.24 against $0.20: 'Adjusted net income is net income excluding expenses related to restaurant and corporate asset impairment, software asset impairment, corporate restructuring, legal proceedings, stock-based compensation forfeiture, stock-based compensation retention grants, accelerated depreciation and investments.'",
+   "next_print": "Q1 2025 results",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 1.12,
+    "revenue_usd_m": 11313.853,
+    "diluted_shares_m": 1376.555,
+    "normalization_note": "FY24 $1.12 without the one-offs the release lists, reported $1.11 (CG108)",
+    "op_margin": 16.94,
+    "op_margin_note": "FY24 income from operations over total revenue (CG108)",
+    "pretax_margin": 17.77,
+    "pretax_margin_note": "FY24 income before income taxes over total revenue (CG108)",
+    "growth": 14.6,
+    "comps": 7.4,
+    "restaurants": 3726,
+    "tax_rate": 0.2368,
+    "tax_note": "FY24 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "q": 1,
+   "fy": 2025,
+   "published": "2025-04-24",
+   "source": "CG110",
+   "release_time": "accepted 2025-04-23 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2875253,
+     "food": 838403,
+     "labor": 718226,
+     "occupancy": 149841,
+     "other": 415161,
+     "op": 479250
+    },
+    "prior": {
+     "rev": 2701848,
+     "food": 779076,
+     "labor": 659450,
+     "occupancy": 135699,
+     "other": 385773,
+     "op": 441292
+    },
+    "restaurants": 3781,
+    "restaurants0": 3479,
+    "eps": [
+     0.28,
+     0.26
+    ]
+   },
+   "revenue_m": 2875.253,
+   "revenue_pct": 6.4,
+   "comps_pct": -0.4,
+   "comps_prior": 7.0,
+   "rl_margin": 26.21,
+   "rl_margin_bp": -124.7,
+   "op_margin": 16.67,
+   "op_margin_bp": 33.5,
+   "restaurants": 3781,
+   "restaurants_pct": 8.7,
+   "avg_sales_k": 3186,
+   "eps_q": 0.29,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1360.719,
+   "food_pct": 29.2,
+   "food_pct_prior": 28.8,
+   "labor_pct": 25.0,
+   "labor_pct_prior": 24.4,
+   "driver": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+   "outlook": {
+    "2025": [
+     "Full year comparable restaurant sales growth in the low single digit range",
+     "315 to 345 new company-owned restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.28 against $0.26: 'Adjusted net income is net income excluding expenses related to certain legal proceedings and stock-based compensation retention grants.'",
+   "next_print": "Q2 2025 results"
+  },
+  {
+   "quarter": "Q2 2025",
+   "q": 2,
+   "fy": 2025,
+   "published": "2025-07-24",
+   "source": "CG111",
+   "release_time": "accepted 2025-07-23 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 3063393,
+     "food": 885989,
+     "labor": 756261,
+     "occupancy": 154250,
+     "other": 428663,
+     "op": 559057
+    },
+    "prior": {
+     "rev": 2973117,
+     "food": 873673,
+     "labor": 716627,
+     "occupancy": 138663,
+     "other": 384754,
+     "op": 586053
+    },
+    "restaurants": 3839,
+    "restaurants0": 3530,
+    "eps": [
+     0.32,
+     0.33
+    ]
+   },
+   "revenue_m": 3063.393,
+   "revenue_pct": 3.0,
+   "comps_pct": -4.0,
+   "comps_prior": 11.1,
+   "rl_margin": 27.36,
+   "rl_margin_bp": -154.3,
+   "op_margin": 18.25,
+   "op_margin_bp": -146.2,
+   "restaurants": 3839,
+   "restaurants_pct": 8.8,
+   "avg_sales_k": 3142,
+   "eps_q": 0.33,
+   "eps_q_prior": 0.34,
+   "diluted_shares_m": 1350.236,
+   "food_pct": 28.9,
+   "food_pct_prior": 29.4,
+   "labor_pct": 24.7,
+   "labor_pct_prior": 24.1,
+   "driver": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+   "outlook": {
+    "2025": [
+     "About flat full year comparable restaurant sales",
+     "315 to 345 new company-owned restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.32 against $0.33: 'Adjusted net income is net income excluding lease remeasurement gains, expenses related to certain legal proceedings, stock-based compensation retention grants, and loss on investments.'",
+   "next_print": "Q3 2025 results"
+  },
+  {
+   "quarter": "Q3 2025",
+   "q": 3,
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "CG113",
+   "release_time": "accepted 2025-10-29 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 3003444,
+     "food": 902445,
+     "labor": 756669,
+     "occupancy": 158314,
+     "other": 450433,
+     "op": 477172
+    },
+    "prior": {
+     "rev": 2793576,
+     "food": 855515,
+     "labor": 696847,
+     "occupancy": 142570,
+     "other": 386463,
+     "op": 473256
+    },
+    "restaurants": 3916,
+    "restaurants0": 3615,
+    "eps": [
+     0.29,
+     0.28
+    ]
+   },
+   "revenue_m": 3003.444,
+   "revenue_pct": 7.5,
+   "comps_pct": 0.3,
+   "comps_prior": 6.0,
+   "rl_margin": 24.49,
+   "rl_margin_bp": -100.2,
+   "op_margin": 15.89,
+   "op_margin_bp": -105.3,
+   "restaurants": 3916,
+   "restaurants_pct": 8.3,
+   "avg_sales_k": 3132,
+   "eps_q": 0.29,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1339.522,
+   "food_pct": 30.0,
+   "food_pct_prior": 30.6,
+   "labor_pct": 25.2,
+   "labor_pct_prior": 24.9,
+   "driver": "The increase in total revenue was driven by new restaurant openings and a 0.3% increase in comparable restaurant sales due to a 1.1% increase in average check, partially offset by lower transactions of 0.8%.",
+   "outlook": {
+    "2025": [
+     "Full year comparable restaurant sales declines in the low-single digit range",
+     "315 to 345 new company-owned restaurant openings with over 80% having a Chipotlane",
+     "An estimated underlying effective full year tax rate between 25% and 27% before discrete items"
+    ],
+    "2026": [
+     "350 to 370 new restaurant openings, including 10 to 15 international partner-operated restaurants. Over 80% of company-owned restaurants will have a Chipotlane"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.29 against $0.28: 'Adjusted net income is net income excluding lease remeasurement gains, expenses related to certain legal proceedings, stock-based compensation retention grants, and loss on investments.'",
+   "next_print": "Q4 2025 results"
+  },
+  {
+   "quarter": "Q4 2025",
+   "q": 4,
+   "fy": 2025,
+   "published": "2026-02-04",
+   "source": "CG115",
+   "release_time": "accepted 2026-02-03 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 2983511,
+     "food": 900155,
+     "labor": 760524,
+     "occupancy": 162493,
+     "other": 461567,
+     "op": 420319
+    },
+    "prior": {
+     "rev": 2845310,
+     "food": 866252,
+     "labor": 716865,
+     "occupancy": 146442,
+     "other": 411490,
+     "op": 415732
+    },
+    "restaurants": 4042,
+    "restaurants0": 3726,
+    "eps": [
+     0.25,
+     0.24
+    ]
+   },
+   "revenue_m": 2983.511,
+   "revenue_pct": 4.9,
+   "comps_pct": -2.5,
+   "comps_prior": 5.4,
+   "rl_margin": 23.42,
+   "rl_margin_bp": -133.1,
+   "op_margin": 14.09,
+   "op_margin_bp": -52.3,
+   "restaurants": 4042,
+   "restaurants_pct": 8.5,
+   "avg_sales_k": 3104,
+   "eps_q": 0.25,
+   "eps_q_prior": 0.25,
+   "diluted_shares_m": 1319.988,
+   "food_pct": 30.2,
+   "food_pct_prior": 30.4,
+   "labor_pct": 25.5,
+   "labor_pct_prior": 25.2,
+   "driver": "These increases were partially offset by a 2.5% decrease in comparable restaurant sales due to lower transactions of 3.2%, partially offset by a 0.7% increase in average check.",
+   "outlook": {
+    "2026": [
+     "Full year comparable restaurant sales to be about flat",
+     "350 to 370 new restaurant openings, which includes 10 to 15 international partner-operated restaurants. Around 80% of company-owned restaurants will have a Chipotlane",
+     "An estimated underlying effective full year tax rate between 24% and 26% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.25 against $0.24: 'Adjusted net income is net income excluding restaurant asset impairment and gains, corporate asset impairment and gains, expenses/(reductions) related to certain legal proceedings, stock-based compensation forfeiture, stock-based compensation retention grants, and loss on investments.'",
+   "next_print": "Q1 2026 results",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 1.17,
+    "revenue_usd_m": 11925.601,
+    "diluted_shares_m": 1342.616,
+    "normalization_note": "FY25 $1.17 without the one-offs the release lists, reported $1.14 (CG115)",
+    "op_margin": 16.23,
+    "op_margin_note": "FY25 income from operations over total revenue (CG115)",
+    "pretax_margin": 16.85,
+    "pretax_margin_note": "FY25 income before income taxes over total revenue (CG115)",
+    "growth": 5.4,
+    "comps": -1.7,
+    "restaurants": 4042,
+    "tax_rate": 0.2358,
+    "tax_note": "FY25 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "q": 1,
+   "fy": 2026,
+   "published": "2026-04-30",
+   "source": "CG117",
+   "release_time": "accepted 2026-04-29 16:25 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 3088242,
+     "food": 913346,
+     "labor": 805411,
+     "occupancy": 169881,
+     "other": 480643,
+     "op": 397063
+    },
+    "prior": {
+     "rev": 2875253,
+     "food": 838403,
+     "labor": 718226,
+     "occupancy": 149841,
+     "other": 415161,
+     "op": 479250
+    },
+    "restaurants": 4090,
+    "restaurants0": 3781,
+    "eps": [
+     0.23,
+     0.28
+    ]
+   },
+   "revenue_m": 3088.242,
+   "revenue_pct": 7.4,
+   "comps_pct": 0.5,
+   "comps_prior": -0.4,
+   "rl_margin": 23.28,
+   "rl_margin_bp": -293.0,
+   "op_margin": 12.86,
+   "op_margin_bp": -381.1,
+   "restaurants": 4090,
+   "restaurants_pct": 8.2,
+   "avg_sales_k": 3094,
+   "eps_q": 0.24,
+   "eps_q_prior": 0.29,
+   "diluted_shares_m": 1301.859,
+   "food_pct": 29.6,
+   "food_pct_prior": 29.2,
+   "labor_pct": 26.1,
+   "labor_pct_prior": 25.0,
+   "driver": "The increase was driven by new restaurant openings and, to a lesser extent, a 0.5% increase in comparable restaurant sales due to higher transactions of 0.6%, partially offset by a 0.1% decrease in average check.",
+   "outlook": {
+    "2026": [
+     "Full year comparable restaurant sales to be about flat",
+     "350 to 370 new restaurant openings, which includes 10 to 15 international partner-operated restaurants. Around 80% of company-owned restaurants will have a Chipotlane",
+     "An estimated underlying effective full year tax rate between 24% and 26% before discrete items"
+    ]
+   },
+   "note": "The release also gives a restaurant level margin of 23.7% without costs of legal proceedings booked in labor. EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.23 against $0.28: 'Adjusted net income is net income excluding certain legal proceedings, restructuring expenses and stock-based compensation retention.'",
+   "next_print": "Q2 2026 results"
+  },
+  {
+   "quarter": "Q2 2026",
+   "q": 2,
+   "fy": 2026,
+   "published": "2026-07-30",
+   "source": "CG118",
+   "release_time": "accepted 2026-07-29 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 3348562,
+     "food": 993573,
+     "labor": 836450,
+     "occupancy": 174210,
+     "other": 499764,
+     "op": 525595
+    },
+    "prior": {
+     "rev": 3063393,
+     "food": 885989,
+     "labor": 756261,
+     "occupancy": 154250,
+     "other": 428663,
+     "op": 559057
+    },
+    "restaurants": 4186,
+    "restaurants0": 3839,
+    "eps": [
+     0.32,
+     0.32
+    ]
+   },
+   "revenue_m": 3348.562,
+   "revenue_pct": 9.3,
+   "comps_pct": 2.2,
+   "comps_prior": -4.0,
+   "rl_margin": 25.22,
+   "rl_margin_bp": -214.1,
+   "op_margin": 15.7,
+   "op_margin_bp": -255.3,
+   "restaurants": 4186,
+   "restaurants_pct": 9.0,
+   "avg_sales_k": 3102,
+   "eps_q": 0.33,
+   "eps_q_prior": 0.33,
+   "diluted_shares_m": 1279.064,
+   "food_pct": 29.7,
+   "food_pct_prior": 28.9,
+   "labor_pct": 25.0,
+   "labor_pct_prior": 24.7,
+   "driver": "Comparable restaurant sales increased 2.2%, consisting of a 1.2% increase in average check and a 1.0% increase in transactions.",
+   "outlook": {
+    "2026": [
+     "Full year comparable restaurant sales growth in the low single digit range",
+     "350 to 370 new restaurant openings, which includes 10 to 15 international partner-operated restaurants. Around 80% of new company-owned restaurants will have a Chipotlane",
+     "An estimated underlying full year effective tax rate between 24% and 26% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.32 against $0.32: 'Adjusted net income is net income excluding restaurant asset impairment, corporate asset impairment and gains, restructuring expenses, certain legal proceedings, stock-based compensation retention and loss on investments.'",
+   "next_print": "Q3 2026 results"
+  },
+  {
+   "quarter": "Q3 2026",
+   "q": 3,
+   "fy": 2026,
+   "published": "2026-10-29",
+   "source": "CG120",
+   "release_time": "accepted 2026-10-28 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 3293162,
+     "food": 972360,
+     "labor": 847507,
+     "occupancy": 179403,
+     "other": 525735,
+     "op": 451964
+    },
+    "prior": {
+     "rev": 3003444,
+     "food": 902445,
+     "labor": 756669,
+     "occupancy": 158314,
+     "other": 450433,
+     "op": 477172
+    },
+    "restaurants": 4267,
+    "restaurants0": 3916,
+    "eps": [
+     0.27,
+     0.29
+    ]
+   },
+   "revenue_m": 3293.162,
+   "revenue_pct": 9.6,
+   "comps_pct": 2.1,
+   "comps_prior": 0.3,
+   "rl_margin": 23.33,
+   "rl_margin_bp": -116.5,
+   "op_margin": 13.72,
+   "op_margin_bp": -216.3,
+   "restaurants": 4267,
+   "restaurants_pct": 9.0,
+   "avg_sales_k": 3106,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.29,
+   "diluted_shares_m": 1267.703,
+   "food_pct": 29.5,
+   "food_pct_prior": 30.0,
+   "labor_pct": 25.7,
+   "labor_pct_prior": 25.2,
+   "driver": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+   "outlook": {
+    "2026": [
+     "Full year comparable restaurant sales growth in the low single digit range",
+     "350 to 370 new restaurant openings, which includes 10 to 15 international partner-operated restaurants. Around 80% of new company-owned restaurants will have a Chipotlane",
+     "An estimated underlying full year effective tax rate between 24% and 26% before discrete items"
+    ],
+    "2027": [
+     "340 to 360 new company-owned restaurant openings in the U.S. and Canada",
+     "Around 15 to 25 company-owned and partner-operated restaurants outside the U.S. and Canada."
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.27 against $0.29: 'Adjusted net income is net income excluding restaurant asset impairment and stock-based compensation retention.'",
+   "next_print": "Q4 2026 results"
   }
  ],
  "guides": [
@@ -6535,6 +8798,91 @@
    "published": "2021-10-22",
    "source": "CG90",
    "text": "'During the quarter, our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock' (Q3 2021 release); no dividend"
+  },
+  {
+   "published": "2022-02-09",
+   "source": "CG91",
+   "text": "'our Board of Directors approved the investment of up to an additional $200.0 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q4 2021 release); no dividend"
+  },
+  {
+   "published": "2022-04-27",
+   "source": "CG93",
+   "text": "'our Board of Directors approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q1 2022 release); no dividend"
+  },
+  {
+   "published": "2022-07-27",
+   "source": "CG94",
+   "text": "'our Board of Directors approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q2 2022 release); no dividend"
+  },
+  {
+   "published": "2022-10-26",
+   "source": "CG95",
+   "text": "'our Board of Directors approved the investment of up to an additional $200 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q3 2022 release); no dividend"
+  },
+  {
+   "published": "2023-02-08",
+   "source": "CG96",
+   "text": "'our Board of Directors approved the investment of up to an additional $200 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q4 2022 release); no dividend"
+  },
+  {
+   "published": "2023-07-27",
+   "source": "CG99",
+   "text": "'our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q2 2023 release); no dividend"
+  },
+  {
+   "published": "2023-10-27",
+   "source": "CG100",
+   "text": "'our Board of Directors approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q3 2023 release); no dividend"
+  },
+  {
+   "published": "2024-02-07",
+   "source": "CG101",
+   "text": "'our Board of Directors approved the investment of up to an additional $200 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q4 2023 release); no dividend"
+  },
+  {
+   "published": "2024-07-25",
+   "source": "CG106",
+   "text": "'$647.7 million remained available under share repurchase authorizations from our Board of Directors, including an additional $400 million in authorized repurchases approved by the Board on June 5, 2024' (Q2 2024 release); no dividend"
+  },
+  {
+   "published": "2024-10-30",
+   "source": "CG107",
+   "text": "'$1.1 billion remained available under share repurchase authorizations from our Board of Directors, including an additional $400 million in additional authorizations approved by our Board of Directors on August 21, 2024 and $500 million in additional authorizations approved by our Board of Directors on September 19, 2024' (Q3 2024 release); no dividend"
+  },
+  {
+   "published": "2025-02-05",
+   "source": "CG108",
+   "text": "'$1.0 billion remained available under share repurchase authorizations from our Board of Directors, including an additional $300 million in additional authorizations approved by our Board of Directors on December 17, 2024' (Q4 2024 release); no dividend"
+  },
+  {
+   "published": "2025-04-24",
+   "source": "CG110",
+   "text": "'$874.7 million remained available under share repurchase authorizations from our Board of Directors, including an additional $400 million in authorizations approved by our Board of Directors on March 27, 2025' (Q1 2025 release); no dividend"
+  },
+  {
+   "published": "2025-07-24",
+   "source": "CG111",
+   "text": "'$838.8 million remained available under share repurchase authorizations from our Board of Directors, including an additional $400 million in authorizations approved by our Board of Directors on June 10, 2025' (Q2 2025 release); no dividend"
+  },
+  {
+   "published": "2025-09-16",
+   "source": "CG112",
+   "text": "'announced that its Board of Directors, on September 3, 2025, had authorized an additional $500 million for share repurchases' (8-K, September 15, 2025); no dividend"
+  },
+  {
+   "published": "2025-12-08",
+   "source": "CG114",
+   "text": "'announced that its Board of Directors, on December 4, 2025, had authorized an additional $1.8 billion for share repurchases' (8-K, December 8, 2025); no dividend"
+  },
+  {
+   "published": "2026-07-30",
+   "source": "CG118",
+   "text": "'$1.7 billion remained available under share repurchase authorizations from our Board of Directors, including an additional $1.3 billion in authorizations approved by our Board of Directors on June 11, 2026' (Q2 2026 release); no dividend"
+  },
+  {
+   "published": "2026-12-15",
+   "source": "CG121",
+   "text": "'announced that its Board of Directors, on December 11, 2026, had authorized an additional $1.3 billion for share repurchases' (8-K, December 14, 2026); no dividend"
   }
  ],
  "share_classes": [
@@ -6550,7 +8898,22 @@
   }
  ],
  "dividends": [],
- "splits": [],
+ "splits": [
+  {
+   "published": "2024-03-20",
+   "source": "CG103",
+   "effective": "2024-06-26",
+   "ratio": 50,
+   "label": "50-for-one",
+   "quote": "Chipotle’s Common Stock is expected to begin trading on a post-split basis at the market open on Wednesday, June 26, 2024",
+   "approved": {
+    "source": "CG105",
+    "published": "2024-06-07",
+    "quote": "Trading is expected to begin on a split-adjusted basis on June 26, 2024."
+   },
+   "note": "per-share facts published before the effective date are divided by 50 and share counts multiplied by 50 from it (the NFLX and ISRG encoding)"
+  }
+ ],
  "events": [],
  "company_names": [],
  "quarter_words": [
@@ -6625,6 +8988,15 @@
    ],
    "outlook_words": [
     "For the full year, we continue to expect comparable restaurant sales increases in the high single digits, 195-210 new restaurant openings, and an estimated effective tax rate of approximately 39.0%."
+   ]
+  },
+  {
+   "published": "2026-08-05",
+   "source": "CG119",
+   "quarter": "Q3 2026",
+   "words": [],
+   "outlook_words": [
+    "On July 29, 2026, Chipotle issued its earnings release and 2026 outlook, which speaks as of that date and reflects information available to us at that time. Due to the uncertain nature of any possible outcomes or impacts from the salmonella investigations, our guidance did not include a financial impact from these matters."
    ]
   }
  ]
