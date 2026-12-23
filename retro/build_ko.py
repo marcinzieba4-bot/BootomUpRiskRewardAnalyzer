@@ -151,7 +151,8 @@ def on_basis(facts, as_of):
     pub = lambda sid: f["sources"][sid]["published"]
     s = splits[-1]
     word = f"for the {s['label']} split effective {s['effective']}"
-    for p in f["prints"]:
+    out = lambda key: [x for x in f[key] if x["published"] <= as_of]      # only what is public on AS_OF
+    for p in out("prints"):
         r = k(p["published"])
         if r != 1:
             for x in ("eps_q", "eps_q_prior", "eps_q_gaap", "eps_q_gaap_prior"):
@@ -163,7 +164,7 @@ def on_basis(facts, as_of):
                 a.update(eps=a["eps"] / r, eps_gaap=a["eps_gaap"] / r, diluted_shares_m=a["diluted_shares_m"] * r, note=a["note"] + f" (÷{r:g} {word})")
                 if a.get("eps_company"):
                     a["eps_company"] /= r
-    for v in f["history_vintages"]:
+    for v in out("history_vintages"):
         for kind, src in (("eps_normalized", "eps_sources"), ("eps_gaap", "eps_gaap_sources"), ("eps_company", "eps_company_sources"),
                           ("diluted_shares_m", "shares_sources")):
             for y in v.get(kind, {}):
@@ -172,7 +173,7 @@ def on_basis(facts, as_of):
         ys = [y for y in sorted(v["eps_normalized"]) if k(pub(v["eps_sources"][y])) != 1]
         if ys:
             v["normalization"] += f"; ÷{k(pub(v['eps_sources'][ys[0]])):g} {word} ({s['source']}) on FY{ys[0][2:]}-FY{ys[-1][2:]}"
-    for d in f["dividends"]:
+    for d in out("dividends"):
         r = k(pub(d["rate_source"]))
         if r != 1:
             old, new = f"dividend ${d['quarterly']:.2f} a quarter", f"dividend ${money(d['quarterly'] / r)} a quarter"
