@@ -7,7 +7,8 @@
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | first DONE a4d84f6fe checked (101 built, 4 refused), NOT merged: net profit outlooks as EPS guides to be settled; source question with the owner |
 | FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
-| FER | 2014-2017 | session_01XUZFMhsFo6UCrspm8KB18P | 2026-12-23 22:20 | running |
+| FER | 2014-2017 | session_01XUZFMhsFo6UCrspm8KB18P | 2026-12-23 22:20 | checked and merged (149 built, 60 refused) |
+| FER | 2018-2021 | session_01XUZFMmRhkwfBPMZXKtWKAK | 2026-12-23 22:54 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
 | EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | checked and merged (209) |
 | EMR | 2014-2017 | session_01XUZFMmNkuLx5too3cVqBCZ | 2026-12-23 22:51 | running |
