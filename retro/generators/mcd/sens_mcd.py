@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""How far each MCD 2008-2009 judgement call moves the classes: rebuild the 105 dates with one encoding changed (into a scratch folder) and
+classify offline with retro_tool's own classifier. No outcome is read.
+
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH
+"""
+import contextlib
+import copy
+import functools
+import io
+import json
+import os
+import runpy
+import shutil
+import sys
+import types
+from collections import Counter
+from multiprocessing import Pool
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+import build_mcd as B  # noqa: E402
+import retro_tool as T  # noqa: E402
+
+T.chart = functools.lru_cache(None)(T.chart)
+OUT = sys.argv[1]
+facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+engine0 = open(B.ENGINE, encoding="utf-8").read()
+raw, spx = B.load_series("MCD"), B.load_series("^GSPC")
+dates = B.weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])
+assert len(dates) == 105
+tax = T.load_taxonomy()
+
+
+def sub(text, pairs):
+    for old, new in pairs:
+        assert text.count(old) == 1, old
+        text = text.replace(old, new)
+    return text
+
+
+def run(v):
+    name, facts, eng, pairs = v
+    out = os.path.join(OUT, "".join(c if c.isalnum() else "_" for c in name)[:60])
+    shutil.rmtree(out, ignore_errors=True)
+    mod = B
+    if pairs:
+        mod = types.ModuleType("build_mcd_variant")
+        mod.__file__ = B.__file__
+        exec(compile(sub(open(B.__file__, encoding="utf-8").read(), pairs), B.__file__, "exec"), mod.__dict__)
+    res = {}
+    for d in dates:
+        with contextlib.redirect_stdout(io.StringIO()) as buf:
+            mod.build(d, facts, raw, spx, eng, out)
+            buf.seek(0), buf.truncate()
+            g = runpy.run_path(os.path.join(out, d, "model.py"), run_name="__retro__")
+        q = T.retro_classify(dict(g["RESULT"], report=buf.getvalue()), g["PIT_PROFILE"], tax)
+        res[d] = (q["price_state"], g["RESULT"]["signal_short"])
+    shutil.rmtree(out)
+    return name, res
+
+
+def eps(**ys):
+    """The history with other EPS figures for some years (y2007=1.93), in every vintage and full-year release."""
+    f = copy.deepcopy(facts0)
+    ys = {k[1:]: v for k, v in ys.items()}
+    for h in f["history_vintages"]:
+        h["eps_normalized"].update({y: v for y, v in ys.items() if y in h["eps_normalized"]})
+    for p in f["prints"]:
+        x = p.get("fy_actual")
+        if x and str(x["fy"]) in ys:
+            x["eps_normalized"] = ys[str(x["fy"])]
+        for y in (x or {}).get("restates", {}):
+            if y in ys:
+                x["restates"][y]["eps_normalized"] = ys[y]
+    return f
+
+
+q = {"Q4 FY06": 0.61, "Q1 FY07": 0.63, **{p["quarter"]: p["eps_q"] for p in facts0["prints"]}}        # year-ago columns of the Q4 FY07 and Q1 FY08 releases
+QS = list(q)
+TTM = {QS[i]: round(sum(q[x] for x in QS[i - 3:i + 1]), 2) for i in range(3, len(QS))}
+MONTHS = [(m["published"], m["comps_pct"]) for m in facts0["monthly_sales_not_used"]]
+KEYS = ("restaurant_margin_bp", "revenue_cc", "systemwide_cc", "op_margin_bp")
+sig = lambda v: [(f'float(LATEST["{k}"])', v) for k in KEYS] + [('3.0, 7.0, LATEST["comps_pct"]', f"3.0, 7.0, {v}")]
+FWD = '    fwd = [latest["revenue_cc"]] * 2\n'
+WIN = "d > minus_years(as_of, 10)]"
+V = [
+    ("main", facts0, engine0, []),
+    ("1998, 2001, 2002 and 2007 at reported EPS", eps(y1998=1.10, y2001=1.25, y2002=0.78, y2007=1.93), engine0, []),
+    ("2007 alone at the reported $1.93", eps(y2007=1.93), engine0, []),
+    ("1998, 2001 and 2002 at reported EPS, 2007 at $3.23", eps(y1998=1.10, y2001=1.25, y2002=0.78), engine0, []),
+    ("2003 without its charges too ($1.44, derived)", eps(y2003=1.44), engine0, []),
+    ("2007 also without the $0.26 tax benefit ($2.97, derived)", eps(y2007=2.97), engine0, []),
+    ("2008 without the $0.09 Pret gain ($3.67, derived)", eps(y2008=3.67), engine0, []),
+    ("every item the 10-Ks list per share out of 2003-2008 (derived)", eps(y2003=1.44, y2004=1.92, y2005=1.97, y2006=2.37, y2007=2.97, y2008=3.67), engine0, []),
+    ("the last four quarters' EPS as current-year EPS", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", f"    eps_now = {TTM!r}[latest['quarter']]\n")]),
+    ("BASE on revenue growth as reported", facts0, engine0, [(FWD, '    fwd = [latest["revenue_pct"]] * 2\n')]),
+    ("BASE on Systemwide sales growth excluding currency", facts0, engine0, [(FWD, '    fwd = [latest["systemwide_cc"]] * 2\n')]),
+    ("the latest monthly comparable sales as the signal", facts0, engine0, [
+        ('LATEST          = {R({k: latest.get(k) for k in latest_keys})}', 'LATEST          = {R({**{k: latest.get(k) for k in latest_keys}, "comps_pct": next((c for p, c in reversed(MONTHS) if latest["published"] < p <= as_of), latest["comps_pct"])})}'),
+        ('LAST_SPLIT = "1999-03-08"', f'MONTHS = {MONTHS!r}\nLAST_SPLIT = "1999-03-08"')]),
+    ("no net buyback in BASE", facts0, sub(engine0, [("BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))", "BUYBACK           = 0.0")]), []),
+    ("a five-year P/E window", facts0, engine0, [(WIN, "d > minus_years(as_of, 5)]")]),
+    ("a three-year P/E window", facts0, engine0, [(WIN, "d > minus_years(as_of, 3)]")]),
+    ("every data signal at BEAR", facts0, sub(engine0, sig("-9999.0")), []),
+    ("every data signal at XBULL", facts0, sub(engine0, sig("9999.0")), []),
+]
+if __name__ == "__main__":
+    print("last four quarters' EPS:", TTM)
+    with Pool(min(4, os.cpu_count() or 1)) as pool:
+        R = dict(pool.imap_unordered(run, V))
+    base = R["main"]
+    print("main:", dict(Counter(x[0] for x in base.values())), dict(Counter(x[1] for x in base.values())))
+    for name, *_ in V[1:]:
+        r = R[name]
+        ch = [d for d in dates if r[d][0] != base[d][0]]
+        print(f"{name}: {len(ch)} classes {dict(Counter(f'{base[d][0]}->{r[d][0]}' for d in ch))} {ch[0] + '..' + ch[-1] if ch else ''}; "
+              f"{sum(r[d][1] != base[d][1] for d in dates)} tiers")
