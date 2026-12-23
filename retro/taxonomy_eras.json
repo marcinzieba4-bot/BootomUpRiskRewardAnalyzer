@@ -4802,6 +4802,24 @@
     "note": "a later MasterCard name (MA 2008-2009): the earliest of the 26 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
    },
    {
+    "term": "Mondelēz",
+    "first_seen": "2012-03-23",
+    "approx": true,
+    "note": "a later name of the company in the MDLZ series (MDLZ 2008-2009): the preliminary proxy statement of 2012-03-23 (0001193125-12-129962) proposing the change of name is the earliest filing listed under CIK 1103982 found to hold it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Mondelez",
+    "first_seen": "2012-03-23",
+    "approx": true,
+    "note": "the same name without its accent (MDLZ 2008-2009)"
+   },
+   {
+    "term": "Oreo Thins",
+    "first_seen": "2016-02-16",
+    "approx": true,
+    "note": "a later product name (MDLZ 2008-2009): the earliest of the 4 hits of EDGAR full-text search under CIK 1103982 (2001-2016); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
     "term": "DataCash",
     "first_seen": "2010-08-19",
     "approx": true,
