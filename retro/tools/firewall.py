@@ -158,6 +158,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 CL           # the CL series (Colgate-Palmolive Company) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 CL           # CL 2010-2013: also an organic volume, a growth range and the CLOUD note
     python3 retro/tools/firewall.py 2018-01-01 CL           # CL 2014-2017: also the readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION
+    python3 retro/tools/firewall.py 2022-01-01 CL           # CL 2018-2021: also the yearly organic and net sales ranges, a withdrawal, EV and CRYPTO
     python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
@@ -1365,7 +1366,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <KMB guide plant>
                # </KMB guide plant>
                # <CL guide plant>
-               "CL": dict(eps_words="PLANTED", gm_words="PLANTED", eps_growth=[-90, -80], growth_base=0.1, eps_guide=[0.01, 0.02]),
+               "CL": dict(eps_words="PLANTED", gm_words="PLANTED", eps_growth=[-90, -80], growth_base=0.1, eps_guide=[0.01, 0.02], organic_words="PLANTED",
+                          organic_guide=[-99, -98], sales_words="PLANTED", sales_guide=[-97, -96]),
                # </CL guide plant>
                # <KHC guide plant>
                # </KHC guide plant>
@@ -6960,7 +6962,8 @@ try:
     if TICKER == "CL":     # absurd full-year actuals (with the year before restated) on the planted print for the year after the latest
                            # vintage before CUTOFF, a later vintage whose every text and figure the models quote is planted, later words
                            # for every guided year, the cutoff's year and the next, and a later dividend rate (CL 2008-2009);
-                           # from CL 2010-2013 the CLOUD note, an organic volume and a growth range too, from CL 2014-2017 the theme readings
+                           # from CL 2010-2013 the CLOUD note, an organic volume and a growth range too, from CL 2014-2017 the theme readings,
+                           # from CL 2018-2021 yearly organic and net sales ranges and a later withdrawal of every guided year
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"])
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
@@ -6979,6 +6982,7 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_words": "PLANTED", "withdrawn": True})
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED"})
         if cutoff <= "2013-05-16" and not [x for x in f["splits"] if x["effective"] == "2013-05-16"]:     # a record on the price data's next factor
