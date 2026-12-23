@@ -100008,7 +100008,7 @@ The hindsight results are in `staging/retrospective/UBER/FINDINGS.md` (computed 
 
 <!-- end of DSV -->
 
-## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, from the merged share's listing, 2009-12-07 (2008 to 2013: every date refused)
+## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, 2015-02-26 to 2017-12-29 (2008 to 2015-02-20: every date refused)
 
 ### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up)
 
@@ -100107,6 +100107,110 @@ against a P/E window of its 2000-2004 closes with a five-year hole, the substitu
 The builder stops when a date passes, because FER has no engine yet: the range that finds it writes the quarters, signals, rule T, engine, model test and anachronisms (IBE for the CNMV and
 Madrid; KHC for a short history and its bounds rule). The days of 2009-2012 then stay out of the P/E window. The CNMV's lists answer the headless browser and its documents answer curl;
 the accounts from FY2009 have a text layer.
+
+### FER 2014-2017: the first models, 149 dates from 2015-02-26 to 2017-12-29; 60 dates refused; FY2013, FY2015 and FY2016 out of the EPS history
+
+```bash
+# DIR: gen_fer.py's documents, the 40 new ones as <file>.pdf (names and links: the fact sheet's sources) and urls_2014.json (the register's links)
+python3 retro/generators/fer/gen_fer_2014.py DIR --prepare                 # pdftotext; tesseract (Spanish) for two documents with no text layer
+python3 -I retro/generators/fer/gen_fer.py DIR && python3 -I retro/generators/fer/gen_fer_2014.py DIR     # asserts the 2008-2013 facts unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_fer_2014.json              # 265/265
+python3 retro/build_fer.py --weekly 2008-01-01 2013-12-31                   # 314 dates, every one refused, as before
+python3 retro/build_fer.py --weekly 2014-01-01 2017-12-31                   # 209 dates: 60 refused, 149 built
+python3 retro/build_fer.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FER/20*/ --no-index
+python3 retro/generators/fer/controls_fer.py; python3 retro/generators/fer/controls_fer_2014.py --gate
+python3 retro/generators/fer/controls_fer_2014.py --part 1/4                # ... 4/4
+python3 retro/generators/fer/sens_fer_1417.py SCRATCH --part 1/4            # ... 4/4: the sensitivity below
+ln -sfn FER.MC.json retro/.cache/FER.json                                   # once: firewall.py looks for the cache under the ticker's name
+python3 retro/tools/firewall.py 2018-01-01 FER                              # and the 42 other cutoffs named below, one at a time
+```
+
+**What could be built.** The first weekly date that passes the gate is **2015-02-26**. The 60 before it (2014-01-03 to 2015-02-20) have a close and no usable full year:
+
+| Year | EPS | Net result | One-off gains listed | Without them | Verdict | Charges netted first |
+|---|---|---|---|---|---|---|
+| 2013 | 1.00 (0.99 in the accounts) | 727 | 385: Stansted 137, HAH's tax 114, 8.65% of Heathrow 82, Danwood 27, Amey's joint ventures 20, other 1, impairments reversed 4 | 342 | **out** | in: 357 against 370 |
+| 2014 | 0.55 | 402 | 72: the regional airports 51, a pension plan change 14, SH-130 7 | 330 | in the history | in |
+| 2015 | 0.98 | 720 | 484: earlier years' tax 157, R4 77, HAH's pensions 67, Madrid Levante 64, HAH's derivatives 39, UK tax rate 32, Indiana 30, other 18 | 236 | **out** | out: 374 against 346 |
+| 2016 | 0.51 | 376 | 208: Chicago Skyway 103, SH-130 30, tax 20, M4-M6 20, UK tax rate 15, M-203 14, other 6 | 168 | **out** | in: 44 against 332 |
+
+(EUR million after tax, from each year's own audited accounts, line by line; the pension item of 2014 is before tax.) The test is the one that 2010-2012 met: the mirror of the AAPL
+FY2002 test, on the gains alone.
+
+- **2013 decides whether 52 dates exist** (2014-02-28 to 2015-02-20). It passes only if its EUR 28M derivative loss is set against the gains.
+- **2016 is the closest call of the series, and it moves no class.** Without the EUR 20M tax line gains and rest are level (188 each); on the results
+  presentation's own shorter list (EUR 124M) or on the five net lines of the accounts' summary table the year stays in. The line-by-line reading is kept because 2010-2013 were read so.
+- **2015 fails on every reading,** and on the presentation's list too (483 against 237), so it is out from the day of the results.
+- On two single days a results release was public without the accounts' fuller list (2014-02-26 and 2017-02-28), and the year would pass; no weekly date falls on them.
+
+**Encodings (decided before any class was seen, and before any outcome).**
+
+- **EPS** is IFRS basic EPS, equal to the diluted, as first reported. The history starts with 2014, sales and share counts included, and the P/E window with 2014-01-02: 1.1 years on the first
+  date, 4.0 on the last. 2015 and 2016 leave the EPS history when first reported; their days leave the window, their sales and share counts stay (the NKE FY2018 and KHC rule).
+- **The anchor is one year's EPS, EUR 0.55, on all 149 dates.** No report guides group sales, EPS or a margin in numbers (from 2017-02-28 the group gives a 2017 EBITDA margin of 3-4% for the
+  Services division: a component, not used). So the bounds rule does most of the work, as for KHC: BEAR is flat, and BULL and XBULL take BASE's rate.
+- **BASE is the like-for-like sales growth** ('en términos comparables': without currency and perimeter) that the latest report states for the year to date, plus the net share change: the SGO and OR
+  rule. It runs from +11.5% (Q1 2017) to -1.8% (H1 2016). The FY2015 presentation gives none, so the growth as reported (+10.2%) stands on 2016-02-26, 03-04 and 03-11, until the accounts state +3.2%.
+- **The quarter** is a period less the one before it, each as its own document prints it (the IBE rule); Q4 comes from the interim form's full year. Net profit moves with sales of assets and is display only.
+- **Signals** (weights 0.20, 0.20, 0.15, 0.15, 0.15; the theme slot 0.15 at 2/4). Growth in sales as reported is not one, because 2011's -20.7% is the 407 ETR and BAA leaving the consolidation. Thresholds by
+  rule T on the five annual values (2010-2014), each from its own year's report, all public on 2015-02-26:
+
+  | Signal | 2010, 2011, 2012, 2013, 2014 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | like-for-like sales, year to date | 2.7, -0.6, 0.9, 9.0, 7.2 % | -4 / -1 / 3 / 9 % |
+  | 407 ETR kilometres, year to date | 5.5, -0.5, 0.6, 0.7, 3.4 % | -2 / 0 / 1 / 6 % |
+  | construction order book, on a year before | 15.7, -1.9, -13.0, -9.6, 2.8 % | -24 / -13 / -2 / 16 % |
+  | EBITDA margin change (RBE), the quarter | -52.5, -228.6, 108.2, -71.2, -27.0 bp | -400 / -230 / -50 / 110 bp |
+  | EBIT margin change, before impairments and disposals | -52.6, -183.1, 81.4, -69.5, -20.0 bp | -310 / -180 / -50 / 80 bp |
+
+- **The flexible dividend** (Ferrovial Dividendo Flexible). For each right a holder chose new shares, the market price, or a cash price that the company guaranteed. The rate of a date is the last two guaranteed prices together:
+  EUR 0.672, 0.685, 0.702, 0.709, 0.719, 0.723, 0.719. **Yahoo's list is right:** its eight amounts and dates of 2014-2017 (0.291, 0.381, 0.304, 0.398, 0.311, 0.408, 0.315, 0.404) are those prices on the
+  documents' own ex-dates, so the scoring needs no correction. It counts the cash choice; 44% to 59% of the rights took shares.
+- **Dating.** Documents count from the first close after they are registered. Every results release came after the close, so its date is the next trading day. In an earnings week the weekly date is the first trading day after that
+  date, from the week of the first model on (the KHC rule). The FY2015 accounts count from 2016-03-14: the register says 2016-02-26, but the PDF was modified on 2016-03-11.
+- **Kind: CYCLICAL, risk 2, in the accounts' own words** (label only): "los flujos de ingresos que son cíclicos" (FY2014, of the companies outside infrastructure projects), "El negocio de Ferrovial está sujeto a ciclos
+  económicos" (FY2015, FY2016).
+- **Themes:** CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each year's accounts, all out of scope. The accounts name the energy transition as a source of new business; no segment holds reserves or refines.
+- **Text only:** the offer for Broadspectrum (2015-12-07 to 2016-05-13; in the figures from June 2016) and the four buyback programmes.
+- **Two documents read by OCR:** the FY2014 presentation (order book) and the Q1 2015 report. Each figure is checked by its stated change and against the year-ago or the next report.
+- **Anachronisms** added: "Broadspectrum" (2015-12-07) and "Ferrovial International SE" (2023-02-28), each from the first notice in the CNMV's lists, an upper bound.
+
+**Results, point in time.** RICH on all 149 dates; 147 hold on all eight robustness variants (2016-02-12 and 2016-02-19 do not). Tiers: AVOID 108, WATCHLIST 24, ACCUMULATE 15, BUY 2. The stock trades at 29x to 42x
+the EUR 0.55, against a window median of 29-32x.
+- **RICH says little about the business here.** One year of EPS lets the best scenario grow no faster than BASE, and Ferrovial's value lies mostly in the 407 ETR and Heathrow, whose dividends and growth net profit shows only in part.
+- **Class and tier disagree in the troughs** (February and November 2016, autumn 2017): the price nears BEAR, so Ratio B falls under 1.10, while the 15% hurdle still asks for more than XBULL.
+
+**Sensitivity** (each call changed alone, the 149 dates rebuilt and classified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| FY2015 kept at EUR 0.98 | **97 (RICH to CHEAP)** | 96 |
+| BASE and the sales signal on the quarter's growth as reported | **54 (53 to CHEAP, 1 to FAIR)** | 79 |
+| FY2015 and FY2016 both kept | 53 (to CHEAP, 2016-02-26 to 2017-02-24) | 78 |
+| BASE and the sales signal on the year to date's growth as reported | 41 (39 to CHEAP, 2 to FAIR) | 67 |
+| every signal at its XBULL value | 41 (38 to FAIR, 3 to CHEAP) | 0 |
+| FY2016 kept at EUR 0.51 | 0 | 12 |
+| FY2013 kept at EUR 1.00, alone or with FY2016 | 0 | 41 |
+| FY2015's like-for-like growth on the three dates before the accounts too | 0 | 1 |
+| no net share change in BASE | 0 | 1 |
+| every signal at BEAR | 0 | 0 |
+
+**Checks.** Verbatim 265/265. `retro_tool run` passes on all 149 dates, no warnings. Controls: 14/14 for the older gate, 13/13 for this one, and 151 on the models (127 change only dates on or after their fact; 24 inert, facts
+that no weekly date reads). `leak_scan`: 3 hits, read and cleared (2015's sales, already in the interim form of 2016-02-26, before the accounts repeat them). `forward_refs`: 16, all dates the facts carry of themselves (ex-dates in the notices'
+calendars, the accounts' own dates). `selftext`: 4 misses, the adjective "Australian" and the theme name ENERGY_TRANSITION.
+**Firewall:** 43 cutoffs (every source date of the range, 2014-01-01, the theme dates, 2018-01-01, and the ten of 2008-2013): 0 refusals changed, 0 files changed, no planted text in the 1 to 149 models before each.
+
+**Judgement calls that could carry hindsight,** made by a builder who knows the later years:
+- the one-off test line by line on 2013 (it decides about a year of dates) and on 2016 (no class);
+- like-for-like instead of reported growth (54 classes): Broadspectrum's purchase, 2016's, is what separates them;
+- the choice of signals, the 407 ETR's traffic above all, for a stock whose later story is its toll roads;
+- the PDF date for the FY2015 accounts (three dates, no class) and CYCLICAL (label only).
+
+**Ready to extend (2018-2021).** Start with the FY2017 results (form 2018027230, presentation 262344, both of 2018-02-28 after the close) and accounts (17387, whose PDF is of the same day). Append them by a `gen_fer_2018.py` that asserts this
+sheet unchanged. FY2017's own table lists EUR 173M of net one-offs in EUR 454M: run the test line by line, because a second usable year switches on BEAR, BULL and the growth of EPS. Then move `GATE_RANGES`, `LAST_READ`, the
+interim presentation ids in `build()` and `WINDOW_GAPS`, and read EV and CRYPTO when they go live in 2020. The CNMV's relevant-fact list ends on 2020-02-08; the lists of inside information and other relevant information follow.
+The hindsight results are in `staging/retrospective/FER/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of FER -->
 

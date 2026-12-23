@@ -1,0 +1,274 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FER",
+ "company": "Ferrovial, S.A.",
+ "as_of": "2015-05-15",
+ "price_date": "2015-05-15",
+ "price": 19.845,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); infrastructure signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2014 accounts: 'A través de sus cuatro divisiones de negocio, Ferrovial desarrolla su modelo de negocio' 'se busca alinear los flujos de ingresos que son cíclicos'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; CLOUD read on the FY2014 accounts (FR22, 2015-02-26): out of scope, no mention of cloud services; ECOMMERCE read on the FY2014 accounts (FR22, 2015-02-26): out of scope, no mention of electronic commerce, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2014 accounts: 'A través de sus cuatro divisiones de negocio, Ferrovial desarrolla su modelo de negocio' 'se busca alinear los flujos de ingresos que son cíclicos'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; CLOUD read on the FY2014 accounts (FR22, 2015-02-26): out of scope, no mention of cloud services; ECOMMERCE read on the FY2014 accounts (FR22, 2015-02-26): out of scope, no mention of electronic commerce, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +34% to EPP floor; model-vs-market gap -0.92; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 14.85,
+  "epp_gap_pct": 33.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.85,
+  "sca": 0.0,
+  "adj_composite": 2.85,
+  "market_composite": 3.77,
+  "adj_gap": -0.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -13.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.55,
+    "pe": 26.7,
+    "price": 14.69,
+    "desc": "Flat EPS (no EPS change in FY14 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.58,
+    "pe": 28.9,
+    "price": 16.76,
+    "desc": "EPS +3.0%/yr (Q1 2015 like-for-like sales growth + margin + buyback); P/E at its 1.4-yr median"
+   },
+   "BULL": {
+    "eps": 0.58,
+    "pe": 30.3,
+    "price": 17.57,
+    "desc": "EPS +3.0%/yr (no FY14 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.58,
+    "pe": 35.3,
+    "price": 20.47,
+    "desc": "EPS +3.0%/yr (no 2-yr run in FY14: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 7.19,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 20.3,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 33.6,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -13.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "FER (retrospective, 2015-05-15) ✕ AVOID — Ratio B infx (26.0% downside to Bear €14.69 / +-11.5% upside to Bull €17.57) | Adj composite 2.85 vs market 3.77: gap -0.92 [OVERVALUED] | +34% above the EPP floor €14.85 (27x FY15E €0.55) | Conservative 2-yr case: -13.7% total (-6.9%/yr) | At 36.1x FY15E the 15% hurdle price €26.25 sits above the BULL case; like-for-like sales +3.0% (Q1 2015) and EBIT margin +21.9bp in Q1 2015, forward sales +3% (Q1 2015 like-for-like sales growth); no live disruption theme is in scope; none has dated evidence.",
+ "sources": [
+  {
+   "id": "FR22",
+   "published": "2015-02-26",
+   "release_time": "the CNMV register's publication date 2015-02-25 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2014 (audited annual accounts, CNMV register no. 15545)",
+   "url": "https://www.cnmv.es/AUDITA/2014/15545.pdf",
+   "supports": "2014's net result, share count, one-off items, segments, like-for-like growth and traffic"
+  },
+  {
+   "id": "FR20",
+   "published": "2015-02-25",
+   "release_time": "registered with the CNMV 2015-02-24 17:36 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A81939209",
+   "title": "Ferrovial, informacion financiera intermedia, II semestre de 2014 (register no. 2015024571)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=UdQTPCVOCCedGJinARkXF2BLuq8OIsPoWBO7WVquHEv1xVx9TYwe6nqlQTLZolJy",
+   "supports": "2014's EPS and income statement"
+  },
+  {
+   "id": "FR23",
+   "published": "2015-05-04",
+   "release_time": "registered with the CNMV 2015-04-30 17:37 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-marzo 2015 (register no. 2015057294; read by OCR)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=kdGvnNjG5txTSAy9xtf%2bTilquFY61JCGgGBwLLlOu8b1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the first quarter of 2015"
+  },
+  {
+   "id": "FR17",
+   "published": "2014-05-02",
+   "release_time": "registered with the CNMV 2014-04-30 20:26 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/consultas/ifi/listaifi.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-marzo 2014 (register no. 2014061514)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=5jujvwAYJHLYDuws1FoVOR%2fN08iE%2beNBzimtmA4LBqD1xVx9TYwe6nqlQTLZolJy",
+   "supports": "the first quarter of 2014"
+  },
+  {
+   "id": "FR13",
+   "published": "2011-02-23",
+   "release_time": "registered with the CNMV 2011-02-23 09:37 (Madrid), during the session",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2010 (relevant fact no. 138672)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yijOiQKwtzV58DtnJlA0NLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2010's net result and the gain on the 407 ETR, public before the accounts"
+  },
+  {
+   "id": "FR12",
+   "published": "2012-02-24",
+   "release_time": "registered with the CNMV 2012-02-23 18:37 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2011 (relevant fact no. 158709)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=EYCdOoQZKCiQD7Cy76ZSybojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2011's net result and the gain on losing control of BAA, public before the accounts"
+  },
+  {
+   "id": "FR10",
+   "published": "2013-02-20",
+   "release_time": "registered with the CNMV 2013-02-19 18:00 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2012 (relevant fact no. 182435)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=RtWgklCCbVW5tj9RQcGdI7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2012's gains, which the report calls 'extraordinarios'"
+  },
+  {
+   "id": "FR16",
+   "published": "2014-02-27",
+   "release_time": "the CNMV register's publication date 2014-02-26 (no time): counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/Consultas/ifa/listadoifa.aspx?id=0&nif=A81939209",
+   "title": "Ferrovial, cuentas anuales 2013 (audited annual accounts, CNMV register no. 14871)",
+   "url": "https://www.cnmv.es/AUDITA/2013/14871.pdf",
+   "supports": "2013's net result and its one-off items after tax (notes 9 and 23); 2013's sales, margins, order book and traffic"
+  },
+  {
+   "id": "FR2",
+   "published": "2009-12-03",
+   "release_time": "registered with the CNMV 2009-12-03 19:26 (Madrid)",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A-28606556",
+   "title": "Sociedad de Bolsas, Instruccion Operativa 124/2009 (relevant fact no. 117120)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=pxbx%2bqdXXx%2bLwELJcDC89Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "Grupo Ferrovial's exclusion from trading, and the admission of the merged company's 733,510,255 shares"
+  },
+  {
+   "id": "FR39",
+   "published": "2014-10-31",
+   "release_time": "registered with the CNMV 2014-10-30 17:37 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Ferrovial Dividendo Flexible, documento informativo (relevant fact no. 213396)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=RuV9bhpNeGx7YoffPN1JuLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the cash price guaranteed for each free allotment right"
+  },
+  {
+   "id": "FR40",
+   "published": "2015-05-04",
+   "release_time": "registered with the CNMV 2015-04-30 17:35 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Ferrovial Dividendo Flexible, documento informativo (relevant fact no. 222274)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=McA4wnD%2bxClN2bmO34XnFrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the cash price guaranteed for each free allotment right"
+  },
+  {
+   "id": "FR47",
+   "published": "2015-05-04",
+   "release_time": "registered with the CNMV 2015-04-30 17:38 (Madrid), after the close: counted from the next trading day",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Programa de recompra de acciones (relevant fact no. 222277)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=69i10OLIGEa2EWahT54XX7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "the buyback programme's maximum"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-05-15",
+   "title": "Yahoo Finance daily prices, Ferrovial, S.A. (FER.MC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FER.MC/history",
+   "supports": "close €19.84 as traded on AS_OF, the 52-week range, realized vol, beta, the 1.4-yr P/E distribution (daily closes from 2014-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
