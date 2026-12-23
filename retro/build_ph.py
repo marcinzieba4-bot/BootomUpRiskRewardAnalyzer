@@ -236,7 +236,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_period, fwd_kind = fy_now, f"total sales against {fy_prev_s}, as {gt['seg_guide_doc']} state it"
         fy_rev_b, fy_rev_label = last_rev * (1 + sum(fwd) / 200), f"{fy_now} sales guide midpoint"
         if "total_sales_base_b" in gt:     # growth stated against last year's sales without a business: the dollar base is the stated one
-            assert 0.98 < gt["total_sales_base_b"] / last_rev <= 1, (as_of, gt["total_sales_base_b"], last_rev)
+            assert 0.9 < gt["total_sales_base_b"] / last_rev <= 1, (as_of, gt["total_sales_base_b"], last_rev)
             fy_rev_b = gt["total_sales_base_b"] * (1 + sum(fwd) / 200)
             fy_rev_label += f" of {sum(fwd) / 2:+g}% on {fy_prev_s} sales of ${gt['total_sales_base_b']:.2f}B without the joint venture"
         margin_guided, fy_margin_base = True, round(sum(gt["total_margin_guide"]) / 2, 3)

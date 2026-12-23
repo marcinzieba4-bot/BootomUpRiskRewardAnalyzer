@@ -7,7 +7,7 @@ fact that changes nothing is 'inert').
 
 Each print's net sales are raised 10% with every derived field re-derived, and its orders note is changed; each Q4 print's full-year EPS is raised
 by $0.01; each vintage's last-year EPS and net sales are raised; each guide's EPS range is raised by $0.10 and, apart, a segment range is changed
-(text only); each dividend is set to $0.99 a quarter.
+(text only); a year restated by a later release and a stated total sales range are raised; each dividend is set to $0.99 a quarter.
 """
 import argparse
 import contextlib
@@ -61,11 +61,15 @@ def bump_vintage(v):
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", bump_print),
          "orders": ("prints", lambda x: f"{x['quarter']} print, orders text", lambda x: x.update(seg_note="CTRL")),
          "fy": ("prints", lambda x: f"{x['quarter']} print, full-year EPS +0.01", lambda x: x["fy_actual"].update(eps_normalized=x["fy_actual"]["eps_normalized"] + 0.01)),
+         "restated": ("prints", lambda x: f"{x['quarter']} print, the earlier year it restates +0.01",
+                      lambda x: x["fy_actual"].update(eps_restated={k: v + 0.01 for k, v in x["fy_actual"]["eps_restated"].items()})),
+         "total": ("guides", lambda x: f"FY{x['fy']} total sales range ({x['doc']}), +1 point", lambda x: x.update(total_sales_guide=[v + 1 for v in x["total_sales_guide"]])),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS +0.01 and net sales +$0.5B", bump_vintage),
          "guide": ("guides", lambda x: f"FY{x['fy']} EPS range ({x['doc']}), +$0.10", lambda x: x.update(eps_guide=[e + 0.10 for e in x["eps_guide"]])),
          "segment": ("guides", lambda x: f"FY{x['fy']} segment sales range ({x['doc']})", lambda x: x["seg_sales_guide"].update(na=[77.0, 78.0])),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}, $0.99 a quarter", lambda x: x.update(quarterly=0.99))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)
+      and (k != "restated" or "eps_restated" in x.get("fy_actual", {})) and (k != "total" or "total_sales_guide" in x)]
 BASE = {}
 
 

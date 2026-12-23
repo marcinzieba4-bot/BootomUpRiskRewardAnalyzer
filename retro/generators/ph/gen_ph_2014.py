@@ -385,6 +385,7 @@ for qn, sid in PRINTS:
         need(sl, re.search(r"FY15 (?:Adjusted )?Sales Growth %.?s calculated from FY14 Sales adjusted for JV with GE Aviation", t)[0])
         b15 = row("PN45", "Adjusted total net sales", 6)[1][3]
         g["total_sales_base_b"] = round(b15 / 1e6, 6)
+        assert 0 < 13215971 - b15 < 60000                # the first half-year of the joint venture's sales
         g["total_note"] = f"sales growth from FY14's {fm(M(b15))} without the GE Aviation joint venture, margins before restructuring expenses, as the slides state"
     else:
         g["total_note"] = "margins before " + ("business realignment charges" if gfy == 2016 or sid in ("PN55", "PN57", "PN58") else "business realignment charges and Clarcor costs") + ", as the slides state"
