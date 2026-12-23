@@ -99753,8 +99753,8 @@ announcements and annual reports, in Danish. All are on `http://regnskaber.virk.
 
 - **How they were found, and an open question.** The list of documents came from one query to the authority's search interface (`distribution.virk.dk/offentliggoerelser/_search`). That host's robots.txt
   says `Disallow: /` for every robot, which was read only after the query; it was not queried again. A search excerpt of the authority's own dataset page describes that interface as its system-to-system
-  access, but the page did not resolve, so its terms are **not verified**. The document server has no robots.txt and needs no login; the reports were downloaded from it one or two at a time. The coordinating session
-  was told while the build was running. Read as strictly as RHO read annualreports.com, the series would have no source and all 105 dates would be refused: the owner's call.
+  access, but the page did not resolve, so its terms are **not verified**: one query made before the robots file was read, none since, and none in later ranges. The document server has no robots.txt and needs no login; the reports were downloaded from it one or two at a time. The coordinating session
+  agreed on 2026-12-23, within limits: named DSV reports only, spaced out, stopping at the first refusal, login or challenge page. The owner has not decided yet. Read as strictly as RHO read annualreports.com, the series would have no source and all 105 dates would be refused: the owner's call.
 - **Not used:** investor.dsv.com and globenewswire.com (HTTP 403), dsv.gcs-web.com (the same site under another name), annualreports.com's PDFs (closed to robots), financialreports.eu (`ai-train=no`) and eqs-news.com
   (closed to ClaudeBot; one page fetched before the check was deleted and is unused). web.archive.org dropped every connection; KU Leuven and the UAB hold no DSV report.
 - **Not reached: announcement no. 312 of 1 October 2008**, which closed the purchase of ABX and adjusted the 2008 outlook.
@@ -99765,7 +99765,8 @@ every column. 545 strings are checked against the OCR text. **271 figures the OC
 on each announcement's first page. In the nine-month report 2008 the division columns are close to illegible: their digits were settled with the sums and with the same figures in the next year's report.
 
 **Dates.** Each interim report prints its day and calls investors for 11.00, 13.00 or 13.30 that day, so it was public before the 17:00 close: the week's date is the next trading day, or the day itself for the four that came on a Friday. The annual reports 2007 and
-2008 count from the announcements of 2008-03-04 and 2009-03-24 (each named in the next report), so each is the Q4 print and the vintage at once. The older annual reports carry the register's date, the latest day they can have come out.
+2008 count from the announcements of 2008-03-04 and 2009-03-24 (each named in the next report), so each is the Q4 print and the vintage at once. The annual report 2006 counts from the day it was signed, which announcement no. 232
+confirms. The annual reports 2001-2005 carry the register's date, the latest day they can have come out; all are long before the first date built. `dated_by` in the fact sheet says which of these each source uses. The register's own dates of 2007-2009 run days to months after the release and date nothing here.
 
 **The 4 refused dates (data reachability, as RHO):** 2008-10-02, 10-10, 10-17 and 10-24. From 1 October the outlook in force was no. 312's, which was not reached; a model would have named the superseded budget as current. The nine-month report of
 31 October gives the new revenue figure, so the dates are built again from that day. On the old outlook all four would read CHEAP and BUY.
@@ -99835,8 +99836,166 @@ dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since
 - the two divisions and the gross margin as signals, on the year to date (4); CYCLICAL (label only);
 - the four refused dates, which fall in the crash of October 2008.
 
-**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The register lists the later reports too, with their ids in the same pattern, but finding them needs a list: settle the question under "Sources" first. From 2016 the financial regulator's register (www.finanstilsynet.dk) dates every announcement.
+**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; settle the question under "Sources" first. From 2016 the financial regulator's register (www.finanstilsynet.dk) dates every announcement.
 Watch for: the one-off test for 2009 (large special items and a 70% tax rate), the share issue of 2009 in the buyback, the end of the published budgets, dividends resumed, CLOUD from 2012-10-30, and the scans giving way to PDFs.
+
+**DSV's later filings in the register,** from the one query of 2026-12-23 (none opened; on `http://regnskaber.virk.dk/82533285/`). The register's day is only the latest possible one: date each report from its own pages, its calendar or a dated notice.
+
+| Period end | From | Kind | Register's day | File on that server |
+|---|---|---|---|---|
+| 2009-12-31 | 2009-01-01 | annual | 2010-04-08 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA5MDEwMTsyMDA5MTIzMTtSO1I.tif` |
+| 2010-03-31 | 2010-01-01 | interim | 2010-05-11 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEwMDEwMTsyMDEwMDMzMTtEO0Q.tif` |
+| 2010-06-30 | 2010-01-01 | half-year | 2010-10-26 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEwMDEwMTsyMDEwMDYzMDtIO0g.tif` |
+| 2010-09-30 | 2010-07-01 | interim | 2010-11-02 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEwMDcwMTsyMDEwMDkzMDtEO0Q.tif` |
+| 2010-12-31 | 2010-01-01 | annual | 2011-04-04 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEwMDEwMTsyMDEwMTIzMTtSO1I.tif` |
+| 2011-03-31 | 2011-01-01 | interim | 2011-05-08 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDExMDEwMTsyMDExMDMzMTtEO0Q.tif` |
+| 2011-06-30 | 2011-01-01 | half-year | 2011-08-03 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDExMDEwMTsyMDExMDYzMDtIO0g.tif` |
+| 2011-09-30 | 2011-07-01 | interim | 2011-10-31 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDExMDcwMTsyMDExMDkzMDtEO0Q.tif` |
+| 2011-12-31 | 2011-01-01 | annual | 2012-04-18 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDExMDEwMTsyMDExMTIzMTtSO1I.tif` |
+| 2011-12-31 | 2011-01-01 | koncernregnskab | 2012-04-18 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDExMDEwMTsyMDExMTIzMTtLO1I.tif` |
+| 2012-06-30 | 2012-01-01 | half-year | 2012-08-07 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEyMDEwMTsyMDEyMDYzMDtIO0g.tif` |
+| 2012-09-30 | 2012-07-01 | interim | 2012-10-29 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEyMDcwMTsyMDEyMDkzMDtEO0Q.tif` |
+| 2012-12-31 | 2012-01-01 | annual | 2013-04-03 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEyMDEwMTsyMDEyMTIzMTtSO1I.tif` |
+| 2013-06-30 | 2013-01-01 | half-year | 2013-09-15 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEzMDEwMTsyMDEzMDYzMDtIO0g.tif` |
+| 2013-09-30 | 2013-07-01 | interim | 2013-11-05 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEzMDcwMTsyMDEzMDkzMDtEO0Q.tif` |
+| 2013-12-31 | 2013-01-01 | annual | 2014-03-20 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDEzMDEwMTsyMDEzMTIzMTtSO1I.tif` |
+| 2014-03-31 | 2014-01-01 | interim | 2014-08-31 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDE0MDEwMTsyMDE0MDMzMTtEO0Q.tif` |
+| 2014-06-30 | 2014-01-01 | half-year | 2014-08-31 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDE0MDEwMTsyMDE0MDYzMDtIO0g.tif` |
+| 2014-09-30 | 2014-07-01 | interim | 2014-11-03 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDE0MDcwMTsyMDE0MDkzMDtEO0Q.tif` |
+| 2014-12-31 | 2014-01-01 | annual | 2015-03-19 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDE0MDEwMTsyMDE0MTIzMTtSO1I.pdf` |
+| 2015-03-31 | 2015-01-01 | interim | 2015-05-13 | `ZG9rdW1lbnRsYWdlcjovLzAzLzZkL2QwL2Q0LzMxLzhhMjUtNDUwMC05OTM1LTViNzIzNGY5NzQ4ZQ.pdf` |
+| 2015-06-30 | 2015-01-01 | half-year | 2015-08-12 | `ZG9rdW1lbnRsYWdlcjovLzAzLzk2L2QyL2ZkL2U2L2I5N2YtNGEwNC04ZTM5LTk0MTI0NDFhNTUzNQ.pdf` |
+| 2015-09-30 | 2015-01-01 | interim | 2015-11-17 | `ZG9rdW1lbnRsYWdlcjovLzAzLzZiLzc3L2NmL2Y0LzdlZGQtNGFiZS1hMGRjLWE2NWJkNjBlYjM0ZQ.pdf` |
+| 2015-12-31 | 2015-01-01 | annual | 2016-03-11 | `ZG9rdW1lbnRsYWdlcjovLzAzLzFmLzM5LzQwLzVhL2MzZTctNDhlNi1iNDBkLTYwMTZlNWY4YjdjNA.pdf` |
+| 2016-03-31 | 2016-01-01 | interim | 2016-06-02 | `ZG9rdW1lbnRsYWdlcjovLzAzLzJiLzA1L2YwLzczL2MzYzQtNDk5Ny1hZTYxLWVkODA0NGFmOTBlNw.pdf` |
+| 2016-06-30 | 2016-01-01 | half-year | 2016-08-22 | `ZG9rdW1lbnRsYWdlcjovLzAzLzBlLzE1LzdmL2Q5LzE3MDgtNGNlOC04NTNhLTgyYWU3MTcyMGU3Zg.pdf` |
+| 2016-09-30 | 2016-07-01 | interim | 2016-11-09 | `ZG9rdW1lbnRsYWdlcjovLzAzL2JlLzdmLzNiLzNlLzAzOTUtNGUzOS05ZDI0LWU0NDY4YzE1YzcxMw.pdf` |
+| 2016-12-31 | 2016-01-01 | annual | 2017-03-14 | `ZG9rdW1lbnRsYWdlcjovLzAzLzE4LzY3LzVmL2U3LzhiNDQtNDI0Ny1hNzAyLTZjMjU2MTk0YzMyOQ.pdf` |
+| 2017-03-31 | 2017-01-01 | interim | 2017-08-07 | `ZG9rdW1lbnRsYWdlcjovLzAzLzdhLzJiLzBjLzJkL2NjODEtNGU0Yi1hMTEwLWQ4NjYzMzkyNWVkOQ.pdf` |
+| 2017-06-30 | 2017-01-01 | half-year | 2017-08-07 | `ZG9rdW1lbnRsYWdlcjovLzAzLzE0L2ViLzM0LzUzLzE5MDktNDdhYS04NTM1LTI0ODJiOTY3MjQ1NA.pdf` |
+| 2017-09-30 | 2017-01-01 | interim | 2017-11-06 | `ZG9rdW1lbnRsYWdlcjovLzAzLzRlLzFlL2U3LzQ1L2U1MzAtNDJkNC1iNDYyLTE3MTg0ZmJmZGJmMQ.pdf` |
+| 2017-12-31 | 2017-01-01 | annual | 2018-03-14 | `ZG9rdW1lbnRsYWdlcjovLzAzLzQ3Lzc3LzA1L2Y5L2U4M2QtNDBjZi1iNTQxLTVmZDkwOTJkOWRmMg.pdf` |
+| 2018-03-31 | 2018-01-01 | interim | 2018-05-23 | `ZG9rdW1lbnRsYWdlcjovLzAzLzQzL2ZmLzNmL2Q0LzE3MTAtNDY5My04MjMwLTAzOGU4MWY0YTM0MQ.pdf` |
+| 2018-06-30 | 2018-01-01 | half-year | 2018-08-16 | `ZG9rdW1lbnRsYWdlcjovLzAzL2ZiLzY3L2U5Lzg1L2UxNjctNGJiMi05NDk3LWZiOGYzYjM4Y2NkMg.pdf` |
+| 2018-09-30 | 2018-07-01 | interim | 2018-11-01 | `ZG9rdW1lbnRsYWdlcjovLzAzLzk0LzBiLzcyL2QyLzUxNjYtNGFlNS05MjE0LTcxYjFiMDZhODdjMQ.pdf` |
+| 2018-12-31 | 2018-01-01 | annual | 2019-03-27 | `ZG9rdW1lbnRsYWdlcjovLzAzLzI1L2ZhLzQ3L2ZmL2JhODMtNDU0Yi1iMGU3LTE5Yjk0YTUwZWRmYw.pdf` |
+| 2019-03-31 | 2019-01-01 | interim | 2019-05-08 | `ZG9rdW1lbnRsYWdlcjovLzAzLzVjL2ZlL2RhLzczLzA4NTEtNGNkMC04MTdhLTJhNTUwMjdhNmQ2OQ.pdf` |
+| 2019-06-30 | 2019-01-01 | half-year | 2019-08-07 | `ZG9rdW1lbnRsYWdlcjovLzAzL2E1LzIwLzA3L2Y2LzcwOTgtNGJlZS1iMGE3LTdjODVkM2Y0MDA2OQ.pdf` |
+| 2019-09-30 | 2019-07-01 | interim | 2019-11-04 | `ZG9rdW1lbnRsYWdlcjovLzAzLzg5LzI3LzVjL2EyLzJhY2ItNDdmNy05ZDFkLTlhMzIxYTllNjYwMg.pdf` |
+| 2019-12-31 | 2019-01-01 | annual | 2020-03-20 | `amNsb3VkczovLzAzLzYzL2FlLzc2Lzk1LzY2NTUtNDIwNS1iMDExLTkyYmU4N2IyZDM0Yw.pdf` |
+| 2020-03-31 | 2020-01-01 | interim | 2020-05-07 | `amNsb3VkczovLzAzL2YzL2JiLzc0L2M3Lzk3ZTYtNDE2NS1hMDljLTdiNmJlNmYyM2MxMA.pdf` |
+| 2020-06-30 | 2020-01-01 | half-year | 2020-08-03 | `amNsb3VkczovLzAzLzE2LzUxLzExLzRkLzY4ODgtNDExMy1iOTRlLWY2OGQyMzBlYTZkMA.pdf` |
+| 2020-09-30 | 2020-07-01 | interim | 2020-11-06 | `amNsb3VkczovLzAzLzQ1L2I0LzQwL2NlLzNkM2QtNDRhMS1hMTg2LWIwMjFhMTJiNTBlZg.pdf` |
+| 2020-12-31 | 2020-01-01 | aarsrapport_esef | 2021-03-16 | `amNsb3VkczovLzAzL2FmLzEyL2Q3Lzk2L2EwOWQtNDYzOC04OTJhLTZjZDRhMjc5YzU0Yw.xml` |
+| 2020-12-31 | 2020-01-01 | annual | 2021-03-16 | `amNsb3VkczovLzAzLzUxL2E2L2IwLzA2LzE4ODAtNDg0Ny05NzBhLWFkYzc0YmY5MjgwZg.xml` |
+| 2020-12-31 | 2020-01-01 | annual | 2021-03-16 | `amNsb3VkczovLzAzLzY4LzAwLzhlLzVkLzg2NWEtNDNiYi05MTc4LTU3MzdkOTE5MzNlNQ.html` |
+| 2020-12-31 | 2020-01-01 | esef_extension | 2021-03-16 | `amNsb3VkczovLzAzLzlmL2MyL2Q2L2UwLzIwMjktNDdkZC1hNDliLTM1YWFjNTVhNGI1OQ.zip` |
+| 2021-03-31 | 2021-01-01 | aarsrapport_esef | 2021-04-29 | `amNsb3VkczovLzAzLzg4LzRhLzI2LzIyL2I1NjAtNGJhZC04ZmEzLWIyOGYyNmQ0YjAyMg.xml` |
+| 2021-03-31 | 2021-01-01 | esef_extension | 2021-04-29 | `amNsb3VkczovLzAzL2NkLzQ1LzYxL2EzLzk3YTAtNDIzNi05NjE1LTFiNWQ1ZmUyZDgwNQ.zip` |
+| 2021-03-31 | 2021-01-01 | interim | 2021-04-29 | `amNsb3VkczovLzAzLzc1L2IzLzY5LzI4LzhkNjktNGRkNC04Mjc0LTIzOTFkZGUyYTFlMA.xml` |
+| 2021-03-31 | 2021-01-01 | interim | 2021-04-29 | `amNsb3VkczovLzAzLzhjLzk2Lzg4L2M5LzA5ZTUtNDk1ZC04ZTJjLTAxNzdmMzgyMmVjNA.xhtml` |
+| 2021-06-30 | 2021-01-01 | aarsrapport_esef | 2021-07-30 | `amNsb3VkczovLzAzLzIwL2I5LzViL2FiL2MzZTktNDRiYi1iNDQyLTlmMGJlZjMwODc3Yw.xml` |
+| 2021-06-30 | 2021-01-01 | esef_extension | 2021-07-30 | `amNsb3VkczovLzAzLzU5LzQ0L2U1L2E2LzU4YWYtNDZmNS1iYTg5LWFkODNhZmJjMjQ4Ng.zip` |
+| 2021-06-30 | 2021-01-01 | half-year | 2021-07-30 | `amNsb3VkczovLzAzL2M2LzM5LzI5LzE5LzI2ODMtNDNjNy1iMGZmLTUzYWJiZjQ4OWJhOA.xml` |
+| 2021-06-30 | 2021-01-01 | half-year | 2021-07-30 | `amNsb3VkczovLzAzLzZjLzRjL2NiL2Y2LzQ3MDMtNDNkZC1iYjcwLWM0OTVmNWI1NWUxYw.xhtml` |
+| 2021-09-30 | 2021-07-01 | aarsrapport_esef | 2021-10-28 | `amNsb3VkczovLzAzLzkxLzZhL2YxLzUzLzM5NTgtNDA1Ni04MzU0LTk4ZmQ3OGVmMjk3MA.xml` |
+| 2021-09-30 | 2021-07-01 | esef_extension | 2021-10-28 | `amNsb3VkczovLzAzLzdmLzlkL2QzLzY5L2Y4OTItNGFiMi1iMDRhLTQ2OGM5ZWVhYmE4ZA.zip` |
+| 2021-09-30 | 2021-07-01 | interim | 2021-10-28 | `amNsb3VkczovLzAzL2EwL2E3L2MyLzMxLzc2YmUtNGZlMC04NTY0LTNiMDA3N2M5NjNhMg.xhtml` |
+| 2021-09-30 | 2021-07-01 | interim | 2021-10-28 | `amNsb3VkczovLzAzL2MwL2I4LzY1LzYyLzQ4ZjgtNDRlOS05YzcxLTNhOWEzMWFhMGViZA.xml` |
+| 2021-12-31 | 2021-01-01 | aarsrapport_esef | 2022-03-22 | `amNsb3VkczovLzAzLzI0L2M3LzFkL2FlL2I1YzYtNDQ1NC05ZWFjLTNmOTRjMzE0YWQ3NA.xml` |
+| 2021-12-31 | 2021-01-01 | annual | 2022-03-22 | `amNsb3VkczovLzAzLzQ2L2FmLzg4LzExLzE4ZGUtNDU3ZS04NTFjLWJkODk3YWFmYTZhYQ.xml` |
+| 2021-12-31 | 2021-01-01 | annual | 2022-03-22 | `amNsb3VkczovLzAzLzc4LzhhLzY2LzU3LzEwOTItNDkyNC1iNTU0LTZmMTJjMWZlYWVjNQ.xhtml` |
+| 2021-12-31 | 2021-01-01 | esef_extension | 2022-03-22 | `amNsb3VkczovLzAzL2MyL2M3L2UwLzFiLzVmNGUtNDU5MS04ZmI3LTA5NGYxYjFjOGNmZQ.zip` |
+| 2022-03-31 | 2022-01-01 | delaarsrapport_esef | 2022-04-28 | `amNsb3VkczovLzAzLzIyL2NjL2UzL2ZmLzI2YzctNDMzMi1iYTJiLTNkM2E2NjA3MDRhZQ.xml` |
+| 2022-03-31 | 2022-01-01 | esef_extension | 2022-04-28 | `amNsb3VkczovLzAzL2YxLzZjLzE2L2IxL2U3ZGYtNDY2ZS05M2U2LTI3NmYxNDg1NWUxNg.zip` |
+| 2022-03-31 | 2022-01-01 | interim | 2022-04-28 | `amNsb3VkczovLzAzLzIzLzM5LzY5LzIzLzM4OTQtNDdkZC04NzYwLTM1YjlmMGYxOTBhNQ.xml` |
+| 2022-03-31 | 2022-01-01 | interim | 2022-04-28 | `amNsb3VkczovLzAzLzY2LzQ1L2E3L2MzLzRiN2YtNGMwYS1hN2U3LTJlNjVjYjE0NDY5Yw.xhtml` |
+| 2022-06-30 | 2022-01-01 | esef_extension | 2022-07-26 | `amNsb3VkczovLzAzL2I0Lzk2L2ZjLzAzL2ViMjMtNGJhNi04ZmE1LTBiMjdlZTM4ZTZjMQ.zip` |
+| 2022-06-30 | 2022-01-01 | half-year | 2022-07-26 | `amNsb3VkczovLzAzL2I5L2NhLzg5L2UyLzg4MWYtNGRlYS1hY2MxLTdlN2MxMjZiNWNmZA.xml` |
+| 2022-06-30 | 2022-01-01 | half-year | 2022-07-26 | `amNsb3VkczovLzAzLzBkL2ZmL2VjLzE1Lzg2NzctNGI2OS05ZGRhLWU2ZmY5ODQxYjNiNA.xhtml` |
+| 2022-06-30 | 2022-01-01 | halvaarsrapport_esef | 2022-07-26 | `amNsb3VkczovLzAzLzZjLzI4L2QxLzRhL2NhNjQtNGYwMi05NDZjLWQ3NDU0ZjY1NGY2YQ.xml` |
+| 2022-09-30 | 2022-01-01 | delaarsrapport_esef | 2022-11-01 | `amNsb3VkczovLzAzLzVmLzk5LzQxLzUxL2Q3MmQtNDEwNS1hYjI1LWFkMGNjODQwOGNjOQ.xml` |
+| 2022-09-30 | 2022-01-01 | esef_extension | 2022-11-01 | `amNsb3VkczovLzAzLzM3LzVkLzhmLzMyLzgyNGEtNDEwOC1iZjhiLTZiNDQxNGZjOTRhYw.zip` |
+| 2022-09-30 | 2022-01-01 | interim | 2022-11-01 | `amNsb3VkczovLzAzL2RhL2JhLzlmL2Q4LzgyYTMtNDk5Yi1iZTkwLWEyMzE5MzMxMTRhYw.xhtml` |
+| 2022-09-30 | 2022-01-01 | interim | 2022-11-01 | `amNsb3VkczovLzAzLzRkLzQ4L2UxLzM5L2Q1NzItNDQ2Ny1iMDU0LTJlNmZkMWU1YjFmMA.xml` |
+| 2022-12-31 | 2022-01-01 | aarsrapport_esef | 2023-03-17 | `amNsb3VkczovLzAzLzNhLzEyLzMyLzFjLzkyYjItNDg1Zi04ZDM1LTY5ZmM5OTg5ZTUxOA.xml` |
+| 2022-12-31 | 2022-01-01 | annual | 2023-03-17 | `amNsb3VkczovLzAzLzI1LzE1L2UzLzdmL2YwYjMtNDQwZi1iN2Q1LTA0NjhiNmQwYmE1NQ.xhtml` |
+| 2022-12-31 | 2022-01-01 | annual | 2023-03-17 | `amNsb3VkczovLzAzLzRhLzNjLzk2LzlmL2FhYTctNGE1ZS1hNGNjLTVhN2UxMDI4MTg0Yw.xml` |
+| 2022-12-31 | 2022-01-01 | esef_extension | 2023-03-17 | `amNsb3VkczovLzAzLzQ0LzQ2LzE0L2MwL2EwN2UtNDQ1OC1iYjk5LTlhNzRjOWQ2MTg3OQ.zip` |
+| 2023-03-31 | 2023-01-01 | delaarsrapport_esef | 2023-04-28 | `amNsb3VkczovLzAzLzYzLzk3Lzg4L2ExLzliYWUtNGUyZi1hYzA3LWRiMGFkZmVjNWNiNg.xml` |
+| 2023-03-31 | 2023-01-01 | esef_extension | 2023-04-28 | `amNsb3VkczovLzAzLzE3LzBlL2EyL2U2LzA2ZWYtNDUzMy1hYmQ0LTk2Yjk0MWYwM2RjZQ.zip` |
+| 2023-03-31 | 2023-01-01 | interim | 2023-04-28 | `amNsb3VkczovLzAzLzNjLzNkLzc5L2Y1LzBiYjktNDliYi05NGZlLWY4YWI1MGNiNzY3ZA.xml` |
+| 2023-03-31 | 2023-01-01 | interim | 2023-04-28 | `amNsb3VkczovLzAzLzhlLzI0LzI1L2E4LzhmN2UtNGE0Yy04MTc4LWJjMTRiYTVjZTkyNA.xhtml` |
+| 2023-06-30 | 2023-01-01 | delaarsrapport_esef | 2023-07-25 | `amNsb3VkczovLzAzLzY3L2YxL2MyLzgwLzc1YmItNGMyNy1hZWE5LTY0YTAzNGQ3ZTBiOQ.xml` |
+| 2023-06-30 | 2023-01-01 | esef_extension | 2023-07-25 | `amNsb3VkczovLzAzL2E5L2Q5L2YwLzY0L2FkNTMtNDgxOC1hODQ3LWQxNDNjMzg5NDhlMA.zip` |
+| 2023-06-30 | 2023-01-01 | interim | 2023-07-25 | `amNsb3VkczovLzAzLzNiLzQwLzEyLzQ0L2NiN2EtNDVhZC1hN2EzLTkwY2FjNGQ5NWRkZg.xml` |
+| 2023-06-30 | 2023-01-01 | interim | 2023-07-25 | `amNsb3VkczovLzAzLzgyL2NhL2I4LzQ5L2FkYTgtNGViMS1hZmU5LWMzMTA5ZGRiYWZhOA.xhtml` |
+| 2023-09-30 | 2023-01-01 | delaarsrapport_esef | 2023-10-27 | `amNsb3VkczovLzAzLzE4L2Q4Lzg2L2IyLzA0MjYtNGQwOC1hZGQ5LTNkNmY1ZGM3Mjk5Nw.xml` |
+| 2023-09-30 | 2023-01-01 | esef_extension | 2023-10-27 | `amNsb3VkczovLzAzL2U0LzBiLzg4L2UyLzQyOWMtNDk4Yy1hMTEzLTIzODZkMGI2NGQ2Ng.zip` |
+| 2023-09-30 | 2023-01-01 | interim | 2023-10-27 | `amNsb3VkczovLzAzLzI5Lzc2L2U5LzBjLzE2ZDgtNDFiNC1iMmFkLWM4YTRkMmVlZTQ4Mw.xhtml` |
+| 2023-09-30 | 2023-01-01 | interim | 2023-10-27 | `amNsb3VkczovLzAzLzYyL2IyL2NlLzljLzNiODQtNDcyNy04ZTc4LTNhYTdjZGQ5MGZkZA.xml` |
+| 2023-12-31 | 2023-01-01 | aarsrapport_esef | 2024-03-18 | `amNsb3VkczovLzAzL2M4L2M5L2UzLzA2LzlkYTMtNGU2YS04MTI0LWIwZjMzYjQ2MzAwZQ.xml` |
+| 2023-12-31 | 2023-01-01 | annual | 2024-03-18 | `amNsb3VkczovLzAzLzFmLzQ4LzgxL2QwLzM0ZDgtNGY4NS05MGM0LWNjMmZjMzU5ZmFmNQ.xhtml` |
+| 2023-12-31 | 2023-01-01 | annual | 2024-03-18 | `amNsb3VkczovLzAzLzliLzhlL2UwLzkzLzY1YzctNGNlMS1iNDgwLTgyNjU4MGY4NDdjYg.xml` |
+| 2023-12-31 | 2023-01-01 | esef_extension | 2024-03-18 | `amNsb3VkczovLzAzLzdiLzgwLzMwLzBmLzUyNjktNDgzMy05ZDNiLTFjZWU5ZDU5NmVmMw.zip` |
+| 2024-03-31 | 2024-01-01 | delaarsrapport_esef | 2024-05-08 | `amNsb3VkczovLzAzL2UxL2U1L2RkLzZlLzdiNTktNDY4My05Yzk1LTUwZTQ5NzE3YmM2OQ.xml` |
+| 2024-03-31 | 2024-01-01 | esef_extension | 2024-05-08 | `amNsb3VkczovLzAzLzU3LzQ4LzIyLzU4Lzk0OTUtNDk1NS1hOGE3LWNiMGQyMDliODJiYg.zip` |
+| 2024-03-31 | 2024-01-01 | interim | 2024-05-08 | `amNsb3VkczovLzAzL2ZmLzhkLzMwL2U0LzE2NDMtNDViMi1iZDNlLWEzNmNhNDFjMGZiNg.xhtml` |
+| 2024-03-31 | 2024-01-01 | interim | 2024-05-08 | `amNsb3VkczovLzAzLzU3LzFiLzM0L2ZkLzM0YzItNGExYS1hNWRlLTg2MDgwZTRiM2EzNQ.xml` |
+| 2024-06-30 | 2024-01-01 | esef_extension | 2024-12-04 | `amNsb3VkczovLzAzL2FkLzdhLzljLzc2LzU0M2UtNDY0ZC1iY2EzLTAyODEyMTEwMzViNQ.zip` |
+| 2024-06-30 | 2024-01-01 | half-year | 2024-12-04 | `amNsb3VkczovLzAzL2VhLzdmLzBhLzJjLzZmODUtNDZmNC04ZWMwLTkyYmI3NWFhNjViMQ.xhtml` |
+| 2024-06-30 | 2024-01-01 | half-year | 2024-12-04 | `amNsb3VkczovLzAzLzk0L2NiL2Y0LzcyLzE3OWEtNGQxYS04NmRjLWEwODkyYTk4OWM4MQ.xml` |
+| 2024-06-30 | 2024-01-01 | halvaarsrapport_esef | 2024-12-04 | `amNsb3VkczovLzAzLzgyL2JkLzIwLzRiL2RkNjItNDMyOC1iMjdhLTA5MzM5M2QwNzZlNw.xml` |
+| 2024-06-30 | 2024-04-01 | esef_extension | 2024-08-06 | `amNsb3VkczovLzAzLzU5L2U3LzdiLzg5LzA5MzMtNGZmNS1iM2ViLTAwYzA2ZDRlOWI5Zg.zip` |
+| 2024-06-30 | 2024-04-01 | half-year | 2024-08-06 | `amNsb3VkczovLzAzL2E3LzY2LzhkLzYyL2I3MzUtNDU1ZC1iMGU0LTM4YzA4ODcyNjJmMA.xhtml` |
+| 2024-06-30 | 2024-04-01 | half-year | 2024-08-06 | `amNsb3VkczovLzAzLzliLzFiLzcyLzExLzk2ZWQtNDAwMy05YjQ4LTlhMzg5NmFkYjM1Mg.xml` |
+| 2024-06-30 | 2024-04-01 | halvaarsrapport_esef | 2024-08-06 | `amNsb3VkczovLzAzLzkxLzQ2L2U3L2VkL2E5NDYtNDgyMi04YTkyLWZjNjM0NWM4MDE4ZA.xml` |
+| 2024-09-30 | 2024-01-01 | delaarsrapport_esef | 2024-12-06 | `amNsb3VkczovLzAzLzBlLzkwLzk0Lzc0LzliMDgtNGY1OS1iYTUwLTAxY2JhZmMxNWQ3NQ.xml` |
+| 2024-09-30 | 2024-01-01 | esef_extension | 2024-10-30 | `amNsb3VkczovLzAzL2RiL2QxLzVjLzA0L2E3MTktNDhhNS05ZGNjLTQ5MDE2MjUwNmIwZA.zip` |
+| 2024-09-30 | 2024-01-01 | esef_extension | 2024-12-06 | `amNsb3VkczovLzAzL2JjLzg4LzViL2FlL2M1NzUtNGYxMS1iMjgzLWUyNGM0YmNjZDY0OA.zip` |
+| 2024-09-30 | 2024-01-01 | half-year | 2024-10-30 | `amNsb3VkczovLzAzL2M4L2M2LzUxLzEzLzkxNmEtNDA0Zi05Y2VmLTdiNDk3MjhjYWMxYw.xhtml` |
+| 2024-09-30 | 2024-01-01 | half-year | 2024-10-30 | `amNsb3VkczovLzAzLzIxL2VmLzg5Lzc4LzUzYTAtNDc5OS05YzU0LTk3OTBkODFjMTE1Ng.xml` |
+| 2024-09-30 | 2024-01-01 | halvaarsrapport_esef | 2024-10-30 | `amNsb3VkczovLzAzLzliLzViLzdkLzc0L2U4YTAtNDI0Yy1hNTkwLTRjYjVlYTFlN2IyMQ.xml` |
+| 2024-09-30 | 2024-01-01 | interim | 2024-12-06 | `amNsb3VkczovLzAzL2NmL2E4LzcxL2ZmL2U0NWYtNDYwMy1iNGZjLWVjMjQ4NGZiOTk0Nw.xhtml` |
+| 2024-09-30 | 2024-01-01 | interim | 2024-12-06 | `amNsb3VkczovLzAzLzY3Lzc2LzViL2E1LzRlNGMtNGUwNy04MWRiLTVmYTk5Mjg0MjJmYw.xml` |
+| 2024-12-31 | 2024-01-01 | aarsrapport_esef | 2025-03-31 | `amNsb3VkczovLzAzLzljLzhkLzllLzIwL2E4MTAtNDAzNy1iMWExLTA0Yzg1NjY4ZGIwMQ.xml` |
+| 2024-12-31 | 2024-01-01 | annual | 2025-03-31 | `amNsb3VkczovLzAzLzI2L2JmLzcwLzFjL2U0NTYtNGUwOS1hNTAyLTQ3OTI0MDc5MDc5ZA.xhtml` |
+| 2024-12-31 | 2024-01-01 | annual | 2025-03-31 | `amNsb3VkczovLzAzLzgxLzQwL2Q4LzAxLzRjN2QtNDhjYi04YWFkLWVlOGJjOWQyMWViYw.xml` |
+| 2024-12-31 | 2024-01-01 | esef_extension | 2025-03-31 | `amNsb3VkczovLzAzL2EwLzZkL2MwLzA1Lzc1OWMtNGIzNS1iM2VhLWI1MDI2Mjk0MTk1MQ.zip` |
+| 2025-03-31 | 2025-01-01 | delaarsrapport_esef | 2025-05-05 | `amNsb3VkczovLzAzLzg2LzBiL2IzLzQwL2VmM2ItNDlhMS1hMDVkLTQzYWU4Zjk5MDdlYw.xml` |
+| 2025-03-31 | 2025-01-01 | esef_extension | 2025-05-05 | `amNsb3VkczovLzAzL2NjLzVhLzM5L2U3L2U5N2EtNDZmOS05MzA1LTcyNTAxOWQ2ZWEyNQ.zip` |
+| 2025-03-31 | 2025-01-01 | interim | 2025-05-05 | `amNsb3VkczovLzAzLzJlL2VkLzg2L2E1LzBjYmUtNGIzZS04ZmE3LTZhNTE1OTg4ODhmMg.xhtml` |
+| 2025-03-31 | 2025-01-01 | interim | 2025-05-05 | `amNsb3VkczovLzAzLzczL2YyLzA4LzQ5Lzk0NDYtNDRkYy04M2I5LTBjZjI4MTM4MzFiNw.xml` |
+| 2025-06-30 | 2025-01-01 | delaarsrapport_esef | 2025-08-12 | `amNsb3VkczovLzAzLzhlL2RjLzMxLzE2LzJiMTktNDc2Ni1hZTQ2LTM0ZDUxNTUyMjM0MA.xml` |
+| 2025-06-30 | 2025-01-01 | esef_extension | 2025-08-12 | `amNsb3VkczovLzAzL2Q1L2Q5LzE4LzI2LzRlOTgtNDBkNi1hNGI0LWRkYzQ5ZWQ0MmUyYw.zip` |
+| 2025-06-30 | 2025-01-01 | esef_extension | 2025-11-20 | `amNsb3VkczovLzAzLzRhLzQ2L2NjL2QwL2IwNGItNGJjYy04YjJlLWEzY2U0OGExZGMyYw.zip` |
+| 2025-06-30 | 2025-01-01 | half-year | 2025-11-20 | `amNsb3VkczovLzAzL2FkLzc0LzIxL2Q0LzBkZmYtNGNlOS1iMzc4LWY2M2IxMTI5ZDhhMw.xhtml` |
+| 2025-06-30 | 2025-01-01 | half-year | 2025-11-20 | `amNsb3VkczovLzAzLzgwL2FlL2U1Lzg1Lzg1MDMtNGE3My1iNjVlLTJkMjEzZmM3YjhiNA.xml` |
+| 2025-06-30 | 2025-01-01 | halvaarsrapport_esef | 2025-11-20 | `amNsb3VkczovLzAzL2U4L2Q4L2ZhL2QwLzcxZjctNGMzZC05NTljLTQxOWVhYzJiNmYxMg.xml` |
+| 2025-06-30 | 2025-01-01 | interim | 2025-08-12 | `amNsb3VkczovLzAzL2FhL2FlL2E5LzIwLzBmNjAtNDA0Yi1iYzQ2LTA1NGE5MzdiNGE0OQ.xml` |
+| 2025-06-30 | 2025-01-01 | interim | 2025-08-12 | `amNsb3VkczovLzAzLzFhL2RkL2U5LzMxLzdkODgtNDI3MC1iYTIxLWMyMGViNDExN2U1NA.xhtml` |
+| 2025-09-30 | 2025-01-01 | delaarsrapport_esef | 2025-11-05 | `amNsb3VkczovLzAzLzA1L2RhLzdjL2JjL2Q0YTItNDc2My05NzBkLWQxYzUxYzU2OTU5Zg.xml` |
+| 2025-09-30 | 2025-01-01 | esef_extension | 2025-11-05 | `amNsb3VkczovLzAzL2ZlLzdiL2FlL2ExLzMyNmUtNDJjYy1iY2U5LThiYTE1NzllNmM5Mg.zip` |
+| 2025-09-30 | 2025-01-01 | interim | 2025-11-05 | `amNsb3VkczovLzAzL2MxLzYzLzA3LzVhL2M5ZTAtNDlmNC05ZWU3LWJlNTc3MDJjYmZjNQ.xml` |
+| 2025-09-30 | 2025-01-01 | interim | 2025-11-05 | `amNsb3VkczovLzAzLzEwLzYyL2VmLzIzLzVmZjEtNDY0Ni1iNTEyLTlkOWEwZDgwZmE0ZA.xhtml` |
+| 2025-12-31 | 2025-01-01 | aarsrapport_esef | 2026-03-20 | `amNsb3VkczovLzAzL2MwL2E5L2U1LzQ4LzJlOTktNDQzMy04NzQxLTY1MDE0NjhkMzcwMg.xml` |
+| 2025-12-31 | 2025-01-01 | annual | 2026-03-20 | `amNsb3VkczovLzAzL2FjL2QyLzIzLzk2L2M3ZDctNDQzMS1iYjc5LTAxOTU2MWMwZDIwNQ.xml` |
+| 2025-12-31 | 2025-01-01 | annual | 2026-03-20 | `amNsb3VkczovLzAzLzY4L2RkLzI3L2U0L2Y2ZDktNDg3Ny05ODViLTM4NzIwNTQ5ZGYxYg.xhtml` |
+| 2025-12-31 | 2025-01-01 | esef_extension | 2026-03-20 | `amNsb3VkczovLzAzLzg5Lzg3LzBlLzJhL2Y3YTAtNGU4Mi1iYTU0LWZlOTQzOTlkNzI5Nw.zip` |
+| 2025-12-31 | 2025-01-01 | land_for_land_rapport | 2026-12-17 | `amNsb3VkczovLzAzL2FkL2QwLzE0L2M0LzljMWQtNGRkNC1hZjYwLTUzMWIzOGIyMWExMQ.xml` |
+| 2025-12-31 | 2025-01-01 | land_for_land_rapport | 2026-12-17 | `amNsb3VkczovLzAzL2I0L2MyLzY2L2RjL2VjMjAtNDVhMC1iMzI5LWJmOWExZmMxOGQ3Mg.xhtml` |
+| 2026-03-31 | 2026-01-01 | delaarsrapport_esef | 2026-04-29 | `amNsb3VkczovLzAzLzNmLzA0LzYxL2Q3LzQzYTYtNDY1OC04MTcyLWY5NzExZGFlNWJkNA.xml` |
+| 2026-03-31 | 2026-01-01 | esef_extension | 2026-04-29 | `amNsb3VkczovLzAzLzFjL2RhLzU4L2YzL2MwYTItNGQ3ZC1hYjVmLTU4Y2M4ZjI1MGNjMw.zip` |
+| 2026-03-31 | 2026-01-01 | interim | 2026-04-29 | `amNsb3VkczovLzAzL2I3L2U5LzI4LzdkLzY0ZTctNDY4YS1hZWM5LWYwNThmYWJmYzQ1MQ.xml` |
+| 2026-03-31 | 2026-01-01 | interim | 2026-04-29 | `amNsb3VkczovLzAzLzgwLzQwLzUzLzY4L2FkZGItNGI4My1hOGRmLTgxMDhjYmVhMzA2YQ.xhtml` |
+| 2026-06-30 | 2026-01-01 | esef_extension | 2026-08-12 | `amNsb3VkczovLzAzLzQyLzE3LzRhL2RiLzBiY2QtNDk3NS05YTYxLWYzMTI1NThkOWZmNA.zip` |
+| 2026-06-30 | 2026-01-01 | half-year | 2026-08-12 | `amNsb3VkczovLzAzL2QwLzlmLzEyLzYwL2EzOTYtNGI0Ny04NmI0LTQ3NTFiZGEzNzM5Mw.xhtml` |
+| 2026-06-30 | 2026-01-01 | half-year | 2026-08-12 | `amNsb3VkczovLzAzLzViLzU2L2EwL2NkLzY4YTUtNDhmMC05ZWViLWMwNGY0YzllNjQ2Yw.xml` |
+| 2026-06-30 | 2026-01-01 | halvaarsrapport_esef | 2026-08-12 | `amNsb3VkczovLzAzLzZmL2IyL2VlLzA5L2E5NjktNGI1Mi1iYzM5LWE5MzMxYzk0Yzc2Yw.xml` |
+| 2026-09-30 | 2026-01-01 | delaarsrapport_esef | 2026-10-28 | `amNsb3VkczovLzAzLzQzLzdkL2EzL2QzL2VkZTMtNDNkYS04NmI2LTEyMzVlYjBkNjQ5Yw.xml` |
+| 2026-09-30 | 2026-01-01 | esef_extension | 2026-10-28 | `amNsb3VkczovLzAzLzg0L2VkLzAzL2E5LzI1ZTQtNGNjOS1hYTExLTdmMGQ4NmNhNTYwOQ.zip` |
+| 2026-09-30 | 2026-01-01 | interim | 2026-10-28 | `amNsb3VkczovLzAzLzRiLzlmL2VhLzcxL2JmNmYtNDU5Yy05Y2FhLTdjNzZlMWE3MjcwNA.xml` |
+| 2026-09-30 | 2026-01-01 | interim | 2026-10-28 | `amNsb3VkczovLzAzLzUyLzdjLzUwL2YzLzhhNTQtNGY0My05ZjFmLWJjOGFhOTBiNDQyMg.xhtml` |
 
 The hindsight results are in `staging/retrospective/DSV/FINDINGS.md`: hypotheses, never inputs.
 
