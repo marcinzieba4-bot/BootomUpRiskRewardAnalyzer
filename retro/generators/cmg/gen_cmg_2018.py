@@ -316,12 +316,15 @@ D = {"CG71": "Comparable restaurant sales increased as a result of", "CG73": "Co
      "CG84": "Revenue in the second quarter was", "CG85": "Revenue in the third quarter was",
      "CG86": "Comparable restaurant sales were fairly consistent", "CG88": "We believe several new menu items", "CG89": "We believe on-going strength in digital sales",
      "CG90": "We believe on-going strength in digital sales"}
-Q2EXP = "For Q2, we expect our comparable restaurant sales to be in the range of high twenties to 30% with quesadilla incidence normalizing, and lower marketing investment."
+ONEQ = {"CG84": "Comparable restaurant sales in July have continued to improve and are up 6.4% month to date",          # words on one quarter's comparable sales in its predecessor's release
+        "CG86": "Assuming the pandemic doesn’t worsen, we expect first quarter 2021 comparable restaurant sales to be in the mid to high teens range given an easier comparison during the second half of March.",
+        "CG88": "For Q2, we expect our comparable restaurant sales to be in the range of high twenties to 30% with quesadilla incidence normalizing, and lower marketing investment."}
+oneq = lambda s: f"On one quarter's comparable sales, a component, no field: '{quote(s, ONEQ[s])}'."
 P = [prt(sid, q, y, sentence(sid, D[sid]), note) for sid, q, y, note in (
     ("CG71", 4, 2017, P14.left("CG71", "Diluted earnings per share was $1.55, including a benefit of $0.21 per share resulting from changes in U.S. tax law, compared to $0.55 in the fourth quarter of 2016")),
     ("CG73", 1, 2018, ""), ("CG74", 2, 2018, ""), ("CG75", 3, 2018, ""), ("CG76", 4, 2018, ""), ("CG78", 1, 2019, ""), ("CG79", 2, 2019, ""), ("CG80", 3, 2019, ""),
-    ("CG81", 4, 2019, ""), ("CG83", 1, 2020, ""), ("CG84", 2, 2020, ""), ("CG85", 3, 2020, ""), ("CG86", 4, 2020, ""),
-    ("CG88", 1, 2021, f"On one quarter's comparable sales, a component: '{quote('CG88', Q2EXP)}'"), ("CG89", 2, 2021, ""), ("CG90", 3, 2021, ""))]
+    ("CG81", 4, 2019, ""), ("CG83", 1, 2020, ""), ("CG84", 2, 2020, oneq("CG84")), ("CG85", 3, 2020, ""), ("CG86", 4, 2020, oneq("CG86")),
+    ("CG88", 1, 2021, oneq("CG88")), ("CG89", 2, 2021, ""), ("CG90", 3, 2021, ""))]
 by = {p["quarter"]: p for p in F["prints"] + P}
 for p in P:                        # each year-ago column equals that quarter's own release, as reported and (once the company adjusts) as adjusted
     o = by[f"Q{p['q']} {p['fy'] - 1}"]

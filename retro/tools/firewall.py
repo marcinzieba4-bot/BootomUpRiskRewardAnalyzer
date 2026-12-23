@@ -7964,6 +7964,10 @@ try:
                 x.update(label="PLANTED", outlook_words=["PLANTED"])
         f["guides"] = [x for x in f["guides"] if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "fy": int(cutoff[:4]) + n, "eps": 0.01, "quote": "PLANTED"} for n in (-1, 0, 1, 2)]
+        # CMG 2018-2021: also the EV and CRYPTO readings, words on the landlord financing, and a later Q4 print that restates the year before it
+        v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")
+        v["debt_text"] = "PLANTED"
+        q4["fy_actual"]["restates_eps"] = {str(y0): 0.01}
         for k in ("capital_returns", "share_classes"):
             f[k] = [x for x in f[k] if x["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})

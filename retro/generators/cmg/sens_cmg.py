@@ -2,7 +2,8 @@
 """How far each CMG judgement call moves the classes: rebuild the dates with one encoding changed (in memory, into a scratch folder)
 and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31 and 2014-01-06 2017-12-31 add their ranges' calls
+    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31, 2014-01-06 2017-12-31 and
+                                                                                       # 2018-01-01 2021-12-31 add their ranges' calls
 
 PART of PARTS (1 2, then 2 2) runs a share of the list, so that no run is long.
 """
@@ -104,10 +105,32 @@ if START > "2014":            # the calls of 2014-2017
           ("FY16 left out of the history and its days out of the window", None,
            (('    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}\n', '    eps_hist = {int(k): v for k, v in h["eps_normalized"].items() if k != "2016"}\n'),
             ("    cur_fy = last_fy + 1\n", '    cur_fy = max(int(k) for k in h["eps_normalized"]) + 1\n'),
-            (WIN, WIN + "\n    if cur_fy == 2017:\n        window = [d for d in window if d[:4] != '2016']")), None),
-          ("FY16's days out of the P/E window, the year kept in the history", None, (WIN, WIN + "\n    if cur_fy == 2017:\n        window = [d for d in window if d[:4] != '2016']"), None),
+            (WIN, WIN + "\n    if cur_fy >= 2017:\n        window = [d for d in window if d[:4] != '2016']")), None),
+          ("FY16's days out of the P/E window, the year kept in the history", None, (WIN, WIN + "\n    if cur_fy >= 2017:\n        window = [d for d in window if d[:4] != '2016']"), None),
           ("the nine months plus the expected or preliminary Q4 EPS as current-year EPS (2015, 2016)", None,
            (NOW, NOW + said + '        q4 = {"CG53": 2.65, "CG54": 1.80, "CG62": 0.54}.get(w["source"])\n        eps_now = round(sum(p["eps_q"] for p in public[-3:]) + q4, 2) if q4 else eps_now\n'), None)]
+if START >= "2018":           # the calls of 2018-2021; those on years no longer in the history, and on quarters before the range, leave
+    V = [v for v in V if not v[0].startswith(("2004", "2005", "the history from 2005", "net share issuance from 2006", "the net share change since FY06", "the nine months plus",
+                                              "the P/E window without the first six months"))]
+    TOT = {"Q2 2018": (41939, 0), "Q3 2018": (26038, 30000), "Q4 2018": (22728, 0), "Q1 2019": (7531, 0), "Q2 2019": (24336, 41939), "Q3 2019": (12513, 26039), "Q4 2019": (9938, 22728),
+           "Q1 2020": (12793, 7531), "Q2 2020": (3698, 24336), "Q3 2020": (35648, 12513), "Q4 2020": (14033, 9938), "Q1 2021": (28550, 12793), "Q2 2021": (27780, 3698), "Q3 2021": (9343, 35648)}
+
+    def op_adj(f):            # the releases' total non-GAAP adjustments before tax, USD thousands, added back to income from operations
+        for p in f["prints"]:
+            u, w = p["raw"]["cur"], p["raw"]["prior"]
+            a, b = TOT.get(p["quarter"], (0, 0))
+            u["op"] += a
+            w["op"] += b
+            p.update(op_margin=round(B.op_margin(u) + 0.0, 2), op_margin_bp=round((B.op_margin(u) - B.op_margin(w)) * 100 + 0.0, 1))
+
+    REP = {"2017": 6.17, "2018": 6.31, "2019": 12.38, "2020": 12.52}
+    V += [("EPS as reported for every year (FY17 $6.17, FY18 $6.31, FY19 $12.38, FY20 $12.52)", lambda f: eps(f, REP), None, None),
+          ("FY17 at the reported $6.17 throughout", lambda f: eps(f, {"2017": 6.17}), None, None),
+          ("FY17 at $6.81 from its own release on, before the company published it", lambda f: eps(f, {"2017": 6.81}), None, None),
+          ("FY17 without its $0.21 tax benefit ($5.96, then $6.60)", lambda f: [eps(f, {"2017": 5.96}), [v["eps_normalized"].update({"2017": 6.60}) for v in f["history_vintages"] if v["fy_label"] in ("FY18", "FY19", "FY20")]], None, None),
+          ("the operating margin signal without the releases' one-offs", op_adj, None, None),
+          ("one quarter's comparable sales words of 2021 as BASE growth (17%, 29%, 12.5%)", None,
+           (FWD, FWD + '\n    fwd = [{"Q4 2020": 17.0, "Q1 2021": 29.0, "Q2 2021": 12.5, "Q3 2021": 12.5}.get(latest["quarter"], fwd[0])] * 2'), None)]
 for lab, n in (("BEAR", 1), ("XBULL", 4)):
     V.append((f"every data signal at {lab}", None, None, (SCORE, SCORE + f"    if xbull_f != 4.0:\n        return {n}\n")))
 

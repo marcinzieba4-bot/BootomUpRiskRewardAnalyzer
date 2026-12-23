@@ -2480,8 +2480,8 @@
    },
    {
     "term": "Chipotlane",
-    "first_seen": "2019-10-23",
-    "note": "Chipotle Mexican Grill's digital order drive-through lane; first in the Q3 2019 release (8-K accepted 2019-10-22 16:10 ET, after the close; EDGAR full-text search, CIK 1058090)"
+    "first_seen": "2019-02-08",
+    "note": "Chipotle Mexican Grill's digital order drive-through lane; first in the FY2018 10-K among its 8-K, 10-Q and 10-K filings (accepted 2019-02-07 21:44 ET, after the close; CIK 1058090)"
    },
    {
     "term": "Cultivate Next",
@@ -2492,6 +2492,11 @@
     "term": "Tasty Made",
     "first_seen": "2017-02-07",
     "note": "Chipotle Mexican Grill's burger restaurant; first in the FY2016 10-K among its 8-K, 10-Q and 10-K filings (accepted 2017-02-06 19:05 ET, after the close; CIK 1058090)"
+   },
+   {
+    "term": "Chipotle Rewards",
+    "first_seen": "2019-02-08",
+    "note": "Chipotle Mexican Grill's loyalty program; first in the FY2018 10-K among its 8-K, 10-Q and 10-K filings (accepted 2019-02-07 21:44 ET, after the close; CIK 1058090)"
    },
    {
     "term": "OptumCare",
