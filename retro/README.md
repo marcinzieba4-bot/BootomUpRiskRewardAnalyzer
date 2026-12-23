@@ -99965,7 +99965,7 @@ How far each call moves the classes (`sens_tt_2010.py`; no outcome consulted):
 **Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At all 32 cutoffs, 2010-01-08, the 29 source dates, 2012-10-30 (CLOUD) and 2014-01-01, 0 files changed and 0 of the 105 to 314 models before each hold planted text. The planted facts include a year left out of the
 history and a distribution of shares. Positive controls: a vintage and a guide planted on 2012-06-05 reach 2012-06-08 and not 2012-06-01; a guide whose source is dated after AS_OF, and a price factor without a record, are refused.
 
-**Regression.** The 105 earlier models are unchanged. Of the shared files only TT's own block in `firewall.py` changes; `taxonomy_eras.json` needs no new entry (Allegion, 2013-06-28, stands).
+**Regression.** The 105 earlier models are unchanged, and `controls_tt.py`, which now also alters a segment, a left-out year and a theme reading, gives that range 58 controls, none reaching an earlier date. Of the shared files only TT's own block in `firewall.py` changes; `taxonomy_eras.json` needs no new entry (Allegion, 2013-06-28, stands).
 
 **Judgement calls that could carry hindsight.** The session knew of the recovery after 2009, the fall of autumn 2011 and the spin-off.
 - 2008 kept at the company's $3.34 after later 10-Ks recast its operations (56 classes, 128 tiers).
