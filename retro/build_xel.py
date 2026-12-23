@@ -2,7 +2,7 @@
 """
 Build XEL retrospective models from the dated fact sheet (retro/facts/XEL.json).
 
-Xcel Energy Inc., NYSE: XEL (CIK 72903): the holding company formed in 2000 by the merger of Northern States Power and New Century
+Xcel Energy Inc., NYSE: XEL, from 2018-01-02 Nasdaq: XEL (CIK 72903): the holding company formed in 2000 by the merger of Northern States Power and New Century
 Energies, with regulated electric and natural gas utilities (NSP-Minnesota, NSP-Wisconsin, Public Service Company of Colorado,
 Southwestern Public Service). Its consolidated figures and per-share data are read; the subsidiaries' own filings and securities are never
 used. The WEC sibling (the AEP and EIX builder for a utility holding company, with ETR's Q4 extension): the same frozen rules (retro
@@ -39,10 +39,15 @@ distribution and any later live theme until an encoding is decided.
 company's ongoing EPS (the SPS FERC refund of earlier periods, the Monticello project loss), 2014 and 2016 GAAP; every earnings 8-K from
 the Q4 2013 release was accepted after the close and counts from the next trading day; ECOMMERCE, STREAMING and ENERGY_TRANSITION are
 read on each vintage's 10-K ('theme_reads'), all out of scope; the transfer of the listing to Nasdaq (effective 2018-01-02) is recorded.
+(XEL 2018-2021) The FY2017-FY2020 10-Ks are four more vintages, in whole millions of dollars and shares; 2017 is the company's ongoing
+EPS (the Tax Act's revaluation of deferred taxes), 2018-2020 GAAP, equal to the ongoing figure; the Q3 2019 release alone was accepted
+before the open; the releases' rounded dividends take the exact rate the last 10-K announced; EV (from 2020-01-01) and CRYPTO (from
+2020-10-21) are read on each vintage's 10-K too, out of scope; every model names Nasdaq, the engine's comment line included.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open, none on a Friday; from the Q4 2013
-release (2014-01-29) every one was accepted after the close, so it counts from the next trading day (none a Friday).
+release (2014-01-29) to the Q3 2021 release every one but the Q3 2019 release (2019-10-24, before the open) was accepted after the close, so it
+counts from the next trading day (none a Friday).
 
 Output goes to staging/retrospective/XEL until the series is added to the archive (--out archive/retrospective/XEL).
 
@@ -50,6 +55,7 @@ Usage
   python3 retro/build_xel.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_xel.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_xel.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_xel.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_xel.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/XEL/<AS_OF>
 """
@@ -87,6 +93,7 @@ RAW_KEYS = {"rev_k", "rev_prior_k", "oi_k", "oi_prior_k", "pti_k", "pti_prior_k"
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "display_only_from"}
 READ_THEMES = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # (XEL 2014-2017) read on each vintage's 10-K ('theme_reads')
+READ_THEMES |= {"EV", "CRYPTO"}                                  # (XEL 2018-2021) read on the vintages in force while they are live
 
 
 def fiscal_year_end(n):
@@ -221,7 +228,7 @@ def build(as_of, facts, raw, spx, engine, out):
     h["extended"] = ""
     for p in prints:
         a = p.get("fy_actual")
-        if a and a["fy"] not in reported(h):
+        if a and a["fy"] > max(reported(h)):
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
             h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
@@ -493,7 +500,9 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        # (XEL 2018-2021) the engine's own comment names the exchange too: as listed on the day (the text as it is while NYSE)
+        assert engine.count("(NYSE: XEL)") == 1, "the engine's comment line"
+        fh.write(head + engine.replace("(NYSE: XEL)", f"({exchange}: {listed})"))
     return tag, latest["quarter"], stage
 
 

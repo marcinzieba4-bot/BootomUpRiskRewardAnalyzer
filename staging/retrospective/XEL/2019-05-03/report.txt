@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  XEL  ·  Xcel Energy Inc.  ·  $56.58  ·  RETROSPECTIVE as of 2019-05-03
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.98  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2019-05-03; latest print Q1 2019 (Apr 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility          $    10.3  $  10.3  $  10.8      +0.0      +0.5
+    +0.4% revenues in FY18
+  Natural gas utility       $     1.9  $   1.9  $   1.9      +0.0      +0.0
+    +5.4% revenues in FY18
+  Nonregulated and other    $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    +1.3% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.3  $  12.3  $  12.8      +0.0      +0.5
+  FY2019E = FY18 $11.54B × (1 + 6.4%: no FY19 revenue guide, Q1 2019 revenue growth (the release's income statement), applied to the year (no FY19 revenue guide)); split pro rata to FY18 operating revenues by line (the statement of income)
+  Q1 2019 (Apr 25): revenues $3.14B +6.4%; retail electric sales +1.3%;
+  operating margin 15.47% (-80.0bp), continuing net margin 10.03% (+17.0bp); EPS $0.61 vs $0.57
+  Activity: operating revenues $3,141M vs $2,951M, operating income $486M vs $480M, net income (no discontinued operations) $315M vs $291M (the release's income statement, in whole millions); total retail electric sales +1.3% (actual, the release's sales growth table, the Xcel Energy column); EPS $0.61 vs $0.57 diluted, on net income (the release's GAAP figures, with no reconciling item in either quarter; no business is discontinued)
+  FY19: no revenue or margin guide in numbers (BASE takes Q1 2019 revenue growth); EPS $2.60 from the Q4 2018 release: 'Xcel Energy reaffirms 2019 earnings guidance of $2.55 to $2.65 per share.' (diluted EPS as the filing states the range, used as published unless a filing public on the date has made its basis one that leaves out a business's own recurring results)
+
+  FY2019E EPS check:  $12.3B × 12.5% pre-tax × (1−12.6%) ÷ 0.516B  =  $2.61  (FY2019E: EPS guide, the Q4 2018 release's EPS range $2.55-2.65, midpoint = $2.60)
+  FY2021E BEAR check: $12.3B × 12.5% ÷ 0.529B  =  $2.54  (scenario $2.60)
+  FY2021E BULL check: $12.8B × 12.9% ÷ 0.529B  =  $2.73  (scenario $2.90)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Retail electric sales growth        -1.0%    ≥0.0%    ≥1.0%    ≥6.0%     +1.3%  ▲ BULL  ███░
+  Revenue growth                     -44.0%  ≥-19.0%    ≥6.0%   ≥19.0%     +6.4%  ▲ BULL  ███░
+  Operating margin change           -2180.0bp  ≥-1140.0bp  ≥-100.0bp  ≥1000.0bp   -80.0bp  ▲ BULL  ███░
+  Continuing net margin change      -410.0bp  ≥-240.0bp  ≥-80.0bp  ≥240.0bp   +17.0bp  ▲ BULL  ███░
+  EPS growth (continuing)            -54.0%  ≥-29.0%   ≥-5.0%   ≥75.0%     +7.0%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $57 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.10  →  Adj composite 2.82  →  Gap -0.98  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +1.2%; Q1 retail electric sales +1.3%, operating margin 15.47% (-80bp), continuing net margin 10.03% (+17bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.8x FY19E vs a 15.5x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 revenue guide, Q1 2019 revenue growth (the release's income statement) +6.4% vs a 2.7% 9-yr median  (+0.37 × 20%  =  +0.074)
+    +  FY18 free cash flow $(0.83)B (consolidated), dividend $1.62 a year, dividends paid $730M in 2018 ($1.52 a share declared)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Retail electric sales growth         +1.3%     -1.0%   -2.3%  Weather and the economy shrink retail…
+  Revenue growth                       +6.4%    -44.0%  -50.4%  Fuel pass-through, prices and volumes…
+  Operating margin change            -80.0bp  -2180.0bp  -2100.0bp  Costs and charges outrun revenues
+  Continuing net margin change       +17.0bp  -410.0bp  -427.0bp  Financing costs, taxes and other inco…
+  EPS growth (continuing)              +7.0%    -54.0%  -61.0%  Earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$38  (model)  /  $35 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: retail electric sales growth went from +1.9% (Q4 2018) to +1.3% (Q1 2019);
+  the bear case needs the operating margin (-80.0bp now) and revenues
+  (+6.4% now) to give way as well. the regulated electric and natural gas utilities carry nearly all of the revenues and earnings;
+  the bear needs rate cases, sales or costs to turn against them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.60  (FY2019E: EPS guide, the Q4 2018 release's EPS range $2.55-2.65, midpoint = $2.60)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2009 11.3x, 2010 12.4x, 2011 12.7x, 2012 14.3x, 2013 13.8x, 2014 13.5x, 2015 15.3x, 2016 16.2x, 2017 17.5x, 2018 17.1x, 2019 18.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36/share
+  Current $57 vs Updated EPP $36:  +55%  ⚠ far above floor — large drawdown room
+  Bear $35 vs Updated EPP $36:  -4%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Retail electric sales growth                 0.0       -1.3   BASE floor (vs +1 now)
+  Revenue growth                             -19.0      -25.4   BASE floor (vs +6 now)
+  Operating margin change                  -1140.0    -1060.0   BASE floor (vs -80 now)
+  Continuing net margin change              -240.0     -257.0   BASE floor (vs +17 now)
+  EPS growth (continuing)                    -29.0      -36.0   BASE floor (vs +7 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.60 × (1+3.2%)² = $2.77
+  At 15x P/E (conservative):  $42/share
+  + Cumul. dividends (2yr):  +$3.34/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $42  (▼15 from $57)
+  Conservative total return:  -21% over 2yr  = -10%/yr
+
+  3.2% EPS growth is what is left once the premium multiple (21.8x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2021E EPS of $3.55,
+  i.e. 16.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $41.99  –  $57.51  (at 94th pct of range)
+  Annual dividend:      $1.62/share  (yield 2.9%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.13
+  1-sigma range (1yr):  $47  –  $66  ($57 ± 17%)
+  2-sigma range (1yr):  $38  –  $75
+  ────────────────────────────────────────────────────────────
+  Bear $35 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  An electric and natural gas utility holding company (rate-regulated utilities in eight states) with a 0.1 beta: the stock is +34% off its June
+  low while retail electric sales growth went from +1.9% (Q4 2018) to +1.3% (Q1 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.60  13.3x  $     35     5.0%      1.2%    +3.8pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        2.88  15.5x  $     45    17.6%      4.3%   +13.3pp  EPS +5.2%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        2.90  18.3x  $     53    61.3%     15.0%   +46.3pp  EPS +5.7%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.98  20.0x  $     60    16.1%     79.5%   -63.3pp  EPS +7.1%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $52  /  Market EV: $58  /  Current: $57
+  Conservative EV (2yr, ④): $42 + $3.34 divs = $45 total value
+  Downside (→ Bear $35): 38.1%   Upside (→ Bull $53): -6.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $57 the market needs $75 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +55%    -0.98  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    13.79x     +55%    -0.95  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +55%    -0.93  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +55%    -0.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +55%    -0.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +55%    -0.68  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +28%    -0.88  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +55%    -0.98  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on retail electric sales (+1.3% now) and revenues (+6.4% now)
+  (2) Margins — operating -80.0bp, continuing net +17.0bp in Q1 2019: rate cases, riders, fuel and purchased gas recovery
+  (3) The FY19 outlook — EPS $2.60 (the Q4 2018 release's EPS range $2.55-2.65, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY18 net cash provided by operating activities $3,122M less utility capital/construction expenditures $3,957M
+  (5) Capital return at 22x — dividends paid $730M in 2018 ($1.52 a share declared): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $36  |  ADD below ~$38  |  TRIM above $53
+════════════════════════════════════════════════════════════════════════
+

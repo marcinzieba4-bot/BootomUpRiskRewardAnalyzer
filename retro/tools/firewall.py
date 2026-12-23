@@ -204,6 +204,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 XEL          # the XEL series (Xcel Energy Inc.) in staging/retrospective (retro/README.md, "XEL")
     python3 retro/tools/firewall.py 2014-01-01 XEL          # (XEL 2010-2013) and the cutoffs listed in retro/README.md, "XEL 2010-2013"
     python3 retro/tools/firewall.py 2018-01-01 XEL          # (XEL 2014-2017) and the cutoffs listed in retro/README.md, "XEL 2014-2017"
+    python3 retro/tools/firewall.py 2022-01-01 XEL          # (XEL 2018-2021) and the cutoffs listed in retro/README.md, "XEL 2018-2021"
     python3 retro/tools/firewall.py 2010-01-01 PEG          # the PEG series (Public Service Enterprise Group Incorporated) in staging/retrospective (retro/README.md, "PEG")
     python3 retro/tools/firewall.py 2014-01-01 PEG          # PEG 2010-2013: also later theme readings, and the cutoffs retro/README.md, "PEG 2010-2013" lists
     python3 retro/tools/firewall.py 2018-01-01 PEG          # PEG 2014-2017: the plant unchanged (the later vintage's five theme readings and one-off test planted), and the cutoffs retro/README.md, "PEG 2014-2017" lists
@@ -5371,6 +5372,7 @@ try:
                  one_off_tests={"2099": "PLANTED"},
                  cloud_reading="PLANTED",         # (XEL 2010-2013) the later vintage's own reading of its 10-K's cloud words
                  theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})   # (XEL 2014-2017)
+        v["theme_reads"].update(EV="PLANTED", CRYPTO="PLANTED")                                                          # (XEL 2018-2021)
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for g in f["eps_guides"]:
             if g["published"] < cutoff and "display_only_from" not in g:
