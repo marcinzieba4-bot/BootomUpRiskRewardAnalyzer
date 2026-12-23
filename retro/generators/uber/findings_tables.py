@@ -56,3 +56,24 @@ lands = {}
 for r in rows:
     lands[(r["cls"], r["land"])] = lands.get((r["cls"], r["land"]), 0) + 1
 print("2-year scenario landing by class: " + ", ".join(f"{c} {l} {n}" for (c, l), n in sorted(lands.items(), key=lambda x: (x[0][0], str(x[0][1])))))
+
+# UBER only: no window of a year or more has closed, so the six-month results and the way to the last completed close are printed too
+import sys  # noqa: E402
+
+sys.path.insert(0, os.path.join(ROOT, "retro"))
+import retro_tool  # noqa: E402
+
+px, spy = retro_tool.fetch_prices("UBER")[0], retro_tool.fetch_prices("SPY")[0]
+last = max(set(px) & set(spy))
+six, now = [], []
+for r in rows:
+    with open(os.path.join(ROOT, "staging", "retrospective", "UBER", r["d"], "outcome.json"), encoding="utf-8") as fh:
+        h6 = json.load(fh)["horizons"].get("6m")
+    if h6:
+        six.append((r["d"], h6["total_return_pct"], h6["excess_pct"]))
+    now.append((r["d"], (px[last] / px[r["d"]] - 1) * 100, ((px[last] / px[r["d"]]) - (spy[last] / spy[r["d"]])) * 100))
+for lab, v in (("six months", six), (f"to {last} (price only, both legs)", now)):
+    print(f"{lab}: {len(v)} dates, {v[0][0]} to {v[-1][0]}; median {st.median(x[1] for x in v):+.1f}%, vs SPY {st.median(x[2] for x in v):+.1f} points; "
+          f"{sum(x[1] > 0 for x in v)} above zero, {sum(x[2] > 0 for x in v)} ahead of SPY; range {min(x[1] for x in v):+.1f}% to {max(x[1] for x in v):+.1f}%")
+low = min((c, d) for d, c in px.items() if d >= rows[0]["d"])
+print(f"lowest close since the first date: ${low[0]:.2f} on {low[1]}; last close ${px[last]:.2f}")
