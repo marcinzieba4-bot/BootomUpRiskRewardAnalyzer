@@ -99742,8 +99742,8 @@ for c in 2008-01-04 2008-02-05 2008-05-06 2008-05-21 2008-08-05 2008-11-04 2008-
 **Filings read** (CIK 32604; sources `EM1`-`EM28` and `EMO1`-`EMO17`), in scripted excerpts: Item 6, the statements of earnings, the earnings-per-share notes, the
 segment notes, the price tables and quoted sentences of the FY1999-FY2009 10-Ks (to FY2002 in plain-text annual reports; FY2000 from its 10-K/A); the releases of Q4
 FY2005 and of Q3 FY2007 to Q4 FY2009; the 10-Qs of Q2 and Q3 FY2008; the 8-Ks of 2008-05-20 (a recast), 2008-11-04 (outlook slides), 2009-04-07 (a lower outlook) and
-2009-10-09 (Avocent); and 17 monthly order 8-Ks. The outlook paragraphs of the other 10-Qs repeat the releases. The other 8-Ks of September 2006 to February 2010 were
-searched for guided figures; none has one that is not used here. **Not read:** the rest of the 10-Ks and 10-Qs, the proxy statements, the conference calls and the February
+2009-10-09 (Avocent); and 17 monthly order 8-Ks. The outlook paragraphs of the other 10-Qs repeat the releases. The other 8-Ks of November 2006 to December 2009 were
+searched for EPS, sales and margin guides; the only ones not used are FY2007's, superseded before 2008. **Not read:** the rest of the 10-Ks and 10-Qs, the proxy statements, the conference calls and the February
 investor meetings (not filed).
 
 **Dates.** The fiscal year ends on September 30, and the labels are the company's. Every earnings release came before the open on a Tuesday (06:45-07:01 ET), so its week is
@@ -99850,7 +99850,9 @@ August 2009 expects no significant recovery "until late 2010". Controls: 96, non
 pairs; positive control 105 of 105. `forward_refs`: 2, both Emerson's own words about the year ahead. `selftext`: 0 misses in 616 tokens (`--allow EMO '$3,496M'`: source ids and a computed
 operating profit). Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall.** To run after this section is committed.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the other 14 cutoffs 0 files changed and 0
+models hold planted text: 5, 18, 20, 31, 44, 47, 57, 66, 70, 83, 93, 96, 99 and 105 models before 2008-02-05, 05-06, 05-21, 08-05, 11-04, 11-25, 2009-02-03, 04-07, 05-05, 08-04, 10-12, 11-03,
+11-24 and 2010-01-01. Positive controls: a print, a vintage and a guide planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only EMR's entries; no shared code changes.
 
