@@ -91345,8 +91345,8 @@ NOT outcome was computed or opened:
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates,** with no warning.
 - **Controls:** 41; none changes an earlier date, 37 change dates on or after their publication, 4 are inert (the Q4 releases' full years, replaced by the 20-F of the same day). `controls_not.py` now also alters a distribution's words.
-- **Scans:** `leak_scan` 105 hits in 67,989 pairs, all read. 66 are the factor 1.116 in the comment beside `CURRENT_PRICE` on every date before the spin-off, a line all earlier NOT models and many other
-  series carry; the engine does not use it, but it is a trace of a later event, kept so that every NOT model reads alike. 39 are the business line after the spin-off, worded alike in the next vintage. `forward_refs` 3, all the spin-off date the announcement itself states.
+- **Scans:** `leak_scan` 105 hits in 67,989 pairs, all read. 63 are the factor 1.116 in the comment beside `CURRENT_PRICE` on dates before the spin-off, a line all earlier NOT models and many other
+  series carry; the engine does not use it, but it is a trace of a later event, kept so that every NOT model reads alike. 42 are the business line after the spin-off, worded alike in the next vintage. `forward_refs` 3, all the spin-off date the announcement itself states.
   `selftext` 52 misses, all read: dollar figures computed here (the rest of the world) or printed with a space as the thousands mark.
 - **Firewall:** 0 files changed and no planted text at all 23 cutoffs (2018-01-01, 2018-01-05, every print and vintage date, 2019-03-22, 2019-04-09, the two theme dates and 2022-01-01). The NOT block now also plants a distribution. `taxonomy_eras.json` needed no new entry.
 - **Found and corrected while building:** the core EPS shown beside three 2020 prints was first the year to date. Text only; no signal used it.
