@@ -17,24 +17,28 @@ year any filing states in dollars. The company's adjusted (from the Q3 2009 rele
 is shown and never used. The method r2 inputs map as follows (retro/README.md, "NOT"):
   - current-FY EPS: no release or annual report guides it in numbers, so the last full year's EPS stands (the rollover rule),
   - forward revenue growth: where the outlook puts the year's sales in constant currencies 'in line with' the year before (2012, and 2013 to the
-    Q1 2013 release), it is a figure, 0% (the AZN, RCL and LOW reading), until a later release replaces it by words; every other outlook is in words
+    Q1 2013 release) or 'broadly in line with' it (2016 and 2017), it is a figure, 0% (the AZN, RCL and LOW reading), until a later release
+    replaces it by words; every other outlook is in words
     ('at a mid-single-digit rate'; words are not figures), so the latest quarter's sales growth in local or constant currencies serves; plus the
     net buyback,
   - guided margin step: none; the margin signal takes the latest quarter's pre-tax margin change.
 A Q4 print's full-year actuals extend the history until the 20-F, and it restates the year before where a business was sold ('restates',
 the PFE encoding). The P/E window starts with 1999, the first year of the history, until ten years have passed.
 Three releases of 2011 print no sales by region: the two geographic signals are then None, score BASE and print "n/r".
-OFFSHORE is scoped to IT services and CLOUD (live from 2012-10-30) names no pharmaceutical business; the builder refuses a live theme whose
+From the Q2 2014 release the prints, and from the FY2014 20-F the history from 2010, leave out the businesses sold in 2015.
+OFFSHORE is scoped to IT services; CLOUD (live from 2012-10-30), ECOMMERCE, STREAMING and ENERGY_TRANSITION (2015) name no pharmaceutical
+business; the builder refuses a live theme whose
 reading for Novartis is not decided ('theme_reads' in the vintages).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
-the first trading day after it. Every release of 2007-2013 came out from a Monday to a Thursday, so none meets its own day's close.
+the first trading day after it. Every release of 2007-2017 came out from a Monday to a Thursday, so none meets its own day's close.
 
 Output goes to staging/retrospective/NOT until the series is added to the archive (--out archive/retrospective/NOT).
 
 Usage
   python3 retro/build_not.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_not.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_not.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOT/20*/ --no-index
 """
 import argparse
@@ -119,7 +123,8 @@ def check_print(p):
         return
     # US plus the rest of the world add to the total of the release's own regional table, this year and the year before; that total is the
     # quarter's sales, except in the 2007 releases before the Q4 one, whose table also holds the businesses sold in 2007, and those of Q3 2010
-    # to Q1 2011, whose table leaves Alcon, Inc. out
+    # to Q1 2011, whose table leaves Alcon, Inc. out; the tables of Q1 to Q3 2014 leave the divested diagnostics unit out of 2013, and those of
+    # Q2 and Q3 2014 hold the whole Group with the discontinuing businesses
     assert abs(r["us_m"] + r["intl_m"] - r["geo_total_m"]) < 1.5 and abs(r["us_prior_m"] + r["intl_prior_m"] - r["geo_total_prior_m"]) < 1.5, \
         (p["quarter"], "US + rest of the world")
 
@@ -157,14 +162,14 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in NOT 2008-2009)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in NOT 2008-2017)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no live theme of taxonomy_eras.json has a health care company in its scope to 2013 (OFFSHORE: IT services; CLOUD: the vintages'
+    # no live theme of taxonomy_eras.json has a health care company in its scope to 2017 (OFFSHORE: IT services; the others: the vintages'
     # 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
@@ -324,7 +329,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release of 2007-2013 came out from a Monday to a Thursday, so the week's date is the next trading day)
+    # (every release of 2007-2017 came out from a Monday to a Thursday, so the week's date is the next trading day)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
