@@ -1744,6 +1744,36 @@
     "note": "the online pharmacy (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-21-000002; not read beyond the search result"
    },
    {
+    "term": "The Climate Pledge",
+    "first_seen": "2019-10-24",
+    "approx": true,
+    "note": "the net-zero commitment (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-19-000087; not read beyond the search result"
+   },
+   {
+    "term": "Echo Frames",
+    "first_seen": "2019-10-24",
+    "approx": true,
+    "note": "the audio glasses (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-19-000087; not read beyond the search result"
+   },
+   {
+    "term": "Trainium",
+    "first_seen": "2021-02-02",
+    "approx": true,
+    "note": "the machine-learning chip (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-21-000002; not read beyond the search result"
+   },
+   {
+    "term": "Buy with Prime",
+    "first_seen": "2022-04-28",
+    "approx": true,
+    "note": "the checkout for other shops (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-22-000011; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Bedrock",
+    "first_seen": "2023-04-27",
+    "approx": true,
+    "note": "the AWS model service (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-23-000006; not read beyond the search result"
+   },
+   {
     "term": "Celebrity River Cruises",
     "first_seen": "2025-01-28",
     "note": "Celebrity's river-cruise brand; first in a Royal Caribbean filing in its Q4 2024 earnings 8-K (accepted 2025-01-28 06:33 ET, before the open)"

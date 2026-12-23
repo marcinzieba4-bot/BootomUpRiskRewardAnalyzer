@@ -97017,7 +97017,7 @@ The hindsight results are in `staging/retrospective/ABNB/FINDINGS.md` (computed 
 
 <!-- end of ABNB -->
 
-## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2017
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2021
 
 The AMZN series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/AMZN.json`), generator
 (`retro/generators/amzn/gen_amzn.py`), builder (`retro/build_amzn.py`, the NFLX builder without its subscriber fields) and engine
@@ -97311,6 +97311,100 @@ one-off tests on its own 10-K. Inventories are no longer in the metrics table. T
 **Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 22 cutoffs: 2014-01-06, every print and
 10-K date of the range, 2015-01-01 (ECOMMERCE), 2015-08-04 (STREAMING), 2015-12-12 (ENERGY_TRANSITION) and 2018-01-01 (314 to 522 dates each). The planted guides and vintage now also carry a
 currency effect and words on the three themes.
+
+### AMZN 2018-2021: the FY2017-FY2020 vintages, every year profitable, thin 2013 and 2015 earnings still in the window, EV and CRYPTO out of scope
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused, on the same method (r2), engine and rule-T thresholds. The fact sheet only gains facts: `gen_amzn_2018.py`
+strips its own additions, requires the rest to be the 2008-2017 sheet byte for byte (a SHA-256), and appends. The 522 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1018724 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/amzn/gen_amzn_2018.py --filings <dir> --check     # the sheet on disk, byte for byte
+python3 -I retro/generators/amzn/gen_amzn_2018.py --filings <dir> --write-base <copy>     # a sheet gen_amzn_2014.py --base <copy> --out <copy> --check can read
+python3 -I retro/tools/verbatim.py <dir>/checklist_amzn_2018.json             # 566/566
+python3 retro/build_amzn.py --weekly 2018-01-01 2021-12-31                    # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMZN/20{18,19,20,21}-*/ --no-index
+python3 retro/generators/amzn/controls_amzn.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01
+python3 retro/generators/amzn/sens_amzn_2018.py <scratch>
+```
+
+A full-data batch. Read, by script on labelled rows and in targeted excerpts: the 16 earnings releases of Q4 2017 to Q3 2021, the FY2017-FY2020 10-Ks, the 12 10-Qs (net sales, operating
+income and EPS equal the releases'), the first item of every other 8-K, and by search for guidance words the four shareholder letters. **Not read:** the calls, the proxy statements and the
+10-Qs' notes. The new sources are `AMZ74`-`AMZ93`. Decided on 2026-12-23, before any 2018-2021 outcome was computed and without opening the earlier outcomes or findings:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:07-19:53 ET) and counts from the next trading day. Each 10-K was accepted on the evening of its Q4 release, so both count
+  from one day: 2018-02-02, 2019-02-01, 2020-01-31, 2021-02-03.
+- **History.** Ten fiscal years to the latest one. No EPS, net sales or share figure was restated (asserted), and no year-ago net sales in a release differs from the year-ago release. FY17 $6.15, FY18 $20.14,
+  FY19 $23.01, FY20 $41.83. FY2012 and FY2014 stay excluded as losses; no filing to date gives FY2012 without its one-offs.
+- **No year of the range is excluded.** Each was tested on its own 10-K, with gains taken before tax against net income, which overstates them:
+  - FY2017: a provisional $789M benefit from the 2017 Tax Act and $109M of warrant gains, against $2,135M without them. The release prints the benefit in dollars, not an EPS without it, so GAAP stands.
+  - FY2018: $157M more from the Tax Act and $145M of equity gains, against $9,771M.
+  - FY2019: $242M of equity and warrant gains, against $11,346M.
+  - FY2020: $2,333M of the same, against $18,998M.
+- **BASE** is the next-quarter net sales guide less the currency effect it states, both given in every release. No release gives a full-year range.
+- **Items inside the guides.** The Q1 2020 operating income guide includes $800M of lower depreciation from longer server lives. The six from Q2 2020 to Q3 2021 include COVID-19 costs of $1.0B to $4.0B, and the Q2 2021 one
+  assumes Prime Day falls in the quarter. Each published range stands and the words go in the note. The Q2 2020 guide is stored as $(1,500)M to $1,500M, the Q4 2021 one as $0 to $3,000M (display only).
+- **COVID-19 costs stay in the results.** They are operating costs and no filing gives an EPS without them.
+- **Statement changes.** Lease liabilities get their own line from the Q1 2019 release; the balance text keeps the long-term debt line. The company's free cash flow is net of incentives, from FY2019 also of sales
+  proceeds, and the note says so.
+- **No dividend.** From FY2018 the 10-K drops the sentence that none was ever paid; its cash flow statements show none (asserted), and the note quotes the FY2017 10-K by name.
+- **EV and CRYPTO are out of scope** from their live dates (first on 2020-01-03 and 2020-10-23). The 10-Ks in force name no electric vehicle, auto parts business or fuel retail, and no cryptocurrency (asserted); the company pays
+  card interchange fees, the merchant's side. The releases from Q3 2019 report orders of electric delivery vans, a buyer's side too. The earlier themes read as before. Text only.
+- **Physical stores.** From the FY2017 10-K the company serves consumers "through our retail websites and physical stores". They brought $5.8B of $177.9B in FY2017 and $16.2B of $386.1B in FY2020. ECOMMERCE stays out of scope
+  and the "why" states the figure.
+- **DURABLE, risk 2:** no 10-K contains "cyclical" (asserted). No split or distribution in the range.
+- **Prices.** The FY2017 10-K repeats 2016's quarterly extremes, which match to the cent. Its eight 2017 figures are not the intraday extremes: they lie within $0.15 of the highest and lowest daily midpoint of high and low. The later
+  10-Ks print no price table, so the closes of 2018-2021 rest on Yahoo alone, with its later factor undone.
+- **Adds nothing:** the shareholder letters, the credit agreements, the $10B of notes of June 2020 and the $18.5B of May 2021 (each in the next balance sheet), the April 2019 share-ownership 8-K, the chief executive change (in the Q4 2020 release),
+  the bylaw, officer, director, plan and vote 8-Ks.
+- **Anachronism list:** The Climate Pledge, Echo Frames, Trainium, Buy with Prime and Amazon Bedrock, dated by EDGAR full-text search. No ticker's fact sheet, builder, generator or template contains one.
+
+**Checks.** `run` passes on 209 of 209 dates; 79 carry a false calendar-year warning (a trading-day count such as 2050). `leak_scan --show 9999`: 1 hit in 131,191 pairs, a coincidence (the 2018-02-02 median P/E,
+141.4x, and the Q4 2020 gross margin change, -141.4bp); positive control 209 of 209. `forward_refs`: 0. `selftext`: 43 misses of 900: 34 are the script's own sums of the four published expense lines, 9 are the word "Only" and two names from
+older 10-Ks outside this batch's downloads. A first pass also caught "U.S. Tax Act" in the FY2017 vintage, a later 10-K's wording: corrected to that filing's "2017 Tax Act" before any outcome. Controls: 85 altered facts, none changes an earlier date, 81
+change later ones; the four inert ones are the Q4 releases' full-year EPS, replaced by the 10-K of the same date. Firewall: at the end of this part.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 157, RICH 51, FAIR 1 of 209 dates; tiers BUY 153, WATCHLIST 33, AVOID 20, ACCUMULATE 3.** By year (CHEAP/FAIR/RICH): 2018 4/1/47, 2019 48/0/4, 2020 53/0/0, 2021 52/0/0.
+- **One print turns the series.** From 2019-02-01 every date is CHEAP and BUY: EPS goes from $6.15 to $20.14, so the multiple falls from 256-276x to 81x at about the same price. It stays at 72-148x to the end.
+- **The yardstick is the company's own thin-earnings years.** The window still holds 2013 at 421x or more on $0.59 and 2015 on $1.25, so its median is 119-157x to October 2021 (100x at the end) and its 90th percentile 462x. The EPP floor is 98x from 2019 (117x in 2018), and
+  the price is below it on 110 dates. CHEAP here means cheap against years with almost no earnings, not against the market.
+- **BASE** runs from +33.7%/yr (2018-04-27) to +7.0% (2021-10-29). BULL is the EPS CAGR in most of the range: +29.0%, +27.8%, then +46.2% from 2021-02-04. XBULL is +121.8% (FY15 to FY17) from 2018-02-02.
+- **BEAR** is FY10 to FY11 (-45.8%) until that pair leaves the ten years with the FY2020 vintage. From 2021-02-04 no consecutive pair falls and BEAR is the 0% cap, which cuts Ratio B to 0.02-0.03x. No signal scores BEAR.
+
+How far each call moves the classes (209 dates rebuilt with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **2014's days kept in the window at FY2013's $0.59** | 42 (RICH to FAIR 38) | 56 |
+| 2012's and 2014's days both kept, at $1.37 and $0.59 | 26 (RICH to FAIR 20) | 51 |
+| **FY2013 and FY2015 out too** (no rule asks for it) | 23 (CHEAP to FAIR 17, CHEAP to RICH 5) | 69 |
+| every data signal at its BEAR value | 19 (CHEAP to FAIR 14) | 0 |
+| BASE on the latest quarter's reported growth | 8 (RICH to FAIR 7) | 42 |
+| FY2017 at $4.55, derived without the tax benefit | 5 (CHEAP to RICH 4) | 23 |
+| FY2017 excluded, FY2016's $4.90 standing in 2018 | 5 (CHEAP to RICH 4) | 6 |
+| 2012's days kept at FY2011's $1.37 | 4 (CHEAP to FAIR 3) | 37 |
+| BASE on the latest quarter's growth excluding exchange rates | 3 | 30 |
+| BASE on the low end of each guide | 2 | 6 |
+| BASE on the high end of each guide | 1 | 25 |
+| BASE on the dollar guides, the currency effect left in | 1 | 6 |
+| FY2020 at $37.79, derived without the equity gains; every data signal at its XBULL value; rule T on 2000-2006; the sales signal excluding exchange rates | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the window: two loss years out and the two thin years in, each a rule applied as written. The first decides 42 classes, all to 2019-01-11; the second 23, to 2020-10-23. Neither changes 2021;
+- the last full year's EPS as the current one, inherited: it is why a single print moves the class in February 2019;
+- FY2017 at GAAP with its tax benefit (5 classes) and FY2020 at GAAP with its equity gains (0);
+- the guide midpoint as BASE (1-2 classes at either end), less its stated currency effect (1);
+- EV and CRYPTO out of scope, and DURABLE (text and label only);
+- the parts of the filings listed as not read.
+
+**For the range after 2021.** The next print is the Q4 2021 release. FY2021 needs the one-off tests on its own 10-K. FY2012 leaves the ten years with the FY2022 vintage. The 10-K tables may change: Item 6 is no longer required, so find the five-year rows' replacement
+in the statements. The builder stops at the next live theme (GENAI, 2022-11-30, then GLP1) and still refuses events, dividends, an EPS guide and a split after the first fact.
+
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 20 cutoffs: 2018-01-01, every print and
+10-K date of the range, 2020-01-01 (EV), 2020-10-21 (CRYPTO) and 2022-01-01 (522 to 731 dates each). The planted vintage now also carries words on EV, CRYPTO and the physical stores. A first attempt ran two
+cutoffs at once by mistake: the tool's backup then held the other run's tenfold prices and put them back in the local price cache. The cache was deleted and downloaded again, all 731 models rebuilt byte for byte from it, and
+every cutoff from 2019-10-25 was run again, one at a time. Never run this tool twice at once, and compare the checksums of `retro/.cache` before and after.
 
 <!-- end of AMZN -->
 

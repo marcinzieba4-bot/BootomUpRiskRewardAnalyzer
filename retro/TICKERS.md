@@ -5429,6 +5429,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $0.59 stands through January 2016 and the window reads "ex-FY12 ex-FY14". From the Q3 2016 release the guides state their currency effect and BASE leaves it out; the Q4 2017 guide keeps Whole Foods
   Market in. AWS joins the segment lines on 2015-04-24 (a vintage for those lines only). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope like CLOUD (text only). RICH 204, FAIR 4; 2014's
   days kept at $0.59 move 48 classes, all in 2017, the guides' high end 13 (retro/README.md, "AMZN 2014-2017").
+  **2018-2021** (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_amzn_2018.py`, sources AMZ74-AMZ93): FY2017-FY2020 all stand at GAAP (the $789M tax benefit of 2017 and the $2.3B of equity gains
+  of 2020 fall short of the mirror test). Each 10-K counts from the same day as its Q4 release. EV and CRYPTO are out of scope (text only). The FY2018 print moves the EPS from $6.15 to $20.14, and every date
+  from 2019-02-01 is CHEAP and BUY against a window that still holds 2013 on $0.59 and 2015 on $1.25: read CHEAP with that in mind. CHEAP 157, FAIR 1, RICH 51; 2014's days kept move 42 classes, the two
+  thin years out 23, FY2017 without its tax benefit 5 (retro/README.md, "AMZN 2018-2021").
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
   HLT (Hilton Worldwide Holdings Inc., NYSE: HLT, CIK 1585689), the hundred-and-forty-sixth ticker, sits in `staging/retrospective/HLT`

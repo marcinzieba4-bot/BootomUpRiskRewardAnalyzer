@@ -24,7 +24,8 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
     margins stay, and the last full year in the history stands for the current one.
   - CLOUD (live from 2012-10-30, scoped to public cloud displacing on-premise systems) is out of scope: the 10-K's own words put the company
     on the side that sells the service ('cloud_quote', text only). So are ECOMMERCE, STREAMING and ENERGY_TRANSITION from their live dates in
-    2015: the company runs the online shop and the streaming service, and names energy only as a cost (text only).
+    2015: the company runs the online shop and the streaming service, and names energy only as a cost (text only). So are EV (from 2020-01-01)
+    and CRYPTO (from 2020-10-21): the 10-K in force names no electric vehicle and no crypto, and the company pays the card fees (text only).
   - a guide that states the guided quarter's own currency effect ('fx_bp') enters BASE and the growth factor without it, method r2's local
     currency; the segment bridge keeps the reported growth.
   - a segment change that moves no consolidated figure is a vintage of its own from its filing (the segment lines only).
@@ -33,6 +34,7 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
     python3 retro/build_amzn.py --weekly 2008-01-01 2009-12-31
     python3 retro/build_amzn.py --weekly 2010-01-04 2013-12-31
     python3 retro/build_amzn.py --weekly 2014-01-01 2017-12-31
+    python3 retro/build_amzn.py --weekly 2018-01-01 2021-12-31
 """
 import argparse
 import copy
@@ -309,7 +311,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  costs reach the margins first; the EPS follows.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is "
            "scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
@@ -321,11 +323,16 @@ def build(as_of, facts, raw, spx, engine, out):
         keys = [k for _, k, _ in live]
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         reads = [f"'{h['cloud_quote']}' puts the company on the side that sells the cloud service",
-                 f"'{h['ecommerce_quote']}' puts it on the side of online retail, which displaces physical retail"]
+                 f"'{h['ecommerce_quote']}' puts it on the side of online retail, which displaces physical retail"
+                 + (f" ({h['stores_note']})" if h.get("stores_note") else "")]
         if "STREAMING" in keys:
             reads.append(f"'{h['streaming_quote']}' names its own streaming service, the displacing side")
         if "ENERGY_TRANSITION" in keys:
             reads.append(f"the filing names fuel and energy as a cost ('{h['energy_quote']}'), not as reserves or refining it owns")
+        if "EV" in keys:
+            reads.append(h["ev_note"])
+        if "CRYPTO" in keys:
+            reads.append(f"it names no cryptocurrency, and the company pays the card networks' fees ('{h['crypto_quote']}') rather than living on them")
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, {scopes}). In the "
                f"{h['cloud_doc']}, " + "; ".join(reads) + ". So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): what growth, "
