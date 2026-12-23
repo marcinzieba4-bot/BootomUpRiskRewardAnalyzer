@@ -2,7 +2,7 @@
 """How far each CMG judgement call moves the classes: rebuild the dates with one encoding changed (in memory, into a scratch folder)
 and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31 adds that range's calls
+    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31 and 2014-01-06 2017-12-31 add their ranges' calls
 
 PART of PARTS (1 2, then 2 2) runs a share of the list, so that no run is long.
 """
@@ -51,7 +51,7 @@ def eps(f, table):       # {year: EPS} in every vintage that holds the year, and
 def from_2005(f):        # the history without 2004, the first year after the losses
     for v in f["history_vintages"]:
         for k in ("eps_normalized", "revenue_usd_m", "diluted_shares_m"):
-            v[k].pop("2004")
+            v[k].pop("2004", None)
         v["eps_first_excluded"]["2004"] = 0.24
 
 
@@ -69,7 +69,7 @@ XB0 = '    "XBULL": max([_cagr(EPS_NORM[y - 2], EPS_NORM[y], 2) for y in _FY[2:]
 SCORE = "def score_signal(val, base_f, bull_f, xbull_f, hib):\n"
 V = [("base", None, None, None),
      ("2005 as reported ($1.43)", lambda f: eps(f, {"2005": 1.43}), None, None),
-     ("2005 excluded", lambda f: [v["eps_normalized"].pop("2005") for v in f["history_vintages"]],
+     ("2005 excluded", lambda f: [v["eps_normalized"].pop("2005", None) for v in f["history_vintages"]],
       ('revenue_usd_m=trim(h["revenue_usd_m"])', 'revenue_usd_m=h["revenue_usd_m"]'),
       (("min(0.0, min(EPS_YOY))", "min(0.0, min(EPS_YOY or [0]))"), ("for y in _FY[2:] if y - 2", "for y in _FY[1:] if y - 2"))),
      ("2004 taxed at 2005's 42.6% rate ($0.14)", lambda f: eps(f, {"2004": 0.14}), None, None),
@@ -81,7 +81,7 @@ V = [("base", None, None, None),
      ("BASE growth 3 points lower", None, (FWD, 'fwd = [round(latest["revenue_pct"] - 3, 1)] * 2'), None),
      ("BASE growth 3 points higher", None, (FWD, 'fwd = [round(latest["revenue_pct"] + 3, 1)] * 2'), None),
      ("a one-year P/E window", None, (WIN, 'window = [d for d in days if d > minus_years(as_of, 1) and d >= h["listing"]]'), None),
-     ("the P/E window without the first six months of trading", None, (WIN, 'window = [d for d in days if d >= "2006-07-26"]'), None),
+     ("the P/E window without the first six months of trading", None, (WIN, 'window = [d for d in days if d > minus_years(as_of, 10) and d >= "2006-07-26"]'), None),
      ("rule T on 2002-2006, without the prospectus's 2001", None, None,
       (('-60.0, 90.0, 230.0, 540.0', '0.0, 120.0, 240.0, 540.0'), ('11.0, 31.0, 52.0, 94.0', '13.0, 31.0, 49.0, 56.0'), ('20.0, 260.0, 500.0, 1160.0', '140.0, 260.0, 380.0, 1020.0')))]
 if END > "2010":              # the calls of 2010-2013
@@ -91,7 +91,23 @@ if END > "2010":              # the calls of 2010-2013
           ("the preliminary Q4 2012 figures as fields: $6.80 plus $1.92-1.97, revenue +17.2%", None,
            ((NOW, NOW + prelim + "        eps_now = 8.745\n"), (FWD, FWD + "\n" + prelim + "        fwd = [17.2] * 2")), None),
           ("the net share change since FY06, after the listing year", None, None,
-           (BB, "BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[2006], max(SHARES_HIST) - 2006)"))]
+           (BB, "BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[max(2006, min(SHARES_HIST))], max(SHARES_HIST) - max(2006, min(SHARES_HIST)))"))]
+if START > "2014":            # the calls of 2014-2017
+    V = [v for v in V if not v[0].startswith(("current-year EPS at the long-term words", "the preliminary Q4 2012"))]      # not of this range
+    ttm = 'round(sum(p["eps_q"] for p in public[-4:]), 2)'
+    GD = '        eps_now = guided[0]["eps"]\n'
+    said = '    for w in [w for w in facts["quarter_words"] if w["published"] <= as_of and w["quarter"][:2] == "Q4" and w["quarter"] not in {p["quarter"] for p in public}]:\n'
+    V += [("the 2017 EPS target unused: FY16's $0.77 stands", lambda f: f["guides"].clear(), None, None),
+          ("the 2017 EPS target replaced by the last four quarters' EPS from the Q3 2017 print on", None, (GD, GD + f'        if latest["quarter"] == "Q3 2017":\n            eps_now = {ttm}\n'), None),
+          ("the 2017 EPS target replaced by the last four quarters' EPS throughout", None, (GD, f"        eps_now = {ttm}\n"), None),
+          ("FY16 without the ShopHouse charge ($1.04)", lambda f: eps(f, {"2016": 1.04}), None, None),
+          ("FY16 left out of the history and its days out of the window", None,
+           (('    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}\n', '    eps_hist = {int(k): v for k, v in h["eps_normalized"].items() if k != "2016"}\n'),
+            ("    cur_fy = last_fy + 1\n", '    cur_fy = max(int(k) for k in h["eps_normalized"]) + 1\n'),
+            (WIN, WIN + "\n    if cur_fy == 2017:\n        window = [d for d in window if d[:4] != '2016']")), None),
+          ("FY16's days out of the P/E window, the year kept in the history", None, (WIN, WIN + "\n    if cur_fy == 2017:\n        window = [d for d in window if d[:4] != '2016']"), None),
+          ("the nine months plus the expected or preliminary Q4 EPS as current-year EPS (2015, 2016)", None,
+           (NOW, NOW + said + '        q4 = {"CG53": 2.65, "CG54": 1.80, "CG62": 0.54}.get(w["source"])\n        eps_now = round(sum(p["eps_q"] for p in public[-3:]) + q4, 2) if q4 else eps_now\n'), None)]
 for lab, n in (("BEAR", 1), ("XBULL", 4)):
     V.append((f"every data signal at {lab}", None, None, (SCORE, SCORE + f"    if xbull_f != 4.0:\n        return {n}\n")))
 

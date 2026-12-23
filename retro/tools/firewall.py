@@ -7957,6 +7957,13 @@ try:
         v.update(cash_label="PLANTED", theme_reads={"CLOUD": "PLANTED"})
         f["quarter_words"] = [x for x in f["quarter_words"] if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "quarter": f"Q4 {int(cutoff[:4]) + n}", "words": ["PLANTED"]} for n in (-1, 0, 1)]
+        # CMG 2014-2017: also a reading of every theme on that vintage, words on the year, and a later EPS guide for each year from the cutoff's on
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        for x in f["quarter_words"]:
+            if x["published"] == later:
+                x.update(label="PLANTED", outlook_words=["PLANTED"])
+        f["guides"] = [x for x in f["guides"] if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "fy": int(cutoff[:4]) + n, "eps": 0.01, "quote": "PLANTED"} for n in (-1, 0, 1, 2)]
         for k in ("capital_returns", "share_classes"):
             f[k] = [x for x in f[k] if x["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
