@@ -20,6 +20,7 @@ The method r2 inputs map as follows (retro/README.md, "OR"):
   python3 retro/build_or.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_or.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_or.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_or.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
 """
 import argparse
@@ -46,15 +47,18 @@ YAHOO_FACTORS = {"2000-07-03": 10.0}  # the factors Yahoo books on OR.PA: any ot
 ENGINE_THRESHOLDS = {"sales": (-12, -2, 8, 18), "op_margin": (-60, 0, 50, 140), "weu": (-2, 0, 2, 4), "gross_margin": (-30, 20, 60, 100), "eps": (-14, 0, 15, 25)}
 RULE_T_KEYS = {"sales": (1, False), "op_margin": (10, False), "weu": (1, False), "gross_margin": (10, False), "eps": (1, False)}  # (unit, lower is better)
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "lfl_pct", "lfl_basis", "weu_pct", "fwd_note",
-              "period", "results_new", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "eps", "eps_prior", "eps_pct", "shares_m", "next_print", "fy_actual"}
+              "period", "results_new", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "eps", "eps_prior", "eps_pct", "shares_m", "next_print", "fy_actual",
+              "weu_name"}         # the zone that takes Western Europe's place once the company redraws its zones (from 2021)
 GUIDE_OPTIONAL = {"sales_lfl_pct",    # the year's like-for-like sales objective in numbers: [low, high]
-                  "eps_words", "eps_translation"}      # the EPS objective of the same document: shown, never a field
+                  "eps_words", "eps_translation",      # the EPS objective of the same document: shown, never a field
+                  "english"}      # the register holds the company's own English release: its words need no translation
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback",      # 'ysl': what acquisitions add to sales; the rest from 2010
-              "nestle", "inneov", "antitrust")      # from 2014
+              "nestle", "inneov", "antitrust",      # from 2014
+              "sold", "tax")      # from 2018
 THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
-                "ENERGY_TRANSITION": "oil, gas and coal"}      # what each live theme displaces: none sells cosmetics
+                "ENERGY_TRANSITION": "oil, gas and coal", "EV": "combustion cars and their parts and fuel", "CRYPTO": "payment networks, banks and exchanges"}      # what each live theme displaces: none sells cosmetics
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -111,7 +115,7 @@ def check_print(p):
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the yearly high, low and last price the document de référence prints."""
     pb = facts["price_basis"]
-    more = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017") if k in facts]
+    more = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021") if k in facts]
     of = lambda y: sorted(d for d in px if d[:4] == y)
     for y, x in [*pb["years"].items(), *(i for m in more for i in m["years"].items())]:
         if facts["sources"][x["source"]]["published"] <= as_of:
@@ -206,7 +210,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_kind = f"no sales objective in numbers: {latest['quarter']} {latest['fwd_note']}"
         fy_rev_label = f"{latest['quarter']} like-for-like sales growth, applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 200)
-    guide_text = (f"{fy_now} objective ({ga['doc']}): '{ga['words']}' (translation: {ga['translation']})" if ga else f"{fy_now}: no objective yet")
+    guide_text = (f"{fy_now} objective ({ga['doc']}): '{ga['words']}'" + ("" if ga.get("english") else f" (translation: {ga['translation']})") if ga else f"{fy_now}: no objective yet")
     if gs and gs is not ga:
         guide_text += f"; the like-for-like sales objective of the {gs['doc']}, {gs['sales_lfl_pct'][0]:g}% to {gs['sales_lfl_pct'][1]:g}%, stands"
     if ga and "eps_words" in ga:
@@ -261,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # CLOUD (live 2012-10-30), ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015) are read on the words of the document de référence in force
-    # (OR 2010-2013, OR 2014-2017): the latest reading public with the vintage, since a recast vintage brings no document of its own
+    # (OR 2010-2013, OR 2014-2017; EV and CRYPTO, live in 2020, in OR 2018-2021): the latest reading public with the vintage, since a recast vintage brings no document of its own
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] <= h["published"]}
     assert all(k == "OFFSHORE" or (k in THEME_SCOPES and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
@@ -390,6 +394,10 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if latest.get("weu_name"):                     # the redrawn zone is named as the latest print names it; its thresholds stay Western Europe's
+        for old, new in (('("Western Europe like-for-like"', f'("{latest["weu_name"]} like-for-like"'), ('f"Western Europe {_now(', f'f"{latest["weu_name"]} {{_now(')):
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

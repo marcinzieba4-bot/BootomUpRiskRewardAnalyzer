@@ -5090,7 +5090,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   21 RICH; Adjusted EPS would move 185 classes. The builder refuses dates after `LAST_BUILT` (2021-12-31). Details: `retro/README.md`, "MDLZ 2018-2021".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
-  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2017, 523 dates). No SEC filings;
+  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2021, 732 dates). No SEC filings;
   its own site reserves its content against AI training, so facts come from the AMF database, info-financiere.gouv.fr, the BALO and, for five releases, reprints on
   francebourse.com (`retro/generators/or/fetch_or.py`; README "OR"). EPS is diluted before non-recurrent items (€2.98, €3.36, €3.49 for 2006-2008; as reported €3.35, €4.38,
   €3.30); French GAAP to 2003, IFRS from 2004: that seam (-6.5%) sets BEAR on every date. BASE takes the year's like-for-like sales objective (7-8% for 2007; 6-8%, 6%,
@@ -5107,4 +5107,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   prints each restated year: 2013 without Galderma €4.99 (sales 2014-04-14, EPS 2014-07-31), 2012 €4.73 (2015-02-12), 2016 without The Body Shop €6.41 (2017-07-27). EPS as reported moves 45 classes (2014's €8.39).
   Three releases of 2017 are on no register: reprints on bnains.org and francebourse.com. H2 2017 is measured without The Body Shop in either year. ECOMMERCE, STREAMING, ENERGY_TRANSITION read: none applies.
   Next: the 2017 annual results (February 2018), the 2017 document (AMF D.18-0124); look for reprints where the register has gaps.
+  2018-2021 (209 dates, README "OR 2018-2021", `gen_or_2018.py`): RICH on all (AVOID 208, WATCHLIST 1). EPS €6.65, €7.08, €7.74, €7.30 for 2017-2020; 2015 without The Body Shop is €6.08 from 2018-02-08, nothing else is
+  restated (IFRS 9, 15, 16 change no reported year). BASE is one quarter's like-for-like growth: -18.8% (Q2 2020) and +33.5% (Q2 2021) moved no class. A three-year window moves 9 classes, a five-year one 2. The dividend cut to
+  €3.85 enters on 2020-05-25 (gazette). From July 2021 the Europe zone replaces Western Europe (`weu_name`). Two releases are read in English (government file server), three as reprints (bnains.org). EV, CRYPTO read: no.
+  Next: the 2021 annual results (February 2022), the 2021 document; Nestlé's 22.26M shares; GENAI, GLP1.
 <!-- OR notes end -->

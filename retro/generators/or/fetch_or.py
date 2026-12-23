@@ -9,7 +9,9 @@ Three official French registers and two sites that reprinted the company's relea
   - info-financiere.gouv.fr, the register of regulated information (dataset flux-amf-new-prod, ISIN FR0000120321): releases from October 2008;
   - journal-officiel.gouv.fr, the BALO, the official gazette of compulsory legal notices (SIREN 632 012 100);
   - francebourse.com, whose pages reprint five releases of 2008-2009 and one of 2017 that none of the registers holds;
-  - bnains.org, an archive of listed companies' releases, for two of 2017 that none of the registers holds.
+  - bnains.org, an archive of listed companies' releases, for two of 2017 and two of 2018 that none of the registers holds, and for the 2018
+    annual results, whose file on the register is damaged (kept beside it for the comparison).
+The government's file server (echanges.dila.gouv.fr) holds three releases of 2018-2020 that the register's own index doesn't list.
 The company's own site is not used: its robots.txt reserves the content against AI training ("ai-train=no"), and this archive is training data.
 Later ranges append to the lists below.
 """
@@ -25,6 +27,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "retro-research/1.0"}
 REG = "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/"
+REG_MKW, DILA = "https://fr.ftp.opendatasoft.com/datadila/INFOFI/MKW/", "https://echanges.dila.gouv.fr/OPENDATA/AMF/"
 AMF = "https://bdif.amf-france.org/back/api/v1/documents/"
 URLS = {
     "D.07-0241": AMF + "2007/D.07-0241/5EDEE311475E733091CDA2160DB48FACD4876E07667C12AFB22CFFCA73930BFF.pdf",
@@ -136,10 +139,54 @@ URLS = {
     # on no register: the releases of 9 February and 27 July 2017 in the archive of bnains.org
     "bn_20170209": "https://www.bnains.org/archives/communiques/L_Oreal/20170209_Communique_resultats_annuels_2016_L_Oreal.pdf",
     "bn_20170727": "https://www.bnains.org/archives/communiques/L_Oreal/20170727_Communique_resultats_semestriels_2017_L_Oreal.pdf",
+    # 2018-2021
+    "D.18-0124-fiche": AMF + "2018/D.18-0124/112F97AF78FED9FE4F9833AB63B482B919216BBB262D4B767434DC02C80A442C.pdf",
+    "D.18-0124": AMF + "2018/D.18-0124/4FF7DE1A01D32E75B7F57EC5F774279FCA2F11863CBC00B329CA4856B5A78058.pdf",
+    "D.19-0151-fiche": AMF + "2019/D.19-0151/8CBA039797C4B18FB1D2C9F4B8E3C14779F85E172D677D6C32645953675A89BF.pdf",
+    "D.19-0151": AMF + "2019/D.19-0151/5D9546781F2864BB0DFE922E9E36B68ADC8361011E0D3BA5077486468F7D0E58.pdf",
+    "D.20-0133-fiche": AMF + "2020/D.20-0133/832C9313F2E0F65CA6EF96AD8366F77A0B5A3425684CF2CD854550E777838C67.pdf",
+    "D.20-0133": AMF + "2020/D.20-0133/E6F196854B88C60E5C9CD507177B6D748F551BA7E615EE1D6280F1131B7FB7E2.pdf",
+    "D.21-0125-fiche": AMF + "2021/D.21-0125/5984DD018CDAD45A13FBD658D589408FBB80AEEDD5475AF59FE0553C87F3A3FF.pdf",
+    "D.21-0125": AMF + "2021/D.21-0125/9165AB8B415D767C7565414DC41ABDDF597BADB9385434AAE2E3EB5256D1E966.pdf",
+    "FCCNS162168_20180316": REG + "2018/03/FCCNS162168_20180316.pdf",
+    "FCCNS162984_20180412": REG + "2018/04/FCCNS162984_20180412.pdf",
+    "FCCNS163097_20180417": REG + "2018/04/FCCNS163097_20180417.pdf",
+    "FCCNS163678_20180502": REG + "2018/05/FCCNS163678_20180502.pdf",
+    "FCCNS164335_20180525": REG + "2018/05/FCCNS164335_20180525.pdf",
+    "FCCNS168375_20181030": DILA + "CNS/2018/10/FCCNS168375_20181030.pdf",
+    "FCMKW137254_20190207": REG_MKW + "2019/02/FCMKW137254_20190207.pdf",
+    "FCMKW138177_20190416": REG_MKW + "2019/04/FCMKW138177_20190416.pdf",
+    "FCMKW130347_20190702": REG_MKW + "2019/07/FCMKW130347_20190702.pdf",
+    "FCMKW114894_20190730": DILA + "MKW/2019/07/FCMKW114894_20190730.pdf",
+    "FCMKW133836_20190920": REG_MKW + "2019/09/FCMKW133836_20190920.pdf",
+    "FCMKW139039_20191021": REG_MKW + "2019/10/FCMKW139039_20191021.pdf",
+    "FCMKW130503_20191029": REG_MKW + "2019/10/FCMKW130503_20191029.pdf",
+    "FCMKW136850_20200204": REG_MKW + "2020/02/FCMKW136850_20200204.pdf",
+    "FCMKW137380_20200206": REG_MKW + "2020/02/FCMKW137380_20200206.pdf",
+    "FCMKW111466_20200416": DILA + "MKW/2020/04/FCMKW111466_20200416.pdf",
+    "FCMKW133491_20200618": REG_MKW + "2020/06/FCMKW133491_20200618.pdf",
+    "FCMKW135062_20200629": REG_MKW + "2020/06/FCMKW135062_20200629.pdf",
+    "FCMKW130107_20200730": REG_MKW + "2020/07/FCMKW130107_20200730.pdf",
+    "FCMKW133886_20201022": REG_MKW + "2020/10/FCMKW133886_20201022.pdf",
+    "FCMKW137483_20201223": REG_MKW + "2020/12/FCMKW137483_20201223.pdf",
+    "FCMKW133845_20210201": REG_MKW + "2021/02/FCMKW133845_20210201.pdf",
+    "FCMKW136053_20210211": REG_MKW + "2021/02/FCMKW136053_20210211.pdf",
+    "FCMKW138673_20210415": REG_MKW + "2021/04/FCMKW138673_20210415.pdf",
+    "FCMKW139522_20210420": REG_MKW + "2021/04/FCMKW139522_20210420.pdf",
+    "FCMKW138946_20210729": REG_MKW + "2021/07/FCMKW138946_20210729.pdf",
+    "FCMKW133598_20211021": REG_MKW + "2021/10/FCMKW133598_20211021.pdf",
+    "FCMKW132621_20211207": REG_MKW + "2021/12/FCMKW132621_20211207.pdf",
+    "FCMKW132827_20211208": REG_MKW + "2021/12/FCMKW132827_20211208.pdf",
+    # the releases of 8 February and 26 July 2018 (on no register) and of 7 February 2019 (damaged on the register), and the French text of 30 July 2019, for a comparison
+    "bn_20180208": "https://www.bnains.org/archives/communiques/L_Oreal/20180208_Communique_resultats_annuels_2017_L_Oreal.pdf",
+    "bn_20180726": "https://www.bnains.org/archives/communiques/L_Oreal/20180726_Communique_resultats_semestriels_2018_L_Oreal.pdf",
+    "bn_20190207": "https://www.bnains.org/archives/communiques/L_Oreal/20190207_Communique_resultats_annuels_2018_L_Oreal.pdf",
+    "bn_20190730": "https://www.bnains.org/archives/communiques/L_Oreal/20190730_Communique_resultats_semestriels_2019_L_Oreal.pdf",
 }
 # the company's releases as France Bourse reprints them (web pages, tags stripped)
 PAGES = {f"fb_{n}": f"https://www.francebourse.com/fiche_news_{n}.fb" for n in (22761, 23729, 26030, 28990, 49168, 128259)}      # the last: nine-month 2017 sales
-BALO = ["2005021682595", "200708060712404", "200709210714509", "200711140717083", "200802080800929", "200805140806146", "200808130811405"]
+BALO = ["2005021682595", "200708060712404", "200709210714509", "200711140717083", "200802080800929", "200805140806146", "200808130811405",
+        "202005252001862"]      # the last: the notice of the general meeting of June 2020
 balo_url = lambda n: f"https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/{n[:4]}/{n[4:8]}/{n}.pdf"
 
 
