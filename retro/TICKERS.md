@@ -5135,7 +5135,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   HAL (in progress)
 <!-- HAL notes end -->
 <!-- OXY notes start -->
-  OXY (in progress)
+  OXY (Occidental Petroleum Corporation, NYSE: OXY, CIK 797468), the hundred-and-thirty-fourth ticker, sits in `staging/retrospective/OXY`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused). Its builder is `retro/build_oxy.py` (the COP builder), its sheet comes from
+  `retro/generators/oxy/gen_oxy.py`. The 2-for-1 split of August 2006 lies inside the window; two later Yahoo factors are undone and named in no model.
+  EPS is the company's per-share figure without significant items (core results: only one-offs on its lists). The history and P/E window start with
+  FY1999 (1997 and 1998 fail the one-off tests, dollars only). 1999's $0.345 is the largest call: 18 classes if excluded, 57 on a later dollar figure.
+  FY08's $8.95 anchors 2009. No guide is an input: the filed remarks' production and chemical earnings outlooks are display only; BASE takes net
+  sales growth (44 classes on production). Signals: production, chemical net sales, net sales, core EPS, pre-tax margin. DURABLE. RICH 52, CHEAP 40,
+  FAIR 13. Next: Q4 2009 and the FY2009 10-K; FY1999 leaves the ten years then, which moves BULL, XBULL and the window's top.
+  Outcomes and FINDINGS.md are hindsight only.
 <!-- OXY notes end -->
 <!-- VLO notes start -->
   VLO (in progress)

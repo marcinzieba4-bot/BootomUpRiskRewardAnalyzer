@@ -1344,6 +1344,21 @@
     "note": "a Silversea ship on order; first in a Royal Caribbean filing in its Q3 2018 10-Q (accepted 2018-10-25 17:32 ET, after the close)"
    },
    {
+    "term": "Al Hosn",
+    "first_seen": "2011-08-04",
+    "note": "Occidental's sour gas project in Abu Dhabi (Shah field); earliest file date in EDGAR full-text search under CIK 797468 (approx)"
+   },
+   {
+    "term": "1PointFive",
+    "first_seen": "2021-02-26",
+    "note": "Occidental's carbon capture company; earliest file date in EDGAR full-text search under CIK 797468 (approx)"
+   },
+   {
+    "term": "CrownRock",
+    "first_seen": "2023-12-12",
+    "note": "the Permian producer Occidental agreed to buy; earliest file date in EDGAR full-text search under CIK 797468 (approx)"
+   },
+   {
     "term": "Silver Dawn",
     "first_seen": "2018-10-26",
     "note": "a Silversea ship on order; first in a Royal Caribbean filing in its Q3 2018 10-Q (accepted 2018-10-25 17:32 ET, after the close)"
