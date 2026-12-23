@@ -5380,8 +5380,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Current-FY EPS is the last yearly GAAP range's midpoint (Q3 releases guide the next quarter only; none for FY2009, so FY08's $3.98 stands). BASE
   is the next quarter's revenue growth as the release states it (`growth_stated`). Signals: gross bookings, hotel room nights, gross margin,
   advertising less gross profit growth, operating margin. DURABLE, no live theme. Closes proven against nine closing prices in the 8-Ks. RICH 43,
-  FAIR 34, CHEAP 28; the FY2005 reading moves 44-61 classes, the signals at BEAR 46, pro forma EPS 22 (retro/README.md, "BKNG"). Next range: the
-  FY2009 10-K restates FY2006-FY2008 for FSP APB 14-1, and FY2009's own tax benefit goes to the mirror test.
+  FAIR 34, CHEAP 28; the FY2005 reading moves 44-61 classes, the signals at BEAR 46, pro forma EPS 22 (retro/README.md, "BKNG"). **2010-2013**
+  (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_bkng_2010.py`): the FY2009 10-K restates FY2006-FY2008 ($1.61, $3.05, $3.74); FY2009
+  stays at $9.88 ($183.3M tax benefit against $306.2M without it); no yearly guide, so the last full year's EPS stands; from the Q3 2010 release the
+  bookings and room-night growth are the release's own rates (rounded levels); CLOUD out of scope; repurchase authorizations and KAYAK (from the
+  Q2 2013 print) in the text only. RICH 100, FAIR 79, CHEAP 30; the signals at BEAR move 107 classes, the FY2005 reading 55-96, trailing EPS 79,
+  FY2009's benefit 42-58. Next range: a change of the registrant's name needs `company_names`; ECOMMERCE, STREAMING and ENERGY_TRANSITION need readings.
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
   CMG (in progress)
