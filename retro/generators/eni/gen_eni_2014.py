@@ -275,7 +275,7 @@ def print_facts(q):
          "eps_q": e[0], "eps_q_prior": e[1],
          "eps_note": f"{aw} (before inventory holding gains or losses and special items) {adj}, shown only",
          "diluted_shares_m": SHARES, "capex_note": f"€{cap[0]:,.0f}M vs €{cap[1]:,.0f}M",
-         "next_print": f"Q{nq % 4 + 1} {fy + (nq == 4)} print ({NEXT[nq]})",
+         "next_print": f"Q{nq % 4 + 1} {fy + (nq == 4)} print ({'May 10 by the financial calendar of 2017-01-20' if q == 'Q4 2016' else NEXT[nq]})",
          "sales_b": rev[0] / 1000, "sales_pct": pct(rev[1], rev[0]), "pretax_margin": round(m, 2), "pretax_margin_bp": round((m - m0) * 100, 1),
          "production_pct": pct(oe[1], oe[0]), "gas_pct": pct(gs[1], gs[0]), "refining_pct": pct(ref[1], ref[0])}
     if not old and tot != e:

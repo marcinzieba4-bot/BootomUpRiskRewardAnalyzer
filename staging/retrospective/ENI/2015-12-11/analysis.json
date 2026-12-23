@@ -1,0 +1,264 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2015-12-11",
+ "price_date": "2015-12-11",
+ "price": 13.64,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'engages in oil and gas exploration, development and production, marketing of gas, electricity and LNG, power generation, refining and marketing of petroleum products, production and marketing of petrochemical products, commodity trading and oilfield services and engineering industries'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Generally speaking, lower oil prices from one year to another reduce the Group consolidated results of operations and cash flow and vice versa.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2014): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2014 nor the Q3 2015 release contains the words cloud, e-commerce or streaming, so the watch list is empty; shown only, no field: dividend for 2015: 'the Company decided to rebase the annual dividend at euro 0.8 per share in relation to 2015 fiscal year' (20-F for FY2014); South Stream: 'In December 2014, Eni divested to Gazprom its 20% stake in South Stream Transport BV' (20-F for FY2014); Kashagan: 'The damaged pipeline needs to the replaced with the consequence of additional costs to the project and the production will resume in late 2016' (20-F for FY2014); block OPL 245, Nigeria: 'the Italian Public Prosecutor in Milan served Eni with a notice of investigation relating to potential liability on the part of Eni arising from alleged international corruption' (20-F for FY2014); Zohr, Egypt: 'Eni has made a world class supergiant gas discovery at its Zohr Prospect, in the deep waters of Egypt' (press release of 2015-08-30); Saipem: 'it will sell a stake in Saipem SpA (\"Saipem\" or the \"Company\") consisting of No. 55,176,364 ordinary shares, representing approximately 12.5% plus one share of the Company share capital' (press release of 2015-10-27)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'engages in oil and gas exploration, development and production, marketing of gas, electricity and LNG, power generation, refining and marketing of petroleum products, production and marketing of petrochemical products, commodity trading and oilfield services and engineering industries'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Generally speaking, lower oil prices from one year to another reduce the Group consolidated results of operations and cash flow and vice versa.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2014): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2014 nor the Q3 2015 release contains the words cloud, e-commerce or streaming, so the watch list is empty; shown only, no field: dividend for 2015: 'the Company decided to rebase the annual dividend at euro 0.8 per share in relation to 2015 fiscal year' (20-F for FY2014); South Stream: 'In December 2014, Eni divested to Gazprom its 20% stake in South Stream Transport BV' (20-F for FY2014); Kashagan: 'The damaged pipeline needs to the replaced with the consequence of additional costs to the project and the production will resume in late 2016' (20-F for FY2014); block OPL 245, Nigeria: 'the Italian Public Prosecutor in Milan served Eni with a notice of investigation relating to potential liability on the part of Eni arising from alleged international corruption' (20-F for FY2014); Zohr, Egypt: 'Eni has made a world class supergiant gas discovery at its Zohr Prospect, in the deep waters of Egypt' (press release of 2015-08-30); Saipem: 'it will sell a stake in Saipem SpA (\"Saipem\" or the \"Company\") consisting of No. 55,176,364 ordinary shares, representing approximately 12.5% plus one share of the Company share capital' (press release of 2015-10-27). cyclical (obsolescence risk 2/5); price rich; Ratio B 4.51x; +7% to EPP floor; model-vs-market gap -0.88; conservative 2yr +11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.51,
+  "ratio_b_fmt": "4.51x",
+  "epp": 12.78,
+  "epp_gap_pct": 6.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.058,
+  "adj_composite": 2.158,
+  "market_composite": 3.04,
+  "adj_gap": -0.88,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 10.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.36,
+    "pe": 8.5,
+    "price": 3,
+    "desc": "EPS -49.8%/yr (worst year FY05-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.72,
+    "pe": 9.9,
+    "price": 7,
+    "desc": "EPS -28.8%/yr (Q3 net sales + margin + buyback); P/E at its 10-yr ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 1.25,
+    "pe": 12.5,
+    "price": 16,
+    "desc": "EPS +-6.1%/yr (FY05-FY13 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.18,
+    "pe": 14.2,
+    "price": 31,
+    "desc": "EPS +23.8%/yr (best 2-yr run FY05-FY13); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.51,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.44,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.51,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 7.82,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.51,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.51,
+   "epp_gap_pct": -20.0,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.51,
+   "epp_gap_pct": 6.7,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 10.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2015-12-11) ✕ AVOID — Ratio B 4.51x (78.0% downside to Bear €3 / +17.3% upside to Bull €16) | Adj composite 2.16 vs market 3.04: gap -0.88 [OVERVALUED] | +7% above the EPP floor €13 (9x FY15E €1.42) | Conservative 2-yr case: +10.6% total (+5.3%/yr) | At 9.6x FY15E the 15% hurdle price €18 sits above the BULL case; oil-equivalent production +8.1% in Q3 2015, forward revenues -29.3% (no Q4 2015 sales guide, Q3 2015 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN80",
+   "published": "2015-04-07",
+   "title": "Eni 20-F for FY2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000006/sj0415eni20f2014.htm",
+   "filed": "accepted by EDGAR 2015-04-02 20:52 Milan time, after the 17:30 close",
+   "supports": "FY2014 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN68",
+   "published": "2014-04-11",
+   "title": "Eni 20-F for FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000005/sj0414eni20f2013.htm",
+   "filed": "accepted by EDGAR 2014-04-10 21:14 Milan time, after the 17:30 close",
+   "supports": "FY2013 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN57",
+   "published": "2013-04-09",
+   "title": "Eni 20-F for FY2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000004/sj0413eni20f2012.htm",
+   "filed": "accepted by EDGAR 2013-04-09 17:23 Milan time, before the close",
+   "supports": "FY2012 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN44",
+   "published": "2012-04-10",
+   "title": "Eni 20-F for FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000005/sj0412en20f2011.htm",
+   "filed": "accepted by EDGAR 2012-04-05 17:56 Milan time, after the 17:30 close",
+   "supports": "FY2011 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN33",
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN25",
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN77",
+   "published": "2015-02-18",
+   "title": "Eni Q4 2014 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000004/sj0215en6k.htm",
+   "filed": "dated 2015-02-18",
+   "supports": "Q4 2014 results, operating data, outlook"
+  },
+  {
+   "id": "EN81",
+   "published": "2015-04-29",
+   "title": "Eni Q1 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000008/sj0415en6k.htm",
+   "filed": "dated 2015-04-29",
+   "supports": "Q1 2015 results, operating data, outlook"
+  },
+  {
+   "id": "EN82",
+   "published": "2015-07-30",
+   "title": "Eni Q2 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000012/sj0715en6k.htm",
+   "filed": "dated 2015-07-30",
+   "supports": "Q2 2015 results, operating data, outlook"
+  },
+  {
+   "id": "EN85",
+   "published": "2015-10-29",
+   "title": "Eni Q3 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000016/sj1015en6k.htm",
+   "filed": "dated 2015-10-29",
+   "supports": "Q3 2015 results, operating data, outlook"
+  },
+  {
+   "id": "EN83",
+   "published": "2015-08-31",
+   "title": "Eni, Zohr gas discovery, Egypt (press release of 2015-08-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000013/sj0815en6k.htm",
+   "filed": "dated 2015-08-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN84",
+   "published": "2015-10-28",
+   "title": "Eni, sale of an interest in Saipem (press release of 2015-10-27)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000015/sj281015en6k.htm",
+   "filed": "dated 2015-10-27, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2015-12-11",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €13.64 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY14 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
