@@ -5658,6 +5658,12 @@
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-25-007547; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Khondaya",
+    "first_seen": "2026-12-15",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-26-008043; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "Fire Victim Trust",
     "first_seen": "2019-12-09",
     "approx": true,

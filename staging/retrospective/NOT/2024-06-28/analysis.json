@@ -1,0 +1,290 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOT",
+ "company": "Novartis AG",
+ "as_of": "2024-06-28",
+ "price_date": "2024-06-28",
+ "price": 106.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant reduction in net sales and operating income for the branded product.' (FY2023 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', names climate change as a physical risk to its own business and supply ('Failure to manage physical and transition risks from climate change'), not to a product; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the term 'electric vehicle'; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cryptocurrency'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('We invest in new businesses, products, services and technologies, including artificial intelligence (AI), to achieve our goals, operate our business and reduce the time, effort and expense associated with identifying, developing and commercializing new products.'); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant reduction in net sales and operating income for the branded product.' (FY2023 20-F); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'e-commerce'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', names climate change as a physical risk to its own business and supply ('Failure to manage physical and transition risks from climate change'), not to a product; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the term 'electric vehicle'; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cryptocurrency'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('We invest in new businesses, products, services and technologies, including artificial intelligence (AI), to achieve our goals, operate our business and reduce the time, effort and expense associated with identifying, developing and commercializing new products.'); GLP1 ('GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', live 2023-08-08): out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.84x; +18% to EPP floor; model-vs-market gap +0.25; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.84,
+  "ratio_b_fmt": "1.84x",
+  "epp": 90.2,
+  "epp_gap_pct": 18.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.22,
+  "adj_composite": 2.67,
+  "market_composite": 2.42,
+  "adj_gap": 0.25,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 25.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.3,
+    "pe": 16.2,
+    "price": 21,
+    "desc": "EPS -43.6%/yr (worst year FY14-FY23 ex-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.22,
+    "pe": 25.8,
+    "price": 135,
+    "desc": "EPS +12.9%/yr (Q1 constant-currency growth + margin + buyback); P/E at its 10-yr ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 5.22,
+    "pe": 29.3,
+    "price": 153,
+    "desc": "EPS +12.9%/yr (FY14-FY23 ex-FY21 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.88,
+    "pe": 33.1,
+    "price": 261,
+    "desc": "EPS +38.7%/yr (best 2-yr run FY14-FY23 ex-FY21); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.84,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.03,
+   "epp_gap_pct": 18.0,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.64,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.08,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.84,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.84,
+   "epp_gap_pct": 3.9,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.84,
+   "epp_gap_pct": 18.0,
+   "adj_gap": 0.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "NVS (retrospective, 2024-06-28) ✕ AVOID — Ratio B 1.84x (80.3% downside to Bear $21 / +43.7% upside to Bull $153) | Adj composite 2.67 vs market 2.42: gap +0.25 [MODESTLY UNDERVALUED] | +18% above the EPP floor $90 (22x FY24E $4.10) | Conservative 2-yr case: +25.9% total (+13.0%/yr) | At 26.0x FY24E the 15% hurdle price $141 sits between the BASE and BULL cases; US sales +13.3% in Q1 2024, forward revenues +11% (no FY24 sales guide in numbers, Q1 2024 growth in constant currencies); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NT44",
+   "published": "2015-01-27",
+   "filed": "2015-01-27 09:57 ET, during the session",
+   "title": "Novartis FY2014 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746915000433/a2222787z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT49",
+   "published": "2016-01-27",
+   "filed": "2016-01-27 08:14 ET, before the open",
+   "title": "Novartis FY2015 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746916009872/a2227040z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT55",
+   "published": "2017-01-25",
+   "filed": "2017-01-25 10:40 ET, during the session",
+   "title": "Novartis Annual Report 2016 (excerpts, Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036817000006/a170125-99_1.htm",
+   "supports": "the financial statements the FY2016 20-F incorporates: income and cash flow statements, balance sheet, net sales by country, earnings per share note"
+  },
+  {
+   "id": "NT61",
+   "published": "2018-01-24",
+   "filed": "2018-01-24 08:50 ET, before the open",
+   "title": "Novartis Annual Report 2017 (excerpts, Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036818000005/a180124-99_1.htm",
+   "supports": "the financial statements the FY2017 20-F incorporates: income and cash flow statements, balance sheet, net sales by country, earnings per share note"
+  },
+  {
+   "id": "NT66",
+   "published": "2019-01-30",
+   "filed": "2019-01-30 07:19 ET, before the open",
+   "title": "Novartis FY2018 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036819000002/a19013020f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT72",
+   "published": "2020-01-29",
+   "filed": "2020-01-29 08:51 ET, before the open",
+   "title": "Novartis FY2019 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036820000003/a20012920f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT77",
+   "published": "2021-01-26",
+   "filed": "2021-01-26 08:56 ET, before the open",
+   "title": "Novartis FY2020 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036821000006/a21012620f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT82",
+   "published": "2022-02-02",
+   "filed": "2022-02-02 07:31 ET, before the open",
+   "title": "Novartis FY2021 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000010/nvs-20211231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by division and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  {
+   "id": "NT87",
+   "published": "2023-02-01",
+   "filed": "2023-02-01 07:46 ET, before the open",
+   "title": "Novartis FY2022 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000006/nvs-20221231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by division and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  {
+   "id": "NT93",
+   "published": "2024-01-31",
+   "filed": "2024-01-31 07:38 ET, before the open",
+   "title": "Novartis FY2023 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by therapeutic area and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  {
+   "id": "NT92",
+   "published": "2024-01-31",
+   "filed": "released 2024-01-31 (dateline 'Basel, January 31, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2023 results release (January 31, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_1.htm",
+   "supports": "Q4 2023 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_2.htm"
+  },
+  {
+   "id": "NT94",
+   "published": "2024-04-23",
+   "filed": "released 2024-04-23 (dateline 'Basel, April 23, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2024 results release (April 23, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_1.htm",
+   "supports": "Q1 2024 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_2.htm"
+  },
+  {
+   "id": "NT1",
+   "published": "2002-03-18",
+   "filed": "2002-03-18 (EDGAR gives the date alone)",
+   "title": "Novartis FY2001 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000091205702010233/a2072042z20-f.htm",
+   "supports": "diluted average shares 1999-2000; the ADS split of 2000-05-11 and the ratio of one ADS to one share from 2001-05-07"
+  },
+  {
+   "id": "NT67",
+   "published": "2019-03-22",
+   "filed": "2019-03-22 08:20 ET, before the open",
+   "title": "Novartis plans for Alcon spin-off on April 9, 2019 (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184319001911/f6k_032219.htm",
+   "supports": "the distribution of Alcon Inc. to shareholders and ADS holders: ratio, record and first trading dates"
+  },
+  {
+   "id": "NT90",
+   "published": "2023-10-04",
+   "filed": "2023-10-04 06:57 ET, before the open",
+   "title": "Novartis executes Sandoz Spin-off (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184323006034/f6k_100423.htm",
+   "supports": "the distribution of Sandoz Group AG to shareholders and ADR holders: ratio, record date and first trading day"
+  },
+  {
+   "id": "W0",
+   "published": "2024-06-28",
+   "title": "Yahoo Finance daily prices, NVS (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NVS/history",
+   "supports": "close $106.46 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY21 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2092 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
