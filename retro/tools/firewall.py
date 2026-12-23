@@ -1247,6 +1247,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_prior=1.0, eps_pct=-99.0, shares_m=1.0, next_print="PLANTED", raw={"results": {"sales": [100.0, 100.0], "op": [1.0, 91.0], "eps": [0.01, 1.0]}}),
          # </RHO plant>
          # <TSLA plant>
+         "TSLA": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", next_print="PLANTED"),   # (the block below plants the rest)
          # </TSLA plant>
          # <HD plant>
          # </HD plant>
@@ -7916,6 +7917,97 @@ try:
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </RHO firewall block>
     # <TSLA firewall block>
+    if TICKER == "TSLA":   # (retro/README.md, "TSLA") first the gate's test (the MRNA encoding): in memory, a later 10-K vintage, a later Q4 release's
+                           # year, a later interim, listing, name and no-dividend statement; every weekly date before CUTOFF must keep its exact
+                           # refusal or pass, and the planted vintage (its years positive where the real facts refuse the dates after it, losses
+                           # where they pass them) must change the gate's result on every date after it until a real vintage or Q4 year replaces
+                           # it. Then the models (the KHC encoding): on disk, every kind of fact the builder reads planted after the cutoff with
+                           # absurd values, and every price of TSLA and the S&P 500 from the cutoff on times 10; every model dated before the
+                           # cutoff must rebuild byte for byte with no planted text
+        sys.path.insert(0, os.path.join(ROOT, "retro"))
+        import build_tsla
+        with open(FACTS, encoding="utf-8") as fh:
+            f0 = json.load(fh)
+        f1 = copy.deepcopy(f0)
+        tsla, spx = build_tsla.trading_days("TSLA"), build_tsla.trading_days("^GSPC")
+        g = lambda d, x: build_tsla.gate(d, x, {k: c for k, c in tsla.items() if k <= d})
+        probe = [d for d in sorted(spx) if d >= later][:1]
+        sign = -1 if probe and not g(probe[0], f0) else 1
+        yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01, "eps_diluted": 99.99 * sign,
+                        "diluted_shares_m": 1.0, "eps_non_gaap": 99.99}
+        vs = [v for v in f0["history_vintages"] if v["published"] <= later]
+        years = {k: yr(k) for k in (vs[-1]["periods"] if vs else {}) if k.isdigit()} | \
+            {str(a["fy"]): yr(a["fy"]) for a in f0["q4_actuals"] if a["published"] <= later}
+        at = len(vs)                                   # the sheet's vintages are in publication order
+        f1["history_vintages"].insert(at, {"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY2099", "periods": {**years, "2099": yr(2099)}})
+        f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2098, "period": yr(2098)})
+        f1["interims"].append({"published": later, "source": "PLANTED", "fy": 2097, "q": 3, "months": 9, "quarter_eps_diluted": 99.99,
+                               "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
+        f1["listings"].append({"published": later, "source": "PLANTED", "kind": "listing", "quote": "PLANTED"})
+        f1["company_names"].append({"published": later, "source": "PLANTED", "name": "PLANTED"})
+        f1["no_dividend"].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
+        before = build_tsla.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+        nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
+        after = [d for d in build_tsla.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx) if d < nxt]
+        gchanged = [d for d in before if g(d, f0) != g(d, f1)]
+        moved = [d for d in after if g(d, f0) != g(d, f1)]
+        print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals or passes changed by the planted later facts; "
+              f"control: {len(moved)} of {len(after)} dates after {later} changed")
+        gate_bad = bool(gchanged) or not after or len(moved) != len(after)
+        if not dates:
+            print(f"0 models before {cutoff}: the model test does not apply")
+            sys.exit(1 if gate_bad else 0)
+        f = copy.deepcopy(f0)
+        src = f0["prints"][0]["source"]
+        r = {k: 1.0 for k in f0["prints"][0]["raw"]}
+        r.update(rev_m=5.0, rev_prior_m=400.0, auto_cost_m=9.0, op_m=-99.0, eps_q=0.01, eps_q_prior=9.99, deliveries=1, deliveries_prior=99)
+        fa = copy.deepcopy(f0["prints"][0]["fy_actual"])
+        fa.update(fy=2099, eps_gaap=99.99, revenue_m=1.0, revenue_prior_m=99.0, op_m=-99.0, pretax_m=1.0, tax_m=0.99, diluted_shares_m=1.0,
+                  groups_m=[["PLANTED", 1, 99]])
+        for q4 in (True, False):
+            y = 2099 if q4 else int(cutoff[:4])        # a later Q4 print with its year, and a later print of the cutoff's own year
+            f["prints"].append({"quarter": f"Q{4 if q4 else 3} {y}", "fy": y, "q": 4 if q4 else 3, "published": later, "source": src, "release": later,
+                                "release_time": "PLANTED", "raw": dict(r), **build_tsla.derived(r), "asp_quote": "PLANTED", "revenue_quote": "PLANTED",
+                                "next_print": "PLANTED", "prior_quarter": {"quarter": "PLANTED", "source": src, "sales_pct": -99.0},
+                                **({"fy_actual": fa} if q4 else {})})
+        v = copy.deepcopy(f0["history_vintages"][-1])
+        v.update(published=later, source=src, fy_label="FY2099", periods={**years, "2099": yr(2099)}, eps_normalized={"2020": 0.01, "2099": 0.01},
+                 revenue_usd_b={"2020": 0.01, "2099": 0.01}, diluted_shares_m={"2020": 1.0, "2099": 1.0}, groups=[["PLANTED", 1, -99]],
+                 words={k: "PLANTED" for k in v["words"]},
+                 **{k: "PLANTED" for k in ("normalization", "no_dividend_quote", "groups_basis", "history_start_note")},
+                 **{k: -99.0 for k in ("prev_fy_op_margin", "prev_fy_sales_growth", "check_pretax_margin", "tax_rate")})
+        f["history_vintages"].append(v)
+        for y in {int(cutoff[:4]), 2021, 2099}:
+            for about in ("deliveries", "margin", "capex"):
+                f["guides"].append({"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": False, "about": about, "why": "PLANTED"})
+            f["guides"].append({"published": later, "source": src, "fy": y, "quote": "PLANTED", "field": True, "about": "revenue", "usd_b": [0.1, 0.2],
+                                "why": "PLANTED"})
+        f["deliveries"].append({"published": later, "source": src, "quarter": "Q4 2099", "fy": 2099, "q": 4, "production": 1, "deliveries": 1,
+                                "quote": "PLANTED", "note": "PLANTED"})
+        for d in [f0["splits"][0]["effective"], later]:    # a later split, even one that says it took effect long before
+            f["splits"].append({"published": later, "source": src, "effective": d, "ratio": 10, "label": "PLANTED", "quote": "PLANTED"})
+        for k in ("company_names", "listings", "no_dividend", "dividends", "non_gaap_basis"):
+            f[k].append({"published": later, "source": src, "name": "PLANTED", "kind": "PLANTED", "quote": "PLANTED", "quarterly": 9.99})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(rr["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *dates], check=True, capture_output=True)
+        changed = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        planted = [d for d in dates if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(dates)} models before {cutoff}: {len(changed)} files changed, {len(planted)} models contain planted text")
+        sys.exit(1 if gate_bad or changed or planted else 0)
     # </TSLA firewall block>
     # <HD firewall block>
     # </HD firewall block>
