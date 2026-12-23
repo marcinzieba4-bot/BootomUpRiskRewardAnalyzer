@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $39.15 | Saint-Gobain first-half 2013 results release | 1.35 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.8% | -10.8pp | +2.6% | ✓ |
 | 2013-12-27 | $40.00 | Saint-Gobain first-half 2013 results release | 1.35 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.8% | -13.5pp | +0.5% | ✓ |
 | 2013-12-31 | $39.97 | Saint-Gobain first-half 2013 results release | 1.35 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.6% | -12.2pp | +0.7% | ✓ |
+| 2014-01-03 | $39.13 | Saint-Gobain first-half 2013 results release | 1.35 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.9% | -10.0pp | +2.9% | ✓ |
+| 2014-01-10 | $40.37 | Saint-Gobain first-half 2013 results release | 1.35 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.4% | -16.0pp | -0.0% | ✓ |
+| 2014-01-17 | $41.02 | Saint-Gobain first-half 2013 results release | 1.35 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.5% | -17.2pp | -1.5% | ✓ |
+| 2014-01-24 | $39.09 | Saint-Gobain first-half 2013 results release | 1.35 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.2% | -12.2pp | +3.3% | ✓ |
+| 2014-01-31 | $38.97 | Saint-Gobain first-half 2013 results release | 1.35 | -1.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.5% | -12.7pp | +3.6% | ✓ |
+| 2014-02-07 | $40.36 | Saint-Gobain first-half 2013 results release | 1.35 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.9% | -18.0pp | -0.1% | ✓ |
+| 2014-02-14 | $40.87 | Saint-Gobain first-half 2013 results release | 1.35 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -22.0pp | -1.6% | ✓ |
+| 2014-02-20 | $41.22 | Saint-Gobain 2013 results release | 2.80 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.3% | -19.9pp | -2.7% | ✓ |
+| 2014-02-28 | $43.50 | Saint-Gobain 2013 results release | 2.80 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.0% | -25.0pp | -8.1% | ✓ |
+| 2014-03-07 | $42.40 | Saint-Gobain 2013 results release | 2.80 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.2% | -20.1pp | -5.9% | ✓ |
+| 2014-03-14 | $41.10 | Saint-Gobain 2013 results release | 2.80 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.4% | -18.5pp | -3.0% | ✓ |
+| 2014-03-21 | $41.99 | Saint-Gobain 2013 results release | 2.80 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.3% | -21.6pp | -5.2% | ✓ |
+| 2014-03-28 | $43.65 | Saint-Gobain 2013 results release | 2.80 | -0.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.8% | -26.8pp | -9.0% | ✓ |
+| 2014-04-04 | $46.00 | Saint-Gobain 2013 results release | 2.80 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.5% | -28.6pp | -13.7% | ✓ |
+| 2014-04-11 | $43.65 | Saint-Gobain 2013 results release | 2.80 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.7% | -25.6pp | -9.2% | ✓ |
+| 2014-04-17 | $44.10 | Saint-Gobain 2013 results release | 2.80 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.6% | -22.5pp | -10.2% | ✓ |
+| 2014-04-25 | $43.51 | Saint-Gobain 2013 results release | 2.80 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.0% | -20.4pp | -9.0% | ✓ |
+| 2014-04-30 | $44.02 | Saint-Gobain 2013 results release | 2.80 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.3% | -20.3pp | -10.1% | ✓ |
+| 2014-05-09 | $42.69 | Saint-Gobain 2013 results release | 2.80 | -0.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.2% | -21.2pp | -7.4% | ✓ |
+| 2014-05-16 | $41.44 | Saint-Gobain 2013 results release | 2.80 | -0.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.2% | -18.6pp | -4.7% | ✓ |
+| 2014-05-23 | $42.06 | Saint-Gobain 2013 results release | 2.80 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.2% | -17.3pp | -6.3% | ✓ |
+| 2014-05-30 | $41.79 | Saint-Gobain 2013 results release | 2.80 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.3% | -14.7pp | -5.9% | ✓ |
+| 2014-06-06 | $44.67 | Saint-Gobain 2013 results release | 2.80 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.9% | -19.3pp | -12.0% | ✓ |
+| 2014-06-13 | $42.37 | Saint-Gobain 2013 results release | 2.80 | -0.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.2% | -18.8pp | -7.4% | ✓ |
+| 2014-06-20 | $43.37 | Saint-Gobain 2013 results release | 2.80 | -0.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.8% | -17.2pp | -9.7% | ✓ |
+| 2014-06-27 | $41.33 | Saint-Gobain 2013 results release | 2.80 | -0.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.8% | -23.1pp | -5.5% | ✓ |
+| 2014-07-04 | $42.04 | Saint-Gobain 2013 results release | 2.80 | -0.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.4% | -24.6pp | -7.4% | ✓ |
+| 2014-07-11 | $37.49 | Saint-Gobain 2013 results release | 2.80 | -0.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.4% | -14.3pp | +3.5% | ✓ |
+| 2014-07-18 | $38.10 | Saint-Gobain 2013 results release | 2.80 | -0.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.1% | -13.6pp | +1.5% | ✓ |
+| 2014-07-25 | $37.13 | Saint-Gobain 2013 results release | 2.80 | -0.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.9% | -9.9pp | +3.8% | ✓ |
+| 2014-07-31 | $36.42 | Saint-Gobain first-half 2014 results release | 2.45 | -0.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.2% | -7.6pp | +5.7% | ✓ |
+| 2014-08-08 | $35.47 | Saint-Gobain first-half 2014 results release | 2.45 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.3% | -3.9pp | +8.1% | ✓ |
+| 2014-08-15 | $35.87 | Saint-Gobain first-half 2014 results release | 2.45 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.9% | -1.4pp | +6.7% | ✓ |
+| 2014-08-22 | $37.76 | Saint-Gobain first-half 2014 results release | 2.45 | -0.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.8% | -6.1pp | +1.2% | ✓ |
+| 2014-08-29 | $38.63 | Saint-Gobain first-half 2014 results release | 2.45 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.9% | -7.0pp | -1.0% | ✓ |
+| 2014-09-05 | $38.99 | Saint-Gobain first-half 2014 results release | 2.45 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.7% | -6.1pp | -2.0% | ✓ |
+| 2014-09-12 | $37.37 | Saint-Gobain first-half 2014 results release | 2.45 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.9% | -6.0pp | +2.1% | ✓ |
+| 2014-09-19 | $37.54 | Saint-Gobain first-half 2014 results release | 2.45 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.6% | -3.9pp | +1.5% | ✓ |
+| 2014-09-26 | $36.00 | Saint-Gobain first-half 2014 results release | 2.45 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.7% | -1.9pp | +5.8% | ✓ |
+| 2014-10-03 | $33.81 | Saint-Gobain first-half 2014 results release | 2.45 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.8% | +5.6pp | +12.7% | ✗ |
+| 2014-10-10 | $31.65 | Saint-Gobain first-half 2014 results release | 2.45 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.6% | +9.7pp | +20.2% | ✗ |
+| 2014-10-17 | $32.87 | Saint-Gobain first-half 2014 results release | 2.45 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.4% | +5.2pp | +15.7% | ✗ |
+| 2014-10-24 | $33.40 | Saint-Gobain first-half 2014 results release | 2.45 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.0% | +9.3pp | +13.9% | ✗ |
+| 2014-10-31 | $34.24 | Saint-Gobain first-half 2014 results release | 2.45 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.6% | +15.0pp | +11.2% | ✗ |
+| 2014-11-07 | $34.47 | Saint-Gobain first-half 2014 results release | 2.45 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.3% | +11.2pp | +10.5% | ✗ |
+| 2014-11-14 | $33.90 | Saint-Gobain first-half 2014 results release | 2.45 | -0.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.1% | +16.9pp | +12.4% | ✗ |
+| 2014-11-21 | $36.22 | Saint-Gobain first-half 2014 results release | 2.45 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.5% | +8.9pp | +5.3% | ✗ |
+| 2014-11-28 | $36.94 | Saint-Gobain first-half 2014 results release | 2.45 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.8% | +3.3pp | +3.2% | ✗ |
+| 2014-12-05 | $37.24 | Saint-Gobain first-half 2014 results release | 2.45 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.5% | +4.2pp | +2.4% | ✗ |
+| 2014-12-12 | $32.49 | Saint-Gobain first-half 2014 results release | 2.45 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | +19.6pp | +17.5% | ✗ |
+| 2014-12-19 | $34.85 | Saint-Gobain first-half 2014 results release | 2.45 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.1% | +16.7pp | +9.8% | ✗ |
+| 2014-12-24 | $35.53 | Saint-Gobain first-half 2014 results release | 2.45 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.2% | +15.4pp | +7.9% | ✗ |
+| 2015-01-02 | $35.17 | Saint-Gobain first-half 2014 results release | 2.45 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.3% | +18.3pp | +9.3% | ✗ |
+| 2015-01-09 | $33.83 | Saint-Gobain first-half 2014 results release | 2.45 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.1% | +23.0pp | +14.0% | ✗ |
+| 2015-01-16 | $33.44 | Saint-Gobain first-half 2014 results release | 2.45 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.9% | +24.0pp | +15.8% | ✗ |
+| 2015-01-23 | $38.53 | Saint-Gobain first-half 2014 results release | 2.45 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | +10.1pp | +1.0% | ✗ |
+| 2015-01-30 | $37.93 | Saint-Gobain first-half 2014 results release | 2.45 | -0.79 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.8% | +7.3pp | +3.1% | ✗ |
+| 2015-02-06 | $38.55 | Saint-Gobain first-half 2014 results release | 2.45 | -0.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.6% | +7.0pp | +1.9% | ✗ |
+| 2015-02-13 | $39.79 | Saint-Gobain first-half 2014 results release | 2.45 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.3% | +6.2pp | -0.6% | ✗ |
+| 2015-02-20 | $41.51 | Saint-Gobain first-half 2014 results release | 2.45 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.8% | -0.6pp | -4.2% | ✓ |
+| 2015-02-26 | $40.30 | Saint-Gobain 2014 results release | 2.05 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.7% | -1.4pp | -0.9% | ✓ |
+| 2015-03-06 | $40.23 | Saint-Gobain 2014 results release | 2.05 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.8% | -1.0pp | -0.2% | ✓ |
+| 2015-03-13 | $40.57 | Saint-Gobain 2014 results release | 2.05 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.5% | -1.2pp | -0.7% | ✓ |
+| 2015-03-20 | $41.56 | Saint-Gobain 2014 results release | 2.05 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | -0.1pp | -2.6% | ✓ |
+| 2015-03-27 | $40.95 | Saint-Gobain 2014 results release | 2.05 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -1.0pp | -0.8% | ✓ |
+| 2015-04-02 | $41.81 | Saint-Gobain 2014 results release | 2.05 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.6% | +1.1pp | -2.5% | ✗ |
+| 2015-04-10 | $42.02 | Saint-Gobain 2014 results release | 2.05 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.2% | -0.1pp | -2.5% | ✓ |
+| 2015-04-17 | $40.61 | Saint-Gobain 2014 results release | 2.05 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.4% | +1.3pp | +1.1% | ✗ |
+| 2015-04-24 | $41.07 | Saint-Gobain 2014 results release | 2.05 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.6% | +8.3pp | +0.3% | ✗ |
+| 2015-04-29 | $40.00 | Saint-Gobain 2014 results release | 2.05 | -1.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.5% | +11.3pp | +3.3% | ✗ |
+| 2015-05-08 | $41.42 | Saint-Gobain 2014 results release | 2.05 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.5% | +10.1pp | +0.3% | ✗ |
+| 2015-05-15 | $40.67 | Saint-Gobain 2014 results release | 2.05 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.3% | +12.0pp | +2.8% | ✗ |
+| 2015-05-22 | $43.31 | Saint-Gobain 2014 results release | 2.05 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.8% | +3.2pp | -3.0% | ✗ |
+| 2015-05-29 | $42.43 | Saint-Gobain 2014 results release | 2.05 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | +3.6pp | -0.5% | ✗ |
+| 2015-06-05 | $42.59 | Saint-Gobain 2014 results release | 2.05 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.8% | +1.3pp | -0.4% | ✗ |
+| 2015-06-12 | $41.03 | Saint-Gobain 2014 results release | 2.05 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | +4.6pp | +3.9% | ✗ |
+| 2015-06-19 | $40.62 | Saint-Gobain 2014 results release | 2.05 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | +5.6pp | +5.5% | ✗ |
+| 2015-06-26 | $42.83 | Saint-Gobain 2014 results release | 2.05 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.1% | -2.2pp | +0.5% | ✓ |
+| 2015-07-03 | $40.57 | Saint-Gobain 2014 results release | 2.05 | -1.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.1% | +1.9pp | +6.7% | ✗ |
+| 2015-07-10 | $41.22 | Saint-Gobain 2014 results release | 2.05 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.9% | -0.3pp | +5.7% | ✓ |
+| 2015-07-17 | $43.14 | Saint-Gobain 2014 results release | 2.05 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.8% | -4.0pp | +1.5% | ✓ |
+| 2015-07-24 | $41.94 | Saint-Gobain 2014 results release | 2.05 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.0% | -5.0pp | +5.0% | ✓ |
+| 2015-07-30 | $42.69 | Saint-Gobain first-half 2015 results release | 2.50 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -4.5pp | +3.5% | ✓ |
+| 2015-08-07 | $43.56 | Saint-Gobain first-half 2015 results release | 2.50 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -6.7pp | +1.9% | ✓ |
+| 2015-08-14 | $42.39 | Saint-Gobain first-half 2015 results release | 2.50 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.2% | -5.8pp | +5.1% | ✓ |
+| 2015-08-21 | $39.67 | Saint-Gobain first-half 2015 results release | 2.50 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | -5.1pp | +12.7% | ✓ |
+| 2015-08-28 | $40.75 | Saint-Gobain first-half 2015 results release | 2.50 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.6% | -8.6pp | +10.0% | ✓ |
+| 2015-09-04 | $39.95 | Saint-Gobain first-half 2015 results release | 2.50 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.7% | -10.6pp | +12.6% | ✓ |
+| 2015-09-11 | $40.81 | Saint-Gobain first-half 2015 results release | 2.50 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.4% | -7.8pp | +10.6% | ✓ |
+| 2015-09-18 | $40.85 | Saint-Gobain first-half 2015 results release | 2.50 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.0% | -5.5pp | +11.0% | ✓ |
+| 2015-09-25 | $38.90 | Saint-Gobain first-half 2015 results release | 2.50 | -0.59 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.9% | +0.1pp | +17.1% | ✗ |
+| 2015-10-02 | $38.65 | Saint-Gobain first-half 2015 results release | 2.50 | -0.59 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.6% | +2.5pp | +18.5% | ✗ |
+| 2015-10-09 | $39.63 | Saint-Gobain first-half 2015 results release | 2.50 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.4% | -0.3pp | +16.1% | ✓ |
+| 2015-10-16 | $38.57 | Saint-Gobain first-half 2015 results release | 2.50 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.9% | +6.8pp | +19.9% | ✗ |
+| 2015-10-23 | $39.58 | Saint-Gobain first-half 2015 results release | 2.50 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.8% | +7.0pp | +17.4% | ✗ |
+| 2015-10-29 | $37.50 | Saint-Gobain first-half 2015 results release | 2.50 | -0.59 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.3% | +14.5pp | +24.4% | ✗ |
+| 2015-11-06 | $40.59 | Saint-Gobain first-half 2015 results release | 2.50 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.7% | +0.1pp | +15.5% | ✗ |
+| 2015-11-13 | $38.78 | Saint-Gobain first-half 2015 results release | 2.50 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.1% | -1.0pp | +21.3% | ✓ |
+| 2015-11-20 | $41.01 | Saint-Gobain first-half 2015 results release | 2.50 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.5% | -3.3pp | +15.0% | ✓ |
+| 2015-11-27 | $41.29 | Saint-Gobain first-half 2015 results release | 2.50 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.0% | -5.6pp | +14.6% | ✓ |
+| 2015-12-04 | $39.81 | Saint-Gobain first-half 2015 results release | 2.50 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.3% | -5.1pp | +19.2% | ✓ |
+| 2015-12-11 | $38.54 | Saint-Gobain first-half 2015 results release | 2.50 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.7% | -5.7pp | +23.5% | ✓ |
+| 2015-12-18 | $39.39 | Saint-Gobain first-half 2015 results release | 2.50 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | -11.4pp | +21.0% | ✓ |
+| 2015-12-24 | $39.87 | Saint-Gobain first-half 2015 results release | 2.50 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.8% | -11.8pp | +19.7% | ✓ |
+| 2015-12-30 | $40.19 | Saint-Gobain first-half 2015 results release | 2.50 | -0.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.6% | -13.5pp | +18.8% | ✓ |
+| 2016-01-08 | $36.12 | Saint-Gobain first-half 2015 results release | 2.50 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.6% | -8.0pp | +32.4% | ✗ |
+| 2016-01-15 | $35.46 | Saint-Gobain first-half 2015 results release | 2.50 | -0.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.2% | -10.7pp | +35.0% | ✗ |
+| 2016-01-22 | $37.39 | Saint-Gobain first-half 2015 results release | 2.50 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.3% | -18.0pp | +28.1% | ✗ |
+| 2016-01-29 | $37.94 | Saint-Gobain first-half 2015 results release | 2.50 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.7% | -19.1pp | +26.3% | ✗ |
+| 2016-02-05 | $35.51 | Saint-Gobain first-half 2015 results release | 2.50 | -0.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.2% | -12.2pp | +35.0% | ✗ |
+| 2016-02-12 | $33.01 | Saint-Gobain first-half 2015 results release | 2.50 | -0.39 | 16.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | -9.8pp | +45.1% | ✗ |
+| 2016-02-19 | $35.34 | Saint-Gobain first-half 2015 results release | 2.50 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.7% | -18.4pp | +35.3% | ✓ |
+| 2016-02-26 | $35.31 | Saint-Gobain 2015 results release | 2.50 | -0.37 | 20.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.0% | -10.2pp | +35.4% | ✗ |
+| 2016-03-04 | $37.65 | Saint-Gobain 2015 results release | 2.50 | -0.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.8% | -13.2pp | +27.1% | ✓ |
+| 2016-03-11 | $37.90 | Saint-Gobain 2015 results release | 2.50 | -0.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.9% | -14.3pp | +26.2% | ✓ |
+| 2016-03-18 | $37.88 | Saint-Gobain 2015 results release | 2.50 | -0.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.0% | -10.7pp | +26.2% | ✓ |
+| 2016-03-24 | $36.82 | Saint-Gobain 2015 results release | 2.50 | -0.44 | 199.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.8% | -8.9pp | +29.8% | ✓ |
+| 2016-04-01 | $38.38 | Saint-Gobain 2015 results release | 2.50 | -0.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | -13.5pp | +24.3% | ✓ |
+| 2016-04-08 | $38.69 | Saint-Gobain 2015 results release | 2.50 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.7% | -12.9pp | +23.2% | ✓ |
+| 2016-04-15 | $39.97 | Saint-Gobain 2015 results release | 2.50 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.4% | -17.7pp | +19.0% | ✓ |
+| 2016-04-22 | $40.71 | Saint-Gobain 2015 results release | 2.50 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.2% | -17.8pp | +16.7% | ✓ |
+| 2016-04-28 | $40.69 | Saint-Gobain 2015 results release | 2.50 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.5% | -19.5pp | +16.5% | ✓ |
+| 2016-05-06 | $38.28 | Saint-Gobain 2015 results release | 2.50 | -0.42 | 51.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.4% | -11.4pp | +23.5% | ✓ |
+| 2016-05-13 | $38.49 | Saint-Gobain 2015 results release | 2.50 | -0.43 | 73.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.1% | -13.8pp | +22.5% | ✓ |
+| 2016-05-20 | $38.78 | Saint-Gobain 2015 results release | 2.50 | -0.44 | 171.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.0% | -12.6pp | +21.4% | ✓ |
+| 2016-05-27 | $40.06 | Saint-Gobain 2015 results release | 2.50 | -0.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.4% | -17.5pp | +17.2% | ✓ |
+| 2016-06-03 | $39.83 | Saint-Gobain 2015 results release | 2.50 | -0.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.6% | -19.0pp | +17.6% | ✓ |
+| 2016-06-10 | $38.13 | Saint-Gobain 2015 results release | 2.50 | -0.42 | 42.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.8% | -22.1pp | +22.5% | ✓ |
+| 2016-06-17 | $36.99 | Saint-Gobain 2015 results release | 2.50 | -0.36 | 17.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -21.3pp | +25.9% | ✓ |
+| 2016-06-24 | $35.58 | Saint-Gobain 2015 results release | 2.50 | -0.30 | 10.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -22.3pp | +30.4% | ✓ |
+| 2016-07-01 | $34.97 | Saint-Gobain 2015 results release | 2.50 | -0.26 | 8.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.8% | -17.0pp | +32.2% | ✓ |
+| 2016-07-08 | $34.08 | Saint-Gobain 2015 results release | 2.50 | -0.09 | 6.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.0% | -15.0pp | +35.1% | ✓ |
+| 2016-07-15 | $36.28 | Saint-Gobain 2015 results release | 2.50 | -0.32 | 12.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.8% | -25.2pp | +26.4% | ✓ |
+| 2016-07-22 | $36.28 | Saint-Gobain 2015 results release | 2.50 | -0.32 | 12.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.3% | -22.8pp | +25.8% | ✓ |
+| 2016-07-29 | $37.90 | Saint-Gobain first-half 2016 results release | 2.35 | -0.48 | 17.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.3% | -27.7pp | +19.9% | ✓ |
+| 2016-08-05 | $37.90 | Saint-Gobain first-half 2016 results release | 2.35 | -0.48 | 17.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.2% | -30.1pp | +19.4% | ✓ |
+| 2016-08-12 | $39.47 | Saint-Gobain first-half 2016 results release | 2.35 | -0.55 | 72.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.1% | -35.0pp | +14.1% | ✓ |
+| 2016-08-19 | $38.83 | Saint-Gobain first-half 2016 results release | 2.35 | -0.53 | 32.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -36.8pp | +15.5% | ✓ |
+| 2016-08-26 | $39.29 | Saint-Gobain first-half 2016 results release | 2.35 | -0.55 | 53.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.3% | -37.0pp | +13.6% | ✓ |
+| 2016-09-02 | $39.87 | Saint-Gobain first-half 2016 results release | 2.35 | -0.58 | 299.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.6% | -37.9pp | +11.5% | ✓ |
+| 2016-09-09 | $38.50 | Saint-Gobain first-half 2016 results release | 2.35 | -0.51 | 25.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.5% | -40.8pp | +14.9% | ✓ |
+| 2016-09-16 | $37.56 | Saint-Gobain first-half 2016 results release | 2.35 | -0.47 | 14.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -37.3pp | +17.1% | ✓ |
+| 2016-09-23 | $39.07 | Saint-Gobain first-half 2016 results release | 2.35 | -0.54 | 40.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.2% | -34.5pp | +12.0% | ✓ |
+| 2016-09-30 | $38.47 | Saint-Gobain first-half 2016 results release | 2.35 | -0.50 | 24.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.2% | -35.7pp | +13.1% | ✓ |
+| 2016-10-07 | $37.97 | Saint-Gobain first-half 2016 results release | 2.35 | -0.49 | 18.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -38.4pp | +13.9% | ✓ |
+| 2016-10-14 | $38.42 | Saint-Gobain first-half 2016 results release | 2.35 | -0.50 | 23.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.5% | -40.6pp | +11.8% | ✓ |
+| 2016-10-21 | $38.94 | Saint-Gobain first-half 2016 results release | 2.35 | -0.52 | 35.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.0% | -44.6pp | +9.4% | ✓ |
+| 2016-10-28 | $40.81 | Saint-Gobain first-half 2016 results release | 2.15 | -0.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.3% | -44.7pp | +3.4% | ✓ |
+| 2016-11-04 | $38.88 | Saint-Gobain first-half 2016 results release | 2.15 | -0.78 | 315.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.8% | -43.9pp | +7.7% | ✓ |
+| 2016-11-11 | $40.99 | Saint-Gobain first-half 2016 results release | 2.15 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.9% | -48.8pp | +1.4% | ✓ |
+| 2016-11-18 | $41.34 | Saint-Gobain first-half 2016 results release | 2.15 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.7% | -47.5pp | -0.3% | ✓ |
+| 2016-11-25 | $40.85 | Saint-Gobain first-half 2016 results release | 2.15 | -0.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.0% | -39.2pp | +0.1% | ✓ |
+| 2016-12-02 | $40.23 | Saint-Gobain first-half 2016 results release | 2.15 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.3% | -42.2pp | +0.9% | ✓ |
+| 2016-12-09 | $42.69 | Saint-Gobain first-half 2016 results release | 2.15 | -0.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.9% | -44.6pp | -5.7% | ✓ |
+| 2016-12-16 | $43.42 | Saint-Gobain first-half 2016 results release | 2.15 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.0% | -45.5pp | -8.1% | ✓ |
+| 2016-12-23 | $43.69 | Saint-Gobain first-half 2016 results release | 2.15 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.7% | -39.7pp | -9.4% | ✓ |
+| 2016-12-30 | $44.26 | Saint-Gobain first-half 2016 results release | 2.15 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.7% | -44.0pp | -11.1% | ✓ |
+| 2017-01-06 | $44.83 | Saint-Gobain first-half 2016 results release | 2.15 | -0.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.8% | -44.2pp | -12.8% | ✓ |
+| 2017-01-13 | $45.60 | Saint-Gobain first-half 2016 results release | 2.15 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -31.0% | -49.5pp | -15.1% | ✓ |
+| 2017-01-20 | $46.51 | Saint-Gobain first-half 2016 results release | 2.15 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.2% | -52.1pp | -17.6% | ✓ |
+| 2017-01-27 | $46.86 | Saint-Gobain first-half 2016 results release | 2.15 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.5% | -48.9pp | -18.9% | ✓ |
+| 2017-02-03 | $46.01 | Saint-Gobain first-half 2016 results release | 2.15 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.8% | -50.9pp | -18.1% | ✓ |
+| 2017-02-10 | $45.69 | Saint-Gobain first-half 2016 results release | 2.15 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.8% | -47.9pp | -18.1% | ✓ |
+| 2017-02-17 | $45.46 | Saint-Gobain first-half 2016 results release | 2.15 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.5% | -44.7pp | -18.2% | ✓ |
+| 2017-02-24 | $44.37 | Saint-Gobain 2016 results release | 2.50 | -0.29 | 11.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.2% | -43.3pp | -16.7% | ✓ |
+| 2017-03-03 | $46.17 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 24.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.6% | -48.4pp | -20.5% | ✓ |
+| 2017-03-10 | $46.12 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 23.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.9% | -46.5pp | -21.0% | ✓ |
+| 2017-03-17 | $46.74 | Saint-Gobain 2016 results release | 2.50 | -0.38 | 35.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.7% | -46.6pp | -22.7% | ✓ |
+| 2017-03-24 | $46.64 | Saint-Gobain 2016 results release | 2.50 | -0.37 | 32.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.8% | -51.5pp | -23.0% | ✓ |
+| 2017-03-31 | $48.13 | Saint-Gobain 2016 results release | 2.50 | -0.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.6% | -51.7pp | -25.8% | ✓ |
+| 2017-04-07 | $47.69 | Saint-Gobain 2016 results release | 2.50 | -0.40 | 147.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.0% | -48.0pp | -25.4% | ✓ |
+| 2017-04-13 | $46.21 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 24.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.8% | -45.9pp | -23.4% | ✓ |
+| 2017-04-21 | $46.19 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 24.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.6% | -42.6pp | -23.6% | ✓ |
+| 2017-04-27 | $49.90 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 15.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.4% | -49.7pp | -29.6% | ✓ |
+| 2017-05-05 | $52.28 | Saint-Gobain 2016 results release | 2.50 | -0.42 | 69.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.0% | -52.9pp | -33.1% | ✓ |
+| 2017-05-12 | $50.27 | Saint-Gobain 2016 results release | 2.50 | -0.36 | 17.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.2% | -52.0pp | -30.8% | ✓ |
+| 2017-05-19 | $50.43 | Saint-Gobain 2016 results release | 2.50 | -0.37 | 18.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.3% | -51.5pp | -31.4% | ✓ |
+| 2017-05-26 | $50.05 | Saint-Gobain 2016 results release | 2.50 | -0.36 | 16.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.6% | -49.7pp | -31.4% | ✓ |
+| 2017-06-02 | $50.00 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 16.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.0% | -46.9pp | -31.7% | ✓ |
+| 2017-06-09 | $49.97 | Saint-Gobain 2016 results release | 2.50 | -0.35 | 15.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.7% | -50.0pp | -32.1% | ✓ |
+| 2017-06-16 | $48.14 | Saint-Gobain 2016 results release | 2.50 | -0.28 | 9.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.4% | -48.3pp | -29.8% | ✓ |
+| 2017-06-23 | $48.21 | Saint-Gobain 2016 results release | 2.50 | -0.28 | 9.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.0% | -49.2pp | -30.1% | ✓ |
+| 2017-06-30 | $46.78 | Saint-Gobain 2016 results release | 2.50 | -0.21 | 7.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.1% | -46.6pp | -28.2% | ✓ |
+| 2017-07-07 | $47.12 | Saint-Gobain 2016 results release | 2.50 | -0.22 | 7.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.1% | -49.7pp | -28.9% | ✓ |
+| 2017-07-14 | $47.75 | Saint-Gobain 2016 results release | 2.50 | -0.25 | 8.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.9% | -50.6pp | -30.0% | ✓ |
+| 2017-07-21 | $46.62 | Saint-Gobain 2016 results release | 2.50 | -0.20 | 6.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.1% | -45.7pp | -28.4% | ✓ |
+| 2017-07-28 | $47.41 | Saint-Gobain first-half 2017 results release | 2.50 | -0.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.3% | -43.8pp | -29.7% | ✓ |
+| 2017-08-04 | $48.25 | Saint-Gobain first-half 2017 results release | 2.50 | -0.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.6% | -48.0pp | -31.0% | ✓ |
+| 2017-08-11 | $46.02 | Saint-Gobain first-half 2017 results release | 2.50 | -0.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.0% | -46.7pp | -27.8% | ✓ |
+| 2017-08-18 | $46.31 | Saint-Gobain first-half 2017 results release | 2.50 | -0.43 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.4% | -48.7pp | -28.4% | ✓ |
+| 2017-08-25 | $45.95 | Saint-Gobain first-half 2017 results release | 2.50 | -0.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.3% | -46.0pp | -28.1% | ✓ |
+| 2017-09-01 | $46.67 | Saint-Gobain first-half 2017 results release | 2.50 | -0.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.0% | -46.2pp | -29.4% | ✓ |
+| 2017-09-08 | $46.92 | Saint-Gobain first-half 2017 results release | 2.50 | -0.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.0% | -48.1pp | -29.9% | ✓ |
+| 2017-09-15 | $49.12 | Saint-Gobain first-half 2017 results release | 2.50 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.4% | -45.9pp | -33.0% | ✓ |
+| 2017-09-22 | $49.75 | Saint-Gobain first-half 2017 results release | 2.50 | -0.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.6% | -47.4pp | -34.0% | ✓ |
+| 2017-09-29 | $50.42 | Saint-Gobain first-half 2017 results release | 2.50 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.9% | -46.7pp | -35.0% | ✓ |
+| 2017-10-06 | $49.22 | Saint-Gobain first-half 2017 results release | 2.50 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.9% | -43.8pp | -33.4% | ✓ |
+| 2017-10-13 | $50.20 | Saint-Gobain first-half 2017 results release | 2.50 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.3% | -41.6pp | -34.7% | ✓ |
+| 2017-10-20 | $50.56 | Saint-Gobain first-half 2017 results release | 2.50 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.3% | -40.2pp | -35.0% | ✓ |
+| 2017-10-27 | $50.85 | Saint-Gobain first-half 2017 results release | 2.50 | -0.41 | 325.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.0% | -43.1pp | -35.1% | ✓ |
+| 2017-11-03 | $49.83 | Saint-Gobain first-half 2017 results release | 2.50 | -0.38 | 40.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.5% | -43.0pp | -33.6% | ✓ |
+| 2017-11-10 | $48.58 | Saint-Gobain first-half 2017 results release | 2.50 | -0.31 | 19.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.5% | -41.3pp | -31.7% | ✓ |
+| 2017-11-17 | $47.83 | Saint-Gobain first-half 2017 results release | 2.50 | -0.28 | 14.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.1% | -41.1pp | -30.4% | ✓ |
+| 2017-11-24 | $48.68 | Saint-Gobain first-half 2017 results release | 2.50 | -0.32 | 20.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.2% | -43.7pp | -31.4% | ✓ |
+| 2017-12-01 | $46.81 | Saint-Gobain first-half 2017 results release | 2.50 | -0.24 | 10.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.9% | -38.7pp | -28.5% | ✓ |
+| 2017-12-08 | $47.72 | Saint-Gobain first-half 2017 results release | 2.50 | -0.28 | 13.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.5% | -38.1pp | -29.6% | ✓ |
+| 2017-12-15 | $47.00 | Saint-Gobain first-half 2017 results release | 2.50 | -0.25 | 11.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.4% | -35.9pp | -28.2% | ✓ |
+| 2017-12-22 | $46.45 | Saint-Gobain first-half 2017 results release | 2.50 | -0.22 | 9.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.4% | -38.3pp | -27.0% | ✓ |
+| 2017-12-29 | $45.98 | Saint-Gobain first-half 2017 results release | 2.50 | -0.19 | 8.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.6% | -38.6pp | -26.0% | ✓ |
