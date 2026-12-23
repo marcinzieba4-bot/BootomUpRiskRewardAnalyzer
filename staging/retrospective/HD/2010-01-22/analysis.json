@@ -1,0 +1,209 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HD",
+ "company": "The Home Depot, Inc.",
+ "as_of": "2010-01-22",
+ "price_date": "2010-01-22",
+ "price": 27.72,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); home-improvement-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'In 2008, the housing, residential construction and home improvement markets have deteriorated dramatically and more severely than was previously anticipated.' (the FY2008 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; no disruption theme is live for it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'In 2008, the housing, residential construction and home improvement markets have deteriorated dramatically and more severely than was previously anticipated.' (the FY2008 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account; no disruption theme is live for it. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.59x; +38% to EPP floor; model-vs-market gap -0.82; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.59,
+  "ratio_b_fmt": "1.59x",
+  "epp": 20.15,
+  "epp_gap_pct": 37.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": -0.032,
+  "adj_composite": 1.768,
+  "market_composite": 2.59,
+  "adj_gap": -0.82,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.95,
+    "pe": 13.5,
+    "price": 13,
+    "desc": "EPS -21.6%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.39,
+    "pe": 16.7,
+    "price": 23,
+    "desc": "EPS -5.3%/yr (FY09 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.76,
+    "pe": 21.2,
+    "price": 37,
+    "desc": "EPS +6.6%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.23,
+    "pe": 38.8,
+    "price": 87,
+    "desc": "EPS +20.1%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -3.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 12.28,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.43,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "HD (retrospective, 2010-01-22) ◐ WATCHLIST — Ratio B 1.59x (53.1% downside to Bear $13 / +33.5% upside to Bull $37) | Adj composite 1.77 vs market 2.59: gap -0.82 [OVERVALUED] | +38% above the EPP floor $20 (13x FY09E $1.55) | Conservative 2-yr case: -3.8% total (-1.9%/yr) | At 17.9x FY09E the 15% hurdle price $37 sits between the BASE and BULL cases; comparable store sales -6.9% in Q3 FY09, forward sales -9% (FY09 sales growth guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "HD11",
+   "published": "2009-04-03",
+   "filed": "accepted 2009-04-02 16:12 ET, after the close: counts from 2009-04-03",
+   "title": "The Home Depot, Inc. FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000095014409002875/0000950144-09-002875.txt",
+   "supports": "history vintage FY2008 (1999-2008); fiscal 2008 excluding the charges; the 'why'; the dividend"
+  },
+  {
+   "id": "HD19",
+   "published": "2009-02-24",
+   "filed": "accepted 2009-02-24 08:34 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY08 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000095014409001555/0000950144-09-001555.txt",
+   "supports": "Q4 FY08: net sales, gross profit, operating income, comparable store sales, transactions, ticket, inventories, diluted EPS, the full year"
+  },
+  {
+   "id": "HD20",
+   "published": "2009-05-19",
+   "filed": "accepted 2009-05-19 07:41 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000095014409004419/0000950144-09-004419.txt",
+   "supports": "Q1 FY09: net sales, gross profit, operating income, comparable store sales, transactions, ticket, inventories, diluted EPS"
+  },
+  {
+   "id": "HD21",
+   "published": "2009-08-18",
+   "filed": "accepted 2009-08-18 07:17 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000119312509177142/0001193125-09-177142.txt",
+   "supports": "Q2 FY09: net sales, gross profit, operating income, comparable store sales, transactions, ticket, inventories, diluted EPS"
+  },
+  {
+   "id": "HD22",
+   "published": "2009-11-17",
+   "filed": "accepted 2009-11-17 07:14 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000119312509236204/0001193125-09-236204.txt",
+   "supports": "Q3 FY09: net sales, gross profit, operating income, comparable store sales, transactions, ticket, inventories, diluted EPS"
+  },
+  {
+   "id": "HD0P",
+   "published": "2010-01-22",
+   "title": "Yahoo Finance daily prices, HD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HD/history",
+   "supports": "close $27.72 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2062 after 2010 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

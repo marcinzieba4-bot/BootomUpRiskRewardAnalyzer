@@ -1,0 +1,198 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "priceline.com Incorporated",
+ "as_of": "2008-02-01",
+ "price_date": "2008-02-01",
+ "price": 107.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a leading online travel company that offers our customers a broad range of travel services, including airline tickets, hotel rooms, car rentals, vacation packages, cruises and destination services.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of leisure airline tickets and other leisure travel services tend to decline during general economic downturns and recessions.' (FY2006 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a leading online travel company that offers our customers a broad range of travel services, including airline tickets, hotel rooms, car rentals, vacation packages, cruises and destination services.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of leisure airline tickets and other leisure travel services tend to decline during general economic downturns and recessions.' (FY2006 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price rich; +159% to EPP floor; model-vs-market gap -1.08; conservative 2yr -37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 41.69,
+  "epp_gap_pct": 158.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.05,
+  "sca": 0.0,
+  "adj_composite": 2.85,
+  "market_composite": 3.93,
+  "adj_gap": -1.08,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -37.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.9,
+    "pe": 14.3,
+    "price": 27.17,
+    "desc": "Flat EPS (no EPS change in FY06-FY06 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.91,
+    "pe": 24.4,
+    "price": 71.0,
+    "desc": "EPS +24.0%/yr (Q4 2007 guide YoY + margin + buyback); P/E at its 2.1-yr median"
+   },
+   "BULL": {
+    "eps": 2.91,
+    "pe": 36.2,
+    "price": 105.34,
+    "desc": "EPS +24.0%/yr (no FY06-FY06 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.91,
+    "pe": 50.8,
+    "price": 147.83,
+    "desc": "EPS +24.0%/yr (no 2-yr run in FY06-FY06: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.86,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 126.84,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 127.8,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 158.8,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -37.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCLN (retrospective, 2008-02-01) ✕ AVOID — Ratio B infx (74.8% downside to Bear $27.17 / -2.4% upside to Bull $105.34) | Adj composite 2.85 vs market 3.93: gap -1.08 [OVERVALUED] | +159% above the EPP floor $41.69 (22x FY07E $1.90) | Conservative 2-yr case: -37.3% total (-18.6%/yr) | At 56.9x FY07E the 15% hurdle price $142.70 sits above the BULL case; revenue +33.1% YoY in Q3 2007, forward revenues +22-26% (Q4 2007 revenue guide (Q3 2007 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC6",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 14:21 ET, during the session",
+   "title": "priceline.com FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465907015407/0001104659-07-015407.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), 2005 and 2006 (gross bookings, room nights, advertising); the tax benefits of 2005 and 2006; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC7",
+   "published": "2007-08-08",
+   "filed": "accepted 2007-08-08 09:32 ET, during the session",
+   "title": "priceline.com Q2 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465907059980/0001104659-07-059980.txt",
+   "supports": "Q2 2007 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC8",
+   "published": "2007-11-09",
+   "filed": "accepted 2007-11-09 09:19 ET, before the open",
+   "title": "priceline.com Q3 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465907081499/0001104659-07-081499.txt",
+   "supports": "Q3 2007 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-02-01",
+   "title": "Yahoo Finance daily prices, PCLN (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $107.90 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 2.1-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

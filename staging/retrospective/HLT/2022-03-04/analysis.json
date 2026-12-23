@@ -1,0 +1,330 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HLT",
+ "company": "Hilton Worldwide Holdings Inc.",
+ "as_of": "2022-03-04",
+ "price_date": "2022-03-04",
+ "price": 137.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hotel signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2021 10-K: 'The hospitality industry is cyclical, and demand generally follows, on a lagged basis, key macroeconomic indicators.' 'The costs of running a hotel, including personnel costs, rent, property taxes, insurance and utilities, tend to be more fixed than variable.' The kind is CYCLICAL: the company's own word. The same 10-K says of online travel sellers: 'A significant percentage of hotel rooms for individual guests are booked through internet travel intermediaries'; it names 'home and apartment sharing services' among its competitors; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a hotel company, so the watch list is empty; CLOUD read on the FY2021 10-K (HLT52): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and Hilton runs hotels; CRYPTO read on the FY2021 10-K (HLT52): out of scope: its scope names payments networks, banks, exchanges and remittance, and the 10-K has no word of cryptocurrency or blockchain; ECOMMERCE read on the FY2021 10-K (HLT52): out of scope: its scope names physical retail, malls, grocery and distribution; the online threat this 10-K names is internet travel intermediaries, a cost of selling the same rooms; ENERGY_TRANSITION read on the FY2021 10-K (HLT52): out of scope: its scope names oil, gas and coal reserves and refining; EV read on the FY2021 10-K (HLT52): out of scope: its scope names combustion-engine cars, auto parts suppliers and fuel retail, and the 10-K has no word of electric vehicles; STREAMING read on the FY2021 10-K (HLT52): out of scope: its scope names linear TV networks and pay-TV bundles, and the 10-K has no word 'streaming'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "FY2021 10-K: 'The hospitality industry is cyclical, and demand generally follows, on a lagged basis, key macroeconomic indicators.' 'The costs of running a hotel, including personnel costs, rent, property taxes, insurance and utilities, tend to be more fixed than variable.' The kind is CYCLICAL: the company's own word. The same 10-K says of online travel sellers: 'A significant percentage of hotel rooms for individual guests are booked through internet travel intermediaries'; it names 'home and apartment sharing services' among its competitors; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a hotel company, so the watch list is empty; CLOUD read on the FY2021 10-K (HLT52): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and Hilton runs hotels; CRYPTO read on the FY2021 10-K (HLT52): out of scope: its scope names payments networks, banks, exchanges and remittance, and the 10-K has no word of cryptocurrency or blockchain; ECOMMERCE read on the FY2021 10-K (HLT52): out of scope: its scope names physical retail, malls, grocery and distribution; the online threat this 10-K names is internet travel intermediaries, a cost of selling the same rooms; ENERGY_TRANSITION read on the FY2021 10-K (HLT52): out of scope: its scope names oil, gas and coal reserves and refining; EV read on the FY2021 10-K (HLT52): out of scope: its scope names combustion-engine cars, auto parts suppliers and fuel retail, and the 10-K has no word of electric vehicles; STREAMING read on the FY2021 10-K (HLT52): out of scope: its scope names linear TV networks and pay-TV bundles, and the 10-K has no word 'streaming'. cyclical (obsolescence risk 2/5); price fair; Ratio B 0.75x; +214% to EPP floor; model-vs-market gap +1.50; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.75,
+  "ratio_b_fmt": "0.75x",
+  "epp": 43.8,
+  "epp_gap_pct": 214.3,
+  "epp_adj": -0.3,
+  "proxy_composite": 3.7,
+  "sca": 0.1,
+  "adj_composite": 3.5,
+  "market_composite": 2.0,
+  "adj_gap": 1.5,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 26.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.33,
+    "pe": 28.9,
+    "price": 10,
+    "desc": "EPS -52.5%/yr (worst year FY12-FY21 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.38,
+    "pe": 33.7,
+    "price": 181,
+    "desc": "EPS +92.0%/yr (Q4 fee growth + margin + buyback); P/E at its 8.2-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 5.38,
+    "pe": 57.0,
+    "price": 307,
+    "desc": "EPS +92.0%/yr (FY12-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.38,
+    "pe": 85.7,
+    "price": 461,
+    "desc": "EPS +92.0%/yr (best 2-yr run FY12-FY21 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.97,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.8,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 185.7,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 214.3,
+   "adj_gap": 1.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "HLT (retrospective, 2022-03-04) ◎ ACCUMULATE — Ratio B 0.75x (92.7% downside to Bear $10 / +123.0% upside to Bull $307) | Adj composite 3.50 vs market 2.00: gap +1.50 [UNDERVALUED] | +214% above the EPP floor $44 (30x FY22E $1.46) | Conservative 2-yr case: +26.3% total (+13.2%/yr) | At 94.3x FY22E the 15% hurdle price $182 sits between the BASE and BULL cases; system-wide RevPAR +104.2% and revenues +106.3% in Q4 2021, forward fees +91% (Q4 2021 fee growth); no theme in the registry is live for a hotel company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "HLT52",
+   "published": "2022-02-16",
+   "filed": "2022-02-16 11:22 ET (during the session)",
+   "title": "Hilton FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568922000013/hlt-20211231.htm"
+  },
+  {
+   "id": "HLT3",
+   "published": "2014-02-27",
+   "filed": "2014-02-27 06:02 ET (before the open)",
+   "title": "Hilton Q4 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568914000004/q42013earningsrelease.htm"
+  },
+  {
+   "id": "HLT11",
+   "published": "2015-02-18",
+   "filed": "2015-02-18 06:11 ET (before the open)",
+   "title": "Hilton Q4 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568915000029/a2014yeearningsrelease.htm"
+  },
+  {
+   "id": "HLT16",
+   "published": "2016-02-26",
+   "filed": "2016-02-26 06:05 ET (before the open)",
+   "title": "Hilton Q4 2015 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568916000159/a2015yeearningsrelease.htm"
+  },
+  {
+   "id": "HLT17",
+   "published": "2016-02-26",
+   "filed": "2016-02-26 12:19 ET (during the session)",
+   "title": "Hilton Worldwide FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568916000161/a2015hwh10-k.htm"
+  },
+  {
+   "id": "HLT23",
+   "published": "2017-02-15",
+   "filed": "2017-02-15 06:04 ET (before the open)",
+   "title": "Hilton Q4 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568917000036/a2016-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT24",
+   "published": "2017-02-15",
+   "filed": "2017-02-15 13:19 ET (during the session)",
+   "title": "Hilton FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568917000038/a2016hwh10-knospin.htm"
+  },
+  {
+   "id": "HLT26",
+   "published": "2017-05-25",
+   "filed": "2017-05-24 16:17 ET (after the close)",
+   "title": "Hilton 8-K of 2017-05-24: Items 6, 7 and 8 of the FY2016 10-K revised for the spin-offs (exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568917000136/a993item8financialstatemen.htm"
+  },
+  {
+   "id": "HLT29",
+   "published": "2018-02-14",
+   "filed": "2018-02-14 06:10 ET (before the open)",
+   "title": "Hilton Q4 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568918000030/a2017-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT30",
+   "published": "2018-02-14",
+   "filed": "2018-02-14 11:30 ET (during the session)",
+   "title": "Hilton FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568918000033/a2017hwh10-k.htm"
+  },
+  {
+   "id": "HLT34",
+   "published": "2019-02-13",
+   "filed": "2019-02-13 06:07 ET (before the open)",
+   "title": "Hilton Q4 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568919000032/a2018-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT35",
+   "published": "2019-02-13",
+   "filed": "2019-02-13 11:23 ET (during the session)",
+   "title": "Hilton FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568919000034/q42018hwh10-k.htm"
+  },
+  {
+   "id": "HLT39",
+   "published": "2020-02-11",
+   "filed": "2020-02-11 06:02 ET (before the open)",
+   "title": "Hilton Q4 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568920000010/a2019-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT40",
+   "published": "2020-02-11",
+   "filed": "2020-02-11 11:17 ET (during the session)",
+   "title": "Hilton FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568920000013/hlt-20191231.htm"
+  },
+  {
+   "id": "HLT46",
+   "published": "2021-02-17",
+   "filed": "2021-02-17 06:02 ET (before the open)",
+   "title": "Hilton Q4 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568921000011/a2020-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT47",
+   "published": "2021-02-17",
+   "filed": "2021-02-17 12:18 ET (during the session)",
+   "title": "Hilton FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568921000016/hlt-20201231.htm"
+  },
+  {
+   "id": "HLT51",
+   "published": "2022-02-16",
+   "filed": "2022-02-16 06:02 ET (before the open)",
+   "title": "Hilton Q4 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568922000009/a2021-q4earningsrelease.htm"
+  },
+  {
+   "id": "HLT2",
+   "published": "2013-12-16",
+   "filed": "2013-12-13 16:06 ET (after the close)",
+   "title": "Hilton Worldwide prospectus of 2013-12-11 (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000119312513473211/d593452d424b4.htm"
+  },
+  {
+   "id": "HLT4",
+   "published": "2014-02-28",
+   "filed": "2014-02-27 16:15 ET (after the close)",
+   "title": "Hilton Worldwide FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568914000006/a2013hwh10-k.htm"
+  },
+  {
+   "id": "HLT50",
+   "published": "2021-10-27",
+   "filed": "2021-10-27 06:06 ET (before the open)",
+   "title": "Hilton Q3 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568921000115/q32021earningsrelease.htm"
+  },
+  {
+   "id": "HLT43",
+   "published": "2020-05-07",
+   "filed": "2020-05-07 06:03 ET (before the open)",
+   "title": "Hilton Q1 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568920000107/a2020-q1earningsrelease.htm"
+  },
+  {
+   "id": "HLT42",
+   "published": "2020-04-16",
+   "filed": "2020-04-16 09:00 ET (before the open)",
+   "title": "Hilton 8-K of 2020-04-16: liquidity measures, dividends and share repurchases suspended",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568920000088/hlt-20200416.htm"
+  },
+  {
+   "id": "HLT21",
+   "published": "2016-12-05",
+   "filed": "2016-12-05 07:12 ET (before the open)",
+   "title": "Hilton 8-K of 2016-12-05, exhibit 99.1: the spin-offs and the reverse split approved",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585689/000119312516784419/d293689dex991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-03-04",
+   "title": "Yahoo Finance daily prices, Hilton Worldwide Holdings common stock (NYSE: HLT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HLT/history",
+   "supports": "close $137.67 as traded on AS_OF, the range of 52 weeks, realized vol, beta, the 8.2-yr ex-FY20 P/E distribution from the listing (2013-12-12)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2070 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

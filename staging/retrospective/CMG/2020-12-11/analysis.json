@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CMG",
+ "company": "Chipotle Mexican Grill, Inc.",
+ "as_of": "2020-12-11",
+ "price_date": "2020-12-11",
+ "price": 1300.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals with Chipotle's rule-T thresholds; calendar fiscal years; the P/E window runs from the listing",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A restaurant company (the FY2019 10-K: 'operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are largely beyond our control.' On food safety: 'food safety incidents continue to occur in the food service industry because food safety risks cannot be completely eliminated in any restaurant'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; Chipotle sells meals in its restaurants; the FY2019 10-K mentions cloud computing only in an accounting policy ('the accounting for implementation costs in cloud computing arrangements'), not as a rival; the FY2019 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from delivery aggregators and other food delivery services has also increased in recent years, particularly in urbanized areas, and is expected to continue to increase.'), and its online words are its own ordering ('Our digital ordering system allows guests to place orders online or through our mobile app'; 'technologies that facilitate e-commerce'); the FY2019 10-K does not contain the word streaming; the FY2019 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining; the FY2019 10-K names no electric vehicle; the FY2019 10-K names no cryptocurrency or blockchain), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A restaurant company (the FY2019 10-K: 'operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are largely beyond our control.' On food safety: 'food safety incidents continue to occur in the food service industry because food safety risks cannot be completely eliminated in any restaurant'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; Chipotle sells meals in its restaurants; the FY2019 10-K mentions cloud computing only in an accounting policy ('the accounting for implementation costs in cloud computing arrangements'), not as a rival; the FY2019 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from delivery aggregators and other food delivery services has also increased in recent years, particularly in urbanized areas, and is expected to continue to increase.'), and its online words are its own ordering ('Our digital ordering system allows guests to place orders online or through our mobile app'; 'technologies that facilitate e-commerce'); the FY2019 10-K does not contain the word streaming; the FY2019 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining; the FY2019 10-K names no electric vehicle; the FY2019 10-K names no cryptocurrency or blockchain), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +189% to EPP floor; model-vs-market gap -1.30; conservative 2yr -35%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 449.6,
+  "epp_gap_pct": 189.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.15,
+  "sca": -0.014,
+  "adj_composite": 0.936,
+  "market_composite": 2.24,
+  "adj_gap": -1.3,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -34.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.04,
+    "pe": 34.8,
+    "price": 1,
+    "desc": "EPS -94.9%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 18.71,
+    "pe": 47.1,
+    "price": 881,
+    "desc": "EPS +15.4%/yr (Q3 revenue + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 18.71,
+    "pe": 58.3,
+    "price": 1091,
+    "desc": "EPS +15.4%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 165.32,
+    "pe": 98.2,
+    "price": 16234,
+    "desc": "EPS +243.0%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.42,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 164.4,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.1,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -34.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CMG (retrospective, 2020-12-11) ✕ AVOID — Ratio B infx (99.9% downside to Bear $1 / +-16.1% upside to Bull $1091) | Adj composite 0.94 vs market 2.24: gap -1.30 [OVERVALUED] | +189% above the EPP floor $450 (32x FY20E $14.05) | Conservative 2-yr case: -34.7% total (-17.3%/yr) | At 92.5x FY20E the 15% hurdle price $1,719 sits above the BULL case; comparable restaurant sales +8.3% in Q3 2020, forward revenue +14.1% (no FY20 revenue guide in numbers, Q3 2020 revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CG48",
+   "published": "2015-02-05",
+   "title": "Chipotle FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312515033771/0001193125-15-033771-index.htm",
+   "supports": "five-year selected data, 2010-2014; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2015-02-04 16:40 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG56",
+   "published": "2016-02-05",
+   "title": "Chipotle FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000058/0001058090-16-000058-index.htm",
+   "supports": "five-year selected data, 2011-2015; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2016-02-04 20:00 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG64",
+   "published": "2017-02-07",
+   "title": "Chipotle FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000009/0001058090-17-000009-index.htm",
+   "supports": "five-year selected data, 2012-2016; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2017-02-06 19:05 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG72",
+   "published": "2018-02-09",
+   "title": "Chipotle FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000018/0001058090-18-000018-index.htm",
+   "supports": "five-year selected data, 2013-2017; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2018-02-08 17:17 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG77",
+   "published": "2019-02-08",
+   "title": "Chipotle FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000007/0001058090-19-000007-index.htm",
+   "supports": "five-year selected data, 2014-2018; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2019-02-07 21:44 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG76",
+   "published": "2019-02-07",
+   "title": "Chipotle Q4 2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000005/0001058090-19-000005-index.htm",
+   "supports": "Q4 2018 and full-year 2018 results; outlook for 2019; an additional $100 million of share repurchases; EPS without the company's listed one-offs, 2018 and 2017",
+   "filed": "accepted 2019-02-06 16:21 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG81",
+   "published": "2020-02-05",
+   "title": "Chipotle Q4 2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000008/0001058090-20-000008-index.htm",
+   "supports": "Q4 2019 and full-year 2019 results; outlook for 2020; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-02-04 16:11 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG82",
+   "published": "2020-02-05",
+   "title": "Chipotle FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000010/0001058090-20-000010-index.htm",
+   "supports": "five-year selected data, 2015-2019; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2020-02-04 21:00 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG83",
+   "published": "2020-04-22",
+   "title": "Chipotle Q1 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000015/0001058090-20-000015-index.htm",
+   "supports": "Q1 2020 results; the outlook for 2020 withdrawn; share repurchases suspended; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-04-21 16:11 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG84",
+   "published": "2020-07-23",
+   "title": "Chipotle Q2 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000026/0001058090-20-000026-index.htm",
+   "supports": "Q2 2020 results; no outlook for 2020; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-07-22 16:11 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG85",
+   "published": "2020-10-22",
+   "title": "Chipotle Q3 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000035/0001058090-20-000035-index.htm",
+   "supports": "Q3 2020 results; no outlook for 2020; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-10-21 16:08 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG18",
+   "published": "2009-12-24",
+   "title": "Chipotle 8-K, conversion of the Class B shares, December 21, 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312509259436/0001193125-09-259436-index.htm",
+   "supports": "the Class B shares converted one for one into a single class of common stock, NYSE: CMG",
+   "filed": "accepted 2009-12-23 17:22 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG0",
+   "published": "2020-12-11",
+   "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CMG/history",
+   "supports": "close $1300.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

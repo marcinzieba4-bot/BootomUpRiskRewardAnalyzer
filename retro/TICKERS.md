@@ -5354,3 +5354,177 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   18.77 for 2021-2025. Eight themes read (GENAI and GLP1 new), none applies. CHEAP on 61, FAIR on 5, RICH on 141 (every date from 2025-11-14). The CHEAP dates rest on impairments staying out of EPS (as reported 62 classes move). The repurchase enters the count
   with the 2022 results. Yahoo's 10.799 of March 2026 is right: CHF 9.80 and CHF 0.999 of par value repaid. New sources: otcmarkets.com and via.ritzau.dk (the company's own files), pdf.dfcfw.com. Complete to 2026-12-18.
 <!-- RHO notes end -->
+<!-- TSLA notes start -->
+  TSLA (Tesla Motors, Inc., from 2017-02-01 Tesla, Inc., Nasdaq: TSLA, CIK 1318605), the hundred-and-forty-first ticker: 2008-2021 requested,
+  49 dates built (2021-01-29 to 2021-12-31), 682 refused (`GATE.md`): no close before 2010-06-29 and every full year to FY2019 a loss per share.
+  The Q4 2020 update prints the first positive year (FY2020 GAAP $0.64). Positive non-GAAP years (2013, 2014, 2019) add back stock-based
+  compensation, so they anchor nothing (362 more dates otherwise, the deciding call). One year of history: the bounds rules apply. No guide in
+  numbers (the 50% average delivery growth has no field), so BASE is the latest quarter's revenue growth. Signals: deliveries, automotive gross
+  margin, revenue, operating expense gap, operating margin. The updates' tables are images, transcribed and asserted against the 10-Qs and 10-K.
+  DURABLE; EV on the watch list as beneficiary; bitcoin text only. RICH 18, FAIR 25, CHEAP 6, at 908x to 1,910x earnings: read the
+  README's caution. Extend with `gen_tsla_2226.py`; the builder stops at the next split until it is encoded (retro/README.md, "TSLA").
+  2022-2026 (`gen_tsla_2226.py`): 259 dates, none refused. The three-for-one split of 2022-08-25 is on on_basis(). GAAP EPS in every year: FY2023's
+  $5,927M tax benefit is under the year's income without it, so it stays (33 classes if excluded). No guide in numbers; vehicle counts have no field.
+  Tables are images to Q1 2023, text after. GENAI joins EV on the watch list (autonomy is Tesla's own product). CHEAP 148, FAIR 17, RICH 94; BUY 209:
+  the tiers rest on an uncapped EPS CAGR from FY2020's $0.21 (42 classes, 87 tiers without it), so read them with care. Last date RICH / WATCHLIST.
+<!-- TSLA notes end -->
+<!-- HD notes start -->
+  HD (The Home Depot, Inc., NYSE: HD, CIK 354950), the hundred-and-forty-second ticker, sits in `staging/retrospective/HD` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused). Its builder is `retro/build_hd.py` (LOW's signal layout, a Sunday fiscal calendar), its sheet comes from `retro/generators/hd/gen_hd.py`. HD Supply, sold in
+  August 2007, stays in the FY2006 vintage as filed; the Q4 FY07 release restates fiscal 2006 to $2.55 and the FY2007 10-K carries 2003 on without it. Percent-change guides
+  become dollars on the figure they are measured from; the operating margin guides of 2007 and 2008 are the guided step. EPS and margins leave out the charges the company sets
+  apart (fiscal 2008 $1.78, reported $1.37); fiscal 2009's guide is GAAP ($1.27) until the adjusted one of 2009-08-18. Inventory growth is n/r for Q3 and Q4 FY07.
+  CHEAP 62, FAIR 11, RICH 32; BUY on 94. A five-year P/E window moves 67 classes, no encoding choice more than 7. Next: Q4 FY09 and the FY2009 10-K
+  (from 2010-03-26). Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_hd_2010.py` appends to the sheet). EPS stays the company's figure without its one-offs (2009 $1.66, 2010 $2.03,
+  2012 $3.10); the guides are GAAP except the Q3 FY12 release's adjusted $3.03. Fiscal 2010's margin guide is a level (8%), stepped from the reported 7.26%. The 10-year summary ends
+  with the FY2009 10-K. Fiscal 2012 has 53 weeks: its sales guides stand as published. CLOUD read: the word is in no filing. CHEAP 18, FAIR 46, RICH 145; BUY 13; RICH and AVOID on every
+  date from 2012-06-08. No guided margin step moves 47 classes, the step's base 8. Next: Q4 FY13 (2014-02-25) and the FY2013 10-K (from 2014-03-28).
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_hd_2014.py`). EPS as reported (2014 $4.71, 2015 $5.46, 2016 $6.45): the HD Supply gains and data breach costs have a published size, no
+  adjusted year. Guides are GAAP; the ranges of 2015 and early 2016 take their midpoint. The breach 8-K of 2014-09-18 is a guide, the recast 8-K of 2015-08-25 a vintage (`events_from`). ECOMMERCE on the watch
+  list from 2015-01-02 in each 10-K's words. RICH 204, FAIR 4; AVOID 192, WATCHLIST 16. A five-year P/E window moves 39 classes, no other encoding choice more than 5. Next: Q4 FY17 and the FY2017 10-K.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_hd_2018.py`). EPS as reported (2017 $7.29, 2018 $9.73 with a 53rd week, 2019 $10.25, 2020 $11.94). Margin guides are levels (14.5, 14.4, 14.0%). The fiscal 2020 guide is
+  suspended on 2020-05-19 (`withdrawn`), fiscal 2021 has words only: the last full year's EPS stands and BASE takes the latest quarter's sales growth, up to +37%/yr. The 2018 quarters' margins compare with the releases' pro forma year-ago
+  quarter on ASU 2014-09. HD Supply is named from 2020-11-17. ECOMMERCE stays on the watch list; EV and CRYPTO are not recorded. CHEAP 60, FAIR 24, RICH 125; BUY 64. A five-year P/E window moves 51 classes, no growth assumed without a
+  guide 33, the February 2021 words read as a guide 18. Next: Q4 FY21 and the FY2021 10-K.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_hd_2022.py`; the last range). EPS as reported (2021 $15.53, 2022 $16.69, 2023 $15.11, 2024 $14.91 with a 53rd week, 2025 $14.23): the company's adjusted figures from 2024-08-13 leave out
+  only the amortization of acquired intangibles, which recurs. No five-year summary from the FY2021 10-K: its own three years, older ones from the last 10-K that reports them. Guides are percent changes in EPS turned into dollars; fiscal 2022's EPS is
+  guided in words only, so $15.53 stands; "approximately flat" is 0%. SRS Distribution enters 2024-05-14, GMS Inc. 2025-08-19, beside the next print. GENAI and GLP1 are out of scope. CHEAP 51, FAIR 6, RICH 202; BUY 98; every date of 2024 and 2025 is
+  RICH; 2026-12-18 is RICH, WATCHLIST. A five-year P/E window moves 13 classes, the words read as figures 15, adjusted EPS 2. Complete to 2026-12-18.
+<!-- HD notes end -->
+<!-- MCD notes start -->
+  MCD (McDonald's Corporation, NYSE: MCD, CIK 63908), the hundred-and-forty-third ticker, sits in `staging/retrospective/MCD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch from the filings. `retro/build_mcd.py`, `retro/templates/mcd_engine.py.tmpl`, `retro/facts/MCD.json`; `retro/generators/mcd/` regenerates the sheet and holds the controls and sensitivities.
+  EPS is diluted, from continuing operations; 1998, 2001, 2002 and 2007 take the company's own figure without one-off items (2007 $3.23, not $1.93: the largest call, 52 classes). 2003-2006 and 2008 stay as
+  reported, because the filings give only the size of each item. No release guides EPS, revenue or a margin, so the last full year's EPS stands and BASE is the latest quarter's revenue growth excluding currency,
+  which refranchising lowers. Signals: comparable sales, Company-operated margin, revenue and Systemwide sales growth excluding currency, operating margin. The monthly sales releases (8-K) are neither prints
+  nor signals; three that speak of a quarter's earnings are shown as text. DURABLE, risk 2, no live theme. The split of 1999-03-08 precedes every per-share source, so nothing is restated.
+  CHEAP 81, FAIR 20, RICH 4: RICH only in January 2008, while 2006's $2.30 was the anchor. Details, sensitivities and notes for 2010-2013: retro/README.md, "MCD".
+  **2010-2013** (209 dates, none refused; `gen_mcd_2010.py`): EPS as reported in every new year ($4.11, $4.58, $5.27, $5.36), because no filing prints a figure without the listed items; still no guide in
+  numbers; three outlook sentences on results as a whole are text; CLOUD is out of scope. RICH 130, FAIR 48, CHEAP 31. Every date from 2012-07-24 is RICH, while 25 dates of 2013 are BUY on the legacy tier: the
+  FY2012 10-K drops 2002, so BEAR turns flat. Last year's EPS as the anchor lifts the P/E of a growing company (47 classes). Details: retro/README.md, "MCD 2010-2013".
+  **2014-2017** (208 dates, none refused; `gen_mcd_2014.py`): EPS as reported in every new year ($5.55, $4.82, $4.80, $5.44): the filings give 2014's $0.54 and 2015's $0.18 of one-offs in sizes and growth rates, not
+  in an EPS. Still no guide in numbers; the 2016 targets (Systemwide sales, operating income) are text. The 8-K of 2015-09-18 recasts the segments and is a vintage for the bridge only. ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION are out of scope. RICH on all 208 dates; AVOID 154, BUY 34 (all in 2014), ACCUMULATE 12, WATCHLIST 8. BASE turns negative in late 2014 and late 2017, because selling restaurants cuts revenue.
+  Details: retro/README.md, "MCD 2014-2017".
+  **2018-2021** (209 dates, none refused; `gen_mcd_2018.py`): from 2017 EPS is the company's own figure without one-off items ($6.66, $7.90, $7.84, $6.05); 2016 stays at $5.44, as no filing prints one for it. The 8-K of
+  2019-02-25 recasts the segments (bridge only); "Other revenues" joins total revenues in 2020. The 2020 outlook is withdrawn on 2020-04-08; the 2021 outlook gives growth and margin in words, so there is still no guide in
+  numbers. EV and CRYPTO are out of scope. RICH 206, FAIR 2, CHEAP 1 (2020-03-20); AVOID 196. 2020 stays in the history and anchors 2021 (34-44x), and Q2 2021's +49% enters BASE without a cap: those 13 dates are the
+  least reliable. Details: retro/README.md, "MCD 2018-2021".
+  **2022-2026** (259 dates, none refused, complete to 2026-12-18; `gen_mcd_2022.py`): EPS without one-off items ($9.28, $10.10, $11.94, $11.72, $12.20). The 2023 outlook gives the operating margin as a level ("about 45%", then 46%
+  and 47% without restructuring charges), the first guided margin step; other years' margins stay words. The 8-K of 2022-05-16 (Russia) updates the 2022 outlook. The quarters' margin leaves out listed items from Q1 2022; whole millions from 2024.
+  GLP1 is on the watch list from 2026-02-12, the first filing that names weight-loss drugs; GENAI is out of scope. RICH 175, FAIR 70, CHEAP 14; AVOID 181, BUY 4; last date FAIR, WATCHLIST. 2020 ($6.05) sets BEAR throughout; without
+  it 62 classes move. Details: retro/README.md, "MCD 2022-2026".
+<!-- MCD notes end -->
+<!-- ABNB notes start -->
+  ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-18, 201 dates): the stock lists on 2020-12-10. 675 dates before it have no
+  close and 114 after it no full year of positive EPS (every year to 2021 is a loss), so all are refused (`GATE.md`). GAAP diluted EPS: 2022 $2.79, 2024 $4.11,
+  2025 $4.03. **2023 ($7.24) is out** by the mirror test, on a $2.8 billion valuation allowance release: 105 classes move if it is kept, as a test net of the year's
+  charges would. The history and the P/E window start with 2022. No EPS or margin guide: the last kept year stands. BASE is the letter's next-quarter
+  revenue growth range, without currency effects where the letter gives them in numbers. Signals: nights booked, average daily rate, revenue, GAAP gross and operating
+  margin changes; rule T over 2016-2022, start-up and pandemic years in, so the bands are wide. DURABLE; GENAI on the watch list from the FY2024 10-K.
+  The letters' text runs table figures together: the generator reads runs after a label and ties every quarter to its 10-Q. CHEAP 116, RICH 71, FAIR 14.
+  Details: retro/README.md, "ABNB". `FINDINGS.md` and the outcomes are hindsight only.
+<!-- ABNB notes end -->
+<!-- AMZN notes start -->
+  AMZN (Amazon.com, Inc., Nasdaq: AMZN, CIK 1018724), the hundred-and-forty-fifth ticker, sits in `staging/retrospective/AMZN` (2008-01-04 to 2009-12-31,
+  105 dates, none refused), a full-data batch: the NFLX builder with the MU and NVDA signal set (`build_amzn.py`, `amzn_engine.py.tmpl`, `retro/generators/amzn/`).
+  Prices as traded. EPS is GAAP diluted before cumulative effects; 1997-2002 are losses and FY2003 is excluded by the mirror of the AAPL FY2002 test (a $36M currency
+  gain in $35.3M of net income), so the history and the P/E window start with FY2004, whose $245M tax benefit falls short of the test and stays (it sets BEAR). No filing
+  guides EPS, so the last full year stands; BASE is the next-quarter net sales guide in dollars against the year-ago quarter; the operating income ranges are display only
+  and no margin is derived from them; no dividend. Signals: net sales, gross margin, expenses and inventories against net sales, operating margin, under rule T over
+  1997-2006 (start-up years in). DURABLE, no live theme. The FY2008 10-K and the Q4 2008 release count from the same day (2009-01-30). CHEAP 46, FAIR 33, RICH 26;
+  FY2003 kept moves 59 classes, FY2004 out 33, the guides' low end 37, the signals at BEAR 73. CLOUD needs a reading from 2012-10-30: the company sells the service
+  (retro/README.md, "AMZN").
+  **2010-2013** (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_amzn_2010.py`, sources AMZ34-AMZ53): FY2012 is excluded as a loss with no published figure
+  without its one-offs (LivingSocial impairments), so FY2011's $1.37 stands through 2013 and the window reads "ex-FY12". Each 10-K counts from the same day as its Q4 release.
+  Operating income guides reach into losses (display only); gross profit is net sales less cost of sales. CLOUD is out of scope: Amazon sells the service (AWS), text only.
+  CHEAP 29, FAIR 13, RICH 167; every date from 2012-02-02 is RICH. FY2003 kept moves 79 classes, FY2004 out 33, the guides' low end 27, any FY2012 reading 0
+  (retro/README.md, "AMZN 2010-2013").
+  **2014-2017** (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_amzn_2014.py`, sources AMZ54-AMZ73): FY2014 is excluded as a loss on any reading, beside FY2012, so FY2013's
+  $0.59 stands through January 2016 and the window reads "ex-FY12 ex-FY14". From the Q3 2016 release the guides state their currency effect and BASE leaves it out; the Q4 2017 guide keeps Whole Foods
+  Market in. AWS joins the segment lines on 2015-04-24 (a vintage for those lines only). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope like CLOUD (text only). RICH 204, FAIR 4; 2014's
+  days kept at $0.59 move 48 classes, all in 2017, the guides' high end 13 (retro/README.md, "AMZN 2014-2017").
+  **2018-2021** (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_amzn_2018.py`, sources AMZ74-AMZ93): FY2017-FY2020 all stand at GAAP (the $789M tax benefit of 2017 and the $2.3B of equity gains
+  of 2020 fall short of the mirror test). Each 10-K counts from the same day as its Q4 release. EV and CRYPTO are out of scope (text only). The FY2018 print moves the EPS from $6.15 to $20.14, and every date
+  from 2019-02-01 is CHEAP and BUY against a window that still holds 2013 on $0.59 and 2015 on $1.25: read CHEAP with that in mind. CHEAP 157, FAIR 1, RICH 51; 2014's days kept move 42 classes, the two
+  thin years out 23, FY2017 without its tax benefit 5 (retro/README.md, "AMZN 2018-2021").
+  **2022-2026** (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_amzn_2022.py`, sources AMZ94-AMZ119): the 20-for-1 split of 2022-06-06 has the NFLX encoding (`on_basis`; earlier dates keep prices and
+  figures as traded and published). FY2022 is excluded as a loss with no published figure without its Rivian losses, so FY2021's $3.24 stands through January 2024 and the window reads "ex-FY22". FY2021 and FY2025 stay at
+  GAAP with their equity gains. The 10-Ks have no five-year table. GENAI and GLP1 are out of scope (text only). **All 259 dates are CHEAP and BUY** against a window that holds the thin years 2015-2017, so the class says
+  nothing about timing here. FY2022 kept at a derived $1.10 moves 34 classes, the thin years out 15, everything else 0 (retro/README.md, "AMZN 2022-2026").
+<!-- AMZN notes end -->
+<!-- HLT notes start -->
+  HLT (Hilton Worldwide Holdings Inc., NYSE: HLT, CIK 1585689), the hundred-and-forty-sixth ticker, sits in `staging/retrospective/HLT`
+  (2014-02-28 to 2017-12-29, 201 dates: CHEAP 168, RICH 25, FAIR 8; 322 earlier weekly dates from 2008 refused, see its GATE.md). Listed on 2013-12-12;
+  the prospectus prints no EPS but a pro forma one (unused), so the first anchor is the Q4 2013 release with the FY2013 10-K. EPS is the company's figure
+  adjusted for special items from 2012, GAAP for 2011; 2009 (a loss) and 2010 (a debt gain) are out. Current EPS is the guide's midpoint, BASE the next
+  quarter's guide of management and franchise fee growth. On 2017-01-04 a 1-for-3 reverse split (`splits`, 1/3) and the Park and Hilton Grand Vacations
+  spin-offs (`distributions`) share Yahoo's 1000:2052: only the spin-offs' x1.462 is undone. The EPS history keeps the two businesses after the recast
+  of 2017-05-24, as no filing to 2017-12-31 prints a full year's adjusted EPS without them (18 classes). Prices as traded move 31 classes, 2011 in the history 24.
+  CYCLICAL on the company's own word; no theme in scope. Keep Hilton Hotels Corporation's facts and prices out. Method, checks and calls:
+  retro/README.md, "HLT". FINDINGS.md and every outcome.json are hindsight.
+  2018-01-05 to 2021-12-31 adds 209 dates: FAIR 85, RICH 72, CHEAP 52. The Q4 2017 release restates 2016 without the two businesses ($1.16); 2012-2015 keep them, so
+  BEAR is the seam's -52.5%/yr (98-100 classes). EPS and guides are GAAP from the new revenue standard (2018), as the adjusted figure then drops recurring items (68).
+  The outlook is withdrawn from 2020-03-11 (FY19's $3.04 stands, BASE on the quarter's fees), the dividend suspended from 2020-04-16, FY2020 out as a loss. The CHEAP dates
+  from 2021-07-30 are +220% and +93% fee growth on the 2020 trough. EV and CRYPTO are out of scope. See "HLT 2018-2021".
+  2022-01-07 to 2026-12-18 adds 259 dates: CHEAP 120, RICH 85, FAIR 54; FAIR, tier ACCUMULATE, on the last. GAAP EPS as before, 2021's $1.46 kept (52 classes). From 2022-05-03 the
+  outlook gives EPS, RevPAR and Adjusted EBITDA but no fees, so EPS is its GAAP midpoint and BASE the latest quarter's fee growth. The spin-off seam sets BEAR (-52.5%/yr) until the
+  FY2025 10-K drops 2015 (114 classes); the 32 CHEAP dates from 2026-02-12 rest on that exit (43). Dividend and repurchases resumed 2022-05-03; Nasdaq from 2026-11-05. GENAI and
+  GLP1 are out of scope. See "HLT 2022-2026".
+<!-- HLT notes end -->
+<!-- BKNG notes start -->
+  BKNG (priceline.com Incorporated, Nasdaq: PCLN on every date built, CIK 1075531; BKNG is only the series key), the hundred-and-forty-seventh
+  ticker, sits in `staging/retrospective/BKNG` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the NFLX machinery
+  (`build_bkng.py`, `bkng_engine.py.tmpl`, `retro/generators/bkng/`). GAAP EPS (the pro forma figures exclude recurring items); 1997-2002 are losses
+  and FY2005 leaves by the mirror test ($170.5M tax benefit) with FY2003-FY2004, so history and P/E window start with FY2006 (the bounds rule applies).
+  Current-FY EPS is the last yearly GAAP range's midpoint (Q3 releases guide the next quarter only; none for FY2009, so FY08's $3.98 stands). BASE
+  is the next quarter's revenue growth as the release states it (`growth_stated`). Signals: gross bookings, hotel room nights, gross margin,
+  advertising less gross profit growth, operating margin. DURABLE, no live theme. Closes proven against nine closing prices in the 8-Ks. RICH 43,
+  FAIR 34, CHEAP 28; the FY2005 reading moves 44-61 classes, the signals at BEAR 46, pro forma EPS 22 (retro/README.md, "BKNG"). **2010-2013**
+  (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_bkng_2010.py`): the FY2009 10-K restates FY2006-FY2008 ($1.61, $3.05, $3.74); FY2009
+  stays at $9.88 ($183.3M tax benefit against $306.2M without it); no yearly guide, so the last full year's EPS stands; from the Q3 2010 release the
+  bookings and room-night growth are the release's own rates (rounded levels); CLOUD out of scope; repurchase authorizations and KAYAK (from the
+  Q2 2013 print) in the text only. RICH 100, FAIR 79, CHEAP 30; the signals at BEAR move 107 classes, the FY2005 reading 55-96, trailing EPS 79,
+  FY2009's benefit 42-58. **2014-2017** (2014-01-10 to 2017-12-29, 208 dates, none refused; `gen_bkng_2014.py`): The Priceline Group Inc. from
+  2014-04-04 (`company_names`), still PCLN; GAAP EPS $36.11, $45.67, $49.45, $42.65, the last with the $940.7M OpenTable impairment in it (only its per-share
+  effect is published); the releases guide gross profit, not revenue, from Q3 2016, so the latest quarter's revenue growth stands in (60 dates); no
+  international split from Q1 2016; the four live themes out of scope. RICH 96, FAIR 108, CHEAP 4; the signals at BEAR move 112 classes, trailing EPS 40,
+  FY2016 without the impairment 27. **2018-2021** (2018-01-05 to
+  2021-12-31, 209 dates, none refused; `gen_bkng_2018.py`): Booking Holdings Inc. from 2018-02-23, BKNG from 2018-03-01; GAAP $46.86 (Tax Act in it), $83.26, $111.82;
+  FY2020 ($1.44) excluded as distorted; BASE on the constant-currency revenue guides until the withdrawal of 2020-03-10, then the latest quarter's growth (-84% to
+  +243%); no gross profit from Q1 2018, so that signal is n/r and scores BASE; six live themes out of scope. RICH 74, FAIR 1, CHEAP 134; trailing EPS moves 79 classes,
+  non-GAAP EPS 68, FY2017 without the Tax Act 55, FY2020 kept 35. **2022-2026** (2022-01-07 to
+  2026-12-18, 259 dates, none refused; `gen_bkng_2022.py`): GAAP $28.17, $76.35, $117.40, $172.69, $165.57 (no year meets the one-off tests); no guide in numbers to the Q1 2025
+  release, then the constant-currency guides; dividends from 2024-02-23 (`dividends`); the 25-for-one split of 2026-04-06 (`on_basis`); Q3 2026 GAAP with the FTC matter in it; GENAI and GLP1
+  out of scope. RICH 57, FAIR 112, CHEAP 90; last date 2026-12-18 CHEAP, tier BUY; FY2021 left out moves 133 classes, the signals at BEAR 133, trailing EPS 124, FY2016-FY2017 without
+  their items 101, non-GAAP EPS 67. All 990 dates built; results across all years in `FINDINGS.md` (hindsight).
+<!-- BKNG notes end -->
+<!-- CMG notes start -->
+  CMG (Chipotle Mexican Grill, Inc., NYSE: CMG): 2008-01-04 to 2009-12-31, 105 dates, none refused. README "CMG"; generator `retro/generators/cmg/`.
+  Set-up: COST builder and engine with the listing rule; P/E window from the 2006-01-26 listing; prices as traded (Yahoo's later factor undone).
+  History from 2004 (2001-2003 were losses). 2005 is the company's $0.66 without a tax valuation allowance release ($1.43 reported).
+  No EPS, revenue or margin guide in numbers: last full year's EPS, latest quarter's revenue growth, less net share issuance. Outlook words are display only.
+  Signals: comparable restaurant sales, restaurant level margin, revenue, restaurants in operation, operating margin; rule T on 2001-2006.
+  CHEAP 91, FAIR 8, RICH 6; BUY on all 105. BULL (+77% to +131%/yr) starts at the first profit, $0.24, and carries most CHEAP calls (a known limitation).
+  Every release is after the close: two count on their week's last day (2008-02-15, 2009-10-23). Kind DURABLE, risk 2; no theme live.
+  2010-2013: 209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_cmg_2010.py` on top of `gen_cmg.py` (check with the later one). README "CMG 2010-2013".
+  EPS as reported ($3.95, $5.64, $6.76, $8.75), 2005 kept at $0.66; still no guide in numbers. Each year from the latest 10-K that reports it (2004: FY2008 10-K).
+  The preliminary Q4 2012 results (8-K, public 2013-01-22) are words until the print (`quarter_words`); as fields they would move 2 dates to CHEAP.
+  CLOUD (2012-10-30) read on the FY2011 and FY2012 10-Ks: out of scope. Next: ECOMMERCE from 2015-01-01 needs `theme_reads` and `THEMES_READ`.
+  RICH 162, CHEAP 29, FAIR 18; BUY 193, ACCUMULATE 16. The tier carries no information: BULL starts at 2004's $0.24.
+  2014-2017: 208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_cmg_2014.py` on top of `gen_cmg_2010.py` (check with the latest one). README "CMG 2014-2017".
+  EPS as reported ($10.47, $14.13, $15.10, $0.77); FY2016 kept (the ShopHouse charge fails the distortion test). First guide: the $10.00 target for 2017, public 2016-10-26,
+  is current-year EPS from 2017-02-03 to the Q4 2017 print, as no filing withdraws it; without it 36 dates move to RICH. Five 8-Ks are words on a quarter.
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: out of scope. FY2016 makes BEAR -94.9% a year and puts P/Es near 500x above the window's 90th percentile.
+  RICH 119, FAIR 70, CHEAP 19; BUY 116, ACCUMULATE 64, WATCHLIST 16, AVOID 12. Next: FY2017 one-offs on the Q4 2017 release (public 2018-02-07), EV, CRYPTO.
+  2018-2021: 209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_cmg_2018.py` on top of `gen_cmg_2014.py` (check with the latest one). README "CMG 2018-2021".
+  EPS: $6.17 for 2017 as reported until the Q4 2018 release (public 2019-02-07) gives $6.81; from the Q2 2018 release the company's figures without its listed one-offs: $9.06, $14.05, $10.73.
+  No guide in numbers; the 2020 outlook is withdrawn (words shown). The $10.00 target stands on 5 dates of January 2018. EV and CRYPTO read on each 10-K: out of scope.
+  FY2016's $0.77 sets BEAR (-94.9% a year) and, from 2019-02-08, XBULL (+243%); its P/Es near 500x cap the percentile at the 90th. The tier says little.
+  RICH 203, FAIR 6; AVOID 200, WATCHLIST 9. Next: the Q4 2021 release (public 2022-02-09), 10-Ks without selected data, a split in 2024, GENAI, GLP1.
+  2022-2026: 259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_cmg_2022.py` on top of `gen_cmg_2018.py` (check with the latest one). README "CMG 2022-2026".
+  EPS: the company's figures without its listed one-offs ($25.42, $32.78, $44.86, $1.12, $1.17). The 50-for-one split is a `splits` record effective 2024-06-26 (`on_basis`). No guide in numbers.
+  GENAI and GLP1 read on each 10-K: out of scope. FY2016's $0.77 is the first of the ten years from 2026-02-05 (BULL +61.8% a year), so the tier is BUY throughout 2026 and says nothing.
+  RICH 102, FAIR 83, CHEAP 74; AVOID 108, BUY 71, WATCHLIST 59, ACCUMULATE 21. Last date 2026-12-18: CHEAP, BUY. With FY2026's figures FY2016 leaves the history.
+<!-- CMG notes end -->
