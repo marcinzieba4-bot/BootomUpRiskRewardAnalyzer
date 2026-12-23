@@ -4654,6 +4654,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   acquirer, so its history continues. EPS 2017 $5.85 (without the tax law's charge); FY2018 excluded (one-off gain; "ex-FY18"); 2019 $4.00 and 2020 $4.70 at GAAP, as the adjusted figures also leave out recurring purchase accounting.
   The adjusted EPS ranges are display only (`adj_eps_guide`), so last year's EPS stands. Each print has a `basis`: 2019 compares pro forma with pro forma, 2020 on as reported; Q4 2018 (from the 10-K) is n/r throughout.
   `completed_deals` replaces the pending text at the close. EV and CRYPTO are out of scope. All 209 dates RICH and AVOID; FY2018 at GAAP moves 47 classes, 2019 against Praxair alone 40, the adjusted EPS throughout 2.
+  LIN 2022-2026 (2022-01-07 to 2026-12-18, 259 dates, none refused; `gen_lin_2022.py`, README "LIN 2022-2026"): Linde plc, NYSE to 2023-11-06, Nasdaq from 2023-11-07; the holding company of 2023-03-01 keeps name and symbol.
+  GAAP EPS (2021 $7.32, 2022 $8.23, 2023 $12.59, 2024 $13.62, 2025 $14.61), last year's standing as the year's; adjusted ranges display only; FY2018 excluded throughout. From Q3 2024 most releases' tables are page pictures: the return
+  on capital, the Q4 2024 and Q4 2025 statements and one range were read by eye (pictures pinned by SHA-256). Q4 2021 and Q4 2025 have no currency figure. Q1 2022's 10-Q came after its release's weekly date: `note_before_10q`. GENAI and
+  GLP1 out of scope. RICH 140, FAIR 75, CHEAP 44; the median multiple rises from 21x to 33-36x as purchase-accounted years fill the window, so the improvement is mostly the yardstick. Adjusted EPS moves 134 classes, FY2018 at GAAP 119, a
+  five-year window 160. Last date 2026-12-18: CHEAP, BUY. The next range needs the Q4 2026 release and FY2026 10-K (segments revised in Q3 2026).
 <!-- LIN notes end -->
 <!-- PPG notes start -->
   PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2021-12-31, 732 dates), a full-data batch: the JNJ machinery with SHW's

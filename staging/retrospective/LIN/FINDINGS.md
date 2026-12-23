@@ -1,7 +1,7 @@
 # LIN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the LIN weekly dates: 732 from 2008-01-04 to 2021-12-31 in four batches (2008-2009 here, 2010-2013, 2014-2017 and 2018-2021 below), Praxair, Inc. (NYSE: PX; LIN is the
-series key) to 2018-10-30 and Linde plc (NYSE: LIN) after. They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
+Patterns seen in `outcome.json` for the LIN weekly dates: 991 from 2008-01-04 to 2026-12-18 in five batches (2008-2009 here, 2010-2013, 2014-2017, 2018-2021 and 2022-2026 below), Praxair, Inc. (NYSE: PX; LIN is the
+series key) to 2018-10-30 and Linde plc (NYSE: LIN, from 2023-11-07 Nasdaq: LIN) after. They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
 point-in-time build, validation outputs, firewall result and README section were committed and pushed, on 2026-12-22. Every date has its
 6-month, 1-, 2- and 3-year horizons. Total returns include the dividends ($0.375-0.55 a quarter over the horizons). The 15%/yr hurdle is
 +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), RICH should miss the hurdle
@@ -377,3 +377,90 @@ no 2-year horizon yet: 0 [] []
 - **Hypotheses to test on other tickers, not inputs:** (1) after a stock-funded merger with large purchase accounting, a GAAP multiple against a pre-merger history says little
   about price for years; a flag for "history and EPS on different bases" may serve better than a class; (2) the months between a merger's close and the first combined accounts may be
   a period of underpriced uncertainty. This is one stock with overlapping windows and one crash, so perhaps two independent cases: neither is shown here.
+
+# 2022-2026 (259 dates)
+
+Scored on 2026-12-23, only after the point-in-time build, validation outputs, README part and firewall result were committed and pushed. The tables cover the 155 dates
+to 2024-12-20 that have a full two years; the 104 later ones do not, and are read below on six months and a year only. The last 26 dates have no horizon at all.
+"FY21's, a bound or no range" means that no usable EPS range existed and the named year's EPS stood.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 43 | +45.7% | +24.6% to +71.3% | 37 | 34 | +31.3% | 2 |
+| class FAIR, legacy tier WATCHLIST (2022-07-08 to 2022-07-08) | 1 | +62.9% | +62.9% to +62.9% | 1 | 1 | +50.9% | 0 |
+| class RICH, legacy tier WATCHLIST (2022-07-15 to 2022-10-28) | 8 | +75.5% | +61.2% to +81.2% | 8 | 8 | +57.9% | 0 |
+| FY21E $4.70 (FY20's, a bound or no range) (2022-01-07 to 2022-02-04) | 5 | +31.4% | +24.6% to +39.9% | 1 | 5 | +18.1% | 0 |
+| FY22E $7.32 (FY21's, a bound or no range) (2022-02-11 to 2022-12-30) | 47 | +49.6% | +31.3% to +81.2% | 45 | 38 | +35.4% | 2 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-04) | 5 | +31.4% | +24.6% to +39.9% | 1 | 5 | +18.1% | 0 |
+| latest print Q4 2021 (2022-02-11 to 2022-04-22) | 11 | +48.4% | +43.6% to +70.3% | 11 | 11 | +25.4% | 0 |
+| latest print Q1 2022 (2022-04-29 to 2022-07-22) | 13 | +45.9% | +33.5% to +62.9% | 13 | 13 | +31.3% | 0 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-21) | 13 | +71.3% | +46.7% to +81.2% | 13 | 13 | +50.7% | 0 |
+| latest print Q3 2022 (2022-10-28 to 2022-12-30) | 10 | +37.1% | +31.3% to +61.2% | 8 | 1 | +35.3% | 2 |
+
+- 3y (52 dates with one): 28 of 52 cleared, 28 beat SPY; range +22.5% to +84.4%
+- 1y range -4.6 41.8 excess 2y -28.2 45.5
+- drawdown -22.6 -11.6
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 52 | +26.8% | -0.1% to +45.5% | 12 | 0 | +22.9% | 40 |
+| FY22E $7.32 (FY21's, a bound or no range) (2023-01-06 to 2023-02-03) | 5 | +35.9% | +29.3% to +43.7% | 4 | 0 | +38.0% | 1 |
+| FY23E $8.23 (FY22's, a bound or no range) (2023-02-08 to 2023-12-29) | 47 | +26.5% | -0.1% to +45.5% | 8 | 0 | +21.9% | 39 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-03) | 5 | +35.9% | +29.3% to +43.7% | 4 | 0 | +38.0% | 1 |
+| latest print Q4 2022 (2023-02-08 to 2023-04-21) | 11 | +35.0% | +24.2% to +45.5% | 7 | 0 | +29.6% | 4 |
+| latest print Q1 2023 (2023-04-28 to 2023-07-21) | 13 | +26.8% | +24.2% to +34.0% | 1 | 0 | +21.9% | 12 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-20) | 13 | +26.3% | +23.1% to +31.1% | 0 | 0 | +21.0% | 13 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | +5.9% | -0.1% to +23.1% | 0 | 0 | +11.7% | 10 |
+
+- 3y (51 dates with one): 3 of 52 cleared, 0 beat SPY; range +23.9% to +55.2%
+- 1y range 4.3 43.3 excess 2y -52.6 -1.0
+- drawdown -20.0 -15.1
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-11-29) | 20 | +8.0% | +0.1% to +18.2% | 0 | 0 | +0.6% | 20 |
+| class FAIR, legacy tier WATCHLIST (2024-02-07 to 2024-12-20) | 26 | +17.8% | +7.2% to +28.2% | 0 | 0 | +6.6% | 4 |
+| class RICH, legacy tier WATCHLIST (2024-11-01 to 2024-12-06) | 5 | +15.1% | +13.2% to +20.4% | 0 | 0 | +6.5% | 5 |
+| FY23E $8.23 (FY22's, a bound or no range) (2024-01-05 to 2024-02-02) | 5 | +11.3% | +8.7% to +15.9% | 0 | 0 | +11.2% | 5 |
+| FY24E $12.59 (FY23's, a bound or no range) (2024-02-07 to 2024-12-20) | 46 | +14.8% | +0.1% to +28.2% | 0 | 0 | +4.6% | 24 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-02) | 5 | +11.3% | +8.7% to +15.9% | 0 | 0 | +11.2% | 5 |
+| latest print Q4 2023 (2024-02-07 to 2024-04-26) | 12 | +12.9% | +6.8% to +17.8% | 0 | 0 | +1.4% | 5 |
+| latest print Q1 2024 (2024-05-03 to 2024-07-26) | 13 | +19.9% | +16.1% to +28.2% | 0 | 0 | +7.0% | 2 |
+| latest print Q2 2024 (2024-08-02 to 2024-10-25) | 13 | +5.0% | +0.1% to +12.3% | 0 | 0 | +1.3% | 9 |
+| latest print Q3 2024 (2024-11-01 to 2024-12-20) | 8 | +18.8% | +13.2% to +20.4% | 0 | 0 | +7.4% | 8 |
+
+- 3y: none yet
+- 1y range -9.8 11.0 excess 2y -41.4 -0.4
+- drawdown -20.0 -19.5
+
+## 2025-2026 on the horizons that exist
+
+| Class | Dates with one year | Median 1-yr return | Range | Beat SPY | Dates with six months | Median 6-mo return | Beat SPY |
+|---|---|---|---|---|---|---|---|
+| 2025 CHEAP (2025-04-04 to 12-19; six months to 12-26) | 10 | +24.0% | +15.3% to +34.0% | 8 | 11 | +22.3% | 9 |
+| 2025 FAIR (2025-01-03 to 10-24) | 40 | +8.7% | -2.6% to +16.2% | 1 | 40 | +2.9% | 11 |
+| 2025 RICH (2025-01-31) | 1 | +3.8% | | 0 | 1 | +5.2% | 0 |
+| 2026 CHEAP (2026-01-02 to 06-18) | 0 | | | | 10 | +7.7% | 7 |
+| 2026 FAIR (2026-01-23 to 06-12) | 0 | | | | 4 | +12.0% | 4 |
+| 2026 RICH (2026-02-13 to 04-24) | 0 | | | | 11 | -3.2% | 0 |
+
+## What the 2022-2026 labels suggest (hypotheses only)
+
+- **RICH stopped being wrong in 2023.** Of the 155 dates with two years, 71 calls held: 2 of 52 in 2022, 40 of 52 in 2023 and 29 of 51 in 2024. In 2022 the stock returned
+  +24.6% to +81.2% over two years against a RICH call on all dates but one, as in 2018-2021. From 2023 on it lagged SPY on every one of the 103 dates.
+- **The class ordered the dates from 2024 on, within each year.** 2024: FAIR's median was +17.8% over two years and RICH's +8.7%. 2025: CHEAP's median was +24.0% over one
+  year and FAIR's +8.7%. 2026 so far: CHEAP +7.7% and RICH -3.2% over six months. This is the first LIN range since 2008-2013 with classes to compare.
+- **Few independent cases stand behind that.** 2025's CHEAP dates are two clusters, two weeks in April and the weeks from 2025-10-31, and 2026's RICH is a single block set by one
+  quarter's charges (Q4 2025). Windows overlap. Three or four episodes, not dozens of cases.
+- **The ranking comes from inputs with known faults.** On the company's adjusted EPS most of the FAIR and CHEAP dates are RICH (`sens_lin_2022.py`), and part of the turn to CHEAP is the
+  median multiple rising as purchase-accounted years fill the window. A good label on this stretch does not show that the yardstick is right.
+- **Charges in the signals cost one-quarter calls.** RICH from 2026-02-13 to 04-24 followed a -438bp margin quarter with $229M of charges; the stock then trailed SPY on all 11 dates over six
+  months. In 2022, the quarter with the Russia charge (-54% EPS) preceded the range's best returns. One case each way.
+- **Hypotheses to test on other tickers, not inputs:** (1) a class becomes informative again only once the P/E window and the EPS share one accounting basis; (2) a steady compounder's
+  relative return is worst when its multiple stands near the top of its own range and its currency-free growth is near zero, as in 2023. One stock, one cycle: neither is shown here.
