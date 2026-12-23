@@ -45,6 +45,7 @@ Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/re
 """
 import argparse
 import datetime as dt
+import functools
 import json
 import math
 import os
@@ -486,6 +487,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    # read only: the price data and the theme registry are parsed once a run instead of once a date (the models are the same)
+    retro_tool.chart, retro_tool.load_taxonomy = functools.cache(retro_tool.chart), functools.cache(retro_tool.load_taxonomy)
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
