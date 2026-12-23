@@ -5355,7 +5355,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   with the 2022 results. Yahoo's 10.799 of March 2026 is right: CHF 9.80 and CHF 0.999 of par value repaid. New sources: otcmarkets.com and via.ritzau.dk (the company's own files), pdf.dfcfw.com. Complete to 2026-12-18.
 <!-- RHO notes end -->
 <!-- TSLA notes start -->
-  TSLA (in progress)
+  TSLA (Tesla Motors, Inc., from 2017-02-01 Tesla, Inc., Nasdaq: TSLA, CIK 1318605), the hundred-and-forty-first ticker: 2008-2021 requested,
+  49 dates built (2021-01-29 to 2021-12-31), 682 refused (`GATE.md`): no close before 2010-06-29 and every full year to FY2019 a loss per share.
+  The Q4 2020 update prints the first positive year (FY2020 GAAP $0.64). Positive non-GAAP years (2013, 2014, 2019) add back stock-based
+  compensation, so they anchor nothing (362 more dates otherwise, the deciding call). One year of history: the bounds rules apply. No guide in
+  numbers (the 50% average delivery growth has no field), so BASE is the latest quarter's revenue growth. Signals: deliveries, automotive gross
+  margin, revenue, operating expense gap, operating margin. The updates' tables are images, transcribed and asserted against the 10-Qs and 10-K.
+  DURABLE; EV on the watch list as beneficiary; bitcoin text only. RICH 18, FAIR 25, CHEAP 6, at 908x to 1,910x earnings: read the
+  README's caution. Extend with `gen_tsla_2226.py`; the builder stops at the next split until it is encoded (retro/README.md, "TSLA").
 <!-- TSLA notes end -->
 <!-- HD notes start -->
   HD (The Home Depot, Inc., NYSE: HD, CIK 354950), the hundred-and-forty-second ticker, sits in `staging/retrospective/HD` (2008-01-04 to 2009-12-31, 105 dates,
