@@ -4,7 +4,8 @@
 |---|---|---|---|---|
 | DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | checked and merged (105) |
 | DE | 2010-2013 | session_01XUZFMm7561GeQvyGfHFxje | 2026-12-23 22:22 | checked and merged (209, 2008-2009 corrected) |
-| DE | 2014-2017 | session_01XUZFMkQNccMsEc4k5BzQVA | 2026-12-23 23:07 | running |
+| DE | 2014-2017 | session_01XUZFMkQNccMsEc4k5BzQVA | 2026-12-23 23:07 | checked and merged (208) |
+| DE | 2018-2021 | session_01XUZFMhmggXFnaL5RvDHRYW | 2026-12-23 23:33 | running |
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | first DONE a4d84f6fe checked (101 built, 4 refused), NOT merged: net profit outlooks as EPS guides to be settled; source question with the owner |
 | FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
@@ -13,7 +14,8 @@
 | FER | 2022-2026 | session_01XUZFMkr2x7gGiZ7evStoTE | 2026-12-23 23:24 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
 | EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | checked and merged (209) |
-| EMR | 2014-2017 | session_01XUZFMmNkuLx5too3cVqBCZ | 2026-12-23 22:51 | running |
+| EMR | 2014-2017 | session_01XUZFMmNkuLx5too3cVqBCZ | 2026-12-23 22:51 | checked and merged (208) |
+| EMR | 2018-2021 | session_01XUZFMmH75ebbR6Xe7ZoHok | 2026-12-23 23:33 | running |
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | checked and merged (105) |
 | TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | checked and merged (209) |
 | TDG | 2014-2017 | session_01XUZFMjfq1weGEYC7cMF1hi | 2026-12-23 22:47 | checked and merged (209) |
@@ -21,10 +23,12 @@
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
 | PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | checked and merged (209) |
 | PH | 2014-2017 | session_01XUZFMhdHARG5Xfck9fv7Xi | 2026-12-23 22:43 | checked and merged (209) |
-| PH | 2018-2021 | session_01XUZFMhiSiE1aGV2hruKTSb | 2026-12-23 23:10 | running |
+| PH | 2018-2021 | session_01XUZFMhiSiE1aGV2hruKTSb | 2026-12-23 23:10 | checked and merged (209) |
+| PH | 2022-2026 | session_01XUZFMkteiNqdNFrURDDsh7 | 2026-12-23 23:34 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | checked and merged (105) |
 | TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | checked and merged (209) |
-| TT | 2014-2017 | session_01XUZFMirzT5C564XWYABXkv | 2026-12-23 23:00 | running |
+| TT | 2014-2017 | session_01XUZFMirzT5C564XWYABXkv | 2026-12-23 23:00 | checked and merged (209) |
+| TT | 2018-2021 | session_01XUZFMi45BE3XjEpgSazbNE | 2026-12-23 23:33 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 
 ## Decisions given to sessions
@@ -55,3 +59,5 @@
 - 2026-12-23, DSV 2008-2009: aeb6efba6 applies the VST ruling (CHEAP 76, RICH 23, FAIR 2) and passes chk.sh. Kept off this branch until the owner answers on the source.
   Both corrections came after the first outcomes were computed, so the DSV series is not a clean blind test (its README says so): repeat that wherever DSV is compared.
 - 2026-12-23, chk.sh: the count of changed earlier files matched nothing and always printed 0. Fixed (control: DE 2010-2013 gives 315); every range merged before was counted again, 0 changed.
+- 2026-12-23, TT 2014-2017: 2008 stays at the company's $3.34 (with Allegion) beside 2009 without it, by the LMT (IS&GS), LOW and PEP seam rule. 170 of 209 labels rest on it
+  (120 RICH would be CHEAP). To be repeated wherever the labels of 2014-2017 are used.
