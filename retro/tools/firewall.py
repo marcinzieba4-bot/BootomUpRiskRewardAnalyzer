@@ -7504,6 +7504,9 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        # SHEL 2010-2013: a later statement of every company matter known before the cutoff, and a new one
+        for k in sorted({m["key"] for m in f.get("company_matters", [])}) + ["PLANTED"]:
+            f.setdefault("company_matters", []).append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
     # </SHEL firewall block>
     # <NOT firewall block>
     # </NOT firewall block>

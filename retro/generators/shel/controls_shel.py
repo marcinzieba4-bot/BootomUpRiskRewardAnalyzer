@@ -7,7 +7,7 @@ after it changes (a fact that changes nothing there is 'inert').
 
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its production by 10 thousand barrels a day; each Q4 print's
 full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's words are replaced; each dividend is set to $0.99 a
-quarter. --part K/N runs every Nth control only."""
+quarter; each company matter's words are replaced (from 2010). --part K/N runs every Nth control only."""
 import argparse
 import contextlib
 import copy
@@ -79,6 +79,9 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} at $0.99", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+for i, m in enumerate(facts0.get("company_matters", [])):
+    if inside(m):
+        cs.append((f"matter '{m['key']}' of {m['published']} replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)

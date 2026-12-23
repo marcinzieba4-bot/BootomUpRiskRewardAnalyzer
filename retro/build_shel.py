@@ -2,7 +2,7 @@
 """
 Build SHEL retrospective models from the dated fact sheet (retro/facts/SHEL.json).
 
-SHEL is the series key (the folder, TICKER and Yahoo's symbol for the whole history). In 2008-2009 the company is Royal Dutch Shell plc and
+SHEL is the series key (the folder, TICKER and Yahoo's symbol for the whole history). In 2008-2013 the company is Royal Dutch Shell plc and
 the US line its Class A ADR, NYSE: RDS.A; each model prints the name and symbol its own annual report gives (LISTED_SYMBOL).
 
 The sibling of build_cvx.py: the same frozen rules (retro method r2), the same weekly dates and the same market statistics, with this
@@ -13,12 +13,17 @@ company's signals (retro/templates/shel_engine.py.tmpl). For each as-of date the
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 Share basis: one ADR is two ordinary shares ('ads_ratio' in the fact sheet, where every per-share fact is already on the ADR).
-The fiscal year is the calendar year. No filing of 2007-2009 gives earnings, revenue or margin guidance in numbers, so the no-guide rules of
+The fiscal year is the calendar year. No filing of 2007-2013 gives earnings, revenue or margin guidance in numbers, so the no-guide rules of
 method r2 apply on every date (retro/README.md, "SHEL"):
   - current-FY EPS: the last full year's EPS stands (the rollover rule),
   - forward revenue growth: the latest quarter's revenue growth, as reported,
   - guided margin step: none; the margin signal uses the latest quarter's change in pre-tax margin.
 Each annual report's production outlook for its next year is shown and feeds nothing (method r2 has no volume input).
+From the Q4 2009 release a year beyond ten drops the earliest: the history holds the ten fiscal years to the latest one (the IBE, HON, UPS,
+WM and TMO rule; no date of 2008-2009 holds more). Company matters (deals and charges, 'company_matters') are text only: from the first
+filing that states them until the next annual report, the latest statement of each (the CVX encoding). From CLOUD's live date (2012-10-30)
+the durability 'why' states that theme's registered scope and that this company's filings do not use the word; it is on no list. The builder
+stops at the next theme.
 EPS is reported diluted EPS from continuing operations; the current-cost-of-supplies EPS and the identified items are shown, not used.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is the
@@ -144,11 +149,13 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
+    # CLOUD (live from 2012-10-30) is read as out of scope: its registered scope names no oil and gas producer, and no filing of this company
+    # from 2010 to 2013 contains the word cloud (the FCX, MRK and CVX encoding).
     # no disruption theme in taxonomy_eras.json is live for an oil and gas producer on these dates (ENERGY_TRANSITION, which carries oil, gas
     # and refining, starts later): the annual report's climate risk factor stays in the durability 'why' (the PEP obesity rule). A later live
     # theme, an event or a change of name needs its reading decided first.
     live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    if set(live) - {"OFFSHORE"}:
+    if set(live) - {"OFFSHORE", "CLOUD"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for this company decided first")
     if [x for k in ("events", "company_names") for x in facts[k] if x["published"] <= as_of]:
         sys.exit(f"{as_of}: no encoding yet for an event or a change of company name; decide one first")
@@ -183,6 +190,14 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_production_note=f'{a["production_note"]}',
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    # the history holds the ten fiscal years to the latest one: a Q4 print's year beyond ten drops the earliest (the IBE, HON, UPS, WM and
+    # TMO rule); no date of 2008-2009 holds more than ten years, so none changes
+    while len(reported(h)) > 10:
+        y0 = str(min(reported(h)))
+        for k in ("eps_normalized", "eps_excluded", "revenue_usd_b", "diluted_shares_m"):
+            if k in h:
+                h[k] = {y: x for y, x in h[k].items() if y != y0}
+        h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope); before the
     # first print in the fact sheet, the vintage names it
@@ -256,6 +271,17 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = "Prices,\n  not only volumes, move these earnings."
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if "CLOUD" in live:                            # out of scope: the reading, text only
+        scope = retro_tool.load_taxonomy()["themes"]["CLOUD"]["scope"]
+        why += (f"; CLOUD, live from {retro_tool.load_taxonomy()['themes']['CLOUD']['live_from']}, is scoped to '{scope}': it names no oil and gas producer, and the "
+                "company's annual reports and results releases since 2010 do not use the word cloud")
+    # company matters public since the vintage (the r2 scope of events), the latest statement of each, text only
+    matters = {}
+    for m in [m for m in facts.get("company_matters", []) if h["published"] <= m["published"] <= as_of]:
+        matters.pop(m["key"], None)
+        matters[m["key"]] = m
+    if matters:
+        why += "; shown only, no field: " + "; ".join(f"{k}: '{m['quote']}' ({m['doc']})" for k, m in matters.items())
     kind, pit_risk = h["kind"], 2
     cat3 = (f"(3) The {fy_now} production outlook — '{gp['production_quote']}' ({gp['doc']}; display only): no earnings or revenue guide"
             if gp else f"(3) A {fy_now} guide — none in numbers: no filing gives earnings or revenue guidance")
@@ -269,7 +295,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + ([dividend_src] if dividend_src else [])
            + ([gp["source"]] if gp else [])
-           + latest.get("extra_sources", []) + split_ids)
+           + latest.get("extra_sources", []) + [m["source"] for m in matters.values()] + split_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "C0", "published": as_of, "title": f"Yahoo Finance daily prices, the {exchange}: {listed} history and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
