@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the documents behind retro/facts/RHO.json (2008-2013) and convert each to DIR/<name>.txt.
+Download the documents behind retro/facts/RHO.json (2008-2017) and convert each to DIR/<name>.txt.
 
     python3 retro/generators/rho/fetch_rho.py DIR
 
@@ -53,6 +53,23 @@ URLS.update({
     "opex": WPN + "1484-roche-announces-implementation-plans-for-its-operational-excellence-program", "nutley": WPN + "2125-roche-to-streamline-research-and-development-activities",
     "illumina1": SEC + "1110803/000095010312000298/dp28231_sctoc.htm", "illumina2": SEC + "1110803/000095010312002007/dp30025_exa5xxxiv.htm",
     "illumina3": SEC + "1110803/000095010312002061/dp30079_sctota.htm",
+})
+
+# 2014-2017 (gen_rho_2014.py). The releases of 2016 on are pages of www.roche.com (its robots.txt allows them); the company's file server gives figures only
+RCH, INV = "https://www.roche.com/media/releases/med-cor-", "https://assets.cwp.roche.com/imported/en/inv-update-{}-e.pdf"
+URLS.update({
+    "fr2013": CWP + "x/2e7a72c005/fb13e.pdf", "fr2014": VSL + "2014-Roche-fb14e.pdf", "fr2015": VSL + "2015-Roche-fb15e.pdf", "fr2016": VSL + "2016-Roche-fb16e.pdf",
+    "hy2016": CWP + "edbd6590d4/hy16e.pdf", "r2013fy": REL.format("2014-01-30"), "r2014fy": REL.format("2015-01-28"), "r2015fy": REL.format("2016-01-28"),
+    "fy2013": WPN + "2688-roche-delivers-strong-2013-results", "fy2014": "https://www.marktpuls.ch/artikel/permalink/101762", "fy2015": RCH + "2016-01-28", "fy2016": RCH + "2017-02-01",
+    "q12014": WPN + "2755-roche-with-good-start-in-2014", "r2014q1": REL.format("2014-04-15"), "r2014h1": REL.format("2014-07-24"), "i2014h1": INV.format("2014-07-24"),
+    "9m2014": WPN + "2922-roche-delivers-solid-sales-growth-for-the-first-nine-months-of-2014", "r20149m": REL.format("2014-10-16"),
+    "q12015": WPN + "3071-roche-reports-strong-sales-growth-in-the-first-quarter-of-2015", "r2015q1": REL.format("2015-04-22"), "h12015": "https://www.marktpuls.ch/artikel/permalink/127392",
+    "9m2015": WPN + "3244-roche-delivers-strong-sales-growth-in-the-first-nine-months-of-2015", "r20159m": REL.format("2015-10-22"),
+    "q12016": RCH + "2016-04-19", "h12016": RCH + "2016-07-21", "9m2016": RCH + "2016-10-20", "q12017": RCH + "2017-04-27", "h12017": RCH + "2017-07-27", "i2017h1": INV.format("2017-07-27"),
+    "9m2017": RCH + "2017-10-19", "intermune1": WPN + "2868-roche-and-intermune-reach-definitive-merger-agreement", "intermune2": SEC + "1087432/000095010314006680/dp49715_sctota-4.htm",
+    "foundation1": WPN + "2984-roche-enters-a-broad-strategic-collaboration-with-foundation-medicine-in-the-field-of-molecular-information-in-oncology",
+    "foundation2": SEC + "1488613/000095010315002789/dp55110_sctota-6.htm", "network": WPN + "3273-roche-to-restructure-its-manufacturing-network-for-small-molecules",
+    "ignyta": WPN + "4241-roche-and-ignyta-reach-definitive-merger-agreement",
 })
 
 

@@ -19,7 +19,7 @@ The method r2 inputs map as follows (retro/README.md, "RHO"):
   - Yahoo's closes before 8 June 2000 are put back to the price as traded (the Givaudan spin-off, a factor Yahoo does not list),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
-  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31 (2014-2017: --weekly 2014-01-06 2017-12-31)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHO/20*/ --no-index
 """
 import argparse
@@ -50,8 +50,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "also"}      # 'also': the other documents that state the print's figures (from 2010)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina")      # the last two from 2010
-THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases"}      # what each live theme displaces: none sells medicines or tests
+NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta")      # "programme" and "illumina" from 2010, the last four from 2014
+THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
+                "ENERGY_TRANSITION": "fossil fuel reserves and refining"}      # what each live theme displaces: none sells medicines or tests
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
 
 
@@ -136,8 +137,11 @@ def check_price_basis(facts, px, as_of):
     for y, x in pb["years"].items():
         if facts["sources"][x["source"]]["published"] <= as_of:
             c = [px[d][2] for d in of(y)]
+            if x.get("from_opening"):              # from 2013 the company's range counts the opening price, the last close of the year before
+                c = [px[of(str(int(y) - 1))[-1]][2]] + c
             have, want = [max(c), min(c), c[-1]], x["high_low_close"]
             tol = [{"2001": 1.01, "2008": 0.51}.get(y, 0.011), 0.011, 0.11 if y == "2008" else 0.011]      # the known differences (fact sheet, price_basis note)
+            tol = x.get("tolerance", tol)
             assert all(abs(a - b) < t for a, b, t in zip(have, want, tol)), (y, "the RO.SW prices are not as traded", have, want)
     if facts["sources"][pb["year_end_close"]["source"]]["published"] <= as_of:
         for y, want in pb["year_end_close"]["values"].items():
