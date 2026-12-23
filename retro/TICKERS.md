@@ -5376,5 +5376,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BKNG (in progress)
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
-  CMG (in progress)
+  CMG (Chipotle Mexican Grill, Inc., NYSE: CMG): 2008-01-04 to 2009-12-31, 105 dates, none refused. README "CMG"; generator `retro/generators/cmg/`.
+  Set-up: COST builder and engine with the listing rule; P/E window from the 2006-01-26 listing; prices as traded (Yahoo's later factor undone).
+  History from 2004 (2001-2003 were losses). 2005 is the company's $0.66 without a tax valuation allowance release ($1.43 reported).
+  No EPS, revenue or margin guide in numbers: last full year's EPS, latest quarter's revenue growth, less net share issuance. Outlook words are display only.
+  Signals: comparable restaurant sales, restaurant level margin, revenue, restaurants in operation, operating margin; rule T on 2001-2006.
+  CHEAP 91, FAIR 8, RICH 6; BUY on all 105. BULL (+77% to +131%/yr) starts at the first profit, $0.24, and carries most CHEAP calls (a known limitation).
+  Every release is after the close: two count on their week's last day (2008-02-15, 2009-10-23). Kind DURABLE, risk 2; no theme live.
 <!-- CMG notes end -->
