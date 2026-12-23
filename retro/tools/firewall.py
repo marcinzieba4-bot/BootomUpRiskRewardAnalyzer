@@ -7933,7 +7933,7 @@ try:
                            # change the gate's result on the dates after it that the real facts refuse. Then the models: on disk, every kind of
                            # fact the builder reads planted after the cutoff with absurd values (a Q4 print with its guides, its full year and a
                            # restatement of every earlier year, a vintage with an excluded year, a dividend, a repurchase program, deals and the
-                           # closing of every real one, a 7-for-1 split, a spin-off with a reverse split, theme readings, and the lists the builder
+                           # closing of every real one, a withdrawal of every year's outlook, a 7-for-1 split, a spin-off with a reverse split, theme readings, and the lists the builder
                            # refuses until encoded), and every price of HLT and the S&P 500 from the cutoff on times 10; every model dated before
                            # the cutoff must rebuild byte for byte with no planted text
         sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -7959,7 +7959,7 @@ try:
             sys.exit(1 if gate_bad else 0)
         f = copy.deepcopy(f0)
         r = {k: 1.0 for k in f0["prints"][0]["raw"]}
-        r.update(rev_m=5.0, rev_prior_m=400.0, fees_m=5.0, fees_prior_m=400.0, revpar_pct=-99.0, occupancy_pts=-99.0, aebitda_m=-99.0, eps_adj=0.01, eps_adj_prior=9.99)
+        r.update(mf_fees_m=5.0, mf_fees_prior_m=400.0, rev_m=5.0, rev_prior_m=400.0, fees_m=5.0, fees_prior_m=400.0, revpar_pct=-99.0, occupancy_pts=-99.0, aebitda_m=-99.0, eps_adj=0.01, eps_adj_prior=9.99)
         years = sorted({y for v in f0["history_vintages"] for y in v["eps_gaap"]})
         f["prints"].append({
             "quarter": "Q4 2099", "fy": 2099, "q": 4, "published": later, "source": last["source"], "release": later,
@@ -7970,7 +7970,7 @@ try:
                           "restates_eps": {y: 0.01 for y in years}, "note": "PLANTED"}})
         v = copy.deepcopy(f0["history_vintages"][-1])
         v.update(published=later, source=last["source"], fy_label="FY99", periods=whole, eps_normalized={y: 0.01 for y in years[1:]},
-                 eps_gaap={y: 0.01 for y in years}, eps_excluded={years[0]: "PLANTED"}, also_sources=[], revenue_usd_b={y: 0.01 for y in years},
+                 eps_gaap={y: 0.01 for y in years}, eps_excluded={years[0]: "PLANTED"}, eps_basis="GAAP", also_sources=[], revenue_usd_b={y: 0.01 for y in years},
                  diluted_shares_m={y: 1.0 for y in years}, groups=[["PLANTED", 1, -99]], why_quotes=["PLANTED"],
                  one_off_tests={y: {"kept": y != years[0]} for y in years},
                  **{k: "PLANTED" for k in ("kind", "normalization", "revenue_note", "shares_note", "words_from", "ota_quote", "sharing_quote", "groups_basis",
@@ -7986,7 +7986,9 @@ try:
         f["distributions"].append({**copy.deepcopy(f0["distributions"][-1]), "published": later, "effective": later, "name": "PLANTED", "split_ratio": 7})
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED"})
-        for k in ("guides", "guide_words", "restatements", "events", "company_names"):
+        for y in range(2014, 2027):    # a later withdrawal of every year's outlook (HLT 2018-2021)
+            f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "fy": y, "withdrawn": sorted(build_hlt.GUIDE_FIELDS), "withdrawn_quote": "PLANTED"})
+        for k in ("guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
