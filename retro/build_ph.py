@@ -14,18 +14,20 @@ each as-of date the builder
 
 The method r2 inputs (decided before any PH model was built; retro/README.md, "PH"):
   - EPS: diluted EPS from continuing operations, GAAP, each year from the latest 10-K that reports it; a year the company published without
-    a one-off charge uses that figure (FY2008, $5.61 without the litigation reserve: the ACN rule). No year is a loss or excluded;
+    a one-off charge uses that figure (FY2008, $5.61 without the litigation reserve: the ACN rule), and so does an earlier year the company
+    first publishes that way in a later Q4 release, from that release (FY2013). No year is a loss or excluded;
   - current-FY EPS: the midpoint of the latest fiscal-year EPS range, from the releases. A Q4 release's guide is the next year's;
   - forward sales growth: while Parker guides sales by segment only and states no total, none is derived (the MSFT segment rule) and BASE takes
     the latest quarter's net sales growth plus the net buyback; the segment ranges are quoted in the guide text. From the Q3 FY13 slides
     (2013-04-25) a total range is stated: its midpoint is the forward growth;
   - guided margin step: none while no total is stated (the margin signal uses the latest quarter's pre-tax margin change); from the same slides
-    the total segment margin range's midpoint against the last full year's segment margin (method r2's guided step, the HON rule);
+    the total segment margin range's midpoint against the last full year's segment margin (method r2's guided step, the HON rule). A guide
+    before restructuring steps from the last year's margin on the company's same basis;
   - a Q4 release's twelve months extend the history from its date until the 10-K, and the first of eleven years leaves (ten fiscal years);
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
 The kind is DURABLE: no 10-K to the date calls the business cyclical (the MU and MMM rule; the class label only). No disruption theme in
-taxonomy_eras.json is live for a diversified industrial to 2013 (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is read on the
-10-Ks' own words: the vintage's cloud_note), so the builder refuses events, a change of name, a later split and any other live theme until an
+taxonomy_eras.json covers a diversified industrial to 2017 (OFFSHORE is scoped to IT services; CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are
+read on the 10-Ks' own words from the day each goes live: THEME_NOTES), so the builder refuses events, a change of name, a later split and any other live theme until an
 encoding is decided. From the Q1 FY14 print the two industrial signals carry the names the release gives those lines (the renamed-line rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -36,6 +38,7 @@ Output goes to staging/retrospective/PH until the series is added to the archive
 Usage
   python3 retro/build_ph.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_ph.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_ph.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_ph.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PH/<AS_OF>
 """
@@ -67,7 +70,10 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "seg_sales_guide", "seg_margin_guide", "seg_base_m",
               "seg_guide_doc"}
 # optional: the company's own totals (from the Q3 FY13 slides), the range as published beside the one without an item, renamed lines
-GUIDE_OPTIONAL = {"total_sales_guide", "total_margin_guide", "eps_guide_published", "seg_names"}
+GUIDE_OPTIONAL = {"total_sales_guide", "total_margin_guide", "eps_guide_published", "seg_names",
+                  "total_note", "total_sales_base_b"}      # 2014-2017: what the stated totals leave out; the sales base when it is not last year's
+# themes that go live after OFFSHORE, in order, and the vintage field that holds each one's reading on Parker's own words
+THEME_NOTES = [("CLOUD", "cloud_note"), ("ECOMMERCE", "ecommerce_note"), ("STREAMING", "streaming_note"), ("ENERGY_TRANSITION", "transition_note")]
 YAHOO_SPLITS = {"1997-09-08": 1.5, "2007-10-02": 1.5}     # Yahoo's splits since 1997; the builder refuses any other
 SEG_NAMES = {"na": "Industrial North America", "intl": "Industrial International", "aero": "Aerospace", "cic": "Climate & Industrial Controls"}
 RENAMED = {"na": "Diversified Industrial North America", "intl": "Diversified Industrial International"}
@@ -124,7 +130,7 @@ def derive(r):
     return {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]), "na_pct": g(r["na_prior_m"], r["na_m"]),
             "intl_pct": g(r["intl_prior_m"], r["intl_m"]), "segm": segm, "segm_bp": round((segm - segm0) * 100, 1), "ptm": ptm,
             "ptm_bp": round((ptm - ptm0) * 100, 1), "eps_q": r.get("eps_company", round(r["eps_printed"] / r["split_factor"], 4)),
-            "eps_q_prior": round(r["eps_prior_printed"] / r["split_factor"], 4),
+            "eps_q_prior": r.get("eps_prior_company", round(r["eps_prior_printed"] / r["split_factor"], 4)),
             "diluted_shares_m": round(r["dil_sh_printed_m"] * r["split_factor"], 3)}
 
 
@@ -178,7 +184,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] > max(reported(h)):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
             assert a["eps_normalized"] > 0, (p["quarter"], "an excluded year needs an encoding first")
-            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+            restated = a.get("eps_restated", {})      # an earlier year the company first publishes without one-offs in this release (the ACN rule)
+            assert set(restated) <= set(h["eps_normalized"]), (p["quarter"], "a restated year outside the history")
+            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], **restated, y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -227,13 +235,18 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label = fwd_short = f"{fy_now} sales guide"
         fwd_period, fwd_kind = fy_now, f"total sales against {fy_prev_s}, as {gt['seg_guide_doc']} state it"
         fy_rev_b, fy_rev_label = last_rev * (1 + sum(fwd) / 200), f"{fy_now} sales guide midpoint"
+        if "total_sales_base_b" in gt:     # growth stated against last year's sales without a business: the dollar base is the stated one
+            assert 0.98 < gt["total_sales_base_b"] / last_rev <= 1, (as_of, gt["total_sales_base_b"], last_rev)
+            fy_rev_b = gt["total_sales_base_b"] * (1 + sum(fwd) / 200)
+            fy_rev_label += f" of {sum(fwd) / 2:+g}% on {fy_prev_s} sales of ${gt['total_sales_base_b']:.2f}B without the joint venture"
         margin_guided, fy_margin_base = True, round(sum(gt["total_margin_guide"]) / 2, 3)
     if ge:
         gname = {**SEG_NAMES, **ge.get("seg_names", {})}
-        total = (f"total sales against {fy_prev_s} {pct_range(*gt['total_sales_guide'])} and total segment margin {gt['total_margin_guide'][0]:.1f}-"
-                 f"{gt['total_margin_guide'][1]:.1f}%, a step of {(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s "
-                 f"{h['prev_fy_op_margin']:.2f}%" if gt else "no consolidated sales or margin guide")
-        seg = lambda key: ", ".join(f"{gname[k]} {pct_range(*v) if key == 'seg_sales_guide' else f'{v[0]:.1f}-{v[1]:.1f}%'}" for k, v in ge[key].items())
+        mrng = lambda v: f"{v[0]:.1f}%" if v[0] == v[1] else f"{v[0]:.1f}-{v[1]:.1f}%"      # one figure (2014) or a range
+        total = (f"total sales against {fy_prev_s} {pct_range(*gt['total_sales_guide'])} and total segment margin "
+                 f"{mrng(gt['total_margin_guide'])}, a step of {(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s "
+                 f"{h['prev_fy_op_margin']:.2f}%" + (f" ({gt['total_note']})" if gt.get("total_note") else "") if gt else "no consolidated sales or margin guide")
+        seg = lambda key: ", ".join(f"{gname[k]} {pct_range(*v) if key == 'seg_sales_guide' else mrng(v)}" for k, v in ge[key].items())
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: "
                       f"{ge['eps_guide_note']}); {total}; by segment, in {ge['seg_guide_doc']}: sales against "
                       f"{fy_prev_s} {seg('seg_sales_guide')}; operating margins {seg('seg_margin_guide')}")
@@ -289,7 +302,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PH first", live)
+    order = ["OFFSHORE"] + [k for k, _ in THEME_NOTES]
+    assert [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for PH first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
@@ -297,9 +311,10 @@ def build(as_of, facts, raw, spx, engine, out):
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped "
            "to IT services), so the watch list is empty")
     if len(live) > 1:   # from CLOUD's live date: each live theme with its registered scope, and the current 10-K's words
-        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its reading of the 10-K")
+        fields = [f for _, f in THEME_NOTES][:len(live) - 1]
+        assert all(h.get(f) for f in fields), (as_of, "a live theme: the vintage needs its reading of the 10-K", fields)
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date ("
-               + "; ".join(f"{k}: {sc}" for _, k, sc in live) + f"), so the watch list is empty; {h['cloud_note']}")
+               + "; ".join(f"{k}: {sc}" for _, k, sc in live) + f"), so the watch list is empty; {'; '.join(h[f] for f in fields)}")
     kind = h["kind"]
     cat4 = (f"(4) Corporate, interest and other costs — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}")
