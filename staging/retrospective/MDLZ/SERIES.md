@@ -525,3 +525,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $43.38 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | +4.8pp | +17.6% | ✗ |
 | 2017-12-22 | $43.36 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | +8.4pp | +18.2% | ✗ |
 | 2017-12-29 | $42.80 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | +8.3pp | +20.3% | ✗ |
+| 2018-01-05 | $43.23 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -0.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | +8.4pp | +19.7% | ✗ |
+| 2018-01-12 | $42.47 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | +11.5pp | +22.4% | ✗ |
+| 2018-01-19 | $44.14 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +7.4pp | +18.3% | ✗ |
+| 2018-01-26 | $44.42 | Mondelēz International, Inc. Q3 FY17 results | 2.45 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +10.2pp | +18.0% | ✗ |
+| 2018-02-02 | $45.50 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.29 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.6% | +9.9pp | +15.7% | ✓ |
+| 2018-02-09 | $42.14 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.47 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.1% | +12.9pp | +25.5% | ✓ |
+| 2018-02-16 | $44.14 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.36 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.9% | +12.3pp | +20.3% | ✓ |
+| 2018-02-23 | $43.75 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.38 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.0% | +13.7pp | +21.8% | ✓ |
+| 2018-03-02 | $44.42 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.34 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.8% | +10.9pp | +20.3% | ✓ |
+| 2018-03-09 | $44.27 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.34 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.5% | +24.3pp | +21.1% | ✓ |
+| 2018-03-16 | $43.19 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.40 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.2% | +18.2pp | +24.3% | ✓ |
+| 2018-03-23 | $40.51 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.54 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.6% | +17.9pp | +32.4% | ✓ |
+| 2018-03-29 | $41.73 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.47 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.1% | +18.7pp | +28.4% | ✓ |
+| 2018-04-06 | $41.48 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.48 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.5% | +24.3pp | +29.2% | ✓ |
+| 2018-04-13 | $42.09 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.46 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.6% | +20.5pp | +27.5% | ✓ |
+| 2018-04-20 | $40.11 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.57 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.6% | +28.9pp | +33.9% | ✓ |
+| 2018-04-27 | $39.93 | Mondelēz International, Inc. Q4 FY17 results | 2.45 | +0.57 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.2% | +22.4pp | +34.6% | ✓ |
+| 2018-05-03 | $37.57 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +1.21 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | +28.7pp | +43.1% | ✓ |
+| 2018-05-11 | $39.23 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.92 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.9% | +23.6pp | +36.9% | ✓ |
+| 2018-05-18 | $39.65 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.89 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.9% | +21.1pp | +35.4% | ✓ |
+| 2018-05-25 | $39.58 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.89 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.9% | +18.3pp | +35.5% | ✓ |
+| 2018-06-01 | $39.56 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.88 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.4% | +21.7pp | +35.6% | ✓ |
+| 2018-06-08 | $39.78 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.86 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.1% | +19.9pp | +34.8% | ✓ |
+| 2018-06-15 | $40.82 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.80 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.7% | +16.3pp | +31.2% | ✓ |
+| 2018-06-22 | $41.30 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.77 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.9% | +14.8pp | +29.6% | ✓ |
+| 2018-06-29 | $41.00 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.78 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.7% | +12.3pp | +30.4% | ✓ |
+| 2018-07-06 | $42.35 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.71 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.0% | +7.9pp | +26.1% | ✓ |
+| 2018-07-13 | $42.83 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.68 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.7% | +9.1pp | +24.5% | ✓ |
+| 2018-07-20 | $42.45 | Mondelēz International, Inc. Q1 FY18 results | 2.75 | +0.69 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.0% | +11.0pp | +25.5% | ✓ |
+| 2018-07-27 | $42.90 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.77 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.6% | +15.8pp | +24.2% | ✓ |
+| 2018-08-03 | $43.76 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.72 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.8% | +11.9pp | +21.8% | ✓ |
+| 2018-08-10 | $41.94 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.82 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.5% | +15.1pp | +27.2% | ✓ |
+| 2018-08-17 | $42.71 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.78 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.4% | +15.0pp | +25.0% | ✓ |
+| 2018-08-24 | $42.39 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.79 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.9% | +18.8pp | +26.1% | ✓ |
+| 2018-08-31 | $42.72 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.78 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.6% | +17.0pp | +25.2% | ✓ |
+| 2018-09-07 | $42.52 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.77 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.3% | +18.3pp | +25.9% | ✓ |
+| 2018-09-14 | $43.80 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.71 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.4% | +17.2pp | +22.4% | ✓ |
+| 2018-09-21 | $43.94 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.70 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.1% | +16.3pp | +22.1% | ✓ |
+| 2018-09-28 | $42.96 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.75 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.2% | +18.4pp | +24.9% | ✓ |
+| 2018-10-05 | $42.42 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.78 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.8% | +17.9pp | +26.6% | ✓ |
+| 2018-10-12 | $41.12 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.85 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.1% | +16.3pp | +30.7% | ✓ |
+| 2018-10-19 | $41.80 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.78 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.1% | +14.3pp | +28.8% | ✓ |
+| 2018-10-26 | $40.11 | Mondelēz International, Inc. Q2 FY18 results | 2.85 | +0.87 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.3% | +11.1pp | +34.4% | ✓ |
+| 2018-10-31 | $41.98 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.58 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +31.9% | +7.1pp | +28.4% | ✗ |
+| 2018-11-09 | $44.30 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.72 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.3% | -0.4pp | +21.9% | ✓ |
+| 2018-11-16 | $44.27 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.72 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.6% | +1.1pp | +22.2% | ✗ |
+| 2018-11-23 | $43.79 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.68 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.1% | -4.0pp | +23.8% | ✗ |
+| 2018-11-30 | $44.98 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.77 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.7% | -2.7pp | +20.7% | ✗ |
+| 2018-12-07 | $43.80 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.69 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +38.5% | -5.8pp | +24.2% | ✗ |
+| 2018-12-14 | $43.55 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.67 | 0.76x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.7% | -7.6pp | +25.1% | ✗ |
+| 2018-12-21 | $40.68 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.50 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +47.3% | -10.2pp | +34.0% | ✗ |
+| 2018-12-28 | $39.89 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.46 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +51.0% | -3.8pp | +36.8% | ✓ |
+| 2019-01-04 | $40.84 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.52 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +47.4% | -3.2pp | +33.7% | ✗ |
+| 2019-01-11 | $42.23 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.59 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +40.6% | -10.0pp | +29.5% | ✗ |
+| 2019-01-18 | $43.36 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.65 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.2% | -8.0pp | +26.2% | ✗ |
+| 2019-01-25 | $42.72 | Mondelēz International, Inc. Q3 FY18 results | 1.50 | -0.62 | 0.71x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +38.5% | -10.4pp | +28.2% | ✗ |
+| 2019-02-01 | $45.57 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.26 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.3% | -17.2pp | +20.2% | ✗ |
+| 2019-02-08 | $46.90 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.19 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.3% | -24.2pp | +16.7% | ✗ |
+| 2019-02-15 | $48.16 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.14 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.4% | -26.3pp | +13.5% | ✗ |
+| 2019-02-22 | $47.72 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.16 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.6% | -24.1pp | +14.4% | ✗ |
+| 2019-03-01 | $47.23 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.19 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.5% | -24.5pp | +15.5% | ✗ |
+| 2019-03-08 | $46.58 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.22 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.3% | -19.9pp | +17.0% | ✗ |
+| 2019-03-15 | $47.80 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.16 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.5% | -20.0pp | +14.2% | ✗ |
+| 2019-03-22 | $49.13 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.10 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.4% | -20.2pp | +11.6% | ✗ |
+| 2019-03-29 | $49.92 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.07 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.6% | -19.5pp | +10.4% | ✗ |
+| 2019-04-05 | $49.68 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.08 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.1% | -21.6pp | +11.2% | ✗ |
+| 2019-04-12 | $49.79 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.07 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.4% | -23.4pp | +11.2% | ✗ |
+| 2019-04-18 | $50.09 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.06 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.0% | -25.8pp | +10.7% | ✗ |
+| 2019-04-26 | $50.29 | Mondelēz International, Inc. Q4 FY18 results | 2.15 | +0.06 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.5% | -24.7pp | +10.6% | ✗ |
+| 2019-05-02 | $51.48 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.25 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.7% | -24.5pp | +8.4% | ✗ |
+| 2019-05-10 | $51.87 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.25 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.2% | -24.8pp | +8.0% | ✗ |
+| 2019-05-17 | $52.23 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.26 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.1% | -25.2pp | +7.7% | ✗ |
+| 2019-05-24 | $52.13 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.25 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +26.7% | -25.6pp | +8.4% | ✗ |
+| 2019-05-31 | $50.85 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.20 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.5% | -27.2pp | +11.6% | ✗ |
+| 2019-06-07 | $54.02 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.33 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +22.2% | -28.5pp | +5.4% | ✗ |
+| 2019-06-14 | $55.05 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.38 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.1% | -30.8pp | +3.9% | ✗ |
+| 2019-06-21 | $55.25 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.39 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.7% | -29.3pp | +3.9% | ✗ |
+| 2019-06-28 | $53.90 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.32 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.1% | -28.6pp | +6.9% | ✗ |
+| 2019-07-05 | $55.50 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.40 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.1% | -32.0pp | +4.2% | ✗ |
+| 2019-07-12 | $54.54 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.35 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +19.8% | -29.3pp | +6.4% | ✗ |
+| 2019-07-19 | $54.89 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.36 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.0% | -25.8pp | +6.1% | ✗ |
+| 2019-07-26 | $54.81 | Mondelēz International, Inc. Q1 FY19 results | 1.90 | -0.36 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +22.7% | -27.1pp | +6.7% | ✗ |
+| 2019-08-01 | $53.63 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.30 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +22.4% | -30.1pp | +9.3% | ✗ |
+| 2019-08-09 | $54.69 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.25 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.8% | -37.7pp | +7.4% | ✗ |
+| 2019-08-16 | $54.54 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.26 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.2% | -37.5pp | +8.0% | ✗ |
+| 2019-08-23 | $53.63 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.30 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +22.1% | -38.8pp | +10.0% | ✗ |
+| 2019-08-30 | $55.22 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.22 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.9% | -41.6pp | +7.0% | ✗ |
+| 2019-09-06 | $56.63 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.16 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.2% | -42.6pp | +4.4% | ✗ |
+| 2019-09-13 | $54.08 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.29 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +16.8% | -35.3pp | +9.5% | ✗ |
+| 2019-09-20 | $54.65 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.25 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +15.0% | -34.3pp | +8.5% | ✗ |
+| 2019-09-27 | $55.39 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.22 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +11.2% | -42.5pp | +7.2% | ✗ |
+| 2019-10-04 | $55.98 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.19 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +8.1% | -41.3pp | +6.1% | ✗ |
+| 2019-10-11 | $54.82 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.25 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +12.9% | -37.7pp | +8.4% | ✗ |
+| 2019-10-18 | $54.48 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.27 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +14.2% | -39.7pp | +9.2% | ✗ |
+| 2019-10-25 | $52.77 | Mondelēz International, Inc. Q2 FY19 results | 2.50 | +0.36 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.0% | -35.8pp | +12.8% | ✗ |
+| 2019-10-31 | $52.45 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.57 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.5% | -34.6pp | +13.8% | ✗ |
+| 2019-11-08 | $51.73 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.59 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.4% | -31.1pp | +15.6% | ✗ |
+| 2019-11-15 | $52.82 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.56 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.7% | -29.9pp | +13.4% | ✗ |
+| 2019-11-22 | $51.80 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.59 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.5% | -31.5pp | +15.8% | ✗ |
+| 2019-11-29 | $52.54 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.57 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.1% | -31.3pp | +14.3% | ✗ |
+| 2019-12-06 | $53.84 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.51 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +18.7% | -30.7pp | +11.6% | ✗ |
+| 2019-12-13 | $53.24 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.54 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +23.3% | -27.3pp | +13.0% | ✗ |
+| 2019-12-20 | $55.40 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.43 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.4% | -24.0pp | +8.8% | ✗ |
+| 2019-12-27 | $55.28 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.43 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +23.0% | -28.4pp | +9.3% | ✗ |
+| 2020-01-03 | $54.24 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.50 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +26.3% | -25.4pp | +11.6% | ✗ |
+| 2020-01-10 | $54.25 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.50 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.2% | -18.2pp | +12.0% | ✗ |
+| 2020-01-17 | $55.16 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.45 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +28.0% | -15.4pp | +10.4% | ✗ |
+| 2020-01-24 | $55.09 | Mondelēz International, Inc. Q3 FY19 results | 2.70 | +0.45 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +27.3% | -9.9pp | +10.9% | ✓ |
+| 2020-01-31 | $57.38 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.00 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.2% | -20.7pp | +6.8% | ✗ |
+| 2020-02-07 | $58.66 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +0.94 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.3% | -18.7pp | +4.9% | ✗ |
+| 2020-02-14 | $59.68 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +0.90 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.1% | -18.4pp | +3.5% | ✗ |
+| 2020-02-21 | $58.75 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +0.94 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.6% | -17.0pp | +5.5% | ✗ |
+| 2020-02-28 | $52.80 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.25 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.8% | -22.4pp | +17.8% | ✗ |
+| 2020-03-06 | $55.66 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.09 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.2% | -29.9pp | +12.1% | ✗ |
+| 2020-03-13 | $50.92 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.39 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.1% | -39.1pp | +22.7% | ✗ |
+| 2020-03-20 | $43.32 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.98 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.8% | -51.4pp | +44.4% | ✓ |
+| 2020-03-27 | $47.89 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.58 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.7% | -49.4pp | +30.7% | ✓ |
+| 2020-04-03 | $50.79 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.40 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.2% | -56.9pp | +23.4% | ✗ |
+| 2020-04-09 | $52.34 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.27 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.1% | -38.9pp | +19.9% | ✗ |
+| 2020-04-17 | $53.48 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.21 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.0% | -32.7pp | +17.5% | ✗ |
+| 2020-04-24 | $51.41 | Mondelēz International, Inc. Q4 FY19 results | 3.00 | +1.32 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.6% | -23.0pp | +22.4% | ✗ |
+| 2020-04-30 | $51.44 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.24 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | -15.4pp | +22.6% | ✗ |
+| 2020-05-08 | $50.90 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.25 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.2% | -10.3pp | +24.0% | ✓ |
+| 2020-05-15 | $49.96 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.32 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.1% | -6.2pp | +26.5% | ✓ |
+| 2020-05-22 | $49.70 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.33 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.3% | -7.4pp | +27.2% | ✗ |
+| 2020-05-29 | $52.12 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.18 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.3% | -12.9pp | +21.2% | ✗ |
+| 2020-06-05 | $52.53 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.12 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.7% | -8.4pp | +20.3% | ✗ |
+| 2020-06-12 | $50.73 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.26 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -6.9pp | +24.5% | ✗ |
+| 2020-06-19 | $52.56 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.12 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.8% | -5.5pp | +20.0% | ✗ |
+| 2020-06-26 | $50.08 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.31 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.3% | -3.6pp | +25.9% | ✗ |
+| 2020-07-02 | $51.49 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.22 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.2% | +2.4pp | +22.4% | ✓ |
+| 2020-07-10 | $51.44 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.27 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | +0.5pp | +22.5% | ✓ |
+| 2020-07-17 | $54.07 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.06 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | -6.1pp | +16.5% | ✗ |
+| 2020-07-24 | $54.87 | Mondelēz International, Inc. Q1 FY20 results | 2.80 | +1.00 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.8% | -8.9pp | +14.7% | ✗ |
+| 2020-07-30 | $55.77 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.42 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.6% | -11.1pp | +12.8% | ✗ |
+| 2020-08-07 | $55.60 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.42 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.5% | -7.6pp | +13.2% | ✗ |
+| 2020-08-14 | $56.12 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.45 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +19.1% | -11.1pp | +12.3% | ✓ |
+| 2020-08-21 | $57.47 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.50 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +18.4% | -9.4pp | +9.7% | ✓ |
+| 2020-08-28 | $58.31 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.52 | 0.65x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +12.1% | -6.8pp | +8.2% | ✓ |
+| 2020-09-04 | $57.88 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.50 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +9.5% | -8.4pp | +9.0% | ✓ |
+| 2020-09-11 | $57.55 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.48 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +11.2% | -14.0pp | +9.6% | ✓ |
+| 2020-09-18 | $56.52 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.45 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +11.4% | -8.8pp | +11.6% | ✓ |
+| 2020-09-25 | $56.16 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.45 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +9.7% | -5.8pp | +12.3% | ✓ |
+| 2020-10-02 | $56.86 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.47 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +1.2% | -9.3pp | +10.8% | ✓ |
+| 2020-10-09 | $57.30 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.48 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +1.2% | -6.8pp | +9.9% | ✓ |
+| 2020-10-16 | $57.97 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.51 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +2.9% | -3.5pp | +8.5% | ✓ |
+| 2020-10-23 | $56.61 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.46 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +6.1% | -5.5pp | +11.0% | ✓ |
+| 2020-10-30 | $53.12 | Mondelēz International, Inc. Q2 FY20 results | 1.60 | -0.30 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.3% | -1.5pp | +18.3% | ✗ |
+| 2020-11-04 | $54.94 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.14 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.0% | +7.0pp | +14.4% | ✓ |
+| 2020-11-13 | $58.06 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.00 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.3% | +1.7pp | +8.3% | ✓ |
+| 2020-11-20 | $57.14 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.04 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.5% | +3.7pp | +10.1% | ✓ |
+| 2020-11-27 | $57.46 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.02 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.8% | +6.9pp | +9.7% | ✓ |
+| 2020-12-04 | $59.03 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +0.97 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.3% | +7.1pp | +7.0% | ✓ |
+| 2020-12-11 | $57.40 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.05 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.6% | +11.0pp | +10.3% | ✓ |
+| 2020-12-18 | $58.32 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.01 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.1% | +11.0pp | +8.6% | ✓ |
+| 2020-12-24 | $57.85 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.02 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.7% | +13.7pp | +9.6% | ✓ |
+| 2020-12-31 | $58.47 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +0.99 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.8% | +13.3pp | +8.4% | ✓ |
+| 2021-01-08 | $58.19 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.01 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.7% | +16.8pp | +8.9% | ✓ |
+| 2021-01-15 | $57.22 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.05 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.1% | +12.8pp | +10.7% | ✓ |
+| 2021-01-22 | $56.25 | Mondelēz International, Inc. Q3 FY20 results | 3.00 | +1.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.8% | +12.3pp | +12.6% | ✓ |
+| 2021-01-29 | $55.44 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.41 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.8% | +8.9pp | +14.1% | ✓ |
+| 2021-02-05 | $56.21 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.37 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +22.2% | +12.8pp | +12.5% | ✓ |
+| 2021-02-12 | $55.19 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.42 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +23.8% | +16.8pp | +14.5% | ✓ |
+| 2021-02-19 | $54.31 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.47 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.2% | +20.7pp | +16.4% | ✓ |
+| 2021-02-26 | $53.16 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.52 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.6% | +21.2pp | +18.9% | ✓ |
+| 2021-03-05 | $55.58 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.40 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +23.3% | +14.8pp | +13.7% | ✓ |
+| 2021-03-12 | $56.87 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.34 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +19.0% | +18.1pp | +11.3% | ✗ |
+| 2021-03-19 | $58.10 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.28 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.1% | +15.8pp | +9.1% | ✗ |
+| 2021-03-26 | $59.44 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.20 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.9% | +17.8pp | +6.9% | ✗ |
+| 2021-04-01 | $58.44 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.26 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.2% | +19.0pp | +9.0% | ✗ |
+| 2021-04-09 | $58.85 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.23 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.6% | +23.2pp | +8.4% | ✗ |
+| 2021-04-16 | $58.77 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.23 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.7% | +21.9pp | +8.8% | ✗ |
+| 2021-04-23 | $59.51 | Mondelēz International, Inc. Q4 FY20 results | 2.50 | +0.20 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.7% | +22.8pp | +7.6% | ✗ |
+| 2021-04-29 | $60.91 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.59 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.7% | +28.7pp | +5.4% | ✗ |
+| 2021-05-07 | $61.85 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.55 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.0% | +29.4pp | +4.2% | ✗ |
+| 2021-05-14 | $62.37 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.53 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.5% | +27.7pp | +3.7% | ✗ |
+| 2021-05-21 | $63.36 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.49 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.2% | +22.3pp | +2.6% | ✗ |
+| 2021-05-28 | $63.53 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.48 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.8% | +19.9pp | +2.7% | ✗ |
+| 2021-06-04 | $64.02 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.46 | 1.82x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.5% | +16.3pp | +2.2% | ✗ |
+| 2021-06-11 | $63.78 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.47 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | +14.7pp | +2.9% | ✓ |
+| 2021-06-18 | $62.14 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.55 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.0% | +14.1pp | +6.1% | ✓ |
+| 2021-06-25 | $63.18 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.50 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.2% | +15.8pp | +4.6% | ✗ |
+| 2021-07-02 | $62.60 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.53 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.2% | +16.1pp | +6.0% | ✗ |
+| 2021-07-09 | $63.02 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.51 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | +15.3pp | +5.5% | ✗ |
+| 2021-07-16 | $64.26 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.46 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.1% | +10.0pp | +3.8% | ✓ |
+| 2021-07-23 | $64.89 | Mondelēz International, Inc. Q1 FY21 results | 2.95 | +0.42 | 1.91x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.5% | +12.9pp | +3.1% | ✓ |
+| 2021-07-29 | $63.33 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.70 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.1% | +16.6pp | +6.0% | ✗ |
+| 2021-08-06 | $61.77 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.77 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.4% | +20.6pp | +9.0% | ✗ |
+| 2021-08-13 | $63.36 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.70 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.4% | +18.6pp | +6.6% | ✗ |
+| 2021-08-20 | $63.49 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.69 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | +15.4pp | +6.6% | ✗ |
+| 2021-08-27 | $61.89 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.77 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.3% | +19.8pp | +9.6% | ✗ |
+| 2021-09-03 | $61.72 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.79 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.7% | +15.3pp | +10.2% | ✗ |
+| 2021-09-10 | $60.23 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.88 | 1.23x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.8% | +18.0pp | +13.1% | ✓ |
+| 2021-09-17 | $60.94 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.83 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.9% | +19.6pp | +12.2% | ✗ |
+| 2021-09-24 | $60.36 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.87 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +21.6% | +21.7pp | +13.6% | ✓ |
+| 2021-10-01 | $58.21 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +1.00 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.4% | +23.0pp | +18.3% | ✓ |
+| 2021-10-08 | $59.54 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.92 | 1.15x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +11.5% | +10.5pp | +16.0% | ✓ |
+| 2021-10-15 | $60.15 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.89 | 1.17x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.3% | +7.7pp | +15.0% | ✓ |
+| 2021-10-22 | $60.52 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.86 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +10.9% | +15.1pp | +14.5% | ✓ |
+| 2021-10-29 | $60.74 | Mondelēz International, Inc. Q2 FY21 results | 3.10 | +0.85 | 1.23x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.0% | +19.8pp | +14.2% | ✓ |
+| 2021-11-04 | $62.09 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.40 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.7% | +19.9pp | +11.9% | ✗ |
+| 2021-11-12 | $62.78 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.36 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.9% | +17.9pp | +10.8% | ✗ |
+| 2021-11-19 | $60.52 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.49 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.7% | +22.8pp | +15.1% | ✗ |
+| 2021-11-26 | $60.25 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.51 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +23.9% | +21.9pp | +15.8% | ✓ |
+| 2021-12-03 | $60.26 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.51 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.5% | +18.5pp | +15.9% | ✓ |
+| 2021-12-10 | $62.26 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.40 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.0% | +18.6pp | +12.3% | ✗ |
+| 2021-12-17 | $64.96 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.26 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.5% | +8.6pp | +7.8% | ✓ |
+| 2021-12-23 | $64.94 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.26 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.3% | +10.9pp | +7.9% | ✓ |
+| 2021-12-31 | $66.31 | Mondelēz International, Inc. Q3 FY21 results | 2.75 | +0.19 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.9% | +11.1pp | +5.8% | ✗ |
