@@ -36,6 +36,7 @@ From 2014 (gen_eni_2014.py):
     refining, so the 20-F's own risk factor puts it on the watch list, company-acknowledged, with no market read (the COP encoding: text only).
 From 2018 (gen_eni_2018.py):
   - FY2019 (special items above the profit) and FY2020 (a loss with and without them) are excluded like FY2015 and FY2016, so FY2018 stands,
+  - refining throughputs in Q1 and Q2 2020 are the releases' own comparison without the 20% of ADNOC Refining acquired in 2019 (the production rows' rule),
   - from 2020 a release that states the year's own dividend sets the rate (the r2 rule); a plan's intention for a year not ended still does not,
   - EV (2020-01-01) names fuel retail, and the 20-F's own risk factor names electric vehicles, so it goes on the watch list, company-acknowledged,
     with no market read (the PSX reading); CRYPTO (2020-10-21) is out of scope; from a theme's market-pricing date the text says whom its registered
@@ -362,7 +363,7 @@ def build(as_of, facts, raw, spx, engine, out):
     r = latest["raw"]
     volumes = (f"Volumes: oil-equivalent production {latest['production_pct']:+.1f}% ('{latest['production_note']}'); natural gas sales "
                f"{r['gas_bcm']:.2f} vs {r['gas_prior_bcm']:.2f} billion cubic metres; refining throughputs {r['ref_mt']:.2f} vs {r['ref_prior_mt']:.2f} "
-               f"million tonnes; {latest['sales_note']}; {latest['pretax_margin_note']}; {latest['eps_note']}")
+               f"million tonnes{' (' + latest['refining_note'] + ')' if latest.get('refining_note') else ''}; {latest['sales_note']}; {latest['pretax_margin_note']}; {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{latest['quarter']} net sales growth, applied to the year (no {fy_now} sales guide)"
     R = repr

@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   ENI  ·  Eni S.p.A.  ·  €6.44  ·  RETROSPECTIVE as of 2020-10-23
-  Signal: ◉ BUY   Ratio B: 0.64x   Adj gap: -0.53  [OVERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.64x   Adj gap: -0.68  [OVERVALUED]
   Point-in-time: 13 sources, latest published 2020-10-23; latest print Q2 2020 (Jul 30)
 ════════════════════════════════════════════════════════════════════════
 
@@ -19,8 +19,8 @@
   TOTAL                     €    30.8  €  30.8  €  28.7      +0.0      -2.1
   FY2020E = FY19 €69.88B × (1 − 55.8%: Q2 2020 net sales growth, applied to the year (no FY20 sales guide)); split pro rata to FY19 net sales from operations, inter-segment sales included (20-F for FY2019; corporate and other activities and eliminations not shown)
   Q2 2020 (Jul 30): net sales €8.16B -55.8%; oil-equivalent production -6.6%; natural gas sales -21.8%;
-  refining throughputs -5.2%; pre-tax margin -40.30% (-5094.7bp); EPS €-1.23 vs €0.12
-  Volumes: oil-equivalent production -6.6% ('1,713 vs 1,834 thousand barrels of oil equivalent a day'); natural gas sales 13.92 vs 17.80 billion cubic metres; refining throughputs 5.34 vs 5.63 million tonnes; net sales from operations €8,157M vs €18,440M; profit before income taxes €(3,287)M vs €1,964M; the company's adjusted net result (before inventory holding gains or losses and special items) €(714)M vs €562M, shown only
+  refining throughputs -35.2%; pre-tax margin -40.30% (-5094.7bp); EPS €-1.23 vs €0.12
+  Volumes: oil-equivalent production -6.6% ('1,713 vs 1,834 thousand barrels of oil equivalent a day'); natural gas sales 13.92 vs 17.80 billion cubic metres; refining throughputs 3.65 vs 5.63 million tonnes (the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'were 3.65 mmtonnes in the second quarter 2020, down by 35%'; 5.34 with it); net sales from operations €8,157M vs €18,440M; profit before income taxes €(3,287)M vs €1,964M; the company's adjusted net result (before inventory holding gains or losses and special items) €(714)M vs €562M, shown only
   FY20: no earnings, sales or margin guide (BASE takes Q2 2020 net sales growth); production outlook (Q2 2020 release): 'Expected production of 1.71–1.76 mboe/d in 2020 including OPEC+ cuts, in line with the earlier guidance' (display only: method r2 has no volume input)
 
   FY2020E EPS check:  €30.8B × 8.2% pre-tax × (1−97.3%) ÷ 3.575B  =  €0.02  (FY2020E: no EPS guide, FY18's €1.15 from continuing operations stands (FY19 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them))
@@ -34,13 +34,13 @@
   Oil-equivalent production           -3.0%    ≥2.0%    ≥6.0%   ≥15.0%     -6.6%  ⚠ BEAR  █░░░
   Worldwide natural gas sales         +0.0%    ≥2.0%    ≥4.0%   ≥14.0%    -21.8%  ⚠ BEAR  █░░░
   Revenue growth                     -29.0%  ≥-10.0%    ≥9.0%   ≥55.0%    -55.8%  ⚠ BEAR  █░░░
-  Refining throughputs               -10.0%   ≥-6.0%   ≥-2.0%   ≥10.0%     -5.2%  ◦ BASE  ██░░
+  Refining throughputs               -10.0%   ≥-6.0%   ≥-2.0%   ≥10.0%    -35.2%  ⚠ BEAR  █░░░
   Pre-tax margin change             -630.0bp  ≥-280.0bp  ≥70.0bp  ≥470.0bp  -5094.7bp  ⚠ BEAR  █░░░
   Energy transition: oil and gas reserves, refining   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
-  Proxy composite:    1.30 / 4.00
+  Proxy composite:    1.15 / 4.00
   Market composite:   2.18 / 4.00  (back-solved from €6 + 15% hurdle)
-  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.65  →  Gap -0.53  [OVERVALUED]
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.50  →  Gap -0.68  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY19 net sales -7.8%, oil-equivalent production +0.2% (1,736 thousand barrels of oil equivalent a day available for sale vs 1,732, 20-F for FY2019); Q2 pre-tax margin -40.30% (-5095bp)  (+0.40 × 20%  =  +0.080)
@@ -54,12 +54,12 @@
   Oil-equivalent production            -6.6%     -3.0%   +3.6%  Field decline and entitlements outrun…
   Worldwide natural gas sales         -21.8%     +0.0%  +21.8%  European gas demand or market share f…
   Revenue growth                      -55.8%    -29.0%  +26.8%  Crude, gas and product prices fall to…
-  Refining throughputs                 -5.2%    -10.0%   -4.8%  Weak refining margins or outages cut …
+  Refining throughputs                -35.2%    -10.0%  +25.2%  Weak refining margins or outages cut …
   Pre-tax margin change             -5094.7bp  -630.0bp  +4464.7bp  Costs stay up while prices and margin…
   Energy transition: oil and gas reserves, refining    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
 
   Bear composite:  1.00  →  Bear scenario price: ~€3  (model)  /  €1 (defined)
-  Bear probability (proxy model):  68.8%
+  Bear probability (proxy model):  72.2%
 
   KEY TRIGGER: oil-equivalent production went from -3.6% (Q1 2020) to -6.6% (Q2 2020);
   the bear case needs a commodity-price fall that the pre-tax margin (-5094.7bp now)
@@ -82,7 +82,7 @@
   Oil-equivalent production                    2.0       +8.6   BASE floor (vs -7 now)
   Worldwide natural gas sales                  2.0      +23.8   BASE floor (vs -22 now)
   Revenue growth                             -10.0      +45.8   BASE floor (vs -56 now)
-  Refining throughputs                        -6.0       -0.8   BASE floor (vs -5 now)
+  Refining throughputs                        -6.0      +29.2   BASE floor (vs -35 now)
   Pre-tax margin change                     -280.0    +4814.7   BASE floor (vs -5095 now)
   Energy transition: oil and gas reserves, refining             2.0       +0.0   BASE floor (vs +2 now)
 
@@ -114,10 +114,10 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.10   9.4x  €      1    68.8%     15.0%   +53.8pp  EPS -70.0%/yr (worst year FY10-FY18 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
-  BASE        0.23  12.9x  €      3    23.3%     52.4%   -29.2pp  EPS -55.7%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY19 median
-  BULL        1.04  14.5x  €     15     6.7%     27.4%   -20.7pp  EPS +-4.9%/yr (FY10-FY18 ex-FY15 ex-FY16 CAGR); P/E holds its 75th pct
-  XBULL       1.43  35.8x  €     51     1.3%      5.2%    -3.9pp  EPS +11.4%/yr (best 2-yr run FY10-FY18 ex-FY15 ex-FY16); P/E at its 90th pct
+  BEAR        0.10   9.4x  €      1    72.2%     15.0%   +57.2pp  EPS -70.0%/yr (worst year FY10-FY18 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.23  12.9x  €      3    20.7%     52.4%   -31.7pp  EPS -55.7%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY19 median
+  BULL        1.04  14.5x  €     15     5.9%     27.4%   -21.4pp  EPS +-4.9%/yr (FY10-FY18 ex-FY15 ex-FY16 CAGR); P/E holds its 75th pct
+  XBULL       1.43  35.8x  €     51     1.1%      5.2%    -4.0pp  EPS +11.4%/yr (best 2-yr run FY10-FY18 ex-FY15 ex-FY16); P/E at its 90th pct
 
   Proxy EV (2yr): €3  /  Market EV: €8  /  Current: €6
   Conservative EV (2yr, ④): €14 + €0.74 divs = €15 total value
@@ -125,19 +125,19 @@
 
   To earn the 15%/yr hurdle from €6 the market needs €9 in two years —
   between the BASE and BULL cases. That is a market composite of 2.18 against a model
-  read of 1.65: the price asks for more than the numbers support.
+  read of 1.50: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.64x     -44%    -0.53  OVERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.18x     -44%    -0.07  FAIRLY VALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.83x     -44%    -0.76  OVERVALUED / ACCUMULATE
-  Scenario EPS +1.5pp/yr                          0.57x     -44%    -0.51  OVERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.64x     -44%    -0.54  OVERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.64x     -44%    -0.23  MODESTLY OVERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.64x     -57%    -0.53  OVERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.64x     -44%    -0.48  MODESTLY OVERVALUED / BUY
+  Main case                                       0.64x     -44%    -0.68  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.18x     -44%    -0.22  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.83x     -44%    -0.91  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.57x     -44%    -0.66  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.64x     -44%    -0.69  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.64x     -44%    -0.38  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.64x     -57%    -0.68  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.64x     -44%    -0.63  OVERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):

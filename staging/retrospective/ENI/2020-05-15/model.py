@@ -129,7 +129,7 @@ VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 
 # ── FACTS: latest print (EN129, published 2020-04-24) and FY20 outlook ──
-LATEST          = {'quarter': 'Q1 2020', 'release': 'Apr 24', 'sales_b': 13.873, 'sales_pct': -25.2, 'pretax_margin': -17.25, 'pretax_margin_bp': -3008.1, 'production_pct': -3.6, 'gas_pct': -21.5, 'refining_pct': 12.7, 'eps_q': -0.82, 'eps_q_prior': 0.3}
+LATEST          = {'quarter': 'Q1 2020', 'release': 'Apr 24', 'sales_b': 13.873, 'sales_pct': -25.2, 'pretax_margin': -17.25, 'pretax_margin_bp': -3008.1, 'production_pct': -3.6, 'gas_pct': -21.5, 'refining_pct': -13.8, 'eps_q': -0.82, 'eps_q_prior': 0.3}
 PREV_PRODUCTION = (2.6, 'Q4 2019')
 EPP_TODAY_EPS   = 1.15   # FY2020E: no EPS guide, FY18's €1.15 from continuing operations stands (FY19 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them)
 EPS_LABEL       = "FY2020E: no EPS guide, FY18's €1.15 from continuing operations stands (FY19 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them)"
@@ -146,7 +146,7 @@ GROUPS_BASIS    = 'FY19 net sales from operations, inter-segment sales included 
 NEXT_PRINT      = 'Q2 2020 print (late July)'
 SHARE_GAIN_TEXT = 'Franchise: FY19 net sales -7.8%, oil-equivalent production +0.2% (1,736 thousand barrels of oil equivalent a day available for sale vs 1,732, 20-F for FY2019); Q1 pre-tax margin -17.25% (-3008bp)'
 BALANCE_TEXT    = "FY19 year-end cash and cash equivalents €5.99B, FY19 free cash flow €4.02B, dividend €0.86 a year, €400M of net purchases of treasury shares and €3,018M of dividends paid to Eni's shareholders in FY19"
-VOLUMES_TEXT    = "Volumes: oil-equivalent production -3.6% ('1,774 vs 1,841 thousand barrels of oil equivalent a day'); natural gas sales 16.75 vs 21.33 billion cubic metres; refining throughputs 6.03 vs 5.35 million tonnes; net sales from operations €13,873M vs €18,540M; profit before income taxes €(2,393)M vs €2,379M; the company's adjusted net result (before inventory holding gains or losses and special items) €59M vs €992M, shown only"
+VOLUMES_TEXT    = "Volumes: oil-equivalent production -3.6% ('1,774 vs 1,841 thousand barrels of oil equivalent a day'); natural gas sales 16.75 vs 21.33 billion cubic metres; refining throughputs 4.61 vs 5.35 million tonnes (the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'When excluding this effect, throughputs declined by 14%'; 6.03 with it); net sales from operations €13,873M vs €18,540M; profit before income taxes €(2,393)M vs €2,379M; the company's adjusted net result (before inventory holding gains or losses and special items) €59M vs €992M, shown only"
 CAPITAL_RETURN  = "dividend €0.86 a year; €400M of net purchases of treasury shares and €3,018M of dividends paid to Eni's shareholders in FY19"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Energy transition: oil and gas reserves, refining'

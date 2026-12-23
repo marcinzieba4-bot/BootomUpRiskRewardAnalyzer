@@ -260,19 +260,29 @@ def print_facts(q):
          "next_print": f"Q{nq % 4 + 1} {fy + (nq == 4)} print ({NEXT[nq]})",
          "sales_b": rev[0] / 1000, "sales_pct": pct(rev[1], rev[0]), "pretax_margin": round(m, 2), "pretax_margin_bp": round((m - m0) * 100, 1),
          "production_pct": pct(oe[1], oe[0]), "gas_pct": pct(gs[1], gs[0]), "refining_pct": pct(ref[1], ref[0])}
-    # Eni's share of ADNOC Refining is in the total from the Q1 2020 release: the figures without it, where the release prints them (sensitivity test only)
+    # Eni's share of ADNOC Refining, acquired on 2019-07-31, is in the total from the Q1 2020 release. Where the release itself compares without it (Q1 and Q2
+    # 2020: none a year ago) the signal takes that comparison, the rule of the production rows of 2010 and 2012; from Q3 2020 both quarters hold it
     if q in ("Q1 2020", "Q2 2020", "Q3 2020"):
         z = [(x, y, l) for x, y, l in rows(p, me, s)][0]
         quote(p, z[2])
         gulf = (z[1][0], z[1][1] if q == "Q3 2020" else 0.0)
         assert abs(ref[0] - gulf[0] - pure[0][0] - pure[1][0]) < 0.011 and abs(ref[1] - gulf[1] - pure[0][1] - pure[1][1]) < 0.011, (q, ref, gulf, pure)
-        P["refining_note"] = (f"the total holds Eni's 20% of ADNOC Refining, {gulf[0]:.2f} against " + (f"{gulf[1]:.2f}" if gulf[1] else "none") + " a year ago")
-        P["refining_without_adnoc_mt"] = [round(ref[0] - gulf[0], 2), round(ref[1] - gulf[1], 2)]
+        if q == "Q3 2020":
+            quote(p, "including ADNOC Refining throughputs, effective since August 1, 2019")
+            P["refining_note"] = "with Eni's 20% of ADNOC Refining from August 1, 2019"
+        else:
+            like = round(ref[0] - gulf[0], 2)
+            P["raw"]["ref_mt"], P["refining_pct"] = like, pct(ref[1], like)
+            P["refining_with_adnoc_mt"] = ref[0]
+            how = sentence(p, {"Q1 2020": r"When excluding this effect, throughputs declined by 14%",
+                               "Q2 2020": r"were 3\.65 mmtonnes in the second quarter 2020, down by 35%"}[q], s)
+            assert round(-P["refining_pct"]) == int(re.search(r"by (\d+)%", how).group(1)), (q, P["refining_pct"])
+            P["refining_note"] = f"the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: '{how}'; {ref[0]:.2f} with it"
     else:
         assert not [1 for x in rows(p, me, s)] and abs(ref[0] - pure[0][0] - pure[1][0]) < 0.011, (q, ref, pure)
         if q == "Q4 2020" or fy == 2021:      # 'the rest of World' from the Q4 2020 release, with ADNOC Refining in both years
             quote(p, "Throughputs in the rest of World")
-            P["refining_note"] = "the total holds Eni's 20% of ADNOC Refining in both quarters"
+            P["refining_note"] = "with Eni's 20% of ADNOC Refining in both quarters"
     if nq == 4:
         r, t, x, o = year(p, SALES, s), year(p, PRE, s), year(p, r"Income taxes", pl), year(p, OE, s)
         ye = year(p, r"[-–] diluted", pl)

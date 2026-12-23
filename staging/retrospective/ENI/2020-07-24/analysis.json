@@ -25,14 +25,14 @@
   "evidence": []
  },
  "classification": {
-  "quality_class": "CYCLICAL, RISK PRICED IN",
-  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
-  "price_state": "CHEAP",
-  "quality_note": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Because it is a commodity business, the price of crude oil has a history of volatility and is influenced by a number of macro-factors that are beyond management’s control. Lower oil and gas prices over prolonged periods of time or, in the worst of the scenarios, a structural decline in oil and gas prices may have material adverse effects on Eni’s performance and business outlook'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, climate rules 'will likely reduce local demand for fossil fuels in the long-term, thus negatively affecting global demand for oil and natural gas' (its own 20-F for FY2019): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2019 nor the Q1 2020 release contains the words e-commerce or streaming; that 20-F's one use of the word cloud is of the company's own computer systems ('The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': that risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Eni; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the company sells motor fuel and names electric vehicles as a risk, so it is on the watch list too, with no dated evidence that the market prices it for Eni; shown only, no field: ADNOC Refining: 'Closed the acquisition of a 20% interest in ADNOC Refining in Abu Dhabi, for a consideration of $3.24 billion' (20-F for FY2019); block OPL 245, Nigeria: 'The first instance trial of the Milan Prosecutor’s OPL 245 charges began before the Court of Milan on June 20, 2018 and is currently ongoing' (20-F for FY2019); share buyback: 'The program will be reconsidered when the Brent price for the referenced year, which is the benchmark for decisions relating to the buyback plan activation, is at least equal to 60$/barrel' (20-F for FY2019); business structure: 'The new Eni will have two business groups – Natural Resources and Energy Evolution' (press release of 2020-06-04); COVID-19: 'The revised scenario adopted by Eni foresees a long-term price of the marker Brent of 60 $/barrel in 2023 real terms compared to the previous assumption of 70 $/barrel' (press release of 2020-07-06). cyclical (obsolescence risk 2/5); price cheap; Ratio B 1.16x; -26% to EPP floor; model-vs-market gap -0.25; conservative 2yr +83%.",
+  "price_state": "RICH",
+  "quality_note": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Because it is a commodity business, the price of crude oil has a history of volatility and is influenced by a number of macro-factors that are beyond management’s control. Lower oil and gas prices over prolonged periods of time or, in the worst of the scenarios, a structural decline in oil and gas prices may have material adverse effects on Eni’s performance and business outlook'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, climate rules 'will likely reduce local demand for fossil fuels in the long-term, thus negatively affecting global demand for oil and natural gas' (its own 20-F for FY2019): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2019 nor the Q1 2020 release contains the words e-commerce or streaming; that 20-F's one use of the word cloud is of the company's own computer systems ('The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': that risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Eni; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the company sells motor fuel and names electric vehicles as a risk, so it is on the watch list too, with no dated evidence that the market prices it for Eni; shown only, no field: ADNOC Refining: 'Closed the acquisition of a 20% interest in ADNOC Refining in Abu Dhabi, for a consideration of $3.24 billion' (20-F for FY2019); block OPL 245, Nigeria: 'The first instance trial of the Milan Prosecutor’s OPL 245 charges began before the Court of Milan on June 20, 2018 and is currently ongoing' (20-F for FY2019); share buyback: 'The program will be reconsidered when the Brent price for the referenced year, which is the benchmark for decisions relating to the buyback plan activation, is at least equal to 60$/barrel' (20-F for FY2019); business structure: 'The new Eni will have two business groups – Natural Resources and Energy Evolution' (press release of 2020-06-04); COVID-19: 'The revised scenario adopted by Eni foresees a long-term price of the marker Brent of 60 $/barrel in 2023 real terms compared to the previous assumption of 70 $/barrel' (press release of 2020-07-06). cyclical (obsolescence risk 2/5); price rich; Ratio B 1.16x; -26% to EPP floor; model-vs-market gap -0.70; conservative 2yr +83%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -43,12 +43,12 @@
   "epp": 11.5,
   "epp_gap_pct": -25.9,
   "epp_adj": 0.2,
-  "proxy_composite": 1.6,
+  "proxy_composite": 1.15,
   "sca": 0.15,
-  "adj_composite": 1.95,
+  "adj_composite": 1.5,
   "market_composite": 2.2,
-  "adj_gap": -0.25,
-  "valuation": "MODESTLY OVERVALUED",
+  "adj_gap": -0.7,
+  "valuation": "OVERVALUED",
   "cons_return_2yr": 82.8,
   "scenarios": {
    "BEAR": {
@@ -82,18 +82,18 @@
    "variant": "Main case",
    "ratio_b": 1.16,
    "epp_gap_pct": -25.9,
-   "adj_gap": -0.25,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.26,
    "epp_gap_pct": -25.9,
-   "adj_gap": 0.24,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 82.8,
    "price_state": "CHEAP"
@@ -102,7 +102,7 @@
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 1.68,
    "epp_gap_pct": -25.9,
-   "adj_gap": -0.64,
+   "adj_gap": -1.09,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
@@ -112,28 +112,28 @@
    "variant": "Scenario EPS +1.5pp/yr",
    "ratio_b": 1.01,
    "epp_gap_pct": -25.9,
-   "adj_gap": -0.16,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
    "legacy_tier": "ACCUMULATE",
    "cons_return_2yr": 82.8,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
    "ratio_b": 1.16,
    "epp_gap_pct": -25.9,
-   "adj_gap": -0.25,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 1.16,
    "epp_gap_pct": -25.9,
-   "adj_gap": 0.05,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
    "price_state": "CHEAP"
@@ -142,28 +142,28 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 1.16,
    "epp_gap_pct": -43.0,
-   "adj_gap": -0.25,
-   "verdict": "MODESTLY OVERVALUED",
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 1.16,
    "epp_gap_pct": -25.9,
-   "adj_gap": -0.15,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
    "cons_return_2yr": 82.8,
-   "price_state": "CHEAP"
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
   "CHEAP",
   "RICH"
  ],
- "summary": "ENI (retrospective, 2020-07-24) ◐ WATCHLIST — Ratio B 1.16x (88.3% downside to Bear €1 / +76.1% upside to Bull €15) | Adj composite 1.95 vs market 2.20: gap -0.25 [MODESTLY OVERVALUED] | -26% above the EPP floor €12 (10x FY20E €1.15) | Conservative 2-yr case: +82.8% total (+41.4%/yr) | At 7.4x FY20E the 15% hurdle price €11 sits between the BASE and BULL cases; oil-equivalent production -3.6% in Q1 2020, forward revenues -25.2% (no Q2 2020 sales guide, Q1 2020 net sales as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "summary": "ENI (retrospective, 2020-07-24) ◐ WATCHLIST — Ratio B 1.16x (88.3% downside to Bear €1 / +76.1% upside to Bull €15) | Adj composite 1.50 vs market 2.20: gap -0.70 [OVERVALUED] | -26% above the EPP floor €12 (10x FY20E €1.15) | Conservative 2-yr case: +82.8% total (+41.4%/yr) | At 7.4x FY20E the 15% hurdle price €11 sits between the BASE and BULL cases; oil-equivalent production -3.6% in Q1 2020, forward revenues -25.2% (no Q2 2020 sales guide, Q1 2020 net sales as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
  "sources": [
   {
    "id": "EN128",

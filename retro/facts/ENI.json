@@ -5272,7 +5272,7 @@
     "oe_prior_kbd": 1841.0,
     "gas_bcm": 16.75,
     "gas_prior_bcm": 21.33,
-    "ref_mt": 6.03,
+    "ref_mt": 4.61,
     "ref_prior_mt": 5.35
    },
    "sales_note": "net sales from operations €13,873M vs €18,540M",
@@ -5290,12 +5290,9 @@
    "pretax_margin_bp": -3008.1,
    "production_pct": -3.6,
    "gas_pct": -21.5,
-   "refining_pct": 12.7,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining, 1.42 against none a year ago",
-   "refining_without_adnoc_mt": [
-    4.61,
-    5.35
-   ]
+   "refining_pct": -13.8,
+   "refining_with_adnoc_mt": 6.03,
+   "refining_note": "the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'When excluding this effect, throughputs declined by 14%'; 6.03 with it"
   },
   {
    "quarter": "Q2 2020",
@@ -5314,7 +5311,7 @@
     "oe_prior_kbd": 1834.0,
     "gas_bcm": 13.92,
     "gas_prior_bcm": 17.8,
-    "ref_mt": 5.34,
+    "ref_mt": 3.65,
     "ref_prior_mt": 5.63
    },
    "sales_note": "net sales from operations €8,157M vs €18,440M",
@@ -5332,12 +5329,9 @@
    "pretax_margin_bp": -5094.7,
    "production_pct": -6.6,
    "gas_pct": -21.8,
-   "refining_pct": -5.2,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining, 1.69 against none a year ago",
-   "refining_without_adnoc_mt": [
-    3.65,
-    5.63
-   ]
+   "refining_pct": -35.2,
+   "refining_with_adnoc_mt": 5.34,
+   "refining_note": "the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'were 3.65 mmtonnes in the second quarter 2020, down by 35%'; 5.34 with it"
   },
   {
    "quarter": "Q3 2020",
@@ -5375,11 +5369,7 @@
    "production_pct": -9.9,
    "gas_pct": -5.1,
    "refining_pct": -20.8,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining, 1.82 against 1.45 a year ago",
-   "refining_without_adnoc_mt": [
-    4.29,
-    6.26
-   ]
+   "refining_note": "with Eni's 20% of ADNOC Refining from August 1, 2019"
   },
   {
    "quarter": "Q4 2020",
@@ -5417,7 +5407,7 @@
    "production_pct": -10.8,
    "gas_pct": 8.9,
    "refining_pct": -16.3,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining in both quarters",
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters",
    "fy_actual": {
     "fy": 2020,
     "fy_label": "FY20",
@@ -5473,7 +5463,7 @@
    "production_pct": -4.8,
    "gas_pct": 5.4,
    "refining_pct": 6.1,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining in both quarters"
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
   },
   {
    "quarter": "Q2 2021",
@@ -5511,7 +5501,7 @@
    "production_pct": -7.6,
    "gas_pct": 22.4,
    "refining_pct": 26.4,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining in both quarters"
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
   },
   {
    "quarter": "Q3 2021",
@@ -5549,7 +5539,7 @@
    "production_pct": -0.8,
    "gas_pct": 7.3,
    "refining_pct": 19.5,
-   "refining_note": "the total holds Eni's 20% of ADNOC Refining in both quarters"
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
   }
  ],
  "guides": [
