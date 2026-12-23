@@ -96088,7 +96088,7 @@ Controls and checks (before any outcome):
 - **Controls:** 249, none changing an earlier date; 5 are inert (four Q4 full-year figures behind the 10-K of the same day, one superseded theme reading).
 - **Scans:** `leak_scan.py` 3 hits in 53,212 pairs, read and cleared (2022's and 2023's revenue, from the Q4 letters before the 10-Ks; a share price of $134.40);
   `forward_refs.py` 16, each the quarter that a letter guides; `selftext.py` 5 misses, all the theme name GLP1.
-- **`retro_tool run`:** passes on all 201 dates; 12 carry a false calendar-year warning (a price in the report's text read as the year 2062).
+- **`retro_tool run`:** passes on all 201 dates; 12 carry a false calendar-year warning (the display figure 11.2062, revenue in billions, read as the year 2062).
 - **Firewall:** passes at 30 cutoffs: 0 refusals changed, 0 files changed, no planted text. The cutoffs are every source date from 2021-02-26, 2022-11-30,
   2023-02-17, 2023-08-08 and 2026-12-19. The planted vintage opens every refused date after the first six.
 
