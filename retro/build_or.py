@@ -21,6 +21,7 @@ The method r2 inputs map as follows (retro/README.md, "OR"):
   python3 retro/build_or.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_or.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_or.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_or.py --weekly 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
 """
 import argparse
@@ -58,7 +59,8 @@ NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "re
               "nestle", "inneov", "antitrust",      # from 2014
               "sold", "tax")      # from 2018
 THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
-                "ENERGY_TRANSITION": "oil, gas and coal", "EV": "combustion cars and their parts and fuel", "CRYPTO": "payment networks, banks and exchanges"}      # what each live theme displaces: none sells cosmetics
+                "ENERGY_TRANSITION": "oil, gas and coal", "EV": "combustion cars and their parts and fuel", "CRYPTO": "payment networks, banks and exchanges",
+                "GENAI": "software, IT services, professional information and content work", "GLP1": "snacks, drinks and medical devices"}      # what each live theme displaces: none sells cosmetics
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -115,7 +117,7 @@ def check_print(p):
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the yearly high, low and last price the document de référence prints."""
     pb = facts["price_basis"]
-    more = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021") if k in facts]
+    more = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021", "price_basis_2022_2026") if k in facts]
     of = lambda y: sorted(d for d in px if d[:4] == y)
     for y, x in [*pb["years"].items(), *(i for m in more for i in m["years"].items())]:
         if facts["sources"][x["source"]]["published"] <= as_of:
@@ -265,7 +267,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # CLOUD (live 2012-10-30), ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015) are read on the words of the document de référence in force
-    # (OR 2010-2013, OR 2014-2017; EV and CRYPTO, live in 2020, in OR 2018-2021): the latest reading public with the vintage, since a recast vintage brings no document of its own
+    # (OR 2010-2013, OR 2014-2017; EV and CRYPTO, live in 2020, in OR 2018-2021; GENAI and GLP1, live in 2022 and 2023, in OR 2022-2026): the latest reading public with the vintage, since a recast vintage brings no document of its own
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] <= h["published"]}
     assert all(k == "OFFSHORE" or (k in THEME_SCOPES and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
