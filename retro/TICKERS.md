@@ -4187,7 +4187,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ongoing 2013 $1.95 (GAAP $1.91, the SPS refund) and 2015 $2.09 (GAAP $1.94, the Monticello loss), 2014 $2.03 and 2016 $2.21 GAAP; every earnings 8-K accepted
   after the close, so counted from the next trading day; each year's range narrowed in numbers by its Q3 release; ECOMMERCE, STREAMING and ENERGY_TRANSITION
   read on each 10-K, out of scope; NYSE throughout (the Nasdaq listing of 2018-01-02 is recorded, never read); RICH 208 of 208, tiers AVOID 186, WATCHLIST 15,
-  ACCUMULATE 7; only the signals at XBULL move classes (22). Known: the sheet's 2013 `one_off_tests` note names 2015's "sixteen cents" (text no model holds)
+  ACCUMULATE 7; only the signals at XBULL move classes (22). The sheet's 2013 `one_off_tests` note (no model prints it) is corrected at the merge
   (retro/README.md, "XEL 2014-2017").
 <!-- XEL 2018-2021 notes go here -->
 <!-- XEL 2022-2026 notes go here -->
