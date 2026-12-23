@@ -1676,6 +1676,16 @@
     "note": "the underwear company in which Kimberly-Clark took a majority stake in 2022; first in a Kimberly-Clark filing on this date (approx: the earliest date on the first page of EDGAR full-text search results under CIK 55785)"
    },
    {
+    "term": "Suzano",
+    "first_seen": "2025-06-05",
+    "note": "the Brazilian pulp company that is Kimberly-Clark's partner in the joint venture for its international tissue and professional business; first in the Kimberly-Clark filings read in the 8-K 0001104659-25-056662, accepted 2025-06-05 07:06 ET (before the open) (KMB 2022-2026)"
+   },
+   {
+    "term": "Arbex",
+    "first_seen": "2026-08-04",
+    "note": "the name of that joint venture; first in the Kimberly-Clark filings read in the Q2 2026 release (8-K 0001628280-26-052113, accepted 2026-08-04 06:33 ET, before the open) (KMB 2022-2026)"
+   },
+   {
     "term": "Kepler",
     "first_seen": "2012-02-16",
     "note": "NVIDIA's GPU architecture after Fermi; first in an NVIDIA filing in its Q4 FY12 earnings 8-K (accepted 2012-02-15 16:40 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

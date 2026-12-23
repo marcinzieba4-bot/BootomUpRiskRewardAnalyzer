@@ -6983,10 +6983,17 @@ try:
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
         # (KMB 2014-2017) a later statement of the spin-off, a later distribution, later theme readings, a later range from continuing operations
-        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
         f["spin_off_updates"].append({"published": later, "source": last["source"], "status": "pending", "text": "PLANTED", "doc": "PLANTED"})
         f["distributions"].append({"effective": later, "yahoo_factor": 9.0, "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
         f["guides"] += [dict(g, eps_guide=[0.05, 0.06], basis="continuing") for g in f["guides"] if g["doc"] == "PLANTED" and g.get("basis") == "adjusted"]
+        # (KMB 2022-2026) later growth-stated, worded and margin guides for every year, later statements of both deals
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}) if cutoff > "2022" else ():
+            base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"}
+            f["guides"] += [{**base, "kind": "eps", "eps_guide": [0.01, 0.02], "basis": "adjusted", "eps_growth": [0, 100], "growth_base": 0.01},
+                            {**base, "kind": "eps_words", "why": "PLANTED"}, {**base, "kind": "fy_margin", "margin_step_bp": [-9000, -8000]}]
+        f.setdefault("deal_updates", []).extend({"deal": d, "status": st, "published": later, "source": last["source"], "doc": "PLANTED", "text": "PLANTED"}
+                                                for d, st in (("Kenvue", "completed"), ("joint venture", "completed"), ("PLANTED", "pending")))
     # </KMB firewall block>
     # <CL firewall block>
     # </CL firewall block>

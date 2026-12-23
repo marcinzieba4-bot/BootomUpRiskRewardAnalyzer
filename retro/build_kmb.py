@@ -30,10 +30,15 @@ hygiene products company on these dates: the watch list is empty; the builder re
 until an encoding is decided. ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each vintage's 10-K ('theme_reads').
 From 2018 (retro/README.md, "KMB 2018-2021"): a withdrawn outlook ('withdrawn') voids every earlier guide for its year (the LOW, SHW and WMT rule),
 so the rules for a year without a guide apply until the next range; EV and CRYPTO, live from 2020, are read on the 10-Ks too.
+From 2022 (retro/README.md, "KMB 2022-2026"): an EPS guide stated as growth on the last full year's adjusted EPS is converted on that base
+('eps_growth', the UPS rule); a stated change of the year's adjusted operating margin in basis points is method r2's guided step
+('fy_margin', the PM, HON and SPGI rule); EPS growth in words ('eps_words') is shown only, so the last full year's EPS stands; the pending and
+completed deals are text ('deal_updates'), a completed one until the next vintage; the listing moves to Nasdaq on 2025-05-30; GENAI and GLP1 are
+read on the 10-Ks.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K of 2008-2013 was accepted before the open or during the session
-(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), and every one of 2014-2021 before it, so a Friday release's own close is after it.
+(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), and every one of 2014-2026 before it, so a Friday release's own close is after it.
 
 Output goes to staging/retrospective/KMB until the series is added to the archive (--out archive/retrospective/KMB).
 
@@ -78,12 +83,13 @@ FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted
                   "pretax_note", "tax_rate", "tax_note", "sales_growth", "note", "rows"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 # required fields, optional fields
-GUIDE_KINDS = {"eps": ({"eps_guide", "basis"}, {"note"}), "fy_org": ({"org_pct"}, set()), "fy_org_words": ({"why"}, set()),
+GUIDE_KINDS = {"eps": ({"eps_guide", "basis"}, {"note", "eps_growth", "growth_base"}), "eps_words": ({"why"}, set()),
+               "fy_margin": ({"margin_step_bp"}, set()), "fy_org": ({"org_pct"}, set()), "fy_org_words": ({"why"}, set()),
                "fy_sales": ({"sales_pct"}, {"for_base"}), "op_words": ({"why"}, set()),
                "withdrawn": (set(), set())}      # the year's outlook withdrawn: every earlier guide for the year is void
 EPS_BASIS = {"adjusted": "adjusted EPS", "reported": "EPS", "continuing": "adjusted EPS from continuing operations"}
 # the registry themes live by the last date built and Kimberly-Clark's reading of each (retro/README.md, "KMB"): out of its business
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
 # Yahoo's factors. The two splits precede the P/E window and every per-share fact (the 'splits' records); the third is the health care
 # spin-off (the 'distributions' record)
 YAHOO_FACTORS = {"1992-01-03": 2.0, "1997-04-03": 2.0, "2014-11-03": 1.043}
@@ -92,6 +98,7 @@ YAHOO_FACTORS = {"1992-01-03": 2.0, "1997-04-03": 2.0, "2014-11-03": 1.043}
 # comment text of the engine, replaced in the models whose latest print has another basis
 ENGINE_ORG, ENGINE_ORG_ALSO = ("sales growth less the currency points of the release's table)",
                                "sales growth less the currency and the acquired or restructuring volume points of the release's table)")
+ENGINE_ORG_EXIT = "sales growth less the currency points and the points of acquired, sold or exited businesses of the release's table)"      # from 2022
 ENGINE_GROSS, ENGINE_GROSS_ADJ = "the gross margin as reported and\n", "the company's adjusted gross margin and\n"
 
 
@@ -225,6 +232,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert k in GUIDE_KINDS and GUIDE_BASE | GUIDE_KINDS[k][0] <= set(g) <= GUIDE_BASE | GUIDE_KINDS[k][0] | GUIDE_KINDS[k][1], \
             (g.get("doc"), "a guide field with no encoding yet; decide one first")
         assert src_pub(g["source"]) <= g["published"], (g["doc"], "a guide before its source")
+        if "eps_growth" in g:                          # growth on the last full year's adjusted EPS, converted (the UPS 'eps_growth' rule)
+            assert g["eps_guide"] == [round(g["growth_base"] * (1 + x / 100), 4) for x in g["eps_growth"]], (g["doc"], "the converted range")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -288,6 +297,10 @@ def build(as_of, facts, raw, spx, engine, out):
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
         eps_label = f"{fy_e}: EPS guide, the {eg['doc']}'s {EPS_BASIS[eg['basis']]} ${money(lo)}-{money(hi)}, midpoint = ${money(eps_now)}"
+        if "eps_growth" in eg:
+            assert eg["growth_base"] == eps_hist[last_fy], (as_of, eg["doc"], "growth on another base than the last full year's EPS")
+            eps_label = (f"{fy_e}: EPS guide, the {eg['doc']}'s {EPS_BASIS[eg['basis']]} growth of {pct_txt(*eg['eps_growth'])} on FY{last_fy % 100:02d}'s "
+                         f"${money(eg['growth_base'])} = ${lo:.4f}-{hi:.4f}, midpoint (converted, the UPS 'eps_growth' rule) = ${money(eps_now)}")
         eps_txt = f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" ('{eg['note']}')" if "note" in eg else "")
         guide_ids.append(eg["source"])
     else:
@@ -299,6 +312,10 @@ def build(as_of, facts, raw, spx, engine, out):
             eps_label = eps_label.replace("no EPS range for the year in scope", f"the year's EPS range is withdrawn ({void['doc']})")
             eps_txt += f"; the year's outlook is withdrawn: '{void['quote']}' ({void['doc']})"
             guide_ids.append(void["source"])
+    ew = [g for g in gl if g["kind"] == "eps_words" and g["fy"] == cur_fy]
+    if ew and (not eg or ew[-1]["published"] > eg["published"]):
+        eps_txt += f"; shown only: '{ew[-1]['quote']}' ({ew[-1]['doc']}, {ew[-1]['why']})"
+        guide_ids.append(ew[-1]["source"])
 
     # ── forward revenue growth: the fiscal year's organic sales range, else a sales range that states no currency effect, else the
     # latest quarter's organic sales growth ──
@@ -337,14 +354,24 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev = rev_now * (1 + sum(fwd) / 2 / 100)
         fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} net sales range)"
 
-    # ── margin: no filing states a margin range, so no guided step ──
+    # ── margin: a stated change of the year's adjusted operating margin (2023) is the guided step; no other filing states a margin ──
     prev_margin = margins[last_fy]
     prev_margin_note = h["prev_fy_op_margin_note"]
     fy_margin_base = prev_margin
     margin_guided = False
     margin_comment = "False: no operating margin guide for the year, so no guided step; the signal uses the latest quarter's change"
     mtxt = "no operating margin guide"
-    if ow:
+    margin_signal_name = h["margin_signal_name"]
+    mg_ = of("fy_margin")
+    if mg_:
+        step = mg_[-1]["margin_step_bp"]
+        margin_guided, margin_signal_name = True, "Guided op. margin step"
+        fy_margin_base = round(prev_margin + sum(step) / 200, 2)
+        margin_comment = (f"the {mg_[-1]['doc']}'s stated change of the year's adjusted operating margin, {sum(step) / 2:+g}bp on FY{last_fy % 100:02d}'s "
+                          f"{prev_margin:.2f}%: the guided step, also the margin signal")
+        mtxt = f"adjusted operating margin {sum(step) / 2:+g}bp ('{mg_[-1]['quote']}', {mg_[-1]['doc']}), a guided step"
+        guide_ids.append(mg_[-1]["source"])
+    if ow and not mg_:
         mtxt += f" ('{ow[-1]['quote']}', {ow[-1]['doc']}, {ow[-1]['why']})"
         guide_ids.append(ow[-1]["source"])
     guide_text = f"{fy_now}: {rev_txt}; {mtxt}; {eps_txt}"
@@ -355,6 +382,14 @@ def build(as_of, facts, raw, spx, engine, out):
         if su[-1]["status"] == "completed" and latest["published"] < su[-1]["published"]:
             guide_text += f"; {latest['quarter']}'s figures, released before it, still include it"
         guide_ids.append(su[-1]["source"])
+    # each other deal's latest statement; a completed one until the next vintage
+    dl = [x for x in facts.get("deal_updates", []) if x["published"] <= as_of]
+    for name in dict.fromkeys(x["deal"] for x in dl):
+        x = [x for x in dl if x["deal"] == name][-1]
+        assert src_pub(x["source"]) <= x["published"], (x["doc"], "a deal statement before its source")
+        if x["status"] == "pending" or h["published"] <= x["published"]:
+            guide_text += f"; {x['text']} ({x['doc']})"
+            guide_ids.append(x["source"])
 
     # ── dividend: the latest quarterly rate ──
     dv = [d for d in facts["dividends"] if d["published"] <= as_of]
@@ -409,7 +444,7 @@ def build(as_of, facts, raw, spx, engine, out):
     kind, pit_risk = h["kind"], 2
     assert kind == "DURABLE", (as_of, kind)
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({'guided' if eg else 'last full year'}); {'sales' if sb and not fg else 'organic sales'} {pct_txt(*fwd)} "
-            f"({fwd_short}); no operating margin guide")
+            f"({fwd_short}); " + (f"guided operating margin step {sum(mg_[-1]['margin_step_bp']) / 2:+g}bp" if mg_ else "no operating margin guide"))
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -446,7 +481,7 @@ def build(as_of, facts, raw, spx, engine, out):
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
     # the engine's comment on the signals names each value's basis: say so where a print's table or gross profit has another one
-    for old, new, on in ((ENGINE_ORG, ENGINE_ORG_ALSO, latest["raw"].get("acq_exit")),
+    for old, new, on in ((ENGINE_ORG, ENGINE_ORG_EXIT if latest["published"] > "2022" else ENGINE_ORG_ALSO, latest["raw"].get("acq_exit")),
                          (ENGINE_GROSS, ENGINE_GROSS_ADJ, "gross_reported_m" in latest["raw"])):
         assert engine.count(old) == 1, old
         engine = engine.replace(old, new) if on else engine
@@ -509,7 +544,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {shares_lit(h["tax_rate"])}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R(margin_signal_name)}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
