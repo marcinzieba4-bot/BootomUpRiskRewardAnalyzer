@@ -43,11 +43,17 @@ read on each vintage's 10-K ('theme_reads'), all out of scope; the transfer of t
 EPS (the Tax Act's revaluation of deferred taxes), 2018-2020 GAAP, equal to the ongoing figure; the Q3 2019 release alone was accepted
 before the open; the releases' rounded dividends take the exact rate the last 10-K announced; EV (from 2020-01-01) and CRYPTO (from
 2020-10-21) are read on each vintage's 10-K too, out of scope; every model names Nasdaq, the engine's comment line included.
+(XEL 2022-2026) The FY2021-FY2025 10-Ks are five more vintages, their three years from the statement of income (Item 6 reserved); 2023,
+2024 and 2025 are the company's ongoing EPS (a jury verdict and a workforce reduction, an earlier outage's refunds, one wildfire's settled
+claims), 2021 and 2022 GAAP, equal to the ongoing figure; GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) are read on each vintage's
+10-K too, out of scope; the Q3 2023 release, accepted after a Thursday's close, counts from the Friday and meets that day's close.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open, none on a Friday; from the Q4 2013
 release (2014-01-29) to the Q3 2021 release every one but the Q3 2019 release (2019-10-24, before the open) was accepted after the close, so it
-counts from the next trading day (none a Friday).
+counts from the next trading day (none a Friday). Every one of the Q4 2021 to Q3 2026 releases was accepted after the close too; the Q3
+2023 release alone counts from a Friday (2023-10-27), the week's last trading day, so that week's date is the day it counts from (the NKE
+and AVGO rule).
 
 Output goes to staging/retrospective/XEL until the series is added to the archive (--out archive/retrospective/XEL).
 
@@ -56,6 +62,7 @@ Usage
   python3 retro/build_xel.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_xel.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_xel.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_xel.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_xel.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/XEL/<AS_OF>
 """
@@ -94,6 +101,7 @@ FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "di
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "display_only_from"}
 READ_THEMES = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # (XEL 2014-2017) read on each vintage's 10-K ('theme_reads')
 READ_THEMES |= {"EV", "CRYPTO"}                                  # (XEL 2018-2021) read on the vintages in force while they are live
+READ_THEMES |= {"GENAI", "GLP1"}                                 # (XEL 2022-2026) from 2022-11-30 and 2023-08-08, read the same way
 
 
 def fiscal_year_end(n):
@@ -377,7 +385,10 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        # (XEL 2022-2026) a release accepted after the previous day's close is public before AS_OF's open too (the NKE and AVGO Friday)
+        eve = re.match(r"accepted (\d{4}-\d\d-\d\d) \d\d:\d\d ET, after the close: counts from (\d{4}-\d\d-\d\d)$", rt)
+        assert "before the open" in rt or (eve and eve.group(1) < as_of == eve.group(2)), \
+            (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
