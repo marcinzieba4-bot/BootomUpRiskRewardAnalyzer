@@ -86278,6 +86278,9 @@ results", "new warehouses in 2010"). Verbatim 264/264, and the generator regener
 Controls: 27, none changes an earlier date, 26 change the first date on or after publication; the other (the membership fees of Q4 FY07) is never the latest
 print. **Firewall:** 0 files changed and no planted text at all 14 cutoffs. Shared code is untouched apart from COST's reserved places.
 
+After the outcomes were computed, one text change: source titles say "results", the word the series table looks for. The 105 models were rebuilt and
+re-validated; nothing but those titles changed in any model, report or analysis, and the scans, controls and firewall passed again.
+
 Seen in the build (method behaviour, not tuned):
 - **Classes: CHEAP 71, RICH 21, FAIR 13** (2008: 36, 7, 10; 2009: 35, 14, 3). Tiers: BUY 71, ACCUMULATE 13, WATCHLIST 12, AVOID 9.
 - **2008** follows the price around the window's median of 23-24x: RICH on 2008-04-18 to 2008-05-23 and 2008-07-18, CHEAP again from the July warning.

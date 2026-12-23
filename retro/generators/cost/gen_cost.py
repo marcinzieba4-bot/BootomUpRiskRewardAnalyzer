@@ -58,27 +58,27 @@ SRC = {
     "CO4": ("0001193125-07-070474", "10-Q__*.rows.txt", "Costco Q2 FY2007 10-Q", "the unusual items of the second quarter of fiscal 2007, line by line"),
     "CO5": ("0001193125-07-136818", "10-Q__*.rows.txt", "Costco Q3 FY2007 10-Q", "the unusual items of the third quarter of fiscal 2007, line by line"),
     "CO6": ("0001193125-07-078788", "EX-99.1__*.rows.txt", "Costco 8-K, dividend of April 10, 2007", "the quarterly dividend raised to $.145"),
-    "CO7": ("0001193125-07-215721", "EX-99.1__*.rows.txt", "Costco Q4 FY2007 earnings release (8-K)",
+    "CO7": ("0001193125-07-215721", "EX-99.1__*.rows.txt", "Costco Q4 FY2007 results (8-K earnings release)",
             "Q4 FY07 and fiscal 2007 results; fiscal 2007 EPS without its non-recurring items ($2.63)"),
     "CO8": ("0001193125-07-225805", "10-K__*.rows.txt", "Costco FY2007 10-K",
             "five-year selected data, fiscal 2003-2007; the unusual items of fiscal 2007; segments, balance sheet, cash flow, business and risk text"),
-    "CO9": ("0001193125-07-264245", "EX-99.1__*.rows.txt", "Costco Q1 FY2008 earnings release (8-K)", "Q1 FY08 results"),
-    "CO10": ("0001193125-08-046951", "EX-99.1__*.rows.txt", "Costco Q2 FY2008 earnings release (8-K)", "Q2 FY08 results"),
+    "CO9": ("0001193125-07-264245", "EX-99.1__*.rows.txt", "Costco Q1 FY2008 results (8-K earnings release)", "Q1 FY08 results"),
+    "CO10": ("0001193125-08-046951", "EX-99.1__*.rows.txt", "Costco Q2 FY2008 results (8-K earnings release)", "Q2 FY08 results"),
     "CO11": ("0001193125-08-095934", "EX-99.1__*.rows.txt", "Costco 8-K, dividend of April 29, 2008", "the quarterly dividend raised to $.16"),
-    "CO12": ("0001193125-08-124049", "EX-99.1__*.rows.txt", "Costco Q3 FY2008 earnings release (8-K)", "Q3 FY08 results"),
+    "CO12": ("0001193125-08-124049", "EX-99.1__*.rows.txt", "Costco Q3 FY2008 results (8-K earnings release)", "Q3 FY08 results"),
     "CO13": ("0001193125-08-155601", "EX-99.1__*.rows.txt", "Costco 8-K, earnings outlook of July 23, 2008",
              "Q4 FY08 EPS expected 'well below' $1.00 (words); an additional $1 billion repurchase authorization"),
-    "CO14": ("0001193125-08-207856", "EX-99.1__*.rows.txt", "Costco Q4 FY2008 earnings release (8-K)", "Q4 FY08 and fiscal 2008 results"),
+    "CO14": ("0001193125-08-207856", "EX-99.1__*.rows.txt", "Costco Q4 FY2008 results (8-K earnings release)", "Q4 FY08 and fiscal 2008 results"),
     "CO15": ("0001193125-08-211709", "10-K__*.rows.txt", "Costco FY2008 10-K",
              "five-year selected data, fiscal 2004-2008; segments, balance sheet, cash flow, business and risk text"),
-    "CO16": ("0001193125-08-251614", "EX-99.1__*.rows.txt", "Costco Q1 FY2009 earnings release (8-K)", "Q1 FY09 results"),
-    "CO17": ("0001193125-09-044230", "EX-99.1__*.rows.txt", "Costco Q2 FY2009 earnings release (8-K)", "Q2 FY09 results"),
+    "CO16": ("0001193125-08-251614", "EX-99.1__*.rows.txt", "Costco Q1 FY2009 results (8-K earnings release)", "Q1 FY09 results"),
+    "CO17": ("0001193125-09-044230", "EX-99.1__*.rows.txt", "Costco Q2 FY2009 results (8-K earnings release)", "Q2 FY09 results"),
     "CO18": ("0001193125-09-092329", "EX-99.1__*.rows.txt", "Costco 8-K, dividend of April 28, 2009", "the quarterly dividend raised to $.18"),
-    "CO19": ("0001193125-09-119763", "EX-99.1__*.rows.txt", "Costco Q3 FY2009 earnings release (8-K)", "Q3 FY09 results"),
-    "CO20": ("0001193125-09-208963", "10-K__*.rows.txt", "Costco FY2009 10-K",
+    "CO19": ("0001193125-09-119763", "EX-99.1__*.rows.txt", "Costco Q3 FY2009 results (8-K earnings release)", "Q3 FY09 results"),
+    "CO20": ("0001193125-09-208963", "10-K__*.rows.txt", "Costco Q4 FY2009 results and FY2009 10-K",
              "five-year selected data, fiscal 2005-2009; the fourth quarter in the quarterly table; segments, balance sheet, cash flow, "
              "business and risk text"),
-    "CO21": ("0001193125-09-250281", "EX-99.1__*.rows.txt", "Costco Q1 FY2010 earnings release (8-K)", "Q1 FY10 results"),
+    "CO21": ("0001193125-09-250281", "EX-99.1__*.rows.txt", "Costco Q1 FY2010 results (8-K earnings release)", "Q1 FY10 results"),
 }
 
 
@@ -339,7 +339,7 @@ def why(sid, low, comp, clubs):
     b = quote(sid, "Our industry is highly competitive, based on factors such as price, merchandise quality and selection, warehouse location and member service")
     c = quote(sid, "such as Wal-Mart’s Sam’s Club and BJ’s Wholesale Club, we compete with a wide range of national and regional retailers and wholesalers")
     e = quote(sid, comp)
-    y = SRC[sid][2].replace("Costco ", "")
+    y = SRC[sid][2].split()[-2] + " 10-K"
     return (f"A membership warehouse operator (the {y}: '{a}'). '{b}'; next to other membership warehouse operators '{c}', '{e}'. "
             f"Its risk factors: '{quote(sid, clubs)}'")
 

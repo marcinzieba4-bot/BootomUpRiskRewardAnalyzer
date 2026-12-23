@@ -46,7 +46,7 @@ SOURCES = [
     {
         "id": "CO7",
         "published": "2007-10-10",
-        "title": "Costco Q4 FY2007 earnings release (8-K)",
+        "title": "Costco Q4 FY2007 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507215721/0001193125-07-215721-index.htm",
         "supports": "Q4 FY07 and fiscal 2007 results; fiscal 2007 EPS without its non-recurring items ($2.63)",
         "filed": "accepted 2007-10-10 06:15 ET (before the open)"
@@ -62,7 +62,7 @@ SOURCES = [
     {
         "id": "CO9",
         "published": "2007-12-13",
-        "title": "Costco Q1 FY2008 earnings release (8-K)",
+        "title": "Costco Q1 FY2008 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507264245/0001193125-07-264245-index.htm",
         "supports": "Q1 FY08 results",
         "filed": "accepted 2007-12-13 06:07 ET (before the open)"
@@ -70,7 +70,7 @@ SOURCES = [
     {
         "id": "CO10",
         "published": "2008-03-05",
-        "title": "Costco Q2 FY2008 earnings release (8-K)",
+        "title": "Costco Q2 FY2008 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508046951/0001193125-08-046951-index.htm",
         "supports": "Q2 FY08 results",
         "filed": "accepted 2008-03-05 06:06 ET (before the open)"
@@ -86,7 +86,7 @@ SOURCES = [
     {
         "id": "CO12",
         "published": "2008-05-29",
-        "title": "Costco Q3 FY2008 earnings release (8-K)",
+        "title": "Costco Q3 FY2008 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508124049/0001193125-08-124049-index.htm",
         "supports": "Q3 FY08 results",
         "filed": "accepted 2008-05-29 06:08 ET (before the open)"
@@ -102,7 +102,7 @@ SOURCES = [
     {
         "id": "CO14",
         "published": "2008-10-08",
-        "title": "Costco Q4 FY2008 earnings release (8-K)",
+        "title": "Costco Q4 FY2008 results (8-K earnings release)",
         "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508207856/0001193125-08-207856-index.htm",
         "supports": "Q4 FY08 and fiscal 2008 results",
         "filed": "accepted 2008-10-08 12:37 ET (during market hours)"
