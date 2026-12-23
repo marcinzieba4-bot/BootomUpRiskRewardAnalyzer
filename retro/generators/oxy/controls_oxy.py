@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""OXY 2008-2009 controls (retro/README.md, "OXY"): alter one value of each fact published in the range and check that no
+"""OXY controls, 2008-2009 or the range given (retro/README.md, "OXY"): alter one value of each fact published in the range and check that no
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
-    python3 retro/generators/oxy/controls_oxy.py
+    python3 retro/generators/oxy/controls_oxy.py                           # 2008-2009
+    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2013 a year at a time: the models from six months before
 
 A print's control alters its production and re-derives the rate (build_oxy.py's check_print re-derives every rate from the raw
 figures; the NEM encoding), a Q4 print's also its full-year EPS and, where it restates one, the year before; a vintage's last-year EPS, an
-outlook's quoted text and a dividend record's rate are altered as they stand. The controls run in parallel processes.
+outlook's or deal's quoted text and a dividend record's rate are altered as they stand. The controls run in parallel processes.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -14,11 +15,12 @@ sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_oxy as B  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 
-START, END = "2007-01-01", "2009-12-31"
+START, END = sys.argv[1:3] if len(sys.argv) > 2 else ("2007-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("OXY"), load_series("^GSPC")
-dates = weekly_dates("2008-01-01", END, sorted(raw), facts0["prints"])
+FROM = "2008-01-01" if START < "2010" else f"{int(START[:4]) - 1}-07-01"
+dates = weekly_dates(FROM, END, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
 
 
@@ -62,6 +64,9 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, x in enumerate(facts0.get("deals", [])):
+    if inside(x):
+        C.append((f"sale or purchase text of {x['published']}", x["published"], lambda f, i=i: f["deals"][i].update(text=f["deals"][i]["text"] + " CTRL")))
 
 
 def one(i):

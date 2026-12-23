@@ -22,9 +22,12 @@ model was built or scored):
     outlooks for production and chemical earnings in the releases' remarks are display only (the XOM production and MSFT segment rules);
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - a Q4 release comes about a month before its 10-K: its full year ('fy_actual') extends the vintage from the print until the 10-K.
-The kind is DURABLE (the MU rule). No disruption theme in taxonomy_eras.json is live for an oil and gas producer in 2008-2009, so the
-builder refuses events, a change of name, a distribution, a live theme other than OFFSHORE and any date on or after a Yahoo factor
+The kind is DURABLE (the MU rule). No disruption theme in taxonomy_eras.json is live for an oil and gas producer in 2008-2013: from CLOUD's
+live date (2012-10-30) the 'why' quotes the live themes' registered scopes and what the 10-K says of cloud (the NEM and COP 2010-2013
+reading). The builder refuses events, a change of name, a distribution, any other live theme and any date on or after a Yahoo factor
 without its record until an encoding is decided.
+Sales, purchases, projects and the strategic review are dated records ('deals'), text only, in scope from their own filing until the next 10-K
+(the rule for events in scope); a sale changes a figure only when a release or 10-K restates it (Argentina, 2011-01-26).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -261,6 +264,10 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now}: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "net sales growth)")
         cat3 = f"(3) A {fy_now} outlook — none in scope: Occidental guides production and chemical earnings, not revenue or EPS"
+    deals = [x for x in facts.get("deals", []) if vintages[-1]["published"] < x["published"] <= as_of]     # since the 10-K in force: text only
+    if deals:
+        guide_text += f"; sales and purchases ({deals[-1]['published']}, text only): {deals[-1]['text']}"
+        guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
 
@@ -312,8 +319,17 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  first; the bear needs prices to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
+    known = ["OFFSHORE", "CLOUD"]
+    assert live and [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEM and COP 2010-2013)
+        assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += f"; no live theme of the registry reaches an oil and gas producer ({scopes}: none names one, and {h['cloud_words']}), so the watch list is empty"
+    if min(eps_hist) > 1999:                       # the template's comment on the first year, once FY1999 has left the ten years (no rule or number changes)
+        first = "Occidental's history\n# starts with FY1999 (retro/README.md, OXY)."
+        assert engine.count(first) == 1
+        engine = engine.replace(first, f"Occidental's history\n# holds the ten fiscal years FY{min(eps_hist)}-FY{last_fy} (retro/README.md, OXY).")
     cat4 = (f"(4) Volumes — production {latest['prod_pct']:+.1f}% and chemical net sales {latest['chem_pct']:+.1f}% in {latest['quarter']} against "
             f"net sales {latest['sales_pct']:+.1f}%: the gap is mostly oil and gas prices")
 
