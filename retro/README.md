@@ -91098,7 +91098,9 @@ How far each call moves the classes (offline, before any outcome):
 **Checks.** Verbatim 175/175; point-in-time validation passes on all 79 dates with no warning; 45 controls, 44 change dates on or after their publication, 1
 inert (the H1 2007 operating profit replaced by the nine-month print's own copy), 0 change an earlier date; all 26 refused dates refuse; leak scan 0 hits in 4,358 pairs (positive control
 79 of 79); forward references 0; self-text scan 5 misses, all read: the source ids "RH" and the names of two news agencies in the gate's evidence, which no model prints. Models of each vintage and print season were read by eye.
-**Firewall:** pending.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 16 cutoffs: 2008-01-04, 01-23, 01-30, 02-20, 04-17, 07-21, 08-06
+and 10-21, 2009-02-04, 02-10, 03-03, 03-13, 04-16, 07-23 and 10-15, and 2010-01-01 (0 to 79 models). A print planted on 2009-03-03 reaches the model of 2009-03-06 and not that of
+2009-02-27, and one whose source is dated after AS_OF is refused. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the full ten-year window on the bearer share, whose premium of 1998-2003 lifts the medians that every CHEAP rests on (no class alone);
