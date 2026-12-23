@@ -215,3 +215,119 @@ recomputed). Yahoo's other 27 dividends with ex-dates in 2018-2024 match Shell's
 4. **RICH on a falling quarter missed the recovery.** The 22 RICH dates of January to July 2021 returned a median +57.2%, and all beat SPY: BASE and BULL carried the shut-down quarters' revenue forward (the Q4 2009 pattern).
 5. **RICH was right in 2018 without a reason in the inputs.** Every window of 2018 ends in 2020, most of them after the pandemic began; no filing before 2020 pointed there.
 6. **These are few independent observations:** 209 weekly dates of overlapping two-year returns, four EPS anchors, one stock and one shock.
+
+# SHEL 2022-2026: findings (HINDSIGHT)
+
+**Labels and hypotheses only, as above.** Computed on 2026-12-23, after the 259 models, the README part and the firewall result were committed
+and pushed; nothing in the build was changed afterwards. Tables: `retro/generators/shel/findings_tables.py 2022,2023,2024,2025,2026`; per date: `SERIES.md`.
+Returns are on the ADS (NYSE: RDS.A, then SHEL) in dollars, dividends included.
+
+**What is scored.** Only completed trading days to 2026-12-22 enter; the open session of 2026-12-23 was dropped. A two-year return exists for the 155 dates to 2024-12-20, a three-year return
+for the 103 to 2023-12-22, a one-year return for 52 more dates to 2025-12-19. The other horizons are left out, as the tool does. Yahoo's 21 dividends with ex-dates in 2022-2026 match Shell's announcements in amount;
+the one its list lacks (2022-02-17) is added, as for 2018-2021. Its SPY series has no close for 2026-12-22, so one figure, the three-year return of 2023-12-22, sets Shell's close of that day against SPY's of the day before.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 155 | +29.4% | +9.4% to +70.6% | 64 | 51 | +12.7% | 64 |
+| 2022 | 52 | +36.0% | +14.9% to +63.9% | 32 | 29 | +22.6% | 38 |
+| 2023 | 52 | +22.1% | +9.4% to +40.5% | 3 | 0 | +10.8% | 3 |
+| 2024 (to 12-20) | 51 | +35.0% | +14.0% to +70.6% | 29 | 22 | +11.6% | 23 |
+| CHEAP | 108 | +26.3% | +9.4% to +63.9% | 35 | 29 | +13.6% | 41 |
+| FAIR | 20 | +53.7% | +28.5% to +70.6% | 17 | 16 | +25.5% | 8 |
+| RICH | 27 | +31.1% | +14.0% to +54.8% | 12 | 6 | +8.9% | 15 |
+| BUY | 108 | +26.3% | +9.4% to +63.9% | 35 | 29 | +13.6% | 41 |
+| WATCHLIST | 12 | +44.4% | +28.5% to +64.2% | 9 | 8 | +12.7% | 6 |
+| AVOID | 35 | +35.0% | +14.0% to +70.6% | 20 | 14 | +10.6% | 17 |
+
+- **No date lost money over two years, and the class ranked them backwards:** FAIR returned most, then RICH, then CHEAP.
+- **CHEAP did worse than its base rate.** It held on 41 of 108 dates (38%); the same call on every date would have held on 70 of 155 (45%). RICH held on 15 of 27 (56%), against 85 of 155 (55%), FAIR on 8 of 20 (40%),
+  against 58 of 155 (37%).
+- **Over three years** 52 of 103 dates cleared the hurdle and 17 beat SPY. The largest drawdown within two years was -25.0%, the smallest -13.8%.
+- **Landing:** the price two years on was nearest to the BEAR scenario on 77 dates, to BULL on 47 and to BASE on 31.
+- **Not scored yet, one-year view:** the 11 CHEAP dates of January to April 2025 returned a median +31.1% and all beat SPY; the 41 FAIR dates from 2024-12-27 to 2025-12-19 returned +31.4%, and 33 beat SPY.
+
+## The same label in different years
+
+| Label | Dates | Median 2-yr return | Call held |
+|---|---|---|---|
+| CHEAP 2022 | 52 | +36.0% | 38 |
+| CHEAP 2023 | 52 | +22.1% | 3 |
+| CHEAP 2024 | 4 | +24.8% | 0 |
+| FAIR 2024 | 20 | +53.7% | 8 |
+| RICH 2024 | 27 | +31.1% | 15 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **CHEAP on peak earnings failed again.** The 52 CHEAP dates that use 2022's $11.42 returned a median +22% in two years, 3 cleared the hurdle and none beat SPY, although the label held in all eight robustness variants on each of them. A label
+   that is robust to the rules' own parameters is not robust to a peak in the anchor (the 2008 pattern).
+2. **Entry price ranked the returns within each year, not across them.** Rank correlation with the two-year return: price -0.19 over the range (-0.73, -0.35 and -0.43 by year), distance to the EPP floor +0.38 and P/E percentile +0.29 over the range (the wrong
+   sign, while each year has the right one), Ratio B +0.23, adjusted gap -0.05, proxy composite +0.15. The anchor jumped twice, from $5.14 to $11.42 and to $5.70.
+3. **The RICH of 2024 was half right.** The 13 RICH dates of May to July, at $69-74, all trailed SPY and one cleared the hurdle. Of the eight from August, at $68-73, seven cleared it: their two years end in the
+   price rise of 2026, which nothing in the inputs foresaw.
+4. **These are few independent observations:** 155 weekly dates of overlapping two-year returns, four EPS anchors, one stock.
+
+# SHEL across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py SHEL` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 886 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 449 | 222 (49%) | 43% | +25.2% | -9.6 | 41% |
+| FAIR | 77 | 8 (10%) | 36% | +2.2% | -33.0 | 27% |
+| RICH | 360 | 220 (61%) | 57% | +12.6% | -12.9 | 37% |
+| All | 886 | 450 (51%) |  | +20.9% | -12.4 | 38% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 44.70-86.16 | 52/0/0 | -10.4% | +0.0 | 10 | 29 of 52 |
+| 2009 | 41.89-62.15 | 53/0/0 | +42.4% | +6.8 | 37 | 53 of 53 |
+| 2010 | 50.01-67.91 | 30/0/22 | +32.7% | +6.0 | 27 | 35 of 52 |
+| 2011 | 61.32-77.48 | 48/0/4 | +5.5% | -28.5 | 0 | 4 of 52 |
+| 2012 | 61.16-73.76 | 52/0/0 | +16.6% | -23.0 | 6 | 6 of 52 |
+| 2013 | 63.22-71.46 | 2/24/27 | -0.0% | -32.8 | 0 | 27 of 53 |
+| 2014 | 62.32-82.43 | 0/0/51 | -24.6% | -37.5 | 0 | 51 of 51 |
+| 2015 | 43.71-66.98 | 0/0/53 | +6.2% | -14.0 | 12 | 41 of 53 |
+| 2016 | 39.15-55.56 | 0/0/52 | +46.6% | +10.6 | 47 | 0 of 52 |
+| 2017 | 51.41-66.71 | 0/0/52 | +25.8% | +4.0 | 16 | 22 of 52 |
+| 2018 | 56.68-72.63 | 0/7/45 | -41.8% | -59.3 | 0 | 45 of 52 |
+| 2019 | 55.13-65.70 | 35/17/0 | -25.7% | -75.7 | 0 | 0 of 52 |
+| 2020 | 24.60-60.21 | 40/8/5 | +72.4% | +45.9 | 43 | 44 of 53 |
+| 2021 | 36.89-48.71 | 29/1/22 | +60.2% | +56.3 | 52 | 29 of 52 |
+| 2022 | 47.27-60.02 | 52/0/0 | +35.7% | +5.8 | 32 | 38 of 52 |
+| 2023 | 53.95-67.38 | 52/0/0 | +21.8% | -26.4 | 3 | 3 of 52 |
+| 2024 | 60.64-74.09 | 4/20/27 | +35.0% | -4.1 | 29 | 23 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 320 | +28.5% | -0.8 | 48% |
+| tier ACCUMULATE | 119 | +6.0% | -27.2 | 16% |
+| tier WATCHLIST | 77 | +2.8% | -31.9 | 30% |
+| tier AVOID | 370 | +13.5% | -12.6 | 38% |
+| price below the EPP floor | 354 | +32.7% | +0.8 | 51% |
+| price above the EPP floor | 532 | +7.6% | -20.8 | 30% |
+| CHEAP on the highest EPS of the history | 108 | +19.5% | -12.2 | 24% |
+| CHEAP on a lower EPS | 341 | +30.0% | -6.7 | 46% |
+| label holds in every robustness variant | 514 | +26.7% | -3.3 | 46% |
+| label changes in some variant | 372 | +6.0% | -26.4 | 26% |
+
+- **CHEAP and RICH beat their base rates a little, FAIR did not.** CHEAP was right on 49% of its dates against 43% for calling every date CHEAP, RICH on 61%
+  against 57%, FAIR on 10% against 36%.
+- **CHEAP worked after the price had fallen, and hardly ever otherwise.** In 2009, 2010, 2020 and 2021 it held on 146 of 152 dates; in the other years on 76 of 297. The label itself
+  does not say which kind it is.
+- **CHEAP on the highest EPS of the history is the weak half:** it beat SPY on 24% of 108 dates, against 46% on a lower EPS.
+- **RICH was one long stretch.** It covered every date of 2014-2017 and held on 114 of those 208; the misses are the low prices of 2015-2017.
+- **The entry price ranked the returns best (Spearman -0.74), then the EPP gap (-0.42), the P/E percentile (-0.38) and Ratio B (-0.24).** The adjusted gap (+0.12) says little. The proxy composite
+  (-0.25) has the wrong sign and is wrong inside nine of seventeen years. Read the year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the
+  return by arithmetic. The figure across all dates is the harder test.
+- **The EPP floor worked at the two market lows only.** Of the dates below it, 64 of 104 beat SPY in 2008-2010 and 91 of 94 in 2020-2021; in 2012-2013 and 2019 none of 52, in 2022 25 of 48, in 2023-2024 none of 56.
+- **The tiers do not rank:** BUY beat SPY most often (48%), then AVOID (38%), WATCHLIST (30%) and ACCUMULATE (16%).
+- **Two encodings carry much of the result.** 2016's $1.16, the lowest year of the history, sets XBULL and from 2025 BULL too; 2015 and 2020 are gaps. The README sections give the number of classes each moves.
+- **The kind** is DURABLE throughout, a wording rule that says nothing about the oil price.
+- **Not scored yet:** the 104 dates from 2024-12-27. The last, 2026-12-18, is CHEAP and ACCUMULATE at $93.62, on one quarter's revenue growth; six of 14 encodings move it.
+- **Hypotheses, to test elsewhere and never to fold into SHEL's method:** (1) for an oil major the price paid mattered more than any multiple on last year's earnings; (2) CHEAP deserves less trust
+  when the EPS in use is the highest of the history; (3) one quarter's revenue growth should not set two scenarios at once.
