@@ -5387,6 +5387,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   suspended on 2020-05-19 (`withdrawn`), fiscal 2021 has words only: the last full year's EPS stands and BASE takes the latest quarter's sales growth, up to +37%/yr. The 2018 quarters' margins compare with the releases' pro forma year-ago
   quarter on ASU 2014-09. HD Supply is named from 2020-11-17. ECOMMERCE stays on the watch list; EV and CRYPTO are not recorded. CHEAP 60, FAIR 24, RICH 125; BUY 64. A five-year P/E window moves 51 classes, no growth assumed without a
   guide 33, the February 2021 words read as a guide 18. Next: Q4 FY21 and the FY2021 10-K.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_hd_2022.py`; the last range). EPS as reported (2021 $15.53, 2022 $16.69, 2023 $15.11, 2024 $14.91 with a 53rd week, 2025 $14.23): the company's adjusted figures from 2024-08-13 leave out
+  only the amortization of acquired intangibles, which recurs. No five-year summary from the FY2021 10-K: its own three years, older ones from the last 10-K that reports them. Guides are percent changes in EPS turned into dollars; fiscal 2022's EPS is
+  guided in words only, so $15.53 stands; "approximately flat" is 0%. SRS Distribution enters 2024-05-14, GMS Inc. 2025-08-19, beside the next print. GENAI and GLP1 are out of scope. CHEAP 51, FAIR 6, RICH 202; BUY 98; every date of 2024 and 2025 is
+  RICH; 2026-12-18 is RICH, WATCHLIST. A five-year P/E window moves 13 classes, the words read as figures 15, adjusted EPS 2. Complete to 2026-12-18.
 <!-- HD notes end -->
 <!-- MCD notes start -->
   MCD (McDonald's Corporation, NYSE: MCD, CIK 63908), the hundred-and-forty-third ticker, sits in `staging/retrospective/MCD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
