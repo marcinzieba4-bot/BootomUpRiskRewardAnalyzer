@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $58.07 | Royal Dutch Shell Q3 2009 results | 1.90 | +0.13 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | +18.8pp | +19.3% | ✓ |
 | 2009-12-24 | $60.83 | Royal Dutch Shell Q3 2009 results | 1.90 | +0.10 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.2% | +14.6pp | +14.0% | ✓ |
 | 2009-12-31 | $60.11 | Royal Dutch Shell Q3 2009 results | 1.90 | +0.11 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.8% | +15.8pp | +15.6% | ✓ |
+| 2010-01-08 | $61.52 | Royal Dutch Shell Q3 2009 results | 1.90 | -0.11 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.8% | +15.1pp | +13.1% | ✓ |
+| 2010-01-15 | $60.51 | Royal Dutch Shell Q3 2009 results | 1.90 | -0.10 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.5% | +7.8pp | +15.2% | ✓ |
+| 2010-01-22 | $57.59 | Royal Dutch Shell Q3 2009 results | 1.90 | +0.13 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.9% | +8.7pp | +21.1% | ✓ |
+| 2010-01-29 | $55.39 | Royal Dutch Shell Q3 2009 results | 1.90 | +0.15 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.0% | +11.7pp | +25.9% | ✓ |
+| 2010-02-05 | $54.38 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.48 | 4.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.6% | +15.0pp | +28.3% | ✗ |
+| 2010-02-12 | $54.55 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.48 | 4.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +14.0pp | +28.0% | ✗ |
+| 2010-02-19 | $55.70 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.52 | 5.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +15.8pp | +25.5% | ✗ |
+| 2010-02-26 | $54.74 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.49 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.6% | +18.6pp | +27.7% | ✗ |
+| 2010-03-05 | $57.06 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.57 | 6.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +15.0pp | +22.6% | ✗ |
+| 2010-03-12 | $58.25 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.60 | 7.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | +10.8pp | +20.1% | ✗ |
+| 2010-03-19 | $58.50 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.60 | 7.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +8.8pp | +19.7% | ✗ |
+| 2010-03-26 | $57.38 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.57 | 6.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | +11.7pp | +22.0% | ✗ |
+| 2010-04-01 | $58.96 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.62 | 8.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | +6.6pp | +18.7% | ✗ |
+| 2010-04-09 | $60.70 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.67 | 12.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | +4.4pp | +15.2% | ✗ |
+| 2010-04-16 | $61.11 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.68 | 13.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +3.0pp | +14.2% | ✗ |
+| 2010-04-23 | $61.93 | Royal Dutch Shell Q4 2009 results | 2.45 | -0.71 | 17.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | +4.7pp | +12.6% | ✗ |
+| 2010-04-29 | $61.69 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.37 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.5% | +6.2pp | +12.8% | ✓ |
+| 2010-05-07 | $54.14 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.54 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.7% | +12.0pp | +28.4% | ✓ |
+| 2010-05-14 | $54.43 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.54 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.3% | +9.2pp | +27.5% | ✓ |
+| 2010-05-21 | $52.78 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.58 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.6% | +7.1pp | +31.2% | ✓ |
+| 2010-05-28 | $52.40 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.58 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.8% | +7.4pp | +32.0% | ✓ |
+| 2010-06-04 | $51.78 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.60 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.5% | +6.9pp | +33.3% | ✓ |
+| 2010-06-11 | $52.40 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.58 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.4% | +9.1pp | +31.4% | ✓ |
+| 2010-06-18 | $54.65 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.53 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | +8.6pp | +25.9% | ✓ |
+| 2010-06-25 | $52.91 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.57 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.2% | +8.7pp | +29.9% | ✓ |
+| 2010-07-02 | $50.01 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.75 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +10.4pp | +37.3% | ✓ |
+| 2010-07-09 | $53.51 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.55 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.4% | +8.3pp | +28.2% | ✓ |
+| 2010-07-16 | $54.71 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.53 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.2% | +7.4pp | +25.3% | ✓ |
+| 2010-07-23 | $56.46 | Royal Dutch Shell Q1 2010 results | 3.20 | +1.48 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.7% | +5.7pp | +21.3% | ✓ |
+| 2010-07-30 | $55.42 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.22 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.7% | +5.3pp | +23.3% | ✓ |
+| 2010-08-06 | $57.83 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.16 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.1% | +2.3pp | +18.2% | ✓ |
+| 2010-08-13 | $55.47 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.22 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.6% | +4.8pp | +23.5% | ✓ |
+| 2010-08-20 | $53.81 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.26 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.0% | +7.0pp | +27.6% | ✓ |
+| 2010-08-27 | $54.23 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.26 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.8% | +4.6pp | +26.8% | ✓ |
+| 2010-09-03 | $56.28 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.19 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.3% | +4.4pp | +22.3% | ✓ |
+| 2010-09-10 | $56.66 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.18 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.2% | +3.9pp | +21.7% | ✓ |
+| 2010-09-17 | $58.24 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.13 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.3% | +1.9pp | +18.6% | ✓ |
+| 2010-09-24 | $60.30 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.07 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.6% | -1.9pp | +14.8% | ✗ |
+| 2010-10-01 | $61.78 | Royal Dutch Shell Q2 2010 results | 3.00 | +1.02 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.3% | -7.3pp | +12.3% | ✗ |
+| 2010-10-08 | $62.89 | Royal Dutch Shell Q2 2010 results | 3.00 | +0.97 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.9% | -7.6pp | +10.6% | ✗ |
+| 2010-10-15 | $63.53 | Royal Dutch Shell Q2 2010 results | 3.00 | +0.95 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.5% | -7.4pp | +9.5% | ✗ |
+| 2010-10-22 | $62.87 | Royal Dutch Shell Q2 2010 results | 3.00 | +0.97 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.6% | -5.0pp | +10.7% | ✗ |
+| 2010-10-29 | $64.93 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.08 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.8% | -8.9pp | +7.0% | ✓ |
+| 2010-11-05 | $67.91 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.20 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.8% | -9.1pp | +2.3% | ✓ |
+| 2010-11-12 | $65.85 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.12 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.4% | -7.0pp | +5.5% | ✓ |
+| 2010-11-19 | $65.44 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.10 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.6% | -8.5pp | +6.0% | ✓ |
+| 2010-11-26 | $62.23 | Royal Dutch Shell Q3 2010 results | 2.55 | +0.02 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +18.2% | -5.0pp | +11.5% | ✓ |
+| 2010-12-03 | $63.87 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.05 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.0% | -4.4pp | +8.6% | ✓ |
+| 2010-12-10 | $65.00 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.09 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -4.3pp | +6.6% | ✓ |
+| 2010-12-17 | $64.34 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.06 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.6% | -1.8pp | +7.6% | ✓ |
+| 2010-12-23 | $65.68 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.11 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.8% | -2.4pp | +5.3% | ✓ |
+| 2010-12-31 | $66.78 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.25 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -3.1pp | +3.5% | ✓ |
+| 2011-01-07 | $65.75 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.12 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.2% | -4.0pp | +5.0% | ✓ |
+| 2011-01-14 | $68.12 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.21 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.2% | -5.8pp | +1.3% | ✓ |
+| 2011-01-21 | $68.85 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.25 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.7% | -8.2pp | +0.2% | ✓ |
+| 2011-01-28 | $70.28 | Royal Dutch Shell Q3 2010 results | 2.55 | -0.31 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.5% | -10.4pp | -1.9% | ✓ |
+| 2011-02-04 | $69.68 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.17 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.7% | -9.7pp | -1.0% | ✗ |
+| 2011-02-11 | $68.40 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.20 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.1% | -11.2pp | +0.7% | ✗ |
+| 2011-02-18 | $71.01 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.12 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.0% | -15.3pp | -3.2% | ✗ |
+| 2011-02-25 | $71.60 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.10 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.4% | -17.3pp | -4.2% | ✗ |
+| 2011-03-04 | $72.21 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.08 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.6% | -19.2pp | -5.2% | ✗ |
+| 2011-03-11 | $68.86 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.18 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.9% | -17.7pp | -0.7% | ✗ |
+| 2011-03-18 | $69.87 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.14 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.6% | -22.3pp | -2.3% | ✗ |
+| 2011-03-25 | $72.70 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.05 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.4% | -23.9pp | -6.3% | ✗ |
+| 2011-04-01 | $73.32 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.03 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.1% | -23.6pp | -7.2% | ✗ |
+| 2011-04-08 | $75.02 | Royal Dutch Shell Q4 2010 results | 3.00 | +0.88 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -5.9% | -27.8pp | -9.4% | ✗ |
+| 2011-04-15 | $72.86 | Royal Dutch Shell Q4 2010 results | 3.00 | +1.05 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.3% | -24.2pp | -6.8% | ✗ |
+| 2011-04-21 | $74.69 | Royal Dutch Shell Q4 2010 results | 3.00 | +0.88 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -5.2% | -25.7pp | -9.2% | ✗ |
+| 2011-04-29 | $77.48 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.53 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -4.1% | -25.2pp | -12.6% | ✗ |
+| 2011-05-06 | $71.83 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.81 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.2% | -19.7pp | -5.8% | ✗ |
+| 2011-05-13 | $69.63 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.86 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.7% | -18.6pp | -2.7% | ✗ |
+| 2011-05-20 | $69.64 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.86 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.4% | -21.9pp | -2.6% | ✗ |
+| 2011-05-27 | $70.03 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.85 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.0% | -22.1pp | -3.0% | ✗ |
+| 2011-06-03 | $69.86 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.85 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.5% | -25.0pp | -2.7% | ✗ |
+| 2011-06-10 | $68.80 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.88 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.0% | -27.7pp | -1.1% | ✗ |
+| 2011-06-17 | $68.45 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.89 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.3% | -27.2pp | -0.5% | ✗ |
+| 2011-06-24 | $67.36 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.91 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.3% | -24.3pp | +1.0% | ✗ |
+| 2011-07-01 | $71.52 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.81 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.9% | -25.9pp | -4.9% | ✗ |
+| 2011-07-08 | $73.03 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.76 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.1% | -29.6pp | -7.0% | ✗ |
+| 2011-07-15 | $71.90 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.78 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.9% | -30.4pp | -5.6% | ✗ |
+| 2011-07-22 | $74.13 | Royal Dutch Shell Q1 2011 results | 2.60 | +0.60 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.2% | -29.2pp | -8.5% | ✗ |
+| 2011-07-29 | $73.56 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.48 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.3% | -33.7pp | -7.7% | ✗ |
+| 2011-08-05 | $64.40 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.77 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.4% | -37.8pp | +5.3% | ✗ |
+| 2011-08-12 | $65.64 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.75 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.3% | -41.0pp | +3.1% | ✗ |
+| 2011-08-19 | $61.72 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.84 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.6% | -37.1pp | +9.4% | ✗ |
+| 2011-08-26 | $64.22 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.77 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.8% | -35.0pp | +5.0% | ✗ |
+| 2011-09-02 | $65.67 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.75 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.9% | -35.1pp | +2.5% | ✗ |
+| 2011-09-09 | $63.82 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.78 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.6% | -37.2pp | +5.3% | ✗ |
+| 2011-09-16 | $66.34 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.73 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.8% | -35.8pp | +1.1% | ✗ |
+| 2011-09-23 | $61.32 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.85 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.3% | -36.9pp | +9.2% | ✗ |
+| 2011-09-30 | $61.52 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.84 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.0% | -36.0pp | +8.7% | ✗ |
+| 2011-10-07 | $63.90 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.77 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.2% | -37.9pp | +4.5% | ✗ |
+| 2011-10-14 | $69.42 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.66 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.5% | -41.0pp | -3.9% | ✗ |
+| 2011-10-21 | $71.78 | Royal Dutch Shell Q2 2011 results | 2.30 | +0.59 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.6% | -42.1pp | -7.2% | ✗ |
+| 2011-10-28 | $72.43 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.61 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.5% | -37.4pp | -8.0% | ✗ |
+| 2011-11-04 | $69.96 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.66 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.6% | -41.3pp | -4.8% | ✗ |
+| 2011-11-11 | $70.73 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.65 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.4% | -42.6pp | -5.9% | ✗ |
+| 2011-11-18 | $69.60 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.67 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.0% | -45.2pp | -4.3% | ✗ |
+| 2011-11-25 | $64.77 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.77 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.0% | -45.6pp | +2.8% | ✗ |
+| 2011-12-02 | $69.60 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.66 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.5% | -44.1pp | -4.3% | ✗ |
+| 2011-12-09 | $71.91 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.61 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.2% | -44.7pp | -7.4% | ✗ |
+| 2011-12-16 | $70.79 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.64 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.3% | -46.6pp | -5.9% | ✗ |
+| 2011-12-23 | $73.11 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.58 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.4% | -44.1pp | -8.9% | ✗ |
+| 2011-12-30 | $73.09 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.58 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.4% | -45.2pp | -8.9% | ✗ |
+| 2012-01-06 | $73.76 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.45 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +4.8% | -43.1pp | -9.7% | ✗ |
+| 2012-01-13 | $69.21 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.67 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.7% | -33.3pp | -3.7% | ✗ |
+| 2012-01-20 | $70.42 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.64 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.1% | -33.9pp | -5.3% | ✗ |
+| 2012-01-27 | $70.26 | Royal Dutch Shell Q3 2011 results | 2.30 | +0.65 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.5% | -29.5pp | -5.1% | ✗ |
+| 2012-02-03 | $72.48 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.24 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.2% | -31.1pp | -8.0% | ✗ |
+| 2012-02-10 | $72.05 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.25 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.6% | -33.2pp | -7.5% | ✗ |
+| 2012-02-17 | $72.87 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.24 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.9% | -31.7pp | -8.4% | ✗ |
+| 2012-02-24 | $73.54 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.22 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.2% | -29.6pp | -9.0% | ✗ |
+| 2012-03-02 | $72.75 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.23 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.8% | -30.5pp | -7.9% | ✗ |
+| 2012-03-09 | $71.49 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.25 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.7% | -29.8pp | -6.1% | ✗ |
+| 2012-03-16 | $71.48 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.25 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.7% | -26.1pp | -5.9% | ✗ |
+| 2012-03-23 | $70.56 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.26 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.0% | -27.1pp | -4.5% | ✗ |
+| 2012-03-30 | $70.13 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.26 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.5% | -21.9pp | -3.7% | ✗ |
+| 2012-04-05 | $68.81 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.48 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.6% | -21.5pp | -1.6% | ✗ |
+| 2012-04-13 | $67.24 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.50 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -17.7pp | +0.9% | ✗ |
+| 2012-04-20 | $68.71 | Royal Dutch Shell Q4 2011 results | 1.85 | +0.48 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.4% | -19.5pp | -1.0% | ✗ |
+| 2012-04-27 | $71.31 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.51 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.7% | -21.8pp | -4.3% | ✗ |
+| 2012-05-04 | $69.17 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.75 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.0% | -17.1pp | -1.1% | ✗ |
+| 2012-05-11 | $65.95 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.80 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.1% | -13.4pp | +4.1% | ✗ |
+| 2012-05-18 | $62.22 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.86 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.3% | -11.8pp | +10.7% | ✓ |
+| 2012-05-25 | $62.83 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.85 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.2% | -11.9pp | +10.0% | ✓ |
+| 2012-06-01 | $61.16 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.87 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.2% | -15.4pp | +13.2% | ✓ |
+| 2012-06-08 | $63.22 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.83 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.8% | -15.0pp | +10.0% | ✓ |
+| 2012-06-15 | $66.52 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.77 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.7% | -17.5pp | +4.9% | ✗ |
+| 2012-06-22 | $65.97 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.78 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.6% | -16.4pp | +6.3% | ✓ |
+| 2012-06-29 | $67.43 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.75 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.5% | -16.5pp | +4.5% | ✓ |
+| 2012-07-06 | $67.80 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.74 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.1% | -19.3pp | +4.4% | ✗ |
+| 2012-07-13 | $68.73 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.72 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.5% | -20.4pp | +3.5% | ✗ |
+| 2012-07-20 | $69.31 | Royal Dutch Shell Q1 2012 results | 2.20 | +0.70 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -21.0pp | +3.0% | ✗ |
+| 2012-07-27 | $67.68 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.85 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.7% | -15.9pp | +5.9% | ✗ |
+| 2012-08-03 | $69.92 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.60 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.4% | -16.7pp | +3.0% | ✗ |
+| 2012-08-10 | $70.92 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.57 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.2% | -19.9pp | +2.0% | ✗ |
+| 2012-08-17 | $70.71 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.57 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.0% | -19.5pp | +2.7% | ✗ |
+| 2012-08-24 | $70.35 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.58 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.9% | -22.7pp | +3.7% | ✗ |
+| 2012-08-31 | $69.97 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.59 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.0% | -21.1pp | +4.7% | ✗ |
+| 2012-09-07 | $71.59 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.55 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.0% | -22.1pp | +2.7% | ✗ |
+| 2012-09-14 | $72.56 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.52 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +16.7% | -23.3pp | +1.7% | ✗ |
+| 2012-09-21 | $71.59 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.55 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.1% | -22.4pp | +3.4% | ✗ |
+| 2012-09-28 | $69.41 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.79 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.7% | -21.6pp | +7.0% | ✗ |
+| 2012-10-05 | $69.87 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.58 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.6% | -23.7pp | +6.5% | ✗ |
+| 2012-10-12 | $68.97 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.80 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.4% | -25.9pp | +8.2% | ✗ |
+| 2012-10-19 | $68.74 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.80 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.4% | -25.9pp | +8.6% | ✗ |
+| 2012-10-26 | $67.81 | Royal Dutch Shell Q2 2012 results | 2.55 | +0.82 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.2% | -28.8pp | +10.2% | ✗ |
+| 2012-11-02 | $69.46 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.51 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.7% | -33.7pp | +7.6% | ✗ |
+| 2012-11-09 | $68.00 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.53 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.0% | -37.3pp | +10.0% | ✗ |
+| 2012-11-16 | $65.03 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.59 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.9% | -37.1pp | +15.2% | ✗ |
+| 2012-11-23 | $66.99 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.55 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.0% | -33.2pp | +11.9% | ✗ |
+| 2012-11-30 | $66.97 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.55 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.0% | -40.7pp | +12.0% | ✗ |
+| 2012-12-07 | $67.04 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.55 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.0% | -40.0pp | +11.9% | ✗ |
+| 2012-12-14 | $68.61 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.51 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.4% | -44.9pp | +9.3% | ✗ |
+| 2012-12-21 | $69.29 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.50 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.6% | -40.0pp | +8.1% | ✗ |
+| 2012-12-28 | $68.50 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.52 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.2% | -42.7pp | +9.3% | ✗ |
+| 2013-01-04 | $69.38 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.50 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.0% | -38.2pp | +7.8% | ✗ |
+| 2013-01-11 | $69.61 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.30 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.7% | -41.1pp | +7.3% | ✗ |
+| 2013-01-18 | $70.15 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.28 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.2% | -38.6pp | +6.2% | ✗ |
+| 2013-01-25 | $71.46 | Royal Dutch Shell Q3 2012 results | 2.35 | +0.24 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.4% | -39.8pp | +4.1% | ✗ |
+| 2013-02-01 | $70.91 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.18 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -3.1% | -39.7pp | +4.7% | ✓ |
+| 2013-02-08 | $67.47 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.35 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.0% | -31.2pp | +10.0% | ✗ |
+| 2013-02-15 | $65.62 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.42 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.3% | -30.4pp | +13.0% | ✗ |
+| 2013-02-22 | $66.00 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.40 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.8% | -33.0pp | +12.1% | ✗ |
+| 2013-03-01 | $65.78 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.41 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.6% | -32.7pp | +12.3% | ✗ |
+| 2013-03-08 | $66.17 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.38 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.4% | -34.7pp | +11.3% | ✗ |
+| 2013-03-15 | $66.20 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.38 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.4% | -38.6pp | +10.9% | ✗ |
+| 2013-03-22 | $65.72 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.41 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.8% | -35.2pp | +11.3% | ✗ |
+| 2013-03-28 | $65.16 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.43 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.1% | -31.9pp | +12.0% | ✗ |
+| 2013-04-05 | $64.15 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.46 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.5% | -32.3pp | +13.4% | ✗ |
+| 2013-04-12 | $65.26 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.42 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.8% | -34.1pp | +11.1% | ✗ |
+| 2013-04-19 | $64.04 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.46 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.5% | -29.1pp | +12.8% | ✗ |
+| 2013-04-26 | $66.78 | Royal Dutch Shell Q4 2012 results | 2.55 | +0.36 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.0% | -33.4pp | +7.8% | ✗ |
+| 2013-05-03 | $69.07 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.33 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.6% | -32.5pp | +3.8% | ✓ |
+| 2013-05-10 | $69.06 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.33 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.7% | -30.4pp | +3.3% | ✓ |
+| 2013-05-17 | $67.80 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.28 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.2% | -27.5pp | +4.8% | ✓ |
+| 2013-05-24 | $67.40 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.27 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.8% | -31.6pp | +4.9% | ✓ |
+| 2013-05-31 | $66.37 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.23 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.1% | -32.6pp | +6.1% | ✓ |
+| 2013-06-07 | $65.21 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.19 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +0.8% | -31.0pp | +7.4% | ✗ |
+| 2013-06-14 | $65.45 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.19 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -0.0% | -33.3pp | +6.3% | ✗ |
+| 2013-06-21 | $64.19 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.15 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +2.7% | -34.6pp | +7.7% | ✗ |
+| 2013-06-28 | $63.80 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.15 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.4% | -31.1pp | +7.6% | ✗ |
+| 2013-07-05 | $63.22 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.14 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.8% | -30.1pp | +8.0% | ✗ |
+| 2013-07-12 | $66.97 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.27 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.1% | -32.5pp | +1.2% | ✓ |
+| 2013-07-19 | $68.02 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.31 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.3% | -35.4pp | -1.2% | ✓ |
+| 2013-07-26 | $68.51 | Royal Dutch Shell Q1 2013 results | 2.05 | -0.33 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.8% | -37.3pp | -2.6% | ✓ |
+| 2013-08-02 | $64.25 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.35 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +1.0% | -26.6pp | +3.0% | ✗ |
+| 2013-08-09 | $64.77 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.38 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +1.2% | -26.1pp | +1.5% | ✗ |
+| 2013-08-16 | $64.00 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.36 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -0.2% | -31.0pp | +2.0% | ✗ |
+| 2013-08-23 | $64.42 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.38 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -7.0% | -30.3pp | +0.6% | ✗ |
+| 2013-08-30 | $64.59 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.38 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -7.0% | -33.5pp | -0.6% | ✗ |
+| 2013-09-06 | $64.91 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.39 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.3% | -32.8pp | -1.9% | ✓ |
+| 2013-09-13 | $65.49 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.42 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -11.9% | -32.6pp | -3.5% | ✓ |
+| 2013-09-20 | $65.89 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.44 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -13.6% | -32.6pp | -4.9% | ✓ |
+| 2013-09-27 | $65.88 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.45 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -16.9% | -35.7pp | -5.8% | ✓ |
+| 2013-10-04 | $65.49 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.43 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.6% | -32.6pp | -6.1% | ✓ |
+| 2013-10-11 | $64.56 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.41 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -2.9% | -25.7pp | -5.3% | ✓ |
+| 2013-10-18 | $66.94 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.51 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.7% | -25.7pp | -9.1% | ✓ |
+| 2013-10-25 | $68.83 | Royal Dutch Shell Q2 2013 results | 1.85 | -0.60 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.2% | -32.5pp | -12.0% | ✓ |
+| 2013-11-01 | $66.81 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.27 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.3% | -32.8pp | -9.9% | ✓ |
+| 2013-11-08 | $66.07 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.24 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -9.8% | -32.7pp | -9.4% | ✓ |
+| 2013-11-15 | $67.51 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.32 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.3% | -34.1pp | -11.9% | ✓ |
+| 2013-11-22 | $68.16 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.35 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.1% | -36.2pp | -13.3% | ✓ |
+| 2013-11-29 | $66.70 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.29 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.7% | -33.8pp | -11.9% | ✓ |
+| 2013-12-06 | $67.70 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.36 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.4% | -37.6pp | -13.8% | ✓ |
+| 2013-12-13 | $66.57 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.31 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -21.9% | -39.6pp | -12.8% | ✓ |
+| 2013-12-20 | $69.55 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.47 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -26.4% | -41.0pp | -17.2% | ✓ |
+| 2013-12-27 | $71.07 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.56 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -24.4% | -40.6pp | -19.5% | ✓ |
+| 2013-12-31 | $71.27 | Royal Dutch Shell Q3 2013 results | 2.00 | -0.59 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -25.0% | -40.8pp | -20.0% | ✓ |

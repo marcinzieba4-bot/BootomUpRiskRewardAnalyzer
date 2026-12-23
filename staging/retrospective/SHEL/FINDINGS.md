@@ -49,3 +49,56 @@ The deepest group is September 2008 to July 2009: one market bottom, not 31 inde
    +43% to +58% a year in 2008 is one quarter's oil price carried forward.
 5. **The long window, not the stock, made every date CHEAP.** The sensitivity runs (point in time) show 39-40 dates RICH or FAIR on a five-year window or IFRS
    years alone. The dates bought in 2009 did well on any label.
+
+# SHEL 2010-2013: findings (HINDSIGHT)
+
+**Labels and hypotheses only, as above.** Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed
+and pushed; nothing in the build was changed afterwards. Tables: `retro/generators/shel/findings_tables.py 2010,2011,2012,2013`; per date: `SERIES.md`.
+Returns are on the Class A ADR (NYSE: RDS.A) in dollars, dividends included.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | +10.6% | -26.4% to +49.0% | 33 | 37 | +4.5% | 72 |
+| 2010 | 52 | +32.7% | +10.8% to +49.0% | 27 | 37 | +20.6% | 35 |
+| 2011 | 52 | +5.5% | -5.9% to +18.3% | 0 | 0 | -3.1% | 4 |
+| 2012 | 52 | +16.6% | +1.4% to +40.2% | 6 | 0 | +3.6% | 6 |
+| 2013 | 53 | -0.0% | -26.4% to +12.3% | 0 | 0 | +3.3% | 27 |
+| CHEAP | 132 | +14.1% | -5.9% to +49.0% | 25 | 25 | +3.5% | 31 |
+| FAIR | 24 | +2.8% | -7.0% to +12.3% | 0 | 0 | +7.9% | 0 |
+| RICH | 53 | +4.2% | -26.4% to +46.6% | 8 | 12 | +3.5% | 41 |
+| BUY | 62 | +25.2% | +2.4% to +49.0% | 24 | 23 | +5.8% | 29 |
+| ACCUMULATE | 72 | +7.6% | -5.9% to +36.3% | 1 | 2 | +1.9% | 2 |
+| WATCHLIST | 20 | +2.8% | -7.0% to +12.3% | 0 | 0 | +9.4% | 0 |
+| AVOID | 55 | +5.0% | -26.4% to +46.6% | 8 | 12 | +3.8% | 41 |
+
+- **The class added almost nothing to the base rate.** CHEAP held on 31 of 132 dates (23%); the same call on every date would have held on 43 of 209 (21%).
+  RICH held on 41 of 53 (77%), against 166 of 209 (79%).
+- **From January 2011 no date beat SPY over two years** (157 of 157), whatever its label; the median CHEAP date of the whole range trailed SPY by 22.5 points.
+- **Over three years** none of the 209 dates cleared the hurdle and one beat SPY. The largest drawdown within two years was -47.7%, the smallest -13.4%.
+- **Landing:** the price two years on was nearest to the BASE scenario on 191 dates, to BULL on 12 and to BEAR on 6.
+
+## The same label in different years
+
+| Label | Dates | Median 2-yr return | Call held |
+|---|---|---|---|
+| CHEAP 2010 | 30 | +33.5% | 25 |
+| CHEAP 2011 | 48 | +5.3% | 0 |
+| CHEAP 2012 | 52 | +16.6% | 6 |
+| CHEAP 2013 | 2 | +4.8% | 0 |
+| RICH 2010 | 22 | +21.6% | 10 |
+| RICH 2011 | 4 | +11.9% | 4 |
+| RICH 2013 | 27 | -10.3% | 27 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **The Q4 2009 release flipped the class the wrong way.** The 12 RICH dates of February to April 2010 returned a median +37.5% and all beat SPY. The anchor had
+   fallen to a trough year's $4.08: a P/E on trough earnings read RICH, as one on peak earnings read CHEAP in 2008.
+2. **One quarter's revenue growth is a poor BASE for an oil company.** The 48 CHEAP dates of 2011 rest on +25.8% to +37.6% a year carried forward, and none held.
+   On production growth instead, 78 dates change class (point in time).
+3. **Entry price ranked the returns, the composite measures less so.** Rank correlation with the two-year return: price -0.54 (negative in each year), Ratio B -0.41 (also
+   negative in each year), adjusted gap +0.36 and proxy composite +0.35 (both negative in 2011), P/E percentile +0.05 and distance to the EPP floor +0.11 (wrong sign over
+   the range, the right one inside every year, because the anchor jumps between years).
+4. **RICH in 2013 held on 27 of 27, but so would RICH on any date of 2013.** The dates from late 2013 end in the oil-price fall that began in 2014, which nothing in the inputs foresaw.
+5. **These are few independent observations:** 209 weekly dates of overlapping two-year returns, four EPS anchors, one stock and one oil price.
