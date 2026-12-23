@@ -99943,7 +99943,7 @@ The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_
 | 2020 | -0.57 (-0.50 continuing) | -410 | a loss | - | **out** |
 
 - **2017 is decided by EUR 14M.** It was tested before any class was seen. Note 2.5's lines add to 4 less than the accounts' summary; with those 4 counted as gains it still stays in (224 against 230). As
-  the second usable year it switches on a CAGR for BULL (+4.1%/yr, under BASE on most dates) and moves the anchor from EUR 0.55 to 0.62; BEAR stays at the 0% cap, because 2016 is missing beside it.
+  the second usable year it switches on a CAGR for BULL (+4.1%/yr, later +2.6%; above BASE on 84 of the 201 dates from 2018-03-02) and moves the anchor from EUR 0.55 to 0.62; BEAR stays at the 0% cap, because 2016 is missing beside it.
 - **Which EPS a year uses.** The UNP and LOW rule: continuing operations where a filing prints that line, else the group's. The FY2018 form and accounts print the group's EPS and the discontinued part (-1.17), but no
   EPS from continuing operations, and none is derived. **The FY2019 accounts are the first that print it, EUR 0.61 for both 2019 and 2018.** So 2018 returns from their date (D 2012, AMD FY2017, CVX FY2020).
 - **The seam.** No document prints 2014 or 2017 without Services, so they keep the group's EPS beside 2018's (the UNP trucking rule). The handover note asked for one basis for neighbouring years; the filings do not
@@ -99956,7 +99956,7 @@ The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_
 - **Sales, margins and the bridge** are without Services from the FY2018 results on (2017 restated by the same form, 2014-2016 as first reported). The 2016-2017 step (-52%) is a seam as published; it
   does not move the median growth much, but it makes the bridge's bull line fall below its bear line. The bridge is display only.
 - **Q4 2018 has no quarter.** The form restates the year, not the nine months, and its own second half is the restated year less an unrestated first half (sales of EUR -198M). The year stands for the quarter: 2019-03-01 to 05-03.
-- **Like-for-like growth** in 2018 is the reports' figure before the Birmingham provision (0.0, 3.1, 3.3%). The nine months of 2019 state none, so the growth as reported (-0.2%) stands from 2019-10-31 to 2020-02-21; the results
+- **Like-for-like growth** in 2018 is the reports' figure before the Birmingham provision (0.0, 3.1, 3.3%). The nine months of 2019 state none, so the growth as reported (-0.2%) stands on the weekly dates 2019-11-01 to 2020-02-21; the results
   of 2018 and 2019 state none either, until the accounts (one weekly date each).
 - **EBITDA of 2019** is before IFRS 16, the pair that each report sets against 2018. Birmingham's provision (Q1 2018) and that of three US contracts (Q1 2019, EUR 345M) stay in the margins.
 - **Flexible dividend:** 0.314, 0.407, 0.311, 0.408, 0.312, 0.200, 0.197, 0.305. Yahoo's eight amounts and dates equal the company's guaranteed prices and ex-dates.
@@ -99968,7 +99968,7 @@ The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_
 
 **Results, point in time.** RICH on all 209 dates; 181 hold on all eight robustness variants. Tiers: AVOID 132, BUY 45, WATCHLIST 17, ACCUMULATE 15.
 - **RICH and BUY sit together on 45 dates,** nearly all in 2018, as in the troughs of 2016-2017: the price is near BEAR, while the 15% hurdle asks for more than XBULL. Read the class and the tier apart.
-- **The nearest to a change is 2020-10-30** (EUR 18.58): five of the thirteen cases below move that date.
+- **The nearest to a change is 2020-10-30** (EUR 18.58): at least five of the cases below move that date.
 - **From March 2020 the anchor is a pre-pandemic year,** EUR 0.61, because 2019 and 2020 are both out. The multiple says little about earnings on those dates.
 
 **Sensitivity** (each call changed alone, the 209 dates rebuilt and classified offline; no outcome consulted):

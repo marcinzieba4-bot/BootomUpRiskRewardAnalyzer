@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FER",
+ "as_of": "2021-04-23",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (FER, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-10-22",
+   "price": 27.18,
+   "dividends": 0.2,
+   "total_return_pct": 23.1,
+   "benchmark_total_return_pct": 9.4,
+   "excess_pct": 13.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-04-22",
+   "price": 24.47,
+   "dividends": 0.5,
+   "total_return_pct": 12.3,
+   "benchmark_total_return_pct": 3.6,
+   "excess_pct": 8.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-04-21",
+   "price": 27.93,
+   "dividends": 1.19,
+   "total_return_pct": 31.0,
+   "benchmark_total_return_pct": 1.9,
+   "excess_pct": 29.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-04-23",
+   "price": 34.2,
+   "dividends": 1.87,
+   "total_return_pct": 62.2,
+   "benchmark_total_return_pct": 25.9,
+   "excess_pct": 36.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2023-04-20",
+   "price": 28.25
+  },
+  "low": {
+   "date": "2021-04-26",
+   "price": 22.62
+  },
+  "max_drawdown_pct": -17.8,
+  "return_to_avg_price_m12_m24_pct": 13.9
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}
