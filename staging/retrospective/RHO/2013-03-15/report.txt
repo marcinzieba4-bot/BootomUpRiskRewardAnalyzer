@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  RO  ·  Roche Holding Ltd  ·  CHF 217.10  ·  RETROSPECTIVE as of 2013-03-15
+  Signal: ◉ BUY   Ratio B: 0.33x   Adj gap: +0.54  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2013-03-15; latest print Q4 2012 (Jan 30, annual report)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenues, CHF bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals                 36.8      36.8      40.0      +0.0      +3.2
+    +4.7% revenues in FY12
+  Diagnostics                     10.7      10.7      11.7      +0.0      +1.0
+    +3.9% revenues in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           47.5      47.5      51.7      +0.0      +4.2
+  FY2013E = FY12 CHF 45.50B × (1 + 4.5%: sales growth in local currencies in the full year 2012, applied to the year); split pro rata to FY12 sales by division, growth in local currencies (the company's 'constant exchange rates')
+  Q4 2012 (Jan 30, annual report): full year 2012 sales CHF 45.5B, +7.0% in francs, +4.5% in local currencies (Pharmaceuticals +4.7%, Diagnostics +3.9%);
+  FY 2012 results: operating margin before exceptional items 36.55% (+215.4bp); EPS before one-offs CHF 13.21 vs CHF 11.90 (+11.0%)
+  Growth read: sales in local currencies +4.5% in the full year 2012, as stated at constant exchange rates; +7% in Swiss francs
+  FY13 outlook (release on the 2012 results): sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales (no field filled)
+  Results: the full year 2012, Core EPS (CHF 13.62) with amortisation put back; as reported diluted EPS was CHF 11.16 (10.98)
+  Genentech: fully owned since March 2009; net debt was CHF 10.6 billion at the end of 2012
+  Ventana: bought in February 2008, the Tissue Diagnostics business of Diagnostics (CHF 480 million of sales in 2009)
+  Tamiflu: without it the Group grew 3% in local currencies in the first quarter of 2012
+  Nutley: the closure of the New Jersey research site announced in June 2012 costs CHF 858 million and is to save CHF 370 million a year
+  Illumina: Roche's offer of $51.00 a share expired on 20 April 2012; it bought no shares
+
+  FY2013E EPS check:  CHF 47.5B × 24.8% net margin before one-offs ÷ 0.855B diluted shares  =  CHF 13.79  (FY2013E: no EPS target on this basis in francs, FY12's CHF 13.21 before one-offs stands)
+  FY2015E BEAR check: CHF 47.5B × 24.8% ÷ 0.854B  =  CHF 13.80  (scenario CHF 11.21)
+  FY2015E BULL check: CHF 51.7B × 25.2% ÷ 0.854B  =  CHF 15.27  (scenario CHF 17.35)
+  Every 1pp of operating margin ≈ CHF 0.44 EPS ≈ CHF 9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth in francs              -6.0%    ≥0.0%    ≥6.0%   ≥31.0%     +7.0%  ▲ BULL  ███░
+  Operating margin change           -510.0bp  ≥-200.0bp  ≥100.0bp  ≥250.0bp  +215.4bp  ▲ BULL  ███░
+  Pharmaceuticals, local currencies   -11.0%    ≥1.0%   ≥13.0%   ≥25.0%     +4.7%  ◦ BASE  ██░░
+  Diagnostics, local currencies       +0.0%    ≥4.0%    ≥8.0%   ≥12.0%     +3.9%  ⚠ BEAR  █░░░
+  EPS growth (before one-offs)       -49.0%  ≥-17.0%   ≥16.0%   ≥38.0%    +11.0%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   1.81 / 4.00  (back-solved from CHF 217 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 2.35  →  Gap +0.54  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 sales +7.0% in francs, operating profit +13.7%, EPS before one-offs +11.0%; Pharmaceuticals 77% of sales; FY 2012 operating margin 36.55% (+215.4bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.4x FY13E vs a 19.9x 10-yr median (43rd percentile of its own range)  (+0.12 × 25%  =  +0.030)
+    -  Growth vs own history: no FY13 sales outlook in numbers, sales growth in local currencies in the full year 2012 +4.5% vs a 7.0% 9-yr median  (-0.25 × 20%  =  -0.050)
+    +  FY12 year-end net debt CHF 10.60B, FY12 cash flow CHF 15.01B, CHF 12.60B after investment, dividend CHF 7.35 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth in francs               +7.0%     -6.0%  -13.0%  The franc rises, pandemic orders end
+  Operating margin change           +215.4bp  -510.0bp  -725.4bp  Research spending on slower sales
+  Pharmaceuticals, local currencies     +4.7%    -11.0%  -15.7%  Cancer medicines stop growing
+  Diagnostics, local currencies        +3.9%     +0.0%   -3.9%  Price pressure in diabetes care
+  EPS growth (before one-offs)        +11.0%    -49.0%  -60.0%  Margin falls, less financial income
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~CHF 196  (model)  /  CHF 138 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: local-currency sales growth went from +4.0% (first nine months of 2012) to +4.5% (full year 2012);
+  the bear case needs sales to weaken faster than costs can follow (operating
+  margin 36.55% in FY 2012, +215.4bp). Lost pandemic orders, price cuts and new competitors drive the decline;
+  the bear needs the cancer medicines and new tests to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          CHF 13.21  (FY2013E: no EPS target on this basis in francs, FY12's CHF 13.21 before one-offs stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2003 32.3x, 2004 27.1x, 2005 19.5x, 2006 21.9x, 2007 18.8x, 2008 15.1x, 2009 11.0x, 2010 10.9x, 2011 10.4x, 2012 11.9x, 2013 14.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     CHF 198/share
+  Current CHF 217 vs Updated EPP CHF 198:  +10%  moderate distance to floor
+  Bear CHF 138 vs Updated EPP CHF 198:  -30%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth in francs                       0.0       -7.0   BASE floor (vs +7 now)
+  Operating margin change                   -200.0     -415.4   BASE floor (vs +215 now)
+  Pharmaceuticals, local currencies             1.0       -3.7   BASE floor (vs +5 now)
+  Diagnostics, local currencies                4.0       +0.1   BASE floor (vs +4 now)
+  EPS growth (before one-offs)               -17.0      -28.0   BASE floor (vs +11 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   CHF 13.21 × (1+2.6%)² = CHF 13.89
+  At 19x P/E (conservative):  CHF 264/share
+  + Cumul. dividends (2yr):  +CHF 15.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     CHF 264  (▲47 from CHF 217)
+  Conservative total return:  +29% over 2yr  = +14%/yr
+
+  At 16.4x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2015E EPS of CHF 10.63,
+  i.e. -10.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        CHF 156.10  –  CHF 221.30  (at 94th pct of range)
+  Annual dividend:      CHF 7.35/share  (yield 3.4%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  CHF 182  –  CHF 252  (CHF 217 ± 16%)
+  2-sigma range (1yr):  CHF 148  –  CHF 287
+  ────────────────────────────────────────────────────────────
+  Bear CHF 138 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A drug and diagnostics group with a 0.4 beta: the stock is +38% off its June
+  low while local-currency sales growth went from +4.0% (first nine months of 2012) to +4.5% (full year 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       CHF   Proxy%   Market%     Gap  Description
+  BEAR       11.21  12.3x       138    13.8%     28.7%   -14.9pp  EPS -7.9%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE       14.44  19.9x       287    48.3%     53.2%    -4.9pp  EPS +4.6%/yr (full year 2012 in local currencies + margin + buyback); P/E at its 10-yr median
+  BULL       17.35  26.4x       458    31.8%     15.2%   +16.6pp  EPS +14.6%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      24.37  35.1x       855     6.0%      2.9%    +3.1pp  EPS +35.8%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): CHF 355  /  Market EV: CHF 287  /  Current: CHF 217
+  Conservative EV (2yr, ④): CHF 264 + CHF 15.14 divs = CHF 279 total value
+  Downside (→ Bear CHF 138): 36.4%   Upside (→ Bull CHF 458): 111.0%   Ratio B 0.33x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from CHF 217 the market needs CHF 287 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.81 against a model
+  read of 2.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.33x     +10%    +0.54  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.17x     +10%    +0.89  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.64x     +10%    -0.04  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x     +10%    +0.59  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.37x     +10%    +0.48  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.33x     +10%    +0.85  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.33x      -9%    +0.75  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.33x     +10%    +0.70  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2013 print (first-quarter sales, April) — the next read on sales (+4.5% in local currencies now) and the outlook
+  (2) Operating margin — +215.4bp in FY 2012: cancer medicines and cost control against research spending
+  (3) The FY13 outlook: sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales (release on the 2012 results)
+  (4) EPS before one-offs — CHF 13.21 in FY 2012 (+11.0%): what margin, financial income, tax and the minority interests leave
+  (5) Capital return at 16x — dividend CHF 7.35 a year: management's own read of the multiple
+  ◉ BUY  |  EPP floor CHF 198  |  ADD below ~CHF 244  |  TRIM above CHF 458
+════════════════════════════════════════════════════════════════════════
+

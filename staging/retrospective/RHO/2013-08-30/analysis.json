@@ -1,0 +1,305 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHO",
+ "company": "Roche Holding Ltd",
+ "as_of": "2013-08-30",
+ "price_date": "2013-08-30",
+ "price": 232.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drug and diagnostics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We met our financial targets, grew faster than the market' (release on the 2012 results); the Finance Report 2012 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the Finance Report 2012 and the release on the 2012 results nowhere name cloud computing), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We met our financial targets, grew faster than the market' (release on the 2012 results); the Finance Report 2012 nowhere calls the business cyclical; no disruption theme in the registry is live for a drug and diagnostics company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the Finance Report 2012 and the release on the 2012 results nowhere name cloud computing), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.51x; +18% to EPP floor; model-vs-market gap +0.02; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.51,
+  "ratio_b_fmt": "0.51x",
+  "epp": 196.2,
+  "epp_gap_pct": 18.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.098,
+  "adj_composite": 2.148,
+  "market_composite": 2.13,
+  "adj_gap": 0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 14.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 11.1,
+    "pe": 12.4,
+    "price": 138,
+    "desc": "EPS -7.9%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.43,
+    "pe": 18.7,
+    "price": 270,
+    "desc": "EPS +5.1%/yr (first half of 2013 in local currencies + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 17.15,
+    "pe": 24.4,
+    "price": 418,
+    "desc": "EPS +14.5%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 24.13,
+    "pe": 31.0,
+    "price": 748,
+    "desc": "EPS +35.8%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.11,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 14.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -1.5,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 18.2,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 14.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "RHO (retrospective, 2013-08-30) ◉ BUY — Ratio B 0.51x (40.5% downside to Bear CHF 138 / +80.2% upside to Bull CHF 418) | Adj composite 2.15 vs market 2.13: gap +0.02 [FAIRLY VALUED] | +18% above the EPP floor CHF 196 (15x FY13E CHF 13.08) | Conservative 2-yr case: +14.3% total (+7.1%/yr) | At 17.7x FY13E the 15% hurdle price CHF 307 sits between the BASE and BULL cases; sales +5.0% in local currencies in the first half of 2013, forward revenues +5% (no FY13 sales outlook in numbers, sales growth in local currencies in the first half of 2013); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RH48",
+   "published": "2013-03-21",
+   "filed": "released 2013-03-21, so used from the next trading day",
+   "title": "Roche investor update on IAS 19 revised (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/21231",
+   "supports": "2012 results restated"
+  },
+  {
+   "id": "RH46",
+   "published": "2013-01-30",
+   "filed": "released 2013-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2012",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2012-Roche-fb12e.pdf",
+   "supports": "2012 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH47",
+   "published": "2013-01-30",
+   "filed": "released 2013-01-30, so used from the next trading day",
+   "title": "Roche full-year 2012 release (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/15106",
+   "supports": "2013 outlook"
+  },
+  {
+   "id": "RH34",
+   "published": "2012-02-01",
+   "filed": "released 2012-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2011",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2011-Roche-fb11e.pdf",
+   "supports": "2011 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH28",
+   "published": "2011-02-02",
+   "filed": "released 2011-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2010",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2010-Roche-fb10e.pdf",
+   "supports": "2009 and 2010 Core results reconciled to IFRS, ten-year overview, dividend, share prices"
+  },
+  {
+   "id": "RH4",
+   "published": "2004-04-06",
+   "filed": "dated by the annual general meeting of 6 April 2004 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2003",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2003.pdf",
+   "supports": "2003 results, share prices"
+  },
+  {
+   "id": "RH5",
+   "published": "2006-02-27",
+   "filed": "dated by the annual general meeting of 27 February 2006 it was presented to, the latest day it can have been published",
+   "title": "Roche Finance Report 2005",
+   "url": "https://assets.cwp.roche.com/f/126832/4ff92c8f51/fb05e.pdf",
+   "supports": "2004-2005 results before exceptional items"
+  },
+  {
+   "id": "RH6",
+   "published": "2007-03-05",
+   "filed": "dated by the annual general meeting of 5 March 2007 it was presented to, the latest day it can have been published",
+   "title": "Roche Annual Report 2006 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2006.pdf",
+   "supports": "ten-year overview, 2006 results, share prices"
+  },
+  {
+   "id": "RH9",
+   "published": "2008-01-30",
+   "filed": "released 2008-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2007 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2007.pdf",
+   "supports": "2007 results, ten-year overview, dividend, 2008 outlook, share prices"
+  },
+  {
+   "id": "RH12",
+   "published": "2009-02-04",
+   "filed": "released 2009-02-04 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2008 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2008.pdf",
+   "supports": "2008 results, ten-year overview, dividend, 2009 outlook, share prices"
+  },
+  {
+   "id": "RH49",
+   "published": "2013-04-11",
+   "filed": "released 2013-04-11, so used from the next trading day",
+   "title": "Roche first-quarter 2013 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2408-roche-group-posts-strong-sales-growth-in-the-first-quarter",
+   "supports": "Q1 2013 sales growth"
+  },
+  {
+   "id": "RH50",
+   "published": "2013-04-11",
+   "filed": "released 2013-04-11, so used from the next trading day",
+   "title": "Roche first-quarter 2013 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-04-11-e.pdf",
+   "supports": "Q1 2013 sales growth in francs and by division, outlook"
+  },
+  {
+   "id": "RH51",
+   "published": "2013-07-25",
+   "filed": "released 2013-07-25, so used from the next trading day",
+   "title": "Roche half-year 2013 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-07-25-e.pdf",
+   "supports": "H1 2013 sales growth, outlook"
+  },
+  {
+   "id": "RH52",
+   "published": "2013-07-25",
+   "filed": "released 2013-07-25, so used from the next trading day",
+   "title": "Roche Half-Year Report 2013 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/141c31a4e1/hy13e.pdf",
+   "supports": "H1 2013 Core results reconciled to IFRS"
+  },
+  {
+   "id": "RH21",
+   "published": "2010-02-03",
+   "filed": "released 2010-02-03 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2009 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2009.pdf",
+   "supports": "2009 results before exceptional items, ten-year overview, dividend, 2010 outlook, share prices"
+  },
+  {
+   "id": "RH42",
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26, so used from the next trading day",
+   "title": "Roche half-year 2012 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2012-07-26-e.pdf",
+   "supports": "H1 2012 sales growth, outlook"
+  },
+  {
+   "id": "RH40",
+   "published": "2012-04-23",
+   "filed": "filed with the SEC on 2012-04-20 after the Zurich close, so used from the next trading day",
+   "title": "Schedule TO amendment on the expired offer for Illumina (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312002061/dp30079_sctota.htm",
+   "supports": "Illumina offer expired"
+  },
+  {
+   "id": "W0",
+   "published": "2013-08-30",
+   "title": "Yahoo Finance daily prices, RO.SW (SIX Swiss Exchange, Swiss francs) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RO.SW/history",
+   "supports": "close CHF 232.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2018, 2055 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
