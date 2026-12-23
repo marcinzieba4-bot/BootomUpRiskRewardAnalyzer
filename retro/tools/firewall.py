@@ -8082,7 +8082,10 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", net_interest_b=99.0, net_interest_note="PLANTED", fcf_b=99.0, fcf_note="PLANTED", fcf_label="PLANTED",
                  dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
-                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]}, events_from="2099-01-01")      # a later recast 8-K's own field (HD 2014-2017)
+        if v0.get("why_theme_tail"):               # a later 10-K's words on online retailers (HD 2014-2017)
+            f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "ecommerce_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED",
+                                "risk_short": "PLANTED", "offering": "PLANTED", "offering_short": "PLANTED"})
     # </HD firewall block>
     # <MCD firewall block>
     if TICKER == "MCD":    # absurd full-year actuals and a restatement of every earlier year on the planted print and on a later Q4 print; a later vintage whose

@@ -162,10 +162,17 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a home improvement retailer before 2015 (ECOMMERCE, from 2015-01-01), so no event
-    # kind has an encoding yet: decide one before adding events to the fact sheet
-    if any(e["published"] <= as_of for e in facts["events"]):
-        sys.exit(f"{as_of}: the HD builder has no encoding for events; decide one first")
+    # no disruption theme in taxonomy_eras.json is live for a home improvement retailer before 2015 (ECOMMERCE, scoped to physical retail, from
+    # 2015-01-01). The one encoding decided (retro/README.md, "HD 2014-2017"; the LOW, WMT and TGT rule): each 10-K's competition risk factor on
+    # online retailers (ecommerce_company_acknowledged) puts ECOMMERCE on the watch list from the theme's live date, a 10-K's wording replaced
+    # by the next 10-K's. A vintage from a recast 8-K ('events_from') keeps the words of the 10-K it recasts. Any other event kind needs its
+    # encoding decided first
+    since = h.get("events_from", h["published"])
+    events = [e for e in facts["events"] if e["published"] <= as_of and (since <= e["published"] or "doc" not in e)]
+    if any(e["kind"] != "ecommerce_company_acknowledged" for e in events):
+        sys.exit(f"{as_of}: the HD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    themes = retro_tool.load_taxonomy()["themes"]
+    events = [e for e in events if themes[e["theme"]]["live_from"] <= as_of]      # a theme counts only from its live date
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -303,13 +310,37 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme is live ──
+    # ── era-dependent text: no disruption theme is live before ECOMMERCE ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Housing and home improvement spending drive demand, by the\n"
                 "  company's own account; the bear needs expenses to deleverage while comparable store sales fall.")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if h.get("why_theme_tail"):                    # from the FY2013 vintage the theme clause follows the theme's status on AS_OF
+        why += "; no disruption theme is live for it"
+    for e in events[-1:]:
+        # the latest 10-K's risk factor puts ECOMMERCE on the watch list (company-acknowledged, no market read). The factor pair nets to zero
+        # and the theme signal stays at 2/4, so only text changes. The registry's market-pricing event names no home improvement retailer, so it
+        # is quoted from its date and re-files nothing (the WMT, LOW, COST and TGT reading)
+        mp = [x for x in themes[e["theme"]]["pit_evidence"] if x["date"] <= as_of]
+        mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
+                  "names no home improvement retailer." if mp else "")
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Home Depot's own {e['doc']} says '{e['risk_quote']}' At the same time {e['offering']}. "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}.{mp_txt} Re-file as DISRUPTION_EXPOSED "
+                             "(ECOMMERCE) only if dated evidence shows the market pricing online substitution of Home Depot's store "
+                             "sales specifically.")}]
+        factors = [(f"Online channels: {e['offering_short']} — Home Depot sells online itself", 0.2, 0.10),
+                   (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "E-commerce: net effect on store sales"
+        trigger = "Online and multichannel rivals take share faster than Home Depot's own online sales grow"
+        theme_summary = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        assert h.get("why_theme_tail"), "a vintage before FY2013 states that no theme is live"
+        why = h["why"] + ("; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailers puts it on the watch list: "
+                          "company-acknowledged, with no dated evidence that the market prices it for Home Depot")
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
             f"(3) A numeric {fy_now} EPS guide again — the {wd['doc']} withdrew it" if wd else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
