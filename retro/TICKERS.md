@@ -4800,6 +4800,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $5.30 is current EPS on 153 dates to 2017-12-29 (stale anchor). The window still pairs prices with refining and EPS without it on every date (72 classes on Yahoo's adjusted
   basis). Dividend cut from 2016-02-04; Cenovus, San Juan, Barnett and the Ecuador award are `deals` text. ENERGY_TRANSITION on the watch list from 2015-12-18; CYCLICAL from the
   FY2016 10-K. CHEAP 135, RICH 48, FAIR 26. Next: the Q4 2017 print and FY2017 10-K (tax law), EV and CRYPTO readings from 2020.
+  **2018-2021** (209 dates, none refused, `gen_cop_2018.py`, `pos2rows.py` for the 10-Ks from FY2019; README "COP 2018-2021"): FY2017's adjusted $0.60 ends the FY2014 anchor, so 52 dates trade at 87-131x
+  and are RICH (115 classes if FY2017 is excluded); FY2020 is a loss and excluded, FY2019's $3.59 stands on 100 dates. The 8-K of 2020-11-16 is a vintage for the segments only. Concho (closed 2021-01-19) is in
+  production, revenue and shares from the Q1 2021 print; BASE runs at +250% and +161% on Q2 and Q3 2021 revenue. The variable return of cash is in no filing of the range. EV and CRYPTO out of scope. RICH 97,
+  CHEAP 71, FAIR 41. Next: the Q4 2021 print and FY2021 10-K, the variable return as text (the FANG rule), GENAI and GLP1 readings, window days with refining until 2022-04-30.
 <!-- COP notes end -->
 <!-- SLB notes start -->
   SLB (in progress)
