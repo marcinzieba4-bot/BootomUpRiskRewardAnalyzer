@@ -80022,7 +80022,8 @@ How far each call moves the classes (offline, before any outcome):
 "d'ici fin 2022", as the releases state them); 117 controls over the 731 weekly dates, all 117 change dates on or after their publication, 0 change an earlier date; leak scan of all 732 models 22 hits, the 19 of
 2014-2017 and three more coincidences, closes of 2015-09-11, 2016-06-10 and 2016-10-28 (€40.81 twice, €38.13) against FY2017 and FY2020 sales (positive control 732 of 732); forward references 5 in the range, the same company dates; self-text 73
 misses, all read: English renderings of French names, note labels and month names.
-**Firewall:** result to follow.
+**Firewall:** 0 files changed and no planted text at 15 cutoffs: 2018-02-22, 05-11, 07-26 and 11-26, 2019-02-21 and 07-01, 2020-01-01, 02-27, 03-24, 04-23 and 10-21, 2021-01-06, 03-19 and
+07-29, and 2022-01-01 (530 to 732 models). SGO's block now also plants the three new note kinds and later readings of EV and CRYPTO.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - recurring rather than reported EPS: 97 classes, much the largest call. The CHEAP reading of 2019 and 2020 leans on leaving €2.0B of write-downs out of 2018;
