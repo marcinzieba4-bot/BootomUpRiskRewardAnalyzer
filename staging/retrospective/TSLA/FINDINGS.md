@@ -44,7 +44,7 @@ The 49 dates overlap and cover eleven months of one stock: this is closer to one
 
 # TSLA 2022-2026
 
-Coverage on 2026-12-23 (completed closes to 2026-12-22): of the 259 dates, 155 have a two-year outcome (to 2024-12-20), 207 a one-year one (to 2025-12-19) and 102 a
+Coverage on 2026-12-23 (completed closes to 2026-12-21; Yahoo gives none for 12-22): of the 259 dates, 155 have a two-year outcome (to 2024-12-20), 207 a one-year one (to 2025-12-19) and 102 a
 three-year one. The 104 dates from 2024-12-27 on are not scored over two years. Tables from `retro/generators/tsla/findings_tables.py 2022,2023,2024`.
 
 - **CHEAP was right or wrong by the year, not by the label.** The model said CHEAP on every date from 2022-01-07 to 2024-11-01. In 2022 it held on 8 of 52 (only from
