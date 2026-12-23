@@ -339,7 +339,7 @@ programs = [{"published": DAY[R[q]], "source": SID[R[q]], "text": T5, "quote": r
     ("Q4 2021", "announced an incremental $5 billion share repurchase authorization"),
     ("Q2 2022", "its Board of Directors has approved a separate and incremental $5 billion share repurchase authorization"),
     ("Q4 2022", HAS), ("Q1 2023", HAS), ("Q3 2023", AP), ("Q1 2024", HAS), ("Q3 2024", AP), ("Q1 2026", AP), ("Q3 2026", AP))]
-MRF, NWM, RCK, MID = "Martinez Renewables joint venture", "MPLX Northwind Midstream purchase", "MPLX Rockies sale", "St. Paul Park and Mandan refineries sale"
+MRF, NWM, RCK, MID = "Martinez renewable fuels joint venture", "MPLX Northwind Midstream purchase", "MPLX Rockies sale", "St. Paul Park and Mandan refineries sale"
 B_ = lambda acc, deal, status, s: {"published": DAY[acc], "source": SID[acc], "deal": deal, "status": status, "quote": quote(P[acc], s)}
 deals = [B_(R["Q1 2022"], MRF, "agreed", "The partnership will be structured as a 50/50 joint venture with Neste expected to contribute a total of $1 billion, "
                                         "inclusive of half of the total estimated development costs."),

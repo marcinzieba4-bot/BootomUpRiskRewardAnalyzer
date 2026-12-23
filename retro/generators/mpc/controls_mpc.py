@@ -2,7 +2,7 @@
 """Controls for the MPC models (retro/README.md, "MPC"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mpc/controls_mpc.py [--from 2011-08-01] [--to 2013-12-31] [--part 1/4]   # 2018-01-01 to 2021-12-31 for the last range
+    python3 retro/generators/mpc/controls_mpc.py [--from 2011-08-01] [--to 2013-12-31] [--part 1/4]   # 2022-01-03 to 2026-12-18 for the last range
 
 One control per fact: each print's refinery throughputs (its growth re-derived), Speedway gallons, revenues, pre-tax income and pipeline
 volumes, its
