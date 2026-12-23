@@ -4915,7 +4915,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- DVN notes end -->
 <!-- COST notes start -->
   COST (Costco Wholesale Corporation, Nasdaq: COST, CIK 909832), the hundred-and-twenty-fourth ticker, sits in `staging/retrospective/COST`
-  (2008-01-04 to 2017-12-29 so far, 522 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
+  (2008-01-04 to 2021-12-31 so far, 731 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
   - No fiscal-year guide in numbers: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
   - EPS at the company's figure without listed non-recurring items: FY99 $1.18, FY05 $2.04, FY07 $2.63 (the largest call, 30 classes); FY08 as reported.
   - The fiscal year ends on the Sunday nearest August 31 (quarters of 12, 12, 12 and 16-17 weeks). Monthly sales releases are never prints.
@@ -4927,6 +4927,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   - 2014-2017 (208 dates, `gen_cost_2014.py`): EPS as reported ($4.65, $5.37, $5.33, $6.08), fiscal 2017 with 53 weeks; every date RICH, moved by hardly any call.
   - ECOMMERCE is on the watch list from 2015-01-02 on each 10-K's competition risk factor (text only); CLOUD, STREAMING and ENERGY_TRANSITION are out of scope.
   - The special dividends of 2015 ($5.00) and 2017 ($7.00) are words, not rates. The Q2 FY14 release counts from its 8-K of 2014-03-14, not its own date.
+  - 2018-2021 (209 dates, `gen_cost_2018.py`): EPS as reported ($7.09, $8.26, $9.02, $11.27), tax-law and COVID-19 items left in; every date RICH, no call moves more than 2.
+  - EV (2020-01-01, its scope names fuel retail) and CRYPTO (2020-10-21) are out of scope: no 10-K of the range names either. The pandemic enters with the 8-K of 2020-04-17 (words, no field).
+  - The FY2021 10-K has no five-year table: fiscal 2019-2021 come from its statement of income. The $10.00 special dividend of 2020 is words, not a rate.
 <!-- COST notes end -->
 <!-- KO notes start -->
   KO (in progress)
