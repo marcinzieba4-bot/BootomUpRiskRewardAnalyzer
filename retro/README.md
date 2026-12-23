@@ -83428,7 +83428,7 @@ Controls and checks (before any outcome):
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 74, FAIR 1 (2013-08-16); tiers AVOID 71, BUY 3, WATCHLIST 1.** All eight robustness variants agree on 61 dates; 14 dates
   between 2013-06-28 and 2013-10-04 split between RICH and FAIR.
-- **The window is the stock's own rise.** The price went from $32 to $77 on two EPS anchors, so it sat at the 57th to 100th percentile of its own
+- **The window is the stock's own rise.** The price went from $29.35 (its low close, 2012-05-07) to $77.13 on two EPS anchors, so it sat at the 57th to 100th percentile of its own
   range (medians of 4.4x to 6.8x).
 - **To 2013-01-25 one year of EPS** gives no growth to measure: BEAR is flat, and BULL and XBULL take BASE's rate (-11.1%, then -15.2%/yr), below the
   price on every date.
