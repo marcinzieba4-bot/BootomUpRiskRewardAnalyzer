@@ -5536,6 +5536,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   currency effect it states. Signals: farm division, construction and forestry and equipment net sales, equipment and pretax margin changes. The split of
   2007-12-04 is halved once in the fact sheet. "Agriculture and turf" replaces the farm line from the Q3 FY2009 release. DURABLE, no theme in scope. Details, tables
   and sensitivities: `retro/README.md`, "DE". `FINDINGS.md` and every `outcome.json` are hindsight labels.
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_de_2010.py`): the company's own figures without one-offs for 2006 ($3.235) and 2009 ($2.84), found
+  in the results slides (Exhibit 99.3), replace GAAP from 2010 on; the 2008-2009 models were built without them (a disclosed seam, 0 classes there). A sales outlook given
+  as a range is read at its midpoint; two currency effects come from the slides. August 2010 has no full-year net income outlook again, so May's stands. CLOUD read on each
+  10-K: does not apply. CHEAP 174, FAIR 9, RICH 26; BUY 147, ACCUMULATE 22, WATCHLIST 20, AVOID 20. Details: `retro/README.md`, "DE 2010-2013".
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (in progress)
