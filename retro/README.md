@@ -90946,7 +90946,7 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 <!-- end of VLO -->
 
-## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2021-12-31 (2008 to 2011-09-16: every date refused)
+## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2026-12-18 (2008 to 2011-09-16: every date refused)
 
 The MPC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MPC.json`, generated from the filings by `retro/generators/mpc/gen_mpc.py`), builder (`retro/build_mpc.py`, the PSX new-listing
@@ -91319,6 +91319,105 @@ and any change to the segments or to the volumes the releases print; the rebuilt
 end of 2013: it writes 2014-01-03, which is not part of the series.
 
 The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### MPC 2022-2026: the gain on Speedway outside 2021's $2.45, adjusted EPS throughout, volumes n/r, the renewable diesel segment, GENAI and GLP1 out of scope
+
+259 weekly dates, 2022-01-07 to 2026-12-18 (the last complete week), none refused, on the same fact sheet, builder, engine and method (r2), with the
+rule-T thresholds of the Form 10 and the S-4 frozen. Built on 2026-12-23 in a session that did not open the earlier outcomes, `SERIES.md` or
+`FINDINGS.md`, any file of another ticker's facts, or a 2026 analysis, before the models were committed. The 537 earlier models rebuild byte for byte.
+Every decision below applies an earlier rule, or is disclosed as a call, and was made before any outcome was computed. This is MPC's last range.
+
+```bash
+python3 retro/tools/edgar.py fetch 1510295 <dir> --from 2011-01-01 --to 2026-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 S-4/A 424B3 S-3ASR
+python3 -I retro/generators/mpc/gen_mpc_2226.py --filings <dir>             # runs gen_mpc_1821.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_mpc_2226.json            # 338/338
+python3 retro/build_mpc.py --weekly 2022-01-03 2026-12-18                   # 259 dates
+python3 retro/build_mpc.py --gate-md                                        # GATE.md: 990 dates, 194 refused (all before 2011-09-23)
+python3 retro/generators/mpc/controls_mpc.py --from 2022-01-03 --to 2026-12-18 [--part k/4]     # 209 controls
+python3 retro/generators/mpc/sens_mpc_2226.py <scratch> [0,1,2,3]           # the sensitivity below (13 variants)
+python3 retro/tools/firewall.py 2026-12-19 MPC                              # and the 30 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the twenty earnings releases from Q4 2021 to Q3 2026, the FY2021-FY2025 10-Ks (statements, segment note, risk factors), the 10-Qs
+(guides, dividends, repurchases, deals) by search, and the other 8-Ks by item text. Source ids `MPC68`-`MPC94`.
+
+- **Still no guide in numbers** of a year's revenue, EPS or margin. The Q4 releases' capital plans are shown only; the outlook tables cover the next
+  quarter's throughputs and unit costs.
+- **EPS is the company's adjusted figure in every year from 2021:** 2021 **$2.45** (GAAP $15.24), 2022 **$26.16** ($28.12), 2023 **$23.63** (the same as
+  GAAP), 2024 **$9.51** ($10.08), 2025 **$10.70** ($13.22), each from its own Q4 release, and repeated unchanged by the next one.
+- **2021's GAAP year fails the mirror one-off test, and its adjusted figure stands.** The $11.7 billion gain on the Speedway sale lifts net income to
+  $9.7 billion from $1.6 billion. The rule excludes such a year only where no figure without the benefit is published; the release publishes one.
+- **2020 stays out as a loss.** The Q4 2021 release repeats $(3.44); no later filing prints 2020 without its one-offs. The P/E window reads "10-yr ex-FY20" on
+  every date. Counting 2020 at $4.94 instead moves one class.
+- **No five-year table any more:** each 10-K supplies the three years of its income statement and earlier years keep the latest 10-K that reported them (the ACN
+  rule). No 10-K restates a revenue, share count or EPS that an earlier filing printed. The seam of 2015-2016 leaves with the FY2025 year.
+- **Speedway's volumes read n/r on every date,** scored BASE by the engine's own rule. Its 0.20 weight stays, so four signals move the score.
+- **Renewable Diesel is a segment of its own from the Q4 2024 release,** which recasts the year-ago throughputs without those plants (2,922 against 2,931
+  first printed). Growth compares like with like; the segment lines gain it with the FY2024 10-K. No consolidated figure moves.
+- **Four first-quarter releases (2022-2025) publish no adjusted EPS for the quarter,** and say so in the model. Display only.
+- **Dividends:** $0.75 (Q3 2022 release), $0.825 (Q3 2023), $0.91 (Q3 2024), $1.00 and $1.10 (the Q3 2025 and Q3 2026 10-Qs, filed on the release's day; the
+  releases state only "10%"). Yahoo's list of 2018-2026 holds the same rates in every quarter. Nine further $5 billion repurchase authorizations.
+- **Net buyback:** the ten-year share count falls from 684 million (2012, split basis) to 306 million (2025).
+- **Deals are text, where a filing prices them at $1 billion or more:** the Martinez renewable fuels venture with Neste (2022), MPLX's purchase of Northwind
+  Midstream and sale of its Rockies operations (2025), and the sale of the St. Paul Park and Mandan refineries for $4.2 billion, agreed in the Q3 2026
+  release and pending at the end. The threshold is a call; smaller ones are listed under `adds_nothing`.
+- **Release timing.** All twenty came before the open on a Tuesday or a Wednesday, so each such week is dated the next trading day. The five 10-Ks came during the session.
+- **Durability: CYCLICAL, risk 2,** on the same sentence in each 10-K.
+- **Themes, each read on the 10-Ks.** ENERGY_TRANSITION and EV stay on the watch list, on unchanged sentences. **GENAI (from 2022-12-02) and GLP1 (from
+  2023-08-11) are out of scope:** the 10-Ks use the words "artificial intelligence" from FY2023, of cyberattacks and of the company's own processes only, and
+  never "GLP-1" or "obesity". CLOUD, STREAMING, CRYPTO and ECOMMERCE stay out of scope; the last is no longer a close call, the stores being sold.
+- **Adds nothing:** votes, directors, officers, notes, credit facilities (one, of 2026-04-13, with an estimate of cash held), shelf registrations.
+- **Names:** "Martinez Renewables" joins the anachronism list. The clone is blobless, so other tickers' models were not searched here.
+
+Controls and checks (before any outcome):
+- **Controls:** 209 of 209, each changing the first weekly date on or after its fact and none before. The 90, 171 and 166 of the earlier ranges still pass.
+- **Leak scan:** 84,939 pairs, 17 hits, read and cleared: 16 are a year's revenue from its Q4 release before the 10-K repeats it, one is a closing price.
+  `forward_refs.py`: 0. `selftext.py`: 8 misses in 814 tokens, all this sheet's own labels ("GLP", "MPLX Northwind Midstream", "MPLX Rockies").
+- **Read by eye:** a model of each vintage and of each deal's stages. This caught the venture's later name in the label of its agreement, now fixed.
+- **`retro_tool run`:** passes on all 259 dates; 52 warnings, all the renewable diesel segment's revenue of $2,079 million read as a year.
+- **Firewall:** 31 cutoffs pass, 0 refusals and 0 files changed in up to 796 models, no planted text: 2022-01-07, 2022-11-30, 12-02, 2023-08-08, 08-11,
+  2026-12-19 and every publication day of the 27 sources.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 150, CHEAP 108, FAIR 1; tiers AVOID 134, BUY 104, WATCHLIST 16, ACCUMULATE 5.** Four CHEAP dates in January 2022, RICH to January 2023, CHEAP from
+  2023-02-01 to 2025-01-31 (but for one FAIR date), RICH ever since. On the last date, 2026-12-18: RICH, AVOID. All eight robustness variants agree on 206 dates.
+- **The class follows the age of the anchor.** With no guide, last year's EPS stands until the Q4 release. In 2022 the price was put on $2.45 while single
+  quarters earned up to $10.61, so the multiple read 31-54x; in 2023 and 2024 it was put on the two best years in the history, so it read 4-9x; in the second half of 2026
+  it is put on $10.70 while the third quarter alone earned $26.93. Every switch of class between RICH and CHEAP from February 2022 on falls on a Q4 release.
+- **The tails are extreme.** XBULL is 2021 to 2023's +210.6%/yr from January 2024 on (a price of $2,000 to $4,900) and BEAR 2023 to 2024's -59.8%/yr from February 2025
+  (a price of $7 to $8). Neither says anything about the business.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2021 at GAAP $15.24, with the gain on Speedway | 62 (52 cheaper, 10 richer) | 80 |
+| GAAP EPS in every year | 55 (53 cheaper, 2 richer) | 59 |
+| 2021 left out, so that 2019's $4.94 stands through 2022 | 37 (31 cheaper, 6 richer) | 51 |
+| 2016-2019 without Speedway's EPS (own estimate) | 9 (cheaper) | 43 |
+| BASE on refinery throughput growth instead of revenue growth | 5 (4 richer, 1 cheaper) | 19 |
+| 2017 at $3.77, without the $2.93 tax benefit | 2 (cheaper) | 9 |
+| 2016's $2.21, the weakest later year, at 2015's $5.26 | 1 (richer) | 14 |
+| 2020 counted at 2019's $4.94 instead of left out | 1 (richer) | 11 |
+| revenue growth held at Q3 2021's from Q4 2021 to Q3 2022 | 0 | 20 |
+| revenue growth held at Q1 2026's in Q2 and Q3 2026 | 0 | 2 |
+| no net share change in BASE | 0 | 2 |
+| every reported signal at its BEAR value | 4 (richer) | 0 |
+| every reported signal at its XBULL value | 3 (cheaper) | 0 |
+
+Judgement calls that could carry hindsight, beside the earlier lists, which stand:
+- 2021 at the company's $2.45, without the gain (62 classes against GAAP, 37 against leaving the year out: the call that matters most);
+- the last full year's EPS as the anchor while the quarters move far from it: the section's rule, kept in the years where it matters most;
+- 2016-2019 with Speedway's EPS in them after its sale (9), revenue growth as BASE for a refiner (5), 2020 left out as a loss (1);
+- the $1 billion threshold for a deal's text, EV and ENERGY_TRANSITION on the watch list and not re-filed, GENAI read as out of scope (text only).
+
+**After this range.** The builder refuses dates after 2026-12-18 and any new theme. The next facts are the Q4 2026 release and the FY2026 10-K: 2026's adjusted
+EPS replaces $10.70, and the sale of the two refineries closes or not. Build no `--weekly` range across the end of 2013: it writes 2014-01-03, which is not
+part of the series.
+
+The hindsight results, with the section across all years, are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of MPC -->
 
