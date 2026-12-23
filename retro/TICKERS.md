@@ -5139,6 +5139,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   No guide in numbers: the last full year's EPS stands and BASE takes the latest quarter's revenue growth. Signals: revenue in and outside North America and in total, the segment and the operating
   margin; rule T over 1997-2006 on the Energy Services Group (no KBR). The 8-Ks follow the releases by a day or more. CYCLICAL; no theme in scope; 11 later names join the anachronism list. CHEAP
   and BUY on all 105 dates; a three-year window moves 22 classes, a five-year one none. Any HAL profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "HAL").
+  2010-2013 (209 dates, README "HAL 2010-2013", `gen_hal_2010.py`): RICH 98, CHEAP 76, FAIR 35. EPS stays GAAP ($1.28, $1.97, $3.26, $2.78 for 2009-2012: no full-year figure without items is published), so the
+  $300M Macondo charge stays in 2012 (13 classes, all in 2013) while the quarters use the company's figures without items; both margins do too, the year-ago one from Q3 2010 (`seg_prior_adj_m`, `corp_items_m`).
+  The FY2009 10-K recasts 2005 and 2006 ($2.01, $2.04); 1999 leaves the window on 2010-01-28. The last full year's EPS as anchor flips CHEAP to RICH in a week in January 2010; a three-year window moves 35 classes, a
+  five-year one 23. Dividend $0.125 from 2013-04-23. CLOUD read: does not apply. SandCastle, PermStim and Battle Red join the anachronism list. A later range starts with the Q4 2013 release (January 2014).
 <!-- HAL notes end -->
 <!-- OXY notes start -->
   OXY (in progress)
