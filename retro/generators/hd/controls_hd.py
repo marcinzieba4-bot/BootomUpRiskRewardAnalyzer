@@ -5,7 +5,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/hd/controls_hd.py                              # facts of 2007-2009
 
 A print's control alters its comparable store sales and its quarter EPS (build_hd.py's check_print re-derives every rate from the raw
-figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, or its words; a dividend's its rate.
+figures), a Q4 print's also its full-year revenue and its restated prior year; a vintage's its last year's EPS; a guide's its figure, or its words; a dividend's its rate; an event's its quotation.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -60,6 +60,9 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, e in enumerate(facts0["events"]):
+    if inside(e):
+        C.append((f"{e['doc']} words on online retailers", e["published"], lambda f, i=i: f["events"][i].update(risk_quote=f["events"][i]["risk_quote"] + " CTRL")))
 base = build_all(facts0)
 
 
