@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $276.55 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.21 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +119.1% | +96.6pp | +71.5% | ✗ |
 | 2017-12-22 | $270.65 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.17 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +129.6% | +105.7pp | +77.0% | ✗ |
 | 2017-12-29 | $274.62 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.20 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +128.1% | +103.1pp | +76.0% | ✗ |
+| 2018-01-05 | $274.91 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.20 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +132.9% | +111.1pp | +77.1% | ✗ |
+| 2018-01-12 | $292.50 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.33 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +124.9% | +103.9pp | +68.1% | ✗ |
+| 2018-01-19 | $299.17 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.38 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +133.7% | +111.5pp | +66.2% | ✗ |
+| 2018-01-26 | $314.13 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.60 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +129.0% | +110.5pp | +59.8% | ✗ |
+| 2018-02-02 | $307.28 | TransDigm Group Incorporated, Q4 and full-year FY17 results | 2.15 | -0.55 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +129.7% | +109.0pp | +65.1% | ✗ |
+| 2018-02-07 | $292.10 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.10 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +138.6% | +110.5pp | +75.1% | ✓ |
+| 2018-02-16 | $298.35 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.06 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +137.7% | +110.2pp | +73.0% | ✓ |
+| 2018-02-23 | $297.78 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.06 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +132.5% | +107.2pp | +74.4% | ✓ |
+| 2018-03-02 | $285.15 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.17 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +121.3% | +102.4pp | +83.1% | ✓ |
+| 2018-03-09 | $292.00 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.12 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +76.2% | +74.0pp | +79.5% | ✓ |
+| 2018-03-16 | $299.23 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.06 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +34.0% | +43.0pp | +75.1% | ✓ |
+| 2018-03-23 | $302.80 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | +0.02 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.2% | +29.5pp | +72.0% | ✓ |
+| 2018-03-29 | $306.94 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | -0.01 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +38.6% | +38.1pp | +69.3% | ✓ |
+| 2018-04-06 | $306.36 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | -0.00 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.7% | +8.5pp | +68.2% | ✓ |
+| 2018-04-13 | $309.22 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | -0.03 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.6% | +13.5pp | +66.0% | ✓ |
+| 2018-04-20 | $327.70 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | -0.15 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +15.6% | +5.9pp | +55.7% | ✓ |
+| 2018-04-27 | $320.32 | TransDigm Group Incorporated, Q1 FY18 results | 2.00 | -0.10 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +18.6% | +6.8pp | +58.3% | ✓ |
+| 2018-05-02 | $318.97 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.05 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +29.2% | +17.5pp | +58.3% | ✓ |
+| 2018-05-11 | $333.84 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.18 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.3% | +12.0pp | +50.3% | ✓ |
+| 2018-05-18 | $330.10 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.15 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +31.2% | +18.4pp | +51.2% | ✓ |
+| 2018-05-25 | $334.10 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.18 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.7% | +20.1pp | +49.1% | ✗ |
+| 2018-06-01 | $338.43 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.21 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.1% | +32.4pp | +47.0% | ✗ |
+| 2018-06-08 | $346.00 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.26 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.1% | +41.0pp | +43.9% | ✗ |
+| 2018-06-15 | $339.91 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.22 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.6% | +39.3pp | +46.3% | ✗ |
+| 2018-06-22 | $342.24 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.23 | 0.95x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.1% | +36.9pp | +45.2% | ✗ |
+| 2018-06-29 | $345.14 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.26 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +46.7% | +30.3pp | +43.7% | ✗ |
+| 2018-07-06 | $348.01 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.27 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.1% | +23.9pp | +42.3% | ✗ |
+| 2018-07-13 | $360.89 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.34 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.1% | +15.5pp | +36.8% | ✗ |
+| 2018-07-20 | $364.89 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.37 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.2% | +15.3pp | +35.0% | ✗ |
+| 2018-07-27 | $370.00 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.50 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +31.5% | +12.7pp | +32.8% | ✗ |
+| 2018-08-03 | $369.82 | TransDigm Group Incorporated, Q2 FY18 results | 2.00 | -0.40 | 1.22x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.8% | +14.9pp | +32.6% | ✓ |
+| 2018-08-08 | $357.50 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.37 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +50.5% | +29.3pp | +37.0% | ✗ |
+| 2018-08-17 | $353.59 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.25 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.2% | +33.8pp | +38.2% | ✗ |
+| 2018-08-24 | $354.96 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.36 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +55.2% | +32.1pp | +37.4% | ✗ |
+| 2018-08-31 | $350.00 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.22 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.6% | +38.0pp | +39.1% | ✗ |
+| 2018-09-07 | $351.54 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.23 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.0% | +38.0pp | +38.4% | ✗ |
+| 2018-09-14 | $369.99 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.44 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.0% | +33.8pp | +31.5% | ✗ |
+| 2018-09-21 | $368.37 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.43 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +49.4% | +33.6pp | +31.9% | ✗ |
+| 2018-09-28 | $372.30 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.46 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.7% | +31.9pp | +30.3% | ✗ |
+| 2018-10-05 | $360.34 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.38 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +52.5% | +30.6pp | +34.5% | ✗ |
+| 2018-10-12 | $323.39 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | +0.03 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +69.6% | +37.8pp | +49.7% | ✓ |
+| 2018-10-19 | $337.19 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.09 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +62.1% | +34.3pp | +43.4% | ✓ |
+| 2018-10-26 | $315.89 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | +0.10 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.8% | +40.6pp | +52.9% | ✓ |
+| 2018-11-02 | $344.16 | TransDigm Group Incorporated, Q3 FY18 results | 2.00 | -0.15 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +61.8% | +36.3pp | +40.0% | ✓ |
+| 2018-11-07 | $360.51 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.29 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.7% | +33.1pp | +33.6% | ✗ |
+| 2018-11-16 | $347.77 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.20 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.0% | +46.5pp | +38.6% | ✗ |
+| 2018-11-23 | $341.11 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.15 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +92.7% | +52.7pp | +41.4% | ✓ |
+| 2018-11-30 | $361.67 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.29 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +77.4% | +42.0pp | +33.4% | ✗ |
+| 2018-12-07 | $343.38 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.16 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +93.2% | +49.0pp | +40.8% | ✓ |
+| 2018-12-14 | $346.80 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.19 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +89.8% | +45.5pp | +39.5% | ✗ |
+| 2018-12-21 | $322.73 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | +0.02 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +105.5% | +48.0pp | +50.1% | ✓ |
+| 2018-12-28 | $335.28 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.09 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +100.5% | +45.8pp | +44.6% | ✓ |
+| 2019-01-04 | $340.97 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.14 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +90.7% | +40.1pp | +42.4% | ✓ |
+| 2019-01-11 | $349.50 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.20 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +93.3% | +42.7pp | +39.0% | ✗ |
+| 2019-01-18 | $355.89 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.24 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +81.9% | +36.7pp | +36.3% | ✗ |
+| 2019-01-25 | $351.86 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.22 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +76.9% | +28.1pp | +37.6% | ✗ |
+| 2019-02-01 | $393.23 | TransDigm Group Incorporated, Q4 and full-year FY18 results | 2.00 | -0.60 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +60.9% | +17.4pp | +22.6% | ✗ |
+| 2019-02-06 | $419.90 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.53 | 1.58x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +59.0% | +12.7pp | +14.7% | ✗ |
+| 2019-02-15 | $440.09 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.67 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +45.2% | -0.4pp | +9.0% | ✗ |
+| 2019-02-22 | $436.89 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.64 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +49.4% | +6.7pp | +9.7% | ✗ |
+| 2019-03-01 | $437.31 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.64 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +50.8% | +7.8pp | +9.7% | ✗ |
+| 2019-03-08 | $427.67 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.56 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +56.4% | +13.2pp | +12.3% | ✗ |
+| 2019-03-15 | $439.87 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.65 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +54.6% | +10.1pp | +9.9% | ✗ |
+| 2019-03-22 | $444.71 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.67 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +48.4% | +3.7pp | +10.1% | ✗ |
+| 2019-03-29 | $453.99 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.74 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.3% | -2.8pp | +8.9% | ✗ |
+| 2019-04-05 | $462.78 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.79 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.0% | -0.8pp | +8.0% | ✗ |
+| 2019-04-12 | $463.38 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.78 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +48.1% | +2.3pp | +9.0% | ✗ |
+| 2019-04-18 | $469.28 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.82 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.9% | -2.9pp | +8.8% | ✗ |
+| 2019-04-26 | $482.93 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.89 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.0% | -8.2pp | +7.0% | ✗ |
+| 2019-05-03 | $478.35 | TransDigm Group Incorporated, Q1 FY19 results | 2.20 | -0.86 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.1% | -6.0pp | +9.1% | ✗ |
+| 2019-05-08 | $481.54 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.26 | 1.56x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.2% | -11.5pp | +9.4% | ✗ |
+| 2019-05-17 | $457.75 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.09 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +44.0% | -5.4pp | +16.3% | ✗ |
+| 2019-05-24 | $445.90 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | +0.00 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +51.9% | -0.3pp | +20.4% | ✗ |
+| 2019-05-31 | $440.95 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | +0.04 | 1.14x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +61.3% | +4.6pp | +22.5% | ✗ |
+| 2019-06-07 | $468.88 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.15 | 1.38x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +54.6% | +3.9pp | +16.1% | ✗ |
+| 2019-06-14 | $472.86 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.17 | 1.41x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +54.7% | +3.7pp | +15.9% | ✗ |
+| 2019-06-21 | $497.46 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.33 | 1.66x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +47.4% | +0.4pp | +11.0% | ✗ |
+| 2019-06-28 | $483.80 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.23 | 1.49x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +48.6% | -1.2pp | +15.1% | ✗ |
+| 2019-07-05 | $497.08 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.33 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +45.6% | -3.5pp | +12.7% | ✗ |
+| 2019-07-12 | $498.06 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.33 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.8% | -5.3pp | +13.4% | ✗ |
+| 2019-07-19 | $483.59 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.22 | 1.48x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.6% | -8.2pp | +17.7% | ✗ |
+| 2019-07-26 | $496.00 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.30 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.8% | -6.0pp | +15.6% | ✗ |
+| 2019-08-02 | $470.95 | TransDigm Group Incorporated, Q2 FY19 results | 2.35 | -0.13 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +48.2% | -5.2pp | +22.6% | ✗ |
+| 2019-08-07 | $537.33 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.21 | 1.37x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +28.7% | -28.9pp | +8.0% | ✓ |
+| 2019-08-16 | $530.10 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.16 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +20.0% | -38.6pp | +10.0% | ✓ |
+| 2019-08-23 | $521.53 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.10 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +21.9% | -39.1pp | +12.2% | ✓ |
+| 2019-08-30 | $538.32 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.20 | 1.36x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +18.2% | -40.3pp | +9.2% | ✓ |
+| 2019-09-06 | $533.91 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.17 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +18.9% | -36.9pp | +10.4% | ✓ |
+| 2019-09-13 | $519.82 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.08 | 1.21x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +23.9% | -28.1pp | +13.7% | ✓ |
+| 2019-09-20 | $527.26 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.12 | 1.25x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +22.8% | -26.5pp | +12.5% | ✓ |
+| 2019-09-27 | $518.19 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.06 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +31.5% | -22.2pp | +15.0% | ✓ |
+| 2019-10-04 | $513.61 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.03 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +31.7% | -17.8pp | +16.6% | ✓ |
+| 2019-10-11 | $524.78 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.09 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +27.6% | -22.9pp | +14.8% | ✓ |
+| 2019-10-18 | $526.57 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.10 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +27.7% | -26.2pp | +14.9% | ✓ |
+| 2019-10-25 | $523.45 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.07 | 1.21x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +27.7% | -27.1pp | +16.2% | ✓ |
+| 2019-11-01 | $538.28 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.16 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +23.2% | -30.8pp | +13.6% | ✓ |
+| 2019-11-08 | $541.08 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.17 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +30.7% | -24.8pp | +13.5% | ✓ |
+| 2019-11-15 | $559.78 | TransDigm Group Incorporated, Q3 FY19 results and special dividend | 2.30 | -0.28 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +22.6% | -31.0pp | +10.0% | ✓ |
+| 2019-11-20 | $575.00 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.75 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +15.5% | -39.0pp | +7.3% | ✓ |
+| 2019-11-29 | $567.10 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.70 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.7% | -42.7pp | +8.8% | ✓ |
+| 2019-12-06 | $570.11 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.71 | 2.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.2% | -38.1pp | +8.2% | ✓ |
+| 2019-12-13 | $575.81 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.74 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.4% | -42.2pp | +7.2% | ✓ |
+| 2019-12-20 | $591.29 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.81 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +3.8% | -41.6pp | +4.3% | ✓ |
+| 2019-12-27 | $563.98 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.66 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.3% | -40.1pp | +9.4% | ✓ |
+| 2020-01-03 | $577.84 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.74 | 2.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.0% | -40.7pp | +6.8% | ✓ |
+| 2020-01-10 | $595.47 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.82 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.1% | -38.3pp | +3.8% | ✓ |
+| 2020-01-17 | $636.66 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.97 | 4.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.4% | -42.1pp | -2.8% | ✓ |
+| 2020-01-24 | $656.73 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -1.12 | 6.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.4% | -42.7pp | -5.6% | ✓ |
+| 2020-01-31 | $643.28 | TransDigm Group Incorporated, Q4 and full-year FY19 results | 2.10 | -0.98 | 5.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.1% | -47.0pp | -3.5% | ✓ |
+| 2020-02-05 | $626.18 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | -1.24 | 41.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -39.3pp | -0.7% | ✓ |
+| 2020-02-14 | $646.75 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.5% | -35.9pp | -3.7% | ✓ |
+| 2020-02-21 | $629.90 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | -1.23 | 49.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -30.6pp | -1.0% | ✓ |
+| 2020-02-28 | $557.81 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | -0.91 | 4.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.5% | -31.7pp | +12.1% | ✓ |
+| 2020-03-06 | $503.11 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | -0.64 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.8% | -23.3pp | +24.5% | ✓ |
+| 2020-03-13 | $414.72 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.02 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +50.5% | -9.7pp | +51.1% | ✓ |
+| 2020-03-20 | $302.51 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.86 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +118.6% | +19.4pp | +107.4% | ✓ |
+| 2020-03-27 | $363.01 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.54 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +86.1% | +3.0pp | +73.2% | ✓ |
+| 2020-04-03 | $270.31 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +1.19 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +146.8% | +59.7pp | +133.2% | ✓ |
+| 2020-04-09 | $344.54 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.64 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +86.0% | +21.0pp | +83.2% | ✓ |
+| 2020-04-17 | $337.40 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.68 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.2% | +32.5pp | +87.1% | ✓ |
+| 2020-04-24 | $304.92 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.85 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +104.6% | +50.1pp | +107.3% | ✓ |
+| 2020-05-01 | $349.45 | TransDigm Group Incorporated, Q1 FY20 results | 2.10 | +0.62 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.2% | +20.5pp | +80.9% | ✓ |
+| 2020-05-06 | $319.47 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | +0.69 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.8% | +34.1pp | +97.9% | ✓ |
+| 2020-05-15 | $325.00 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | +0.65 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.5% | +29.2pp | +94.3% | ✓ |
+| 2020-05-22 | $380.80 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | +0.08 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +44.5% | +8.8pp | +65.6% | ✓ |
+| 2020-05-29 | $424.82 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.29 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.1% | +3.9pp | +48.3% | ✓ |
+| 2020-06-05 | $490.78 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.74 | 3.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.6% | -6.5pp | +28.2% | ✓ |
+| 2020-06-12 | $447.39 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.44 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +29.9% | -2.0pp | +40.4% | ✓ |
+| 2020-06-19 | $463.00 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.57 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.5% | -10.8pp | +35.1% | ✓ |
+| 2020-06-26 | $421.09 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.25 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.9% | -5.9pp | +47.9% | ✓ |
+| 2020-07-02 | $442.33 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.39 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +22.5% | -3.3pp | +40.2% | ✓ |
+| 2020-07-10 | $420.88 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.24 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.5% | +1.5pp | +46.9% | ✓ |
+| 2020-07-17 | $432.87 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.31 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | +1.0pp | +42.4% | ✓ |
+| 2020-07-24 | $425.56 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.26 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +36.6% | +9.8pp | +44.5% | ✓ |
+| 2020-07-31 | $431.58 | TransDigm Group Incorporated, Q2 FY20 results | 2.15 | -0.29 | 1.56x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.2% | +14.5pp | +42.3% | ✓ |
+| 2020-08-05 | $471.61 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.57 | 3.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.3% | +7.4pp | +30.2% | ✗ |
+| 2020-08-14 | $498.79 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.74 | 4.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.6% | +5.4pp | +23.3% | ✗ |
+| 2020-08-21 | $479.28 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.58 | 3.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.6% | +10.9pp | +28.6% | ✗ |
+| 2020-08-28 | $506.77 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.75 | 4.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.2% | +9.3pp | +21.7% | ✗ |
+| 2020-09-04 | $503.32 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.74 | 4.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.1% | +5.2pp | +22.6% | ✗ |
+| 2020-09-11 | $505.75 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.74 | 4.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | +1.1pp | +22.1% | ✗ |
+| 2020-09-18 | $505.50 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.73 | 4.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.8% | -1.4pp | +22.1% | ✓ |
+| 2020-09-25 | $494.78 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.70 | 3.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.0% | -2.5pp | +24.5% | ✓ |
+| 2020-10-02 | $485.58 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.57 | 3.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.9% | +1.4pp | +26.4% | ✗ |
+| 2020-10-09 | $485.00 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.56 | 3.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.8% | +5.8pp | +26.1% | ✗ |
+| 2020-10-16 | $491.99 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.68 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.3% | +1.9pp | +23.9% | ✗ |
+| 2020-10-23 | $501.97 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.71 | 3.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.8% | -0.8pp | +21.0% | ✓ |
+| 2020-10-30 | $477.41 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.53 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.7% | +2.9pp | +26.9% | ✗ |
+| 2020-11-06 | $520.46 | TransDigm Group Incorporated, Q3 FY20 results | 1.65 | -1.76 | 4.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.9% | +4.1pp | +16.1% | ✗ |
+| 2020-11-13 | $566.78 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.8% | -0.8pp | +6.4% | ✓ |
+| 2020-11-20 | $574.13 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.3% | -3.5pp | +4.9% | ✓ |
+| 2020-11-27 | $591.54 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.7% | -3.1pp | +1.9% | ✓ |
+| 2020-12-04 | $605.67 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.7% | -7.5pp | -0.3% | ✓ |
+| 2020-12-11 | $601.79 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.4% | -6.2pp | +0.3% | ✓ |
+| 2020-12-18 | $608.33 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.6% | -4.5pp | -0.6% | ✓ |
+| 2020-12-24 | $606.71 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.3% | -1.7pp | -0.3% | ✓ |
+| 2020-12-31 | $618.85 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.7% | -0.8pp | -2.3% | ✓ |
+| 2021-01-08 | $613.26 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.8% | +3.9pp | -1.5% | ✗ |
+| 2021-01-15 | $584.99 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.1% | +10.8pp | +3.3% | ✗ |
+| 2021-01-22 | $576.40 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -3.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | +13.4pp | +5.0% | ✗ |
+| 2021-01-29 | $553.28 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -3.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.8% | +18.9pp | +9.7% | ✗ |
+| 2021-02-05 | $605.00 | TransDigm Group Incorporated, Q4 and full-year FY20 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.0% | +11.5pp | +0.7% | ✗ |
+| 2021-02-10 | $579.72 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.2% | +21.5pp | +5.4% | ✗ |
+| 2021-02-19 | $600.50 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.0% | +19.5pp | +2.1% | ✗ |
+| 2021-02-26 | $576.67 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.9% | +24.5pp | +6.5% | ✗ |
+| 2021-03-05 | $596.93 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.6% | +23.1pp | +3.3% | ✗ |
+| 2021-03-12 | $619.89 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.7% | +17.7pp | -0.1% | ✗ |
+| 2021-03-19 | $601.52 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -3.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.9% | +14.7pp | +3.1% | ✗ |
+| 2021-03-26 | $586.44 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.2% | +20.1pp | +5.9% | ✗ |
+| 2021-04-01 | $603.71 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.2% | +19.9pp | +3.0% | ✗ |
+| 2021-04-09 | $615.24 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.7% | +18.3pp | +1.3% | ✗ |
+| 2021-04-16 | $617.49 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.8% | +23.0pp | +1.3% | ✗ |
+| 2021-04-23 | $595.33 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.5% | +29.7pp | +5.5% | ✗ |
+| 2021-04-30 | $613.74 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.7% | +25.0pp | +2.8% | ✗ |
+| 2021-05-07 | $607.99 | TransDigm Group Incorporated, Q1 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.2% | +28.6pp | +4.3% | ✗ |
+| 2021-05-12 | $578.24 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.8% | +36.2pp | +10.4% | ✗ |
+| 2021-05-21 | $601.00 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.9% | +36.1pp | +7.2% | ✗ |
+| 2021-05-28 | $648.84 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -3.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +22.1pp | -0.1% | ✗ |
+| 2021-06-04 | $665.30 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.1% | +17.9pp | -2.1% | ✗ |
+| 2021-06-11 | $661.94 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | +19.4pp | -1.1% | ✗ |
+| 2021-06-18 | $654.93 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.4% | +18.5pp | +0.8% | ✗ |
+| 2021-06-25 | $673.22 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.0% | +24.6pp | -1.1% | ✗ |
+| 2021-07-02 | $661.44 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.0% | +32.9pp | +1.7% | ✗ |
+| 2021-07-09 | $660.06 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.6% | +33.0pp | +2.7% | ✗ |
+| 2021-07-16 | $633.58 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.2% | +36.1pp | +8.1% | ✗ |
+| 2021-07-23 | $647.64 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -3.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.0% | +34.3pp | +6.8% | ✗ |
+| 2021-07-30 | $641.09 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.0% | +33.9pp | +8.7% | ✗ |
+| 2021-08-06 | $629.11 | TransDigm Group Incorporated, Q2 FY21 results | 1.30 | -2.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.4% | +41.6pp | +11.7% | ✗ |
+| 2021-08-11 | $624.05 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.9% | +39.7pp | +13.3% | ✗ |
+| 2021-08-20 | $595.40 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.1% | +45.8pp | +19.4% | ✗ |
+| 2021-08-27 | $608.75 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.1% | +44.6pp | +17.5% | ✗ |
+| 2021-09-03 | $602.27 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.4% | +52.0pp | +19.7% | ✗ |
+| 2021-09-10 | $599.56 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.5% | +45.7pp | +21.0% | ✗ |
+| 2021-09-17 | $609.94 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.8% | +41.5pp | +19.8% | ✗ |
+| 2021-09-24 | $644.42 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.4% | +34.5pp | +14.3% | ✗ |
+| 2021-10-01 | $652.93 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.0% | +30.6pp | +13.8% | ✗ |
+| 2021-10-08 | $644.06 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.9% | +33.9pp | +16.2% | ✗ |
+| 2021-10-15 | $639.47 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.55 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.9% | +37.3pp | +18.1% | ✗ |
+| 2021-10-22 | $648.23 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.8% | +34.0pp | +17.5% | ✗ |
+| 2021-10-29 | $623.82 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.3% | +42.1pp | +22.9% | ✗ |
+| 2021-11-05 | $665.14 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.4% | +39.9pp | +16.1% | ✗ |
+| 2021-11-12 | $643.00 | TransDigm Group Incorporated, Q3 FY21 results | 3.40 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.2% | +60.2pp | +21.1% | ✗ |
+| 2021-11-17 | $658.93 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.5% | +54.4pp | +19.2% | ✗ |
+| 2021-11-26 | $561.29 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +82.5% | +80.5pp | +41.0% | ✗ |
+| 2021-12-03 | $583.90 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.3% | +71.3pp | +36.8% | ✗ |
+| 2021-12-10 | $605.31 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.4% | +70.9pp | +33.1% | ✗ |
+| 2021-12-17 | $583.88 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -0.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +78.0% | +73.1pp | +39.3% | ✗ |
+| 2021-12-23 | $628.00 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.8% | +64.4pp | +30.7% | ✗ |
+| 2021-12-31 | $636.28 | TransDigm Group Incorporated, Q4 and full-year FY21 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.4% | +64.6pp | +30.0% | ✗ |
