@@ -22,13 +22,16 @@ The method r2 inputs map as follows (retro/README.md, "BAS"):
   - (BAS 2018-2021) from the Q3 2018 statement EPS is the figure from continuing operations and no report prints the Oil & Gas segment: its signal is
     n/r (BASE); a sales outlook given as a range is read as the range; a withdrawn outlook voids the ones before it (the LOW 2020 rule); a loss
     as the latest year (2020) leaves the EPS history and the window, and the year before it stands (the NKE FY2018 and XOM FY2020 rules),
+  - (BAS 2022-2026) the years 2022 (a loss), 2023 and 2024 (one-off test) leave the EPS history and the window like 2020; a print without EBIT by
+    segment scores Chemicals n/r (BASE); the 2024 figures restated without the coatings business are a vintage of their own; EV is on the watch list
+    from the Report 2021, whose goodwill note expects the decline of automotive catalysts (company-acknowledged, no market read: text only),
   - guided margin step: none,
   - the two-for-one split of 2008-06-27: per-share figures published before it are divided by two, share counts doubled.
 
 Output goes to staging/retrospective/BAS until the series is added to the archive (--out archive/retrospective/BAS).
 
 Usage
-  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
+  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31, 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAS/20*/ --no-index
 """
 import argparse
@@ -106,7 +109,7 @@ def check_print(p):
             "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "lc_pct": round(g(r["sales_m"]) - (r["fx_points"] or 0.0), 1)}
     for k, v in want.items():
-        assert (p[k] is None and v is None and k == "og_pct") if None in (p[k], v) else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert (p[k] is None and v is None and k in ("og_pct", "ch_pct")) if None in (p[k], v) else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
 def check_price_basis(facts, raw, as_of):
@@ -288,6 +291,19 @@ def build(as_of, facts, raw, spx, engine, out):
                           "evidence for BASF on this date")
         assert "has dated evidence for BASF" in why
         sig_name, trigger = "Disruption theme: none with dated evidence", "No disruption theme with dated evidence"
+    if h.get("ev_watch"):                          # (BAS 2022-2026) BASF names the loss itself: on the watch list, no factor pair, so only text changes (the LYB encoding)
+        ew = h["ev_watch"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        watch = [{"theme": "EV", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the {ew['doc']} says of the demand for automotive catalysts '{ew['quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s}: "
+                             f"{val_word}. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution "
+                             "of BASF's catalysts specifically.")}]
+        sig_name, trigger = "EV shift: automotive catalysts only", "Electric cars displace catalysts faster than planned"
+        theme_summary = "EV is live and company-acknowledged for one business; no dated evidence ties the multiple to it"
+        for a, b in (("no live disruption theme has dated evidence for BASF on this date", "of the live disruption themes only EV has BASF's own evidence on this date"),
+                     (", so the watch list is empty", ", so EV is on the watch list: company-acknowledged, with no dated evidence that the market prices it for BASF")):
+            assert why.count(a) == 1, a
+            why = why.replace(a, b)
     cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring costs and interest land")
@@ -325,6 +341,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["shares_m"].items()}
     og_text = f"Oil & Gas {h['prev_fy_og_pct']:+.1f}%, " if h["prev_fy_og_pct"] is not None else ""
+    ch_text = f"Chemicals {h['prev_fy_ch_pct']:+.1f}%" if h["prev_fy_ch_pct"] is not None else "by segment not reported yet"      # (BAS 2022-2026)
+    cash_text = f"{h['fcf_label']} year-end cash and cash equivalents €{h['cash_b']:.2f}B, " if h["cash_b"] is not None else ""
     volumes = f"Factors influencing sales: {latest['factors_note']}"
     lead_name, lead_v = groups[0][0], groups[0][1]
     lead = lead_v / sum(v for _, v, _ in groups) * 100
@@ -405,8 +423,8 @@ SHARES_DIL_B    = {latest["shares_m"] / 1000:.4f}   # {latest["shares_basis"]}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: {og_text}Chemicals {h['prev_fy_ch_pct']:+.1f}%), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents €{h['cash_b']:.2f}B, {h['fcf_label']} free cash flow €{h['fcf_b']:.2f}B, dividend €{dividend:.2f} a year, {cash_return}")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: {og_text}{ch_text}), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
+BALANCE_TEXT    = {R(f"{cash_text}{h['fcf_label']} free cash flow €{h['fcf_b']:.2f}B, dividend €{dividend:.2f} a year, {cash_return}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year; {cash_return}")}
 THEME_FACTORS   = {R(factors)}
