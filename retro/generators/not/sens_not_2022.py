@@ -217,4 +217,8 @@ for i, (name, (f, e, m)) in enumerate(V.items()):
         continue
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
-    print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)
+    years = {}
+    for d in dates:
+        if base[d][0] != r[d][0]:
+            years.setdefault(d[:4], {}).setdefault(f"{base[d][0]}->{r[d][0]}", []).append(d)
+    print(f"{name}: {c} classes, {t} tiers {mv} {span or ''} by year { {y: {k: len(v) for k, v in m_.items()} for y, m_ in years.items()} }", flush=True)
