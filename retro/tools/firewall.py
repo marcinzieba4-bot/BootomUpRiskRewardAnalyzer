@@ -7960,7 +7960,12 @@ try:
         f.setdefault("guidance_policy", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         # (2010-2013) a later repurchase authorization, and a later vintage's reading of a live theme
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED"})
-        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+        # (2018-2021) a later withdrawal of every quarter guided before CUTOFF, and a later company name
+        for q in sorted({g["quarter"] for g in f["guides"] if g.get("quarter") and g["published"] < cutoff}):
+            f["guides"].append({"fy": int(q[3:]), "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "quarter": q, "withdrawn": True, "quote": "PLANTED"})
+        f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"], "quote": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1

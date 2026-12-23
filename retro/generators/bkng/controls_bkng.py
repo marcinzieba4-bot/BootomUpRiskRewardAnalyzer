@@ -10,7 +10,8 @@ The generic retro/tools/controls.py alters a print's eps_q alone; here each prin
 re-derived (build_bkng.py checks each print against its raw figures), each Q4 print's full-year EPS is raised by $0.10, each vintage's
 last-year EPS and revenue are raised, each fiscal-year EPS range by $0.10, each next-quarter revenue growth guide by 5 points, and each
 guidance-policy and repurchase-authorization sentence's text is changed, and so are (2014-2017) each gross profit guide's text, the company's
-name and each vintage's theme readings. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 (2014-2017 alike). --part i/n runs every n-th control, so that parts can run side by side.
+name and each vintage's theme readings. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 (2014-2017 and
+2018-2021 alike); for 2018-2021 also the withdrawal of the Q1 2020 guide (removed) and the excluded year's note. --part i/n runs every n-th control, so that parts can run side by side.
 """
 import argparse
 import contextlib
@@ -56,11 +57,16 @@ def bump_print(p):
     r["sales_k"] = round(r["sales_k"] * 1.1, 3)
     r1 = lambda x: round(x + 0.0, 1)
     pct = lambda x, y: (y / x - 1) * 100
-    gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
+    new = r["gross_profit_k"] is None        # (from Q1 2018) no gross profit: advertising is set against total revenues
+    gm, gm0 = (0, 0) if new else (r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100)
     om, om0 = r["op_income_k"] / r["sales_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
     p.update(sales_b=round(r["sales_k"] / 1e6, 4), sales_pct=r1(pct(r["sales_prior_k"], r["sales_k"])),
-             seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), gross_margin=round(gm + 0.0, 2), gross_margin_bp=r1((gm - gm0) * 100),
+             seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), gross_margin=None if new else round(gm + 0.0, 2),
+             gross_margin_bp=None if new else r1((gm - gm0) * 100),
              op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100))
+    if new:
+        p.update(gp_pct=r1(pct(r["sales_prior_k"], r["sales_k"])),
+                 adv_gap=r1((r["advertising_k"] / r["advertising_prior_k"] - r["sales_k"] / r["sales_prior_k"]) * 100))
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -68,7 +74,10 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, revenues +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:       # (FY2020) an excluded year: its note
+            cs.append((f"{p['quarter']} print, the excluded year's note changed", p["published"],
+                       lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
@@ -94,7 +103,10 @@ for i, x in enumerate(facts0.get("buyback_programs", [])):
         cs.append((f"repurchase authorization of {x['published']}, text changed", x["published"],
                    lambda f, i=i: f["buyback_programs"][i].update(quote="CONTROL")))
 for i, g in enumerate(facts0["guides"]):
-    if inside(g) and g.get("quarter") and not g.get("growth_stated"):
+    if inside(g) and g.get("withdrawn"):
+        cs.append((f"{g['quarter']} guide's withdrawal of {g['published']}, removed", g["published"],
+                   lambda f, i=i: f["guides"].pop(i)))
+    elif inside(g) and g.get("quarter") and not g.get("growth_stated"):
         cs.append((f"{g['quarter']} gross profit guide of {g['published']} ({g['doc']}), text changed", g["published"],
                    lambda f, i=i: f["guides"][i].update(display="CONTROL")))
 for i, x in enumerate(facts0.get("company_names", [])):
