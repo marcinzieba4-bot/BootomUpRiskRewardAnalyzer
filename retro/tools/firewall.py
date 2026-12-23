@@ -6610,6 +6610,7 @@ try:
                            # update for every year from the cutoff's; a later dividend and split (CVX 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        last["capex_name"] = "PLANTED"         # (CVX 2022-2026)
         for k, extra in enumerate(({"eps_normalized": 0.01}, {"eps_normalized": None, "excluded_note": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
@@ -6635,8 +6636,8 @@ try:
         v["cloud_words"] = "PLANTED"           # a later 10-K's words on cloud, and a later statement of every company matter (CVX 2010-2013)
         for key in dict.fromkeys([m["key"] for m in f.get("company_matters", [])] + ["PLANTED"]):
             f.setdefault("company_matters", []).append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
-        v.update(why_theme_tail=True, theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO")},
-                 theme_own_words={"CLOUD": ["PLANTED", "PLANTED"]}, fuel_retail_words="PLANTED")   # a later 10-K's reading of the
+        v.update(why_theme_tail=True, theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO", "GENAI", "GLP1")}, ev_words="PLANTED",
+                 theme_own_words={"CLOUD": ["PLANTED", "PLANTED"], "GENAI": ["PLANTED"] * 3}, fuel_retail_words="PLANTED")   # a later 10-K's reading of the
         # live themes, and its own words on greenhouse-gas regulation (CVX 2014-2017)
         f["events"].append({"id": last["source"], "published": later, "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
                             **{k: "PLANTED" for k in ("doc", "heading", "risk_quote", "risk_short", "offering", "offering_short")}})

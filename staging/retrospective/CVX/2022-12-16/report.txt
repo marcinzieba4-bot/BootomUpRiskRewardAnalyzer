@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVX  ·  Chevron Corporation  ·  $168.72  ·  RETROSPECTIVE as of 2022-12-16
+  Signal: ◉ BUY   Ratio B: 0.73x   Adj gap: +1.11  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2022-12-16; latest print Q3 2022 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Upstream                  $    68.5  $  68.5  $  62.7      +0.0      -5.8
+    +67.2% revenues in FY21
+  Downstream                $   173.7  $ 173.7  $ 159.0      +0.0     -14.7
+    +63.8% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   242.2  $ 242.2  $ 221.7      +0.0     -20.5
+  FY2022E = FY21 $162.47B × (1 + 49.1%: no Q4 2022 revenue guide, Q3 2022 revenue as reported, applied to the year (no FY22 revenue guide)); split pro rata to FY21 segment sales and other operating revenues, after intersegment eliminations (FY2021 10-K; all other not shown)
+  Q3 2022 (Oct 28): total revenues $66.64B +49.1%; oil-equivalent production -0.2%; product sales +4.3%;
+  refinery input -3.3%; pre-tax margin 22.22% (+420.5bp); EPS $5.78 vs $3.19
+  Volumes: oil-equivalent production -0.2% ('Worldwide net oil-equivalent production was 3.03 million barrels per day in third quarter 2022.'); refined product sales +4.3%; refinery crude input -3.3%; revenue +49.1% as reported (total revenues and other income $66,644M vs $44,710M); the release names, among other items: 'Included in the current quarter were pension settlement costs of $177 million.' The release's earnings per share excluding special items and foreign currency effects: $5.56 vs $2.96 for the quarter (shown only).
+  FY22: no earnings, revenue or margin guide in numbers (BASE takes Q3 2022 revenue growth); production outlook (FY2021 10-K): 'The company estimates its average worldwide oil-equivalent production in 2022 to be flat to down three percent compared to 2021 assuming a Brent crude oil price of $60 per barrel and excluding the impact of asset sales that may close in 2022.' (a growth range, against 2021's 3,099 thousand barrels a day; display only: method r2 has no volume input)
+
+  FY2022E EPS check:  $242.2B × 13.3% pre-tax × (1−27.5%) ÷ 1.940B  =  $12.06  (FY2022E: no EPS guide in numbers, FY21's $8.13 stands)
+  FY2024E BEAR check: $242.2B × 13.3% ÷ 1.930B  =  $12.12  (scenario $0.47)
+  FY2024E BULL check: $221.7B × 13.7% ÷ 1.930B  =  $11.43  (scenario $18.14)
+  Every 1pp of pre-tax margin ≈ $0.91 EPS ≈ $14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -8.0%   ≥-5.0%   ≥-2.0%    ≥6.0%     -0.2%  ▲ BULL  ███░
+  Refined product sales              -16.0%   ≥-9.0%   ≥-1.0%    ≥7.0%     +4.3%  ▲ BULL  ███░
+  Revenue growth                     -74.0%  ≥-28.0%   ≥17.0%   ≥39.0%    +49.1%  ★ XBULL  ████
+  Refinery crude input               -15.0%   ≥-9.0%   ≥-2.0%    ≥6.0%     -3.3%  ◦ BASE  ██░░
+  Pre-tax margin change             -1270.0bp  ≥-510.0bp  ≥250.0bp  ≥630.0bp  +420.5bp  ▲ BULL  ███░
+  Energy transition: net effect on hydrocarbon demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.77 / 4.00  (back-solved from $169 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 2.88  →  Gap +1.11  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +71.6%, oil-equivalent production +0.5% (3,099 thousand barrels a day vs 3,083, FY2021 10-K); Q3 pre-tax margin 22.22% (+420bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.8x FY22E vs a 15.9x 10-yr ex-FY16 ex-FY20 median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    +  Growth vs own history: no Q4 2022 revenue guide, Q3 2022 revenue as reported +49.1% vs a -7.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $15.16B, FY21 free cash flow $21.13B, dividend $5.68 a year, $38M of net sales of treasury shares and $10,179M of dividends paid in FY21  (+0.30 × 15%  =  +0.045)
+    +  Lower-carbon businesses (FY2021 10-K): 'production of renewable fuels' at the El Segundo Refinery  (+0.20 × 10%  =  +0.020)
+    -  Greenhouse-gas rules (FY2021 10-K): 'reduce demand for hydrocarbons and the company’s hydrocarbon-based products'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production            -0.2%     -8.0%   -7.8%  Field decline and entitlements outrun…
+  Refined product sales                +4.3%    -16.0%  -20.3%  Fuel demand falls with the economy
+  Revenue growth                      +49.1%    -74.0%  -123.1%  Crude, gas and product prices fall to…
+  Refinery crude input                 -3.3%    -15.0%  -11.7%  Weak refining margins or outages cut …
+  Pre-tax margin change             +420.5bp  -1270.0bp  -1690.5bp  Costs stay up while prices and margin…
+  Energy transition: net effect on hydrocarbon demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse-gas rules cut hydrocarbon …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$94  (model)  /  $5 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: oil-equivalent production went from -7.4% (Q2 2022) to -0.2% (Q3 2022);
+  the bear case needs a commodity-price fall that the pre-tax margin (+420.5bp now)
+  and product sales (+4.3% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas realizations to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.13  (FY2022E: no EPS guide in numbers, FY21's $8.13 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2012 8.0x, 2013 9.9x, 2014 9.9x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2021 10.4x, 2022 14.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $98/share
+  Current $169 vs Updated EPP $98:  +73%  ⚠ far above floor — large drawdown room
+  Bear $5 vs Updated EPP $98:  -95%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                   -5.0       -4.8   BASE floor (vs -0 now)
+  Refined product sales                       -9.0      -13.3   BASE floor (vs +4 now)
+  Revenue growth                             -28.0      -77.1   BASE floor (vs +49 now)
+  Refinery crude input                        -9.0       -5.7   BASE floor (vs -3 now)
+  Pre-tax margin change                     -510.0     -930.5   BASE floor (vs +420 now)
+  Energy transition: net effect on hydrocarbon demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.13 × (1+47.4%)² = $17.65
+  At 15x P/E (conservative):  $265/share
+  + Cumul. dividends (2yr):  +$11.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $265  (▲96 from $169)
+  Conservative total return:  +64% over 2yr  = +32%/yr
+
+  47.4% EPS growth is what is left once the premium multiple (20.8x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2024E EPS of $10.47,
+  i.e. 13.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $110.73  –  $189.68  (at 73th pct of range)
+  Annual dividend:      $5.68/share  (yield 3.4%)
+  Realized vol (1yr):   33% annualized
+  Beta vs broad market: 0.56
+  1-sigma range (1yr):  $113  –  $224  ($169 ± 33%)
+  2-sigma range (1yr):  $58  –  $279
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a 0.6 beta: the stock is +49% off its December
+  low while oil-equivalent production went from -7.4% (Q2 2022) to -0.2% (Q3 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.47  11.0x  $      5     5.0%     31.5%   -26.5pp  EPS -75.8%/yr (worst year FY12-FY21 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE       18.14  15.9x  $    288    17.6%     51.1%   -33.5pp  EPS +49.4%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median
+  BULL       18.14  21.6x  $    392    61.3%     14.6%   +46.6pp  EPS +49.4%/yr (FY12-FY21 ex-FY16 ex-FY20 CAGR); P/E holds its 75th pct
+  XBULL      18.14  35.8x  $    649    16.1%      2.8%   +13.4pp  EPS +49.4%/yr (best 2-yr run FY12-FY21 ex-FY16 ex-FY20); P/E at its 90th pct
+
+  Proxy EV (2yr): $396  /  Market EV: $224  /  Current: $169
+  Conservative EV (2yr, ④): $265 + $11.70 divs = $277 total value
+  Downside (→ Bear $5): 97.0%   Upside (→ Bull $392): 132.3%   Ratio B 0.73x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $169 the market needs $223 in two years —
+  at or below the BASE case. That is a market composite of 1.77 against a model
+  read of 2.88: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.73x     +73%    +1.11  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.34x     +73%    +1.38  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.37x     +73%    +0.64  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.70x     +73%    +1.14  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.77x     +73%    +1.09  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.73x     +73%    +1.41  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.73x     +38%    +1.21  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.73x     +73%    +1.19  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2022 print (late January or early February) — the next read on oil-equivalent production (-0.2% now); no guide to read it against
+  (2) Pre-tax margin — +420.5bp in Q3 2022: realizations against costs, and refining margins
+  (3) The FY22 production outlook — 'The company estimates its average worldwide oil-equivalent production in 2022 to be flat to down three percent compared to 2021 assuming a Brent crude oil price of $60 per barrel and excluding the impact of asset sales that may close in 2022.' (FY2021 10-K; display only): no earnings or revenue guide
+  (4) Capital and exploratory expenditures — $3,093M vs $2,039M in Q3 2022: the projects the volumes need
+  (5) Capital return at 21x — 'repurchased $3.75 billion of shares (more than 1 percent of shares outstanding)' (Q3 2022 release): management's own read of the multiple
+  ◉ BUY  |  EPP floor $98  |  ADD below ~$245  |  TRIM above $392
+════════════════════════════════════════════════════════════════════════
+
