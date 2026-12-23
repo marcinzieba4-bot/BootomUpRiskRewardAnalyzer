@@ -4,45 +4,45 @@ Point-in-time columns use only information public on the as-of date. The last fo
 
 | as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2008-01-04 | DKK 101.50 | Q3 2007 results | 2.05 | -0.68 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -5.2% | +11.2pp | -31.0% | ✗ |
-| 2008-01-11 | DKK 98.50 | Q3 2007 results | 2.05 | -0.50 | 1.16x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +5.8% | +20.5pp | -28.2% | ✗ |
-| 2008-01-18 | DKK 95.75 | Q3 2007 results | 2.05 | -0.35 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.4% | +13.7pp | -25.3% | ✓ |
-| 2008-01-25 | DKK 99.00 | Q3 2007 results | 2.05 | -0.53 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -4.5% | +9.3pp | -26.9% | ✗ |
-| 2008-02-01 | DKK 99.50 | Q3 2007 results | 2.05 | -0.56 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -4.3% | +14.1pp | -26.5% | ✗ |
-| 2008-02-08 | DKK 95.75 | Q3 2007 results | 2.05 | -0.34 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.6% | +10.1pp | -22.9% | ✓ |
-| 2008-02-15 | DKK 97.50 | Q3 2007 results | 2.05 | -0.44 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -10.5% | +5.9pp | -23.7% | ✓ |
-| 2008-02-22 | DKK 97.50 | Q3 2007 results | 2.05 | -0.44 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.9% | +5.6pp | -23.0% | ✓ |
-| 2008-02-29 | DKK 97.00 | Q3 2007 results | 2.05 | -0.40 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.1% | +1.5pp | -21.9% | ✓ |
-| 2008-03-05 | DKK 97.75 | Q4 2007 results | 2.00 | +0.10 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.6% | +5.3pp | -21.6% | ✓ |
-| 2008-03-14 | DKK 91.75 | Q4 2007 results | 2.00 | +0.29 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.5% | +9.6pp | -15.2% | ✓ |
-| 2008-03-19 | DKK 93.00 | Q4 2007 results | 2.00 | +0.24 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.3% | +11.2pp | -15.4% | ✓ |
-| 2008-03-28 | DKK 103.50 | Q4 2007 results | 2.00 | -0.03 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.6% | +3.2pp | -22.7% | ✓ |
-| 2008-04-04 | DKK 105.75 | Q4 2007 results | 2.00 | -0.08 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.4% | +4.1pp | -23.4% | ✓ |
-| 2008-04-11 | DKK 105.25 | Q4 2007 results | 2.00 | -0.07 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.1% | +3.7pp | -22.3% | ✓ |
-| 2008-04-17 | DKK 109.25 | Q4 2007 results | 2.00 | -0.16 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.3% | +5.1pp | -24.3% | ✓ |
-| 2008-04-25 | DKK 108.50 | Q4 2007 results | 2.00 | -0.14 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.2% | +8.2pp | -23.0% | ✓ |
-| 2008-04-30 | DKK 118.25 | Q1 2008 results | 1.70 | -0.51 | 0.33x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -14.4% | -3.8pp | -28.7% | ✓ |
-| 2008-05-09 | DKK 121.50 | Q1 2008 results | 1.70 | -0.68 | 0.37x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -24.3% | -7.8pp | -30.2% | ✓ |
-| 2008-05-16 | DKK 125.00 | Q1 2008 results | 1.70 | -0.74 | 0.42x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -21.8% | -5.0pp | -31.7% | ✓ |
-| 2008-05-23 | DKK 120.00 | Q1 2008 results | 1.70 | -0.54 | 0.36x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -26.7% | -9.5pp | -28.7% | ✓ |
-| 2008-05-30 | DKK 122.75 | Q1 2008 results | 1.70 | -0.70 | 0.39x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -26.3% | -7.6pp | -29.9% | ✓ |
-| 2008-06-06 | DKK 118.25 | Q1 2008 results | 1.70 | -0.51 | 0.34x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -23.3% | -5.2pp | -27.0% | ✓ |
-| 2008-06-13 | DKK 113.25 | Q1 2008 results | 1.70 | -0.41 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -16.9% | -0.9pp | -23.4% | ✗ |
-| 2008-06-20 | DKK 119.75 | Q1 2008 results | 1.70 | -0.54 | 0.36x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -17.5% | -5.9pp | -27.0% | ✓ |
-| 2008-06-27 | DKK 115.00 | Q1 2008 results | 1.70 | -0.44 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -19.3% | -7.5pp | -23.5% | ✗ |
-| 2008-07-04 | DKK 104.50 | Q1 2008 results | 1.70 | -0.18 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.9% | +0.6pp | -15.3% | ✓ |
-| 2008-07-11 | DKK 98.50 | Q1 2008 results | 1.70 | +0.05 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | +6.8pp | -9.5% | ✓ |
-| 2008-07-18 | DKK 102.50 | Q1 2008 results | 1.70 | -0.11 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.7% | +5.0pp | -12.4% | ✓ |
-| 2008-07-25 | DKK 103.75 | Q1 2008 results | 1.70 | -0.16 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.3% | +4.0pp | -13.0% | ✓ |
-| 2008-08-01 | DKK 99.50 | Q2 2008 results | 1.70 | -0.16 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.8% | +11.7pp | -8.7% | ✓ |
-| 2008-08-08 | DKK 102.50 | Q2 2008 results | 1.70 | -0.24 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.8% | +10.4pp | -10.8% | ✓ |
-| 2008-08-15 | DKK 101.50 | Q2 2008 results | 1.70 | -0.23 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.3% | +11.9pp | -9.4% | ✓ |
-| 2008-08-22 | DKK 97.50 | Q2 2008 results | 1.70 | -0.08 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.3% | +12.2pp | -5.2% | ✓ |
-| 2008-08-29 | DKK 98.50 | Q2 2008 results | 1.70 | -0.13 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.6% | +8.9pp | -5.8% | ✓ |
-| 2008-09-05 | DKK 93.00 | Q2 2008 results | 1.70 | +0.07 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.4% | +14.5pp | +0.2% | ✓ |
-| 2008-09-12 | DKK 91.50 | Q2 2008 results | 1.70 | +0.12 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.1% | +21.0pp | +2.2% | ✓ |
-| 2008-09-19 | DKK 92.75 | Q2 2008 results | 1.70 | +0.07 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.9% | +16.6pp | +1.1% | ✓ |
-| 2008-09-26 | DKK 84.00 | Q2 2008 results | 1.70 | +0.51 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.4% | +31.7pp | +12.0% | ✓ |
+| 2008-01-04 | DKK 101.50 | Q3 2007 results | 2.05 | +0.13 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -5.2% | +11.2pp | -31.0% | ✓ |
+| 2008-01-11 | DKK 98.50 | Q3 2007 results | 2.05 | +0.22 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.8% | +20.5pp | -28.2% | ✓ |
+| 2008-01-18 | DKK 95.75 | Q3 2007 results | 2.05 | +0.30 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.4% | +13.7pp | -25.3% | ✓ |
+| 2008-01-25 | DKK 99.00 | Q3 2007 results | 2.05 | +0.21 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.5% | +9.3pp | -26.9% | ✓ |
+| 2008-02-01 | DKK 99.50 | Q3 2007 results | 2.05 | +0.18 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.3% | +14.1pp | -26.5% | ✓ |
+| 2008-02-08 | DKK 95.75 | Q3 2007 results | 2.05 | +0.29 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.6% | +10.1pp | -22.9% | ✓ |
+| 2008-02-15 | DKK 97.50 | Q3 2007 results | 2.05 | +0.24 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.5% | +5.9pp | -23.7% | ✓ |
+| 2008-02-22 | DKK 97.50 | Q3 2007 results | 2.05 | +0.24 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.9% | +5.6pp | -23.0% | ✓ |
+| 2008-02-29 | DKK 97.00 | Q3 2007 results | 2.05 | +0.25 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.1% | +1.5pp | -21.9% | ✓ |
+| 2008-03-05 | DKK 97.75 | Q4 2007 results | 2.00 | +1.35 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.6% | +5.3pp | -21.6% | ✓ |
+| 2008-03-14 | DKK 91.75 | Q4 2007 results | 2.00 | +1.13 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.5% | +9.6pp | -15.2% | ✓ |
+| 2008-03-19 | DKK 93.00 | Q4 2007 results | 2.00 | +1.13 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.3% | +11.2pp | -15.4% | ✓ |
+| 2008-03-28 | DKK 103.50 | Q4 2007 results | 2.00 | +0.99 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.6% | +3.2pp | -22.7% | ✓ |
+| 2008-04-04 | DKK 105.75 | Q4 2007 results | 2.00 | +0.95 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.4% | +4.1pp | -23.4% | ✓ |
+| 2008-04-11 | DKK 105.25 | Q4 2007 results | 2.00 | +0.95 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.1% | +3.7pp | -22.3% | ✓ |
+| 2008-04-17 | DKK 109.25 | Q4 2007 results | 2.00 | +0.68 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.3% | +5.1pp | -24.3% | ✓ |
+| 2008-04-25 | DKK 108.50 | Q4 2007 results | 2.00 | +0.89 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.2% | +8.2pp | -23.0% | ✓ |
+| 2008-04-30 | DKK 118.25 | Q1 2008 results | 1.70 | +0.35 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.4% | -3.8pp | -28.7% | ✗ |
+| 2008-05-09 | DKK 121.50 | Q1 2008 results | 1.70 | +0.31 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.3% | -7.8pp | -30.2% | ✗ |
+| 2008-05-16 | DKK 125.00 | Q1 2008 results | 1.70 | +0.25 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.8% | -5.0pp | -31.7% | ✗ |
+| 2008-05-23 | DKK 120.00 | Q1 2008 results | 1.70 | +0.32 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.7% | -9.5pp | -28.7% | ✗ |
+| 2008-05-30 | DKK 122.75 | Q1 2008 results | 1.70 | +0.28 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.3% | -7.6pp | -29.9% | ✗ |
+| 2008-06-06 | DKK 118.25 | Q1 2008 results | 1.70 | +0.35 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.3% | -5.2pp | -27.0% | ✗ |
+| 2008-06-13 | DKK 113.25 | Q1 2008 results | 1.70 | +0.43 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.9% | -0.9pp | -23.4% | ✗ |
+| 2008-06-20 | DKK 119.75 | Q1 2008 results | 1.70 | +0.33 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.5% | -5.9pp | -27.0% | ✗ |
+| 2008-06-27 | DKK 115.00 | Q1 2008 results | 1.70 | +0.41 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.3% | -7.5pp | -23.5% | ✗ |
+| 2008-07-04 | DKK 104.50 | Q1 2008 results | 1.70 | +0.77 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.9% | +0.6pp | -15.3% | ✓ |
+| 2008-07-11 | DKK 98.50 | Q1 2008 results | 1.70 | +0.83 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | +6.8pp | -9.5% | ✓ |
+| 2008-07-18 | DKK 102.50 | Q1 2008 results | 1.70 | +0.79 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.7% | +5.0pp | -12.4% | ✓ |
+| 2008-07-25 | DKK 103.75 | Q1 2008 results | 1.70 | +0.76 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.3% | +4.0pp | -13.0% | ✓ |
+| 2008-08-01 | DKK 99.50 | Q2 2008 results | 1.70 | +0.78 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.8% | +11.7pp | -8.7% | ✓ |
+| 2008-08-08 | DKK 102.50 | Q2 2008 results | 1.70 | +0.71 | 0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.8% | +10.4pp | -10.8% | ✓ |
+| 2008-08-15 | DKK 101.50 | Q2 2008 results | 1.70 | +0.73 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.3% | +11.9pp | -9.4% | ✓ |
+| 2008-08-22 | DKK 97.50 | Q2 2008 results | 1.70 | +1.05 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.3% | +12.2pp | -5.2% | ✓ |
+| 2008-08-29 | DKK 98.50 | Q2 2008 results | 1.70 | +0.77 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.6% | +8.9pp | -5.8% | ✓ |
+| 2008-09-05 | DKK 93.00 | Q2 2008 results | 1.70 | +0.83 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.4% | +14.5pp | +0.2% | ✓ |
+| 2008-09-12 | DKK 91.50 | Q2 2008 results | 1.70 | +0.95 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.1% | +21.0pp | +2.2% | ✓ |
+| 2008-09-19 | DKK 92.75 | Q2 2008 results | 1.70 | +0.95 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.9% | +16.6pp | +1.1% | ✓ |
+| 2008-09-26 | DKK 84.00 | Q2 2008 results | 1.70 | +0.95 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.4% | +31.7pp | +12.0% | ✓ |
 | 2008-10-31 | DKK 70.00 | Q3 2008 results | 2.05 | +1.18 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.2% | +30.2pp | +37.9% | ✓ |
 | 2008-11-07 | DKK 64.25 | Q3 2008 results | 2.05 | +1.18 | -0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.4% | +42.9pp | +51.2% | ✓ |
 | 2008-11-14 | DKK 62.50 | Q3 2008 results | 2.05 | +1.40 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.7% | +37.7pp | +56.4% | ✓ |
@@ -64,11 +64,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-03-06 | DKK 38.00 | Q3 2008 results | 2.05 | +1.18 | -0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +230.4% | +131.7pp | +178.8% | ✓ |
 | 2009-03-13 | DKK 43.20 | Q3 2008 results | 2.05 | +1.40 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +184.4% | +106.6pp | +146.8% | ✓ |
 | 2009-03-20 | DKK 43.40 | Q3 2008 results | 2.05 | +1.18 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +186.3% | +114.0pp | +146.8% | ✓ |
-| 2009-03-25 | DKK 38.90 | Q4 2008 results | 1.85 | +1.18 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +228.1% | +161.5pp | +176.7% | ✓ |
-| 2009-04-03 | DKK 44.50 | Q4 2008 results | 1.85 | +1.18 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +192.7% | +129.4pp | +143.2% | ✓ |
-| 2009-04-08 | DKK 45.20 | Q4 2008 results | 1.85 | +1.18 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +183.3% | +116.9pp | +140.5% | ✓ |
-| 2009-04-17 | DKK 55.75 | Q4 2008 results | 1.85 | +1.18 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +127.0% | +70.3pp | +95.8% | ✓ |
-| 2009-04-24 | DKK 60.00 | Q4 2008 results | 1.85 | +1.40 | -0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +117.3% | +57.8pp | +82.4% | ✓ |
+| 2009-03-25 | DKK 38.90 | Q4 2008 results | 1.85 | +0.79 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +228.1% | +161.5pp | +176.7% | ✓ |
+| 2009-04-03 | DKK 44.50 | Q4 2008 results | 1.85 | +0.49 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +192.7% | +129.4pp | +143.2% | ✓ |
+| 2009-04-08 | DKK 45.20 | Q4 2008 results | 1.85 | +0.45 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +183.3% | +116.9pp | +140.5% | ✓ |
+| 2009-04-17 | DKK 55.75 | Q4 2008 results | 1.85 | -0.26 | 0.39x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +127.0% | +70.3pp | +95.8% | ✗ |
+| 2009-04-24 | DKK 60.00 | Q4 2008 results | 1.85 | -0.42 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +117.3% | +57.8pp | +82.4% | ✗ |
 | 2009-04-30 | DKK 64.25 | Q1 2009 results | 2.00 | +1.55 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +106.0% | +44.9pp | +71.0% | ✓ |
 | 2009-05-07 | DKK 73.00 | Q1 2009 results | 2.00 | +1.45 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.5% | +24.9pp | +51.4% | ✓ |
 | 2009-05-15 | DKK 68.00 | Q1 2009 results | 2.00 | +1.55 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +92.4% | +36.3pp | +63.3% | ✓ |

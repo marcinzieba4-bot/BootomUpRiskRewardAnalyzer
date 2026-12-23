@@ -99757,7 +99757,11 @@ announcements and annual reports, in Danish. All are on `http://regnskaber.virk.
   agreed on 2026-12-23, within limits: named DSV reports only, spaced out, stopping at the first refusal, login or challenge page. The owner has not decided yet. Read as strictly as RHO read annualreports.com, the series would have no source and all 105 dates would be refused: the owner's call.
 - **Not used:** investor.dsv.com and globenewswire.com (HTTP 403), dsv.gcs-web.com (the same site under another name), annualreports.com's PDFs (closed to robots), financialreports.eu (`ai-train=no`) and eqs-news.com
   (closed to ClaudeBot; one page fetched before the check was deleted and is unused). web.archive.org dropped every connection; KU Leuven and the UAB hold no DSV report.
-- **Not reached: announcement no. 312 of 1 October 2008**, which closed the purchase of ABX and adjusted the 2008 outlook.
+- **Not reached for this build: announcement no. 312 of 1 October 2008**, which closed the purchase of ABX and adjusted the 2008 outlook (found later, below).
+- **A better source, found on 2026-12-23 after the build and not used in it: the exchange's own announcement archive.** `https://api.news.eu.nasdaq.com/news/query.action` with `company=DSV A/S` (that exact name; `DSV` finds nothing), `globalGroup=exchangeNotice`,
+  `globalName=NordicAllMarkets` and `start`/`limit` pages lists 1,496 DSV announcements from 2001-10-02 on, most in Danish and English, each with its hour and a PDF on `attachment.news.eu.nasdaq.com`. It ignores the date filter. It needs no login; neither host publishes a robots.txt (404 and 403) and its terms were not checked. It holds
+  every report of 2007-2015, and **no. 312** ("DSV closes acquisition of the ABX LOGISTICS Group and adjusts its 200...", 2008-10-01 11:17). Only the list was read, no document opened. Its hours confirm every publication date used here from October 2007 on: each came between 07:54 and 08:32, before the open. Moving the series to it
+  would answer the question above and could admit the 4 refused dates: the owner's and the coordinating session's decision.
 - **Not read:** conference calls and slides, the share issue's papers, the annual report 2009 (downloaded with the rest, never opened).
 
 **Reading scans.** Each table column was read on the page image and must add up line by line (revenue, direct costs, gross profit, other costs, staff, depreciation, profit before special items); the generator asserts it for
@@ -99852,7 +99856,7 @@ dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since
 - the two divisions and the gross margin as signals, on the year to date (1); CYCLICAL (label only);
 - the four refused dates, which fall in the crash of October 2008.
 
-**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; settle the question under "Sources" first. From 2016 the financial regulator's register (www.finanstilsynet.dk) dates every announcement.
+**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; settle the question under "Sources" first. The exchange's archive ("Sources") holds every report of 2010-2015 in English and dates it to the minute; the financial regulator's register (www.finanstilsynet.dk) starts only in January 2016 for DSV. www.cadenadesuministro.es (robots.txt allows it) has the annual report 2011.
 Watch for: the one-off test for 2009 (large special items and a 70% tax rate), the share issue of 2009 in the buyback, the end of the published budgets, dividends resumed, CLOUD from 2012-10-30, and the scans giving way to PDFs.
 
 **DSV's later filings in the register,** from the one query of 2026-12-23 (none opened; on `http://regnskaber.virk.dk/82533285/`). The register's day is only the latest possible one: date each report from its own pages, its calendar or a dated notice.
