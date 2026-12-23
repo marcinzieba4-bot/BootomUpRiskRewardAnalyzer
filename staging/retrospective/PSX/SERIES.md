@@ -1,0 +1,81 @@
+# PSX retrospective series
+
+Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
+
+| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2012-08-02 | $38.30 | - | 1.45 | +0.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.7% | +70.8pp | +90.1% | ✗ |
+| 2012-08-10 | $40.00 | - | 1.45 | -2.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +113.8% | +71.7pp | +83.2% | ✗ |
+| 2012-08-17 | $42.77 | - | 1.45 | -2.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.9% | +60.3pp | +72.5% | ✗ |
+| 2012-08-24 | $41.36 | - | 1.45 | -2.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.3% | +69.7pp | +79.7% | ✗ |
+| 2012-08-31 | $42.00 | - | 1.45 | -2.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +114.3% | +67.2pp | +78.4% | ✗ |
+| 2012-09-07 | $44.26 | - | 1.45 | -2.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +104.4% | +60.3pp | +70.3% | ✗ |
+| 2012-09-14 | $46.73 | - | 1.45 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.0% | +44.1pp | +62.5% | ✗ |
+| 2012-09-21 | $46.82 | - | 1.45 | -2.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +89.5% | +47.1pp | +63.4% | ✗ |
+| 2012-09-28 | $46.37 | - | 1.45 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +83.7% | +41.4pp | +66.0% | ✗ |
+| 2012-10-05 | $46.02 | - | 1.45 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.2% | +35.8pp | +68.2% | ✗ |
+| 2012-10-12 | $43.92 | - | 1.45 | -2.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.0% | +41.7pp | +77.1% | ✗ |
+| 2012-10-19 | $44.64 | - | 1.45 | -2.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.9% | +31.5pp | +74.7% | ✗ |
+| 2012-10-26 | $47.50 | - | 1.45 | -2.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.8% | +22.8pp | +64.7% | ✗ |
+| 2012-11-01 | $47.38 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.4% | +25.3pp | +65.6% | ✗ |
+| 2012-11-09 | $47.41 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +63.3% | +11.0pp | +66.0% | ✗ |
+| 2012-11-16 | $45.77 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +63.9% | +8.9pp | +72.2% | ✗ |
+| 2012-11-23 | $49.82 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.9% | +14.7pp | +58.5% | ✗ |
+| 2012-11-30 | $52.37 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.6% | -5.2pp | +51.1% | ✗ |
+| 2012-12-07 | $52.34 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.7% | -5.4pp | +51.3% | ✗ |
+| 2012-12-14 | $53.47 | - | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.9% | -17.5pp | +47.9% | ✓ |
+| 2012-12-21 | $52.16 | - | 1.75 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.8% | -5.8pp | +51.4% | ✗ |
+| 2012-12-28 | $50.57 | - | 1.75 | -2.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.0% | -4.0pp | +56.1% | ✗ |
+| 2013-01-04 | $53.14 | - | 1.75 | -2.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.1% | -3.2pp | +48.5% | ✗ |
+| 2013-01-11 | $50.58 | - | 1.75 | -2.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.4% | -4.3pp | +55.6% | ✗ |
+| 2013-01-18 | $55.07 | - | 1.75 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.3% | -24.5pp | +42.4% | ✓ |
+| 2013-01-25 | $56.81 | - | 1.75 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.3% | -14.9pp | +37.7% | ✓ |
+| 2013-01-31 | $60.57 | - | 1.45 | -1.24 | 0.57x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.4% | -16.6pp | +29.0% | ✓ |
+| 2013-02-08 | $64.02 | - | 1.45 | -1.30 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.9% | -16.2pp | +22.1% | ✓ |
+| 2013-02-15 | $64.17 | - | 1.45 | -1.30 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.2% | -17.4pp | +21.9% | ✓ |
+| 2013-02-22 | $64.11 | - | 1.45 | -1.22 | 7.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | -17.9pp | +22.1% | ✓ |
+| 2013-03-01 | $63.90 | - | 1.45 | -1.18 | 6.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.1% | -15.1pp | +22.6% | ✓ |
+| 2013-03-08 | $66.03 | - | 1.45 | -1.21 | 9.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.3% | -18.8pp | +18.6% | ✓ |
+| 2013-03-15 | $64.15 | - | 1.45 | -1.16 | 5.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.7% | -14.6pp | +22.0% | ✓ |
+| 2013-03-22 | $67.55 | - | 1.45 | -1.20 | 8.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.8% | -18.2pp | +15.8% | ✓ |
+| 2013-03-28 | $69.97 | - | 1.45 | -1.33 | 11.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.8% | -20.3pp | +11.8% | ✓ |
+| 2013-04-05 | $62.31 | - | 1.45 | -1.11 | 4.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.9% | -6.9pp | +25.5% | ✓ |
+| 2013-04-12 | $60.67 | - | 1.45 | -1.08 | 3.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.7% | -2.2pp | +28.9% | ✗ |
+| 2013-04-19 | $57.84 | - | 1.45 | -1.03 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.8% | +2.2pp | +35.2% | ✗ |
+| 2013-04-26 | $61.60 | - | 1.45 | -1.08 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.0% | -0.5pp | +26.9% | ✗ |
+| 2013-05-02 | $60.30 | - | 2.15 | -0.35 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.0% | +4.4pp | +29.5% | ✗ |
+| 2013-05-10 | $61.38 | - | 2.15 | -0.37 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.5% | +4.5pp | +27.2% | ✗ |
+| 2013-05-17 | $65.46 | - | 2.15 | -0.41 | 2.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.4% | -2.3pp | +19.2% | ✓ |
+| 2013-05-24 | $65.47 | - | 2.15 | -0.41 | 2.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.3% | -4.1pp | +19.1% | ✓ |
+| 2013-05-31 | $66.57 | - | 2.15 | -0.42 | 3.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.3% | -9.4pp | +17.1% | ✓ |
+| 2013-06-07 | $65.87 | - | 2.15 | -0.40 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.0% | -7.8pp | +18.1% | ✓ |
+| 2013-06-14 | $63.81 | - | 2.15 | -0.38 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.4% | -5.8pp | +21.8% | ✓ |
+| 2013-06-21 | $59.25 | - | 2.15 | -0.25 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.6% | +3.3pp | +30.9% | ✗ |
+| 2013-06-28 | $58.91 | - | 2.15 | -0.24 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.4% | +5.8pp | +31.6% | ✗ |
+| 2013-07-05 | $57.24 | - | 2.15 | -0.21 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +48.7% | +16.8pp | +35.4% | ✗ |
+| 2013-07-12 | $59.09 | - | 2.15 | -0.25 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.1% | +15.7pp | +31.2% | ✗ |
+| 2013-07-19 | $57.49 | - | 2.15 | -0.21 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +51.1% | +21.0pp | +34.9% | ✗ |
+| 2013-07-26 | $59.00 | - | 2.15 | -0.25 | 2.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.1% | +12.6pp | +31.5% | ✗ |
+| 2013-08-01 | $60.52 | - | 2.50 | +0.08 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | +9.6pp | +28.1% | ✗ |
+| 2013-08-09 | $58.92 | - | 2.50 | +0.12 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +41.3% | +14.0pp | +31.4% | ✗ |
+| 2013-08-16 | $56.30 | - | 2.50 | +0.21 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.1% | +22.2pp | +37.6% | ✗ |
+| 2013-08-23 | $58.11 | - | 2.50 | +0.15 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +37.1% | +13.7pp | +33.1% | ✗ |
+| 2013-08-30 | $57.10 | - | 2.50 | +0.18 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +42.1% | +15.7pp | +35.0% | ✗ |
+| 2013-09-06 | $57.42 | - | 2.50 | +0.18 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +41.2% | +20.7pp | +34.0% | ✗ |
+| 2013-09-13 | $57.13 | - | 2.50 | +0.19 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +47.9% | +27.2pp | +34.5% | ✗ |
+| 2013-09-20 | $57.93 | - | 2.50 | +0.15 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +42.4% | +23.3pp | +32.4% | ✗ |
+| 2013-09-27 | $58.53 | - | 2.50 | +0.13 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.8% | +21.0pp | +30.9% | ✗ |
+| 2013-10-04 | $59.17 | - | 2.50 | +0.11 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.9% | +20.8pp | +29.4% | ✗ |
+| 2013-10-11 | $59.93 | - | 2.50 | +0.08 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.9% | +23.0pp | +27.9% | ✗ |
+| 2013-10-18 | $63.48 | - | 2.50 | +0.01 | 2.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.7% | +17.6pp | +21.2% | ✗ |
+| 2013-10-25 | $63.40 | - | 2.50 | +0.01 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.6% | +15.2pp | +21.5% | ✗ |
+| 2013-10-31 | $64.43 | - | 2.50 | +0.06 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.3% | +21.5pp | +19.8% | ✗ |
+| 2013-11-08 | $65.36 | - | 2.50 | +0.05 | 2.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.9% | +25.0pp | +18.7% | ✗ |
+| 2013-11-15 | $67.10 | - | 2.50 | +0.03 | 3.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.8% | +22.0pp | +16.1% | ✗ |
+| 2013-11-22 | $68.48 | - | 2.50 | -0.10 | 3.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.8% | +19.7pp | +14.2% | ✗ |
+| 2013-11-29 | $69.61 | - | 2.50 | -0.11 | 3.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.1% | +19.0pp | +12.7% | ✗ |
+| 2013-12-06 | $71.24 | - | 2.50 | -0.13 | 3.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.3% | +12.2pp | +10.6% | ✗ |
+| 2013-12-13 | $71.60 | - | 2.50 | -0.13 | 3.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.3% | +3.6pp | +10.6% | ✗ |
+| 2013-12-20 | $74.03 | - | 2.50 | -0.16 | 4.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | -0.3pp | +7.3% | ✓ |
+| 2013-12-27 | $74.75 | - | 2.50 | -0.17 | 4.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.3% | +2.1pp | +6.5% | ✗ |
+| 2013-12-31 | $77.13 | - | 2.50 | -0.20 | 5.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.6% | -4.3pp | +3.3% | ✓ |

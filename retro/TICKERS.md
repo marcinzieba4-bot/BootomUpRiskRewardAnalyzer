@@ -4779,7 +4779,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CVX (in progress)
 <!-- CVX notes end -->
 <!-- PSX notes start -->
-  PSX (in progress)
+  PSX (Phillips 66, NYSE: PSX, CIK 1534701), the hundred-and-twentieth ticker, sits in `staging/retrospective/PSX` (2012-08-02 to 2013-12-31,
+  75 dates; 239 earlier weekly dates from 2008 refused, see its GATE.md). Spun off from ConocoPhillips; regular-way trading from 2012-05-01
+  (Yahoo's when-issued days from 2012-04-12 are not read). The first date rests on the Q2 2012 release, whose supplemental data prints 2011's
+  EPS on the distributed shares; the Form 10's pro forma EPS is unused. EPS is the company's adjusted figure (named special items out) once
+  published for a whole year (2011 $5.66 and 2012 $8.46, from 2013-01-30), GAAP before (2011 $7.52) and for 2008-2009; 2010 is excluded
+  (impairments). No guide in numbers: the last year's EPS stands and BASE is the latest quarter's reported sales growth. From the FY2012 10-K the
+  2009 trough sets BEAR (-82%/yr) and XBULL: leaving 2008-2010 out moves 16 classes. Revenue is sales and other operating revenues, never
+  total revenues (asset gains). From Q1 2013 the product sales signal is marketing's line only. CYCLICAL. Keep COP's facts and prices out.
+  Method, checks and calls: retro/README.md, "PSX". FINDINGS.md and every outcome.json are hindsight.
 <!-- PSX notes end -->
 <!-- COP notes start -->
   COP (in progress)
