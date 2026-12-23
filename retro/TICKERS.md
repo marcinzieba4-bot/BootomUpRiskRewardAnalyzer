@@ -5560,6 +5560,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused): 2009 at the company's $1.65, GAAP $1.47 from the Q4 2010 release; 2008 stays at $3.34 (left out: 56 classes); 2010-2012 without one-offs ($2.35, $2.82, $3.29). The Climate
   Control signal is n/r from the Q4 2009 release (`tt2_engine.py.tmpl`). From October 2011 the guides are in dollars, read on the year-ago quarter as published, Hussmann in. The spin-off of Allegion (2013-12-02) is a `distributions` record; from
   2013-12-06 guide and history are the company's own pro forma figures without it, 2011 left out. CLOUD out of scope. CHEAP 84 (47 of them in 2011), RICH 74, FAIR 51; last date RICH, AVOID. Details: retro/README.md, "TT 2010-2013".
+  2014-2017 (209 dates, 2014-01-03 to 2017-12-29, none refused): two segments from the Q4 2013 release, so the Security signal is n/r too (`tt3_engine.py.tmpl`). EPS is the company's own without Allegion and one-offs ($2.57, $2.67, $3.33, $3.73, $4.13 for 2012-2016), 2009 and 2010 GAAP
+  ($0.83, $1.49), 2011 out until a slide of 2015-05-13 prints $2.08. From 2015 BASE takes the organic guides; margins are guided on slides filed as images. CYCLICAL from the FY2016 10-K; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 159, FAIR 42, CHEAP 8; last date RICH, AVOID.
+  The range rests on 2008 staying at $3.34, with Allegion, beside a 2009 without it: leaving 2008 out moves 170 classes, 120 of them from RICH to CHEAP. It leaves the history with the FY2018 results. Details: retro/README.md, "TT 2014-2017".
 <!-- TT notes end -->
 <!-- GEV notes start -->
   GEV (in progress)
