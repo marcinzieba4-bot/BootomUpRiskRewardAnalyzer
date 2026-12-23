@@ -435,6 +435,321 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000015/sj1113en6k.htm",
    "filed": "dated 2013-11-20, no hour given: used from the next trading day",
    "supports": "the company's words on the matter"
+  },
+  "EN63": {
+   "published": "2014-01-06",
+   "title": "Eni, start of the share buyback programme (press release of 2014-01-03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000002/sj0114en6k.htm",
+   "filed": "dated 2014-01-03, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN64": {
+   "published": "2014-01-16",
+   "title": "Eni, sale of the interest in Arctic Russia completed (press release of 2014-01-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000002/sj0114en6k.htm",
+   "filed": "dated 2014-01-15, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN65": {
+   "published": "2014-01-17",
+   "title": "Eni, forensic audits on activities in Algeria (press release of 2014-01-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000002/sj0114en6k.htm",
+   "filed": "dated 2014-01-16, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN66": {
+   "published": "2014-02-13",
+   "title": "Eni Q4 2013 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000003/sj0214en6k.htm",
+   "filed": "dated 2014-02-13",
+   "supports": "Q4 2013 results, operating data, outlook"
+  },
+  "EN67": {
+   "published": "2014-03-18",
+   "title": "Eni, consolidated financial statements for 2013 (press release of 2014-03-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000004/sj0314en6k.htm",
+   "filed": "dated 2014-03-17, no hour given: used from the next trading day",
+   "supports": "FY2013 as approved by the Board"
+  },
+  "EN68": {
+   "published": "2014-04-11",
+   "title": "Eni 20-F for FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000005/sj0414eni20f2013.htm",
+   "filed": "accepted by EDGAR 2014-04-10 21:14 Milan time, after the 17:30 close",
+   "supports": "FY2013 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN69": {
+   "published": "2014-04-29",
+   "title": "Eni Q1 2014 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000007/sj0414en6k.htm",
+   "filed": "dated 2014-04-29",
+   "supports": "Q1 2014 results, operating data, outlook"
+  },
+  "EN70": {
+   "published": "2014-05-12",
+   "title": "Eni, appointment of the Chief Executive Officer (press release of 2014-05-09)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000009/sj0514en6k.htm",
+   "filed": "dated 2014-05-09, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN71": {
+   "published": "2014-07-31",
+   "title": "Eni Q2 2014 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000011/sj0714en6k.htm",
+   "filed": "dated 2014-07-31",
+   "supports": "Q2 2014 results, operating data, outlook"
+  },
+  "EN72": {
+   "published": "2014-08-01",
+   "title": "Eni, medium-term strategy update (press release of 2014-07-31)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000011/sj0714en6k.htm",
+   "filed": "dated 2014-07-31, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN73": {
+   "published": "2014-09-12",
+   "title": "Eni, statement on block OPL 245 (press release of 2014-09-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000014/sj0914en6k.htm",
+   "filed": "dated 2014-09-11, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN74": {
+   "published": "2014-10-30",
+   "title": "Eni Q3 2014 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000015/sj1014en6k.htm",
+   "filed": "dated 2014-10-30",
+   "supports": "Q3 2014 results, operating data, outlook"
+  },
+  "EN75": {
+   "published": "2014-12-12",
+   "title": "Eni, statement on the interest in Saipem (press release of 2014-12-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000001/sj1214en6k.htm",
+   "filed": "dated 2014-12-11, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN76": {
+   "published": "2014-12-30",
+   "title": "Eni, sale of the interest in South Stream Transport (press release of 2014-12-29)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000001/sj1214en6k.htm",
+   "filed": "dated 2014-12-29, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN77": {
+   "published": "2015-02-18",
+   "title": "Eni Q4 2014 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000004/sj0215en6k.htm",
+   "filed": "dated 2015-02-18",
+   "supports": "Q4 2014 results, operating data, outlook"
+  },
+  "EN78": {
+   "published": "2015-03-13",
+   "title": "Eni, consolidated financial statements for 2014 (press release of 2015-03-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000005/sj0315en6k.htm",
+   "filed": "dated 2015-03-12, no hour given: used from the next trading day",
+   "supports": "FY2014 as approved by the Board"
+  },
+  "EN79": {
+   "published": "2015-03-16",
+   "title": "Eni, strategic plan (press release of 2015-03-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000005/sj0315en6k.htm",
+   "filed": "dated 2015-03-13, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN80": {
+   "published": "2015-04-07",
+   "title": "Eni 20-F for FY2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000006/sj0415eni20f2014.htm",
+   "filed": "accepted by EDGAR 2015-04-02 20:52 Milan time, after the 17:30 close",
+   "supports": "FY2014 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN81": {
+   "published": "2015-04-29",
+   "title": "Eni Q1 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000008/sj0415en6k.htm",
+   "filed": "dated 2015-04-29",
+   "supports": "Q1 2015 results, operating data, outlook"
+  },
+  "EN82": {
+   "published": "2015-07-30",
+   "title": "Eni Q2 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000012/sj0715en6k.htm",
+   "filed": "dated 2015-07-30",
+   "supports": "Q2 2015 results, operating data, outlook"
+  },
+  "EN83": {
+   "published": "2015-08-31",
+   "title": "Eni, Zohr gas discovery, Egypt (press release of 2015-08-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000013/sj0815en6k.htm",
+   "filed": "dated 2015-08-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN84": {
+   "published": "2015-10-28",
+   "title": "Eni, sale of an interest in Saipem (press release of 2015-10-27)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000015/sj281015en6k.htm",
+   "filed": "dated 2015-10-27, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN85": {
+   "published": "2015-10-29",
+   "title": "Eni Q3 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000016/sj1015en6k.htm",
+   "filed": "dated 2015-10-29",
+   "supports": "Q3 2015 results, operating data, outlook"
+  },
+  "EN86": {
+   "published": "2016-01-25",
+   "title": "Eni, sale of an interest in Saipem completed (press release of 2016-01-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000019/sj0116en6k.htm",
+   "filed": "dated 2016-01-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN87": {
+   "published": "2016-02-26",
+   "title": "Eni Q4 2015 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000020/sj0216en6k.htm",
+   "filed": "dated 2016-02-26",
+   "supports": "Q4 2015 results, operating data, outlook"
+  },
+  "EN88": {
+   "published": "2016-03-18",
+   "title": "Eni, consolidated financial statements for 2015 (press release of 2016-03-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000021/sj0316en6k.htm",
+   "filed": "dated 2016-03-17, no hour given: used from the next trading day",
+   "supports": "FY2015 as approved by the Board"
+  },
+  "EN89": {
+   "published": "2016-04-13",
+   "title": "Eni 20-F for FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000022/sj0416eni20f.htm",
+   "filed": "accepted by EDGAR 2016-04-12 21:26 Milan time, after the 17:30 close",
+   "supports": "FY2015 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN90": {
+   "published": "2016-04-29",
+   "title": "Eni Q1 2016 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000024/sj0416en6k.htm",
+   "filed": "dated 2016-04-29",
+   "supports": "Q1 2016 results, operating data, outlook"
+  },
+  "EN91": {
+   "published": "2016-06-22",
+   "title": "Eni, end of the negotiations on Versalis (press release of 2016-06-21)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716002854/form6k-16236_eni.htm",
+   "filed": "dated 2016-06-21, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN92": {
+   "published": "2016-07-29",
+   "title": "Eni Q2 2016 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716002989/c445426_6k.htm",
+   "filed": "dated 2016-07-29",
+   "supports": "Q2 2016 results, operating data, outlook"
+  },
+  "EN93": {
+   "published": "2016-08-04",
+   "title": "Eni interim consolidated report at June 30, 2016 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716002989/c445426_6k.htm",
+   "filed": "6-K accepted 2016-08-04 13:55 Milan time",
+   "supports": "FY2015 with Versalis back in continuing operations and exploration on the successful-effort method"
+  },
+  "EN94": {
+   "published": "2016-10-28",
+   "title": "Eni Q3 2016 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716003348/c451638_6k.htm",
+   "filed": "dated 2016-10-28",
+   "supports": "Q3 2016 results, operating data, outlook"
+  },
+  "EN95": {
+   "published": "2016-11-21",
+   "title": "Eni, investment in the Coral South project (press release of 2016-11-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716003444/form6k-16844_eni.htm",
+   "filed": "dated 2016-11-18, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN96": {
+   "published": "2016-11-28",
+   "title": "Eni, sale of an interest in the Zohr concession to BP (press release of 2016-11-25)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494716003444/form6k-16844_eni.htm",
+   "filed": "dated 2016-11-25, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN97": {
+   "published": "2016-12-13",
+   "title": "Eni, sale of an interest in the Zohr concession to Rosneft (press release of 2016-12-12)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000002/form6k-16899_eni.htm",
+   "filed": "dated 2016-12-12, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN98": {
+   "published": "2017-02-09",
+   "title": "Eni, statement on block OPL 245 (press release of 2017-02-08)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000273/form6k-17205_eni.htm",
+   "filed": "dated 2017-02-08, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN99": {
+   "published": "2017-03-01",
+   "title": "Eni Q4 2016 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000167276417000027/t1700943_6k.htm",
+   "filed": "dated 2017-03-01",
+   "supports": "Q4 2016 results, operating data, outlook"
+  },
+  "EN100": {
+   "published": "2017-03-10",
+   "title": "Eni, sale of an interest in Area 4, Mozambique (press release of 2017-03-09)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000167276417000027/t1700943_6k.htm",
+   "filed": "dated 2017-03-09, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN101": {
+   "published": "2017-03-23",
+   "title": "Eni 20-F for FY2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000442/t1700553-20f.htm",
+   "filed": "accepted by EDGAR 2017-03-22 21:12 Milan time, after the 17:30 close",
+   "supports": "FY2016 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN102": {
+   "published": "2017-05-10",
+   "title": "Eni Q1 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000989/t1701752_6k.htm",
+   "filed": "dated 2017-05-10",
+   "supports": "Q1 2017 results, operating data, outlook"
+  },
+  "EN103": {
+   "published": "2017-07-28",
+   "title": "Eni Q2 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001135/c471788_6-k.htm",
+   "filed": "dated 2017-07-28",
+   "supports": "Q2 2017 results, operating data, outlook"
+  },
+  "EN104": {
+   "published": "2017-10-27",
+   "title": "Eni Q3 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001468/c477887_6k.htm",
+   "filed": "dated 2017-10-27",
+   "supports": "Q3 2017 results, operating data, outlook"
+  },
+  "EN105": {
+   "published": "2017-11-23",
+   "title": "Eni, seizure of measurement devices in the Italian refineries (press release of 2017-11-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001715/form6k-19119_eni.htm",
+   "filed": "dated 2017-11-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN106": {
+   "published": "2017-12-14",
+   "title": "Eni, sale of an interest in Area 4, Mozambique, completed (press release of 2017-12-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000009/form6k-19245_eni.htm",
+   "filed": "dated 2017-12-13, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN107": {
+   "published": "2017-12-21",
+   "title": "Eni, decision of the preliminary hearing judge on OPL 245 (press release of 2017-12-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000009/form6k-19245_eni.htm",
+   "filed": "dated 2017-12-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
   }
  },
  "history_vintages": [
@@ -1372,6 +1687,586 @@
    "groups_basis": "FY12 net sales from operations, inter-segment sales included (20-F for FY2012; other activities, corporate and eliminations not shown)",
    "dividend_annual": 1.08,
    "dividend_note": "the FY2012 dividend, €1.08 (20-F for FY2012)"
+  },
+  {
+   "published": "2014-04-11",
+   "source": "EN68",
+   "sources": [
+    "EN68",
+    "EN57",
+    "EN44",
+    "EN33",
+    "EN25",
+    "EN17"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY13",
+   "why": "Eni 'engages in the oil and gas exploration and production, marketing of gas and LNG, refining and marketing of petroleum products, power generation, production and marketing of petrochemical products, commodity trading and oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2013): earnings that move with the commodity cycle, by the company's own account",
+   "why_theme_tail": "no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "eps_normalized": {
+    "2004": 1.87,
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.9,
+    "2012": 1.16,
+    "2013": 1.42
+   },
+   "eps_sources": {
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN68",
+    "2011": "EN68",
+    "2012": "EN68",
+    "2013": "EN68"
+   },
+   "revenue_eur_b": {
+    "2004": 57.545,
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 107.69,
+    "2012": 127.109,
+    "2013": 114.697
+   },
+   "revenue_sources": {
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN68",
+    "2011": "EN68",
+    "2012": "EN68",
+    "2013": "EN68"
+   },
+   "diluted_shares_m": {
+    "2004": 3775.0,
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0
+   },
+   "shares_sources": {
+    "2004": "EN17",
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN68",
+    "2011": "EN68",
+    "2012": "EN68",
+    "2013": "EN68"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 12.17,
+   "prev_fy_pretax_margin_note": "FY13 profit before income taxes €13,964M / net sales from operations €114,697M (20-F for FY2013)",
+   "prev_fy_sales_growth": -9.8,
+   "prev_fy_production_pct": -5.8,
+   "prev_fy_production_note": "1,537 thousand barrels of oil equivalent a day available for sale vs 1,631, 20-F for FY2013",
+   "tax_rate": 0.6449,
+   "tax_note": "FY13 effective rate: income taxes €9,005M / profit before income taxes €13,964M (20-F for FY2013)",
+   "fcf_b": -1.77,
+   "fcf_label": "FY13",
+   "fcf_note": "operating cash flow €11,026M less capital expenditures €12,800M, discontinued operations included",
+   "cash_b": 5.431,
+   "cash_return_text": "no net purchase of treasury shares and €3,949M of dividends paid to Eni's shareholders in FY13",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Chemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2008-2013 from continuing operations, without Snam, 2004-2007 before Snam was a discontinued operation (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded",
+   "groups": [
+    [
+     "Exploration & Production",
+     31.264,
+     -12.9
+    ],
+    [
+     "Gas & Power",
+     32.212,
+     -11.0
+    ],
+    [
+     "Refining & Marketing",
+     57.238,
+     -8.5
+    ],
+    [
+     "Chemicals",
+     5.859,
+     -8.7
+    ],
+    [
+     "Engineering & Construction",
+     11.598,
+     -9.4
+    ]
+   ],
+   "groups_basis": "FY13 net sales from operations, inter-segment sales included (20-F for FY2013; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.1,
+   "dividend_note": "the FY2013 dividend, €1.10 (20-F for FY2013)"
+  },
+  {
+   "published": "2015-04-07",
+   "source": "EN80",
+   "sources": [
+    "EN80",
+    "EN68",
+    "EN57",
+    "EN44",
+    "EN33",
+    "EN25"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY14",
+   "why": "Eni 'engages in oil and gas exploration, development and production, marketing of gas, electricity and LNG, power generation, refining and marketing of petroleum products, production and marketing of petrochemical products, commodity trading and oilfield services and engineering industries'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Generally speaking, lower oil prices from one year to another reduce the Group consolidated results of operations and cash flow and vice versa.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2014): earnings that move with the commodity cycle, by the company's own account",
+   "why_theme_tail": "no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "transition": {
+    "doc": "20-F for FY2014",
+    "risk_quote": "Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for oil and natural gas",
+    "more": null
+   },
+   "eps_normalized": {
+    "2005": 2.34,
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.9,
+    "2012": 1.16,
+    "2013": 1.42
+   },
+   "eps_sources": {
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN80",
+    "2012": "EN80",
+    "2013": "EN80",
+    "2014": "EN80"
+   },
+   "eps_excluded": {
+    "2014": "its special items after tax, a net charge of €1,366M, exceed its €1,291M net profit, and no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2014": 0.36
+   },
+   "revenue_eur_b": {
+    "2005": 73.728,
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 107.69,
+    "2012": 127.109,
+    "2013": 114.697,
+    "2014": 109.847
+   },
+   "revenue_sources": {
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN80",
+    "2012": "EN80",
+    "2013": "EN80",
+    "2014": "EN80"
+   },
+   "diluted_shares_m": {
+    "2005": 3763.0,
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0
+   },
+   "shares_sources": {
+    "2005": "EN25",
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN80",
+    "2012": "EN80",
+    "2013": "EN80",
+    "2014": "EN80"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 6.68,
+   "prev_fy_pretax_margin_note": "FY14 profit before income taxes €7,342M / net sales from operations €109,847M (20-F for FY2014)",
+   "prev_fy_sales_growth": -4.2,
+   "prev_fy_production_pct": -1.3,
+   "prev_fy_production_note": "1,517 thousand barrels of oil equivalent a day available for sale vs 1,537, 20-F for FY2014",
+   "tax_rate": 0.8842,
+   "tax_note": "FY14 effective rate: income taxes €6,492M / profit before income taxes €7,342M (20-F for FY2014)",
+   "fcf_b": 2.87,
+   "fcf_label": "FY14",
+   "fcf_note": "operating cash flow €15,110M less capital expenditures €12,240M, discontinued operations included",
+   "cash_b": 6.614,
+   "cash_return_text": "€380M of net purchases of treasury shares and €4,006M of dividends paid to Eni's shareholders in FY14",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing, Chemicals, Engineering & Construction",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2008-2014 from continuing operations, without Snam, 2005-2007 before Snam was a discontinued operation (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY14 €0.36 is excluded: its special items after tax, a net charge of €1,366M, exceed its €1,291M net profit, and no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     28.488,
+     -8.9
+    ],
+    [
+     "Gas & Power",
+     28.25,
+     -12.3
+    ],
+    [
+     "Refining & Marketing",
+     56.153,
+     -1.9
+    ],
+    [
+     "Chemicals",
+     5.284,
+     -9.8
+    ],
+    [
+     "Engineering & Construction",
+     12.873,
+     11.0
+    ]
+   ],
+   "groups_basis": "FY14 net sales from operations, inter-segment sales included (20-F for FY2014; other activities, corporate and eliminations not shown)",
+   "dividend_annual": 1.12,
+   "dividend_note": "the FY2014 dividend, €1.12 (20-F for FY2014)"
+  },
+  {
+   "published": "2016-04-13",
+   "source": "EN89",
+   "sources": [
+    "EN89",
+    "EN80",
+    "EN68",
+    "EN57",
+    "EN44",
+    "EN33"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY15",
+   "why": "Eni 'engages in oil&gas exploration, development and production, marketing of gas, electricity and LNG, power generation, refining and marketing of petroleum products and, commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower oil prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow, because revenues are price sensitive'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2015): earnings that move with the commodity cycle, by the company's own account",
+   "why_theme_tail": "no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "transition": {
+    "doc": "20-F for FY2015",
+    "risk_quote": "Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas",
+    "more": "The worldwide goal to limit global warming has led to the need to gradually reduce fossil fuel use notably through the diversification of the energy mix."
+   },
+   "eps_normalized": {
+    "2006": 2.49,
+    "2007": 2.73,
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.29,
+    "2012": 0.58,
+    "2013": 0.96
+   },
+   "eps_sources": {
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN89",
+    "2013": "EN89",
+    "2014": "EN89",
+    "2015": "EN89"
+   },
+   "eps_excluded": {
+    "2014": "its special items after tax, a net charge of €1,209M, exceed its €101M net profit, and no published figure excludes only them",
+    "2015": "a loss of €(2.13) a share from continuing operations, and still a loss without the €6,421M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2014": 0.03,
+    "2015": -2.13
+   },
+   "revenue_eur_b": {
+    "2006": 86.105,
+    "2007": 87.204,
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 90.978,
+    "2012": 109.412,
+    "2013": 98.547,
+    "2014": 93.187,
+    "2015": 67.74
+   },
+   "revenue_sources": {
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN89",
+    "2013": "EN89",
+    "2014": "EN89",
+    "2015": "EN89"
+   },
+   "diluted_shares_m": {
+    "2006": 3701.0,
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0
+   },
+   "shares_sources": {
+    "2006": "EN33",
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN89",
+    "2013": "EN89",
+    "2014": "EN89",
+    "2015": "EN89"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -5.88,
+   "prev_fy_pretax_margin_note": "FY15 profit before income taxes €(3,980)M / net sales from operations €67,740M (20-F for FY2015)",
+   "prev_fy_sales_growth": -27.3,
+   "prev_fy_production_pct": 11.3,
+   "prev_fy_production_note": "1,688 thousand barrels of oil equivalent a day available for sale vs 1,517, 20-F for FY2015",
+   "tax_rate": -0.7907,
+   "tax_note": "FY15 effective rate: income taxes €3,147M / profit before income taxes €(3,980)M (20-F for FY2015)",
+   "fcf_b": 0.35,
+   "fcf_label": "FY15",
+   "fcf_note": "operating cash flow €11,903M less capital expenditures €11,556M, discontinued operations included",
+   "cash_b": 5.2,
+   "cash_return_text": "no net purchase of treasury shares and €3,457M of dividends paid to Eni's shareholders in FY15",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2011-2015 from continuing operations, without Saipem and Versalis as well as Snam, 2008-2010 without Snam only, 2006-2007 with all three (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY14 €0.03 is excluded: its special items after tax, a net charge of €1,209M, exceed its €101M net profit, and no published figure excludes only them; FY15 €(2.13) is excluded: a loss of €(2.13) a share from continuing operations, and still a loss without the €6,421M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     21.436,
+     -24.8
+    ],
+    [
+     "Gas & Power",
+     52.096,
+     -29.1
+    ],
+    [
+     "Refining & Marketing",
+     18.458,
+     -24.1
+    ]
+   ],
+   "groups_basis": "FY15 net sales from operations, inter-segment sales included (20-F for FY2015; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.8,
+   "dividend_note": "the FY2015 dividend, €0.80 (20-F for FY2015)"
+  },
+  {
+   "published": "2017-03-23",
+   "source": "EN101",
+   "sources": [
+    "EN101",
+    "EN89",
+    "EN80",
+    "EN68",
+    "EN57",
+    "EN44"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY16",
+   "why": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower oil prices from period to period negatively affect the Group’s consolidated results of operations and cash flow, because revenues are price sensitive'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2016): earnings that move with the commodity cycle, by the company's own account",
+   "why_theme_tail": "no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "transition": {
+    "doc": "20-F for FY2016",
+    "risk_quote": "Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas",
+    "more": "The worldwide goal to limit global warming has led to the need to gradually reduce fossil fuel use notably through the diversification of the energy mix."
+   },
+   "eps_normalized": {
+    "2007": 2.73,
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.29,
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48
+   },
+   "eps_sources": {
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN101",
+    "2014": "EN101",
+    "2015": "EN101",
+    "2016": "EN101"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29
+   },
+   "revenue_eur_b": {
+    "2007": 87.204,
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 90.978,
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762
+   },
+   "revenue_sources": {
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN101",
+    "2014": "EN101",
+    "2015": "EN101",
+    "2016": "EN101"
+   },
+   "diluted_shares_m": {
+    "2007": 3668.0,
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0
+   },
+   "shares_sources": {
+    "2007": "EN44",
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN101",
+    "2014": "EN101",
+    "2015": "EN101",
+    "2016": "EN101"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 1.6,
+   "prev_fy_pretax_margin_note": "FY16 profit before income taxes €892M / net sales from operations €55,762M (20-F for FY2016)",
+   "prev_fy_sales_growth": -22.9,
+   "prev_fy_production_pct": -1.0,
+   "prev_fy_production_note": "1,671 thousand barrels of oil equivalent a day available for sale vs 1,688, 20-F for FY2016",
+   "tax_rate": 2.1704,
+   "tax_note": "FY16 effective rate: income taxes €1,936M / profit before income taxes €892M (20-F for FY2016)",
+   "fcf_b": -1.51,
+   "fcf_label": "FY16",
+   "fcf_note": "operating cash flow €7,673M less capital expenditures €9,180M, discontinued operations included",
+   "cash_b": 5.674,
+   "cash_return_text": "no net purchase of treasury shares and €2,881M of dividends paid to Eni's shareholders in FY16",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing and Chemicals",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2016 from continuing operations, without Snam and Saipem, Versalis among them again and exploration on the successful-effort method, 2011 without Snam, Saipem and Versalis, 2008-2010 without Snam only, 2007 with all of them (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY14 is back at €0.48: on this 20-F's figures its special items, a net charge of €1,471M after tax, stay below its €1,720M net profit from continuing operations",
+   "groups": [
+    [
+     "Exploration & Production",
+     16.089,
+     -24.9
+    ],
+    [
+     "Gas & Power",
+     40.961,
+     -21.4
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     18.733,
+     -17.3
+    ]
+   ],
+   "groups_basis": "FY16 net sales from operations, inter-segment sales included (20-F for FY2016; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.8,
+   "dividend_note": "the FY2016 dividend, €0.80 (20-F for FY2016)"
   }
  ],
  "prints": [
@@ -2434,6 +3329,686 @@
    "production_pct": -3.8,
    "gas_pct": -5.8,
    "refining_pct": -12.3
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-13",
+   "source": "EN66",
+   "release": "Feb 13",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2014-01-23); used from the next trading day",
+   "raw": {
+    "rev_m": 26323.0,
+    "rev_prior_m": 32523.0,
+    "pretax_m": 1852.0,
+    "pretax_prior_m": 1306.0,
+    "oe_kbd": 1577.0,
+    "oe_prior_kbd": 1747.0,
+    "gas_bcm": 25.56,
+    "gas_prior_bcm": 25.08,
+    "ref_mt": 6.5,
+    "ref_prior_mt": 7.62
+   },
+   "sales_note": "net sales from operations €26,323M vs €32,523M (Snam a discontinued operation in 2012)",
+   "pretax_margin_note": "profit before income taxes €1,852M vs €1,306M",
+   "production_note": "1,577 vs 1,747 thousand barrels of oil equivalent a day",
+   "eps_q": -0.17,
+   "eps_q_prior": -0.54,
+   "eps_note": "the company's adjusted net profit per share from continuing operations (before inventory holding gains or losses and special items) €0.36 vs €0.42, shown only; €(0.17) vs €0.40 with the discontinued operations",
+   "diluted_shares_m": 3622.8,
+   "capex_note": "€3,766M vs €3,890M",
+   "next_print": "Q1 2014 print (late April)",
+   "sales_b": 26.323,
+   "sales_pct": -19.1,
+   "pretax_margin": 7.04,
+   "pretax_margin_bp": 302.0,
+   "production_pct": -9.7,
+   "gas_pct": 1.9,
+   "refining_pct": -14.7,
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 1.43,
+    "revenue_eur_b": 115.022,
+    "diluted_shares_m": 3622.8,
+    "normalization_note": "FY13 €1.43 net profit per share from continuing operations, fully diluted, from the Q4 2013 release; FY12 €1.16 on the same basis",
+    "pretax_margin": 12.19,
+    "pretax_margin_note": "FY13 profit before income taxes €14,026M / net sales from operations €115,022M (Q4 2013 release)",
+    "sales_growth": -9.6,
+    "production_pct": -4.8,
+    "production_note": "1,619 thousand barrels of oil equivalent a day vs 1,701, Q4 2013 release",
+    "tax_rate": 0.6435,
+    "tax_note": "FY13 effective rate: income taxes €9,026M / profit before income taxes €14,026M",
+    "eps_basis": "from continuing operations",
+    "restates": {
+     "2012": {
+      "eps_normalized": 1.16,
+      "revenue_eur_b": 127.22,
+      "diluted_shares_m": 3622.8
+     }
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-29",
+   "source": "EN69",
+   "release": "Apr 29",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2014-01-23); used from the next trading day",
+   "raw": {
+    "rev_m": 29203.0,
+    "rev_prior_m": 31166.0,
+    "pretax_m": 3623.0,
+    "pretax_prior_m": 3806.0,
+    "oe_kbd": 1583.0,
+    "oe_prior_kbd": 1600.0,
+    "gas_bcm": 26.76,
+    "gas_prior_bcm": 30.17,
+    "ref_mt": 5.88,
+    "ref_prior_mt": 6.96
+   },
+   "sales_note": "net sales from operations €29,203M vs €31,166M",
+   "pretax_margin_note": "profit before income taxes €3,623M vs €3,806M",
+   "production_note": "1,583 vs 1,600 thousand barrels of oil equivalent a day",
+   "eps_q": 0.36,
+   "eps_q_prior": 0.43,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.33 vs €0.38, shown only",
+   "diluted_shares_m": 3617.9,
+   "capex_note": "€2,545M vs €3,122M",
+   "next_print": "Q2 2014 print (late July)",
+   "sales_b": 29.203,
+   "sales_pct": -6.3,
+   "pretax_margin": 12.41,
+   "pretax_margin_bp": 19.4,
+   "production_pct": -1.1,
+   "gas_pct": -11.3,
+   "refining_pct": -15.5
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-31",
+   "source": "EN71",
+   "release": "Jul 31",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2014-01-23); used from the next trading day",
+   "raw": {
+    "rev_m": 27353.0,
+    "rev_prior_m": 28121.0,
+    "pretax_m": 2406.0,
+    "pretax_prior_m": 1554.0,
+    "oe_kbd": 1584.0,
+    "oe_prior_kbd": 1648.0,
+    "gas_bcm": 19.09,
+    "gas_prior_bcm": 19.09,
+    "ref_mt": 5.81,
+    "ref_prior_mt": 6.8
+   },
+   "sales_note": "net sales from operations €27,353M vs €28,121M",
+   "pretax_margin_note": "profit before income taxes €2,406M vs €1,554M",
+   "production_note": "1,584 vs 1,648 thousand barrels of oil equivalent a day",
+   "eps_q": 0.18,
+   "eps_q_prior": 0.07,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.24 vs €0.16, shown only",
+   "diluted_shares_m": 3612.2,
+   "capex_note": "€2,979M vs €2,825M",
+   "next_print": "Q3 2014 print (late October)",
+   "sales_b": 27.353,
+   "sales_pct": -2.7,
+   "pretax_margin": 8.8,
+   "pretax_margin_bp": 327.0,
+   "production_pct": -3.9,
+   "gas_pct": 0.0,
+   "refining_pct": -14.6
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-30",
+   "source": "EN74",
+   "release": "Oct 30",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2014-01-23); used from the next trading day",
+   "raw": {
+    "rev_m": 26600.0,
+    "rev_prior_m": 29775.0,
+    "pretax_m": 2375.0,
+    "pretax_prior_m": 6806.0,
+    "oe_kbd": 1576.0,
+    "oe_prior_kbd": 1653.0,
+    "gas_bcm": 19.62,
+    "gas_prior_bcm": 18.35,
+    "ref_mt": 6.71,
+    "ref_prior_mt": 7.12
+   },
+   "sales_note": "net sales from operations €26,600M vs €29,775M",
+   "pretax_margin_note": "profit before income taxes €2,375M vs €6,806M",
+   "production_note": "1,576 vs 1,653 thousand barrels of oil equivalent a day",
+   "eps_q": 0.48,
+   "eps_q_prior": 1.1,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.32 vs €0.31, shown only",
+   "diluted_shares_m": 3608.3,
+   "capex_note": "€3,083M vs €3,064M",
+   "next_print": "Q4 2014 print (mid-February)",
+   "sales_b": 26.6,
+   "sales_pct": -10.7,
+   "pretax_margin": 8.93,
+   "pretax_margin_bp": -1393.0,
+   "production_pct": -4.7,
+   "gas_pct": 6.9,
+   "refining_pct": -5.8
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-18",
+   "source": "EN77",
+   "release": "Feb 18",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2015-01-28); used from the next trading day",
+   "raw": {
+    "rev_m": 26832.0,
+    "rev_prior_m": 29828.0,
+    "pretax_m": -1034.0,
+    "pretax_prior_m": 1798.0,
+    "oe_kbd": 1648.0,
+    "oe_prior_kbd": 1577.0,
+    "gas_bcm": 23.7,
+    "gas_prior_bcm": 25.56,
+    "ref_mt": 6.63,
+    "ref_prior_mt": 6.5
+   },
+   "sales_note": "net sales from operations €26,832M vs €29,828M",
+   "pretax_margin_note": "profit before income taxes €(1,034)M vs €1,798M",
+   "production_note": "1,648 vs 1,577 thousand barrels of oil equivalent a day",
+   "eps_q": -0.65,
+   "eps_q_prior": -0.18,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.13 vs €0.36, shown only",
+   "diluted_shares_m": 3603.4,
+   "capex_note": "€3,633M vs €3,789M",
+   "next_print": "Q1 2015 print (late April)",
+   "sales_b": 26.832,
+   "sales_pct": -10.0,
+   "pretax_margin": -3.85,
+   "pretax_margin_bp": -988.2,
+   "production_pct": 4.5,
+   "gas_pct": -7.3,
+   "refining_pct": 2.0,
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": null,
+    "revenue_eur_b": 109.988,
+    "diluted_shares_m": 3610.4,
+    "normalization_note": "FY14 €0.37 net profit per share, fully diluted, from the Q4 2014 release, is excluded: its special items after tax, a net charge of €1,366M, exceed its €1,333M net profit, and no published figure excludes only them",
+    "pretax_margin": 6.7,
+    "pretax_margin_note": "FY14 profit before income taxes €7,370M / net sales from operations €109,988M (Q4 2014 release)",
+    "sales_growth": -4.1,
+    "production_pct": -1.3,
+    "production_note": "1,598 thousand barrels of oil equivalent a day vs 1,619, Q4 2014 release",
+    "tax_rate": 0.879,
+    "tax_note": "FY14 effective rate: income taxes €6,478M / profit before income taxes €7,370M",
+    "eps_basis": "from continuing operations",
+    "eps_reported": 0.37,
+    "excluded_note": "its special items after tax, a net charge of €1,366M, exceed its €1,333M net profit, and no published figure excludes only them"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-29",
+   "source": "EN81",
+   "release": "Apr 29",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2015-01-28); used from the next trading day",
+   "raw": {
+    "rev_m": 23786.0,
+    "rev_prior_m": 29203.0,
+    "pretax_m": 1335.0,
+    "pretax_prior_m": 3623.0,
+    "oe_kbd": 1697.0,
+    "oe_prior_kbd": 1583.0,
+    "gas_bcm": 25.62,
+    "gas_prior_bcm": 26.76,
+    "ref_mt": 6.91,
+    "ref_prior_mt": 5.88
+   },
+   "sales_note": "net sales from operations €23,786M vs €29,203M",
+   "pretax_margin_note": "profit before income taxes €1,335M vs €3,623M",
+   "production_note": "1,697 vs 1,583 thousand barrels of oil equivalent a day",
+   "eps_q": 0.2,
+   "eps_q_prior": 0.36,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.18 vs €0.33, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,899M vs €2,545M",
+   "next_print": "Q2 2015 print (late July)",
+   "sales_b": 23.786,
+   "sales_pct": -18.5,
+   "pretax_margin": 5.61,
+   "pretax_margin_bp": -679.4,
+   "production_pct": 7.2,
+   "gas_pct": -4.3,
+   "refining_pct": 17.5
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-30",
+   "source": "EN82",
+   "release": "Jul 30",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2015-01-28); used from the next trading day",
+   "raw": {
+    "rev_m": 22193.0,
+    "rev_prior_m": 27353.0,
+    "pretax_m": 482.0,
+    "pretax_prior_m": 2406.0,
+    "oe_kbd": 1754.0,
+    "oe_prior_kbd": 1584.0,
+    "gas_bcm": 22.39,
+    "gas_prior_bcm": 19.09,
+    "ref_mt": 6.59,
+    "ref_prior_mt": 5.81
+   },
+   "sales_note": "net sales from operations €22,193M vs €27,353M",
+   "pretax_margin_note": "profit before income taxes €482M vs €2,406M",
+   "production_note": "1,754 vs 1,584 thousand barrels of oil equivalent a day",
+   "eps_q": -0.04,
+   "eps_q_prior": 0.18,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €0.04 vs €0.24, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€3,338M vs €2,979M",
+   "next_print": "Q3 2015 print (late October)",
+   "sales_b": 22.193,
+   "sales_pct": -18.9,
+   "pretax_margin": 2.17,
+   "pretax_margin_bp": -662.4,
+   "production_pct": 10.7,
+   "gas_pct": 17.3,
+   "refining_pct": 13.4
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-29",
+   "source": "EN85",
+   "release": "Oct 29",
+   "release_time": "'issued in the morning (non-trading hours)' (financial calendar of 2015-01-28); used from the next trading day",
+   "raw": {
+    "rev_m": 18807.0,
+    "rev_prior_m": 26600.0,
+    "pretax_m": -65.0,
+    "pretax_prior_m": 2375.0,
+    "oe_kbd": 1703.0,
+    "oe_prior_kbd": 1576.0,
+    "gas_bcm": 20.49,
+    "gas_prior_bcm": 19.62,
+    "ref_mt": 6.51,
+    "ref_prior_mt": 6.71
+   },
+   "sales_note": "net sales from operations €18,807M vs €26,600M",
+   "pretax_margin_note": "profit before income taxes €(65)M vs €2,375M",
+   "production_note": "1,703 vs 1,576 thousand barrels of oil equivalent a day",
+   "eps_q": -0.26,
+   "eps_q_prior": 0.48,
+   "eps_note": "the company's adjusted net profit per share (before inventory holding gains or losses and special items) €(0.07) vs €0.32, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,416M vs €3,083M",
+   "next_print": "Q4 2015 print (mid-February)",
+   "sales_b": 18.807,
+   "sales_pct": -29.3,
+   "pretax_margin": -0.35,
+   "pretax_margin_bp": -927.4,
+   "production_pct": 8.1,
+   "gas_pct": 4.4,
+   "refining_pct": -3.0
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-26",
+   "source": "EN87",
+   "release": "Feb 26",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '26 February 2016 - 7:37 AM CET'",
+   "raw": {
+    "rev_m": 13889.0,
+    "rev_prior_m": 22600.0,
+    "pretax_m": -6037.0,
+    "pretax_prior_m": -506.0,
+    "oe_kbd": 1884.0,
+    "oe_prior_kbd": 1648.0,
+    "gas_bcm": 22.38,
+    "gas_prior_bcm": 23.7,
+    "ref_mt": 6.4,
+    "ref_prior_mt": 6.63
+   },
+   "sales_note": "net sales from operations €13,889M vs €22,600M (continuing operations: Saipem and Versalis are discontinued operations)",
+   "pretax_margin_note": "profit before income taxes €(6,037)M vs €(506)M",
+   "production_note": "1,884 vs 1,648 thousand barrels of oil equivalent a day",
+   "eps_q": -1.91,
+   "eps_q_prior": -0.64,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(379)M vs €250M, shown only; €(2.35) vs €(0.66) with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,681M vs €3,331M",
+   "next_print": "Q1 2016 print (late April)",
+   "sales_b": 13.889,
+   "sales_pct": -38.5,
+   "pretax_margin": -43.47,
+   "pretax_margin_bp": -4122.7,
+   "production_pct": 14.3,
+   "gas_pct": -5.6,
+   "refining_pct": -3.5,
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": null,
+    "revenue_eur_b": 67.74,
+    "diluted_shares_m": 3601.1,
+    "normalization_note": "FY15 €(2.16) net profit per share, fully diluted, from the Q4 2015 release, is excluded: a loss of €(2.16) a share from continuing operations, and still a loss without the €6,536M of special items after tax; no published figure excludes only them",
+    "pretax_margin": -6.12,
+    "pretax_margin_note": "FY15 profit before income taxes €(4,147)M / net sales from operations €67,740M (Q4 2015 release)",
+    "sales_growth": -27.3,
+    "production_pct": 10.1,
+    "production_note": "1,760 thousand barrels of oil equivalent a day vs 1,598, Q4 2015 release",
+    "tax_rate": -0.7695,
+    "tax_note": "FY15 effective rate: income taxes €3,191M / profit before income taxes €(4,147)M",
+    "eps_basis": "from continuing operations",
+    "eps_reported": -2.16,
+    "excluded_note": "a loss of €(2.16) a share from continuing operations, and still a loss without the €6,536M of special items after tax; no published figure excludes only them",
+    "restates": {
+     "2014": {
+      "revenue_eur_b": 93.187,
+      "excluded_note": "its special items after tax, a net charge of €1,209M, exceed its €101M net profit, and no published figure excludes only them"
+     }
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-29",
+   "source": "EN90",
+   "release": "Apr 29",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non-trading hours)' (financial calendar of 2015-12-22)",
+   "raw": {
+    "rev_m": 12357.0,
+    "rev_prior_m": 19988.0,
+    "pretax_m": -441.0,
+    "pretax_prior_m": 1226.0,
+    "oe_kbd": 1754.0,
+    "oe_prior_kbd": 1697.0,
+    "gas_bcm": 24.1,
+    "gas_prior_bcm": 25.62,
+    "ref_mt": 5.9,
+    "ref_prior_mt": 6.91
+   },
+   "sales_note": "net sales from operations €12,357M vs €19,988M (continuing operations: Saipem and Versalis are discontinued operations)",
+   "pretax_margin_note": "profit before income taxes €(441)M vs €1,226M",
+   "production_note": "1,754 vs 1,697 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2016-01-01 adds 5 of them",
+   "eps_q": -0.22,
+   "eps_q_prior": 0.17,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(479)M vs €454M, shown only; €(0.22) vs €0.23 with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,419M vs €2,654M",
+   "next_print": "Q2 2016 print (late July)",
+   "sales_b": 12.357,
+   "sales_pct": -38.2,
+   "pretax_margin": -3.57,
+   "pretax_margin_bp": -970.3,
+   "production_pct": 3.4,
+   "gas_pct": -5.9,
+   "refining_pct": -14.6
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-29",
+   "source": "EN92",
+   "release": "Jul 29",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non-trading hours)' (financial calendar of 2015-12-22)",
+   "raw": {
+    "rev_m": 13416.0,
+    "rev_prior_m": 20279.0,
+    "pretax_m": 125.0,
+    "pretax_prior_m": 1862.0,
+    "oe_kbd": 1715.0,
+    "oe_prior_kbd": 1754.0,
+    "gas_bcm": 21.15,
+    "gas_prior_bcm": 22.39,
+    "ref_mt": 6.19,
+    "ref_prior_mt": 6.59
+   },
+   "sales_note": "net sales from operations €13,416M vs €20,279M (continuing operations: Saipem was a discontinued operation in 2015)",
+   "pretax_margin_note": "profit before income taxes €125M vs €1,862M",
+   "production_note": "1,715 vs 1,754 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2016-01-01 adds 5 of them",
+   "eps_q": -0.12,
+   "eps_q_prior": 0.14,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(290)M vs €505M, shown only; €(0.12) vs €(0.03) with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,424M vs €3,150M",
+   "next_print": "Q3 2016 print (late October)",
+   "sales_b": 13.416,
+   "sales_pct": -33.8,
+   "pretax_margin": 0.93,
+   "pretax_margin_bp": -825.0,
+   "production_pct": -2.2,
+   "gas_pct": -5.5,
+   "refining_pct": -6.1
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-28",
+   "source": "EN94",
+   "release": "Oct 28",
+   "release_time": "public by that day's Milan close: 'issued in the morning (non-trading hours)' (financial calendar of 2015-12-22)",
+   "raw": {
+    "rev_m": 13118.0,
+    "rev_prior_m": 16014.0,
+    "pretax_m": -259.0,
+    "pretax_prior_m": 49.0,
+    "oe_kbd": 1710.0,
+    "oe_prior_kbd": 1703.0,
+    "gas_bcm": 20.01,
+    "gas_prior_bcm": 20.49,
+    "ref_mt": 6.46,
+    "ref_prior_mt": 6.51
+   },
+   "sales_note": "net sales from operations €13,118M vs €16,014M (continuing operations: Saipem was a discontinued operation in 2015)",
+   "pretax_margin_note": "profit before income taxes €(259)M vs €49M",
+   "production_note": "1,710 vs 1,703 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2016-01-01 adds 5 of them",
+   "eps_q": -0.16,
+   "eps_q_prior": -0.21,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(484)M vs €(127)M, shown only; €(0.16) vs €(0.22) with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,051M vs €2,210M",
+   "next_print": "Q4 2016 print (mid-February)",
+   "sales_b": 13.118,
+   "sales_pct": -18.1,
+   "pretax_margin": -1.97,
+   "pretax_margin_bp": -228.0,
+   "production_pct": 0.4,
+   "gas_pct": -2.3,
+   "refining_pct": -0.8
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-03-01",
+   "source": "EN99",
+   "release": "Mar 1",
+   "release_time": "'Press Release scheduled for issue before markets open' (financial calendar of 2017-01-20); used from the next trading day",
+   "raw": {
+    "rev_m": 15807.0,
+    "rev_prior_m": 15066.0,
+    "pretax_m": 1036.0,
+    "pretax_prior_m": -7590.0,
+    "oe_kbd": 1856.0,
+    "oe_prior_kbd": 1884.0,
+    "gas_bcm": 23.67,
+    "gas_prior_bcm": 22.38,
+    "ref_mt": 5.97,
+    "ref_prior_mt": 6.4
+   },
+   "sales_note": "net sales from operations €15,807M vs €15,066M (continuing operations: Saipem was a discontinued operation in 2015)",
+   "pretax_margin_note": "profit before income taxes €1,036M vs €(7,590)M",
+   "production_note": "1,856 vs 1,884 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2016-01-01 adds 5 of them",
+   "eps_q": 0.09,
+   "eps_q_prior": -2.35,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €459M vs €(301)M, shown only; €0.09 vs €(2.42) with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,250M vs €2,697M",
+   "next_print": "Q1 2017 print (late April)",
+   "sales_b": 15.807,
+   "sales_pct": 4.9,
+   "pretax_margin": 6.55,
+   "pretax_margin_bp": 5693.2,
+   "production_pct": -1.5,
+   "gas_pct": 5.8,
+   "refining_pct": -6.7,
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": null,
+    "revenue_eur_b": 55.762,
+    "diluted_shares_m": 3601.1,
+    "normalization_note": "FY16 €(0.29) net profit per share, fully diluted, from the Q4 2016 release, is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "pretax_margin": 1.6,
+    "pretax_margin_note": "FY16 profit before income taxes €892M / net sales from operations €55,762M (Q4 2016 release)",
+    "sales_growth": -22.9,
+    "production_pct": -0.1,
+    "production_note": "1,759 thousand barrels of oil equivalent a day vs 1,760, Q4 2016 release",
+    "tax_rate": 2.1704,
+    "tax_note": "FY16 effective rate: income taxes €1,936M / profit before income taxes €892M",
+    "eps_basis": "from continuing operations",
+    "eps_reported": -0.29,
+    "excluded_note": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "restates": {
+     "2015": {
+      "revenue_eur_b": 72.286
+     }
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-05-10",
+   "source": "EN102",
+   "release": "May 10",
+   "release_time": "'Press Release scheduled for issue before markets open' (financial calendar of 2017-01-20); used from the next trading day",
+   "raw": {
+    "rev_m": 18047.0,
+    "rev_prior_m": 13344.0,
+    "pretax_m": 2004.0,
+    "pretax_prior_m": -10.0,
+    "oe_kbd": 1795.0,
+    "oe_prior_kbd": 1754.0,
+    "gas_bcm": 23.28,
+    "gas_prior_bcm": 23.29,
+    "ref_mt": 5.82,
+    "ref_prior_mt": 5.9
+   },
+   "sales_note": "net sales from operations €18,047M vs €13,344M",
+   "pretax_margin_note": "profit before income taxes €2,004M vs €(10)M",
+   "production_note": "1,795 vs 1,754 thousand barrels of oil equivalent a day",
+   "eps_q": 0.27,
+   "eps_q_prior": -0.11,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €744M vs €2M, shown only; €0.27 vs €(0.22) with the discontinued operations",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,831M vs €2,455M",
+   "next_print": "Q2 2017 print (late July)",
+   "sales_b": 18.047,
+   "sales_pct": 35.2,
+   "pretax_margin": 11.1,
+   "pretax_margin_bp": 1117.9,
+   "production_pct": 2.3,
+   "gas_pct": -0.0,
+   "refining_pct": -1.4
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-28",
+   "source": "EN103",
+   "release": "Jul 28",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2017-01-20)",
+   "raw": {
+    "rev_m": 15643.0,
+    "rev_prior_m": 13416.0,
+    "pretax_m": 332.0,
+    "pretax_prior_m": 125.0,
+    "oe_kbd": 1771.0,
+    "oe_prior_kbd": 1715.0,
+    "gas_bcm": 18.63,
+    "gas_prior_bcm": 20.48,
+    "ref_mt": 5.63,
+    "ref_prior_mt": 6.19
+   },
+   "sales_note": "net sales from operations €15,643M vs €13,416M",
+   "pretax_margin_note": "profit before income taxes €332M vs €125M",
+   "production_note": "1,771 vs 1,715 thousand barrels of oil equivalent a day",
+   "eps_q": 0.0,
+   "eps_q_prior": -0.12,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €463M vs €(317)M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,106M vs €2,452M",
+   "next_print": "Q3 2017 print (late October)",
+   "sales_b": 15.643,
+   "sales_pct": 16.6,
+   "pretax_margin": 2.12,
+   "pretax_margin_bp": 119.1,
+   "production_pct": 3.3,
+   "gas_pct": -9.0,
+   "refining_pct": -9.0
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-27",
+   "source": "EN104",
+   "release": "Oct 27",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2017-01-20)",
+   "raw": {
+    "rev_m": 15684.0,
+    "rev_prior_m": 13195.0,
+    "pretax_m": 1011.0,
+    "pretax_prior_m": -259.0,
+    "oe_kbd": 1803.0,
+    "oe_prior_kbd": 1710.0,
+    "gas_bcm": 17.44,
+    "gas_prior_bcm": 19.28,
+    "ref_mt": 6.39,
+    "ref_prior_mt": 6.46
+   },
+   "sales_note": "net sales from operations €15,684M vs €13,195M",
+   "pretax_margin_note": "profit before income taxes €1,011M vs €(259)M",
+   "production_note": "1,803 vs 1,710 thousand barrels of oil equivalent a day",
+   "eps_q": 0.1,
+   "eps_q_prior": -0.16,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €229M vs €(484)M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,023M vs €2,057M",
+   "next_print": "Q4 2017 print (mid-February)",
+   "sales_b": 15.684,
+   "sales_pct": 18.9,
+   "pretax_margin": 6.45,
+   "pretax_margin_bp": 840.9,
+   "production_pct": 5.4,
+   "gas_pct": -9.5,
+   "refining_pct": -1.1
   }
  ],
  "guides": [
@@ -2632,6 +4207,118 @@
    "source": "EN61",
    "doc": "Q3 2013 release",
    "production_quote": "full-year production is expected to be lower compared to 2012 due to the impact of geopolitical factors, in particular in Nigeria and Libya"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-13",
+   "source": "EN66",
+   "doc": "Q4 2013 release",
+   "production_quote": "production is expected to remain substantially in line to 2013, excluding the impact of the divestment of Eni’s interest in the Russian gas assets of Artic Russia"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-29",
+   "source": "EN69",
+   "doc": "Q1 2014 release",
+   "production_quote": "production is expected to remain substantially in line to 2013, excluding the impact of the divestment of Eni’s interest in the Artic Russia gas assets"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-31",
+   "source": "EN71",
+   "doc": "Q2 2014 release",
+   "production_quote": "production is expected to remain substantially in line with 2013, excluding the impact of the divestment of Eni’s interest in the Artic Russia gas assets"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-30",
+   "source": "EN74",
+   "doc": "Q3 2014 release",
+   "production_quote": "production is expected to remain substantially in line with 2013, excluding the impact of the divestment of Eni’s interest in the Artic Russia"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-18",
+   "source": "EN77",
+   "doc": "Q4 2014 release",
+   "production_quote": "production is expected to increase compared to the previous year when excluding price effects on the Company PSAs"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-29",
+   "source": "EN81",
+   "doc": "Q1 2015 release",
+   "production_quote": "production is expected to increase compared to the previous year even excluding positive price effects in the Company PSAs"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-30",
+   "source": "EN82",
+   "doc": "Q2 2015 release",
+   "production_quote": "Increased guidance for full-year production growth from 5% to over 7%"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-29",
+   "source": "EN85",
+   "doc": "Q3 2015 release",
+   "production_quote": "production is expected to achieve strong growth, increasing by approximately 9% from 2014"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-26",
+   "source": "EN87",
+   "doc": "Q4 2015 release",
+   "production_quote": "management expects production to be flat y-o-y"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-29",
+   "source": "EN90",
+   "doc": "Q1 2016 release",
+   "production_quote": "management expects production to be largely flat y-o-y even assuming a production shutdown in the Val d’Agri district until to year-end"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-29",
+   "source": "EN92",
+   "doc": "Q2 2016 release",
+   "production_quote": "Eni reaffirms guidance of stable production y-o-y, despite the Val d’Agri shutdown"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-28",
+   "source": "EN94",
+   "doc": "Q3 2016 release",
+   "production_quote": "Eni reaffirms the guidance of a production level essentially in line y-o-y, despite the impact of Val d’Agri shutdown"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-03-23",
+   "source": "EN101",
+   "doc": "20-F for FY2016",
+   "production_quote": "In 2017, we forecast a production growth of approximately 5%"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-05-10",
+   "source": "EN102",
+   "doc": "Q1 2017 release",
+   "production_quote": "Confirmed FY production target of 1.84 mln boe/d (up by 5% from 2016)"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-28",
+   "source": "EN103",
+   "doc": "Q2 2017 release",
+   "production_quote": "Confirmed FY production target of 1.84 mln boe/d (up by 5% from 2016)"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-27",
+   "source": "EN104",
+   "doc": "Q3 2017 release",
+   "production_quote": "Expected an average FY production of 1.815 million boe/d, matching the all-time high in 2010, a 5% increase from 2016 excluding price effects at PSAs and OPEC cuts"
   }
  ],
  "dividends": [
@@ -2670,6 +4357,30 @@
    "source": "EN54",
    "annual": 1.08,
    "note": "the FY2012 dividend the Board proposes (Q4 2012 release: 'distributing a cash dividend of euro 1.08 per share')"
+  },
+  {
+   "published": "2014-02-13",
+   "source": "EN66",
+   "annual": 1.1,
+   "note": "the FY2013 dividend the Board proposes (Q4 2013 release: 'The Board of Directors will propose the distribution of a cash dividend of euro 1.10 per share')"
+  },
+  {
+   "published": "2015-02-18",
+   "source": "EN77",
+   "annual": 1.12,
+   "note": "the FY2014 dividend the Board proposes (Q4 2014 release: 'The Board of Directors will propose to the Annual Shareholders’ Meeting to distribute a cash dividend of euro 1.12 per share')"
+  },
+  {
+   "published": "2016-02-26",
+   "source": "EN87",
+   "annual": 0.8,
+   "note": "the FY2015 dividend the Board proposes (Q4 2015 release: 'The Board of Directors intends to submit a proposal for distributing a dividend of euro 0.80 per share')"
+  },
+  {
+   "published": "2017-03-01",
+   "source": "EN99",
+   "annual": 0.8,
+   "note": "the FY2016 dividend the Board proposes (Q4 2016 release: 'the distribution of a cash dividend of €0.8 per share in 2016')"
   }
  ],
  "interim_dividends": [
@@ -2721,6 +4432,34 @@
    "fy": 2013,
    "interim": 0.55,
    "quote": "Interim dividend proposal of euro 0.55 per share"
+  },
+  {
+   "published": "2014-07-31",
+   "source": "EN71",
+   "fy": 2014,
+   "interim": 0.56,
+   "quote": "I will propose to the Board of Directors an interim dividend per share of euro 0.56"
+  },
+  {
+   "published": "2015-07-30",
+   "source": "EN82",
+   "fy": 2015,
+   "interim": 0.4,
+   "quote": "the proposal of an interim dividend of euro 0.40 per share"
+  },
+  {
+   "published": "2016-07-29",
+   "source": "EN92",
+   "fy": 2016,
+   "interim": 0.4,
+   "quote": "Interim dividend proposal of €0.40 per share"
+  },
+  {
+   "published": "2017-07-28",
+   "source": "EN103",
+   "fy": 2017,
+   "interim": 0.4,
+   "quote": "2017 interim dividend proposal: €0.40 per share"
   }
  ],
  "adjusted_net_profit_m": {
@@ -2744,7 +4483,11 @@
   "2009": -781.0,
   "2010": -1161.0,
   "2011": -802.0,
-  "2012": -2953.0
+  "2012": -2953.0,
+  "2013": 1207.0,
+  "2014": -1366.0,
+  "2015": -6536.0,
+  "2016": -831.0
  },
  "price_basis": {
   "yahoo_symbol": "ENI.MI",
@@ -2808,6 +4551,22 @@
    "2012": [
     18.7,
     15.25
+   ],
+   "2013": [
+    19.48,
+    15.29
+   ],
+   "2014": [
+    20.41,
+    13.29
+   ],
+   "2015": [
+    17.43,
+    13.14
+   ],
+   "2016": [
+    15.47,
+    10.93
    ]
   },
   "sources": {
@@ -2825,7 +4584,11 @@
    "2009": "EN25",
    "2010": "EN33",
    "2011": "EN44",
-   "2012": "EN57"
+   "2012": "EN57",
+   "2013": "EN68",
+   "2014": "EN80",
+   "2015": "EN89",
+   "2016": "EN101"
   },
   "note": "each year's highest and lowest reference price on Borsa Italiana's Telematico as the 20-Fs print them; the highest and lowest closes used lie within 0.3% from 2002, within 1.25% before"
  },
@@ -3248,7 +5011,48 @@
   "EN56": "2013-04-03 13:44 Milan time",
   "EN59": "2013-08-01 15:43 Milan time",
   "EN62": "2013-12-02 17:45 Milan time",
-  "EN51": "2012-09-04 12:34 Milan time"
+  "EN51": "2012-09-04 12:34 Milan time",
+  "EN63": "2014-02-03 16:35 Milan time",
+  "EN64": "2014-02-03 16:35 Milan time",
+  "EN65": "2014-02-03 16:35 Milan time",
+  "EN66": "2014-03-03 17:34 Milan time",
+  "EN67": "2014-04-03 17:19 Milan time",
+  "EN69": "2014-05-05 12:50 Milan time",
+  "EN70": "2014-06-03 16:56 Milan time",
+  "EN71": "2014-08-01 17:13 Milan time",
+  "EN72": "2014-08-01 17:13 Milan time",
+  "EN73": "2014-10-01 13:17 Milan time",
+  "EN74": "2014-11-03 15:45 Milan time",
+  "EN75": "2015-01-02 12:52 Milan time",
+  "EN76": "2015-01-02 12:52 Milan time",
+  "EN77": "2015-03-04 14:10 Milan time",
+  "EN78": "2015-04-01 18:55 Milan time",
+  "EN79": "2015-04-01 18:55 Milan time",
+  "EN81": "2015-05-04 17:50 Milan time",
+  "EN82": "2015-08-03 12:54 Milan time",
+  "EN83": "2015-09-02 12:31 Milan time",
+  "EN84": "2015-10-28 12:35 Milan time",
+  "EN85": "2015-11-03 14:37 Milan time",
+  "EN86": "2016-02-01 16:43 Milan time",
+  "EN87": "2016-03-03 13:04 Milan time",
+  "EN88": "2016-04-01 14:08 Milan time",
+  "EN90": "2016-05-03 12:44 Milan time",
+  "EN91": "2016-07-01 16:21 Milan time",
+  "EN92": "2016-08-04 13:55 Milan time",
+  "EN93": "2016-08-04 13:55 Milan time",
+  "EN94": "2016-11-03 16:46 Milan time",
+  "EN95": "2016-12-01 17:06 Milan time",
+  "EN96": "2016-12-01 17:06 Milan time",
+  "EN97": "2017-01-03 14:05 Milan time",
+  "EN98": "2017-03-01 17:03 Milan time",
+  "EN99": "2017-04-07 13:49 Milan time",
+  "EN100": "2017-04-07 13:49 Milan time",
+  "EN102": "2017-06-05 19:05 Milan time",
+  "EN103": "2017-08-02 17:58 Milan time",
+  "EN104": "2017-11-02 18:01 Milan time",
+  "EN105": "2017-12-04 14:17 Milan time",
+  "EN106": "2018-01-04 16:32 Milan time",
+  "EN107": "2018-01-04 16:32 Milan time"
  },
  "recasts": [
   {
@@ -3315,6 +5119,64 @@
    "tax_rate": 0.7023,
    "tax_note": "FY12 effective rate: income taxes €11,659M / profit before income taxes €16,600M (consolidated financial statements for 2012)",
    "eps_basis": "from continuing operations"
+  },
+  {
+   "fy": 2013,
+   "published": "2014-03-18",
+   "source": "EN67",
+   "eps_normalized": 1.42,
+   "revenue_eur_b": 114.722,
+   "normalization_note": "FY13 €1.42 net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2013)",
+   "pretax_margin": 12.19,
+   "pretax_margin_note": "FY13 profit before income taxes €13,980M / net sales from operations €114,722M (consolidated financial statements for 2013)",
+   "tax_rate": 0.6443,
+   "tax_note": "FY13 effective rate: income taxes €9,008M / profit before income taxes €13,980M (consolidated financial statements for 2013)",
+   "eps_basis": "from continuing operations"
+  },
+  {
+   "fy": 2014,
+   "published": "2015-03-13",
+   "source": "EN78",
+   "eps_normalized": null,
+   "revenue_eur_b": 109.847,
+   "normalization_note": "FY14 €0.36 net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2014), still excluded",
+   "pretax_margin": 6.68,
+   "pretax_margin_note": "FY14 profit before income taxes €7,342M / net sales from operations €109,847M (consolidated financial statements for 2014)",
+   "tax_rate": 0.8842,
+   "tax_note": "FY14 effective rate: income taxes €6,492M / profit before income taxes €7,342M (consolidated financial statements for 2014)",
+   "eps_basis": "from continuing operations",
+   "excluded_note": "its special items after tax, a net charge of €1,366M in the Q4 2014 release, exceed its €1,291M net profit, and no published figure excludes only them",
+   "eps_reported": 0.36
+  },
+  {
+   "fy": 2015,
+   "published": "2016-03-18",
+   "source": "EN88",
+   "eps_normalized": null,
+   "revenue_eur_b": 67.74,
+   "normalization_note": "FY15 €(2.13) net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2015), still excluded",
+   "pretax_margin": -5.88,
+   "pretax_margin_note": "FY15 profit before income taxes €(3,980)M / net sales from operations €67,740M (consolidated financial statements for 2015)",
+   "tax_rate": -0.7907,
+   "tax_note": "FY15 effective rate: income taxes €3,147M / profit before income taxes €(3,980)M (consolidated financial statements for 2015)",
+   "eps_basis": "from continuing operations",
+   "excluded_note": "a loss of €(2.13) a share from continuing operations; no published figure excludes only its special items",
+   "eps_reported": -2.13
+  },
+  {
+   "fy": 2015,
+   "published": "2016-08-04",
+   "source": "EN93",
+   "eps_normalized": null,
+   "revenue_eur_b": 72.286,
+   "normalization_note": "FY15 €(2.21) net profit per share from continuing operations, Versalis among them, exploration on the successful-effort method (interim consolidated report at June 30, 2016), still excluded",
+   "pretax_margin": -5.92,
+   "pretax_margin_note": "FY15 profit before income taxes €(4,277)M / net sales from operations €72,286M (interim consolidated report at June 30, 2016)",
+   "tax_rate": -0.73,
+   "tax_note": "FY15 effective rate: income taxes €3,122M / profit before income taxes €(4,277)M (interim consolidated report at June 30, 2016)",
+   "eps_basis": "from continuing operations",
+   "excluded_note": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+   "eps_reported": -2.21
   }
  ],
  "total_eps": {
@@ -3513,6 +5375,381 @@
    "source": "EN62",
    "doc": "press release of 2013-11-20",
    "quote": "Eni signed an agreement to sell its 60% stake in Arctic Russia to Yamal Development, a joint venture equally owned by Novatek and GazpromNeft"
+  },
+  {
+   "key": "share buyback",
+   "published": "2014-01-06",
+   "source": "EN63",
+   "doc": "press release of 2014-01-03",
+   "quote": "will begin from January 6, 2014 the share buyback programme in accordance with the terms already announced to the market"
+  },
+  {
+   "key": "Arctic Russia",
+   "published": "2014-01-16",
+   "source": "EN64",
+   "doc": "press release of 2014-01-15",
+   "quote": "the sale of 60 percent stake held in Arctic Russia to Yamal Development, joint venture between Novatek and GazpromNeft, was completed"
+  },
+  {
+   "key": "Algeria",
+   "published": "2014-01-17",
+   "source": "EN65",
+   "doc": "press release of 2014-01-16",
+   "quote": "The results of the audits revealed neither evidence of illegal or corrupt conducts of Eni, nor the existence of intermediary contracts between Eni and the third parties under investigation"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2014-04-11",
+   "source": "EN68",
+   "doc": "20-F for FY2013",
+   "quote": "Eni finalized the sale of a 28.57% interest in Eni East Africa (EEA) to China National Petroleum Corp (CNPC)"
+  },
+  {
+   "key": "Arctic Russia",
+   "published": "2014-04-11",
+   "source": "EN68",
+   "doc": "20-F for FY2013",
+   "quote": "On January 15, 2014, Eni sold to certain Gazprom subsidiaries its 60% interest in Artic Russia"
+  },
+  {
+   "key": "Kashagan",
+   "published": "2014-04-11",
+   "source": "EN68",
+   "doc": "20-F for FY2013",
+   "quote": "From October 2013 production has been halted due to a technical issue that occurred to the pipeline transporting acid gas from offshore to onshore facilities"
+  },
+  {
+   "key": "Algeria",
+   "published": "2014-04-11",
+   "source": "EN68",
+   "doc": "20-F for FY2013",
+   "quote": "Authorities in Italy and in other countries are investigating allegations of corrupt payments in connection with the award of certain contracts to Saipem"
+  },
+  {
+   "key": "Chief Executive Officer",
+   "published": "2014-05-12",
+   "source": "EN70",
+   "doc": "press release of 2014-05-09",
+   "quote": "Eni’s Board of Directors today appointed Claudio Descalzi as Chief Executive Officer and General Manager"
+  },
+  {
+   "key": "Saipem",
+   "published": "2014-08-01",
+   "source": "EN72",
+   "doc": "press release of 2014-07-31",
+   "quote": "In this context the shareholding in Saipem is not considered core. Eni is therefore examining a range of options"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2014-09-12",
+   "source": "EN73",
+   "doc": "press release of 2014-09-11",
+   "quote": "Eni’s CEO and Chief Development, Operations and Technology Officer are under preliminary investigation by the Milan prosecutor's office"
+  },
+  {
+   "key": "Saipem",
+   "published": "2014-12-12",
+   "source": "EN75",
+   "doc": "press release of 2014-12-11",
+   "quote": "This has led Eni to put on hold this assessment whilst still confirming the above strategy"
+  },
+  {
+   "key": "South Stream",
+   "published": "2014-12-30",
+   "source": "EN76",
+   "doc": "press release of 2014-12-29",
+   "quote": "Eni entered into an agreement for the sale of its 20% stake in South Stream Transport BV to Gazprom"
+  },
+  {
+   "key": "dividend for 2015",
+   "published": "2015-03-16",
+   "source": "EN79",
+   "doc": "press release of 2015-03-13",
+   "quote": "the company intends to propose a 2015 dividend of euro 0.8/share"
+  },
+  {
+   "key": "share buyback",
+   "published": "2015-03-16",
+   "source": "EN79",
+   "doc": "press release of 2015-03-13",
+   "quote": "The buy-back program is suspended"
+  },
+  {
+   "key": "dividend for 2015",
+   "published": "2015-04-07",
+   "source": "EN80",
+   "doc": "20-F for FY2014",
+   "quote": "the Company decided to rebase the annual dividend at euro 0.8 per share in relation to 2015 fiscal year"
+  },
+  {
+   "key": "South Stream",
+   "published": "2015-04-07",
+   "source": "EN80",
+   "doc": "20-F for FY2014",
+   "quote": "In December 2014, Eni divested to Gazprom its 20% stake in South Stream Transport BV"
+  },
+  {
+   "key": "Kashagan",
+   "published": "2015-04-07",
+   "source": "EN80",
+   "doc": "20-F for FY2014",
+   "quote": "The damaged pipeline needs to the replaced with the consequence of additional costs to the project and the production will resume in late 2016"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2015-04-07",
+   "source": "EN80",
+   "doc": "20-F for FY2014",
+   "quote": "the Italian Public Prosecutor in Milan served Eni with a notice of investigation relating to potential liability on the part of Eni arising from alleged international corruption"
+  },
+  {
+   "key": "Zohr, Egypt",
+   "published": "2015-08-31",
+   "source": "EN83",
+   "doc": "press release of 2015-08-30",
+   "quote": "Eni has made a world class supergiant gas discovery at its Zohr Prospect, in the deep waters of Egypt"
+  },
+  {
+   "key": "Saipem",
+   "published": "2015-10-28",
+   "source": "EN84",
+   "doc": "press release of 2015-10-27",
+   "quote": "it will sell a stake in Saipem SpA (\"Saipem\" or the \"Company\") consisting of No. 55,176,364 ordinary shares, representing approximately 12.5% plus one share of the Company share capital"
+  },
+  {
+   "key": "Saipem",
+   "published": "2016-01-25",
+   "source": "EN86",
+   "doc": "press release of 2016-01-22",
+   "quote": "Eni announces the closing of the transaction has taken place following occurrence of all the conditions precedent under the agreement"
+  },
+  {
+   "key": "Saipem",
+   "published": "2016-04-13",
+   "source": "EN89",
+   "doc": "20-F for FY2015",
+   "quote": "Eni closed the Sale and Purchase Agreement regarding the sale of 12.503% of the share capital of Saipem to the Fondo Strategico Italiano (FSI)"
+  },
+  {
+   "key": "Versalis",
+   "published": "2016-04-13",
+   "source": "EN89",
+   "doc": "20-F for FY2015",
+   "quote": "At the reporting date negotiations were underway to define an agreement with an industrial partner who, by acquiring a controlling stake of Versalis, would support Eni in implementing the industrial plan designed to upgrade this business"
+  },
+  {
+   "key": "Zohr, Egypt",
+   "published": "2016-04-13",
+   "source": "EN89",
+   "doc": "20-F for FY2015",
+   "quote": "In August 2015, Eni made a large discovery at the Zohr exploration prospect in the deep waters of the Egyptian section of the Mediterranean Sea"
+  },
+  {
+   "key": "Kashagan",
+   "published": "2016-04-13",
+   "source": "EN89",
+   "doc": "20-F for FY2015",
+   "quote": "The damaged pipeline needs to be replaced and activities are underway. Management believes that production will resume as early as in late 2016"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2016-04-13",
+   "source": "EN89",
+   "doc": "20-F for FY2015",
+   "quote": "The criminal proceeding regarding alleged international corruption in the acquisition of Block OPL 245 in Nigeria is still pending"
+  },
+  {
+   "key": "exploration expenses",
+   "published": "2016-04-29",
+   "source": "EN90",
+   "doc": "Q1 2016 release",
+   "quote": "Effective January 1, 2016, management adopted the accounting of the successful-effort method (SEM) to recognize exploration expenses in the preparation of the Group consolidated financial statements"
+  },
+  {
+   "key": "Versalis",
+   "published": "2016-06-22",
+   "source": "EN91",
+   "doc": "press release of 2016-06-21",
+   "quote": "starting from the second quarter results, Eni will fully consolidate Versalis within the group’s accounts"
+  },
+  {
+   "key": "Kashagan",
+   "published": "2016-10-28",
+   "source": "EN94",
+   "doc": "Q3 2016 release",
+   "quote": "Restarted the Kashagan field ahead of schedule with a current production of approximately 100 kboe/d"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2016-11-21",
+   "source": "EN95",
+   "doc": "press release of 2016-11-18",
+   "quote": "Eni's Board of Directors has authorized the investment for the first phase of the development of the Coral discovery (Coral South project)"
+  },
+  {
+   "key": "Zohr, Egypt",
+   "published": "2016-11-28",
+   "source": "EN96",
+   "doc": "press release of 2016-11-25",
+   "quote": "Eni has agreed to sell to BP a 10% participating interest in the Shorouk Concession, offshore Egypt, where the supergiant gas field Zohr is located"
+  },
+  {
+   "key": "Zohr, Egypt",
+   "published": "2016-12-13",
+   "source": "EN97",
+   "doc": "press release of 2016-12-12",
+   "quote": "Eni has agreed to sell to Rosneft a 30% participating interest in the Shourouk Concession, offshore Egypt, where the supergiant gas field Zohr is located"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2017-02-09",
+   "source": "EN98",
+   "doc": "press release of 2017-02-08",
+   "quote": "Eni’s Board of Directors, following an in-depth legal analysis, confirms its total confidence that Eni is entirely free of any involvement in the alleged corrupt conduct subject to investigation"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2017-03-10",
+   "source": "EN100",
+   "doc": "press release of 2017-03-09",
+   "quote": "ExxonMobil and Eni have signed today a sale and purchase agreement to enable ExxonMobil to acquire from Eni a 25 percent indirect interest in the natural gas-rich Area 4 block, offshore Mozambique"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2017-03-23",
+   "source": "EN101",
+   "doc": "20-F for FY2016",
+   "quote": "Eni and ExxonMobil signed a sale and purchase agreement to acquire a 25% indirect interest in the Area 4 block, offshore Mozambique"
+  },
+  {
+   "key": "Kashagan",
+   "published": "2017-03-23",
+   "source": "EN101",
+   "doc": "20-F for FY2016",
+   "quote": "restarted production at the Kashagan field with the completion of works to fully replace the damaged pipelines following the gas leak occurred at the end of 2013"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2017-03-23",
+   "source": "EN101",
+   "doc": "20-F for FY2016",
+   "quote": "The acquisition of OPL 245 is subject to judicial proceedings in Italy and in Nigeria"
+  },
+  {
+   "key": "Val d'Agri",
+   "published": "2017-07-28",
+   "source": "EN103",
+   "doc": "Q2 2017 release",
+   "quote": "Eni resumed operations at the Val d'Agri Oil Center (COVA) following approval from the Regional Council of the Basilicata Region"
+  },
+  {
+   "key": "Italian refineries",
+   "published": "2017-11-23",
+   "source": "EN105",
+   "doc": "press release of 2017-11-22",
+   "quote": "Rome Prosecutor ordered the preventive seizure of the measurement devices for oil products in the company’s refineries and storages in Italy"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2017-12-14",
+   "source": "EN106",
+   "doc": "press release of 2017-12-13",
+   "quote": "Eni has completed today the sale of a 25 percent indirect interest in the natural gas-rich Area 4 of the Rovuma Basin to ExxonMobil Development Africa B.V."
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2017-12-21",
+   "source": "EN107",
+   "doc": "press release of 2017-12-20",
+   "quote": "the decision made by the preliminary hearing judge at the court of Milan to send the company, its chief executive and a number of managers to trial on a charge of international corruption"
   }
- ]
+ ],
+ "one_off_tests": [
+  {
+   "fy": 2013,
+   "source": "EN66",
+   "net_m": 5196.0,
+   "special_items_m": 1207.0,
+   "kept": true
+  },
+  {
+   "fy": 2014,
+   "source": "EN77",
+   "net_m": 1333.0,
+   "special_items_m": -1366.0,
+   "kept": false
+  },
+  {
+   "fy": 2014,
+   "source": "EN87",
+   "net_m": 101,
+   "special_items_m": -1209,
+   "kept": false
+  },
+  {
+   "fy": 2015,
+   "source": "EN87",
+   "net_m": -7793.0,
+   "special_items_m": -6536.0,
+   "kept": false
+  },
+  {
+   "fy": 2014,
+   "source": "EN89",
+   "net_m": 101,
+   "special_items_m": -1209,
+   "kept": false
+  },
+  {
+   "fy": 2015,
+   "source": "EN89",
+   "net_m": -7680,
+   "special_items_m": -6421,
+   "kept": false
+  },
+  {
+   "fy": 2016,
+   "source": "EN99",
+   "net_m": -1051.0,
+   "special_items_m": -831.0,
+   "kept": false
+  },
+  {
+   "fy": 2014,
+   "source": "EN101",
+   "net_m": 1720,
+   "special_items_m": -1471.0,
+   "kept": true
+  }
+ ],
+ "total_eps_by_20f": {
+  "2013": {
+   "2009": 1.21,
+   "2010": 1.74,
+   "2011": 1.89,
+   "2012": 2.15,
+   "2013": 1.42
+  },
+  "2014": {
+   "2010": 1.74,
+   "2011": 1.89,
+   "2012": 2.15,
+   "2013": 1.42,
+   "2014": 0.36
+  },
+  "2015": {
+   "2011": 1.89,
+   "2012": 2.15,
+   "2013": 1.42,
+   "2014": 0.36,
+   "2015": -2.44
+  },
+  "2016": {
+   "2012": 2.32,
+   "2013": 1.47,
+   "2014": 0.36,
+   "2015": -2.44,
+   "2016": -0.41
+  }
+ }
 }
