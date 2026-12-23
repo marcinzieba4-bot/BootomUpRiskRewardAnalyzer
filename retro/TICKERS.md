@@ -5149,7 +5149,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates, README "HAL 2018-2021", `gen_hal_2018.py`): RICH 123, CHEAP 61, FAIR 25. Full years stay the company's figures without items: $1.22, $1.90, $1.24, $0.65 for 2017-2020, though 2017, 2019 and 2020 are losses as
   reported (107 classes against the reported figures). 2016 stays out: the Q4 2017 release repeats $(0.02). The 2018 revenue standard recasts nothing; Q3 and Q4 2017 operating income is $8M and $4M higher in the 2018 releases (`RECAST`).
   Dividend $0.045 from 2020-07-24 (the 10-Q). A three-year window moves 84 classes, a five-year one 80, the last four quarters' EPS 62. EV and CRYPTO read: neither applies. EarthStar, InnerVue and ExpressFiber join the anachronism list.
-  A later range starts with the Q4 2021 release (January 2022).
+  2022-2026 (259 dates to 2026-12-18, README "HAL 2022-2026", `gen_hal_2022.py`): CHEAP 168, RICH 50, FAIR 41. Full years stay the company's figures without items: $1.08, $2.15, $3.13, $2.99, $2.42 for 2021-2025 (113 classes against the
+  reported figures). 2016 stays out until the FY2026 figures. The 10-Ks have no five-year table; the software upgrade (SAP S4) stays in, as the company keeps it. Dividend $0.12, $0.16 and $0.17 from the Q4 releases of 2022, 2023 and 2024.
+  A three-year window moves 153 classes, a five-year one 101. The early outlook for 2027 (Q3 2026) is display only. GENAI and GLP1 read: neither applies. StrataStar, Hedron, Octiv, Sensori and HyperSteer join the anachronism list.
 <!-- HAL notes end -->
 <!-- OXY notes start -->
   OXY (in progress)
