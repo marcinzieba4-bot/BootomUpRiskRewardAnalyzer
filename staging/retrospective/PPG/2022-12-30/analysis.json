@@ -1,0 +1,281 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PPG",
+ "company": "PPG Industries, Inc.",
+ "as_of": "2022-12-30",
+ "price_date": "2022-12-30",
+ "price": 125.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); coatings and chemicals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2021 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2021 10-K); the only 'cyclical' in the FY2021 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2021 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings; the FY2021 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2021 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2021 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2021 10-K's words on climate are about its own emissions ('In 2021, we again made significant progress reducing our energy intensity, greenhouse gas emissions intensity and waste intensity.'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2021 10-K names electric or battery cars as customers for its products ('solutions for autonomous and battery-powered vehicles'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: PPG runs no payments network, bank or exchange; the FY2021 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2021 10-K contains neither 'artificial intelligence' nor 'generative'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2021 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2021 10-K); the only 'cyclical' in the FY2021 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2021 10-K); live themes on AS_OF: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', live 2004-11-05): out of scope, IT services; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', live 2012-10-30): out of scope: its scope names no maker of coatings; the FY2021 10-K does not contain the word 'cloud'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', live 2015-01-01): out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2021 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles', live 2015-08-04): out of scope: PPG has no television network; the FY2021 10-K does not contain the word 'streaming'; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining', live 2015-12-12): out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2021 10-K's words on climate are about its own emissions ('In 2021, we again made significant progress reducing our energy intensity, greenhouse gas emissions intensity and waste intensity.'); EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', live 2020-01-01): out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2021 10-K names electric or battery cars as customers for its products ('solutions for autonomous and battery-powered vehicles'); CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', live 2020-10-21): out of scope: PPG runs no payments network, bank or exchange; the FY2021 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'; GENAI ('generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', live 2022-11-30): out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2021 10-K contains neither 'artificial intelligence' nor 'generative'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; +32% to EPP floor; model-vs-market gap -0.02; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.68,
+  "ratio_b_fmt": "0.68x",
+  "epp": 94.88,
+  "epp_gap_pct": 32.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.198,
+  "adj_composite": 2.348,
+  "market_composite": 2.37,
+  "adj_gap": -0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 16.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.98,
+    "pe": 17.3,
+    "price": 86,
+    "desc": "EPS -8.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.32,
+    "pe": 20.3,
+    "price": 149,
+    "desc": "EPS +11.1%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.48,
+    "pe": 24.6,
+    "price": 184,
+    "desc": "EPS +12.3%/yr (FY12-FY21 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.84,
+    "pe": 27.0,
+    "price": 293,
+    "desc": "EPS +35.2%/yr (best 2-yr run FY12-FY21); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 32.5,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 32.5,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.63,
+   "epp_gap_pct": 32.5,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 32.5,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 32.5,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 32.5,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 11.6,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 32.5,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "PPG (retrospective, 2022-12-30) ◉ BUY — Ratio B 0.68x (31.6% downside to Bear $86 / +46.3% upside to Bull $184) | Adj composite 2.35 vs market 2.37: gap -0.02 [FAIRLY VALUED] | +33% above the EPP floor $95 (16x FY22E $5.93) | Conservative 2-yr case: +16.4% total (+8.2%/yr) | At 21.2x FY22E the 15% hurdle price $166 sits between the BASE and BULL cases; coatings sales +2.2% in Q3 2022, forward revenues +8.2% (no FY22 sales guide in numbers, Q3 2022 net sales growth less currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PP78",
+   "published": "2015-02-19",
+   "filed": "2015-02-19 11:42 ET, during the session",
+   "title": "PPG Industries FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000009/0000079879-15-000009.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP84",
+   "published": "2016-02-18",
+   "filed": "2016-02-18 14:48 ET, during the session",
+   "title": "PPG Industries FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987916000065/0000079879-16-000065.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP92",
+   "published": "2017-02-17",
+   "filed": "2017-02-16 16:25 ET, after the close",
+   "title": "PPG Industries FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987917000009/0000079879-17-000009.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP102",
+   "published": "2018-06-28",
+   "filed": "2018-06-28 07:14 ET, before the open",
+   "title": "PPG Industries FY2017 10-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987918000039/0000079879-18-000039.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors; 2016 and 2017 as restated"
+  },
+  {
+   "id": "PP110",
+   "published": "2019-02-21",
+   "filed": "2019-02-21 11:53 ET, during the session",
+   "title": "PPG Industries FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987919000008/0000079879-19-000008.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP116",
+   "published": "2020-02-20",
+   "filed": "2020-02-20 11:43 ET, during the session",
+   "title": "PPG Industries FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987920000008/0000079879-20-000008.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP124",
+   "published": "2021-02-18",
+   "filed": "2021-02-18 13:00 ET, during the session",
+   "title": "PPG Industries FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987921000008/0000079879-21-000008.txt",
+   "supports": "selected data, statements of income and cash flows, segments, earnings-per-share note, reconciliation of adjusted EPS, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP131",
+   "published": "2022-02-17",
+   "filed": "2022-02-17 11:55 ET, during the session",
+   "title": "PPG Industries FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000009/0000079879-22-000009.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP130",
+   "published": "2022-01-21",
+   "filed": "2022-01-20 16:48 ET, after the close",
+   "title": "PPG Industries Q4 2021 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000006/0000079879-22-000006.txt",
+   "supports": "Q4 2021 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  {
+   "id": "PP132",
+   "published": "2022-04-22",
+   "filed": "2022-04-21 16:41 ET, after the close",
+   "title": "PPG Industries Q1 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000022/0000079879-22-000022.txt",
+   "supports": "Q1 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  {
+   "id": "PP133",
+   "published": "2022-07-22",
+   "filed": "2022-07-21 16:41 ET, after the close",
+   "title": "PPG Industries Q2 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000044/0000079879-22-000044.txt",
+   "supports": "Q2 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  {
+   "id": "PP135",
+   "published": "2022-10-20",
+   "filed": "2022-10-19 17:01 ET, after the close",
+   "title": "PPG Industries Q3 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000075/0000079879-22-000075.txt",
+   "supports": "Q3 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  {
+   "id": "PP136",
+   "published": "2022-10-21",
+   "filed": "2022-10-20 16:05 ET, after the close",
+   "title": "PPG Industries Q3 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000078/0000079879-22-000078.txt",
+   "supports": "Q3 2022: dividends per common share $0.62"
+  },
+  {
+   "id": "PP80",
+   "published": "2015-04-16",
+   "filed": "2015-04-16 15:35 ET, during the session",
+   "title": "PPG Industries 8-K of 2015-04-16 (Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987915000020/0000079879-15-000020.txt",
+   "supports": "the two-for-one stock split and the quarterly dividend of 72 cents"
+  },
+  {
+   "id": "W0",
+   "published": "2022-12-30",
+   "title": "Yahoo Finance daily prices, PPG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PPG/history",
+   "supports": "close $125.74 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2061 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

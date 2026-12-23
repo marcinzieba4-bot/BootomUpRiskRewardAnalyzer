@@ -6266,6 +6266,21 @@
     "term": "Wörwag",
     "first_seen": "2021-02-18",
     "note": "an acquired automotive and industrial coatings company; first in the PPG filings of 2018-2021 read in the FY2020 10-K 0000079879-21-000008, accepted 2021-02-18 13:00 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Arsonsisi",
+    "first_seen": "2022-02-17",
+    "note": "an Italian powder coatings business PPG bought; first in the PPG filings of 2022-2026 read in the FY2021 10-K 0000079879-22-000009, accepted 2022-02-17 11:55 ET (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "QEMETICA",
+    "first_seen": "2024-10-18",
+    "note": "the buyer of PPG's silicas products business; first in the PPG filings of 2022-2026 read in the Q3 2024 10-Q 0000079879-24-000217, accepted 2024-10-17 16:02 ET, after the close (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "Global Architectural Coatings",
+    "first_seen": "2025-01-31",
+    "note": "PPG's reporting segment from its Q4 2024 release, 8-K 0000079879-25-000016, accepted 2025-01-30 18:36 ET, after the close (PPG 2022-2026); no model of any other ticker found with it"
    }
   ]
  }

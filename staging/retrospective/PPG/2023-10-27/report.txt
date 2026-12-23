@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $120.72  ·  RETROSPECTIVE as of 2023-10-27
+  Signal: ✕ AVOID   Ratio B: 12.85x   Adj gap: -0.82  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2023-10-27; latest print Q3 2023 (Oct 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $    10.9  $  10.9  $  11.6      +0.0      +0.7
+    +3.5% revenues in FY22
+  Industrial Coatings       $     7.1  $   7.1  $   7.6      +0.0      +0.5
+    +7.6% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.0  $  18.0  $  19.2      +0.0      +1.2
+  FY2023E = FY22 $17.65B × (1 + 1.9%: Q3 2023 net sales growth less currency, applied to the year); split pro rata to FY22 net sales by reportable segment (FY2022 10-K, segment results)
+  Q3 2023 (Oct 19): sales $4.64B +3.9%; coatings +3.9%; optical and specialty n/r (no such segment); gross margin 40.74% (+387.9bp);
+  pre-tax margin 11.99% (+263.9bp); EPS $1.79 vs $1.39
+  Segments: coatings segments $2,880M + $1,764M against $2,705M + $1,763M (the release's segment tables); GAAP diluted EPS from continuing operations $1.79 against $1.39; the company's adjusted $2.07 against $1.66 (without amortization of acquired intangibles too; shown only)
+  FY23 guides: EPS $7.58-7.64 without amortization of acquired intangibles, shown only ('Adjusted EPS | $1.44 - $1.50 per share | $7.58 - $7.64 per share', Q3 2023 release); Q4 2023 in words or volumes, shown only ('Total organic sales | Up or down a low single-digit percent', Q3 2023 release); Q4 2023 EPS $1.44-1.50 (on the company's adjusted basis, without amortization of acquired intangibles; Q3 2023 release, 'Adjusted EPS | $1.44 - $1.50 per share'; a quarter's range, shown only)
+
+  FY2023E EPS check:  $18.0B × 7.8% pre-tax × (1−23.5%) ÷ 0.237B  =  $4.53  (FY2023E: every EPS range for the year leaves out amortization of acquired intangibles, which recurs (shown only), FY22's $4.33 stands)
+  FY2025E BEAR check: $18.0B × 7.8% ÷ 0.227B  =  $4.74  (scenario $2.31)
+  FY2025E BULL check: $19.2B × 8.2% ÷ 0.227B  =  $5.32  (scenario $4.70)
+  Every 1pp of pre-tax margin ≈ $0.58 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%     +3.9%  ◦ BASE  ██░░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp  +387.9bp  ★ XBULL  ████
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%     +3.9%  ◦ BASE  ██░░
+  Optical & specialty sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  +263.9bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $121 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.43  →  Gap -0.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +5.1% (coatings +5.1%), Performance Coatings 61% of sales; Q3 gross margin 40.74% (+387.9bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.9x FY23E vs a 21.1x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    -  Growth vs own history: no FY23 sales guide in numbers, Q3 2023 net sales growth less currency +1.9% vs a 3.3% 9-yr median  (-0.14 × 20%  =  -0.028)
+    +  FY22 year-end cash and cash equivalents $1.10B, FY22 free cash flow $0.45B, dividend $2.60 a year, purchase of treasury stock $190M in FY22 (FY2022 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth                +3.9%    -19.0%  -22.9%  Automotive, industrial and paint volu…
+  Gross margin change               +387.9bp  -220.0bp  -607.9bp  Raw materials and energy outrun prices
+  Net sales growth                     +3.9%    -16.0%  -19.9%  Volumes and currency fall together
+  Optical & specialty sales growth       n/r    -18.0%     n/r  No segment reports it now: BASE
+  Pre-tax margin change             +263.9bp  -1620.0bp  -1883.9bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$59  (model)  /  $40 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: Coatings sales growth went from +3.9% (Q2 2023) to +3.9% (Q3 2023);
+  the bear case needs coatings demand losses that prices
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.33  (FY2023E: every EPS range for the year leaves out amortization of acquired intangibles, which recurs (shown only), FY22's $4.33 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2013 28.4x, 2014 23.1x, 2015 15.9x, 2016 15.8x, 2017 16.3x, 2018 16.1x, 2019 15.8x, 2020 12.7x, 2021 22.7x, 2022 25.0x, 2023 27.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $69/share
+  Current $121 vs Updated EPP $69:  +74%  ⚠ far above floor — large drawdown room
+  Bear $40 vs Updated EPP $69:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0       -8.9   BASE floor (vs +4 now)
+  Gross margin change                       -110.0     -497.9   BASE floor (vs +388 now)
+  Net sales growth                            -5.0       -8.9   BASE floor (vs +4 now)
+  Optical & specialty sales growth            -7.0        n/r   BASE floor (not reported now)
+  Pre-tax margin change                     -850.0    -1113.9   BASE floor (vs +264 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.33 × (1+2.2%)² = $4.52
+  At 21x P/E (conservative):  $95/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95  (▼26 from $121)
+  Conservative total return:  -17% over 2yr  = -8%/yr
+
+  2.2% EPS growth is what is left once the premium multiple (27.9x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2025E EPS of $5.49,
+  i.e. 12.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $107.42  –  $152.89  (at 29th pct of range)
+  Annual dividend:      $2.60/share  (yield 2.2%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 1.30
+  1-sigma range (1yr):  $87  –  $154  ($121 ± 28%)
+  2-sigma range (1yr):  $54  –  $187
+  ────────────────────────────────────────────────────────────
+  Bear $40 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A coatings company with a 1.3 beta: the stock is +10% off its November
+  low while coatings sales growth went from +3.9% (Q2 2023) to +3.9% (Q3 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.31  17.3x  $     40     8.4%      3.5%    +4.9pp  EPS -27.0%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        4.70  21.1x  $     99    29.3%     12.1%   +17.2pp  EPS +4.2%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        4.70  27.1x  $    127    52.4%     42.2%   +10.2pp  EPS +4.2%/yr (FY13-FY22 CAGR); P/E holds its 75th pct
+  XBULL       7.30  30.1x  $    220     9.9%     42.2%   -32.3pp  EPS +29.9%/yr (best 2-yr run FY13-FY22); P/E at its 90th pct
+
+  Proxy EV (2yr): $121  /  Market EV: $160  /  Current: $121
+  Conservative EV (2yr, ④): $95 + $5.36 divs = $100 total value
+  Downside (→ Bear $40): 66.9%   Upside (→ Bull $127): 5.2%   Ratio B 12.85x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $121 the market needs $160 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 2.43: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      12.85x     +74%    -0.82  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.83x     +74%    -0.44  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +74%    -1.08  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.75x     +74%    -0.76  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         24.91x     +74%    -0.87  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            12.85x     +74%    -0.52  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                12.85x     +47%    -0.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   12.85x     +74%    -0.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2023 print (mid-January) — the next read on coatings sales (+3.9% now) and demand
+  (2) Gross margin — +387.9bp in Q3 2023: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) Q4 2023 EPS range $1.44-1.50 (Q3 2023 release; on the company's adjusted basis, without amortization of acquired intangibles)
+  (4) Pre-tax margin — 11.99% in Q3 2023 (+263.9bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 28x — purchase of treasury stock $190M in FY22 (FY2022 10-K, statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $69  |  ADD below ~$84  |  TRIM above $127
+════════════════════════════════════════════════════════════════════════
+

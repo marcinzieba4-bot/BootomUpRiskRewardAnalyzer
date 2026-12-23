@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 (gen_ppg_2010.py, appended to the 2008-2009 sheet, every earlier fact unchanged): the sixteen earnings releases of Q4 2009 to Q3 2013, the FY2009-FY2012 10-Ks, the 8-K of 2013-07-29 recasting FY2008-FY2012 for the commodity chemicals business (a vintage of its own), the twelve 10-Qs and three 8-Ks with quarter EPS ranges. From the Q1 2011 release the company's adjusted EPS leaves the asbestos settlement's change in value in, so where a filing prints a full year on that definition the history takes it (2010 $5.14 from 2012-01-19, 2012 $7.94, then $6.44 from continuing operations). 'fx_words' holds what a 10-Q says of currency without a figure. Closes times two are whole cents on every day of 2008-2013 and agree with 64 quarterly highs and lows of the FY2009-FY2012 10-Ks, so Yahoo's series carries no unlisted factor for the exchange offer completed on 2013-01-28.",
  "_doc_2014_2017": "2014-2017 (gen_ppg_2014.py, appended to the 2008-2013 sheet, every earlier fact unchanged): the sixteen earnings releases of Q4 2013 to Q3 2017, the FY2013-FY2016 10-Ks, five 10-Qs, the 8-K of 2015-04-16 with the two-for-one split, the 8-K of 2016-09-16 recasting 2015's sales and two 8-Ks with quarter EPS ranges. Full years are at the company's figure without its listed one-offs where a filing prints one on the vintage's basis. From the Q1 2014 release optical and specialty sales have no figure ('no_optical'), from the Q2 2017 release the Glass segment is discontinued ('no_glass'). Per-share facts published before 2015-06-15 are as published then ('splits', 'eps_published', 'shares_published'); the builder halves them from that day. Closes as traded are whole cents on every day of 2014-2017 and agree with 60 quarterly highs and lows of the FY2013-FY2016 10-Ks.",
  "_doc_2018_2021": "2018-2021 (gen_ppg_2018.py, appended to the 2008-2017 sheet, every earlier fact unchanged): the sixteen earnings releases of Q4 2017 to Q3 2021, the FY2017-FY2020 10-Ks, the FY2017 10-K/A of 2018-06-28 with 2016 and 2017 restated (a vintage of its own), five 10-Qs and six other 8-Ks. The FY2017 10-K and the Q1 2018 release keep the figures as first published; 'print_revisions' holds Q1 2018 as the 10-Q of 2018-06-28 reports it and 'notices' the 8-K of 2018-05-10. Full years are at the company's figure without its listed one-offs from 2015, GAAP before. 'guides' holds the first fiscal-year guides: net sales growth in constant currencies for 2019 and 2020, an EPS range for 2019, the next quarter's net sales for Q3 2021, and two withdrawals (2020-04-28, 2021-09-07). The 2021 EPS ranges leave out amortization, which recurs, and are shown only. Closes as traded are whole cents on every day of 2018-2021 and agree with 80 quarterly highs and lows of the 10-Ks.",
+ "_doc_2022_2026": "2022-2026 (gen_ppg_2022.py, appended to the 2008-2021 sheet, every earlier fact unchanged): the twenty earnings releases of Q4 2021 to Q3 2026, the FY2021-FY2025 10-Ks, six 10-Qs and three other 8-Ks. 2021 and later are GAAP diluted EPS from continuing operations, as the company's adjusted figures leave out amortization of acquired intangibles, which recurs; 2015-2020 stay at the company's figures without its listed one-offs, amortization left in. The 10-Ks no longer give five-year selected data, so each supplies its three income statement years and earlier years keep the latest 10-K that reported them. The U.S. and Canada architectural coatings business leaves the figures with the Q4 2024 release (2025-01-31): 2022-2024 from there, 2021 and earlier as last published. 'guides' holds the fiscal-year EPS ranges without amortization and organic sales in words, all shown only; no filing of the range guides total sales in numbers. Closes as traded are whole cents on all 1246 days of the range.",
  "ticker": "PPG",
  "sources": {
   "PP1": {
@@ -907,6 +908,244 @@
    "title": "PPG Industries Q3 2021 10-Q",
    "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987921000078/0000079879-21-000078.txt",
    "supports": "Q3 2021: dividends per common share $0.59"
+  },
+  "PP130": {
+   "published": "2022-01-21",
+   "filed": "2022-01-20 16:48 ET, after the close",
+   "title": "PPG Industries Q4 2021 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000006/0000079879-22-000006.txt",
+   "supports": "Q4 2021 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  "PP131": {
+   "published": "2022-02-17",
+   "filed": "2022-02-17 11:55 ET, during the session",
+   "title": "PPG Industries FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000009/0000079879-22-000009.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  "PP132": {
+   "published": "2022-04-22",
+   "filed": "2022-04-21 16:41 ET, after the close",
+   "title": "PPG Industries Q1 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000022/0000079879-22-000022.txt",
+   "supports": "Q1 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  "PP133": {
+   "published": "2022-07-22",
+   "filed": "2022-07-21 16:41 ET, after the close",
+   "title": "PPG Industries Q2 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000044/0000079879-22-000044.txt",
+   "supports": "Q2 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  "PP134": {
+   "published": "2022-10-11",
+   "filed": "2022-10-11 10:22 ET, during the session",
+   "title": "PPG Industries 8-K of 2022-10-11 (Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000067/0000079879-22-000067.txt",
+   "supports": "Q3 2022 adjusted EPS below the range given in July"
+  },
+  "PP135": {
+   "published": "2022-10-20",
+   "filed": "2022-10-19 17:01 ET, after the close",
+   "title": "PPG Industries Q3 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000075/0000079879-22-000075.txt",
+   "supports": "Q3 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  "PP136": {
+   "published": "2022-10-21",
+   "filed": "2022-10-20 16:05 ET, after the close",
+   "title": "PPG Industries Q3 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987922000078/0000079879-22-000078.txt",
+   "supports": "Q3 2022: dividends per common share $0.62"
+  },
+  "PP137": {
+   "published": "2023-01-20",
+   "filed": "2023-01-19 16:40 ET, after the close",
+   "title": "PPG Industries Q4 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000002/0000079879-23-000002.txt",
+   "supports": "Q4 2022 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the quarter ahead"
+  },
+  "PP138": {
+   "published": "2023-02-16",
+   "filed": "2023-02-16 15:02 ET, during the session",
+   "title": "PPG Industries FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000007/0000079879-23-000007.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  "PP139": {
+   "published": "2023-04-03",
+   "filed": "2023-04-03 10:01 ET, during the session",
+   "title": "PPG Industries 8-K of 2023-04-03 (Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000016/0000079879-23-000016.txt",
+   "supports": "the Q1 2023 EPS ranges raised"
+  },
+  "PP140": {
+   "published": "2023-04-21",
+   "filed": "2023-04-20 16:41 ET, after the close",
+   "title": "PPG Industries Q1 2023 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000023/0000079879-23-000023.txt",
+   "supports": "Q1 2023 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP141": {
+   "published": "2023-07-21",
+   "filed": "2023-07-20 16:50 ET, after the close",
+   "title": "PPG Industries Q2 2023 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000043/0000079879-23-000043.txt",
+   "supports": "Q2 2023 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP142": {
+   "published": "2023-10-19",
+   "filed": "2023-10-18 16:21 ET, after the close",
+   "title": "PPG Industries Q3 2023 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000060/0000079879-23-000060.txt",
+   "supports": "Q3 2023 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP143": {
+   "published": "2023-10-19",
+   "filed": "2023-10-19 15:49 ET, during the session",
+   "title": "PPG Industries Q3 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987923000065/0000079879-23-000065.txt",
+   "supports": "Q3 2023: dividends per common share $0.65; the currency effect on the quarter's sales"
+  },
+  "PP144": {
+   "published": "2024-01-19",
+   "filed": "2024-01-18 16:16 ET, after the close",
+   "title": "PPG Industries Q4 2023 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000012/0000079879-24-000012.txt",
+   "supports": "Q4 2023 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP145": {
+   "published": "2024-02-15",
+   "filed": "2024-02-15 13:10 ET, during the session",
+   "title": "PPG Industries FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000040/0000079879-24-000040.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  "PP146": {
+   "published": "2024-04-19",
+   "filed": "2024-04-18 16:12 ET, after the close",
+   "title": "PPG Industries Q1 2024 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000094/0000079879-24-000094.txt",
+   "supports": "Q1 2024 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP147": {
+   "published": "2024-07-19",
+   "filed": "2024-07-18 16:21 ET, after the close",
+   "title": "PPG Industries Q2 2024 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000163/0000079879-24-000163.txt",
+   "supports": "Q2 2024 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP148": {
+   "published": "2024-07-19",
+   "filed": "2024-07-19 14:08 ET, during the session",
+   "title": "PPG Industries Q2 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000167/0000079879-24-000167.txt",
+   "supports": "Q2 2024: the currency effect on the quarter's sales"
+  },
+  "PP149": {
+   "published": "2024-10-17",
+   "filed": "2024-10-16 16:13 ET, after the close",
+   "title": "PPG Industries Q3 2024 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000213/0000079879-24-000213.txt",
+   "supports": "Q3 2024 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP150": {
+   "published": "2024-10-18",
+   "filed": "2024-10-17 16:02 ET, after the close",
+   "title": "PPG Industries Q3 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987924000217/0000079879-24-000217.txt",
+   "supports": "Q3 2024: dividends per common share $0.68; the quarter's currency and divestiture effect, one figure for both"
+  },
+  "PP151": {
+   "published": "2025-01-31",
+   "filed": "2025-01-30 18:36 ET, after the close",
+   "title": "PPG Industries Q4 2024 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000016/0000079879-25-000016.txt",
+   "supports": "Q4 2024 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead; 2022 and 2023 without the U.S. and Canada architectural coatings business"
+  },
+  "PP152": {
+   "published": "2025-02-20",
+   "filed": "2025-02-20 14:40 ET, during the session",
+   "title": "PPG Industries FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000034/0000079879-25-000034.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors; 2022 and 2023 without the U.S. and Canada architectural coatings business"
+  },
+  "PP153": {
+   "published": "2025-04-30",
+   "filed": "2025-04-29 16:24 ET, after the close",
+   "title": "PPG Industries Q1 2025 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000130/0000079879-25-000130.txt",
+   "supports": "Q1 2025 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP154": {
+   "published": "2025-07-30",
+   "filed": "2025-07-29 16:21 ET, after the close",
+   "title": "PPG Industries Q2 2025 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000218/0000079879-25-000218.txt",
+   "supports": "Q2 2025 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP155": {
+   "published": "2025-10-29",
+   "filed": "2025-10-28 16:11 ET, after the close",
+   "title": "PPG Industries Q3 2025 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000306/0000079879-25-000306.txt",
+   "supports": "Q3 2025 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP156": {
+   "published": "2025-10-29",
+   "filed": "2025-10-29 14:26 ET, during the session",
+   "title": "PPG Industries Q3 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987925000311/0000079879-25-000311.txt",
+   "supports": "Q3 2025: dividends per common share $0.71"
+  },
+  "PP157": {
+   "published": "2026-01-28",
+   "filed": "2026-01-27 16:42 ET, after the close",
+   "title": "PPG Industries Q4 2025 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000025/0000079879-26-000025.txt",
+   "supports": "Q4 2025 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP158": {
+   "published": "2026-02-19",
+   "filed": "2026-02-19 13:16 ET, during the session",
+   "title": "PPG Industries FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000046/0000079879-26-000046.txt",
+   "supports": "statements of income and cash flows (three years; no five-year selected data), segments, earnings-per-share note, dividend, business description, risk factors"
+  },
+  "PP159": {
+   "published": "2026-04-16",
+   "filed": "2026-04-15 16:23 ET, after the close",
+   "title": "PPG Industries 8-K of 2026-04-15 (Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000129/0000079879-26-000129.txt",
+   "supports": "Q1 2026 EPS ahead of the release"
+  },
+  "PP160": {
+   "published": "2026-04-29",
+   "filed": "2026-04-28 16:13 ET, after the close",
+   "title": "PPG Industries Q1 2026 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000167/0000079879-26-000167.txt",
+   "supports": "Q1 2026 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP161": {
+   "published": "2026-07-29",
+   "filed": "2026-07-28 16:26 ET, after the close",
+   "title": "PPG Industries Q2 2026 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000246/0000079879-26-000246.txt",
+   "supports": "Q2 2026 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP162": {
+   "published": "2026-10-28",
+   "filed": "2026-10-27 16:22 ET, after the close",
+   "title": "PPG Industries Q3 2026 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000315/0000079879-26-000315.txt",
+   "supports": "Q3 2026 statement of operations, business segment information, Regulation G reconciliation; what the release says of currency and of the year ahead"
+  },
+  "PP163": {
+   "published": "2026-10-28",
+   "filed": "2026-10-28 14:03 ET, during the session",
+   "title": "PPG Industries Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000318/0000079879-26-000318.txt",
+   "supports": "Q3 2026: dividends per common share $0.74"
   }
  },
  "history_vintages": [
@@ -3718,6 +3957,913 @@
     "2011": "2014-02-20",
     "2012": "2015-02-19"
    }
+  },
+  {
+   "published": "2022-02-17",
+   "sources": [
+    "PP78",
+    "PP84",
+    "PP92",
+    "PP102",
+    "PP110",
+    "PP116",
+    "PP124",
+    "PP131"
+   ],
+   "company": "PPG Industries, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY21",
+   "business_line": "coatings and specialty materials",
+   "eps_gaap": {
+    "2012": 2.09,
+    "2013": 3.16,
+    "2014": 3.82,
+    "2015": 4.79,
+    "2016": 2.04,
+    "2017": 5.31,
+    "2018": 5.4,
+    "2019": 5.22,
+    "2020": 4.44,
+    "2021": 5.93
+   },
+   "eps_normalized": {
+    "2012": 2.09,
+    "2013": 3.16,
+    "2014": 3.82,
+    "2015": 5.33,
+    "2016": 5.64,
+    "2017": 5.86,
+    "2018": 5.92,
+    "2019": 6.22,
+    "2020": 5.7,
+    "2021": 5.93
+   },
+   "eps_sources": {
+    "2012": "PP92",
+    "2013": "PP102",
+    "2014": "PP110",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP110",
+    "2018": "PP116",
+    "2019": "PP124",
+    "2020": "PP124",
+    "2021": "PP131"
+   },
+   "revenue_usd_b": {
+    "2012": 12.169,
+    "2013": 13.198,
+    "2014": 14.25,
+    "2015": 14.241,
+    "2016": 14.27,
+    "2017": 14.748,
+    "2018": 15.374,
+    "2019": 15.146,
+    "2020": 13.834,
+    "2021": 16.802
+   },
+   "revenue_sources": {
+    "2012": "PP92",
+    "2013": "PP102",
+    "2014": "PP110",
+    "2015": "PP116",
+    "2016": "PP124",
+    "2017": "PP124",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP131",
+    "2021": "PP131"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2012": 155.1,
+    "2013": 290.2,
+    "2014": 279.6,
+    "2015": 273.6,
+    "2016": 267.4,
+    "2017": 257.8,
+    "2018": 245.4,
+    "2019": 238.2,
+    "2020": 237.9,
+    "2021": 239.4
+   },
+   "shares_sources": {
+    "2012": "PP78",
+    "2013": "PP84",
+    "2014": "PP92",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP116",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP131",
+    "2021": "PP131"
+   },
+   "shares_note": "adjusted weighted average common shares outstanding, diluted, millions (the earnings-per-share notes)",
+   "pe_window_start": null,
+   "normalization": "diluted EPS before accounting changes, each year from the latest filing that reports it; 2021 GAAP ($5.93): the company's adjusted figure also leaves out amortization of acquired intangibles, which recurs, and no filing prints the year without its listed one-offs alone (the AVGO, PFE and V rule; adjusted $6.77, shown only); 2015-2020 at the company's $5.33, $5.64, $5.86, $5.92, $6.22 and $5.70 without the charges and gains it lists, amortization left in, each from the latest 10-K that prints it (GAAP $4.79, $2.04, $5.31, $5.40, $5.22 and $4.44), the ACN rule; 2013 and 2014 GAAP ($3.16, $3.82), as no filing prints a full year on that basis without one-offs; 2012 GAAP $2.09 from the FY2016 10-K, with fiber glass, seams as published",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.8,
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes $1,815M / net sales $16,802M (FY2021 10-K)",
+   "prev_fy_gross_margin": 38.78,
+   "prev_fy_sales_growth": 21.5,
+   "prev_fy_coat_pct": 21.5,
+   "prev_fy_chem_pct": null,
+   "tax_rate": 0.2061,
+   "tax_note": "FY21 income tax expense $374M / pre-tax $1,815M (FY2021 10-K)",
+   "fcf_label": "FY21",
+   "fcf_b": 1.191,
+   "fcf_note": "cash from operating activities $1,562M less capital expenditures $371M",
+   "cash_b": 1.005,
+   "cash_note": "cash and cash equivalents $1,005M at FY21 year end",
+   "dividend_annual": 2.36,
+   "dividend_note": "$0.59 a quarter: 'The latest quarterly dividend of 59 cents per share was approved by the board of directors on January 20, 2022' (FY2021 10-K)",
+   "cash_return_text": "purchase of treasury stock $210M in FY21 (FY2021 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Performance Coatings",
+     10.333,
+     21.6
+    ],
+    [
+     "Industrial Coatings",
+     6.469,
+     21.2
+    ]
+   ],
+   "groups_basis": "FY21 net sales by reportable segment (FY2021 10-K, segment results)",
+   "why": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2021 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2021 10-K); the only 'cyclical' in the FY2021 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2021 10-K)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope names no maker of coatings; the FY2021 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2021 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG has no television network; the FY2021 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2021 10-K's words on climate are about its own emissions ('In 2021, we again made significant progress reducing our energy intensity, greenhouse gas emissions intensity and waste intensity.')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2021 10-K names electric or battery cars as customers for its products ('solutions for autonomous and battery-powered vehicles')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG runs no payments network, bank or exchange; the FY2021 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2021 10-K contains neither 'artificial intelligence' nor 'generative'"
+    }
+   },
+   "eps_published": {},
+   "shares_published": {
+    "2012": "2015-02-19"
+   }
+  },
+  {
+   "published": "2023-02-16",
+   "sources": [
+    "PP84",
+    "PP92",
+    "PP102",
+    "PP110",
+    "PP116",
+    "PP124",
+    "PP131",
+    "PP138"
+   ],
+   "company": "PPG Industries, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY22",
+   "business_line": "coatings and specialty materials",
+   "eps_gaap": {
+    "2013": 3.16,
+    "2014": 3.82,
+    "2015": 4.79,
+    "2016": 2.04,
+    "2017": 5.31,
+    "2018": 5.4,
+    "2019": 5.22,
+    "2020": 4.44,
+    "2021": 5.93,
+    "2022": 4.33
+   },
+   "eps_normalized": {
+    "2013": 3.16,
+    "2014": 3.82,
+    "2015": 5.33,
+    "2016": 5.64,
+    "2017": 5.86,
+    "2018": 5.92,
+    "2019": 6.22,
+    "2020": 5.7,
+    "2021": 5.93,
+    "2022": 4.33
+   },
+   "eps_sources": {
+    "2013": "PP102",
+    "2014": "PP110",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP110",
+    "2018": "PP116",
+    "2019": "PP124",
+    "2020": "PP124",
+    "2021": "PP138",
+    "2022": "PP138"
+   },
+   "revenue_usd_b": {
+    "2013": 13.198,
+    "2014": 14.25,
+    "2015": 14.241,
+    "2016": 14.27,
+    "2017": 14.748,
+    "2018": 15.374,
+    "2019": 15.146,
+    "2020": 13.834,
+    "2021": 16.802,
+    "2022": 17.652
+   },
+   "revenue_sources": {
+    "2013": "PP102",
+    "2014": "PP110",
+    "2015": "PP116",
+    "2016": "PP124",
+    "2017": "PP124",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP138",
+    "2022": "PP138"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2013": 290.2,
+    "2014": 279.6,
+    "2015": 273.6,
+    "2016": 267.4,
+    "2017": 257.8,
+    "2018": 245.4,
+    "2019": 238.2,
+    "2020": 237.9,
+    "2021": 239.4,
+    "2022": 237.3
+   },
+   "shares_sources": {
+    "2013": "PP84",
+    "2014": "PP92",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP116",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP138",
+    "2022": "PP138"
+   },
+   "shares_note": "adjusted weighted average common shares outstanding, diluted, millions (the earnings-per-share notes)",
+   "pe_window_start": null,
+   "normalization": "diluted EPS before accounting changes, each year from the latest filing that reports it; 2021-2022 GAAP ($5.93 and $4.33): the company's adjusted figure also leaves out amortization of acquired intangibles, which recurs, and no filing prints the year without its listed one-offs alone (the AVGO, PFE and V rule; adjusted $6.77 and $6.05, shown only); 2015-2020 at the company's $5.33, $5.64, $5.86, $5.92, $6.22 and $5.70 without the charges and gains it lists, amortization left in, each from the latest 10-K that prints it (GAAP $4.79, $2.04, $5.31, $5.40, $5.22 and $4.44), the ACN rule; 2013 and 2014 GAAP ($3.16, $3.82), as no filing prints a full year on that basis without one-offs, seams as published",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.82,
+   "prev_fy_pretax_margin_note": "FY22 income before income taxes $1,381M / net sales $17,652M (FY2022 10-K)",
+   "prev_fy_gross_margin": 37.14,
+   "prev_fy_sales_growth": 5.1,
+   "prev_fy_coat_pct": 5.1,
+   "prev_fy_chem_pct": null,
+   "tax_rate": 0.2353,
+   "tax_note": "FY22 income tax expense $325M / pre-tax $1,381M (FY2022 10-K)",
+   "fcf_label": "FY22",
+   "fcf_b": 0.445,
+   "fcf_note": "cash from operating activities $963M less capital expenditures $518M",
+   "cash_b": 1.099,
+   "cash_note": "cash and cash equivalents $1,099M at FY22 year end",
+   "dividend_annual": 2.48,
+   "dividend_note": "$0.62 a quarter: 'The latest quarterly dividend of 62 cents per share was approved by the board of directors on January 19, 2023' (FY2022 10-K)",
+   "cash_return_text": "purchase of treasury stock $190M in FY22 (FY2022 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Performance Coatings",
+     10.694,
+     3.5
+    ],
+    [
+     "Industrial Coatings",
+     6.958,
+     7.6
+    ]
+   ],
+   "groups_basis": "FY22 net sales by reportable segment (FY2022 10-K, segment results)",
+   "why": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2022 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2022 10-K); the only 'cyclical' in the FY2022 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2022 10-K)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope names no maker of coatings; the FY2022 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2022 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG has no television network; the FY2022 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2022 10-K's words on climate are about its own emissions ('continued focus on reducing greenhouse gas emissions, water withdrawal and total energy use')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2022 10-K names electric or battery cars as customers for its products ('The growth of China’s electric vehicle subsegment, including significant opportunities for export activity, should benefit the Company’s automotive OEM business')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG runs no payments network, bank or exchange; the FY2022 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2022 10-K contains neither 'artificial intelligence' nor 'generative'"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG makes no food, drink, drug or medical device; the FY2022 10-K contains none of 'GLP-1', 'obesity' and 'weight loss'"
+    }
+   },
+   "eps_published": {},
+   "shares_published": {}
+  },
+  {
+   "published": "2024-02-15",
+   "sources": [
+    "PP92",
+    "PP102",
+    "PP110",
+    "PP116",
+    "PP124",
+    "PP131",
+    "PP138",
+    "PP145"
+   ],
+   "company": "PPG Industries, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY23",
+   "business_line": "coatings and specialty materials",
+   "eps_gaap": {
+    "2014": 3.82,
+    "2015": 4.79,
+    "2016": 2.04,
+    "2017": 5.31,
+    "2018": 5.4,
+    "2019": 5.22,
+    "2020": 4.44,
+    "2021": 5.93,
+    "2022": 4.33,
+    "2023": 5.35
+   },
+   "eps_normalized": {
+    "2014": 3.82,
+    "2015": 5.33,
+    "2016": 5.64,
+    "2017": 5.86,
+    "2018": 5.92,
+    "2019": 6.22,
+    "2020": 5.7,
+    "2021": 5.93,
+    "2022": 4.33,
+    "2023": 5.35
+   },
+   "eps_sources": {
+    "2014": "PP110",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP110",
+    "2018": "PP116",
+    "2019": "PP124",
+    "2020": "PP124",
+    "2021": "PP145",
+    "2022": "PP145",
+    "2023": "PP145"
+   },
+   "revenue_usd_b": {
+    "2014": 14.25,
+    "2015": 14.241,
+    "2016": 14.27,
+    "2017": 14.748,
+    "2018": 15.374,
+    "2019": 15.146,
+    "2020": 13.834,
+    "2021": 16.802,
+    "2022": 17.652,
+    "2023": 18.246
+   },
+   "revenue_sources": {
+    "2014": "PP110",
+    "2015": "PP116",
+    "2016": "PP124",
+    "2017": "PP124",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP145",
+    "2023": "PP145"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2014": 279.6,
+    "2015": 273.6,
+    "2016": 267.4,
+    "2017": 257.8,
+    "2018": 245.4,
+    "2019": 238.2,
+    "2020": 237.9,
+    "2021": 239.4,
+    "2022": 237.3,
+    "2023": 237.2
+   },
+   "shares_sources": {
+    "2014": "PP92",
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP116",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP145",
+    "2023": "PP145"
+   },
+   "shares_note": "adjusted weighted average common shares outstanding, diluted, millions (the earnings-per-share notes)",
+   "pe_window_start": null,
+   "normalization": "diluted EPS before accounting changes, each year from the latest filing that reports it; 2021-2023 GAAP ($5.93, $4.33 and $5.35): the company's adjusted figure also leaves out amortization of acquired intangibles, which recurs, and no filing prints the year without its listed one-offs alone (the AVGO, PFE and V rule; adjusted $6.77, $6.05 and $7.67, shown only); 2015-2020 at the company's $5.33, $5.64, $5.86, $5.92, $6.22 and $5.70 without the charges and gains it lists, amortization left in, each from the latest 10-K that prints it (GAAP $4.79, $2.04, $5.31, $5.40, $5.22 and $4.44), the ACN rule; 2014 GAAP $3.82, as no filing prints a full year on that basis without one-offs, seams as published",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 9.58,
+   "prev_fy_pretax_margin_note": "FY23 income before income taxes $1,748M / net sales $18,246M (FY2023 10-K)",
+   "prev_fy_gross_margin": 41.11,
+   "prev_fy_sales_growth": 3.4,
+   "prev_fy_coat_pct": 3.4,
+   "prev_fy_chem_pct": null,
+   "tax_rate": 0.2511,
+   "tax_note": "FY23 income tax expense $439M / pre-tax $1,748M (FY2023 10-K)",
+   "fcf_label": "FY23",
+   "fcf_b": 1.862,
+   "fcf_note": "cash from operating activities $2,411M less capital expenditures $549M",
+   "cash_b": 1.514,
+   "cash_note": "cash and cash equivalents $1,514M at FY23 year end",
+   "dividend_annual": 2.6,
+   "dividend_note": "$0.65 a quarter: 'The latest quarterly dividend of 65 cents per share was approved by the board of directors on January 18, 2024' (FY2023 10-K)",
+   "cash_return_text": "purchase of treasury stock $86M in FY23 (FY2023 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Performance Coatings",
+     11.164,
+     4.4
+    ],
+    [
+     "Industrial Coatings",
+     7.082,
+     1.8
+    ]
+   ],
+   "groups_basis": "FY23 net sales by reportable segment (FY2023 10-K, segment results)",
+   "why": "'business is comprised of two reportable business segments: Performance Coatings and Industrial Coatings' (FY2023 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2023 10-K); the only 'cyclical' in the FY2023 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2023 10-K)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope names no maker of coatings; the FY2023 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2023 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG has no television network; the FY2023 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2023 10-K's words on climate are about its own emissions ('continued focus on reducing greenhouse gas emissions, water withdrawal and total energy use')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2023 10-K names electric or battery cars as customers for its products ('including combustion engine, commercial, and electric vehicles, and automotive parts and accessories, including battery-related components')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG runs no payments network, bank or exchange; the FY2023 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2023 10-K contains neither 'artificial intelligence' nor 'generative'"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG makes no food, drink, drug or medical device; the FY2023 10-K contains none of 'GLP-1', 'obesity' and 'weight loss'"
+    }
+   },
+   "eps_published": {},
+   "shares_published": {}
+  },
+  {
+   "published": "2025-02-20",
+   "sources": [
+    "PP102",
+    "PP110",
+    "PP116",
+    "PP124",
+    "PP131",
+    "PP138",
+    "PP145",
+    "PP152"
+   ],
+   "company": "PPG Industries, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY24",
+   "business_line": "coatings and specialty products",
+   "eps_gaap": {
+    "2015": 4.79,
+    "2016": 2.04,
+    "2017": 5.31,
+    "2018": 5.4,
+    "2019": 5.22,
+    "2020": 4.44,
+    "2021": 5.93,
+    "2022": 4.24,
+    "2023": 5.16,
+    "2024": 5.72
+   },
+   "eps_normalized": {
+    "2015": 5.33,
+    "2016": 5.64,
+    "2017": 5.86,
+    "2018": 5.92,
+    "2019": 6.22,
+    "2020": 5.7,
+    "2021": 5.93,
+    "2022": 4.24,
+    "2023": 5.16,
+    "2024": 5.72
+   },
+   "eps_sources": {
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP110",
+    "2018": "PP116",
+    "2019": "PP124",
+    "2020": "PP124",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP152",
+    "2024": "PP152"
+   },
+   "revenue_usd_b": {
+    "2015": 14.241,
+    "2016": 14.27,
+    "2017": 14.748,
+    "2018": 15.374,
+    "2019": 15.146,
+    "2020": 13.834,
+    "2021": 16.802,
+    "2022": 15.614,
+    "2023": 16.242,
+    "2024": 15.845
+   },
+   "revenue_sources": {
+    "2015": "PP116",
+    "2016": "PP124",
+    "2017": "PP124",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP152",
+    "2024": "PP152"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2015": 273.6,
+    "2016": 267.4,
+    "2017": 257.8,
+    "2018": 245.4,
+    "2019": 238.2,
+    "2020": 237.9,
+    "2021": 239.4,
+    "2022": 237.3,
+    "2023": 237.2,
+    "2024": 234.9
+   },
+   "shares_sources": {
+    "2015": "PP102",
+    "2016": "PP110",
+    "2017": "PP116",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP152",
+    "2024": "PP152"
+   },
+   "shares_note": "adjusted weighted average common shares outstanding, diluted, millions (the earnings-per-share notes)",
+   "pe_window_start": null,
+   "normalization": "diluted EPS before accounting changes, each year from the latest filing that reports it; 2021-2024 GAAP ($5.93, $4.24, $5.16 and $5.72): the company's adjusted figure also leaves out amortization of acquired intangibles, which recurs, and no filing prints the year without its listed one-offs alone (the AVGO, PFE and V rule; adjusted $6.77, $5.84, $7.42 and $7.87, shown only); 2015-2020 at the company's $5.33, $5.64, $5.86, $5.92, $6.22 and $5.70 without the charges and gains it lists, amortization left in, each from the latest 10-K that prints it (GAAP $4.79, $2.04, $5.31, $5.40, $5.22 and $4.44), the ACN rule; 2022 and later without the U.S. and Canada architectural coatings business, 2021 and earlier with it, as last published, seams as published",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 11.69,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes $1,852M / net sales $15,845M (FY2024 10-K)",
+   "prev_fy_gross_margin": 41.61,
+   "prev_fy_sales_growth": -2.4,
+   "prev_fy_coat_pct": -2.4,
+   "prev_fy_chem_pct": null,
+   "tax_rate": 0.2565,
+   "tax_note": "FY24 income tax expense $475M / pre-tax $1,852M (FY2024 10-K)",
+   "fcf_label": "FY24",
+   "fcf_b": 0.67,
+   "fcf_note": "cash from operating activities of continuing operations $1,391M less capital expenditures $721M",
+   "cash_b": 1.27,
+   "cash_note": "cash and cash equivalents $1,270M at FY24 year end",
+   "dividend_annual": 2.72,
+   "dividend_note": "$0.68 a quarter: 'The latest quarterly dividend of 68 cents per share was approved by the board of directors on January 16, 2025' (FY2024 10-K)",
+   "cash_return_text": "purchase of treasury stock $752M in FY24 (FY2024 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Industrial Coatings",
+     6.687,
+     -5.7
+    ],
+    [
+     "Performance Coatings",
+     5.237,
+     2.0
+    ],
+    [
+     "Global Architectural Coatings",
+     3.921,
+     -2.5
+    ]
+   ],
+   "groups_basis": "FY24 net sales by reportable segment (FY2024 10-K, segment results)",
+   "why": "'business is comprised of three reportable business segments: Global Architectural Coatings, Performance Coatings and Industrial Coatings' (FY2024 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2024 10-K); the only 'cyclical' in the FY2024 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2024 10-K); 'In December 2024, PPG completed the sale of 100% of its architectural coatings business in the U.S. and Canada' (FY2024 10-K)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope names no maker of coatings; the FY2024 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2024 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG has no television network; the FY2024 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2024 10-K's words on climate are about its own emissions ('continued focus on reducing greenhouse gas emissions, water withdrawal and total energy use')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2024 10-K names electric or battery cars as customers for its products ('including combustion engine, commercial, and electric vehicles, and automotive parts and accessories, including battery-related components')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG runs no payments network, bank or exchange; the FY2024 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2024 10-K names artificial intelligence only among the tools of cyber-attacks ('The techniques, tools and tactics used in cyber-attacks evolve rapidly, including from emerging technologies such as advanced automation or artificial intelligence')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG makes no food, drink, drug or medical device; the FY2024 10-K contains none of 'GLP-1', 'obesity' and 'weight loss'"
+    }
+   },
+   "eps_published": {},
+   "shares_published": {}
+  },
+  {
+   "published": "2026-02-19",
+   "sources": [
+    "PP110",
+    "PP116",
+    "PP124",
+    "PP131",
+    "PP138",
+    "PP145",
+    "PP152",
+    "PP158"
+   ],
+   "company": "PPG Industries, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY25",
+   "business_line": "coatings and specialty products",
+   "eps_gaap": {
+    "2016": 2.04,
+    "2017": 5.31,
+    "2018": 5.4,
+    "2019": 5.22,
+    "2020": 4.44,
+    "2021": 5.93,
+    "2022": 4.24,
+    "2023": 5.16,
+    "2024": 5.72,
+    "2025": 6.92
+   },
+   "eps_normalized": {
+    "2016": 5.64,
+    "2017": 5.86,
+    "2018": 5.92,
+    "2019": 6.22,
+    "2020": 5.7,
+    "2021": 5.93,
+    "2022": 4.24,
+    "2023": 5.16,
+    "2024": 5.72,
+    "2025": 6.92
+   },
+   "eps_sources": {
+    "2016": "PP110",
+    "2017": "PP110",
+    "2018": "PP116",
+    "2019": "PP124",
+    "2020": "PP124",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP158",
+    "2024": "PP158",
+    "2025": "PP158"
+   },
+   "revenue_usd_b": {
+    "2016": 14.27,
+    "2017": 14.748,
+    "2018": 15.374,
+    "2019": 15.146,
+    "2020": 13.834,
+    "2021": 16.802,
+    "2022": 15.614,
+    "2023": 16.242,
+    "2024": 15.845,
+    "2025": 15.875
+   },
+   "revenue_sources": {
+    "2016": "PP124",
+    "2017": "PP124",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP158",
+    "2024": "PP158",
+    "2025": "PP158"
+   },
+   "revenue_label": "net sales",
+   "diluted_shares_m": {
+    "2016": 267.4,
+    "2017": 257.8,
+    "2018": 245.4,
+    "2019": 238.2,
+    "2020": 237.9,
+    "2021": 239.4,
+    "2022": 237.3,
+    "2023": 237.2,
+    "2024": 234.9,
+    "2025": 227.1
+   },
+   "shares_sources": {
+    "2016": "PP110",
+    "2017": "PP116",
+    "2018": "PP124",
+    "2019": "PP131",
+    "2020": "PP138",
+    "2021": "PP145",
+    "2022": "PP152",
+    "2023": "PP158",
+    "2024": "PP158",
+    "2025": "PP158"
+   },
+   "shares_note": "adjusted weighted average common shares outstanding, diluted, millions (the earnings-per-share notes)",
+   "pe_window_start": null,
+   "normalization": "diluted EPS before accounting changes, each year from the latest filing that reports it; 2021-2025 GAAP ($5.93, $4.24, $5.16, $5.72 and $6.92): the company's adjusted figure also leaves out amortization of acquired intangibles, which recurs, and no filing prints the year without its listed one-offs alone (the AVGO, PFE and V rule; adjusted $6.77, $5.84, $7.42, $7.87 and $7.58, shown only); 2016-2020 at the company's $5.64, $5.86, $5.92, $6.22 and $5.70 without the charges and gains it lists, amortization left in, each from the latest 10-K that prints it (GAAP $2.04, $5.31, $5.40, $5.22 and $4.44), the ACN rule; 2022 and later without the U.S. and Canada architectural coatings business, 2021 and earlier with it, as last published, seams as published",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 12.88,
+   "prev_fy_pretax_margin_note": "FY25 income before income taxes $2,045M / net sales $15,875M (FY2025 10-K)",
+   "prev_fy_gross_margin": 41.32,
+   "prev_fy_sales_growth": 0.2,
+   "prev_fy_coat_pct": 0.2,
+   "prev_fy_chem_pct": null,
+   "tax_rate": 0.224,
+   "tax_note": "FY25 income tax expense $458M / pre-tax $2,045M (FY2025 10-K)",
+   "fcf_label": "FY25",
+   "fcf_b": 1.158,
+   "fcf_note": "cash from operating activities of continuing operations $1,936M less capital expenditures $778M",
+   "cash_b": 2.163,
+   "cash_note": "cash and cash equivalents $2,163M at FY25 year end",
+   "dividend_annual": 2.84,
+   "dividend_note": "$0.71 a quarter: 'The latest quarterly dividend of 71 cents per share was approved by the board of directors on January 15, 2026' (FY2025 10-K)",
+   "cash_return_text": "purchase of treasury stock $790M in FY25 (FY2025 10-K, statement of cash flows)",
+   "groups": [
+    [
+     "Industrial Coatings",
+     6.524,
+     -2.4
+    ],
+    [
+     "Performance Coatings",
+     5.513,
+     5.3
+    ],
+    [
+     "Global Architectural Coatings",
+     3.838,
+     -2.1
+    ]
+   ],
+   "groups_basis": "FY25 net sales by reportable segment (FY2025 10-K, segment results)",
+   "why": "'business is comprised of three reportable business segments:' (FY2025 10-K); 'Our financial results are significantly affected by the cost of raw materials.' (FY2025 10-K); the only 'cyclical' in the FY2025 10-K is about the seasons: 'These cyclical activity levels result in the collection of outstanding receivables and lower inventory' (FY2025 10-K)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope names no maker of coatings; the FY2025 10-K does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope is retailers, malls and distributors, and PPG makes the paint its stores sell ('Company-owned stores, home centers and other regional or national consumer retail outlets, paint dealers, concessionaires, independent distributors and direct to consumers'); the FY2025 10-K contains none of 'e-commerce', 'internet', 'online' and 'Amazon'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG has no television network; the FY2025 10-K does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG holds no oil, gas or coal reserves and no refinery; the FY2025 10-K's words on climate are about its own emissions ('continued focus on reducing greenhouse gas emissions, water withdrawal and total energy use')"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG sells carmakers coatings, adhesives and sealants, no powertrain part and no fuel, so an electric car needs its products as another car does; the FY2025 10-K names electric or battery cars as customers for its products ('including combustion engine, commercial, and electric vehicles, and automotive parts and accessories, including battery-related components')"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG runs no payments network, bank or exchange; the FY2025 10-K contains none of 'cryptocurrency', 'blockchain' and 'bitcoin'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG's product is paint and coatings, not software, hours of service or information; the FY2025 10-K names artificial intelligence among the tools of cyber-attacks and as a technology PPG uses ('We are incorporating artificial intelligence technologies into our research, products, services and processes.', 'we face risks of competitive disadvantage if our competitors are able to more effectively use AI to create products or services at a lower cost or higher quality'), not as a substitute for its products"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: PPG makes no food, drink, drug or medical device; the FY2025 10-K contains none of 'GLP-1', 'obesity' and 'weight loss'"
+    }
+   },
+   "eps_published": {},
+   "shares_published": {}
   }
  ],
  "history_restatements": [
@@ -6410,6 +7556,868 @@
    "note": "'supply-chain disruptions worsened during the quarter'",
    "no_optical": true,
    "no_glass": true
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-21",
+   "source": "PP130",
+   "release": "Jan 21",
+   "release_time": "8-K accepted 2022-01-20 16:48 ET, after the close",
+   "raw": {
+    "rev_m": 4190.0,
+    "rev_prior_m": 3757.0,
+    "cos_m": 2692.0,
+    "cos_prior_m": 2140.0,
+    "pretax_m": 282.0,
+    "pretax_prior_m": 345.0,
+    "diluted_shares_m": 239.2,
+    "coat_m": 4190.0,
+    "coat_prior_m": 3757.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.19,
+   "sales_pct": 11.5,
+   "coat_pct": 11.5,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,507M + $1,683M against $2,167M + $1,590M (the release's segment tables)",
+   "gross_margin": 35.75,
+   "gross_margin_bp": -728.8,
+   "pretax_margin": 6.73,
+   "pretax_margin_bp": -245.3,
+   "eps_q": 1.12,
+   "eps_q_prior": 1.14,
+   "diluted_shares_m": 239.2,
+   "next_print": "Q1 2022 print (mid-April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.12 against $1.14; the company's adjusted $1.26 against $1.69 (without amortization of acquired intangibles too; shown only)",
+   "note": "the pre-tax margin carries business restructuring costs ($67M) and a pension settlement charge ($50M)",
+   "no_optical": true,
+   "no_glass": true,
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 5.93,
+    "revenue_usd_b": 16.802,
+    "revenue_label": "net sales",
+    "diluted_shares_m": 239.4,
+    "normalization_note": "FY21 $5.93 GAAP diluted EPS from continuing operations (the company's adjusted $6.77 also leaves out amortization of acquired intangibles, $0.55, which recurs; Q4 2021 release)",
+    "pretax_margin": 10.8,
+    "pretax_margin_note": "FY21 income before income taxes $1,815M / net sales $16,802M (Q4 2021 release)",
+    "gross_margin": 38.78,
+    "sales_growth": 21.5,
+    "coat_pct": 21.5,
+    "chem_pct": null,
+    "tax_rate": 0.2061,
+    "tax_note": "FY21 income tax expense $374M / pre-tax $1,815M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-22",
+   "source": "PP132",
+   "release": "Apr 22",
+   "release_time": "8-K accepted 2022-04-21 16:41 ET, after the close",
+   "raw": {
+    "rev_m": 4308.0,
+    "rev_prior_m": 3881.0,
+    "cos_m": 2698.0,
+    "cos_prior_m": 2232.0,
+    "pretax_m": 78.0,
+    "pretax_prior_m": 499.0,
+    "diluted_shares_m": 238.2,
+    "coat_m": 4308.0,
+    "coat_prior_m": 3881.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.308,
+   "sales_pct": 11.0,
+   "coat_pct": 11.0,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,570M + $1,738M against $2,319M + $1,562M (the release's segment tables)",
+   "gross_margin": 37.37,
+   "gross_margin_bp": -511.7,
+   "pretax_margin": 1.81,
+   "pretax_margin_bp": -1104.7,
+   "eps_q": 0.08,
+   "eps_q_prior": 1.58,
+   "diluted_shares_m": 238.2,
+   "next_print": "Q2 2022 print (mid-July)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.08 against $1.58; the company's adjusted $1.37 against $1.88 (without amortization of acquired intangibles too; shown only)",
+   "note": "the pre-tax margin carries a $290M impairment charge ('In the first quarter 2022, the Company recorded impairment and other related charges associated with the wind down of the company’s operations in Russia.')",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-22",
+   "source": "PP133",
+   "release": "Jul 22",
+   "release_time": "8-K accepted 2022-07-21 16:41 ET, after the close",
+   "raw": {
+    "rev_m": 4691.0,
+    "rev_prior_m": 4359.0,
+    "cos_m": 2954.0,
+    "cos_prior_m": 2629.0,
+    "pretax_m": 566.0,
+    "pretax_prior_m": 593.0,
+    "diluted_shares_m": 237.6,
+    "coat_m": 4691.0,
+    "coat_prior_m": 4359.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.691,
+   "sales_pct": 7.6,
+   "coat_pct": 7.6,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,929M + $1,762M against $2,749M + $1,610M (the release's segment tables)",
+   "gross_margin": 37.03,
+   "gross_margin_bp": -266.0,
+   "pretax_margin": 12.07,
+   "pretax_margin_bp": -153.8,
+   "eps_q": 1.86,
+   "eps_q_prior": 1.8,
+   "diluted_shares_m": 237.6,
+   "next_print": "Q3 2022 print (mid-October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.86 against $1.80; the company's adjusted $1.81 against $1.94 (without amortization of acquired intangibles too; shown only)",
+   "note": "the pre-tax margin carries impairment income of $60M",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-20",
+   "source": "PP135",
+   "release": "Oct 20",
+   "release_time": "8-K accepted 2022-10-19 17:01 ET, after the close",
+   "raw": {
+    "rev_m": 4468.0,
+    "rev_prior_m": 4372.0,
+    "cos_m": 2821.0,
+    "cos_prior_m": 2733.0,
+    "pretax_m": 418.0,
+    "pretax_prior_m": 441.0,
+    "diluted_shares_m": 236.6,
+    "coat_m": 4468.0,
+    "coat_prior_m": 4372.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.468,
+   "sales_pct": 2.2,
+   "coat_pct": 2.2,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,705M + $1,763M against $2,758M + $1,614M (the release's segment tables)",
+   "gross_margin": 36.86,
+   "gross_margin_bp": -62.6,
+   "pretax_margin": 9.36,
+   "pretax_margin_bp": -73.2,
+   "eps_q": 1.39,
+   "eps_q_prior": 1.43,
+   "diluted_shares_m": 236.6,
+   "next_print": "Q4 2022 print (mid-January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.39 against $1.43; the company's adjusted $1.66 against $1.69 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-20",
+   "source": "PP137",
+   "release": "Jan 20",
+   "release_time": "8-K accepted 2023-01-19 16:40 ET, after the close",
+   "raw": {
+    "rev_m": 4185.0,
+    "rev_prior_m": 4190.0,
+    "cos_m": 2623.0,
+    "cos_prior_m": 2692.0,
+    "pretax_m": 319.0,
+    "pretax_prior_m": 282.0,
+    "diluted_shares_m": 236.6,
+    "coat_m": 4185.0,
+    "coat_prior_m": 4190.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.185,
+   "sales_pct": -0.1,
+   "coat_pct": -0.1,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,490M + $1,695M against $2,507M + $1,683M (the release's segment tables)",
+   "gross_margin": 37.32,
+   "gross_margin_bp": 157.2,
+   "pretax_margin": 7.62,
+   "pretax_margin_bp": 89.2,
+   "eps_q": 1.01,
+   "eps_q_prior": 1.12,
+   "diluted_shares_m": 236.6,
+   "next_print": "Q1 2023 print (mid-April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.01 against $1.12; the company's adjusted $1.22 against $1.26 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true,
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 4.33,
+    "revenue_usd_b": 17.652,
+    "revenue_label": "net sales",
+    "diluted_shares_m": 237.3,
+    "normalization_note": "FY22 $4.33 GAAP diluted EPS from continuing operations (the company's adjusted $6.05 also leaves out amortization of acquired intangibles, $0.53, which recurs; Q4 2022 release)",
+    "pretax_margin": 7.82,
+    "pretax_margin_note": "FY22 income before income taxes $1,381M / net sales $17,652M (Q4 2022 release)",
+    "gross_margin": 37.14,
+    "sales_growth": 5.1,
+    "coat_pct": 5.1,
+    "chem_pct": null,
+    "tax_rate": 0.2353,
+    "tax_note": "FY22 income tax expense $325M / pre-tax $1,381M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-21",
+   "source": "PP140",
+   "release": "Apr 21",
+   "release_time": "8-K accepted 2023-04-20 16:41 ET, after the close",
+   "raw": {
+    "rev_m": 4380.0,
+    "rev_prior_m": 4308.0,
+    "cos_m": 2596.0,
+    "cos_prior_m": 2698.0,
+    "pretax_m": 353.0,
+    "pretax_prior_m": 78.0,
+    "diluted_shares_m": 236.9,
+    "coat_m": 4380.0,
+    "coat_prior_m": 4308.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.38,
+   "sales_pct": 1.7,
+   "coat_pct": 1.7,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,628M + $1,752M against $2,570M + $1,738M (the release's segment tables)",
+   "gross_margin": 40.73,
+   "gross_margin_bp": 335.8,
+   "pretax_margin": 8.06,
+   "pretax_margin_bp": 624.9,
+   "eps_q": 1.11,
+   "eps_q_prior": 0.08,
+   "diluted_shares_m": 236.9,
+   "next_print": "Q2 2023 print (mid-July)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.11 against $0.08; the company's adjusted $1.82 against $1.37 (without amortization of acquired intangibles too; shown only)",
+   "note": "the pre-tax margin carries a $190M charge ('PPG purchased group annuity contracts that transferred pension benefit obligations for certain of the company’s retirees in the U.S. to third-party insurance companies, resulting in a non-cash pension settlement charge'); the year-ago quarter's carries a $290M impairment charge",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-21",
+   "source": "PP141",
+   "release": "Jul 21",
+   "release_time": "8-K accepted 2023-07-20 16:50 ET, after the close",
+   "raw": {
+    "rev_m": 4872.0,
+    "rev_prior_m": 4691.0,
+    "cos_m": 2866.0,
+    "cos_prior_m": 2954.0,
+    "pretax_m": 646.0,
+    "pretax_prior_m": 566.0,
+    "diluted_shares_m": 237.3,
+    "coat_m": 4872.0,
+    "coat_prior_m": 4691.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.872,
+   "sales_pct": 3.9,
+   "coat_pct": 3.9,
+   "chem_pct": null,
+   "seg_note": "coatings segments $3,041M + $1,831M against $2,929M + $1,762M (the release's segment tables)",
+   "gross_margin": 41.17,
+   "gross_margin_bp": 414.6,
+   "pretax_margin": 13.26,
+   "pretax_margin_bp": 119.4,
+   "eps_q": 2.06,
+   "eps_q_prior": 1.86,
+   "diluted_shares_m": 237.3,
+   "next_print": "Q3 2023 print (mid-October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $2.06 against $1.86; the company's adjusted $2.25 against $1.81 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-19",
+   "source": "PP142",
+   "release": "Oct 19",
+   "release_time": "8-K accepted 2023-10-18 16:21 ET, after the close",
+   "raw": {
+    "rev_m": 4644.0,
+    "rev_prior_m": 4468.0,
+    "cos_m": 2752.0,
+    "cos_prior_m": 2821.0,
+    "pretax_m": 557.0,
+    "pretax_prior_m": 418.0,
+    "diluted_shares_m": 237.5,
+    "coat_m": 4644.0,
+    "coat_prior_m": 4468.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.644,
+   "sales_pct": 3.9,
+   "coat_pct": 3.9,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,880M + $1,764M against $2,705M + $1,763M (the release's segment tables)",
+   "gross_margin": 40.74,
+   "gross_margin_bp": 387.9,
+   "pretax_margin": 11.99,
+   "pretax_margin_bp": 263.9,
+   "eps_q": 1.79,
+   "eps_q_prior": 1.39,
+   "diluted_shares_m": 237.5,
+   "next_print": "Q4 2023 print (mid-January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.79 against $1.39; the company's adjusted $2.07 against $1.66 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-19",
+   "source": "PP144",
+   "release": "Jan 19",
+   "release_time": "8-K accepted 2024-01-18 16:16 ET, after the close",
+   "raw": {
+    "rev_m": 4350.0,
+    "rev_prior_m": 4185.0,
+    "cos_m": 2531.0,
+    "cos_prior_m": 2623.0,
+    "pretax_m": 192.0,
+    "pretax_prior_m": 319.0,
+    "diluted_shares_m": 237.3,
+    "coat_m": 4350.0,
+    "coat_prior_m": 4185.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.35,
+   "sales_pct": 3.9,
+   "coat_pct": 3.9,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,615M + $1,735M against $2,490M + $1,695M (the release's segment tables)",
+   "gross_margin": 41.82,
+   "gross_margin_bp": 449.2,
+   "pretax_margin": 4.41,
+   "pretax_margin_bp": -320.9,
+   "eps_q": 0.38,
+   "eps_q_prior": 1.01,
+   "diluted_shares_m": 237.3,
+   "next_print": "Q1 2024 print (mid-April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.38 against $1.01; the company's adjusted $1.53 against $1.22 (without amortization of acquired intangibles too; shown only)",
+   "note": "the pre-tax margin carries a $160M impairment charge ('non-cash charge of $0.67 reflecting goodwill impairment for the Traffic Solutions business')",
+   "no_optical": true,
+   "no_glass": true,
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 5.35,
+    "revenue_usd_b": 18.246,
+    "revenue_label": "net sales",
+    "diluted_shares_m": 237.2,
+    "normalization_note": "FY23 $5.35 GAAP diluted EPS from continuing operations (the company's adjusted $7.67 also leaves out amortization of acquired intangibles, $0.51, which recurs; Q4 2023 release)",
+    "pretax_margin": 9.58,
+    "pretax_margin_note": "FY23 income before income taxes $1,748M / net sales $18,246M (Q4 2023 release)",
+    "gross_margin": 41.11,
+    "sales_growth": 3.4,
+    "coat_pct": 3.4,
+    "chem_pct": null,
+    "tax_rate": 0.2511,
+    "tax_note": "FY23 income tax expense $439M / pre-tax $1,748M"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-19",
+   "source": "PP146",
+   "release": "Apr 19",
+   "release_time": "8-K accepted 2024-04-18 16:12 ET, after the close",
+   "raw": {
+    "rev_m": 4311.0,
+    "rev_prior_m": 4380.0,
+    "cos_m": 2445.0,
+    "cos_prior_m": 2596.0,
+    "pretax_m": 538.0,
+    "pretax_prior_m": 353.0,
+    "diluted_shares_m": 236.9,
+    "coat_m": 4311.0,
+    "coat_prior_m": 4380.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.311,
+   "sales_pct": -1.6,
+   "coat_pct": -1.6,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,614M + $1,697M against $2,628M + $1,752M (the release's segment tables)",
+   "gross_margin": 43.28,
+   "gross_margin_bp": 255.4,
+   "pretax_margin": 12.48,
+   "pretax_margin_bp": 442.0,
+   "eps_q": 1.69,
+   "eps_q_prior": 1.11,
+   "diluted_shares_m": 236.9,
+   "next_print": "Q2 2024 print (mid-July)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.69 against $1.11; the company's adjusted $1.86 against $1.82 (without amortization of acquired intangibles too; shown only)",
+   "note": "the year-ago quarter's pre-tax margin carries a $190M pension settlement charge",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-19",
+   "source": "PP147",
+   "release": "Jul 19",
+   "release_time": "8-K accepted 2024-07-18 16:21 ET, after the close",
+   "raw": {
+    "rev_m": 4794.0,
+    "rev_prior_m": 4872.0,
+    "cos_m": 2734.0,
+    "cos_prior_m": 2866.0,
+    "pretax_m": 693.0,
+    "pretax_prior_m": 646.0,
+    "diluted_shares_m": 235.7,
+    "coat_m": 4794.0,
+    "coat_prior_m": 4872.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.794,
+   "sales_pct": -1.6,
+   "coat_pct": -1.6,
+   "chem_pct": null,
+   "seg_note": "coatings segments $3,048M + $1,746M against $3,041M + $1,831M (the release's segment tables)",
+   "gross_margin": 42.97,
+   "gross_margin_bp": 179.6,
+   "pretax_margin": 14.46,
+   "pretax_margin_bp": 119.6,
+   "eps_q": 2.24,
+   "eps_q_prior": 2.06,
+   "diluted_shares_m": 235.7,
+   "next_print": "Q3 2024 print (mid-October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $2.24 against $2.06; the company's adjusted $2.50 against $2.25 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-17",
+   "source": "PP149",
+   "release": "Oct 17",
+   "release_time": "8-K accepted 2024-10-16 16:13 ET, after the close",
+   "raw": {
+    "rev_m": 4575.0,
+    "rev_prior_m": 4644.0,
+    "cos_m": 2663.0,
+    "cos_prior_m": 2752.0,
+    "pretax_m": 611.0,
+    "pretax_prior_m": 557.0,
+    "diluted_shares_m": 234.3,
+    "coat_m": 4575.0,
+    "coat_prior_m": 4644.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.575,
+   "sales_pct": -1.5,
+   "coat_pct": -1.5,
+   "chem_pct": null,
+   "seg_note": "coatings segments $2,921M + $1,654M against $2,880M + $1,764M (the release's segment tables)",
+   "gross_margin": 41.79,
+   "gross_margin_bp": 105.2,
+   "pretax_margin": 13.36,
+   "pretax_margin_bp": 136.1,
+   "eps_q": 2.0,
+   "eps_q_prior": 1.79,
+   "diluted_shares_m": 234.3,
+   "next_print": "Q4 2024 print (mid-January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $2.00 against $1.79; the company's adjusted $2.13 against $2.07 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-31",
+   "source": "PP151",
+   "release": "Jan 31",
+   "release_time": "8-K accepted 2025-01-30 18:36 ET, after the close",
+   "raw": {
+    "rev_m": 3729.0,
+    "rev_prior_m": 3912.0,
+    "cos_m": 2217.0,
+    "cos_prior_m": 2300.0,
+    "pretax_m": 81.0,
+    "pretax_prior_m": 209.0,
+    "diluted_shares_m": 232.8,
+    "coat_m": 3729.0,
+    "coat_prior_m": 3912.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 3.729,
+   "sales_pct": -4.7,
+   "coat_pct": -4.7,
+   "chem_pct": null,
+   "seg_note": "coatings segments $881M + $1,262M + $1,586M against $943M + $1,233M + $1,736M (the release's segment tables, the first with three segments)",
+   "gross_margin": 40.55,
+   "gross_margin_bp": -65.9,
+   "pretax_margin": 2.17,
+   "pretax_margin_bp": -317.0,
+   "eps_q": 0.01,
+   "eps_q_prior": 0.43,
+   "diluted_shares_m": 232.8,
+   "next_print": "Q1 2025 print (late April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.01 against $0.43; the company's adjusted $1.61 against $1.56 (without amortization of acquired intangibles too; shown only)",
+   "note": "'The company’s financial results for all periods presented have been recast to reflect the divested U.S. and Canada architectural coatings business as discontinued operations.' The pre-tax margin carries business restructuring costs of $362M; the year-ago quarter's a $160M impairment charge",
+   "no_optical": true,
+   "no_glass": true,
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 5.72,
+    "revenue_usd_b": 15.845,
+    "revenue_label": "net sales",
+    "diluted_shares_m": 234.9,
+    "normalization_note": "FY24 $5.72 GAAP diluted EPS from continuing operations (the company's adjusted $7.87 also leaves out amortization of acquired intangibles, $0.42, which recurs; Q4 2024 release)",
+    "pretax_margin": 11.69,
+    "pretax_margin_note": "FY24 income before income taxes $1,852M / net sales $15,845M (Q4 2024 release)",
+    "gross_margin": 41.61,
+    "sales_growth": -2.4,
+    "coat_pct": -2.4,
+    "chem_pct": null,
+    "tax_rate": 0.2565,
+    "tax_note": "FY24 income tax expense $475M / pre-tax $1,852M",
+    "restates_eps": {
+     "2023": 5.16
+    },
+    "restates_eps_note": "FY23 $5.16 without the U.S. and Canada architectural coatings business, as that release prints it (GAAP $5.35 with it)",
+    "restates_revenue": {
+     "2022": 15.614,
+     "2023": 16.242
+    },
+    "restates_revenue_note": "FY22 and FY23 net sales $15,614M and $16,242M without the U.S. and Canada architectural coatings business, as that release prints them"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-30",
+   "source": "PP153",
+   "release": "Apr 30",
+   "release_time": "8-K accepted 2025-04-29 16:24 ET, after the close",
+   "raw": {
+    "rev_m": 3684.0,
+    "rev_prior_m": 3849.0,
+    "cos_m": 2142.0,
+    "cos_prior_m": 2205.0,
+    "pretax_m": 502.0,
+    "pretax_prior_m": 542.0,
+    "diluted_shares_m": 228.9,
+    "coat_m": 3684.0,
+    "coat_prior_m": 3849.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 3.684,
+   "sales_pct": -4.3,
+   "coat_pct": -4.3,
+   "chem_pct": null,
+   "seg_note": "coatings segments $857M + $1,265M + $1,562M against $966M + $1,184M + $1,699M (the release's segment tables)",
+   "gross_margin": 41.86,
+   "gross_margin_bp": -85.6,
+   "pretax_margin": 13.63,
+   "pretax_margin_bp": -45.5,
+   "eps_q": 1.64,
+   "eps_q_prior": 1.71,
+   "diluted_shares_m": 228.9,
+   "next_print": "Q2 2025 print (late July)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.64 against $1.71; the company's adjusted $1.72 against $1.87 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-30",
+   "source": "PP154",
+   "release": "Jul 30",
+   "release_time": "8-K accepted 2025-07-29 16:21 ET, after the close",
+   "raw": {
+    "rev_m": 4195.0,
+    "rev_prior_m": 4235.0,
+    "cos_m": 2432.0,
+    "cos_prior_m": 2450.0,
+    "pretax_m": 598.0,
+    "pretax_prior_m": 651.0,
+    "diluted_shares_m": 227.7,
+    "coat_m": 4195.0,
+    "coat_prior_m": 4235.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.195,
+   "sales_pct": -0.9,
+   "coat_pct": -0.9,
+   "chem_pct": null,
+   "seg_note": "coatings segments $1,018M + $1,512M + $1,665M against $1,070M + $1,418M + $1,747M (the release's segment tables)",
+   "gross_margin": 42.03,
+   "gross_margin_bp": -12.3,
+   "pretax_margin": 14.26,
+   "pretax_margin_bp": -111.7,
+   "eps_q": 1.98,
+   "eps_q_prior": 2.09,
+   "diluted_shares_m": 227.7,
+   "next_print": "Q3 2025 print (late October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.98 against $2.09; the company's adjusted $2.22 against $2.35 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-29",
+   "source": "PP155",
+   "release": "Oct 29",
+   "release_time": "8-K accepted 2025-10-28 16:11 ET, after the close",
+   "raw": {
+    "rev_m": 4082.0,
+    "rev_prior_m": 4032.0,
+    "cos_m": 2426.0,
+    "cos_prior_m": 2381.0,
+    "pretax_m": 556.0,
+    "pretax_prior_m": 578.0,
+    "diluted_shares_m": 226.5,
+    "coat_m": 4082.0,
+    "coat_prior_m": 4032.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.082,
+   "sales_pct": 1.2,
+   "coat_pct": 1.2,
+   "chem_pct": null,
+   "seg_note": "coatings segments $1,012M + $1,414M + $1,656M against $1,004M + $1,373M + $1,655M (the release's segment tables)",
+   "gross_margin": 40.57,
+   "gross_margin_bp": -37.9,
+   "pretax_margin": 13.62,
+   "pretax_margin_bp": -71.5,
+   "eps_q": 1.96,
+   "eps_q_prior": 1.9,
+   "diluted_shares_m": 226.5,
+   "next_print": "Q4 2025 print (late January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.96 against $1.90; the company's adjusted $2.13 against $2.03 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-28",
+   "source": "PP157",
+   "release": "Jan 28",
+   "release_time": "8-K accepted 2026-01-27 16:42 ET, after the close",
+   "raw": {
+    "rev_m": 3914.0,
+    "rev_prior_m": 3729.0,
+    "cos_m": 2316.0,
+    "cos_prior_m": 2217.0,
+    "pretax_m": 389.0,
+    "pretax_prior_m": 81.0,
+    "diluted_shares_m": 225.2,
+    "coat_m": 3914.0,
+    "coat_prior_m": 3729.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 3.914,
+   "sales_pct": 5.0,
+   "coat_pct": 5.0,
+   "chem_pct": null,
+   "seg_note": "coatings segments $951M + $1,322M + $1,641M against $881M + $1,262M + $1,586M (the release's segment tables)",
+   "gross_margin": 40.83,
+   "gross_margin_bp": 28.1,
+   "pretax_margin": 9.94,
+   "pretax_margin_bp": 776.7,
+   "eps_q": 1.34,
+   "eps_q_prior": 0.01,
+   "diluted_shares_m": 225.2,
+   "next_print": "Q1 2026 print (late April)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.34 against $0.01; the company's adjusted $1.51 against $1.61 (without amortization of acquired intangibles too; shown only)",
+   "note": "the year-ago quarter's pre-tax margin carries business restructuring costs of $362M",
+   "no_optical": true,
+   "no_glass": true,
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 6.92,
+    "revenue_usd_b": 15.875,
+    "revenue_label": "net sales",
+    "diluted_shares_m": 227.1,
+    "normalization_note": "FY25 $6.92 GAAP diluted EPS from continuing operations (the company's adjusted $7.58 also leaves out amortization of acquired intangibles, $0.41, which recurs; Q4 2025 release)",
+    "pretax_margin": 12.88,
+    "pretax_margin_note": "FY25 income before income taxes $2,045M / net sales $15,875M (Q4 2025 release)",
+    "gross_margin": 41.32,
+    "sales_growth": 0.2,
+    "coat_pct": 0.2,
+    "chem_pct": null,
+    "tax_rate": 0.224,
+    "tax_note": "FY25 income tax expense $458M / pre-tax $2,045M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "PP160",
+   "release": "Apr 29",
+   "release_time": "8-K accepted 2026-04-28 16:13 ET, after the close",
+   "raw": {
+    "rev_m": 3930.0,
+    "rev_prior_m": 3684.0,
+    "cos_m": 2275.0,
+    "cos_prior_m": 2142.0,
+    "pretax_m": 517.0,
+    "pretax_prior_m": 502.0,
+    "diluted_shares_m": 224.4,
+    "coat_m": 3930.0,
+    "coat_prior_m": 3684.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 3.93,
+   "sales_pct": 6.7,
+   "coat_pct": 6.7,
+   "chem_pct": null,
+   "seg_note": "coatings segments $965M + $1,334M + $1,631M against $857M + $1,265M + $1,562M (the release's segment tables)",
+   "gross_margin": 42.11,
+   "gross_margin_bp": 25.5,
+   "pretax_margin": 13.16,
+   "pretax_margin_bp": -47.1,
+   "eps_q": 1.7,
+   "eps_q_prior": 1.64,
+   "diluted_shares_m": 224.4,
+   "next_print": "Q2 2026 print (late July)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.70 against $1.64; the company's adjusted $1.83 against $1.72 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "PP161",
+   "release": "Jul 29",
+   "release_time": "8-K accepted 2026-07-28 16:26 ET, after the close",
+   "raw": {
+    "rev_m": 4495.0,
+    "rev_prior_m": 4195.0,
+    "cos_m": 2687.0,
+    "cos_prior_m": 2432.0,
+    "pretax_m": 569.0,
+    "pretax_prior_m": 598.0,
+    "diluted_shares_m": 223.9,
+    "coat_m": 4495.0,
+    "coat_prior_m": 4195.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.495,
+   "sales_pct": 7.2,
+   "coat_pct": 7.2,
+   "chem_pct": null,
+   "seg_note": "coatings segments $1,098M + $1,619M + $1,778M against $1,018M + $1,512M + $1,665M (the release's segment tables)",
+   "gross_margin": 40.22,
+   "gross_margin_bp": -180.4,
+   "pretax_margin": 12.66,
+   "pretax_margin_bp": -159.7,
+   "eps_q": 1.96,
+   "eps_q_prior": 1.98,
+   "diluted_shares_m": 223.9,
+   "next_print": "Q3 2026 print (late October)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.96 against $1.98; the company's adjusted $2.23 against $2.22 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-28",
+   "source": "PP162",
+   "release": "Oct 28",
+   "release_time": "8-K accepted 2026-10-27 16:22 ET, after the close",
+   "raw": {
+    "rev_m": 4353.0,
+    "rev_prior_m": 4082.0,
+    "cos_m": 2589.0,
+    "cos_prior_m": 2426.0,
+    "pretax_m": 631.0,
+    "pretax_prior_m": 556.0,
+    "diluted_shares_m": 223.2,
+    "coat_m": 4353.0,
+    "coat_prior_m": 4082.0,
+    "glass_m": 0.0,
+    "glass_prior_m": 0.0
+   },
+   "sales_b": 4.353,
+   "sales_pct": 6.6,
+   "coat_pct": 6.6,
+   "chem_pct": null,
+   "seg_note": "coatings segments $1,055M + $1,554M + $1,744M against $1,012M + $1,414M + $1,656M (the release's segment tables)",
+   "gross_margin": 40.52,
+   "gross_margin_bp": -4.5,
+   "pretax_margin": 14.5,
+   "pretax_margin_bp": 87.5,
+   "eps_q": 2.12,
+   "eps_q_prior": 1.96,
+   "diluted_shares_m": 223.2,
+   "next_print": "Q4 2026 print (late January)",
+   "eps_note": "GAAP diluted EPS from continuing operations $2.12 against $1.96; the company's adjusted $2.25 against $2.13 (without amortization of acquired intangibles too; shown only)",
+   "no_optical": true,
+   "no_glass": true
   }
  ],
  "fx_effects": [
@@ -6835,6 +8843,134 @@
    "lc_pct": 16.6,
    "note": "'favorable foreign currency translation (+2%)'",
    "doc": "the release states"
+  },
+  {
+   "quarter": "Q4 2021",
+   "published": "2022-01-21",
+   "source": "PP130",
+   "total_pct": 11.5,
+   "fx_pct": -1.0,
+   "lc_pct": 12.5,
+   "note": "'unfavorable foreign currency translation (-1%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q1 2022",
+   "published": "2022-04-22",
+   "source": "PP132",
+   "total_pct": 11.0,
+   "fx_pct": -3.0,
+   "lc_pct": 14.0,
+   "note": "'unfavorable foreign currency translation (-3%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q2 2022",
+   "published": "2022-07-22",
+   "source": "PP133",
+   "total_pct": 7.6,
+   "fx_pct": -4.0,
+   "lc_pct": 11.6,
+   "note": "'unfavorable foreign currency translation (-4%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q3 2022",
+   "published": "2022-10-20",
+   "source": "PP135",
+   "total_pct": 2.2,
+   "fx_pct": -6.0,
+   "lc_pct": 8.2,
+   "note": "'unfavorable foreign currency translation (-6%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q4 2022",
+   "published": "2023-01-20",
+   "source": "PP137",
+   "total_pct": -0.1,
+   "fx_pct": -5.0,
+   "lc_pct": 4.9,
+   "note": "'unfavorable foreign currency translation (-5%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q1 2023",
+   "published": "2023-04-21",
+   "source": "PP140",
+   "total_pct": 1.7,
+   "fx_pct": -2.0,
+   "lc_pct": 3.7,
+   "note": "'unfavorable foreign currency translation (-2%)'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q3 2023",
+   "published": "2023-10-19",
+   "source": "PP143",
+   "total_pct": 3.9,
+   "fx_pct": 2.0,
+   "lc_pct": 1.9,
+   "note": "'Favorable foreign currency translation (+2%)'"
+  },
+  {
+   "quarter": "Q2 2024",
+   "published": "2024-07-19",
+   "source": "PP148",
+   "total_pct": -1.6,
+   "fx_pct": -1.0,
+   "lc_pct": -0.6,
+   "note": "'Unfavorable foreign currency translation (-1%)'"
+  },
+  {
+   "quarter": "Q1 2025",
+   "published": "2025-04-30",
+   "source": "PP153",
+   "total_pct": -4.3,
+   "fx_pct": -3.0,
+   "lc_pct": -1.3,
+   "note": "'unfavorable foreign currency translation of 3%'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q3 2025",
+   "published": "2025-10-29",
+   "source": "PP155",
+   "total_pct": 1.2,
+   "fx_pct": 2.0,
+   "lc_pct": -0.8,
+   "note": "'positive foreign currency translation of 2%'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q1 2026",
+   "published": "2026-04-29",
+   "source": "PP160",
+   "total_pct": 6.7,
+   "fx_pct": 6.0,
+   "lc_pct": 0.7,
+   "note": "'positive foreign currency translation of 6%'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q2 2026",
+   "published": "2026-07-29",
+   "source": "PP161",
+   "total_pct": 7.2,
+   "fx_pct": 2.0,
+   "lc_pct": 5.2,
+   "note": "'positive foreign currency translation of 2%'",
+   "doc": "the release states"
+  },
+  {
+   "quarter": "Q3 2026",
+   "published": "2026-10-28",
+   "source": "PP162",
+   "total_pct": 6.6,
+   "fx_pct": 1.0,
+   "lc_pct": 5.6,
+   "note": "'positive foreign currency translation of 1%'",
+   "doc": "the release states"
   }
  ],
  "guides": [
@@ -7024,6 +9160,275 @@
      -8.0
     ],
     "words": "Aggregate net sales volumes down 8% to 10% on a year-over-year basis"
+   }
+  },
+  {
+   "published": "2022-01-21",
+   "source": "PP130",
+   "doc": "Q4 2021 release",
+   "fy": 2022,
+   "volume": {
+    "quarter": "Q1 2022",
+    "words": "Aggregate net sales volumes down a mid-single-digit percentage"
+   }
+  },
+  {
+   "published": "2022-04-22",
+   "source": "PP132",
+   "doc": "Q1 2022 release",
+   "fy": 2022,
+   "volume": {
+    "quarter": "Q2 2022",
+    "words": "Aggregate sales volumes down a low-to-mid-single-digit percentage"
+   }
+  },
+  {
+   "published": "2022-07-22",
+   "source": "PP133",
+   "doc": "Q2 2022 release",
+   "fy": 2022,
+   "volume": {
+    "quarter": "Q3 2022",
+    "words": "Aggregate sales volumes flat to down a low-single-digit percentage"
+   }
+  },
+  {
+   "published": "2022-10-11",
+   "source": "PP134",
+   "doc": "8-K of 2022-10-11",
+   "fy": 2022,
+   "volume": {
+    "quarter": "Q3 2022",
+    "words": "it expects third quarter 2022 adjusted earnings per diluted share to be between 5% and 7% below the low end of the company’s forecasted range of $1.75 to $2.00"
+   }
+  },
+  {
+   "published": "2022-10-20",
+   "source": "PP135",
+   "doc": "Q3 2022 release",
+   "fy": 2022,
+   "volume": {
+    "quarter": "Q4 2022",
+    "words": "Aggregate sales volumes down a mid-single-digit percentage"
+   }
+  },
+  {
+   "published": "2023-01-20",
+   "source": "PP137",
+   "doc": "Q4 2022 release",
+   "fy": 2023,
+   "volume": {
+    "quarter": "Q1 2023",
+    "words": "Aggregate sales volumes down a mid-single-digit percentage"
+   }
+  },
+  {
+   "published": "2023-04-21",
+   "source": "PP140",
+   "doc": "Q1 2023 release",
+   "fy": 2023,
+   "eps_exam": [
+    6.95,
+    7.25
+   ],
+   "eps_quote": "Adjusted EPS of $6.95 to $7.25, excluding amortization expense",
+   "volume": {
+    "quarter": "Q2 2023",
+    "words": "Aggregate sales volumes flat with equal potential for slight improvement or decrease of a low single-digit percentage"
+   }
+  },
+  {
+   "published": "2023-07-21",
+   "source": "PP141",
+   "doc": "Q2 2023 release",
+   "fy": 2023,
+   "eps_exam": [
+    7.28,
+    7.48
+   ],
+   "eps_quote": "Adjusted EPS | $1.85 – $1.95 per share | $7.28 - $7.48 per share",
+   "volume": {
+    "quarter": "Q3 2023",
+    "words": "Total organic sales | up low single digit % YOY"
+   }
+  },
+  {
+   "published": "2023-10-19",
+   "source": "PP142",
+   "doc": "Q3 2023 release",
+   "fy": 2023,
+   "eps_exam": [
+    7.58,
+    7.64
+   ],
+   "eps_quote": "Adjusted EPS | $1.44 - $1.50 per share | $7.58 - $7.64 per share",
+   "volume": {
+    "quarter": "Q4 2023",
+    "words": "Total organic sales | Up or down a low single-digit percent"
+   }
+  },
+  {
+   "published": "2024-01-19",
+   "source": "PP144",
+   "doc": "Q4 2023 release",
+   "fy": 2024,
+   "eps_exam": [
+    8.34,
+    8.59
+   ],
+   "eps_quote": "Adjusted EPS | $1.80 - $1.87 per share | $8.34 - $8.59 per share"
+  },
+  {
+   "published": "2024-04-19",
+   "source": "PP146",
+   "doc": "Q1 2024 release",
+   "fy": 2024,
+   "eps_exam": [
+    8.34,
+    8.59
+   ],
+   "eps_quote": "Adjusted EPS | $2.42 - $2.52 per share | $8.34 - $8.59 per share",
+   "rev_words": "Organic sales growth | Up low single digits | Up low single digits",
+   "rev_basis": "organic sales"
+  },
+  {
+   "published": "2024-07-19",
+   "source": "PP147",
+   "doc": "Q2 2024 release",
+   "fy": 2024,
+   "eps_exam": [
+    8.15,
+    8.3
+   ],
+   "eps_quote": "Adjusted EPS | $2.10 - $2.20 per share | $8.15 - $8.30 per share",
+   "rev_words": "Organic sales growth | Flat to up low single digits | Flat to up low single digits",
+   "rev_basis": "organic sales"
+  },
+  {
+   "published": "2024-10-17",
+   "source": "PP149",
+   "doc": "Q3 2024 release",
+   "fy": 2024,
+   "eps_exam": [
+    8.15,
+    8.3
+   ],
+   "eps_quote": "adjusted earnings per share to be at the low end of the $8.15 to $8.30 range",
+   "rev_words": "expecting organic sales to be flat",
+   "rev_basis": "organic sales"
+  },
+  {
+   "published": "2025-01-31",
+   "source": "PP151",
+   "doc": "Q4 2024 release",
+   "fy": 2025,
+   "eps_exam": [
+    7.75,
+    8.05
+   ],
+   "eps_quote": "adjusted earnings per share for the full year 2025 will be in the range of $7.75 to $8.05",
+   "rev_words": "organic sales growth of a low single-digit percentage for the year",
+   "rev_basis": "organic sales"
+  },
+  {
+   "published": "2025-04-30",
+   "source": "PP153",
+   "doc": "Q1 2025 release",
+   "fy": 2025,
+   "eps_exam": [
+    7.75,
+    8.05
+   ],
+   "eps_quote": "The company reaffirms the adjusted earnings per share guidance of $7.75 to $8.05 for the full-year 2025"
+  },
+  {
+   "published": "2025-07-30",
+   "source": "PP154",
+   "doc": "Q2 2025 release",
+   "fy": 2025,
+   "eps_exam": [
+    7.75,
+    8.05
+   ],
+   "eps_quote": "The company is reaffirming its adjusted earnings per share guidance of $7.75 to $8.05 for the full-year 2025"
+  },
+  {
+   "published": "2025-10-29",
+   "source": "PP155",
+   "doc": "Q3 2025 release",
+   "fy": 2025,
+   "eps_exam": [
+    7.6,
+    7.7
+   ],
+   "eps_quote": "The company's adjusted earnings per share guidance is $7.60 to $7.70 for the full-year 2025"
+  },
+  {
+   "published": "2026-01-28",
+   "source": "PP157",
+   "doc": "Q4 2025 release",
+   "fy": 2026,
+   "eps_exam": [
+    7.7,
+    8.1
+   ],
+   "eps_quote": "adjusted earnings per share for the full-year 2026 will be in the range of $7.70 to $8.10",
+   "rev_words": "organic sales to be in the range of flat to low single-digit percentage growth for the full year",
+   "rev_basis": "organic sales"
+  },
+  {
+   "published": "2026-04-16",
+   "source": "PP159",
+   "doc": "8-K of 2026-04-15",
+   "fy": 2026,
+   "volume": {
+    "quarter": "Q1 2026",
+    "words": "first quarter 2026 earnings per diluted share (EPS) is $1.70 and adjusted EPS is $1.83"
+   }
+  },
+  {
+   "published": "2026-04-29",
+   "source": "PP160",
+   "doc": "Q1 2026 release",
+   "fy": 2026,
+   "eps_exam": [
+    7.7,
+    8.1
+   ],
+   "eps_quote": "We are maintaining our full-year earnings per share guidance range of $7.70 to $8.10",
+   "volume": {
+    "quarter": "Q2 2026",
+    "words": "both second quarter organic sales and adjusted earnings per share in the range of flat to growth of a low single-digit percentage"
+   }
+  },
+  {
+   "published": "2026-07-29",
+   "source": "PP161",
+   "doc": "Q2 2026 release",
+   "fy": 2026,
+   "eps_exam": [
+    7.7,
+    8.1
+   ],
+   "eps_quote": "We are reaffirming our full-year adjusted earnings per share guidance range of $7.70 to $8.10",
+   "volume": {
+    "quarter": "Q3 2026",
+    "words": "third quarter organic sales growth in the range of a low single-digit to a mid-single-digit percentage"
+   }
+  },
+  {
+   "published": "2026-10-28",
+   "source": "PP162",
+   "doc": "Q3 2026 release",
+   "fy": 2026,
+   "eps_exam": [
+    7.9,
+    8.1
+   ],
+   "eps_quote": "a full-year adjusted earnings per share guidance range of $7.90 to $8.10",
+   "volume": {
+    "quarter": "Q4 2026",
+    "words": "fourth quarter organic sales growth of a low single-digit percentage"
    }
   }
  ],
@@ -7248,6 +9653,162 @@
    ],
    "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
    "quote": "Second quarter adjusted earnings per diluted share between $2.15 and $2.20"
+  },
+  {
+   "fy": 2022,
+   "quarter": "Q1 2022",
+   "published": "2022-01-21",
+   "source": "PP130",
+   "doc": "Q4 2021 release",
+   "q_eps": [
+    0.84,
+    1.02
+   ],
+   "basis": "as reported, $1.02-1.20 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $0.84 to $1.02"
+  },
+  {
+   "fy": 2022,
+   "quarter": "Q2 2022",
+   "published": "2022-04-22",
+   "source": "PP132",
+   "doc": "Q1 2022 release",
+   "q_eps": [
+    1.44,
+    1.74
+   ],
+   "basis": "as reported, $1.60-1.90 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $1.44 to $1.74"
+  },
+  {
+   "fy": 2022,
+   "quarter": "Q3 2022",
+   "published": "2022-07-22",
+   "source": "PP133",
+   "doc": "Q2 2022 release",
+   "q_eps": [
+    1.6,
+    1.85
+   ],
+   "basis": "as reported, $1.75-2.00 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $1.60 to $1.85"
+  },
+  {
+   "fy": 2022,
+   "quarter": "Q4 2022",
+   "published": "2022-10-20",
+   "source": "PP135",
+   "doc": "Q3 2022 release",
+   "q_eps": [
+    0.9,
+    1.05
+   ],
+   "basis": "as reported, $1.05-1.20 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $0.90 to $1.05"
+  },
+  {
+   "fy": 2023,
+   "quarter": "Q1 2023",
+   "published": "2023-01-20",
+   "source": "PP137",
+   "doc": "Q4 2022 release",
+   "q_eps": [
+    0.95,
+    1.05
+   ],
+   "basis": "as reported, $1.10-1.20 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $0.95 to $1.05"
+  },
+  {
+   "fy": 2023,
+   "quarter": "Q1 2023",
+   "published": "2023-04-03",
+   "source": "PP139",
+   "doc": "8-K of 2023-04-03",
+   "q_eps": [
+    0.8,
+    0.86
+   ],
+   "basis": "as reported, $1.52-1.58 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported earnings per diluted share | $0.80 - $0.86"
+  },
+  {
+   "fy": 2023,
+   "quarter": "Q2 2023",
+   "published": "2023-04-21",
+   "source": "PP140",
+   "doc": "Q1 2023 release",
+   "q_eps": [
+    1.92,
+    2.02
+   ],
+   "basis": "as reported, $2.05-2.15 on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Reported EPS of $1.92 to $2.02"
+  },
+  {
+   "fy": 2023,
+   "quarter": "Q3 2023",
+   "published": "2023-07-21",
+   "source": "PP141",
+   "doc": "Q2 2023 release",
+   "q_eps": [
+    1.85,
+    1.95
+   ],
+   "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Adjusted EPS | $1.85 – $1.95 per share"
+  },
+  {
+   "fy": 2023,
+   "quarter": "Q4 2023",
+   "published": "2023-10-19",
+   "source": "PP142",
+   "doc": "Q3 2023 release",
+   "q_eps": [
+    1.44,
+    1.5
+   ],
+   "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Adjusted EPS | $1.44 - $1.50 per share"
+  },
+  {
+   "fy": 2024,
+   "quarter": "Q1 2024",
+   "published": "2024-01-19",
+   "source": "PP144",
+   "doc": "Q4 2023 release",
+   "q_eps": [
+    1.8,
+    1.87
+   ],
+   "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Adjusted EPS | $1.80 - $1.87 per share"
+  },
+  {
+   "fy": 2024,
+   "quarter": "Q2 2024",
+   "published": "2024-04-19",
+   "source": "PP146",
+   "doc": "Q1 2024 release",
+   "q_eps": [
+    2.42,
+    2.52
+   ],
+   "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Adjusted EPS | $2.42 - $2.52 per share"
+  },
+  {
+   "fy": 2024,
+   "quarter": "Q3 2024",
+   "published": "2024-07-19",
+   "source": "PP147",
+   "doc": "Q2 2024 release",
+   "q_eps": [
+    2.1,
+    2.2
+   ],
+   "basis": "on the company's adjusted basis, without amortization of acquired intangibles",
+   "quote": "Adjusted EPS | $2.10 - $2.20 per share"
   }
  ],
  "dividends": [
@@ -7328,6 +9889,36 @@
    "source": "PP129",
    "quarterly": 0.59,
    "note": "$0.59 a quarter: 'Dividends per common share | $0.59 | $0.54 | $1.67 | $1.56' (Q3 2021 10-Q, the first filing that states the rate)"
+  },
+  {
+   "published": "2022-10-21",
+   "source": "PP136",
+   "quarterly": 0.62,
+   "note": "$0.62 a quarter: 'Dividends per common share | $0.62 | $0.59 | $1.80 | $1.67' (Q3 2022 10-Q, the first filing that states the rate)"
+  },
+  {
+   "published": "2023-10-19",
+   "source": "PP143",
+   "quarterly": 0.65,
+   "note": "$0.65 a quarter: 'Dividends per common share | $0.65 | $0.62 | $1.89 | $1.80' (Q3 2023 10-Q, the first filing that states the rate)"
+  },
+  {
+   "published": "2024-10-18",
+   "source": "PP150",
+   "quarterly": 0.68,
+   "note": "$0.68 a quarter: 'Dividends per common share | $0.68 | $0.65 | $1.98 | $1.89' (Q3 2024 10-Q, the first filing that states the rate)"
+  },
+  {
+   "published": "2025-10-29",
+   "source": "PP156",
+   "quarterly": 0.71,
+   "note": "$0.71 a quarter: 'Dividends per common share | $0.71 | $0.68 | $2.07 | $1.98' (Q3 2025 10-Q, the first filing that states the rate)"
+  },
+  {
+   "published": "2026-10-28",
+   "source": "PP163",
+   "quarterly": 0.74,
+   "note": "$0.74 a quarter: 'Dividends per common share | $0.74 | $0.71 | $2.16 | $2.07' (Q3 2026 10-Q, the first filing that states the rate)"
   }
  ],
  "events": [],
@@ -8021,6 +10612,26 @@
   "2020": {
    "eps": 4.44,
    "listed": 1.26
+  },
+  "2021": {
+   "eps": 5.93,
+   "listed": 0.29
+  },
+  "2022": {
+   "eps": 4.33,
+   "listed": 1.19
+  },
+  "2023": {
+   "eps": 5.35,
+   "listed": 1.81
+  },
+  "2024": {
+   "eps": 5.72,
+   "listed": 1.73
+  },
+  "2025": {
+   "eps": 6.92,
+   "listed": 0.25
   }
  },
  "price_basis": "Yahoo PPG, adjusted for the two-for-one split of 2015-06-15: its prices times two are as traded in 2007-2009 (the quarterly highs and lows of the FY2006-FY2008 10-Ks, 2005-2008, agree on 48 figures); the split of 1994-06-13 precedes the P/E window and every per-share fact",
@@ -8067,6 +10678,12 @@
    "source": "PP121",
    "doc": "the release",
    "words": "'the year-over-year impact from foreign currency translation was minimal'"
+  },
+  {
+   "quarter": "Q3 2024",
+   "published": "2024-10-18",
+   "source": "PP150",
+   "words": "'Unfavorable foreign currency translation and divestiture-related sales (-1%)', one figure for both"
   }
  ],
  "print_revisions": [
