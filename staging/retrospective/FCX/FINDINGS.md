@@ -206,3 +206,57 @@ The two-year price landed at or above the XBULL scenario on 132 dates, at BULL o
 4. **CHEAP on the back of a revenue jump was early.** The dates from 2018-04-25 to 2018-07-20 (+45.7% revenue growth) lost 13-47%.
 5. **BUY was the better label this time:** 58 dates, none with a loss, median +272.8%, against +13.9% for AVOID. In 2014-2017 it meant little.
 6. **One turning point drives it all.** The returns of 2019 and 2020 share the same two events, the fall of March 2020 and the copper rally after it.
+
+# FCX 2022-2026: findings (HINDSIGHT)
+
+**Everything here uses prices from after the as-of dates:** labels and hypotheses, never inputs to a fact sheet, a builder, a threshold or
+another ticker's models. Nothing in the build was changed after they were computed (2026-12-23). Tables:
+`retro/generators/fcx/findings_tables.py 2022,2023,2024,2025,2026`; per date: `SERIES.md`.
+
+The 259 dates (2022-01-07 to 2026-12-18) were 212 RICH, 28 CHEAP and 19 FAIR. **Only 155 of them, to 2024-12-20, have a two-year outcome.** The 104 later ones, all RICH,
+have what the tool gives for shorter horizons. The call held on 97 of the 155: 72 of the 108 RICH, 17 of the 28 CHEAP and 8 of the 19 FAIR.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 155 | +22.6% | -24.7% to +99.9% | 56 | 52 | +10.8% | 97 |
+| 2022 | 52 | +29.1% | -21.1% to +99.9% | 25 | 21 | +17.9% | 35 |
+| 2023 | 52 | +11.6% | -24.7% to +28.1% | 0 | 0 | +7.8% | 44 |
+| 2024 (to 12-20) | 51 | +41.0% | +7.9% to +84.8% | 31 | 31 | +12.9% | 18 |
+| CHEAP | 28 | +40.5% | -9.9% to +99.9% | 17 | 16 | +20.0% | 17 |
+| FAIR | 19 | +12.8% | -21.1% to +54.5% | 6 | 6 | +5.4% | 8 |
+| RICH | 108 | +21.5% | -24.7% to +84.8% | 33 | 30 | +10.4% | 72 |
+| RICH, 2022 | 14 | +13.9% | -4.4% to +53.4% | 3 | 0 | +18.5% | 11 |
+| RICH, 2023 | 44 | +9.9% | -24.7% to +24.8% | 0 | 0 | +7.1% | 44 |
+| RICH, 2024 | 50 | +40.4% | +7.9% to +84.8% | 30 | 30 | +13.6% | 17 |
+
+Over three years 47 of the 103 dates with an outcome cleared the hurdle and 19 beat SPY. The largest drawdown within two years was -51.7% (early 2022) and -28.8%
+at best. The two-year price landed at BULL on 120 dates, BASE on 28 and BEAR on 7, never at XBULL.
+
+One year on, the 51 RICH dates of 2025 with an outcome returned a median +60.3% (+4.8% to +115.2%); 49 cleared 15% and 50 beat SPY.
+
+## By distance to the EPP floor, and by robustness
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| below the floor | 1 | +99.9% | | 1 | 1 |
+| up to 30% above | 22 | +52.6% | +9.9% to +87.0% | 20 | 17 |
+| 30-100% above | 81 | +11.5% | -24.7% to +54.5% | 7 | 4 |
+| more than 100% above | 51 | +39.2% | -4.4% to +84.8% | 28 | 30 |
+| CHEAP, one class in all eight variants | 14 | +40.5% | +7.5% to +99.9% | 10 | 9 |
+| CHEAP, class changes in a variant | 14 | +39.2% | -9.9% to +87.0% | 7 | 7 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **The distance to the floor was the best order again, and broke at the top again.** 21 of the 23 dates less than 30% above the floor cleared the hurdle, against 7 of 81 at
+   30-100%. Beyond 100% the returns were better than in the middle, as in 2021. Such a gap here says that the anchor year's EPS is low, not only that the price is high.
+2. **RICH was right in 2023 and wrong from 2024.** All 44 RICH dates of 2023 missed the hurdle; 30 of the 50 of 2024 cleared it, and the one-year returns of 2025 point the same
+   way. From 2024 on the class never changed, so it told nothing about when to buy.
+3. **CHEAP worked when the price had fallen, not when revenue had jumped.** The seven CHEAP dates from 2022-07-22 to 2022-10-14 ($27-29) returned +50% to +87%; the four of January and
+   February 2022, on +37% revenue growth at $37-43, returned -10% to +10%. The same showed in 2018.
+4. **The class changed on the quarter's revenue.** On 2022-10-21 it went from CHEAP to RICH on a -17.8% quarter, and that date returned +53.4%.
+5. **The Grasberg Block Cave incident was a low, not a trend.** The six dates from 2025-09-12 to 2025-10-17 returned a median +76.0% over one year. r2 had no input for the event, so
+   it neither helped nor hurt the call, which was RICH before and after.
+6. **BUY was again the better label:** 19 dates, median +54.4%, 15 cleared, against +20.9% and 32 of 108 for AVOID.
+7. **Few independent episodes.** One low (July 2022), one flat stretch (2023) and one rally (2025-2026) explain nearly all of it.
