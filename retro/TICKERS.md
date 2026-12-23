@@ -4632,8 +4632,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   row; the FY2015 and FY2016 10-Ks print five years, so earlier years keep the latest 10-K that reported them. Champion stays in to its anniversary; 2016's growth is against quarters that hold
   Venezuela. Dividends from the 10-Ks only. ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope from the 10-Ks' words. Largest calls: every signal at XBULL 154 classes, GAAP history 70, every
   signal at BEAR 48, no EPS guide 47, a five-year window 44.
-  Next (2018-2021): `gen_ecl_2018.py`; the Q4 2017 release's year-ago quarter is the adjusted $1.25; each later vintage needs `cloud_note`, `retail_note`, `energy_note`, `trade` and `key_buyers`; the
-  builder refuses EV (2020-01-01) and CRYPTO (2020-10-21) until each has a scope reading; rule T stays 1997-2006 (README, "ECL 2014-2017").
+  2018-2021 (`gen_ecl_2018.py`): 209 dates, 2018-01-05 to 2021-12-31, none refused; RICH 208, CHEAP 1 (2020-03-20). Four 8-Ks are vintages of their own: 2018-04-18 (new standards), 2020-04-21
+  (segments), 2020-07-24 (2018-2019 without ChampionX) and 2020-09-28 (2017 too); 2016 and earlier keep ChampionX, a seam. The split-off of 2020-06-03 was an exchange of shares: no price factor. The
+  8-K of 2020-03-18 withdraws the 2020 range (`withdrawn_quote`), so 2019's EPS stands, then 2020's $4.02 through 2021 (no range). EV and CRYPTO out of scope (`ev_note`, `crypto_note`). Largest calls:
+  every signal at XBULL 38 classes, GAAP history 14, a five-year window 4.
+  Next (2022-2026): `gen_ecl_2022.py`; the Q4 2021 release's year-ago quarter is the adjusted $1.23 from continuing operations; Purolite closed 2021-12-01 (its growth enters with that release); the
+  seam leaves the ten years only in FY2026's vintage; each vintage needs all theme notes, and the builder refuses GENAI (2022-11-30) and GLP1 (2023-08-08) until each has a scope reading; rule T stays
+  1997-2006 (README, "ECL 2018-2021").
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (in progress)
