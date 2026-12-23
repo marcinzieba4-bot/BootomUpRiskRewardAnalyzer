@@ -863,6 +863,265 @@
    "title": "Freeport-McMoRan 8-K: the specialty cobalt business sold (item 8.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125921000031/0000831259-21-000031.txt",
    "supports": "text only: in the figures as published"
+  },
+  "FC124": {
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 08:18 ET, before the open",
+   "title": "Freeport-McMoRan Q4 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125922000004/0000831259-22-000004.txt",
+   "supports": "Q4 2021: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC125": {
+   "published": "2022-04-21",
+   "filed": "accepted 2022-04-21 08:56 ET, before the open",
+   "title": "Freeport-McMoRan Q1 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125922000023/0000831259-22-000023.txt",
+   "supports": "Q1 2022: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC126": {
+   "published": "2022-07-21",
+   "filed": "accepted 2022-07-21 08:12 ET, before the open",
+   "title": "Freeport-McMoRan Q2 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125922000039/0000831259-22-000039.txt",
+   "supports": "Q2 2022: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC127": {
+   "published": "2022-10-20",
+   "filed": "accepted 2022-10-20 08:09 ET, before the open",
+   "title": "Freeport-McMoRan Q3 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125922000047/0000831259-22-000047.txt",
+   "supports": "Q3 2022: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC128": {
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-25 08:19 ET, before the open",
+   "title": "Freeport-McMoRan Q4 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000004/0000831259-23-000004.txt",
+   "supports": "Q4 2022: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC129": {
+   "published": "2023-04-21",
+   "filed": "accepted 2023-04-21 08:15 ET, before the open",
+   "title": "Freeport-McMoRan Q1 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000016/0000831259-23-000016.txt",
+   "supports": "Q1 2023: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC130": {
+   "published": "2023-07-20",
+   "filed": "accepted 2023-07-20 08:15 ET, before the open",
+   "title": "Freeport-McMoRan Q2 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000029/0000831259-23-000029.txt",
+   "supports": "Q2 2023: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC131": {
+   "published": "2023-10-19",
+   "filed": "accepted 2023-10-19 08:20 ET, before the open",
+   "title": "Freeport-McMoRan Q3 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000034/0000831259-23-000034.txt",
+   "supports": "Q3 2023: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC132": {
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 08:10 ET, before the open",
+   "title": "Freeport-McMoRan Q4 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000002/0000831259-24-000002.txt",
+   "supports": "Q4 2023: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC133": {
+   "published": "2024-04-23",
+   "filed": "accepted 2024-04-23 08:08 ET, before the open",
+   "title": "Freeport-McMoRan Q1 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000013/0000831259-24-000013.txt",
+   "supports": "Q1 2024: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC134": {
+   "published": "2024-07-23",
+   "filed": "accepted 2024-07-23 08:16 ET, before the open",
+   "title": "Freeport-McMoRan Q2 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000028/0000831259-24-000028.txt",
+   "supports": "Q2 2024: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC135": {
+   "published": "2024-10-22",
+   "filed": "accepted 2024-10-22 08:15 ET, before the open",
+   "title": "Freeport-McMoRan Q3 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000036/0000831259-24-000036.txt",
+   "supports": "Q3 2024: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC136": {
+   "published": "2025-01-23",
+   "filed": "accepted 2025-01-23 08:08 ET, before the open",
+   "title": "Freeport-McMoRan Q4 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000002/0000831259-25-000002.txt",
+   "supports": "Q4 2024: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC137": {
+   "published": "2025-04-24",
+   "filed": "accepted 2025-04-24 08:09 ET, before the open",
+   "title": "Freeport-McMoRan Q1 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000014/0000831259-25-000014.txt",
+   "supports": "Q1 2025: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC138": {
+   "published": "2025-07-23",
+   "filed": "accepted 2025-07-23 08:09 ET, before the open",
+   "title": "Freeport-McMoRan Q2 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000028/0000831259-25-000028.txt",
+   "supports": "Q2 2025: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC139": {
+   "published": "2025-10-23",
+   "filed": "accepted 2025-10-23 08:06 ET, before the open",
+   "title": "Freeport-McMoRan Q3 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000048/0000831259-25-000048.txt",
+   "supports": "Q3 2025: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC140": {
+   "published": "2026-01-22",
+   "filed": "accepted 2026-01-22 08:06 ET, before the open",
+   "title": "Freeport-McMoRan Q4 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000006/0000831259-26-000006.txt",
+   "supports": "Q4 2025: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC141": {
+   "published": "2026-04-23",
+   "filed": "accepted 2026-04-23 08:09 ET, before the open",
+   "title": "Freeport-McMoRan Q1 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000021/0000831259-26-000021.txt",
+   "supports": "Q1 2026: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC142": {
+   "published": "2026-07-23",
+   "filed": "accepted 2026-07-23 08:06 ET, before the open",
+   "title": "Freeport-McMoRan Q2 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000033/0000831259-26-000033.txt",
+   "supports": "Q2 2026: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC143": {
+   "published": "2026-10-27",
+   "filed": "accepted 2026-10-27 08:08 ET, before the open",
+   "title": "Freeport-McMoRan Q3 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/0000831259-26-000045.txt",
+   "supports": "Q3 2026: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  "FC144": {
+   "published": "2023-02-14",
+   "filed": "accepted 2023-02-13 17:01 ET, after the close: counts from 2023-02-14",
+   "title": "Freeport-McMoRan 8-K: PT Freeport Indonesia operations disrupted (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000009/0000831259-23-000009.txt",
+   "supports": "first-quarter 2023 sales below the outlook"
+  },
+  "FC145": {
+   "published": "2024-07-02",
+   "filed": "accepted 2024-07-02 12:17 ET, during the session",
+   "title": "Freeport-McMoRan 8-K: the new Indonesian smelter, the export licence and second-quarter 2024 sales (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000026/0000831259-24-000026.txt",
+   "supports": "second-quarter 2024 sales and the year's gold below the outlook; the export licence renewed"
+  },
+  "FC146": {
+   "published": "2025-04-01",
+   "filed": "accepted 2025-03-31 17:04 ET, after the close: counts from 2025-04-01",
+   "title": "Freeport-McMoRan 8-K: first-quarter 2025 operational update (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000011/0000831259-25-000011.txt",
+   "supports": "first-quarter 2025 gold sales below the outlook, copper in line"
+  },
+  "FC147": {
+   "published": "2025-09-24",
+   "filed": "accepted 2025-09-24 10:08 ET, during the session",
+   "title": "Freeport-McMoRan 8-K: the Grasberg Block Cave incident, third-quarter sales and future production (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000042/0000831259-25-000042.txt",
+   "supports": "third-quarter 2025 sales below the outlook; the potential effect on 2026 production"
+  },
+  "FC148": {
+   "published": "2026-10-02",
+   "filed": "accepted 2026-10-02 08:35 ET, before the open",
+   "title": "Freeport-McMoRan 8-K: third-quarter 2026 operational update (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000043/0000831259-26-000043.txt",
+   "supports": "third-quarter 2026 gold sales below the outlook, copper in line"
+  },
+  "FC149": {
+   "published": "2022-02-15",
+   "filed": "accepted 2022-02-15 15:08 ET, during the session",
+   "title": "Freeport-McMoRan Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125922000009/0000831259-22-000009.txt",
+   "supports": "history vintage FY2021 (2019-2021); the 'why' and the kind"
+  },
+  "FC150": {
+   "published": "2023-02-16",
+   "filed": "accepted 2023-02-15 17:00 ET, after the close: counts from 2023-02-16",
+   "title": "Freeport-McMoRan Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125923000013/0000831259-23-000013.txt",
+   "supports": "history vintage FY2022 (2020-2022); the 'why' and the kind"
+  },
+  "FC151": {
+   "published": "2024-02-16",
+   "filed": "accepted 2024-02-15 18:00 ET, after the close: counts from 2024-02-16",
+   "title": "Freeport-McMoRan Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125924000011/0000831259-24-000011.txt",
+   "supports": "history vintage FY2023 (2021-2023); the 'why' and the kind"
+  },
+  "FC152": {
+   "published": "2025-02-18",
+   "filed": "accepted 2025-02-14 17:00 ET, after the close: counts from 2025-02-18",
+   "title": "Freeport-McMoRan Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000006/0000831259-25-000006.txt",
+   "supports": "history vintage FY2024 (2022-2024); the 'why' and the kind"
+  },
+  "FC153": {
+   "published": "2026-02-13",
+   "filed": "accepted 2026-02-13 14:44 ET, during the session",
+   "title": "Freeport-McMoRan Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/0000831259-26-000012.txt",
+   "supports": "history vintage FY2025 (2023-2025); the 'why' and the kind"
+  },
+  "FC154": {
+   "published": "2023-08-14",
+   "filed": "accepted 2023-08-11 17:00 ET, after the close: counts from 2023-08-14",
+   "title": "Freeport-McMoRan 8-K: a cybersecurity incident (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000119312523210875/0001193125-23-210875.txt",
+   "supports": "text only: a cybersecurity incident under investigation"
+  },
+  "FC155": {
+   "published": "2025-09-09",
+   "filed": "accepted 2025-09-09 13:44 ET, during the session",
+   "title": "Freeport-McMoRan 8-K: an incident at the Grasberg Block Cave underground mine (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000034/0000831259-25-000034.txt",
+   "supports": "text only: mining in the Grasberg minerals district suspended"
+  },
+  "FC156": {
+   "published": "2025-09-12",
+   "filed": "accepted 2025-09-12 12:54 ET, during the session",
+   "title": "Freeport-McMoRan 8-K: the search at the Grasberg Block Cave mine (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000039/0000831259-25-000039.txt",
+   "supports": "text only: mining still suspended"
+  },
+  "FC157": {
+   "published": "2025-10-06",
+   "filed": "accepted 2025-10-06 09:19 ET, before the open",
+   "title": "Freeport-McMoRan 8-K: the search at the Grasberg Block Cave mine ended (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000046/0000831259-25-000046.txt",
+   "supports": "text only: seven deaths; no update to the production assessment"
+  },
+  "FC158": {
+   "published": "2025-11-18",
+   "filed": "accepted 2025-11-18 08:46 ET, before the open",
+   "title": "Freeport-McMoRan 8-K: restart plans for the Grasberg minerals district (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000052/0000831259-25-000052.txt",
+   "supports": "text only: the restart plan and 2026-2029 production"
+  },
+  "FC159": {
+   "published": "2026-02-24",
+   "filed": "accepted 2026-02-23 18:03 ET, after the close: counts from 2026-02-24",
+   "title": "Freeport-McMoRan 8-K: a memorandum of understanding on PT Freeport Indonesia's operating rights (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000014/0000831259-26-000014.txt",
+   "supports": "text only: the operating rights to be extended, a 12% interest to be transferred in 2041"
+  },
+  "FC160": {
+   "published": "2026-11-05",
+   "filed": "accepted 2026-11-04 16:13 ET, after the close: counts from 2026-11-05",
+   "title": "Freeport-McMoRan 8-K: the expansion of the Bagdad mine approved (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000048/0000831259-26-000048.txt",
+   "supports": "text only: a $4.5 billion expansion"
   }
  },
  "rule_t": {
@@ -3741,6 +4000,807 @@
     "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Primarily includes revenues associated with cobalt and silver.'; 'plugging and abandonment obligations related to our remaining oil and gas properties'",
     "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the areas that will require additional copper, a demand for its product, which method r2 has no factor for",
     "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)"
+   }
+  },
+  {
+   "company": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "business_line": "copper, gold and molybdenum mining",
+   "eps_excluded": {
+    "2014": "a loss: $(1.37) a diluted share in the FY2018 10-K, after impairments of oil and gas properties and goodwill; the Q4 2014 release's 'adjusted net income' ($1.96 a share) also removes items it lists in both years (marks on derivative contracts, environmental obligations, debt extinguishment), so no figure excludes only the one-offs (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2015": "a loss: $(11.32) a diluted share in the FY2019 10-K, after impairments of oil and gas properties; the company's adjusted figure in the Q4 2015 release is itself a loss ($(0.08) a share) (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2016": "a loss: $(2.96) a diluted share from continuing operations in the FY2019 10-K, after impairments of oil and gas properties and drillship settlements; the Q4 2016 release's 'Adjusted net income' also removes items it lists in both years (marks on derivative contracts, inventory adjustments, environmental obligations), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window",
+    "2019": "a loss: $(0.17) a diluted share from continuing operations in the FY2020 10-K, after charges at PT Freeport Indonesia (historical tax audits above all) and inventory write-downs; the Q4 2019 release's 'Adjusted net income' ($0.02 a share) also removes items it lists in both years (inventory adjustments, environmental obligations, asset sales, tax credits), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window"
+   },
+   "eps_first_excluded": {},
+   "margin_signal_name": "Pre-tax margin change",
+   "eps_normalized": {
+    "2012": 2.94,
+    "2013": 2.44,
+    "2017": 1.21,
+    "2018": 1.79,
+    "2020": 0.41,
+    "2021": 2.9
+   },
+   "eps_sources": {
+    "2012": "FC72",
+    "2013": "FC108",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2020": "FC149",
+    "2021": "FC149"
+   },
+   "revenue_usd_b": {
+    "2012": 16.661,
+    "2013": 19.331,
+    "2014": 20.001,
+    "2015": 14.607,
+    "2016": 14.83,
+    "2017": 16.403,
+    "2018": 18.628,
+    "2019": 14.402,
+    "2020": 14.198,
+    "2021": 22.845
+   },
+   "revenue_sources": {
+    "2012": "FC72",
+    "2013": "FC108",
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC149",
+    "2021": "FC149"
+   },
+   "diluted_shares_m": {
+    "2012": 954.0,
+    "2013": 1006.0,
+    "2014": 1039.0,
+    "2015": 1082.0,
+    "2016": 1318.0,
+    "2017": 1454.0,
+    "2018": 1458.0,
+    "2019": 1451.0,
+    "2020": 1461.0,
+    "2021": 1482.0
+   },
+   "shares_sources": {
+    "2012": "FC72",
+    "2013": "FC108",
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC149",
+    "2021": "FC149"
+   },
+   "published": "2022-02-15",
+   "sources": [
+    "FC149",
+    "FC111",
+    "FC110",
+    "FC108",
+    "FC72",
+    "FC109"
+   ],
+   "fy_label": "FY21",
+   "note_sources": [
+    "FC56",
+    "FC60",
+    "FC64",
+    "FC100"
+   ],
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it: 2019-2021 from the FY2021 10-K, 2012-2018 from the earlier filings; 2014, 2015, 2016 and 2019 excluded (losses); 2013 with the oil and gas acquisitions from 2013-06-01; no year kept has listed after-tax items near the AAPL FY2002 test or its mirror (each year tested on its own Q4 release)",
+   "pe_window_start": null,
+   "prev_fy_margin": 33.53,
+   "prev_fy_margin_note": "FY21 income before income taxes and equity in affiliated companies’ net earnings $7,659M / revenues $22,845M (FY2021 10-K)",
+   "tax_rate": 0.3002,
+   "tax_note": "FY21 provision for income taxes $2,299M / pre-tax $7,659M (FY2021 10-K)",
+   "prev_fy_sales_growth": 60.9,
+   "prev_fy_cu_mlb": 3807.0,
+   "prev_fy_cu_pct": 18.9,
+   "prev_fy_cost": 134.0,
+   "prev_fy_cost_chg": -14.0,
+   "franchise_source": "FY2021 10-K; the unit cost from the Q4 2021 release",
+   "cash_b": 8.068,
+   "fcf_b": 5.6,
+   "fcf_label": "FY21",
+   "fcf_note": "operating cash flow $7,715M less capital expenditures $2,115M (FY2021 10-K)",
+   "groups": [
+    [
+     "Copper concentrate",
+     8.705,
+     102.7
+    ],
+    [
+     "Copper cathode",
+     5.9,
+     40.3
+    ],
+    [
+     "Rod and other refined copper products",
+     3.369,
+     64.2
+    ],
+    [
+     "Purchased copper",
+     0.757,
+     -7.8
+    ],
+    [
+     "Gold",
+     2.58,
+     51.6
+    ],
+    [
+     "Molybdenum",
+     1.283,
+     51.3
+    ],
+    [
+     "Other, less charges, duties",
+     0.251,
+     -9.4
+    ]
+   ],
+   "groups_basis": "FY21 revenues by product (FY2021 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)",
+   "kind": "CYCLICAL",
+   "why": "'We operate large, long-lived, geographically diverse assets with significant proven and probable mineral reserves of copper, gold and molybdenum.' 'The metals markets are cyclical, and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended material declines in the market prices of such commodities could adversely affect our financial condition.' (the FY2021 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
+   "theme_reads": {
+    "OFFSHORE": "out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property)",
+    "CLOUD": "out of scope, an IT theme (the 10-K does not contain the word)",
+    "ECOMMERCE": "out of scope, a retail theme (the 10-K does not contain the word)",
+    "STREAMING": "out of scope, a television theme (the 10-K does not contain the word)",
+    "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Following several sales transactions, FM O&G’s remaining operating areas primarily include offshore California and the Gulf of Mexico'",
+    "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four' 'times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the demands for its product, which method r2 has no factor for",
+    "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)",
+    "GENAI": "out of scope, a software, services and content theme (the 10-K does not contain the words 'artificial intelligence')",
+    "GLP1": "out of scope, a food, beverage and medical device theme (the 10-K does not mention obesity drugs)"
+   }
+  },
+  {
+   "company": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "business_line": "copper, gold and molybdenum mining",
+   "eps_excluded": {
+    "2014": "a loss: $(1.37) a diluted share in the FY2018 10-K, after impairments of oil and gas properties and goodwill; the Q4 2014 release's 'adjusted net income' ($1.96 a share) also removes items it lists in both years (marks on derivative contracts, environmental obligations, debt extinguishment), so no figure excludes only the one-offs (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2015": "a loss: $(11.32) a diluted share in the FY2019 10-K, after impairments of oil and gas properties; the company's adjusted figure in the Q4 2015 release is itself a loss ($(0.08) a share) (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2016": "a loss: $(2.96) a diluted share from continuing operations in the FY2019 10-K, after impairments of oil and gas properties and drillship settlements; the Q4 2016 release's 'Adjusted net income' also removes items it lists in both years (marks on derivative contracts, inventory adjustments, environmental obligations), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window",
+    "2019": "a loss: $(0.17) a diluted share from continuing operations in the FY2020 10-K, after charges at PT Freeport Indonesia (historical tax audits above all) and inventory write-downs; the Q4 2019 release's 'Adjusted net income' ($0.02 a share) also removes items it lists in both years (inventory adjustments, environmental obligations, asset sales, tax credits), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window"
+   },
+   "eps_first_excluded": {},
+   "margin_signal_name": "Pre-tax margin change",
+   "eps_normalized": {
+    "2013": 2.44,
+    "2017": 1.21,
+    "2018": 1.79,
+    "2020": 0.41,
+    "2021": 2.9,
+    "2022": 2.39
+   },
+   "eps_sources": {
+    "2013": "FC108",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2020": "FC150",
+    "2021": "FC150",
+    "2022": "FC150"
+   },
+   "revenue_usd_b": {
+    "2013": 19.331,
+    "2014": 20.001,
+    "2015": 14.607,
+    "2016": 14.83,
+    "2017": 16.403,
+    "2018": 18.628,
+    "2019": 14.402,
+    "2020": 14.198,
+    "2021": 22.845,
+    "2022": 22.78
+   },
+   "revenue_sources": {
+    "2013": "FC108",
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC150",
+    "2022": "FC150"
+   },
+   "diluted_shares_m": {
+    "2013": 1006.0,
+    "2014": 1039.0,
+    "2015": 1082.0,
+    "2016": 1318.0,
+    "2017": 1454.0,
+    "2018": 1458.0,
+    "2019": 1451.0,
+    "2020": 1461.0,
+    "2021": 1482.0,
+    "2022": 1451.0
+   },
+   "shares_sources": {
+    "2013": "FC108",
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC150",
+    "2022": "FC150"
+   },
+   "published": "2023-02-16",
+   "sources": [
+    "FC150",
+    "FC111",
+    "FC110",
+    "FC108",
+    "FC149",
+    "FC109"
+   ],
+   "fy_label": "FY22",
+   "note_sources": [
+    "FC56",
+    "FC60",
+    "FC64",
+    "FC100"
+   ],
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it: 2020-2022 from the FY2022 10-K, 2013-2019 from the earlier filings; 2014, 2015, 2016 and 2019 excluded (losses); 2013 with the oil and gas acquisitions from 2013-06-01; no year kept has listed after-tax items near the AAPL FY2002 test or its mirror (each year tested on its own Q4 release)",
+   "pe_window_start": null,
+   "prev_fy_margin": 29.48,
+   "prev_fy_margin_note": "FY22 income before income taxes and equity in affiliated companies’ net earnings $6,715M / revenues $22,780M (FY2022 10-K)",
+   "tax_rate": 0.3376,
+   "tax_note": "FY22 provision for income taxes $2,267M / pre-tax $6,715M (FY2022 10-K)",
+   "prev_fy_sales_growth": -0.3,
+   "prev_fy_cu_mlb": 4213.0,
+   "prev_fy_cu_pct": 10.7,
+   "prev_fy_cost": 150.0,
+   "prev_fy_cost_chg": 16.0,
+   "franchise_source": "FY2022 10-K; the unit cost from the Q4 2022 release",
+   "cash_b": 8.146,
+   "fcf_b": 1.67,
+   "fcf_label": "FY22",
+   "fcf_note": "operating cash flow $5,139M less capital expenditures $3,469M (FY2022 10-K)",
+   "groups": [
+    [
+     "Copper concentrate",
+     9.65,
+     10.9
+    ],
+    [
+     "Copper cathode",
+     5.134,
+     -13.0
+    ],
+    [
+     "Rod and other refined copper products",
+     3.699,
+     9.8
+    ],
+    [
+     "Purchased copper",
+     0.481,
+     -36.5
+    ],
+    [
+     "Gold",
+     3.397,
+     31.7
+    ],
+    [
+     "Molybdenum",
+     1.416,
+     10.4
+    ],
+    [
+     "Other, less charges, duties",
+     -0.997,
+     -497.2
+    ]
+   ],
+   "groups_basis": "FY22 revenues by product (FY2022 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)",
+   "kind": "CYCLICAL",
+   "why": "'We operate large, long-lived, geographically diverse assets with significant proven and probable mineral reserves of copper, gold and molybdenum.' 'The metals markets are cyclical, and we believe our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended material declines in the market prices of such commodities could adversely affect our financial condition and operating plans.' (the FY2022 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
+   "theme_reads": {
+    "OFFSHORE": "out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property)",
+    "CLOUD": "out of scope, an IT theme (the 10-K does not contain the word)",
+    "ECOMMERCE": "out of scope, a retail theme (the 10-K does not contain the word)",
+    "STREAMING": "out of scope, a television theme (the 10-K does not contain the word)",
+    "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Following several sales transactions, FM O&G’s remaining operating areas primarily include offshore California and the Gulf of Mexico'",
+    "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the demands for its product, which method r2 has no factor for",
+    "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)",
+    "GENAI": "out of scope, a software, services and content theme (the 10-K does not contain the words 'artificial intelligence')",
+    "GLP1": "out of scope, a food, beverage and medical device theme (the 10-K does not mention obesity drugs)"
+   }
+  },
+  {
+   "company": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "business_line": "copper, gold and molybdenum mining",
+   "eps_excluded": {
+    "2014": "a loss: $(1.37) a diluted share in the FY2018 10-K, after impairments of oil and gas properties and goodwill; the Q4 2014 release's 'adjusted net income' ($1.96 a share) also removes items it lists in both years (marks on derivative contracts, environmental obligations, debt extinguishment), so no figure excludes only the one-offs (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2015": "a loss: $(11.32) a diluted share in the FY2019 10-K, after impairments of oil and gas properties; the company's adjusted figure in the Q4 2015 release is itself a loss ($(0.08) a share) (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2016": "a loss: $(2.96) a diluted share from continuing operations in the FY2019 10-K, after impairments of oil and gas properties and drillship settlements; the Q4 2016 release's 'Adjusted net income' also removes items it lists in both years (marks on derivative contracts, inventory adjustments, environmental obligations), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window",
+    "2019": "a loss: $(0.17) a diluted share from continuing operations in the FY2020 10-K, after charges at PT Freeport Indonesia (historical tax audits above all) and inventory write-downs; the Q4 2019 release's 'Adjusted net income' ($0.02 a share) also removes items it lists in both years (inventory adjustments, environmental obligations, asset sales, tax credits), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window"
+   },
+   "eps_first_excluded": {},
+   "margin_signal_name": "Pre-tax margin change",
+   "eps_normalized": {
+    "2017": 1.21,
+    "2018": 1.79,
+    "2020": 0.41,
+    "2021": 2.9,
+    "2022": 2.39,
+    "2023": 1.28
+   },
+   "eps_sources": {
+    "2017": "FC110",
+    "2018": "FC111",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC151",
+    "2023": "FC151"
+   },
+   "revenue_usd_b": {
+    "2014": 20.001,
+    "2015": 14.607,
+    "2016": 14.83,
+    "2017": 16.403,
+    "2018": 18.628,
+    "2019": 14.402,
+    "2020": 14.198,
+    "2021": 22.845,
+    "2022": 22.78,
+    "2023": 22.855
+   },
+   "revenue_sources": {
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC151",
+    "2023": "FC151"
+   },
+   "diluted_shares_m": {
+    "2014": 1039.0,
+    "2015": 1082.0,
+    "2016": 1318.0,
+    "2017": 1454.0,
+    "2018": 1458.0,
+    "2019": 1451.0,
+    "2020": 1461.0,
+    "2021": 1482.0,
+    "2022": 1451.0,
+    "2023": 1443.0
+   },
+   "shares_sources": {
+    "2014": "FC109",
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC151",
+    "2023": "FC151"
+   },
+   "published": "2024-02-16",
+   "sources": [
+    "FC151",
+    "FC150",
+    "FC111",
+    "FC110",
+    "FC149",
+    "FC109"
+   ],
+   "fy_label": "FY23",
+   "note_sources": [
+    "FC56",
+    "FC60",
+    "FC64",
+    "FC100"
+   ],
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it: 2021-2023 from the FY2023 10-K, 2014-2020 from the earlier filings; 2014, 2015, 2016 and 2019 excluded (losses); no year kept has listed after-tax items near the AAPL FY2002 test or its mirror (each year tested on its own Q4 release)",
+   "pe_window_start": null,
+   "prev_fy_margin": 26.28,
+   "prev_fy_margin_note": "FY23 income before income taxes and equity in affiliated companies’ net earnings $6,006M / revenues $22,855M (FY2023 10-K)",
+   "tax_rate": 0.378,
+   "tax_note": "FY23 provision for income taxes $2,270M / pre-tax $6,006M (FY2023 10-K)",
+   "prev_fy_sales_growth": 0.3,
+   "prev_fy_cu_mlb": 4086.0,
+   "prev_fy_cu_pct": -3.0,
+   "prev_fy_cost": 161.0,
+   "prev_fy_cost_chg": 11.0,
+   "franchise_source": "FY2023 10-K; the unit cost from the Q4 2023 release",
+   "cash_b": 4.758,
+   "fcf_b": 0.455,
+   "fcf_label": "FY23",
+   "fcf_note": "operating cash flow $5,279M less capital expenditures $4,824M (FY2023 10-K)",
+   "groups": [
+    [
+     "Copper concentrate",
+     7.127,
+     -26.1
+    ],
+    [
+     "Copper cathode",
+     6.629,
+     29.1
+    ],
+    [
+     "Rod and other refined copper products",
+     3.659,
+     -1.1
+    ],
+    [
+     "Purchased copper",
+     0.416,
+     -13.5
+    ],
+    [
+     "Gold",
+     3.472,
+     2.2
+    ],
+    [
+     "Molybdenum",
+     2.006,
+     41.7
+    ],
+    [
+     "Other, less charges, duties",
+     -0.454,
+     54.5
+    ]
+   ],
+   "groups_basis": "FY23 revenues by product (FY2023 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)",
+   "kind": "CYCLICAL",
+   "why": "'We operate large, long-lived, geographically diverse assets with significant proven and probable mineral reserves of copper, gold and molybdenum.' 'The metals markets are cyclical, and we believe our ability to maintain our competitive position over the long term is based on our ability' 'Extended material declines in the market prices of such commodities could adversely affect our financial condition and operating plans.' (the FY2023 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
+   "theme_reads": {
+    "OFFSHORE": "out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property)",
+    "CLOUD": "out of scope, an IT theme (the 10-K does not contain the word)",
+    "ECOMMERCE": "out of scope, a retail theme (the 10-K does not contain the word)",
+    "STREAMING": "out of scope, a television theme (the 10-K does not contain the word)",
+    "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Following several sales transactions, FM O&G’s remaining operating areas primarily include offshore California and the Gulf of Mexico'",
+    "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the demands for its product, which method r2 has no factor for",
+    "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)",
+    "GENAI": "out of scope, a software, services and content theme (the 10-K names it as a tool of cyber attackers, 'those that are increasingly using artificial intelligence (AI) and quantum computing', and as one it may use itself; its product is a metal)",
+    "GLP1": "out of scope, a food, beverage and medical device theme (the 10-K does not mention obesity drugs)"
+   }
+  },
+  {
+   "company": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "business_line": "copper, gold and molybdenum mining",
+   "eps_excluded": {
+    "2015": "a loss: $(11.32) a diluted share in the FY2019 10-K, after impairments of oil and gas properties; the company's adjusted figure in the Q4 2015 release is itself a loss ($(0.08) a share) (from continuing operations); a gap in the history, its own days leave the P/E window",
+    "2016": "a loss: $(2.96) a diluted share from continuing operations in the FY2019 10-K, after impairments of oil and gas properties and drillship settlements; the Q4 2016 release's 'Adjusted net income' also removes items it lists in both years (marks on derivative contracts, inventory adjustments, environmental obligations), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window",
+    "2019": "a loss: $(0.17) a diluted share from continuing operations in the FY2020 10-K, after charges at PT Freeport Indonesia (historical tax audits above all) and inventory write-downs; the Q4 2019 release's 'Adjusted net income' ($0.02 a share) also removes items it lists in both years (inventory adjustments, environmental obligations, asset sales, tax credits), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window"
+   },
+   "eps_first_excluded": {},
+   "margin_signal_name": "Pre-tax margin change",
+   "eps_normalized": {
+    "2017": 1.21,
+    "2018": 1.79,
+    "2020": 0.41,
+    "2021": 2.9,
+    "2022": 2.39,
+    "2023": 1.28,
+    "2024": 1.3
+   },
+   "eps_sources": {
+    "2017": "FC110",
+    "2018": "FC111",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC152",
+    "2024": "FC152"
+   },
+   "revenue_usd_b": {
+    "2015": 14.607,
+    "2016": 14.83,
+    "2017": 16.403,
+    "2018": 18.628,
+    "2019": 14.402,
+    "2020": 14.198,
+    "2021": 22.845,
+    "2022": 22.78,
+    "2023": 22.855,
+    "2024": 25.455
+   },
+   "revenue_sources": {
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC152",
+    "2024": "FC152"
+   },
+   "diluted_shares_m": {
+    "2015": 1082.0,
+    "2016": 1318.0,
+    "2017": 1454.0,
+    "2018": 1458.0,
+    "2019": 1451.0,
+    "2020": 1461.0,
+    "2021": 1482.0,
+    "2022": 1451.0,
+    "2023": 1443.0,
+    "2024": 1445.0
+   },
+   "shares_sources": {
+    "2015": "FC110",
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC152",
+    "2024": "FC152"
+   },
+   "published": "2025-02-18",
+   "sources": [
+    "FC152",
+    "FC151",
+    "FC150",
+    "FC111",
+    "FC110",
+    "FC149"
+   ],
+   "fy_label": "FY24",
+   "note_sources": [
+    "FC60",
+    "FC64",
+    "FC100"
+   ],
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it: 2022-2024 from the FY2024 10-K, 2015-2021 from the earlier filings; 2015, 2016 and 2019 excluded (losses); no year kept has listed after-tax items near the AAPL FY2002 test or its mirror (each year tested on its own Q4 release)",
+   "pe_window_start": null,
+   "prev_fy_margin": 27.13,
+   "prev_fy_margin_note": "FY24 income before income taxes and equity in affiliated companies’ net earnings $6,907M / revenues $25,455M (FY2024 10-K)",
+   "tax_rate": 0.3653,
+   "tax_note": "FY24 provision for income taxes $2,523M / pre-tax $6,907M (FY2024 10-K)",
+   "prev_fy_sales_growth": 11.4,
+   "prev_fy_cu_mlb": 4066.0,
+   "prev_fy_cu_pct": -0.5,
+   "prev_fy_cost": 156.0,
+   "prev_fy_cost_chg": -5.0,
+   "franchise_source": "FY2024 10-K; the unit cost from the Q4 2024 release",
+   "cash_b": 3.923,
+   "fcf_b": 2.352,
+   "fcf_label": "FY24",
+   "fcf_note": "operating cash flow $7,160M less capital expenditures $4,808M (FY2024 10-K)",
+   "groups": [
+    [
+     "Copper concentrate",
+     6.726,
+     -5.6
+    ],
+    [
+     "Copper cathode",
+     8.316,
+     25.4
+    ],
+    [
+     "Rod and other refined copper products",
+     3.851,
+     5.2
+    ],
+    [
+     "Purchased copper",
+     0.693,
+     66.6
+    ],
+    [
+     "Gold",
+     4.446,
+     28.1
+    ],
+    [
+     "Molybdenum",
+     1.801,
+     -10.2
+    ],
+    [
+     "Other, less charges, duties",
+     -0.378,
+     16.7
+    ]
+   ],
+   "groups_basis": "FY24 revenues by product (FY2024 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)",
+   "kind": "CYCLICAL",
+   "why": "'Headquartered in Phoenix, Arizona, we operate large, long-lived, geographically diverse assets with significant proven and probable mineral reserves of copper, gold and molybdenum.' 'The metals markets are cyclical, and we believe our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended material declines in the market prices of such commodities could adversely affect our financial condition and operating plans.' (the FY2024 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
+   "theme_reads": {
+    "OFFSHORE": "out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property)",
+    "CLOUD": "out of scope, an IT theme (the 10-K uses the word only of 'Cloud computing arrangements', an asset line)",
+    "ECOMMERCE": "out of scope, a retail theme (the 10-K does not contain the word)",
+    "STREAMING": "out of scope, a television theme (the 10-K does not contain the word)",
+    "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Following several sales transactions, FM O&G’s remaining operating areas primarily include offshore California and the Gulf of Mexico'",
+    "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the demands for its product, which method r2 has no factor for",
+    "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)",
+    "GENAI": "out of scope, a software, services and content theme (its product is a metal; the 10-K names 'continued urbanization in developing countries, data centers and artificial intelligence developments and growing connectivity globally' among the demands for its product, which method r2 has no factor for)",
+    "GLP1": "out of scope, a food, beverage and medical device theme (the 10-K does not mention obesity drugs)"
+   }
+  },
+  {
+   "company": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "business_line": "copper, gold and molybdenum mining",
+   "eps_excluded": {
+    "2016": "a loss: $(2.96) a diluted share from continuing operations in the FY2019 10-K, after impairments of oil and gas properties and drillship settlements; the Q4 2016 release's 'Adjusted net income' also removes items it lists in both years (marks on derivative contracts, inventory adjustments, environmental obligations), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window",
+    "2019": "a loss: $(0.17) a diluted share from continuing operations in the FY2020 10-K, after charges at PT Freeport Indonesia (historical tax audits above all) and inventory write-downs; the Q4 2019 release's 'Adjusted net income' ($0.02 a share) also removes items it lists in both years (inventory adjustments, environmental obligations, asset sales, tax credits), so no figure excludes only the one-offs; a gap in the history, its own days leave the P/E window"
+   },
+   "eps_first_excluded": {},
+   "margin_signal_name": "Pre-tax margin change",
+   "eps_normalized": {
+    "2017": 1.21,
+    "2018": 1.79,
+    "2020": 0.41,
+    "2021": 2.9,
+    "2022": 2.39,
+    "2023": 1.28,
+    "2024": 1.3,
+    "2025": 1.52
+   },
+   "eps_sources": {
+    "2017": "FC110",
+    "2018": "FC111",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC153",
+    "2024": "FC153",
+    "2025": "FC153"
+   },
+   "revenue_usd_b": {
+    "2016": 14.83,
+    "2017": 16.403,
+    "2018": 18.628,
+    "2019": 14.402,
+    "2020": 14.198,
+    "2021": 22.845,
+    "2022": 22.78,
+    "2023": 22.855,
+    "2024": 25.455,
+    "2025": 25.915
+   },
+   "revenue_sources": {
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC153",
+    "2024": "FC153",
+    "2025": "FC153"
+   },
+   "diluted_shares_m": {
+    "2016": 1318.0,
+    "2017": 1454.0,
+    "2018": 1458.0,
+    "2019": 1451.0,
+    "2020": 1461.0,
+    "2021": 1482.0,
+    "2022": 1451.0,
+    "2023": 1443.0,
+    "2024": 1445.0,
+    "2025": 1443.0
+   },
+   "shares_sources": {
+    "2016": "FC110",
+    "2017": "FC110",
+    "2018": "FC111",
+    "2019": "FC149",
+    "2020": "FC150",
+    "2021": "FC151",
+    "2022": "FC152",
+    "2023": "FC153",
+    "2024": "FC153",
+    "2025": "FC153"
+   },
+   "published": "2026-02-13",
+   "sources": [
+    "FC153",
+    "FC152",
+    "FC151",
+    "FC150",
+    "FC111",
+    "FC110",
+    "FC149"
+   ],
+   "fy_label": "FY25",
+   "note_sources": [
+    "FC64",
+    "FC100"
+   ],
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it: 2023-2025 from the FY2025 10-K, 2016-2022 from the earlier filings; 2016 and 2019 excluded (losses); no year kept has listed after-tax items near the AAPL FY2002 test or its mirror (each year tested on its own Q4 release)",
+   "pe_window_start": null,
+   "prev_fy_margin": 24.59,
+   "prev_fy_margin_note": "FY25 income before income taxes and equity in affiliated companies’ net earnings $6,372M / revenues $25,915M (FY2025 10-K)",
+   "tax_rate": 0.3486,
+   "tax_note": "FY25 provision for income taxes $2,221M / pre-tax $6,372M (FY2025 10-K)",
+   "prev_fy_sales_growth": 1.8,
+   "prev_fy_cu_mlb": 3574.0,
+   "prev_fy_cu_pct": -12.1,
+   "prev_fy_cost": 165.0,
+   "prev_fy_cost_chg": 9.0,
+   "franchise_source": "FY2025 10-K; the unit cost from the Q4 2025 release",
+   "cash_b": 3.824,
+   "fcf_b": 1.116,
+   "fcf_label": "FY25",
+   "fcf_note": "operating cash flow $5,610M less capital expenditures $4,494M (FY2025 10-K)",
+   "groups": [
+    [
+     "Copper concentrate",
+     6.31,
+     -6.3
+    ],
+    [
+     "Copper cathode",
+     8.147,
+     -2.0
+    ],
+    [
+     "Rod and other refined copper products",
+     4.419,
+     14.7
+    ],
+    [
+     "Purchased copper",
+     0.449,
+     -34.4
+    ],
+    [
+     "Gold",
+     3.9,
+     -12.3
+    ],
+    [
+     "Molybdenum",
+     1.966,
+     10.1
+    ],
+    [
+     "Other, less charges, duties",
+     0.724,
+     299.4
+    ]
+   ],
+   "groups_basis": "FY25 revenues by product (FY2025 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)",
+   "kind": "CYCLICAL",
+   "why": "'Headquartered in Phoenix, Arizona, we operate large, long-lived, geographically diverse assets with significant proven and probable mineral reserves of copper, gold and molybdenum.' 'The metals markets are cyclical, and we believe our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Extended material declines in the market prices of such commodities could adversely affect our financial condition and operating plans.' (the FY2025 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule)",
+   "theme_reads": {
+    "OFFSHORE": "out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property)",
+    "CLOUD": "out of scope, an IT theme (the 10-K uses the word only of 'Cloud computing arrangements', an asset line)",
+    "ECOMMERCE": "out of scope, a retail theme (the 10-K does not contain the word)",
+    "STREAMING": "out of scope, a television theme (the 10-K does not contain the word)",
+    "ENERGY_TRANSITION": "out of scope, the oil and gas properties substantially all sold: 'Following several sales transactions, FM O&G’s remaining operating areas primarily include offshore California and the Gulf of Mexico'",
+    "EV": "out of scope, no ICE powertrain, auto parts or fuel retail business; the 10-K names 'electric vehicles, which consume up to four times the amount of copper in terms of weight compared to vehicles of similar size with an internal combustion engine' among the demands for its product, which method r2 has no factor for",
+    "CRYPTO": "out of scope, a payments and banking theme (the 10-K does not contain the word)",
+    "GENAI": "out of scope, a software, services and content theme (its product is a metal; the 10-K names 'data centers and artificial intelligence (AI) growth, increased defense spending and growing connectivity globally' among the demands for its product, which method r2 has no factor for)",
+    "GLP1": "out of scope, a food, beverage and medical device theme (the 10-K does not mention obesity drugs)"
    }
   }
  ],
@@ -6967,6 +8027,1106 @@
    "next_print": "Q4 and full-year print (late January)",
    "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
    "adj_note": "the company says 'adjusted net income attributable to common stock totaled $1.3 billion, or $0.89 per share' for the quarter"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-26",
+   "release": "Jan 26",
+   "release_time": "accepted 2022-01-26 08:18 ET, before the open",
+   "source": "FC124",
+   "raw": {
+    "rev_m": 6164.0,
+    "rev_prior_m": 4495.0,
+    "pretax_m": 1973.0,
+    "pretax_prior_m": 1469.0,
+    "cu_mlb": 1020.0,
+    "cu_prior_mlb": 866.0,
+    "cost_c": 129.0,
+    "cost_prior_c": 128.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,164 | 4,495 | 22,845 | 14,198",
+    "Diluted net income per share of common stock | 0.74 | 0.48 | 2.90 | 0.41",
+    "Income before income taxes and equity in affiliated companies' net earnings | 1,973 | 1,469 | 7,659 | 1,797",
+    "Sales, excluding purchases | 1,020 | 866 | 3,807 | 3,202",
+    "Sales | 395 | 293 | 1,360 | 855",
+    "Unit net cash costs per pounda | 1.29 | 1.28 | 1.34 | 1.48",
+    "Diluted weighted-average common shares outstanding | 1,482 | 1,469 | 1,482 | 1,461",
+    "Cash and cash equivalents | 8,068 | 3,657",
+    "Provision for income taxesj | (625) | (611) | (2,299) | (944)",
+    "Operating cash flowse | 2,280 | 1,327 | 7,715 | 3,017",
+    "Capital expenditures | 771 | 388 | 2,115 | 1,961"
+   ],
+   "sales_b": 6.164,
+   "sales_pct": 37.1,
+   "cu_pct": 17.8,
+   "cost_chg": 1.0,
+   "pretax_margin": 32.01,
+   "pretax_margin_prior": 32.68,
+   "margin_bp": -67.2,
+   "eps_q": 0.74,
+   "eps_q_prior": 0.48,
+   "eps_pct": 54.2,
+   "diluted_shares_m": 1482.0,
+   "cash_b": 8.068,
+   "debt_note": "consolidated debt totaled $9.5 billion",
+   "rev_note": "revenues $6,164M vs $4,495M a year earlier",
+   "cu_note": "copper sold from the mines 1,020M pounds vs 866M, gold 395K ounces vs 293K",
+   "cost_note": "consolidated unit net cash cost $1.29 a pound of copper vs $1.28",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.74 vs $0.48",
+   "next_print": "Q1 print (late April)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $1.4 billion, or $0.96 per share' for the quarter",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps": 2.9,
+    "revenue_usd_b": 22.845,
+    "diluted_shares_m": 1482.0,
+    "margin": 33.53,
+    "margin_note": "FY21 income from continuing operations before income taxes and equity in affiliates $7,659M / revenues $22,845M (Q4 2021 release)",
+    "tax_rate": 0.3002,
+    "tax_note": "FY21 income taxes $2,299M / pre-tax $7,659M (Q4 2021 release)",
+    "sales_growth": 60.9,
+    "cu_mlb": 3807.0,
+    "cu_pct": 18.9,
+    "cost": 134.0,
+    "cost_chg": -14.0,
+    "cost_basis": "both years as the release shows them",
+    "cash_b": 8.068,
+    "fcf_b": 5.6,
+    "fcf_note": "operating cash flow $7,715M less capital expenditures $2,115M (Q4 2021 release)",
+    "note": "GAAP diluted EPS from continuing operations $2.90; the after-tax items the release lists net to $(331)M against $4,306M of net income attributable to common stock, far from the AAPL FY2002 test and its mirror"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-21",
+   "release": "Apr 21",
+   "release_time": "accepted 2022-04-21 08:56 ET, before the open",
+   "source": "FC125",
+   "raw": {
+    "rev_m": 6603.0,
+    "rev_prior_m": 4850.0,
+    "pretax_m": 2713.0,
+    "pretax_prior_m": 1398.0,
+    "cu_mlb": 1024.0,
+    "cu_prior_mlb": 825.0,
+    "cost_c": 133.0,
+    "cost_prior_c": 139.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,603 | 4,850",
+    "Diluted net income per share of common stock | 1.04 | 0.48",
+    "Income before income taxes and equity in affiliated companies' net earnings (losses) | 2,713 | 1,398",
+    "Sales, excluding purchases | 1,024 | 825",
+    "Sales | 409 | 258",
+    "Unit net cash costs per pounda | 1.33 | 1.39",
+    "Diluted weighted-average common shares outstanding | 1,469 | 1,477",
+    "Cash and cash equivalents | 8,338 | 8,068"
+   ],
+   "sales_b": 6.603,
+   "sales_pct": 36.1,
+   "cu_pct": 24.1,
+   "cost_chg": -6.0,
+   "pretax_margin": 41.09,
+   "pretax_margin_prior": 28.82,
+   "margin_bp": 1226.3,
+   "eps_q": 1.04,
+   "eps_q_prior": 0.48,
+   "eps_pct": 116.7,
+   "diluted_shares_m": 1469.0,
+   "cash_b": 8.338,
+   "debt_note": "consolidated debt totaled $9.6 billion",
+   "rev_note": "revenues $6,603M vs $4,850M a year earlier",
+   "cu_note": "copper sold from the mines 1,024M pounds vs 825M, gold 409K ounces vs 258K",
+   "cost_note": "consolidated unit net cash cost $1.33 a pound of copper vs $1.39",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.04 vs $0.48",
+   "next_print": "Q2 print (late July)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $1.6 billion, or $1.07 per share' for the quarter"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-21",
+   "release": "Jul 21",
+   "release_time": "accepted 2022-07-21 08:12 ET, before the open",
+   "source": "FC126",
+   "raw": {
+    "rev_m": 5416.0,
+    "rev_prior_m": 5748.0,
+    "pretax_m": 1599.0,
+    "pretax_prior_m": 1928.0,
+    "cu_mlb": 1087.0,
+    "cu_prior_mlb": 929.0,
+    "cost_c": 141.0,
+    "cost_prior_c": 148.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,416 | 5,748 | 12,019 | 10,598",
+    "Diluted net income per share of common stock | 0.57 | 0.73 | 1.61 | 1.21",
+    "Income before income taxes and equity in affiliated companies' net earnings | 1,599 | 1,928 | 4,312 | 3,326",
+    "Sales, excluding purchases | 1,087 | 929 | 2,111 | 1,754",
+    "Sales | 476 | 305 | 885 | 563",
+    "Unit net cash costs per pounda | 1.41 | 1.48 | 1.37 | 1.44",
+    "Diluted weighted-average common shares outstanding | 1,457 | 1,483 | 1,463 | 1,480",
+    "Cash and cash equivalents | 9,492 | 8,068"
+   ],
+   "sales_b": 5.416,
+   "sales_pct": -5.8,
+   "cu_pct": 17.0,
+   "cost_chg": -7.0,
+   "pretax_margin": 29.52,
+   "pretax_margin_prior": 33.54,
+   "margin_bp": -401.8,
+   "eps_q": 0.57,
+   "eps_q_prior": 0.73,
+   "eps_pct": -21.9,
+   "diluted_shares_m": 1457.0,
+   "cash_b": 9.492,
+   "debt_note": "consolidated debt totaled $11.1 billion",
+   "rev_note": "revenues $5,416M vs $5,748M a year earlier",
+   "cu_note": "copper sold from the mines 1,087M pounds vs 929M, gold 476K ounces vs 305K",
+   "cost_note": "consolidated unit net cash cost $1.41 a pound of copper vs $1.48",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.57 vs $0.73",
+   "next_print": "Q3 print (late October)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $854 million, $0.58 per share' for the quarter"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-20",
+   "release": "Oct 20",
+   "release_time": "accepted 2022-10-20 08:09 ET, before the open",
+   "source": "FC127",
+   "raw": {
+    "rev_m": 5003.0,
+    "rev_prior_m": 6083.0,
+    "pretax_m": 867.0,
+    "pretax_prior_m": 2360.0,
+    "cu_mlb": 1060.0,
+    "cu_prior_mlb": 1033.0,
+    "cost_c": 175.0,
+    "cost_prior_c": 124.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,003 | 6,083 | 17,022 | 16,681",
+    "Diluted net income per share of common stock | 0.28 | 0.94 | 1.90 | 2.16",
+    "Income before income taxes and equity in affiliated companies' net earnings (losses) | 867 | 2,360 | 5,179 | 5,686",
+    "Sales, excluding purchases | 1,060 | 1,033 | 3,171 | 2,787",
+    "Sales | 480 | 402 | 1,365 | 965",
+    "Unit net cash costs per pounda | 1.75 | 1.24 | 1.50 | 1.36",
+    "Diluted weighted-average common shares outstanding | 1,439 | 1,484 | 1,455 | 1,481",
+    "Cash and cash equivalents | 8,578 | 8,068"
+   ],
+   "sales_b": 5.003,
+   "sales_pct": -17.8,
+   "cu_pct": 2.6,
+   "cost_chg": 51.0,
+   "pretax_margin": 17.33,
+   "pretax_margin_prior": 38.8,
+   "margin_bp": -2146.7,
+   "eps_q": 0.28,
+   "eps_q_prior": 0.94,
+   "eps_pct": -70.2,
+   "diluted_shares_m": 1439.0,
+   "cash_b": 8.578,
+   "debt_note": "consolidated debt totaled $10.7 billion",
+   "rev_note": "revenues $5,003M vs $6,083M a year earlier",
+   "cu_note": "copper sold from the mines 1,060M pounds vs 1,033M, gold 480K ounces vs 402K",
+   "cost_note": "consolidated unit net cash cost $1.75 a pound of copper vs $1.24",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.28 vs $0.94",
+   "next_print": "Q4 and full-year print (late January)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $375 million, $0.26 per share' for the quarter"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-25",
+   "release": "Jan 25",
+   "release_time": "accepted 2023-01-25 08:19 ET, before the open",
+   "source": "FC128",
+   "raw": {
+    "rev_m": 5758.0,
+    "rev_prior_m": 6164.0,
+    "pretax_m": 1536.0,
+    "pretax_prior_m": 1973.0,
+    "cu_mlb": 1042.0,
+    "cu_prior_mlb": 1020.0,
+    "cost_c": 153.0,
+    "cost_prior_c": 129.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,758 | 6,164 | 22,780 | 22,845",
+    "Diluted net income per share of common stock | 0.48 | 0.74 | 2.39 | 2.90",
+    "Income before income taxes and equity in affiliated companies' net (losses) earnings | 1,536 | 1,973 | 6,715 | 7,659",
+    "Sales, excluding purchases | 1,042 | 1,020 | 4,213 | 3,807",
+    "Sales | 458 | 395 | 1,823 | 1,360",
+    "Unit net cash costs per pounda | 1.53 | 1.29 | 1.50 | 1.34",
+    "Diluted weighted-average common shares outstanding | 1,440 | 1,482 | 1,451 | 1,482",
+    "Cash and cash equivalents | 8,146 | 8,068",
+    "Provision for income taxesh | (557) | (625) | (2,267) | (2,299)",
+    "Operating cash flowse | 1,069 | 2,280 | 5,139 | 7,715",
+    "Capital expenditures | 1,047 | 771 | 3,469 | 2,115"
+   ],
+   "sales_b": 5.758,
+   "sales_pct": -6.6,
+   "cu_pct": 2.2,
+   "cost_chg": 24.0,
+   "pretax_margin": 26.68,
+   "pretax_margin_prior": 32.01,
+   "margin_bp": -533.3,
+   "eps_q": 0.48,
+   "eps_q_prior": 0.74,
+   "eps_pct": -35.1,
+   "diluted_shares_m": 1440.0,
+   "cash_b": 8.146,
+   "debt_note": "consolidated debt totaled $10.6 billion",
+   "rev_note": "revenues $5,758M vs $6,164M a year earlier",
+   "cu_note": "copper sold from the mines 1,042M pounds vs 1,020M, gold 458K ounces vs 395K",
+   "cost_note": "consolidated unit net cash cost $1.53 a pound of copper vs $1.29",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.48 vs $0.74",
+   "next_print": "Q1 print (late April)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $748 million, $0.52 per share' for the quarter",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps": 2.39,
+    "revenue_usd_b": 22.78,
+    "diluted_shares_m": 1451.0,
+    "margin": 29.48,
+    "margin_note": "FY22 income from continuing operations before income taxes and equity in affiliates $6,715M / revenues $22,780M (Q4 2022 release)",
+    "tax_rate": 0.3376,
+    "tax_note": "FY22 income taxes $2,267M / pre-tax $6,715M (Q4 2022 release)",
+    "sales_growth": -0.3,
+    "cu_mlb": 4213.0,
+    "cu_pct": 10.7,
+    "cost": 150.0,
+    "cost_chg": 16.0,
+    "cost_basis": "both years as the release shows them",
+    "cash_b": 8.146,
+    "fcf_b": 1.67,
+    "fcf_note": "operating cash flow $5,139M less capital expenditures $3,469M (Q4 2022 release)",
+    "note": "GAAP diluted EPS from continuing operations $2.39; the after-tax items the release lists net to $(75)M against $3,468M of net income attributable to common stock, far from the AAPL FY2002 test and its mirror"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-21",
+   "release": "Apr 21",
+   "release_time": "accepted 2023-04-21 08:15 ET, before the open",
+   "source": "FC129",
+   "raw": {
+    "rev_m": 5389.0,
+    "rev_prior_m": 6603.0,
+    "pretax_m": 1538.0,
+    "pretax_prior_m": 2713.0,
+    "cu_mlb": 832.0,
+    "cu_prior_mlb": 1024.0,
+    "cost_c": 176.0,
+    "cost_prior_c": 133.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,389 | 6,603",
+    "Diluted net income per share of common stock | 0.46 | 1.04",
+    "Income before income taxes and equity in affiliated companies' net earnings | 1,538 | 2,713",
+    "Sales, excluding purchases | 832 | a | 1,024",
+    "Sales | 270 | a | 409",
+    "Unit net cash costs per poundb | 1.76 | 1.33",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,469",
+    "Cash and cash equivalents | 6,852 | 8,146"
+   ],
+   "sales_b": 5.389,
+   "sales_pct": -18.4,
+   "cu_pct": -18.8,
+   "cost_chg": 43.0,
+   "pretax_margin": 28.54,
+   "pretax_margin_prior": 41.09,
+   "margin_bp": -1254.8,
+   "eps_q": 0.46,
+   "eps_q_prior": 1.04,
+   "eps_pct": -55.8,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 6.852,
+   "debt_note": "consolidated debt totaled $9.6 billion",
+   "rev_note": "revenues $5,389M vs $6,603M a year earlier",
+   "cu_note": "copper sold from the mines 832M pounds vs 1,024M, gold 270K ounces vs 409K",
+   "cost_note": "consolidated unit net cash cost $1.76 a pound of copper vs $1.33",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.46 vs $1.04",
+   "next_print": "Q2 print (late July)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $757 million, $0.52 per share' for the quarter"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-20",
+   "release": "Jul 20",
+   "release_time": "accepted 2023-07-20 08:15 ET, before the open",
+   "source": "FC130",
+   "raw": {
+    "rev_m": 5737.0,
+    "rev_prior_m": 5416.0,
+    "pretax_m": 1268.0,
+    "pretax_prior_m": 1599.0,
+    "cu_mlb": 1029.0,
+    "cu_prior_mlb": 1087.0,
+    "cost_c": 147.0,
+    "cost_prior_c": 141.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,737 | 5,416 | 11,126 | 12,019",
+    "Diluted net income per share of common stock | 0.23 | 0.57 | 0.69 | 1.61",
+    "Income before income taxes and equity in affiliated companies' net earnings | 1,268 | 1,599 | 2,806 | 4,312",
+    "Sales, excluding purchases | 1,029 | a | 1,087 | 1,861 | a | 2,111",
+    "Sales | 495 | a | 476 | 765 | a | 885",
+    "Unit net cash costs per poundb | 1.47 | 1.41 | 1.60 | 1.37",
+    "Diluted weighted-average common shares outstanding | 1,442 | 1,457 | 1,443 | 1,463",
+    "Cash and cash equivalents | 6,683 | 8,146"
+   ],
+   "sales_b": 5.737,
+   "sales_pct": 5.9,
+   "cu_pct": -5.3,
+   "cost_chg": 6.0,
+   "pretax_margin": 22.1,
+   "pretax_margin_prior": 29.52,
+   "margin_bp": -742.1,
+   "eps_q": 0.23,
+   "eps_q_prior": 0.57,
+   "eps_pct": -59.6,
+   "diluted_shares_m": 1442.0,
+   "cash_b": 6.683,
+   "debt_note": "consolidated debt totaled $9.5 billion",
+   "rev_note": "revenues $5,737M vs $5,416M a year earlier",
+   "cu_note": "copper sold from the mines 1,029M pounds vs 1,087M, gold 495K ounces vs 476K",
+   "cost_note": "consolidated unit net cash cost $1.47 a pound of copper vs $1.41",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.23 vs $0.57",
+   "next_print": "Q3 print (late October)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $500 million, $0.35 per share' for the quarter"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-19",
+   "release": "Oct 19",
+   "release_time": "accepted 2023-10-19 08:20 ET, before the open",
+   "source": "FC131",
+   "raw": {
+    "rev_m": 5824.0,
+    "rev_prior_m": 5003.0,
+    "pretax_m": 1472.0,
+    "pretax_prior_m": 867.0,
+    "cu_mlb": 1109.0,
+    "cu_prior_mlb": 1060.0,
+    "cost_c": 173.0,
+    "cost_prior_c": 175.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,824 | 5,003 | 16,950 | 17,022",
+    "Diluted net income per share of common stock | 0.31 | 0.28 | 1.01 | 1.90",
+    "Income before income taxes and equity in affiliated companies' net earnings | 1,472 | 867 | 4,278 | 5,179",
+    "Sales, excluding purchases | 1,109 | 1,060 | 2,970 | 3,171",
+    "Sales | 399 | 480 | 1,164 | 1,365",
+    "Unit net cash costs per pounda | 1.73 | 1.75 | 1.65 | 1.50",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,439 | 1,443 | 1,455",
+    "Cash and cash equivalents | 5,745 | 8,146"
+   ],
+   "sales_b": 5.824,
+   "sales_pct": 16.4,
+   "cu_pct": 4.6,
+   "cost_chg": -2.0,
+   "pretax_margin": 25.27,
+   "pretax_margin_prior": 17.33,
+   "margin_bp": 794.5,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.28,
+   "eps_pct": 10.7,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 5.745,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $5,824M vs $5,003M a year earlier",
+   "cu_note": "copper sold from the mines 1,109M pounds vs 1,060M, gold 399K ounces vs 480K",
+   "cost_note": "consolidated unit net cash cost $1.73 a pound of copper vs $1.75",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.31 vs $0.28",
+   "next_print": "Q4 and full-year print (late January)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $571 million, $0.39 per share' for the quarter"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-24",
+   "release": "Jan 24",
+   "release_time": "accepted 2024-01-24 08:10 ET, before the open",
+   "source": "FC132",
+   "raw": {
+    "rev_m": 5905.0,
+    "rev_prior_m": 5758.0,
+    "pretax_m": 1728.0,
+    "pretax_prior_m": 1536.0,
+    "cu_mlb": 1116.0,
+    "cu_prior_mlb": 1042.0,
+    "cost_c": 152.0,
+    "cost_prior_c": 153.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,905 | 5,758 | 22,855 | 22,780",
+    "Diluted net income per share of common stock | 0.27 | 0.48 | 1.28 | 2.39",
+    "Income before income taxes and equity in affiliated companies’ net earnings (losses) | 1,728 | 1,536 | 6,006 | 6,715",
+    "Sales, excluding purchases | 1,116 | 1,042 | 4,086 | 4,213",
+    "Sales | 549 | 458 | 1,713 | 1,823",
+    "Unit net cash costs per pounda | 1.52 | 1.53 | 1.61 | 1.50",
+    "Diluted weighted-average common shares outstanding | 1,444 | 1,440 | 1,443 | 1,451",
+    "Cash and cash equivalents | 4,758 | 8,146",
+    "Provision for income taxesd | (724) | (557) | (2,270) | (2,267)",
+    "Operating cash flowsf | 1,320 | 1,069 | 5,279 | 5,139",
+    "Capital expenditures | 1,362 | 1,047 | 4,824 | 3,469"
+   ],
+   "sales_b": 5.905,
+   "sales_pct": 2.6,
+   "cu_pct": 7.1,
+   "cost_chg": -1.0,
+   "pretax_margin": 29.26,
+   "pretax_margin_prior": 26.68,
+   "margin_bp": 258.7,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.48,
+   "eps_pct": -43.7,
+   "diluted_shares_m": 1444.0,
+   "cash_b": 4.758,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $5,905M vs $5,758M a year earlier",
+   "cu_note": "copper sold from the mines 1,116M pounds vs 1,042M, gold 549K ounces vs 458K",
+   "cost_note": "consolidated unit net cash cost $1.52 a pound of copper vs $1.53",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.27 vs $0.48",
+   "next_print": "Q1 print (late April)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $393 million, $0.27 per share' for the quarter",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps": 1.28,
+    "revenue_usd_b": 22.855,
+    "diluted_shares_m": 1443.0,
+    "margin": 26.28,
+    "margin_note": "FY23 income from continuing operations before income taxes and equity in affiliates $6,006M / revenues $22,855M (Q4 2023 release)",
+    "tax_rate": 0.378,
+    "tax_note": "FY23 income taxes $2,270M / pre-tax $6,006M (Q4 2023 release)",
+    "sales_growth": 0.3,
+    "cu_mlb": 4086.0,
+    "cu_pct": -3.0,
+    "cost": 161.0,
+    "cost_chg": 11.0,
+    "cost_basis": "both years as the release shows them",
+    "cash_b": 4.758,
+    "fcf_b": 0.455,
+    "fcf_note": "operating cash flow $5,279M less capital expenditures $4,824M (Q4 2023 release)",
+    "note": "GAAP diluted EPS from continuing operations $1.28; the after-tax items the release lists net to $(373)M against $1,848M of net income attributable to common stock, far from the AAPL FY2002 test and its mirror"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-23",
+   "release": "Apr 23",
+   "release_time": "accepted 2024-04-23 08:08 ET, before the open",
+   "source": "FC133",
+   "raw": {
+    "rev_m": 6321.0,
+    "rev_prior_m": 5389.0,
+    "pretax_m": 1674.0,
+    "pretax_prior_m": 1538.0,
+    "cu_mlb": 1108.0,
+    "cu_prior_mlb": 832.0,
+    "cost_c": 151.0,
+    "cost_prior_c": 176.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,321 | 5,389",
+    "Diluted net income per share of common stock | 0.32 | 0.46",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 1,674 | 1,538",
+    "Sales, excluding purchases | 1,108 | 832",
+    "Sales | 568 | 270",
+    "Unit net cash costs per pounda | 1.51 | 1.76",
+    "Diluted weighted-average common shares outstanding | 1,444 | 1,443",
+    "Cash and cash equivalents | 5,208 | 4,758"
+   ],
+   "sales_b": 6.321,
+   "sales_pct": 17.3,
+   "cu_pct": 33.2,
+   "cost_chg": -25.0,
+   "pretax_margin": 26.48,
+   "pretax_margin_prior": 28.54,
+   "margin_bp": -205.6,
+   "eps_q": 0.32,
+   "eps_q_prior": 0.46,
+   "eps_pct": -30.4,
+   "diluted_shares_m": 1444.0,
+   "cash_b": 5.208,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $6,321M vs $5,389M a year earlier",
+   "cu_note": "copper sold from the mines 1,108M pounds vs 832M, gold 568K ounces vs 270K",
+   "cost_note": "consolidated unit net cash cost $1.51 a pound of copper vs $1.76",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.32 vs $0.46",
+   "next_print": "Q2 print (late July)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $474 million, $0.32 per share' for the quarter"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-23",
+   "release": "Jul 23",
+   "release_time": "accepted 2024-07-23 08:16 ET, before the open",
+   "source": "FC134",
+   "raw": {
+    "rev_m": 6624.0,
+    "rev_prior_m": 5737.0,
+    "pretax_m": 2030.0,
+    "pretax_prior_m": 1268.0,
+    "cu_mlb": 931.0,
+    "cu_prior_mlb": 1029.0,
+    "cost_c": 173.0,
+    "cost_prior_c": 147.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,624 | 5,737 | 12,945 | 11,126",
+    "Diluted net income per share of common stockb,c,d | 0.42 | 0.23 | 0.75 | 0.69",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 2,030 | 1,268 | 3,704 | 2,806",
+    "Sales, excluding purchases | 931 | 1,029 | 2,039 | 1,861",
+    "Sales | 361 | 495 | 929 | 765",
+    "Unit net cash costs per pounda | 1.73 | 1.47 | 1.61 | 1.60",
+    "Diluted weighted-average common shares outstanding | 1,445 | 1,442 | 1,445 | 1,443",
+    "Cash and cash equivalents | 5,273 | 4,758"
+   ],
+   "sales_b": 6.624,
+   "sales_pct": 15.5,
+   "cu_pct": -9.5,
+   "cost_chg": 26.0,
+   "pretax_margin": 30.65,
+   "pretax_margin_prior": 22.1,
+   "margin_bp": 854.4,
+   "eps_q": 0.42,
+   "eps_q_prior": 0.23,
+   "eps_pct": 82.6,
+   "diluted_shares_m": 1445.0,
+   "cash_b": 5.273,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $6,624M vs $5,737M a year earlier",
+   "cu_note": "copper sold from the mines 931M pounds vs 1,029M, gold 361K ounces vs 495K",
+   "cost_note": "consolidated unit net cash cost $1.73 a pound of copper vs $1.47",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.42 vs $0.23",
+   "next_print": "Q3 print (late October)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $667 million, $0.46 per share' for the quarter"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-22",
+   "release": "Oct 22",
+   "release_time": "accepted 2024-10-22 08:15 ET, before the open",
+   "source": "FC135",
+   "raw": {
+    "rev_m": 6790.0,
+    "rev_prior_m": 5824.0,
+    "pretax_m": 1963.0,
+    "pretax_prior_m": 1472.0,
+    "cu_mlb": 1035.0,
+    "cu_prior_mlb": 1109.0,
+    "cost_c": 139.0,
+    "cost_prior_c": 173.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,790 | 5,824 | 19,735 | 16,950",
+    "Diluted net income per share of common stockb,c,d | 0.36 | 0.31 | 1.11 | 1.01",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 1,963 | 1,472 | 5,667 | 4,278",
+    "Sales, excluding purchases | 1,035 | 1,109 | 3,074 | 2,970",
+    "Sales | 558 | 399 | 1,487 | 1,164",
+    "Unit net cash costs per pounda | 1.39 | b | 1.73 | 1.53 | b | 1.65",
+    "Diluted weighted-average common shares outstanding | 1,444 | 1,443 | 1,445 | 1,443",
+    "Cash and cash equivalents | 5,000 | 4,758"
+   ],
+   "sales_b": 6.79,
+   "sales_pct": 16.6,
+   "cu_pct": -6.7,
+   "cost_chg": -34.0,
+   "pretax_margin": 28.91,
+   "pretax_margin_prior": 25.27,
+   "margin_bp": 363.5,
+   "eps_q": 0.36,
+   "eps_q_prior": 0.31,
+   "eps_pct": 16.1,
+   "diluted_shares_m": 1444.0,
+   "cash_b": 5.0,
+   "debt_note": "consolidated debt totaled $9.7 billion",
+   "rev_note": "revenues $6,790M vs $5,824M a year earlier",
+   "cu_note": "copper sold from the mines 1,035M pounds vs 1,109M, gold 558K ounces vs 399K",
+   "cost_note": "consolidated unit net cash cost $1.39 a pound of copper vs $1.73",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.36 vs $0.31",
+   "next_print": "Q4 and full-year print (late January)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $556 million, $0.38 per share' for the quarter"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-23",
+   "release": "Jan 23",
+   "release_time": "accepted 2025-01-23 08:08 ET, before the open",
+   "source": "FC136",
+   "raw": {
+    "rev_m": 5720.0,
+    "rev_prior_m": 5905.0,
+    "pretax_m": 1240.0,
+    "pretax_prior_m": 1728.0,
+    "cu_mlb": 992.0,
+    "cu_prior_mlb": 1116.0,
+    "cost_c": 166.0,
+    "cost_prior_c": 152.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,720 | 5,905 | 25,455 | 22,855",
+    "Diluted net income per share of common stockb,c,d | 0.19 | 0.27 | 1.30 | 1.28",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 1,240 | 1,728 | 6,907 | 6,006",
+    "Sales, excluding purchases | 992 | 1,116 | 4,066 | 4,086",
+    "Sales | 350 | 549 | 1,837 | 1,713",
+    "Unit net cash costs per pounda | 1.66 | 1.52 | 1.56 | 1.61",
+    "Diluted weighted-average common shares outstanding | 1,445 | 1,444 | 1,445 | 1,443",
+    "Cash and cash equivalents | 3,923 | 4,758",
+    "Provision for income taxesd | (520) | (724) | (2,523) | (2,270)",
+    "Operating cash flowse | 1,436 | 1,320 | 7,160 | 5,279",
+    "Capital expenditures | 1,239 | 1,362 | 4,808 | 4,824"
+   ],
+   "sales_b": 5.72,
+   "sales_pct": -3.1,
+   "cu_pct": -11.1,
+   "cost_chg": 14.0,
+   "pretax_margin": 21.68,
+   "pretax_margin_prior": 29.26,
+   "margin_bp": -758.5,
+   "eps_q": 0.19,
+   "eps_q_prior": 0.27,
+   "eps_pct": -29.6,
+   "diluted_shares_m": 1445.0,
+   "cash_b": 3.923,
+   "debt_note": "consolidated debt totaled $8.9 billion",
+   "rev_note": "revenues $5,720M vs $5,905M a year earlier",
+   "cu_note": "copper sold from the mines 992M pounds vs 1,116M, gold 350K ounces vs 549K",
+   "cost_note": "consolidated unit net cash cost $1.66 a pound of copper vs $1.52",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.19 vs $0.27",
+   "next_print": "Q1 print (late April)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $450 million, $0.31 per share' for the quarter",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps": 1.3,
+    "revenue_usd_b": 25.455,
+    "diluted_shares_m": 1445.0,
+    "margin": 27.13,
+    "margin_note": "FY24 income from continuing operations before income taxes and equity in affiliates $6,907M / revenues $25,455M (Q4 2024 release)",
+    "tax_rate": 0.3653,
+    "tax_note": "FY24 income taxes $2,523M / pre-tax $6,907M (Q4 2024 release)",
+    "sales_growth": 11.4,
+    "cu_mlb": 4066.0,
+    "cu_pct": -0.5,
+    "cost": 156.0,
+    "cost_chg": -5.0,
+    "cost_basis": "both years as the release shows them",
+    "cash_b": 3.923,
+    "fcf_b": 2.352,
+    "fcf_note": "operating cash flow $7,160M less capital expenditures $4,808M (Q4 2024 release)",
+    "note": "GAAP diluted EPS from continuing operations $1.30; the after-tax items the release lists net to $(256)M against $1,889M of net income attributable to common stock, far from the AAPL FY2002 test and its mirror"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-24",
+   "release": "Apr 24",
+   "release_time": "accepted 2025-04-24 08:09 ET, before the open",
+   "source": "FC137",
+   "raw": {
+    "rev_m": 5728.0,
+    "rev_prior_m": 6321.0,
+    "pretax_m": 1291.0,
+    "pretax_prior_m": 1674.0,
+    "cu_mlb": 872.0,
+    "cu_prior_mlb": 1108.0,
+    "cost_c": 207.0,
+    "cost_prior_c": 151.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,728 | 6,321",
+    "Diluted net income per share of common stockb,c,d | 0.24 | 0.32",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 1,291 | 1,674",
+    "Sales, excluding purchases | 872 | 1,108",
+    "Sales | 128 | 568",
+    "Unit net cash costs per pounda | 2.07 | 1.51",
+    "Diluted weighted-average common shares outstanding | 1,444 | 1,444",
+    "Cash and cash equivalents | 4,385 | 3,923"
+   ],
+   "sales_b": 5.728,
+   "sales_pct": -9.4,
+   "cu_pct": -21.3,
+   "cost_chg": 56.0,
+   "pretax_margin": 22.54,
+   "pretax_margin_prior": 26.48,
+   "margin_bp": -394.5,
+   "eps_q": 0.24,
+   "eps_q_prior": 0.32,
+   "eps_pct": -25.0,
+   "diluted_shares_m": 1444.0,
+   "cash_b": 4.385,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $5,728M vs $6,321M a year earlier",
+   "cu_note": "copper sold from the mines 872M pounds vs 1,108M, gold 128K ounces vs 568K",
+   "cost_note": "consolidated unit net cash cost $2.07 a pound of copper vs $1.51",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.24 vs $0.32",
+   "next_print": "Q2 print (late July)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $358 million, $0.24 per share' for the quarter"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-23",
+   "release": "Jul 23",
+   "release_time": "accepted 2025-07-23 08:09 ET, before the open",
+   "source": "FC138",
+   "raw": {
+    "rev_m": 7582.0,
+    "rev_prior_m": 6624.0,
+    "pretax_m": 2391.0,
+    "pretax_prior_m": 2030.0,
+    "cu_mlb": 1016.0,
+    "cu_prior_mlb": 931.0,
+    "cost_c": 113.0,
+    "cost_prior_c": 173.0
+   },
+   "rows": [
+    "Revenuesa,b | 7,582 | 6,624 | 13,310 | 12,945",
+    "Diluted net income per share of common stockb,c,d | 0.53 | 0.42 | 0.77 | 0.75",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 2,391 | 2,030 | 3,682 | 3,704",
+    "Sales, excluding purchases | 1,016 | 931 | 1,888 | 2,039",
+    "Sales | 522 | 361 | 650 | 929",
+    "Unit net cash costs per pounda | 1.13 | 1.73 | 1.56 | 1.61",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,445 | 1,444 | 1,445",
+    "Cash and cash equivalents | 4,490 | 3,923"
+   ],
+   "sales_b": 7.582,
+   "sales_pct": 14.5,
+   "cu_pct": 9.1,
+   "cost_chg": -60.0,
+   "pretax_margin": 31.54,
+   "pretax_margin_prior": 30.65,
+   "margin_bp": 88.9,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.42,
+   "eps_pct": 26.2,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 4.49,
+   "debt_note": "consolidated debt totaled $9.3 billion",
+   "rev_note": "revenues $7,582M vs $6,624M a year earlier",
+   "cu_note": "copper sold from the mines 1,016M pounds vs 931M, gold 522K ounces vs 361K",
+   "cost_note": "consolidated unit net cash cost $1.13 a pound of copper vs $1.73",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.53 vs $0.42",
+   "next_print": "Q3 print (late October)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $790 million, $0.54 per share' for the quarter"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-23",
+   "release": "Oct 23",
+   "release_time": "accepted 2025-10-23 08:06 ET, before the open",
+   "source": "FC139",
+   "raw": {
+    "rev_m": 6972.0,
+    "rev_prior_m": 6790.0,
+    "pretax_m": 1924.0,
+    "pretax_prior_m": 1963.0,
+    "cu_mlb": 977.0,
+    "cu_prior_mlb": 1035.0,
+    "cost_c": 140.0,
+    "cost_prior_c": 139.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,972 | 6,790 | 20,282 | 19,735",
+    "Diluted net income per share of common stockb,c,d | 0.46 | 0.36 | 1.24 | 1.11",
+    "Income before income taxes and equity in affiliated companies’ net (losses) earnings | 1,924 | 1,963 | 5,606 | 5,667",
+    "Sales, excluding purchases | 977 | 1,035 | 2,865 | 3,074",
+    "Sales | 336 | 558 | 986 | 1,487",
+    "Unit net cash costs per pounda | 1.40 | b | 1.39 | 1.51 | b | 1.53",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,444 | 1,443 | 1,445",
+    "Cash and cash equivalents | 4,318 | 3,923"
+   ],
+   "sales_b": 6.972,
+   "sales_pct": 2.7,
+   "cu_pct": -5.6,
+   "cost_chg": 1.0,
+   "pretax_margin": 27.6,
+   "pretax_margin_prior": 28.91,
+   "margin_bp": -131.4,
+   "eps_q": 0.46,
+   "eps_q_prior": 0.36,
+   "eps_pct": 27.8,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 4.318,
+   "debt_note": "consolidated debt totaled $9.3 billion",
+   "rev_note": "revenues $6,972M vs $6,790M a year earlier",
+   "cu_note": "copper sold from the mines 977M pounds vs 1,035M, gold 336K ounces vs 558K",
+   "cost_note": "consolidated unit net cash cost $1.40 a pound of copper vs $1.39 (the release: 'Excludes idle facility costs and recovery expenses associated with the September 2025 mud rush incident at PTFI.')",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.46 vs $0.36",
+   "next_print": "Q4 and full-year print (late January)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $722 million, $0.50 per share' for the quarter"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-22",
+   "release": "Jan 22",
+   "release_time": "accepted 2026-01-22 08:06 ET, before the open",
+   "source": "FC140",
+   "raw": {
+    "rev_m": 5633.0,
+    "rev_prior_m": 5720.0,
+    "pretax_m": 766.0,
+    "pretax_prior_m": 1240.0,
+    "cu_mlb": 709.0,
+    "cu_prior_mlb": 992.0,
+    "cost_c": 222.0,
+    "cost_prior_c": 166.0
+   },
+   "rows": [
+    "Revenuesa,b | 5,633 | 5,720 | 25,915 | 25,455",
+    "Diluted net income per share of common stockb,c,d | 0.28 | 0.19 | 1.52 | 1.30",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 766 | 1,240 | 6,372 | 6,907",
+    "Sales, excluding purchases | 709 | 992 | 3,574 | 4,066",
+    "Sales | 80 | 350 | 1,066 | 1,837",
+    "Unit net cash costs per pounda | 2.22 | b | 1.66 | 1.65 | b | 1.56",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,445 | 1,443 | 1,445",
+    "Cash and cash equivalents | 3,824 | 3,923",
+    "Provision for income taxesd | (202) | (520) | (2,221) | (2,523)",
+    "Operating cash flowse | 693 | 1,436 | 5,610 | 7,160",
+    "Capital expenditures | 1,005 | 1,239 | 4,494 | 4,808"
+   ],
+   "sales_b": 5.633,
+   "sales_pct": -1.5,
+   "cu_pct": -28.5,
+   "cost_chg": 56.0,
+   "pretax_margin": 13.6,
+   "pretax_margin_prior": 21.68,
+   "margin_bp": -808.0,
+   "eps_q": 0.28,
+   "eps_q_prior": 0.19,
+   "eps_pct": 47.4,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 3.824,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $5,633M vs $5,720M a year earlier",
+   "cu_note": "copper sold from the mines 709M pounds vs 992M, gold 80K ounces vs 350K",
+   "cost_note": "consolidated unit net cash cost $2.22 a pound of copper vs $1.66 (the release: 'Excludes idle facility costs and direct recovery expenses associated with the September 2025 mud rush incident at PTFI.')",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.28 vs $0.19",
+   "next_print": "Q1 print (late April)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $688 million, $0.47 per share' for the quarter",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps": 1.52,
+    "revenue_usd_b": 25.915,
+    "diluted_shares_m": 1443.0,
+    "margin": 24.59,
+    "margin_note": "FY25 income from continuing operations before income taxes and equity in affiliates $6,372M / revenues $25,915M (Q4 2025 release)",
+    "tax_rate": 0.3486,
+    "tax_note": "FY25 income taxes $2,221M / pre-tax $6,372M (Q4 2025 release)",
+    "sales_growth": 1.8,
+    "cu_mlb": 3574.0,
+    "cu_pct": -12.1,
+    "cost": 165.0,
+    "cost_chg": 9.0,
+    "cost_basis": "both years as the release shows them",
+    "cash_b": 3.824,
+    "fcf_b": 1.116,
+    "fcf_note": "operating cash flow $5,610M less capital expenditures $4,494M (Q4 2025 release)",
+    "note": "GAAP diluted EPS from continuing operations $1.52; the after-tax items the release lists net to $(354)M against $2,204M of net income attributable to common stock, far from the AAPL FY2002 test and its mirror"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-23",
+   "release": "Apr 23",
+   "release_time": "accepted 2026-04-23 08:09 ET, before the open",
+   "source": "FC141",
+   "raw": {
+    "rev_m": 6234.0,
+    "rev_prior_m": 5728.0,
+    "pretax_m": 2034.0,
+    "pretax_prior_m": 1291.0,
+    "cu_mlb": 657.0,
+    "cu_prior_mlb": 872.0,
+    "cost_c": 191.0,
+    "cost_prior_c": 207.0
+   },
+   "rows": [
+    "Revenuesa,b | 6,234 | 5,728",
+    "Diluted net income per share of common stockb,c,d | 0.61 | 0.24",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 2,034 | 1,291",
+    "Sales, excluding purchases | 657 | 872",
+    "Sales | 121 | 128",
+    "Unit net cash costs per pounda | 1.91 | b | 2.07",
+    "Diluted weighted-average common shares outstanding | 1,444 | 1,444",
+    "Cash and cash equivalents | 3,737 | 3,824"
+   ],
+   "sales_b": 6.234,
+   "sales_pct": 8.8,
+   "cu_pct": -24.7,
+   "cost_chg": -16.0,
+   "pretax_margin": 32.63,
+   "pretax_margin_prior": 22.54,
+   "margin_bp": 1008.9,
+   "eps_q": 0.61,
+   "eps_q_prior": 0.24,
+   "eps_pct": 154.2,
+   "diluted_shares_m": 1444.0,
+   "cash_b": 3.737,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $6,234M vs $5,728M a year earlier",
+   "cu_note": "copper sold from the mines 657M pounds vs 872M, gold 121K ounces vs 128K",
+   "cost_note": "consolidated unit net cash cost $1.91 a pound of copper vs $2.07 (the release: 'Excludes idle facility and restoration costs associated with the September 2025 mud rush incident at PTFI.')",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.61 vs $0.24",
+   "next_print": "Q2 print (late July)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $830 million, $0.57 per share' for the quarter"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-23",
+   "release": "Jul 23",
+   "release_time": "accepted 2026-07-23 08:06 ET, before the open",
+   "source": "FC142",
+   "raw": {
+    "rev_m": 7029.0,
+    "rev_prior_m": 7582.0,
+    "pretax_m": 1930.0,
+    "pretax_prior_m": 2391.0,
+    "cu_mlb": 710.0,
+    "cu_prior_mlb": 1016.0,
+    "cost_c": 197.0,
+    "cost_prior_c": 113.0
+   },
+   "rows": [
+    "Revenuesa,b | 7,029 | 7,582 | 13,263 | 13,310",
+    "Diluted net income per share of common stockb,c,d | 0.68 | 0.53 | 1.29 | 0.77",
+    "Income before income taxes and equity in affiliated companies’ net earnings | 1,930 | 2,391 | 3,964 | 3,682",
+    "Sales, excluding purchases | 710 | 1,016 | 1,367 | 1,888",
+    "Sales | 123 | 522 | 244 | 650",
+    "Unit net cash costs per pounda | 1.97 | b | 1.13 | 1.94 | b | 1.56",
+    "Diluted weighted-average common shares outstanding | 1,443 | 1,443 | 1,444 | 1,444",
+    "Cash and cash equivalents | 4,080 | 3,824"
+   ],
+   "sales_b": 7.029,
+   "sales_pct": -7.3,
+   "cu_pct": -30.1,
+   "cost_chg": 84.0,
+   "pretax_margin": 27.46,
+   "pretax_margin_prior": 31.54,
+   "margin_bp": -407.8,
+   "eps_q": 0.68,
+   "eps_q_prior": 0.53,
+   "eps_pct": 28.3,
+   "diluted_shares_m": 1443.0,
+   "cash_b": 4.08,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $7,029M vs $7,582M a year earlier",
+   "cu_note": "copper sold from the mines 710M pounds vs 1,016M, gold 123K ounces vs 522K",
+   "cost_note": "consolidated unit net cash cost $1.97 a pound of copper vs $1.13 (the release: 'Excludes idle facility and restoration costs associated with PTFI’s September 2025 external mud rush incident.')",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.68 vs $0.53",
+   "next_print": "Q3 print (late October)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $1.1 billion, $0.74 per share' for the quarter"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-27",
+   "release": "Oct 27",
+   "release_time": "accepted 2026-10-27 08:08 ET, before the open",
+   "source": "FC143",
+   "raw": {
+    "rev_m": 7546.0,
+    "rev_prior_m": 6972.0,
+    "pretax_m": 2292.0,
+    "pretax_prior_m": 1924.0,
+    "cu_mlb": 749.0,
+    "cu_prior_mlb": 977.0,
+    "cost_c": 207.0,
+    "cost_prior_c": 140.0
+   },
+   "rows": [
+    "Revenuesa,b | 7,546 | 6,972 | 20,809 | 20,282",
+    "Diluted net income per share of common stockb,c,d | 0.81 | 0.46 | 2.10 | 1.24",
+    "Income before income taxes and equity in affiliated companies’ net earnings (losses) | 2,292 | 1,924 | 6,256 | 5,606",
+    "Sales, excluding purchases | 749 | 977 | 2,116 | 2,865",
+    "Sales | 105 | 336 | 349 | 986",
+    "Unit net cash costs per pounda,b | 2.07 | 1.40 | 1.99 | 1.51",
+    "Diluted weighted-average common shares outstanding | 1,442 | 1,443 | 1,443 | 1,443",
+    "Cash and cash equivalents | 4,335 | 3,824"
+   ],
+   "sales_b": 7.546,
+   "sales_pct": 8.2,
+   "cu_pct": -23.3,
+   "cost_chg": 67.0,
+   "pretax_margin": 30.37,
+   "pretax_margin_prior": 27.6,
+   "margin_bp": 277.8,
+   "eps_q": 0.81,
+   "eps_q_prior": 0.46,
+   "eps_pct": 76.1,
+   "diluted_shares_m": 1442.0,
+   "cash_b": 4.335,
+   "debt_note": "consolidated debt totaled $9.4 billion",
+   "rev_note": "revenues $7,546M vs $6,972M a year earlier",
+   "cu_note": "copper sold from the mines 749M pounds vs 977M, gold 105K ounces vs 336K",
+   "cost_note": "consolidated unit net cash cost $2.07 a pound of copper vs $1.40 (the release: 'Excludes idle facility, direct recovery and restoration costs associated with PTFI’s September 2025 external mud rush incident.')",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.81 vs $0.46",
+   "next_print": "Q4 and full-year print (late January)",
+   "gap_text": "the gap is the price of metals and the gold and molybdenum volumes",
+   "adj_note": "the company says 'adjusted net income attributable to common stock totaled $1.3 billion, $0.88 per share' for the quarter"
   }
  ],
  "guides": [
@@ -7473,6 +9633,206 @@
    "doc": "Q3 2021 release",
    "display": "Consolidated sales for the year 2021 are expected to approximate 3.8 billion pounds of copper, 1.3 million ounces of gold and 85 million pounds of molybdenum, including 1.025 billion pounds of copper, 375 thousand ounces of gold and 22 million pounds of molybdenum in fourth-quarter 2021.",
    "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-01-26",
+   "source": "FC124",
+   "doc": "Q4 2021 release",
+   "display": "Consolidated sales for the year 2022 are expected to approximate 4.3 billion pounds of copper, 1.6 million ounces of gold and 80 million pounds of molybdenum, including 970 million pounds of copper, 380 thousand ounces of gold and 20 million pounds of molybdenum in first-quarter 2022.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-21",
+   "source": "FC125",
+   "doc": "Q1 2022 release",
+   "display": "Consolidated sales for the year 2022 are expected to approximate 4.25 billion pounds of copper, 1.6 million ounces of gold and 80 million pounds of molybdenum, including 1.0 billion pounds of copper, 405 thousand ounces of gold and 21 million pounds of molybdenum in second-quarter 2022.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-21",
+   "source": "FC126",
+   "doc": "Q2 2022 release",
+   "display": "Consolidated sales for the year 2022 are expected to approximate 4.2 billion pounds of copper, 1.7 million ounces of gold and 80 million pounds of molybdenum, including 1.0 billion pounds of copper, 400 thousand ounces of gold and 21 million pounds of molybdenum in third-quarter 2022.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-20",
+   "source": "FC127",
+   "doc": "Q3 2022 release",
+   "display": "Consolidated sales for the year 2022 are expected to approximate 4.2 billion pounds of copper, 1.8 million ounces of gold and 76 million pounds of molybdenum, including 1.0 billion pounds of copper, 420 thousand ounces of gold and 20 million pounds of molybdenum in fourth-quarter 2022.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-01-25",
+   "source": "FC128",
+   "doc": "Q4 2022 release",
+   "display": "Consolidated sales for the year 2023 are expected to approximate 4.2 billion pounds of copper, 1.7 million ounces of gold and 80 million pounds of molybdenum, including 0.9 billion pounds of copper, 300 thousand ounces of gold and 20 million pounds of molybdenum in first-quarter 2023.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-14",
+   "source": "FC144",
+   "doc": "8-K of 2023-02-13",
+   "display": "As a result of the disruption, FCX expects its first-quarter 2023 sales to be lower than the guidance provided on January 25, 2023, of 900 million pounds of copper and 300 thousand ounces of gold.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-21",
+   "source": "FC129",
+   "doc": "Q1 2023 release",
+   "display": "Consolidated sales for the year 2023 are expected to approximate 4.1 billion pounds of copper, 1.8 million ounces of gold and 79 million pounds of molybdenum, including 1.1 billion pounds of copper, 500 thousand ounces of gold and 20 million pounds of molybdenum in second-quarter 2023.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-20",
+   "source": "FC130",
+   "doc": "Q2 2023 release",
+   "display": "Consolidated sales for the year 2023 are expected to approximate 4.0 billion pounds of copper, 1.75 million ounces of gold and 79 million pounds of molybdenum, including 1.0 billion pounds of copper, 420 thousand ounces of gold and 20 million pounds of molybdenum in third-quarter 2023.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-19",
+   "source": "FC131",
+   "doc": "Q3 2023 release",
+   "display": "Consolidated sales for the year 2023 are expected to approximate 4.06 billion pounds of copper, 1.74 million ounces of gold and 80 million pounds of molybdenum, including 1.1 billion pounds of copper, 580 thousand ounces of gold and 20 million pounds of molybdenum in fourth-quarter 2023.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-24",
+   "source": "FC132",
+   "doc": "Q4 2023 release",
+   "display": "Consolidated sales are expected to approximate 4.1 billion pounds of copper, 2.0 million ounces of gold and 85 million pounds of molybdenum for the year 2024, including 1.0 billion pounds of copper, 575 thousand ounces of gold and 20 million pounds of molybdenum in first-quarter 2024.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-23",
+   "source": "FC133",
+   "doc": "Q1 2024 release",
+   "display": "Consolidated sales are expected to approximate 4.15 billion pounds of copper, 2.0 million ounces of gold and 84 million pounds of molybdenum for the year 2024, including 1.0 billion pounds of copper, 500 thousand ounces of gold and 21 million pounds of molybdenum in second-quarter 2024.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-02",
+   "source": "FC145",
+   "doc": "8-K of 2024-07-02",
+   "display": "FCX currently expects its consolidated sales for second-quarter 2024 to be approximately 5% below April 2024 guidance of 975 million pounds of copper and approximately 30% below April 2024 guidance of 500 thousand ounces of gold.' and '2024 gold sales are expected to approximate 1.8 million ounces compared with previous estimates approaching 2.0 million ounces.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-23",
+   "source": "FC134",
+   "doc": "Q2 2024 release",
+   "display": "Consolidated sales are expected to approximate 4.1 billion pounds of copper, 1.8 million ounces of gold and 82 million pounds of molybdenum for the year 2024, including 1.0 billion pounds of copper, 475 thousand ounces of gold and 20 million pounds of molybdenum in third-quarter 2024.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-22",
+   "source": "FC135",
+   "doc": "Q3 2024 release",
+   "display": "Consolidated sales are expected to approximate 4.1 billion pounds of copper, 1.8 million ounces of gold and 80 million pounds of molybdenum for the year 2024, including 980 million pounds of copper, 340 thousand ounces of gold and 20 million pounds of molybdenum in fourth-quarter 2024.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-23",
+   "source": "FC136",
+   "doc": "Q4 2024 release",
+   "display": "Consolidated sales are expected to approximate 4.0 billion pounds of copper, 1.6 million ounces of gold and 88 million pounds of molybdenum for the year 2025, including 850 million pounds of copper, 225 thousand ounces of gold and 22 million pounds of molybdenum in first-quarter 2025.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-01",
+   "source": "FC146",
+   "doc": "8-K of 2025-03-31",
+   "display": "FCX currently expects its consolidated copper sales for first-quarter 2025 to be in line with its January 2025 guidance of 850 million pounds and its gold sales for first quarter 2025 to be approximately 100 thousand ounces below its January 2025 guidance of 225 thousand ounces.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-24",
+   "source": "FC137",
+   "doc": "Q1 2025 release",
+   "display": "Consolidated sales are expected to approximate 4.0 billion pounds of copper, 1.6 million ounces of gold and 88 million pounds of molybdenum for the year 2025, including 1.0 billion pounds of copper, 500 thousand ounces of gold and 22 million pounds of molybdenum in second-quarter 2025.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-23",
+   "source": "FC138",
+   "doc": "Q2 2025 release",
+   "display": "Consolidated sales are expected to approximate 3.95 billion pounds of copper, 1.3 million ounces of gold and 82 million pounds of molybdenum for the year 2025, including 1.0 billion pounds of copper, 350 thousand ounces of gold and 18 million pounds of molybdenum in third-quarter 2025.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-09-24",
+   "source": "FC147",
+   "doc": "8-K of 2025-09-24",
+   "display": "For the third quarter of 2025, FCX’s consolidated sales are expected to be approximately 4% lower for copper and approximately 6% lower for gold than July 2025 estimates.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-23",
+   "source": "FC139",
+   "doc": "Q3 2025 release",
+   "display": "Consolidated sales are expected to approximate 3.5 billion pounds of copper, 1.05 million ounces of gold and 82 million pounds of molybdenum for the year 2025, including 635 million pounds of copper, 60 thousand ounces of gold and 21 million pounds of molybdenum in fourth-quarter 2025.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-22",
+   "source": "FC140",
+   "doc": "Q4 2025 release",
+   "display": "Consolidated sales are expected to approximate 3.4 billion pounds of copper, 0.8 million ounces of gold and 90 million pounds of molybdenum for the year 2026, including 640 million pounds of copper, 60 thousand ounces of gold and 22 million pounds of molybdenum in first-quarter 2026.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-23",
+   "source": "FC141",
+   "doc": "Q1 2026 release",
+   "display": "Consolidated sales are expected to approximate 3.1 billion pounds of copper, 650 thousand ounces of gold and 90 million pounds of molybdenum for the year 2026, including 690 million pounds of copper, 140 thousand ounces of gold and 22 million pounds of molybdenum in second-quarter 2026.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-23",
+   "source": "FC142",
+   "doc": "Q2 2026 release",
+   "display": "Consolidated sales are expected to approximate 3.1 billion pounds of copper, 650 thousand ounces of gold and 93 million pounds of molybdenum for the year 2026, including 750 million pounds of copper, 160 thousand ounces of gold and 22 million pounds of molybdenum in third-quarter 2026.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-02",
+   "source": "FC148",
+   "doc": "8-K of 2026-10-02",
+   "display": "FCX expects its consolidated copper sales for third-quarter 2026 to approximate its July 2026 estimate of 750 million pounds. FCX expects consolidated gold sales for third-quarter 2026 to approximate 100 thousand ounces, which is below its July 2026 estimate reflecting the impact of deferred gold sales.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-27",
+   "source": "FC143",
+   "doc": "Q3 2026 release",
+   "display": "Consolidated sales are expected to approximate 3.0 billion pounds of copper, 649 thousand ounces of gold and 93 million pounds of molybdenum for the year 2026, including 875 million pounds of copper, 300 thousand ounces of gold and 22 million pounds of molybdenum in fourth-quarter 2026.",
+   "unused": "a volume outlook, no input of method r2 (the XOM production rule)"
   }
  ],
  "dividends": [
@@ -7657,6 +10017,146 @@
    "quarterly": 0.075,
    "note": "$0.30 a year, the base dividend; the variable dividend approved for 2022 is not yet a declared rate",
    "capital": "dividend $0.30 a year; 'on November 1, 2021, the Board approved (i) a new share repurchase program authorizing repurchases of up to $3.0 billion of our common stock and (ii) a variable cash dividend on common stock for 2022 at an annual rate of $0.30 per share.'"
+  },
+  {
+   "published": "2022-01-26",
+   "source": "FC124",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On December 22, 2021, FCX declared dividends totaling $0.15 per share on its common stock (which included a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable cash dividend), which will be paid on February 1, 2022, to shareholders of record as of January 14, 2022.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'In November 2021, FCX's Board of Directors (Board) approved a new share repurchase program authorizing repurchases of up to $3.0 billion of FCX's common stock (through January 25, 2022, FCX has acquired 15.4 million shares for a total cost of $599.9 million, $39.03 per share) and approved an increase in common stock dividends.'"
+  },
+  {
+   "published": "2022-04-21",
+   "source": "FC125",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On March 23, 2022, FCX declared dividends totaling $0.15 per share on its common stock (which included a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable cash dividend), which will be paid on May 2, 2022, to shareholders of record as of April 14, 2022.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'Through April 20, 2022, FCX has acquired 26.8 million shares of its common stock for a total cost of $1.1 billion ($41.69 average cost per share) under the $3.0 billion share repurchase program, including 14.1 million shares for a total cost of $631 million ($44.74 average cost per share) during 2022.'"
+  },
+  {
+   "published": "2022-07-21",
+   "source": "FC126",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On June 22, 2022, FCX declared dividends totaling $0.15 per share on its common stock (which included a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable cash dividend), which will be paid on August 1, 2022, to shareholders of record as of July 15, 2022.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'Through July 20, 2022, FCX has acquired 47.9 million shares of its common stock for a total cost of $1.8 billion ($38.35 average cost per share) under the share repurchase program, including 35.1 million shares for a total cost of $1.3 billion ($38.36 average cost per share) during 2022.'"
+  },
+  {
+   "published": "2022-10-20",
+   "source": "FC127",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On September 21, 2022, FCX declared dividends totaling $0.15 per share on its common stock (which included a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable cash dividend), which will be paid on November 1, 2022, to shareholders of record as of October 14, 2022.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'Approximately $3.2 billion remains available under FCX's $5.0 billion share repurchase program.'"
+  },
+  {
+   "published": "2023-01-25",
+   "source": "FC128",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On December 21, 2022, FCX declared cash dividends totaling $0.15 per share on its common stock (which included a base cash dividend of $0.075 per share and a variable, performance-based cash dividend of $0.075 per share), which will be paid on February 1, 2023, to shareholders of record as of January 13, 2023.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'Approximately $3.2 billion remains available under FCX's $5.0 billion share repurchase program.'"
+  },
+  {
+   "published": "2023-04-21",
+   "source": "FC129",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On March 22, 2023, FCX declared cash dividends totaling $0.15 per share on its common stock (which included a base cash dividend of $0.075 per share and a variable, performance-based cash dividend of $0.075 per share), which will be paid on May 1, 2023, to shareholders of record as of April 14, 2023.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of April 20, 2023, FCX has 1.43 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2023-07-20",
+   "source": "FC130",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On June 21, 2023, FCX's Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on August 1, 2023, to shareholders of record as of July 14, 2023.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; '10 As of July 19, 2023, FCX has 1.43 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2023-10-19",
+   "source": "FC131",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On September 20, 2023, FCX's Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on November 1, 2023, to shareholders of record as of October 13, 2023.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of October 18, 2023, FCX has 1.43 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2024-01-24",
+   "source": "FC132",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On December 20, 2023, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on February 1, 2024, to shareholders of record as of January 12, 2024.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of January 23, 2023, FCX has 1.43 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2024-04-23",
+   "source": "FC133",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On March 27, 2024, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on May 1, 2024, to shareholders of record as of April 15, 2024.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of April 22, 2024, FCX has 1.44 billion shares of common stock outstanding and $3.2 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2024-07-23",
+   "source": "FC134",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On June 26, 2024, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on August 1, 2024, to shareholders of record as of July 15, 2024.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'In July 2024, FCX acquired 1.2 million shares of its common stock for a total cost of $59 million ($50.48 average cost per share) bringing total purchases under its $5.0 billion share repurchase program to 49.0 million shares for a cost of $1.9 billion ($38.64 average cost per share).'"
+  },
+  {
+   "published": "2024-10-22",
+   "source": "FC135",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On September 25, 2024, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on November 1, 2024, to shareholders of record as of October 15, 2024.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As previously reported, FCX acquired 1.2 million shares of its common stock in July 2024 for a total cost of $59 million ($50.48 average cost per share) bringing total purchases under its $5.0 billion share repurchase program to 49 million shares for a cost of $1.9 billion ($38.64 average cost per share).'"
+  },
+  {
+   "published": "2025-01-23",
+   "source": "FC136",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On December 18, 2024, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on February 3, 2025, to shareholders of record as of January 15, 2025.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of January 22, 2025, FCX has 1.4 billion shares of common stock outstanding and $3.1 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2025-04-24",
+   "source": "FC137",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On March 26, 2025, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on May 1, 2025, to shareholders of record as of April 15, 2025.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'During first quarter and through April 23, 2025, FCX purchased 2.3 million shares of its common stock for a total cost of $80 million ($35.48 average cost per share), bringing total purchases under its $5.0 billion share repurchase program to 51 million shares for a total cost of $2.0 billion ($38.50 average cost per share).'"
+  },
+  {
+   "published": "2025-07-23",
+   "source": "FC138",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On June 25, 2025, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on August 1, 2025, to shareholders of record as of July 15, 2025.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of July 22, 2025, FCX had 1.4 billion shares of common stock outstanding and has purchased 52 million shares for a total cost of $2.0 billion ($38.51 average cost per share) under its $5.0 billion share repurchase program.'"
+  },
+  {
+   "published": "2025-10-23",
+   "source": "FC139",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On September 24, 2025, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on November 3, 2025, to shareholders of record as of October 15, 2025.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'No share repurchases were made during third-quarter 2025.'"
+  },
+  {
+   "published": "2026-01-22",
+   "source": "FC140",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On December 17, 2025, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on February 2, 2026, to shareholders of record as of January 15, 2026.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of January 21, 2026, FCX had 1.4 billion shares of common stock outstanding and $3.0 billion is available under its share repurchase program.'"
+  },
+  {
+   "published": "2026-04-23",
+   "source": "FC141",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On March 25, 2026, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on May 1, 2026, to shareholders of record as of April 15, 2026.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'During first-quarter 2026, FCX purchased 1.7 million shares of its common stock for a total cost of $93 million ($54.25 average cost per share).'"
+  },
+  {
+   "published": "2026-07-23",
+   "source": "FC142",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On June 24, 2026, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on August 3, 2026, to common stockholders of record as of July 15, 2026.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'As of July 22, 2026, FCX has 1.4 billion shares of common stock outstanding and has purchased 55.4 million shares for a total cost of $2.2 billion ($39.80 average cost per share) under its $5.0 billion share repurchase program.'"
+  },
+  {
+   "published": "2026-10-27",
+   "source": "FC143",
+   "quarterly": 0.15,
+   "note": "$0.60 a year, base and variable as declared: 'On September 23, 2026, FCX’s Board declared cash dividends totaling $0.15 per share on its common stock (including a $0.075 per share quarterly base cash dividend and a $0.075 per share quarterly variable, performance-based cash dividend), which will be paid on November 2, 2026, to common stockholders of record as of October 15, 2026.'",
+   "capital": "dividend $0.60 a year as last declared, half of it variable; 'During the first nine months of 2026, FCX returned $955 million to shareholders, consisting of $650 million in common stock dividends and $305 million in share repurchases.'"
   }
  ],
  "listings": [
@@ -7859,6 +10359,146 @@
    "status": "completed",
    "label": "disposal",
    "text": "completed, in the figures as published: 'completed the previously announced sale of its specialty cobalt business based in Kokkola, Finland (“Freeport Cobalt”) to Jervois Global Limited (“Jervois”) for $208 million'"
+  },
+  {
+   "published": "2023-01-25",
+   "source": "FC128",
+   "status": "in force",
+   "label": "PT Freeport Indonesia economic interest",
+   "text": "in force, in the figures as reported from the first quarter of 2023: 'Under the terms of agreements entered into in 2018, FCX’s economic interest in PT-FI approximated 81% through 2022, and beginning January 1, 2023, FCX's economic interest in PT-FI is 48.76%.'"
+  },
+  {
+   "published": "2023-04-21",
+   "source": "FC129",
+   "status": "extended",
+   "label": "Indonesian export licence",
+   "text": "extended, no input: 'In March 2023, PT-FI received an extension of its export license through June 10, 2023.'"
+  },
+  {
+   "published": "2023-07-20",
+   "source": "FC130",
+   "status": "awaited",
+   "label": "Indonesian export licence",
+   "text": "awaited, no input: 'Further delays in obtaining PT-FI's export license could impact FCX's production and sales volumes and financial results.'"
+  },
+  {
+   "published": "2023-08-14",
+   "source": "FC154",
+   "status": "reported",
+   "label": "cybersecurity incident",
+   "text": "reported, no input: 'To date, there has been limited impact on production.'"
+  },
+  {
+   "published": "2023-10-19",
+   "source": "FC131",
+   "status": "granted",
+   "label": "Indonesian export licence",
+   "text": "granted, no input: 'On July 24, 2023, PT-FI was granted an export license for copper concentrates through May 2024 for 1.7 million metric tons of copper concentrate.'"
+  },
+  {
+   "published": "2024-07-02",
+   "source": "FC145",
+   "status": "granted",
+   "label": "Indonesian export licence",
+   "text": "granted, no input: 'PT-FI received approval from the Indonesian government to export copper concentrates and anode slimes through December 2024'"
+  },
+  {
+   "published": "2024-10-22",
+   "source": "FC135",
+   "status": "reported",
+   "label": "Indonesian smelter fire",
+   "text": "reported, no input: 'Smelter operations have been temporarily suspended pending remediation activities.'"
+  },
+  {
+   "published": "2025-01-23",
+   "source": "FC136",
+   "status": "awaited",
+   "label": "Indonesian export licence",
+   "text": "awaited, no input: 'Based on discussions to-date with the Indonesia government, PT-FI expects to re-commence exports of copper concentrate during first-quarter 2025, and pursuant to current regulations, would be required to pay a 7.5% export duty on copper concentrate exports during 2025.'"
+  },
+  {
+   "published": "2025-04-01",
+   "source": "FC146",
+   "status": "granted",
+   "label": "Indonesian export licence",
+   "text": "granted, no input: 'Following receipt of regulatory approvals on March 17, 2025, PTFI resumed concentrate export shipments from Indonesia which were temporarily restricted after December 2024.'"
+  },
+  {
+   "published": "2025-09-09",
+   "source": "FC155",
+   "status": "reported",
+   "label": "Grasberg Block Cave incident",
+   "text": "reported, no input: 'Mining operations in the Grasberg minerals district have been temporarily suspended to prioritize the safe evacuation of the seven contractor workers.'"
+  },
+  {
+   "published": "2025-09-12",
+   "source": "FC156",
+   "status": "reported",
+   "label": "Grasberg Block Cave incident",
+   "text": "reported, no input: 'PTFI will complete a thorough investigation and evaluate the incident’s impacts on future plans, including revisions to near-term production forecasts.'"
+  },
+  {
+   "published": "2025-09-24",
+   "source": "FC147",
+   "status": "reported",
+   "label": "Grasberg Block Cave incident",
+   "text": "reported, no input: 'Under this phased restart and ramp-up scenario, which is subject to a number of factors and could change, PTFI production in 2026 could potentially be approximately 35% lower than pre-incident estimates (previous production estimates for 2026 approximated 1.7 billion pounds of copper and 1.6 million ounces of gold).'"
+  },
+  {
+   "published": "2025-10-06",
+   "source": "FC157",
+   "status": "reported",
+   "label": "Grasberg Block Cave incident",
+   "text": "reported, no input: 'On October 5, 2025, PT Freeport Indonesia (PTFI) located the five missing team members who regrettably were found deceased.'"
+  },
+  {
+   "published": "2025-10-23",
+   "source": "FC139",
+   "status": "reported",
+   "label": "Grasberg Block Cave incident",
+   "text": "reported, no input: 'As a result of the incident and impact on operations, PTFI has notified certain commercial counterparties of a force majeure under its contracts.'"
+  },
+  {
+   "published": "2025-11-18",
+   "source": "FC158",
+   "status": "restart planned",
+   "label": "Grasberg Block Cave incident",
+   "text": "restart planned, no input: 'Under the phased restart and ramp-up plans, FCX expects PTFI’s production of copper and gold from the Grasberg minerals district in 2026 to be similar to estimated 2025 volumes, approximating 1.0 billion pounds of copper and 0.9 million ounces of gold.'"
+  },
+  {
+   "published": "2026-02-24",
+   "source": "FC159",
+   "status": "memorandum of understanding",
+   "label": "PT Freeport Indonesia operating rights",
+   "text": "memorandum of understanding, in no figure: 'FCX will maintain its current ownership interest in PTFI of 48.76% through 2041 and hold approximately 37% beginning in 2042.'"
+  },
+  {
+   "published": "2026-04-23",
+   "source": "FC141",
+   "status": "ramp-up delayed",
+   "label": "Grasberg Block Cave incident",
+   "text": "ramp-up delayed, no input: 'Current sales estimates for the year 2026 are lower than January 2026 estimates of 3.4 billion pounds of copper and 0.8 million ounces of gold, primarily reflecting a projected delay in achieving full ramp-up of the Grasberg Block Cave underground mine pending modifications to ore loading infrastructure.'"
+  },
+  {
+   "published": "2026-07-23",
+   "source": "FC142",
+   "status": "ramp-up",
+   "label": "Grasberg Block Cave incident",
+   "text": "ramp-up, no input: 'PTFI’s overall production rates are expected to approximate 65% in the second half of 2026, 80% by mid-2027 and approach full capacity by the end of 2027.'"
+  },
+  {
+   "published": "2026-10-27",
+   "source": "FC143",
+   "status": "ramp-up",
+   "label": "Grasberg Block Cave incident",
+   "text": "ramp-up, no input: 'PTFI continues to expect to reach 80% of capacity in mid-2027 and approach full capacity by year-end 2027.'"
+  },
+  {
+   "published": "2026-11-05",
+   "source": "FC160",
+   "status": "approved",
+   "label": "Bagdad expansion",
+   "text": "approved, in no figure: 'its Board of Directors approved a $4.5 billion expansion and modernization program for its wholly owned Bagdad copper and molybdenum operation in northwest Arizona.'"
   }
  ]
 }

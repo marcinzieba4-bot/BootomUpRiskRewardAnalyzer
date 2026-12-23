@@ -35,6 +35,9 @@ FY2014, FY2015 and FY2016 are losses, excluded like FY2008, so FY2013's EPS stan
 From 2018 (FCX 2018-2021): FY2017, FY2018 and FY2020 are kept, FY2019 is a loss and a gap; a filing that revises a print's statements
 ('corrects': the 8-K/A of 2019-02-07) replaces that print from its own date; a print whose year-ago EPS is $0.00 (Q4 2020) has no EPS
 growth (None, n/m, the F rule) and uses fcx0_engine.py.tmpl; EV and CRYPTO are read on each 10-K's own words ('theme_reads').
+From 2022 (FCX 2022-2026): FY2021 to FY2025 are kept; the variable dividend enters the rate once a release says it was declared
+(2022-01-26); GENAI (from 2022-12-02) and GLP1 (from 2023-08-11) are read on each 10-K's own words like the others; stoppages, export
+licences and the operating rights are dated records ('deals'), text only.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -42,7 +45,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/FCX until the series is added to the archive (--out archive/retrospective/FCX).
 
 Usage
-  python3 retro/build_fcx.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_fcx.py --weekly 2008-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FCX/<AS_OF>
 """
 import argparse
@@ -329,7 +332,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]), \
         (as_of, "a live theme needs its scope reading for a copper miner first", live)
     why = h["why"]
     if len(live) > 2:                              # from ECOMMERCE's 2015-01-01: each live theme read on the vintage 10-K's own words (FCX 2014-2017)

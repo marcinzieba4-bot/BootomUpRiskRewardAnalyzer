@@ -4611,7 +4611,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- NOV notes end -->
 <!-- FCX notes start -->
   FCX (Freeport-McMoRan Copper & Gold Inc., NYSE: FCX, CIK 831259), the hundred-and-thirteenth ticker, sits in `staging/retrospective/FCX`
-  (2008-01-04 to 2021-12-31, 732 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
+  (2008-01-04 to 2026-12-18, 991 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
   `retro/generators/fcx/gen_fcx.py`. Yahoo's one line is the former Class B stock; prices are x2 for the 2011 split and per-share facts are as
   published before it. EPS is GAAP diluted from continuing operations before
   accounting changes; FY2008 (a loss, whose adjusted figure also removes recurring items) is excluded, so FY07's $7.41 anchors all of 2009.
@@ -4633,6 +4633,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   one print over a year-ago $0.00. The builder no longer re-applies an old Q4 print whose year has left the vintage. EV and CRYPTO are out of scope (text).
   Dividend $0.20 from 2018-02-07, suspended 2020-03-23, $0.30 from 2021-02-05; the 2022 variable dividend is text. FY2014 and FY2016 at the adjusted figures
   would move 77 classes, BASE on copper sold 49, FY2019's adjusted $0.02 35. For 2022: Q4 2021 and the FY2021 10-K are unread; GENAI and GLP1 need `theme_reads`.
+  2022-2026 is built too (259 dates to 2026-12-18, `gen_fcx_2022.py`): FY2021 $2.90, FY2022 $2.39, FY2023 $1.28, FY2024 $1.30 and FY2025 $1.52 are kept, so every date
+  from 2024 on is RICH (212 RICH, 28 CHEAP, 19 FAIR). Dividend $0.60 from 2022-01-26, when the variable half was first declared. FCX's 48.76% of PT Freeport Indonesia's
+  economics (from 2023), the export licences, the Grasberg Block Cave incident of September 2025 and the 2026 operating-rights memorandum are text (`deals`), no input. GENAI
+  and GLP1 are out of scope. Two 8-K exhibits have a scrambled text layer (`scrambled()` in the generator). FY2019 at the adjusted $0.02 would move 56 classes, FY2014 and
+  FY2016 at the adjusted figures 40, BASE on copper sold 28, a five-year window 22. For the next range: the Q4 2026 print drops FY2016.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
   LIN (Praxair, Inc., NYSE: PX, CIK 884905; LIN is the series key, the symbol of its successor from October 2018), the hundred-and-fourteenth ticker, sits in `staging/retrospective/LIN`
