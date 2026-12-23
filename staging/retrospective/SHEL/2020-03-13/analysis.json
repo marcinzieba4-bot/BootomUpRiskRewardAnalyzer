@@ -1,0 +1,243 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2020-03-13",
+ "price_date": "2020-03-13",
+ "price": 30.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through the segments: Integrated Gas, Upstream, Downstream, and Corporate.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2019 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of economic growth in some regions: 'stronger than expected cyclical recoveries'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2019 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'Following the successful delivery of our $30 billion divestment programme during 2016-18, divestments are expected to amount to more than $10 billion over the 2019-2020 period.' (FY2019 20-F); capital investment plan: 'Our cash capital expenditure is expected to be at the lower end of the $24 billion to $29 billion range in 2020.' (FY2019 20-F); share buybacks: 'We launched our $25 billion share buyback programme in 2018, and we have completed about $15 billion of buybacks as of February 20, 2020.' (FY2019 20-F); lease accounting: 'IFRS 16 was adopted as from January 1, 2019.' (FY2019 20-F); COVID-19: 'As a result of COVID-19, we have seen macro-economic uncertainty with regards to prices and demand for oil, gas and products.' (FY2019 20-F)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2019 20-F names as a risk factor 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' and says 'We also expect that GHG regulation, as well as emission reduction actions by customers, will continue to result in suppression of demand for fossil fuels, either through taxes, fees and/or incentives to promote the sale of lower-carbon electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) beginning in 2035. This could result in lower revenue and, in the long term, potential impairment of certain assets.' Of its lower-carbon businesses: 'Our New Energies business explores emerging opportunities linked to the energy transition and invests in those where we see sufficient value.' The stock trades at 7.7x FY20E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the theme's scope names fuel retail, and Shell's own FY2019 20-F says 'Shell is the world’s largest mobility retailer, by number of sites, with 45,000 service stations operating in close to 80 countries at the end of 2019.' and, of its risks, 'Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, by promoting the sale of lower-carbon electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) beginning in 2035.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Shell's fuel sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through the segments: Integrated Gas, Upstream, Downstream, and Corporate.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2019 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of economic growth in some regions: 'stronger than expected cyclical recoveries'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2019 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'Following the successful delivery of our $30 billion divestment programme during 2016-18, divestments are expected to amount to more than $10 billion over the 2019-2020 period.' (FY2019 20-F); capital investment plan: 'Our cash capital expenditure is expected to be at the lower end of the $24 billion to $29 billion range in 2020.' (FY2019 20-F); share buybacks: 'We launched our $25 billion share buyback programme in 2018, and we have completed about $15 billion of buybacks as of February 20, 2020.' (FY2019 20-F); lease accounting: 'IFRS 16 was adopted as from January 1, 2019.' (FY2019 20-F); COVID-19: 'As a result of COVID-19, we have seen macro-economic uncertainty with regards to prices and demand for oil, gas and products.' (FY2019 20-F). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.68x; -30% to EPP floor; model-vs-market gap +0.67; conservative 2yr +81%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.68,
+  "ratio_b_fmt": "0.68x",
+  "epp": 42.9,
+  "epp_gap_pct": -29.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.9,
+  "sca": 0.15,
+  "adj_composite": 2.25,
+  "market_composite": 1.58,
+  "adj_gap": 0.67,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 81.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.45,
+    "pe": 7.4,
+    "price": 11,
+    "desc": "EPS -39.0%/yr (worst year FY10-FY19 ex-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.44,
+    "pe": 12.9,
+    "price": 31,
+    "desc": "EPS -20.8%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 3.47,
+    "pe": 16.7,
+    "price": 58,
+    "desc": "EPS +-5.6%/yr (FY10-FY19 ex-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.83,
+    "pe": 38.1,
+    "price": 717,
+    "desc": "EPS +119.7%/yr (best 2-yr run FY10-FY19 ex-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.68,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.92,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.35,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.64,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.77,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.68,
+   "epp_gap_pct": -44.9,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.68,
+   "epp_gap_pct": -29.9,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 81.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RDS.A (retrospective, 2020-03-13) ◉ BUY — Ratio B 0.68x (63.4% downside to Bear $11 / +92.8% upside to Bull $58) | Adj composite 2.25 vs market 1.58: gap +0.67 [UNDERVALUED] | -30% above the EPP floor $43 (11x FY20E $3.90) | Conservative 2-yr case: +81.3% total (+40.7%/yr) | At 7.7x FY20E the 15% hurdle price $40 sits between the BASE and BULL cases; oil-equivalent production -0.7% in Q4 2019, forward revenues -17.8% (no Q1 2020 revenue guide, Q4 2019 revenue as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "RS153",
+   "published": "2020-03-12",
+   "title": "Royal Dutch Shell FY2019 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000014/royaldutchshell20-f2019.htm",
+   "filed": "2020-03-12 08:10 ET, before the open",
+   "supports": "FY2019 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS143",
+   "published": "2019-03-14",
+   "title": "Royal Dutch Shell FY2018 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019007740/rdsa-20f_20181231.htm",
+   "filed": "2019-03-14 14:01 ET, during the session",
+   "supports": "FY2018 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS132",
+   "published": "2018-03-15",
+   "title": "Royal Dutch Shell FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459018005735/rdsa-20f_20171231.htm",
+   "filed": "2018-03-15 09:42 ET, during the session",
+   "supports": "FY2017 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS120",
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459017003822/rdsa-20f_20161231.htm",
+   "filed": "2017-03-09 14:28 ET, during the session",
+   "supports": "FY2016 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS109",
+   "published": "2016-03-10",
+   "title": "Royal Dutch Shell FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516499117/d943478d20f.htm",
+   "filed": "2016-03-10 06:38 ET, before the open",
+   "supports": "FY2015 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS92",
+   "published": "2015-03-12",
+   "title": "Royal Dutch Shell FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515088212/d798573d20f.htm",
+   "filed": "2015-03-12 06:45 ET, before the open",
+   "supports": "FY2014 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS152",
+   "published": "2020-01-30",
+   "title": "Royal Dutch Shell Q4 2019 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320000590/exh_992.htm",
+   "filed": "2020-01-30 08:27 ET, before the open",
+   "supports": "Q4 2019 results, volumes, capital investment"
+  },
+  {
+   "id": "RS151",
+   "published": "2020-01-30",
+   "title": "Royal Dutch Shell Q4 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320000589/f6k_013020.htm",
+   "filed": "2020-01-30 08:20 ET, before the open",
+   "supports": "the Q4 2019 interim dividend per share"
+  },
+  {
+   "id": "C0",
+   "published": "2020-03-13",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $30.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2035 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

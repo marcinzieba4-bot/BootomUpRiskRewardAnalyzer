@@ -1209,7 +1209,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "SHEL": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.001, sales_pct=-99.0,
                       pretax_margin=-9900.0, pretax_margin_bp=-1000000.0, production_pct=-99.0, product_sales_pct=-99.0, chemical_sales_pct=-99.0,
                       eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0, cash_b=99.0, cash_note="PLANTED",
-                      next_print="PLANTED", cash_return_text="PLANTED", production_note="PLANTED", sales_note="PLANTED", capex_note="PLANTED",
+                      next_print="PLANTED", cash_return_text="PLANTED", production_note="PLANTED", sales_note="PLANTED", capex_note="PLANTED", outlook_quote="PLANTED",
                       raw=dict(rev_m=1, rev_prior_m=100, pretax_m=-99, pretax_prior_m=100, oe_kbd=1, oe_prior_kbd=100, pps_kbd=1,
                                pps_prior_kbd=100, chem_kt=1, chem_prior_kt=100)),
          # </SHEL plant>
@@ -7767,14 +7767,17 @@ try:
         for k in sorted({m["key"] for m in f.get("company_matters", [])}) + ["PLANTED"]:
             f.setdefault("company_matters", []).append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         # SHEL 2014-2017: a later correction of every print known before the cutoff, a later report's words on the energy transition, and theme texts
-        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING")})
+        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO")},
+                 theme_own_words={"ECOMMERCE": ["PLANTED"] * 3})
         for p in f["prints"]:
             if p["published"] < cutoff:
                 p["corrected"] = [c for c in p.get("corrected", []) if c["published"] < cutoff] + [
                     {"published": later, "source": last["source"], "eps_q": 0.01, "eps_note": "PLANTED", "sales_note": "PLANTED",
                      **({"fy_actual": {"eps_normalized": 0.01, "normalization_note": "PLANTED"}} if p.get("fy_actual") else {})}]
         f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
-                            **{k: "PLANTED" for k in ("heading", "risk_quote", "risk_short", "offering", "offering_short")}})
+                            **{k: "PLANTED" for k in ("heading", "risk_quote", "risk_short", "offering", "offering_short", "pricing_words")}})
+        f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "EV", "kind": "ev_company_acknowledged",
+                            "ev_quote": "PLANTED", "retail_quote": "PLANTED"})          # and its words on electric vehicles (SHEL 2018-2021)
     # </SHEL firewall block>
     # <NOT firewall block>
     if TICKER == "NOT":    # (the AZN block) absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4
