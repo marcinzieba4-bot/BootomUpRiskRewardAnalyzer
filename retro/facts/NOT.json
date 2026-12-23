@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 (gen_not_2010.py, appended to the 2008-2009 sheet, every earlier fact unchanged): the FY2009-FY2012 20-Fs and the sixteen results releases of Q4 2009 to Q3 2013. EPS stays IFRS diluted as reported; core EPS is shown only. 'In line with' the year before is read as 0% growth in constant currencies (2012, and 2013 to the Q2 2013 release); every other outlook is in words.",
  "_doc_2014_2017": "2014-2017 (gen_not_2014.py, appended to the 2008-2013 sheet, every earlier fact unchanged): the FY2013-FY2016 20-Fs, the annual report 2016 whose statements the last of them incorporates, and the sixteen results releases of Q4 2013 to Q3 2017. EPS stays IFRS diluted, continuing operations, as reported; core EPS is shown only. 'Broadly in line with' the prior year is read as 0% growth in constant currencies (2016 and 2017); every other outlook is in words.",
  "_doc_2018_2021": "2018-2021 (gen_not_2018.py, appended to the 2008-2017 sheet, every earlier fact unchanged): the FY2017-FY2020 20-Fs, the annual report 2017 whose statements the first of them incorporates, the sixteen results releases of Q4 2017 to Q3 2021 and the release that dates the Alcon spin-off (a 'distributions' record). EPS stays IFRS diluted, continuing operations, as reported; core EPS is shown only. Every outlook is in words.",
+ "_doc_2022_2026": "2022-2026 (gen_not_2022.py, appended to the 2008-2021 sheet, every earlier fact unchanged): the FY2021-FY2025 20-Fs, the twenty results releases of Q4 2021 to Q3 2026 and the release of the Sandoz spin-off (a 'distributions' record without a price factor). EPS stays IFRS diluted, continuing operations, as reported; 2021 is excluded as distorted by the gain on the Roche shares; core EPS is shown only. Every outlook is in words.",
  "ticker": "NOT",
  "listed_symbol": "NVS",
  "company": "Novartis AG",
@@ -567,6 +568,188 @@
    "title": "Novartis Q3 2021 results release (October 26, 2021)",
    "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036821000072/a211026-99_1.htm",
    "supports": "Q3 2021 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036821000072/a211026-99_2.htm"
+  },
+  "NT81": {
+   "published": "2022-02-02",
+   "filed": "released 2022-02-02 (dateline 'Basel, February 2, 2022'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2021 results release (February 2, 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000009/a220202-99_1.htm",
+   "supports": "Q4 2021 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036822000009/a220202-99_2.htm"
+  },
+  "NT82": {
+   "published": "2022-02-02",
+   "filed": "2022-02-02 07:31 ET, before the open",
+   "title": "Novartis FY2021 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000010/nvs-20211231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by division and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  "NT83": {
+   "published": "2022-04-26",
+   "filed": "released 2022-04-26 (dateline 'Basel, April 26, 2022'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2022 results release (April 26, 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000038/a220426-99_1.htm",
+   "supports": "Q1 2022 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036822000038/a220426-99_2.htm"
+  },
+  "NT84": {
+   "published": "2022-07-19",
+   "filed": "released 2022-07-19 (dateline 'Basel, July 19, 2022'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2022 results release (July 19, 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000059/nvs-20220630-99_1.htm",
+   "supports": "Q2 2022 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036822000059/nvs-20220630-99_2.htm"
+  },
+  "NT85": {
+   "published": "2022-10-25",
+   "filed": "released 2022-10-25 (dateline 'Basel, October 25, 2022'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2022 results release (October 25, 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036822000077/a221025-99_1.htm",
+   "supports": "Q3 2022 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036822000077/a221025-99_2.htm"
+  },
+  "NT86": {
+   "published": "2023-02-01",
+   "filed": "released 2023-02-01 (dateline 'Basel, February 1, 2023'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2022 results release (February 1, 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000008/a230201-99_1.htm",
+   "supports": "Q4 2022 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036823000008/a230201-99_2.htm"
+  },
+  "NT87": {
+   "published": "2023-02-01",
+   "filed": "2023-02-01 07:46 ET, before the open",
+   "title": "Novartis FY2022 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000006/nvs-20221231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by division and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  "NT88": {
+   "published": "2023-04-25",
+   "filed": "released 2023-04-25 (dateline 'Basel, April 25, 2023'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2023 results release (April 25, 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000046/a230425-99_1.htm",
+   "supports": "Q1 2023 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036823000046/a230425-99_2.htm"
+  },
+  "NT89": {
+   "published": "2023-07-18",
+   "filed": "released 2023-07-18 (dateline 'Basel, July 18, 2023'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2023 results release (July 18, 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000059/nvs-20230630-99_1.htm",
+   "supports": "Q2 2023 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036823000059/nvs-20230630-99_2.htm"
+  },
+  "NT90": {
+   "published": "2023-10-04",
+   "filed": "2023-10-04 06:57 ET, before the open",
+   "title": "Novartis executes Sandoz Spin-off (Form 6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184323006034/f6k_100423.htm",
+   "supports": "the distribution of Sandoz Group AG to shareholders and ADR holders: ratio, record date and first trading day"
+  },
+  "NT91": {
+   "published": "2023-10-24",
+   "filed": "released 2023-10-24 (dateline 'Basel, October 24, 2023'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2023 results release (October 24, 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036823000068/a231024-99_1.htm",
+   "supports": "Q3 2023 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036823000068/a231024-99_2.htm"
+  },
+  "NT92": {
+   "published": "2024-01-31",
+   "filed": "released 2024-01-31 (dateline 'Basel, January 31, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2023 results release (January 31, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_1.htm",
+   "supports": "Q4 2023 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_2.htm"
+  },
+  "NT93": {
+   "published": "2024-01-31",
+   "filed": "2024-01-31 07:38 ET, before the open",
+   "title": "Novartis FY2023 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by therapeutic area and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  "NT94": {
+   "published": "2024-04-23",
+   "filed": "released 2024-04-23 (dateline 'Basel, April 23, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2024 results release (April 23, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_1.htm",
+   "supports": "Q1 2024 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_2.htm"
+  },
+  "NT95": {
+   "published": "2024-07-18",
+   "filed": "released 2024-07-18 (dateline 'Basel, July 18, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2024 results release (July 18, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000019/nvs-20240630-99_1.htm",
+   "supports": "Q2 2024 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000019/nvs-20240630-99_2.htm"
+  },
+  "NT96": {
+   "published": "2024-10-29",
+   "filed": "released 2024-10-29 (dateline 'Basel, October 29, 2024'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2024 results release (October 29, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-99_1.htm",
+   "supports": "Q3 2024 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-99_2.htm"
+  },
+  "NT97": {
+   "published": "2025-01-31",
+   "filed": "released 2025-01-31 (dateline 'Basel, January 31, 2025'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2024 results release (January 31, 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-99_1.htm",
+   "supports": "Q4 2024 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-99_2.htm"
+  },
+  "NT98": {
+   "published": "2025-01-31",
+   "filed": "2025-01-31 07:07 ET, before the open",
+   "title": "Novartis FY2024 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by therapeutic area and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  "NT99": {
+   "published": "2025-04-29",
+   "filed": "released 2025-04-29 (dateline 'Basel, April 29, 2025'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2025 results release (April 29, 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000010/a250429-99_1.htm",
+   "supports": "Q1 2025 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036825000010/a250429-99_2.htm"
+  },
+  "NT100": {
+   "published": "2025-07-17",
+   "filed": "released 2025-07-17 (dateline 'Basel, July 17, 2025'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2025 results release (July 17, 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000012/nvs-20250630-99_1.htm",
+   "supports": "Q2 2025 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036825000012/nvs-20250630-99_2.htm"
+  },
+  "NT101": {
+   "published": "2025-10-28",
+   "filed": "released 2025-10-28 (dateline 'Basel, October 28, 2025'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2025 results release (October 28, 2025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444825000003/a251028-99_1.htm",
+   "supports": "Q3 2025 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000111444825000003/a251028-99_2.htm"
+  },
+  "NT102": {
+   "published": "2026-02-04",
+   "filed": "released 2026-02-04 (dateline 'Basel, February 4, 2026'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2025 results release (February 4, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_1.htm",
+   "supports": "Q4 2025 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_2.htm"
+  },
+  "NT103": {
+   "published": "2026-02-04",
+   "filed": "2026-02-04 06:45 ET, before the open",
+   "title": "Novartis FY2025 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+   "supports": "income and cash flow statements, balance sheet, net sales by therapeutic area and by country, earnings per share, reconciliation to core results, risk factors, dividends"
+  },
+  "NT104": {
+   "published": "2026-04-28",
+   "filed": "released 2026-04-28 (dateline 'Basel, April 28, 2026'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2026 results release (April 28, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000010/a260428-99_1.htm",
+   "supports": "Q1 2026 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000111444826000010/a260428-99_2.htm"
+  },
+  "NT105": {
+   "published": "2026-07-21",
+   "filed": "released 2026-07-21 (dateline 'Basel, July 21, 2026'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2026 results release (July 21, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000012/nvs-20260630-99_1.htm",
+   "supports": "Q2 2026 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000111444826000012/nvs-20260630-99_2.htm"
+  },
+  "NT106": {
+   "published": "2026-10-27",
+   "filed": "released 2026-10-27 (dateline 'Basel, October 27, 2026'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q3 2026 results release (October 27, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_1.htm",
+   "supports": "Q3 2026 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-99_2.htm"
   }
  },
  "history_vintages": [
@@ -2769,6 +2952,904 @@
      "in_scope": false,
      "acknowledged": false,
      "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2020 20-F, where the company says 'Our strategy is to build a leading, focused medicines company powered by advanced therapy platforms and data science.', does not contain the word 'cryptocurrency'"
+    }
+   }
+  },
+  {
+   "published": "2022-02-02",
+   "sources": [
+    "NT34",
+    "NT39",
+    "NT44",
+    "NT49",
+    "NT54",
+    "NT55",
+    "NT60",
+    "NT61",
+    "NT66",
+    "NT72",
+    "NT77",
+    "NT82"
+   ],
+   "company": "Novartis AG",
+   "exchange": "NYSE",
+   "listed_symbol": "NVS",
+   "fy_label": "FY21",
+   "business_line": "prescription medicines and generics (American Depositary Shares, each representing one share)",
+   "eps_statutory": {
+    "2012": 3.79,
+    "2013": 3.7,
+    "2014": 4.13,
+    "2015": 7.29,
+    "2016": 2.8,
+    "2017": 3.25,
+    "2018": 5.38,
+    "2019": 5.06,
+    "2020": 3.52,
+    "2021": 10.63
+   },
+   "eps_normalized": {
+    "2012": 3.85,
+    "2013": 3.7,
+    "2014": 4.31,
+    "2015": 2.72,
+    "2016": 2.84,
+    "2017": 3.17,
+    "2018": 5.46,
+    "2019": 3.08,
+    "2020": 3.52
+   },
+   "eps_excluded": {
+    "2021": "reported $10.63 (FY2021 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone"
+   },
+   "eps_sources": {
+    "2012": "NT54",
+    "2013": "NT60",
+    "2014": "NT66",
+    "2015": "NT72",
+    "2016": "NT77",
+    "2017": "NT77",
+    "2018": "NT77",
+    "2019": "NT82",
+    "2020": "NT82",
+    "2021": "NT82"
+   },
+   "revenue_usd_b": {
+    "2012": 51.08,
+    "2013": 51.869,
+    "2014": 52.18,
+    "2015": 42.641,
+    "2016": 41.975,
+    "2017": 42.338,
+    "2018": 44.751,
+    "2019": 47.445,
+    "2020": 48.659,
+    "2021": 51.626
+   },
+   "revenue_label": "net sales to third parties from continuing operations (from 2015 without Alcon)",
+   "diluted_shares_m": {
+    "2012": 2445.0,
+    "2013": 2479.0,
+    "2014": 2470.0,
+    "2015": 2438.0,
+    "2016": 2400.0,
+    "2017": 2371.0,
+    "2018": 2344.0,
+    "2019": 2319.0,
+    "2020": 2296.0,
+    "2021": 2260.0
+   },
+   "shares_sources": {
+    "2012": "NT34",
+    "2013": "NT39",
+    "2014": "NT44",
+    "2015": "NT49",
+    "2016": "NT55",
+    "2017": "NT61",
+    "2018": "NT66",
+    "2019": "NT72",
+    "2020": "NT77",
+    "2021": "NT82"
+   },
+   "shares_note": "diluted weighted average shares, millions, without the shares of the employee foundation in every year",
+   "pe_window_start": "1999-01-01",
+   "normalization": "diluted earnings per share of continuing operations in dollars (one ADS is one share), IFRS as reported, each year from the latest filing that reports it: from 2015 without Alcon, distributed to shareholders on 2019-04-09, and with it to 2014; without the Vaccines, OTC and Animal Health businesses throughout. The Group's total diluted EPS where it differs: 2012 $3.79, 2014 $4.13, 2015 $7.29, 2016 $2.80, 2017 $3.25, 2018 $5.38, 2019 $5.06. The total of 2015 holds the $10,766M net income of the portfolio transactions of that year, that of 2019 the $4,691M gain on the distribution of Alcon. 2018 is kept as reported with the USD 5.7 billion net gain on the stake in the GSK consumer healthcare joint venture: no filing prints an EPS figure without that gain alone. 2021 is excluded: reported $10.63 (FY2021 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone. The company's core EPS also removes recurring amortization of intangible assets, so it is not a figure excluding only one-offs and is shown only",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 50.63,
+   "prev_fy_pretax_margin_note": "FY21 income before taxes $26,137M / net sales to third parties $51,626M (FY2021 20-F)",
+   "prev_fy_gross_margin": 69.27,
+   "prev_fy_sales_growth": 6.1,
+   "prev_fy_us_pct": 2.0,
+   "prev_fy_intl_pct": 8.2,
+   "tax_rate": 0.0811,
+   "tax_note": "FY21 taxes $2,119M / income before taxes $26,137M (FY2021 20-F)",
+   "fcf_label": "FY21",
+   "fcf_b": 13.69,
+   "fcf_note": "net cash flows from operating activities $15,071M less purchases of property, plant and equipment $1,378M",
+   "cash_b": 12.41,
+   "cash_note": "cash and cash equivalents $12,407M at year end",
+   "dividend_annual": 3.39,
+   "dividend_note": "the dividend for 2021, CHF 3.10 a share, $3.39 per ADS as the FY2021 20-F translates it",
+   "cash_return_text": "'In 2021, Novartis repurchased a total of 30.7 million shares for USD 2.8 billion on the SIX Swiss Exchange second trading line' (FY2021 20-F)",
+   "groups": [
+    [
+     "Innovative Medicines",
+     41.995,
+     7.6
+    ],
+    [
+     "Sandoz",
+     9.631,
+     -0.2
+    ]
+   ],
+   "groups_basis": "FY21 net sales by division (FY2021 20-F)",
+   "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant and rapid reduction in net sales and operating income for the branded product.' (FY2021 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', names climate change as a physical risk to its own business and supply ('Climate change and increased risk of major natural disasters'), not to a product"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the term 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the word 'cryptocurrency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2021 20-F, where the company says 'Our strategy is to build a focused medicines company powered by technology leadership in research and development, world-class commercialization, global access and data science.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('applying artificial intelligence and other technologies to the challenge of discovering new medicines')"
+    }
+   }
+  },
+  {
+   "published": "2023-02-01",
+   "sources": [
+    "NT39",
+    "NT44",
+    "NT49",
+    "NT55",
+    "NT60",
+    "NT61",
+    "NT66",
+    "NT72",
+    "NT77",
+    "NT82",
+    "NT87"
+   ],
+   "company": "Novartis AG",
+   "exchange": "NYSE",
+   "listed_symbol": "NVS",
+   "fy_label": "FY22",
+   "business_line": "prescription medicines and generics (American Depositary Shares, each representing one share)",
+   "eps_statutory": {
+    "2013": 3.7,
+    "2014": 4.13,
+    "2015": 7.29,
+    "2016": 2.8,
+    "2017": 3.25,
+    "2018": 5.38,
+    "2019": 5.06,
+    "2020": 3.52,
+    "2021": 10.63,
+    "2022": 3.17
+   },
+   "eps_normalized": {
+    "2013": 3.7,
+    "2014": 4.31,
+    "2015": 2.72,
+    "2016": 2.84,
+    "2017": 3.17,
+    "2018": 5.46,
+    "2019": 3.08,
+    "2020": 3.52,
+    "2022": 3.17
+   },
+   "eps_excluded": {
+    "2021": "reported $10.63 (FY2022 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone"
+   },
+   "eps_sources": {
+    "2013": "NT60",
+    "2014": "NT66",
+    "2015": "NT72",
+    "2016": "NT77",
+    "2017": "NT77",
+    "2018": "NT77",
+    "2019": "NT82",
+    "2020": "NT87",
+    "2021": "NT87",
+    "2022": "NT87"
+   },
+   "revenue_usd_b": {
+    "2013": 51.869,
+    "2014": 52.18,
+    "2015": 42.641,
+    "2016": 41.975,
+    "2017": 42.338,
+    "2018": 44.751,
+    "2019": 47.445,
+    "2020": 48.659,
+    "2021": 51.626,
+    "2022": 50.545
+   },
+   "revenue_label": "net sales to third parties from continuing operations (from 2015 without Alcon)",
+   "diluted_shares_m": {
+    "2013": 2479.0,
+    "2014": 2470.0,
+    "2015": 2438.0,
+    "2016": 2400.0,
+    "2017": 2371.0,
+    "2018": 2344.0,
+    "2019": 2319.0,
+    "2020": 2296.0,
+    "2021": 2260.0,
+    "2022": 2197.0
+   },
+   "shares_sources": {
+    "2013": "NT39",
+    "2014": "NT44",
+    "2015": "NT49",
+    "2016": "NT55",
+    "2017": "NT61",
+    "2018": "NT66",
+    "2019": "NT72",
+    "2020": "NT77",
+    "2021": "NT82",
+    "2022": "NT87"
+   },
+   "shares_note": "diluted weighted average shares, millions, without the shares of the employee foundation in every year",
+   "pe_window_start": "1999-01-01",
+   "normalization": "diluted earnings per share of continuing operations in dollars (one ADS is one share), IFRS as reported, each year from the latest filing that reports it: from 2015 without Alcon, distributed to shareholders on 2019-04-09, and with it to 2014; without the Vaccines, OTC and Animal Health businesses throughout. The Group's total diluted EPS where it differs: 2014 $4.13, 2015 $7.29, 2016 $2.80, 2017 $3.25, 2018 $5.38, 2019 $5.06. The total of 2015 holds the $10,766M net income of the portfolio transactions of that year, that of 2019 the $4,691M gain on the distribution of Alcon. 2018 is kept as reported with the USD 5.7 billion net gain on the stake in the GSK consumer healthcare joint venture: no filing prints an EPS figure without that gain alone. 2021 is excluded: reported $10.63 (FY2022 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone (the FY2022 20-F's basic $3.86 'excluding impacts from the divestment of our Roche investment' also leaves out the yearly share of Roche's income). The company's core EPS also removes recurring amortization of intangible assets, so it is not a figure excluding only one-offs and is shown only",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 16.56,
+   "prev_fy_pretax_margin_note": "FY22 income before taxes $8,371M / net sales to third parties $50,545M (FY2022 20-F)",
+   "prev_fy_gross_margin": 69.36,
+   "prev_fy_sales_growth": -2.1,
+   "prev_fy_us_pct": 5.0,
+   "prev_fy_intl_pct": -5.5,
+   "tax_rate": 0.1692,
+   "tax_note": "FY22 taxes $1,416M / income before taxes $8,371M (FY2022 20-F)",
+   "fcf_label": "FY22",
+   "fcf_b": 13.04,
+   "fcf_note": "net cash flows from operating activities $14,236M less purchases of property, plant and equipment $1,198M",
+   "cash_b": 7.52,
+   "cash_note": "cash and cash equivalents $7,517M at year end",
+   "dividend_annual": 3.46,
+   "dividend_note": "the dividend for 2022, CHF 3.20 a share, $3.46 per ADS as the FY2022 20-F translates it",
+   "cash_return_text": "'In 2022, Novartis repurchased a total of 126.2 million shares for USD 10.8 billion on the SIX Swiss Exchange second trading line' (FY2022 20-F)",
+   "groups": [
+    [
+     "Innovative Medicines",
+     41.296,
+     -1.7
+    ],
+    [
+     "Sandoz",
+     9.249,
+     -4.0
+    ]
+   ],
+   "groups_basis": "FY22 net sales by division (FY2022 20-F)",
+   "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant and rapid reduction in net sales and operating income for the branded product.' (FY2022 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', names climate change as a physical risk to its own business and supply ('Impact of climate change and increased risk of major natural disasters'), not to a product"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the term 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'cryptocurrency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('Digital & Artificial Intelligence Compliance')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2022 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in research and development (R&D) and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'"
+    }
+   }
+  },
+  {
+   "published": "2024-01-31",
+   "sources": [
+    "NT44",
+    "NT49",
+    "NT55",
+    "NT61",
+    "NT66",
+    "NT72",
+    "NT77",
+    "NT82",
+    "NT87",
+    "NT93"
+   ],
+   "company": "Novartis AG",
+   "exchange": "NYSE",
+   "listed_symbol": "NVS",
+   "fy_label": "FY23",
+   "business_line": "prescription medicines (American Depositary Shares, each representing one share)",
+   "eps_statutory": {
+    "2014": 4.13,
+    "2015": 7.29,
+    "2016": 2.8,
+    "2017": 3.25,
+    "2018": 5.38,
+    "2019": 5.06,
+    "2020": 3.52,
+    "2021": 10.63,
+    "2022": 3.17,
+    "2023": 7.1
+   },
+   "eps_normalized": {
+    "2014": 4.31,
+    "2015": 2.72,
+    "2016": 2.84,
+    "2017": 3.17,
+    "2018": 5.46,
+    "2019": 3.08,
+    "2020": 3.52,
+    "2022": 2.76,
+    "2023": 4.1
+   },
+   "eps_excluded": {
+    "2021": "reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone"
+   },
+   "eps_sources": {
+    "2014": "NT66",
+    "2015": "NT72",
+    "2016": "NT77",
+    "2017": "NT77",
+    "2018": "NT77",
+    "2019": "NT82",
+    "2020": "NT87",
+    "2021": "NT93",
+    "2022": "NT93",
+    "2023": "NT93"
+   },
+   "revenue_usd_b": {
+    "2014": 52.18,
+    "2015": 42.641,
+    "2016": 41.975,
+    "2017": 42.338,
+    "2018": 44.751,
+    "2019": 47.445,
+    "2020": 48.659,
+    "2021": 42.781,
+    "2022": 42.206,
+    "2023": 45.44
+   },
+   "revenue_label": "net sales from continuing operations (from 2021 without Sandoz; from 2015 without Alcon)",
+   "diluted_shares_m": {
+    "2014": 2470.0,
+    "2015": 2438.0,
+    "2016": 2400.0,
+    "2017": 2371.0,
+    "2018": 2344.0,
+    "2019": 2319.0,
+    "2020": 2296.0,
+    "2021": 2260.0,
+    "2022": 2197.0,
+    "2023": 2092.0
+   },
+   "shares_sources": {
+    "2014": "NT44",
+    "2015": "NT49",
+    "2016": "NT55",
+    "2017": "NT61",
+    "2018": "NT66",
+    "2019": "NT72",
+    "2020": "NT77",
+    "2021": "NT82",
+    "2022": "NT87",
+    "2023": "NT93"
+   },
+   "shares_note": "diluted weighted average shares, millions, without the shares of the employee foundation in every year",
+   "pe_window_start": "1999-01-01",
+   "normalization": "diluted earnings per share of continuing operations in dollars (one ADS is one share), IFRS as reported, each year from the latest filing that reports it: from 2021 without Sandoz, which the FY2023 20-F reports as discontinued operations after its distribution to shareholders on 2023-10-04, and with it to 2020; from 2015 without Alcon, distributed to shareholders on 2019-04-09, and with it to 2014; without the Vaccines, OTC and Animal Health businesses throughout. The Group's total diluted EPS where it differs: 2014 $4.13, 2015 $7.29, 2016 $2.80, 2017 $3.25, 2018 $5.38, 2019 $5.06, 2021 $10.63, 2022 $3.17, 2023 $7.10. The total of 2015 holds the $10,766M net income of the portfolio transactions of that year, that of 2019 the $4,691M gain on the distribution of Alcon, that of 2023 the $5,860M gain on the distribution of Sandoz. 2018 is kept as reported with the USD 5.7 billion net gain on the stake in the GSK consumer healthcare joint venture: no filing prints an EPS figure without that gain alone. 2021 is excluded: reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone (the FY2022 20-F's basic $3.86 'excluding impacts from the divestment of our Roche investment' also leaves out the yearly share of Roche's income). The company's core EPS also removes recurring amortization of intangible assets, so it is not a figure excluding only one-offs and is shown only",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 20.08,
+   "prev_fy_pretax_margin_note": "FY23 income before taxes $9,123M / net sales from continuing operations $45,440M (FY2023 20-F)",
+   "prev_fy_gross_margin": 72.55,
+   "prev_fy_sales_growth": 7.7,
+   "prev_fy_us_pct": 12.7,
+   "prev_fy_intl_pct": 4.6,
+   "tax_rate": 0.0604,
+   "tax_note": "FY23 taxes $551M / income before taxes $9,123M (FY2023 20-F)",
+   "fcf_label": "FY23",
+   "fcf_b": 13.16,
+   "fcf_note": "net cash flows from operating activities $14,220M less purchases of property, plant and equipment $1,060M",
+   "cash_b": 13.39,
+   "cash_note": "cash and cash equivalents $13,393M at year end",
+   "dividend_annual": 3.92,
+   "dividend_note": "the dividend for 2023, CHF 3.30 a share, $3.92 per ADS as the FY2023 20-F translates it",
+   "cash_return_text": "'In 2023, Novartis repurchased a total of 87.5 million shares for USD 8.4 billion on the SIX Swiss Exchange second trading line.' (FY2023 20-F)",
+   "groups": [
+    [
+     "Established brands",
+     13.618,
+     -14.6
+    ],
+    [
+     "Oncology",
+     13.59,
+     21.6
+    ],
+    [
+     "Immunology",
+     7.798,
+     7.0
+    ],
+    [
+     "Cardiovascular, renal and metabolic",
+     6.391,
+     34.4
+    ],
+    [
+     "Neuroscience",
+     4.043,
+     33.1
+    ]
+   ],
+   "groups_basis": "FY23 net sales by core therapeutic area and established brands (FY2023 20-F, continuing operations, one reporting segment)",
+   "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant reduction in net sales and operating income for the branded product.' (FY2023 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', names climate change as a physical risk to its own business and supply ('Failure to manage physical and transition risks from climate change'), not to a product"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the term 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cryptocurrency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('We invest in new businesses, products, services and technologies, including artificial intelligence (AI), to achieve our goals, operate our business and reduce the time, effort and expense associated with identifying, developing and commercializing new products.')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2023 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'"
+    }
+   }
+  },
+  {
+   "published": "2025-01-31",
+   "sources": [
+    "NT49",
+    "NT55",
+    "NT61",
+    "NT66",
+    "NT72",
+    "NT77",
+    "NT82",
+    "NT87",
+    "NT93",
+    "NT98"
+   ],
+   "company": "Novartis AG",
+   "exchange": "NYSE",
+   "listed_symbol": "NVS",
+   "fy_label": "FY24",
+   "business_line": "prescription medicines (American Depositary Shares, each representing one share)",
+   "eps_statutory": {
+    "2015": 7.29,
+    "2016": 2.8,
+    "2017": 3.25,
+    "2018": 5.38,
+    "2019": 5.06,
+    "2020": 3.52,
+    "2021": 10.63,
+    "2022": 3.17,
+    "2023": 7.1,
+    "2024": 5.87
+   },
+   "eps_normalized": {
+    "2015": 2.72,
+    "2016": 2.84,
+    "2017": 3.17,
+    "2018": 5.46,
+    "2019": 3.08,
+    "2020": 3.52,
+    "2022": 2.76,
+    "2023": 4.1,
+    "2024": 5.87
+   },
+   "eps_excluded": {
+    "2021": "reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone"
+   },
+   "eps_sources": {
+    "2015": "NT72",
+    "2016": "NT77",
+    "2017": "NT77",
+    "2018": "NT77",
+    "2019": "NT82",
+    "2020": "NT87",
+    "2021": "NT93",
+    "2022": "NT98",
+    "2023": "NT98",
+    "2024": "NT98"
+   },
+   "revenue_usd_b": {
+    "2015": 42.641,
+    "2016": 41.975,
+    "2017": 42.338,
+    "2018": 44.751,
+    "2019": 47.445,
+    "2020": 48.659,
+    "2021": 42.781,
+    "2022": 42.206,
+    "2023": 45.44,
+    "2024": 50.317
+   },
+   "revenue_label": "net sales from continuing operations (from 2021 without Sandoz; from 2015 without Alcon)",
+   "diluted_shares_m": {
+    "2015": 2438.0,
+    "2016": 2400.0,
+    "2017": 2371.0,
+    "2018": 2344.0,
+    "2019": 2319.0,
+    "2020": 2296.0,
+    "2021": 2260.0,
+    "2022": 2197.0,
+    "2023": 2092.0,
+    "2024": 2035.0
+   },
+   "shares_sources": {
+    "2015": "NT49",
+    "2016": "NT55",
+    "2017": "NT61",
+    "2018": "NT66",
+    "2019": "NT72",
+    "2020": "NT77",
+    "2021": "NT82",
+    "2022": "NT87",
+    "2023": "NT93",
+    "2024": "NT98"
+   },
+   "shares_note": "diluted weighted average shares, millions, without the shares of the employee foundation in every year",
+   "pe_window_start": "1999-01-01",
+   "normalization": "diluted earnings per share of continuing operations in dollars (one ADS is one share), IFRS as reported, each year from the latest filing that reports it: from 2021 without Sandoz, which the FY2023 20-F reports as discontinued operations after its distribution to shareholders on 2023-10-04, and with it to 2020; from 2015 without Alcon, distributed to shareholders on 2019-04-09. The Group's total diluted EPS where it differs: 2015 $7.29, 2016 $2.80, 2017 $3.25, 2018 $5.38, 2019 $5.06, 2021 $10.63, 2022 $3.17, 2023 $7.10. The total of 2015 holds the $10,766M net income of the portfolio transactions of that year, that of 2019 the $4,691M gain on the distribution of Alcon, that of 2023 the $5,860M gain on the distribution of Sandoz. 2018 is kept as reported with the USD 5.7 billion net gain on the stake in the GSK consumer healthcare joint venture: no filing prints an EPS figure without that gain alone. 2021 is excluded: reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone (the FY2022 20-F's basic $3.86 'excluding impacts from the divestment of our Roche investment' also leaves out the yearly share of Roche's income). The company's core EPS also removes recurring amortization of intangible assets, so it is not a figure excluding only one-offs and is shown only",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 27.11,
+   "prev_fy_pretax_margin_note": "FY24 income before taxes $13,640M / net sales from continuing operations $50,317M (FY2024 20-F)",
+   "prev_fy_gross_margin": 74.51,
+   "prev_fy_sales_growth": 10.7,
+   "prev_fy_us_pct": 17.7,
+   "prev_fy_intl_pct": 6.1,
+   "tax_rate": 0.1247,
+   "tax_note": "FY24 taxes $1,701M / income before taxes $13,640M (FY2024 20-F)",
+   "fcf_label": "FY24",
+   "fcf_b": 16.25,
+   "fcf_note": "net cash flows from operating activities $17,619M less purchases of property, plant and equipment $1,366M",
+   "cash_b": 11.46,
+   "cash_note": "cash and cash equivalents $11,459M at year end",
+   "dividend_annual": 3.87,
+   "dividend_note": "the dividend for 2024, CHF 3.50 a share, $3.87 per ADS as the FY2024 20-F translates it",
+   "cash_return_text": "'In 2024, Novartis repurchased a total of 77.5 million shares for USD 8.3 billion on the SIX Swiss Exchange second trading line.' (FY2024 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     14.74,
+     14.7
+    ],
+    [
+     "Established brands",
+     12.958,
+     -12.1
+    ],
+    [
+     "Immunology",
+     9.293,
+     19.2
+    ],
+    [
+     "Cardiovascular, renal and metabolic",
+     8.576,
+     34.2
+    ],
+    [
+     "Neuroscience",
+     4.75,
+     30.1
+    ]
+   ],
+   "groups_basis": "FY24 net sales by core therapeutic area and established brands (FY2024 20-F, continuing operations, one reporting segment)",
+   "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant reduction in net sales and operating income for the branded product.' (FY2024 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', names climate change as a physical risk to its own business and supply ('Failure to manage physical and transition risks from climate change'), not to a product"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the term 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cryptocurrency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('If we fail to keep pace with technological changes in our industry, including through the use of new and disruptive technologies such as artificial intelligence (AI), we may experience lower revenues and lower margins.')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2024 20-F, where the company says 'Our strategy is to focus on high-value, innovative medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'"
+    }
+   }
+  },
+  {
+   "published": "2026-02-04",
+   "sources": [
+    "NT55",
+    "NT61",
+    "NT66",
+    "NT72",
+    "NT77",
+    "NT82",
+    "NT87",
+    "NT93",
+    "NT98",
+    "NT103"
+   ],
+   "company": "Novartis AG",
+   "exchange": "NYSE",
+   "listed_symbol": "NVS",
+   "fy_label": "FY25",
+   "business_line": "prescription medicines (American Depositary Shares, each representing one share)",
+   "eps_statutory": {
+    "2016": 2.8,
+    "2017": 3.25,
+    "2018": 5.38,
+    "2019": 5.06,
+    "2020": 3.52,
+    "2021": 10.63,
+    "2022": 3.17,
+    "2023": 7.1,
+    "2024": 5.87,
+    "2025": 7.15
+   },
+   "eps_normalized": {
+    "2016": 2.84,
+    "2017": 3.17,
+    "2018": 5.46,
+    "2019": 3.08,
+    "2020": 3.52,
+    "2022": 2.76,
+    "2023": 4.1,
+    "2024": 5.87,
+    "2025": 7.15
+   },
+   "eps_excluded": {
+    "2021": "reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone"
+   },
+   "eps_sources": {
+    "2016": "NT77",
+    "2017": "NT77",
+    "2018": "NT77",
+    "2019": "NT82",
+    "2020": "NT87",
+    "2021": "NT93",
+    "2022": "NT98",
+    "2023": "NT103",
+    "2024": "NT103",
+    "2025": "NT103"
+   },
+   "revenue_usd_b": {
+    "2016": 41.975,
+    "2017": 42.338,
+    "2018": 44.751,
+    "2019": 47.445,
+    "2020": 48.659,
+    "2021": 42.781,
+    "2022": 42.206,
+    "2023": 45.44,
+    "2024": 50.317,
+    "2025": 54.532
+   },
+   "revenue_label": "net sales from continuing operations (from 2021 without Sandoz; from 2015 without Alcon)",
+   "diluted_shares_m": {
+    "2016": 2400.0,
+    "2017": 2371.0,
+    "2018": 2344.0,
+    "2019": 2319.0,
+    "2020": 2296.0,
+    "2021": 2260.0,
+    "2022": 2197.0,
+    "2023": 2092.0,
+    "2024": 2035.0,
+    "2025": 1955.0
+   },
+   "shares_sources": {
+    "2016": "NT55",
+    "2017": "NT61",
+    "2018": "NT66",
+    "2019": "NT72",
+    "2020": "NT77",
+    "2021": "NT82",
+    "2022": "NT87",
+    "2023": "NT93",
+    "2024": "NT98",
+    "2025": "NT103"
+   },
+   "shares_note": "diluted weighted average shares, millions, without the shares of the employee foundation in every year",
+   "pe_window_start": "1999-01-01",
+   "normalization": "diluted earnings per share of continuing operations in dollars (one ADS is one share), IFRS as reported, each year from the latest filing that reports it: from 2021 without Sandoz, which the FY2023 20-F reports as discontinued operations after its distribution to shareholders on 2023-10-04, and with it to 2020; from 2015 without Alcon, distributed to shareholders on 2019-04-09. The Group's total diluted EPS where it differs: 2016 $2.80, 2017 $3.25, 2018 $5.38, 2019 $5.06, 2021 $10.63, 2022 $3.17, 2023 $7.10. The total of 2019 holds the $4,691M gain on the distribution of Alcon, that of 2023 the $5,860M gain on the distribution of Sandoz. 2018 is kept as reported with the USD 5.7 billion net gain on the stake in the GSK consumer healthcare joint venture: no filing prints an EPS figure without that gain alone. 2021 is excluded: reported $10.14 (FY2023 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone (the FY2022 20-F's basic $3.86 'excluding impacts from the divestment of our Roche investment' also leaves out the yearly share of Roche's income). The company's core EPS also removes recurring amortization of intangible assets, so it is not a figure excluding only one-offs and is shown only",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 29.99,
+   "prev_fy_pretax_margin_note": "FY25 income before taxes $16,352M / net sales from continuing operations $54,532M (FY2025 20-F)",
+   "prev_fy_gross_margin": 74.88,
+   "prev_fy_sales_growth": 8.4,
+   "prev_fy_us_pct": 10.3,
+   "prev_fy_intl_pct": 7.0,
+   "tax_rate": 0.1459,
+   "tax_note": "FY25 taxes $2,385M / income before taxes $16,352M (FY2025 20-F)",
+   "fcf_label": "FY25",
+   "fcf_b": 17.6,
+   "fcf_note": "net cash flows from operating activities $19,144M less purchases of property, plant and equipment $1,548M",
+   "cash_b": 11.44,
+   "cash_note": "cash and cash equivalents $11,435M at year end",
+   "dividend_annual": 4.67,
+   "dividend_note": "the dividend for 2025, CHF 3.70 a share, $4.67 per ADS as the FY2025 20-F translates it",
+   "cash_return_text": "'In 2025, Novartis repurchased a total of 77.6 million shares for USD 8.9 billion on the SIX Swiss Exchange second trading line.' (FY2025 20-F)",
+   "groups": [
+    [
+     "Oncology",
+     16.83,
+     17.7
+    ],
+    [
+     "Established brands",
+     12.457,
+     -7.0
+    ],
+    [
+     "Immunology",
+     10.293,
+     10.8
+    ],
+    [
+     "Cardiovascular, renal and metabolic",
+     8.959,
+     4.5
+    ],
+    [
+     "Neuroscience",
+     5.993,
+     26.2
+    ]
+   ],
+   "groups_basis": "FY25 net sales by core therapeutic area and established brands (FY2025 20-F, continuing operations, one reporting segment)",
+   "why": "'Loss of intellectual property protection and the introduction of generic or biosimilar competition for a patented branded medicine in a country typically result in a significant reduction in net sales and operating income for the branded product.' (FY2025 20-F)",
+   "theme_reads": {
+    "CLOUD": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (on-premise hardware, storage, legacy databases and data-center outsourcing) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cloud'"
+    },
+    "ECOMMERCE": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (physical retail, malls, grocery and distribution) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'e-commerce'"
+    },
+    "STREAMING": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (linear TV networks and pay-TV bundles) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'streaming'"
+    },
+    "ENERGY_TRANSITION": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (oil, gas and coal reserves and refining) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', names climate change as a physical risk to its own business and supply ('Failure to manage risks from climate change and natural disasters'), not to a product"
+    },
+    "EV": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (combustion-engine powertrains, auto parts suppliers and fuel retail) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the term 'electric vehicle'"
+    },
+    "CRYPTO": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (payments networks, banks, exchanges and remittance) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'cryptocurrency'"
+    },
+    "GENAI": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (software seats, IT services and BPO hours, professional information, search, education content and mobility) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'generative' and speaks of artificial intelligence only for its own work ('developing artificial intelligence capabilities across our value chain')"
+    },
+    "GLP1": {
+     "in_scope": false,
+     "acknowledged": false,
+     "reading": "out of scope: its scope (snacks, beverages, and sleep-apnea, diabetes and cardio devices) names no pharmaceutical business, and the FY2025 20-F, where the company says 'Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches.', does not contain the word 'GLP-1' or 'obesity'"
     }
    }
   }
@@ -5565,6 +6646,974 @@
    "cash_return_text": "'During the first nine months of 2021, Novartis repurchased a total of 28.2 million shares for USD 2.6 billion on the SIX Swiss Exchange second trading line' (Q3 2021 release)",
    "next_print": "Q4 2021 print (late January)",
    "eps_note": "diluted EPS $1.22 against $0.84; the company's core basic EPS $1.71 against $1.52 (shown only)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-02",
+   "source": "NT81",
+   "release": "Feb 2",
+   "release_time": "dated 'Basel, February 2, 2022'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13229.0,
+    "rev_prior_m": 12770.0,
+    "ps_m": 13229.0,
+    "ps_prior_m": 12770.0,
+    "cos_m": 3976.0,
+    "cos_prior_m": 4217.0,
+    "pretax_m": 16951.0,
+    "pretax_prior_m": 2559.0,
+    "diluted_shares_m": 2253.0,
+    "geo_total_m": 13229.0,
+    "geo_total_prior_m": 12770.0,
+    "us_m": 4420.0,
+    "us_prior_m": 4170.0,
+    "intl_m": 8809.0,
+    "intl_prior_m": 8600.0
+   },
+   "sales_b": 13.229,
+   "sales_pct": 3.6,
+   "us_pct": 6.0,
+   "intl_pct": 2.4,
+   "geo_note": "US $4,420M against $4,170M, the rest of the world (the total less the US) $8,809M against $8,600M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 69.94,
+   "gross_margin_bp": 296.8,
+   "pretax_margin": 128.14,
+   "pretax_margin_bp": 10809.6,
+   "eps_q": 7.24,
+   "eps_q_prior": 0.92,
+   "diluted_shares_m": 2253.0,
+   "lc_pct": 6.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +6% in constant currencies, +4% in dollars, as the Q4 2021 release prints them",
+   "cash_return_text": "'The Novartis Board of Directors proposes a dividend payment of CHF 3.10 per share for 2021, up 3.3% from CHF 3.00 per share in the prior year' (Q4 2021 release)",
+   "next_print": "Q1 2022 print (late April)",
+   "eps_note": "diluted EPS $7.24 against $0.92; the company's core basic EPS $1.40 against $1.34 (shown only)",
+   "note": "the quarter's income before taxes includes the gain on the shares in Roche: 'Net income was USD 16.3 billion, benefiting from the Roche divestment gain of USD 14.6 billion.'",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": null,
+    "excluded_note": "reported $10.63 (Q4 2021 release) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone",
+    "revenue_usd_b": 51.626,
+    "diluted_shares_m": 2260.0,
+    "normalization_note": "FY21 is excluded",
+    "pretax_margin": 50.63,
+    "pretax_margin_note": "FY21 income before taxes $26,137M / net sales $51,626M (Q4 2021 release)",
+    "gross_margin": 69.27,
+    "sales_growth": 6.1,
+    "us_pct": 2.0,
+    "intl_pct": 8.2,
+    "tax_rate": 0.0811,
+    "tax_note": "FY21 taxes $2,119M / income before taxes $26,137M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-26",
+   "source": "NT83",
+   "release": "Apr 26",
+   "release_time": "dated 'Basel, April 26, 2022'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12531.0,
+    "rev_prior_m": 12411.0,
+    "ps_m": 12531.0,
+    "ps_prior_m": 12411.0,
+    "cos_m": 3856.0,
+    "cos_prior_m": 4039.0,
+    "pretax_m": 2669.0,
+    "pretax_prior_m": 2450.0,
+    "diluted_shares_m": 2237.0,
+    "geo_total_m": 12531.0,
+    "geo_total_prior_m": 12411.0,
+    "us_m": 4083.0,
+    "us_prior_m": 3990.0,
+    "intl_m": 8448.0,
+    "intl_prior_m": 8421.0
+   },
+   "sales_b": 12.531,
+   "sales_pct": 1.0,
+   "us_pct": 2.3,
+   "intl_pct": 0.3,
+   "geo_note": "US $4,083M against $3,990M, the rest of the world (the total less the US) $8,448M against $8,421M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 69.23,
+   "gross_margin_bp": 177.2,
+   "pretax_margin": 21.3,
+   "pretax_margin_bp": 155.9,
+   "eps_q": 0.99,
+   "eps_q_prior": 0.91,
+   "diluted_shares_m": 2237.0,
+   "lc_pct": 5.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +5% in constant currencies, +1% in dollars, as the Q1 2022 release prints them",
+   "cash_return_text": "'In Q1 2022, Novartis repurchased a total of 31.2 million shares for USD 2.7 billion on the SIX Swiss Exchange second trading line' (Q1 2022 release)",
+   "next_print": "Q2 2022 print (mid-July)",
+   "eps_note": "diluted EPS $0.99 against $0.91; the company's core basic EPS $1.46 against $1.52 (shown only)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-19",
+   "source": "NT84",
+   "release": "Jul 19",
+   "release_time": "dated 'Basel, July 19, 2022'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12781.0,
+    "rev_prior_m": 12956.0,
+    "ps_m": 12781.0,
+    "ps_prior_m": 12956.0,
+    "cos_m": 3751.0,
+    "cos_prior_m": 3914.0,
+    "pretax_m": 2042.0,
+    "pretax_prior_m": 3506.0,
+    "diluted_shares_m": 2211.0,
+    "geo_total_m": 12781.0,
+    "geo_total_prior_m": 12956.0,
+    "us_m": 4378.0,
+    "us_prior_m": 4166.0,
+    "intl_m": 8403.0,
+    "intl_prior_m": 8790.0
+   },
+   "sales_b": 12.781,
+   "sales_pct": -1.4,
+   "us_pct": 5.1,
+   "intl_pct": -4.4,
+   "geo_note": "US $4,378M against $4,166M, the rest of the world (the total less the US) $8,403M against $8,790M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 70.65,
+   "gross_margin_bp": 86.2,
+   "pretax_margin": 15.98,
+   "pretax_margin_bp": -1108.4,
+   "eps_q": 0.77,
+   "eps_q_prior": 1.28,
+   "diluted_shares_m": 2211.0,
+   "lc_pct": 5.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +5% in constant currencies, -1% in dollars, as the Q2 2022 release prints them",
+   "cash_return_text": "'During the first half of 2022, Novartis repurchased a total of 61.7 million shares for USD 5.4 billion on the SIX Swiss Exchange second trading line' (Q2 2022 release)",
+   "next_print": "Q3 2022 print (late October)",
+   "eps_note": "diluted EPS $0.77 against $1.28; the company's core basic EPS $1.56 against $1.66 (shown only)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-25",
+   "source": "NT85",
+   "release": "Oct 25",
+   "release_time": "dated 'Basel, October 25, 2022'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12543.0,
+    "rev_prior_m": 13030.0,
+    "ps_m": 12543.0,
+    "ps_prior_m": 13030.0,
+    "cos_m": 3806.0,
+    "cos_prior_m": 3938.0,
+    "pretax_m": 1919.0,
+    "pretax_prior_m": 3230.0,
+    "diluted_shares_m": 2180.0,
+    "geo_total_m": 12543.0,
+    "geo_total_prior_m": 13030.0,
+    "us_m": 4556.0,
+    "us_prior_m": 4242.0,
+    "intl_m": 7987.0,
+    "intl_prior_m": 8788.0
+   },
+   "sales_b": 12.543,
+   "sales_pct": -3.7,
+   "us_pct": 7.4,
+   "intl_pct": -9.1,
+   "geo_note": "US $4,556M against $4,242M, the rest of the world (the total less the US) $7,987M against $8,788M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 69.66,
+   "gross_margin_bp": -12.1,
+   "pretax_margin": 15.3,
+   "pretax_margin_bp": -949.0,
+   "eps_q": 0.72,
+   "eps_q_prior": 1.22,
+   "diluted_shares_m": 2180.0,
+   "lc_pct": 4.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +4% in constant currencies, -4% in dollars, as the Q3 2022 release prints them",
+   "cash_return_text": "'During the first nine months of 2022, Novartis repurchased a total of 94.2 million shares for USD 8.1 billion on the SIX Swiss Exchange second trading line' (Q3 2022 release)",
+   "next_print": "Q4 2022 print (late January)",
+   "eps_note": "diluted EPS $0.72 against $1.22; the company's core basic EPS $1.58 against $1.71 (shown only)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-01",
+   "source": "NT86",
+   "release": "Feb 1",
+   "release_time": "dated 'Basel, February 1, 2023'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12690.0,
+    "rev_prior_m": 13229.0,
+    "ps_m": 12690.0,
+    "ps_prior_m": 13229.0,
+    "cos_m": 4073.0,
+    "cos_prior_m": 3976.0,
+    "pretax_m": 1741.0,
+    "pretax_prior_m": 16951.0,
+    "diluted_shares_m": 2150.0,
+    "geo_total_m": 12690.0,
+    "geo_total_prior_m": 13229.0,
+    "us_m": 4636.0,
+    "us_prior_m": 4420.0,
+    "intl_m": 8054.0,
+    "intl_prior_m": 8809.0
+   },
+   "sales_b": 12.69,
+   "sales_pct": -4.1,
+   "us_pct": 4.9,
+   "intl_pct": -8.6,
+   "geo_note": "US $4,636M against $4,420M, the rest of the world (the total less the US) $8,054M against $8,809M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 67.9,
+   "gross_margin_bp": -204.1,
+   "pretax_margin": 13.72,
+   "pretax_margin_bp": -11441.6,
+   "eps_q": 0.68,
+   "eps_q_prior": 7.24,
+   "diluted_shares_m": 2150.0,
+   "lc_pct": 3.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +3% in constant currencies, -4% in dollars, as the Q4 2022 release prints them",
+   "cash_return_text": "'The Novartis Board of Directors proposes a dividend payment of CHF 3.20 per share for 2022, up 3.2% from CHF 3.10 per share in the prior year' (Q4 2022 release)",
+   "next_print": "Q1 2023 print (late April)",
+   "eps_note": "diluted EPS $0.68 against $7.24; the company's core basic EPS $1.52 against $1.40 (shown only)",
+   "note": "the year-ago quarter's income before taxes includes the gain on the shares in Roche: 'Net income was USD 1.5 billion (-91%, -90% cc), impacted by Roche income in the prior year of USD 14.6 billion.'",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 3.17,
+    "revenue_usd_b": 50.545,
+    "diluted_shares_m": 2197.0,
+    "normalization_note": "FY22 $3.17 from the Q4 2022 release",
+    "pretax_margin": 16.56,
+    "pretax_margin_note": "FY22 income before taxes $8,371M / net sales $50,545M (Q4 2022 release)",
+    "gross_margin": 69.36,
+    "sales_growth": -2.1,
+    "us_pct": 5.0,
+    "intl_pct": -5.5,
+    "tax_rate": 0.1692,
+    "tax_note": "FY22 taxes $1,416M / income before taxes $8,371M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-25",
+   "source": "NT88",
+   "release": "Apr 25",
+   "release_time": "dated 'Basel, April 25, 2023'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12953.0,
+    "rev_prior_m": 12531.0,
+    "ps_m": 12953.0,
+    "ps_prior_m": 12531.0,
+    "cos_m": 3931.0,
+    "cos_prior_m": 3856.0,
+    "pretax_m": 2740.0,
+    "pretax_prior_m": 2669.0,
+    "diluted_shares_m": 2120.0,
+    "geo_total_m": 12953.0,
+    "geo_total_prior_m": 12531.0,
+    "us_m": 4452.0,
+    "us_prior_m": 4083.0,
+    "intl_m": 8501.0,
+    "intl_prior_m": 8448.0
+   },
+   "sales_b": 12.953,
+   "sales_pct": 3.4,
+   "us_pct": 9.0,
+   "intl_pct": 0.6,
+   "geo_note": "US $4,452M against $4,083M, the rest of the world (the total less the US) $8,501M against $8,448M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 69.65,
+   "gross_margin_bp": 42.4,
+   "pretax_margin": 21.15,
+   "pretax_margin_bp": -14.6,
+   "eps_q": 1.08,
+   "eps_q_prior": 0.99,
+   "diluted_shares_m": 2120.0,
+   "lc_pct": 8.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +8% in constant currencies, +3% in dollars, as the Q1 2023 release prints them",
+   "cash_return_text": "'In Q1 2023, Novartis repurchased a total of 31.5 million shares for USD 2.8 billion on the SIX Swiss Exchange second trading line' (Q1 2023 release)",
+   "next_print": "Q2 2023 print (mid-July)",
+   "eps_note": "diluted EPS $1.08 against $0.99; the company's core basic EPS $1.71 against $1.46 (shown only)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-18",
+   "source": "NT89",
+   "release": "Jul 18",
+   "release_time": "dated 'Basel, July 18, 2023'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13622.0,
+    "rev_prior_m": 12781.0,
+    "ps_m": 13622.0,
+    "ps_prior_m": 12781.0,
+    "cos_m": 4341.0,
+    "cos_prior_m": 3751.0,
+    "pretax_m": 2769.0,
+    "pretax_prior_m": 2042.0,
+    "diluted_shares_m": 2095.0,
+    "geo_total_m": 13622.0,
+    "geo_total_prior_m": 12781.0,
+    "us_m": 4881.0,
+    "us_prior_m": 4378.0,
+    "intl_m": 8741.0,
+    "intl_prior_m": 8403.0
+   },
+   "sales_b": 13.622,
+   "sales_pct": 6.6,
+   "us_pct": 11.5,
+   "intl_pct": 4.0,
+   "geo_note": "US $4,881M against $4,378M, the rest of the world (the total less the US) $8,741M against $8,403M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 68.13,
+   "gross_margin_bp": -251.9,
+   "pretax_margin": 20.33,
+   "pretax_margin_bp": 435.1,
+   "eps_q": 1.11,
+   "eps_q_prior": 0.77,
+   "diluted_shares_m": 2095.0,
+   "lc_pct": 9.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +9% in constant currencies, +7% in dollars, as the Q2 2023 release prints them",
+   "cash_return_text": "'During the first half of 2023, Novartis repurchased a total of 61.3 million shares for USD 5.8 billion on the SIX Swiss Exchange second trading line' (Q2 2023 release)",
+   "next_print": "Q3 2023 print (late October)",
+   "eps_note": "diluted EPS $1.11 against $0.77; the company's core basic EPS $1.83 against $1.56 (shown only)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-24",
+   "source": "NT91",
+   "release": "Oct 24",
+   "release_time": "dated 'Basel, October 24, 2023'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 11782.0,
+    "rev_prior_m": 10492.0,
+    "ps_m": 11782.0,
+    "ps_prior_m": 10492.0,
+    "cos_m": 3117.0,
+    "cos_prior_m": 2874.0,
+    "pretax_m": 1552.0,
+    "pretax_prior_m": 1587.0,
+    "diluted_shares_m": 2075.0,
+    "geo_total_m": 11782.0,
+    "geo_total_prior_m": 10492.0,
+    "us_m": 4648.0,
+    "us_prior_m": 4117.0,
+    "intl_m": 7134.0,
+    "intl_prior_m": 6375.0
+   },
+   "sales_b": 11.782,
+   "sales_pct": 12.3,
+   "us_pct": 12.9,
+   "intl_pct": 11.9,
+   "geo_note": "US $4,648M against $4,117M, the rest of the world (the total less the US) $7,134M against $6,375M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 73.54,
+   "gross_margin_bp": 93.7,
+   "pretax_margin": 13.17,
+   "pretax_margin_bp": -195.3,
+   "eps_q": 0.73,
+   "eps_q_prior": 0.61,
+   "diluted_shares_m": 2075.0,
+   "lc_pct": 12.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +12% in constant currencies, +12% in dollars, as the Q3 2023 release prints them",
+   "cash_return_text": "'During the first nine months of 2023, Novartis repurchased a total of 74.9 million shares for USD 7.2 billion on the SIX Swiss Exchange second trading line' (Q3 2023 release)",
+   "next_print": "Q4 2023 print (late January)",
+   "eps_note": "diluted EPS $0.73 against $0.61; the company's core basic EPS $1.74 against $1.40 (shown only)",
+   "note": "the figures are the continuing operations', without Sandoz; the 2022 column is restated without Sandoz, a discontinued operation after its distribution to shareholders on 2023-10-04 (as first published: net sales $12,543M, income before taxes $1,919M, diluted EPS $0.72); each change is measured within this release"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-31",
+   "source": "NT92",
+   "release": "Jan 31",
+   "release_time": "dated 'Basel, January 31, 2024'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 11423.0,
+    "rev_prior_m": 10576.0,
+    "ps_m": 11423.0,
+    "ps_prior_m": 10576.0,
+    "cos_m": 3022.0,
+    "cos_prior_m": 3041.0,
+    "pretax_m": 2377.0,
+    "pretax_prior_m": 1569.0,
+    "diluted_shares_m": 2065.0,
+    "geo_total_m": 11423.0,
+    "geo_total_prior_m": 10576.0,
+    "us_m": 4763.0,
+    "us_prior_m": 4218.0,
+    "intl_m": 6660.0,
+    "intl_prior_m": 6358.0
+   },
+   "sales_b": 11.423,
+   "sales_pct": 8.0,
+   "us_pct": 12.9,
+   "intl_pct": 4.7,
+   "geo_note": "US $4,763M against $4,218M, the rest of the world (the total less the US) $6,660M against $6,358M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 73.54,
+   "gross_margin_bp": 229.8,
+   "pretax_margin": 20.81,
+   "pretax_margin_bp": 597.3,
+   "eps_q": 1.28,
+   "eps_q_prior": 0.61,
+   "diluted_shares_m": 2065.0,
+   "lc_pct": 10.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +10% in constant currencies, +8% in dollars, as the Q4 2023 release prints them",
+   "cash_return_text": "'The Novartis Board of Directors proposes a dividend payment of CHF 3.30 per share for 2023, up 3.1% from CHF 3.20 per share in the prior year' (Q4 2023 release)",
+   "next_print": "Q1 2024 print (late April)",
+   "eps_note": "diluted EPS $1.28 against $0.61; the company's core basic EPS $1.53 against $1.39 (shown only)",
+   "note": "the figures are the continuing operations', without Sandoz; the 2022 column is restated without Sandoz, a discontinued operation after its distribution to shareholders on 2023-10-04 (as first published: net sales $12,690M, income before taxes $1,741M, diluted EPS $0.68); each change is measured within this release",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 4.1,
+    "revenue_usd_b": 45.44,
+    "diluted_shares_m": 2092.0,
+    "normalization_note": "FY23 $4.10 from the Q4 2023 release",
+    "pretax_margin": 20.08,
+    "pretax_margin_note": "FY23 income before taxes $9,123M / net sales $45,440M (Q4 2023 release)",
+    "gross_margin": 72.55,
+    "sales_growth": 7.7,
+    "us_pct": 12.7,
+    "intl_pct": 4.6,
+    "tax_rate": 0.0604,
+    "tax_note": "FY23 taxes $551M / income before taxes $9,123M"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-23",
+   "source": "NT94",
+   "release": "Apr 23",
+   "release_time": "dated 'Basel, April 23, 2024'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 11829.0,
+    "rev_prior_m": 10798.0,
+    "ps_m": 11829.0,
+    "ps_prior_m": 10798.0,
+    "cos_m": 3096.0,
+    "cos_prior_m": 2991.0,
+    "pretax_m": 3129.0,
+    "pretax_prior_m": 2520.0,
+    "diluted_shares_m": 2056.0,
+    "geo_total_m": 11829.0,
+    "geo_total_prior_m": 10798.0,
+    "us_m": 4588.0,
+    "us_prior_m": 4050.0,
+    "intl_m": 7241.0,
+    "intl_prior_m": 6748.0
+   },
+   "sales_b": 11.829,
+   "sales_pct": 9.5,
+   "us_pct": 13.3,
+   "intl_pct": 7.3,
+   "geo_note": "US $4,588M against $4,050M, the rest of the world (the total less the US) $7,241M against $6,748M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 73.83,
+   "gross_margin_bp": 152.7,
+   "pretax_margin": 26.45,
+   "pretax_margin_bp": 311.4,
+   "eps_q": 1.31,
+   "eps_q_prior": 1.01,
+   "diluted_shares_m": 2056.0,
+   "lc_pct": 11.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +11% in constant currencies, +10% in dollars, as the Q1 2024 release prints them",
+   "cash_return_text": "'In Q1 2024, Novartis repurchased a total of 10.3 million shares for USD 1.0 billion on the SIX Swiss Exchange second trading line' (Q1 2024 release)",
+   "next_print": "Q2 2024 print (mid-July)",
+   "eps_note": "diluted EPS $1.31 against $1.01; the company's core basic EPS $1.80 against $1.54 (shown only)",
+   "note": "the 2023 column is restated without Sandoz, a discontinued operation after its distribution to shareholders on 2023-10-04 (as first published: net sales $12,953M, income before taxes $2,740M, diluted EPS $1.08); each change is measured within this release"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-18",
+   "source": "NT95",
+   "release": "Jul 18",
+   "release_time": "dated 'Basel, July 18, 2024'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12512.0,
+    "rev_prior_m": 11437.0,
+    "ps_m": 12512.0,
+    "ps_prior_m": 11437.0,
+    "cos_m": 3173.0,
+    "cos_prior_m": 3342.0,
+    "pretax_m": 3841.0,
+    "pretax_prior_m": 2674.0,
+    "diluted_shares_m": 2046.0,
+    "geo_total_m": 12512.0,
+    "geo_total_prior_m": 11437.0,
+    "us_m": 5146.0,
+    "us_prior_m": 4498.0,
+    "intl_m": 7366.0,
+    "intl_prior_m": 6939.0
+   },
+   "sales_b": 12.512,
+   "sales_pct": 9.4,
+   "us_pct": 14.4,
+   "intl_pct": 6.2,
+   "geo_note": "US $5,146M against $4,498M, the rest of the world (the total less the US) $7,366M against $6,939M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 74.64,
+   "gross_margin_bp": 386.1,
+   "pretax_margin": 30.7,
+   "pretax_margin_bp": 731.8,
+   "eps_q": 1.59,
+   "eps_q_prior": 1.09,
+   "diluted_shares_m": 2046.0,
+   "lc_pct": 11.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +11% in constant currencies, +9% in dollars, as the Q2 2024 release prints them",
+   "cash_return_text": "'During the first half of 2024, Novartis repurchased a total of 26.7 million shares for USD 2.7 billion on the SIX Swiss Exchange second trading line' (Q2 2024 release)",
+   "next_print": "Q3 2024 print (late October)",
+   "eps_note": "diluted EPS $1.59 against $1.09; the company's core basic EPS $1.97 against $1.69 (shown only)",
+   "note": "the 2023 column is restated without Sandoz, a discontinued operation after its distribution to shareholders on 2023-10-04 (as first published: net sales $13,622M, income before taxes $2,769M, diluted EPS $1.11); each change is measured within this release"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-29",
+   "source": "NT96",
+   "release": "Oct 29",
+   "release_time": "dated 'Basel, October 29, 2024'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 12823.0,
+    "rev_prior_m": 11782.0,
+    "ps_m": 12823.0,
+    "ps_prior_m": 11782.0,
+    "cos_m": 3234.0,
+    "cos_prior_m": 3117.0,
+    "pretax_m": 3385.0,
+    "pretax_prior_m": 1552.0,
+    "diluted_shares_m": 2027.0,
+    "geo_total_m": 12823.0,
+    "geo_total_prior_m": 11782.0,
+    "us_m": 5410.0,
+    "us_prior_m": 4648.0,
+    "intl_m": 7413.0,
+    "intl_prior_m": 7134.0
+   },
+   "sales_b": 12.823,
+   "sales_pct": 8.8,
+   "us_pct": 16.4,
+   "intl_pct": 3.9,
+   "geo_note": "US $5,410M against $4,648M, the rest of the world (the total less the US) $7,413M against $7,134M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 74.78,
+   "gross_margin_bp": 123.5,
+   "pretax_margin": 26.4,
+   "pretax_margin_bp": 1322.5,
+   "eps_q": 1.57,
+   "eps_q_prior": 0.73,
+   "diluted_shares_m": 2027.0,
+   "lc_pct": 10.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +10% in constant currencies, +9% in dollars, as the Q3 2024 release prints them",
+   "cash_return_text": "'During the first nine months of 2024, Novartis repurchased a total of 52.7 million shares for USD 5.7 billion on the SIX Swiss Exchange second trading line' (Q3 2024 release)",
+   "next_print": "Q4 2024 print (late January)",
+   "eps_note": "diluted EPS $1.57 against $0.73; the company's core basic EPS $2.06 against $1.74 (shown only)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-31",
+   "source": "NT97",
+   "release": "Jan 31",
+   "release_time": "dated 'Basel, January 31, 2025', a Friday; public before the open (Form 6-K accepted 2025-01-31 07:14 ET, before the open)",
+   "raw": {
+    "rev_m": 13153.0,
+    "rev_prior_m": 11423.0,
+    "ps_m": 13153.0,
+    "ps_prior_m": 11423.0,
+    "cos_m": 3324.0,
+    "cos_prior_m": 3022.0,
+    "pretax_m": 3285.0,
+    "pretax_prior_m": 2377.0,
+    "diluted_shares_m": 2004.0,
+    "geo_total_m": 13153.0,
+    "geo_total_prior_m": 11423.0,
+    "us_m": 6002.0,
+    "us_prior_m": 4763.0,
+    "intl_m": 7151.0,
+    "intl_prior_m": 6660.0
+   },
+   "sales_b": 13.153,
+   "sales_pct": 15.1,
+   "us_pct": 26.0,
+   "intl_pct": 7.4,
+   "geo_note": "US $6,002M against $4,763M, the rest of the world (the total less the US) $7,151M against $6,660M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 74.73,
+   "gross_margin_bp": 118.4,
+   "pretax_margin": 24.98,
+   "pretax_margin_bp": 416.6,
+   "eps_q": 1.41,
+   "eps_q_prior": 1.28,
+   "diluted_shares_m": 2004.0,
+   "lc_pct": 16.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +16% in constant currencies, +15% in dollars, as the Q4 2024 release prints them",
+   "cash_return_text": "'The Novartis Board of Directors proposes a dividend payment of CHF 3.50 per share for 2024, up 6.1% from CHF 3.30 per share in the prior year' (Q4 2024 release)",
+   "next_print": "Q1 2025 print (late April)",
+   "eps_note": "diluted EPS $1.41 against $1.28; the company's core basic EPS $1.98 against $1.53 (shown only)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 5.87,
+    "revenue_usd_b": 50.317,
+    "diluted_shares_m": 2035.0,
+    "normalization_note": "FY24 $5.87 from the Q4 2024 release",
+    "pretax_margin": 27.11,
+    "pretax_margin_note": "FY24 income before taxes $13,640M / net sales $50,317M (Q4 2024 release)",
+    "gross_margin": 74.51,
+    "sales_growth": 10.7,
+    "us_pct": 17.7,
+    "intl_pct": 6.1,
+    "tax_rate": 0.1247,
+    "tax_note": "FY24 taxes $1,701M / income before taxes $13,640M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-29",
+   "source": "NT99",
+   "release": "Apr 29",
+   "release_time": "dated 'Basel, April 29, 2025'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13233.0,
+    "rev_prior_m": 11829.0,
+    "ps_m": 13233.0,
+    "ps_prior_m": 11829.0,
+    "cos_m": 3227.0,
+    "cos_prior_m": 3096.0,
+    "pretax_m": 4407.0,
+    "pretax_prior_m": 3129.0,
+    "diluted_shares_m": 1979.0,
+    "geo_total_m": 13233.0,
+    "geo_total_prior_m": 11829.0,
+    "us_m": 5712.0,
+    "us_prior_m": 4588.0,
+    "intl_m": 7521.0,
+    "intl_prior_m": 7241.0
+   },
+   "sales_b": 13.233,
+   "sales_pct": 11.9,
+   "us_pct": 24.5,
+   "intl_pct": 3.9,
+   "geo_note": "US $5,712M against $4,588M, the rest of the world (the total less the US) $7,521M against $7,241M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 75.61,
+   "gross_margin_bp": 178.7,
+   "pretax_margin": 33.3,
+   "pretax_margin_bp": 685.1,
+   "eps_q": 1.82,
+   "eps_q_prior": 1.31,
+   "diluted_shares_m": 1979.0,
+   "lc_pct": 15.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +15% in constant currencies, +12% in dollars, as the Q1 2025 release prints them",
+   "cash_return_text": "'In Q1 2025, Novartis repurchased a total of 24.8 million shares for USD 2.6 billion on the SIX Swiss Exchange second trading line' (Q1 2025 release)",
+   "next_print": "Q2 2025 print (mid-July)",
+   "eps_note": "diluted EPS $1.82 against $1.31; the company's core basic EPS $2.28 against $1.80 (shown only)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-17",
+   "source": "NT100",
+   "release": "Jul 17",
+   "release_time": "dated 'Basel, July 17, 2025'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 14054.0,
+    "rev_prior_m": 12512.0,
+    "ps_m": 14054.0,
+    "ps_prior_m": 12512.0,
+    "cos_m": 3322.0,
+    "cos_prior_m": 3173.0,
+    "pretax_m": 4531.0,
+    "pretax_prior_m": 3841.0,
+    "diluted_shares_m": 1960.0,
+    "geo_total_m": 14054.0,
+    "geo_total_prior_m": 12512.0,
+    "us_m": 6249.0,
+    "us_prior_m": 5146.0,
+    "intl_m": 7805.0,
+    "intl_prior_m": 7366.0
+   },
+   "sales_b": 14.054,
+   "sales_pct": 12.3,
+   "us_pct": 21.4,
+   "intl_pct": 6.0,
+   "geo_note": "US $6,249M against $5,146M, the rest of the world (the total less the US) $7,805M against $7,366M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 76.36,
+   "gross_margin_bp": 172.2,
+   "pretax_margin": 32.24,
+   "pretax_margin_bp": 154.1,
+   "eps_q": 2.06,
+   "eps_q_prior": 1.59,
+   "diluted_shares_m": 1960.0,
+   "lc_pct": 11.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +11% in constant currencies, +12% in dollars, as the Q2 2025 release prints them",
+   "cash_return_text": "'During the first half of 2025, Novartis repurchased a total of 48.8 million shares for USD 5.3 billion on the SIX Swiss Exchange second trading line' (Q2 2025 release)",
+   "next_print": "Q3 2025 print (late October)",
+   "eps_note": "diluted EPS $2.06 against $1.59; the company's core basic EPS $2.42 against $1.97 (shown only)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-28",
+   "source": "NT101",
+   "release": "Oct 28",
+   "release_time": "dated 'Basel, October 28, 2025'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13909.0,
+    "rev_prior_m": 12823.0,
+    "ps_m": 13909.0,
+    "ps_prior_m": 12823.0,
+    "cos_m": 3539.0,
+    "cos_prior_m": 3234.0,
+    "pretax_m": 4196.0,
+    "pretax_prior_m": 3385.0,
+    "diluted_shares_m": 1940.0,
+    "geo_total_m": 13909.0,
+    "geo_total_prior_m": 12823.0,
+    "us_m": 6036.0,
+    "us_prior_m": 5410.0,
+    "intl_m": 7873.0,
+    "intl_prior_m": 7413.0
+   },
+   "sales_b": 13.909,
+   "sales_pct": 8.5,
+   "us_pct": 11.6,
+   "intl_pct": 6.2,
+   "geo_note": "US $6,036M against $5,410M, the rest of the world (the total less the US) $7,873M against $7,413M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 74.56,
+   "gross_margin_bp": -22.4,
+   "pretax_margin": 30.17,
+   "pretax_margin_bp": 377.0,
+   "eps_q": 2.02,
+   "eps_q_prior": 1.57,
+   "diluted_shares_m": 1940.0,
+   "lc_pct": 7.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +7% in constant currencies, +8% in dollars, as the Q3 2025 release prints them",
+   "cash_return_text": "'During the first nine months of 2025, Novartis repurchased a total of 66.4 million shares for USD 7.5 billion on the SIX Swiss Exchange second trading line' (Q3 2025 release)",
+   "next_print": "Q4 2025 print (late January)",
+   "eps_note": "diluted EPS $2.02 against $1.57; the company's core basic EPS $2.25 against $2.06 (shown only)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-04",
+   "source": "NT102",
+   "release": "Feb 4",
+   "release_time": "dated 'Basel, February 4, 2026'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13336.0,
+    "rev_prior_m": 13153.0,
+    "ps_m": 13336.0,
+    "ps_prior_m": 13153.0,
+    "cos_m": 3611.0,
+    "cos_prior_m": 3324.0,
+    "pretax_m": 3218.0,
+    "pretax_prior_m": 3285.0,
+    "diluted_shares_m": 1929.0,
+    "geo_total_m": 13336.0,
+    "geo_total_prior_m": 13153.0,
+    "us_m": 5334.0,
+    "us_prior_m": 6002.0,
+    "intl_m": 8002.0,
+    "intl_prior_m": 7151.0
+   },
+   "sales_b": 13.336,
+   "sales_pct": 1.4,
+   "us_pct": -11.1,
+   "intl_pct": 11.9,
+   "geo_note": "US $5,334M against $6,002M, the rest of the world (the total less the US) $8,002M against $7,151M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 72.92,
+   "gross_margin_bp": -180.5,
+   "pretax_margin": 24.13,
+   "pretax_margin_bp": -84.5,
+   "eps_q": 1.25,
+   "eps_q_prior": 1.41,
+   "diluted_shares_m": 1929.0,
+   "lc_pct": -1.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales -1% in constant currencies, +1% in dollars, as the Q4 2025 release prints them",
+   "cash_return_text": "'The Novartis Board of Directors proposes a dividend payment of CHF 3.70 per share for 2025, up 5.7% from CHF 3.50 per share in the prior year' (Q4 2025 release)",
+   "next_print": "Q1 2026 print (late April)",
+   "eps_note": "diluted EPS $1.25 against $1.41; the company's core basic EPS $2.03 against $1.98 (shown only)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 7.15,
+    "revenue_usd_b": 54.532,
+    "diluted_shares_m": 1955.0,
+    "normalization_note": "FY25 $7.15 from the Q4 2025 release",
+    "pretax_margin": 29.99,
+    "pretax_margin_note": "FY25 income before taxes $16,352M / net sales $54,532M (Q4 2025 release)",
+    "gross_margin": 74.88,
+    "sales_growth": 8.4,
+    "us_pct": 10.3,
+    "intl_pct": 7.0,
+    "tax_rate": 0.1459,
+    "tax_note": "FY25 taxes $2,385M / income before taxes $16,352M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-28",
+   "source": "NT104",
+   "release": "Apr 28",
+   "release_time": "dated 'Basel, April 28, 2026'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 13113.0,
+    "rev_prior_m": 13233.0,
+    "ps_m": 13113.0,
+    "ps_prior_m": 13233.0,
+    "cos_m": 3459.0,
+    "cos_prior_m": 3227.0,
+    "pretax_m": 3839.0,
+    "pretax_prior_m": 4407.0,
+    "diluted_shares_m": 1916.0,
+    "geo_total_m": 13113.0,
+    "geo_total_prior_m": 13233.0,
+    "us_m": 4959.0,
+    "us_prior_m": 5712.0,
+    "intl_m": 8154.0,
+    "intl_prior_m": 7521.0
+   },
+   "sales_b": 13.113,
+   "sales_pct": -0.9,
+   "us_pct": -13.2,
+   "intl_pct": 8.4,
+   "geo_note": "US $4,959M against $5,712M, the rest of the world (the total less the US) $8,154M against $7,521M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 73.62,
+   "gross_margin_bp": -199.2,
+   "pretax_margin": 29.28,
+   "pretax_margin_bp": -402.7,
+   "eps_q": 1.65,
+   "eps_q_prior": 1.82,
+   "diluted_shares_m": 1916.0,
+   "lc_pct": -5.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales -5% in constant currencies, -1% in dollars, as the Q1 2026 release prints them",
+   "cash_return_text": "'In Q1 2026, Novartis repurchased a total of 10.4 million shares for USD 1.6 billion on the SIX Swiss Exchange second trading line' (Q1 2026 release)",
+   "next_print": "Q2 2026 print (mid-July)",
+   "eps_note": "diluted EPS $1.65 against $1.82; the company's core basic EPS $1.99 against $2.28 (shown only)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-21",
+   "source": "NT105",
+   "release": "Jul 21",
+   "release_time": "dated 'Basel, July 21, 2026'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 14408.0,
+    "rev_prior_m": 14054.0,
+    "ps_m": 14408.0,
+    "ps_prior_m": 14054.0,
+    "cos_m": 3710.0,
+    "cos_prior_m": 3322.0,
+    "pretax_m": 4269.0,
+    "pretax_prior_m": 4531.0,
+    "diluted_shares_m": 1914.0,
+    "geo_total_m": 14408.0,
+    "geo_total_prior_m": 14054.0,
+    "us_m": 5954.0,
+    "us_prior_m": 6249.0,
+    "intl_m": 8454.0,
+    "intl_prior_m": 7805.0
+   },
+   "sales_b": 14.408,
+   "sales_pct": 2.5,
+   "us_pct": -4.7,
+   "intl_pct": 8.3,
+   "geo_note": "US $5,954M against $6,249M, the rest of the world (the total less the US) $8,454M against $7,805M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 74.25,
+   "gross_margin_bp": -211.2,
+   "pretax_margin": 29.63,
+   "pretax_margin_bp": -261.1,
+   "eps_q": 1.71,
+   "eps_q_prior": 2.06,
+   "diluted_shares_m": 1914.0,
+   "lc_pct": 1.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +1% in constant currencies, +3% in dollars, as the Q2 2026 release prints them",
+   "cash_return_text": "'During the first half of 2026, Novartis repurchased 18.2 million shares for USD 2.8 billion on the SIX Swiss Exchange second trading line' (Q2 2026 release)",
+   "next_print": "Q3 2026 print (late October)",
+   "eps_note": "diluted EPS $1.71 against $2.06; the company's core basic EPS $2.41 against $2.42 (shown only)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-27",
+   "source": "NT106",
+   "release": "Oct 27",
+   "release_time": "dated 'Basel, October 27, 2026'; the week's model is dated a later trading day, so the hour plays no part",
+   "raw": {
+    "rev_m": 14522.0,
+    "rev_prior_m": 13909.0,
+    "ps_m": 14522.0,
+    "ps_prior_m": 13909.0,
+    "cos_m": 3608.0,
+    "cos_prior_m": 3539.0,
+    "pretax_m": 1317.0,
+    "pretax_prior_m": 4196.0,
+    "diluted_shares_m": 1905.0,
+    "geo_total_m": 14522.0,
+    "geo_total_prior_m": 13909.0,
+    "us_m": 6429.0,
+    "us_prior_m": 6036.0,
+    "intl_m": 8093.0,
+    "intl_prior_m": 7873.0
+   },
+   "sales_b": 14.522,
+   "sales_pct": 4.4,
+   "us_pct": 6.5,
+   "intl_pct": 2.8,
+   "geo_note": "US $6,429M against $6,036M, the rest of the world (the total less the US) $8,093M against $7,873M (as reported in dollars; the release's net sales by region)",
+   "gross_margin": 75.15,
+   "gross_margin_bp": 59.9,
+   "pretax_margin": 9.07,
+   "pretax_margin_bp": -2109.9,
+   "eps_q": 0.63,
+   "eps_q_prior": 2.02,
+   "diluted_shares_m": 1905.0,
+   "lc_pct": 4.0,
+   "lc_term": "constant currencies",
+   "lc_note": "net sales +4% in constant currencies, +4% in dollars, as the Q3 2026 release prints them",
+   "cash_return_text": "'During the first nine months of 2026, Novartis repurchased 30.9 million shares for USD 4.7 billion on the SIX Swiss Exchange second trading line' (Q3 2026 release)",
+   "next_print": "Q4 2026 print (late January)",
+   "eps_note": "diluted EPS $0.63 against $2.02; the company's core basic EPS $2.46 against $2.25 (shown only)",
+   "note": "the quarter's research and development expense is higher, 'including a USD 1.9 billion partial impairment charge of the del-desiran IPR&D asset'"
   }
  ],
  "guides": [
@@ -6045,6 +8094,146 @@
    "source": "NT80",
    "doc": "Q3 2021 release",
    "words": "Group: Sales expected to grow low to mid single digit"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-02",
+   "source": "NT81",
+   "doc": "Q4 2021 release",
+   "words": "Group: Sales expected to grow mid single digit"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-26",
+   "source": "NT83",
+   "doc": "Q1 2022 release",
+   "words": "Group: Sales expected to grow mid single digit"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-19",
+   "source": "NT84",
+   "doc": "Q2 2022 release",
+   "words": "Group: Sales expected to grow mid single digit"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-25",
+   "source": "NT85",
+   "doc": "Q3 2022 release",
+   "words": "Group: Sales expected to grow mid single digit"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-01",
+   "source": "NT86",
+   "doc": "Q4 2022 release",
+   "words": "Novartis incl. Sandoz (IM + Sandoz + Corporate)*: Sales expected to grow low-to-mid single digit"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-25",
+   "source": "NT88",
+   "doc": "Q1 2023 release",
+   "words": "Novartis incl. Sandoz (IM + Sandoz + Corporate)*: Sales expected to grow mid-single digit"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-18",
+   "source": "NT89",
+   "doc": "Q2 2023 release",
+   "words": "Novartis incl. Sandoz (IM + Sandoz + Corporate)*: Sales expected to grow high single digit"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-24",
+   "source": "NT91",
+   "doc": "Q3 2023 release",
+   "words": "Net sales: Expected to grow high single digit"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-31",
+   "source": "NT92",
+   "doc": "Q4 2023 release",
+   "words": "Net sales: Expected to grow mid single digit"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-23",
+   "source": "NT94",
+   "doc": "Q1 2024 release",
+   "words": "Net sales: Expected to grow high single to low double-digit"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-18",
+   "source": "NT95",
+   "doc": "Q2 2024 release",
+   "words": "Net sales: Expected to grow high single to low double-digit"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-29",
+   "source": "NT96",
+   "doc": "Q3 2024 release",
+   "words": "Net sales: Expected to grow low double-digit"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-01-31",
+   "source": "NT97",
+   "doc": "Q4 2024 release",
+   "words": "Net sales: Expected to grow mid- to high-single digit"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-29",
+   "source": "NT99",
+   "doc": "Q1 2025 release",
+   "words": "Net sales: Expected to grow high single-digit"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-17",
+   "source": "NT100",
+   "doc": "Q2 2025 release",
+   "words": "Net sales: Expected to grow high single-digit"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-28",
+   "source": "NT101",
+   "doc": "Q3 2025 release",
+   "words": "Net sales: Expected to grow high single-digit"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-04",
+   "source": "NT102",
+   "doc": "Q4 2025 release",
+   "words": "Net sales: Expected to grow low single-digit"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-28",
+   "source": "NT104",
+   "doc": "Q1 2026 release",
+   "words": "Net sales: Expected to grow low single-digit"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-21",
+   "source": "NT105",
+   "doc": "Q2 2026 release",
+   "words": "Net sales: Expected to grow low single-digit"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-27",
+   "source": "NT106",
+   "doc": "Q3 2026 release",
+   "words": "Net sales: Expected to grow low single-digit"
   }
  ],
  "dividends": [
@@ -6080,6 +8269,19 @@
      "note": "completed: 'the Alcon business was spun-off as a separate public company on April 9, following the shareholder vote on February 28.' (Q1 2019 release)"
     }
    ]
+  },
+  {
+   "published": "2023-10-04",
+   "effective": "2023-10-04",
+   "yahoo_factor": null,
+   "yahoo_ratio": null,
+   "source": "NT90",
+   "kind": "spin-off",
+   "of": "Sandoz Group AG",
+   "business_line": "prescription medicines",
+   "note": "the spin-off of Sandoz Group AG, the generics and biosimilars division: 'with each holder receiving one Sandoz share for every five Novartis shares or one Sandoz ADR for every five Novartis ADRs, held at the close of business on October 3, 2023.' On 2023-10-04 'Shares of Sandoz will be listed and commence trading today' (NT90). Yahoo lists no factor for it, and the closes before it are the prices as traded (they give the company's own ADR prices), so nothing is undone; the drop stays in the series; per-share facts are not restated, and the history keeps Sandoz until a filing restates it",
+   "eps_note": "Sandoz was distributed to shareholders on 2023-10-04, and no full year without it is public yet",
+   "groups_note": "Sandoz distributed to shareholders on 2023-10-04"
   }
  ],
  "sensitivity": {
@@ -6235,6 +8437,76 @@
     140.0,
     419.0,
     15561.0
+   ]
+  },
+  "core_basic_eps_2022_2026": {
+   "2021": 6.29,
+   "2022": 6.12,
+   "2023": 6.47,
+   "2024": 7.81,
+   "2025": 8.98
+  },
+  "core_basic_eps_restated_2022_2026": {
+   "2020": 5.78,
+   "2021": 6.29,
+   "2022": 5.48,
+   "2023": 6.47,
+   "2024": 7.81
+  },
+  "basic_eps_2021_without_roche_2022_2026": [
+   10.71,
+   -0.35,
+   -6.5,
+   3.86
+  ],
+  "dividend_usd_at_payment_2022_2026": {
+   "2019": 3.12,
+   "2020": 3.2,
+   "2021": 3.33,
+   "2022": 3.51,
+   "2023": 3.76,
+   "2024": 3.97
+  },
+  "income_before_taxes_ifrs_to_core_m_2022_2026": {
+   "2021": [
+    24530.0,
+    3738.0,
+    619.0,
+    -14531.0,
+    301.0,
+    14657.0
+   ],
+   "2022": [
+    7177.0,
+    3585.0,
+    1664.0,
+    4.0,
+    1693.0,
+    14123.0
+   ],
+   "2023": [
+    9123.0,
+    3730.0,
+    3088.0,
+    -25.0,
+    18.0,
+    15934.0
+   ],
+   "2024": [
+    13640.0,
+    3174.0,
+    1428.0,
+    25.0,
+    504.0,
+    18771.0
+   ],
+   "2025": [
+    16352.0,
+    3197.0,
+    552.0,
+    71.0,
+    605.0,
+    20777.0
    ]
   }
  },
@@ -6587,6 +8859,126 @@
    "released": "2021-10-26",
    "accession": "0001370368-21-000072",
    "accepted": "2021-10-26 09:39 ET, during the session"
+  },
+  "Q4 2021": {
+   "release": "NT81",
+   "released": "2022-02-02",
+   "accession": "0001370368-22-000009",
+   "accepted": "2022-02-02 07:28 ET, before the open"
+  },
+  "Q1 2022": {
+   "release": "NT83",
+   "released": "2022-04-26",
+   "accession": "0001370368-22-000038",
+   "accepted": "2022-04-26 09:04 ET, before the open"
+  },
+  "Q2 2022": {
+   "release": "NT84",
+   "released": "2022-07-19",
+   "accession": "0001370368-22-000059",
+   "accepted": "2022-07-19 06:49 ET, before the open"
+  },
+  "Q3 2022": {
+   "release": "NT85",
+   "released": "2022-10-25",
+   "accession": "0001370368-22-000077",
+   "accepted": "2022-10-25 09:40 ET, during the session"
+  },
+  "Q4 2022": {
+   "release": "NT86",
+   "released": "2023-02-01",
+   "accession": "0001370368-23-000008",
+   "accepted": "2023-02-01 07:53 ET, before the open"
+  },
+  "Q1 2023": {
+   "release": "NT88",
+   "released": "2023-04-25",
+   "accession": "0001370368-23-000046",
+   "accepted": "2023-04-25 07:30 ET, before the open"
+  },
+  "Q2 2023": {
+   "release": "NT89",
+   "released": "2023-07-18",
+   "accession": "0001370368-23-000059",
+   "accepted": "2023-07-18 07:30 ET, before the open"
+  },
+  "Q3 2023": {
+   "release": "NT91",
+   "released": "2023-10-24",
+   "accession": "0001370368-23-000068",
+   "accepted": "2023-10-24 06:33 ET, before the open"
+  },
+  "Q4 2023": {
+   "release": "NT92",
+   "released": "2024-01-31",
+   "accession": "0001370368-24-000007",
+   "accepted": "2024-01-31 07:43 ET, before the open"
+  },
+  "Q1 2024": {
+   "release": "NT94",
+   "released": "2024-04-23",
+   "accession": "0001370368-24-000017",
+   "accepted": "2024-04-23 06:06 ET, before the open"
+  },
+  "Q2 2024": {
+   "release": "NT95",
+   "released": "2024-07-18",
+   "accession": "0001370368-24-000019",
+   "accepted": "2024-07-18 06:09 ET, before the open"
+  },
+  "Q3 2024": {
+   "release": "NT96",
+   "released": "2024-10-29",
+   "accession": "0001370368-24-000022",
+   "accepted": "2024-10-29 06:20 ET, before the open"
+  },
+  "Q4 2024": {
+   "release": "NT97",
+   "released": "2025-01-31",
+   "accession": "0001370368-25-000007",
+   "accepted": "2025-01-31 07:14 ET, before the open"
+  },
+  "Q1 2025": {
+   "release": "NT99",
+   "released": "2025-04-29",
+   "accession": "0001370368-25-000010",
+   "accepted": "2025-04-29 06:01 ET, before the open"
+  },
+  "Q2 2025": {
+   "release": "NT100",
+   "released": "2025-07-17",
+   "accession": "0001370368-25-000012",
+   "accepted": "2025-07-17 07:16 ET, before the open"
+  },
+  "Q3 2025": {
+   "release": "NT101",
+   "released": "2025-10-28",
+   "accession": "0001114448-25-000003",
+   "accepted": "2025-10-28 06:07 ET, before the open"
+  },
+  "Q4 2025": {
+   "release": "NT102",
+   "released": "2026-02-04",
+   "accession": "0001114448-26-000007",
+   "accepted": "2026-02-04 06:51 ET, before the open"
+  },
+  "Q1 2026": {
+   "release": "NT104",
+   "released": "2026-04-28",
+   "accession": "0001114448-26-000010",
+   "accepted": "2026-04-28 06:21 ET, before the open"
+  },
+  "Q2 2026": {
+   "release": "NT105",
+   "released": "2026-07-21",
+   "accession": "0001114448-26-000012",
+   "accepted": "2026-07-21 06:25 ET, before the open"
+  },
+  "Q3 2026": {
+   "release": "NT106",
+   "released": "2026-10-27",
+   "accession": "0001114448-26-000014",
+   "accepted": "2026-10-27 06:08 ET, before the open"
   }
  },
  "splits": [

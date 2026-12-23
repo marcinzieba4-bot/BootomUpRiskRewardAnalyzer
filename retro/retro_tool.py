@@ -295,6 +295,24 @@ def split_factor(d, date):
     return f
 
 
+def add_sandoz_distribution(symbol, data, divs):
+    """Add the Sandoz spin-off to the dividend list of NVS, for scoring only (the cache and chart() stay as they are).
+
+    Novartis distributed Sandoz Group AG on 2023-10-04, "with each holder receiving one Sandoz share for every five Novartis shares or one Sandoz
+    ADR for every five Novartis ADRs, held at the close of business on October 3, 2023" (Form 6-K of 2023-10-04, 0001171843-23-006034; NT90 in
+    retro/facts/NOT.json). Yahoo books no factor, split or dividend for it, so a return across that day would lack its value. The amount is the
+    first close of the Sandoz ADR (Yahoo's SDZNY, $26.52 on 2023-10-04) divided by five. No model reads this list (retro/README.md, "NOT 2022-2026").
+    """
+    if symbol != "NVS":
+        return divs
+    ex, amount = "2023-10-04", 26.52 / 5
+    day = lambda t: dt.datetime.fromtimestamp(t + data["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+    listed = [day(v["date"]) for kind in data.get("events", {}).values() for v in kind.values()]
+    if any("2023-09-25" <= d <= "2023-10-15" for d in listed):
+        raise ValueError(f"Yahoo now lists an NVS event near {ex} itself: review this correction")
+    return sorted(divs + [(ex, amount)])
+
+
 def fetch_prices(symbol, as_traded=False):
     """{date: close} and [(ex_date, amount)] for the full history. as_traded undoes later splits, so a close is the
     price printed that day (point in time); returns are computed on the split-adjusted series."""
@@ -305,7 +323,7 @@ def fetch_prices(symbol, as_traded=False):
     if as_traded:
         closes = {k: c * split_factor(d, k) for k, c in closes.items()}
     divs = sorted((day(v["date"]), v["amount"]) for v in d.get("events", {}).get("dividends", {}).values())
-    return closes, divs
+    return closes, add_sandoz_distribution(symbol, d, divs)
 
 
 def close_on_or_before(closes, date):

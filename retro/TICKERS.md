@@ -5299,7 +5299,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
-  `staging/retrospective/NOT` (2008-01-04 to 2021-12-31): 731 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  `staging/retrospective/NOT` (2008-01-04 to 2026-12-18): 990 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
   of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
   (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
   adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
@@ -5319,6 +5319,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   test's limit of 2). The Alcon spin-off (2019-04-09) is a `distributions` record: prices as traded, Yahoo's factor undone. Alcon leaves the prints with the Q1 2019 release and 2015-2018
   with the FY2019 20-F. All outlooks in words from 2018-01-25. EV and CRYPTO out of scope; the Roche share sale adds nothing before a results release holds it. RICH 167, CHEAP 33, FAIR 9:
   every CHEAP and FAIR date is in 2019-04-12 to 2020-01-24 and turns RICH without the joint-venture gain.
+  2022-2026 (`gen_not_2022.py`, 259 dates): 2021 ($10.63) is excluded, as the $14.6 billion gain on the Roche shares exceeds the year's income without it: 2020's $3.52 stands for 2022, then $3.17, $4.10,
+  $5.87, $7.15 as reported. The Sandoz spin-off (2023-10-04) is a `distributions` record with a null `yahoo_ratio` (Yahoo lists no factor, closes as traded). Sandoz leaves the prints with the Q3 2023
+  release and 2021-2022 with the FY2023 20-F; from then the bridge uses therapeutic areas. All outlooks in words. The Q4 2024 release came on a Friday before the open, so 2025-01-31 uses it. GENAI and GLP1
+  out of scope. RICH 178, FAIR 44, CHEAP 37 (CHEAP only in 2025); 2021 kept as reported moves 86 classes, 2018 without its gain 48. For scoring alone, `fetch_prices` adds the Sandoz distribution
+  ($5.304 per ADS) that Yahoo leaves out.
 <!-- NOT notes end -->
 <!-- RHO notes start -->
   RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2026. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies

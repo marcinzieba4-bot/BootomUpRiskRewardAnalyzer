@@ -722,16 +722,275 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-09-17 | $83.48 | Novartis Q2 2021 results release | 2.45 | +0.19 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.1% | +27.8pp | +10.5% | ✗ |
 | 2021-09-24 | $82.93 | Novartis Q2 2021 results release | 2.45 | +0.21 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.2% | +30.4pp | +11.8% | ✗ |
 | 2021-10-01 | $82.01 | Novartis Q2 2021 results release | 2.45 | +0.25 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.5% | +31.2pp | +13.7% | ✗ |
-| 2021-10-08 | $82.83 | Novartis Q2 2021 results release | 2.45 | +0.22 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.5% | +24.5pp | +13.1% | ✗ |
-| 2021-10-15 | $83.33 | Novartis Q2 2021 results release | 2.45 | +0.20 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.9% | +25.3pp | +13.0% | ✗ |
-| 2021-10-22 | $84.92 | Novartis Q2 2021 results release | 2.45 | +0.13 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.5% | +23.8pp | +11.3% | ✗ |
-| 2021-10-27 | $82.73 | Novartis Q3 2021 results release | 1.90 | -0.53 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | +26.5pp | +14.6% | ✗ |
-| 2021-11-05 | $83.65 | Novartis Q3 2021 results release | 1.90 | -0.58 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.1% | +23.6pp | +13.7% | ✗ |
-| 2021-11-12 | $82.49 | Novartis Q3 2021 results release | 1.90 | -0.52 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.7% | +24.7pp | +15.5% | ✗ |
-| 2021-11-19 | $81.66 | Novartis Q3 2021 results release | 1.90 | -0.48 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.6% | +25.7pp | +16.9% | ✗ |
-| 2021-11-26 | $80.70 | Novartis Q3 2021 results release | 1.90 | -0.44 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.1% | +28.1pp | +18.5% | ✗ |
-| 2021-12-03 | $80.00 | Novartis Q3 2021 results release | 1.90 | -0.41 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.2% | +27.1pp | +19.8% | ✗ |
-| 2021-12-10 | $80.67 | Novartis Q3 2021 results release | 1.90 | -0.44 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.8% | +27.4pp | +18.9% | ✗ |
-| 2021-12-17 | $85.90 | Novartis Q3 2021 results release | 1.90 | -0.69 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | +16.5pp | +11.8% | ✗ |
-| 2021-12-23 | $86.66 | Novartis Q3 2021 results release | 1.90 | -0.72 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.8% | +18.4pp | +11.0% | ✗ |
-| 2021-12-31 | $87.47 | Novartis Q3 2021 results release | 1.90 | -0.74 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | +20.4pp | +10.2% | ✗ |
+| 2021-10-08 | $82.83 | Novartis Q2 2021 results release | 2.45 | +0.22 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.9% | +30.9pp | +13.1% | ✗ |
+| 2021-10-15 | $83.33 | Novartis Q2 2021 results release | 2.45 | +0.20 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.2% | +31.6pp | +13.0% | ✗ |
+| 2021-10-22 | $84.92 | Novartis Q2 2021 results release | 2.45 | +0.13 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | +30.0pp | +11.3% | ✗ |
+| 2021-10-27 | $82.73 | Novartis Q3 2021 results release | 1.90 | -0.53 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.2% | +32.9pp | +14.6% | ✗ |
+| 2021-11-05 | $83.65 | Novartis Q3 2021 results release | 1.90 | -0.58 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.4% | +29.9pp | +13.7% | ✗ |
+| 2021-11-12 | $82.49 | Novartis Q3 2021 results release | 1.90 | -0.52 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.1% | +31.1pp | +15.5% | ✗ |
+| 2021-11-19 | $81.66 | Novartis Q3 2021 results release | 1.90 | -0.48 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.1% | +32.2pp | +16.9% | ✗ |
+| 2021-11-26 | $80.70 | Novartis Q3 2021 results release | 1.90 | -0.44 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.6% | +34.7pp | +18.5% | ✗ |
+| 2021-12-03 | $80.00 | Novartis Q3 2021 results release | 1.90 | -0.41 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.8% | +33.8pp | +19.8% | ✗ |
+| 2021-12-10 | $80.67 | Novartis Q3 2021 results release | 1.90 | -0.44 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.4% | +34.0pp | +18.9% | ✗ |
+| 2021-12-17 | $85.90 | Novartis Q3 2021 results release | 1.90 | -0.69 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | +22.6pp | +11.8% | ✗ |
+| 2021-12-23 | $86.66 | Novartis Q3 2021 results release | 1.90 | -0.72 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +24.5pp | +11.0% | ✗ |
+| 2021-12-31 | $87.47 | Novartis Q3 2021 results release | 1.90 | -0.74 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | +26.5pp | +10.2% | ✗ |
+| 2022-01-07 | $89.31 | Novartis Q3 2021 results release | 1.90 | -0.81 | 4.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | +29.4pp | +8.1% | ✗ |
+| 2022-01-14 | $90.55 | Novartis Q3 2021 results release | 1.90 | -0.85 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +26.7pp | +7.0% | ✗ |
+| 2022-01-21 | $87.03 | Novartis Q3 2021 results release | 1.90 | -0.73 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | +25.2pp | +11.6% | ✗ |
+| 2022-01-28 | $85.91 | Novartis Q3 2021 results release | 1.90 | -0.67 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +25.6pp | +13.5% | ✗ |
+| 2022-02-03 | $86.42 | Novartis Q4 2021 results release | 2.05 | -0.42 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.1% | +20.5pp | +13.2% | ✗ |
+| 2022-02-11 | $85.57 | Novartis Q4 2021 results release | 2.05 | -0.39 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.2% | +15.5pp | +14.7% | ✗ |
+| 2022-02-18 | $86.39 | Novartis Q4 2021 results release | 2.05 | -0.43 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.0% | +12.0pp | +13.9% | ✗ |
+| 2022-02-25 | $87.63 | Novartis Q4 2021 results release | 2.05 | -0.49 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.4% | +13.4pp | +12.6% | ✗ |
+| 2022-03-04 | $84.74 | Novartis Q4 2021 results release | 2.05 | -0.34 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.6% | +13.1pp | +16.9% | ✗ |
+| 2022-03-11 | $82.37 | Novartis Q4 2021 results release | 2.05 | -0.25 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.3% | +13.5pp | +20.7% | ✗ |
+| 2022-03-18 | $86.79 | Novartis Q4 2021 results release | 2.05 | -0.45 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.9% | +6.6pp | +14.9% | ✗ |
+| 2022-03-25 | $86.86 | Novartis Q4 2021 results release | 2.05 | -0.45 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.6% | +6.9pp | +15.1% | ✗ |
+| 2022-04-01 | $87.69 | Novartis Q4 2021 results release | 2.05 | -0.50 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.6% | +5.4pp | +14.2% | ✗ |
+| 2022-04-08 | $92.73 | Novartis Q4 2021 results release | 2.05 | -0.68 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -2.4pp | +8.0% | ✓ |
+| 2022-04-14 | $92.52 | Novartis Q4 2021 results release | 2.05 | -0.68 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -5.1pp | +8.2% | ✓ |
+| 2022-04-22 | $89.21 | Novartis Q4 2021 results release | 2.05 | -0.56 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.7% | +0.3pp | +12.1% | ✗ |
+| 2022-04-27 | $89.41 | Novartis Q1 2022 results release | 1.90 | -0.75 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -2.0pp | +11.7% | ✓ |
+| 2022-05-06 | $85.82 | Novartis Q1 2022 results release | 1.90 | -0.61 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.5% | -0.3pp | +16.2% | ✓ |
+| 2022-05-13 | $85.82 | Novartis Q1 2022 results release | 1.90 | -0.61 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.7% | +0.8pp | +16.1% | ✗ |
+| 2022-05-20 | $89.42 | Novartis Q1 2022 results release | 1.90 | -0.76 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | -10.4pp | +11.5% | ✓ |
+| 2022-05-27 | $91.46 | Novartis Q1 2022 results release | 1.90 | -0.84 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -7.1pp | +9.1% | ✓ |
+| 2022-06-03 | $89.12 | Novartis Q1 2022 results release | 1.90 | -0.75 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -2.4pp | +12.0% | ✓ |
+| 2022-06-10 | $85.06 | Novartis Q1 2022 results release | 1.90 | -0.56 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.6% | -2.2pp | +17.5% | ✗ |
+| 2022-06-17 | $81.06 | Novartis Q1 2022 results release | 1.90 | -0.39 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.9% | -7.8pp | +23.4% | ✗ |
+| 2022-06-24 | $84.83 | Novartis Q1 2022 results release | 1.90 | -0.53 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.8% | -1.7pp | +18.0% | ✗ |
+| 2022-07-01 | $84.36 | Novartis Q1 2022 results release | 1.90 | -0.51 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.1% | -5.4pp | +18.8% | ✗ |
+| 2022-07-08 | $84.34 | Novartis Q1 2022 results release | 1.90 | -0.51 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.0% | -3.3pp | +19.0% | ✗ |
+| 2022-07-15 | $84.64 | Novartis Q1 2022 results release | 1.90 | -0.52 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.1% | -4.1pp | +18.9% | ✗ |
+| 2022-07-20 | $84.22 | Novartis Q2 2022 results release | 1.45 | -0.95 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | -1.6pp | +19.6% | ✗ |
+| 2022-07-29 | $85.83 | Novartis Q2 2022 results release | 1.45 | -1.03 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.5% | +8.0pp | +17.5% | ✗ |
+| 2022-08-05 | $85.57 | Novartis Q2 2022 results release | 1.45 | -1.01 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +14.6pp | +18.1% | ✗ |
+| 2022-08-12 | $85.68 | Novartis Q2 2022 results release | 1.45 | -1.02 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.6% | +16.7pp | +18.1% | ✗ |
+| 2022-08-19 | $85.76 | Novartis Q2 2022 results release | 1.45 | -1.03 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.8% | +14.0pp | +18.3% | ✗ |
+| 2022-08-26 | $82.68 | Novartis Q2 2022 results release | 1.45 | -0.88 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.2% | +17.6pp | +23.1% | ✗ |
+| 2022-09-02 | $79.70 | Novartis Q2 2022 results release | 1.45 | -0.77 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.4% | +20.3pp | +28.0% | ✗ |
+| 2022-09-09 | $82.60 | Novartis Q2 2022 results release | 1.45 | -0.88 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +19.3pp | +24.0% | ✗ |
+| 2022-09-16 | $80.65 | Novartis Q2 2022 results release | 1.45 | -0.80 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.5% | +11.5pp | +27.4% | ✗ |
+| 2022-09-23 | $76.01 | Novartis Q2 2022 results release | 1.45 | -0.62 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +69.6% | +11.1pp | +35.5% | ✗ |
+| 2022-09-30 | $76.01 | Novartis Q2 2022 results release | 1.45 | -0.62 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +67.8% | +3.4pp | +35.9% | ✗ |
+| 2022-10-07 | $75.65 | Novartis Q2 2022 results release | 1.45 | -0.61 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +67.0% | +6.8pp | +36.9% | ✗ |
+| 2022-10-14 | $75.57 | Novartis Q2 2022 results release | 1.45 | -0.60 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +70.5% | +3.3pp | +37.5% | ✗ |
+| 2022-10-21 | $77.10 | Novartis Q2 2022 results release | 1.45 | -0.67 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +66.3% | +6.8pp | +35.3% | ✗ |
+| 2022-10-26 | $79.61 | Novartis Q3 2022 results release | 1.30 | -0.97 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.7% | +3.5pp | +31.5% | ✗ |
+| 2022-11-04 | $81.72 | Novartis Q3 2022 results release | 1.30 | -1.06 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | -4.4pp | +28.6% | ✗ |
+| 2022-11-11 | $84.02 | Novartis Q3 2022 results release | 1.30 | -1.18 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -13.0pp | +25.4% | ✗ |
+| 2022-11-18 | $85.70 | Novartis Q3 2022 results release | 1.30 | -1.27 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -17.1pp | +23.1% | ✗ |
+| 2022-11-25 | $87.71 | Novartis Q3 2022 results release | 1.30 | -1.35 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | -19.6pp | +20.4% | ✗ |
+| 2022-12-02 | $89.99 | Novartis Q3 2022 results release | 1.30 | -1.43 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -21.3pp | +17.5% | ✓ |
+| 2022-12-09 | $90.95 | Novartis Q3 2022 results release | 1.30 | -1.46 | 4.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | -31.6pp | +16.4% | ✓ |
+| 2022-12-16 | $90.48 | Novartis Q3 2022 results release | 1.30 | -1.45 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.9% | -39.5pp | +17.0% | ✓ |
+| 2022-12-23 | $90.87 | Novartis Q3 2022 results release | 1.30 | -1.46 | 4.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -36.8pp | +16.5% | ✓ |
+| 2022-12-30 | $90.72 | Novartis Q3 2022 results release | 1.30 | -1.45 | 4.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | -36.3pp | +16.7% | ✓ |
+| 2023-01-06 | $92.29 | Novartis Q3 2022 results release | 1.30 | -1.50 | 5.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.4% | -37.5pp | +14.6% | ✓ |
+| 2023-01-13 | $91.06 | Novartis Q3 2022 results release | 1.30 | -1.46 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | -26.6pp | +16.0% | ✓ |
+| 2023-01-20 | $92.07 | Novartis Q3 2022 results release | 1.30 | -1.49 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.5% | -34.9pp | +14.5% | ✓ |
+| 2023-01-27 | $89.49 | Novartis Q3 2022 results release | 1.30 | -1.40 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -21.6pp | +17.7% | ✓ |
+| 2023-02-02 | $86.10 | Novartis Q4 2022 results release | 1.15 | -1.73 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | -11.5pp | +22.3% | ✗ |
+| 2023-02-10 | $86.48 | Novartis Q4 2022 results release | 1.15 | -1.75 | 6.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.0% | -13.6pp | +21.8% | ✗ |
+| 2023-02-17 | $87.05 | Novartis Q4 2022 results release | 1.15 | -1.76 | 7.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | -17.6pp | +21.2% | ✗ |
+| 2023-02-24 | $85.62 | Novartis Q4 2022 results release | 1.15 | -1.71 | 6.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | -11.9pp | +23.3% | ✗ |
+| 2023-03-03 | $84.68 | Novartis Q4 2022 results release | 1.15 | -1.67 | 5.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.4% | -2.4pp | +24.9% | ✗ |
+| 2023-03-10 | $80.67 | Novartis Q4 2022 results release | 1.15 | -1.52 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.3% | +5.5pp | +31.4% | ✗ |
+| 2023-03-17 | $82.19 | Novartis Q4 2022 results release | 1.15 | -1.57 | 4.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.4% | +3.8pp | +29.2% | ✗ |
+| 2023-03-24 | $83.59 | Novartis Q4 2022 results release | 1.15 | -1.63 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.5% | -0.1pp | +27.4% | ✗ |
+| 2023-03-31 | $92.00 | Novartis Q4 2022 results release | 1.15 | -1.89 | 12.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | -2.6pp | +16.0% | ✗ |
+| 2023-04-06 | $96.26 | Novartis Q4 2022 results release | 1.15 | -1.97 | 46.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.5% | -3.4pp | +11.2% | ✓ |
+| 2023-04-14 | $97.88 | Novartis Q4 2022 results release | 1.15 | -2.10 | 682.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.2% | -8.9pp | +9.6% | ✓ |
+| 2023-04-21 | $100.30 | Novartis Q4 2022 results release | 1.15 | -2.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | -4.8pp | +7.2% | ✓ |
+| 2023-04-26 | $102.54 | Novartis Q1 2023 results release | 1.75 | -1.44 | 15.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -17.5pp | +5.1% | ✓ |
+| 2023-05-05 | $104.72 | Novartis Q1 2023 results release | 1.75 | -1.47 | 27.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | -19.5pp | +3.3% | ✓ |
+| 2023-05-12 | $103.14 | Novartis Q1 2023 results release | 1.75 | -1.43 | 17.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -26.7pp | +5.1% | ✓ |
+| 2023-05-19 | $100.81 | Novartis Q1 2023 results release | 1.75 | -1.39 | 11.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | -22.7pp | +7.6% | ✓ |
+| 2023-05-26 | $97.86 | Novartis Q1 2023 results release | 1.75 | -1.34 | 8.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | -12.6pp | +11.0% | ✓ |
+| 2023-06-02 | $98.91 | Novartis Q1 2023 results release | 1.75 | -1.35 | 9.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | -10.6pp | +10.1% | ✓ |
+| 2023-06-09 | $100.93 | Novartis Q1 2023 results release | 1.75 | -1.39 | 12.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | -12.9pp | +8.1% | ✓ |
+| 2023-06-16 | $101.83 | Novartis Q1 2023 results release | 1.75 | -1.41 | 13.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | -11.2pp | +7.4% | ✓ |
+| 2023-06-23 | $100.69 | Novartis Q1 2023 results release | 1.75 | -1.39 | 11.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | -12.1pp | +8.8% | ✓ |
+| 2023-06-30 | $100.91 | Novartis Q1 2023 results release | 1.75 | -1.39 | 11.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.8% | -9.7pp | +8.9% | ✗ |
+| 2023-07-07 | $94.73 | Novartis Q1 2023 results release | 1.75 | -1.17 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.7% | -2.0pp | +16.2% | ✗ |
+| 2023-07-14 | $98.83 | Novartis Q1 2023 results release | 1.75 | -1.35 | 9.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | -6.5pp | +11.7% | ✗ |
+| 2023-07-19 | $103.22 | Novartis Q2 2023 results release | 1.80 | -1.37 | 12.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | -17.6pp | +7.0% | ✓ |
+| 2023-07-28 | $104.18 | Novartis Q2 2023 results release | 1.80 | -1.37 | 12.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | -18.4pp | +6.2% | ✓ |
+| 2023-08-04 | $101.80 | Novartis Q2 2023 results release | 1.80 | -1.32 | 9.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | -15.8pp | +8.8% | ✓ |
+| 2023-08-11 | $103.59 | Novartis Q2 2023 results release | 1.80 | -1.36 | 11.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | -18.8pp | +7.0% | ✓ |
+| 2023-08-18 | $101.02 | Novartis Q2 2023 results release | 1.80 | -1.31 | 8.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | -14.9pp | +9.9% | ✗ |
+| 2023-08-25 | $101.78 | Novartis Q2 2023 results release | 1.80 | -1.32 | 9.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | -13.5pp | +9.3% | ✗ |
+| 2023-09-01 | $100.72 | Novartis Q2 2023 results release | 1.80 | -1.30 | 8.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | -7.5pp | +10.5% | ✗ |
+| 2023-09-08 | $98.34 | Novartis Q2 2023 results release | 1.80 | -1.25 | 6.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | -4.6pp | +13.4% | ✗ |
+| 2023-09-15 | $102.63 | Novartis Q2 2023 results release | 1.80 | -1.34 | 10.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.9% | -19.0pp | +8.8% | ✗ |
+| 2023-09-22 | $101.14 | Novartis Q2 2023 results release | 1.80 | -1.31 | 8.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.9% | -23.4pp | +10.6% | ✗ |
+| 2023-09-29 | $101.86 | Novartis Q2 2023 results release | 1.80 | -1.32 | 8.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | -24.0pp | +9.9% | ✗ |
+| 2023-10-06 | $97.14 | Novartis Q2 2023 results release | 1.80 | -1.12 | 5.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | -15.6pp | +15.6% | ✗ |
+| 2023-10-13 | $97.24 | Novartis Q2 2023 results release | 1.80 | -1.12 | 5.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -16.2pp | +15.8% | ✗ |
+| 2023-10-20 | $94.68 | Novartis Q2 2023 results release | 1.80 | -1.06 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.4% | -15.4pp | +19.3% | ✗ |
+| 2023-10-25 | $95.43 | Novartis Q3 2023 results release | 2.35 | -0.45 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.7% | -20.9pp | +18.6% | ✗ |
+| 2023-11-03 | $92.76 | Novartis Q3 2023 results release | 2.35 | -0.35 | 3.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.9% | -18.6pp | +22.4% | ✗ |
+| 2023-11-10 | $93.54 | Novartis Q3 2023 results release | 2.35 | -0.38 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.3% | -13.6pp | +21.7% | ✗ |
+| 2023-11-17 | $94.91 | Novartis Q3 2023 results release | 2.35 | -0.43 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | -4.1pp | +20.5% | ✗ |
+| 2023-11-24 | $98.14 | Novartis Q3 2023 results release | 2.35 | -0.62 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | -13.2pp | +17.1% | ✗ |
+| 2023-12-01 | $98.13 | Novartis Q3 2023 results release | 2.35 | -0.62 | 4.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.3% | -12.0pp | +17.5% | ✗ |
+| 2023-12-08 | $96.30 | Novartis Q3 2023 results release | 2.35 | -0.47 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | -8.4pp | +20.3% | ✗ |
+| 2023-12-15 | $97.40 | Novartis Q3 2023 results release | 2.35 | -0.50 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.7% | -0.9pp | +19.6% | ✗ |
+| 2023-12-22 | $98.75 | Novartis Q3 2023 results release | 2.35 | -0.63 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | -1.2pp | +18.8% | ✗ |
+| 2023-12-29 | $100.97 | Novartis Q3 2023 results release | 2.35 | -0.69 | 4.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.5% | -2.2pp | +16.8% | ✗ |
+| 2024-01-05 | $106.31 | Novartis Q3 2023 results release | 2.35 | -0.79 | 7.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | -13.0pp | +11.6% | ✗ |
+| 2024-01-12 | $107.45 | Novartis Q3 2023 results release | 2.35 | -0.81 | 7.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | -9.7pp | +11.1% | ✗ |
+| 2024-01-19 | $108.23 | Novartis Q3 2023 results release | 2.35 | -0.82 | 8.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | -5.8pp | +11.0% | ✗ |
+| 2024-01-26 | $107.16 | Novartis Q3 2023 results release | 2.35 | -0.80 | 7.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | +1.3pp | +12.9% | ✗ |
+| 2024-02-01 | $105.33 | Novartis Q4 2023 results release | 2.45 | +0.24 | 1.89x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.5% | +4.1pp | +15.7% | ✓ |
+| 2024-02-09 | $101.03 | Novartis Q4 2023 results release | 2.45 | +0.40 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.1% | +21.8pp | +21.6% | ✗ |
+| 2024-02-16 | $100.19 | Novartis Q4 2023 results release | 2.45 | +0.43 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.5% | +31.2pp | +23.6% | ✗ |
+| 2024-02-23 | $103.90 | Novartis Q4 2023 results release | 2.45 | +0.29 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +66.0% | +28.8pp | +20.2% | ✗ |
+| 2024-03-01 | $102.06 | Novartis Q4 2023 results release | 2.45 | +0.36 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +72.8% | +36.2pp | +23.3% | ✗ |
+| 2024-03-08 | $100.71 | Novartis Q4 2023 results release | 2.45 | +0.42 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.0% | +28.8pp | +26.0% | ✗ |
+| 2024-03-15 | $97.27 | Novartis Q4 2023 results release | 2.45 | +0.54 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.8% | +34.4pp | +31.4% | ✗ |
+| 2024-03-22 | $96.23 | Novartis Q4 2023 results release | 2.45 | +0.58 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.9% | +33.6pp | +33.6% | ✗ |
+| 2024-03-28 | $96.73 | Novartis Q4 2023 results release | 2.45 | +0.57 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.3% | +38.2pp | +33.7% | ✗ |
+| 2024-04-05 | $95.79 | Novartis Q4 2023 results release | 2.45 | +0.61 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +70.0% | +40.6pp | +35.8% | ✗ |
+| 2024-04-12 | $93.52 | Novartis Q4 2023 results release | 2.45 | +0.69 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.1% | +38.2pp | +40.2% | ✗ |
+| 2024-04-19 | $94.36 | Novartis Q4 2023 results release | 2.45 | +0.65 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.3% | +24.0pp | +39.8% | ✗ |
+| 2024-04-24 | $98.35 | Novartis Q1 2024 results release | 2.45 | +0.55 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.8% | +12.7pp | +34.8% | ✓ |
+| 2024-05-03 | $97.27 | Novartis Q1 2024 results release | 2.45 | +0.60 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +59.7% | +15.9pp | +37.0% | ✗ |
+| 2024-05-10 | $102.10 | Novartis Q1 2024 results release | 2.45 | +0.41 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.6% | +7.2pp | +31.2% | ✓ |
+| 2024-05-17 | $102.57 | Novartis Q1 2024 results release | 2.45 | +0.40 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.9% | +10.6pp | +31.4% | ✓ |
+| 2024-05-24 | $100.53 | Novartis Q1 2024 results release | 2.45 | +0.47 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.9% | +16.3pp | +34.8% | ✗ |
+| 2024-05-31 | $103.13 | Novartis Q1 2024 results release | 2.45 | +0.37 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.1% | +7.9pp | +32.0% | ✓ |
+| 2024-06-07 | $105.33 | Novartis Q1 2024 results release | 2.45 | +0.29 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.9% | +9.1pp | +29.8% | ✓ |
+| 2024-06-14 | $105.72 | Novartis Q1 2024 results release | 2.45 | +0.28 | 1.79x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.1% | +13.7pp | +29.9% | ✓ |
+| 2024-06-21 | $105.22 | Novartis Q1 2024 results release | 2.45 | +0.30 | 1.76x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.1% | +8.3pp | +31.0% | ✓ |
+| 2024-06-28 | $106.46 | Novartis Q1 2024 results release | 2.45 | +0.25 | 1.84x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +54.2% | +17.6pp | +30.2% | ✗ |
+| 2024-07-05 | $108.13 | Novartis Q1 2024 results release | 2.45 | +0.20 | 1.94x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.0% | +19.1pp | +28.7% | ✗ |
+| 2024-07-12 | $111.70 | Novartis Q1 2024 results release | 2.45 | +0.06 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.8% | +8.3pp | +25.1% | ✗ |
+| 2024-07-19 | $106.13 | Novartis Q2 2024 results release | 2.45 | +0.27 | 1.82x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.1% | +15.1pp | +32.4% | ✗ |
+| 2024-07-26 | $110.32 | Novartis Q2 2024 results release | 2.45 | +0.12 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +48.5% | +10.0pp | +28.0% | ✗ |
+| 2024-08-02 | $112.87 | Novartis Q2 2024 results release | 2.45 | +0.03 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.1% | +3.2pp | +25.9% | ✗ |
+| 2024-08-09 | $111.89 | Novartis Q2 2024 results release | 2.45 | +0.06 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.6% | -0.3pp | +27.6% | ✗ |
+| 2024-08-16 | $114.70 | Novartis Q2 2024 results release | 2.45 | -0.03 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.2% | -3.5pp | +25.1% | ✗ |
+| 2024-08-23 | $118.56 | Novartis Q2 2024 results release | 2.45 | -0.19 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.4% | +2.6pp | +21.5% | ✗ |
+| 2024-08-30 | $120.89 | Novartis Q2 2024 results release | 2.45 | -0.26 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.5% | -4.6pp | +19.7% | ✗ |
+| 2024-09-06 | $116.65 | Novartis Q2 2024 results release | 2.45 | -0.10 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.7% | -0.6pp | +24.5% | ✗ |
+| 2024-09-13 | $115.66 | Novartis Q2 2024 results release | 2.45 | -0.06 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.2% | -12.4pp | +25.8% | ✓ |
+| 2024-09-20 | $115.94 | Novartis Q2 2024 results release | 2.45 | -0.07 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.6% | -8.0pp | +25.8% | ✓ |
+| 2024-09-27 | $115.61 | Novartis Q2 2024 results release | 2.45 | -0.05 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.4% | -4.2pp | +26.5% | ✗ |
+| 2024-10-04 | $113.95 | Novartis Q2 2024 results release | 2.45 | +0.01 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.4% | -5.5pp | +28.6% | ✓ |
+| 2024-10-11 | $116.22 | Novartis Q2 2024 results release | 2.45 | -0.08 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.2% | -5.7pp | +26.2% | ✓ |
+| 2024-10-18 | $117.18 | Novartis Q2 2024 results release | 2.45 | -0.12 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.0% | +2.9pp | +25.5% | ✗ |
+| 2024-10-25 | $113.79 | Novartis Q2 2024 results release | 2.45 | +0.01 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.5% | +6.7pp | +29.6% | ✗ |
+| 2024-10-30 | $109.91 | Novartis Q3 2024 results release | 2.30 | -0.04 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.3% | +21.4pp | +34.7% | ✗ |
+| 2024-11-08 | $106.45 | Novartis Q3 2024 results release | 2.30 | +0.10 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +60.9% | +35.5pp | +39.9% | ✗ |
+| 2024-11-15 | $103.06 | Novartis Q3 2024 results release | 2.30 | +0.22 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.2% | +32.9pp | +45.1% | ✗ |
+| 2024-11-22 | $104.28 | Novartis Q3 2024 results release | 2.30 | +0.18 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +52.7% | +34.4pp | +43.9% | ✗ |
+| 2024-11-29 | $105.77 | Novartis Q3 2024 results release | 2.30 | +0.12 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +54.0% | +30.6pp | +42.2% | ✗ |
+| 2024-12-06 | $101.99 | Novartis Q3 2024 results release | 2.30 | +0.27 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +62.0% | +39.7pp | +47.9% | ✗ |
+| 2024-12-13 | $98.36 | Novartis Q3 2024 results release | 2.30 | +0.41 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.2% | +44.0pp | +53.8% | ✗ |
+| 2024-12-20 | $97.11 | Novartis Q3 2024 results release | 2.30 | +0.46 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.3% | +36.7pp | +56.1% | ✗ |
+| 2024-12-27 | $98.39 | Novartis Q3 2024 results release | 2.30 | +0.41 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +54.3% | - |
+| 2025-01-03 | $97.64 | Novartis Q3 2024 results release | 2.30 | +0.44 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +55.7% | - |
+| 2025-01-10 | $99.08 | Novartis Q3 2024 results release | 2.30 | +0.37 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +53.6% | - |
+| 2025-01-17 | $97.53 | Novartis Q3 2024 results release | 2.30 | +0.43 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +56.3% | - |
+| 2025-01-24 | $99.97 | Novartis Q3 2024 results release | 2.30 | +0.33 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +52.6% | - |
+| 2025-01-31 | $104.72 | Novartis Q4 2024 results release | 2.80 | +1.74 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +45.7% | - |
+| 2025-02-07 | $106.26 | Novartis Q4 2024 results release | 2.80 | +1.73 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +43.6% | - |
+| 2025-02-14 | $105.43 | Novartis Q4 2024 results release | 2.80 | +1.73 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +44.6% | - |
+| 2025-02-21 | $109.35 | Novartis Q4 2024 results release | 2.80 | +1.70 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +39.2% | - |
+| 2025-02-28 | $109.05 | Novartis Q4 2024 results release | 2.80 | +1.70 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +39.3% | - |
+| 2025-03-07 | $115.57 | Novartis Q4 2024 results release | 2.80 | +1.63 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +31.2% | - |
+| 2025-03-14 | $109.06 | Novartis Q4 2024 results release | 2.80 | +1.70 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +38.8% | - |
+| 2025-03-21 | $112.13 | Novartis Q4 2024 results release | 2.80 | +1.66 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +35.1% | - |
+| 2025-03-28 | $112.57 | Novartis Q4 2024 results release | 2.80 | +1.66 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +34.6% | - |
+| 2025-04-04 | $105.85 | Novartis Q4 2024 results release | 2.80 | +1.72 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +43.1% | - |
+| 2025-04-11 | $107.52 | Novartis Q4 2024 results release | 2.80 | +1.71 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +40.8% | - |
+| 2025-04-17 | $110.86 | Novartis Q4 2024 results release | 2.80 | +1.67 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +36.6% | - |
+| 2025-04-25 | $112.14 | Novartis Q4 2024 results release | 2.80 | +1.66 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +35.1% | - |
+| 2025-04-30 | $113.49 | Novartis Q1 2025 results release | 2.80 | +1.63 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +33.6% | - |
+| 2025-05-09 | $108.70 | Novartis Q1 2025 results release | 2.80 | +1.68 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +39.7% | - |
+| 2025-05-16 | $109.59 | Novartis Q1 2025 results release | 2.80 | +1.67 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +38.7% | - |
+| 2025-05-23 | $112.75 | Novartis Q1 2025 results release | 2.80 | +1.62 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +34.8% | - |
+| 2025-05-30 | $115.76 | Novartis Q1 2025 results release | 2.80 | +1.59 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +31.4% | - |
+| 2025-06-06 | $118.02 | Novartis Q1 2025 results release | 2.80 | +1.56 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +29.0% | - |
+| 2025-06-13 | $119.45 | Novartis Q1 2025 results release | 2.80 | +1.54 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +27.5% | - |
+| 2025-06-20 | $115.77 | Novartis Q1 2025 results release | 2.80 | +1.59 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +31.7% | - |
+| 2025-06-27 | $120.01 | Novartis Q1 2025 results release | 2.80 | +1.54 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +27.0% | - |
+| 2025-07-03 | $121.90 | Novartis Q1 2025 results release | 2.80 | +1.51 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +24.9% | - |
+| 2025-07-11 | $121.02 | Novartis Q1 2025 results release | 2.80 | +1.53 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +25.7% | - |
+| 2025-07-18 | $114.25 | Novartis Q2 2025 results release | 2.65 | +1.38 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +33.1% | - |
+| 2025-07-25 | $117.70 | Novartis Q2 2025 results release | 2.65 | +1.33 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +29.2% | - |
+| 2025-08-01 | $115.30 | Novartis Q2 2025 results release | 2.65 | +1.37 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +31.6% | - |
+| 2025-08-08 | $116.84 | Novartis Q2 2025 results release | 2.65 | +1.34 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +29.7% | - |
+| 2025-08-15 | $124.21 | Novartis Q2 2025 results release | 2.65 | +1.04 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +22.0% | - |
+| 2025-08-22 | $126.98 | Novartis Q2 2025 results release | 2.65 | +0.99 | 1.14x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +19.1% | - |
+| 2025-08-29 | $126.55 | Novartis Q2 2025 results release | 2.65 | +1.00 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +19.2% | - |
+| 2025-09-05 | $129.73 | Novartis Q2 2025 results release | 2.65 | +0.93 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +15.8% | - |
+| 2025-09-12 | $124.12 | Novartis Q2 2025 results release | 2.65 | +1.02 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +21.6% | - |
+| 2025-09-19 | $122.93 | Novartis Q2 2025 results release | 2.65 | +1.24 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +23.5% | - |
+| 2025-09-26 | $123.65 | Novartis Q2 2025 results release | 2.65 | +1.03 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +23.4% | - |
+| 2025-10-03 | $132.39 | Novartis Q2 2025 results release | 2.65 | +0.83 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +15.9% | - |
+| 2025-10-10 | $130.03 | Novartis Q2 2025 results release | 2.65 | +0.90 | 1.25x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +18.9% | - |
+| 2025-10-17 | $131.43 | Novartis Q2 2025 results release | 2.65 | +0.84 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +18.3% | - |
+| 2025-10-24 | $130.36 | Novartis Q2 2025 results release | 2.65 | +0.88 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +19.4% | - |
+| 2025-10-29 | $121.80 | Novartis Q3 2025 results release | 1.95 | +0.39 | 1.25x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +27.7% | - |
+| 2025-11-07 | $126.35 | Novartis Q3 2025 results release | 1.95 | +0.07 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +22.1% | - |
+| 2025-11-14 | $131.26 | Novartis Q3 2025 results release | 1.95 | -0.04 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +16.5% | - |
+| 2025-11-21 | $127.31 | Novartis Q3 2025 results release | 1.95 | +0.04 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +19.6% | - |
+| 2025-11-28 | $130.40 | Novartis Q3 2025 results release | 1.95 | -0.03 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +16.5% | - |
+| 2025-12-05 | $132.16 | Novartis Q3 2025 results release | 1.95 | -0.08 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +14.6% | - |
+| 2025-12-12 | $132.57 | Novartis Q3 2025 results release | 1.95 | -0.09 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +12.2% | - |
+| 2025-12-19 | $136.06 | Novartis Q3 2025 results release | 1.95 | -0.17 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +7.9% | - |
+| 2025-12-26 | $139.18 | Novartis Q3 2025 results release | 1.95 | -0.25 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-02 | $138.54 | Novartis Q3 2025 results release | 1.95 | -0.23 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-09 | $141.54 | Novartis Q3 2025 results release | 1.95 | -0.32 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $144.34 | Novartis Q3 2025 results release | 1.95 | -0.40 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-23 | $147.14 | Novartis Q3 2025 results release | 1.95 | -0.49 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $148.68 | Novartis Q3 2025 results release | 1.95 | -0.54 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-05 | $153.95 | Novartis Q4 2025 results release | 1.65 | -0.60 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-02-13 | $163.10 | Novartis Q4 2025 results release | 1.65 | -0.72 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-20 | $162.67 | Novartis Q4 2025 results release | 1.65 | -0.72 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-27 | $168.62 | Novartis Q4 2025 results release | 1.65 | -0.80 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $160.12 | Novartis Q4 2025 results release | 1.65 | -0.69 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-13 | $153.44 | Novartis Q4 2025 results release | 1.65 | -0.60 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-03-20 | $146.03 | Novartis Q4 2025 results release | 1.65 | -0.49 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-03-27 | $148.18 | Novartis Q4 2025 results release | 1.65 | -0.52 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-04-02 | $154.03 | Novartis Q4 2025 results release | 1.65 | -0.60 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-10 | $154.05 | Novartis Q4 2025 results release | 1.65 | -0.60 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-17 | $151.97 | Novartis Q4 2025 results release | 1.65 | -0.58 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-24 | $145.47 | Novartis Q4 2025 results release | 1.65 | -0.48 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-29 | $142.94 | Novartis Q1 2026 results release | 1.15 | -1.01 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $146.03 | Novartis Q1 2026 results release | 1.15 | -1.06 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $148.08 | Novartis Q1 2026 results release | 1.15 | -1.09 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $152.01 | Novartis Q1 2026 results release | 1.15 | -1.15 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $150.17 | Novartis Q1 2026 results release | 1.15 | -1.12 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $149.16 | Novartis Q1 2026 results release | 1.15 | -1.11 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $153.07 | Novartis Q1 2026 results release | 1.15 | -1.17 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $147.08 | Novartis Q1 2026 results release | 1.15 | -1.08 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $155.41 | Novartis Q1 2026 results release | 1.15 | -1.20 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $159.90 | Novartis Q1 2026 results release | 1.15 | -1.26 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $154.05 | Novartis Q1 2026 results release | 1.15 | -1.18 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $153.76 | Novartis Q1 2026 results release | 1.15 | -1.18 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-22 | $153.08 | Novartis Q2 2026 results release | 1.30 | -0.94 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $156.15 | Novartis Q2 2026 results release | 1.30 | -0.99 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $156.33 | Novartis Q2 2026 results release | 1.30 | -0.99 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $150.88 | Novartis Q2 2026 results release | 1.30 | -0.91 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $158.86 | Novartis Q2 2026 results release | 1.30 | -1.04 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $153.81 | Novartis Q2 2026 results release | 1.30 | -0.96 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $159.99 | Novartis Q2 2026 results release | 1.30 | -1.05 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $137.16 | Novartis Q2 2026 results release | 1.30 | -0.69 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-09-18 | $140.37 | Novartis Q2 2026 results release | 1.30 | -0.74 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-25 | $145.46 | Novartis Q2 2026 results release | 1.30 | -0.84 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $141.00 | Novartis Q2 2026 results release | 1.30 | -0.76 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-09 | $143.75 | Novartis Q2 2026 results release | 1.30 | -0.81 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $150.62 | Novartis Q2 2026 results release | 1.30 | -0.93 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $151.12 | Novartis Q2 2026 results release | 1.30 | -0.94 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-28 | $156.08 | Novartis Q3 2026 results release | 1.45 | -0.77 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-06 | $162.55 | Novartis Q3 2026 results release | 1.45 | -0.87 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $160.50 | Novartis Q3 2026 results release | 1.45 | -0.84 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $150.47 | Novartis Q3 2026 results release | 1.45 | -0.67 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-11-27 | $154.08 | Novartis Q3 2026 results release | 1.45 | -0.74 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-04 | $156.41 | Novartis Q3 2026 results release | 1.45 | -0.77 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $151.71 | Novartis Q3 2026 results release | 1.45 | -0.70 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-18 | $148.82 | Novartis Q3 2026 results release | 1.45 | -0.65 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |

@@ -11,7 +11,8 @@ own rule-T thresholds). For each as-of date the builder
      inside the P/E window or on or before AS_OF needs a split record, else the date is refused (2000-05-11, the 2:1 split of the ADSs,
      has one; every per-share fact was published after it, so nothing is restated). The Alcon spin-off is a 'distributions' record: Yahoo books
      it as a split on 2019-04-09, and from that day its factor is undone for the days before it, so every price stays as traded (the SO, HON,
-     WMB and COP rule),
+     WMB and COP rule). The Sandoz spin-off (2023-10-04) is one too, but Yahoo lists no factor for it, so there is nothing to undo; the
+     record says so ('yahoo_ratio' null) and the builder stops if the price data ever lists one,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The fiscal year is the calendar year. EPS is the diluted IFRS EPS of continuing operations as reported, in dollars, from 1999, the first
@@ -28,13 +29,16 @@ A Q4 print's full-year actuals extend the history until the 20-F, and it restate
 the PFE encoding). The P/E window starts with 1999, the first year of the history, until ten years have passed.
 Three releases of 2011 print no sales by region: the two geographic signals are then None, score BASE and print "n/r".
 From the Q2 2014 release the prints, and from the FY2014 20-F the history from 2010, leave out the businesses sold in 2015. From the Q1 2019
-release the prints, and from the FY2019 20-F the history from 2015, leave out Alcon.
-OFFSHORE is scoped to IT services; CLOUD (live from 2012-10-30), ECOMMERCE, STREAMING, ENERGY_TRANSITION (2015), EV and CRYPTO (2020) name no pharmaceutical
-business; the builder refuses a live theme whose
+release the prints, and from the FY2019 20-F the history from 2015, leave out Alcon. From the Q3 2023 release the prints, and from the FY2023
+20-F the history from 2021, leave out Sandoz. 2021 is excluded from the EPS history ('eps_excluded'): the gain on the Roche shares is larger than
+the year's income without it (method r2, "A year distorted by one-off benefits").
+OFFSHORE is scoped to IT services; CLOUD (live from 2012-10-30), ECOMMERCE, STREAMING, ENERGY_TRANSITION (2015), EV, CRYPTO (2020), GENAI (2022) and GLP1 (2023) name
+no pharmaceutical business; the builder refuses a live theme whose
 reading for Novartis is not decided ('theme_reads' in the vintages).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is
-the first trading day after it. Every release of 2007-2021 came out from a Monday to a Thursday, so none meets its own day's close.
+the first trading day after it. Every release of 2007-2026 came out from a Monday to a Thursday, so none meets its own day's close, but one: the
+Q4 2024 release (Friday 2025-01-31, public before the open).
 
 Output goes to staging/retrospective/NOT until the series is added to the archive (--out archive/retrospective/NOT).
 
@@ -43,6 +47,7 @@ Usage
   python3 retro/build_not.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_not.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_not.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_not.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOT/20*/ --no-index
 """
 import argparse
@@ -155,6 +160,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # before it and every price stays as traded (the SO, HON, WMB and COP 'distributions' rule); per-share facts are not restated by it
     dists = [x for x in facts.get("distributions", []) if x["effective"] <= as_of]
     for x in dists:
+        if x["yahoo_ratio"] is None:                   # no factor in the price data (Sandoz): the closes are as traded and nothing is undone
+            assert x["published"] <= x["effective"] and x["effective"] not in yahoo, (x["effective"], "the price data now lists a factor")
+            continue
         assert x["published"] <= x["effective"] and yahoo.get(x["effective"]) == x["yahoo_ratio"][0] / x["yahoo_ratio"][1], (x["effective"], "the factor")
         px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     lost = {d for d in yahoo if max([minus_years(as_of, 10)] + starts) < d <= as_of} - {s["effective"] for s in facts["splits"]} \
@@ -166,7 +174,14 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     # on_basis restates a dividend under its 'quarterly' key; Novartis pays once a year ('annual')
     facts = {**facts, "dividends": [{**d, "quarterly": d["annual"]} for d in facts["dividends"]]}
+    # on_basis (the shared split helper) divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it (PFE)
+    gone_q4 = {p["quarter"] for p in facts["prints"] if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None}
+    facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in gone_q4 else p
+                                 for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
+    for p in facts["prints"]:
+        if p["quarter"] in gone_q4:
+            p["fy_actual"]["eps_normalized"] = None
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -176,14 +191,14 @@ def build(as_of, facts, raw, spx, engine, out):
         h = {**h, "business_line": x["business_line"] + h["business_line"][h["business_line"].index(" (American"):],
              "normalization": f'{h["normalization"]}. {x["eps_note"]}', "groups_basis": f'{h["groups_basis"]}; {x["groups_note"]}'}
     # a year excluded from the EPS history ('eps_excluded': a loss or a distorted latest year with no published figure excluding only
-    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; none in NOT 2008-2021)
+    # one-offs) is still reported (the NKE FY2018, XOM FY2020, BMY 2015 and LLY 2008 rule; in NOT 2021 alone)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 20-F that follows it)
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no live theme of taxonomy_eras.json has a health care company in its scope to 2021 (OFFSHORE: IT services; the others: the vintages'
+    # no live theme of taxonomy_eras.json has a health care company in its scope to 2026 (OFFSHORE: IT services; the others: the vintages'
     # 'theme_reads'); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
@@ -343,7 +358,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every release of 2007-2021 came out from a Monday to a Thursday, so the week's date is the next trading day)
+    # (every release of 2007-2026 but Q4 2024's came out from a Monday to a Thursday, so the week's date is the next trading day)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")

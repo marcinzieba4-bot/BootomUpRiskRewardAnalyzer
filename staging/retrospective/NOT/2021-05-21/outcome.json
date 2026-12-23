@@ -35,10 +35,10 @@
   "3y": {
    "date": "2024-05-21",
    "price": 102.84,
-   "dividends": 10.57,
-   "total_return_pct": 28.7,
+   "dividends": 15.87,
+   "total_return_pct": 34.7,
    "benchmark_total_return_pct": 32.6,
-   "excess_pct": -3.9,
+   "excess_pct": 2.1,
    "hurdle_pct": 52.1
   }
  },

@@ -35,10 +35,10 @@
   "3y": {
    "date": "2023-10-16",
    "price": 96.84,
-   "dividends": 10.2,
-   "total_return_pct": 24.2,
+   "dividends": 15.51,
+   "total_return_pct": 30.3,
    "benchmark_total_return_pct": 30.8,
-   "excess_pct": -6.6,
+   "excess_pct": -0.5,
    "hurdle_pct": 52.1
   }
  },
