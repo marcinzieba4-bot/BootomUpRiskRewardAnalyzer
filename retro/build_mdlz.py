@@ -261,7 +261,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        eps_label = f"{fy_e}: EPS guide, the {eg['doc']}'s diluted GAAP EPS of {rng(lo, hi)}" + (", midpoint" if lo != hi else "") + f" = ${money(eps_now)}"
+        eps_label = f"{fy_e}: EPS guide, the {eg['doc']}'s diluted GAAP EPS of {rng(lo, hi)}" + (f", midpoint = ${money(eps_now)}" if lo != hi else "")
         eps_txt = f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" ('{eg['note']}')" if "note" in eg else "")
         guide_ids.append(eg["source"])
     else:

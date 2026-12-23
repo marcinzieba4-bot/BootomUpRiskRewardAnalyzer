@@ -135,8 +135,8 @@ KIND_TEXT     = 'A branded packaged food company'
 # ── FACTS: latest print (KFT18, published 2009-11-04) and FY09 outlook ──
 LATEST          = {'quarter': 'Q3 FY09', 'release': '2009-11-04', 'sales_b': 9.803, 'sales_pct': -5.7, 'org_pct': 0.5, 'vol_pct': 0.7, 'gm': 36.12, 'gm_bp': 434.0, 'opm': 14.48, 'opm_bp': 464.0, 'eps_q': 0.55, 'eps_q_prior': 0.34}
 PREV_SEG        = (2.9, 'Q2 FY09')   # the previous print's organic net revenue growth
-EPP_TODAY_EPS   = 1.88   # FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88 = $1.88
-EPS_LABEL       = "FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88 = $1.88"
+EPP_TODAY_EPS   = 1.88   # FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88
+EPS_LABEL       = "FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88"
 FWD_GUIDE       = (2, 2)   # FY09 organic net revenue guide
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY09 organic net revenue guide', 'FY09', 'FY09 organic guide'
 GUIDE_TEXT      = "FY09: BASE takes the Q3 FY09 release's fiscal-year organic net revenue growth: 'The company also revised its forecast for 2009 organic net revenue growth to be approximately 2 percent versus a prior expectation of approximately 3 percent.'; no operating margin guide; EPS $1.88 from the Q1 FY09 release: 'the company reaffirmed its confidence in achieving 2009 organic net revenue growth of approximately 3 percent and diluted EPS of $1.88 per share.'; shown only: 'Kraft Foods increased its guidance for 2009 diluted earnings per share to at least $1.97 versus the previous expectation of at least $1.93.' (Q3 FY09 release: a one-sided bound, no figure (the last numeric figure for the year, if any, stands))"

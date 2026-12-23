@@ -119,8 +119,8 @@ KIND_TEXT     = 'A branded packaged food company'
 # ── FACTS: latest print (KFT16, published 2009-05-05) and FY09 outlook ──
 LATEST          = {'quarter': 'Q1 FY09', 'release': '2009-05-05', 'sales_b': 9.396, 'sales_pct': -6.5, 'org_pct': 2.3, 'vol_pct': -3.4, 'gm': 34.75, 'gm_bp': 189.0, 'opm': 13.5, 'opm_bp': 288.0, 'eps_q': 0.45, 'eps_q_prior': 0.35}
 PREV_SEG        = (4.4, 'Q4 FY08')   # the previous print's organic net revenue growth
-EPP_TODAY_EPS   = 1.88   # FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88 = $1.88
-EPS_LABEL       = "FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88 = $1.88"
+EPP_TODAY_EPS   = 1.88   # FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88
+EPS_LABEL       = "FY2009E: EPS guide, the Q1 FY09 release's diluted GAAP EPS of $1.88"
 FWD_GUIDE       = (3, 3)   # FY09 organic net revenue guide
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY09 organic net revenue guide', 'FY09', 'FY09 organic guide'
 GUIDE_TEXT      = "FY09: BASE takes the Q1 FY09 release's fiscal-year organic net revenue growth: 'the company reaffirmed its confidence in achieving 2009 organic net revenue growth of approximately 3 percent and diluted EPS of $1.88 per share.'; no operating margin guide; EPS $1.88 from the Q1 FY09 release: 'the company reaffirmed its confidence in achieving 2009 organic net revenue growth of approximately 3 percent and diluted EPS of $1.88 per share.'"
