@@ -16,3 +16,6 @@
 
 - 2026-12-23, DE: the brief wrongly said a dollar net-income guide is not an EPS guide. The README rule holds (KMI, OKE, TRGP, VMC, IBE): midpoint over
   the release's diluted shares is current-FY EPS. The other reading goes into the README section as a sensitivity.
+- 2026-12-23, DSV: its own filed reports come as scans from the Danish business register (regnskaber.virk.dk). The list came from one query to
+  distribution.virk.dk, whose robots.txt (read afterwards, says the session) disallows robots; official terms not verified. Allowed: the named reports,
+  slowly; no further query to that host in any range. Tell the owner; drop the source if the owner objects.
