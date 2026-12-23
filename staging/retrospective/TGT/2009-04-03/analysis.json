@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TGT",
+ "company": "Target Corporation",
+ "as_of": "2009-04-03",
+ "price_date": "2009-04-03",
+ "price": 36.68,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); discount-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Target: 'We offer both everyday essentials and fashionable, differentiated merchandise at exceptional prices.'; 'The retail business is highly competitive.'; 'All of our stores are located within the United States, making our results highly dependent on U.S. consumer confidence and the health of the U.S. economy.' (the FY2008 10-K's own words): a discount-store chain with a credit card business, whose demand follows consumer spending by its own account; no disruption theme is live for it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Target: 'We offer both everyday essentials and fashionable, differentiated merchandise at exceptional prices.'; 'The retail business is highly competitive.'; 'All of our stores are located within the United States, making our results highly dependent on U.S. consumer confidence and the health of the U.S. economy.' (the FY2008 10-K's own words): a discount-store chain with a credit card business, whose demand follows consumer spending by its own account; no disruption theme is live for it. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; -25% to EPP floor; model-vs-market gap +0.17; conservative 2yr +67%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.11,
+  "ratio_b_fmt": "0.11x",
+  "epp": 48.62,
+  "epp_gap_pct": -24.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.3,
+  "sca": 0.15,
+  "adj_composite": 1.65,
+  "market_composite": 1.48,
+  "adj_gap": 0.17,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 67.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.99,
+    "pe": 15.6,
+    "price": 31,
+    "desc": "EPS -16.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.89,
+    "pe": 21.1,
+    "price": 61,
+    "desc": "EPS +0.5%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.43,
+    "pe": 25.6,
+    "price": 88,
+    "desc": "EPS +9.4%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.44,
+    "pe": 29.8,
+    "price": 132,
+    "desc": "EPS +24.5%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.25,
+   "epp_gap_pct": -24.6,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -35.9,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -24.6,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 67.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TGT (retrospective, 2009-04-03) ◉ BUY — Ratio B 0.11x (15.5% downside to Bear $31 / +139.9% upside to Bull $88) | Adj composite 1.65 vs market 1.48: gap +0.17 [FAIRLY VALUED] | -25% above the EPP floor $49 (17x FY09E $2.86) | Conservative 2-yr case: +67.3% total (+33.7%/yr) | At 12.8x FY09E the 15% hurdle price $49 sits at or below the BASE case; comparable-store sales -5.9% in Q4 FY08, forward revenue -1.6% (no FY09 sales guide in numbers, Q4 FY08 total revenues); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TG12",
+   "published": "2009-03-13",
+   "filed": "accepted 2009-03-13 12:16 ET, during the session",
+   "title": "Target Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746909002623/0001047469-09-002623.txt",
+   "supports": "history vintage FY2008 (2003-2008); the fiscal 2009 outlook in words; the dividend; the 'why'"
+  },
+  {
+   "id": "TG11",
+   "published": "2008-03-14",
+   "filed": "accepted 2008-03-13 16:24 ET, after the close: counts from 2008-03-14",
+   "title": "Target Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746908002681/0001047469-08-002681.txt",
+   "supports": "history vintage FY2007 (2002-2007); the fiscal 2008 sales growth outlook; the dividend; the 'why'"
+  },
+  {
+   "id": "TG10",
+   "published": "2007-03-15",
+   "filed": "accepted 2007-03-15 15:08 ET, during the session",
+   "title": "Target Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746907001800/0001047469-07-001800.txt",
+   "supports": "history vintage FY2006 (2001-2006); rule T: 2002-2006; the 'why'"
+  },
+  {
+   "id": "TG9",
+   "published": "2006-04-11",
+   "filed": "accepted 2006-04-10 16:08 ET, after the close: counts from 2006-04-11",
+   "title": "Target Corporation FY2005 10-K, Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465906024036/0001104659-06-024036.txt",
+   "supports": "2000 total revenues and diluted EPS from continuing operations; rule T: 2001 against 2000 (total revenues), 2004 against 2003 (margins), 2003 comparable-store sales; year-end 2004 and 2005 inventories"
+  },
+  {
+   "id": "TG7",
+   "published": "2004-04-06",
+   "filed": "accepted 2004-04-05 16:06 ET, after the close: counts from 2004-04-06",
+   "title": "Target Corporation FY2003 10-K, Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746904010838/0001047469-04-010838.txt",
+   "supports": "1998 and 1999 total revenues; rule T: 1999 against 1998 (total revenues), 2002 against 2001 (margins), 2001 and 2002 comparable-store sales; year-end 2002 and 2003 inventories"
+  },
+  {
+   "id": "TG6",
+   "published": "2003-04-14",
+   "filed": "accepted 2003-04-14 13:34 ET, during the session",
+   "title": "Target Corporation FY2002 10-K, Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746903013199/0001047469-03-013199.txt",
+   "supports": "1997 total revenues, 1997-1999 diluted shares; rule T: 1998 against 1997 (total revenues), 2000 on 52 weeks, 2001 against 2000 (margins); year-end 2001 and 2002 inventories"
+  },
+  {
+   "id": "TG4",
+   "published": "2001-04-16",
+   "filed": "filed 2001-04-16 (EDGAR gives the date only; counted as before the open)",
+   "title": "Target Corporation FY2000 10-K, Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000091205701508754/0000912057-01-508754.txt",
+   "supports": "diluted EPS before unusual items, 1997-1999; rule T: 1999 against 1998; year-end 1999 and 2000 inventories"
+  },
+  {
+   "id": "TG20",
+   "published": "2009-02-24",
+   "filed": "accepted 2009-02-24 08:37 ET, before the open",
+   "title": "Target Corporation Q4 FY08 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465909011643/0001104659-09-011643.txt",
+   "supports": "Q4 FY08: total revenues, retail sales, cost of sales, earnings before interest and taxes, comparable-store sales, inventory, diluted EPS, the full year"
+  },
+  {
+   "id": "TG19",
+   "published": "2008-11-17",
+   "filed": "accepted 2008-11-17 12:51 ET, during the session",
+   "title": "Target Corporation Q3 FY08 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465908071222/0001104659-08-071222.txt",
+   "supports": "Q3 FY08: total revenues, retail sales, cost of sales, earnings before interest and taxes, comparable-store sales, inventory, diluted EPS"
+  },
+  {
+   "id": "TG0",
+   "published": "2009-04-03",
+   "title": "Yahoo Finance daily prices, TGT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TGT/history",
+   "supports": "close $36.68 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

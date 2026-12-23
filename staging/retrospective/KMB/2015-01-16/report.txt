@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  KMB  ·  Kimberly-Clark Corporation  ·  $117.65  ·  RETROSPECTIVE as of 2015-01-16
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.59  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2015-01-16; latest print Q3 2014 (2014-10-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Care             $     9.6  $   9.6  $  10.2      +0.0      +0.6
+    -0.4% revenues in FY13
+  Consumer Tissue           $     6.7  $   6.7  $   7.1      +0.0      +0.4
+    +1.7% revenues in FY13
+  K-C Professional          $     3.4  $   3.4  $   3.6      +0.0      +0.2
+    +1.2% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.7  $  19.7  $  20.9      +0.0      +1.2
+  FY2014E = FY13 $19.56B × (1 + 0.5%: the Q4 2013 release's FY14 net sales growth -1% to 2%); split pro rata to FY13 segment net sales without the health care business (the 8-K of 2014-11-05)
+  Q3 2014 (2014-10-21): net sales $5.44B +3.4%; organic sales +3.4%, volume +2.0%;
+  gross margin 35.13% (+71.0bp); operating margin 17.42% (+182.0bp); EPS $1.61 vs $1.44
+  Activity: net sales $5,442M vs $5,262M a year earlier (+3.4%); organic sales +3.4% (net sales growth less +0 points of currency, the release's table: organic volume +2, price +2, mix and other -1 points; in the release's words 'Organic sales rose 4 percent'); adjusted gross margin 35.13% (+71bp; as reported $1,901M), adjusted operating profit $948M, a 17.42% margin (+182bp on the adjusted year-ago quarter; as reported $907M); EPS adjusted $1.61 ($1.50 as reported) vs adjusted $1.44
+  FY14: BASE takes the Q4 2013 release's fiscal-year organic sales range: 'Organic sales growth of 3 to 5 percent, with volumes up 2 to 3 percent'; net sales: 'Net sales decrease of 1 percent to an increase of 2 percent.' (Q4 2013 release); no operating margin guide ('Adjusted operating profit growth of 3 to 7 percent.', Q4 2013 release, growth in dollars, no margin stated: shown only); EPS $5.51 from the Q3 2014 release: 'The company’s outlook for 2014 adjusted earnings per share of $5.93 to $6.03 includes $5.46 to $5.56 in adjusted earnings from continuing operations' ('After the spin-off, historical results for health care will be reported as earnings from discontinued operations.'); the health care business has left: 'On October 31, 2014, Kimberly-Clark completed the previously announced spin-off of its health care business into a stand-alone, publicly traded company named Halyard Health, Inc.' (8-K of 2014-11-05); Q3 2014's figures, released before it, still include it
+
+  FY2014E EPS check:  $19.7B × 13.5% pre-tax × (1−31.4%) ÷ 0.376B  =  $4.86  (FY2014E: EPS guide, the Q3 2014 release's adjusted EPS from continuing operations $5.46-5.56, midpoint = $5.51)
+  FY2016E BEAR check: $19.7B × 13.5% ÷ 0.355B  =  $5.15  (scenario $5.20)
+  FY2016E BULL check: $20.9B × 13.9% ÷ 0.355B  =  $5.62  (scenario $6.29)
+  Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                -1.0%    ≥1.0%    ≥4.0%    ≥4.0%     +3.4%  ◦ BASE  ██░░
+  Volume growth                       -1.0%    ≥1.0%    ≥3.0%    ≥4.0%     +2.0%  ◦ BASE  ██░░
+  Net sales growth                   -15.0%   ≥-5.0%    ≥5.0%    ≥8.0%     +3.4%  ◦ BASE  ██░░
+  Gross margin change               -310.0bp  ≥-170.0bp  ≥-20.0bp  ≥380.0bp   +71.0bp  ▲ BULL  ███░
+  Operating margin change           -430.0bp  ≥-210.0bp  ≥20.0bp  ≥190.0bp  +182.0bp  ▲ BULL  ███░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $118 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.18  →  Gap -1.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +0.5%; Q3 organic sales +3.4%, volume +2 points, gross margin 35.13% (+71bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.4x FY14E vs a 15.7x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY14 organic sales guide +3-5% vs a 5.2% 9-yr median  (-0.12 × 20%  =  -0.024)
+    +  FY13 free cash flow $2.09B, dividend $3.36 a year, acquisitions of common stock for the treasury $1,216M in FY13  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +3.4%     -1.0%   -4.4%  Pricing stops covering lost volume
+  Volume growth                        +2.0%     -1.0%   -3.0%  Shoppers trade down to private label
+  Net sales growth                     +3.4%    -15.0%  -18.4%  The dollar and volume both turn again…
+  Gross margin change                +71.0bp  -310.0bp  -381.0bp  Pulp, resin and energy outrun pricing…
+  Operating margin change           +182.0bp  -430.0bp  -612.0bp  Marketing and overhead do not come do…
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover healt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$77  (model)  /  $68 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: organic sales growth went from +4.4% (Q2 2014) to +3.4% (Q3 2014);
+  the bear case needs volume (+2.0% now) and net sales
+  (+3.4% now) to give way as well. Brands, pricing and cost savings carry the margin; the bear needs
+  pulp, resin and energy costs that they cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.51  (FY2014E: EPS guide, the Q3 2014 release's adjusted EPS from continuing operations $5.46-5.56, midpoint = $5.51)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2005 14.8x, 2006 14.5x, 2007 15.5x, 2008 12.3x, 2009 9.6x, 2010 12.6x, 2011 13.0x, 2012 13.5x, 2013 16.0x, 2014 18.7x, 2015 20.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $77/share
+  Current $118 vs Updated EPP $77:  +53%  ⚠ far above floor — large drawdown room
+  Bear $68 vs Updated EPP $77:  -12%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         1.0       -2.4   BASE floor (vs +3 now)
+  Volume growth                                1.0       -1.0   BASE floor (vs +2 now)
+  Net sales growth                            -5.0       -8.4   BASE floor (vs +3 now)
+  Gross margin change                       -170.0     -241.0   BASE floor (vs +71 now)
+  Operating margin change                   -210.0     -392.0   BASE floor (vs +182 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.51 × (1+4.9%)² = $6.06
+  At 15x P/E (conservative):  $91/share
+  + Cumul. dividends (2yr):  +$6.92/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $91  (▼27 from $118)
+  Conservative total return:  -17% over 2yr  = -8%/yr
+
+  4.9% EPS growth is what is left once the premium multiple (21.4x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2016E EPS of $7.38,
+  i.e. 15.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $103.50  –  $118.83  (at 92th pct of range)
+  Annual dividend:      $3.36/share  (yield 2.9%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.59
+  1-sigma range (1yr):  $101  –  $134  ($118 ± 14%)
+  2-sigma range (1yr):  $85  –  $150
+  ────────────────────────────────────────────────────────────
+  Bear $68 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A branded health and hygiene products company with a 0.6 beta: the stock is +13% off its July
+  low while organic sales growth went from +4.4% (Q2 2014) to +3.4% (Q3 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.20  13.0x  $     68    12.9%      1.2%   +11.7pp  EPS -2.8%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        6.29  15.7x  $     99    45.2%      4.3%   +40.9pp  EPS +6.9%/yr (FY14 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        6.29  17.0x  $    107    35.2%     15.0%   +20.2pp  EPS +6.9%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.29  19.7x  $    124     6.6%     79.5%   -72.8pp  EPS +6.9%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $99  /  Market EV: $120  /  Current: $118
+  Conservative EV (2yr, ④): $91 + $6.92 divs = $98 total value
+  Downside (→ Bear $68): 42.2%   Upside (→ Bull $107): -9.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $118 the market needs $156 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.18: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +53%    -1.59  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.19x     +53%    -1.57  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +53%    -1.75  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +53%    -1.62  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +53%    -1.59  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +53%    -1.29  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +26%    -1.49  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +53%    -1.59  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 print — the next read on organic sales (+3.4% now) and volume (+2.0% now)
+  (2) Margins — gross +71.0bp and operating +182.0bp in Q3 2014: commodities, pricing and productivity
+  (3) The FY14 outlook — EPS $5.51 (guided); organic sales 3-5% (FY14 organic guide); no operating margin guide
+  (4) Free cash flow — FY13 cash provided by operations $3,040M less capital spending $953M (the FY2013 10-K)
+  (5) Capital return at 21x — acquisitions of common stock for the treasury $1,216M in FY13: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $77  |  ADD below ~$84  |  TRIM above $107
+════════════════════════════════════════════════════════════════════════
+

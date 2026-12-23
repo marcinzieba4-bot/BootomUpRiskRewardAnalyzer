@@ -1,0 +1,221 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KHC",
+ "company": "The Kraft Heinz Company",
+ "as_of": "2022-07-28",
+ "price_date": "2022-07-28",
+ "price": 37.19,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2021 10-K (KHC42): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products' 'We operate in a highly competitive industry.' 'success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; CLOUD read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K names cloud computing only in its notes on accounting; CRYPTO read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'cryptocurrency'; ECOMMERCE read on the filings (KHC42, 2022-02-18): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC42, 2022-02-18): out of scope: the company holds no reserves and no refinery, and the FY2021 10-K names climate change as a risk to raw materials, energy and compliance costs; EV read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'electric vehicle'; STREAMING read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'streaming'",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2021 10-K says 'technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets.' and 'If we are unable to adjust to developments in these changing landscapes, we may be disadvantaged in key channels and with certain consumers, which could materially and adversely affect our product sales, financial condition, and operating results.' The stock trades at 12.9x FY22E — near its own median. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing the shift away from physical grocery into Kraft Heinz specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2021 10-K (KHC42): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products' 'We operate in a highly competitive industry.' 'success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; CLOUD read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K names cloud computing only in its notes on accounting; CRYPTO read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'cryptocurrency'; ECOMMERCE read on the filings (KHC42, 2022-02-18): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC42, 2022-02-18): out of scope: the company holds no reserves and no refinery, and the FY2021 10-K names climate change as a risk to raw materials, energy and compliance costs; EV read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'electric vehicle'; STREAMING read on the filings (KHC42, 2022-02-18): out of scope: a food and beverage manufacturer, and the FY2021 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -1% to EPP floor; model-vs-market gap +1.14; conservative 2yr +48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.16,
+  "ratio_b_fmt": "0.16x",
+  "epp": 37.44,
+  "epp_gap_pct": -0.7,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.4,
+  "sca": 0.226,
+  "adj_composite": 2.826,
+  "market_composite": 1.69,
+  "adj_gap": 1.14,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 48.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.88,
+    "pe": 10.5,
+    "price": 30,
+    "desc": "EPS +0.0%/yr (worst year FY16-FY20 ex-FY17 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.92,
+    "pe": 18.0,
+    "price": 53,
+    "desc": "EPS +0.6%/yr (Q2 net sales growth ex-currency + margin + buyback); P/E at its 6.6-yr ex-FY15 ex-FY17 ex-FY18 ex-FY21 median"
+   },
+   "BULL": {
+    "eps": 2.93,
+    "pe": 28.0,
+    "price": 82,
+    "desc": "EPS +0.9%/yr (FY16-FY20 ex-FY17 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.93,
+    "pe": 31.1,
+    "price": 91,
+    "desc": "EPS +0.9%/yr (no 2-yr run in FY16-FY20 ex-FY17 ex-FY18: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.52,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.07,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -19.3,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.31,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 48.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "KHC (retrospective, 2022-07-28) ◉ BUY — Ratio B 0.16x (19.3% downside to Bear $30 / +120.5% upside to Bull $82) | Adj composite 2.83 vs market 1.69: gap +1.14 [UNDERVALUED] | -1% above the EPP floor $37 (13x FY22E $2.88) | Conservative 2-yr case: +48.3% total (+24.1%/yr) | At 12.9x FY22E the 15% hurdle price $49 sits at or below the BASE case; volume/mix -2.3% and organic net sales +10.1% in Q2 2022, forward net sales +0.8% (Q2 2022 net sales growth less the stated currency effect); e-commerce is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "KHC42",
+   "published": "2022-02-18",
+   "filed": "2022-02-17 16:22 ET (after the close)",
+   "title": "The Kraft Heinz Company FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745922000018/khc-20211225.htm"
+  },
+  {
+   "id": "KHC41",
+   "published": "2022-02-16",
+   "filed": "2022-02-16 07:02 ET (before the open)",
+   "title": "Kraft Heinz Q4 and full-year 2021 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745922000015/ex991-erq42021.htm"
+  },
+  {
+   "id": "KHC43",
+   "published": "2022-04-27",
+   "filed": "2022-04-27 07:01 ET (before the open)",
+   "title": "Kraft Heinz Q1 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745922000056/ex991-erq12022.htm"
+  },
+  {
+   "id": "KHC44",
+   "published": "2022-07-27",
+   "filed": "2022-07-27 07:09 ET (before the open)",
+   "title": "Kraft Heinz Q2 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745922000156/ex991-erq22022.htm"
+  },
+  {
+   "id": "KHC2",
+   "published": "2016-03-03",
+   "filed": "2016-03-03 12:53 ET (during the session)",
+   "title": "The Kraft Heinz Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm"
+  },
+  {
+   "id": "KHC5",
+   "published": "2017-02-16",
+   "filed": "2017-02-15 16:12 ET (after the close)",
+   "title": "Kraft Heinz Q4 and full-year 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000005/ex991-erq42016.htm"
+  },
+  {
+   "id": "KHC22",
+   "published": "2019-06-10",
+   "filed": "2019-06-07 17:07 ET (after the close)",
+   "title": "The Kraft Heinz Company FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000049/form10-k2018.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-07-28",
+   "title": "Yahoo Finance daily prices, Kraft Heinz common stock (Nasdaq: KHC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KHC/history",
+   "supports": "close $37.19 as traded on AS_OF, the 52-week range, realized vol, beta, the 6.6-yr ex-FY15 ex-FY17 ex-FY18 ex-FY21 P/E distribution (daily closes from 2016-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

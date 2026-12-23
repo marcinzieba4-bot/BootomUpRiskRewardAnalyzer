@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  KO  ·  The Coca-Cola Company  ·  $54.97  ·  RETROSPECTIVE as of 2019-12-20
+  Signal: ✕ AVOID   Ratio B: 56.11x   Adj gap: -1.77  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2019-12-20; latest print Q3 2019 (Oct 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Europe, Middle East and Afri  $  7.03  $ 7.03  $ 7.19    +0.00    +0.16
+    -3.6% revenue in FY18
+  Latin America                 $  4.27  $ 4.27  $ 4.37    +0.00    +0.10
+    +0.5% revenue in FY18
+  North America                 $ 12.22  $12.22  $12.50    +0.00    +0.28
+    +31.0% revenue in FY18
+  Asia Pacific                  $  5.16  $ 5.16  $ 5.27    +0.00    +0.11
+    +0.9% revenue in FY18
+  Global Ventures               $  0.82  $ 0.82  $ 0.84    +0.00    +0.02
+    +7.7% revenue in FY18
+  Bottling Investments          $  7.28  $ 7.28  $ 7.44    +0.00    +0.16
+    -39.7% revenue in FY18
+  Corporate                     $  0.10  $ 0.10  $ 0.10    +0.00    +0.00
+    -18.6% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 36.88  $36.88  $37.71    +0.00    +0.83
+  FY2019E = FY18 $34.300B × (1 + 7.5%: the FY19 net revenue guide excluding currency (Q3 2019 release), 12% at the midpoint, with the guided currency effect of -4.5%); split pro rata to FY18 revenues from third parties by operating segment, as recast (8-K of 2019-06-28)
+  Q3 2019 (Oct 18): net revenue $9.507B +8.3% YoY (+11% excluding currency); unit case volume +2%;
+  gross margin 60.38% (-149.2bp); operating margin 26.29% (-350.3bp); EPS $0.60 vs $0.44 (+36.4%)
+  Revenue: net operating revenues $9,507M vs $8,775M a year earlier; +11% excluding currency ('% Change — Comparable Currency Neutral (Non-GAAP): net operating revenues 11'); unit case volume +2% ('Consolidated | (2) | 6 | (3) | 6 | 8 | 5 | 2'); operating income as reported $2,499M vs $2,614M (after items impacting comparability, a hedge mark-to-market among them, $2,667M vs $2,699M); diluted EPS as reported $0.60 vs $0.44 (after those items $0.56 vs $0.57); diluted shares 4,321M
+  FY19: the revenue guide (Q3 2019 release, 2019-10-18): 'At least 12% growth in comparable currency neutral net revenues (non-GAAP), including a 7% tailwind from acquisitions, divestitures and structural items', BASE's growth; no guide of GAAP EPS or of a margin: the EPS outlook is '-1% to 1% growth versus $2.08 in 2018 in comparable EPS (non-GAAP)', and comparable EPS also leaves out a hedge mark-to-market; deals (2019-06-28, text only): the African bottler, a discontinued operation since 2017, will be kept: 'The company now intends to maintain its majority stake in CCBA for the foreseeable future.' (8-K of 2019-06-28)
+
+  FY2019E EPS check:  $36.880B × 24.0% pre-tax × (1−21.3%) ÷ 4.321B  =  $1.61  (FY2019E: no GAAP EPS guide, FY18's GAAP $1.50 stands (the company's $2.08 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  FY2021E BEAR check: $36.880B × 24.0% ÷ 4.244B  =  $1.64  (scenario $0.80)
+  FY2021E BULL check: $37.710B × 24.4% ÷ 4.244B  =  $1.71  (scenario $1.91)
+  Every 1pp of pre-tax margin ≈ $0.067 EPS ≈ $1.63/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Unit case volume growth                +0.0%     ≥2.0%     ≥4.0%     ≥9.0%     +2.0%  ◦ BASE  ██░░
+  Gross margin change                 -440.0bp  ≥-190.0bp   ≥70.0bp  ≥430.0bp  -149.2bp  ◦ BASE  ██░░
+  Net revenue growth                     -8.0%    ≥-2.0%     ≥4.0%    ≥12.0%     +8.3%  ▲ BULL  ███░
+  SG&A growth less revenue growth       +7.0pp    ≤5.0pp    ≤2.0pp   ≤-3.0pp    +8.8pp  ⚠ BEAR  █░░░
+  Operating margin change             -1330.0bp  ≥-670.0bp  ≥-10.0bp  ≥920.0bp  -350.3bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $54.97 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.00  →  Gap -1.77  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 unit case volume +2%, net operating revenues $34.300B (-5.3%) (FY2018 10-K; revenues as recast, 8-K of 2019-06-28); Q3 unit case volume +2% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 36.6x FY19E vs a 24.3x 10-yr ex-FY17 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY19 net revenue guide excluding currency (Q3 2019 release) +12% vs a -2.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, short-term investments and marketable securities $12.988B, loans, notes and long-term debt $42.476B (Q3 2019), FY18 free cash flow $6.079B (operating cash flow $7,627M less purchases of property, plant and equipment $1,548M, as recast (8-K of 2019-09-20)), dividend $1.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Unit case volume growth                +2.0%     +0.0%   -2.0%  Consumers cut back or switch
+  Gross margin change                 -149.2bp  -440.0bp  -290.8bp  Input costs, bottler consolidation
+  Net revenue growth                     +8.3%     -8.0%  -16.3%  A stronger dollar, weaker pricing
+  SG&A growth less revenue growth       +8.8pp    +7.0pp  -1.8pp  Marketing outruns revenue
+  Operating margin change             -350.3bp  -1330.0bp  -979.7bp  Costs outrun concentrate pricing
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20.88  (model)  /  $10.08 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: unit case volume went from +3% (Q2 2019) to +2% YoY (Q3 2019), net revenue +8.3%;
+  the bear case needs volume stalling while SG&A (+8.8pp against revenue now) outruns
+  sales, with the operating margin (-350.3bp now) giving way. A beverage company's trouble shows up in unit cases
+  before earnings; the bear needs consumers to turn away or bottlers to cut.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.50  (FY2019E: no GAAP EPS guide, FY18's GAAP $1.50 stands (the company's $2.08 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2009 18.6x, 2010 9.9x, 2011 16.6x, 2012 17.0x, 2013 19.4x, 2014 23.2x, 2015 22.7x, 2016 27.0x, 2018 27.7x, 2019 29.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31.50/share
+  Current $54.97 vs Updated EPP $31.50:  +75%  ⚠ far above floor — large drawdown room
+  Bear $10.08 vs Updated EPP $31.50:  -68%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Unit case volume growth                        2.0       +0.0   BASE floor (vs +2 now)
+  Gross margin change                         -190.0      -40.8   BASE floor (vs -149 now)
+  Net revenue growth                            -2.0      -10.3   BASE floor (vs +8 now)
+  SG&A growth less revenue growth                5.0       -3.8   BASE floor (vs +9 now)
+  Operating margin change                     -670.0     -319.7   BASE floor (vs -350 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.50 × (1+10.9%)² = $1.84
+  At 24x P/E (conservative):  $44.27/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $44.27  (▼10.70 from $54.97)
+  Conservative total return:  -13% over 2yr  = -7%/yr
+
+  10.9% EPS growth is what is left once the premium multiple (36.6x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2021E EPS of $2.15,
+  i.e. 19.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $44.42  –  $55.92  (at 92th pct of range)
+  Annual dividend:      $1.60/share  (yield 2.9%)
+  Realized vol:         18% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.49
+  1-sigma range (1yr):  $45.19  –  $64.75  ($54.97 ± 18%)
+  2-sigma range (1yr):  $35.40  –  $74.54
+  ────────────────────────────────────────────────────────────
+  Bear $10.08 requires:  ~4.6σ price move  (unusual — requires fundamental break)
+  A concentrate and bottling business sold in more than 200 countries: the stock is +23% off its February
+  low (52 weeks) while unit case volume went from +3% (Q2 2019) to +2% YoY (Q3 2019), net revenue +8.3%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.80   12.6x  $  10.08    17.6%      1.2%   +16.4pp  EPS -26.9%/yr (worst year FY09-FY18 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        1.91   24.3x  $  46.41    61.5%      4.3%   +57.2pp  EPS +12.9%/yr (FY19 net revenue guide ex currency + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL        1.91   29.2x  $  55.77    17.6%     15.0%    +2.6pp  EPS +12.9%/yr (FY09-FY18 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.91   31.7x  $  60.55     3.3%     79.5%   -76.1pp  EPS +12.9%/yr (best 2-yr run FY09-FY18 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $42.13  /  Market EV: $58.60  /  Current: $54.97
+  Conservative EV (2yr, ④): $44.27 + $3.30 divs = $47.57 total value
+  Downside (→ Bear $10.08): 81.7%   Upside (→ Bull $55.77): 1.5%   Ratio B 56.11x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $54.97 the market needs $72.70 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      56.11x     +75%    -1.77  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.17x     +75%    -1.93  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +75%    -1.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         17.91x     +75%    -1.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +75%    -1.93  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            56.11x     +75%    -1.47  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                56.11x     +53%    -1.77  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   56.11x     +75%    -1.77  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (February) — net revenue against the FY19 net revenue guide excluding currency (Q3 2019 release): +12% YoY
+  (2) Gross margin — -149.2bp in Q3 2019: input costs and consolidated bottlers against pricing
+  (3) The FY19 revenue guide (Q3 2019 release) — net revenue growth excluding currency, acquisitions and divestitures in
+  (4) Price, mix, currency and bottlers bought or sold — unit case volume +2% in Q3 2019 against net revenue +8.3%: acquisitions, divestitures and structural items +6 points
+  (5) Capital structure at 37x — dividend $0.40 a quarter; repurchases: 'Expect share repurchases to offset dilution from employee stock-based compensation plans' (Q3 2019 release)
+  ✕ AVOID  |  EPP floor $31.50  |  ADD below ~$39.45  |  TRIM above $55.77
+════════════════════════════════════════════════════════════════════════
+

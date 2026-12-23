@@ -86193,6 +86193,4741 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2026
+
+The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
+by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
+layout with Costco's signals and thresholds). The method is r2. No fact, parameter, outcome or finding of another ticker enters a COST
+model, and no 2026 analysis was read. Outputs go to `staging/retrospective/COST/`. 105 dates, 2008-01-04 to 2009-12-31, none refused.
+
+```bash
+python3 retro/tools/edgar.py index 909832 DIR
+python3 retro/tools/edgar.py fetch 909832 DIR --from 1996-01-01 --to 2006-08-31 --forms 10-K 10-K405 10-K/A
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2006-09-01 --to 2010-01-31 --forms 8-K 10-K 10-Q 10-K/A
+python3 -I retro/generators/cost/gen_cost.py --filings DIR     # writes the sheet and DIR/checklist_cost.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost.json     # 264/264
+python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31     # 53 dates, 2008-01-04 .. 2008-12-31
+python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31     # 52 dates, 2009-01-09 .. 2009-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/20*/ --no-index
+python3 retro/generators/cost/controls_cost.py                 # 27 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH             # the calls below
+for c in 2008-01-04 2008-03-05 2008-04-30 2008-05-29 2008-07-23 2008-10-08 2008-10-17 2008-12-11 2009-03-04 2009-04-30 2009-05-28 \
+         2009-10-16 2009-12-10 2010-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+Read: the earnings releases of Q4 FY06 to Q1 FY10 (all but Q4 FY09, below); every other 8-K of September 2006 to January 2010 by its press
+release or item; the selected data, unusual-items tables, segment note, quarterly table, balance sheet, cash flow, dividend, competition
+and risk passages of the FY2007 to FY2009 10-Ks; the selected data and comparable-sales sentences of the FY1998 to FY2006 10-Ks; the
+unusual-items tables of the Q2 and Q3 FY2007 10-Qs. The other 10-Qs were searched for forecasts only (none). **Not read:** the proxy
+statements, the conference calls and the August 30, 2006 release the filings point to (not filed), the monthly sales releases (not filed).
+Source ids are `CO1`-`CO22` (`CO0` the prices), dated from EDGAR's acceptance time. Decided on 2026-12-23, before any COST outcome was computed:
+
+- **Fiscal calendar.** Fiscal year n ends on the Sunday nearest August 31 of calendar year n; the builder computes it and checks it against the year
+  ends the 10-Ks state. Quarters have 12, 12, 12 and 16 weeks (17 in a 53-week year: fiscal 2000 and 2006). A quarter is read against the
+  year-ago quarter the same filing prints, whatever the weeks, and an annual change with its extra week left in, as published (the LOW, WMT and
+  SBUX reading). No quarter used as the latest print of 2008-2009 compares unequal weeks. Days after a year end keep the last year's EPS until the
+  Q4 figures are public (the rollover rule).
+- **Share basis.** The last split, two for one on 2000-01-14 (Yahoo's date), lies inside the ten-year window but before every filing the per-share
+  figures come from, so nothing is restated; the builder checks this. Yahoo's closes equal the 10-K's quarterly closing highs and lows to the cent.
+- **Monthly sales releases are neither prints nor events** (the WMT rule). Most are not filed. The September and February figures inside the Q4 and
+  Q2 releases are left out, and a monthly release never moves a weekly date.
+- **Q4 FY09 is read from the FY2009 10-K.** The company's results release of early October 2009 is not on EDGAR, so the first filing with the quarter is the
+  10-K, accepted on Friday 2009-10-16 at 12:41 ET. It is both print and vintage from that day's close. One date (2009-10-09) therefore still
+  rests on Q3 FY09. The 10-K gives no comparable sales for the quarter: n/r, scored at BASE.
+- **Release timing.** The other releases came before the open, except Q4 FY08 (2008-10-08, 12:37 ET). Each dates its week the next trading day. The Q4
+  FY08 release extends the history on one date (2008-10-09); the FY2008 10-K, accepted after the close, is dated 2008-10-17.
+- **History:** diluted EPS and net sales, each year from the latest 10-K that reports it: fiscal 1998-2007, then 1999-2008, then 2000-2009.
+- **EPS at the company's figure without listed non-recurring items** (the ACN rule): fiscal 1999 $1.18 (reported $0.86, or $1.11 before the
+  cumulative effect of the membership fee accounting change), 2005 $2.04 (reported $2.18), 2007 $2.63 (reported $2.37).
+- **Fiscal 2008 stays at the reported $2.89.** The Q4 FY08 release says EPS would have been $.07 higher without a LIFO charge and a litigation settlement. LIFO
+  is Costco's own inventory method, so that figure removes a recurring item (the AVGO, PFE and SYK reading), and the release does not call the items
+  non-recurring. Fiscal 2009's $27 million membership litigation charge stays in: no figure without it is published. No year is excluded.
+- **No guide in numbers.** No filing of the range gives a fiscal-year EPS, sales or margin range. Current-FY EPS is the last full year's: $2.63 to 2008-10-03,
+  $2.89 to 2009-10-09, $2.47 after. The 8-K of 2008-07-23 ("well below the current First Call consensus earnings per share estimate of
+  $1.00" for Q4 FY08) is a one-sided bound on one quarter: shown from 2008-07-25, no field. Warehouse opening plans are display only.
+- **BASE growth is the latest quarter's net sales growth** (the LOW, WMT and SHW rule) plus the decade's net buyback. For Q2 and Q3 FY08 the
+  year-ago quarter is taken without the sales returns adjustment, as the releases do (+10.6% and +11.6%; +12.2% and +13.4% reported). The releases
+  give currency and gasoline effects on comparable sales, not on net sales, so nothing is converted (the WMT rule).
+- **Dividends** from the first filing that states each rate: $0.58 a year (8-K of 2007-04-11), $0.64 (2008-04-30), $0.72 (2009-04-30).
+- **Signals,** with ACN's weights: total company comparable sales as reported, gasoline and currency included (0.20; the figures without them are
+  shown), gross margin change (0.20), net sales growth (0.15), membership fee growth (0.15), operating margin change (0.15) and the theme slot at
+  2/4. Membership fees take the place of LOW's inventory signal, because Costco's releases carry no balance sheet. Margins are over net sales, as Costco
+  states them. The unusual items of fiscal 2007 are taken out of the year-ago quarters line by line, from the 10-Qs and 10-K public before each print.
+- **Thresholds by rule T** over fiscal 1998-2007, the decade of the vintage public on 2008-01-04; fiscal 2007 at the 10-K's adjusted
+  figures. The builder re-derives every value.
+
+  | Signal | Fiscal 1998-2007 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable sales | 8, 10, 11, 4, 6, 5, 10, 7, 8, 6 % | 1 / 4 / 8 / 11 % |
+  | gross margin change | 18.5, 11.9, 2.9, -6.5, 18.8, 13.7, 3.0, -6.1, -11.8, 3.7 bp | -30 / -10 / 0 / 20 bp |
+  | net sales growth | 10.92, 13.2, 17.22, 7.96, 11.3, 9.74, 13.08, 10.03, 13.66, 7.76 % | 4 / 8 / 11 / 17 % |
+  | membership fee growth | 12.61, 9.12, 13.34, 21.42, 16.57, 10.85, 12.71, 11.64, 10.71, 15.21 % | 6 / 9 / 13 / 21 % |
+  | operating margin change | 60.1, -11.5, 9.2, -37.4, 7.2, -20.4, 16.5, -9.7, -8.5, 7.2 bp | -70 / -40 / 0 / 60 bp |
+
+- **Durability: DURABLE, risk 2** (the LOW and WMT precedent), with each 10-K's own words on its concept, competition and demand risk. OFFSHORE, the one
+  theme live in 2008-2009, is scoped to IT services. ECOMMERCE is not live, so the electronic commerce competitors the 10-Ks name (Amazon by name in
+  the FY2009 10-K) stay in the "why".
+- **Adds nothing:** the dividend 8-Ks that repeat a rate, the debt offering of 2007-02-20, the officer, director, bylaw and pay 8-Ks, and the two
+  10-K/As (2007-12-21 corrects dates in the auditor's report; 2008-10-20 corrects a short-term borrowings presentation).
+- **Anachronism list:** Costco Anywhere, Innovel, Costco Next and Costco Logistics join `taxonomy_eras.json`, dated from the first Costco filing EDGAR's
+  full-text search returns. GitHub code search returned no other use, but it may not index every model, and the sparse checkout did not allow a full search.
+
+Checks, all before any outcome: `retro_tool run` passes on 105 of 105 dates, with 12 year warnings, all fiscal labels in quoted words ("First quarter 2009
+results", "new warehouses in 2010"). Verbatim 264/264, and the generator regenerates the sheet byte for byte. Leak scan: 0 hits in 22,178 pairs
+(positive control 105 of 105). `forward_refs.py`: one hit, the FY2009 10-K's own opening plan for 2010. `selftext.py`: 0 misses in 166 tokens.
+Controls: 27, none changes an earlier date, 26 change the first date on or after publication; the other (the membership fees of Q4 FY07) is never the latest
+print. **Firewall:** 0 files changed and no planted text at all 14 cutoffs. Shared code is untouched apart from COST's reserved places.
+
+After the outcomes were computed, one text change: source titles say "results", the word the series table looks for. The 105 models were rebuilt and
+re-validated; nothing but those titles changed in any model, report or analysis, and the scans, controls and firewall passed again.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: CHEAP 71, RICH 21, FAIR 13** (2008: 36, 7, 10; 2009: 35, 14, 3). Tiers: BUY 71, ACCUMULATE 13, WATCHLIST 12, AVOID 9.
+- **2008** follows the price around the window's median of 23-24x: RICH on 2008-04-18 to 2008-05-23 and 2008-07-18, CHEAP again from the July warning.
+- **From October 2008 to September 2009** the price is 13.7-20.1x the last full year's EPS, mostly in the lowest tenth of the window and often below the 18-19x
+  floor, so every date to 2009-09-04 reads CHEAP while the quarters worsen. With no guide, the P/E stays on fiscal 2008's $2.89 until the 10-K.
+- **From 2009-10-16 every date reads RICH.** EPS steps down to $2.47, which moves the P/E from the 25th to the 64th percentile overnight, and the
+  -14.5% of fiscal 2009 becomes the BEAR rate.
+- The proxy composite is 2.70 and 2.35 to October 2008, 2.00-2.05 to February 2009, 1.15 on Q2 FY09, 1.75 on Q3, 2.25 on Q4 and 1.50 on Q1 FY10.
+- Robustness is 8 of 8 on 46 dates, 7 on 27, 6 on 19 and lower on 13.
+
+How far each call moves the classes (the 105 dates rebuilt with one encoding changed; no outcome consulted; `sens_cost.py`):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| EPS as reported in fiscal 1999, 2005 and 2007 | 32 | 40 |
+| fiscal 2007 alone as reported ($2.37) | 30 | 39 |
+| fiscal 2005 alone as reported ($2.18) | 7 | 5 |
+| fiscal 1999 alone as reported ($1.11) | 2 | 1 |
+| fiscal 2008 without LIFO charge and settlement ($2.96) | 4 | 3 |
+| quarters as reported | 9 | 9 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 5 | 0 |
+| comparable sales without currency and gasoline as the signal from Q1 FY09 | 0 | 0 |
+| Q4 FY09 comparable sales at BEAR instead of n/r | 0 | 0 |
+| BASE growth 3 points lower / higher | 8 / 11 | 3 / 16 |
+| a five-year P/E window | 39 | 43 |
+| every data signal at BEAR / at XBULL | 41 / 25 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- fiscal 2007 at $2.63, the largest encoding call (30 classes): the rule, on a figure published in October 2007 and repeated in both later 10-Ks;
+- fiscal 2008 at the reported $2.89 (4 classes);
+- membership fees as the fourth signal, chosen by a builder who knows how that income developed; rule T then sets its thresholds;
+- the missing October 2009 release: a reader on 2009-10-09 knew results these models do not (one date);
+- the July 2008 warning read as words, and BASE without a currency conversion (5 classes);
+- DURABLE rather than CYCLICAL (the class label only), and the unread documents listed above.
+
+For the next range (2010-2013): add filings to `SRC` in the generator, a `vintage()` for each 10-K and a `prt()` for each release, and move `CUT`. Releases are in
+$ millions from Q1 FY10 and report net income after noncontrolling interests. Fiscal 2012 is a 53-week year. CLOUD goes live on 2012-10-30, and
+the builder refuses dates from then until it is read. Check whether each Q4 release is on EDGAR.
+
+The hindsight results are in `staging/retrospective/COST/FINDINGS.md`: hypotheses, never inputs.
+
+### COST 2010-2013: Mexico consolidated, a 53-week year, the $7.00 special dividend, CLOUD out of scope
+
+209 dates, 2010-01-08 to 2013-12-31, none refused; the 105 models of 2008-2009 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2010.py` loads `gen_cost.py`, which regenerates the 2008-2009 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2010-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2010.py --filings DIR     # writes the sheet and DIR/checklist_cost_2010.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2010.json     # 337/337
+python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31          # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[0-3]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2010-01-04 2013-12-31                 # 47 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2010-01-04 2013-12-31 1 2         # then 2 2: the calls below, in two halves
+for c in 2010-01-01 2010-03-03 2010-04-23 2010-05-27 2010-10-06 2010-10-18 2010-12-08 2011-03-02 2011-04-27 2011-05-25 2011-10-05 2011-10-17 \
+         2011-12-08 2012-02-29 2012-05-10 2012-05-24 2012-10-10 2012-10-22 2012-10-30 2012-11-29 2012-12-12 2013-03-12 2013-05-01 2013-05-30 \
+         2013-10-09 2013-10-16 2013-12-11 2014-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`gen_cost.py --check` now reports a difference, because the sheet on disk holds the later range too; use `gen_cost_2010.py --check`.
+
+Read: the sixteen earnings releases of Q2 FY10 to Q1 FY14; the same passages of the FY2010 to FY2013 10-Ks as before; every other 8-K of 2010-2013 by its
+release or item. The 10-Qs were searched for forecasts only (none). **Not read:** the proxy statements, the conference calls and the sales recordings the
+releases point to. Sources `CO23`-`CO47`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **Every Q4 release is on EDGAR** (2010-10-06, 2011-10-05, 2012-10-10, 2013-10-09), so each extends the history until its 10-K: dated 2010-10-18,
+  2011-10-17 and 2012-10-22 (accepted after the close) and 2013-10-16 (accepted at 15:39 ET, so that day's).
+- **EPS of fiscal 2010-2013 as reported:** $2.92, $3.30, $3.89, $4.63. The releases price single items, but none gives the year's EPS without them (the ACN FY22 rule):
+  - fiscal 2011: LIFO charges of $.12, a recurring item of Costco's own inventory method, as in fiscal 2008;
+  - fiscal 2013: a $62 million tax benefit ($.14) on the part of the special dividend paid to the 401(k) plan.
+
+  Fiscal 2007 stays at the company's $2.63 and fiscal 2005 at $2.04; the FY2010 and later 10-Ks no longer print either figure. No year is excluded.
+- **Fiscal 2012 has 53 weeks,** as published. Q4 FY12 (17 weeks against 16) grows 14.3% and Q4 FY13 (16 against 17) 0.8%, and each sets BASE until the next
+  release (the SBUX 2010 rule). The comparable sales are the company's own, on comparable periods.
+- **Mexico.** The 50% joint venture is consolidated from fiscal 2011, prospectively: the year-ago quarters of fiscal 2011 leave it out, and net sales growth is
+  read as published, with the releases' words beside it ("approximately three percentage points of the increase"). The 10-K's warehouse counts include Mexico from
+  FY2011 (`warehouses_basis`). The purchase of the other half (8-K of 2012-06-18) changes no consolidated revenue line and adds nothing.
+- **Still no guide in numbers,** in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **Dividends** from the first filing that states each rate: $0.82 (2010-04-23), $0.96 (2011-04-27), $1.10 (2012-05-10), $1.24 (2013-05-01).
+- **The $7.00 special dividend** (8-K accepted 2012-11-28 after the close, so public from 2012-11-29) is not a rate (the SPGI 2012 rule): words beside the
+  dividend until the next rate. Yahoo's closes are not adjusted for it and equal the FY2013 10-K's closing high and low of the quarter it was paid in.
+- **Sales releases filed on an 8-K** (2011-09-01: Q4 FY11 net sales and comparable sales; 2012-11-28: those of Q1 FY13) stay neither print nor event, by the rule of
+  2008-2009. Seven dates therefore rest on the quarter before although the next one's sales were public: 2011-09-02 to 2011-09-30, 2012-11-30 and 2012-12-07.
+- **CLOUD, live from 2012-10-30,** is scoped to on-premise IT: out of scope, watch list empty. From then the "why" quotes both live scopes and the 10-K's own words
+  (`theme_reads`): the FY2012 10-K does not contain the word cloud; the FY2013 10-K names cloud service providers once, among those it entrusts with members' data.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the $4 billion repurchase program of 2011-04-26, the $3.5 billion notes of December 2012 (the balance
+  sheet line stays the FY2012 10-K's until the next one), the change of chief executive, and the officer, bylaw, pay, settlement and vote 8-Ks. The
+  membership fee increase announced on 2011-10-05 is in that print's note.
+
+Checks, all before any outcome: `retro_tool run` passes on 209 of 209 dates, with 18 year warnings, all fiscal labels in quoted opening plans. Verbatim
+337/337. Leak scan: 0 hits in 72,302 pairs (positive control 209 of 209). `forward_refs.py`: two hits, the Q4 FY10 and Q4 FY11 releases' own opening plans.
+`selftext.py`: 0 misses in 242 tokens. Controls: 47, none changes an earlier date, all change the first date on or after publication. **Firewall:** 0 files changed
+and no planted text at all 28 cutoffs; COST's block now also plants a later special dividend, warehouse basis and cloud reading.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 183, FAIR 25, CHEAP 1** (2010: 26, 25, 1; every date of 2011-2013 is RICH). Tiers: AVOID 166, WATCHLIST 31, ACCUMULATE 12, BUY none.
+- **2010** is FAIR from 2010-03-04 to 2010-09-03, apart from 2010-04-09 (RICH) and 2010-07-02 (CHEAP). **From 2010-09-10 every date is RICH.** With no guide, the P/E sits on
+  the last full year's EPS while the price runs ahead of it.
+- Ratio B is infinite on 28 dates (2012: 15, 2013: 13): the price is above the BULL price.
+- The proxy composite is 1.50 on Q1 FY10, 2.75 and 2.45 on Q2 and Q3, 2.05 on Q4, 2.35-2.50 in fiscal 2011, 1.85-2.45 in fiscal 2012, 2.50 on Q1 and Q2 FY13, then 2.20,
+  1.90 and 1.70.
+- Robustness is 8 of 8 on 130 dates, 7 on 37, 6 on 20 and lower on 22.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2007 as reported ($2.37) | 2 | 9 |
+| fiscal 2005 as reported ($2.18) | 3 | 7 |
+| fiscal 2011 without its LIFO charges ($3.42) | 2 | 8 |
+| fiscal 2013 without the tax benefit ($4.49) | 0 | 0 |
+| fiscal 2012 at 52/53 of its EPS ($3.82) | 0 | 0 |
+| Q4 FY12 and Q4 FY13 growth at equal weeks | 0 | 0 |
+| fiscal 2011 quarters without Mexico (3 points of net sales growth) | 0 | 6 |
+| closes before 2012-12-06 reduced in proportion to the special dividend | 0 | 0 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 26 | 39 |
+| comparable sales without currency and gasoline as the signal | 11 | 0 |
+| BASE growth 3 points lower / higher | 13 / 17 | 25 / 49 |
+| a five-year P/E window | 22 | 22 |
+| every data signal at BEAR / at XBULL | 26 / 42 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- BASE on net sales growth as reported, with currency and gasoline in it (26 classes, all from March to September 2010): the rule of 2008-2009, kept;
+- fiscal 2013 with its tax benefit and fiscal 2011 with its LIFO charges (0 and 2 classes);
+- the 53-week year and the Mexico consolidation as published, and the special dividend as no rate (no class each);
+- the two sales releases on 8-Ks left out (seven dates, all RICH; not tested);
+- CLOUD out of scope, DURABLE rather than CYCLICAL, and the unread documents.
+
+For the next range (2014-2017): write `gen_cost_2014.py` the same way on top of `gen_cost_2010.py`, and dates from 2015-01-01 need `THEMES_READ` and each vintage's
+`theme_reads` for ECOMMERCE, STREAMING and ENERGY_TRANSITION. The existing branch for two live themes builds its text from CLOUD alone.
+
+### COST 2014-2017: ECOMMERCE on the watch list, two more special dividends, no guide in numbers, every date RICH
+
+208 dates, 2014-01-10 to 2017-12-29, none refused; the 314 models of 2008-2013 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2014.py` loads `gen_cost_2010.py`, which regenerates the 2008-2013 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2014.py --filings DIR     # writes the sheet and DIR/checklist_cost_2014.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2014.json     # 357/357
+python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31          # 208 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[4-7]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2014-01-06 2017-12-31                 # 71 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2014-01-06 2017-12-31 1 3         # then 2 3 and 3 3: the calls below, in three parts
+for c in 2014-01-01 2014-03-14 2014-04-30 2014-05-29 2014-10-08 2014-10-16 2014-12-10 2015-01-01 2015-02-02 2015-03-05 2015-04-20 2015-05-28 \
+         2015-08-04 2015-09-30 2015-10-14 2015-12-09 2015-12-12 2016-03-03 2016-04-18 2016-05-26 2016-09-30 2016-10-12 2016-12-08 2017-03-03 \
+         2017-04-26 2017-05-26 2017-10-06 2017-10-18 2017-12-15 2018-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`--check` of the two earlier generators now reports a difference, because the sheet on disk holds the later ranges too; use `gen_cost_2014.py --check`.
+
+Read: the sixteen earnings releases of Q2 FY14 to Q1 FY18; the same passages of the FY2014 to FY2017 10-Ks as before; every other 8-K of 2014-2017 by its
+release or item. The 10-Qs were searched for forecasts only (warehouse openings, no figure for EPS, sales or margin). **Not read:** the proxy statements, the
+conference calls and the sales recordings. Sources `CO48`-`CO72`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **Every Q4 release is on EDGAR** (2014-10-08, 2015-09-30, 2016-09-30, 2017-10-06), so each extends the history until its 10-K: dated 2014-10-16, 2015-10-14,
+  2016-10-12 and 2017-10-18, all accepted after the close of the day before.
+- **The Q2 FY14 release is dated March 6, 2014, but its 8-K was filed on 2014-03-14** (11:04 ET). The filing's date is the rule, so 2014-03-07 still rests on Q1 FY14.
+- **Releases accepted after the close** (six of the eleven from Q3 FY15 on) are dated the next trading day. Where that is a Friday, the week's last day, the date meets that
+  day's close (the MU rule): 2016-09-30, 2017-05-26, 2017-10-06 and 2017-12-15.
+- **EPS of fiscal 2014-2017 as reported:** $4.65, $5.37, $5.33, $6.08. The releases price single items, but none gives the year's EPS without them (the rule of fiscal
+  2011 and 2013): fiscal 2015 holds a tax benefit of $.13 on the special dividend paid to the 401(k) plan; fiscal 2017 one of $.19 and $.07 of "nonrecurring net
+  legal and other matters". Fiscal 2005 leaves the ten years with fiscal 2015's history and fiscal 2007 with fiscal 2017's. No year is excluded.
+- **Fiscal 2017 has 53 weeks,** as published. Q4 FY17 (17 weeks against 16) grows 15.8% and sets BASE to 2017-12-08, as Q4 FY12 did.
+- **Still no guide in numbers,** in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **Dividends** from the first filing that states each rate: $1.42 (2014-04-30), $1.60 (2015-04-20), $1.80 (2016-04-18), $2.00 (2017-04-26).
+- **Two special dividends,** $5.00 (public 2015-02-02) and $7.00 (2017-04-26, in the same 8-K as the new rate), are words beside the rate until the next one, as in
+  2012. Yahoo's closes are not adjusted for them: they equal the 10-Ks' quarterly closing highs and lows in the five quarters checked.
+- **Comparable sales abroad** are shown as Canada and Other International from the Q4 FY15 release, the first that splits them (`comps_ca`, `comps_oi`), and to a decimal from
+  Q4 FY17. The total company figure stays the signal. E-commerce comparable sales, published from Q4 FY17, go in the print's note.
+- **No sales release came on an 8-K of its own** in the range, so the monthly-sales rule leaves nothing out. The September and February figures inside the
+  Q4 and Q2 releases stay unused.
+- **ECOMMERCE, live from 2015-01-01, is on the watch list** from 2015-01-02 (the LOW and WMT encoding). Its scope is physical retail, and every 10-K from FY2014
+  says in its competition risk factor: "The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop with digital devices,
+  which has enhanced competition." The other side is the 10-K's own share of online sales (about 3%, then 4% of net sales). The factor pair nets to zero and
+  the theme signal stays at 2/4, so only text changes. The registry's market-pricing event (2017-06-16, Amazon and Whole Foods) does not name Costco: it is quoted from its
+  date and re-files nothing. DURABLE stands.
+- **CLOUD, STREAMING and ENERGY_TRANSITION are out of scope,** each read on the 10-K in force (`theme_reads`): cloud service providers are named once, as a service Costco buys;
+  the word streaming does not appear; on climate change the 10-Ks speak of demand for the gasoline Costco sells, not of reserves or refining.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the $4 billion repurchase reauthorization of 2015-04-17, the notes of February 2015 and May 2017 (the
+  balance sheet line stays the last 10-K's), the Citi and Visa card agreements of 2015-03-05, the 10-K/A of October 2016 (a purchase-obligations table), and the officer,
+  director, bylaw, pay, listing and vote 8-Ks. The membership fee increase announced on 2017-03-02 is in that print's note.
+
+Checks, all before any outcome: `retro_tool run` passes on 208 of 208 dates, with no year warning. Verbatim 357/357. Leak scan: 0 hits in 71,073 pairs (positive control
+208 of 208). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 252 tokens. Controls: 71, none changes an earlier date, all change the first date on or after publication.
+**Firewall:** 0 files changed and no planted text at all 30 cutoffs; COST's block now also plants the later theme readings and the split of comparable sales abroad.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 208.** Tiers: AVOID 203, WATCHLIST 5 (2017-10-06 to 2017-11-03). With 2011-2013, RICH now runs unbroken from 2010-09-10.
+- The price is 23.9x (2014-04-04) to 34.0x (2017-06-02) the last full year's EPS, never below the 74th percentile of its own ten years. With no guide in numbers, a growing
+  company is always priced on last year's EPS, and the window compares it with a decade that includes 2008-2010.
+- **The weakest RICH** is 2017-10-06 (adjusted gap -0.50): EPS steps from $5.33 to $6.08 and the 53rd week lifts BASE.
+- Ratio B is infinite on 89 dates (2014: 8, 2015: 45, 2016: 12, 2017: 24).
+- The proxy composite is 1.50-1.70 on Q1 to Q3 FY14, 2.05-2.25 to Q4 FY15, 1.90 and 1.70 on Q1 and Q2 FY16, 2.05 to Q1 FY17, 1.30 on Q2 FY17, then 2.05, 2.25 and 2.15.
+- Robustness: RICH in all eight variants on 203 dates; the other five read FAIR in some.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2007 as reported ($2.37) | 0 | 0 |
+| fiscal 2005 as reported ($2.18) | 0 | 0 |
+| fiscal 2013 without the tax benefit ($4.49) | 0 | 0 |
+| fiscal 2015 without the tax benefit ($5.24) | 1 | 0 |
+| fiscal 2017 without its tax benefit and other matters ($5.82) | 0 | 2 |
+| fiscal 2013, 2015 and 2017 without their priced items | 0 | 1 |
+| fiscal 2012 at 52/53 of its EPS ($3.82) | 0 | 0 |
+| fiscal 2017 at 52/53 of its EPS ($5.97) | 0 | 1 |
+| Q4 FY17 growth at equal weeks | 0 | 5 |
+| the Q2 FY14 release at its own date (one date) | 0 | 0 |
+| closes before each special dividend reduced in proportion | 0 | 5 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 0 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 4 | 3 / 4 |
+| a five-year P/E window | 5 | 8 |
+| every data signal at BEAR / at XBULL | 0 / 5 | 0 / 0 |
+
+Every class that moves is in October or early November 2017.
+
+Judgement calls that could carry hindsight:
+- ECOMMERCE as a watch item rather than a re-filed theme after 2017-06-16, for a retailer a builder knows did well: the LOW and WMT rule, class label only;
+- fiscal 2015 and 2017 with their tax benefits and legal items (1 and 0 classes), and the 53-week year as published;
+- the Q2 FY14 release at its filing date: a reader on 2014-03-07 knew results that date's model does not (no class);
+- DURABLE rather than CYCLICAL, and the unread documents.
+
+For the next range (2018-2021): write `gen_cost_2018.py` the same way on top of `gen_cost_2014.py`; the next source id is `CO73`. The history starts from the FY2017 10-K (fiscal 2008-2017).
+EV and CRYPTO go live in 2020: the builder refuses dates from then until `THEMES_READ` and each vintage's `theme_reads` cover them, and each 10-K needs its ECOMMERCE event. Test the fiscal
+year in which the tax law of December 2017 takes effect on its own Q4 release.
+
+### COST 2018-2021: the tax law, the pandemic, a fourth special dividend, EV and CRYPTO out of scope, every date RICH
+
+209 dates, 2018-01-05 to 2021-12-31, none refused; the 522 models of 2008-2017 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2018.py` loads `gen_cost_2014.py`, which regenerates the 2008-2017 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2018.py --filings DIR     # writes the sheet and DIR/checklist_cost_2018.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2018.json     # 393/393
+python3 retro/build_cost.py --weekly 2018-01-01 2021-12-31          # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[89]*/ staging/retrospective/COST/202[01]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2018-01-01 2021-12-31                 # 83 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2018-01-01 2021-12-31 1 2         # then 2 2: the calls below, in two halves
+for c in 2018-01-01 2018-03-08 2018-04-25 2018-06-01 2018-10-05 2018-10-26 2018-12-14 2019-03-08 2019-04-30 2019-05-31 2019-10-04 2019-10-11 \
+         2019-12-13 2020-01-01 2020-03-06 2020-04-16 2020-04-20 2020-05-29 2020-09-25 2020-10-07 2020-10-21 2020-11-18 2020-12-11 2021-03-05 2021-04-15 \
+         2021-05-28 2021-09-24 2021-10-06 2021-12-10 2022-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`--check` of the three earlier generators now reports a difference, because the sheet on disk holds the later ranges too; use `gen_cost_2018.py --check`.
+Rebuild with the ranges given above only: a range cut or joined at another year end writes dates that are not in the archive (2009-01-02, 2014-01-03, 2018-12-31).
+
+Read: the sixteen earnings releases of Q2 FY18 to Q1 FY22; the same passages of the FY2018 to FY2021 10-Ks as before; every other 8-K of 2018-2021 by its
+release or item. The 10-Qs were searched for forecasts (warehouse openings, no figure for EPS, sales or margin), the pandemic, electric vehicles and crypto.
+**Not read:** the proxy statements, the conference calls and the sales recordings. Sources `CO73`-`CO98`. Decided on 2026-12-23, before any date of the
+range was built or scored:
+
+- **Every earnings release was accepted after the close** and is dated the next trading day. Fifteen of the sixteen land on a Friday, the week's last day, and meet
+  that day's close (the MU rule); Q2 FY18 is dated Thursday, 2018-03-08. The 10-Ks are dated 2018-10-26 (accepted at 09:21 ET), 2019-10-11,
+  2020-10-07 and 2021-10-06.
+- **EPS of fiscal 2018-2021 as reported:** $7.09, $8.26, $9.02, $11.27. The releases price single items, but none gives the year's EPS without them (the rule of fiscal
+  2011, 2013, 2015 and 2017). No year is excluded: every listed item is a small part of its year.
+  - fiscal 2018, the year of the December 2017 tax law: the FY2018 10-K gives $142 million and $43 million of expense against a $166 million benefit, close to nothing
+    net. The Q2 FY18 release's $0.17 stays in that quarter, and the year's one priced item is a $0.09 tax benefit on stock-based compensation;
+  - fiscal 2019: a net benefit of $0.07 "from primarily non-recurring items";
+  - fiscal 2020: COVID-19 wage and sanitation costs of $0.47 in the third quarter and $0.47 in the fourth;
+  - fiscal 2021: COVID-19 premium wages of $0.35, $0.41 and $0.09, a write-off of $0.14, and $0.16 of tax benefit on the special dividend.
+- **Q4 FY18 has 16 weeks against 17,** as published: its 5.0% sets BASE from 2018-10-05 to 2018-12-07 (the Q4 FY13 rule).
+- **The new revenue standard** (ASC 606) applies from fiscal 2019 without restating fiscal 2018, so net sales growth is read as published. The releases of fiscal 2019 give comparable
+  sales without gasoline, currency and that change in one column: shown beside the signal, as before.
+- **Still no guide in numbers** for a year's EPS, sales or margin, in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **The pandemic enters with the 8-K of 2020-04-17** (accepted after the close, so public from 2020-04-20). Its one figure, operating expenses that "we currently estimate will exceed $250 million
+  for the fiscal quarter ending May 10, 2020", is a one-sided bound on one quarter: words and no field, like the warning of 2008-07-23, shown on 2020-04-24 to 2020-05-22 until the quarter's own
+  release prices it ($0.47 a share, public 2020-05-29). The Q2 FY20 release (2020-03-06) speaks of the virus only about February's sales, a monthly figure that the
+  monthly-sales rule leaves out; the dividend 8-K of 2020-04-16 names it only among its risk factors.
+- **The FY2021 10-K has no five-year table** (Item 6 reserved, the ACN rule): it supplies fiscal 2019-2021 from its statement of income; fiscal 2016-2018 keep the FY2020 10-K.
+- **Dividends** from the first filing that states each rate: $2.28 (2018-04-25), $2.60 (2019-04-30), $2.80 (2020-04-16), $3.16 (2021-04-15).
+- **The $10.00 special dividend** (public 2020-11-18) is words beside the rate until the next one, as before. The 10-Ks print no quarterly price ranges after FY2018's, so
+  Yahoo's closes are checked against them only to September 2018 (two quarters, equal to the cent).
+- **ECOMMERCE stays on the watch list** in each 10-K's competition risk factor (from FY2019 without "with digital devices"), against its share of online sales: 4%, 4%, 6%
+  and 7% of net sales. Text only.
+- **EV (live from 2020-01-01) and CRYPTO (2020-10-21) are out of scope** (`theme_reads`). EV's scope names fuel retail and Costco sells gasoline, but no 10-K or 10-Q of the range names electric
+  vehicles, and a watch item needs the company's own words (the WMT and PSX rule). No 10-K mentions crypto. CLOUD, STREAMING and ENERGY_TRANSITION as before.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the repurchase reauthorization of 2019-04-30, the notes of April 2020 and the purchase of Innovel (the balance sheet line stays the
+  last 10-K's), and the officer, bylaw, pay and vote 8-Ks. The material weakness in internal control is in the Q4 FY18 print's note. No sales release came on an 8-K of its own.
+
+Checks, all before any outcome: `retro_tool run` passes on 209 of 209 dates, with 3 year warnings (December 2018), all the Q1 FY19 release's own "prior to Fiscal Year 2019". Verbatim 393/393.
+Leak scan: 0 hits in 76,718 pairs (positive control 209 of 209). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 253 tokens. Controls: 83, none changes an earlier date, all
+change the first date on or after publication. **Firewall:** 0 files changed and no planted text at all 30 cutoffs; COST's block now also plants the EV and CRYPTO readings.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 209.** Tiers: AVOID 207, WATCHLIST 2 (2018-12-21 and 2018-12-28). RICH now runs unbroken from 2010-09-10.
+- The price is 27.4x (2018-12-21) to 51.6x (2021-09-10) the last full year's EPS, never below the 80th percentile of its own ten years.
+- Ratio B is infinite on 134 dates (2018: 16, 2019: 35, 2020: 49, 2021: 34). The adjusted gap runs from -2.46 (2019-09-06) to -0.81 (2021-02-12).
+- The proxy composite is 2.15 on Q1 FY18, 2.35 and 2.30 on Q2 and Q3, 1.70 on Q4, 1.70-2.25 in fiscal 2019, 2.25 and 1.85 on Q1 and Q2 FY20, 2.10 on Q3, then 2.40-2.95.
+- Robustness: RICH in all eight variants on 208 dates, in seven on 2021-02-26.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2018 without its stock-compensation tax benefit ($7.00) | 0 | 1 |
+| fiscal 2019 without its non-recurring net benefit ($8.19) | 0 | 0 |
+| fiscal 2020 without its COVID-19 costs ($9.96) | 0 | 2 |
+| fiscal 2021 without its COVID-19 wages, write-off and special-dividend tax benefit ($12.10) | 0 | 0 |
+| fiscal 2013, 2015 and 2017 to 2021 without their priced items | 0 | 2 |
+| fiscal 2012 or 2017 at 52/53 of its EPS | 0 | 0 |
+| Q4 FY18 growth at equal weeks | 0 | 0 |
+| current-FY EPS as the last four quarters' EPS | 0 | 11 |
+| closes before each special dividend reduced in proportion | 0 | 2 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 0 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 0 | 0 / 0 |
+| a five-year P/E window | 1 | 18 |
+| every data signal at BEAR / at XBULL | 0 / 2 | 0 / 0 |
+
+The classes that move are 2021-02-26 (the window) and 2018-12-21 and 2018-12-28 (the signals), each to FAIR.
+
+Judgement calls that could carry hindsight:
+- EV out of scope for a gasoline retailer, by a builder who knows how that theme developed: the 10-Ks' silence decides it, text only;
+- the February 2020 words left out, so the 7 dates from 2020-03-06 to 2020-04-17 do not mention the pandemic although a release did: the monthly-sales rule, text only;
+- fiscal 2020 and 2021 with their COVID-19 costs, and fiscal 2018 with the tax law's effects (no class each);
+- ECOMMERCE as a watch item, DURABLE rather than CYCLICAL (class label only), and the unread documents.
+
+For the next range (2022-2026): write `gen_cost_2022.py` the same way on top of `gen_cost_2018.py`; the next source id is `CO99`. The history starts from the FY2021 10-K (fiscal 2012-2021), and
+that 10-K has no five-year table: check the next ones, and without one keep each year older than the three of the statement of income from the 10-K that last reported it. GENAI
+(2022-11-30) and GLP1 (2023-08-08) go live: `THEMES_READ` and each vintage's `theme_reads`.
+
+### COST 2022-2026: a 53-week year, two more special dividends, EV on the watch list, GENAI and GLP1 out of scope, every date RICH
+
+259 dates, 2022-01-07 to 2026-12-18 (the last complete week), none refused; the 731 models of 2008-2021 rebuild byte for byte. Built without opening their outcomes,
+series or findings. `gen_cost_2022.py` loads `gen_cost_2018.py`, which regenerates the 2008-2021 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2022.py --filings DIR     # writes the sheet and DIR/checklist_cost_2022.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2022.json     # 484/484
+python3 retro/build_cost.py --weekly 2022-01-03 2026-12-18          # 259 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/202[2-6]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2022-01-03 2026-12-18                 # 118 controls, about five minutes
+python3 retro/generators/cost/sens_cost.py SCRATCH 2022-01-03 2026-12-18 1 3         # then 2 3 and 3 3: the calls below, in three parts
+for c in 2022-01-01 2022-03-04 2022-04-14 2022-05-27 2022-09-23 2022-10-05 2022-11-30 2022-12-09 2023-03-03 2023-04-20 2023-05-26 2023-08-08 \
+         2023-09-27 2023-10-11 2023-12-15 2024-03-08 2024-04-11 2024-05-31 2024-07-11 2024-09-27 2024-10-09 2024-12-13 2025-03-07 2025-04-17 \
+         2025-05-30 2025-09-26 2025-10-08 2025-12-12 2026-03-06 2026-04-16 2026-05-29 2026-09-25 2026-10-07 2026-11-11 2026-12-11 2026-12-19; do
+  python3 retro/tools/firewall.py $c COST; done                     # up to a minute a cutoff by now: batches of five, one at a time
+```
+
+`--check` of the four earlier generators now reports a difference, because the sheet on disk holds the later range too; use `gen_cost_2022.py --check`.
+
+Read: the twenty earnings releases of Q2 FY22 to Q1 FY27; the same passages of the FY2022 to FY2026 10-Ks as before; every other 8-K of 2022-2026 by its
+release or item. The 10-Qs were searched for forecasts (no figure for EPS, sales or margin) and for the themes. **Not read:** the proxy statements, the
+conference calls and the sales recordings. Sources `CO99`-`CO130`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **EPS of fiscal 2022-2026 as reported:** $13.14, $14.16, $16.56, $18.21, $20.76. The releases price single items, but none gives the year's EPS without them (the rule
+  since fiscal 2011). No year is excluded: every listed item is a small part of its year.
+  - fiscal 2022: a tax benefit of $0.21, an asset write-off of $0.20 and an employee-benefit charge of $0.13;
+  - fiscal 2023: charter shipping charges of $0.15 and $0.50, and a tax benefit of $0.12;
+  - fiscal 2024: tax benefits of $0.10, $0.21 (the special dividend) and $0.14 (a transfer pricing settlement);
+  - fiscal 2025: a tax benefit of $0.22. Fiscal 2026: one of $0.16, and $0.15 of tariff refunds.
+- **Fiscal 2023 has 53 weeks,** as published. Q4 FY23 (17 weeks against 16) grows 9.4% and sets BASE to 2023-12-08; Q4 FY24 (16 against 17) grows 1.0% and sets it from
+  2024-09-27 to 2024-12-06. The comparable sales of fiscal 2024 compare equal retail weeks, as the releases say.
+- **No 10-K of the range has a five-year table** (the ACN rule): each supplies three years from its statement of income, and an older year stays with the last 10-K that reported it. No
+  year is restated. From FY2025 the segment table runs by segment; the bridge's lines are the same.
+- **Still no guide in numbers** for a year's EPS, sales or margin, in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **The membership fee increase of September 1, 2024** came on the dividend 8-K of 2024-07-10, not in an earnings release: words and no field, shown on 2024-07-12 to 2024-09-20, until
+  the print of the quarter in which it took effect. The June 2024 sales in the same release stay out (the monthly-sales rule), like March's in the dividend 8-K of 2024-04-10.
+- **Release timing.** Two releases reached EDGAR during market hours the day after their own date (2022-03-04 and 2022-09-23, both Fridays) and meet that day's close; the others were
+  accepted after the close and are dated the next trading day. The 10-Ks are dated 2022-10-05, 2023-10-11, 2024-10-09, 2025-10-08 and 2026-10-07.
+- **Dividends** from the first filing that states each rate: $3.60 (2022-04-14), $4.08 (2023-04-20), $4.64 (2024-04-11), $5.20 (2025-04-17), $5.88 (2026-04-16).
+- **Two special dividends,** $15.00 (public 2023-12-15, in the Q1 FY24 release) and $30.00 (2026-11-11), are words beside the rate until the next one, as before.
+- **Digitally-enabled sales** replace e-commerce in the releases from Q1 FY26 and in the FY2026 10-K: each note and share keeps the filing's own name (the two are not comparable).
+- **ECOMMERCE stays on the watch list** in each 10-K's competition risk factor, against its share of online sales: 7%, 6%, 7%, 7%, then 11% digitally enabled. Text only.
+- **EV joins it from 2022-10-07.** Its scope names fuel retail, Costco sells gasoline, and the FY2022 10-K is the first with the company's own words: "public policies aimed at increasing
+  the adoption of zero-emission and alternative fuel vehicles ... may adversely impact our profitability". By the rule stated for 2018-2021 (a watch item needs those words; the PSX
+  reading) it is company-acknowledged, with no market read: an entry in the text, no factor, no signal. The previous section's note that no 10-K named electric vehicles stands: the FY2021 10-K does not contain "zero-emission".
+- **GENAI (live from 2022-11-30) is out of scope:** its registered scope names no retailer (the WMT and LOW reading). The FY2022 and FY2023 10-Ks do not name artificial intelligence;
+  FY2024 and FY2025 name competitors' "faster adoption" of it; FY2026 says that "the emergence of AI tools may change consumer shopping habits". The words are shown.
+- **GLP1 (live from 2023-08-08) is out of scope:** its scope names snacks and beverages, which Costco sells, but no 10-K names the drugs or obesity. CLOUD, STREAMING, ENERGY_TRANSITION and
+  CRYPTO as before.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the repurchase authorizations ($4 billion in January 2023 and November 2026), the changes of chief executive and chief financial
+  officer, and the officer, director, bylaw, pay and vote 8-Ks. No filing of the range changes the name, symbol, exchange, segments or share count basis.
+
+Checks, all before any outcome: `retro_tool run` passes on 259 of 259 dates, with 3 year warnings (December 2023), all the special dividend's own "payable January 12, 2024". Verbatim 484/484.
+Leak scan: 0 hits in 122,921 pairs (positive control 259 of 259). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 355 tokens with `--allow GLP` (the reading's own word for the drugs no
+10-K names). Controls: 118, none changes an earlier date, all change the first date on or after publication. **Firewall:** 0 files changed and no planted text at all 36 cutoffs; COST's
+block now also plants the GENAI and GLP1 readings. A first pass overlapped two batches for nine cutoffs; the tool refused six of them, and all nine were run again alone.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 259.** Tiers: AVOID 249, WATCHLIST 10 (2022-09-23 to 2022-10-14, 2022-12-16 to 2022-12-30, 2026-09-25 to 2026-10-09). RICH runs unbroken from 2010-09-10 to the end.
+- **The last date, 2026-12-18: RICH, AVOID.** $1,041.02 is 50.1x fiscal 2026's $20.76, the 89th percentile of its ten years; Ratio B 2.97x, adjusted gap -0.99, floor $602.
+- The price is 34.6x (2022-10-14) to 64.7x (2025-02-14) the last full year's EPS, never below the 78th percentile of its own ten years.
+- Ratio B is infinite on 141 dates (2022: 29, 2023: 4, 2024: 52, 2025: 39, 2026: 17). The adjusted gap runs from -2.30 (2023-09-08) to -0.99 (2026-12-18).
+- The proxy composite is 2.50 and 2.35 to Q3 FY22, 2.20 on Q4, 1.65-1.90 on Q1 to Q3 FY23, 2.50 on Q4, 2.05-2.55 in fiscal 2024, 2.20-2.55 in 2025, 2.15-2.50 in 2026 and 2.55 on Q1 FY27.
+- Robustness: RICH in all eight variants on 250 dates; the other nine read FAIR in some.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2022 without its priced items ($13.26) | 0 | 2 |
+| fiscal 2023 without its charter shipping charges and tax benefit ($14.69) | 0 | 0 |
+| fiscal 2024 without its tax benefits ($16.11) | 0 | 0 |
+| fiscal 2025 without its tax benefit ($17.99) | 0 | 0 |
+| fiscal 2026 without its tax benefit and tariff refunds ($20.45) | 0 | 1 |
+| fiscal 2013, 2015 and 2017 to 2026 without their priced items | 0 | 7 |
+| fiscal 2023 at 52/53 of its EPS ($13.89) | 0 | 0 |
+| Q4 FY23 and Q4 FY24 growth at equal weeks | 0 | 0 |
+| Q3 FY23 margins without the charter shipping charge | 0 | 0 |
+| current-FY EPS as the last four quarters' EPS | 0 | 8 |
+| closes before each special dividend reduced in proportion | 0 | 7 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 3 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE, or EV, left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 0 | 3 / 5 |
+| a five-year P/E window | 8 | 102 |
+| every data signal at BEAR / at XBULL | 0 / 12 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- the ten-year window (method r2) and last year's EPS (the rollover rule): with no guide in numbers a growing company is always priced on old earnings, and a five-year window would move 8 classes and 102 tiers;
+- EV on the watch list and GENAI and GLP1 off it, by a builder who knows how those themes developed: the 10-Ks' words and the registered scopes decide, text only;
+- fiscal 2022 to 2026 with their priced items, the 53-week year as published, and the fee increase as words (no class each);
+- ECOMMERCE as a watch item, DURABLE rather than CYCLICAL (class label only), and the unread documents.
+
+This is the last range. To extend it, add a generator on top of `gen_cost_2022.py` (next source id `CO131`) and start `--weekly` on the Monday after 2026-12-18.
+
+<!-- end of COST -->
+
+## KO (The Coca-Cola Company): the hundred-and-twenty-fifth ticker, in staging, 2008-2026
+
+The KO series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/KO.json`, generated by `retro/generators/ko/gen_ko.py`), builder (`retro/build_ko.py`, the DVN builder of 2008-2009 with a
+beverage company's fields and the MNST price encoding) and engine (`retro/templates/ko_engine.py.tmpl`, the DVN engine with Coca-Cola's
+signals and its own rule-T thresholds). The sections of PEP, PG, PM, MNST, MRK and DVN were read as precedents for method encodings only; no
+fact, threshold, outcome or finding of another ticker enters a KO model, and no 2026 analysis was opened. The method is still r2. Outputs go
+to `staging/retrospective/KO/`. The request, passed on by the coordinating session, was: "Find newest code. Do retrospective analysis for KO
+(Coca-Cola), 2008-2009. Same rules as before."; the code is the branch `claude/peaceful-davinci-c5bicu` at 16e6949f5; nothing else was
+merged in.
+
+```bash
+python3 retro/tools/edgar.py index 21344 <dir>                       # then the three fetches in gen_ko.py's docstring
+python3 -I retro/generators/ko/gen_ko.py --filings <dir>             # -> retro/facts/KO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ko.json           # 364/364
+python3 retro/build_ko.py --weekly 2008-01-01 2009-12-31             # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/KO/20*/ --no-index
+python3 retro/generators/ko/controls_ko.py; python3 retro/generators/ko/sens_ko.py <scratch>
+python3 retro/tools/leak_scan.py KO --show 9999; python3 retro/tools/forward_refs.py KO
+python3 -I retro/tools/selftext.py KO --filings <dir> --allow CIK
+for c in 2008-01-04 2008-02-13 2008-02-29 2008-04-16 2008-07-17 2008-09-03 2008-10-15 2009-02-12 2009-02-26 2009-04-21 2009-04-30 \
+         2009-07-21 2009-07-30 2009-10-20 2010-01-01; do python3 retro/tools/firewall.py $c KO; done
+```
+
+**A full-data batch.** `www.sec.gov`, `data.sec.gov` and the full-text search served `edgar.py`'s default generic client name (no contact
+address). Read by the session's model in scripted excerpts, with no delegated transcription: the ten earnings releases of Q2 2007 to Q3 2009
+(8-K exhibit 99.1: headlines, financial review, statements, reconciliations), the Q4 releases for 1999 and 2002-2006, the selected data,
+volume tables, segment notes, price tables, dividend and repurchase sentences and risk-factor headings of the FY2003-FY2008 10-Ks, the volume
+sentences of the FY1998-FY2001 annual reports (exhibit 13), and the item text of the other 8-Ks of 2007-2009 that concern events (officers and
+plans by their items only). **Not read:** the 10-Qs beyond the dividend rows and the Huiyuan and repurchase sentences, the proxy
+statements, the rest of the 10-Ks, the slides and calls the releases point to (not filed) and the Q4 2000 and Q4 2001 releases (none found
+on EDGAR; the 8-K of 2001-02-21 is a joint venture's). The FY2001 10-K/A (2002-03-13) and the 10-Q/A of 2009-10-29 (an XBRL exhibit, "the sole purpose") add nothing.
+Every figure is read by script from its own labelled row; the source ids are `KO1`-`KO29`. Decided on 2026-12-23, before any KO model was
+built or any KO outcome computed:
+
+- **The company, its listing and prices.** The Coca-Cola Company, NYSE: KO on every date. Yahoo's KO series carries a 2-for-1 split of
+  2012-08-13, after every date of the range: the builder undoes it (x2, the MNST encoding), so each close is the price as traded
+  ($61.85 on 2008-01-04, $57.00 on 2009-12-31), and no model mentions it. The generator compares the as-traded quarterly highs and lows with
+  the 10-Ks' tables: identical in 2005-2006, within 0.75% in 2007-2008. The earlier split (1996-05-13) precedes every P/E window and
+  every fact. The builder refuses any date from 2012-08-13 until that split is encoded.
+- **Release timing.** Every release was accepted before the open (07:04-08:39 ET), so it is dated its own day and the week's date is the
+  next trading day.
+- **Three history vintages,** ten years each: the FY2006 10-K (accepted 2007-02-21, during the session; FY1997-FY2006), the FY2007 10-K
+  (2008-02-28 after the close, so 2008-02-29) and the FY2008 10-K (2009-02-26, during the session). Each Q4 release comes about two weeks
+  earlier and extends the history until its 10-K (2008-02-14 and 02-22; 2009-02-13 and 02-20). 1997-2000 come from the FY2004 10-K's
+  eleven-year summary, 2001 from the FY2005 10-K. One seam, as published: the FY2005 10-K restates 2001's revenues ($17,545M to $17,374M).
+- **EPS: the company's diluted EPS "after considering items impacting comparability" from 2002, GAAP before it** (the batch's first deciding
+  call). The items are impairments and restructuring, equity investees' own charges, transaction gains, certain tax matters, a foundation
+  donation, settlements and, from 2008, productivity initiatives ($0.01 in 2008). None is a timing basis that recurs on each side, like the
+  commodity mark-to-market in PEP's 2008 core figure, so the figure excludes one-offs only and replaces GAAP (the ACN and PEP core rule; the same items PEP's
+  2004-2007 figures exclude). The contrary reading, that some restructuring recurs every year (the MRK and PFE rule), moves no class (below).
+  2002 $1.66 (GAAP $1.60 before the accounting change), 2003 $1.95 ($1.77), 2004 $2.06 ($2.00), 2005 $2.17 ($2.04), 2006 $2.37 ($2.16), 2007
+  $2.70 ($2.57), 2008 $3.15 ($2.49). For 1997-2001 no filing read prints the year's figure without its items, and nothing is derived from
+  the per-share effects listed (the PEP rule): GAAP $1.64, $1.42, $0.98, $0.88, $1.60.
+- **The one-off test keeps every year** (the AAPL FY2002 test and its mirror): 1999's $0.98 stands against $0.38 of listed charges (72% of the
+  EPS without them), 2000's $0.88 against a net $0.60 (59%), 1997 carries $946M of gains in $6,055M of pre-tax income. The equity
+  investees' impairments of 2008 ($0.55 a share, mostly at Coca-Cola Enterprises) are out by the company's own figure.
+- **Current-FY EPS: the last full year** (no filing guides EPS; the rollover rule): FY06's $2.37 on 6 dates, FY07's $2.70 on 52, FY08's $3.15
+  on 47.
+- **Forward revenue growth: the latest quarter's net operating revenue growth excluding currency** (the NKE and PEP rule), in whole percent:
+  the release's stated growth less its stated currency effect in 2007-2008, the figure the release itself states in 2009 (the two agree).
+  +15%, +16%, +12%, +8%, +3%, +4%, +7%, 0%, +2% from Q3 2007 to Q3 2009. Bottlers bought or sold are in, as published (+8 points in
+  Q3 and Q4 2007, -4 in Q4 2008). Plus the net buyback, +0.7% to +0.8%/yr.
+- **No guide.** The releases guide the tax rate, a currency effect in words and the year's repurchases, and speak of long-term growth targets
+  without giving a number: the latest such sentence is shown in the guide line, display only. No margin guide, so no margin step.
+- **Signals,** with the house weights: unit case volume growth (0.20, as stated), the gross margin change (0.20, as reported), net revenue
+  growth (0.15, as reported), SG&A growth less net revenue growth (0.15, lower is better, the PM and MNST gap) and the operating margin change
+  (0.15, after the items for both quarters, the ACN rule), plus the theme slot at 2/4. Each value is against the year-ago quarter as the release shows
+  it; the 2009 releases move small amounts of 2008 between lines.
+- **Thresholds by rule T over 1997-2006,** each change from the latest 10-K published by 2008-01-04 that reports both years; the operating margin
+  after the items from 2003, where one release gives both years, as reported before.
+
+  | Signal | Annual changes 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | unit case volume | 9, 6, 2, 4, 4, 5, 4, 2, 4, 4 % (1999: "nearly 2", then "2") | 0 / 2 / 4 / 9 % |
+  | gross margin | 429.4, 209.0, -171.8, 8.9, 130.1, -185.7, -58.0, 198.7, -17.4, 157.8 bp | -440 / -190 / 70 / 430 bp |
+  | net revenue | -0.14, -1.87, 2.86, 3.5, 1.1, 11.63, 7.54, 4.24, 6.26, 4.26 % | -8 / -2 / 4 / 12 % |
+  | SG&A less net revenue | -0.96, 4.83, 1.77, -2.61, 1.11, 2.62, -0.66, 4.03, 4.5, 3.66 pp | 7 / 5 / 2 / -3 pp |
+  | operating margin | 657.2, 36.4, -672.1, -248.0, 923.6, -266.2, -61.2, 84.5, -169.7, 66.9 bp | -1330 / -670 / -10 / 920 bp |
+
+  The operating margin's range rests on the "other operating charges" of 1999 and 2000, so few quarters score BEAR on it.
+- **Dividends,** each rate from the first filing read that states it: $0.34 a quarter (FY2006 10-K), $0.38 (FY2007 10-K, 2008-02-29) and $0.41
+  (FY2008 10-K, 2009-02-26). Repurchase sentences are text only.
+- **The Huiyuan offers** (8-K of 2008-09-03) are a pending deal, text only. China's refusal of 2009-03-18 enters with the first filing read that
+  states it, the Q1 2009 10-Q (2009-04-30), so the models of 2009-03-20 to 04-24 still show the offers as announced: late, never early.
+- **Durability: DURABLE, risk 2** (the MU rule): the generator asserts that none of the three 10-Ks uses "cyclical". The 10-Ks' obesity risk stays
+  in the "why" (the PEP rule), since no theme in the registry covers it; the only live theme, OFFSHORE, is scoped to IT services. The builder
+  refuses events, a change of name and any other live theme.
+- **Segment bridge and EPS check** (display only): each 10-K's third-party revenues by operating segment. The segment recasts of 2007-04-02,
+  2007-10-29 and 2008-09-08 change no consolidated figure and add nothing (the ACN 2024-09-30 rule). The check runs on the GAAP pre-tax margin.
+- **Anachronism list:** PlantBottle and Coca-Cola Freestyle (2010-02-26), Coca-Cola Refreshments (2010-03-03), Keurig Green Mountain
+  (2014-03-10), Topo Chico (2017-10-25) and Costa Limited (2018-08-31) join `taxonomy_eras.json`, from full-text search under Coca-Cola's CIK
+  (approximate); no ticker's fact sheet contains them (the other tickers' models, outside this sparse checkout, were not searched).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates, with no warning.** Verbatim 364/364; the generator reproduces the sheet byte for byte.
+- **Controls** (`controls_ko.py`, in memory): 37 (each print's net revenue, the Q4 prints' full-year EPS, each vintage's last EPS, each outlook
+  sentence, dividend record and deal); none changes a model dated before its publication, 34 change the first weekly date on or after it, 3 are
+  inert (the Q2 2007 print, the first FY2008 tax sentence and the first dividend record, each superseded before a built date reads it).
+- **Leak scan:** 0 hits in 24,558 (model, later token) pairs; positive control in 105 of 105. **Forward references:** 1, the Q3 2007 release's
+  own sentence on the 2008 tax rate. **Self-text scan:** 0 misses in 537 tokens.
+- **By eye:** models of each vintage, and of a Q4 print ahead of its 10-K, were read for sentences about later filings; none was found.
+- **Regression:** no shared code is changed; `firewall.py` gains KO's entries and `taxonomy_eras.json` the six terms.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome): passes at the 15 cutoffs above (0 to
+  105 dates each), 0 files changed and no planted text. The plants: a print with absurd figures, notes and full-year actuals, a later vintage
+  with every text and figure planted and the other kind, later outlook sentences, dividends, deals, split, distribution, name and listing, and prices from the
+  cutoff multiplied by 10. Positive
+  controls: a planted print dated 2008-06-03 reaches 2008-06-06 and not 2008-05-30, and one whose source is published after AS_OF is refused.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all 105 dates;** all eight robustness variants agree on 83 dates, seven of eight on the other 22.
+
+  | Dates | Print | EPS | Price | P/E (percentile) | Median | Gap to the EPP floor | Ratio B |
+  |---|---|---|---|---|---|---|---|
+  | 2008-01-04 to 02-08 (6) | Q3 2007 | FY06 $2.37 | $58-64 | 24.6-26.9x (45-51) | 26.3-26.6x | +3% to +8% | 0.36-0.44 |
+  | 2008-02-14 to 04-11 (9) | Q4 2007 | FY07 $2.70 | $58-61 | 21.3-22.6x (34-39) | 24.6-24.9x | +1% to +8% | 0.26-0.31 |
+  | 2008-04-17 to 07-11 (13) | Q1 2008 | FY07 | $50-61 | 18.6-22.5x (9-38) | 24.1-24.5x | -2% to +9% | 0.31-0.36 |
+  | 2008-07-18 to 10-10 (13) | Q2 2008 | FY07 | $42-55 | 15.4-20.5x (0-31) | 23.7-24.1x | -19% to +8% | 0.27-0.56 |
+  | 2008-10-16 to 2009-02-06 (17) | Q3 2008 | FY07 | $42-47 | 15.4-17.4x (0-2) | 23.0-23.6x | -19% to -6% | 0.29-0.43 |
+  | 2009-02-13 to 04-17 (10) | Q4 2008 | FY08 $3.15 | $39-45 | 12.4-14.3x (0-4) | 22.6-22.9x | -31% to -20% | -0.07-0.01 |
+  | 2009-04-22 to 07-17 (13) | Q1 2009 | FY08 | $42-50 | 13.5-16.0x (1-8) | 21.5-22.6x | -25% to -11% | -0.02-0.10 |
+  | 2009-07-22 to 10-16 (13) | Q2 2009 | FY08 | $48-55 | 15.4-17.5x (7-15) | 20.9-21.5x | -15% to -3% | 0.08-0.22 |
+  | 2009-10-21 to 12-31 (11) | Q3 2009 | FY08 | $53-59 | 16.9-18.8x (12-27) | 20.6-20.9x | -6% to +4% | 0.19-0.31 |
+
+- **The ten-year window does the work.** It holds 1998-2001, when the stock traded at 27-76x earnings that 1999's and 2000's charges had cut:
+  the 75th percentile is 50x in early 2008 and the BULL price $160-185. "CHEAP" says cheap against that decade.
+- **BEAR is 1999's fall** in GAAP EPS (-31.0%/yr, $22-24) until the Q4 2008 print moves the window to 1999-2008; then it is 2000's -10.2%/yr
+  ($41-45). XBULL is the 2000-2002 rebound (+37.3%/yr) throughout; both lean on the charges of those years.
+- **The signals weaken in 2009:** unit cases at +2% and +4%, net revenue at BEAR in Q2 2009 (-8.6% with the dollar); the proxy composite runs from
+  2.85 (Q3 2008) to 2.20 (Q2 2009).
+
+How far each call moves the classes (the 105 dates rebuilt with one encoding changed, classified offline; `sens_ko.py`; no outcome
+consulted):
+- **a five-year P/E window: 44 classes** (30 to FAIR, 14 to RICH, 2008-01-04 to 2009-12-31), 64 tiers: the ten-year rule is the call that counts;
+- every data signal at its BEAR value: 8 classes (7 to RICH, 1 to FAIR); at its XBULL value: 0;
+- the history and the P/E window from 2001, without 1999 and 2000: 1 class and 1 tier (2008-01-11, to FAIR);
+- **0 classes and 0 tiers each:** GAAP EPS in every year; 1999 and 2000 derived without their listed items ($1.36, $1.48); BASE on reported
+  growth, on growth without structural changes too, or on unit case volume; the quarters' operating margin at GAAP.
+
+Judgement calls that could carry hindsight:
+- the ten-year window is the frozen rule, not a choice, but a reader should know that a shorter one gives 44 other classes;
+- the company's EPS after items impacting comparability rather than GAAP (no class);
+- 1999 and 2000 kept at GAAP (1 class if they leave with the years before them);
+- the signals, chosen by a builder who knows how 2008-2009 went: unit cases, the gross margin, net revenue, the SG&A gap and the operating margin (up
+  to 8 classes at the extremes of all five);
+- structural changes left in the growth excluding currency (no class);
+- the Huiyuan refusal dated by a filing, six weeks after it was news (text only);
+- DURABLE (label only), and the parts of the filings listed as not read.
+
+**Ready to extend.** The 2010-2013 range starts with the Q4 2009 release (2010-02-09; an 8-K/A follows on 2010-02-26) and the FY2009 10-K
+(2010-02-26). It needs: the 2-for-1 split of 2012 (`NEXT_SPLIT` in the builder; every fact to that point is on the earlier share basis), the North American bottling
+business of Coca-Cola Enterprises (8-K of 2010-03-03 onwards), a reading of whatever the later releases put among the items impacting
+comparability (a recurring timing item would bring in the PEP 2008 core rule), and CLOUD's reading from 2012-10-30.
+
+The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+### KO 2010-2013: GAAP from FY2010 under the core rule, the Coca-Cola Enterprises gain in the base, the 2012 split, two recasts, the first RICH dates
+
+```bash
+python3 retro/tools/edgar.py fetch 21344 <dir> --from 2010-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A
+python3 -I retro/generators/ko/gen_ko_2010.py --filings <dir>        # extends retro/facts/KO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ko_2010.json      # 564/564
+python3 retro/build_ko.py --weekly 2010-01-01 2013-12-31             # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/ko/controls_ko.py 2010-01-01 2013-12-31; python3 retro/generators/ko/sens_ko_2010.py <scratch>
+for c in 2010-01-01 2010-02-09 2010-02-26 2010-04-20 2010-07-21 2010-10-06 2010-10-19 2011-02-09 2011-02-28 2011-04-26 2011-07-19 2011-10-18 \
+         2012-02-07 2012-02-23 2012-04-17 2012-07-17 2012-07-27 2012-08-13 2012-08-23 2012-10-16 2012-10-30 2013-02-12 2013-02-27 2013-03-21 \
+         2013-04-16 2013-07-16 2013-10-15 2014-01-01; do python3 retro/tools/firewall.py $c KO; done
+```
+
+A full-data batch (`edgar.py`'s default client name). Read by the session's model in scripted excerpts, with no delegated transcription: the sixteen
+earnings releases, the parts of the FY2009-FY2012 10-Ks the sheet needs, and the item text of the 48 other 8-Ks and 8-K/As. **Not read:** the 10-Qs beyond
+word searches, the proxy statements, the S-4 and Schedule 13E-3 of 2010, the rest of the 10-Ks, slides and calls. Source ids `KO30`-`KO53`. The
+105 earlier models rebuild byte for byte; thresholds, signals and weights are unchanged. Decided on 2026-12-23, before any model of the range was built:
+
+- **FY2010-FY2012 at GAAP (the PEP 2008 core rule): the range's deciding call.** From the Q4 2010 release the items impacting comparability include
+  "unrealized mark-to-market gains of $29 million related to non-designated hedges that are associated with underlying transactions expected to occur
+  in a future period"; the Q1 2011 release says that from that quarter the marks stay out "until the period in which the underlying exposure being
+  hedged impacts costs of goods sold". That is a timing item, so the company's figure no longer replaces GAAP, and no figure without only the one-offs is
+  published. FY2010 is $5.06 (the company's $3.49), FY2011 $3.69 ($3.84; $1.85 and $1.92 after the split), FY2012 $1.97 ($2.01). FY2002-FY2009 stay at
+  the company's figure ($3.06 for FY2009; GAAP $2.93). The generator asserts that no release before Q4 2010 names such hedges and every later one does. The margin
+  and the EPS of the prints are GAAP from Q4 2010 too, both quarters, with the company's figures in the notes.
+- **FY2010 is kept, with its gain.** It carries $2.06 a share from the Coca-Cola Enterprises transaction. Reported EPS is 1.7 times the EPS without
+  the listed gains ($2.99), under the mirror test's double, so the year stays as reported. $5.06 is then the current EPS from 2011-02-10 to 2012-02-03
+  (12.4-14.1x), and FY2011's fall from it (-27%) is BEAR from 2012-02-08 to the end of the range.
+- **Growth excluding currency: the figure each release states** after items impacting comparability, as in 2009: 0%, +1%, +5%, +8%, +45% (Q4 2009 to Q4 2010), +38%,
+  +41%, +40%, +6% (2011), +7%, +7%, +6%, +5% (2012), +1%, -1%, 0% (2013). In 2010 it leaves out entities deconsolidated under new accounting guidance. The
+  acquired North American bottler stays in (PEP's 2010 reading), so BASE runs at +39% to +46% a year on Q4 2010 to Q3 2011 and BULL and XBULL rest on it.
+- **Margins in 2010** (Q1-Q3): the year-ago quarter's operating income after items over its revenues after items, as the release's own table shows them.
+- **Six vintages.** The FY2009 10-K (2010-02-26, during the session), FY2010 (2011-02-28), FY2011 (2012-02-23) and FY2012 (2013-02-27), ten years each. The 8-K of
+  2012-08-23 gives FY2011 per share after the split and a retrospective change in pension accounting ($1.85, not $1.845). The 8-K of 2013-03-21 moves India and
+  South West Asia to the Pacific segment (bridge only). The 8-K of 2013-10-24 repeats those lines, asserted, and is no vintage. The FY2012 10-K restates
+  2010 and 2011 for the pension change (cents); 2003-2007 keep their earlier filings.
+- **The split** (2-for-1, effective 2012-08-13 in the price data; 8-K of 2012-07-27) is a `splits` record. `on_basis` puts each per-share fact on the AS_OF basis by
+  the date of the filing it comes from, dividends by their rate's filing. No model before the first post-split date mentions it. The builder refuses
+  a split in the price data that the sheet does not encode.
+- **Deals, text only:** the Coca-Cola Enterprises agreement from the FY2009 10-K of 2010-02-26, which states it five days before the 8-K the earlier note named; its closing from the
+  8-K of 2010-10-05 (after the close, so 2010-10-06); the Philippine and Brazilian bottlers from the Q4 2012 and Q2 2013 releases. A completed deal leaves with
+  the next history vintage.
+- **No guide** in numbers for revenue, EPS or a margin. The tax rate, currency and "3% structural impact" sentences are shown, no field.
+- **CLOUD** (live 2012-10-30) is out of scope: neither the FY2011 nor the FY2012 10-K contains the word (asserted). DURABLE, risk 2 throughout: no 10-K uses "cyclical".
+- **Dividends** from each 10-K: $0.44, $0.47, $0.51 ($0.255 after the split) and $0.28 a quarter.
+- **Adds nothing:** the 8-K/A of 2010-02-26 (a reclassification between cash and short-term investments; the total shown is unchanged), the 8-K/A of 2012-04-17 (a column
+  date corrected), the pro forma 2009 data of 2010-04-23, the antitrust 8-Ks, the Dr Pepper licences, debt, officers, by-laws and meetings, and the 2013 operating structure.
+- `taxonomy_eras.json` gains Coca-Cola East Japan (2013-07-16).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, no warning.** Verbatim 564/564; the generator reproduces the sheet.
+- **Controls:** 63; none changes an earlier model, 62 change the first weekly date on or after publication; the split record changes its first date from the effective date.
+- **Leak scan** (all 314 models): 1 hit, read: 4646 on 2012-08-17 is twice FY2011's 2,323 million shares, not the later filing's figure. **Forward references:** 0.
+  **Self-text scan:** 0 misses in 1,129 tokens. Models of each vintage were read by eye.
+- **Firewall:** 0 files changed and no planted text at the 28 cutoffs above, one run at a time in each of four full copies of the repository. A first
+  attempt by mistake started four runs in one tree and left tenfold prices in the untracked cache; its results were discarded, the
+  cache was downloaded again, and all 314 models rebuilt byte for byte from it.
+
+Seen in the build (method behaviour, not tuned): **CHEAP 109, FAIR 5, RICH 95; BUY 109, WATCHLIST 2, AVOID 98.** One switch: CHEAP to 2012-02-03, FAIR from 2012-02-08 to
+03-09, RICH from 2012-03-16. The tier agrees on all eight robustness variants on 120 dates, on seven on 83 and on five or six on 6.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Gap to the EPP floor | Ratio B | Class |
+|---|---|---|---|---|---|---|---|
+| 2010-01-08 to 02-05 (5) | Q3 2009 | FY08 $3.15 | $53-56 | 16.9-17.9x (11-19) | -6% to -1% | 0.19-0.26 | CHEAP |
+| 2010-02-10 to 10-15 (36) | Q4 2009 - Q2 2010 | FY09 $3.06 | $50-60 | 16.4-19.6x (10-47) | -9% to +9% | 0.05-0.32 | CHEAP |
+| 2010-10-20 to 2011-02-04 (16) | Q3 2010 | FY09 | $61-66 | 20.0-21.5x (53-64) | +11% to +26% | 0.36-0.57 | CHEAP |
+| 2011-02-10 to 2012-02-03 (52) | Q4 2010 - Q3 2011 | FY10 $5.06 | $63-71 | 12.4-14.1x (9-21) | -27% to -15% | 0.02-0.07 | CHEAP |
+| 2012-02-08 to 04-13 (10) | Q4 2011 | FY11 $3.69 | $68-74 | 18.5-20.1x (43-68) | +9% to +18% | 1.65-2.62 | 5 FAIR, 5 RICH |
+| 2012-04-18 to 08-10 (17) | Q1 - Q2 2012 | FY11 | $73-81 | 19.8-21.9x (65-81) | +16% to +29% | 2.63-5.31 | RICH |
+| 2012-08-17 to 2013-02-08 (26) | Q2 - Q3 2012 | FY11 $1.85 | $36-40 | 19.4-21.4x (59-82) | +14% to +26% | 2.55-4.47 | RICH |
+| 2013-02-13 to 12-31 (47) | Q4 2012 - Q3 2013 | FY12 $1.97 | $37-43 | 18.9-21.8x (53-89) | +11% to +31% | 2.69-10.51 | RICH |
+
+How far each call moves the classes (`sens_ko_2010.py`; the 209 dates rebuilt with one encoding changed; no outcome consulted):
+- **the company's EPS after items for 2010-2012: 27 classes** (12 RICH to FAIR, 10 RICH to CHEAP, 5 FAIR to CHEAP; 2012-02-08 to 2013-02-13) and 83 tiers; for 2010 only,
+  19 classes and 63 tiers; 2010 left out once 2011 is in the history, 19 classes and 78 tiers;
+- a five-year P/E window: 26 classes (2010-09-10 to 2012-03-09), 27 tiers;
+- every data signal at its BEAR value: 38 classes; at its XBULL value: 1; BASE on unit case volume: 3 classes. No tier moves in the three;
+- **0 classes and 0 tiers each:** the quarters' margin after items, growth on reported revenues excluding currency, growth without the acquired bottler (8% for its four quarters),
+  growth as reported, the two recasts not taken as vintages.
+
+Judgement calls that could carry hindsight:
+- GAAP from FY2010, with a $2.06 gain in the base: the frozen rules' answer, but the largest call (27 classes); the switch from CHEAP is largely the gain passing through;
+- dating the hedge marks from their first appearance, a $29 million item in the Q4 2010 release, rather than from the Q1 2011 release that states the policy (both dated before the switch);
+- the ten-year window (26 classes against five years) and the signals chosen for 2008-2009;
+- the acquired bottler left in growth, the two recasts as vintages, the deals' dates, CLOUD out of scope and DURABLE (no class);
+- the parts of the filings listed as not read.
+
+**Ready to extend.** The 2014-2017 range starts on Monday 2014-01-06 with the Q4 2013 release and the FY2013 10-K (2014), neither read. It needs: GAAP kept while the
+releases list economic hedges (test each year, the 2017 Tax Act year above all, against the AAPL FY2002 test and its mirror), FY2010's $5.06 in the base (its fall is BEAR while both
+years are in the ten; it leaves as a first year after the FY2019 vintage), the bottling deals and any new segments (vintages where the lines move), the ECOMMERCE, STREAMING and
+ENERGY_TRANSITION readings (the builder refuses each until its scope is read), and changes in how releases tabulate growth excluding currency.
+
+The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+### KO 2014-2017: GAAP throughout, outlooks off the model's measures, refranchising in the growth rate, two segment recasts, the 2015 themes read, RICH on every date
+
+```bash
+python3 retro/tools/edgar.py fetch 21344 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A
+python3 -I retro/generators/ko/gen_ko_2014.py --filings <dir>        # extends retro/facts/KO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ko_2014.json      # 584/584
+python3 retro/build_ko.py --weekly 2014-01-06 2017-12-31             # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/ko/controls_ko.py 2014-01-01 2017-12-31; python3 retro/generators/ko/sens_ko_2014.py <scratch>
+for c in 2014-01-01 2014-02-06 2014-02-18 2014-02-27 2014-04-15 2014-04-24 2014-07-22 2014-08-21 2014-10-21 2015-01-01 2015-02-10 2015-02-25 \
+         2015-04-22 2015-07-22 2015-08-04 2015-08-06 2015-10-21 2015-12-12 2016-02-09 2016-02-25 2016-03-30 2016-04-20 2016-07-27 2016-09-19 \
+         2016-10-26 2017-02-09 2017-02-24 2017-04-25 2017-07-26 2017-10-25 2018-01-01; do python3 retro/tools/firewall.py $c KO; done
+```
+
+A full-data batch (`edgar.py`'s default client name). Read by the session's model in scripted excerpts, with no delegated transcription: the sixteen
+earnings releases (Q4 2013 to Q3 2017), the parts of the FY2013-FY2016 10-Ks the sheet needs, and the item text of the 42 other 8-Ks. **Not read:** the
+10-Qs beyond the Green Mountain purchase, the 10-Q/A of 2014-04-30 (one figure in the liquidity text) and word searches, the proxy statements, the rest of the
+10-Ks, slides and calls. Source ids `KO54`-`KO81`. The 314 earlier models rebuild byte for byte; thresholds, signals and weights are unchanged. Decided on
+2026-12-23, before any model of the range was built:
+
+- **EPS and margins stay GAAP.** Every release lists economic hedges among the items impacting comparability (asserted). FY2013 $1.90 (the company's $2.08), FY2014
+  $1.60 ($2.04), FY2015 $1.67 ($2.00), FY2016 $1.49 ($1.91). Each is 78% to 91% of the company's figure, so the AAPL FY2002 test and its mirror keep every year.
+  FY2010's $2.53 stays in the ten years, and the fall from it (-26.9%) is BEAR on every date. The Tax Act of December 2017 is in no filing of the range.
+- **Numeric outlooks appear, and none is on the model's measures (the PEP rule): display only.** Comparable EPS is on the basis the core rule sets aside (from the Q3 2015
+  release: +5% currency neutral, then +4% to +6%, then -4% to -7% from $2.00 and -1% to -4% from $1.91). Organic revenue (from the Q4 2015 release: 4% to 5%,
+  then 3%) leaves out acquisitions, divestitures and structural changes. So the last full year's EPS and the latest quarter's growth excluding currency still stand. A new optional
+  key, `off_basis`, makes the models say what the outlook measures. Before Q3 2015 the outlooks are words or components.
+- **Growth excluding currency** is the same row, renamed: "Currency Neutral After Considering Items (Non-GAAP)" to Q2 2016, "Comparable Currency Neutral (Non-GAAP)" from Q3 2016. -1%
+  (Q4 2013), 0%, 0%, 0%, +3% (2014), +7%, +4%, +3%, -2% (2015), +1%, -3%, -5%, -4% (2016), -10%, -14%, -14% (Q1-Q3 2017). Bottlers handed to franchisees stay in, as
+  published (PEP's 2010 reading and this series' own): up to 18 points of 2017's fall is that, while organic revenue grows 0% to 4%.
+- **Six vintages,** ten years each: the 10-Ks of FY2013 (2014-02-27), FY2014 (2015-02-25), FY2015 (2016-02-25) and FY2016 (2017-02-24), all accepted during the session, and two
+  segment recasts, bridge only: the 8-K of 2016-03-30 (North American bottling to Bottling Investments) and that of 2016-09-19 (Europe, Middle East and Africa).
+  The 8-K of 2016-10-27 repeats both in the FY2015 statements and changes no consolidated result: no vintage. No 10-K restates an earlier year's EPS or revenues.
+- **ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are out of scope;** the watch list stays empty. Each 10-K names e-commerce once, under
+  "Changes in the retail landscape", as one of the channels growing "at a rapid pace": the wording PEP's FY2014-FY2016 10-Ks have, which did not put PEP on the list. The
+  sentence is quoted in the models from 2015. The 10-Ks hold neither "streaming" nor "cloud", and no crude oil, coal or refining business (asserted). DURABLE, risk 2: no 10-K uses "cyclical".
+- **Deals, text only,** each from the first of the company's filings read that states it: Green Mountain (8-K of 2014-02-06; bought: the Q1 2014 10-Q), Monster (8-K accepted 2014-08-20 after
+  the close; closed: the Q2 2015 release), the African bottler (FY2014 10-K), the Western European one (8-K of 2015-08-06; formed: the Q2 2016 release), refranchising (Q4 2015 and
+  Q4 2016 releases), China (closed: the Q1 2017 release) and the majority of the African bottler (Q3 2017 release). The Monster 8-K follows the press release of 2014-08-14 by a week: late,
+  never early. A completed deal now leaves with the next annual report, not with a recast.
+- **Dividends** from each 10-K: $0.305, $0.33, $0.35 and $0.37 a quarter.
+- **Prices:** no split after 2012. Quarterly highs and lows match the FY2014 and FY2016 10-Ks' tables within 0.1%, once the quarters end on the company's own dates.
+- **Adds nothing:** the IRS notice of 2015-09-18 (about $3.3 billion for 2007-2009, disputed; it changes no guided number and has no field), debt offerings and tenders, officers and directors, plans,
+  by-laws, meetings.
+- `taxonomy_eras.json` gains Coca-Cola Beverages Africa (2015-02-25) and Coca-Cola European Partners (2015-08-06).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** Its only warnings, in 2016 and 2017, are years inside the company's own outlook sentences ("by the end of 2017"). Verbatim 584/584; the generator reproduces the sheet.
+- **Controls:** 73; none changes an earlier model, all change the first weekly date on or after publication.
+- **Leak scan** (all 522 models): 5 hits, read: four are 2008 and 2010 share prices that equal a later margin or figure, and 4646 on 2012-08-17 is the doubled share count of the previous range. **Forward references:** 1, the 2007 one of the first range. **Self-text scan:** 1 miss in 1,356 tokens, 'April' in a print's own next-release label (the month of each earlier Q1 release). Models of each vintage were read by eye.
+- **Firewall:** 0 files changed and no planted text at the 31 cutoffs above, one run at a time in each of four full copies of the repository.
+
+Seen in the build (method behaviour, not tuned): **RICH and AVOID on all 208 dates,** and on all eight robustness variants of each. Ratio B is infinite on 132 dates: the price is above the BULL
+scenario.
+
+| Dates | EPS | Price | P/E (percentile) | Median | Gap to the EPP floor | BASE | BULL price |
+|---|---|---|---|---|---|---|---|
+| 2014-01-10 to 02-14 (6) | FY12 $1.97 | $38-40 | 19.2-20.4x (61-84) | 18.8x | +13% to +20% | +0.8% | $46 |
+| 2014-02-19 to 2015-02-06 (51) | FY13 $1.90 | $37-45 | 19.5-23.6x (66-100) | 18.8x | +15% to +39% | -0.2% to +0.8% | $43-44 |
+| 2015-02-11 to 2016-02-05 (52) | FY14 $1.60 | $38-44 | 23.8-27.2x (84-99) | 18.8x | +40% to +68% | +3.8% to +7.8% | $35-38 |
+| 2016-02-10 to 2017-02-03 (52) | FY15 $1.67 | $40-47 | 24.2-28.1x (75-100) | 18.8-19.4x | +42% to +65% | -4.3% to +1.7% | $39-44 |
+| 2017-02-10 to 12-29 (47) | FY16 $1.49 | $41-47 | 27.2-31.2x (88-100) | 19.4-19.8x | +57% to +71% | -13.3% to -3.3% | $37-39 |
+
+The price holds in a $37-47 band while GAAP EPS falls from $1.97 to $1.49: the multiple does the rising. In 2017 BASE carries the refranchising forward as if it recurred every year;
+the class does not depend on it (below).
+
+How far each call moves the classes (`sens_ko_2014.py`; the 208 dates rebuilt with one encoding changed; no outcome consulted): **no variant moves a class.** Tiers:
+- the company's EPS after items for 2010-2016: 43 tiers; with its EPS outlooks and organic growth as well: 47; 2010 left out of the history: 10;
+- **0 classes and 0 tiers each:** the company's EPS for 2013-2016 only, its EPS outlooks as the current EPS, organic growth for every print, the organic outlooks as revenue guides (alone, and with the structural
+  headwinds the releases state), growth as reported, BASE on unit case volume, the quarters' margin after items, a five-year P/E window, the two recasts not taken, and every data signal at its BEAR or its XBULL value.
+
+Judgement calls that could carry hindsight:
+- GAAP rather than the company's EPS, and the outlooks as display only (no class, up to 47 tiers together);
+- refranchised bottlers left in growth (no class), though a reader of 2017 knew the fall was a sale of bottlers, not of demand;
+- ECOMMERCE off the watch list on a sentence that does call the retail landscape a risk (label only);
+- which deals to show, and the IRS notice left out (text only);
+- the ten-year window and the signals chosen for 2008-2009 (no class here), DURABLE, and the parts of the filings listed as not read.
+
+**Ready to extend.** The 2018-2021 range starts on Monday 2018-01-01 (2017-12-29 is the last week built) with the Q4 2017 release and the FY2017 10-K, neither read. It
+needs: the one-off test on 2017, whose Tax Act charges fall in the Q4 2017 release (if GAAP EPS is under half of EPS without the listed items, and no figure without only them is published, the year leaves the history
+as NKE FY2018 did, and the builder needs that label); a check that the releases still list economic hedges; the renamed growth row; the African bottler as a discontinued operation (EPS from continuing operations
+or in total: the 10-K's own line); recasts for new accounting standards in 2018 (revenue, pensions) and any new segment; whether the FY2017 10-K's risk factors name e-commerce in a heading (PEP's test); EV and
+CRYPTO readings; and FY2010's $2.53, in the ten years to the FY2019 vintage.
+
+The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+### KO 2018-2021: FY2017 left out for the tax law, a revenue guide in 2019, the African bottler out and back in, the first CHEAP dates since 2012
+
+```bash
+python3 retro/tools/edgar.py fetch 21344 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A
+python3 -I retro/generators/ko/gen_ko_2018.py --filings <dir>        # extends retro/facts/KO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ko_2018.json      # 598/598
+python3 retro/build_ko.py --weekly 2018-01-01 2021-12-31             # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/ko/controls_ko.py 2018-01-01 2021-12-31; python3 retro/generators/ko/sens_ko_2018.py <scratch>
+for c in 2018-01-01 2018-02-16 2018-02-23 2018-04-04 2018-04-24 2018-07-25 2018-08-31 2018-10-30 2019-01-08 2019-02-14 2019-02-22 2019-04-01 \
+         2019-04-23 2019-06-28 2019-07-23 2019-09-20 2019-10-18 2020-01-01 2020-01-30 2020-02-25 2020-03-20 2020-04-21 2020-07-21 2020-10-21 \
+         2020-10-22 2021-02-10 2021-02-25 2021-04-19 2021-07-21 2021-10-27 2022-01-01; do python3 retro/tools/firewall.py $c KO; done
+```
+
+A full-data batch (`edgar.py`'s default client name). Read by the session's model in scripted excerpts, with no delegated transcription: the sixteen earnings releases (Q4 2017 to
+Q3 2021), the parts of the FY2017-FY2020 10-Ks the sheet needs, the four recast 8-Ks and the item text of the other 8-Ks that concern events. **Not read:** the 10-Qs beyond the Canadian
+sale and word searches, the exhibits of the debt offerings, the proxy statements, the rest of the 10-Ks, slides and calls. Source ids `KO82`-`KO110`. The 522 earlier models rebuild byte
+for byte; thresholds, signals and weights are unchanged. The encodings were decided on 2026-12-23 from the filings and the frozen rules, before any class was seen:
+
+- **FY2017 leaves the EPS history** (the AAPL FY2002 test, on the Q4 2017 release). The release lists "a net provisional tax charge of $3,610 million" ($0.83 a share) against net income from continuing
+  operations of $1,182M ($0.27): reported EPS is a quarter of the $1.10 without that charge. The company's $1.91 is no figure without one-offs only, as its items still include economic hedges (asserted in every
+  release). So FY2017 goes as NKE FY2018 did: its own days leave the P/E window ("10-yr ex-FY17"), FY2016's $1.49 stands from 2018-02-16 to 2019-02-08, and its revenues and shares stay. New keys: `excluded`
+  on the Q4 print's year, `eps_excluded` on the vintages. The other years stay at GAAP: FY2018 $1.57 (the company's $2.08), FY2019 $2.07 ($2.11), FY2020 $1.79 ($1.95).
+- **EPS is from continuing operations** (the UNP and LOW rule) while the African bottler is a discontinued operation, like the revenues and margins beside it: FY2018 $1.57, not $1.50. The 8-K of 2019-06-28
+  puts the bottler back into continuing operations; from that day FY2018 is $1.50 and FY2017's and FY2018's revenues are as recast.
+- **The 2019 outlooks guide revenue on the model's own measure.** From the Q4 2018 release to the Q3 2019 one they give "growth in comparable currency neutral net revenues ... including" acquisitions, divestitures and
+  structural items: 12% to 13%, 12% to 13%, 12%, and "at least 12%" (the last figure stands). That is the row the model's quarterly growth comes from, so it is method r2's full-year revenue guide and comes before the
+  latest quarter's growth (`revenue_guide`; the guided currency effect, `revenue_fx`, enters the bridge only). The outlooks of 2018, 2020 and 2021 are for organic revenue: display only, as in 2014-2017 (the PEP rule), and
+  components are not added up. Comparable EPS outlooks stay display only. The 8-K of 2020-03-20 withdraws the 2020 outlook.
+- **Growth excluding currency otherwise** (the same row): -20% (Q4 2017), -19%, -9%, -6%, -1% (2018), +12%, +12%, +11%, +18% (2019), +1%, -26%, -6%, -3% (2020), +5%, +37%, +14% (Q1-Q3 2021).
+- **Eight vintages:** the 10-Ks of FY2017 (2018-02-23), FY2018 (accepted after the close: 2019-02-22), FY2019 (after the close: 2020-02-25) and FY2020 (2021-02-25; no five-year table, so its three years), and four recast 8-Ks:
+  2018-04-04 (segments; pension costs out of operating income, FY2017's margin 21.18% to 21.46%), 2019-04-01 (the new segment Global Ventures), 2019-06-28 (the African bottler) and 2019-09-20 (the same statements in the
+  annual report's form; only the free cash flow line is new). FY2017's and FY2018's segment lines leave out $42M and $564M of sales to the discontinued bottler.
+- **Losses in a quarter:** Q4 2017's $(0.66) is the year-ago figure of Q4 2018; the change is taken over the loss's absolute value (the AEP rule, display only).
+- **Themes: all out of scope,** the watch list stays empty. ECOMMERCE: no 10-K names e-commerce in a risk-factor heading (PEP's test; asserted). The text hardens from the FY2018 10-K ("may result in a shift away from
+  physical retail operations to digital channels") and is quoted. CLOUD: from the FY2018 10-K the word appears for services the company buys. EV (2020-01-01), CRYPTO (2020-10-21), STREAMING, ENERGY_TRANSITION: no mention
+  (asserted). DURABLE, risk 2: no 10-K uses "cyclical".
+- **Deals, text only:** Costa (agreed: 8-K of 2018-08-31; bought: 8-K of 2019-01-08, five days after the press release: late, never early), the Canadian bottlers (Q3 2018 10-Q), the African bottler kept (2019-06-28) and to be
+  listed (8-K of 2021-04-19), fairlife (Q4 2019 release). Left out: the stake in BodyArmor, bottlers in the Philippines and elsewhere, CHI.
+- **The tax dispute** has no field; the outlook lines of 2021 quote the releases on it, first on 2021-02-10. The Tax Court's opinion is of November 2020: no filing read states it earlier.
+- **Dividends** from each 10-K: $0.39, $0.40, $0.41 and $0.42 a quarter. **Prices:** no split; the FY2017 10-K's quarterly highs and lows match (later 10-Ks print none).
+- **Adds nothing:** the reorganization of 2020-08-28 ($350 to $550 million of expected costs; it changes no guided number), debt offerings, tenders and redemptions, officers and directors, plans, meetings.
+- `taxonomy_eras.json` gains Costa Coffee (2018-08-31) and BA Sports Nutrition (2018-10-30).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its only warning, from 2021-02, is the tax rate 0.2032 read as a year. Verbatim 598/598; the generator reproduces the sheet.
+- **Controls:** 63; none changes an earlier model, all change the first weekly date on or after publication.
+- **Leak scan** (all 731 models): the 5 hits read in the earlier ranges, none from 2018. **Forward references:** 0. **Self-text scan:** 0 misses in 1,764 tokens. Models of each vintage were read by eye.
+- **Firewall:** 0 files changed and no planted text at the 31 cutoffs above, one run at a time in each of four full copies of the repository.
+
+Seen in the build (method behaviour, not tuned): **RICH 187, CHEAP 20, FAIR 2;** AVOID 185, ACCUMULATE 10, BUY 10, WATCHLIST 4. Ratio B is infinite on 78 dates.
+
+| Dates | EPS | Price | P/E (percentile) | Median | Gap to the EPP floor | BASE | BULL price | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2018-01-05 to 02-09 (6) | FY16 $1.49 | $43-49 | 28.9-32.6x (86-100) | 19.8-20.0x | +52% to +71% | -13.3% | $39-40 | RICH |
+| 2018-02-16 to 2019-02-08 (52) | FY16 $1.49 | $42-50 | 28.3-33.8x (88-100) | 19.3-21.2x | +51% to +88% | -19.1% to -5.1% | $37-39 | RICH |
+| 2019-02-15 to 2020-01-24 (50) | FY18 $1.57, then $1.50 | $45-58 | 28.6-38.5x (85-100) | 21.2-24.4x | +36% to +76% | +12.9% to +13.4% | $54-56 | RICH |
+| 2020-01-31 to 04-17 (12) | FY19 $2.07 | $38-60 | 18.5-29.0x (21-85) | 23.8-24.0x | -7% to +32% | +18.9% | $78-79 | 4 RICH, 2 FAIR, 6 CHEAP |
+| 2020-04-22 to 2021-02-05 (42) | FY19 $2.07 | $43-55 | 20.9-26.5x (34-74) | 24.0-24.3x | +4% to +30% | -25.1% to +1.9% | $53-58 | RICH |
+| 2021-02-11 to 07-16 (23) | FY20 $1.79 | $49-56 | 27.4-31.5x (70-96) | 25.1-25.5x | +24% to +43% | -2.2% to +5.8% | $50-57 | RICH |
+| 2021-07-22 to 10-22 (14) | FY20 $1.79 | $53-57 | 29.6-32.0x (80-97) | 25.5-25.7x | +35% to +45% | +37.8% | $97-99 | CHEAP |
+| 2021-10-28 to 12-31 (10) | FY20 $1.79 | $54-59 | 29.9-33.1x (81-99) | 25.7-26.0x | +36% to +50% | +14.8% | $69 | RICH |
+
+- **Every CHEAP date rests on one quarter carried forward as a yearly rate.** In 2021 it is Q2's +37% against the quarter of the lockdowns, at a P/E near the top of its own range: read these 14 as an artefact of the growth rule. In
+  2020 it is Q4 2019's +18%, 12 points of it acquisitions and structural items, which stands until the Q1 2020 release, four weeks after the company had withdrawn its outlook.
+- **The multiple is on GAAP.** On $1.49 in 2018 the stock is at 28-34 times earnings; on the company's $1.91 it is at 22-26.
+- **The EPS check of 2018** uses FY2017's 82.5% tax rate and prints about $0.22: display only, a trace of the excluded year.
+
+How far each call moves the classes (`sens_ko_2018.py`; the 209 dates rebuilt with one encoding changed; no outcome consulted):
+- the comparable EPS outlooks as the current EPS: 30 classes, 37 tiers; every data signal at its BEAR value: 19 classes; at its XBULL value: 3;
+- BASE on unit case volume: 21 classes; the numeric organic outlooks as revenue guides: 17 (15 of the 20 CHEAP dates turn RICH); organic growth for every print: 7; growth as reported: 3;
+- a five-year P/E window: 16 classes, 36 tiers;
+- **FY2017:** back in at GAAP 5 classes, 23 tiers; at the derived $1.10 14 classes; at the company's $1.91 0 classes, 8 tiers. The company's EPS for 2010-2020: 4 classes;
+- the company's EPS, its outlooks and organic growth together: 7 classes, 24 tiers;
+- **0 classes and 0 tiers each:** the 2019 revenue guide not used, FY2018 at $1.50 from the start, the quarters' margin after items, 2018's outlook components added up, the four recasts not taken.
+
+Judgement calls that could carry hindsight:
+- FY2017 left out rather than kept at $0.27 or $1.91 (up to 14 classes, on a figure no filing prints);
+- the 2019 outlook read as a revenue guide and the organic ones not (0 and 17 classes);
+- GAAP rather than the company's EPS (4 classes), and its EPS outlooks as display only (30);
+- ECOMMERCE off the watch list on text that names it a risk without a heading (label only); the tax dispute quoted but not weighed; which deals to show (text only);
+- the ten-year window and the signals chosen for 2008-2009 (16 and up to 19 classes), DURABLE, and the parts of the filings listed as not read.
+
+**Ready to extend.** The 2022-2026 range starts on Monday 2022-01-03 (2021-12-31 is the last week built) with the Q4 2021 release and the FY2021 10-K, neither read. It needs: the one-off test on every year from 2021; a check that the releases
+still list economic hedges; each outlook's measure (a guide of currency neutral net revenues with acquisitions in is `revenue_guide`, organic revenue is not); BodyArmor (the FY2020 10-K gives an option on the rest of it from 2021), the African
+bottler's listing, and any bottler held for sale (the continuing-operations line); the tax dispute's payments or charges and where they fall in EPS; GENAI, GLP1 (whose scope names beverages) and the 10-Ks' e-commerce headings; FY2011's $1.85 leaves with
+the FY2021 release, and FY2017's gap stays until the FY2027 one.
+
+The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+### KO 2022-2026: GAAP throughout with FY2017 still out, outlooks off the model's measures, Global Ventures dissolved, weight-loss drugs on the watch list, RICH on the last date
+
+```bash
+python3 retro/tools/edgar.py fetch 21344 <dir> --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A
+python3 -I retro/generators/ko/gen_ko_2022.py --filings <dir>        # extends retro/facts/KO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ko_2022.json      # 710/710
+python3 retro/build_ko.py --weekly 2022-01-03 2026-12-18             # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/ko/controls_ko.py 2022-01-01 2026-12-18; python3 retro/generators/ko/sens_ko_2022.py <scratch>
+for c in 2022-01-01 2022-02-10 2022-02-22 2022-04-25 2022-07-26 2022-10-25 2022-11-30 2023-02-14 2023-02-22 2023-04-24 2023-07-26 2023-08-08 \
+         2023-10-24 2024-02-13 2024-02-20 2024-04-30 2024-05-02 2024-07-23 2024-10-23 2025-02-11 2025-02-20 2025-03-28 2025-04-29 2025-07-22 \
+         2025-10-21 2026-02-10 2026-02-20 2026-04-28 2026-07-28 2026-10-27 2026-12-19; do python3 retro/tools/firewall.py $c KO; done
+```
+
+A full-data batch (`edgar.py`'s default client name). Read by the session's model in scripted excerpts, with no delegated transcription: the twenty earnings releases (Q4 2021 to Q3 2026),
+the parts of the FY2021-FY2025 10-Ks the sheet needs, the recast 8-Ks of 2025 and the item text of ten other 8-Ks (Russia, debt, officers, the fairlife incident). **Not read:** the 10-Qs beyond the bottler
+sales, the tax case and word searches, the remaining 8-Ks beyond their item numbers (officers, by-laws, meetings, debt), the proxy statements, the rest of the 10-Ks, slides and calls. Source ids
+`KO111`-`KO138`. The 731 earlier models rebuild byte for byte; thresholds, signals and weights are unchanged. The encodings were decided on 2026-12-23 from the filings and the frozen rules, before any class was seen:
+
+- **EPS and margins stay GAAP.** Every release lists economic hedges among the items impacting comparability (asserted). FY2021 $2.25 (the company's $2.32), FY2022 $2.19 ($2.48), FY2023 $2.47 ($2.69), FY2024
+  $2.46 ($2.88), FY2025 $3.04 ($3.00). Each is 85% to 101% of the company's figure on its own Q4 release, so the AAPL FY2002 test and its mirror keep every year, FY2024's $3.1 billion charge on the fairlife
+  purchase included. FY2017 stays out ("10-yr ex-FY17") to the last date. No operation is a discontinued one, so EPS is the total.
+- **Every numeric outlook is for organic revenue and comparable EPS: display only** (the PEP rule, `off_basis`). None guides currency neutral net revenues with acquisitions in (asserted), so there is no `revenue_guide`, and the
+  components the releases give beside them are not added up.
+- **Growth excluding currency** is the same row: +10% (Q4 2021), +20%, +18%, +18%, +15% (2022), +11%, +10%, +10%, +11% (2023), +9%, +10%, +4%, +9% (2024), +3%, +4%, +5%, +4% (2025), +9%, +5%, +7% (Q1-Q3 2026). Bottlers
+  sold and BODYARMOR bought stay in, as published (-5 to +3 points).
+- **Six vintages:** the 10-Ks of FY2021 (2022-02-22), FY2022 (after the close: 2023-02-22), FY2023 (2024-02-20), FY2024 (2025-02-20) and FY2025 (2026-02-20), each with its three years of statements, and one recast, bridge only: the
+  8-K of 2025-03-27 (after the close: 2025-03-28) ends the segment Global Ventures. The 8-K of 2025-06-26 repeats those lines in the annual report's statements and moves no consolidated figure (asserted): no vintage.
+- **GLP1 (live 2023-08-08) joins the watch list from the FY2023 10-K** (2024-02-20), under the PEP rule: its scope names beverages, and that 10-K is the first filing of the company that names weight-loss drugs ("the effects or
+  perceived effects of the usage of weight-loss drugs on consumption patterns"; no 8-K, 10-Q or 10-K of 2022 to that day does, asserted). Company-acknowledged, no market read: a factor pair that nets to zero and the theme signal at 2/4, so text only
+  (`glp1_company_acknowledged`, 148 dates). From 2023-08-09 until then the models say it is live and off the list.
+- **The other themes are out of scope.** GENAI (2022-11-30): each 10-K names artificial intelligence as a tool of its own; the FY2025 one adds that it is "reshaping how consumers discover, evaluate and engage with brands", a channel
+  and not a substitute (the PEP reading). ECOMMERCE: still in no risk-factor heading (asserted). DURABLE, risk 2: no 10-K uses "cyclical".
+- **The tax dispute** has no field and touches no EPS: the $6.0 billion paid in 2024 is a deposit, carried as an asset. It cuts FY2024's free cash flow, as the $6.1 billion fairlife payment cuts FY2025's (display only). The outlook lines quote the releases.
+- **Deals, text only:** the rest of BODYARMOR (Q4 2021 release), bottlers in Cambodia, Egypt and Vietnam (Q4 2022 release), the Philippines, Bangladesh and India (Q3 2023 10-Q to Q1 2024 10-Q), and the sale of the African bottler, agreed on
+  2025-10-21 and still pending on the last date. The African listing planned in 2021 leaves with the BODYARMOR record: no filing read says what became of it.
+- **Dividends** from each 10-K: $0.44, $0.46, $0.485, $0.51 and $0.53 a quarter. **Prices:** no split; these 10-Ks print no price table to check against.
+- **Adds nothing:** the suspension in Russia (8-K of 2022-03-08; it changes no guided number, and the 2022 outlook lines quote its size), debt offerings and tenders, officers and directors, the fairlife ransomware 8-K of 2026-07-16.
+- `taxonomy_eras.json` gains "IRS tax litigation deposit" (2024-10-23).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates.** Its only warning, on five dates of early 2022, is the tax rate 0.2032 read as a year. Verbatim 710/710; the generator reproduces the sheet.
+- **Controls:** 72; none changes an earlier model, all change the first weekly date on or after publication (the GLP1 events are a new kind of control).
+- **Leak scan:** 0 hits in 154,852 pairs in the range, positive control in 259 of 259. Over all 990 models the hits are chance matches, read: 4672 on 339 dates is FY2008's 2,336 million shares doubled by the split (and Q2 2026's operating income), 4646 the like for FY2011, and
+  eight are share prices of 2008-2010 that equal a later margin or figure. **Forward references:** 0. **Self-text scan:** 6 misses in 1,670 tokens, read: `GLP` (the registry's name) three times, and '2010', 'April' and FY2017's $3,610M, which come from filings of earlier ranges or
+  from labels. Models of each vintage were read by eye.
+- **Firewall:** 0 files changed and no planted text at the 31 cutoffs above, one run at a time in each of four full copies of the repository. The plants gain a later GLP1 event and the readings of GENAI and GLP1.
+
+Seen in the build (method behaviour, not tuned): **RICH 188, FAIR 37, CHEAP 34;** AVOID 95, WATCHLIST 90, ACCUMULATE 57, BUY 17. **On 2026-12-18: RICH, AVOID.** The tier agrees on all eight robustness variants on 59 dates, on seven on 23, on six on 90 and on five on 87:
+KO sits near the line for most of 2022-2024, and a class there is a weak statement.
+
+| Dates | EPS | Price | P/E (percentile) | Median | Gap to the EPP floor | BASE | BULL price | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2022-01-07 to 02-04 (5) | FY20 $1.79 | $60-61 | 33.7-34.3x (100) | 26.0x | +53% to +56% | +14.8% | $69 | RICH |
+| 2022-02-11 to 2023-02-10 (53) | FY21 $2.25 | $55-66 | 24.2-29.2x (30-82) | 25.2-26.0x | +10% to +33% | +10.6% to +20.6% | $77-92 | 22 FAIR, 20 CHEAP, 11 RICH |
+| 2023-02-15 to 2024-02-09 (52) | FY22 $2.19 | $53-64 | 24.2-29.3x (17-81) | 26.0-26.8x | +10% to +33% | +10.4% to +15.5% | $77-84 | 39 RICH, 10 FAIR, 3 CHEAP |
+| 2024-02-14 to 2025-02-07 (52) | FY23 $2.47 | $58-72 | 23.6-29.3x (10-82) | 25.9-26.0x | +3% to +28% | +4.4% to +11.3% | $78-88 | 41 RICH, 11 CHEAP |
+| 2025-02-12 to 2026-02-06 (52) | FY24 $2.46 | $66-79 | 26.7-32.1x (50-98) | 25.9-27.1x | +13% to +34% | +3.2% to +9.1% | $77-84 | RICH |
+| 2026-02-11 to 12-18 (45) | FY25 $3.04 | $75-99 | 24.6-32.6x (34-98) | 25.6-25.8x | +17% to +56% | +4.2% to +9.1% | $100-103 | 40 RICH, 5 FAIR |
+
+- **The class turns on the growth rate of one quarter.** The 34 CHEAP dates stand on a quarter that grew 10% to 20% excluding currency, carried forward as a yearly rate. When Q1 2024 prints +9% (2024-04-30), CHEAP turns to RICH.
+- **BEAR is one year:** FY2020's fall (-13.5% from FY2019), or FY2014's (-15.8%) while FY2013 is in the ten years.
+
+How far each call moves the classes (`sens_ko_2022.py`; the 259 dates rebuilt with one encoding changed; no outcome consulted):
+- **the comparable EPS outlooks as the current EPS: 183 classes** (113 of them RICH to CHEAP), 221 tiers. This is the range's deciding call: on the company's own forward figure KO is mostly cheap against a history that stays on GAAP. With the
+  company's EPS in the history too, and organic growth, the three together move 73 classes, 152 tiers; the company's EPS in the history alone 54;
+- **FY2017:** back in at GAAP 65 classes, 164 tiers; at the derived $1.12 69 classes; at the company's $1.92 26 classes, 111 tiers;
+- BASE on unit case volume: 68 classes; on growth as reported: 54; the organic outlooks as revenue guides: 50; organic growth for every print: 25;
+- every data signal at its BEAR value: 70 classes; at its XBULL value: 128; a five-year P/E window: 19 classes, 75 tiers;
+- the quarters' margin after items: 3 classes. **0 classes and 0 tiers each:** GLP1 off the watch list, the recast of 2025 not taken.
+
+Judgement calls that could carry hindsight:
+- the comparable EPS outlooks as display only (183 classes) and GAAP rather than the company's EPS (54): the frozen core rule, as since 2010, but the largest lever here;
+- FY2017 left out (up to 69 classes, on a figure no filing prints), a decision of the previous range;
+- sold bottlers left in growth, and one quarter carried forward (25 and up to 68 classes);
+- the ten-year window and the signals chosen for 2008-2009 (19 and up to 128 classes);
+- GLP1 on the watch list only from a filing that names the drugs, though the registry dates the market's worry from 2023-08-08; ECOMMERCE off it (label and text only); which deals to show (text only); DURABLE, and the parts of the filings listed as not read.
+
+**Ready to extend.** The series is built to 2026-12-18, the last complete week when it was built. The next dates need the Q4 2026 release and the FY2026 10-K (2027): FY2016's $1.49 leaves with that release; the closing of the African
+bottler's sale (a gain or a loss, for the one-off test on 2026 or 2027) and whether it becomes a discontinued operation; a decision in the tax case (a charge would fall in GAAP EPS); the usual checks on hedges and on each outlook's measure.
+
+The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+<!-- end of KO -->
+
+## KMB (Kimberly-Clark Corporation): the hundred-and-twenty-sixth ticker, in staging, 2008-2026
+
+The KMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/KMB.json`, generated by `retro/generators/kmb/gen_kmb.py`), builder (`retro/build_kmb.py`, the PG builder with a calendar
+fiscal year, one fiscal-year organic guide and no margin step) and engine (`retro/templates/kmb_engine.py.tmpl`, the PG engine with
+Kimberly-Clark's rule-T thresholds). PG's section was read first, then MMM's, PPG's and MRK's and the EPS paragraphs of ECL's, SYK's,
+DHR's, UPS's and HON's, for method encodings only; no figure, threshold, outcome or finding of another ticker enters a KMB model. The method is still
+r2. No 2026 analysis was opened (KMB's profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/`). Outputs go to
+`staging/retrospective/KMB/`. The owner asked for the batch COST, KO, KMB, CL, KHC, TGT, MO, MDLZ, OR; the code is
+`claude/peaceful-davinci-c5bicu` at 16e6949f5; nothing else was merged in.
+
+```bash
+python3 retro/tools/edgar.py index 55785 DIR
+python3 retro/tools/edgar.py fetch 55785 DIR --from 2007-01-01 --to 2010-02-28 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 55785 DIR --from 1997-01-01 --to 2006-12-31 --forms 10-K 10-K405 10-K/A
+python3 -I retro/generators/kmb/gen_kmb.py --filings DIR       # writes retro/facts/KMB.json and DIR/checklist_kmb.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_kmb.json      # 235/235
+python3 retro/build_kmb.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/KMB/20*/ --no-index
+python3 retro/generators/kmb/controls_kmb.py                   # 45 controls, four processes
+python3 retro/generators/kmb/sens_kmb.py SCRATCH               # the calls below, four processes
+for c in 2008-01-04 2008-01-24 2008-02-25 2008-04-22 2008-07-15 2008-07-24 2008-10-22 2009-01-26 2009-02-27 2009-04-22 \
+         2009-07-23 2009-10-22 2010-01-01; do python3 retro/tools/firewall.py $c KMB; done
+```
+
+**A full-data batch.** On 2026-12-23 `www.sec.gov`, `data.sec.gov` and the EDGAR full-text search answered `edgar.py`'s default generic
+client name (no contact address; the owner's email was not used).
+
+Read, by the session's model directly with no delegated transcription: the earnings releases of Q4 2006 to Q3 2009 (8-K exhibit 99.1:
+headline, outlook, income statement, table of the change in sales by cause, adjusted earnings and operating profit) and the 8-K of
+2008-07-14; the 8-K of 2007-06-14 recasting the FY2006 10-K; Items 1, 1A, 6 and 7 and the rows used of the FY2003-FY2008 10-Ks; and,
+of the FY1997-FY2002 10-Ks, the selected data, the unusual items tables and the earnings-per-share notes. The other 16 8-Ks of 2007-2009
+were read by their items and opening lines and searched for guidance (officers, by-laws, segments, the 2007 notes offering, the 2009 code of
+conduct): none gives an EPS or sales range. **Not read:** the 10-Qs, the proxy statements, the 10-Ks' other notes and the conference calls (never filed). The Q4 2009 release
+and FY2009 10-K were downloaded with the rest, not opened, and are not in the sheet. The source ids are `KC1`-`KC24`. Decided on 2026-12-23, before
+any KMB outcome was computed; no call was changed after the sensitivities were known.
+
+- **Prices as traded.** Kimberly-Clark Corporation (CIK 55785), NYSE: KMB on every date. Yahoo's series carries a 1043:1000 factor dated
+  2014-11-03 (a distribution of shares). The builder multiplies its prices by every factor dated after AS_OF (the OKE and MRK encoding),
+  so the close is the close as traded: $68.97 on 2008-01-04, $63.71 on 2009-12-31. The quarterly highs, lows and closes of 2003-2008 in
+  the FY2004, FY2006, FY2007 and FY2008 10-Ks agree to the cent (96 of 96 comparisons). The builder refuses dates from 2014-11-03 until
+  the factor is encoded; no model names it. The 2-for-1 splits of 1992 and 1997 precede the P/E window and every per-share fact. Yahoo has
+  no factor for the Neenah Paper spin-off (2004-11-30), so window days before it are priced with Neenah against EPS from continuing
+  operations (the SO Mirant and MRK Medco reading).
+- **Release timing.** Every earnings 8-K was accepted before the open (09:00-09:18 ET), so each print's week is dated the next trading day
+  (2008-01-25, 2008-04-23, 2008-07-25, 2008-10-23, 2009-01-27, 2009-04-23, 2009-07-24, 2009-10-23). The 8-K of 2008-07-14 (17:16 ET)
+  counts from 2008-07-15. It is a guide, not a print (the SHW preliminary 8-K rule), so 2008-07-18 keeps Q1 2008 as its latest print.
+- **Three history vintages,** the ten fiscal years to the latest one: the FY2006 10-K as recast by the 8-K of 2007-06-14 (segments only),
+  the FY2007 10-K (2008-02-25; accepted 2008-02-22 16:17 ET) and the FY2008 10-K (2009-02-27, during the session). Each Q4 print extends
+  the history until its 10-K (2008-01-25 to 2008-02-22, 2009-01-27 to 2009-02-20).
+- **EPS: the company's figure excluding listed one-offs where a filing on the same basis prints it** (the ACN rule), the batch's first
+  deciding call:
+  - **2005 $3.78, 2006 $3.90, 2007 $4.25, 2008 $4.14** are the releases' adjusted EPS ($3.31, $3.25, $4.09 and $4.06 as reported). They
+    leave out the strategic cost reduction plan and single items (the 2005 repatriation tax, the 2006 equity-affiliate gain, the 2007
+    implementation costs and litigation gain). The plan's charges fall in four consecutive years, which argues for GAAP (the MRK and PFE rule).
+    It is read as a one-off because it is one plan, authorized in July 2005 with a stated cost and a stated end of December 31, 2008, all
+    public by 2008-01-04, and nothing recurring leaves with it (ACN's FY2023 business optimization reading). GAAP moves one class (below).
+  - **1997 $2.36, 1998 $2.44, 1999 $2.98** are the 10-Ks' figures excluding "Unusual Items" ($1.76, $2.01, $3.09 as reported).
+  - **2000-2004** ($3.17, $2.95, $3.13, $3.23, $3.55) are as reported from continuing operations. The company's $3.32 (2000) and $3.27
+    (2001) include the Neenah businesses, another basis (the UNP, PEP and PG rule).
+  - No year fails the one-off tests as used. So BEAR is 2001's -6.9%/yr on every date.
+- **Current-FY EPS: the midpoint of the latest range for the year.** FY2007 $4.23-4.25; FY2008 $4.45-4.60, $4.20-4.30 (2008-07-15),
+  $4.15-4.20 (Q3 2008), all adjusted; FY2009 $4.00-4.20 (adjusted at Q4 2008, plain EPS from Q1 2009), $4.10-4.25 and $4.50-4.60. The last two
+  include about $0.15 of severance costs, as published: no filing gives a range without them, and nothing is derived. The quarter
+  ranges given to Q3 2008 are no input of r2.
+- **Forward growth: the fiscal year's organic sales range** (the local-currency fallback, as no quarter's sales are guided): 4-6%, 5-7%
+  (2008-07-15, standing through the Q3 2008 words), 1-2% (Q1 and Q2 2009), "about 3 percent" (Q3 2009, a point). Two gaps:
+  - FY2007 has only "Anticipated revenue growth of 3 to 5 percent", which names no currency effect; it is used on the first 3 dates.
+  - The Q4 2008 release gives "low single digits" in words and a net sales range of -4% to -5% with 7 points of currency in it. So BASE
+    takes Q4 2008's organic growth, +4.6%, on the 12 dates to 2009-04-17 (the PG order). This is above the words, a method result.
+  BASE adds the net buyback (+2.2% to +2.9%/yr). No filing states a margin range, so there is no guided step.
+- **Dividends,** from the first filing read that states the rate: $0.49, $0.53, $0.58 (2008-04-22), $0.60 (2009-04-22). No
+  8-K states a declaration, so some dates before each April release may carry the old rate.
+- **Signals.** Five, PG's set and weights: organic sales growth (0.20), volume growth (0.20), net sales growth (0.15), the gross margin
+  change (0.15) and the operating margin change (0.15); the theme slot at 2/4. Organic growth is net sales growth less the currency
+  points of the release's table (the MRK rule), as the releases' own words are not all numbers ("3-plus percent", "almost 6 percent"); the
+  words are quoted beside it. The gross margin is as reported, plan charges in, as no adjusted figure is printed. The operating margin
+  uses adjusted operating profit; the 2009 quarters, which adjust nothing, are set against the adjusted year-ago quarter.
+- **Thresholds by rule T,** each change from the latest filing public on 2008-01-04 that reports both years. The operating margin uses the
+  company's figures without unusual items where one filing prints both years so (1997-2001, 2006), and is as reported otherwise (the MMM rule).
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | organic sales growth | 2002-2006: 2.4, 1.0, 3.5, 4.4, 4.3 % | -1 / 1 / 4 / 4 % |
+  | volume growth | 2002-2006: 4, 1, 4, 3, 2 % | -1 / 1 / 3 / 4 % |
+  | net sales growth | 1997-2006: -4.58, -1.98, 5.68, 8.47, 3.65, 2.38, 6.01, 7.54, 5.43, 5.31 % | -15 / -5 / 5 / 8 % |
+  | gross margin change | 1997-2006: 106.7, 66.2, 383.5, 80.5, -89.2, 8.3, -129.3, -57.8, -168.9, -156.8 bp | -310 / -170 / -20 / 380 bp |
+  | operating margin change | 1997-2006: 39.2, 63.7, 189.3, 85.3, -126.5, 31.2, -127.6, -0.6, -208.7, -52.6 bp | -430 / -210 / 20 / 190 bp |
+
+- **Durability: DURABLE, risk 2.** Each 10-K of FY2006-FY2008 uses "cyclical" only of its fiber markets (asserted), so its business is not
+  called cyclical; the kind changes the label only. No registry theme live on these dates covers health and hygiene products (OFFSHORE is
+  scoped to IT services), so the watch list is empty and the builder refuses events, a change of name and any other live theme.
+- **Seams left in, as published:** 1997 net sales are before EITF 01-9 (later years restated for it), 1997-1999 include the Neenah
+  businesses, and goodwill was amortized to 2001.
+- **Adds nothing:** the October 2009 and earlier cost, inflation, tax and pension assumptions (components), the 2009 organization
+  optimization initiative ahead of its quarter, the segment 8-K of 2007-04-12 and the repurchase programs.
+- **Anachronism list:** Halyard (2014-07-22), Softex (2020-09-03) and Thinx (2022-04-15) join `taxonomy_eras.json` (approximate, full-text
+  search under CIK 55785). No fact sheet, builder or template in the repository names them; the models of other tickers were not searched
+  (they are outside the sparse checkout).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates,** with no warning. A first run warned of "2068", a segment's $1.2068B; it is now written 1.206_8.
+- **Generator:** each figure is read from its own row; each release's growth equals its table of causes, each Q4 release's year equals the
+  10-K's, the segments add up to net sales. 235 of 235 strings are verbatim; `--check` reproduces the sheet.
+- **Controls:** 45, none changes a model dated before its fact's publication; 42 change the first weekly date on or after it, 3 are inert
+  (two FY2007 EPS ranges and the $0.49 dividend, superseded before 2008-01-04).
+- **Scans:** `leak_scan.py --show 9999` 0 hits in 16,648 (model, later token) pairs, the positive control found in 105 of 105;
+  `forward_refs.py` 1 in 70 facts, the plan's end date of December 31, 2008, which the FY2006 10-K states itself; `selftext.py` 0 misses in
+  380 tokens.
+- **Firewall** (after the build was committed): 0 files changed and no planted text at all 13 cutoffs, 0 to 105 dates each. As a positive
+  control, a guide planted on 2008-07-01 reaches 2008-07-03 and not 2008-06-27.
+- **Shared code:** only KMB's entries in the firewall tool and `taxonomy_eras.json`.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 104, FAIR 1 (2009-08-28) of 105 dates; legacy tier BUY on all.** The classes hardly vary, so this range says little about how well
+  the method tells dates apart. All eight robustness variants agree on 85 dates.
+- The P/E runs 10.7x (2009-03-06, $43.92) to 16.3x (2008-01-04) against a window median of 17.6x falling to 16.5x, the 0th-26th percentile. The price
+  is 23% under to 11% over a 14-15x floor. Ratio B is -0.20 to 0.50.
+- **2009-07-24 to 2009-10-16 is the soft spot:** BASE is +4.4%/yr on the 1-2% organic guide while volume and net sales sit at BEAR.
+
+How far each call moves the classes (the 105 dates rebuilt with one encoding changed, classified offline; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at its BEAR value | 45 (37 CHEAP to RICH, 7 CHEAP to FAIR, 1 FAIR to RICH) | 0 |
+| a five-year P/E window | 22 (20 CHEAP to RICH, 1 CHEAP to FAIR, 1 FAIR to RICH) | 17 |
+| no EPS guide, the last full year's EPS | 8 (5 CHEAP to FAIR, 3 to RICH) | 4 |
+| BASE on the year's net sales range, currency in | 8 (to RICH, 2009-07-31 to 2009-10-16) | 0 |
+| 2000 and 2001 at the company's $3.32 and $3.27 | 6 (2 to FAIR, 4 to RICH, 2009-08-14 to 2009-10-16) | 0 |
+| EPS as reported throughout and no adjusted guide | 4 (2 CHEAP to RICH, 1 CHEAP to FAIR, 1 FAIR to CHEAP) | 3 |
+| EPS as reported throughout, or in 2005-2008 only, guides as published | 1 (FAIR to CHEAP) | 0 |
+| BASE on the latest quarter's organic growth throughout | 1 (FAIR to CHEAP) | 0 |
+| every data signal at its XBULL value | 1 (FAIR to CHEAP) | 0 |
+| the FY2009 words read as +1-3%; the 8-K of 2008-07-14 unread | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the signals, chosen by a builder who knows 2008-2009 brought a commodity shock, a strong dollar and falling volumes (they are PG's set; rule T
+  sets the thresholds, on only five annual values for organic sales and volume);
+- the strategic cost reduction plan read as a one-off (1 class; 4 without its guides);
+- 2000 and 2001 as reported (6 classes);
+- the ten-year window, method r2 as written (22 classes on five years);
+- organic growth, not the net sales range, as BASE in 2009 (8 classes);
+- the FY2007 revenue range used on 3 dates and Q4 2008's organic growth on 12 (1 class together with the later guides);
+- DURABLE (label only), and the parts of the filings listed as not read.
+
+For the next range (2010-2013): write a sibling generator that reads this sheet and appends in date order (the builder asserts the order).
+FY2009 enters with the Q4 2009 release (2010-01-22). From then decide whether EPS that includes the 2009 severance costs needs a figure without them, and
+read each 10-K's words on cyclicality. CLOUD goes live on 2012-10-30 and needs its reading added to `THEMES_READ`.
+
+The hindsight results are in `staging/retrospective/KMB/FINDINGS.md`: hypotheses, never inputs.
+
+### KMB 2010-2013: 209 weekly dates, 2010-01-08 to 2013-12-31 (none refused)
+
+Built on 2026-12-23 from the branch of 2008-2009 (794f0e564a), with the same method, engine and rule-T thresholds. `gen_kmb_2010.py` reads the sheet,
+asserts every fact published before 2010-01-01 unchanged (a hash) and appends in date order; the 105 earlier models rebuild byte for byte.
+`gen_kmb.py --check` therefore no longer matches the sheet on disk: it still generates the 2008-2009 part.
+
+```bash
+python3 retro/tools/edgar.py fetch 55785 DIR --from 2010-01-01 --to 2014-02-28 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/kmb/gen_kmb_2010.py --filings DIR  # extends retro/facts/KMB.json, writes DIR/checklist_kmb_2010.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_kmb_2010.json # 325/325
+python3 retro/build_kmb.py --weekly 2010-01-04 2013-12-31      # 209 dates
+python3 retro/generators/kmb/controls_kmb.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31   # 66 controls
+python3 retro/generators/kmb/sens_kmb_2010.py SCRATCH          # the calls below
+```
+
+Read, by the session's model directly: the 16 earnings releases of Q4 2009 to Q3 2013 (headline, outlook, income statements, table of causes, adjusted
+figures), Items 1, 1A, 6, 7 and the rows used of the FY2009-FY2012 10-Ks, and the 8-Ks of 2012-01-24, 2012-10-24 and 2013-11-15. The other
+8-Ks (officers, votes, notes offerings) were read by item and searched for guidance: none has any. **Not read:** the 10-Qs, proxy statements and
+calls. Of the FY2013 10-K (2014, after the range) only the quarterly stock prices were read, to check Yahoo's; nothing of it or of the Q4 2013 release
+is in the sheet. Source ids `KC25`-`KC44`. Every rule below was fixed before any class was seen, and none was changed after the sensitivities.
+
+- **Prices as traded:** 48 of 48 quarterly highs, lows and closes of 2010-2013 agree with the 10-Ks.
+- **Release timing.** Eleven releases were accepted before the open, five during the session (2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26,
+  2012-10-24, 09:30-09:48 ET). Five releases fell on a Friday, so the week's date is the release day itself (2010-01-22, 2010-07-23, 2012-04-20,
+  2013-01-25, 2013-04-19): its close is after the filing. All four 10-Ks were accepted during the session and count from their own day.
+- **EPS, the section's rule, each year tested on its own Q4 release:**
+  - **2009 $4.52, as reported.** It includes $128M of severance ($91M after tax, about $0.22 a share), but the release adjusts only 2008 and no later
+    filing of the range prints a 2009 figure without it; it is far from the distorted-year test. A derived $4.74 moves no class.
+  - **2010 $4.68** (reported $4.45), without the first quarter's Venezuelan remeasurement charge; **2011 $4.80** ($3.99), without the pulp and
+    tissue restructuring and a Colombian tax charge; **2012 $5.25** ($4.42), without that restructuring and the European strategic changes. Both
+    plans have a stated cost and a stated end (December 31, 2012 and 2014): the reading of the 2005-2008 plan. Three plans in eight years
+    argue for GAAP more strongly than before; the sensitivity is large (below).
+  - **2008 is $4.13** from the FY2009 10-K vintage: the 2009 two-class method recast it, and the Q4 2009 release prints the adjusted figure on the new basis.
+    2005-2007 keep $3.78, $3.90 and $4.25, as no filing prints them adjusted and recast (the reported figures move by at most $0.01).
+- **Current-FY EPS:** the midpoint of the latest adjusted range: FY2010 $4.80-5.00, $4.60-4.70 (Q3); FY2011 $4.90-5.05, $4.80-5.05, $4.80-4.90 (Q3);
+  FY2012 $5.00-5.15, $5.05-5.20 (Q2), $5.15-5.25 (Q3); FY2013 $5.50-5.65, $5.60-5.75 (Q1), $5.65-5.75 (Q3). Words beside a repeated range ("toward the
+  low end", "in the lower half", "less likely ... in the upper half") are shown and change nothing.
+- **Forward growth:** each year's organic sales range: 2-3%, 3-4%, 2-4%, 2% (2010); 2-3%, 2-4%, 2-3% (2011); 3-4%, 4-5% (2012); 3-5% (2013). A release that
+  restates none keeps the last one (Q1 and Q3 2012, 2013). "Adjusted operating profit growth" is in dollars, not a margin: no guided step.
+- **Dividends,** from the first filing read that states the rate: $0.66 (2010-04-22), $0.70 (2011-01-25, with the declaration), $0.74 (2012-04-20), $0.81
+  (2013-04-19). The FY2011 and FY2012 10-Ks give the increase only as a rounded percentage.
+- **Signals, where the releases' tables change:**
+  - **Organic sales** is net sales growth less the table's currency points and its points of acquired (Q4 2009 to Q4 2010) or restructuring volume (from
+    Q4 2011): rule T's own definition. **Volume** is the table's organic volume. The three quarters whose table has one volume column use it.
+  - **The gross margin** follows the section's rule, as reported until the company prints an adjusted one. The first release that does is Q1 2012 ("a 250
+    basis point improvement in adjusted gross margin", reproduced from its line items at 246bp); from Q2 2012 the tables print it. The 2011 quarters
+    therefore carry restructuring charges ($82M, $85M, $95M, $145M in cost of products sold) and sit at BEAR or BASE. This is the range's most
+    visible seam: the line items were public in 2011 (11 classes, below).
+  - **The operating margin** uses the release's adjusted figure for either quarter, else the reported one.
+- **Durability: DURABLE, risk 2.** The FY2009 and FY2010 10-Ks use "cyclical" only of fiber markets, the FY2011 and FY2012 10-Ks not at all (asserted).
+- **CLOUD (live from 2012-10-30):** scoped to on-premise hardware, storage and data centers. None of the four 10-Ks uses the word "cloud" (asserted):
+  out of the business, recorded in `THEMES_READ`, watch list empty.
+- **The Health Care spin-off study adds nothing.** The 8-K of 2013-11-15 announces management may "pursue a potential tax-free spin-off"; it is not
+  approved and changes no guided number (the ABT and ONE Gas reading), so the 7 dates from 2013-11-15 do not mention it.
+- **Adds nothing:** the I-Flow and Jackson Safety purchases (their points leave organic growth), notes offerings, repurchase targets, cost and tax assumptions,
+  and the renaming of K-C Professional & Other to K-C Professional (from the FY2012 10-K, label only).
+- **Builder:** two optional raw fields, a release accepted during the session on its own date, CLOUD's reading, and the engine's comment on a value's basis,
+  replaced where a print has another basis. No shared code and no rule changed.
+
+Controls and checks (before any outcome):
+- `retro_tool run` passes on all 209 dates. 46 carry a warning for "2014", the stated end of the European plan.
+- **Controls:** 66 of 66 change the first weekly date on or after their publication, none an earlier one.
+- **Scans:** `leak_scan.py` 0 hits in 68,051 pairs (positive control 209 of 209); `forward_refs.py` 1, the same stated 2014 end; `selftext.py` 5 tokens in 577,
+  the month label "October" and "Neenah Paper" (in the FY2004 10-K, not in this range's download).
+- **Firewall:** 0 files changed and no planted text at 24 cutoffs (2010-01-01, each of the 20 source dates, 2012-10-30, 2013-11-15, 2014-01-01; 105 to 314 dates).
+  Positive control: a guide planted on 2012-09-05 reaches 2012-09-07 and not 2012-08-31.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 90, FAIR 1, RICH 118.** CHEAP on every date to 2011-09-16, FAIR on 2011-09-23, then RICH but for 2011-11-25. Tiers: BUY 117, ACCUMULATE 10,
+  WATCHLIST 22, AVOID 60. All robustness variants agree on 126 dates.
+- The P/E runs from 12.0x (2010-02-12, $58.86) to 19.2x (2013-11-15, $109.26), from the 5th to the 100th percentile of its window, whose median is
+  15.4-16.5x. The price is 14% under to 37% over the EPP floor.
+- BEAR eases from -6.9%/yr to -2.8%/yr on 2011-01-26, when 2000, and with it the change into 2001, leaves the ten years.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at its XBULL value | 59 (28 RICH to CHEAP, 30 to FAIR, 1 FAIR to CHEAP) | 0 |
+| every data signal at its BEAR value | 57 (52 CHEAP to RICH, 4 to FAIR, 1 FAIR to RICH) | 0 |
+| a five-year P/E window | 56 (55 CHEAP to RICH, 1 FAIR to RICH) | 74 |
+| EPS as reported in every history year, guides as published | 50 (29 RICH to CHEAP, 20 to FAIR, 1 FAIR to CHEAP) | 41 |
+| no EPS guide, the last full year's EPS | 23 (21 CHEAP to RICH, 1 to FAIR, 1 FAIR to RICH) | 47 |
+| EPS as reported in every history year and no adjusted guide | 20 (13 CHEAP to RICH, 6 to FAIR, 1 FAIR to RICH) | 61 |
+| BASE on the year's net sales range, currency in | 12 (11 RICH to CHEAP, 1 FAIR to CHEAP) | 32 |
+| BASE on the latest quarter's organic growth throughout | 11 (6 RICH to CHEAP, 5 others) | 18 |
+| the gross margin without the charges in cost of products sold from 2010 | 11 (10 RICH to CHEAP, 1 to FAIR, 2011-10-25 to 2012-03-09) | 0 |
+| EPS as reported in 2010-2012 only | 6 (2 RICH to CHEAP, 3 to FAIR, 1 FAIR to CHEAP) | 22 |
+| the guides' words read as numbers | 2 (to RICH) | 1 |
+| 2009 at a derived $4.74 | 0 | 3 |
+| 2000 and 2001 at the company's $3.32 and $3.27 | 0 | 2 |
+| the gross margin as reported throughout; organic growth net of currency alone; total volume | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the 2011-2012 restructuring and the European changes read as one-offs beside the 2005-2008 plan (6 classes for 2010-2012, 50 with every year);
+- the 2011 gross margin as reported (11 classes), the section's rule kept though the line items were public;
+- the ten-year window (56 classes on five years) and the five signals, chosen for 2008-2009 by a builder who knew the later years;
+- the spin-off study left out of the text; 2009 as reported (no class); DURABLE (label only).
+
+For the next range (2014-2017): FY2013 enters with the Q4 2013 release (accepted 2014-01-24). Decide its basis on that release first. The European plan runs to
+the end of 2014 and Venezuela was devalued in February 2013. The builder stops at 2014-11-03 until Yahoo's 1.043 factor for that day is encoded; what
+the company says of a spin-off enters from its own filings. The controls script takes `--from --to --start --end`.
+
+### KMB 2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29 (none refused)
+
+Built on 2026-12-23 from the branch of 2010-2013 (8d456ce82f), with the same method, engine and rule-T thresholds. `gen_kmb_2014.py` reads the sheet,
+asserts every fact published before 2014-01-01 unchanged (a hash) and appends in date order; the 314 earlier models rebuild byte for byte. The
+`--check` of the two earlier generators no longer matches the sheet on disk: they still generate their own parts.
+
+```bash
+python3 retro/tools/edgar.py fetch 55785 DIR --from 2010-01-01 --to 2018-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/kmb/gen_kmb_2014.py --filings DIR  # extends retro/facts/KMB.json, writes DIR/checklist_kmb_2014.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_kmb_2014.json # 379/379
+python3 retro/build_kmb.py --weekly 2014-01-06 2017-12-31      # 208 dates
+python3 retro/generators/kmb/controls_kmb.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31   # 72 controls
+python3 retro/generators/kmb/sens_kmb_2014.py SCRATCH          # the calls below
+```
+
+Read, by the session's model directly: the 16 earnings releases of Q4 2013 to Q3 2017 (headline, outlook, income statements, table of causes,
+reconciliations), the rows and sentences used of Items 1, 1A, 6, 7 and 8 of the FY2013-FY2016 10-Ks, and the 8-Ks of 2014-10-07 and 2014-11-05 (two). The
+other 8-Ks were read by their items and opening lines (officers, votes, by-laws, the pension annuity purchase, a repurchase programme, notes
+offerings). **Not read:** the 10-Qs, proxy statements, calls, the pro forma statements of 2014-11-05 and Halyard's own filings. Of the FY2017 10-K
+(2018, after the range) only the quarterly stock prices were read, to check Yahoo's; the Q4 2017 release was downloaded, not opened. Source ids `KC45`-`KC67`.
+The rules below were fixed before any class was seen, and none was changed after the sensitivities.
+
+- **Prices as traded, and the Health Care spin-off.** One Halyard Health share for every eight Kimberly-Clark shares, at the end of 2014-10-31 (8-Ks of
+  2014-10-07 and 2014-11-05). Yahoo books it as a 1043:1000 split on 2014-11-03. It is a `distributions` record (the SO, OKE, HON and MMM rule): from that
+  day the factor is undone for the days before it, so the window's earlier days carry Health Care. 48 of 48 quarterly highs, lows and closes of
+  2014-2017 agree with the 10-Ks, which say their own prices are not adjusted for it either.
+- **What the text says of the spin-off** comes from the filings (`spin_off_updates`): pending from the Q4 2013 release on (2014-01-24), its terms from
+  2014-10-07, completed from 2014-11-05 to the FY2014 10-K. The 2 dates before 2014-01-24 do not mention it (the 2010-2013 reading).
+- **Release timing.** All 16 releases were accepted before the open (08:07-09:22 ET). Three fell on a Friday, so the week's date is the release day
+  itself (2014-01-24, 2015-01-23, 2016-04-22). The FY2014 10-K was accepted before the open, the other three during the session.
+- **Five history vintages:** the FY2013-FY2016 10-Ks and **the 8-K of 2014-11-05 (08:48 ET), which recasts 2010-2013 without Health Care** (sales, reported
+  EPS, segments). Net sales are recast from 2010 and as first published to 2009, so 2010 falls 4.1% from 2009: a seam, as published.
+- **EPS, the section's rule, each year tested on its own Q4 release:**
+  - **2013 $5.77** (reported $5.53), then **$5.24** from continuing operations ($5.01) from 2014-11-05: the Q3 2014 release already prints it.
+    **2014 $5.51** ($3.91), **2015 $5.76** ($2.77), **2016 $6.03** ($5.99). They leave out the European changes, the 2014 Organization Restructuring
+    (a stated cost and a stated end, the end of 2016), Venezuelan charges, 2015's pension settlements ($835M after tax) and smaller listed items.
+    This is the fourth plan since 2005, so the case for GAAP is stronger again; here it moves one class.
+  - **2010-2012 keep $4.68, $4.80 and $5.25, with Health Care.** No filing prints them adjusted and without it (reported, continuing: $4.11, $3.52,
+    $3.91). Two readings of this section conflict: 2000-2001 went to the reported continuing figure, 2005-2007 kept the adjusted one when a recast
+    printed none. The second is followed (also AWK's and PSX's), because the prices of those years carry Health Care too and the one-offs ($0.81
+    and $0.83 in 2011 and 2012) are larger than the business. The other reading moves no class.
+- **Current-FY EPS:** the midpoint of the latest range. FY2014 $6.00-6.20, $6.00-6.15 (Q2), $5.93-6.03 (Q3, ten months of Health Care), and from the recast
+  **$5.46-5.56 from continuing operations**, the same release's own split. FY2015 $5.60-5.80, $5.65-5.80, $5.70-5.80; FY2016 $5.95-6.15, $5.95-6.05 (Q3);
+  FY2017 $6.20-6.35, plain diluted EPS. "At the low end" (Q2 and Q3 2017) is shown and changes nothing. The GAAP ranges beside the
+  adjusted ones, in the reconciliations and two 10-Ks, are not used.
+- **Forward growth:** each year's organic sales range: 3-5% (2014, 2015), 4-5% (Q3 2015), 3-5% (2016), 2% (Q3 2016), about 2% (Q4 2016), 1-2% (Q1 2017). Words keep the
+  last numbers: "the low end" (Q2 2016), "similar, or up slightly" (Q2 and Q3 2017). No filing states a margin range.
+- **Dividends,** from the first filing read that states the rate: $0.84 (2014-04-21), $0.88 (2015-04-21), $0.92 (2016-04-22), $0.97 (2017-01-24, with the declaration).
+- **Signals.** The year-ago quarter is always the release's adjusted one. The 2017 quarters are as reported, as their releases adjust nothing in them. From
+  Q1 2017 the table of causes prints its total as a whole percentage, so net sales growth is computed from the income statement (as before) and
+  only the rounding is asserted. The releases' own organic column (from Q4 2016) is whole points too and is not used. Q3 2014 keeps Health Care to the Q4 print.
+- **Durability: DURABLE, risk 2.** None of the four 10-Ks uses "cyclical" (asserted).
+- **ECOMMERCE (2015-01-01), STREAMING (2015-08-04), ENERGY_TRANSITION (2015-12-12): out of scope,** each vintage's 10-K quoted (`theme_reads`). The 10-Ks name
+  e-commerce as a channel for the company's goods and list new channels among the risks. It makes the goods and runs no shops, so
+  the watch list stays empty (the PG reading). No 10-K uses "streaming" or "cloud". The company buys energy and holds no reserves.
+- **Adds nothing:** the 40-million-share programme of 2014-11-13, the pension annuity purchase of 2015-02-23, cost, tax and currency assumptions.
+- **Anachronism list:** nothing added; Halyard (2014-07-22) is first named by the model of 2014-10-10, from the 8-K of 2014-10-07.
+
+Controls and checks (before any outcome):
+- `retro_tool run` passes on all 208 dates. 46 carry a warning for "2016", the stated end of the 2014 restructuring.
+- **Controls:** 72; none changes an earlier date. 70 change the first weekly date after publication. The FY2013 10-K's theme readings are inert, and the
+  recast vintage's start on 2015-01-02, when ECOMMERCE is live.
+- **Scans:** `leak_scan.py` 0 hits in 65,499 pairs (positive control 208 of 208); `forward_refs.py` 2, the stated end of 2016 and the
+  distribution record's own first day; `selftext.py` 2 tokens in 733, "Neenah Paper" (in the FY2004 10-K, not in this range's download).
+- **Firewall:** 0 files changed and no planted text at 28 cutoffs (2014-01-01, each of the 22 source dates, 2014-11-03, the three theme dates, 2018-01-01; 314 to 522 dates).
+  Positive control: a guide planted on 2016-09-14 reaches 2016-09-16 and not 2016-09-09.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH on all 208 dates.** Tiers: AVOID 206, WATCHLIST 2 (2017-10-24 and 2017-11-03). With one class, this range says nothing about how well the method tells
+  dates apart.
+- The P/E runs from 17.3x (2014-08-01, $104.90) to 22.7x (2016-04-08, $137.49) against a window median of 15.6-16.5x. The price is 16% to 62% over the EPP
+  floor. Ratio B is infinite on 59 dates.
+- BEAR is -2.8%/yr on every date (2008 against 2007).
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed, classified offline; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at its XBULL value | 2 (RICH to FAIR, 2017-10-24 and 2017-11-03) | 0 |
+| EPS as reported in every history year, guides as published | 1 (RICH to FAIR, 2014-08-01) | 3 |
+| a five-year P/E window | 0 | 45 |
+| EPS as reported in every history year and no adjusted guide; in 2013-2016 only; no EPS guide | 0 | 2 each |
+| 2010-2012 as reported from continuing operations from the recast | 0 | 2 |
+| the spin-off read as a split | 0 | 2 |
+| 2010-2012 adjusted less the discontinued part, derived ($4.34, $4.33, $4.74); 2013 at $5.77 throughout | 0 | 1 each |
+| every data signal at its BEAR value; the total FY2014 range after the spin-off; the recast 8-K unread; 2009 at a derived $4.74; the words read as numbers; BASE on the latest quarter or on the net sales range; the gross margin as reported; organic growth net of currency alone or as the words round it | 0 | 0 |
+
+Judgement calls that could carry hindsight (at most 2 classes each):
+- four restructuring plans read as one-offs in turn, with the 2015 pension settlements and the Venezuelan charges (1 class with every year as reported);
+- 2010-2012 kept with Health Care, and the window's earlier days priced with it (0 classes);
+- the ten-year window (0 classes, 45 tiers on five years) and the five signals, chosen for 2008-2009 by a builder who knew the later years;
+- e-commerce out of scope though the 10-Ks list it among the risks (a watch-list text; no class), and DURABLE (label only).
+
+For the next range (2018-2021): FY2017 enters with the Q4 2017 release (accepted 2018-01-23 08:25 ET). Its EPS basis is to be decided on that release first; the
+FY2017 guide is plain diluted EPS and its quarters are unadjusted. The FY2016 vintage's 2010-2012 still carry Health Care and leave with the
+FY2020-FY2022 vintages. EV (2020-01-01) and CRYPTO (2020-10-21) need readings, in `THEMES_READ` and in each vintage's `theme_reads`. The table of causes prints whole points.
+
+### KMB 2018-2021: 209 weekly dates, 2018-01-05 to 2021-12-31 (none refused)
+
+Built on 2026-12-23 from the branch of 2014-2017 (0712a12d80), with the same method, engine and rule-T thresholds. `gen_kmb_2018.py` reads the sheet,
+asserts every fact published before 2018-01-01 unchanged (a hash) and appends in date order; the 522 earlier models rebuild byte for byte. The
+`--check` of the three earlier generators no longer matches the sheet on disk: they still generate their own parts.
+
+```bash
+python3 retro/tools/edgar.py fetch 55785 DIR --from 2015-01-01 --to 2022-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/kmb/gen_kmb_2018.py --filings DIR  # extends retro/facts/KMB.json, writes DIR/checklist_kmb_2018.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_kmb_2018.json # 410/410
+python3 retro/build_kmb.py --weekly 2018-01-01 2021-12-31      # 209 dates
+python3 retro/generators/kmb/controls_kmb.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31   # 86 controls, two minutes
+python3 retro/generators/kmb/sens_kmb_2018.py SCRATCH          # the calls below, one minute
+```
+
+Read, by the session's model directly: the 16 earnings releases of Q4 2017 to Q3 2021 (headline, outlook, income statements, table of causes,
+reconciliations), the rows and sentences used of Items 1, 1A, 6, 7 and 8 of the FY2017-FY2020 10-Ks, and the 8-Ks of 2018-02-22 and 2020-09-03. The other 8-Ks
+(officers, votes, notes offerings, the risk factor of 2020-03-24) were read by their items and opening lines and searched for guidance: none has any. **Not
+read:** the 10-Qs, proxy statements, calls and the management remarks the company posts on its site from April 2021. The Q4 2021 release and
+FY2021 10-K (2022, after the range) were downloaded, not opened. Source ids `KC68`-`KC88`. The rules below were fixed before any class was seen, and none
+was changed after the sensitivities.
+
+- **Prices as traded.** No new factor in Yahoo's series (asserted). The 10-Ks from FY2018 print no quarterly highs and lows, so this range has no
+  price check against the filings.
+- **Release timing.** All 16 releases were accepted before the open (08:06-09:05 ET). Two fell on a Friday, so the week's date is the release day itself (2021-04-23,
+  2021-07-23). The FY2019 10-K was accepted on 2020-02-13 at 16:28 ET and counts from 2020-02-14; the other three came during the session.
+- **Five history vintages:** the FY2017-FY2020 10-Ks and **the 8-K of 2018-02-22 (15:24 ET)**, which recasts 2014-2017: pension costs other than service cost leave
+  operating profit and the cost of K-C Professional dispensers moves from net sales to cost of products sold. Net sales rise by $85-93M a year,
+  no EPS moves. 2013 stays as published, so 2014 is +1.3% on it instead of +0.8%: a seam. The recast moves no class.
+- **EPS, the section's rule, each year tested on its own Q4 release:**
+  - **2017 $6.23** (reported $6.40), without the net benefit of U.S. tax reform. The year's guide was plain EPS and its first three quarters adjusted
+    nothing, but the Q4 release prints the year both ways and the rule takes the figure without the one-offs.
+  - **2018 $6.61** ($4.03), without the 2018 Global Restructuring Program and tax reform charges; **2019 $6.89** ($6.24), without the programme and a property gain;
+    **2020 $7.74** ($6.87), without the programme, the costs of buying Softex Indonesia and Brazilian tax credits.
+  - The programme is the fifth since 2005. It had a stated cost and a stated end ($1.7-1.9B, 2020) when announced; both have since moved (2021 from the Q2 2020
+    release, $2.0-2.1B from the Q4 2020 one). The case for GAAP is at its strongest here, and this is the call that moves most classes (below).
+  - 2010-2012 keep $4.68, $4.80 and $5.25 with Health Care, as before.
+- **BEAR is -0.2%/yr from 2018-01-24 on,** as 2007 leaves the ten years. That worst year is 2013 against 2012, $5.24 against $5.25: the Health Care seam,
+  not a fall in the business. A clean series would give the 0% cap, so the seam costs about 0.2 points.
+- **Current-FY EPS:** the midpoint of the latest adjusted range: FY2018 $6.90-7.20, $6.60-6.80 (Q2); FY2019 $6.50-6.70, $6.65-6.80 (Q2), $6.75-6.90 (Q3); FY2020
+  $7.10-7.35, withdrawn, $7.40-7.60 (Q2), $7.50-7.65 (Q3); FY2021 $7.75-8.00, $7.30-7.55 (Q1), $6.65-6.90 (Q2), $6.05-6.25 (Q3).
+- **Forward growth:** each year's organic sales range: about 1% (2018); 2%, 3%, 3-4% (2019); 2%, withdrawn, 4-5%, 5% (2020); 1-2%, 0-1%, -2% to 0%, -2% to -1% (2021).
+  Net sales ranges are display only; words ("similar", "down slightly", Q3 2018 and Q3 2019) keep the last numbers. No filing states a margin range.
+- **The withdrawal.** The Q1 2020 release (2020-04-22): "the company is withdrawing its previous 2020 guidance and not providing any additional outlook at
+  this time". A withdrawal voids every earlier guide for its year (the LOW, SHW and WMT rule; guide kind `withdrawn`, new in this builder). So on the
+  13 dates from 2020-04-23 to 2020-07-17 EPS is 2019's $6.89 and BASE is Q1 2020's organic growth, +10.1%, carried forward: +12.1%/yr with the
+  buyback. That quarter was consumers stocking up, as the release itself says; the rate is a method result, not a forecast. BULL and XBULL equal it.
+- **Dividends,** each from its Q4 release, with the declaration: $1.00 (2018-01-23), $1.03 (2019-01-23), $1.07 (2020-01-23), $1.14 (2021-01-25).
+- **Signals.** The table of causes prints whole points throughout. Net sales growth is computed; organic growth is that less the table's currency and its
+  acquired or exited points, so it can differ from the releases' own rounded column by up to a point (10.1% against 11% in Q1 2020). The
+  first three quarters of 2018 are adjusted against year-ago quarters the releases do not adjust, as recast on 2018-02-22 (checked).
+- **Softex Indonesia** (agreed 2020-09-03, 8-K at 17:16 ET) changes no guided number and is not in the models until the Q3 2020 release names it. Its points leave
+  organic growth from Q4 2020.
+- **COVID-19 enters only through the prints and the withdrawal.** The FY2019 10-K predates it, and the risk factor filed on 2020-03-24 gives no figure.
+- **Durability: DURABLE, risk 2.** None of the four 10-Ks uses "cyclical" (asserted).
+- **EV (2020-01-01) and CRYPTO (2020-10-21): out of scope,** read on the 10-Ks in force when they go live (FY2018 on, FY2019 on): neither subject is mentioned
+  (asserted). ECOMMERCE stays a sales channel (the PG reading), though the 10-Ks from FY2018 add that it "potentially intensifies competition by
+  simplifying distribution and lowering barriers to entry". "Cloud" appears once per 10-K from FY2018, in the name of an accounting standard.
+- **Adds nothing:** the savings targets, K-C Strategy 2022 and its medium-term growth objectives, repurchase programmes, the change of chief executive.
+
+Controls and checks (before any outcome):
+- `retro_tool run` passes on all 209 dates. 47 carry a warning for "2020", the restructuring's stated end.
+- **Controls:** 86 of 86 change the first weekly date on or after their publication, none an earlier one.
+- **Scans:** `leak_scan.py` 0 hits in 68,951 pairs (positive control 209 of 209); `forward_refs.py` 1, the same stated end of 2020; `selftext.py` 0 misses in 798 tokens.
+- **Firewall:** 0 files changed and no planted text at 25 cutoffs (2018-01-01, each of the 21 source dates, the two theme dates, 2022-01-01; 522 to 731 dates).
+  KMB's plant now includes a later withdrawal and later EV and CRYPTO readings. Positive control: a guide planted on 2019-08-28 reaches 2019-08-30 and not 2019-08-23.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 177, CHEAP 19, FAIR 13.** CHEAP from 2018-04-24 to 2018-07-20 and on six dates between 2021-02-05 and 2021-03-19 (RICH on 2021-03-12); FAIR on the 13 dates of the
+  withdrawal. Tiers: AVOID 82, BUY 64, WATCHLIST 33, ACCUMULATE 30. All robustness variants agree on 149 dates.
+- **45 RICH dates carry the BUY tier.** The tier reads the price against the BEAR and BULL scenarios, the class reads the signals against the price;
+  falling margins and volumes pull the signals down while the price sits near its floor.
+- The P/E runs from 14.2x (2018-04-20, $100.03) to 23.2x (2021-12-31, $142.92) against a window median of 16.6-19.2x. The price is 1% to 45% over the EPP
+  floor. Ratio B is infinite on one date.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| EPS as reported in every history year, guides as published | 139 (53 RICH to CHEAP, 83 to FAIR, 3 FAIR to CHEAP) | 154 |
+| every data signal at its XBULL value | 95 (59 RICH to CHEAP, 36 to FAIR) | 0 |
+| EPS as reported in every history year and no adjusted guide | 53 (7 RICH to CHEAP, 38 to FAIR, 3 FAIR to CHEAP, 5 CHEAP to FAIR) | 128 |
+| every data signal at its BEAR value | 32 (19 CHEAP to RICH, 13 FAIR to RICH) | 0 |
+| a five-year P/E window | 30 (18 RICH to CHEAP, 12 FAIR to CHEAP) | 105 |
+| 2010-2012 as reported from continuing operations | 25 (16 RICH to CHEAP, 9 to FAIR) | 82 |
+| no EPS guide, the last full year's EPS | 18 (16 CHEAP to RICH, 2 to FAIR) | 91 |
+| EPS as reported in 2017-2020 only | 14 (13 FAIR to RICH, 1 RICH to CHEAP) | 74 |
+| the withdrawal voids the EPS range only | 13 (FAIR to RICH) | 13 |
+| the withdrawal ignored, January's ranges kept | 12 (FAIR to RICH) | 12 |
+| the health care spin-off read as a split | 7 (4 FAIR to RICH, 2 CHEAP to RICH, 1 to FAIR) | 51 |
+| 2010-2012 adjusted less the discontinued part, derived ($4.34, $4.33, $4.74) | 4 (RICH to CHEAP) | 45 |
+| BASE on the latest quarter's organic growth throughout | 1 (RICH to CHEAP) | 12 |
+| BASE on the net sales range, currency and Softex in | 1 (RICH to CHEAP) | 8 |
+| the gross margin as reported | 1 (RICH to CHEAP) | 0 |
+| organic growth as the releases' own column rounds it | 0 | 3 |
+| the recast 8-K unread; organic growth net of currency alone | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- five restructuring plans read as one-offs in turn (139 classes with every year as reported, 14 for 2017-2020 alone);
+- 2010-2012 kept with Health Care (25 classes as reported, 4 on a derived series without it);
+- the withdrawal read as voiding every range for 2020, sales included (12-13 classes);
+- the ten-year window (30 classes on five years) and the five signals, chosen for 2008-2009 by a builder who knew the later years;
+- e-commerce out of scope though the 10-Ks name it as a source of competition (a watch-list text; no class), and DURABLE (label only).
+
+For the next range (2022-2026): FY2021 enters with the Q4 2021 release (accepted 2022-01-26 08:07 ET), not opened yet. The programme's stated end is 2021: decide on
+that release what it still adjusts. 2011 leaves the ten years with the FY2021 vintage and 2012 with FY2022, so the Health Care seam (2013 against 2012)
+goes then. The FY2020 vintage's readings hold EV and CRYPTO; GENAI (2022-11-30) and GLP1 (2023-08-08) need theirs.
+
+### KMB 2022-2026: 259 weekly dates, 2022-01-07 to 2026-12-18 (none refused)
+
+Built on 2026-12-23 from the branch of 2018-2021 (adcd82a97), with the same method, engine and rule-T thresholds. `gen_kmb_2022.py` reads the sheet,
+asserts every fact published before 2022-01-01 unchanged (a hash) and appends in date order; the 731 earlier models rebuild byte for byte. The
+`--check` of the four earlier generators no longer matches the sheet on disk: they still generate their own parts.
+
+```bash
+python3 retro/tools/edgar.py fetch 55785 DIR --from 2022-01-01 --to 2026-12-22 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/kmb/gen_kmb_2022.py --filings DIR  # extends retro/facts/KMB.json, writes DIR/checklist_kmb_2022.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_kmb_2022.json # 480/480
+python3 retro/build_kmb.py --weekly 2022-01-03 2026-12-18      # 259 dates
+python3 retro/generators/kmb/controls_kmb.py --from 2022-01-01 --to 2026-12-31 --start 2022-01-03 --end 2026-12-18   # 117 controls, six minutes
+python3 retro/generators/kmb/sens_kmb_2022.py SCRATCH 1/3      # the calls below, in three parts of a minute
+```
+
+Read, by the session's model directly: the 20 earnings releases of Q4 2021 to Q3 2026 (headline, outlook, income statements, table of causes,
+reconciliations), the rows and sentences used of Items 1, 1A, 6, 7 and 8 of the FY2021-FY2025 10-Ks, and the 8-Ks of 2024-03-27, 2024-12-10, 2025-05-19, 2025-06-05,
+2025-07-25, 2025-11-03, 2025-12-04, 2026-10-15 and 2026-11-02. The other 8-Ks (officers, votes, notes, exchange offers, merger meetings) were read by their
+items and opening lines: none has a sales or EPS range. Of the 10-Qs only the sentence on the joint venture's completion (2026-08-04) was read. **Not
+read:** the proxy statements, the merger registration statement, the calls, the slides the company posts on its site, Kenvue's own filings and the pro
+forma statements of 2026-09-28. Source ids `KC89`-`KC121`. The rules below were fixed before any class was seen, and none was changed after the sensitivities.
+
+- **Prices as traded.** No new factor in Yahoo's series (asserted). The 10-Ks print no quarterly prices, so this range has no price check against the filings.
+- **Listing:** NYSE to 2025-05-29, Nasdaq from 2025-05-30 (8-K of 2025-05-19), same symbol; display only.
+- **Release timing.** All 20 releases were accepted before the open (06:32-08:24 ET). Two fell on a Friday, so the week's date is the release day itself (2022-04-22,
+  2025-08-01). The FY2021 10-K (2022-02-10, 16:44 ET) counts from 2022-02-11 and the 8-K of 2024-12-10 (16:10 ET) from 2024-12-11.
+- **Nine history vintages:** the FY2021-FY2025 10-Ks and four of their own: the new segments (8-K of 2024-12-10: North America, International Personal Care, International
+  Family Care and Professional; segment lines only), two recasts without the international tissue and professional business (2025-07-25: 2023-2024; 2025-12-04: 2022
+  too), and 2026-08-04, when the EPS follow. The 10-Ks give no five-year table any more ("Intentionally Omitted", then "[RESERVED]"), so each supplies its income
+  statement's three years.
+- **A seam in net sales, as published:** 2022 on is without that business and 2021 back with it, so 2022 falls 12.8% from 2021. The ten-year revenue growth turns negative,
+  and the segment bridge's bull case ends below its base.
+- **EPS, the section's rule, each year tested on its own Q4 release:**
+  - **2021 $6.18** (reported $5.35), without the last year of the 2018 programme; decided on that release before anything else was opened. **2022 $5.63** ($5.72), without
+    the net benefit of taking control of Thinx and pension settlements. **2023 $6.57** ($5.21), without a $658M impairment, the sale of the Brazilian tissue business and
+    pension settlements. **2024 $7.30** ($7.55), without the 2024 Transformation Initiative, the gain on the protective equipment business, an impairment and two
+    smaller items. **2025 $7.53** ($6.07), without that initiative, deal costs and tax-law charges.
+  - The initiative is the sixth plan since 2005: a stated cost ($1.5B) and a stated end (2026) when announced, both unchanged in the FY2025 10-K.
+  - **From 2026-08-04 the EPS from 2022 are from continuing operations: $4.81, $5.67, $6.16, $6.12.** The company kept the business in its headline EPS and outlook "until the
+    close of the joint venture transaction"; the close (2026-07-01) is first in the filings of 2026-08-04. This is the Health Care rule of 2014. 2016-2021 keep it, as no
+    filing prints them without. The switch cuts the current-year EPS by 19% in one day and lifts the P/E window's median from 18.9x to 20.5x, because the prices of
+    2022-2026 carried the business; the sale's cash stays with the company and is in no figure. It moves 15 classes, the last date's among them.
+- **BEAR is -20.2%/yr from 2022-01-27** (2021 against 2020), and -22.2% from 2026-08-05: 2022 without the business against 2021 with it, a seam.
+- **Current-FY EPS.** FY2022 $5.60-6.00 throughout ("at the lower end" is shown and changes nothing). FY2023 is guided as growth on FY2022's adjusted $5.63 and converted
+  (the UPS `eps_growth` rule, new in this builder): 2-6%, 6-10%, 10-14%, 15-17%. **From 2024 every outlook is in words before currency effects** ("a low-teens
+  percentage rate"; "flat"), so no range is used and the last full year's EPS stands: $6.57, $7.30, $7.53, $6.12. The words are shown (`eps_words`).
+- **Forward growth:** organic sales ranges of 3-4%, 4-6%, 5-7% (2022), 2-4%, 3-5%, 4-5% (2023) and 3-4% (Q3 2024). The other outlooks from 2024 are words, from 2025 set against category
+  growth ("to outpace", "in line to ahead of", "approximately 100 basis points below"), so BASE takes the latest quarter's organic growth.
+- **A guided margin step, the section's first:** the year's adjusted operating margin "up 150 basis points at the midpoint" (Q2 2023) and up 170 (Q3 2023), on FY2022's 12.97%
+  (the PM, HON and SPGI rule; `fy_margin`). BASE is +15.9% and +17.6%/yr on those 26 dates, a method result, and the step is also the margin signal.
+- **Dividends:** $1.16 and $1.18 from the Q4 releases; $1.22, $1.26 and $1.28 from the Q1 releases' income statements, the first filing read that states each. So the first weeks of 2024-2026
+  carry the old rate.
+- **Signals.** One decimal in the table of causes from Q4 2024. Where a release adjusts no gross or operating profit the reported figure is the adjusted one. From Q2 2025
+  sales and margins are continuing operations against the recast year-ago quarter; the quarter's EPS is attributable to Kimberly-Clark until Q1 2026.
+- **The two deals are text only** (`deal_updates`), each from the first filing that makes it public: the joint venture with Suzano from 2025-06-05, completed 2026-08-04; Kenvue from
+  2025-11-03, completed 2026-11-02. **On the 7 dates from 2026-11-06 the model is Kimberly-Clark without Kenvue:** its sales, earnings and debt and the shares issued for it are
+  in no filing's quarterly figures yet, and the outlook of 2026-11-05 is "standalone". Read those dates with that in mind.
+- **The preliminary results of 2026-10-15 are no print** (the WM and WFC rule); they repeat the outlook and move no class.
+- **Durability: DURABLE, risk 2.** None of the five 10-Ks uses "cyclical" (asserted).
+- **GENAI (2022-11-30) and GLP1 (2023-08-08): out of scope,** as EV, CRYPTO and the earlier themes, each 10-K quoted. Artificial intelligence is first named in the FY2024 10-K, as a tool
+  and a security and patent risk; no 10-K names these drugs or obesity.
+- **Adds nothing:** the growth algorithm and savings targets of 2024-03-27, repurchases, notes and exchange offers, the insurance recovery and tariff refunds (as each release treats them).
+- **Anachronism list:** Suzano (2025-06-05) and Arbex (2026-08-04) join `taxonomy_eras.json`; Kenvue was there.
+
+Controls and checks (before any outcome):
+- `retro_tool run` passes on all 259 dates. 46 carry a warning for "2026", the initiative's stated end.
+- **Controls:** 117 of 117 change a date on or after their publication, none an earlier one; 116 from the first weekly date (the listing's note shows from its effective day). The script now takes
+  `--part` and checks its unaltered build against the models on disk.
+- **Scans:** `leak_scan.py` 0 hits in 121,968 pairs (positive control 259 of 259); `forward_refs.py` 3, the same stated end of 2026; `selftext.py` 0 misses in 1,310 tokens.
+- **Firewall:** 0 files changed and no planted text at 37 cutoffs (2022-01-01, each of the 32 source dates, 2022-11-30, 2023-08-08, 2025-05-30, 2026-12-19; 731 to 990 dates). KMB's plant now
+  includes later growth-stated, worded and margin guides, later GENAI and GLP1 readings and later statements of both deals. Run in four separate copies of the checkout, one
+  cutoff at a time in each. Positive control: a guide planted on 2024-06-11 reaches 2024-06-14 and not 2024-06-07.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 176, CHEAP 68, FAIR 15.** RICH to 2023-07-21, then CHEAP on most dates from 2023-09-22 to 2024-01-19 and from 2025-09-26 to 2026-07-31, and again from 2026-09-11 to 2026-10-09. Tiers: AVOID 148, BUY 51, WATCHLIST 39, ACCUMULATE
+  21. All robustness variants agree on 210 dates.
+- **The last date, 2026-12-18: RICH, tier WATCHLIST** ($102.83, 16.8x, 1% under the floor). It hangs on calls: CHEAP with the joint venture business kept in EPS, with the EPS outlook read as
+  a number, or on a five-year window.
+- The P/E runs from 12.7x (2026-05-15, $95.91) to 24.2x (2023-04-21, $141.57). The price is 20% under to 42% over the EPP floor. Ratio B is infinite on 18 dates.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed, classified offline; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| EPS as reported in every history year, guides as published | 79 (27 RICH to FAIR, 21 to CHEAP, 15 FAIR to CHEAP, 14 CHEAP to FAIR, 2 to RICH) | 124 |
+| EPS as reported in every history year and no EPS guide | 65 (16 RICH to FAIR, 18 to CHEAP, 15 FAIR to CHEAP, 14 CHEAP to FAIR, 2 to RICH) | 107 |
+| every data signal at its XBULL value | 51 (40 RICH to FAIR, 1 to CHEAP, 10 FAIR to CHEAP) | 0 |
+| every data signal at its BEAR value | 43 (15 FAIR to RICH, 24 CHEAP to RICH, 4 to FAIR) | 0 |
+| EPS as reported in 2021-2025 only | 38 (23 CHEAP to FAIR, 7 to RICH, 6 RICH to FAIR, 2 FAIR to CHEAP) | 73 |
+| no EPS guide, the last full year's EPS | 27 (16 CHEAP to FAIR, 2 to RICH, 8 FAIR to RICH, 1 RICH to FAIR) | 30 |
+| no guided margin step in 2023 | 26 (11 CHEAP to FAIR, 7 to RICH, 8 FAIR to RICH) | 26 |
+| EPS from continuing operations already from 2025-07-25 | 22 (9 CHEAP to RICH, 8 to FAIR, 5 FAIR to RICH) | 48 |
+| the 2024-2026 words read as numbers, EPS and organic sales | 18 (14 RICH to CHEAP, 3 to FAIR, 1 FAIR to CHEAP) | 42 |
+| the same, EPS only | 16 (10 RICH to CHEAP, 5 to FAIR, 1 FAIR to CHEAP) | 42 |
+| a five-year P/E window | 16 (10 RICH to CHEAP, 5 to FAIR, 1 FAIR to CHEAP) | 42 |
+| the joint venture business kept in EPS after 2026-08-04 ($7.53) | 15 (RICH to CHEAP) | 19 |
+| BASE on the year's net sales range (2022, 2023) | 7 (5 CHEAP to FAIR, 2 FAIR to RICH) | 16 |
+| organic growth net of currency alone | 7 (FAIR to RICH) | 12 |
+| the gross margin as reported | 4 (2 CHEAP to FAIR, 2 FAIR to RICH) | 0 |
+| BASE on the latest quarter's organic growth throughout | 2 | 8 |
+| the words read as numbers, organic sales only | 2 | 7 |
+| 2012 as reported from continuing operations | 2 (RICH to FAIR) | 2 |
+| the health care spin-off read as a split | 1 | 0 |
+| the preliminary results of 2026-10-15 as a print; organic growth as the releases state it | 0 | 1 each |
+| the recasts of 2025 unread | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- six restructuring plans read as one-offs in turn, with the 2023 impairment (79 classes with every year as reported, 38 for 2021-2025 alone);
+- the day the EPS leave the joint venture business out (15 classes later, 22 earlier), which decides the last date's class;
+- outlooks in words not turned into numbers (18 classes), and the 2023 margin step taken as method r2 has it (26);
+- the ten-year window (16 classes on five years) and the five signals, chosen for 2008-2009 by a builder who knew the later years;
+- Kenvue in no figure after its completion (7 dates; not measured, as no filing gives the combined quarter), GENAI and GLP1 out of scope (label and watch list only).
+
+<!-- end of KMB -->
+
+## CL (Colgate-Palmolive Company): the hundred-and-twenty-seventh ticker, in staging, 2008-2026
+
+The CL series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/CL.json`, generated by `retro/generators/cl/gen_cl.py`), builder (`retro/build_cl.py`, the ECL builder of 2008-2009 with
+Colgate's fields) and engine (`retro/templates/cl_engine.py.tmpl`, the ECL engine with Colgate's signals and its own rule-T thresholds).
+The sections of PG, PEP, NKE, ECL and DVN were read as precedents for method encodings only; no figure, threshold, outcome or finding of
+another ticker enters a CL model, and the other tickers of this batch (COST, KO, KMB, KHC, TGT, MO, MDLZ, OR) are separate. No 2026
+analysis was opened. The method is still r2. Outputs go to `staging/retrospective/CL/`. The owner asked for 2008-2009 ("Find newest code. Do
+retrospective analysis for CL (Colgate-Palmolive), 2008-2009. Same rules as before."); the code is the branch
+`claude/peaceful-davinci-c5bicu` at 16e6949f5f (123 tickers), as the coordinating session named it; nothing else was merged in.
+
+```bash
+python3 retro/tools/edgar.py index 21665 <dir>
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 1998-01-01 --to 2006-12-31 --forms 10-K 10-K405
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 2006-10-01 --to 2009-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 21665 <dir> --acc 0001193125-06-011241
+python3 -I retro/generators/cl/gen_cl.py --filings <dir>                    # -> retro/facts/CL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_cl.json                  # 319/319
+python3 retro/build_cl.py --weekly 2008-01-01 2009-12-31                   # 105 dates, 2008-01-04 .. 2009-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CL/20*/ --no-index
+python3 retro/generators/cl/controls_cl.py; python3 retro/generators/cl/sens_cl.py <scratch>
+python3 retro/tools/leak_scan.py CL --show 9999; python3 retro/tools/forward_refs.py CL
+python3 -I retro/tools/selftext.py CL --filings <dir> --allow CIK
+for c in 2008-01-11 2008-01-31 2008-02-28 2008-04-30 2008-07-29 2008-10-30 2009-01-29 2009-03-02 2009-04-30 2009-05-01 2009-07-30 \
+         2009-10-29 2010-01-01; do python3 retro/tools/firewall.py $c CL; done
+```
+
+**A full-data batch.** `www.sec.gov`, `data.sec.gov` and the full-text search served `edgar.py`'s default generic client name (no contact
+address). Read by the session's model in scripted excerpts, with no delegated transcription: the earnings releases of Q4 2005 and Q4 2006
+to Q3 2009 (8-K Item 2.02, exhibit 99: the income statement as reported and excluding restructuring and other items, the sales
+components, the headlines and the outlook); the ten-year summaries, statements, EPS notes, segment tables, price and dividend tables and the quoted
+sentences of the FY2005-FY2008 10-Ks; the statements, EPS notes and net sales sentences of the FY1997-FY2004 10-Ks; the dividend
+sentences of the three first-quarter 10-Qs; and the item text of every other 8-K of 2007-2009 (officers, directors, by-laws, annual
+meetings, an accountant of the savings plan, a benefit plan's trading suspension). **Not read:** the rest of the 10-Qs and 10-Ks, the proxy
+statements, the webcasts the releases point to (never filed), the Q4 2003 release beyond its EPS lines and the other releases before Q4 2006 but Q4 2005's. Nothing
+accepted after 2009-12-31 was downloaded (the full-text search for the anachronism dates returned later filings' names and dates only). Each source's date is EDGAR's acceptance time (before 2003 the filing date only); the source ids are
+`CL1`-`CL28`. Decided on 2026-12-23, before any CL outcome was computed:
+
+- **The company, its listing and the price series.** Colgate-Palmolive Company, NYSE: CL on every date. Yahoo's series carries a
+  two-for-one split after the range (2013-05-16), so the builder multiplies every price back to the shares of the as-of date (`LATER_SPLITS`, the UNP
+  and SHW rule) and names it in no model: $78.78 on 2008-01-04, $56.05 on 2009-03-06, $82.15 on 2009-12-31. The generator checks this against
+  the 10-Ks: the quarterly highs and lows of 2005-2008 (closing prices) agree to the cent, and so do the ten year-end closes of 1999-2008. The
+  1999 split (Yahoo 1999-07-01) lies inside the windows; every per-share fact was published after it, so its record restates nothing.
+- **Release timing.** All eight earnings 8-Ks of the range, and the Q3 2007 one before it, were accepted before the open, none on a Friday; each week's date is the next trading
+  day (2008-02-01, 2008-05-01, 2008-07-30, 2008-10-31, 2009-01-30, 2009-05-01, 2009-07-31, 2009-10-30). The FY2006 and FY2007 10-Ks
+  came during the session (2007-02-23, 2008-02-28); FY2008's came on Friday 2009-02-27 at 16:30 ET and counts from 2009-03-02. Each Q4 print's full
+  year extends the history until its 10-K (four and five weekly dates).
+- **Three history vintages,** each the ten fiscal years to the latest one from the 10-K's Historical Financial Summary: FY2006 (1997-2006), FY2007 and
+  FY2008. The three agree on every shared year (asserted), so there is no seam between them; sales to 2001 are on the 2002 reclassification
+  basis throughout. Diluted shares come from each year's latest EPS note.
+- **EPS: diluted EPS, at the company's figure excluding the 2004 Restructuring Program and a few other listed items where a release prints it**
+  (the ACN rule). The program has a name, a start (December 2004) and an announced end (2008), and the other items are gains on brand sales, tax items,
+  pension charges and a product recall. The years: 1997 $1.13, 1998 $1.30, 1999 $1.47, 2000 $1.70, 2001 $1.89, 2002 $2.19, 2003 $2.46 as reported (no
+  release prints one without 2003's $0.04 net gain); 2004 $2.42 (GAAP $2.33), 2005 $2.64 ($2.43), 2006 $3.00, then $2.91 ($2.46), 2007 $3.38 ($3.20), 2008 $3.87
+  ($3.66). No year meets the AAPL FY2002 test or its mirror (the largest charge, 2006's $286M after tax, is 21% of its net income). A seam as published: options
+  are expensed from 2006 (SFAS 123R, modified prospective); the company put the effect on earlier years at about 3%.
+- **2006 has two figures.** Until 2008-01-31 the only published one was the Q4 2006 release's $3.00, which also excludes the first-year cost of SFAS 123R
+  ($0.09). That cost recurs, but the figure is used as published: it is the company's, it leaves out an accounting change, and it is on the basis of
+  the years before. The Q4 2007 release prints 2006 without its one-offs only, $2.91, which replaces it from that day (`prior_eps`, the MMM encoding). It
+  touches four dates; GAAP $2.46 there would turn all four from CHEAP, and $2.91 (derivable then, but printed nowhere) none.
+- **Current-FY EPS: the last full year's** (the rollover rule), because no release gives a range: "double-digit earnings per share growth" is a one-sided bound
+  (the PEP, SPGI and SYK rule), "mid-teens" is words, and "comfortable with external profit expectations" is neither. So FY06's $3.00 stands on 4 dates,
+  FY07's $3.38 on 52 and FY08's $3.87 on 49. Each phrase is shown in the guide line.
+- **Forward revenue growth: the latest quarter's organic sales growth** (the LLY, MMM and ECL rule), as sales are never guided in numbers. From Q3 2008 the
+  release prints it; before that it is the release's volume growth excluding divested businesses plus its pricing. The two are the same in every table that
+  prints both (asserted). Q3 2007 +7.5%, then +7.5%, +8.5%, +9.5%, +9.5%, +9.0%, +8.0%, +6.0% and +7.0% (Q3 2009). BASE adds the net buyback (+1.8 to +2.0%/yr).
+- **No guided margin step.** The gross margin range ("75 to 125 basis points", excluding restructuring) is a component (the AAPL, NKE and ECL rule), and the
+  releases say the gain funds advertising. Text only; measured below.
+- **Dividends** from the first filing that states the annualized rate, each year's first-quarter 10-Q: $1.44, $1.60 (2008-04-30), $1.76 (2009-05-01). No 8-K
+  declares one, so the rate enters some weeks after the board set it (display and the two-year return only).
+- **Signals,** the PG set for a consumer products company, with the house weights, each against the year-ago quarter in the same release: organic sales
+  growth (0.20), volume growth excluding divested businesses (0.20), net sales growth as reported (0.15), the operating margin change (0.15) and the gross
+  margin change (0.15), both excluding restructuring and other items; the theme slot at 2/4. From 2009 the year-ago operating profit is on
+  the SFAS 160 basis, as the releases restate it.
+- **Thresholds by rule T over 1997-2006.** Organic growth is the 10-K's own "would have grown ... excluding" percentage to 2002 and its volume plus price from 2003;
+  margins are as reported to 2003, then excluding the listed items. Each pair of years is from the latest filing published by 2008-01-04 with both.
+
+  | Signal | Annual values 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | organic sales growth | 8, 6, 7, 7, 5.5, 5, 4, 5, 7, 8.5 % | 2 / 4 / 7 / 9 % |
+  | volume growth | 7, 3.5, 5, 6, 5, 4.5, 3.5, 6.5, 6.5, 7 % | 2 / 4 / 6 / 7 % |
+  | net sales growth | 3.46, -1.43, 1.62, 2.31, 0.89, 2.31, 6.55, 6.87, 7.68, 7.38 % | -6 / -1 / 3 / 8 % |
+  | operating margin change | 103, 166, 132, 142, 87, 146, 21, -117, -66, 104 bp | -340 / -120 / 100 / 170 bp |
+  | gross margin change | 162, 144, 150, 74, 66, 117, 45, 18, 14, 105 bp | -60 / 10 / 90 / 160 bp |
+
+  The gross margin rose in all ten years, so any fall scores BEAR.
+- **Durability: DURABLE, risk 2** (the MU, CAT and MMM rule: none of the three 10-Ks uses "cyclical" or "commodity business", asserted). The "why" quotes each
+  10-K's own words. No theme in `taxonomy_eras.json` is live for a consumer products company on these dates (OFFSHORE is scoped to IT services); the
+  builder refuses events, a change of name and any other live theme until an encoding is decided.
+- **Segment bridge and EPS check** (display only): the four regions and Pet Nutrition; the last year's reported pre-tax margin and tax rate.
+- **Adds nothing:** the repurchase program of 2008-01-30 (in the Q4 2007 release's 8-K; quoted from the FY2007 10-K on) and the other 8-Ks.
+- **Anachronism list:** Optic White (2011-07-28), Filorga (2019-07-11) and Hello Products (2020-01-31) join `taxonomy_eras.json`, each the earliest file date of
+  EDGAR full-text search under CIK 21665 (approximate). No fact sheet, builder or template of any ticker contains them (the models' text comes from those; the
+  earlier models themselves were not searched).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates, with no warning.** No date was refused.
+- **Generator:** each statement's gross profit, EPS and printed margins re-derive from its rows; 319 strings checked word for word (319/319).
+- **Controls** (`controls_cl.py`, in memory): 36 controls (each print, Q4 full year, the restated 2006, vintage, guide wording and dividend); none
+  changes an earlier date, 28 change the first weekly date on or after their publication, 8 are inert (the Q1 2007 print and seven guide wordings, each superseded
+  before its year or date is built).
+- **Leak scan:** 0 hits in 15,674 (model, later token) pairs with `--show 9999`; positive control 105 of 105. **Forward references:** 6, each the company's own quoted
+  words about the year it guides. **Self-text scan:** 0 misses in 282 tokens. Models of each vintage were also read by eye.
+- **Regression:** shared code is untouched but for the firewall tool's CL entries and the three terms.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 13 cutoffs above
+  (1 to 105 dates each), 0 files changed and no planted text. The plants: a print with absurd figures and full-year actuals (the year before restated), a
+  later vintage whose every text and figure is planted, later words for every guided year, a dividend, a name, a listing, a split record on the price
+  data's next factor, and prices x10 from the cutoff. Positive controls: a planted print dated 2008-07-01 reaches 2008-07-03 and not 2008-06-27, and one citing a
+  later source is refused.
+
+Seen in the build (method behaviour, not tuned). **CHEAP and BUY on all 105 dates;** the eight robustness variants agree on 86 dates, and on the other 19 only
+the "multiples one band cheaper" variant differs.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Gap to the EPP floor | Ratio B |
+|---|---|---|---|---|---|---|---|
+| 2008-01-04 to 01-25 (4) | Q3 2007 | FY06 $3.00 | $74-79 | 24.6-26.5x (52-61) | 24.2x | +17% to +26% | 0.40-0.61 |
+| 2008-02-01 to 04-25 (13) | Q4 2007 | FY07 $3.38 | $74-79 | 22.0-23.3x (36-48) | 23.5-23.8x | +10% to +17% | 0.18-0.30 |
+| 2008-05-01 to 07-25 (13) | Q1 2008 | FY07 | $68-74 | 20.2-22.0x (20-37) | 23.2-23.5x | +1% to +10% | 0.07-0.19 |
+| 2008-07-30 to 10-24 (13) | Q2 2008 | FY07 | $56-80 | 16.6-23.7x (0-55) | 23.0-23.2x | -17% to +18% | -0.12-0.35 |
+| 2008-10-31 to 2009-01-23 (13) | Q3 2008 | FY07 | $59-69 | 17.5-20.5x (0-26) | 22.7-23.0x | -12% to +3% | -0.07-0.10 |
+| 2009-01-30 to 04-24 (13) | Q4 2008 | FY08 $3.87 | $56-66 | 14.5-17.0x (0-3) | 22.2-22.5x | -24% to -11% | -0.18--0.07 |
+| 2009-05-01 to 07-24 (13) | Q1 2009 | FY08 | $61-75 | 15.9-19.4x (3-19) | 21.8-22.2x | -17% to +2% | -0.12-0.10 |
+| 2009-07-31 to 10-23 (13) | Q2 2009 | FY08 | $71-79 | 18.4-20.5x (9-41) | 21.3-21.7x | -3% to +8% | 0.02-0.24 |
+| 2009-10-30 to 12-31 (10) | Q3 2009 | FY08 | $79-85 | 20.3-22.0x (39-55) | 21.3x | +7% to +18% | 0.23-0.47 |
+
+- **Why CHEAP throughout:** the ten-year window holds the 25-44x multiples of 1998-2001, so BULL's 75th percentile is far above the price, while BEAR is only 2004's
+  -1.6%/yr. BULL is the +11.2-11.6%/yr CAGR (BASE where higher) and XBULL +14.4%, then +15.3%.
+- **The signals split price from volume:** organic growth is at BULL or XBULL on 92 dates, but volume is at BEAR from the Q3 2008 print on, and the gross
+  margin from Q1 to Q4 2008; both margins are at XBULL from the Q2 2009 print.
+
+How far each call moves the classes (`sens_cl.py`, no outcome consulted):
+- **a five-year P/E window: 54 classes** (53 to RICH), 34 tiers; **seven years: 29 classes,** 13 tiers. The verdict of the series rests on the ten-year window;
+- **every data signal at its BEAR value: 50 classes,** no tier; at its XBULL value: 0;
+- **GAAP EPS for 2004-2008:** 4 classes, 4 tiers (the January 2008 dates, through 2006's $2.46);
+- BASE on net sales growth as reported, or on volume growth alone; the EPS words read as numbers (10%, 15%); the gross margin words as a margin step; 2006 at $2.91
+  from the first date: 0 classes and 0 tiers each.
+
+Judgement calls that could carry hindsight:
+- the ten-year window over the high multiples of 1998-2001, method r2 as written (54 classes on five years);
+- the signals, chosen by a builder who knows that 2008-2009 brought price increases, falling volumes and a material cost spike (up to 50 classes);
+- 2006 at the company's $3.00 on four dates (4 classes at GAAP);
+- restructuring charges over four years read as a one-off, because the company names, dates and tabulates the program (4 classes, the same dates);
+- the guidance words and the gross margin range as text, and BASE on organic growth (0 classes each);
+- DURABLE rather than CYCLICAL (label only);
+- the parts of the filings listed as not read.
+
+Later ranges need, before 2010-2013 can be built: Q4 2009 and the FY2009 10-K; an encoding for the two-for-one split of 2013 (a `splits` record, with the entry leaving
+`LATER_SPLITS`' effect from its date by itself); and the themes and one-off items as they come. The FY2010 wording of the Q3 2009 release is already in the sheet.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`: hypotheses, never inputs.
+
+### CL 2010-2013: a growth range for the 2013 EPS, an organic volume beside Sanex, the 2013 split as a dated record, two segment recasts, CLOUD out of scope
+
+The coordinating session asked for 2010-2013 to the same standard as MU; the base is `claude/cl-retro-2008-2009` at e2479d9953 and nothing else was
+merged in. The models were built and committed without opening CL's 2008-2009 outcomes, SERIES.md or findings, or any other ticker's. The 105 earlier
+models rebuild byte for byte and every earlier fact is asserted unchanged. Method r2, the signals and the rule-T thresholds are the same.
+
+```bash
+python3 retro/tools/edgar.py index 21665 <dir>
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 2010-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K
+python3 -I retro/generators/cl/gen_cl_2010.py --filings <dir> --facts-in <the 2008-2009 sheet>      # -> retro/facts/CL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_cl_2010.json             # 480/480
+python3 retro/build_cl.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CL/201*/ --no-index
+python3 retro/generators/cl/controls_cl_2010.py; python3 retro/generators/cl/sens_cl_2010.py <scratch>
+python3 retro/tools/leak_scan.py CL --from 2010-01-01 --show 9999; python3 retro/tools/forward_refs.py CL --from 2010-01-01
+python3 -I retro/tools/selftext.py CL --filings <dir> --allow CIK --from 2010-01-01
+for c in 2010-01-01 2010-01-28 2010-02-26 2010-04-29 2010-07-29 2010-10-28 2011-01-27 2011-02-24 2011-04-28 2011-07-28 2011-10-27 2012-01-26 \
+         2012-02-23 2012-04-26 2012-07-26 2012-10-25 2012-10-30 2013-01-31 2013-02-21 2013-03-07 2013-04-25 2013-05-16 2013-07-25 2013-10-24 \
+         2014-01-01; do python3 retro/tools/firewall.py $c CL; done
+```
+
+Read in scripted excerpts by the session's model, with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (headlines, outlook,
+income statements, reconciliations, sales components), exhibits 99.2 of 2013-04-25 and 2013-10-24, the 8-Ks of 2010-01-11, 2010-03-22, 2011-03-25,
+2011-06-24, 2013-02-11 and 2013-03-07; from the FY2009-FY2012 10-Ks the ten-year summaries, statements, EPS notes, segment, price and dividend tables and
+the sentences quoted; the dividend lines of the 10-Qs. The other eleven 8-Ks (officers, directors, annual meetings) were searched by script for
+dividends, splits, outlook and "cloud", not read through. **Not read:** the rest of the 10-Qs and 10-Ks, the proxy statements and the webcasts.
+`www.sec.gov` served every filing to the default generic client name. Sources `CL29`-`CL52`. Decided on 2026-12-23, before any outcome of these dates
+was computed:
+
+- **Dates.** All sixteen releases were accepted before the open on a Thursday, so each week's date is that Friday. The FY2009 10-K was accepted after the close
+  and counts from 2010-02-26, that week's date; the other three came during the session (2011-02-24, 2012-02-23, 2013-02-21).
+- **EPS: the same rule.** 2009 $4.37 as reported (its release lists no item), 2010 $4.84 (GAAP $4.31), 2011 $5.03 ($4.94), 2012 $5.36 ($5.15). No year
+  meets the AAPL FY2002 test or its mirror; none is a loss. The four ten-year summaries agree with the earlier vintages on every shared year (asserted).
+- **The company leaves in 2010 a $0.11 gain** on the Venezuelan balance sheet ("also included", Q1 2011 release), and strips out only the $0.53 transition
+  charge and three items that offset each other. The figure is used as published; measured below.
+- **Current-FY EPS: words until 2013-04-25, then a range.** "Double-digit", "mid-single digit" and "double-digit ... on a currency neutral basis" are words, so the
+  last full year stands. The Q1 2013 release gives growth of "5.5% to 6.5% for the year, on a dollar basis", the next two "4.5% to 5.5%", each
+  "excluding the 2013 and 2012 items". They are converted on 2012's $5.36 (the UPS and PG `eps_growth` rule): $5.6816, then $2.814 after the split. The
+  release says "continue to expect", but no earlier filing in the sheet prints the number, so it counts from 2013-04-25. The devaluation's cost of $0.05-0.07 a
+  quarter (8-K of 2013-02-11) and those of 2010 are effects, not guides.
+- **Organic growth beside an acquisition.** Sanex (closed 2011-06-20) enters the volume, and from Q3 2011 the table prints organic volume in its own column.
+  BASE takes the printed organic figure, which is organic volume plus pricing (asserted for all sixteen). The volume signal keeps its definition, volume
+  excluding divested businesses, so it includes Sanex in Q3 2011 to Q2 2012; measured below.
+- **The two-for-one split** is a `splits` record: published 2013-03-07 (8-K, 14:28 ET), effective 2013-05-16, the price data's date. Per-share facts published
+  before it are halved from 2013-05-17's model on, quoted sentences keep their words and say so, and prices are as traded ($120.72 on 2013-05-10, $62.04 on
+  2013-05-17). No model before 2013-03-08 mentions it. The 10-Ks' quarterly closing highs and lows of 2008-2012 agree with the series to the cent.
+- **Dividends** from the first filing that states the rate: $2.12 (the FY2009 10-K itself, 2010-02-26), $2.27 (Q1 2011 10-Q, whose "annualized" figure is the sum
+  paid in 2011), $2.32 (the $0.58 declared, Q3 2011 10-Q), $2.48 (2012-04-26), $2.72 (2013-03-07, $1.36 after the split). Display and two-year return only.
+- **Two recasts are vintages of their own** (the MSFT rule): 2013-04-25 moves Puerto Rico and the Caribbean to Latin America, 2013-10-24 splits Asia from
+  Africa/Eurasia. Only the segment lines move; both 8-Ks say there is no effect on consolidated figures.
+- **CLOUD does not apply** (from 2012-11-02): the "why" quotes both live themes' scopes, and neither names a consumer products company; no 10-K of FY2009-FY2012
+  uses "cloud", "cyclical" or "commodity business" (asserted per vintage). DURABLE, risk 2, as before.
+- **Q2 2010 share count:** its release prints none and the 10-Q came after the close, so net income over diluted EPS stands (515.4M; the EPS check only).
+- **Adds nothing:** the Sanex and Colombia 8-Ks and the 2012 Restructuring Program's announcement (no guided number changes; their items are left out by
+  the releases' own figures), and the buyback programs before the 10-K that quotes them. No new anachronism term.
+
+Controls and checks (before any outcome): **`retro_tool run` passes on all 209 dates, no warning, none refused.** Controls: 58 over the 314 dates, none
+changes a model before its publication, 54 change the first weekly date on or after it, 4 are inert (next-year words restated before their year is current).
+Leak scan: 49 hits in 71,197 pairs, each read, no leak: 15 are the builder's own opening words of the EPS note, 23 the halved 2009 share count (1,049.2) against
+a later operating profit, 10 the low end of the first growth range after the split ($2.8274, 5.5% on $2.68, also the high end of the next), 1 a $59.03 close;
+positive control 209 of 209. Forward references: 1, the company's own words about 2012. Self-text: 0 misses in 581 tokens. Models of each vintage were read
+by eye. **Firewall** (run after the build and
+this section were pushed, before any outcome): it passes at all 25 cutoffs above (105 to 314 dates), 0 files changed, no planted text; the CL plants now also cover an
+organic volume, a growth range and the CLOUD note. Positive control: a print planted on 2012-06-05 reaches 2012-06-08 and not 2012-06-01.
+
+Seen in the build (method behaviour, not tuned). **RICH 110, CHEAP 93, FAIR 6 of 209 dates;** legacy tiers BUY 126, WATCHLIST 43, AVOID 32,
+ACCUMULATE 8; the eight robustness variants agree on 115.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Class |
+|---|---|---|---|---|---|---|
+| 2010-01-08 to 01-22 (3) | Q3 2009 | FY08 $3.87 | $80-82 | 20.7-21.1x (44-48) | 21.2-21.3x | CHEAP |
+| 2010-01-29 to 10-22 (39) | Q4 2009-Q2 2010 | FY09 $4.37 | $74-86 | 17.0-19.6x (9-29) | 20.4-21.1x | CHEAP |
+| 2010-10-29 to 2011-01-21 (13) | Q3 2010 | FY09 | $77-81 | 17.5-18.5x (11-19) | 20.2-20.4x | CHEAP 10, FAIR 3 |
+| 2011-01-28 to 04-21 (13) | Q4 2010 | FY10 $4.84 | $76-82 | 15.8-16.9x (6-18) | 20.1-20.2x | CHEAP |
+| 2011-04-29 to 10-21 (26) | Q1-Q2 2011 | FY10 | $84-94 | 17.4-19.4x (21-41) | 19.8-20.0x | RICH 16, CHEAP 8, FAIR 2 |
+| 2011-10-28 to 2012-01-20 (13) | Q3 2011 | FY10 | $87-93 | 17.9-19.2x (26-40) | 19.7-19.8x | CHEAP |
+| 2012-01-27 to 04-20 (13) | Q4 2011 | FY11 $5.03 | $90-99 | 18.0-19.7x (30-50) | 19.7x | CHEAP 7, FAIR 1, RICH 5 |
+| 2012-04-27 to 2013-01-25 (40) | Q1-Q3 2012 | FY11 | $96-110 | 19.2-21.9x (43-85) | 19.6x | RICH |
+| 2013-02-01 to 04-19 (12) | Q4 2012 | FY12 $5.36 | $108-120 | 20.2-22.3x (70-88) | 19.5x | RICH |
+| 2013-04-26 to 07-19 (13) | Q1 2013 | $5.6816, $2.8408 | $119-121, $57-62 | 20.0-21.8x (66-86) | 19.4x | RICH |
+| 2013-07-26 to 12-31 (24) | Q2-Q3 2013 | $2.814 | $58-66 | 20.5-23.5x (75-98) | 19.5x | RICH |
+
+- **RICH below the median multiple in 2011:** the gross margin fell 87 and 134bp and the operating margin 187 and 173bp, so both signals sit in BEAR
+  while the P/E is at its 21st to 41st percentile (tier BUY throughout). The class follows the signals there, the tier the multiple.
+- **The last high multiples leave the window:** the median falls from 21.3x to 19.4x, and BULL's 75th percentile from 24.7x (2010-01-29) to 20.5x.
+
+How far each call moves the classes (`sens_cl_2010.py`, 209 dates, no outcome consulted):
+- **every data signal at its XBULL value: 84 classes, at its BEAR value: 78;** no tier either way;
+- **a five-year P/E window: 73 classes, 75 tiers; seven years: 57 and 53** (nearly all CHEAP to RICH, to March 2012);
+- **GAAP EPS for 2004-2012: 43 classes, 27 tiers;** 2010 at $4.73, without the Venezuelan gain: 13 classes, 7 tiers;
+- **the EPS words read as numbers: 32 classes, 37 tiers;** the 2013 ranges ignored: 0 classes, 15 tiers;
+- BASE on net sales growth as reported: 22 classes, 1 tier; on volume growth alone: 5 and 1;
+- the volume signal without Sanex: 12 classes, no tier; the numeric gross margin ranges as a margin step: 11 classes, 8 tiers.
+
+Judgement calls that could carry hindsight:
+- the ten-year window over the multiples of 2000-2002 (73 classes on five years) and signals chosen for 2008-2009, both unchanged;
+- the guidance words as text, when a builder knows how the years ended (32 classes);
+- the company's $4.84 for 2010 with its $0.11 gain in (13), and Sanex inside the volume signal (12);
+- the growth range of 2013 converted on $5.36 (0 classes, 15 tiers), DURABLE and CLOUD's reading (label only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2010-2013": hypotheses, never inputs.
+
+### CL 2014-2017: a growth range for 2014, words for the other years, Venezuela out of the accounts from 2016, a segment recast, three new themes out of scope
+
+The coordinating session asked for 2014-2017 to the same standard as MU; the base is `claude/cl-retro-2010-2013` at 9bb34adbea and nothing else was
+merged in. The models were built and committed without opening CL's earlier outcomes, SERIES.md or findings, or any other ticker's. The 314 earlier
+models rebuild byte for byte and every earlier fact is asserted unchanged. Method r2, the signals and the rule-T thresholds are the same.
+
+```bash
+python3 retro/tools/edgar.py index 21665 <dir>
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/cl/gen_cl_2014.py --filings <dir> --facts-in <the 2008-2013 sheet>      # -> retro/facts/CL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_cl_2014.json             # 536/536
+python3 retro/build_cl.py --weekly 2014-01-06 2017-12-31                   # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CL/201[4-7]*/ --no-index
+python3 retro/generators/cl/controls_cl_2014.py; python3 retro/generators/cl/sens_cl_2014.py <scratch>
+python3 retro/tools/leak_scan.py CL --from 2014-01-01 --show 9999; python3 retro/tools/forward_refs.py CL --from 2014-01-01
+python3 -I retro/tools/selftext.py CL --filings <dir> --allow CIK --from 2014-01-01      # needs the 2006-2013 filings the older EPS notes come from
+for c in 2014-01-01 2014-01-30 2014-02-21 2014-04-25 2014-07-31 2014-10-24 2015-01-01 2015-01-29 2015-02-19 2015-04-30 2015-07-30 2015-08-04 \
+         2015-10-30 2015-12-12 2016-01-29 2016-02-18 2016-04-28 2016-07-28 2016-10-27 2017-01-27 2017-02-24 2017-04-28 2017-07-21 2017-10-27 \
+         2018-01-01; do python3 retro/tools/firewall.py $c CL; done
+```
+
+Read in scripted excerpts by the session's model, with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (headlines, outlook,
+income statements, reconciliations, sales components); exhibit 99.2 and the item text of the 8-K of 2016-07-28; the 8-K of 2014-02-18; the restructuring and
+Venezuela items of the 8-Ks of 2014-10-24, 2015-10-30, 2016-01-29, 2016-03-10 and 2017-10-27; from the FY2013-FY2016 10-Ks the ten-year summaries,
+statements, EPS notes, segment, price and dividend tables and the sentences quoted; the dividend lines of the 10-Qs. The other 8-Ks (officers,
+directors, by-laws, annual meetings) were listed by item only. **Not read:** the rest of the 10-Qs and 10-Ks, the proxy statements and the webcasts.
+`www.sec.gov` served every filing to the default generic client name. Sources `CL53`-`CL76`. Decided on 2026-12-23, before any outcome of these dates was
+computed:
+
+- **Dates.** All sixteen releases were accepted before the open. Eight came on a Friday, the week's last trading day, so that Friday is the date (the
+  ACN rule for a release before the open); the other eight have the next trading day. The FY2013 and FY2016 10-Ks came after the close and count from
+  2014-02-21 and 2017-02-24; the other two came during the session (2015-02-19, 2016-02-18).
+- **EPS: the same rule.** 2013 $2.84 (GAAP $2.38), 2014 $2.93 ($2.36), 2015 $2.81 ($1.52), 2016 $2.81 ($2.72). Each year's items are its own Q4 release's: the 2012
+  Restructuring Program in all four, the Venezuelan remeasurements, land in Mexico, competition law, tax and litigation matters, the sale of the South
+  Pacific laundry business, and in 2015 the $1.18 charge for the change in accounting for Venezuela. 2015 as reported is 54% of the company's
+  figure, so it does not meet the AAPL FY2002 test (under half). No year is a loss; the Q4 2015 quarter is one as reported ($(0.51), $0.73 without items).
+- **2012 and earlier stay on the figures their own releases printed,** halved for the 2013 split by `on_basis`; the four ten-year summaries agree with them
+  within the rounding of half a cent, and on sales exactly (asserted). Diluted shares of 2011 and 2012 come on the new basis from the FY2013 10-K.
+- **Current-FY EPS: a range for 2014 only.** The Q4 2013 release gives "strong earnings per share growth in line with the consensus of external analyst
+  estimates", which are words. The next three give 4% to 5% twice, then 3% to 4%, on 2013's $2.84: $2.9678, then $2.9394. For 2015 to 2017 the releases speak in
+  words ("low-single-digit", first growth, then a decline; "flat with 2015"; "low-single-digit" growth), so the last full year stands. "Flat" would give the same figure.
+  The 8-K of 2014-02-18 estimates what the Venezuelan rate costs a share: an effect, not a guide (as in 2013).
+- **BASE takes the printed organic figure** in all sixteen quarters (organic volume plus pricing, asserted): +6.5% (Q4 2013), +6.5%, +4.0%, +3.5%, +6.0%, +4.0%, +5.5%,
+  +5.0%, +5.0% (Q4 2015), +5.0%, +4.5%, +4.5%, +1.5%, +0.5%, 0.0% ("even with the year ago period") and +1.5%. The words on the year's sales are text only and are not in the models.
+- **Venezuela leaves the accounts on 2015-12-31.** From Q1 2016 the releases define both the organic figure and the volume "ex-divested" without it, so the volume
+  signal follows the company's column and each 2016 note says so; net sales stay as reported, exit included. Measured below.
+- **One recast is a vintage of its own:** 2016-07-28 moves the South Pacific from Europe to Asia. Only the segment lines move.
+- **Dividends** from each first-quarter 10-Q: $1.44 (2014-04-25), $1.52 (2015-04-30), $1.56 (2016-04-28), $1.60 (2017-04-28). Display and two-year return only.
+- **Three new themes, none in scope** (the PG reading for a maker of household goods). ECOMMERCE (from 2015-01-02) is scoped to retailers and distributors. Every 10-K of the
+  range names "sales via e-commerce" or "e-commerce" as a new channel that "could also adversely impact our business"; the "why" quotes it, and Colgate sells through that channel.
+  STREAMING (from 2015-08-07) and ENERGY_TRANSITION (from 2015-12-18) have no connection. No 10-K uses "cloud", "cyclical", "commodity business" or "streaming" (asserted). DURABLE, risk 2.
+- **Q4 2015 share count:** 896.5M leaves out 6.6M incremental shares, as the quarter is a loss as reported (the EPS check only, 13 dates).
+- **Adds nothing:** the three expansions of the 2012 Restructuring Program (no guided number changes; the releases' own figures leave its charges out) and the sale
+  of the laundry business before the release that reports it. The 2017 tax law is in no filing of the range, so no model mentions it. No new anachronism term.
+
+Controls and checks (before any outcome): **`retro_tool run` passes on all 208 dates, no warning, none refused.** Controls: 59, over every weekly date from
+2013 and every fourth one before (327); none changes a model before its publication, 56 change one on or after it, 3 are inert (next-year words restated before
+their year is current), and the FY2013 10-K's ECOMMERCE reading first shows on 2015-01-02. Leak scan: 116 hits in 69,221 pairs, each read, no leak: 58 are 2011's halved EPS ($2.515)
+against a later segment figure, 52 a $60.37 close (the 52-week low) against the Q3 2017 gross margin, 3 the 2012 share count (960.2M) that the next 10-K repeats, 3 the
+builder's own opening words of the EPS note; positive control 208 of 208. Forward references: 0. Self-text: 0 misses in 696 tokens. Models of each vintage were read by eye. **Firewall** (run after the build was
+pushed, before any outcome): it passes at all 25 cutoffs above (314 to 522 dates), 0 files changed, no planted text; the CL plants now also cover the theme readings.
+Positive control: a print planted on 2016-06-07 reaches 2016-06-10 and not 2016-06-03.
+
+One parser fault was caught and fixed in the build: a "- %" cell hid the quarter's row, and the reader went on to the full-year table. Rows are now
+looked up inside their own table, and the release's own sentence must state the same organic figure. The 2010-2013 figures pass the same test.
+
+Seen in the build (method behaviour, not tuned). **RICH on all 208 dates;** legacy tiers AVOID 195, WATCHLIST 13; the eight robustness variants agree on 112.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median |
+|---|---|---|---|---|---|
+| 2014-01-10 to 04-17 (15) | Q3-Q4 2013 | $2.814, FY13 $2.84 | $61-67 | 21.4-23.6x (86-98) | 19.4-19.5x |
+| 2014-04-25 to 2015-01-23 (40) | Q1-Q3 2014 | $2.9678, $2.9394 | $64-71 | 21.5-24.1x (87-100) | 19.4-19.6x |
+| 2015-01-30 to 2016-01-22 (52) | Q4 2014-Q3 2015 | FY14 $2.93 | $61-71 | 21.0-24.2x (73-100) | 19.6-19.7x |
+| 2016-01-29 to 2017-01-20 (52) | Q4 2015-Q3 2016 | FY15 $2.81 | $65-75 | 23.0-26.7x (78-100) | 19.7-19.8x |
+| 2017-01-27 to 12-29 (49) | Q4 2016-Q3 2017 | FY16 $2.81 | $65-77 | 23.0-27.4x (76-100) | 19.8-20.1x |
+
+- **The price rose on flat earnings:** the current-year EPS stays between $2.81 and $2.97 for four years, so the multiple does the moving, above its own 72nd percentile throughout.
+- **The margins score while sales do not:** the gross margin gains 110 to 192bp in 2016 after Venezuela and price increases, while net sales fall 3 to 9% from Q4 2014 to Q4 2016.
+
+How far each call moves the classes (`sens_cl_2014.py`, 208 dates, no outcome consulted):
+- **every data signal at its XBULL value: 13 classes** (to FAIR), no tier; at its BEAR value: 0;
+- **a five-year P/E window: 0 classes, 37 tiers; seven years: 0 and 9;**
+- **GAAP EPS for 2004-2016:** 0 classes, 12 tiers; 2015 alone at $1.52: 0 and 0;
+- the 2014 ranges ignored: 0 classes, 4 tiers; the EPS words read as numbers: 0 and 4;
+- BASE on net sales as reported or on volume growth; the volume signal with Venezuela's exit in: 0 and 0 each.
+
+Judgement calls that could carry hindsight:
+- the ten-year window (37 tiers on five years) and the signals chosen for 2008-2009 (13 classes at XBULL), both unchanged;
+- one restructuring programme read as a one-off for a fifth year, and the company's $2.81 for 2015 through a $1.18 charge (12 tiers on GAAP);
+- the guidance words as text, when a builder knows how the years ended (4 tiers);
+- ECOMMERCE out of scope although each 10-K names the channel as a risk (PEP and NKE put it on a watch list; label only), and DURABLE;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2014-2017": hypotheses, never inputs.
+
+### CL 2018-2021: an organic sales range from 2019, the 2020 outlook withdrawn, the pension reclassification in the year-ago margins, the tax law's charge out of 2017, EV and CRYPTO out of scope
+
+The coordinating session asked for 2018-2021 to the same standard as MU; the base is `claude/cl-retro-2014-2017` at a83f94bc3 and nothing else was
+merged in. The models were built and committed without opening CL's earlier outcomes, SERIES.md or findings, or any other ticker's; the sections of PG and
+ECL were read for method encodings only. The 522 earlier models rebuild byte for byte and every earlier fact is asserted unchanged. Method r2, the signals
+and the rule-T thresholds are the same.
+
+```bash
+python3 retro/tools/edgar.py index 21665 <dir>
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/cl/gen_cl_2018.py --filings <dir> --facts-in <the 2008-2017 sheet>      # -> retro/facts/CL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_cl_2018.json             # 526/526
+python3 retro/build_cl.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CL/2018*/ --no-index      # and 2019, 2020, 2021
+python3 retro/generators/cl/controls_cl_2018.py; python3 retro/generators/cl/sens_cl_2018.py <scratch>
+python3 retro/tools/leak_scan.py CL --from 2018-01-01 --show 9999; python3 retro/tools/forward_refs.py CL --from 2018-01-01
+python3 -I retro/tools/selftext.py CL --filings <dir> --allow CIK --from 2018-01-01      # needs the 18 older filings the FY2016-FY2020 vintages cite
+for c in 2018-01-01 2018-01-26 2018-02-15 2018-04-27 2018-07-27 2018-10-26 2019-01-25 2019-02-22 2019-04-26 2019-07-26 2019-11-01 2020-01-01 \
+         2020-01-31 2020-02-24 2020-05-01 2020-07-31 2020-10-21 2020-10-30 2021-01-29 2021-02-19 2021-04-30 2021-07-30 2021-10-29 2022-01-01; do
+  python3 retro/tools/firewall.py $c CL; done
+```
+
+Read in scripted excerpts by the session's model, with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (headlines, outlook,
+income statements, reconciliations, sales components and their notes); from the FY2017-FY2020 10-Ks the ten-year summaries, statements, EPS notes, segment tables,
+dividend sentences and the sentences quoted; the dividend sentences of the first-quarter 10-Qs; the item text of the 8-Ks of Items 7.01 and 8.01; the notes of
+the FY2017 10-K/A and of the 8-K/A of 2021-04-30. The 8-Ks of Items 5.02 and 5.07 were listed by item only. **Not read:** the rest of the 10-Qs and 10-Ks, the proxy
+statements, the webcasts and the restated quarters the company put on its website. `www.sec.gov` served every filing to the default generic client name. Sources
+`CL77`-`CL100`. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **Dates.** All sixteen releases came on a Friday before the open, so that Friday is the date. The FY2017 10-K came during the session (2018-02-15); the others came after
+  the close and count from 2019-02-22, 2020-02-24 and 2021-02-19.
+- **EPS: the same rule.** 2017 $2.87 (GAAP $2.28), 2018 $2.97 ($2.75), 2019 $2.83 ($2.75), 2020 $3.06 ($3.14). What the company leaves out: the Global Growth and Efficiency
+  Program every year (a benefit in 2020), the U.S. tax reform charges ($0.31 in 2017, $0.09 in 2018), foreign tax matters, the 2019 Brazilian and Swiss tax benefits,
+  acquisition costs, and in 2020 the benefit from subsidiary and operating structure initiatives ($0.08) and a loss on early debt extinguishment. The items named in each
+  note are asserted to be exactly the lines of its reconciliation. No year meets the AAPL FY2002 test or its mirror; none is a loss. The ten-year summaries
+  agree with the earlier vintages on every shared year (asserted).
+- **The tax law enters on 2018-01-26,** with the Q4 2017 release. The release calls its $275M charge provisional, and so does the 2017 note.
+- **The new pension accounting is not a vintage.** ASU 2017-07, adopted on 2018-01-01, takes non-service pension costs out of operating profit; net income, EPS and
+  sales do not move. The 2018 releases restate only the year-ago quarters (47 to 74bp higher margins), and the margin signal uses that change, on one basis.
+  The first filing in the sheet with the full year 2017 on the new basis is the Q4 2018 release, which starts 2018. FY17's 25.38% margin is display only.
+- **Current-FY EPS: two growth ranges, words otherwise.** The Q3 2018 release gives "3-4%" on 2017's $2.87 ($2.9705), the Q3 2020 release "6% to 7%" on 2019's $2.83 ($3.0139).
+  "Low double-digit", "mid-single-digit" (growth in 2018, a decline in 2019), "low to mid-single-digit" and "mid to high-single-digit" are words, so the last full year stands.
+- **BASE takes the year's organic sales range from 2019-01-25,** the first in numbers: 2-4%, then 3-4% for 2019, 3-5% for 2020 and for 2021. That is method r2's fallback to
+  the full-year local-currency guide, and PG's rule. "Toward the higher end of that range" (Q2 2019) is words, so 2-4% stands. The 2018 outlook is in words, so the
+  latest quarter's organic growth stands there (+2.0%, +1.5%, +0.5%, -0.5%). The net sales ranges (4-6% for 2020, 4-7% for 2021) set the segment bridge only.
+- **The 2020 outlook is withdrawn on 2020-05-01** ("The Company is withdrawing its 2020 financial guidance"), which voids the 3-5% (the LOW, SHW and CAT rule). The latest
+  quarter's organic growth stands again: +7.5%, +5.5% and, as the Q3 2020 release gives sales in words ("up mid-single digits"), +7.5% to 2021-01-22.
+- **Acquisitions stay in the volume signal,** as Sanex did: skin care brands in 2018, then Filorga, the Nigerian joint venture and Hello from Q4 2019 to Q1 2021; BASE uses
+  the organic figure. From Q2 2020 the volume table has no column without divested businesses; no note names a divestment, so the volume as reported stands.
+- **Where a quarter or a measure has no item,** the release prints no reconciliation for it (Q1-Q3 2021 and the year-ago Q2 2020); the reported figure is used and checked
+  against the release's own Base Business figures.
+- **Dividends** from each first-quarter 10-Q: $1.68 (2018-04-27), $1.72 (2019-04-26), $1.76 (2020-05-01), $1.80 (2021-04-30). Display and two-year return only.
+- **EV (from 2020-01-03) and CRYPTO (from 2020-10-23) are out of scope:** no 10-K of the range has a word on either (asserted). ECOMMERCE stays out of scope with each
+  10-K's risk factor quoted. From the FY2018 10-K two older notes change: "cloud" is there, for service providers and an accounting standard, and climate change is a risk
+  factor of its own, about weather, rules and reputation, not demand. No 10-K uses "cyclical" or "commodity business". DURABLE, risk 2.
+- **Adds nothing:** the $5 billion program of 2018-06-18 before the FY2018 10-K that quotes it, the Filorga agreement and closing (the outlook excludes it until the
+  Q4 2019 release), the FY2017 10-K/A (a signature's format), the 8-K/A of 2021-04-30 (a missing dividend line in the cash flow table), the notices on mini-tender offers
+  and the debt 8-Ks. No new anachronism term.
+
+Controls and checks (before any outcome): **`retro_tool run` passes on all 209 dates, no warning, none refused.** Controls: 74, over every weekly date from
+2017 and every eighth one before (320); none changes a model before its publication, 73 change one on or after it, 1 is inert (the FY2017 10-K's EV and CRYPTO readings,
+replaced before either theme is live). Leak scan: 14 hits in 68,186 pairs, each read, no leak: 13 are 2018's computed sales of $15.69B against 2019's $15.693B, 1 a $59.62 close;
+positive control 209 of 209. Forward references: 0. Self-text: 0 misses in 673 tokens. Models of each vintage were read by eye. **Firewall** (run after the build was pushed,
+before any outcome): it passes at all 24 cutoffs above (522 to 731 dates), 0 files changed, no planted text; the CL plants now also cover the organic and net sales ranges and a later
+withdrawal. Positive control: a print planted on 2020-06-02 reaches 2020-06-05 and not 2020-05-29.
+
+Seen in the build (method behaviour, not tuned). **RICH on all 209 dates;** legacy tiers AVOID 185, WATCHLIST 19, ACCUMULATE 5; the eight robustness variants agree on class
+and tier on 103.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median |
+|---|---|---|---|---|---|
+| 2018-01-05 to 01-19 (3) | Q3 2017 | FY16 $2.81 | $75-78 | 26.6-27.6x (98-100) | 20.1x |
+| 2018-01-26 to 10-19 (39) | Q4 2017-Q2 2018 | FY17 $2.87 | $62-74 | 21.7-25.6x (53-93) | 20.1-21.4x |
+| 2018-10-26 to 2019-01-18 (13) | Q3 2018 | $2.9705 | $60-65 | 20.0-21.9x (41-55) | 21.2-21.3x |
+| 2019-01-25 to 2020-01-24 (53) | Q4 2018-Q3 2019 | FY18 $2.97 | $62-75 | 20.8-25.2x (46-88) | 21.3-22.3x |
+| 2020-01-31 to 10-23 (39) | Q4 2019-Q2 2020 | FY19 $2.83 | $62-80 | 21.9-28.4x (43-100) | 22.5-23.2x |
+| 2020-10-30 to 2021-01-22 (13) | Q3 2020 | $3.0139 | $78-86 | 25.9-28.5x (92-100) | 23.1-23.2x |
+| 2021-01-29 to 12-31 (49) | Q4 2020-Q3 2021 | FY20 $3.06 | $75-85 | 24.5-27.9x (66-100) | 23.2-23.7x |
+
+- **The low multiples of 2008-2012 leave the window,** so the median rises from 20.1x to 23.7x while the EPS moves between $2.81 and $3.06.
+- **RICH below the median too:** at the turn of 2018-2019 the stock is at 20-21x, but volume is flat, sales fall 3.2% and the gross and operating margins are down 115 and 188bp, so the signals hold the class
+  (tier ACCUMULATE on five dates).
+
+How far each call moves the classes (`sens_cl_2018.py`, 209 dates, no outcome consulted):
+- **every data signal at its XBULL value: 30 classes** (22 to FAIR, 8 to CHEAP), no tier; at its BEAR value: 0;
+- **a five-year P/E window: 0 classes, 137 tiers; seven years: 0 and 102;**
+- **the EPS words read as numbers: 0 classes, 46 tiers;** the ranges of 2018 and 2020 ignored: 0 and 5;
+- **GAAP EPS for 2008-2020:** 0 classes, 20 tiers; 2017 alone at $2.28: 0 and 24;
+- the organic ranges ignored: 0 classes, 10 tiers; the withdrawal ignored, the organic words read as numbers, the volume signal without the acquisitions, and
+  2018's margin changes against the old basis: 0 and 0 each.
+
+Judgement calls that could carry hindsight:
+- the ten-year window (137 tiers on five years) and the signals chosen for 2008-2009 (30 classes at XBULL), both unchanged;
+- the guidance words as text, when a builder knows how the years ended (46 tiers);
+- the restructuring program read as a one-off through 2020, and the company's $2.87 for 2017 without the tax charge (20 and 24 tiers on GAAP);
+- the switch of BASE to the yearly organic range (10 tiers) and the withdrawal read as voiding it (0);
+- ECOMMERCE out of scope although the FY2018-FY2020 10-Ks speak of its rapid growth and pricing pressure (label only), and DURABLE;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2018-2021": hypotheses, never inputs.
+
+### CL 2022-2026: organic sales ranges every year, three EPS growth ranges, three impairments left out by the company, two segment recasts, GENAI and GLP1 out of scope
+
+The coordinating session asked for 2022-2026, the last range, to the same standard as MU; the base is `claude/cl-retro-2018-2021` at 0103a8c964 and nothing else
+was merged in. The models were built and committed without opening CL's earlier outcomes, SERIES.md or findings, or any other ticker's. The 731 earlier models rebuild byte
+for byte and every earlier fact is asserted unchanged. Method r2, the signals and the rule-T thresholds are the same.
+
+```bash
+python3 retro/tools/edgar.py index 21665 <dir>
+python3 retro/tools/edgar.py fetch 21665 <dir> --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/cl/gen_cl_2022.py --filings <dir> --facts-in <the 2008-2021 sheet>      # -> retro/facts/CL.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_cl_2022.json             # 816/816
+python3 retro/build_cl.py --weekly 2022-01-03 2026-12-18                   # 259 dates, 2022-01-07 .. 2026-12-18
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CL/2022*/ --no-index      # and 2023 to 2026
+python3 retro/generators/cl/controls_cl_2022.py; python3 retro/generators/cl/sens_cl_2022.py <scratch>
+python3 retro/tools/leak_scan.py CL --from 2022-01-01 --show 9999; python3 retro/tools/forward_refs.py CL --from 2022-01-01
+python3 -I retro/tools/selftext.py CL --filings <dir> --allow CIK GLP --from 2022-01-01      # needs the 16 older filings the FY2021-FY2025 vintages cite
+for c in 2022-01-01 2022-01-28 2022-02-18 2022-04-29 2022-07-29 2022-10-28 2022-11-30 2023-01-27 2023-02-17 2023-04-28 2023-07-28 2023-08-08 2023-10-27 \
+         2024-01-26 2024-02-16 2024-04-26 2024-07-26 2024-10-25 2025-01-31 2025-02-14 2025-04-25 2025-08-01 2025-10-31 2026-01-30 2026-02-24 2026-03-18 \
+         2026-05-01 2026-07-31 2026-10-30 2026-12-19; do python3 retro/tools/firewall.py $c CL; done
+```
+
+Read in scripted excerpts by the session's model, with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (headlines, outlook, income statements,
+reconciliations, sales components and their notes); exhibit 99.2 of 2024-10-25 and exhibit 99 of 2026-03-17 (recast segments) with their item texts; Item 2.05 of the 8-Ks of
+2022-01-28, 2025-08-01, 2025-10-31 and 2026-05-01; from the FY2021-FY2025 10-Ks the statements, EPS notes, segment tables, dividend sentences and the sentences quoted (theme words counted by
+script); the dividend sentences of the first-quarter 10-Qs; the item text of the 8-Ks of Item 8.01 and the note of the 8-K/A of 2025-01-24. The 8-Ks of Items 5.02, 5.03 and 5.07
+were listed by item only. **Not read:** the rest of the 10-Qs and 10-Ks, the proxy statements and the webcasts. `www.sec.gov` served every filing to
+the default generic client name. Sources `CL101`-`CL131`. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **Dates.** All twenty releases came on a Friday before the open, so that Friday is the date. All five 10-Ks came after the close and count from 2022-02-18, 2023-02-17,
+  2024-02-16, 2025-02-14 and 2026-02-24. The last date is 2026-12-18.
+- **EPS: the same rule.** 2021 $3.21 (GAAP $2.55), 2022 $2.97 ($2.13), 2023 $3.23 ($2.77), 2024 $3.60 ($3.51), 2025 $3.69 ($2.63). Each year's items are the lines of its own Q4
+  release: goodwill and intangible asset impairments in 2021 ($0.61 a share), 2022 ($0.74) and 2025 ($0.98); the 2022 Global Productivity Initiative and, from 2025, the Strategic
+  Growth and Productivity Program; an ERISA litigation matter (2023, 2025), a foreign tax matter and a product recall (2023), acquisition costs, a land sale, a debt extinguishment
+  and a Brazilian tax benefit. The notes are written from those lines and the generator adds them up to the company's pre-tax figure. GAAP is 71% to 98% of the company's figure, so no
+  year meets the AAPL FY2002 test (under half) or its mirror, and none is a loss. The Q4 2025 quarter is a loss as reported ($(0.05); $0.95 without items).
+- **Three impairments in five years** are left out because the company's figure leaves them out. That a cost recurs does not change the frozen rule; what it moves is measured below.
+- **The ten-year summary ended with the FY2020 10-K.** The FY2021-FY2025 10-Ks give three years; earlier years carry their own source. Shared years agree (asserted). The 10-Ks print no
+  closing prices either, so the price series is not checked against a filing in this range.
+- **Current-FY EPS: three growth ranges, words otherwise.** Q3 2022 "7% to 8% earnings-per-share decline" on 2021's $3.21 ($2.9692), Q2 and Q3 2024 "8% to 11%" and "10% to 11%" on
+  2023's $3.23 ($3.5369, $3.5692), Q3 2026 "5% to 7%" on 2025's $3.69 ($3.9114). "Low to mid-single-digit", "mid-single-digit" (a decline in 2022), "high-single digits" and the like are
+  words, so the last full year stands.
+- **BASE takes the year's organic sales range,** given in numbers by nineteen of the twenty releases. "Towards the high end" of 3-5% (Q4 2022) and "at the low end of 2% to 4%" (Q2 2025) are
+  words, so the ranges stand. **The Q3 2026 release gives words only** ("broadly in line with its nine-month performance (versus 1% to 4% previously)"): by the frozen rule the last
+  range, 1-4%, stands on the last eight dates, and each model says so. The release's nine-month figure is 3.0%; it moves nothing (below). For 2025 net sales are guided in words.
+- **Acquisitions stay in the volume signal,** as before: pet food businesses from Q4 2022 to Q3 2023 and Prime100 from Q2 2025 to Q2 2026, each named in the table's note. The exit from private
+  label pet food in 2025 is inside the company's organic figure, and stays there.
+- **One decimal from the Q1 2024 release,** whose tables "may not sum due to rounding": in Q2 2024, Q1 2026 and Q3 2026 the printed organic figure is 0.1 point off its parts and is used as printed.
+- **Two recasts are vintages of their own** (only the segment lines move): 2024-10-25 takes the European skin health business to North America; the 8-K of 2026-03-17, filed after the close,
+  combines Europe, Africa/Eurasia and skin health from 2026-03-18. No filing states a new dividend between the FY2025 10-K and
+  its recast, so the builder no longer demands one and the 10-K's rate stands.
+- **Dividends** from each first-quarter 10-Q: $1.88 (2022-04-29), $1.92 (2023-04-28), $2.00 (2024-04-26), $2.08 (2025-04-25), $2.12 (2026-05-01). Display and two-year return only.
+- **GENAI (from 2022-12-02) and GLP1 (from 2023-08-11) are out of scope.** GENAI is scoped to products that AI can replace. The FY2021 and FY2022 10-Ks have no word on it; from FY2023 they name
+  generative AI as a tool Colgate has to adopt well, and FY2025 adds that AI helps new competitors in, which the ECOMMERCE reading quotes. No 10-K names GLP-1 or obesity drugs. "Crypto" appears
+  in FY2023 and FY2024 only in an accounting standard's name. From FY2022 the climate risk factor also names demand for its products, and the reading says so. DURABLE, risk 2.
+- **Adds nothing:** the productivity programs' 8-K items (no guided number changes), the buyback programs of 2022 and 2025 before the 10-Ks that quote them, the note offerings, and the 8-K/A of
+  2025-01-24, whose exhibits are identical. No new anachronism term.
+
+Controls and checks (before any outcome): **`retro_tool run` passes on all 259 dates, no warning, none refused.** Controls: 116, each rebuilding every weekly date from ten weeks before its fact and
+every eighth earlier one; none changes a model before its publication, all 116 change one on or after it. Leak scan: 0 hits in 118,876 pairs; positive control 259 of 259. Forward references: 0. Self-text: 0
+misses in 1,100 tokens, with "GLP" allowed (the readings say that the 10-Ks do not have it). Models of each vintage were read by eye. **Firewall** (run
+after the build was pushed, before any outcome): it passes at all 30 cutoffs above (731 to 990 dates), 0 files changed, no planted text; the CL plants already covered the GENAI and GLP1
+readings. Positive control: a print planted on 2024-06-04 reaches 2024-06-07 and not 2024-05-31.
+
+Seen in the build (method behaviour, not tuned). **RICH on all 259 dates;** legacy tiers AVOID 136, WATCHLIST 71, ACCUMULATE 30, BUY 22; the eight robustness variants agree on class on 245
+dates and on class and tier on 72. On 2026-12-18: RICH, WATCHLIST, $95.20, 24.3x (51st percentile).
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median |
+|---|---|---|---|---|---|
+| 2022-01-07 to 01-21 (3) | Q3 2021 | FY20 $3.06 | $83-84 | 27.3-27.6x (97-98) | 23.7x |
+| 2022-01-28 to 10-21 (39) | Q4 2021-Q2 2022 | FY21 $3.21 | $69-83 | 21.5-25.9x (15-91) | 23.6-23.9x |
+| 2022-10-28 to 2023-01-20 (13) | Q3 2022 | $2.9692 | $73-80 | 24.6-26.9x (61-96) | 24.0-24.1x |
+| 2023-01-27 to 2024-01-19 (52) | Q4 2022-Q3 2023 | FY22 $2.97 | $69-82 | 23.4-27.6x (27-98) | 24.1-24.6x |
+| 2024-01-26 to 07-19 (26) | Q4 2023-Q1 2024 | FY23 $3.23 | $83-98 | 25.6-30.4x (80-100) | 24.2-24.5x |
+| 2024-07-26 to 2025-01-24 (27) | Q2-Q3 2024 | $3.5369, $3.5692 | $86-108 | 24.2-30.5x (42-100) | 24.4-24.6x |
+| 2025-01-31 to 2026-01-23 (52) | Q4 2024-Q3 2025 | FY24 $3.60 | $77-97 | 21.4-26.9x (4-92) | 24.5-24.7x |
+| 2026-01-30 to 10-23 (39) | Q4 2025-Q2 2026 | FY25 $3.69 | $84-99 | 22.8-26.9x (17-92) | 24.4-24.7x |
+| 2026-10-30 to 12-18 (8) | Q3 2026 | $3.9114 | $95-100 | 24.3-25.5x (51-74) | 24.3x |
+
+- **Class and tier disagree on 22 dates** (RICH with BUY: one in March 2022, four in autumn 2022, one in October 2023, sixteen from 2025-09-19 to 2026-01-02). The multiple is low in its own range there, which sets the tier, while weak volume or
+  falling margins hold the class.
+- **The range of multiples is narrow:** the ten-year median stays between 23.6x and 24.7x, so the class turns on the signals more than on the price.
+
+How far each call moves the classes (`sens_cl_2022.py`, 259 dates, no outcome consulted):
+- **every data signal at its XBULL value: 123 classes** (91 to FAIR, 32 to CHEAP), no tier; at its BEAR value: 0;
+- **GAAP EPS for 2012-2025: 45 classes** (27 to FAIR, 18 to CHEAP), 125 tiers; one impairment year alone at GAAP: 2021 0 and 121, 2022 0 and 89, 2025 0 and 22;
+- **the EPS words read as numbers: 1 class, 111 tiers;** the ranges of 2022, 2024 and 2026 ignored: 0 and 24;
+- the organic ranges ignored: 4 classes, 60 tiers; the two "end of the range" phrases read as numbers: 0 and 5; the Q3 2026 words read as 3.0%: 0 and 0;
+- a five-year P/E window: 1 class, 85 tiers; seven years: 2 and 55; the volume signal without the acquisitions: 0 and 0.
+
+Judgement calls that could carry hindsight:
+- the signals chosen for 2008-2009 (123 classes at XBULL) and the ten-year window (85 tiers on five years), both unchanged;
+- impairments and restructuring programs read as one-offs in every year, through the company's figure (45 classes, 125 tiers on GAAP);
+- the guidance words as text, when a builder knows how the years to 2025 ended (1 class, 111 tiers), and the last organic range kept against the words of the Q3 2026 release (0);
+- GENAI, GLP1 and ECOMMERCE out of scope and DURABLE (label only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2022-2026" and "Across 2008-2026": hypotheses, never inputs.
+
+<!-- end of CL -->
+
+## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2026-12-18 (2008 to 2017-02-10: every date refused)
+
+The KHC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/KHC.json`, generated from the filings by `retro/generators/khc/gen_khc.py`), builder (`retro/build_khc.py`, the PSX
+new-listing builder with its gate) and engine (`retro/templates/khc_engine.py.tmpl`, with packaged food signals). The method is still r2.
+Other tickers' sections were read for method encodings only; none of their facts, outcomes or findings enters a KHC model, and the 2026
+analyses in the repository were not read. Outputs go to `staging/retrospective/KHC/`.
+
+```bash
+python3 retro/tools/edgar.py index 1637459 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2018-01-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3
+python3 -I retro/generators/khc/gen_khc.py --filings <dir>                  # retro/facts/KHC.json and <dir>/checklist_khc.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc.json                 # 101/101
+python3 retro/build_khc.py --weekly 2008-01-01 2017-12-31                   # 522 dates: 476 refused, 46 built
+python3 retro/build_khc.py --gate-md                                        # staging/retrospective/KHC/GATE.md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/KHC/20*/ --no-index
+python3 retro/generators/khc/controls_khc.py                                # 54 controls
+python3 retro/generators/khc/sens_khc.py <scratch>                          # the sensitivity below
+for c in 2015-07-06 2016-03-03 2016-12-01 2017-02-16 2017-02-18 2017-02-23 2017-05-04 2017-08-04 2017-11-02 2017-11-07 2018-01-01; do
+  python3 retro/tools/firewall.py $c KHC; done
+```
+
+### KHC 2008-2017: 46 dates, 2017-02-17 to 2017-12-29; every date before refused
+
+**What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2017-02-17**. The 476
+earlier weekly dates are refused, each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2015-07-02 (392 dates): no KHC share traded.** "We completed the 2015 Merger on July 2, 2015." and the stock's first day on
+  Nasdaq was "July 6, 2015 (the first day our common stock began trading on NASDAQ)" (the FY2015 10-K). Kraft Foods Inc., Kraft Foods Group
+  and the old H. J. Heinz Company are other listings: neither their prices nor their earnings are substituted (the CTVA, KMI and PSX rule).
+- **2015-07-10 to 2017-02-10 (84 dates): a close, but no full year of positive EPS.** Method r2 needs a P/E, and every whole year these
+  filings report on the company's own shares is a loss: 2014 $(0.07) in the merger prospectus, $(0.17) after the merger's share conversion,
+  and 2015 $(0.34), both in the FY2015 10-K. Two kinds of positive figure sit beside them and are not used:
+  - *pro forma* EPS: 2014 $1.29 (prospectus); 2015 $0.70, or $2.19 adjusted, which assume that the merger came earlier (the ABBV, DOW,
+    CTVA and PYPL rule);
+  - *the predecessor's* fiscal 2013 $3.37 and 2012 $3.01, on H. J. Heinz Company's own shares, bought out in June 2013 (the DOW reading of
+    Historical Dow's per-share figures).
+- **2017-02-17 is the first date that passes.** The Q4 2016 release (8-K accepted 2017-02-15 16:12 ET, after the close, so public
+  2017-02-16) prints 2016's GAAP diluted EPS, **$2.81**, the first positive full year. It is dated a Thursday, so its week is dated the Friday.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-23. Read by the
+session's model, with no delegated transcription: the prospectus's selected data, the FY2015 and FY2016 10-Ks, the Q3 2016 to Q3 2017
+releases, the 10-Qs' dividend sentences and outlook words, and the other 8-Ks by item. Every figure is read from its labelled row by
+script and every rate is computed. Source ids `KHC1`-`KHC11`. Decided on 2026-12-23, before any KHC model was built or any outcome computed:
+
+- **EPS: GAAP.** 2016 is $2.81; Adjusted EPS is $3.33 and shown only. That figure also removes integration and restructuring expenses, which
+  recur ("totaling $1.0 billion in 2016, $1.0 billion in 2015, and $637 million in 2014"), and unrealized gains and losses on commodity hedges,
+  a timing basis (the PEP core rule, the DOW restructuring rule). 2016 passes the one-off test: $0.64 of listed charges and $0.12 of
+  benefits a share against $2.81.
+- **2014 and 2015 are losses, so the history starts with 2016,** net sales and share counts included (the DOW, MU and NEM rule). The P/E window
+  starts on 2016-01-04, the first trading day after fiscal 2015: 1.1 years on the first date, 2.0 on the last.
+- **The bounds rule does most of the work.** One year of EPS gives no change, no growth rate and no two-year run: BEAR is flat, and BULL and
+  XBULL take BASE's rate. One year of net sales gives a growth score of 0. One share count gives no buyback.
+- **No guide in numbers.** No release or 10-Q guides net sales, EPS or a margin; the savings, cost and capital spending targets of the
+  Integration Program are components. So current-FY EPS is 2016's all year (the rollover rule), and there is no margin step.
+- **BASE is the latest quarter's stated net sales growth less the stated currency effect** (the PEP and NKE rule): -3.0% (Q4 2016), -2.7%, -0.9% and
+  +0.3% (Q3 2017). Q4 2016 has 13 weeks against 14; the release puts the extra week at 4.6 points, which stay in (the PEP 2017 and 2022 rule).
+- **Signals:** volume/mix (0.20), net price (0.20), organic net sales growth (0.15), the GAAP gross margin change (0.15) and the GAAP
+  operating margin change (0.15), with the theme slot at 2/4. The first three are the figures each release states. Net sales growth as
+  reported is not a signal: both annual values the filings give (+67.9% and +44.4%) are the merger itself.
+- **Thresholds by rule T** over the two annual changes public on 2017-02-17 (2015 from the FY2015 10-K, 2016 from the Q4 2016 release):
+
+  | Signal | 2015, 2016 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | volume/mix | -2.6, 0.0 % | -4 / -3 / -1 / 0 % |
+  | net price | 1.0, 0.3 % | 0 / 0 / 1 / 1 % |
+  | organic net sales | -1.6, 0.3 % | -3 / -2 / -1 / 0 % |
+  | gross margin change | 141.2, 477.6 bp | -30 / 140 / 310 / 480 bp |
+  | operating margin change | 3.5, 879.8 bp | -430 / 0 / 440 / 880 bp |
+
+  The growth rows compare with pro forma prior years, as stated. The margin rows are GAAP as reported, so they hold the merger's step.
+- **Durability: DURABLE, risk 2.** No filing uses the word "cyclical". ECOMMERCE goes on the watch list from the FY2016 10-K (2017-02-23), whose
+  risk factors say that e-commerce is "significantly altering the retail landscape in many of our markets" and could hurt the company (the
+  PEP rule); the FY2015 10-K has no such words. Text and label only. CLOUD, STREAMING and ENERGY_TRANSITION are out of scope.
+- **Dividends:** $0.60 a quarter (Q2 2016 10-Q), $0.625 from the Q2 2017 10-Q, accepted during the session of Friday 2017-08-04. No repurchase program.
+- **Release timing.** Every release came after the close: the Q2 2017 one, on a Thursday, is dated the Friday, which meets it (the PYPL rule).
+- **Two text notes.** The proposal to combine with Unilever: Kraft Heinz disclosed it on 2017-02-17, the first built date, and no SEC filing of
+  that day states it, so that model holds the day's price (+10.7%) without the reason; the FY2016 10-K tells of it and of its withdrawal. And
+  the 8-K of 2017-11-06 (public 2017-11-07): cash flow statements restated for ASU 2016-15, with no effect on earnings or net sales.
+- **Adds nothing:** the 2015 and 2016 quarterly releases before Q4 2016 (no full year; Q3 2016 gives the first print's comparison), the debt,
+  officer, director, by-law and vote 8-Ks, the preferred stock's redemption notice and the two 10-Q/As. The list is in the fact sheet.
+- **Names:** "Evolv Ventures", "Assan Foods" and "North American Grocery Co" join the anachronism list; no KHC model contains them.
+
+Controls and checks (before any outcome):
+- **Controls:** 54 of 54, each changing the first weekly date on or after its fact and none before.
+- **Scans:** `leak_scan.py` finds 1 hit in 2,471 pairs, read and cleared: 2016 net sales of $26.487B on 2017-02-17 come from the Q4 2016 release,
+  before the 10-K repeats them. `forward_refs.py`: 0. `selftext.py`: 2 misses, both the theme name ENERGY_TRANSITION.
+- **`retro_tool run`:** passes on all 46 dates, no warnings.
+- **Firewall:** passes at the 11 cutoffs above: 0 refusals changed, 0 files changed and no planted text in the 1 to 46 models before each. The
+  planted vintage opens 10 of 10, 9 of 9 and 9 of 9 refused dates after the first three cutoffs. A cutoff before the first filing
+  (2015-06-03) stops in the tool's shared code, so none is used.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 46 of 46; tiers AVOID 27, BUY 17, ACCUMULATE 2.** All eight robustness variants agree on every date.
+- **RICH here says little about the price.** It holds at the 100th percentile of the stock's own range (2017-02-17, $96.65) and at the 10th
+  (2017-10-20, $76.71). With one year of EPS the best scenario grows no faster than BASE, so XBULL is $84-92, below the price that
+  a 15% hurdle needs on every date.
+- **From 2017-08-25 class and tier disagree:** the price falls to within a few dollars of BEAR ($77), so Ratio B is 1.04 or less and the tier BUY or ACCUMULATE,
+  while the adjusted gap stays near -1.2 and the class RICH.
+- **The EPP floor** is 27x $2.81 ($76), then $73 from 2017-09-01 and $70 from 2017-10-20, as 2017's low multiple falls.
+
+Sensitivity (each call changed alone, the 46 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2015 at its pro forma GAAP EPS ($0.70) | **46 (all RICH to CHEAP)** | 29 |
+| 2015 at its pro forma Adjusted EPS ($2.19), 2016 at $3.33 | **46 (45 to CHEAP, 1 to FAIR)** | 29 |
+| every signal at its XBULL value | 19 (18 to CHEAP, 1 to FAIR) | 0 |
+| every signal at its BEAR value | 0 | 0 |
+| Adjusted EPS for 2016 alone | 0 | 0 |
+| BASE on growth as reported | 0 | 4 |
+| BASE on organic growth; 2014 and 2015 net sales kept | 0 | 0 |
+
+The gate: the pro forma 2014 would add 34 dates (2015-07-10 to 2016-02-26), and the pro forma 2015 or the predecessor's fiscal 2013 another 50
+(2016-03-04 to 2017-02-10).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did after 2017:
+- **the pro forma 2015 EPS left out: it decides every class of this range,** and with 2014's it decides whether 84 more weeks exist. The rule is
+  older than this ticker (CTVA, DOW, ABBV, PSX), but the owner may want to revisit it;
+- losses taking their net sales and share counts out of the history with them (no class);
+- GAAP rather than Adjusted EPS (no class while the history is one year; it can matter once there are two);
+- the signals, with thresholds from only two annual values, both across the merger (up to 19 classes);
+- ECOMMERCE on the watch list (label only), and the Unilever proposal left out of the first date.
+
+**Ready to extend.** The sheet's lists are in date order; the builder refuses any guide in numbers, excluded latest year, repurchase program, event,
+split, new theme or date after 2017-12-31 until it is encoded. A 2018-2021 batch starts with the Q4 2017 release (8-K of 2018-02-16) and the FY2017
+10-K, appended by a `gen_khc_1821.py` that asserts this sheet unchanged. It must run both one-off tests on FY2017, which carries the December 2017
+tax law, decide what two years of EPS and share counts do to BULL and the buyback, and read EV and CRYPTO when they go live in 2020.
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### KHC 2018-2021: 209 dates, 2018-01-05 to 2021-12-31, none refused; FY2017 and FY2018 out of the EPS history, FY2020 at the company's figure
+
+```bash
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2021-12-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3 "NT 10-K" "NT 10-Q"
+python3 -I retro/generators/khc/gen_khc.py --filings <dir>                  # the 2008-2017 sheet, then
+python3 -I retro/generators/khc/gen_khc_1821.py --filings <dir>             # appends; asserts every earlier fact unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc_1821.json            # 392/392
+python3 retro/build_khc.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 0 refused
+python3 retro/generators/khc/controls_khc.py --facts-from 2018-01-01 --to 2021-12-31 --after 6 --part 1/4   # ... 4/4: 229 controls
+python3 retro/generators/khc/sens_khc_1821.py <scratch>                     # the sensitivity below
+python3 retro/tools/firewall.py 2022-01-01 KHC                              # and the 30 other cutoffs named below
+```
+
+A full-data batch again: `www.sec.gov` served every document to the generic client name. The session's model read the sixteen quarters' releases,
+the FY2017-FY2020 10-Ks, the recast 8-Ks and the other 8-Ks by item. Source ids `KHC12`-`KHC40`. Decided on 2026-12-23, before any
+2018-2021 class was computed; signals, thresholds and engine are unchanged, and the 46 earlier models rebuild byte for byte.
+
+- **EPS stays GAAP, each year tested on its own Q4 release** (the AAPL FY2002 test and its mirror). The company's Adjusted EPS also removes integration
+  and restructuring expenses and commodity hedge marks, so it is not a figure excluding only one-offs (the NKE FY2007, BMY and SO reading), and the
+  reconciliation's per-share lines are not used to derive one (the CMCSA 2017 and 2009 rule):
+
+  | Year | GAAP | Adjusted | Test | In the history |
+  |---|---|---|---|---|
+  | 2016 | $2.81, restated to $2.78 | $3.33 | kept | GAAP |
+  | 2017 | $8.95, restated to $8.91 | $3.55 | $5.73 of it is U.S. Tax Reform: more than the rest of the year | **out** |
+  | 2018 | $(8.39), restated to $(8.36) | $3.53 | a loss, with $11.34 of impairment losses | **out** |
+  | 2019 | $1.58 | $2.85 | $1.54 of charges, $0.27 of benefits: 55% of the year without them | GAAP |
+  | 2020 | $0.29 | $2.88 | $2.59 of impairment losses: distorted | **$2.88** |
+
+  - **2017 and 2018** leave as the latest year when each is first reported (the NKE FY2018 and BMY rule) and stay a gap: their own days leave the
+    P/E window ("ex-FY17 ex-FY18"), their net sales and share counts stay. Method r2 ("A loss even on the company's figure") lets a loss year out only while the company's own
+    figure without its one-offs is a loss; $3.53 is not a loss, but it is not such a figure either (BMY 2020, CTVA 2018, MAR 2020). A close call.
+  - **2020 at $2.88:** in that year the release prints restructuring and hedge marks as "—", so to the cent the figure removes only impairments, debt
+    extinguishment costs, a tax benefit and business sales. A published figure excluding only the one-offs exists, so the year is not dropped (the ACN
+    rule, applied per period as in PEP Q4 2007 and SO 2008-2015).
+- **The anchor.** 2016's $2.81 stands for every date to 2020-02-07 ($2.78 from 2019-06-14), 2019's $1.58 from 2020-02-14, 2020's $2.88 from 2021-02-12. No filing
+  gives an EPS, net sales or margin guide in numbers; the outlook words of 2020-2021 (organic net sales, Adjusted EBITDA) are quoted, not used.
+- **Little to measure growth on.** To 2020-02-07 one year of EPS: the bounds rule, as before. From then 2016 and 2019 have no consecutive year between them, so BEAR
+  stays at the 0% cap and BULL is the CAGR or BASE's rate; from 2021-02-12 one change (2019 to 2020, up) leaves BEAR at 0%.
+- **BASE:** the quarter's stated net sales growth less the stated currency effect, plus the net share change: -0.6%, -1.5%, +0.4%, +3.2%, +2.9% (Q4 2017 to
+  Q4 2018), -1.4% (Q2 2019), -3.1%, -4.5%, +4.4%, +5.3%, +6.3%, +6.0%, +2.5%, -2.8%, -2.7% (Q3 2021). Businesses sold stay in, as published.
+- **Two share counts give a buyback term** from the FY2017 10-K (1,226M to 1,228M: -0.2%/yr). 2018's 1,219M leaves out dilutive awards, as a loss year
+  prints it; it stays as published (the MS rule) and moves no class.
+- **Vintages:** the FY2017 10-K (2018-02-16, during the session of the release day, a Friday); the 8-K of **2018-03-27** (2017 recast for EMEA and the new revenue
+  standard: net sales $26,085M, EPS unchanged); the **late FY2018 10-K** (accepted Friday 2019-06-07 17:07 ET, so 2019-06-10), which restates 2015-2017; the
+  FY2019 10-K (2020-02-18); the 8-K of **2020-11-13** (public 2020-11-16: the segments of 2020, no consolidated figure changed); the FY2020 10-K (2021-02-17).
+- **The restatement.** The 8-K of 2019-05-06 says that the 2016 and 2017 statements should no longer be relied upon and gives preliminary effects ($(0.01) on 2016's EPS).
+  A preliminary estimate is no field: the published figures stand, with a text note, until the 10-K. Each quarter keeps its own release's figures.
+- **Q1 and Q2 2019 in one release** (2019-08-08), so Q4 2018 is the latest print for 24 weeks, 2019-02-22 to 2019-08-02. The release calls them preliminary;
+  the 10-Qs of 2019-08-13 repeat them, which the generator asserts.
+- **The dividend cut** to $0.40 a quarter was declared on 2019-02-21. No 8-K or exhibit filed that day or after states it; the FY2018 10-K does, so $2.50 a year
+  stands to 2019-06-07 and $1.60 from 2019-06-14. It reaches the yield and the conservative return only. No repurchase program.
+- **The operating margin signal is GAAP** and swings with the impairments: -22,646bp (Q4 2018), +21,423bp (Q4 2019), -3,160bp (Q2 2020), +3,881bp (Q2 2021).
+- **Themes, read on each 10-K:** EV (live 2020-01-01) and CRYPTO (2020-10-21) out of scope: no such words. CLOUD: from the FY2018 10-K only in accounting notes.
+  ECOMMERCE stays on the watch list in the same two sentences. DURABLE, risk 2: no 10-K says "cyclical".
+- **Text notes** (sales of the Canadian cheese, natural cheese and nuts businesses, the SEC inquiry and its settlement, the late 10-K, the COVID-19 preview) stand until the next
+  10-K, or until a later note or print replaces them. The closing of the natural cheese sale is in no filing of 2021, so no model tells of it.
+- **Adds nothing:** the investor day of 2020-09-15 (long-term targets), the debt, officer, vote and listing-notice 8-Ks. The list is in the fact sheet.
+
+Controls and checks (before any outcome):
+- **Controls:** 229, none changing an earlier date; 10 are inert, each behind a fact of the same day or a newer reading (the Q4 2017 year behind the 10-K, seven Q1 2019 figures
+  behind Q2 2019, the FY2018 10-K's CRYPTO reading). The 54 of 2017 still pass.
+- **Scans:** `leak_scan.py` 2 hits in 56,147 pairs, read and cleared (2019's and 2020's net sales, in the Q4 release days before the 10-K); `forward_refs.py` 0;
+  `selftext.py` 4 misses, all the theme name ENERGY_TRANSITION.
+- **`retro_tool run`:** passes on all 209 dates, no warnings.
+- **Firewall:** passes at 31 cutoffs, every source date of the range, 2018-01-01, 2020-01-01, 2020-10-21 and 2022-01-01: 0 files changed, no planted text. It now also plants an excluded
+  year, outlook words, a recast vintage and a replacing note.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 193, RICH 16; tier BUY on all 209.** RICH: 2018-01-05 to 2018-03-16, 2018-06-22 to 2018-07-13 and 2018-08-03. CHEAP on every date from 2018-08-10.
+- **CHEAP rests on 2016's multiples.** The window's upper half is 2016 at 25-32x, so BULL reads "back to about 30x" throughout, while EPS is held at the last kept year.
+  Against $2.81 the price fell from 28x to about 10x in May 2019; the falling earnings that the market was pricing enter only as BASE's sales growth.
+- **Robustness:** the class holds in all eight variants on 154 of the 209 dates; it moves in at least one on 19 dates of 2018, 31 of 2020 and 5 of early 2021, and on none of 2019.
+- **EPP floor:** 26x of 2016's EPS in January 2018 ($73), 15-18x through 2019 ($42 to $51), 10-11x in January 2020, 17x then 15x of $1.58 ($27, $24), 13x of $2.88 ($37)
+  from 2021-02-12. The price is at or below it on 100 dates.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2017 and 2018 at Adjusted EPS, the rest as built | **62** (30 CHEAP to RICH, 22 to FAIR; 10 RICH to CHEAP) | 91 |
+| 2018 alone at Adjusted EPS ($3.53) | **61** (47 CHEAP to FAIR, 14 to RICH; 2020-02-14 to 2021-10-22) | 93 |
+| 2020 at GAAP ($0.29) | 47 (every date from 2021-02-12 to RICH) | 47 |
+| 2017 at GAAP ($8.95) | 41 | 44 |
+| 2020 excluded ($1.58 stays the anchor) | 40 (27 to RICH, 13 to FAIR) | 35 |
+| 2019 at Adjusted EPS ($2.85) | 30 (to FAIR) | 0 |
+| the company's Adjusted EPS every year | 10 (RICH to CHEAP) | 7 |
+| 2017 alone at Adjusted EPS ($3.55) | 10 (RICH to CHEAP) | 0 |
+| 2019 excluded | 6 (to FAIR) | 0 |
+| BASE on growth as reported | 3 | 0 |
+| the operating margin signal at BASE | 2 | 0 |
+| BASE on organic growth; 2018's share count, or the excluded years' net sales, left out; the dividend cut from 2019-02-22 | 0 | 0 |
+| every signal at its BEAR / XBULL value | 68 / 16 | 0 / 0 |
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **2018 out as a loss although the company's Adjusted EPS is $3.53** (61 classes): decided by the reading that this series and BMY's, SO's and CTVA's already used;
+- **2020 at the company's $2.88 while 2017-2019 are not** (40 classes against leaving it out): a per-year test on what the figure removes, to the cent; in amounts the release
+  gives it also removes $3M and $4M after tax of restructuring and hedge income;
+- 2019 kept at GAAP at 55% of its EPS without the listed items, near the half (30 classes on Adjusted EPS);
+- the dividend cut dated by the 10-K, not by the day it was declared (no class); the preliminary restatement not used (no field).
+
+**Ready to extend.** The builder refuses dates after 2021-12-31 until `LAST_BUILT` moves, and any guide in numbers, repurchase program, split or new gap year in the window until
+it is encoded. A 2022-2026 batch starts with the Q4 2021 release (8-K of 2022-02-16) and the FY2021 10-K (2022-02-17, after the close).
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2018-2021" (computed after the firewall): hypotheses, never inputs.
+
+### KHC 2022-2026: 259 dates, 2022-01-07 to 2026-12-18, none refused; FY2021, FY2024 and FY2025 out of the EPS history, organic sales guides as BASE
+
+```bash
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2026-12-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3 "NT 10-K" "NT 10-Q"
+python3 -I retro/generators/khc/gen_khc_2226.py --filings <dir>             # after gen_khc.py and gen_khc_1821.py; asserts every earlier fact unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc_2226.json            # 468/468
+python3 retro/build_khc.py --weekly 2022-01-01 2026-12-18                   # 259 dates, 0 refused
+python3 retro/generators/khc/controls_khc.py --facts-from 2022-01-01 --to 2026-12-18 --after 6 --part 1/4   # ... 4/4: 365 controls
+python3 retro/generators/khc/sens_khc_2226.py <scratch>                     # the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 KHC                              # and the 37 other cutoffs named below
+```
+
+A full-data batch: `www.sec.gov` served every document to the generic client name. The session's model read the twenty releases, the FY2021-FY2025 10-Ks,
+the two segment recasts and the other 8-Ks by item. Source ids `KHC41`-`KHC73`. Decided on 2026-12-23, before any class of the range was computed;
+signals, thresholds and engine are unchanged, and the 255 earlier models rebuild byte for byte.
+
+- **EPS stays GAAP, each year tested on its own Q4 release** with the two tests as the 2018-2021 generator encodes them:
+
+  | Year | GAAP | Adjusted | Test | In the history |
+  |---|---|---|---|---|
+  | 2021 | $0.82 | $2.93 | $2.11 of charges (impairment $1.07, debt extinguishment $0.59): 28% of the year without them | **out** |
+  | 2022 | $1.91 | $2.78 | $0.93 of charges, $0.06 of benefits: 69% | GAAP |
+  | 2023 | $2.31 | $2.98 | $0.68 of charges, $0.01 of benefits: 78% | GAAP |
+  | 2024 | $2.26 | $3.06 | $1.84 of discrete tax benefits, more than the $0.41 without the year's benefits | **out** |
+  | 2025 | $(4.93) | $2.60 | a loss, with $7.31 of impairment losses | **out** |
+
+  - **The company's figure stands in for none of them.** In 2021 ($0.05 and $0.01), 2024 ($0.01 and $(0.01)) and 2025 ($0.02 and $0.02) it also removes restructuring and hedge marks,
+    unlike 2020's. 2025 is the FY2018 reading: a loss with no published figure that excludes only the one-offs.
+  - **2024 is a close call.** The mirror test is written on the benefits alone, and this section already applied it so. Some tickers net the charges first (PFE 2017, AMD FY2020);
+    on that reading $2.26 against $3.06 passes. It moves no class and no tier.
+- **The anchor.** 2020's $2.88 to 2023-02-10, 2022's $1.91 from 2023-02-16, 2023's **$2.31 from 2024-02-15 to the end**, almost three years, while the company's own guides fell from
+  $3.01-3.07 to $2.07-2.13. No filing guides GAAP EPS. The Adjusted EPS ranges (from the Q4 2022 release) are on the company's basis, so they are shown only (the PEP core rule).
+- **New: BASE on the year's organic net sales range** from the Q4 2022 release, the first in numbers (the MMM, SYK and PG organic rule, r2's own order: a guide before the last quarter's
+  growth): 4 to 6% three times, about 4% (Q3 2023), 0 to 2% twice, -2 to 0% twice, -2.5 to 0%, -3.5 to -1.5% twice, -3.5 to -3%, -3.5 to -1.5% twice, -2 to -0.5%, -1.25 to -0.5%. The Q3 2024 release says
+  "at the low end" in words, so the range stands (the ACN rule). The 2022 outlooks are words, so BASE stays the stated growth less currency: -3.4%, -4.4%, +0.8%, +5.2%.
+  Adjusted Operating Income and Adjusted Gross Profit Margin guides are not GAAP margins: no margin step.
+- **Vintages:** the five 10-Ks (2022-02-18, 2023-02-16, 2024-02-15, 2025-02-13, 2026-02-12), each with Item 6 reserved, so each supplies three years and the earlier ones stand; no year is
+  restated. Two recasts for new segments, neither of which changes a consolidated figure: the 8-Ks of **2024-04-17** (public 2024-04-18) and **2026-10-07** (public 2026-10-08; its growth is computed
+  from the stated organic net sales).
+- **The window.** The days of 2015 leave it on 2026-01-02 and those of 2016 week by week through 2026. By 2026-12-18 it holds 1,258 trading days: nine of 2016, then 2019, 2020, 2022, 2023 and 2026.
+- **Repurchase program:** up to $3 billion through December 26, 2026 (8-K of 2023-11-27). Text only; BASE's share term is the history's. The dividend stays at $1.60 a year (asserted on every 10-K and 10-Q).
+- **The exchange:** the 8-K of 2026-08-26 moves the common stock to the New York Stock Exchange from 2026-09-14. A text note until then, and the models read NYSE from 2026-09-18.
+- **Text notes, each from its own filing:** the natural cheese sale closed (Q4 2021 release, FY2021 10-K), the chief executives named on 2023-08-14 and 2025-12-16, the evaluation of
+  strategic transactions (Q2 2025 release), the plan to separate (2025-09-02), Berkshire Hathaway's shares registered for resale (2026-01-20), the pause of the separation (FY2025 10-K).
+- **Themes, read on each 10-K:** GENAI (live 2022-11-30) out of scope: artificial intelligence is named as a tool and a cybersecurity risk. **GLP1** (2023-08-08) joins the watch list from
+  the FY2024 10-K, the first to name "weight-loss drugs" (the PEP rule); text and label only. ECOMMERCE stays; the others stay out of scope. DURABLE, risk 2: no 10-K says "cyclical".
+- **Adds nothing:** long-term targets at conferences, the investor day of 2026-11-12 (milestones to 2029 and "initial contours" for 2027), debt, officer and vote 8-Ks. The list is in the fact sheet.
+
+Controls and checks (before any outcome):
+- **Controls:** 365, none changing an earlier date; 9 are inert, each behind a fact public by the same weekly date (eight Q4 full-year figures behind the 10-K) or a newer reading (GLP1's of the FY2021 10-K).
+- **Scans:** `leak_scan.py` 6 hits in 82,094 pairs, read and cleared (four trading-day counts, a close of $34.37, and 2021's net sales the day after the Q4 release); `forward_refs.py` 4, all dates
+  that the filings themselves announce (the program's end, two chief executives' first days, the first NYSE day); `selftext.py` 10 misses, all theme names (ENERGY_TRANSITION, GLP1).
+- **`retro_tool run`:** passes on all 259 dates; 124 carry a warning for the same announced dates.
+- **Firewall:** passes at 38 cutoffs, every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08, 2026-09-14 and 2026-12-19: 0 files changed, no planted text. It now also plants an organic
+  guide, a repurchase program and a move of the listing.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 200, FAIR 36, RICH 23; tiers BUY 186, ACCUMULATE 43, WATCHLIST 23, AVOID 7.** CHEAP on every date of 2022, 2025 and 2026 and from 2024-11-15 on; FAIR and RICH only from
+  2023-02-16 to 2024-11-08, when the anchor is $1.91 or $2.31 and the price $31-41.
+- **The last date, 2026-12-18: CHEAP, tier BUY,** at $23.49: 10.2x $2.31, the 12th percentile, below the EPP floor of $32, adjusted gap +0.57. All eight robustness variants agree on CHEAP.
+- **CHEAP in 2025-2026 rests on 2023's EPS.** The falling Adjusted EPS guides reach the models as text only. Read the class as "cheap on the last undistorted GAAP year".
+- **Robustness:** the class holds in all eight variants on 106 dates; it moves in at least one on all of 2023, 49 dates of 2024, 35 of 2025, 13 of 2022 and 4 of 2026.
+- **EPP floor:** 11-14x of $2.88 ($32-40), 16-17x of $1.91 ($31-32), 13-15x of $2.31 ($30-35). The price is at or below it on 123 dates.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| the company's Adjusted EPS every year, its guides as the current year's | **122** (47 CHEAP to RICH, 16 to FAIR; 59 to CHEAP) | 135 |
+| 2020 excluded | 112 (53 CHEAP to RICH, 59 to CHEAP) | 116 |
+| 2018 at Adjusted EPS ($3.53) | 106 (all toward RICH) | 249 |
+| 2020 at GAAP ($0.29) | 106 (58 CHEAP to RICH, 40 to CHEAP) | 107 |
+| a five-year P/E window | 99 (all toward RICH) | 89 |
+| 2021 at GAAP ($0.82) | 88 | 122 |
+| 2021 alone at Adjusted EPS ($2.93) | 80 (all toward RICH) | 150 |
+| 2021, 2024 and 2025 at Adjusted EPS | 76 (all toward RICH) | 101 |
+| the company's Adjusted EPS every year, no guide | 66 (59 to CHEAP) | 98 |
+| 2017 and 2018 at Adjusted EPS | 66 | 226 |
+| the Adjusted EPS guides on the GAAP history; 2022 and 2023 at Adjusted EPS | 59; 59 (all to CHEAP) | 73; 73 |
+| BASE on the quarter's growth, the organic ranges unread (the PEP reading) | 35 | 34 |
+| the operating margin signal at BASE | 18 | 0 |
+| Q3 2023's range 4-6% rather than its point; Q3 2024 at its low end | 2; 1 | 1; 0 |
+| **2024 kept at GAAP**; 2024 alone, or 2025 alone, at Adjusted EPS; 2022's BASE on reported or organic growth; loss years' share counts, or excluded years' net sales, left out | 0 | 0 |
+| every signal at its BEAR / XBULL value | 113 / 46 | 0 / 0 |
+
+On 2026-12-18 the class is CHEAP under every line but the first, which makes it RICH (tier WATCHLIST, gap -0.87).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **GAAP with the last undistorted year standing, against the company's Adjusted basis and guides** (122 classes, the last date among them): decided for this ticker in 2017 and applied as written;
+- **2021 out although its Adjusted EPS of $2.93 differs from 2020's kept figure only by $0.06 of recurring items** (80 classes): the per-year test to the cent, as in 2020;
+- the organic ranges read as r2's year guide, where PEP's section reads none (35 classes);
+- 2024 out on the benefit alone, and Q3 2023's point (0 and 2 classes); GLP1 on the watch list from the FY2024 10-K (label only).
+
+**The last range is built.** The builder refuses dates after 2026-12-18 until `LAST_BUILT` moves. A next batch starts with the Q4 2026 release and the FY2026 10-K, which must run both tests on
+FY2026 (impairment losses again: $(3.47) a share over nine months), and the program ends on December 26, 2026.
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2022-2026" and "Across all years" (computed after the firewall): hypotheses, never inputs.
+
+<!-- end of KHC -->
+
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2026
+
+The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
+(`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
+(`retro/templates/tgt_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another
+ticker enters a TGT model, and neither does any 2026 analysis in the repository. Output: `staging/retrospective/TGT/`.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt.py --filings <dir> --check         # the docstring lists the downloads
+python3 retro/build_tgt.py --weekly 2008-01-01 2009-12-31                   # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/20*/ --no-index
+python3 retro/generators/tgt/controls_tgt.py                                # one altered value per dated fact
+python3 retro/generators/tgt/sens_tgt.py <scratch>                          # how far each call moves the classes
+for c in 2008-02-26 2008-03-14 2008-08-19 2009-01-01 2009-02-24 2009-03-13 2009-08-28 2010-01-01; do python3 retro/tools/firewall.py $c TGT; done
+```
+
+Read: the 10-Ks of FY1997 to FY2008 (Dayton Hudson Corporation in the first two; the annual reports are exhibit 13 to FY2005), the 8-Ks and the 10-Qs of August
+2006 to December 2009. The 8-Ks were screened by exhibit and first item; the earnings, sales, receivables and outlook filings were read. `www.sec.gov` served
+every document to the generic client name. Figures come from labelled rows by script; 327 strings pass `verbatim.py`. Yahoo's closes match the FY2006, FY2007 and
+FY2008 10-Ks' quarterly high and low closing prices to the cent. Decided on 2026-12-23, before any TGT outcome was computed:
+
+- **Fiscal calendar.** "Our fiscal year ends on the Saturday nearest January 31", named by the year it starts in: fiscal 2007 ended 2008-02-02. The builder's rule is
+  checked against the year ends the 10-Ks state. Days past the year end keep the old year's EPS until the Q4 release (the ACN rollover rule).
+- **Prices.** The last split is the 2-for-1 of July 2000. Every price is on Yahoo's basis as it stands, and every per-share figure used is on the post-split basis as
+  its own filing prints it.
+- **Release timing.** Nine of the eleven earnings 8-Ks were accepted before the open; Q2 FY08's (10:07 ET) and Q3 FY08's (12:51 ET) during the session. The FY2007 10-K was
+  accepted 2008-03-13 16:24 ET, so it counts from 2008-03-14; the FY2008 10-K on 2009-03-13 12:16 ET, during the session of a weekly date.
+- **Monthly sales releases are text only** (the WMT reading). They are not prints and do not date a week; the signals keep the quarter's comparable-store sales. Target filed
+  only the monthly releases that also speak of earnings, on 8-K. Those enter as dated guides in words. The unfiled ones are not used.
+- **Credit card revenue is in the revenue line.** Total revenues (retail sales plus credit card revenues) are the one line every 10-K reports for all ten years, so they are
+  the revenue history, the growth signal, the forward growth and the base of the inventory gap. Card revenue is about 3% of the total. Gross margin is on retail sales,
+  the company's own rate. The operating margin is earnings before interest and taxes on total revenues, card profit included. Segment figures exist only from
+  Q1 FY08 (an 8-K of 2008-06-06 gives 2005-2007), too short for rule T, so they are not used.
+- **The receivables sale** (47% to JPMorgan Chase, closed 2008-05-19, reported as debt) is text in the Q1 FY08 print. It changes no input.
+- **History: each year from the latest 10-K that reports it.** Fiscal 2000 on is on continuing operations, Target alone: Marshall Field's and Mervyn's, sold in 2004, are
+  discontinued operations from the FY2004 10-K. No filing republishes 1997-1999 without them. The seam stays as published (the LOW and LMT rule): 1999's $1.27 with
+  both chains, 2000's $1.06 without. **It sets BEAR (-16.5%/yr) on every date.**
+- **EPS.** 1997-1999 take the company's figures before unusual items ($0.82, $1.03, $1.27; reported $0.80, $0.99, $1.23), the rule for a published figure without one-offs.
+  2001 stays at the reported $1.21, because the company's 2001 figure is on the older basis. No year is excluded: no year's one-offs come near half its income.
+- **Guides.** No release gives a range.
+  - Fiscal 2007: "$3.60 remains within the range of likely outcomes" (Q2 FY07 release) is a figure. On 2007-10-11 the company said EPS "will be below $3.60".
+    Words leave the last figure standing (the LOW rule of 2007-09-24), so $3.60 holds on the eight dates to 2008-02-22, though it is known to be too high.
+  - Fiscal 2008: the FY2007 10-K expects "sales growth to increase in the 8 to 9 percent range". It drives BASE from 2008-03-14 to 2009-02-20. The later filings turn cautious in
+    words only, while reported growth falls to +1.9%, so the range stands. No EPS figure: "to meet or exceed" $3.33 is a one-sided bound, and FY07's $3.33 stands.
+  - Fiscal 2009: words only, so FY08's $2.86 stands and BASE takes the latest quarter's total revenue growth.
+  - No margin guide in numbers, so no margin step.
+- **The 53rd week.** Fiscal 2006 had 53 weeks. Q4 FY07 growth is the release's own 13-week figure (+6.3%; +0.8% as reported), and rule T takes the company's 52-week growth for 2000
+  (+7.8%). Fiscal 2006's growth stays as reported: no filing gives a 52-week figure.
+- **Reclassification.** From Q1 FY08 distribution costs sit in cost of sales. Each print compares with the year-ago quarter in the same release, so no change mixes bases.
+- **Dividends:** $0.14 a quarter (Q2 FY07 10-Q), $0.16 (Q2 FY08 10-Q, 2008-08-29), $0.17 (Q2 FY09 10-Q, 2009-08-28), each from the first filing found to state it. This can only lag.
+- **Thresholds by rule T** over fiscal 1997-2006, each change from the latest 10-K published by 2008-01-04 that reports both years:
+
+  | Signal | Fiscal 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable-store sales | 4.5, 5.2, 5.1, 2.4, 2.7, 1.1, 4.4, 5.3, 5.6, 4.8 % | -2 / 1 / 5 / 6 % |
+  | gross margin change | 21.6, 30.3, 47.2, -22.5, 4.6, 90.5, 45.8, 52.9, 71.2, 5.0 bp | -80 / -20 / 40 / 90 bp |
+  | total revenue growth | 9.5, 11.5, 9.9, 7.8, 11.0, 13.3, 12.3, 11.5, 12.3, 13.1 % | 4 / 8 / 12 / 13 % |
+  | inventory less revenue | -2.2, -4.6, -0.6, 4.1, -3.4, -3.3, 2.6, 7.4, -3.9, -5.9 pp | 17 / 7 / -3 / -6 pp |
+  | operating margin change | 144.8, 3.5, 53.8, -19.6, 0.2, 70.3, 0.3, 17.1, 52.8, 30.5 bp | -60 / -20 / 20 / 140 bp |
+
+  Two items stay in, with no published margin excluding them: 1996's $134M repositioning charge (about 50 bp of the 1997 change, the XBULL mark) and the 2003 move of
+  vendor income into cost of sales, to which the FY2004 10-K attributes that year's gross margin gain.
+- **Durability: DURABLE, risk 2** (the LOW and WMT precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for a discount retailer before 2015, so the watch
+  list is empty and the builder refuses events. The 10-Ks name Internet retailers among the competitors; ECOMMERCE is not live, so no model draws on it.
+- **Adds nothing:** the monthly receivables-trust reports (item 7.01), the debt-offering, bylaw, officer and director 8-Ks, tax-rate and capital-spending outlooks.
+- **Anachronism list:** six Target names (REDcard Rewards, Zellers, CityTarget, Shipt, Target Circle, Good & Gather), each dated by EDGAR full-text search under Target's CIK. Other
+  tickers' models are outside this checkout and were not searched for them.
+
+**Checks.** `run` passes on 105 of 105 dates, with one kind of warning (the 2009 capital-spending cut announced in November 2008). `leak_scan --show 9999`: 0 hits. `forward_refs`: one, the
+same 2009 spending cut, in the release's own words. `selftext`: 3 misses, all the internal source prefix "TG" in the 1998-2000 filings. Controls: 38 altered facts, none
+changes an earlier date, 35 change the first weekly date on or after publication; the three inert ones were superseded before 2008. Firewall: 0 files changed at
+all eight cutoffs above, with the planted facts, prices and vintage on disk.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all 105 dates.** The multiple sits at the bottom of its own range: 8.9x (2009-02-20) to 17.5x (2009-10-16), the 0th to 24th percentile of a window that holds the
+  multiples of 1998-2002. The median is 20-22x and the EPP floor 17x (16x on 2009-12-31), above the price on all but nine dates.
+- **BASE** is +10.0%/yr on Q3 FY07, +7.2% on Q4 FY07, +9.5% on the 8-9% guide, then +0.3%, +0.5%, +2.3%, -0.5% and +3.2% through 2009. Buyback adds 0.7 to 2.0 points.
+- **The signals are weak throughout:** the proxy composite is 1.30-1.70. Comparable-store sales score BEAR from the Q4 FY07 print on.
+- **The call is thinnest from September 2009.** 14 dates have at least one robustness variant that reads RICH or FAIR (2008-09-12, 2009-05-08 and 12 from 2009-09-18).
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 34 (32 to RICH, 2 to FAIR) | 20 |
+| every data signal at its BEAR value | 19 (from 2009-08-19) | 0 |
+| fiscal 2007 on $3.21, the $3.60 read as withdrawn | 0 | 0 |
+| fiscal 2008 on the latest quarter's growth, not the 8-9% | 0 | 0 |
+| Q4 FY07 growth as reported | 0 | 0 |
+| retail sales only, card revenue out | 0 | 0 |
+| 1997-1999 at reported EPS | 0 | 0 |
+| history and window from fiscal 2000, no seam | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+| fiscal 2008 EPS at $2.90 from 2009-02-05 | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+No encoding choice made for TGT moves a class. The ten-year window, a frozen rule, carries the call.
+
+Judgement calls that could carry hindsight:
+- the signal set and total revenues as the growth line, chosen by a builder who knows how 2008 went for both segments;
+- $3.60 for early 2008 and the 8-9% guide through February 2009, both kept by rule after the company's words had turned;
+- the 1999-2000 seam, which sets BEAR on every date;
+- DURABLE rather than CYCLICAL (the class label only).
+
+**For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (March 2010; a 10-K/A follows). With it the ten years start at fiscal 2000, so the seam and the
+"before unusual items" years leave the history. The first-year share count is 913.0M (FY2002 10-K). Append prints, guides, dividends and a vintage in a second generator that loads this
+sheet. The builder has no encoding yet for next-quarter guides, withdrawals, margin guides or events.
+
+### TGT 2010-2013: GAAP EPS guides, the Canadian Segment, the card receivables sold
+
+The first later range. Everything not named here follows the 2008-2009 rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2010.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2009 sheet
+python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31                    # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/tgt/controls_tgt.py 2010-01-04 2013-12-31
+python3 retro/generators/tgt/sens_tgt_2010.py <scratch>
+```
+
+Read: the FY2009 to FY2012 10-Ks and the 10-K/A of 2010-03-18, the 16 earnings releases, every 10-Q and the 8-Ks of the range with an exhibit 99 on sales, earnings, Canada or the
+cards. 380 strings pass `verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. No 10-K of the range restates a year. Decided on 2026-12-23, before any
+outcome of these dates was computed:
+
+- **The seam leaves on 2010-03-12.** The FY2009 10-K (12:10 ET, during the session of a weekly date) starts the ten years at fiscal 2000, Target alone. BEAR moves from -16.5%/yr to
+  -14.1%/yr (fiscal 2008) and stays there. First-year diluted shares come from the last 10-K that reports the year: 913.0M (2000), 909.8M (2001), 914.3M (2002), 919.2M (2003).
+  The 10-K/A corrects the share count on the cover and changes no figure used, so it adds nothing.
+- **EPS stays as reported.** From the Q3 FY11 release (2011-11-16) the company gives an adjusted EPS "of the results of our U.S. operations". Besides one-offs (tax items, the loss on
+  early debt retirement, the gains on the receivables) it leaves out the Canadian Segment, an operation. It does not exclude only one-offs, so it is not used (the SO synthetic-fuel
+  reading). No filing gives a figure without the one-offs alone. The adjusted figures are shown in the notes. No year's one-offs come near half its income; no year is excluded.
+- **EPS guides, all on the GAAP range where the release gives both:** $4.15-4.30 for fiscal 2011 (2011-08-17, the first); $4.05-4.25, $4.10-4.30, $4.20-4.40 for fiscal 2012; $4.70-4.90,
+  $4.12-4.32, $3.75-3.95, $3.52 for fiscal 2013. Two readings:
+  - The Q2 FY13 release gives no GAAP range but says GAAP EPS will be "approximately 95 cents lower than adjusted EPS", whose range of $4.70-4.90 stands ("near the low end" is words).
+    The guide is that range less $0.95.
+  - A release that guides only the fourth quarter (Q3 FY11, December 2011, Q3 FY12) leaves the last fiscal-year range standing. The quarter's range is text.
+- **No sales guide in numbers** in four years: the FY2009 10-K's "mid-single digit percentage" is words and the later ranges are for comparable-store sales. BASE takes the latest quarter's
+  total revenue growth throughout. No margin guide in numbers either, so no margin step.
+- **The card receivables.** The intended sale (2011-01-13), the agreement with TD Bank Group (2012-10-23) and the closing (2013-03-13) each enter as dated words from their own 8-K. Total
+  revenues stay the growth line as published, so the three fiscal 2013 quarters compare with quarters that had card revenues (Q1 FY13: -1.0%; retail sales +1.0%). The operating margin
+  keeps the $156M (Q3 FY12), $5M (Q4 FY12) and $391M (Q1 FY13) gains, noted. From the FY2012 10-K (2013-03-20) the frozen texts drop the card losses (`card_business` in the vintage).
+  The segment bridge keeps the 10-K's two lines, so it still shows a card line after the sale (display only).
+- **Canada.** The Zellers leases enter on 2011-01-13 as words, the Canadian Segment's loss from the Q1 FY11 release on as text in each print. Comparable sales are U.S. stores only.
+- **The 53rd week.** Fiscal 2012 has 53 weeks. The Q4 FY12 release gives no growth on equal weeks, so +6.8% stands as reported (the fiscal 2006 rule). The print says 14 weeks against 13.
+- **The payment-card breach is not in this range.** EDGAR lists no Target 8-K or periodic report between the 10-Q of 2013-11-27 and 2013-12-31. No model mentions it. The price series of the
+  last two dates may reflect news that the facts don't.
+- **Themes.** CLOUD goes live on 2012-10-30: the FY2012 10-K and the range's 10-Qs and earnings releases never use the word, so nothing is recorded. ECOMMERCE is not live before 2015. The 10-Ks from FY2011
+  name the multichannel experience as a risk; no model draws on it. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.25 a quarter (Q2 FY10 10-Q), $0.30 (Q2 FY11), $0.36 (Q2 FY12), $0.43 (Q2 FY13), each from the first filing found to state it.
+- **Adds nothing:** the receivables-trust reports, debt offerings, credit agreement and tender offers, officer and director 8-Ks, the $5 billion buyback programme's 8-K with its 2017
+  ambitions (the programme is in the FY2011 vintage), the CFO presentation notice of 2011-04-12, the segment recast of 2013-04-16 (no consolidated figure moves), the 10-Q/A of 2013-07-29.
+
+**Checks.** `run` passes on 209 of 209 dates (warnings only for years the filings themselves look ahead to). The 105 earlier models rebuild byte for byte. `leak_scan --show 9999`: 12 hits,
+all one coincidence (FY11 revenue plus 3.0% is $71.96B, later the fiscal 2012 retail sales). `forward_refs`: 3, all dates the 10-Ks state (Canada in 2013, two fiscal year ends).
+`selftext`: 0 misses. Controls: 53 altered facts, none changes an earlier date, all 53 change the first weekly date on or after publication. Firewall: 0 files changed at 20 cutoffs:
+2010-01-04, 2010-02-23, 2010-03-12, 2010-08-27, 2011-01-13, 2011-03-11, 2011-08-17, 2011-11-16, 2012-02-23, 2012-03-15, 2012-10-23, 2012-10-30, 2012-11-15, 2013-02-27, 2013-03-13,
+2013-03-20, 2013-05-22, 2013-08-21, 2013-11-21, 2014-01-01.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 171, FAIR 3, RICH 35; BUY 174, ACCUMULATE 9, WATCHLIST 26.** RICH is 2010-01-29, 2010-12-31 and every date from 2013-05-23.
+- **2010 to May 2013:** 11.6x (2011-06-17) to 18.3x (2010-12-23), the 3rd to 45th percentile of its own ten years, with BASE at +3 to +10%/yr. The price is at or below the EPP floor on 70 dates.
+- **From 2013-05-23** three inputs turn together: the guide is cut from $4.80 to $4.22 at the midpoint, total revenues fall 1.0% (BASE +2.7%/yr), and the multiple reaches 16-18x against a
+  median that has come down from 20x to 16x.
+- **The calls sit near a line** on 99 dates, where at least one robustness variant gives another class (33 in 2013).
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 108 (83 to RICH, 25 to FAIR) | 147 |
+| every data signal at its BEAR value | 104 | 0 |
+| every data signal at its XBULL value | 38 | 0 |
+| the company's adjusted EPS | 26 (24 RICH to CHEAP, all but one in 2013) | 33 |
+| no EPS guide read, last year's EPS standing | 16 | 34 |
+| EPS without the one-offs but with Canada (derived) | 14 | 22 |
+| Q4 FY12 growth on 13 weeks (derived) | 12 (11 CHEAP to RICH, 1 to FAIR; 2013-02-28 to 2013-05-17) | 0 |
+| retail sales growth, card revenue out | 4 (RICH to FAIR) | 0 |
+| the 10-Ks' outlook words as sales ranges | 2 | 0 |
+| Q2 FY13: $4.12-4.32 standing | 0 | 12 |
+| Q2 FY13: $3.75, the low end | 0 | 1 |
+| fiscal 2011 and 2012 as three quarters plus the fourth's range | 0 | 0 |
+| operating margin without the receivables gains | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP rather than adjusted EPS: it carries most of the RICH dates of 2013, and the builder knows how the Canadian Segment went. The rule is older than the build;
+- +6.8% for a 14-week quarter, which keeps 12 dates of early 2013 CHEAP or close to it;
+- total revenues as the growth line across the receivables sale;
+- $3.75-3.95 read out of the Q2 FY13 release's words.
+
+**For the next range (2014-2017).** Start with the Q4 FY13 release (8-K of 2014-02-26) and the FY2013 10-K (2014-03-14); the window then starts at fiscal 2004, and its first-year diluted shares
+are in the FY2006 10-K. Watch for: the breach costs and the Canadian Segment, each only from its own filing, and whether the adjusted EPS changes definition, since the EPS rule turns on what it
+leaves out. A withdrawn guide or a next-quarter guide still has no encoding in the builder. The credit card line is zero from Q1 FY13; check that `prt` still finds it.
+
+### TGT 2014-2017: the adjusted EPS qualifies, Canada discontinued, the pharmacies sold, ECOMMERCE
+
+The second later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2014.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2013 sheet
+python3 retro/build_tgt.py --weekly 2014-01-06 2017-12-31                    # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/tgt/controls_tgt.py 2014-01-06 2017-12-31
+python3 retro/generators/tgt/sens_tgt_2014.py <scratch>
+```
+
+Read: the FY2013 to FY2016 10-Ks, the 16 earnings releases, the 8-Ks of the range with items 1.01, 2.02, 2.05, 7.01 or 8.01 (screened by item and exhibit), and the 10-Qs for outlook words and the
+dividend. 375 strings pass `verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **EPS: the rule is the same, the company's figure changes.** The rule takes the company's figure without one-offs, and refuses one that also leaves out an operation.
+  - To 2014-02-25 the adjusted EPS leaves out the Canadian Segment: reported EPS stands, as in 2010-2013. So does fiscal 2013 ($3.07) in the Q4 FY13 release and the FY2013 10-K.
+  - The Q4 FY13 release (2014-02-26) says that from fiscal 2014 the company "will no longer exclude Canadian Segment results from Adjusted EPS". What is left out is the breach costs, the reduction of
+    the beneficial interest asset, debt retirement losses and tax items. So the fiscal 2014 ranges are the adjusted ones ($3.85-4.15, $3.60-3.90, $3.10-3.30, $3.15-3.25), Canada's losses in them. The
+    history before them has no such figure: for fiscal 2013 with Canada and without the one-offs only a sum could give it ($3.25), and it is a sensitivity.
+  - From the Q4 FY14 release (2015-02-25) Canada is a discontinued operation, and the adjusted EPS from continuing operations leaves out one-offs only. Fiscal 2014 is $4.27. From the FY2014 10-K
+    (2015-03-13) 2009-2014 take the adjusted figures, each from the latest 10-K that publishes it (2009 $3.26 from the FY2011 10-K, 2010 $3.86 from the FY2012 10-K, 2011 $4.41, 2012 $4.76, 2013 $4.38). The FY2015
+    10-K revises 2013 to $4.29 and 2014 to $4.22. 2005-2008 have no adjusted figure and stay as reported.
+  - On the two dates between (2015-02-26, 2015-03-06) fiscal 2013 still holds Canada and fiscal 2014 doesn't. The seam is left as published.
+- **One-offs and losses, tested each year.** Reported against adjusted: 2013 $4.20/$4.38, 2014 $3.83/$4.27, 2015 $5.25/$4.69, 2016 $4.58/$5.01. None comes near half the year's income. The fiscal 2014 net loss
+  ($2.56 a share) is the discontinued operation's; continuing operations earned a profit on either basis. No year is excluded.
+- **Fiscal 2013 at $3.07 sets BEAR at -32.1%/yr** (after $4.52) on the 54 dates from 2014-02-27 to 2015-03-06. The FY2014 10-K takes it back to -14.1%/yr (fiscal 2008).
+- **Canada.** The exit enters on 2015-01-15 as words from its own 8-K. That release gives a fourth-quarter range on continuing operations and no full-year figure, so $3.15-3.25 stands on the six dates to
+  2015-02-20, at up to 24.0x. The same 8-K's pro forma statements without Canada (exhibit 99.B) are not used, the rule for pro formas. Continuing operations enter with the Q4 FY14 release.
+- **Guides given outside the filings are not used.** Two matter, and both come to light only in the next release:
+  - The fiscal 2015 range of March 3, 2015 ($4.45-4.65) is first in a filing on 2015-05-20. Fiscal 2014's $4.27 stands until then (12 dates).
+  - The cut of January 18, 2017 (fourth quarter $1.45-1.55, from $1.55-1.75) is first in the release of 2017-02-28. The $5.10-5.30 stands on six dates, all six CHEAP. The price of those dates holds the news;
+    the model does not.
+- **No sales guide in numbers** in four years: the outlooks are for comparable sales. BASE takes the latest quarter's growth as reported throughout:
+  - Q4 FY13 (-5.3%) has 13 weeks against 14. The release gives no growth on equal weeks, so it stands (the Q4 FY12 rule).
+  - The pharmacy and clinic businesses left on 2015-12-16. The releases print -0.6%, -5.4%, -7.2%, -6.7% and -4.3% for the five quarters from Q4 FY15 and no growth without the sold businesses, only their
+    dollars. The reported figures stand (the receivables-sale rule). BASE is negative on the 52 dates from 2016-05-19 to 2017-05-12, as on
+    the 12 after the Q4 FY13 release.
+- **The operating margin** is still earnings before interest and taxes as the statement prints it. It keeps the $620M gain on the pharmacy sale (Q4 FY15: +274bp; Q4 FY16: -351bp against it), noted. The company's
+  segment figure without one-offs is a sensitivity.
+- **Revenue lines.** The FY2013 10-K's bridge shows the U.S. and Canadian Segments, from the FY2014 10-K one line of sales. Display only. The credit card line is zero from fiscal 2013 and gone from the statements after
+  the FY2014 10-K; the prints carry it as zero.
+- **The data breach** enters with the Q4 FY13 release, as the company's words and dollars. The price of early January 2014 held news that no filing had yet.
+- **Themes.** ECOMMERCE goes live on 2015-01-01 and covers physical retail. The WMT encoding: each 10-K's own risk factor ("The continuing migration and evolution of retailing to online and mobile channels has
+  increased our challenges in differentiating ourselves from other retailers") puts it on the watch list from the live date (157 dates from 2015-01-02), next to the 10-K's words on Target's own digital sales. The
+  factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The registry's pricing event of 2017-06-16 names no company: it is quoted and re-files nothing. STREAMING (television) and
+  ENERGY_TRANSITION (oil, gas and coal) are out of scope, and no filing read uses the word cloud. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.52 a quarter (Q2 FY14 release), $0.56 (Q2 FY15 10-Q), $0.60 (Q2 FY16 10-Q), $0.62 (Q2 FY17 10-Q), each from the first filing found to state it.
+- **Adds nothing:** the officer, director, vote and bylaw 8-Ks, the debt offerings and tender offers, the credit agreement, the mini-tender notice (2014-11-04), the dismissal of the derivative suits (2016-07-25).
+- **Anachronism list:** Target Restock and Roundel, dated by EDGAR full-text search.
+
+**Checks.** `run` passes on 208 of 208 dates, no warnings. The 314 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`: 4, all year ends the 10-Ks state. `selftext`: 0 misses.
+Controls: 53 altered facts, none changes an earlier date, all 53 change the first weekly date on or after publication (the FY2013 10-K's online wording from the theme's live date). Firewall: 0 files changed at 34
+cutoffs, the source dates of the range, its first day, the theme dates, 2017-06-16 and 2018-01-01, with a planted ECOMMERCE event among the later facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 195, CHEAP 9, FAIR 4; AVOID 97, WATCHLIST 75, ACCUMULATE 31, BUY 5.** The 13 other dates are 2016-05-19 to 2016-06-24, 2017-01-20 to 2017-02-24 and 2017-08-25.
+- **The multiple** runs from 12.2x (2017-11-16) to 24.0x (2015-02-20), against a median that slides from 16.5x to 14.0x. The price is above the EPP floor on every date.
+- **The signals are weak:** the proxy composite is 1.15-1.50 in 2014, 2.40 at best (mid-2015), 1.30-2.15 after. Revenue growth never reaches BASE.
+- **The calls sit near a line** on 42 dates (21 in 2017), where at least one robustness variant gives another class.
+
+How far each call moves the classes (208 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 116 | 0 |
+| no EPS guide read, last year's EPS standing | 53 | 104 |
+| every data signal at its BEAR value | 13 | 0 |
+| a five-year P/E window | 10 | 65 |
+| EPS as reported throughout, with the reported ranges | 9 (6 CHEAP to RICH, 2 to FAIR, 1 FAIR to CHEAP) | 49 |
+| the adjusted EPS also before Canada is discontinued | 5 (RICH to CHEAP, 2014-01-24 to 2014-02-21) | 27 |
+| sales growth without the pharmacies (derived) | 5 (toward CHEAP, 2016-05-27 to 2016-07-15) | 2 |
+| fiscal 2016 on the unfiled range of January 18, 2017 | 3 (CHEAP to FAIR or RICH, February 2017) | 3 |
+| operating margin on the company's segment earnings | 3 (the same three dates) | 0 |
+| 2009-2012 as reported from continuing operations | 2 | 6 |
+| fiscal 2013 at $3.25, one-offs out and Canada in (derived) | 0 | 2 |
+| fiscal 2014 without Canada from 2015-01-15 (derived, $3.80) | 0 | 0 |
+| fiscal 2015 on the unfiled $4.45-4.65 from 2015-03-04 | 0 | 0 |
+| Q4 FY13 growth on 13 weeks (derived) | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the move to the adjusted EPS, in two steps that the company's own definitions date; the builder knows that Canada was closed;
+- $5.10-5.30 left standing in January and February 2017 after a cut that no filing of the time records: six CHEAP dates rest on it, three of them by a margin that the cut would erase;
+- reported growth through the pharmacy sale (five classes);
+- ECOMMERCE on the watch list and not re-filed after 2017-06-16 (the class label only).
+
+**For the next range (2018-2021).** Start with the Q4 FY17 release (fiscal 2017 has 53 weeks, a 14-week fourth quarter) and the FY2017 10-K; the window then starts at fiscal 2008, whose first-year diluted shares are in the
+FY2010 10-K. Watch for: tax-law items, new accounting standards that recast earlier years, a changed adjusted EPS definition or quarterly history posted outside the filings, and the fiscal years 2009-2012, whose
+adjusted figures stand only in the FY2011 to FY2014 10-Ks. EPS guides given only at a meeting stay out. The builder still has no encoding for next-quarter guides, margin guides or withdrawals.
+
+### TGT 2018-2021: new accounting standards, the 2020 guidance withdrawal, the pandemic quarters
+
+The third later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2018.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2017 sheet
+python3 retro/build_tgt.py --weekly 2018-01-01 2021-12-31                    # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/tgt/controls_tgt.py 2018-01-01 2021-12-31
+python3 retro/generators/tgt/sens_tgt_2018.py <scratch> 1/5                  # and 2/5 to 5/5
+```
+
+Read: the FY2017 to FY2020 10-Ks, the 16 earnings releases, the 8-Ks with items 1.01, 2.02, 7.01 or 8.01 (screened by item and exhibit), the 10-Qs for outlook words, and the note prospectuses of 2020
+for the pandemic and the guidance. 451 strings pass `verbatim.py`. Yahoo's closes match the FY2017 10-K's quarterly highs and lows to the cent; the later 10-Ks print no such table. Decided on 2026-12-23,
+before any outcome of these dates was computed:
+
+- **EPS** stays the company's adjusted EPS from continuing operations. Every release's definition was read again: it leaves out one-offs only (the Tax Act, tax matters, debt retirement losses, investment gains
+  and losses, an insurance recovery, the Dermstore gain).
+- **One-offs and losses, tested each year.** Reported against adjusted: 2017 $5.32/$4.71, 2018 $5.50/$5.39, 2019 $6.34/$6.39, 2020 $8.64/$9.42. None comes near half the year's income, no year is a loss, none is excluded.
+- **New accounting standards (revenue, leases, pensions; adopted on 2018-02-04).** Two filings recast earlier years, each a vintage from its own day:
+  - The 8-K of 2018-05-11 (11:35 ET, during the session of a weekly date): fiscal 2015-2017 total revenue ($74.494B, $70.271B, $72.714B), reported EPS, margins.
+  - The Q1 FY18 release (2018-05-23): the adjusted EPS of 2016 ($5.00, from $5.01) and 2017 ($4.69, from $4.71).
+  - The 10-K's own words (the 'why', e-commerce, cash flow, dividend) stay the FY2017 10-K's in both (`events_from`). No filing recasts 2014 and earlier, so 2015's revenue growth (+2.6%) crosses a seam, as published.
+- **Lines.** Total revenue is now sales plus other revenue (credit card profit sharing and the like), and it stays the growth line. Gross margin stays on sales. Earnings before interest and taxes are operating income less
+  net other expense, which is the company's own reconciliation; it equals the old line. They hold the $335M Dermstore gain (Q1 FY21), noted.
+- **The 53rd week.**
+  - Q4 FY17 has 14 weeks against 13. Its release gives the extra week's effect ("5.6 percentage points" of the increase) but prints no growth rate on equal weeks. The reported +10.0% stands, the week in, as published
+    (PEP Q4 2016 and Q4 2022, the AVGO rule; TGT's own fiscal 2006 and 2012); the 5.6 points are in the print's note.
+  - **Corrected after the first build.** The first build took the 5.6 points out (+4.4%), and its ten dates from 2018-03-07 to 2018-05-11 read RICH. The coordinating session found that this broke the PEP precedent. The
+    correction was made on 2026-12-23 on that precedent alone. The outcomes existed by then and the builder had seen them; the coordinating session, which asked for it, had not looked at them. They were not
+    consulted for the change. It rebuilt the 11 dates to 2018-05-18 and no other model.
+  - Q4 FY18 has 13 weeks against 14. Its release prints no growth on equal weeks either, so +0.0% stands (the Q4 FY12 and Q4 FY13 rule). On 13 weeks (+5.3%, derived)
+    six dates would be CHEAP.
+  - The quarters of fiscal 2018 compare with a calendar shifted by a week; they stand as reported.
+- **Guides.** Ranges of adjusted EPS: $5.15-5.45, $5.30-5.50 (fiscal 2018), $5.75-6.05, $5.90-6.20, $6.25-6.45 (2019), $6.70-7.00 (2020). No sales guide in numbers, so BASE takes the latest quarter's growth.
+- **The withdrawal.** The company withdrew the fiscal 2020 guide on March 25, 2020 in a press release that no filing of the day repeats. The prospectus supplement of 2020-03-26 speaks of COVID-19 and says nothing on the guide; it
+  enters as words. The first filing that states the withdrawal is the Q1 FY20 release (2020-05-20). So $6.85 stands on eight dates (2020-03-27 to 2020-05-15), then fiscal 2019's $6.39. The builder's new `withdrawn`
+  field voids every earlier guide of the year (the WMT, LOW and RCL encoding).
+- **Fiscal 2021 has no guide.** The Q4 FY20 release gives none; the 2021 releases give an operating margin "with the potential to reach 8 percent or somewhat higher", then "8 percent or higher": a one-sided bound,
+  so words, and no margin step. Fiscal 2020's $9.42 stands to the end of the range.
+- **Themes.** ECOMMERCE stays on the watch list in each new 10-K's words ("The retail industry's continuing migration to digital channels ..."). EV (vehicles, parts, fuel retail) and CRYPTO (payments, banks) don't cover a
+  discount retailer, and no filing read uses their words; nothing is recorded. The one "cloud" is the company's own payroll system. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.64 a quarter (Q2 FY18), $0.66 (Q2 FY19), $0.68 (Q2 FY20), $0.90 (Q2 FY21), each from that quarter's release, the first filing found to state it. The FY2020 10-K prints no quarterly rate.
+- **Adds nothing:** the officer, director, vote and bylaw 8-Ks, the debt offerings and tender offers, the credit agreements, the supplemental risk factor of 2020-05-20.
+- **Anachronism list:** Dermstore and Target Circle 360, dated by EDGAR full-text search.
+
+**Checks.** `run` passes on 209 of 209 dates (its year warnings are a tax rate of 0.2029 and the repurchases expected in 2021). The 522 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`:
+7, six year ends the 10-Ks state and the repurchases "in 2021" of the Q3 FY20 release. `selftext`: 0 misses. Controls: 49 altered facts, none changes an earlier date, all 49 change the first weekly date on or after
+publication. Firewall: 0 files changed at 26 cutoffs, the source dates of the range, its first day, the theme dates and 2022-01-01, with a withdrawal and a recast vintage among the planted facts.
+After the correction every check ran again (the controls on the facts to April 2018, the firewall at the seven cutoffs of 2018) with the same results.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 191, CHEAP 14, FAIR 4; AVOID 148, WATCHLIST 23, BUY 20, ACCUMULATE 18.** The 18 other dates are 2018-03-07 to 2018-05-11 (ten), 2018-12-07 to 2019-01-04, 2020-04-03, 2021-03-03 and 2021-03-12.
+- **The multiple** runs from 11.3x (2018-12-21) to 30.5x (2021-01-15) against a median of 14x. On 75 dates it is at the 99th percentile or above. The price is above the EPP floor on every date and above the BULL price on 63.
+- **The pandemic quarters.** With no guide, the year's EPS lags what each quarter reports ($3.38 in Q2 FY20 alone against $6.39 for the year), and that stretches the multiple. BASE takes the quarters' growth
+  as it is, up to +28.6%/yr. The two pull in opposite directions; the call stays RICH.
+- **The signals** (the proxy composite) are at 1.50 to 2.70 until May 2020 and 1.90 to 3.50 after it.
+- **The calls sit near a line** on 41 dates (16 in 2018, 17 in 2019, 5 in 2020, 3 in 2021), where at least one robustness variant gives another class.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 51 | 0 |
+| every data signal at its BEAR value | 17 (13 of them CHEAP to RICH) | 0 |
+| no EPS guide read, last year's EPS standing | 16 (to RICH) | 59 |
+| a five-year P/E window | 15 (12 to CHEAP, 3 to FAIR) | 40 |
+| Q4 FY17 growth +4.4%, the extra week's stated points taken out | 10 (CHEAP to RICH, 2018-03-07 to 2018-05-11) | 9 |
+| the last four quarters' adjusted EPS where no guide stands (derived) | 10 (5 to CHEAP, 5 to FAIR, from 2021-05-20) | 10 |
+| EPS as reported throughout, with the reported ranges | 9 | 42 |
+| Q4 FY18 growth on 13 weeks, +5.3% (derived) | 6 (RICH to CHEAP, 2019-03-06 to 2019-05-17) | 7 |
+| the fiscal 2020 guide withdrawn from 2020-03-26 | 1 (FAIR to RICH, 2020-04-03) | 2 |
+| operating margin on operating income, net other income out | 1 (2020-03-27) | 0 |
+| no vintages from the two recasts of May 2018 | 0 | 1 |
+| the fiscal 2020 guide standing after the withdrawal | 0 | 0 |
+| the 8 percent margin of 2021-08-18 read as a guide | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the extra week left in both ends, +10.0% for Q4 FY17 and +0.0% for Q4 FY18. The first carries all ten CHEAP dates of spring 2018, and it replaced a first reading after the outcomes existed (above);
+- $6.70-7.00 left standing for eight weeks after a withdrawal that the market knew of (one class);
+- fiscal 2019's and 2020's EPS standing through the pandemic, when the builder knows how far earnings ran (ten classes in 2021);
+- ECOMMERCE on the watch list and not re-filed (the class label only).
+
+**For the next range (2022-2026).** Start with the Q4 FY21 release and the FY2021 10-K; the window then starts at fiscal 2012, whose diluted shares are in the FY2014 10-K. Watch for: a fiscal 2022 guide given in numbers or in words
+only, sales guides in numbers (the builder reads `rev_guide`), an operating margin guide as a range (still no encoding), the 53-week year (as published, unless the release prints the equal-week growth itself), and GENAI from 2022-11-30.
+
+### TGT 2022-2026: a margin guide in numbers, net sales, a 53-week year, tariff refunds
+
+The last range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2022.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2021 sheet
+python3 retro/build_tgt.py --weekly 2022-01-03 2026-12-18                    # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/tgt/controls_tgt.py 2022-01-03 2026-12-18
+python3 retro/generators/tgt/sens_tgt_2022.py <scratch> 1/8                  # and 2/8 to 8/8
+```
+
+Read: the FY2021 to FY2025 10-Ks, the 20 earnings releases, the 8-K of 2026-02-11, and by search the other 8-Ks, the 15 10-Qs and the 12 prospectus supplements (guidance, tariffs, recasts, AI, weight-loss
+drugs). 566 strings pass `verbatim.py`. The five 10-Ks print one closing price each; Yahoo's match to the cent. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **EPS** stays the company's adjusted EPS, its definition read again in each release: it leaves out one-offs only (the interchange fee settlement gains of Q1 FY25, the business transformation costs from Q3 FY25).
+- **One-offs and losses, tested each year.** Reported against adjusted: 2021 $14.10/$13.56, 2022 $5.98/$6.02, 2023 $8.94, 2024 $8.86, 2025 $8.13/$7.57. No year is a loss, none is excluded. Fiscal 2022 (-55.6%) sets BEAR
+  on every date from 2023-03-01.
+- **An operating margin guide in numbers is the guided margin step** (new in the builder, the LOW encoding). A level (`op_margin_guide_pct`) or basis points (`op_margin_guide_bp`), stepped from the base the guide states
+  (`fy_margin_guide_base`). "Centered around", "in a range around" and "approximately" are numbers (the repository's rule for "about" levels); bounds and a single quarter's figure are words and leave the last figure standing.
+  - Fiscal 2022: "8 percent or higher" (2022-03-01) is a bound, so no step. "In a range centered around 6 percent" (2022-05-18) is 6.0%, against an operating income margin of 8.44% in fiscal 2021. It stands to
+    2023-02-24: August's "around 6% in the back half" and November's "around 3 percent" for the fourth quarter guide part of the year.
+  - Fiscal 2026: +20bp on 2025's adjusted 4.6% (2026-03-03); "more than 20 basis points" (May) is a bound. In August the release gives the margin with the tariff refunds (around 6%) and without them (+50bp): the figure
+    without the item is used (the ACN and LOW rule). In November it gives only the figure with them, around 6.2%, so that stands (the Fremont rule: an impact is not a figure without the item).
+- **No EPS figure for fiscal 2022.** "High-single digit growth in Adjusted Earnings per Share" is words, so FY21's $13.56 stands all year, as LOW's fiscal 2021 did, next to a margin guide of 6%.
+- **EPS guides from fiscal 2023:** $7.75-8.75, $7.00-8.00 (2023), $8.60-9.60, $9.00-9.70, $8.30-8.90 (2024), $8.80-9.80, $7.00-9.00, $7.00-8.00 (2025), $7.50-8.50, $9.90-10.90, $10.65-11.40 (2026). Quarter ranges are text; so is the
+  Q3 FY23 release's fourth-quarter range. For fiscal 2025 the adjusted range is used where both are given.
+- **The tariff refunds stay in the fiscal 2026 EPS guide** ($1.65 of it in August, $2.14 in November) and in the quarters. The company's adjusted EPS includes them, and the releases print their effect, not an EPS range without
+  them (the AAPL, NKE and LOW reading of the same refunds).
+- **Sales guides in numbers, the first since fiscal 2008.** "In a range around 1 percent" for fiscal 2025 is +1%. From 2025-05-21 the guide is "a low-single digit decline", words, so +1% stands to 2026-02-27 (the MRK reading of the
+  same words; TGT's own fiscal 2008), though it is known to be too high. Fiscal 2026: +2%, +4%, +5%, +6%. Fiscal 2022 to 2024 have words or comparable sales only: BASE takes the latest quarter's growth.
+- **Net sales.** From the Q4 FY24 release (2025-03-04) one line, net sales, holds all revenue, and the company's gross margin rate moves to it. Total revenue is unchanged. The release restates the year-ago quarter and moves
+  some advertising and marketplace costs into cost of sales, so each change stays within one release.
+- **The 53rd week.** Fiscal 2023 has 53 weeks. The releases print the extra week's dollars ($1,715M) and no quarterly growth on equal weeks, so Q4 FY23 (+1.7%) and Q4 FY24 (-3.1%) stand as published. The Q4 FY24 release's "approximately 1
+  percent" on 52 weeks is for the year, not the quarter.
+- **The operating margin** of the prints stays earnings before interest and taxes as the statement gives it, one-offs noted with the company's own figure without them (the TGT rule; LOW's EBIT margin).
+- **Unfiled guidance.** The Q2 FY22 release refers to "prior guidance" for the second half that no filing before it gives. It enters with that release.
+- **Themes.** ECOMMERCE stays on the watch list in each 10-K's words; the FY2023 to FY2025 10-Ks add artificial intelligence to that risk factor, and the words are in the quotation (the WMT rule). GENAI (2022-11-30): the registry's scope
+  names no retailer and its evidence names none, so nothing is recorded. GLP1 (2023-08-08): no filing read names the drugs or weight loss; nothing is recorded. DURABLE, risk 2, unchanged.
+- **Dividends:** $1.08 a quarter (Q2 FY22), $1.10, $1.12, $1.14 and $1.16 (Q2 FY26), each from that quarter's release. The vintages carry the last declared rate.
+- **Adds nothing:** the 8-K of 2026-02-11 (it confirms the guide without numbers), the chief executive's succession and other officer, director, vote and bylaw 8-Ks, the debt offerings, the credit agreements.
+
+**Checks.** `run` passes on 259 of 259 dates, no warnings. The 731 earlier models rebuild byte for byte. `leak_scan --show 9999`: 8 hits, one coincidence (fiscal 2020 revenue plus 13.3% is $106.00B, later the fiscal 2021
+revenue). `forward_refs`: 5, all year ends the 10-Ks state. `selftext`: 0 misses. Controls: 64 altered facts, none changes an earlier date, all 64 change the first weekly date on or after publication. Firewall: 0 files changed
+at 29 cutoffs, the 25 source dates of the range, its first day, the GENAI and GLP1 dates and 2026-12-19, with a later margin guide and a new gross margin base among the planted facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 201, FAIR 44, CHEAP 14; AVOID 147, WATCHLIST 45, BUY 41, ACCUMULATE 26.** 2022: RICH 43, FAIR 9. 2023 and 2024: RICH on all 104 dates. 2025: FAIR 22, RICH 21, CHEAP 9. 2026: RICH 33, FAIR 13, CHEAP 5.
+  CHEAP is 2025-04-04 to 2025-05-16, 2025-09-26, 2025-10-10 and the last five dates, from 2026-11-19.
+- **The calls sit near a line** on 149 dates (33, 15, 25, 35 and 41 by year), where at least one robustness variant gives another class.
+- **RICH next to BUY, 2022-05-19 to 2023-02-24.** On $13.56 the multiple is at the bottom of its range (10.3x on 2022-06-17) and the BULL and BEAR prices favour the buyer, while the margin step puts BASE at -33% a year.
+- **The multiple** runs from 10.0x (2025-04-11) to 24.5x (2022-01-07) against a median of 14.5x to 15.9x. The price is at or below the EPP floor on 32 dates, all in 2022 and 2025.
+- **The last date, 2026-12-18: CHEAP, ACCUMULATE,** at 15.1x $11.03, with BASE at +34.6% a year: +6% sales, the margin from 4.6% to 6.2% and buybacks. The tariff refunds are in both the EPS and the margin.
+
+How far each call moves the classes (259 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 71 (35 RICH to FAIR, 34 to CHEAP) | 56 |
+| no operating margin guide read, no guided step | 59 | 18 |
+| of these, fiscal 2022 | 41 (38 RICH to CHEAP) | 0 |
+| of these, fiscal 2026 | 18 (13 FAIR and 5 CHEAP to RICH) | 18 |
+| no EPS guide read, last year's EPS standing | 52 | 51 |
+| every data signal at its BEAR value | 48 | 0 |
+| every data signal at its XBULL value | 82 (64 to CHEAP, 18 to FAIR) | 0 |
+| EPS as reported throughout, with the reported ranges | 33 (toward CHEAP) | 20 |
+| fiscal 2026 without the tariff refunds, EPS and the November margin (derived) | 18 (all to RICH) | 18 |
+| fiscal 2026: only the EPS without them (derived) | 16 | 18 |
+| fiscal 2026: only the November margin without them (derived, 5.1%) | 5 (CHEAP to FAIR) | 5 |
+| fiscal 2026: the August margin with them, 6.0% | 13 (FAIR to CHEAP) | 13 |
+| fiscal 2026: the step from 2025's reported 4.97% | 13 (FAIR to RICH) | 13 |
+| no sales guide in numbers read, the quarter's growth throughout | 14 | 1 |
+| fiscal 2025: the decline in words as -1% to -3%, or the +1% void | 12 (FAIR to RICH) each | 0 |
+| EPP floor at the 10th-percentile P/E | 12 | 0 |
+| the quarters' margins without the listed one-offs (derived) | 11 | 0 |
+| fiscal 2022: "high-single digit growth" in EPS as 7-9%, to May | 6 | 10 |
+| fiscal 2022: the revenue words as +1-6% | 3 | 2 |
+| fiscal 2023 as three quarters plus the fourth's range (derived) | 0 | 0 |
+| the extra week's sales out of Q4 FY23 and its comparison (derived) | 1 | 0 |
+| fiscal 2022: the year's margin from its quarters (derived, 4.5%, then 3.5%) | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- "centered around 6 percent" read as a guide: it turns 41 dates of 2022 and early 2023 from CHEAP to RICH, and the builder knows how that year ended. LOW's "12% operating margin" of 2021 is the precedent;
+- the tariff refunds left in the fiscal 2026 EPS guide and in the November margin: the five CHEAP dates at the end rest on them;
+- +1% sales growth left standing through 2025 after the company's words had turned (12 classes);
+- FY21's $13.56 standing through fiscal 2022;
+- ECOMMERCE on the watch list and not re-filed (the class label only).
+
+<!-- end of TGT -->
+
+## MO (Altria Group, Inc.): the hundred-and-thirtieth ticker, in staging, 2008-2026
+
+The MO series is built apart from the other tickers and shares only the machinery with them: its own fact sheet (`retro/facts/MO.json`,
+generated by `retro/generators/mo/gen_mo.py`), builder (`retro/build_mo.py`) and engine (`retro/templates/mo_engine.py.tmpl`, the PM engine
+with Altria's own signals). The method is r2. PM's, ABT's, DHR's and HON's sections were read for method encodings only; no fact, threshold,
+outcome or finding of another ticker enters a model. Philip Morris International's figures enter only as Altria's filings print them. No 2026
+analysis was opened. The owner asked for 2008-2009 ("same rules as before"), built on `claude/peaceful-davinci-c5bicu` at 16e6949f55.
+
+```bash
+python3 retro/tools/edgar.py index 764180 <dir>
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 2006-10-01 --to 2010-03-10 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 1997-01-01 --to 2006-09-30 --forms 10-K 10-K405 10-K/A
+python3 -I retro/generators/mo/gen_mo.py <dir>                       # -> retro/facts/MO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mo.json          # 292/292
+python3 retro/build_mo.py --weekly 2008-01-01 2009-12-31             # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MO/20*/ --no-index
+python3 retro/generators/mo/controls_mo.py; python3 retro/generators/mo/sens_mo.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-23 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name (the owner's
+email was not used). Read: the earnings releases of Q2 2007 to Q3 2009 (Schedules 1-5, volume tables, EPS tables, forecasts), the five-year
+reviews of the FY2001-FY2008 10-Ks, the domestic tobacco results of the FY1997-FY2006 10-Ks, the risk factors of the FY2006-FY2008 10-Ks, and
+the two 8-Ks that revise a 10-K after a spin-off (2007-10-03 and 2008-06-05). The other 8-Ks of June 2007 to December 2009 were searched for
+guided EPS, dividends and spin-off terms: they reaffirm the ranges below (2008-03-11, 2008-05-28, 2009-02-18, 2009-09-09) or state none. The
+8-K of 2008-02-04 (audited 2007 statements) repeats the Q4 2007 release's figures and is not a vintage. The 8-K/A of 2009-04-22 corrects two
+smokeless brands' volumes, unused. **Not read:** the 10-Qs beyond their dividend sentences, the proxy statements, the 8-K of 2008-04-03
+beyond its terms (pro forma statements: unused), UST's own statements (8-K/A of 2009-01-30), and the 10-Ks beyond the parts named. Source ids:
+`MO1`-`MO29`.
+
+**The deciding call: like with like across the two spin-offs** (decided on 2026-12-23, before any model was built).
+
+- **The problem.** Altria distributed Kraft Foods after the close of 2007-03-30 (0.692024 of a share each) and Philip Morris International (PMI)
+  after the close of 2008-03-28 (one share each). Yahoo books them as cash dividends ($21.909 on 2007-04-02, $51.06 on 2008-03-31), not splits,
+  so its close is the price as traded and falls from $73.83 to $22.20 on the second. Every later filing restates earlier years without the business
+  that left: 2006 is $5.71 with both, $4.43 without Kraft and $1.51 without either.
+- **The usual encoding fails here.** ABT, SO, HON and OKE price earlier days as traded and take each year from the latest filing, a seam. For a
+  business that was two thirds of EPS that seam reads Altria at about 50 times earnings in 2007 ($75.58 on $1.48) and then at 13.
+- **The encoding.** Each annual figure carries its basis (`with_kraft`, `with_pmi`, `altria`), as published. The P/E window pairs each day's close
+  with the EPS of the businesses the share held that day, from the latest filing public on the date that reports the year on that basis. Every
+  figure is published; nothing is pro forma. The window stays ten years, all of it as traded.
+- **January to March of 2007 and of 2008** have a price with a business for which no full year on that basis exists. The last full year on it
+  stands ($5.71 and $4.33), which is method r2's rollover rule.
+- **Growth.** BEAR, BULL, XBULL and the median revenue growth read each year's change inside one basis: the newest basis's years stand, and
+  earlier years are scaled by the two bases' ratio in their first common year. So a spin-off is never read as a fall in earnings (2002 to 2003
+  would be -71% on mixed bases), and each year's change is a published one. The scaled levels are display figures.
+- **2008-01-31 to 2008-03-28.** The Q4 2007 release guides 2008 for "Altria (excluding PMI)", $1.63-1.67, while the share still holds PMI. The guide
+  is shown, not used, and FY2007's $4.33 stands. Adding the release's two forecasts ($1.65 plus PMI's $3.14) moves no class.
+- **2008-04-04 to 2008-04-18.** The first three dates after the spin-off use the $1.63-1.67 guide and the Q4 2007 print as published, with PMI in it.
+  Reading that print without PMI (+1.8% instead of +3.1%) moves no class.
+- **Volatility, beta and the 52-week range** (display only) leave out the first day after a spin-off and start the range there.
+- **Total returns** count both distributions at Yahoo's cash value on the ex-date, through the dividend records `retro_tool outcome` already adds.
+
+Other decisions, same date:
+
+- **Release timing.** Each release was accepted before the open, except Q4 2007 (2008-01-30, 10:41 ET, during the session) and Q1 2008 (2008-04-24,
+  16:16 ET, after the close). The Q1 2008 print counts from Friday 2008-04-25, which is also that week's date: it was public before that open. The
+  8-K of 2008-06-05 (16:40 ET) counts from 2008-06-06, the FY2008 10-K (2009-02-27, 16:24 ET) from 2009-03-02.
+- **Vintages the models quote:** the 8-K of 2007-10-03, the FY2007 10-K, the 8-K of 2008-06-05 and the FY2008 10-K; six earlier five-year reviews
+  supply 1997-2006 with Kraft. A Q4 release extends the history until its 10-K. The history is cut to the ten fiscal years to the latest one.
+- **EPS: GAAP diluted EPS from continuing operations** (FY2007 $4.33 with PMI and $1.48 without, FY2008 $1.48). The company's adjusted EPS
+  also leaves out exit, integration and implementation costs, which recur. The one-off tests pass: the largest items are the 1998 settlement
+  charges ($3,381M before tax against $5,372M of net earnings) and the 2002 Miller gain ($2,631M before tax against $11,021M of earnings from
+  continuing operations), which stays in and makes 2003 the worst year (-20.6%).
+- **Current-year EPS: the reported range where a filing gives one, else the adjusted range, the only number guided** (the PM rule). FY2007 $4.20-4.25
+  reported; FY2008 $1.63-1.67 adjusted; FY2009 $1.70-1.75 adjusted from the Q4 2008 release, then reported $1.47-1.52, $1.51-1.56 and
+  $1.53-1.56 from the three 2009 releases (adjusted $1.70-1.75, $1.72-1.77, $1.74-1.77 beside them, shown only). The switch on 2009-04-22
+  lifts the multiple by 15% without a change in the business.
+- **BASE** is the latest quarter's net revenue growth without excise taxes and currency (no filing guides revenue or a margin in numbers), plus the net
+  buyback (+1.6 to +1.8 points a year). John Middleton (from 2007-12-11) and UST (from 2009-01-06) are in the figures as published. The federal excise tax
+  increase of 2009-04-01 raises gross revenues only; every revenue figure here is without excise taxes.
+- **Signals,** each against the year-ago quarter in the same release: PM USA's cigarette volume (weight 0.20), its revenues without excise taxes (0.20),
+  its operating companies income (0.15), the company's revenues without excise taxes (0.15), the GAAP operating margin change (0.15), the theme
+  slot at 2/4 (0.15). The first three describe a business that both spin-offs left in the share.
+- **Rule T** on the annual changes public on 2008-01-04:
+
+  | Signal | Years | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | PM USA cigarette volume | 1997-2006 | -15 / -9 / -2 / 2 % |
+  | PM USA revenues excl. excise | 2001-2006 (first stated for 2001) | -27 / -12 / 3 / 7 % |
+  | PM USA operating companies income | 1997-2006 | -111 / -55 / 1 / 227 % |
+  | revenue growth excl. excise | 1998-2006 | -20 / -9 / 3 / 13 % |
+  | operating margin change | 1998-2006 | -790 / -350 / 100 / 530 bp |
+
+  The income thresholds are wide: the 1998 settlements cut that income by 55% and it tripled in 1999.
+- **Dividends** follow the share's basis: $0.75 a quarter to 2008-03-28, then the $0.29 initial rate announced on 2008-01-30 (declared 2008-05-28),
+  $0.32 from the 8-K of 2008-09-08 and $0.34 from that of 2009-09-09. The two increases were announced on 2008-08-28 and 2009-08-27, but no filing read
+  states them earlier. Carrying the old $3.00 a year on a $22 share would be a mismatch.
+- **DURABLE, risk 2.** No 10-K of FY2006-FY2008 contains "cyclical" (asserted). OFFSHORE, the only live theme, is scoped to IT services, and no
+  registry theme covers smoking restrictions, excise taxes, litigation or regulation.
+- **UST** is text from the 8-K of 2008-09-08 (agreed) and 2009-01-06 (completed), and in the figures from the Q1 2009 print.
+- **Anachronism list:** MarkTen, Nu Mark, Green Smoke, JUUL, Helix Innovations and NJOY.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates.** The calendar-year warnings are share counts (2,038, 2,063, 2,087, 2,090 million) and next-print dates.
+- **Prices:** Yahoo's year-end closes equal the 10-Ks' for all ten years 1999-2008. The highs and lows match too, except 2000's high ($45.50 against $45.94).
+- **Controls:** 62, none changes an earlier date. Two are inert, replaced before any built date (the Q2 2007 release's revenues and guide).
+- **Leak scan:** 0 hits in 15,871 pairs, positive control 105 of 105 (a first run hit only the phrases "after the close" and "during the session" in the
+  release times). **Forward references:** 0 in 74 facts. **Self-text scan:** 0 misses in 227 tokens.
+- **Firewall:** 0 files changed and no planted text at 18 cutoffs (every print, vintage, guide, dividend, spin-off and deal date, and 2010-01-01).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 42, FAIR 41, CHEAP 22.** 2008: RICH 31, FAIR 12, CHEAP 9; 2009: FAIR 29, CHEAP 13, RICH 11. Tiers: AVOID 46, WATCHLIST 35, BUY 12, ACCUMULATE 12.
+- **One multiple through both spin-offs:** 16-19x FY2007 to March 2008 (RICH), 12-14x the FY2008 guide from April to September (RICH and
+  FAIR in turn), 9-12x from October 2008 to April 2009 (mostly CHEAP), 11-13x the reported FY2009 guide after it. The median stays at 11.9-12.2x.
+- **RICH from 2009-10-22** comes from BASE: the Q3 2009 revenues without excise taxes fell 0.5%, so BASE drops from +11.5% to +1.1%.
+- **Many calls sit near a line.** Only 30 dates keep one class in all eight robustness variants, and no FAIR date does.
+
+How far each call moves the classes (`sens_mo.py`; no outcome consulted):
+
+| Change | Classes | Result (CHEAP / FAIR / RICH) |
+|---|---|---|
+| **as built** | | 22 / 41 / 42 |
+| each year from the latest filing, bases mixed, in the P/E window | 70 | 86 / 6 / 13 |
+| the growth rules on mixed bases | 60 | 2 / 20 / 83 |
+| both (the ABT and SO seam) | 62 | 83 / 3 / 19 |
+| earlier prices less the spun-off value (as a split), linked EPS | 51 | 8 / 18 / 79 |
+| the window from the last spin-off only | 25 | 35 / 40 / 30 |
+| the unmatched January to March days left out | 12 | 18 / 37 / 50 |
+| both 2008 forecasts added before the PMI spin-off | 0 | 22 / 41 / 42 |
+| adjusted guides unused (the last GAAP year stands) | 23 | 10 / 42 / 53 |
+| adjusted guides in 2009 too | 23 | 42 / 24 / 39 |
+| adjusted EPS for 2006-2008 and every guide | 19 | 32 / 34 / 39 |
+| BASE on PM USA's own revenue growth (no acquisitions) | 23 | 21 / 20 / 64 |
+| BASE on reported growth; the Q4 2007 print without PMI; the $0.29 dividend only once declared | 0 each | 22 / 41 / 42 |
+| a five-year P/E window | 55 | 63 / 19 / 23 |
+| every data signal at BEAR | 53 | 10 / 2 / 93 |
+| every data signal at XBULL | 20 | 33 / 39 / 33 |
+
+Judgement calls that could carry hindsight:
+- the like-for-like encoding, new here and the largest call (62 classes against the seam used elsewhere). The builder knew how Altria traded later;
+  the reason is arithmetic, and it lowers the number of CHEAP calls;
+- the adjusted guides used while no reported range exists, then the reported ranges (19-23 classes either way);
+- acquisitions left in BASE (23 classes);
+- the signals, chosen by a builder who knows 2008-2009; rule T then sets the thresholds;
+- the rollover EPS on the unmatched days (12 classes) and the announced dividend rate (none);
+- DURABLE, with no theme for tobacco regulation (label only).
+
+**Ready to extend.** A 2010-2013 batch starts with the Q4 2009 release (2010-01-28) and the FY2009 10-K (2010-02-24, after the close, so 2010-02-25). It should
+append with its own generator and raise `LAST_BUILT`. The builder refuses a later date, a new Yahoo factor or distribution, an event, a change of name and
+a theme with no reading (CLOUD goes live on 2012-10-30). Years before 2003 leave the history with the FY2012 figures, so the linked bases end then; the
+window's days with Kraft end on 2017-03-30 and those with PMI on 2018-03-28. A year first restated for noncontrolling interests keeps the latest filing's figure.
+
+The hindsight results are in `staging/retrospective/MO/FINDINGS.md`: hypotheses, never inputs.
+
+### MO 2010-2013: four 10-K vintages, eleven 8-K guide revisions, the leveraged lease charge left out of BASE, smokeable products from 2012, CLOUD read on the filings
+
+The coordinating session asked for MO's weekly dates of 2010-2013 on the same rules. **All 209 are built (2010-01-08 to 2013-12-31), none
+refused**; the 105 earlier models rebuild byte for byte. No earlier outcome, `SERIES.md` or `FINDINGS.md` was opened before these models were
+committed, no 2026 analysis was read, and no other ticker's facts entered (PM's and ECL's sections were read for encodings only).
+
+```bash
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 2009-10-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/mo/gen_mo_2010.py <dir>                  # appends to retro/facts/MO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mo_2010.json      # 385/385
+python3 retro/build_mo.py --weekly 2010-01-04 2013-12-31              # 209 dates
+python3 retro/generators/mo/controls_mo.py --since 2010-01-01; python3 retro/generators/mo/sens_mo_2010.py <scratch>
+```
+
+**A full-data batch** (2026-12-23, `edgar.py`'s generic client name). Read: the sixteen releases from Q4 2009 to Q3 2013 (Schedules 1-3, excise
+detail, volume tables, special items, guidance), the five-year reviews, segments, cash flows and risk factors of the FY2009-FY2012 10-Ks, and the
+other 8-Ks of the range, searched for guided EPS, dividends and repurchases. The 10-K/A of 2013-08-13 adds SABMiller's statements and changes no
+figure. **Not read:** the 10-Qs (searched for dividends and repurchases only) and the rest of the 10-Ks. Source ids `MO30`-`MO64`. The base is
+the 2008-2009 sheet, checked by its hash. Decided on 2026-12-23, before any 2010-2013 outcome:
+
+- **Encoding unchanged.** Each annual figure keeps its basis and the P/E window pairs each day with the businesses the share then held. Every
+  filing of the range is on the basis without Kraft Foods and PMI. From the Q4 2012 release the ten years start at 2003, the first year on it, so no
+  year is scaled any more; the window's days with Kraft Foods or PMI stay in.
+- **EPS: GAAP diluted EPS from continuing operations:** FY2009 $1.54, FY2010 $1.87, FY2011 $1.64, FY2012 $2.06. Each year passes both one-off tests on its
+  own Q4 release: listed charges of 25, 8, 45 and 29 cents and benefits of 4, 5, 4 and 14 cents.
+- **Current-year EPS: the latest reported range,** as before; the adjusted range stands beside it, shown only. Between releases, eleven 8-Ks print a
+  new reported range and each counts from its own day (the PM rule): 2011-06-09 ($1.70-1.76 after the leveraged lease charge), 2011-12-02, 2012-05-16,
+  2012-05-22, 2012-08-06 ($1.96-2.00, a debt tender), 2012-08-20, 2012-09-05, 2013-06-11, 2013-09-16, 2013-10-28 ($2.22-2.27, a debt tender) and
+  2013-11-12. So the multiple moves with one-offs: 13.8x in May 2011 and 15.4x in July, on a price 5% lower.
+- **The leveraged lease charge is left out of BASE's growth.** Philip Morris Capital Corporation booked $490M against net revenues in Q2 2011, and the
+  release's Schedule 2 takes it out. As published, revenues fell 7.8% in Q2 2011 and rose 14.4% a year later; without it they rose 3.5% and 2.1%. This is
+  method r2's rule for a charge with a published figure without it (ECL's Q4 2011 case). The revenue signal, the margins and the annual history keep
+  the figures as published.
+- **Smokeable products from the Q1 2012 print.** The company combined cigarettes and cigars, so the two segment signals read that segment, both
+  quarters as the same release recasts them. The names in the model say so; weights and thresholds are unchanged. PM USA's volume continues, in
+  millions of units from that print. The segment bridge changes with the FY2012 10-K.
+- **Financial services had negative revenues in FY2011** ($-313M), so the bridge (display) shows a negative line and no growth rate for it.
+- **The quarter to March 2012** is revised from $0.48 to $0.59 a share by the 8-K of 2012-05-16 (SABMiller's gains); shown from 2012-05-17.
+- **Dividends** from the first filing that states each: $0.35 (FY2009 10-K, 2010-02-25), $0.38 (2010-09-08), $0.41 (2011-09-07), $0.44 (2012-09-05), $0.48
+  (2013-09-03). The remarks of 2011-09-07 give only the 7.9% increase, so $0.41 is computed from it; the Q3 2011 release prints it.
+- **Repurchase programs are text:** 2011-01-27, 2011-10-27, 2012-10-25, 2013-04-25 and 2013-08-23. The share counts carry their effect.
+- **UST** leaves the text with the Q1 2010 print, when both quarters hold it.
+- **DURABLE, risk 2.** No 10-K of FY2009-FY2012 contains "cyclical". **CLOUD** (from 2012-11-02) is out of scope: no 10-K of FY2009-FY2012 contains
+  "cloud" (both asserted).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** The calendar-year warnings are share counts (2,011-2,090 million) and next-print dates.
+- **Controls:** 87 on 314 dates, none changes an earlier date, none inert.
+- **Leak scan:** 1 hit in 74,603 pairs, read: 34.12 on 2012-06-22 is that date's own 52-week high. **Forward references:** 0 in 99 facts. **Self-text scan:** 1
+  miss in 442 tokens, "UST Inc." in January 2010, the name in the 8-K of 2009-01-06 (`MO21`), outside this download.
+- **Firewall:** 0 files changed and no planted text at 38 cutoffs (2010-01-01, every source date of the range, 2012-10-30, 2014-01-01). It now also
+  plants a later repurchase program, theme readings and EPS revisions.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 187, FAIR 22, CHEAP 0.** 2010: RICH 33, FAIR 19; 2011: RICH 50, FAIR 2; 2012: RICH 52; 2013: RICH 52, FAIR 1. Tiers: AVOID 170, WATCHLIST 38, ACCUMULATE 1.
+  132 dates keep one class in all eight robustness variants; no FAIR date does.
+- **Two things make it RICH.** The multiple rises from 11-14x in 2010 to mostly 14-18x from mid-2011, against a median of 12-14x, and BASE is low (between -5% and
+  +8% a year), because revenues without excise taxes barely grow and the engine carries only that growth plus the buyback.
+- **The one-off years feed the scenarios:** FY2011 is the worst year (-12.3%) once 2003 leaves the changes, with the FY2012 figures.
+
+How far each call moves the classes (`sens_mo_2010.py`; no outcome consulted):
+
+| Change | Classes | Result (CHEAP / FAIR / RICH) |
+|---|---|---|
+| **as built** | | 0 / 22 / 187 |
+| each year from the latest filing, bases mixed, in the P/E window | 209 | 209 / 0 / 0 |
+| the growth rules on mixed bases | 21 | 0 / 1 / 208 |
+| both (the ABT and SO seam) | 209 | 209 / 0 / 0 |
+| earlier prices less the spun-off value (as a split), linked EPS | 19 | 0 / 3 / 206 |
+| the window from the last spin-off only | 9 | 2 / 23 / 184 |
+| the unmatched January to March days left out | 5 | 0 / 17 / 192 |
+| the adjusted guides | 9 | 1 / 27 / 181 |
+| adjusted EPS for 2006-2012 and every guide | 9 | 1 / 23 / 185 |
+| BASE on the cigarette (smokeable) segment's own revenue growth | 16 | 1 / 14 / 194 |
+| BASE with the leveraged lease charge in; FY2011 revenues without it in the history | 0 each | 0 / 22 / 187 |
+| the 8-K guide revisions unused; the 2013 signals without the NPM adjustment items; no buyback term | 0 each | 0 / 22 / 187 |
+| a five-year P/E window | 43 | 25 / 21 / 163 |
+| every data signal at BEAR | 22 | 0 / 0 / 209 |
+| every data signal at XBULL | 34 | 5 / 47 / 157 |
+
+Judgement calls that could carry hindsight:
+- **the like-for-like encoding decides every class here.** On the seam used for ABT and SO all 209 dates read CHEAP, because prices of 2003-2007 that
+  still held Kraft Foods and PMI would be divided by EPS of $1.12-1.51 without them. The two readings that also compare like with like (a split-style price, the window since the spin-off) move 19 and 9;
+- the reported ranges with their one-offs (9 classes), the rule of 2008-2009;
+- the lease charge left out of BASE (no class), and the smokeable segment in place of the cigarettes segment (no release gives the old
+  segment for 2012, so its effect is not measured);
+- the signals and their thresholds, chosen by a builder who knows the period; DURABLE and CLOUD out of scope (label only).
+
+**Ready to extend.** A 2014-2017 batch starts with the Q4 2013 release (2014-01-30) and the FY2013 10-K (2014-02-26, during the session). Append with
+its own generator that asserts this sheet unchanged, and raise `LAST_BUILT`. The builder refuses a live theme without a reading (ECOMMERCE,
+STREAMING, ENERGY_TRANSITION), an event, a change of name and a new Yahoo factor. The window's days with Kraft Foods end on 2017-03-30, those with
+PMI on 2018-03-28.
+
+### MO 2014-2017: four 10-K vintages, adjusted guides from 2015, FY2016 left out as a year distorted by a gain, three more themes read on the filings
+
+The coordinating session asked for MO's weekly dates of 2014-2017 on the same rules. **All 208 are built (2014-01-10 to 2017-12-29), none
+refused**; the 314 earlier models rebuild byte for byte. No earlier outcome, `SERIES.md` or `FINDINGS.md` was opened before these models were
+committed, no 2026 analysis was read, and no other ticker's facts entered (PM's section and generator were read for the theme encodings only).
+
+```bash
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 2013-10-01 --to 2017-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/mo/gen_mo_2014.py <dir>                  # appends to retro/facts/MO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mo_2014.json      # 376/376
+python3 retro/build_mo.py --weekly 2014-01-06 2017-12-31              # 208 dates (start on this Monday, not earlier)
+python3 retro/generators/mo/controls_mo.py --since 2014-01-01; python3 retro/generators/mo/sens_mo_2014.py <scratch>
+```
+
+**A full-data batch** (2026-12-23, `edgar.py`'s generic client name). Read: the sixteen releases from Q4 2013 to Q3 2017 (Schedules 1-3, excise
+detail, volume tables, special items, guidance), the five-year reviews, segments, cash flows and risk factors of the FY2013-FY2016 10-Ks, and
+every other 8-K of the range, searched for guided EPS, dividends, repurchases and deals. **Not read:** the 10-Qs (searched for dividends only)
+and the rest of the 10-Ks. Three 10-K/As (2014-08-04, 2015-07-01, 2017-06-15) add statements of the equity investee, the 8-K/A of 2016-12-23
+Anheuser-Busch InBev's, and the 8-K of 2017-07-27 a pro forma year: no figure here changes. Source ids `MO65`-`MO90`. The base is the 2008-2013
+sheet, checked by its hash. Decided on 2026-12-23, before any 2014-2017 outcome:
+
+- **Encoding unchanged.** Every filing of the range is on the basis without Kraft Foods and PMI. The window's last day with Kraft Foods is 2007-03-30,
+  so the last date that reads one is 2017-03-24. In February and March 2017 those days need FY2006 ($5.71), a year older than the ten in the
+  history; the window reads it (the rollover rule), the growth rules don't.
+- **FY2016 is excluded, a year distorted by one-off benefits** (the AVGO FY2018 mirror test), from the Q4 2016 release (2017-02-01). Reported
+  EPS is $7.28. The release lists benefits of $4.66 a share, $4.61 of it the gain on the AB InBev/SABMiller combination, against $2.62 without them.
+  The company's $3.03 also leaves out charges of 41 cents, so it is not a figure without the benefits alone. The NKE FY2018 rule applies: the year
+  leaves the EPS history and its days leave the window ("10-yr ex-FY16"), while its revenues, shares and margins stay. FY2013-FY2015 pass both
+  tests: charges of 36, 5 and 16 cents, benefits of 24, 4 and 3, on $2.26, $2.56 and $2.67.
+- **The pre-tax margin and tax rate shown for FY2016** leave out the $13,865M gain and its $4,864M of tax. Display only.
+- **Current-year EPS follows the 2008 rule: the reported range where a filing gives one, else the adjusted range.** FY2014 is reported ($2.51-2.58,
+  $2.53-2.60, $2.54-2.59). From the Q4 2014 release (2015-01-30) Altria guides adjusted EPS only: FY2015 $2.75-2.80 then $2.76-2.81, FY2016 $3.00-3.05,
+  $3.01-3.07 and $2.98-3.04, FY2017 $3.26-3.32. So from 2015 today's multiple rests on adjusted EPS and the past years on GAAP.
+- **One 8-K between releases moves a range:** 2016-10-11, for the one-quarter reporting lag on Anheuser-Busch InBev. The debt tenders of 2015 and 2016
+  reaffirm the adjusted ranges.
+- **No special item in net revenues.** Each release's reconciliation gives the whole change to operations (asserted for the 16 quarters), so BASE
+  reads growth as published. No year-ago figure differs from the year-ago release.
+- **Dividends** from the first filing that states each rate: $0.52 (2014-09-03), $0.565 (2015-09-09), $0.61 (2016-10-27), $0.66 (2017-10-26). Each was
+  declared in August; the September 8-Ks of 2016 and 2017 do not state the new rate, so the old one stands until the October releases.
+- **Deals are text:** Green Smoke (agreed 2014-02-19, completed 2014-04-24), the offer for SABMiller (2015-10-07, 2015-11-12) and its completion
+  (2016-10-11), and Nat Sherman (2017-02-01). Each stays until the year-ago quarter also holds it, as UST did.
+- **Repurchase programs are text:** 2014-07-22 and 2015-07-29 ($1 billion each), expanded to $3 billion on 2016-10-11 and $4 billion on 2017-07-27.
+- **The tax law of December 2017 is not in any model:** Altria filed no 8-K, 10-Q or 10-K between 2017-11-02 and the end of the year.
+- **DURABLE, risk 2.** No 10-K of FY2013-FY2016 contains "cyclical", "cloud" or "streaming" (asserted). **ECOMMERCE** (from 2015-01-02): out of scope. Altria is
+  no retailer; the FY2015 and FY2016 10-Ks name e-commerce as its wine business's own channel. **STREAMING** (from 2015-08-07): no media
+  business. **ENERGY_TRANSITION** (from 2015-12-18): climate change is named once in each 10-K, for tobacco leaf.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** The calendar-year warnings are share counts (2,024-2,084 million) and next-print dates.
+- **Prices:** Yahoo's year-end closes and yearly highs and lows equal the 10-Ks' for all five years 2012-2016.
+- **Controls:** 95 on 522 dates, none changes an earlier date. Two are inert: the FY2013 10-K's STREAMING and ENERGY_TRANSITION readings, replaced by the
+  FY2014 10-K's before either theme goes live.
+- **Leak scan:** 30 hits in 63,101 pairs, all read: 33.12 in May to August 2014 is those dates' own 52-week low.
+  **Forward references:** 3 in 97 facts, read: the quarter a deal closed in, on the day it closed. **Self-text scan:** 4 misses in 437 tokens, all the
+  theme name ENERGY_TRANSITION.
+- **Firewall:** 0 files changed and no planted text at 31 cutoffs (2014-01-01, every source date of the range, the three theme dates, 2018-01-01). It now
+  also plants an ENERGY_TRANSITION reading and distorted one-off tests on the two latest years.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 208.** Tiers: AVOID 200, WATCHLIST 8 (2014-01-31 to 2014-03-21). 200 dates keep one class in all eight robustness variants.
+- **Two things make it RICH.** The multiple rises from 14x in February 2014 to 17-22x in 2015 and 19-24x in 2016-2017, against a median of 14-16x, and BASE
+  stays between -1% and +7% a year, because the engine carries revenue growth and the buyback, not the 6-9.5% of EPS growth the company guides.
+- **On 128 dates the price is above the BULL price,** so ratio B is infinite.
+
+How far each call moves the classes (`sens_mo_2014.py`; no outcome consulted):
+
+| Change | Classes | Result (CHEAP / FAIR / RICH) |
+|---|---|---|
+| **as built** | | 0 / 0 / 208 |
+| each year from the latest filing, bases mixed, in the P/E window | 88 | 73 / 15 / 120 |
+| the growth rules on mixed bases | 0 | 0 / 0 / 208 |
+| both (the ABT and SO seam) | 88 | 73 / 15 / 120 |
+| earlier prices less the spun-off value; the window from the last spin-off only; the unmatched January to March days left out | 0 each | 0 / 0 / 208 |
+| FY2016 kept at $7.28; FY2016 kept at the adjusted $3.03 | 0 each | 0 / 0 / 208 |
+| the adjusted guides in 2014 too; no adjusted guide (the last GAAP year stands); adjusted EPS for 2006-2016 and every guide | 0 each | 0 / 0 / 208 |
+| the 8-K guide of 2016-10-11 unused; the signals without the NPM adjustment items; no buyback term | 0 each | 0 / 0 / 208 |
+| BASE on the smokeable segment's own revenue growth | 0 | 0 / 0 / 208 |
+| a five-year P/E window | 0 | 0 / 0 / 208 |
+| every data signal at BEAR | 0 | 0 / 0 / 208 |
+| every data signal at XBULL | 11 | 0 / 11 / 197 |
+
+Judgement calls that could carry hindsight:
+- **the like-for-like encoding** still decides 88 classes, all before 2015-09-25. The seam used for ABT and SO fades as the days with Kraft Foods and PMI leave
+  the window; the other two like-for-like readings agree with it on every date;
+- FY2016 left out rather than kept at the company's $3.03 (no class);
+- adjusted guides against a GAAP history from 2015 (no class), the rule of 2008-2009;
+- the signals and their thresholds, chosen by a builder who knows the period; DURABLE and the three new themes out of scope (label only). The registry has no
+  theme for e-vapor, though every 10-K of the range names it: a limit of the registry, not a finding.
+
+**Ready to extend.** A 2018-2021 batch starts with the Q4 2017 release and the FY2017 10-K (neither was read). Append with its own generator that
+asserts this sheet unchanged, raise `LAST_BUILT` and add each 10-K's source id to `TENK_YEAR`. FY2016 stays a gap until the FY2026 figures. The window's days with
+PMI end on 2018-03-28; in early 2018 they need FY2007 with PMI, which the window reads from outside the ten years. The builder refuses a year
+distorted by charges until it is encoded, an event, a change of name and a live theme with no reading (EV, CRYPTO).
+
+### MO 2018-2021: four 10-K vintages, adjusted guides, FY2019 left out as a loss after the JUUL write-downs, a withdrawn guide, EV and CRYPTO read on the filings
+
+The coordinating session asked for MO's weekly dates of 2018-2021 on the same rules. **All 209 are built (2018-01-05 to 2021-12-31), none
+refused**; the 522 earlier models rebuild byte for byte. No earlier outcome, `SERIES.md` or `FINDINGS.md` was opened before these models were
+committed, no 2026 analysis was read, and no other ticker's facts entered (LLY's, SO's, NEM's and LOW's sections were read for encodings only).
+
+```bash
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 2017-10-01 --to 2021-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/mo/gen_mo_2018.py <dir>                  # appends to retro/facts/MO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mo_2018.json      # 392/392
+python3 retro/build_mo.py --weekly 2018-01-01 2021-12-31              # 209 dates (start on this Monday, not earlier)
+python3 retro/generators/mo/controls_mo.py --since 2018-01-01 --part K/9; python3 retro/generators/mo/sens_mo_2018.py <scratch>
+```
+
+**A full-data batch** (2026-12-23, `edgar.py`'s generic client name). Read: the sixteen releases from Q4 2017 to Q3 2021 (Schedules 1-3, excise
+detail, volume tables, special items, guidance), the selected data, statements, segments and risk factors of the FY2017-FY2020 10-Ks, and
+every other 8-K of the range, searched for guided EPS, dividends, repurchases and deals. **Not read:** the 10-Qs (searched for dividends and
+the pouch deal only) and the rest of the 10-Ks. The four 10-K/As (2018-05-31, 2019-05-29, 2020-05-19, 2021-05-26) add
+Anheuser-Busch InBev's statements. The 8-Ks that carry the audited statements on each Q4 release's day repeat the release's year, so the segment lines wait for the 10-K. Source ids
+`MO91`-`MO119`. The base is the 2008-2017 sheet, checked by its hash. Decided on 2026-12-23, before any 2018-2021 outcome:
+
+- **Encoding unchanged.** The window's last day with Philip Morris International is 2008-03-28, so the last date that reads one is 2018-03-23. In
+  February and March 2018 those days need FY2007 with PMI ($4.33), a year older than the ten in the history (the rollover rule).
+- **The one-off tests,** on each Q4 release's own table (cents a share):
+
+  | Year | Reported | Listed charges | Listed benefits | Company's adjusted | Reading |
+  |---|---|---|---|---|---|
+  | FY2017 | 531 | 14 | 206 (191 of tax items, mostly the Tax Reform Act) | 339 | passes: 206 is under the 325 without them |
+  | FY2018 | 368 | 40 | 9 | 399 | passes |
+  | FY2019 | (70) | 512 (460 of it JUUL) | 20 | 422 | **out** |
+  | FY2020 | 240 | 201 (140 of it JUUL) | 5 | 436 | passes, narrowly |
+
+- **FY2019 is excluded, a loss after one-off charges,** from the Q4 2019 release (2020-01-30). The company's $4.22 is a profit, but it also leaves out asset
+  impairment, exit, implementation and acquisition-related costs, which recur, so no figure without the one-offs alone is published (the LLY FY2008 and
+  FY2017, SO FY2017 and NEM FY2022 cases, and this section's own FY2016). Its days leave the window ("10-yr ex-FY16 ex-FY19"); its revenues, shares and
+  margins stay.
+- **FY2017 stays at GAAP $5.31 and shapes the scenarios.** The fall to FY2018's $3.68 is BEAR's worst year from 2019-02-01 (-30.7% a year), and the run from FY2015's
+  $2.67 is XBULL's best (+41.0%). Both are mostly the tax benefit. A frozen-rule result, tested below.
+- **Current-year EPS is the adjusted range,** the only one guided: FY2018 $3.90-4.03, $3.94-4.03, $3.95-4.03; FY2019 $4.15-4.27, then $4.19-4.27 in the 8-K of
+  2019-09-25; FY2020 $4.39-4.51; FY2021 $4.49-4.62, $4.56-4.62, $4.58-4.62.
+- **The FY2020 guide is withdrawn on 2020-04-30** (the LOW 2020 rule: every earlier guide for the year is void). FY2018's $3.68, the last year in the history,
+  stands on the 13 dates from 2020-05-01 to 2020-07-24. The Q2 2020 release guides $4.21-4.38 again, the Q3 release $4.30-4.38.
+- **No special item in net revenues** (asserted for the 16 quarters). The 2018 releases recast 2017's operating income and segment income (pension
+  costs moved); each change is measured inside one release.
+- **Three-year statements.** From the FY2018 10-K the selected data give no excise taxes, operating income or shares, and the FY2020 10-K omits them
+  altogether; earlier years keep the latest 10-K that reports them (the ACN rule).
+- **"All other" has negative net revenues in FY2020** ($-83M), so the bridge (display) shows a negative line and no growth rate. The smokeless segment is
+  "oral tobacco products" from the FY2020 10-K.
+- **The pre-tax margin and tax rate shown for FY2019** leave out the $8,600M impairment, which carries no tax. FY2017's tax rate is negative, as published. Display only.
+- **Dividends** from the first filing that states each rate: $0.70 (2018-04-26), $0.80 (2018-10-25), $0.84 (2019-10-31), $0.86 (2020-07-28), $0.90 (2021-10-28).
+  The increases of August 2018, 2019 and 2021 are in no 8-K before those releases.
+- **Deals, charges and proceedings are text:** Cronos (2018-12-07, 2019-03-08), JUUL (2018-12-20) and its impairments ($4.5 billion on 2019-10-31, $8.6 billion for the
+  year on 2020-01-30, $2.6 billion on 2020-10-30), the on! pouches (2019-07-30, 2019-10-31), the talks with PMI (2019-08-27, ended 2019-09-25), the FTC
+  complaint (2020-04-03, open to the end) and the sale of Ste. Michelle (2021-07-09, 2021-10-04). Repurchase programs: 2018-02-01, 2018-05-18, 2019-07-30,
+  rescinded 2020-04-30, 2021-01-28, 2021-10-28.
+- **DURABLE, risk 2.** No 10-K of FY2017-FY2020 contains "cyclical" or "streaming" (asserted). All six themes are out of scope: **CLOUD** (cloud providers
+  are named only as suppliers of the company's systems), **ECOMMERCE**, **STREAMING**, **ENERGY_TRANSITION**, **EV** (from 2020-01-03; no 10-K names electric
+  vehicles) and **CRYPTO** (from 2020-10-23; none names cryptocurrencies).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** The calendar-year warnings are share counts (2,024-2,084 million) and next-print or program dates.
+- **Prices:** Yahoo's 2017 high, low and close equal the FY2017 10-K's. Later 10-Ks give none.
+- **Controls:** 110 on 731 dates, none changes an earlier date, none inert.
+- **Leak scan:** 1 hit in 69,890 pairs, read: 56.75 on 2019-03-15 is that date's own close. **Forward references:** 4 in 115 facts, read: the quarter a deal closed
+  or talks ended in, on that day. **Self-text scan:** 4 misses in 447 tokens, all the theme name ENERGY_TRANSITION.
+- **Firewall:** 0 files changed and no planted text at 33 cutoffs (2018-01-01, every source date of the range, the two theme dates, 2022-01-01). It now also plants
+  a later withdrawal of every guide, a year distorted by charges, and EV and CRYPTO readings.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 171, FAIR 23, RICH 15.** 2018: CHEAP 20, FAIR 17, RICH 15; 2019: CHEAP 46, FAIR 6; 2020 and 2021: CHEAP throughout (53 and 52). Tiers: BUY 145,
+  ACCUMULATE 39, WATCHLIST 20, AVOID 5. 160 dates keep one class in all eight robustness variants.
+- **The multiple makes it CHEAP.** It falls from 21.6x in early 2018 to 9.5-12.1x in the second half of 2019 and 7.7-12.1x in 2020, against a median of 15-16x: in
+  the lowest tenth of its own window on 108 of the 118 dates from October 2019.
+- **The classes rest on adjusted guides over a GAAP history.** In 2020 and 2021 the adjusted ranges are about 1.8 to 1.9 times GAAP's $2.40 for FY2020.
+
+How far each call moves the classes (`sens_mo_2018.py`; no outcome consulted):
+
+| Change | Classes | Result (CHEAP / FAIR / RICH) |
+|---|---|---|
+| **as built** | | 171 / 23 / 15 |
+| the six readings of the two spin-offs | 0 each | 171 / 23 / 15 |
+| no adjusted guide (the last GAAP year in the history stands) | 112 | 121 / 26 / 62 |
+| adjusted EPS for 2006-2020 and every guide | 21 | 179 / 2 / 28 |
+| FY2016 kept at $7.28 | 43 | 143 / 42 / 24 |
+| FY2016 kept at the adjusted $3.03 | 12 | 179 / 22 / 8 |
+| FY2017 at the adjusted $3.39 | 17 | 176 / 8 / 25 |
+| FY2019 kept at the adjusted $4.22 | 0 (23 tiers) | 171 / 23 / 15 |
+| FY2020 left out; FY2020 at the adjusted $4.36 | 0 each | 171 / 23 / 15 |
+| the withdrawal ignored; the 8-K guide of 2019-09-25 unused | 0 each | 171 / 23 / 15 |
+| BASE on the smokeable segment's own revenue growth | 2 | 171 / 21 / 17 |
+| the signals without the NPM adjustment items | 3 | 171 / 20 / 18 |
+| no buyback term | 1 | 171 / 22 / 16 |
+| a five-year P/E window | 34 | 204 / 1 / 4 |
+| every data signal at BEAR | 63 | 131 / 4 / 74 |
+| every data signal at XBULL | 26 | 197 / 7 / 5 |
+
+Judgement calls that could carry hindsight:
+- **adjusted guides against a GAAP history (112 classes),** the rule of 2008-2009. With the history on the same adjusted basis only 21 move, all before 2019-04-18;
+- FY2016 out (12-43 classes, all before 2019-06-21) and FY2017 in at GAAP (17), both by the frozen tests;
+- FY2019 out rather than kept at $4.22 (no class, 23 tiers), and FY2020 kept although its charges reach 84% of its earnings (no class);
+- which deals, charges and proceedings are text (none moves a number); the signals and thresholds; DURABLE and the six themes out of scope (label only). The registry
+  has no theme for e-vapor, though every 10-K of the range names it: a limit of the registry.
+
+**Ready to extend.** A 2022-2026 batch starts with the Q4 2021 release and the FY2021 10-K (neither was read). Append with its own generator that asserts this
+sheet unchanged, raise `LAST_BUILT` and add each 10-K's source id to `TENK_YEAR`. FY2016 stays a gap until the FY2026 figures, FY2019 beyond them. The first nine months of 2021
+hold a loss in Q3 ($(1.48)), so test FY2021 on its own Q4 release. The builder now takes a year distorted by charges and a withdrawn guide; it still stops on an event,
+a change of name and a live theme with no reading (GENAI, GLP1).
+
+### MO 2022-2026: five 10-K vintages, adjusted guides, FY2021 left out after the Anheuser-Busch InBev impairment, one-offs in 2025's net revenues, GENAI and GLP1 read on the filings
+
+The coordinating session asked for MO's weekly dates of 2022-2026, the last range, on the same rules. **All 259 are built (2022-01-07 to 2026-12-18), none
+refused**; the 731 earlier models rebuild byte for byte. No earlier outcome, `SERIES.md` or `FINDINGS.md` was opened before these models were
+committed, no 2026 analysis was read, and no other ticker's facts entered. Nothing is built for the unfinished week after 2026-12-18.
+
+```bash
+python3 retro/tools/edgar.py fetch 764180 <dir> --from 2021-10-01 --to 2026-12-18 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/mo/gen_mo_2022.py <dir>                  # appends to retro/facts/MO.json (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mo_2022.json      # 495/495
+python3 retro/build_mo.py --weekly 2022-01-03 2026-12-18              # 259 dates (start on this Monday, not earlier)
+python3 retro/generators/mo/controls_mo.py --since 2022-01-01 --part K/15; python3 retro/generators/mo/sens_mo_2022.py <scratch> K/2
+```
+
+**A full-data batch** (2026-12-23, `edgar.py`'s generic client name). Read: the twenty releases from Q4 2021 to Q3 2026 (Schedules 1-3, excise
+detail, volume tables, special items, guidance), the statements, segments and risk factors of the FY2021-FY2025 10-Ks, and every other 8-K of
+the range, searched for guided EPS, dividends, repurchases and deals. **Not read:** the 10-Qs (searched for the FTC complaint only) and the rest of the 10-Ks.
+The five 10-K/As (2022-06-01, 2023-06-01, 2024-06-05, 2025-06-04, 2026-05-27) add Anheuser-Busch InBev's statements. The 8-Ks that carry the audited statements on each Q4 release's day are not vintages, as
+before. Source ids `MO120`-`MO154`. The base is the 2008-2021 sheet, checked by its hash. Decided on 2026-12-23, before any 2022-2026 outcome:
+
+- **Encoding unchanged.** No day of the window holds Kraft Foods or Philip Morris International any more, and every year is on one basis.
+- **The one-off tests,** on each Q4 release's own table (cents a share):
+
+  | Year | Reported | Listed charges | Listed benefits | Company's adjusted | Reading |
+  |---|---|---|---|---|---|
+  | FY2021 | 134 | 330 (266 of ABI-related items) | 3 | 461 | **out** |
+  | FY2022 | 319 | 208 (112 ABI, 81 JUUL) | 43 | 484 | passes |
+  | FY2023 | 457 | 40 | 2 | 495 | passes |
+  | FY2024 | 654 | 23 | 165 (108 of acquisition and disposition items, mostly the IQOS gain; 56 of tax items) | 512 | passes: 165 is under the 489 without them |
+  | FY2025 | 412 | 131 (114 of impairment and exit costs) | 1 | 542 | passes |
+
+- **FY2021 is excluded, a year distorted by one-off charges** (the AAPL FY2002 test), from the Q4 2021 release (2022-01-27). It is no loss, but the listed charges
+  exceed twice its $1.34. The company's $4.61 also leaves out exit, implementation and acquisition-related costs and litigation items, which recur, so no figure without
+  the one-offs alone is published: the reading of FY2019. Its days leave the window ("10-yr ex-FY16 ex-FY19 ex-FY21"); its revenues, shares and margins stay.
+- **Usable years: seven of ten on every date from 2022-01-28.** With three years out, few changes between consecutive years are left: three from February
+  2023 to January 2026, four before and after. No rule refuses a date for that, so none is refused.
+- **Two kept years set the scenarios.** BEAR's worst year is FY2018 after FY2017's tax benefit (-30.7%) until 2026-01-29, then FY2025 after FY2024's IQOS gain (-37.0%).
+  XBULL's best run is FY2017's (+41.0% a year), then FY2022 to FY2024 (+43.2%). Frozen-rule results, tested below.
+- **Current-year EPS is the adjusted range,** the only one guided: FY2022 $4.79-4.93, then $4.81-4.89; FY2023 $4.98-5.13, $4.89-5.03 in the 8-K of 2023-06-01 (NJOY),
+  $4.91-4.98; FY2024 $5.00-5.15, $5.05-5.17 in the 8-K of 2024-03-14 (the repurchase), $5.07-5.15; FY2025 $5.22-5.37, $5.30-5.45, $5.35-5.45, $5.37-5.45; FY2026
+  $5.56-5.72, $5.61-5.72, $5.66-5.74.
+- **The Q1 2025 guide is a recast, not a raise.** From 2025-04-29 the adjusted figure also leaves out amortization of intangibles ($5.12 becomes $5.19 for 2024).
+  Each release's range is used as published, and the note quotes the recast.
+- **Special items in net revenues, for the first time since 2011.** The releases' reconciliations take acquisition-related items out of net revenues in Q1 2025 (-$34M),
+  Q2 2025 (-$8M), Q4 2025 (+$19M) and, as the year-ago quarter, Q2 2026. BASE's growth leaves them out (the lease charge's rule); the revenue signal keeps
+  them. The Q1 2026 release does not take the year-ago -$34M out, so neither does the model. The other 16 quarters have none (asserted).
+- **Wine leaves, e-vapor arrives.** Ste. Michelle (sold on 2021-10-01) is in the year-ago figures to Q3 2022 and in the FY2021 10-K's bridge; NJOY is in this
+  year's figures from June 2023. Both stay in BASE's growth, as acquisitions always have. E-vapor products are a segment from the Q4 2025 release. A line with
+  negative net revenues in either year shows no growth rate (display).
+- **The volume signal reads domestic cigarettes.** From Q1 2026 the table has its own line for them, because the company also makes cigarettes for export under contract.
+- **The pre-tax margin and tax rate shown for FY2021** leave out the $6,203M of ABI-related items and their $1,302M of tax. Display only.
+- **Dividends** from the first filing that states each rate, always the Q3 release: $0.94 (2022-10-27), $0.98 (2023-10-26), $1.02 (2024-10-31), $1.06 (2025-10-30), $1.11
+  (2026-10-29). Each was declared in August.
+- **Deals, charges and proceedings are text:** the FTC complaint (dismissed by the judge, 2022-02-25; ended, 10-Q of 2023-08-01), JUUL (2022-09-30, given up 2023-03-06), the
+  IQOS rights (2022-10-20, gain 2024-07-31), the ABI impairment (2022-10-27) and partial sale (2024-03-14, 2024-03-20), Horizon with Japan Tobacco (2022-10-27), NJOY
+  (2023-03-06, 2023-06-01, import ban 2025-01-30, impairments 2025-04-29 and 2026-01-29), the JUUL litigation settlement (2023-05-11), Skoal (2024-07-31) and the Optimize &
+  Accelerate initiative (2024-10-31, 2026-01-29). Repurchase programs: 2023-02-01, 2024-02-01, 2024-03-14, 2024-03-20 (accelerated), 2025-01-30, 2025-10-30, 2026-10-29.
+  Left out as text: the non-binding memorandum with KT&G (2025-10-30), the shareholder derivative settlement (2022-11-14) and changes of directors and officers.
+- **DURABLE, risk 2.** No 10-K of FY2021-FY2025 contains "cyclical" (asserted). All eight themes are out of scope. **GENAI** (from 2022-12-02): the FY2021 and FY2022 10-Ks do not
+  name artificial intelligence; later ones name it as a risk to information systems and data. **GLP1** (from 2023-08-11): no 10-K names GLP-1, obesity or
+  weight-loss drugs. Climate change is named for tobacco leaf and, from the FY2022 10-K, for the company's own compliance.
+- **Anachronism list:** Horizon Innovations, Optimize & Accelerate.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates.** The calendar-year warnings are dates the filings state (the IQOS transfer of 2024, program ends, the 2029 savings target), next-print dates and share counts (2,024-2,064 million).
+- **Controls:** 156 on 990 dates, none changes an earlier date, none inert.
+- **Leak scan:** 1 hit in 92,563 pairs, read: 54.98 on 2022-04-14 is that date's own close. **Forward references:** 8 in 157 facts, read: the quarter a deal closed, a charge was
+  booked or a text ends in, and the April 2024 transfer date the 8-K itself gives. **Self-text scan:** 9 misses in 633 tokens, all the theme names ENERGY_TRANSITION and GLP1.
+- **Firewall:** 0 files changed and no planted text at 36 cutoffs (2022-01-01, every source date of the range, the two theme dates, 2026-12-19). It now also plants GENAI and GLP1 readings.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 201, RICH 32, FAIR 26.** 2022, 2023 and 2024: CHEAP throughout (52 each); 2025: CHEAP 42, FAIR 10; 2026: RICH 32, FAIR 16, CHEAP 3. Tiers: BUY 164, ACCUMULATE 41, AVOID 41,
+  WATCHLIST 13. 199 dates keep one class in all eight robustness variants, 197 of them CHEAP.
+- **The multiple makes 2022-2024 CHEAP:** 7.9-11.6x against a median of 15-16x. It rises to 9.9-12.5x in 2025 and 10.6-13.9x in 2026, while the median falls to 13-14x.
+- **2026 turns RICH on the deeper BEAR** (-37.0% from 2026-01-30) as much as on the multiple, which is still in the middle of its own range (29th to 53rd percentile).
+- **On 2026-12-18: RICH, tier AVOID.** $76.39, 13.4x the $5.70 guide midpoint against a median of 13.6x, ratio B 2.47x, 22% above the $63 floor. Not a firm call: the variants give FAIR and RICH.
+
+How far each call moves the classes (`sens_mo_2022.py`; no outcome consulted):
+
+| Change | Classes | Result (CHEAP / FAIR / RICH) |
+|---|---|---|
+| **as built** | | 201 / 26 / 32 |
+| the unadjusted latest-filing history (bases mixed) | 0 | 201 / 26 / 32 |
+| no adjusted guide (the last GAAP year in the history stands) | 132 | 107 / 32 / 120 |
+| adjusted EPS for 2006-2025 and every guide | 18 | 199 / 23 / 37 |
+| FY2021 kept at $1.34 | 30 | 222 / 25 / 12 |
+| FY2021 kept at the adjusted $4.61 | 8 | 198 / 24 / 37 |
+| FY2019 kept at the adjusted $4.22 | 22 | 187 / 32 / 40 |
+| FY2016 kept at $7.28 | 5 | 198 / 29 / 32 |
+| FY2016 kept at the adjusted $3.03 | 21 | 216 / 28 / 15 |
+| all three at the adjusted figures | 21 | 191 / 41 / 27 |
+| FY2017 at the adjusted $3.39 | 41 | 227 / 26 / 6 |
+| FY2020 left out | 27 | 186 / 28 / 45 |
+| FY2022 left out | 7 | 198 / 25 / 36 |
+| FY2022 at the adjusted $4.84 | 27 | 185 / 31 / 43 |
+| FY2024 at the adjusted $5.12 | 13 | 202 / 37 / 20 |
+| FY2025 at the adjusted $5.42 | 6 | 200 / 32 / 27 |
+| amortization back in the guides from Q1 2025 (less $0.07) | 8 | 198 / 24 / 37 |
+| the two 8-K guides unused | 0 | 201 / 26 / 32 |
+| BASE with the acquisition-related items in | 2 | 201 / 28 / 30 |
+| the Q1 2026 growth without the year-ago item too | 5 | 201 / 21 / 37 |
+| BASE on the smokeable segment's own revenue growth | 4 | 201 / 24 / 34 |
+| the signals without the NPM adjustment items | 0 | 201 / 26 / 32 |
+| no buyback term | 11 | 201 / 15 / 43 |
+| a five-year P/E window | 62 | 163 / 25 / 71 |
+| every data signal at BEAR | 54 | 173 / 0 / 86 |
+| every data signal at XBULL | 20 | 213 / 22 / 24 |
+
+Judgement calls that could carry hindsight:
+- **adjusted guides against a GAAP history (132 classes),** the rule of 2008-2009. With the history on the same adjusted basis 18 move, all from 2025-05-23;
+- FY2021 out (8 to 30 classes), FY2019 out (22) and FY2016 out (5 to 21), all by the frozen tests; FY2017 kept at GAAP (41), FY2020 (27), FY2022 (7 to 27) and FY2024 with the IQOS gain (13). No
+  reading of a single year moves a class before 2025-03-14, so 2022-2024 do not rest on them;
+- the special items of 2025 left out of BASE where the release does so (2 to 5 classes);
+- which deals, charges and proceedings are text (none moves a number); the signals and thresholds; DURABLE and the eight themes out of scope (label only). The registry has no theme
+  for e-vapor or nicotine pouches, though every 10-K of the range names them: a limit of the registry.
+
+**Ready to extend.** The next batch starts with the Q4 2026 release and the FY2026 10-K (neither exists yet). FY2016 leaves the ten years with the FY2026 figures, FY2017 with the FY2027
+figures, FY2019 with the FY2029 figures. Append with its own generator, raise `LAST_BUILT` and add each 10-K's source id to `TENK_YEAR`.
+
+<!-- end of MO -->
+
+## MDLZ (Kraft Foods Inc., later Mondelēz International, Inc.): the hundred-and-thirty-first ticker, in staging, 2008-2026
+
+The MDLZ series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/MDLZ.json`, generated by `retro/generators/mdlz/gen_mdlz.py` from the filings' converted rows), builder (`retro/build_mdlz.py`,
+the PG builder with calendar fiscal years, GAAP EPS, fiscal-year organic guides and one-sided bounds) and engine
+(`retro/templates/mdlz_engine.py.tmpl`, the PG engine with Kraft's signals and rule-T thresholds). The method is still r2. No fact, parameter,
+outcome or finding of another ticker enters an MDLZ model (PG's, PEP's and MRK's sections were read for encodings only), and neither does any
+2026 analysis (`data/business_profiles.json`, `reports/`, `scripts/quality_classify.py`; only `retro_tool outcome` reads the profile, for the
+hindsight `profile_drift` label). MDLZ is the series key and Yahoo's symbol: the models print Kraft Foods Inc., NYSE: KFT, on every date of this
+range. 105 weekly dates, 2008-01-04 to 2009-12-31, none refused; built on 2026-12-23 on 16e6949f.
+
+```bash
+python3 retro/tools/edgar.py index 1103982 DIR
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2007-01-01 --to 2010-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2002-01-01 --to 2006-12-31 --forms 10-K
+python3 -I retro/generators/mdlz/gen_mdlz.py --filings DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_mdlz.json
+python3 retro/build_mdlz.py --weekly 2008-01-01 2009-12-31
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDLZ/20*/ --no-index
+python3 retro/generators/mdlz/controls_mdlz.py; python3 retro/generators/mdlz/sens_mdlz.py SCRATCH
+python3 retro/tools/firewall.py 2010-01-01 MDLZ   # and the cutoffs listed below
+```
+
+Read, by the session's model directly: the ten earnings releases of Q2 FY07 to Q3 FY09 (8-K Item 2.02, Exhibit 99.1: headlines, outlook, the
+statements of earnings and the organic net revenue reconciliations); the guidance 8-Ks of 2007-02-20, 2007-09-12 and 2008-09-03; the recast 8-Ks of
+2008-09-19, 2008-12-16, 2009-03-25 and 2009-11-03; the selected data, statements, segment tables and net revenue sentences of the FY2001-FY2008
+10-Ks; and the dividend sentence of the Q3 FY07 and Q3 FY08 10-Qs. Every other 8-K of 2007 to 2009 was read by its items and first paragraphs, and
+the Cadbury 8-Ks by a search for guidance. **Not read:** the rest of the 10-Qs, the proxy statements, the exchange offer and Cadbury offer
+documents. Dates are EDGAR's acceptance times (the FY2001 10-K: the filing date only); source ids are `KFT1`-`KFT27`. Decided on 2026-12-23,
+before any MDLZ outcome was computed:
+
+- **Prices.** Yahoo lists no factor for MDLZ. Its closes at the year ends of 2001-2008 and its yearly highs and lows of 2001-2008 equal the 10-Ks'
+  price tables ($34.03, $38.93, $32.22, $35.61, $28.17, $35.70, $32.63, $26.85), so no unlisted factor touches this range and the close is the close
+  as traded ($31.45 on 2008-01-04, $21.62 on 2009-03-06, $27.18 on 2009-12-31). The Post cereals split-off of August 2008 was an exchange offer, not
+  a distribution. The builder refuses any factor Yahoo comes to list.
+- **The P/E window runs from the listing,** 2001-06-13 (the listing-inside-the-window rule): 6.6 years on the first date, 8.6 on the last. The EPS
+  history still holds ten fiscal years: the 10-Ks print the years before the listing on the 1,455M shares then outstanding (the PSX reading).
+- **Release timing.** Eight releases were accepted before the open (07:00-07:44 ET); Q2 FY09 (2009-08-04 16:09 ET) and Q3 FY09 (2009-11-03 16:12 ET)
+  after the close, so they count from the next day. The FY2007 10-K (2008-02-25 17:23 ET) counts from 2008-02-26, the FY2008 10-K (2009-02-27 15:10
+  ET, a Friday) meets its own day's close. The FY2007 10-K/A (2008-02-26) corrects the date of the certifications and reproduces the report: no
+  vintage.
+- **Four history vintages:** the FY2006 10-K (FY1997-FY2006), the FY2007 10-K, the FY2008 10-K, and the 8-K of 2009-11-03 (from 2009-11-04), which
+  revises the FY2008 10-K's selected data and statements for the 2009 accounting changes (the PG recast rule). Each year comes from the latest
+  filing that reports it. The Q4 releases extend the history until their 10-K.
+- **Three filings between 10-Ks restate years** (`restatements`): the 8-K of 2008-09-19 (FY06-FY07 net revenues without the Post cereals business),
+  the 8-K of 2008-12-16 (FY06 $1.71 and FY07 $1.48 from continuing operations) and the 8-K of 2009-03-25, public 2009-03-26 (FY06 $1.70, FY07 $1.56,
+  FY08 $1.22: average cost inventories, net excise taxes, participating securities). So FY07's EPS is $1.62 until 2008-12-12, though the Q3 FY08
+  release already shows the quarter without Post.
+- **EPS: diluted GAAP EPS, from continuing operations once a business is discontinued.** The company's EPS "excluding items" stays out: it removes
+  the 2004-2008 Restructuring Program's costs, booked in every year of the program, so it does not exclude only one-offs (the MRK, PFE and BMY rule).
+  It is shown in each print's note. From 2009 the company guides and reports GAAP EPS alone. This is the batch's first deciding call (37 classes,
+  below).
+- **The one-off tests: every year stays.** Asset impairment and exit costs were 12-40% of pre-tax earnings in FY2004-FY2008 (FY2008: $1,024M against
+  $2,577M; $1.22 is over half the $1.81 excluding items), under the AAPL FY2002 test. No year's one-off benefits meet the mirror test (FY2006:
+  $1.85 reported, $1.94 excluding items).
+- **Seams, as published:** the sugar confectionery business is out from FY00, the Post cereals business from FY06 (2008-12-16) and from FY04 (the
+  FY2008 10-K), so FY03 with Post ($1.95) meets FY04 without it ($1.43, then $1.45) from 2009-02-27; FY97's revenues predate the reclassification of
+  trade spending.
+- **Guides in numbers only.** "At least" and "-plus" are one-sided bounds: no field, shown only, and the last numeric figure for the year stands
+  (the PEP, CAT and PG rule).
+  - **EPS:** FY07 $1.60-1.62 (GAAP). FY08 has bounds alone ("at least $1.56", "$1.54", then "$1.96" with the Post gain), so FY07's figure stands all
+    year. FY09 $1.88 (the Q4 FY08 release, a point, GAAP), which stands when the bounds of "at least $1.93" (Q2 FY09) and "at least $1.97" (Q3 FY09,
+    with an estimate of Cadbury costs) follow.
+  - **Organic net revenue growth** (BASE; the fiscal year's, as no quarter is guided): FY07 and FY08 3-4%, both from the 8-K of 2007-02-20, standing
+    under "4%-plus" and "at least" 4, 5 and 6 percent; FY08 7% from the Q3 FY08 release; FY09 "approximately 3 percent", then "approximately 2
+    percent" (points, the LOW rule).
+  - **Margin:** "operating income growing faster than revenue" is words. No step; the margin signal takes the latest quarter's change.
+- **Dividends:** $0.27 a quarter (the Q3 FY07 10-Q) and $0.29 (the Q3 FY08 10-Q, 2008-10-31), the first filings read that state each rate.
+- **Signals.** Five with the house weights, each against the year-ago quarter as the release shows it: organic net revenue growth (0.20), the
+  volume/mix contribution in points (0.20; volume plus mix until Q4 FY08, one line from Q1 FY09), net revenue growth (0.15), the gross margin change
+  (0.15) and the operating margin change (0.15), margins as reported with restructuring costs in; the theme slot at 2/4.
+- **Thresholds by rule T,** each change from the latest 10-K published by 2008-01-04 reporting both years. The 10-Ks state no organic growth rate; their
+  net revenue sentences give the volume/mix and net pricing effects in dollars, so the organic measures are those effects over the prior year's net
+  revenues, for the years that state them.
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | organic net revenue growth | 2000, 2003-2006: 3.00, 1.89, 2.71, 4.78, 1.39 % | 0 / 1 / 3 / 5 % |
+  | volume/mix contribution | 2000, 2002-2006: 2.82, 1.37, 0.26, 1.84, 3.38, 0.72 pp | -1 / 0 / 2 / 3 pp |
+  | net revenue growth | 1998-2006: -1.37, -2.94, -2.17, 26.46, 1.80, 4.27, 5.48, 6.05, 0.71 % | -8 / -3 / 2 / 26 % |
+  | gross margin change | 1998-2006: 78.8, 218.8, 147.9, 80.8, 54.2, -105.5, -228.6, -99.0, 17.6 bp | -510 / -230 / 50 / 220 bp |
+  | operating margin change | 1998-2006: 9.0, 63.2, 222.8, -89.3, 396.3, -116.7, -487.7, -40.7, -75.6 bp | -930 / -490 / -40 / 400 bp |
+
+- **Durability: DURABLE, risk 2.** No 10-K of FY2006-FY2008 uses the word cyclical (asserted). OFFSHORE, the one registry theme live in 2008-2009, is
+  scoped to IT services, so the watch list is empty; the builder refuses events, a change of name and any other live theme until encoded.
+- **Adds nothing:** the Danone biscuit purchase and the Post cereals agreement while pending (in the figures as published after closing); the Cadbury
+  proposal of September 2009 and the offer that followed (pending on every date; its targets assume the combination); the conference 8-Ks of
+  2008-02-21, 2009-02-17, 2009-03-27, 2009-05-28 and 2009-09-09 (no new number for a guided year); the segment 8-K of 2008-04-11; debt, officer,
+  director and by-law 8-Ks.
+- **Anachronism list:** Mondelēz and Mondelez (2012-03-23, the preliminary proxy proposing the name) and Oreo Thins (2016-02-16) join
+  `taxonomy_eras.json`. No fact sheet, builder, engine or generator of any ticker contains them; the other tickers' models were not searched (they
+  lie outside this session's sparse checkout).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 105 dates.** Its year check warns on 8 dates (2008-09-05 to 2008-10-24), all false: the title of the 8-K of
+  2008-09-03 names the 2009 guidance it gives.
+- **Generator:** 275 strings checked word for word against their own filings (275/275).
+- **Controls** (`controls_mdlz.py`): 47, none changes an earlier date; 39 change dates from their publication, 8 are inert (the Q2 FY07 print, three EPS
+  guides and one bound for FY07 superseded before 2008-01-04, and three FY09 bounds of 2008 replaced before FY09 became the current year).
+- **Firewall** at 2008-01-30, 2008-02-26, 2008-04-30, 2008-07-28, 2008-09-03, 2008-09-19, 2008-10-29, 2008-10-31, 2008-12-16, 2009-02-04, 2009-02-27,
+  2009-03-26, 2009-05-05, 2009-08-05, 2009-11-04 and 2010-01-01: 0 files changed and 0 models with planted text at every cutoff. The plants are
+  live: read by the dates after them they change 7 of 7 models in two trials, and the planted vintage makes the builder refuse.
+- **Scans:** `leak_scan.py` 0 hits in 28,351 (model, later token) pairs, its positive control 105 of 105; `forward_refs.py` 0 in 75 facts;
+  `selftext.py` 0 misses in 481 tokens against 158 filings (`--allow KFT`, the prefix of the source ids).
+
+Seen in the build (method behaviour, not tuned). **35 RICH, 20 FAIR, 50 CHEAP;** tiers 39 AVOID, 14 WATCHLIST, 18 ACCUMULATE, 34 BUY. 2008 is RICH or FAIR
+except 2008-10-10 and 2008-11-21: 16-22x FY07's EPS, with a BULL case of only +4-6%/yr (the decade's CAGR) against a BEAR of -20.5%/yr (2004). Every
+date from 2009-02-05 is CHEAP: the $1.88 guide replaces FY07's $1.48, so the P/E falls from 19.0x to 13.8x in a week with the price down, and to
+11.5x on 2009-03-06; the price sits 10-32% under the EPP floor ($31.96, 17x). BASE runs +2.1%, +2.5%, +6.0% (the 7% guide), +2.6% and +1.6%/yr, less
+the net issuance of the 2001 public offering; BEAR is -26.7%/yr from 2009-02-27 (the FY03-FY04 seam). The robustness block gives one price state on 63
+dates, two on 23 and three on 19.
+
+How far each call moves the classes (`sens_mdlz.py`, no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| no EPS guide used (the last full year's EPS; 42 dates of 2009 CHEAP to RICH) | 52 | 52 |
+| EPS excluding items for FY2004-FY2008 (20 RICH to FAIR, 14 FAIR to CHEAP) | 37 | 53 |
+| every one-sided bound as a point (the EPS bounds alone move the same dates) | 21 | 24 |
+| the organic bounds alone as points | 1 | 0 |
+| no 3-4% organic range (the latest quarter's organic growth instead) | 3 | 7 |
+| net EPS, discontinued operations and the Post gain in | 11 | 14 |
+| the buyback measured from FY2002, after the public offering | 8 | 22 |
+| the history from FY2001, the listing year | 7 | 11 |
+| a five-year P/E window | 5 | 7 |
+| the four recast 8-Ks unused | 4 | 14 |
+| BEAR without the FY03-FY04 seam change | 0 | 12 |
+| every data signal at its BEAR value | 22 | 0 |
+| every data signal at its XBULL value | 10 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP EPS over the company's figure excluding items, on the reading that the program's costs recur (37 classes);
+- the one-sided bounds as no field, so FY07's EPS stands through 2008 and $1.88 through 2009 (21 classes, all before 2009-02-05);
+- the 3-4% organic range of February 2007 kept under the later bounds (3 classes);
+- the signals, chosen by a builder who knows what 2008-2009 brought (volume/mix above all), and the organic measures derived from the 10-Ks' dollar
+  effects, on five and six annual values;
+- the pre-listing years kept in the history, with the public offering's shares in the net buyback (7 and 8 classes);
+- the seams as published (BEAR at -26.7%/yr in 2009, where the worst year without the seam is -18% to -22%; no class);
+- DURABLE (the class label only) and no live theme in scope.
+
+**For the next range (2010-2013):** extend `REL`, `TENK`, `VINT`, the guides and the dividends in the generator. The Q4 FY09 release is the 8-K of
+2010-02-16; the 8-Ks of January 2010 carry guidance as well. The EPS bases, the segments and `THEMES_READ` need a reading for each new vintage, and
+the one-off tests continue year by year. Check the closes against the 10-Ks' price tables again before using any later year.
+
+### MDLZ 2010-2013: Cadbury, the grocery spin-off and Mondelēz International
+
+208 weekly dates, 2010-01-08 to 2013-12-31, and one refused (2012-10-05; `staging/retrospective/MDLZ/GATE.md`). Built on 2026-12-23 on 5b2195c35. The
+new generator (`gen_mdlz_2010.py`) runs the first one and asserts every earlier fact unchanged; the 105 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2010-01-01 --to 2014-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 10-Q/A   # with the fetches above
+python3 -I retro/generators/mdlz/gen_mdlz_2010.py --filings DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_mdlz_2010.json        # 620/620
+python3 retro/build_mdlz.py --weekly 2010-01-01 2013-12-31; python3 retro/build_mdlz.py --gate-md
+python3 retro/generators/mdlz/controls_mdlz.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/mdlz/sens_mdlz_2010.py SCRATCH
+```
+
+Read, by the session's model directly: the sixteen earnings releases of Q4 FY09 to Q3 FY13 (headlines, outlook, statements, organic
+reconciliations, EPS bridges); the selected data, statements, segment tables and business text of the FY2009-FY2012 10-Ks; the 8-Ks of 2010-01-12,
+2012-01-17, 2012-09-06, 2012-10-01, 2012-10-05 (both) and 2013-04-08; and the sentences on Cadbury, the pizza sale, the separation, the listing, the
+dividend and buybacks. The other 8-Ks were searched for guidance, EPS, dividends and recasts. **Not read:** the 10-Qs beyond their dividend sentences,
+the proxy statements, Kraft Foods Group's own Form 10 and the Cadbury statements. Source ids `KFT28`-`KFT63`. Decided on 2026-12-23, the basis question
+before any class of the range was seen, everything before any outcome:
+
+- **Like with like across the spin-off** (the MO encoding; its section was read for the encoding only). Kraft Foods Group left the share after the close
+  of 2012-10-01, one of its shares for every three. Yahoo books it as a $14.173 dividend on 2012-10-02, so its closes stay as traded ($42.52, then
+  $28.01). Later filings restate earlier years without it (FY11: $1.99 becomes $0.97). The published figures support the encoding:
+  - **Basis.** Each annual figure is `with_grocery` or `snacks`. The P/E window pairs each day's close with the EPS of the businesses the share held that
+    day. January to September 2012 has no full year with the grocery business, so FY11's $1.99 stands (the rollover rule).
+  - **Growth** is measured inside one basis. The years without the grocery business stand; earlier years are scaled by the two bases' ratio in the first
+    year both have (EPS in FY09: 0.57 over 1.89; net revenues in FY09, from the FY2012 10-K in FY08).
+  - **The first figures** come from the 8-K accepted on 2012-10-05 at 16:05 ET, public 2012-10-08: FY09 $0.57, FY10 $0.38 and FY11's earnings of $1,718M on
+    1,772M diluted shares, $0.97. The filing prints $1.02 for FY11, with pro forma adjustments in it; the same division gives the printed FY09 and FY10.
+  - **2012-10-05 is refused.** The share traded without the grocery business and no public filing gave a year's EPS on that basis.
+- **FY10 and FY08 leave the history without the grocery business** (the AAPL FY2002 test, per share after tax). The test counts the charges the filings
+  list, as the 2008-2009 test did. FY10's $0.38 is 0.41 times the EPS without its Cadbury and health care tax charges. FY08's $0.09 is about 0.19 times
+  the EPS without the $835M of exit, impairment and implementation costs in the segments that stayed. The company's $1.06 for FY10 also carries spin-off
+  interest and pension adjustments, so no figure leaves out one-offs alone. With the grocery business FY10 stays ($1.44, 0.71 times $2.02), as do FY09,
+  FY11 and FY12 ($0.86, 0.62 times $1.39).
+- **EPS: the section's rule stands.** GAAP diluted EPS from continuing operations. From Q1 FY10 the company guides Operating EPS (Adjusted EPS from
+  Q2 FY13), which leaves out integration, restructuring and spin-off costs booked in several years. Those guides are shown only. No filing of the
+  range guides GAAP EPS in numbers, so from 2010-02-16 the last full year's EPS stands on every date. This is the range's deciding call.
+- **Seams, as published:** the North American frozen pizza business is out from FY09 with the Q4 FY10 release (2011-02-11, a `restatements` record) and
+  from FY06 with the FY2010 10-K. FY09's $2.03 with pizza stands until then.
+- **Vintages:** the FY2009 (2010-02-25), FY2010 (2011-02-28), FY2011 (2012-02-27) and FY2012 (2013-02-25) 10-Ks, the 8-K of 2012-10-05, and the 8-K of
+  2013-04-08 (the five new segments; no consolidated figure moves). The 10-K/A of 2013-06-20 refiles an exhibit: no vintage.
+- **Prints.** Organic growth and its drivers are Kraft Foods' base business in 2010, the only one with a volume/mix split; Combined Organic growth is in the
+  note. Q3 FY12 (public 2012-11-08) takes the release's own columns without Kraft Foods Group ($8,326M, organic +1.5%), because the share no longer held
+  it. Q2 FY12 stays as published on the four dates after the spin-off, and the model says so.
+- **Organic guides (BASE):** FY10 3-4% (Q2 FY10); FY11 4% ("approximately 4 percent excluding the impact of accounting calendar changes"), standing under
+  bounds of 4, 5 and 6%, then 6.5% (8-K of 2012-01-17); FY12 5%; FY13 5-7%, standing under "the low end" (a guide restated in words), then 4% (Q3 FY13).
+  The 2012 guide covers the company with the grocery business, so after the spin-off it is shown and BASE takes the latest quarter's organic growth.
+- **Dividends:** $0.29 a quarter to 2012-09-28; none on the four dates before a filing states a rate for the share as it trades; $0.13 (the Q3 FY12 10-Q,
+  "an annualized dividend rate of $0.52"); $0.14 from 2013-08-08.
+- **Names and deals, each from its first company filing:** the pizza sale (agreed 2010-01-07, closed 2010-03-03), Cadbury (recommended 2010-01-20,
+  unconditional 2010-02-04), the separation (2011-08-04, its date 2012-08-03), NASDAQ (from 2012-06-26), Mondelēz International and MDLZ (2012-10-02),
+  buybacks (2013-03-14 and 2013-08-08). Text only, until the next vintage.
+- **Themes.** CLOUD goes live on 2012-10-30: no 10-K of FY2009-FY2012 contains the word cloud (asserted), so the watch list stays empty. DURABLE, risk 2.
+- **Volatility, beta and the 52-week range** leave out the first day after the spin-off and start the range there.
+- **Prices:** Yahoo's year-end closes and yearly highs and lows of 2009-2011, and the 2012 close, equal the 10-Ks' ($27.18, $31.51, $37.36, $25.45).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** The year check warns on 22 dates: "through 2016" is the repurchase authorization's own term.
+- **Controls:** 72, none changes an earlier date. Four are inert: the FY13 guides of September and November 2012, replaced before FY13 became the current year.
+- **Firewall:** 37 cutoffs (every source date of the range, 2010-01-01, 2012-06-26, 2012-10-02, 2012-10-30, 2014-01-01): 0 files changed and 0 models with
+  planted text. The plants now include a later spin-off, name, deal and adjusted EPS guide.
+- **Scans:** `leak_scan.py` 1 hit in 97,909 pairs, a coincidence (the $34.89 close of 2011-05-13 equals a later gross margin); positive control 208 of 208.
+  `forward_refs.py` lists 3 dates the filings state themselves. `selftext.py` 0 misses in 753 tokens.
+
+Seen in the build (method behaviour, not tuned). **57 CHEAP, 151 RICH, no FAIR;** tiers 21 BUY, 36 ACCUMULATE, 151 AVOID. All of 2010 and January 2011 are
+CHEAP: 14-16x FY09's EPS against a median near 20x. **The switch on 2011-02-11 is the EPS, not the price:** FY10's $1.44, with the Cadbury costs in it,
+replaces $2.03, and the P/E goes from 15x to 21x (21-27x until February 2012, then 19-21x FY11's EPS). After the spin-off the share trades at 26-41x GAAP EPS of $0.97 and $0.86,
+above every BULL case (ratio B is infinite). BEAR is -25.6%/yr throughout (FY03-FY04, the Post cereals seam).
+The robustness block gives one price state on 170 dates and two on 38.
+
+How far each call moves the classes (`sens_mdlz_2010.py`, no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| Operating EPS for the history and the guides (51 CHEAP, 76 FAIR, 81 RICH) | 103 | 103 |
+| Operating EPS guides for the current year, GAAP history (145 CHEAP, 7 FAIR, 56 RICH) | 95 | 96 |
+| the seam (each year from the latest filing): both, or growth alone | 0 | 0 |
+| the seam in the P/E window alone | 2 | 14 |
+| the window from the spin-off only; January to September 2012 left out | 0 | 0 |
+| FY08 and FY10 kept without the grocery business; FY10 alone | 0 | 0 |
+| FY11 at the printed pro forma $1.02 | 0 | 0 |
+| the EPS bounds as points | 0 | 27 |
+| the organic bounds as points; "the low end of 5 to 7 percent" as 5% | 0 | 0 |
+| no organic guide (the latest quarter's organic growth) | 1 | 2 |
+| the 2012 guide kept after the spin-off; the Q3 FY12 print with the grocery business | 0 | 0 |
+| Combined Organic growth in 2010; FY09's restatement only from the FY2010 10-K | 0 | 0 |
+| a five-year P/E window | 4 | 9 |
+| every data signal at its BEAR value | 15 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP EPS over the company's Operating EPS (95-103 classes): the section's rule from 2008-2009, kept. It puts acquisition, integration and spin-off
+  costs into the anchor, so RICH in 2011-2013 is partly a statement about those costs;
+- the like-for-like basis (0-2 classes against the seam), and FY08 and FY10 left out on it (none);
+- the four dates with no dividend rate, and Q2 FY12 with the grocery business on them (no class);
+- the base business's organic growth in 2010 and the numeric ranges kept under later words (none);
+- the signals and thresholds, chosen in 2008-2009.
+
+**For the next range (2014-2017):** add a generator that asserts this sheet, raise `LAST_BUILT`, and give every new vintage, guide and dividend its `basis`
+(`snacks`). The Q4 FY13 release is the 8-K of 2014-02-12 (after the close, so 2014-02-13), the FY2013 10-K that of 2014-03-03. FY13 carries a $0.21 tax
+indemnity benefit in Q3: run the mirror test. Years with the grocery business leave the history with FY2018's figures and the window on 2022-10-02;
+`without_spun` needs one year both bases have, which FY09 supplies until FY2018. ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and
+ENERGY_TRANSITION (2015-12-12) need readings, and "Adjusted EPS" guides stay shown only unless a filing guides GAAP EPS in numbers.
+
+### MDLZ 2014-2017: the coffee gain out of the history, Venezuela, four segments
+
+208 weekly dates, 2014-01-10 to 2017-12-29, none refused. Built on 2026-12-23 on 2781b5581. The new generator (`gen_mdlz_2014.py`) runs the two before
+it and asserts every earlier fact unchanged; the 313 earlier models rebuild byte for byte. The range starts on Monday 2014-01-06, because the last
+built week (2013-12-31) is the week of 2014-01-03.
+
+```bash
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2014-01-01 --to 2018-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 10-Q/A   # with the fetches above
+python3 -I retro/generators/mdlz/gen_mdlz_2014.py --filings DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_mdlz_2014.json        # 936/936
+python3 retro/build_mdlz.py --weekly 2014-01-06 2017-12-31; python3 retro/build_mdlz.py --gate-md
+python3 retro/generators/mdlz/controls_mdlz.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/mdlz/sens_mdlz_2014.py SCRATCH
+```
+
+Read, by the session's model directly: the sixteen earnings releases of Q4 FY13 to Q3 FY17 (highlights, outlook, statements, organic and EPS
+reconciliations); the selected data, statements, segment tables, EPS bridges and the quoted sentences of the FY2013-FY2016 10-Ks; and the main text of
+every other 8-K of the four years (January 2014's hold notes, a tender offer and a director: no guidance). **Not read:** the 10-Qs beyond their dividend
+sentences, the proxy statements, the investor slides beyond a search for guidance. Source ids `KFT64`-`KFT94`. Decided on 2026-12-23, before any outcome:
+
+- **EPS: the section's rule stands.** GAAP diluted EPS from continuing operations. No filing of the range guides GAAP EPS in numbers, so the last full
+  year's EPS stands on every date: $0.86 (FY12), $1.29 (FY13, from 2014-02-13), $1.28 (FY14, from 2015-02-11) and $1.05 (FY16, from 2017-02-08).
+- **FY2015 leaves the history** (the one-off benefits rule, the mirror test). Its $4.44 holds a $4.05 gain on the coffee business transactions, more than
+  the $0.39 the year earned without it, and the company's $1.75 also leaves out its restructuring program, so no published figure excludes the gain alone.
+  As the distorted latest year, from 2016-02-03 its own days leave the P/E window ("10-yr ex-FY15"), FY14's $1.28 stands for FY16, and FY14's margin and
+  tax rate serve the EPS check. Its net revenues and shares stay.
+- **The other one-off tests** (each on its own Q4 release): FY13 $1.29 is 0.85 times the $1.51 without the listed items and 1.25 times the EPS without its
+  benefits (the indemnity resolution and divestitures); FY14 is 0.73 times $1.76; FY16 is 0.54 times $1.94, close to the line of 0.5. All three stay.
+- **FY2012 is restated to $0.88** by the Q4 FY13 release (a `restatements` record, from 2014-02-13), and FY11 and FY09 to $0.99 and $0.56 by the FY2013
+  10-K, which corrects tax errors. The link year stays FY09.
+- **Vintages:** the FY2013 (2014-03-03), FY2014 (2015-02-20), FY2015 (2016-02-19) and FY2016 (2017-02-24) 10-Ks, and the 8-K of 2016-12-12 (public
+  2016-12-13; four segments, no consolidated figure moves). The 8-Ks of 2015-07-30, 2016-02-03 and 2017-07-24 recast non-GAAP measures alone: no vintage.
+- **Coffee and Venezuela are not discontinued operations.** Net revenues of earlier years keep them, as published, so FY15 (-13.5%) and FY16 (-12.5%) enter
+  the growth median and the revenue CAGR as reported.
+- **Margins as reported.** Q3 FY15's operating margin is 113.9% (the coffee gain) and Q4 FY15's -7.6% (Venezuela and coffee losses); the quarters a year later
+  are measured against them. The model names the items beside the figures.
+- **Organic guides (BASE):** FY14 4%, 3%, then 2-2.5%; FY15 has bounds alone ("at least" 2, then 3 percent), so the latest quarter's organic growth; FY16 the
+  same until "~2%" (Q2 FY16) and 1.6% (Q3 FY16); FY17 a bound ("at least 1 percent") until 1% (Q3 FY17).
+- **Shown only:** Adjusted EPS guides and, new here, the Adjusted Operating Income margin guides (`op_margin`: "approximately 13 percent", 14, 15-16,
+  mid-16). Their base leaves out the program's costs, as the adjusted EPS does, so no guided step.
+- **Dividends:** $0.14, $0.15 (2014-08-06), $0.17 (2015-07-30), $0.19 (the Q2 FY16 10-Q, 2016-07-28), $0.22 (2017-08-02).
+- **Deals (text only):** the coffee combination (2014-05-07, closed 2015-07-02), the $3.5 billion program, Kinh Do, Keurig, Venezuela, the malware incident and
+  two divestitures. The $7.7 billion buyback authorization was announced on 2013-12-03 and is missing from the five models of December 2013 built before;
+  those stay as they are, and it enters on 2014-01-06. The ended talks with Hershey (8-K of 2016-08-29) add nothing.
+- **Themes.** ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each 10-K (`theme_reads`): out of scope, so the watch list stays empty (PG's reading: a
+  manufacturer that sells through retailers). PEP's list took e-commerce from a risk-factor heading; the FY2016 10-K names it in a sentence ("may create
+  consumer price deflation"), which each model quotes. Text only either way.
+- **Prices:** Yahoo's closes at the year ends of 2013-2016 equal the 10-Ks' ($35.30, $36.33, $44.84, $44.33).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** The year check warns on 191: the terms of the buyback (2016, 2018) and of the restructuring program (2018).
+- **Controls:** 86, none changes an earlier date and none is inert.
+- **Firewall:** 35 cutoffs (every source date of the range, 2014-01-01, 2014-01-06, 2015-01-01, 2015-08-04, 2015-12-12, 2018-01-01): 0 files changed and 0
+  models with planted text. **The plants are live:** read one at a time by two dates after each of four cutoffs, all fourteen kinds change every model, and
+  the planted distribution makes the builder refuse. The EPS and bound plants had no basis before and could not have reached a date after the spin-off.
+- **Scans:** `leak_scan.py` 2 hits in 75,298 pairs, both coincidences (the closes of 2015-01-02 and 2015-06-05 equal later margins); positive control 208 of
+  208. `forward_refs.py` lists 6 terms the filings state themselves. `selftext.py` 0 misses in 781 tokens.
+
+Seen in the build (method behaviour, not tuned). **All 208 dates are RICH and AVOID,** and the robustness block gives one price state on each. The share trades at
+25-45x its GAAP EPS against a median of 21-24x; ratio B is infinite on 83 dates. Three things hold it there: the GAAP anchor keeps in the costs of a program that
+runs through the range, the window's first years pair Kraft Foods with its larger EPS, and BEAR stays at -24.7%/yr (the FY03-FY04 Post cereals seam, scaled;
+-25.6% to February 2014). A range with one class cannot rank dates: it adds one long call to the history, not 208.
+
+How far each call moves the classes (`sens_mdlz_2014.py`, no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| the seam in the P/E window alone (154 RICH, 50 FAIR, 4 CHEAP) | 54 | 89 |
+| FY2015 kept at $4.44 (53 dates to CHEAP) | 53 | 53 |
+| Adjusted EPS guides for the current year (FY14 alone has numbers), GAAP history | 15 | 29 |
+| FY08 and FY10 kept without the grocery business | 4 | 59 |
+| Adjusted EPS for the history and the guides | 0 | 1 |
+| the window from the spin-off only | 0 | 11 |
+| the seam in growth alone; in both | 0 | 0 |
+| FY2015 at $0.39; its days kept in the window | 0 | 0 |
+| the adjusted margin guide as a guided step | 0 | 0 |
+| the organic bounds as points; no organic guide | 0 | 0 |
+| the operating margin change without the coffee and Venezuela items | 0 | 0 |
+| FY12 at $0.88 only from the FY2013 10-K; a five-year P/E window | 0 | 0 |
+| every data signal at its BEAR value; at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- FY2015 left out (53 classes, all of the year to 2017-02-03): the frozen mirror test decides it; at $0.39, without the gain, no class changes;
+- the like-for-like window (54 classes against the seam in the window alone, none against the seam in both), kept from 2010-2013;
+- GAAP EPS over the company's Adjusted EPS (none when history and guides both change, 15 with the guides alone);
+- the adjusted margin guides shown only, e-commerce out of scope, and which 8-Ks count as deals (no class).
+
+**For the next range (2018-2021):** start on Monday 2018-01-01 and raise `LAST_BUILT`. The 8-K of 2018-01-29 (before the open) has the Keurig and Dr Pepper
+Snapple merger; the Q4 FY17 release is the 8-K of 2018-01-31 (after the close, so 2018-02-01), with a numeric organic guide for FY18 and a larger buyback. Run
+the one-off tests on FY17 (U.S. tax reform) and on every later year. FY15 stays out of the EPS history until FY2025's figures; its days leave the window on their
+own. `without_spun` takes its link from the first EPS year of the vintage: check it still has one that the FY2011 10-K also has. EV, CRYPTO and later themes need
+`theme_reads` and `THEMES_READ`. The excluded latest year, `op_margin` and `theme_reads` are encoded.
+
+### MDLZ 2018-2021: two recasts of EPS, the withdrawn outlook, gains in the anchor
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused. Built on 2026-12-23 on 982993a94. The new generator (`gen_mdlz_2018.py`) runs the three before
+it and asserts every earlier fact unchanged; the 521 earlier models rebuild byte for byte. The range starts on Monday 2018-01-01.
+
+```bash
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2018-01-01 --to 2022-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 10-Q/A   # with the fetches above
+python3 -I retro/generators/mdlz/gen_mdlz_2018.py --filings DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_mdlz_2018.json        # 1302/1302
+python3 retro/build_mdlz.py --weekly 2018-01-01 2021-12-31; python3 retro/build_mdlz.py --gate-md
+python3 retro/generators/mdlz/controls_mdlz.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/mdlz/sens_mdlz_2018.py SCRATCH
+```
+
+Read, by the session's model directly: the sixteen earnings releases of Q4 FY17 to Q3 FY21 (highlights, outlook, statements, organic and full-year EPS
+reconciliations); the selected data, statements, segment tables, risk-factor headings and the quoted sentences of the FY2017-FY2020 10-Ks; the text of the
+8-Ks that recast figures, give an outlook or announce a deal. The debt, officer, director and vote 8-Ks were read by their first paragraphs. **Not read:** the 10-Qs
+beyond a search for deals and buybacks, the proxy statements, the investor slides. Source ids `KFT95`-`KFT123`. Decided on 2026-12-23: the bases, the one-off
+tests, the vintages and the recasts before any class of the range was seen, everything before any outcome:
+
+- **EPS: the section's rule stands.** GAAP diluted EPS from continuing operations. No filing of the range guides GAAP EPS in numbers, so the last full year's
+  EPS stands on every date: $1.05 (FY16), $1.91 (FY17, from 2018-02-01), $2.28 (FY18, from 2019-01-31), $2.65 (FY19, from 2020-01-30) and $2.47 (FY20,
+  from 2021-01-29), with the two recasts below.
+- **Two changes of accounting principle restate EPS between 10-Ks** (`restatements`): the coffee investments' earnings are booked a quarter late. The 8-K of
+  2018-10-16 (public 2018-10-17) gives FY16 $1.04 and FY17 $1.85; the 8-K of 2020-07-09 (public 2020-07-10) gives FY18 $2.23 and FY19 $2.69. The FY2020 10-K then
+  prints FY16 $1.06 and FY17 $1.83.
+- **The one-off tests: every year stays** (each on its own Q4 release, all listed items per share after tax).
+
+  | Year | GAAP EPS | Listed costs | Over the EPS without them (under 0.5: out) | Listed benefits | Over the EPS without them (over 2: out) |
+  |---|---:|---:|---:|---:|---:|
+  | FY17 | 1.91 | 0.57 | 0.77 | 0.34 | 1.22 |
+  | FY18 | 2.28 | 0.68 | 0.77 | 0.53 | 1.30 |
+  | FY19 | 2.65 | 0.46 | 0.85 | 0.64 | 1.32 |
+  | FY20 | 2.47 | 0.72 | 0.77 | 0.60 | 1.32 |
+
+  U.S. tax reform is a $0.04 benefit in FY17. The large benefits are the gains on the coffee stakes ($0.39 in FY18, $0.55 in FY20) and the Swiss tax reform ($0.53 in
+  FY19). They stay in the anchor; without them 138 classes move (below).
+- **Vintages:** the FY2017 (2018-02-09), FY2018 (2019-02-08), FY2019 (2020-02-07) and FY2020 (2021-02-05) 10-Ks, and the 8-K of 2018-04-13 (before the open), which moves
+  gross profit and operating income (FY17 $3,506M to $3,462M) for the presentation of pension cost. The 8-Ks of 2019-07-11, 2020-10-08, 2021-01-07, 2021-04-08, 2021-07-13 and
+  2021-10-12 recast non-GAAP measures alone: no vintage.
+- **The ten years.** FY2015 stays out of the EPS history, and its days out of the window. The scaled years with the grocery business leave the EPS history with FY18's
+  figures and FY10 leaves the ten years with FY20's; the notes on them end there. FY09, the link year, is still in the vintage's record, and the FY2011 10-K has it.
+- **Organic guides (BASE):** FY18 1-2%, standing under "the high end" of it (a guide restated in words), then 2% (Q3 FY18); FY19 2-3%, first in the 8-K of 2018-09-07, standing under the
+  bounds "3+" and "3.5+ percent"; FY20 and FY21 bounds alone, so the latest quarter's organic growth, until "~+4.5%" (Q3 FY21).
+- **The withdrawn outlook** (`withdrawn`, new here; the ELV, WMT and CAT rule). The Q1 FY20 release (public 2020-04-29) withdraws the year's outlook, which voids every
+  earlier guide for FY20 until the Q3 FY20 release guides the year again. Only a bound and an adjusted EPS guide were in force, so text only.
+- **Shown only:** Adjusted EPS guides (all in growth rates) and the "approximately 17 percent" Adjusted Operating Income margin of 2018.
+- **Margins as reported.** Q2 FY18's operating margin holds a $408M charge for changed pension plan participation; Q3 FY17 and Q2 FY19 hold divestiture gains. The
+  model names them. FY19's tax rate is 0.1% (the Swiss benefit); the engine uses it in the EPS check it prints, not in a scenario.
+- **Dividends:** $0.22, $0.26 (2018-07-26), $0.285 (2019-07-31), $0.315 (2020-07-29), $0.35 (2021-07-28).
+- **Deals (text only), each from its first company filing:** Keurig Dr Pepper (2018-01-29, closed 2018-07-09) and the share sales to 5.3%, JDE Peet's (2020-06-02), Tate's Bake Shop, the
+  cheese business in the Middle East and Africa, Perfect Snacks, Give & Go, the 2021 acquisitions, Chipita (pending at the end), the program extended to 2022, and buybacks
+  ($19.7 billion; suspended in March 2020, resumed in November; $23.7 billion from the FY2020 10-K). The pandemic enters with the 8-K of 2020-04-07.
+- **Themes.** The PEP test: no heading of the four 10-Ks' risk factors names e-commerce (asserted on the bold and italic text), so ECOMMERCE stays out of scope and the watch list
+  empty. A sentence names it in each, and the model quotes it; the FY2020 competition heading says "channel shifts". EV (2020-01-01) and CRYPTO
+  (2020-10-21): neither word appears in the FY2018-FY2020 10-Ks. DURABLE, risk 2.
+- **Prices:** Yahoo's closes at the year ends of 2017-2020 equal the 10-Ks' ($42.80, $40.03, $55.08, $58.47).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** The year check warns on 148, all terms of the buyback (2020, 2023) and of the restructuring program (2022).
+- **Controls:** 84, none changes an earlier date. Two are inert: the FY19 guides of 2018-09-07, repeated before FY19 became the current year.
+- **Firewall:** 33 cutoffs (every source date of the range, 2018-01-01, 2020-01-01, 2020-10-21, 2022-01-01): 0 files changed and 0 models with planted text. The new plants (a
+  withdrawal, EV and CRYPTO readings) change the models of later dates that read them.
+- **Scans:** `leak_scan.py` 1 hit in 76,548 pairs, a coincidence (2020-01-03: the 52-week low of $39.96 equals FY19's gross margin); positive control 209 of 209.
+  `forward_refs.py` lists 6 terms the filings state themselves. `selftext.py` 0 misses in 814 tokens.
+
+Seen in the build (method behaviour, not tuned). **123 CHEAP, 65 FAIR, 21 RICH;** tiers 119 BUY, 47 ACCUMULATE, 32 WATCHLIST, 11 AVOID. The RICH run of 2014-2017 ends in one
+week: on 2018-02-02 FY17's $1.91 replaces FY16's $1.05, the P/E falls from about 41x to 24x with the price up, and BEAR goes from -24.7% to -11.1%/yr as the Post cereals seam leaves the ten
+years. From then on the P/E sits near its median (16-27x against 21-24x), so the latest quarter decides: the Q3 FY18 print (organic +1.2%, an operating margin set against a year-ago
+gain) moves the class from CHEAP to RICH at an unchanged price, and after the Q2 FY20 print (organic +0.7%) a 3% rise in the price is enough to move it from CHEAP to RICH. BULL falls from +21.7% to
++10.7%/yr as FY09's low base leaves. The robustness block gives one price state on 39 dates, two on 98 and three on 72: most of these classes are not firm calls.
+
+How far each call moves the classes (`sens_mdlz_2018.py`, no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| Adjusted EPS for the history (162 RICH, 44 FAIR, 3 CHEAP) | 185 | 197 |
+| FY2015 kept at $4.44 (131 RICH) | 174 | 198 |
+| FY18-FY20 without the coffee stakes' gains and the Swiss tax benefit (131 RICH, 29 FAIR, 49 CHEAP) | 138 | 145 |
+| FY19 alone without the Swiss tax benefit ($2.12) | 40 | 55 |
+| FY2015 at $0.39, without the coffee gain | 95 | 197 |
+| FY2015's days kept in the window at FY14's EPS | 58 | 78 |
+| a five-year P/E window | 83 | 80 |
+| the seam: both; in the window alone (202 CHEAP) | 80 | 81-86 |
+| the window from the spin-off only | 59 | 62 |
+| FY08 and FY10 kept without the grocery business | 47 | 60 |
+| the seam in growth alone | 39 | 52 |
+| the 17 percent margin guide as a guided step | 13 | 0 |
+| the two EPS recasts only from the 10-Ks | 6 | 6 |
+| the operating margin change without the pension charge and the divestiture gains | 6 | 0 |
+| no organic guide (the latest quarter's organic growth) | 6 | 0 |
+| the organic bounds as points | 2 | 0 |
+| "the high end of 1 to 2 percent" as 2%; the pension presentation only from the FY2018 10-K | 0 | 0 |
+| every data signal at its BEAR value (195 RICH) | 177 | 0 |
+| every data signal at its XBULL value | 42 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP EPS over the company's Adjusted EPS (185 classes): the section's rule from 2008, kept. In 2014-2017 it made the share look dear; from 2018 its history starts from depressed
+  years and its anchor holds the coffee gains and a tax benefit, so it makes the share look cheap. **Most CHEAP dates rest on this one rule;**
+- FY2015 left out (174 classes at $4.44, 95 at $0.39), decided by the frozen mirror test in the 2014-2017 range;
+- the gains and the Swiss benefit kept in FY18-FY20 (138 classes): each year passes both frozen tests by a wide margin, and no published figure leaves out only them;
+- the like-for-like window across the spin-off (80 classes), kept from 2010-2013;
+- the numeric organic ranges kept under later words and bounds (0-2 classes); e-commerce out of scope and which 8-Ks count as deals (none).
+
+**For the next range (2022-2026):** start on Monday 2022-01-03 and raise `LAST_BUILT`. The Q4 FY21 release is the 8-K accepted on 2022-01-27 at 16:15 ET (so 2022-01-28), the FY2021 10-K
+that of 2022-02-04; look there for the five-year selected data, which the FY2020 10-K still has. Run both one-off tests on FY21 and each later year. The days with the grocery business leave the window on 2022-10-02.
+FY15's days leave it at the end of 2025. `without_spun` keeps its link year (FY09) as long as each vintage carries the years before its own five. GENAI (2022-11-30) and GLP1 (2023-08-08) need `theme_reads` and
+`THEMES_READ`; GLP1's registry scope names snacks, so the builder's fixed "not this company's business" sentence and its empty watch list need an encoding first.
+
+### MDLZ 2022-2026: no recast of EPS, GLP-1 on the watch list, derivative gains and losses in the anchor
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused. Built on 2026-12-23 on d7f1366bb. The new generator (`gen_mdlz_2022.py`) runs the four before it
+and asserts every earlier fact unchanged; the 730 earlier models rebuild byte for byte. The range starts on Monday 2022-01-03.
+
+```bash
+python3 retro/tools/edgar.py fetch 1103982 DIR --from 2022-01-01 --to 2026-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 10-Q/A   # with the fetches above
+python3 -I retro/generators/mdlz/gen_mdlz_2022.py --filings DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_mdlz_2022.json        # 1775/1775
+python3 retro/build_mdlz.py --weekly 2022-01-03 2026-12-18; python3 retro/build_mdlz.py --gate-md
+python3 retro/generators/mdlz/controls_mdlz.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18
+python3 retro/generators/mdlz/sens_mdlz_2022.py SCRATCH
+```
+
+Read, by the session's model directly: the twenty earnings releases of Q4 FY21 to Q3 FY26 (outlook, statements, organic and full-year EPS reconciliations, the deal
+notes); the statements, segment tables, risk-factor headings and the quoted sentences of the FY2021-FY2025 10-Ks; the 8-Ks that recast figures or announce a deal,
+and the conference releases for guidance. The debt, officer and vote 8-Ks were read by their first paragraphs. **Not read:** the 10-Qs beyond a search for deals,
+buybacks, dividends, tariffs and restructuring, the proxy statements, the investor slides. Source ids `KFT124`-`KFT153`. Decided on 2026-12-23: the bases, the one-off
+tests, the vintages, the guides and the GLP1 reading before any class of the range was seen, everything before any outcome:
+
+- **EPS: the section's rule stands.** GAAP diluted EPS from continuing operations. No filing of the range guides GAAP EPS in numbers, so the last full year's EPS stands
+  on every date: $2.47 (FY20), $3.04 (FY21, from 2022-01-28), $1.96 (FY22, from 2023-02-01), $3.62 (FY23, from 2024-01-31), $3.42 (FY24, from 2025-02-05) and $1.89 (FY25,
+  from 2026-02-04). No filing restates a year.
+- **The one-off tests: every year stays** (each on its own Q4 release, all listed items per share after tax).
+
+  | Year | GAAP EPS | Listed costs | Over the EPS without them (under 0.5: out) | Listed benefits | Over the EPS without them (over 2: out) |
+  |---|---:|---:|---:|---:|---:|
+  | FY21 | 3.04 | 0.43 | 0.88 | 0.60 | 1.25 |
+  | FY22 | 1.96 | 1.03 | 0.66 | 0.04 | 1.02 |
+  | FY23 | 3.62 | 0.49 | 0.88 | 0.92 | 1.34 |
+  | FY24 | 3.42 | 0.50 | 0.87 | 0.56 | 1.20 |
+  | FY25 | 1.89 | 1.20 | 0.61 | 0.17 | 1.10 |
+
+  The largest single item is the mark-to-market result on commodity and currency derivatives: a $0.32 gain in FY24 and a $0.83 loss in FY25. It recurs every year, so it is
+  not a one-off, but it moves the anchor (28 classes without it, below).
+- **Vintages:** the FY2021 (2022-02-04), FY2022 (2023-02-03), FY2023 (2024-02-02), FY2024 (2025-02-05) and FY2025 (2026-02-04) 10-Ks, all accepted during the session.
+  Item 6 is reserved in each, so a 10-K gives its three statement years and earlier years keep the latest filing that reported them. The last two came out the day their Q4
+  release counts from, so the release's own year never stands alone.
+- **The six recast 8-Ks move non-GAAP measures alone** (2022-01-11, its main text read, 2022-10-11, 2023-04-11, 2023-10-10, 2024-01-30 and 2025-01-15): each says that its U.S. GAAP
+  results do not change (asserted). No vintage.
+- **The windows.** The days with the grocery business leave the P/E window on 2022-10-02; from the next date on, their EPS and their filing leave the model. FY2015's days leave it at the
+  end of 2025, and FY2015 leaves the ten years with FY25's figures.
+- **Organic guides (BASE).** FY22 has bounds alone ("3+", "4+", "8+", "10+ percent"), so the latest quarter's organic growth; FY23 5-7%, standing under the bounds "10+" and "12+",
+  then 14-15% (Q3 FY23); FY24 3-5%, standing under "the upper end of" it (a guide restated in words); FY25 5% ("approximately"), standing under "4%+"; FY26 0-2% ("flat to 2
+  percent"), standing under "at least 2 percent". The long-term growth range of 2022-05-10 (3-5%) guides no fiscal year and adds nothing.
+- **Shown only:** the Adjusted EPS guides, all growth rates. No margin is guided.
+- **Margins as reported.** The derivative results swing them: Q1 FY24's operating margin of 29.4% holds a $1,124M gain and Q1 FY25's 7.3% a $669M loss. The model names every listed
+  item of $100M or more in the quarter and in the year-ago one, from the release's own reconciliation (the European Commission's $318M in Q4 FY22, the war in Ukraine's $143M in Q1 FY22).
+  From Q2 FY26 the statement of earnings has no share counts; the earnings reconciliation gives them.
+- **GLP1 follows PEP and SBUX.** Its scope names snacks, so from 2023-08-08 it is in scope, but no filing of the company names weight-loss drugs until the FY2023 10-K (asserted on the
+  reports in between). From 2024-02-02 it is on the watch list, "company-acknowledged; no market read": text only, no factor, the theme signal at 2/4. The sentence sits under
+  "We must correctly predict, identify, interpret and meet changes in consumer preferences".
+- **The other themes are out of scope.** GENAI (2022-11-30): the FY2021 and FY2022 10-Ks do not mention artificial intelligence, the later ones name it as a tool and a risk to security, brands and
+  intellectual property. ECOMMERCE: no risk-factor heading names it or "digital commerce" (the PEP test); a sentence does, and the model quotes it. DURABLE, risk 2.
+- **Dividends:** $0.35, $0.385 (2022-07-27), $0.425 (2023-07-28), $0.47 (2024-07-31), $0.50 (2025-07-30), $0.52 (the Q2 FY26 10-Q, 2026-07-29; the release gives the rise alone).
+- **Deals and events (text only), each from its first company filing:** Chipita, Ricolino, Clif Bar, the developed market gum business (announced 2022-05-10, sold in October 2023), Evirth, Undercover Snacks, the last
+  Keurig Dr Pepper and JDE Peet's shares, the $6.0 and $9.0 billion buyback programs, the ERP program, the war in Ukraine (the Q1 FY22 release) and the tariff sentence of the outlook. Cocoa enters
+  with the Q4 FY24 outlook's own words.
+- **Anachronism list:** Ricolino, Evirth and Undercover Snacks join `taxonomy_eras.json`.
+- **Prices:** no 10-K of the range prints a closing price. The year-end closes ($66.31, $66.65, $72.43, $59.73, $53.83) with Yahoo's dividends give the FY2025 10-K's total return index to 0.02
+  points in each of the five years.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 259 dates.** The year check warns on 250, all terms of the buyback programs (2023, 2025, 2027).
+- **Controls:** 95, all live, none changes an earlier date.
+- **Firewall:** 30 cutoffs (every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08, 2026-12-19): 0 files changed and 0 models with planted text. The new plants (GENAI and GLP1
+  readings, a 10-K's words on weight-loss drugs) are live: put into the FY2023 vintage they change 2024-02-09 and not 2024-02-01.
+- **Scans:** `leak_scan.py` 0 hits in 123,911 pairs, its positive control 259 of 259. `forward_refs.py` lists 6 buyback terms the filings state themselves. `selftext.py` 1 miss in 940 tokens,
+  "GLP" in the FY2022 vintage's own reading, which is printed from 2023-08-08 only.
+
+Seen in the build (method behaviour, not tuned). **136 CHEAP, 18 FAIR, 105 RICH;** tiers 108 BUY, 49 ACCUMULATE, 1 WATCHLIST, 101 AVOID. **The class follows the anchor, not the price.** At $66-67 the share is CHEAP
+on $3.04 (January 2022), RICH on $1.96 (February 2023: 34x) and CHEAP again on $3.62 a year later at $76.54 (21x). The largest move is the last: at about $60 it is CHEAP on FY24's $3.42 and RICH on
+FY25's $1.89, from 2026-02-05 to the end. BEAR is the worst year of the ten: -8.2%/yr, then -35.5% (FY22) and -44.7% (FY25). BULL runs from +6.6 to +17.4%/yr; XBULL is +45.0% throughout (FY16-FY18). The
+robustness block gives one price state on 150 dates, two on 91 and three on 18. On 2026-12-18 the share is **RICH, AVOID**: $63.11, 33.4x, at the 90th percentile of its range.
+
+How far each call moves the classes (`sens_mdlz_2022.py`, no outcome consulted):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| FY2015 kept at $4.44 (143 RICH, 79 FAIR, 37 CHEAP) | 115 | 158 |
+| Adjusted EPS for the history (145 RICH, 52 FAIR, 62 CHEAP) | 110 | 162 |
+| FY2015 at $0.39, without the coffee gain | 31 | 107 |
+| FY21-FY25 without the mark-to-market items (all from 2024-10-04 on) | 28 | 49 |
+| FY25 alone without its mark-to-market loss ($2.72) | 9 | 8 |
+| a five-year P/E window | 28 | 79 |
+| FY18-FY24 without the gains and losses on stakes and marketable securities and the Swiss tax benefit | 22 | 57 |
+| FY2015's days kept in the window at FY14's EPS | 15 | 70 |
+| the two margin changes without the mark-to-market items | 5 | 0 |
+| "the upper end of 3 to 5 percent" as 5% | 5 | 0 |
+| no organic guide (the latest quarter's organic growth) | 4 | 1 |
+| the seam in the window (2022 alone) | 3 | 3 |
+| the organic bounds as points; the window from the spin-off only | 0 | 0 |
+| every data signal at its BEAR value (188 RICH) | 101 | 0 |
+| every data signal at its XBULL value | 22 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP EPS over the company's Adjusted EPS (110 classes): the section's rule from 2008, kept. Hedge results of up to $0.83 a share sit in the anchor, so **the RICH runs of 2023 and 2026 are partly statements
+  about a poor GAAP year**, and the CHEAP runs of 2024-2025 about a good one;
+- FY2015 left out (115 classes at $4.44), decided by the frozen mirror test in the 2014-2017 range;
+- FY22 and FY25 kept (0.66 and 0.61 of the EPS without the listed costs): the frozen line is 0.5;
+- the numeric organic guides kept under later words and bounds (0-5 classes): in 2023 BASE stays at 5-7% while the company says "12+ percent";
+- GLP1 on the watch list only from the 10-K that names the drugs, the $100M line for named items, and which filings count as deals (none).
+
+**The series ends here** (989 dates, one refused). For a later extension: the Q4 FY26 release and the FY2026 10-K are due around the start of February 2027; run both one-off tests on FY26, whose first nine
+months hold a $1,097M mark-to-market gain.
+
+<!-- end of MDLZ -->
+
+## OR (L'Oréal S.A.): the hundred-and-thirty-second ticker, in staging, 2008-2026
+
+The OR series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet (`retro/facts/OR.json`,
+generated by `retro/generators/or/gen_or.py`), builder (`retro/build_or.py`, from the SGO builder) and engine (`retro/templates/or_engine.py.tmpl`,
+the SGO engine with L'Oréal's own signals and rule-T thresholds). The method is still r2. SGO, SNW and IBE (IFRS, euros, sources outside the SEC),
+PG and PEP (organic sales objectives as BASE, EPS growth ranges at constant rates) are precedents for encodings only; no figure, threshold, outcome
+or finding of theirs enters an OR model, nor a 2026 analysis (`data/business_profiles.json`, `reports/`, `or_signal_model.py`: not opened). The code
+is `claude/peaceful-davinci-c5bicu` at 16e6949f5.
+
+```bash
+python3 retro/generators/or/fetch_or.py DIR                           # the 24 documents below
+python3 -I retro/generators/or/gen_or.py DIR                          # -> retro/facts/OR.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_or.json              # 186/186
+python3 retro/build_or.py --weekly 2008-01-01 2009-12-31              # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
+PART=0/3 python3 retro/generators/or/controls_or.py                   # 47 controls: 0 change an earlier date (PART=k/n: every nth)
+PART=0/4 python3 retro/generators/or/sens_or.py SCRATCH               # the calls below, offline
+python3 retro/tools/leak_scan.py OR --show 9999; python3 retro/tools/forward_refs.py OR
+python3 -I retro/tools/docs_corpus.py OR DIR CORPUS; python3 -I retro/tools/selftext.py OR --filings CORPUS
+ln -sfn OR.PA.json retro/.cache/OR.json                               # once: firewall.py looks for the cache under the ticker's name
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c OR; done      # one at a time
+```
+
+**Sources.** L'Oréal files nothing with the SEC. Its own site answers a plain client, but its robots.txt reserves the content against AI training
+(`ai-train=no`), and this archive is training data, so the site is not used. Three official French registers, read with a generic client name:
+
+- **bdif.amf-france.org**, the AMF's database (issuer RS00001556): the documents de référence and the releases to April 2007. Its
+  `datePublication` is the day a file went online (2022), not its date; each document's own filing slip dates it.
+- **info-financiere.gouv.fr** (dataset `flux-amf-new-prod`, ISIN FR0000120321): releases from 30 October 2008. Hours are UTC.
+- **journal-officiel.gouv.fr**, the BALO (SIREN 632 012 100): quarterly sales to August 2008 and the half-year accounts of 2007.
+
+**Five releases are on none of them** and are read as **francebourse.com** reprints them, each with its dateline and hour. The gazette prints the
+same quarterly sales for three (to a tenth of a million), the annual results agree with the document de référence, and the H1 2009 results release
+repeats the fifth's table.
+
+| Id | Document | Published | URL |
+|---|---|---|---|
+| OR0 | 2005 annual results | 2006-02-16 | AMF `2006/CP.06.028179/90ACD41FA29F8598637F0E71B14834D9E33E0992BBEFA14BD3852A2EEF3A9C42.PDF` |
+| OR1 | Document de référence 2006, D.07-0241 | 2007-03-30 | AMF `2007/D.07-0241/5EDEE311475E733091CDA2160DB48FACD4876E07667C12AFB22CFFCA73930BFF.pdf` |
+| OR2 | H1 2007 accounts and report | 2007-09-21 | BALO `2007/0921/200709210714509.pdf` |
+| OR3 | Nine-month 2007 sales | 2007-11-14 | BALO `2007/1114/200711140717083.pdf` |
+| OR4 | 2007 annual sales | 2008-01-24 | FB `fiche_news_22761.fb` |
+| OR5 | 2007 annual results | 2008-02-13 | FB `fiche_news_23729.fb` |
+| OR6 | Document de référence 2007, D.08-0153 | 2008-03-28 | AMF `2008/D.08-0153/3DC39B9C5A5B7EDE2310F595F01CCEE1A17A6D6624D7A103D3F6F4162A5EDCF6.pdf` |
+| OR7 | Q1 2008 sales | 2008-04-15 | FB `fiche_news_26030.fb` |
+| OR8 | H1 2008 sales | 2008-07-17 | FB `fiche_news_28990.fb` |
+| OR9 | Nine-month 2008 sales | 2008-10-30 | INFO `2008/10/FCCNS014781_20081030.pdf` |
+| OR10 | 2008 annual results | 2009-02-16 | INFO `2009/02/FCCNS017260_20090216.pdf` |
+| OR11 | Document de référence 2008, D.09-0141 | 2009-03-23 | AMF `2009/D.09-0141/B59F504DB2C25E167D4EC53D9143041B3B49450FB2967D4F5FAA63870DA7C0AC.pdf` |
+| OR12 | Q1 2009 sales | 2009-05-06 | INFO `2009/05/FCCNS019261_20090506.pdf` |
+| OR13 | H1 2009 sales | 2009-07-30 | FB `fiche_news_49168.fb` |
+| OR14 | H1 2009 results | 2009-08-27 | INFO `2009/08/FCCNS021890_20090827.pdf` |
+| OR15 | Nine-month 2009 sales | 2009-11-05 | INFO `2009/11/FCCNS023487_20091105.pdf` |
+
+AMF is `https://bdif.amf-france.org/back/api/v1/documents/`, INFO `https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/`, BALO
+`https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/`, FB `https://www.francebourse.com/`. `fetch_or.py` holds the same list with the
+three filing slips and five gazette notices read for checks (one of them, `2005021682595`, for the sensitivity on like-for-like growth). French
+quotations stand word for word, each with an English rendering marked "translation".
+
+**Not reached: the H1 2008 results release (28 August 2008).** It is on no register, nor among the reprints of 28 August to 1 September. From
+2008-08-29 to 2009-02-13 (25 dates) the results shown stay those of 2007, named as such. The release of August 2009 prints the half's figures;
+used as if known in 2008 they move no class. Also not reached: the original nine-month 2007 release (the gazette replaces it, without regions).
+**Not read:** calls, slides and the acquisition releases; YSL Beauté enters with the sales that hold it, and no pending deal is recorded.
+
+**Prints and dates.** Six documents a year: four of sales and two of results (the 2008 annual release holds both). A results release is a print
+of its own for the same quarter. The results signals hold **the latest results published, a half-year or a full year, each against the year before
+as its own document prints it**; SGO's split of the year into halves is not used, because the first half of 2008 is missing. Every
+release of 2008-2009 came after the 17:30 close, so it counts from the next trading day. The documents de référence carry no hour: next trading day.
+
+**Prices** are Yahoo's `OR.PA` (Euronext Paris, euros, from 2000-01-03): the P/E window is 8.0 years on 2008-01-04 and ten only at the end. The one
+factor is the 10-for-1 split of July 2000. The high, low and last price of 2006, 2007 and 2008 and every year-end price from 2000 equal the
+documents' own to the cent, and the builder checks them.
+
+**Encodings (decided before any outcome was computed).**
+
+- **EPS is the diluted EPS before non-recurrent items**, the company's headline figure. It leaves out capital gains, impairment and restructuring
+  costs with their tax: one-offs with a published figure without them (the ACN and MMM rule), and no recurring charge (unlike SNW's business EPS). €2.98,
+  €3.36 and €3.49 for 2006-2008, against €3.35, €4.38 and €3.30 as reported; 2007's gap is the gain on Sanofi-Aventis shares. The dividend
+  received from Sanofi-Aventis (9% of pre-tax profit) stays in, as the company has it, with a dated note.
+- **The history is a full ten years** from the ten-year table: French GAAP to 2003 ("bénéfice net opérationnel", also before goodwill
+  amortisation), IFRS from 2004 (the SGO reading). 2004 is the pro forma column (Sanofi's dividend in place of its equity share), the one the company
+  compares with. **The seam sets a scenario rate:** €2.45 to €2.29 is the decade's worst year (-6.5%), so BEAR EPS falls 6.5% a year on every date, though
+  French GAAP's own 2004 was €2.46. 3 classes, below. 1998 sales are the pro forma €9.59B.
+- **Current-year EPS.** The EPS objectives are "à deux chiffres" (2007) and "+7% à +8% à taux de change constants" (October 2008): no figure in
+  euros, so the last full year stands.
+- **BASE** takes the year's like-for-like sales objective while one stands in numbers: 7-8% for 2007; for 2008 6-8%, 6% from 2008-07-18 and 4% from
+  2008-10-31. For 2009 the company gave words only, so the latest quarter's like-for-like growth applies (-0.6%, -4.3%, -2.1%, +0.8%). The gazette
+  gives nine-month, not quarterly, like-for-like growth for Q3 2007, labelled so.
+- **Shares** are the average diluted count from 2004, the weighted count before. **Dividends:** €1.18, €1.38 (from 2008-02-14), €1.44 (2009-02-17).
+- **Signals** (SGO's weights), thresholds by rule T on annual values public on 2008-01-04, each change on one accounting basis:
+
+  | Signal | Period | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|---|
+  | sales growth, reported | quarter | nine, 1998-2006 | -12 / -2 / 8 / 18 % |
+  | operating margin change (to 2004 the pre-tax margin of consolidated companies) | results | nine, 1998-2006 | -60 / 0 / 50 / 140 bp |
+  | Western Europe, like-for-like | quarter | 0.1 and 3.5 % (2005, 2006) | -2 / 0 / 2 / 4 % |
+  | gross margin change | results | 15 and 98 bp (2005, 2006) | -30 / 20 / 60 / 100 bp |
+  | EPS growth, before non-recurrent items | results | nine, 1998-2006 | -14 / 0 / 15 / 25 % |
+
+  Two signals rest on two annual values each. Western Europe is not reported on the first three dates (scored BASE).
+- **DURABLE, risk 2,** on the documents' own words; none calls the business cyclical (asserted). OFFSHORE, the only live theme, is scoped to IT services.
+- **Anachronisms:** seven names of businesses bought later (Urban Decay, Clarisonic, Essie Cosmetics and others), each dated by its first title in the register.
+  "OR" is also an ordinary word in both languages, so no scan looks for the bare ticker.
+
+**Results.** CHEAP 101, FAIR 1 (2009-12-04), RICH 3 (2008-01-04, 2009-12-24, 2009-12-31); BUY on all 105. The price was 31.9x the standing EPS on
+2008-01-04 against a 28.1x median, 13.5x on 2009-03-06 against 26.0x and 22.3x on 2009-12-31 against 25.5x. The medians are high because the
+window opens on the multiples of 2000-2002, 30x to 61x. A single class on almost every date says little about timing within the range.
+
+How far each call moves the classes (offline, before any outcome):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| a three-year P/E window | 23 (all to RICH) | 10 |
+| a five-year P/E window | 22 (20 to RICH, 2 to FAIR) | 10 |
+| IFRS years only (history and window from 2004) | 18 (15 to RICH, 3 to FAIR) | 2 |
+| EPS as reported from 2004 | 18 (15 to RICH) | 0 |
+| every data signal at BEAR / at XBULL | 10 / 4 | 0 / 0 |
+| 2004 in French GAAP (€2.46) | 4 | 0 |
+| group like-for-like growth scored instead of reported growth | 4 | 0 |
+| the 2003-2004 seam left out of BEAR | 3 | 0 |
+| BASE on reported growth; no net share change in BASE | 3; 3 | 0; 0 |
+| BASE on the latest quarter's like-for-like growth, objectives ignored | 0 | 0 |
+| the October 2008 EPS objective applied | 0 | 0 |
+| the H1 2008 results in place from August 2008 | 0 | 0 |
+| the four reprinted sales releases left out | 0 | 0 |
+
+**Checks.** Verbatim 186/186; point-in-time validation passes on all 105 dates with no warning; 47 controls, 45 change dates on or after their
+publication, 2 inert (the Q2 2007 print, never the latest one here), 0 change an earlier date; leak scan 0 hits (positive control 105 of 105);
+forward references 0; self-text scan 34 misses, all read: English division names, "French GAAP" and month names. One model of each vintage and
+print season was read by eye. **Firewall:** 0 files changed and no planted text at all 13 cutoffs: 2008-01-24, 02-13, 03-28, 04-15, 07-17 and
+10-30, 2009-02-16, 03-23, 05-06, 07-30, 08-27 and 11-05, and 2010-01-01 (3 to 105 models). The same plants dated inside the range do reach the
+models after them, and the price files are unchanged after the runs.
+
+**Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
+- the P/E window back to 2000, on the frozen ten-year rule, with French GAAP years in it (18 to 23 classes, almost all toward RICH): the CHEAP reading leans on it;
+- EPS before non-recurrent items rather than as reported (18 classes);
+- the accounting seam of 2004 left in BEAR (3 classes);
+- the choice of signals, two of them on two annual values (4 to 10 classes);
+- results shown as halves or years as published, and 2007's standing while the H1 2008 release is missing (no class);
+- reprints used for five releases (no class for the four of sales); DURABLE and no deal recorded (text only).
+
+**Extending to 2010 and later.** `gen_or.py` appends; keep DIR's names. The register holds every release from October 2008. Watch for: exchange gains and losses
+moved into gross margin from 2009 (the 2009 document may restate 2007-2008); the "dividende majoré" for registered holders; Galderma's
+presentation; CLOUD from 2012-10-30; `check_price_basis` takes more years from the sheet; a register deposit after 17:30 counts from the next day.
+
+The hindsight results are in `staging/retrospective/OR/FINDINGS.md`: hypotheses, never inputs.
+
+### OR 2010-2013: growth returns, the multiple follows
+
+Built 2026-12-23 on `claude/or-retro-2010-2013` from bc0183dbd6: 209 weekly dates, 2010-01-08 to 2013-12-31, none refused. `gen_or_2010.py` appends to the
+2008-2009 sheet, whose SHA-256 it asserts, and the 105 earlier models rebuild byte for byte. The method is still r2, with every encoding, signal and
+threshold of 2008-2009. No other ticker's figure, outcome or finding enters, nor any 2026 analysis.
+
+```bash
+python3 retro/generators/or/fetch_or.py DIR                           # now also the documents below
+python3 -I retro/generators/or/gen_or.py DIR                          # the base; it writes the sheet, so run the next line after it
+python3 -I retro/generators/or/gen_or_2010.py DIR                     # --check compares; gen_or.py --check reports DIFFERS on the extended sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_or_2010.json         # 298/298
+python3 retro/build_or.py --weekly 2010-01-01 2013-12-31              # 209 dates
+PART=0/8 python3 retro/generators/or/controls_or.py --from 2010-01-01 --to 2013-12-31 --end 2013-12-31
+PART=0/4 python3 retro/generators/or/sens_or_2010.py SCRATCH
+```
+
+**Sources.** Every release and document of the range is on an official register, so no reprint is used. INFO and AMF as above. Dates are those the models use: a
+sales or results release keeps its day and counts from the next trading day (all came after the 17:30 close); a deal release deposited after the close, and
+each document de référence, carries the next trading day itself.
+
+| Id | Document | Dated | URL |
+|---|---|---|---|
+| OR16 | L'Oréal USA acquires two salon distributors | 2010-01-05 | INFO `2010/01/FCCNS024439_20100105.pdf` |
+| OR17 | 2009 annual results release | 2010-02-15 | INFO `2010/02/FCCNS025389_20100215.pdf` |
+| OR18 | document de référence 2009 (AMF D.10-0131) | 2010-03-23 | AMF `2010/D.10-0131/DEC78A6D6A67AB07E3B083A0BC3553D9BA1330B58E1CA750A50F9DA8FA724B8D.pdf` |
+| OR19 | L'Oréal USA agrees to acquire Essie Cosmetics | 2010-04-22 | INFO `2010/04/FCCNS026690_20100421.pdf` |
+| OR20 | first-quarter 2010 sales release | 2010-04-22 | INFO `2010/04/FCCNS026739_20100422.pdf` |
+| OR21 | L'Oréal USA acquires C.B. Sullivan | 2010-06-02 | INFO `2010/06/FCCNS027942_20100601.pdf` |
+| OR22 | first-half 2010 sales release | 2010-07-12 | INFO `2010/07/FCCNS028794_20100712.pdf` |
+| OR23 | first-half 2010 results release | 2010-08-25 | INFO `2010/08/FCCNS029600_20100825.pdf` |
+| OR24 | nine-month 2010 sales release | 2010-10-21 | INFO `2010/10/FCCNS030722_20101021.pdf` |
+| OR25 | Galderma's offer for Q-Med | 2010-12-13 | INFO `2010/12/FCCNS100345_20101213.pdf` |
+| OR26 | L'Oréal USA acquires Peel's Salon Services | 2010-12-14 | INFO `2010/12/FCCNS100378_20101213.pdf` |
+| OR27 | 2010 annual results release | 2011-02-10 | INFO `2011/02/FCCNS101337_20110210.pdf` |
+| OR28 | Galderma declares its offer for Q-Med unconditional | 2011-02-28 | INFO `2011/02/FCCNS101606_20110225.pdf` |
+| OR29 | document de référence 2010 (AMF D.11-0143) | 2011-03-18 | AMF `2011/D.11-0143/6150168126A2AAF626B6ECE5642B4A318AF8C67616BB35FEE3E37F9C178A3592.pdf` |
+| OR30 | first-quarter 2011 sales release | 2011-04-19 | INFO `2011/04/FCCNS102653_20110419.pdf` |
+| OR31 | first-half 2011 sales release | 2011-07-12 | INFO `2011/07/FCCNS104787_20110712.pdf` |
+| OR32 | first-half 2011 results release | 2011-08-30 | INFO `2011/08/FCCNS105647_20110830.pdf` |
+| OR33 | nine-month 2011 sales release | 2011-11-07 | INFO `2011/11/FCCNS106994_20111107.pdf` |
+| OR34 | L'Oréal USA agrees to acquire Pacific Bioscience Laboratories (Clarisonic) | 2011-11-10 | INFO `2011/11/FCCNS107132_20111110.pdf` |
+| OR35 | the acquisition of Pacific Bioscience Laboratories is completed | 2011-12-16 | INFO `2011/12/FCCNS107653_20111215.pdf` |
+| OR36 | 2011 annual results release | 2012-02-13 | INFO `2012/02/FCCNS108525_20120213.pdf` |
+| OR37 | document de référence 2011 (AMF D.12-0155) | 2012-03-15 | AMF `2012/D.12-0155/FC08D2E61F0D5885E96E54279B5540F311EE2F3BF64A8A7FF03D65596AB0C9EB.pdf` |
+| OR38 | first-quarter 2012 sales release | 2012-04-12 | INFO `2012/04/FCCNS109681_20120412.pdf` |
+| OR39 | L'Oréal acquires Cadum | 2012-04-27 | INFO `2012/04/FCCNS110020_20120426.pdf` |
+| OR40 | Cadum's home-care business is sold | 2012-07-16 | INFO `2012/07/FCCNS111846_20120713.pdf` |
+| OR41 | first-half 2012 sales release | 2012-07-26 | INFO `2012/07/FCCNS112095_20120726.pdf` |
+| OR42 | first-half 2012 results release | 2012-08-28 | INFO `2012/08/FCCNS112610_20120828.pdf` |
+| OR43 | L'Oréal USA agrees to acquire Emiliani Enterprises | 2012-10-25 | INFO `2012/10/FCCNS113660_20121024.pdf` |
+| OR44 | L'Oréal agrees to acquire Vogue in Colombia | 2012-10-31 | INFO `2012/10/FCCNS113821_20121031.pdf` |
+| OR45 | nine-month 2012 sales release | 2012-11-06 | INFO `2012/11/FCCNS113935_20121106.pdf` |
+| OR46 | L'Oréal agrees to acquire Urban Decay | 2012-11-26 | INFO `2012/11/FCCNS114299_20121126.pdf` |
+| OR47 | 2012 annual results release | 2013-02-11 | INFO `2013/02/FCCNS115546_20130211.pdf` |
+| OR48 | document de référence 2012 (AMF D.13-0171) | 2013-03-19 | AMF `2013/D.13-0171/FFB5F0E76FB9A346B27B24173DAC1B67A350165CD86A7E651DF2FBFFB7165626.pdf` |
+| OR49 | L'Oréal acquires Interconsumer Products' beauty business in Kenya | 2013-04-15 | INFO `2013/04/FCCNS116816_20130415.pdf` |
+| OR50 | first-quarter 2013 sales release | 2013-04-18 | INFO `2013/04/FCCNS116941_20130418.pdf` |
+| OR51 | first-half 2013 sales release | 2013-07-16 | INFO `2013/07/FCCNS119077_20130716.pdf` |
+| OR52 | L'Oréal proposes to acquire Magic Holdings in China | 2013-08-16 | INFO `2013/08/FCCNS119868_20130815.pdf` |
+| OR53 | first-half 2013 results release | 2013-08-29 | INFO `2013/08/FCCNS120012_20130829.pdf` |
+| OR54 | The Body Shop takes 51% of Emporio Body Store in Brazil | 2013-10-16 | INFO `2013/10/FCCNS120916_20131015.pdf` |
+| OR55 | an offer to Shiseido for Decléor and Carita | 2013-10-18 | INFO `2013/10/FCCNS120977_20131017.pdf` |
+| OR56 | nine-month 2013 sales release | 2013-10-30 | INFO `2013/10/FCCNS121212_20131030.pdf` |
+| OR57 | the mail-order business Beauté Créateurs is to close | 2013-11-20 | INFO `2013/11/FCCNS121744_20131119.pdf` |
+| OR58 | a share buyback of up to €500M | 2013-12-02 | INFO `2013/11/FCCNS121905_20131129.pdf` |
+| OR59 | The Body Shop completes the purchase of 51% of Emporio Body Store | 2013-12-13 | INFO `2013/12/FCCNS122179_20131213.pdf` |
+
+OR29 has a second file, the annual report half of the filing (AMF `2011/D.11-0143/387B299AC4B8B27D01B994F02712C3C016FA8AE74B70434BD0F358642610847A.pdf`), read
+for the ten-year table and the market wording. **Not read:** slides, calls, the annual meetings' releases, and the half-year financial reports beyond a search.
+
+**The section's list, item by item.**
+
+- **No sales, EPS or share count was restated.** Each release and document repeats the older years' sales, EPS and share counts, and each half-year the half before; the generator
+  asserts it. The one exception is gross profit:
+  the reclassified exchange gains and losses lift 2008's from €12,301.7M to €12,354.6M, and the 2009 release compares 2009 with that reclassified 2008.
+- **One-offs, each year on its own release.** Reported against EPS before non-recurrent items: €3.07 against €3.42 (2009), €3.79 against €4.01 (2010), €4.08 against
+  €4.32 (2011), €4.74 against €4.91 (2012). No year is near the one-off test, no year is a loss; the figure stays the company's (`one_off_tests_2010_2013`).
+- **No objective in numbers.** Every outlook is in words (outperform the market, grow sales and profits). BASE therefore takes the latest quarter's like-for-like
+  growth on all 209 dates (+0.8% to +7.4%), and the last full year's EPS stands as the current year's.
+- **Registered holders' higher dividend** (10%, paid from 2012): a dated note; the ordinary dividend is used (no class moves).
+- **Dividends:** €1.50 (from 2010-02-16), €1.80 (2011-02-11), €2.00 (2012-02-14), €2.30 (2013-02-12). **Net cash** from the FY11 year-end is worded so.
+- **Divisions** keep the lines of each annual release. Mail order moved into Consumer Products in 2009, so the six lines now add up to the group's sales; "Luxury
+  Products" becomes "L'Oréal Luxe" with the 2011 results. **Galderma** stays at the group's half in every document of the range.
+- **Deals and buybacks** are dated notes (the latest of each kind), never inputs: the salon distributors, Essie, Clarisonic, Cadum, Vogue, Urban Decay, Interconsumer Products, the offers
+  for Magic Holdings and for Decléor and Carita, Galderma's Q-Med and Spirig, The Body Shop in Brazil, the end of Beauté Créateurs, and three buybacks of up to €500M.
+- **CLOUD** (live 2012-10-30): the documents de référence 2011 and 2012 nowhere name it, so it does not apply; the watch list stays empty. DURABLE, risk 2, on each document's own words.
+- **First-quarter 2011 release:** its PDF prints parts of its words twice. `fetch_or.py` drops the doubled pieces; the figures were also read on the page image, and
+  the next release repeats the quarter's sales.
+- **Two missing sessions.** Yahoo's series has no 24 or 31 December in 2010 and 2012, so those weeks close on 2010-12-23, 2010-12-30, 2012-12-21 and 2012-12-28, and the documents' last price of those two years
+  (€83.08, €104.90) can't be compared. The highs and lows of 2009-2012 and the last prices of 2009 and 2011 match to the cent.
+- **Anachronisms:** six more names of businesses bought or bid for, each dated by its first release in the register.
+
+**Results.** CHEAP 117, FAIR 6, RICH 86; tiers BUY 114, ACCUMULATE 29, WATCHLIST 16, AVOID 50. CHEAP on every date from 2011-02-11 to 2012-07-13, RICH on every date from 2012-07-27
+on. The price was 22.3x the standing EPS on 2010-01-08 against a 25.5x median, 17.8x on 2011-09-23 against 23.9x, and 26.0x on 2013-12-31 against 22.3x.
+
+How far each call moves the classes (offline, before any outcome):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| a three-year P/E window | 123 (122 to RICH) | 154 |
+| EPS as reported from 2004 | 119 (65 to RICH, 54 to FAIR) | 152 |
+| a five-year P/E window | 93 (74 to RICH, 19 to FAIR) | 134 |
+| every data signal at BEAR / at XBULL | 92 / 43 | 0 / 0 |
+| IFRS years only (history and window from 2004) | 46 (26 to RICH, 19 to FAIR, 1 to CHEAP) | 68 |
+| 2009 alone at its reported €3.07 | 34 (23 to RICH, 11 to FAIR) | 71 |
+| results signals on full years only, half-years left out | 28 | 0 |
+| BASE on reported instead of like-for-like growth | 22 (18 to CHEAP) | 51 |
+| group like-for-like growth scored instead of reported growth | 17 | 0 |
+| 2004 in French GAAP (€2.46); no net share change in BASE | 6; 6 | 23; 0 |
+| the 2003-2004 seam left out of BEAR | 5 | 35 |
+| the registered holders' dividend from 2012 | 0 | 0 |
+
+**Checks.** Verbatim 298/298; point-in-time validation passes on all 209 dates (its only warnings are the years 2012 and 2014 in the notes on the higher dividend, Beauté Créateurs and the buyback, as the
+releases state them); 120 controls, 118 change dates on or after their publication, 2 inert (the CLOUD readings of 2010 and 2011, before the theme is live), 0 change an earlier date; leak
+scan 0 hits (positive control 314 of 314); forward references 3, the same stated years; self-text scan 60 misses, all read: English division names, months, nationalities,
+"French GAAP". Models of each vintage were read by eye. **Firewall:** 0 files changed and no planted text at all 46 cutoffs: every source date of the range, 2010-01-01, 2012-10-30 and 2014-01-01.
+
+**Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
+- the ten-year P/E window with French GAAP years in it (46 to 123 classes): the CHEAP reading of 2010-2012 leans on the multiples of 2000-2007;
+- EPS before non-recurrent items rather than as reported (119 classes);
+- like-for-like growth of one quarter as BASE while the company gives words only (22 classes);
+- results shown as halves or years as published (28 classes); thresholds frozen on 1998-2006, two signals on two annual values each (up to 92);
+- which deals become notes, and DURABLE (text only). "The largest region shrinks", the engine's fixed caption for Western Europe, is loose from 2012, when the New Markets together sell more.
+
+**Extending to 2014 and later.** Start from the register's release of 2014-02-10 (INFO `2014/02/FCCNS123208_20140210.pdf`), a second one deposited 2014-02-11 05:02 UTC
+(`FCCNS123215_20140211.pdf`), and the 2013 document (AMF D.14-0136). They were not opened; from 2014 the register's titles are generic, so list by date and read each. ECOMMERCE goes live inside the range: the documents name "e-commerce" since 2009.
+
+### OR 2014-2017: Galderma goes, The Body Shop goes, the multiple stays high
+
+Built 2026-12-23 on `claude/or-retro-2014-2017` from 247942191e: 209 weekly dates, 2014-01-03 to 2017-12-29, none refused. `gen_or_2014.py` appends to the 2008-2013
+sheet, whose SHA-256 it asserts, and the 314 earlier models rebuild byte for byte. The method is still r2, with every encoding, signal and threshold of 2008-2009.
+No other ticker's figure, outcome or finding enters, nor any 2026 analysis.
+
+```bash
+python3 retro/generators/or/fetch_or.py DIR                           # now also the documents below
+python3 -I retro/generators/or/gen_or.py DIR; python3 -I retro/generators/or/gen_or_2010.py DIR      # the base, in this order
+python3 -I retro/generators/or/gen_or_2014.py DIR                     # --check compares; the older scripts' --check reports DIFFERS on the extended sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_or_2014.json         # 311/311
+python3 retro/build_or.py --weekly 2014-01-01 2017-12-31              # 209 dates
+PART=0/4 python3 retro/generators/or/controls_or.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+PART=0/4 python3 retro/generators/or/sens_or_2014.py SCRATCH
+```
+
+**Sources.** INFO, AMF and FB as above; BN is `https://www.bnains.org/archives/communiques/L_Oreal/`, an archive of listed companies' releases. **Three releases of 2017 are on
+no register** and are read as reprints: the 2016 annual results, the first-half 2017 results and nine-month 2017 sales (neither the register's index nor the
+government's file server shows them on those days). The half-year report on the register repeats the restated figures of July 2017. L'Oréal's own site is not used. Dates follow the rules of 2010-2013; a deal release
+deposited in market hours keeps its day.
+
+| Id | Document | Dated | URL |
+|---|---|---|---|
+| OR60 | 2013 annual results release | 2014-02-10 | INFO `2014/02/FCCNS123208_20140210.pdf` |
+| OR61 | a strategic transaction with Nestlé | 2014-02-11 | INFO `2014/02/FCCNS123215_20140211.pdf` |
+| OR62 | the contracts for Decléor and Carita are signed | 2014-02-20 | INFO `2014/02/FCCNS123503_20140220.pdf` |
+| OR63 | document de référence 2013 (AMF D.14-0136) | 2014-03-13 | AMF `2014/D.14-0136/4ABA63FABC95B78B236A144566CCB7496A7095FB1FE280AF9465AD33BE8BC4D3.pdf` |
+| OR64 | the contract to sell the stake in Galderma is signed | 2014-03-24 | INFO `2014/03/FCCNS124146_20140324.pdf` |
+| OR65 | the acquisition of Magic Holdings is completed | 2014-04-08 | INFO `2014/04/FCCNS124610_20140408.pdf` |
+| OR66 | first-quarter 2014 sales release | 2014-04-14 | INFO `2014/04/FCCNS124800_20140414.pdf` |
+| OR67 | the acquisition of Decléor and Carita is completed | 2014-05-01 | INFO `2014/04/FCCNS125378_20140430.pdf` |
+| OR68 | agrees to acquire NYX Cosmetics | 2014-06-19 | INFO `2014/06/FCCNS126696_20140618.pdf` |
+| OR69 | the strategic transaction with Nestlé is completed | 2014-07-09 | INFO `2014/07/FCCNS127193_20140708.pdf` |
+| OR70 | first-half 2014 results release | 2014-07-31 | INFO `2014/07/FCCNS127936_20140731.pdf` |
+| OR71 | agrees to acquire Niely Cosmeticos in Brazil | 2014-09-08 | INFO `2014/09/FCCNS128752_20140908.pdf` |
+| OR72 | nine-month 2014 sales release | 2014-11-03 | INFO `2014/11/FCCNS130030_20141103.pdf` |
+| OR73 | the joint venture Innéov is to end | 2014-11-28 | INFO `2014/11/FCCNS130683_20141127.pdf` |
+| OR74 | the French competition authority's decision | 2014-12-18 | INFO `2014/12/FCCNS131158_20141218.pdf` |
+| OR75 | 2014 annual results release | 2015-02-12 | INFO `2015/02/FCCNS132341_20150212.pdf` |
+| OR76 | document de référence 2014 (AMF D.15-0145) | 2015-03-18 | AMF `2015/D.15-0145/8423A9371142858AD24A0834BC7987A57B17F1577071142E1C3382AECA4989EB.pdf` |
+| OR77 | the acquisition of Niely Cosmeticos is completed | 2015-04-01 | INFO `2015/03/FCCNS133579_20150331.pdf` |
+| OR78 | first-quarter 2015 sales release | 2015-04-20 | INFO `2015/04/FCCNS134175_20150420.pdf` |
+| OR79 | first-half 2015 results release | 2015-07-30 | INFO `2015/07/FCCNS137302_20150730.pdf` |
+| OR80 | nine-month 2015 sales release | 2015-10-29 | INFO `2015/10/FCCNS139445_20151029.pdf` |
+| OR81 | USA acquires the assets of Raylon Corporation | 2016-01-05 | INFO `2016/01/FCCNS140847_20160104.pdf` |
+| OR82 | 2015 annual results release | 2016-02-11 | INFO `2016/02/FCCNS141954_20160211.pdf` |
+| OR83 | document de référence 2015 (AMF D.16-0137) | 2016-03-16 | AMF `2016/D.16-0137/DAF0B865065BBA3BD9CAB1774847F93956380E568C5C79537D14A20AB1083609.pdf` |
+| OR84 | first-quarter 2016 sales release | 2016-04-18 | INFO `2016/04/FCCNS143788_20160418.pdf` |
+| OR85 | agrees to acquire Atelier Cologne | 2016-07-01 | INFO `2016/06/FCCNS145965_20160630.pdf` |
+| OR86 | agrees to acquire IT Cosmetics | 2016-07-25 | INFO `2016/07/FCCNS146673_20160722.pdf` |
+| OR87 | first-half 2016 results release | 2016-07-28 | INFO `2016/07/FCCNS146937_20160728.pdf` |
+| OR88 | the acquisition of IT Cosmetics is completed | 2016-09-01 | INFO `2016/08/FCCNS147603_20160831.pdf` |
+| OR89 | nine-month 2016 sales release | 2016-11-03 | INFO `2016/11/FCCNS149305_20161103.pdf` |
+| OR90 | agrees to acquire CeraVe and two other brands | 2017-01-10 | INFO `2017/01/FCCNS150887_20170110.pdf` |
+| OR91 | 2016 annual results release (reprinted by bnains.org) | 2017-02-09 | BN `20170209_Communique_resultats_annuels_2016_L_Oreal.pdf` |
+| OR92 | the acquisition of CeraVe, AcneFree and Ambi is completed | 2017-03-06 | INFO `2017/03/FCCNS152263_20170306.pdf` |
+| OR93 | document de référence 2016 (AMF D.17-0168) | 2017-03-15 | AMF `2017/D.17-0168/C9BBB7866D7A02C60DE5ED31E6F38BEFD531A4F9DF53B29461308EEB875EAC35.pdf` |
+| OR94 | first-quarter 2017 sales release | 2017-04-18 | INFO `2017/04/FCCNS153583_20170418.pdf` |
+| OR95 | SalonCentric acquires assets of Four Star Salon Services | 2017-05-02 | INFO `2017/05/FCCNS154146_20170502.pdf` |
+| OR96 | exclusive talks with Natura about The Body Shop | 2017-06-09 | INFO `2017/06/FCCNS155266_20170609.pdf` |
+| OR97 | the contract to sell The Body Shop is signed | 2017-06-27 | INFO `2017/06/FCCNS155636_20170627.pdf` |
+| OR98 | first-half 2017 results release (reprinted by bnains.org) | 2017-07-27 | BN `20170727_Communique_resultats_semestriels_2017_L_Oreal.pdf` |
+| OR99 | the sale of The Body Shop is completed | 2017-09-08 | INFO `2017/09/FCCNS157619_20170908.pdf` |
+| OR100 | nine-month 2017 sales release (reprinted by France Bourse) | 2017-11-02 | FB `fiche_news_128259.fb` |
+
+**Not read:** calls, slides, the annual meetings' releases, the partnership and licence releases (CFAO, Puma), the family's holding agreement of December 2016. The purchase of Carol's Daughter (October 2014)
+has no release on the register and is not a note.
+
+**The section's list, item by item.**
+
+- **Restated years enter from the first release that prints them** (the recast rule), as vintages of their own day:
+
+  | From | Year | Sales | EPS before non-recurrent items | Why |
+  |---|---|---|---|---|
+  | 2014-04-14 | 2013 | €22,976.6M to €22,124.2M | not yet | Galderma out (IFRS 5), Innéov at equity (IFRS 11) |
+  | 2014-07-31 | 2013 | same | €5.13 to €4.99 | the results on that basis |
+  | 2015-02-12 | 2012 | €22,462.7M to €21,638.4M | €4.91 to €4.73 | the 2014 release's third column |
+  | 2017-07-27 | 2016 | €25,837.1M to €24,916.3M | €6.46 to €6.41 | The Body Shop out (IFRS 5) |
+
+  Years before 2012 keep Galderma's half and years before 2016 keep The Body Shop: no document restates them. Each seam lowers one year-on-year step. Growth rates of FY13 and FY16 stay
+  those of the year's own release. Restated tax of 2016 was not published in July 2017, so the tax rate (display only) is the first one.
+- **One-offs, each year on its own release.** Reported against EPS before non-recurrent items: €4.87 against €5.13 (2013), €8.39 against €5.34 (2014, the gain on Galderma), €5.84 against €6.18 (2015),
+  €5.50 against €6.46 (2016). 2014 stays below the double that would mark a year distorted by benefits, and the company publishes the figure without it. No year is a loss.
+- **No objective in numbers.** BASE takes the latest quarter's like-for-like growth on all 209 dates (+2.3% to +5.6%), and the last full year's EPS stands as the current year's.
+- **Sales and results of the first half** come in one release from July 2014, so a year has four prints instead of five.
+- **The second half of 2017 is measured without The Body Shop in either year,** as the income statement prints it: first-half margin 18.87% against 19.09% (-22.5bp), EPS €3.88 against €3.63 (+6.9%), Q2 sales
+  +6.8%, Q3 +2.4%. The release's headline compares with 2016 as published: +54bp, +8.1%, +3.5%, -0.9%. The choice moves no class and no tier.
+- **The Nestlé transaction** (48.5M shares, 8% of the capital, bought back and cancelled on 8 July 2014, paid partly with Galderma) is a dated note from 2014-02-11. No EPS is raised for the company's "plus de 5%"; the
+  average share count falls as the reports show it (608.0M in 2013, 585.2M in 2014, 564.9M in 2015).
+- **Dividends:** €2.50 (from 2014-02-11), €2.70 (2015-02-13), €3.10 (2016-02-12), €3.30 (2017-02-10). Sanofi's dividend stays in EPS (8% of pre-tax profit, 7% in 2015 and 2016), with a dated note.
+- **ECOMMERCE** (live 2015-01-01): each document de référence names e-commerce only as a growing way to sell the brands ("Nos ventes e-commerce ont progressé de + 33 %", 2016), never as a risk to them, so the theme does
+  not apply and the watch list stays empty. **STREAMING:** never named. **ENERGY_TRANSITION:** the 2015 and 2016 documents name the Paris climate conference only for the company's own commitments. **CLOUD:** never named.
+  The builder now takes, for each theme, the latest reading public with the vintage, because a recast brings no document of its own.
+- **Prices.** Yahoo's series has no 31 December in 2015, so that year's last price (€155.30) can't be compared. The highs and lows of 2013-2016 and the other last prices match to the cent.
+- **Anachronisms:** seven more names of businesses bought, each dated by its first release in the register.
+
+**Results.** RICH on all 209 dates; tiers AVOID 182, WATCHLIST 23, ACCUMULATE 4. The price was 25.8x the standing EPS on 2014-01-03 against a 22.3x median, 22.5x on 2014-03-21 (the low), 33.5x on 2015-04-10
+(the high) and 28.9x on 2017-12-29 against 22.5x. One class on every date says nothing about timing within the range.
+
+How far each call moves the classes (offline, before any outcome):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| EPS as reported from 2004 | 45 (41 to FAIR, 4 to CHEAP; 2015-02-13 to 2016-02-05, on 2014's €8.39) | 75 |
+| every data signal at BEAR / at XBULL | 0 / 27 (24 to FAIR, 3 to CHEAP) | 0 / 0 |
+| a three-year P/E window; a five-year one | 0; 0 | 89; 30 |
+| no restatement: every year as first published | 0 | 11 |
+| FY13 EPS raised 5% for the Nestlé buyback, August 2014 to February 2015 | 0 | 10 |
+| BASE on reported instead of like-for-like growth | 0 | 8 |
+| the 2003-2004 seam left out of BEAR (it leaves with FY13) | 0 | 1 |
+| second half of 2017 against 2016 as published | 0 | 0 |
+| the reprints of July and November 2017 left out | 0 | 0 |
+| group like-for-like growth scored instead of reported growth; no net share change in BASE | 0; 0 | 0; 0 |
+| results signals on full years only; the registered holders' dividend | 0; 0 | 0; 0 |
+
+The reprint of February 2017 can't be left out in the same way: without it the dates from 2017-03-15 to 2017-04-18 have no print for the new year.
+
+**Checks.** Verbatim 311/311; point-in-time validation passes on all 209 dates (its only warnings, on five dates, are the year 2015 in the note on Innéov, as the release states it); 123 controls, 121 change dates on or after their publication, 2 inert (the STREAMING and ENERGY_TRANSITION
+readings of the 2013 document, replaced before those themes are live), 0 change an earlier date; leak
+scan 0 hits (positive control 209 of 209); forward references 1, the same stated year; self-text scan 69 misses, all read: English division names, months, nationalities, "French GAAP" and "ENERGY". Models of each vintage
+were read by eye. **Firewall:** 0 files changed and no planted text at all 46 cutoffs: every source date of the range, 2014-01-01, 2015-01-01, 2015-08-04, 2015-12-12 and 2018-01-01.
+
+**Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
+- EPS before non-recurrent items rather than as reported (45 classes);
+- the restated years dated by the first release that prints them, with seams at 2012 and 2016 (no class, 11 tiers);
+- the second half of 2017 without The Body Shop in either year (no class);
+- ECOMMERCE read as a sales channel, not a threat, and DURABLE (text only); which deals become notes;
+- one quarter's like-for-like growth as BASE; thresholds frozen on 1998-2006, two signals on two annual values each (up to 27 classes);
+- while searching for the reprints, search results showed the headline of the 2017 annual results (February 2018) and an article on the third quarter of 2018. Nothing in the sheet uses either.
+
+**Extending to 2018 and later.** Start from the 2017 annual results release (February 2018; not looked for on the register) and the 2017 document (AMF D.18-0124). From 2017 the main releases are missing from
+the register at times: bnains.org and francebourse.com (`fiche_news_N.fb`, N about 128,260 for 2 November 2017) hold copies. The 2017 document compares 2017 with 2016 without The Body Shop.
+
+### OR 2018-2021: growth, the pandemic, 57 times earnings
+
+Built 2026-12-23 on `claude/or-retro-2018-2021` from 6ae4a1653e: 209 weekly dates, 2018-01-05 to 2021-12-31, none refused. `gen_or_2018.py` appends to the 2008-2017
+sheet, whose SHA-256 it asserts, and the 523 earlier models rebuild byte for byte. The method is still r2, with every encoding, signal and threshold of 2008-2009.
+No other ticker's figure, outcome or finding enters, nor any 2026 analysis.
+
+```bash
+python3 retro/generators/or/fetch_or.py DIR                           # now also the documents below
+for y in "" _2010 _2014; do python3 -I retro/generators/or/gen_or$y.py DIR; done      # the base, in this order
+python3 -I retro/generators/or/gen_or_2018.py DIR                     # --check compares; the older scripts' --check reports DIFFERS on the extended sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_or_2018.json         # 297/297
+python3 retro/build_or.py --weekly 2018-01-01 2021-12-31              # 209 dates
+PART=0/8 python3 retro/generators/or/controls_or.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+PART=0/4 python3 retro/generators/or/sens_or_2018.py SCRATCH
+```
+
+**Sources.** INFO, AMF, BALO and BN as above; from 2019 the register's files are under `INFOFI/MKW/` (INFO-MKW). DILA is the government's file server,
+`https://echanges.dila.gouv.fr/OPENDATA/AMF/`, which holds three releases the register's index doesn't list. L'Oréal's own site is not used. Dates follow the rules of 2010-2017.
+
+- **Reprints (bnains.org): three.** The 2017 annual results and the first-half 2018 results are on no register (the file server has nothing for July to September 2018). The register's file of the
+  2018 annual results is damaged on some pages: the reprint is read, and the generator asserts that every figure the damaged file still prints is in it.
+- **English texts: two.** Of the first-half 2019 results and first-quarter 2020 sales the file server holds only the company's English release. A register comes before a reprint, so those are read and
+  quoted in English; a French reprint of the first has the same figures (asserted).
+- **The dividend for 2019.** The board cut its proposal from €4.25 to €3.85 on 12 May 2020. That release was found only on the company's site, so the fact enters on 2020-05-25, with the notice of the
+  general meeting in the gazette. The models of 2020-05-15 and 2020-05-22 still show €4.25; taking 12 May instead moves no class and no tier.
+
+| Id | Document | Dated | URL |
+|---|---|---|---|
+| OR101 | 2017 annual results release (reprinted by bnains.org) | 2018-02-08 | BN `20180208_Communique_resultats_annuels_2017_L_Oreal.pdf` |
+| OR102 | document de référence 2017 (AMF D.18-0124) | 2018-03-14 | AMF `2018/D.18-0124/4FF7DE1A01D32E75B7F57EC5F774279FCA2F11863CBC00B329CA4856B5A78058.pdf` |
+| OR103 | the acquisition of ModiFace | 2018-03-16 | INFO `2018/03/FCCNS162168_20180316.pdf` |
+| OR104 | first-quarter 2018 sales release | 2018-04-12 | INFO `2018/04/FCCNS162984_20180412.pdf` |
+| OR105 | the general meeting and the board of 17 April 2018 | 2018-04-18 | INFO `2018/04/FCCNS163097_20180417.pdf` |
+| OR106 | the acquisition of Stylenanda | 2018-05-03 | INFO `2018/05/FCCNS163678_20180502.pdf` |
+| OR107 | the acquisition of Pulp Riot | 2018-05-25 | INFO `2018/05/FCCNS164335_20180525.pdf` |
+| OR108 | first-half 2018 results release (reprinted by bnains.org) | 2018-07-26 | BN `20180726_Communique_resultats_semestriels_2018_L_Oreal.pdf` |
+| OR109 | nine-month 2018 sales release | 2018-10-30 | DILA `CNS/2018/10/FCCNS168375_20181030.pdf` |
+| OR110 | 2018 annual results release (reprinted by bnains.org) | 2019-02-07 | BN `20190207_Communique_resultats_annuels_2018_L_Oreal.pdf` |
+| OR111 | document de référence 2018 (AMF D.19-0151) | 2019-03-15 | AMF `2019/D.19-0151/5D9546781F2864BB0DFE922E9E36B68ADC8361011E0D3BA5077486468F7D0E58.pdf` |
+| OR112 | first-quarter 2019 sales release | 2019-04-16 | INFO-MKW `2019/04/FCMKW138177_20190416.pdf` |
+| OR113 | exclusive talks about Mugler and Azzaro | 2019-07-02 | INFO-MKW `2019/07/FCMKW130347_20190702.pdf` |
+| OR114 | first-half 2019 results release (English text) | 2019-07-30 | DILA `MKW/2019/07/FCMKW114894_20190730.pdf` |
+| OR115 | an agreement with the French tax administration | 2019-09-23 | INFO-MKW `2019/09/FCMKW133836_20190920.pdf` |
+| OR116 | the contract to acquire Mugler and the Azzaro fragrances is signed | 2019-10-22 | INFO-MKW `2019/10/FCMKW139039_20191021.pdf` |
+| OR117 | nine-month 2019 sales release | 2019-10-29 | INFO-MKW `2019/10/FCMKW130503_20191029.pdf` |
+| OR118 | exclusive talks to sell Roger & Gallet | 2020-02-05 | INFO-MKW `2020/02/FCMKW136850_20200204.pdf` |
+| OR119 | 2019 annual results release | 2020-02-06 | INFO-MKW `2020/02/FCMKW137380_20200206.pdf` |
+| OR120 | document d'enregistrement universel 2019 (AMF D.20-0133) | 2020-03-18 | AMF `2020/D.20-0133/E6F196854B88C60E5C9CD507177B6D748F551BA7E615EE1D6280F1131B7FB7E2.pdf` |
+| OR121 | first-quarter 2020 sales release (English text) | 2020-04-16 | DILA `MKW/2020/04/FCMKW111466_20200416.pdf` |
+| OR122 | notice of the general meeting of 30 June 2020 in the BALO (the official gazette) | 2020-05-25 | BALO `2020/0525/202005252001862.pdf` |
+| OR123 | agrees to acquire Thayers Natural Remedies | 2020-06-19 | INFO-MKW `2020/06/FCMKW133491_20200618.pdf` |
+| OR124 | the sale of Roger & Gallet is completed | 2020-06-30 | INFO-MKW `2020/06/FCMKW135062_20200629.pdf` |
+| OR125 | first-half 2020 results release | 2020-07-30 | INFO-MKW `2020/07/FCMKW130107_20200730.pdf` |
+| OR126 | nine-month 2020 sales release | 2020-10-22 | INFO-MKW `2020/10/FCMKW133886_20201022.pdf` |
+| OR127 | agrees to acquire Takami | 2020-12-23 | INFO-MKW `2020/12/FCMKW137483_20201223.pdf` |
+| OR128 | the acquisition of Takami is completed | 2021-02-02 | INFO-MKW `2021/02/FCMKW133845_20210201.pdf` |
+| OR129 | 2020 annual results release | 2021-02-11 | INFO-MKW `2021/02/FCMKW136053_20210211.pdf` |
+| OR130 | document d'enregistrement universel 2020 (AMF D.21-0125) | 2021-03-17 | AMF `2021/D.21-0125/9165AB8B415D767C7565414DC41ABDDF597BADB9385434AAE2E3EB5256D1E966.pdf` |
+| OR131 | first-quarter 2021 sales release | 2021-04-15 | INFO-MKW `2021/04/FCMKW138673_20210415.pdf` |
+| OR132 | the general meeting and the board of 20 April 2021 | 2021-04-21 | INFO-MKW `2021/04/FCMKW139522_20210420.pdf` |
+| OR133 | first-half 2021 results release | 2021-07-29 | INFO-MKW `2021/07/FCMKW138946_20210729.pdf` |
+| OR134 | nine-month 2021 sales release | 2021-10-21 | INFO-MKW `2021/10/FCMKW133598_20211021.pdf` |
+| OR135 | a buyback of shares held by Nestlé | 2021-12-08 | INFO-MKW `2021/12/FCMKW132621_20211207.pdf` |
+| OR136 | agrees to acquire Youth to the People | 2021-12-09 | INFO-MKW `2021/12/FCMKW132827_20211208.pdf` |
+
+**Not read:** calls, slides, the licence releases (Armani, Valentino, Prada), the employee share plans, the changes of management, the investment fund, and the half-year financial reports. The deals of
+July to September 2018 are known only from the release of 2018-10-30.
+
+**The section's list, item by item.**
+
+- **One restatement.** The 2017 annual results release is the first to print 2015 without The Body Shop: a vintage of its own day (2018-02-08), sales €25,257.4M to €24,290.2M and EPS €6.18 to €6.08.
+  From then on 2015 and later years are without it and 2014 and earlier with it. The documents' long tables keep 2015 and 2016 as first published (€6.18, €6.46); the income statements' columns are used.
+- **IFRS 9, 15 and 16** change no year already reported: each release repeats the year and the half before unchanged (asserted). IFRS 16 (leases, from 2019) lifts first-half 2019 operating profit: +12.1%, or
+  +11.3% without it as the release says. The margin without it moves no class.
+- **One-offs, each year on its own release.** Reported against EPS before non-recurrent items: €6.36 against €6.65 (2017), €6.92 against €7.08 (2018), €6.66 against €7.74 (2019), €6.34 against €7.30 (2020).
+  No year is near the one-off test, no year is a loss; the figure stays the company's.
+- **No objective in numbers.** BASE takes the latest quarter's like-for-like growth on all 209 dates, and the pandemic makes it swing: -18.8% from 2020-07-31 to 2020-10-16 (Q2 2020), +33.5% from 2021-07-30 to
+  2021-10-15 (Q2 2021, against the closures of 2020). The engine applies each to two years of EPS; it is kept as it comes, and four other bases move no class (below).
+- **The zones redrawn.** From the first-half 2021 release the company reports Europe, with Eastern Europe in it, instead of Western Europe. The signal follows the successor zone, named "Europe (new zone)" from
+  2021-07-30, with Western Europe's thresholds; leaving it unscored moves no class. No earlier zone figure is recast, because none enters the history.
+- **Dividends:** €3.55 (from 2018-02-09), €3.85 (2019-02-08), €4.25 (2020-02-07), €3.85 (2020-05-25), €4.00 (2021-02-12). Sanofi's dividend stays in EPS (6% to 7% of the year's pre-tax profit).
+- **The Nestlé buyback** of 7 December 2021 (22.26M shares, 4% of the capital, at €400) is a dated note from 2021-12-08. The company's "plus de 4%" more EPS changes no figure; applying it moves no class.
+- **Themes.** CLOUD: named from the 2018 document on, only as a tool the company uses. ECOMMERCE: only as a growing way to sell the brands. STREAMING and CRYPTO (live 2020-10-21): never named. ENERGY_TRANSITION: only
+  for the company's own commitments. EV (live 2020-01-01): only for its own deliveries. None applies; the watch list stays empty.
+- **DURABLE, risk 2,** on each document's own words; the 2020 one says the market "a montré une certaine résilience pendant la crise actuelle".
+- **Prices.** The high, low and last price of 2017 to 2020 match the documents to the cent.
+- **Anachronisms:** five more names of businesses bought. Two later ones (Takami, Youth to the People) were already in the list.
+- **Old notes stay.** Nothing later replaces some notes of 2012-2017 (Beauté Créateurs, Innéov, Magic Holdings, the salon distributors, Galderma), so they stay on display.
+
+**Results.** RICH on all 209 dates; tiers AVOID 208, WATCHLIST 1 (2020-03-13). The price was 29.2x the standing EPS on 2018-01-05 against a 22.5x median, 25.7x on 2018-03-02 (the low), 27.9x on 2020-03-13 against
+25.2x, 58.3x on 2021-11-19 (the high) and 57.1x on 2021-12-31 against 26.9x. One class on every date says nothing about timing within the range.
+
+How far each call moves the classes (offline, before any outcome):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| a three-year P/E window | 9 (6 to CHEAP, 3 to FAIR; 2020-03-13 to 2021-10-15) | 43 |
+| a five-year P/E window | 2 (to FAIR; 2021-10-01, 2021-10-08) | 19 |
+| every data signal at BEAR / at XBULL | 0 / 1 (to FAIR; 2020-03-13) | 0 / 0 |
+| EPS as reported from 2004 | 0 | 1 |
+| BASE on reported instead of like-for-like growth | 0 | 0 |
+| BASE on the half-year's growth in the summers of 2020 and 2021; on half the two-year growth in the second half of 2021 | 0; 0 | 0; 0 |
+| 2015 and 2016 as first published, The Body Shop in | 0 | 0 |
+| Western Europe unscored once the zones are redrawn | 0 | 0 |
+| first-half 2019 margin without IFRS 16 | 0 | 0 |
+| the €3.85 dividend from 12 May 2020 | 0 | 0 |
+| FY20 EPS raised 4% for the Nestlé buyback from 2021-12-08 | 0 | 0 |
+| group like-for-like growth scored instead of reported growth; no net share change in BASE | 0; 0 | 0; 0 |
+| results signals on full years only; the registered holders' dividend | 0; 0 | 0; 0 |
+
+**Checks.** Verbatim 297/297; point-in-time validation passes on all 209 dates (its only warnings, on four dates, are the year 2022 in the note on the Nestlé buyback, as the release states it); 131 controls, 128 change dates
+on or after their publication, 3 inert (the EV reading of the 2017 document and the CRYPTO readings of 2017 and 2018, replaced before those themes are live), 0 change an earlier date; leak scan 0 hits (positive control 209
+of 209); forward references 1, the same stated year; self-text scan 31 misses, all read: English division names, months, "Canadian", "French GAAP". Models of each vintage were read by eye. **Firewall:** 0 files changed and no
+planted text at all 40 cutoffs: every source date of the range, 2018-01-01, 2020-01-01, 2020-10-21 and 2022-01-01.
+
+**Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
+- one quarter's like-for-like growth as BASE through the pandemic, neither smoothed nor capped (no class);
+- the ten-year P/E window (2 to 9 classes); EPS before non-recurrent items rather than as reported (no class, 1 tier);
+- 2015 and 2016 without The Body Shop, as the income statements print them, not the long tables (no class);
+- Europe in place of Western Europe from July 2021 (no class);
+- the 2019 dividend cut dated by the gazette, 13 days after the board (no class; the text of two dates);
+- ECOMMERCE read as a sales channel although it passed a quarter of sales in 2021, and DURABLE (text only); which deals become notes;
+- a web search for the release of 12 May 2020 showed its decisions and the meeting's result of 30 June 2020; the sheet takes both facts only from the gazette. The register's list of 2018-2021 was read as a whole, titles included,
+  before the build. The builder also knows how the period ended.
+
+**Extending to 2022 and later.** Start from the 2021 annual results release (February 2022) and the 2021 document. `check_price_basis` needs the next key. The 22.26M Nestlé shares leave the average share count only as the reports
+show it. Zones: "Europe" goes on; Q2 2021's +33.5% is a comparison base, not an input. GENAI (2022-11-30) and GLP1 (2023-08-08) go live inside the range.
+
+### OR 2022-2026: from 56 to 27 times earnings, and back to 35
+
+Built 2026-12-23 on `claude/or-retro-2022-2026` from 3b92ef0370: 259 weekly dates, 2022-01-07 to 2026-12-18, none refused. `gen_or_2022.py` appends to the 2008-2021
+sheet, whose SHA-256 it asserts, and the 732 earlier models rebuild byte for byte. The method is still r2, with every encoding, signal and threshold of 2008-2009.
+No other ticker's figure, outcome or finding enters, nor any 2026 analysis.
+
+```bash
+python3 retro/generators/or/fetch_or.py DIR                           # now also the documents below
+for y in "" _2010 _2014 _2018; do python3 -I retro/generators/or/gen_or$y.py DIR; done      # the base, in this order
+python3 -I retro/generators/or/gen_or_2022.py DIR                     # --check compares; the older scripts' --check reports DIFFERS on the extended sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_or_2022.json         # 358/358
+python3 retro/build_or.py --weekly 2022-01-01 2026-12-18              # 259 dates
+PART=0/3 python3 retro/generators/or/controls_or.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18
+PART=0/3 python3 retro/generators/or/sens_or_2022.py SCRATCH
+```
+
+**Sources.** Every document of the range is on a French register, in French: no reprint, no English text. INFO-MKW and AMF as above. From the 2021 document on, the AMF holds the
+filing slip as a PDF and the document as an XHTML page (the 2025 one inside a ZIP package); `fetch_or.py` turns both into text. L'Oréal's own site is not used.
+Dates follow the rules of 2010-2021, with one new case: **the first-quarter 2025 release came out at 18:00 on Thursday 17 April 2025, the last session before Good Friday,** so it is dated
+Tuesday 2025-04-22 and that week's date is 2025-04-23 (the NKE rule of 2020-12-21).
+
+| Id | Document | Dated | URL |
+|---|---|---|---|
+| OR137 | 2021 annual results release | 2022-02-09 | INFO-MKW `2022/02/FCMKW133846_20220209.pdf` |
+| OR138 | document d'enregistrement universel 2021 (AMF D.22-0118) | 2022-03-18 | AMF `2022/D.22-0118/5BA3A0AD388BB48EA16A91189661241817FFBA10F23B9C4736A34142DF34F409.xhtml` |
+| OR139 | first-quarter 2022 sales release | 2022-04-19 | INFO-MKW `2022/04/FCMKW137744_20220419.pdf` |
+| OR140 | first-half 2022 results release | 2022-07-28 | INFO-MKW `2022/07/FCMKW136989_20220728.pdf` |
+| OR141 | agrees to acquire Skinbetter Science | 2022-09-23 | INFO-MKW `2022/09/FCMKW137010_20220923.pdf` |
+| OR142 | nine-month 2022 sales release | 2022-10-20 | INFO-MKW `2022/10/FCMKW132085_20221020.pdf` |
+| OR143 | 2022 annual results release | 2023-02-09 | INFO-MKW `2023/02/FCMKW131827_20230209.pdf` |
+| OR144 | document d'enregistrement universel 2022 (AMF D.23-0098) | 2023-03-17 | AMF `2023/D.23-0098/BEC969B6D48E39ECEF9D95FF9997A6DFAE10D36D12EC2C846EE04C88100F80BF.xhtml` |
+| OR145 | agrees to acquire Aesop | 2023-04-04 | INFO-MKW `2023/04/FCMKW132074_20230403.pdf` |
+| OR146 | first-quarter 2023 sales release | 2023-04-19 | INFO-MKW `2023/04/FCMKW134881_20230419.pdf` |
+| OR147 | first-half 2023 results release | 2023-07-27 | INFO-MKW `2023/07/FCMKW131926_20230727.pdf` |
+| OR148 | the acquisition of Aesop is completed | 2023-08-31 | INFO-MKW `2023/08/FCMKW137200_20230830.pdf` |
+| OR149 | nine-month 2023 sales release | 2023-10-19 | INFO-MKW `2023/10/FCMKW134974_20231019.pdf` |
+| OR150 | 2023 annual results release | 2024-02-08 | INFO-MKW `2024/02/FCMKW132823_20240208.pdf` |
+| OR151 | document d'enregistrement universel 2023 (AMF D.24-0139) | 2024-03-20 | AMF `2024/D.24-0139/1C33035C671B357B962FD7B59C2C8A17DD020695ACBD7AFAF17999421B9F5AE2.xhtml` |
+| OR152 | first-quarter 2024 sales release | 2024-04-18 | INFO-MKW `2024/04/FCMKW135562_20240418.pdf` |
+| OR153 | first-half 2024 results release | 2024-07-30 | INFO-MKW `2024/07/FCMKW134112_20240730.pdf` |
+| OR154 | takes 10% of Galderma | 2024-08-05 | INFO-MKW `2024/08/FCMKW134956_20240805.pdf` |
+| OR155 | nine-month 2024 sales release | 2024-10-22 | INFO-MKW `2024/10/FCMKW138870_20241022.pdf` |
+| OR156 | Sanofi is to buy back 2.3% of its shares from L'Oréal | 2025-02-03 | INFO-MKW `2025/02/FCMKW136223_20250203.pdf` |
+| OR157 | 2024 annual results release | 2025-02-06 | INFO-MKW `2025/02/FCMKW137159_20250206.pdf` |
+| OR158 | document d'enregistrement universel 2024 (AMF D.25-0138) | 2025-03-25 | AMF `2025/D.25-0138/4F6A1FA7F60E9CCF2E75A020F42858EF6939BB248DE427B1A24F305C7F4617B6.XHTML` |
+| OR159 | first-quarter 2025 sales release | 2025-04-22 | INFO-MKW `2025/04/FCMKW131019_20250417.pdf` |
+| OR160 | first-half 2025 results release | 2025-07-29 | INFO-MKW `2025/07/FCMKW130301_20250729.pdf` |
+| OR161 | an alliance with Kering in beauty | 2025-10-20 | INFO-MKW `2025/10/FCMKW133884_20251019.pdf` |
+| OR162 | nine-month 2025 sales release | 2025-10-21 | INFO-MKW `2025/10/FCMKW134278_20251021.pdf` |
+| OR163 | is to raise its stake in Galderma to 20% | 2025-12-08 | INFO-MKW `2025/12/FCMKW133482_20251208.pdf` |
+| OR164 | 2025 annual results release | 2026-02-12 | INFO-MKW `2026/02/FCMKW134530_20260212.pdf` |
+| OR165 | document d'enregistrement universel 2025 (AMF D.26-0105) | 2026-03-19 | AMF `2026/D.26-0105/1DF6DADA80E88CA237A06FBF70690D79EC4614FB9DDE78784A87ABE144E4A1EC.zip` |
+| OR166 | the acquisition of Kering Beauté is completed | 2026-04-01 | INFO-MKW `2026/03/FCMKW133480_20260331.pdf` |
+| OR167 | first-quarter 2026 sales release | 2026-04-22 | INFO-MKW `2026/04/FCMKW137362_20260422.pdf` |
+| OR168 | agrees to acquire a majority of Innovist | 2026-06-18 | INFO-MKW `2026/06/FCMKW138400_20260618.pdf` |
+| OR169 | a 50-year licence for Gucci beauty | 2026-07-08 | INFO-MKW `2026/07/FCMKW131727_20260707.pdf` |
+| OR170 | first-half 2026 results release | 2026-07-29 | INFO-MKW `2026/07/FCMKW135054_20260729.pdf` |
+| OR171 | nine-month 2026 sales release | 2026-10-22 | INFO-MKW `2026/10/FCMKW139433_20261022.pdf` |
+
+**Not read:** calls, slides, the bond issues, the employee share plans, the annual meetings, the changes of management, the licence releases other than Kering's (Miu Miu), and the half-year financial
+reports. Deals without a release of their own on the register (Gowoonsesang, Medik8, Color Wow) are known from the results releases, on their dates.
+
+**The section's list, item by item.**
+
+- **Nothing is restated.** Each release repeats the year and the half before unchanged (sales, gross profit, operating profit, both EPS figures), and each quarter's prior-year sales are those first
+  published (asserted). The 2025 release only regroups Sanofi's dividend with the other dividends received.
+- **One-offs, each year on its own release.** Reported against EPS before non-recurrent items: €8.21 against €8.82 (2021), €10.61 against €11.26 (2022), €11.52 against €12.08 (2023), €11.95 against
+  €12.66 (2024), €11.44 against €12.71 (2025). No year is near the one-off test, no year is a loss; the figure stays the company's. 2025's leaves out the exceptional French tax (€253M; note from the 2025 document).
+- **No objective in numbers.** BASE takes the latest quarter's like-for-like growth on all 259 dates (+2.4% to +13.7%), and the last full year's EPS stands as the current year's until the next annual release.
+- **Two like-for-like rates.** From 2024 orders shift between quarters when IT systems change, and some releases add an "adjusted" rate; from the first-quarter 2026 release the tables print both. The models keep
+  the plain rate (comparable structure and exchange rates), the definition of every earlier quarter; the adjusted one is shown beside it.
+
+  | Quarter | Q1 2024 | Q2 2025 | Q3 2025 | Q1 2026 | Q2 2026 | Q3 2026 |
+  |---|---|---|---|---|---|---|
+  | like-for-like | +9.4% | +2.4% | +4.2% | +7.6% | +6.0% | +7.2% |
+  | adjusted | +8.1% | +3.7% | +4.9% | +6.7% | +6.3% | +7.7% |
+
+- **The Nestlé shares** were cancelled with effect from 10 February 2022. The average diluted count follows as the reports show it: 559.8M in 2021, 537.7M in 2022, 535.4M in 2025.
+- **Net debt.** The 2021 release states it. From 2022 it is summed from each release's own balance sheet, leases in as before; each total equals the figure the next document prints (asserted).
+- **Dividends:** €4.80 (from 2022-02-10), €6.00 (2023-02-10), €6.60 (2024-02-09), €7.00 (2025-02-07), €7.20 (2026-02-13). Sanofi's dividend stays in EPS (6% of FY21 pre-tax profit, 5% of FY24); the sale of 29.6M
+  Sanofi shares is a dated note from 2025-02-03 and changes no figure.
+- **Zones and divisions.** "Europe (new zone)" goes on with Western Europe's thresholds. Active Cosmetics becomes Dermatological Beauty with the 2023 results.
+- **Deals** are dated notes: Youth to the People, Skinbetter Science, Aesop, Gowoonsesang, Medik8 and Color Wow, Kering Beauté with Creed and the Gucci licence, Innovist; Galderma (10% in August 2024, 20% from 10 February
+  2026, €4.2B) replaces the old note on its sale to Nestlé.
+- **GENAI** (live 2022-11-30): the 2021 and 2022 documents nowhere name generative AI. The later ones name it as a tool the company uses; those of 2024 and 2025 add risks of false information and to
+  intellectual property. None names it as a substitute for the products, so it does not apply. **GLP1** (live 2023-08-08): no document names weight-loss drugs. The older themes read as before; the 2025 document
+  lists cryptocurrencies among tools for its finance staff. The watch list stays empty.
+- **DURABLE, risk 2,** on each document's own words. Those of 2023 to 2025 say the beauty market "prouve sa robustesse et sa capacité à s'adapter et à prospérer".
+- **Prices.** The high, low and last price of 2021 to 2025 match the documents to the cent.
+- **Anachronisms:** six more names of businesses bought. Skinbetter was already in the list.
+- **Old notes stay** where nothing later replaces them (Beauté Créateurs, Innéov, Magic Holdings, the salon distributors, The Body Shop).
+
+**Results.** RICH 150, CHEAP 82, FAIR 27; tiers AVOID 127, BUY 90, WATCHLIST 22, ACCUMULATE 20. **On 2026-12-18: RICH, AVOID.** RICH on almost every date to early September 2024, mostly CHEAP from then to July 2025, then
+changing often. The price was 56.1x the standing EPS on 2022-01-07 (the high) against a 26.9x median, 26.9x on 2025-02-07 (the low) against 30.3x, and 35.5x on 2026-12-18 against 30.9x.
+
+**The classes of this range are fragile.** From September 2024 the multiple mostly stood near its own median or a little below it, where a small change of input moves the class. How far each call moves them (offline, before any outcome):
+
+| Change | Classes | Tiers |
+|---|---:|---:|
+| a three-year P/E window | 144 (72 RICH to CHEAP, 34 RICH to FAIR) | 150 |
+| a five-year P/E window | 134 (61 RICH to FAIR, 42 RICH to CHEAP) | 135 |
+| every data signal at BEAR / at XBULL | 109 / 50 | 0 / 0 |
+| BASE on reported instead of like-for-like growth | 61 (38 RICH to FAIR) | 52 |
+| the current year's EPS raised by the first half's growth once the half is out | 53 (all toward CHEAP) | 61 |
+| the Europe zone not scored | 51 (all toward RICH) | 0 |
+| EPS as reported from 2004 | 47 | 53 |
+| group like-for-like growth scored instead of reported growth | 21 | 0 |
+| BASE on like-for-like growth of the year to date | 19 | 12 |
+| results signals on full years only, half-years left out | 16 | 0 |
+| FY21 EPS raised 4% for the cancelled Nestlé shares, February 2022 to February 2023 | 8 (to FAIR) | 8 |
+| no net share change in BASE | 7 | 5 |
+| BASE on the adjusted like-for-like growth where a release gives one | 6 | 1 |
+| 2015 and 2016 as first published, The Body Shop in | 0 | 5 |
+| the registered holders' dividend | 0 | 0 |
+
+**Checks.** Verbatim 358/358; point-in-time validation passes on all 259 dates (its warnings are the years 2026 and 2027 in the notes on Kering, Galderma and Gucci, as the releases state them, and "2041", the digits of a
+€7.2041B division); 168 controls, 167 change dates on or after their publication, 1 inert (the GLP1 reading of the 2021 document, replaced before that theme is live), 0 change an earlier date; leak scan 0 hits (positive control 259 of 259); forward references 3, the same stated years; self-text scan 25 misses, all read: English renderings
+("Dermatological Beauty", "Australian", "Aesop" for the release's "Aēsop"), "French GAAP" and the search terms of the theme readings. Models of each vintage were read by eye. **Firewall:** 0 files changed and no planted text at all 39 cutoffs:
+every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-19.
+
+**Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
+- the ten-year P/E window, which in this range holds the multiples of 2020-2021 (134 to 144 classes);
+- the last full year's EPS standing until the next annual release (53 classes), and EPS before non-recurrent items rather than as reported (47 classes);
+- the plain like-for-like rate, not the company's adjusted one, as BASE (6 classes); one quarter's rate rather than the year's (19 classes);
+- Europe in place of Western Europe (51 classes against leaving it unscored); thresholds frozen on 1998-2006;
+- GENAI read as a tool and ECOMMERCE as a sales channel, and DURABLE (text only); which deals become notes;
+- the register's titles were listed a year or half-year at a time, in date order, so later titles of the same period were seen before the build; a search in the 2025 document also showed that the Galderma purchase had closed, which enters only from that
+  document's own date. The builder also knows how most of the period went.
+
+**This is the last range.** A later one would start from the 2026 annual results (February 2027).
+
+<!-- end of OR -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

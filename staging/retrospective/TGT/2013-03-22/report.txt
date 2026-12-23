@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  TGT  ·  Target Corporation  ·  $68.42  ·  RETROSPECTIVE as of 2013-03-22
+  Signal: ◉ BUY   Ratio B: 0.58x   Adj gap: -0.19  [FAIRLY VALUED]
+  Point-in-time: 10 sources, latest published 2013-03-22; latest print Q4 FY12 (February 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E total revenues, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2013E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Retail sales              $    76.9  $  76.9  $  87.0      +0.0     +10.1
+    +5.1% in FY12
+  Credit card revenues      $     1.4  $   1.4  $   1.6      +0.0      +0.2
+    -4.1% in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    78.3  $  78.3  $  88.6      +0.0     +10.3
+  FY2013E = FY12 $73.30B × (1 + 6.8%: Q4 FY12 total revenue growth applied to the year (no FY13 sales guide in numbers)); split pro rata to FY12 revenue lines (FY2012 10-K); the credit card receivables were sold in the first quarter of 2013
+  Q4 FY12 (February 27): total revenues $22.73B +6.8%; comparable-store sales +0.4%; gross margin 27.76% (-66.3bp);
+  operating margin 7.34% (-64.6bp); EPS $1.47 vs $1.45; inventory -0.2% (-7.0pp vs revenues)
+  Revenue lines: retail sales $22.37B +6.8%, credit card revenues $0.36B +1.4%; comparable-store sales +0.4%; Canadian Segment earnings before interest and taxes -$148M; the quarter has 14 weeks against 13; inventory $7.90B -0.2% year on year; EPS as reported; the company's adjusted $1.65 leaves out the Canadian Segment, tax items and the entries for the receivables sale
+  FY13 guide: EPS $4.70-4.90 (as reported under GAAP; adjusted $4.85-5.05 leaves out the Canadian Segment and the receivables sale; Q4 FY12 release); the credit card portfolio sold to TD Bank Group, with 'an additional pre-tax gain of approximately $393 million' in the first quarter (release of March 13, 2013 on the card portfolio; words, the figure stands)
+
+  FY2013E EPS check:  ($78.3B × 7.33% − $0.76B interest) × (1−34.9%) ÷ 0.656B  =  $4.94  (FY2013E EPS, guide midpoint $4.80)
+  FY2015E BEAR check: ($78.3B × 7.33% − interest) ÷ 0.608B  =  $5.32  (scenario $3.54)
+  FY2015E BULL check: ($88.6B × 7.73% − interest) ÷ 0.608B  =  $6.51  (scenario $5.92)
+  Every 1pp of operating margin ≈ $0.78 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable-store sales              -2.0%    ≥1.0%    ≥5.0%    ≥6.0%     +0.4%  ⚠ BEAR  █░░░
+  Gross margin change               -80.0bp  ≥-20.0bp  ≥40.0bp  ≥90.0bp   -66.3bp  ⚠ BEAR  █░░░
+  Total revenue growth                +4.0%    ≥8.0%   ≥12.0%   ≥13.0%     +6.8%  ⚠ BEAR  █░░░
+  Inventory growth less rev. growth  +17.0pp   ≤7.0pp  ≤-3.0pp  ≤-6.0pp    -7.0pp  ★ XBULL  ████
+  Operating margin change           -60.0bp  ≥-20.0bp  ≥20.0bp  ≥140.0bp   -64.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.00 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 1.81  →  Gap -0.19  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY12 total revenues +4.9% on comparable-store sales +2.7%, 1,778 stores; Q4 gross margin 27.76% (-66.3bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.3x FY13E vs a 16.0x 10-yr median (39th percentile of its own range)  (+0.18 × 25%  =  +0.045)
+    +  Growth vs own history: no FY13 sales guide in numbers, Q4 FY12 total revenues +6.8% vs a 4.9% 9-yr median  (+0.19 × 20%  =  +0.038)
+    +  Cash $0.78B at 2013-02-02, FY12 free cash flow $2.05B, dividend $1.44 a year, $1.9 billion of shares repurchased in 2012 under the $10 billion program and the $5 billion program of January 2012  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable-store sales               +0.4%     -2.0%   -2.4%  Traffic and ticket fall together
+  Gross margin change                -66.3bp   -80.0bp  -13.7bp  Markdowns and mix shift to food compr…
+  Total revenue growth                 +6.8%     +4.0%   -2.8%  Comps stall and new stores add less
+  Inventory growth less rev. growth    -7.0pp   +17.0pp  +24.0pp  Inventory outruns sales; markdowns fo…
+  Operating margin change            -64.6bp   -60.0bp  +4.6bp  Expense deleverage
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$58  (model)  /  $42 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: comparable-store sales went from +2.9% (Q3 FY12) to +0.4% (Q4 FY12);
+  the bear case needs a demand recession that gross margin (-66.3bp now)
+  and expense control no longer cover. Consumer spending drives demand, by the company's own account; the bear
+  needs markdowns to rise while comparable-store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.80  (FY2013E EPS, guide midpoint)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2003 16.6x, 2004 18.6x, 2005 17.1x, 2006 14.1x, 2007 15.0x, 2008 9.4x, 2009 7.7x, 2010 12.2x, 2011 10.8x, 2012 11.1x, 2013 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58/share
+  Current $68 vs Updated EPP $58:  +19%  moderate distance to floor
+  Bear $42 vs Updated EPP $58:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable-store sales                       1.0       +0.6   BASE floor (vs +0 now)
+  Gross margin change                        -20.0      +46.3   BASE floor (vs -66 now)
+  Total revenue growth                         8.0       +1.2   BASE floor (vs +7 now)
+  Inventory growth less rev. growth             7.0      +14.0   BASE floor (vs -7 now)
+  Operating margin change                    -20.0      +44.6   BASE floor (vs -65 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.80 × (1+8.5%)² = $5.65
+  At 16x P/E (conservative):  $90/share
+  + Cumul. dividends (2yr):  +$2.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $90  (▲22 from $68)
+  Conservative total return:  +36% over 2yr  = +18%/yr
+
+  At 14.3x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2015E EPS of $4.09,
+  i.e. -7.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $54.68  –  $68.87  (at 97th pct of range)
+  Annual dividend:      $1.44/share  (yield 2.1%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.51
+  1-sigma range (1yr):  $58  –  $79  ($68 ± 16%)
+  2-sigma range (1yr):  $47  –  $90
+  ────────────────────────────────────────────────────────────
+  Bear $42 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A discount retailer with a 0.5 beta: the stock is +25% off its May
+  low while comparable-store sales went from +2.9% (Q3 FY12) to +0.4% (Q4 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.54  11.9x  $     42    44.8%     17.6%   +27.2pp  EPS -14.1%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        5.86  16.0x  $     94    41.2%     61.5%   -20.3pp  EPS +10.5%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        5.92  19.3x  $    114    11.8%     17.6%    -5.8pp  EPS +11.0%/yr (FY03-FY12 CAGR); P/E holds its 75th pct
+  XBULL       7.44  21.7x  $    161     2.2%      3.3%    -1.1pp  EPS +24.5%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct
+
+  Proxy EV (2yr): $75  /  Market EV: $91  /  Current: $68
+  Conservative EV (2yr, ④): $90 + $2.97 divs = $93 total value
+  Downside (→ Bear $42): 38.6%   Upside (→ Bull $114): 66.6%   Ratio B 0.58x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68 the market needs $90 in two years —
+  at or below the BASE case. That is a market composite of 2.00 against a model
+  read of 1.81: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.58x     +19%    -0.19  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.38x     +19%    +0.14  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.03x     +19%    -0.76  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.51x     +19%    -0.10  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.64x     +19%    -0.30  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.58x     +19%    +0.11  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.58x      -5%    +0.01  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.58x     +19%    +0.03  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY13 print (late May) — the next read on comparable-store sales (+0.4% now) and the guide
+  (2) Gross margin — -66.3bp in Q4 FY12: markdowns and mix against cost of sales, what must hold if comparable-store sales do not
+  (3) FY13 EPS guide $4.70-4.90 (Q4 FY12 release) and the words since
+  (4) Operating margin — 7.34% in Q4 FY12 (-64.6bp): where expense deleverage shows first
+  (5) Capital return at 14x — $645 million of shares repurchased in the quarter, $1.90 billion in the year: management's own read of the multiple
+  ◉ BUY  |  EPP floor $58  |  ADD below ~$80  |  TRIM above $114
+════════════════════════════════════════════════════════════════════════
+

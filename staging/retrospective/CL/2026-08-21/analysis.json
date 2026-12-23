@@ -1,0 +1,366 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CL",
+ "company": "Colgate-Palmolive Company",
+ "as_of": "2026-08-21",
+ "price_date": "2026-08-21",
+ "price": 91.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); consumer products signals with Colgate's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2025 10-K: Colgate 'is a caring, innovative growth company united behind our purpose to reimagine a healthier future for all people, their pets and our planet'; 'Our products are sold in a highly competitive global omni-channel marketplace that is increasingly defined by the integration of traditional and digital retail operations and evolving consumer purchasing behaviors and preferences, as consumers continue to shop online and increasingly through social commerce and with the assistance of AI'; its risk factors: 'We face vigorous competition worldwide, including from strong local competitors (including private label competition) and from other companies, some of which have greater resources than we do' and 'Raw and packaging material commodities, such as resins, essential oils, tropical oils, pulp, tallow, corn, poultry and soybeans, are subject to market price variations'; the 10-K does not contain the word cyclical; no disruption theme in the registry is live for a consumer products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names one), so the watch list is empty; the FY2025 10-K uses the word cloud only for providers of its information systems ('including cloud-based service providers'), in the name of an advisory board its security officer sits on and for its own move ('transitioning its enterprise IT infrastructure to the cloud'); ECOMMERCE: Colgate makes the goods and sells them through retailers, so online stores are a channel, not a substitute for its business; the FY2025 10-K's risk factor on sales channels: 'the substantial growth in eCommerce and the use of AI have encouraged the entry of new competitors, some of which sell products direct-to-consumer'; STREAMING: the FY2025 10-K has no word on streaming or television networks; ENERGY_TRANSITION: Colgate owns no oil, gas or coal reserves and refines nothing; the FY2025 10-K's risk factor 'Climate change and other sustainability matters could have an adverse impact on our business and results of operations' speaks of weather, supply, rules, reputation and, in one clause, demand ('the predicted physical effects of climate change may pose physical risks to our facilities and those of our key suppliers, disrupt our global supply chain, impact demand for our products or exacerbate challenges regarding the cost, quality and availability of raw and packaging materials and the availability and quality of water'), not of reserves or fuels losing their market; EV: Colgate makes no vehicles, parts or fuels, and the FY2025 10-K has no word on electric vehicles; CRYPTO: Colgate moves no money for others, and the FY2025 10-K has no word on crypto-assets, blockchain or digital currency; GENAI: no software takes the place of toothpaste, soap or pet food; the FY2025 10-K names generative AI as a tool that Colgate has to adopt well ('Our ability to launch new products, including our ability to deliver effective and efficient marketing campaigns, is also impacted by our ability to successfully adopt and effectively leverage AI, including machine learning and generative AI, and other existing and emerging technologies'), not as a substitute for its products; GLP1: Colgate sells no snacks, beverages or medical devices, and the FY2025 10-K has no word on GLP-1 or obesity drugs",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2025 10-K: Colgate 'is a caring, innovative growth company united behind our purpose to reimagine a healthier future for all people, their pets and our planet'; 'Our products are sold in a highly competitive global omni-channel marketplace that is increasingly defined by the integration of traditional and digital retail operations and evolving consumer purchasing behaviors and preferences, as consumers continue to shop online and increasingly through social commerce and with the assistance of AI'; its risk factors: 'We face vigorous competition worldwide, including from strong local competitors (including private label competition) and from other companies, some of which have greater resources than we do' and 'Raw and packaging material commodities, such as resins, essential oils, tropical oils, pulp, tallow, corn, poultry and soybeans, are subject to market price variations'; the 10-K does not contain the word cyclical; no disruption theme in the registry is live for a consumer products company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names one), so the watch list is empty; the FY2025 10-K uses the word cloud only for providers of its information systems ('including cloud-based service providers'), in the name of an advisory board its security officer sits on and for its own move ('transitioning its enterprise IT infrastructure to the cloud'); ECOMMERCE: Colgate makes the goods and sells them through retailers, so online stores are a channel, not a substitute for its business; the FY2025 10-K's risk factor on sales channels: 'the substantial growth in eCommerce and the use of AI have encouraged the entry of new competitors, some of which sell products direct-to-consumer'; STREAMING: the FY2025 10-K has no word on streaming or television networks; ENERGY_TRANSITION: Colgate owns no oil, gas or coal reserves and refines nothing; the FY2025 10-K's risk factor 'Climate change and other sustainability matters could have an adverse impact on our business and results of operations' speaks of weather, supply, rules, reputation and, in one clause, demand ('the predicted physical effects of climate change may pose physical risks to our facilities and those of our key suppliers, disrupt our global supply chain, impact demand for our products or exacerbate challenges regarding the cost, quality and availability of raw and packaging materials and the availability and quality of water'), not of reserves or fuels losing their market; EV: Colgate makes no vehicles, parts or fuels, and the FY2025 10-K has no word on electric vehicles; CRYPTO: Colgate moves no money for others, and the FY2025 10-K has no word on crypto-assets, blockchain or digital currency; GENAI: no software takes the place of toothpaste, soap or pet food; the FY2025 10-K names generative AI as a tool that Colgate has to adopt well ('Our ability to launch new products, including our ability to deliver effective and efficient marketing campaigns, is also impacted by our ability to successfully adopt and effectively leverage AI, including machine learning and generative AI, and other existing and emerging technologies'), not as a substitute for its products; GLP1: Colgate sells no snacks, beverages or medical devices, and the FY2025 10-K has no word on GLP-1 or obesity drugs. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.93x; +18% to EPP floor; model-vs-market gap -1.77; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.93,
+  "ratio_b_fmt": "1.93x",
+  "epp": 77.49,
+  "epp_gap_pct": 17.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.101,
+  "adj_composite": 2.0,
+  "market_composite": 3.77,
+  "adj_gap": -1.77,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 5.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.16,
+    "pe": 22.1,
+    "price": 70,
+    "desc": "EPS -7.5%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.96,
+    "pe": 24.5,
+    "price": 97,
+    "desc": "EPS +3.6%/yr (FY26 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.96,
+    "pe": 25.7,
+    "price": 102,
+    "desc": "EPS +3.6%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.47,
+    "pe": 26.5,
+    "price": 118,
+    "desc": "EPS +10.1%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.23,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.9,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.37,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 2.8,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.93,
+   "epp_gap_pct": 17.5,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CL (retrospective, 2026-08-21) ✕ AVOID — Ratio B 1.93x (23.1% downside to Bear $70 / +12.0% upside to Bull $102) | Adj composite 2.00 vs market 3.77: gap -1.77 [OVERVALUED] | +18% above the EPP floor $77 (21x FY26E $3.69) | Conservative 2-yr case: +5.2% total (+2.6%/yr) | At 24.7x FY26E the 15% hurdle price $120 sits above the BULL case; organic sales +2.4% and EPS +7.6% (excluding restructuring and other items) in Q2 2026, forward revenues +1-4% (FY26 organic sales guide); no theme in the registry is live for a consumer products company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "CL127",
+   "published": "2026-03-18",
+   "filed": "accepted 2026-03-17 16:33 ET, after the close: counts from 2026-03-18",
+   "title": "Colgate-Palmolive recast segment information (8-K Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000010/0000021665-26-000010.txt",
+   "supports": "2025 and 2024 net sales by operating segment, recast from the first quarter of 2026"
+  },
+  {
+   "id": "CL126",
+   "published": "2026-02-24",
+   "filed": "accepted 2026-02-23 16:03 ET, after the close: counts from 2026-02-24",
+   "title": "Colgate-Palmolive Company FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/0000021665-26-000006.txt",
+   "supports": "history vintage FY2025 (2016-2025)"
+  },
+  {
+   "id": "CL71",
+   "published": "2017-01-27",
+   "filed": "accepted 2017-01-27 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2016 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752317000205/0001157523-17-000205.txt",
+   "supports": "the Q4 2016 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL77",
+   "published": "2018-01-26",
+   "filed": "accepted 2018-01-26 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2017 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752318000124/0001157523-18-000124.txt",
+   "supports": "the Q4 2017 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL83",
+   "published": "2019-01-25",
+   "filed": "accepted 2019-01-25 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2018 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752319000146/0001157523-19-000146.txt",
+   "supports": "the Q4 2018 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL84",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 16:13 ET, after the close: counts from 2019-02-22",
+   "title": "Colgate-Palmolive Company FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166519000003/0000021665-19-000003.txt",
+   "supports": "history vintage FY2018 (2009-2018)"
+  },
+  {
+   "id": "CL89",
+   "published": "2020-01-31",
+   "filed": "accepted 2020-01-31 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2019 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752320000130/0001157523-20-000130.txt",
+   "supports": "the Q4 2019 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL90",
+   "published": "2020-02-24",
+   "filed": "accepted 2020-02-21 16:53 ET, after the close: counts from 2020-02-24",
+   "title": "Colgate-Palmolive Company FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166520000004/0000021665-20-000004.txt",
+   "supports": "history vintage FY2019 (2010-2019)"
+  },
+  {
+   "id": "CL95",
+   "published": "2021-01-29",
+   "filed": "accepted 2021-01-29 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2020 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752321000105/0001157523-21-000105.txt",
+   "supports": "the Q4 2020 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL96",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-18 16:10 ET, after the close: counts from 2021-02-19",
+   "title": "Colgate-Palmolive Company FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166521000007/0000021665-21-000007.txt",
+   "supports": "history vintage FY2020 (2011-2020)"
+  },
+  {
+   "id": "CL101",
+   "published": "2022-01-28",
+   "filed": "accepted 2022-01-28 08:55 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2021 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752322000117/0001157523-22-000117.txt",
+   "supports": "the Q4 2021 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL102",
+   "published": "2022-02-18",
+   "filed": "accepted 2022-02-17 16:17 ET, after the close: counts from 2022-02-18",
+   "title": "Colgate-Palmolive Company FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166522000003/0000021665-22-000003.txt",
+   "supports": "history vintage FY2021 (2012-2021)"
+  },
+  {
+   "id": "CL107",
+   "published": "2023-01-27",
+   "filed": "accepted 2023-01-27 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2022 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752323000106/0001157523-23-000106.txt",
+   "supports": "the Q4 2022 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL108",
+   "published": "2023-02-17",
+   "filed": "accepted 2023-02-16 16:17 ET, after the close: counts from 2023-02-17",
+   "title": "Colgate-Palmolive Company FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166523000007/0000021665-23-000007.txt",
+   "supports": "history vintage FY2022 (2013-2022)"
+  },
+  {
+   "id": "CL113",
+   "published": "2024-01-26",
+   "filed": "accepted 2024-01-26 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2023 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752324000119/0001157523-24-000119.txt",
+   "supports": "the Q4 2023 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL114",
+   "published": "2024-02-16",
+   "filed": "accepted 2024-02-15 16:03 ET, after the close: counts from 2024-02-16",
+   "title": "Colgate-Palmolive Company FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166524000003/0000021665-24-000003.txt",
+   "supports": "history vintage FY2023 (2014-2023)"
+  },
+  {
+   "id": "CL119",
+   "published": "2025-01-31",
+   "filed": "accepted 2025-01-31 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2024 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166525000005/0000021665-25-000005.txt",
+   "supports": "the Q4 2024 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL120",
+   "published": "2025-02-14",
+   "filed": "accepted 2025-02-13 16:04 ET, after the close: counts from 2025-02-14",
+   "title": "Colgate-Palmolive Company FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166525000008/0000021665-25-000008.txt",
+   "supports": "history vintage FY2024 (2015-2024)"
+  },
+  {
+   "id": "CL125",
+   "published": "2026-01-30",
+   "filed": "accepted 2026-01-30 07:57 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2025 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000003/0000021665-26-000003.txt",
+   "supports": "the Q4 2025 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL128",
+   "published": "2026-05-01",
+   "filed": "accepted 2026-05-01 07:31 ET, before the open",
+   "title": "Colgate-Palmolive Q1 2026 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000022/0000021665-26-000022.txt",
+   "supports": "the Q1 2026 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL130",
+   "published": "2026-07-31",
+   "filed": "accepted 2026-07-31 07:58 ET, before the open",
+   "title": "Colgate-Palmolive Q2 2026 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000041/0000021665-26-000041.txt",
+   "supports": "the Q2 2026 print: the income statement, the figures excluding the items the company lists, the components of the sales change, the outlook"
+  },
+  {
+   "id": "CL3",
+   "published": "2000-03-27",
+   "filed": "filed 2000-03-27 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Colgate-Palmolive Company FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013000001590/0000950130-00-001590.txt",
+   "supports": "rule T: 1998's margins, 1999's growth; 1997's diluted shares; the 1999 split"
+  },
+  {
+   "id": "CL49",
+   "published": "2013-03-07",
+   "filed": "accepted 2013-03-07 14:28 ET, during the session",
+   "title": "Colgate-Palmolive 8-K of 2013-03-07 (Item 8.01, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752313001289/0001157523-13-001289.txt",
+   "supports": "the two-for-one stock split and the quarterly dividend of $0.68 before it"
+  },
+  {
+   "id": "CL129",
+   "published": "2026-05-01",
+   "filed": "accepted 2026-05-01 08:16 ET, before the open",
+   "title": "Colgate-Palmolive Q1 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000023/0000021665-26-000023.txt",
+   "supports": "the common stock dividend rate"
+  },
+  {
+   "id": "CL17",
+   "published": "2007-10-30",
+   "filed": "accepted 2007-10-30 07:17 ET, before the open",
+   "title": "Colgate-Palmolive Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507228938/0001193125-07-228938.txt",
+   "supports": "the Q3 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-08-21",
+   "title": "Yahoo Finance daily prices, Colgate-Palmolive Company common stock (NYSE: CL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CL/history",
+   "supports": "close $91.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-08-22"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

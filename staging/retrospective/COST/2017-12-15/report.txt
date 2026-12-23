@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  COST  ·  Costco Wholesale Corporation  ·  $192.73  ·  RETROSPECTIVE as of 2017-12-15
+  Signal: ✕ AVOID   Ratio B: 7.97x   Adj gap: -1.78  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2017-12-15; latest print Q1 FY18 (public 2017-12-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E net sales, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $   104.0  $ 104.0  $ 118.2      +0.0     +14.2
+    +8.4% total revenue in FY17
+  Canada                    $    20.8  $  20.8  $  23.6      +0.0      +2.8
+    +10.3% total revenue in FY17
+  Other International       $    18.1  $  18.1  $  20.6      +0.0      +2.5
+    +8.3% total revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   142.9  $ 142.9  $ 162.4      +0.0     +19.5
+  FY2018E = FY17 $126.17B × (1 + 13.3%: Q1 FY18 net sales growth applied to the year (no FY18 net sales guide in numbers)); split pro rata to FY17 total revenue by segment (net sales and membership fees)
+  Q1 FY18 (12 weeks; public 2017-12-15): net sales $31.12B +13.3%; comparable sales +10.5% total company;
+  membership fees $692M +9.8%; gross margin 11.25% (-33.2bp); operating margin 3.06% (-3.5bp); EPS $1.45 vs $1.24
+  Comparable sales: U.S. +10.3%, Canada +11.3%, other international +10.1%, total company +10.5% (excluding gasoline price and foreign exchange effects, total company +7.9%); 746 warehouses at the release, Mexico included; EPS as reported; e-commerce comparable sales +43.5%; 'Combined, these factors produced an estimated net benefit of approximately 1.5% in the U.S., and slightly less worldwide.' (the timing of the Thanksgiving holiday); 'This year’s first quarter benefited from a $41 million ($0.09 per diluted share) tax benefit related to a change in accounting rules for stock-based compensation.' 'Last year’s first quarter benefited from a non-recurring $51 million ($0.07 per diluted share after tax) legal settlement.' (both left in)
+  FY18 guide: no FY18 EPS guide in numbers; no FY18 net sales or margin guide in numbers
+
+  FY2018E EPS check:  $142.9B × 3.20% pre-tax × (1−32.8%) ÷ 0.441B  =  $6.97  (FY2018E: no EPS guide in numbers, FY17's $6.08 stands)
+  FY2020E BEAR check: $142.9B × 3.20% ÷ 0.440B  =  $6.98  (scenario $4.44)
+  FY2020E BULL check: $162.4B × 3.60% ÷ 0.440B  =  $8.92  (scenario $7.82)
+  Every 1pp of pre-tax margin ≈ $2.18 EPS ≈ $52/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable sales, total company     +1.0%    ≥4.0%    ≥8.0%   ≥11.0%    +10.5%  ▲ BULL  ███░
+  Gross margin change               -30.0bp  ≥-10.0bp   ≥0.0bp  ≥20.0bp   -33.2bp  ⚠ BEAR  █░░░
+  Net sales growth                    +4.0%    ≥8.0%   ≥11.0%   ≥17.0%    +13.3%  ▲ BULL  ███░
+  Membership fee growth               +6.0%    ≥9.0%   ≥13.0%   ≥21.0%     +9.8%  ◦ BASE  ██░░
+  Operating margin change           -70.0bp  ≥-40.0bp   ≥0.0bp  ≥60.0bp    -3.5bp  ◦ BASE  ██░░
+  E-commerce: net effect on warehouse sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $193 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.15  →  Gap -1.78  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +8.7% on comparable sales +4%, 741 warehouses at the year's end (the Mexico warehouses included); Q1 membership fees +9.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.7x FY18E vs a 24.1x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY18 net sales guide in numbers, Q1 FY18 net sales +13.3% vs a 7.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Balance sheet (FY2017 10-K): cash and short-term investments $5.78B, long-term debt $6.57B, free cash flow $4.22B (operating cash flow less additions to property and equipment), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+    +  Omni-channel: online sales about 4% of fiscal 2017 net sales — Costco sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2017 10-K): online and mobile retailing 'has enhanced competition'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable sales, total company     +10.5%     +1.0%   -9.5%  Members visit less often and spend less
+  Gross margin change                -33.2bp   -30.0bp  +3.2bp  Held prices and markdowns take the ma…
+  Net sales growth                    +13.3%     +4.0%   -9.3%  Comps stall and new warehouses add less
+  Membership fee growth                +9.8%     +6.0%   -3.8%  Renewals and sign-ups slow
+  Operating margin change             -3.5bp   -70.0bp  -66.5bp  Warehouse wages outgrow sales
+  E-commerce: net effect on warehouse sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take members' spending …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$117  (model)  /  $87 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: total comparable sales went from +6.1% (Q4 FY17) to +10.5% (Q1 FY18);
+  the bear case needs members to spend less while gross margin (-33.2bp now)
+  and expense control no longer cover it. Membership fees are most of the operating
+  income: a renewal problem would show there first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.08  (FY2018E: no EPS guide in numbers, FY17's $6.08 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2007 23.6x, 2008 18.2x, 2009 15.6x, 2010 17.0x, 2011 20.0x, 2012 20.3x, 2013 21.5x, 2014 22.6x, 2015 24.7x, 2016 23.4x, 2017 24.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $128/share
+  Current $193 vs Updated EPP $128:  +51%  ⚠ far above floor — large drawdown room
+  Bear $87 vs Updated EPP $128:  -32%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable sales, total company              4.0       -6.5   BASE floor (vs +10 now)
+  Gross margin change                        -10.0      +23.2   BASE floor (vs -33 now)
+  Net sales growth                             8.0       -5.3   BASE floor (vs +13 now)
+  Membership fee growth                        9.0       -0.8   BASE floor (vs +10 now)
+  Operating margin change                    -40.0      -36.5   BASE floor (vs -4 now)
+  E-commerce: net effect on warehouse sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.08 × (1+11.4%)² = $7.54
+  At 24x P/E (conservative):  $181/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $181  (▼12 from $193)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  11.4% EPS growth is what is left once the premium multiple (31.7x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2020E EPS of $7.86,
+  i.e. 13.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $150.00  –  $195.35  (at 94th pct of range)
+  Annual dividend:      $2.00/share  (yield 1.0%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.73
+  1-sigma range (1yr):  $155  –  $230  ($193 ± 20%)
+  2-sigma range (1yr):  $118  –  $268
+  ────────────────────────────────────────────────────────────
+  Bear $87 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A membership warehouse operator with a 0.7 beta: the stock is +28% off its July
+  low while total comparable sales went from +6.1% (Q4 FY17) to +10.5% (Q1 FY18).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.44  19.6x  $     87    15.5%      1.2%   +14.3pp  EPS -14.5%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        7.82  24.1x  $    188    54.1%      4.3%   +49.8pp  EPS +13.4%/yr (Q1 sales + margin + buyback); P/E at its 10-yr median
+  BULL        7.82  26.3x  $    206    25.6%     15.0%   +10.6pp  EPS +13.4%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.53  28.2x  $    241     4.8%     79.5%   -74.6pp  EPS +18.4%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $180  /  Market EV: $232  /  Current: $193
+  Conservative EV (2yr, ④): $181 + $4.12 divs = $185 total value
+  Downside (→ Bear $87): 54.9%   Upside (→ Bull $206): 6.9%   Ratio B 7.97x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $193 the market needs $255 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.97x     +51%    -1.78  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.46x     +51%    -1.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +51%    -1.65  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.33x     +51%    -1.78  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         14.96x     +51%    -1.62  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.97x     +51%    -1.48  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.97x     +32%    -1.68  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.97x     +51%    -1.78  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY18 results — the next read on comparable sales (+10.5% now) and membership fees (+9.8% now)
+  (2) Gross margin — -33.2bp in Q1 FY18: prices held low by policy, mix and gasoline against merchandise costs
+  (3) FY18 EPS against FY17's $6.08 — the company gives no fiscal-year EPS guide in numbers
+  (4) Operating margin — 3.06% in Q1 FY18 (-3.5bp): where wages and gasoline profits show first
+  (5) Capital return at 32x — in fiscal 2017 and 2016 'we repurchased 2,998,000 and 3,184,000 shares of common stock, at average prices of $157.87 and $149.90, totaling approximately $473 and $477, respectively' ($ millions, FY2017 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $128  |  ADD below ~$160  |  TRIM above $206
+════════════════════════════════════════════════════════════════════════
+

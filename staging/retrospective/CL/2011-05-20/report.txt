@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  CL  ·  Colgate-Palmolive Company  ·  $86.55  ·  RETROSPECTIVE as of 2011-05-20
+  Signal: ◉ BUY   Ratio B: 0.22x   Adj gap: -0.50  [MODESTLY OVERVALUED]
+  Point-in-time: 18 sources, latest published 2011-05-20; latest print Q1 2011 (2011-04-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $     3.1  $   3.1  $   3.4      +0.0      +0.3
+    +1.9% revenues in 2010
+  Latin America             $     4.3  $   4.3  $   4.9      +0.0      +0.6
+    -1.3% revenues in 2010
+  Europe/South Pacific      $     3.3  $   3.3  $   3.7      +0.0      +0.4
+    -1.6% revenues in 2010
+  Greater Asia/Africa       $     3.0  $   3.0  $   3.4      +0.0      +0.4
+    +12.9% revenues in 2010
+  Pet Nutrition             $     2.1  $   2.1  $   2.4      +0.0      +0.3
+    -2.4% revenues in 2010
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.8  $  15.8  $  17.8      +0.0      +2.0
+  FY2011E = FY10 $15.56B × (1 + 1.5%: no FY11 sales guide in numbers, Q1 2011 organic growth, applied to the year); split pro rata to 2010 net sales by operating segment, as reported
+  Q1 2011 (2011-04-28): net sales $3.99B +4.3%; organic +1.5%;
+  gross margin 58.36% (-87.0bp), operating margin 22.91% (-187.0bp);
+  EPS $1.16 vs $1.21 (-4.1%), all excluding restructuring and other items
+  Activity: Q1 2011 volume +2.0% excluding divested businesses, pricing -0.5%, foreign exchange +3.0%; organic sales growth is the release's own organic figure; diluted EPS $1.16 as reported ($0.69 a year ago); the year-ago quarter's leave out the one-time charge for the transition to hyperinflationary accounting in Venezuela; the release: 'Organic sales (Net sales excluding foreign exchange, acquisitions and divestments) grew 1.5%.'
+  FY11 guide (Q1 2011 release): no EPS or sales range in numbers; in words: 'achieve our profit target of mid-single digit earnings per share growth for the year'; gross margin (a component: display only): 'we expect gross profit margin to remain at around the first quarter level throughout the rest of 2011'
+
+  FY2011E EPS check:  $15.8B × 22.0% pre-tax × (1−32.6%) ÷ 0.497B  =  $4.73  (FY2011E: no EPS range in numbers for the year, FY10's $4.84 stands)
+  FY2013E BEAR check: $15.8B × 22.0% ÷ 0.477B  =  $4.92  (scenario $4.68)
+  FY2013E BULL check: $17.8B × 22.4% ÷ 0.477B  =  $5.64  (scenario $5.96)
+  Every 1pp of pre-tax margin ≈ $0.21 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                +2.0%    ≥4.0%    ≥7.0%    ≥9.0%     +1.5%  ⚠ BEAR  █░░░
+  Volume growth (ex divested)         +2.0%    ≥4.0%    ≥6.0%    ≥7.0%     +2.0%  ⚠ BEAR  █░░░
+  Net sales growth                    -6.0%   ≥-1.0%    ≥3.0%    ≥8.0%     +4.3%  ▲ BULL  ███░
+  Op. margin chg (ex items)         -340.0bp  ≥-120.0bp  ≥100.0bp  ≥170.0bp  -187.0bp  ⚠ BEAR  █░░░
+  Gross margin chg (ex items)       -60.0bp  ≥10.0bp  ≥90.0bp  ≥160.0bp   -87.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.28 / 4.00  (back-solved from $87 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.20  →  Adj composite 1.78  →  Gap -0.50  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 net sales +1.5%, organic +3.0%; Q1 organic +1.5%, operating margin 22.91% (-187bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.9x FY11E vs a 20.0x 10-yr median (25th percentile of its own range)  (+0.42 × 25%  =  +0.105)
+    -  Growth vs own history: no FY11 sales guide in numbers, Q1 2011 organic sales +1.5% vs a 6.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY10 free cash flow $2.66B (operating cash flow $3.211B less capital spending $0.550B), dividend $2.27 a year, The 2010 Program authorizes the repurchase of up to 40 million shares of the Company’s common stock  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +1.5%     +2.0%   +0.5%  Price increases stop sticking
+  Volume growth (ex divested)          +2.0%     +2.0%   +0.0%  Consumers trade down or buy less
+  Net sales growth                     +4.3%     -6.0%  -10.3%  A stronger dollar cuts foreign sales
+  Op. margin chg (ex items)         -187.0bp  -340.0bp  -153.0bp  Costs and advertising outgrow sales
+  Gross margin chg (ex items)        -87.0bp   -60.0bp  +27.0bp  Material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers consumer products
+
+  Bear composite:  1.00  →  Bear scenario price: ~$86  (model)  /  $76 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Organic sales growth went from +1.0% (Q4 2010) to +1.5% (Q1 2011);
+  the bear case needs EPS (-4.1% now) and sales
+  (+4.3% now) to give way as well. Consumers buy toothpaste, soap and
+  pet food every week; the bear needs volumes to fall and material costs to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.84  (FY2011E: no EPS range in numbers for the year, FY10's $4.84 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2001 27.9x, 2002 20.3x, 2003 20.0x, 2004 17.8x, 2005 18.4x, 2006 18.5x, 2007 19.1x, 2008 14.2x, 2009 12.6x, 2010 15.2x, 2011 15.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $87 vs Updated EPP $87:  -1%  ✓ BELOW panic floor — deep-value zone
+  Bear $76 vs Updated EPP $87:  -13%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         4.0       +2.5   BASE floor (vs +2 now)
+  Volume growth (ex divested)                  4.0       +2.0   BASE floor (vs +2 now)
+  Net sales growth                            -1.0       -5.3   BASE floor (vs +4 now)
+  Op. margin chg (ex items)                 -120.0      +67.0   BASE floor (vs -187 now)
+  Gross margin chg (ex items)                 10.0      +97.0   BASE floor (vs -87 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.84 × (1+1.4%)² = $4.98
+  At 20x P/E (conservative):  $100/share
+  + Cumul. dividends (2yr):  +$4.68/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $100  (▲13 from $87)
+  Conservative total return:  +21% over 2yr  = +10%/yr
+
+  At 17.9x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2013E EPS of $4.09,
+  i.e. -8.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $73.12  –  $87.46  (at 94th pct of range)
+  Annual dividend:      $2.27/share  (yield 2.6%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.41
+  1-sigma range (1yr):  $73  –  $100  ($87 ± 16%)
+  2-sigma range (1yr):  $59  –  $114
+  ────────────────────────────────────────────────────────────
+  Bear $76 requires:  ~0.8σ price move  (within normal vol range)
+  A consumer products company with a 0.4 beta: the stock is +17% off its October
+  low while Organic sales growth went from +1.0% (Q4 2010) to +1.5% (Q1 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.68  16.2x  $     76    57.2%     13.3%   +43.9pp  EPS -1.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        5.18  20.0x  $    104    31.9%     46.5%   -14.5pp  EPS +3.4%/yr (Q1 organic sales + margin + buyback); P/E at its 10-yr median
+  BULL        5.96  22.7x  $    135     9.1%     33.8%   -24.7pp  EPS +11.0%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.44  25.1x  $    162     1.7%      6.4%    -4.7pp  EPS +15.3%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $92  /  Market EV: $114  /  Current: $87
+  Conservative EV (2yr, ④): $100 + $4.68 divs = $104 total value
+  Downside (→ Bear $76): 12.2%   Upside (→ Bull $135): 56.0%   Ratio B 0.22x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $87 the market needs $114 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.28 against a model
+  read of 1.78: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.22x      -1%    -0.50  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.04x      -1%    +0.01  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.42x      -1%    -0.94  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.16x      -1%    -0.40  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.28x      -1%    -0.60  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.22x      -1%    -0.20  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.22x     -15%    -0.50  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.22x      -1%    -0.13  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2011 print — the next read on organic sales (+1.5% now) and the gross margin (-87.0bp now)
+  (2) Margins — operating -187.0bp in Q1 2011 (excluding restructuring and other items): pricing, material costs and advertising
+  (3) The FY11 outlook, in words only (Q1 2011 release): 'achieve our profit target of mid-single digit earnings per share growth for the year'
+  (4) Q2 2011 volume against pricing — +2.0% and -0.5% in Q1 2011
+  (5) Capital return at 18x — The 2010 Program authorizes the repurchase of up to 40 million shares of the Company’s common stock: management's own read of the multiple
+  ◉ BUY  |  EPP floor $87  |  ADD below ~$88  |  TRIM above $135
+════════════════════════════════════════════════════════════════════════
+

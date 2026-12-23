@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KMB",
+ "company": "Kimberly-Clark Corporation",
+ "as_of": "2022-09-02",
+ "price_date": "2022-09-02",
+ "price": 126.48,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded health and hygiene products signals with Kimberly-Clark's rule-T thresholds; calendar fiscal year",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'a global company focused on delivering products and solutions that provide better care for a better world' 'We operate in highly competitive domestic and international markets against well-known, branded products and low-cost or private label products.' 'Significant increases in prices for raw materials, energy, transportation or other necessary supplies or services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2021 10-K, which does not use 'cyclical', so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty; ECOMMERCE read on the 10-K: out of scope, a sales channel for goods Kimberly-Clark makes, not a shop, mall or distributor it runs: household products are sold to retailers 'as well as through other distributors and e-commerce', and 'a growing e-commerce marketplace' is named among the uncertainties of its competitive strategy ('E-commerce potentially intensifies competition by simplifying distribution and lowering barriers to entry.') (the FY2021 10-K); STREAMING read on the 10-K: out of scope: the FY2021 10-K does not use the word; ENERGY_TRANSITION read on the 10-K: out of scope, a buyer of energy with no oil, gas or coal reserves: 'Our manufacturing operations utilize electricity, natural gas and petroleum-based fuels.' (the FY2021 10-K); EV read on the 10-K: out of scope, no maker of vehicles, car parts or fuel: the FY2021 10-K does not mention electric vehicles; CRYPTO read on the 10-K: out of scope, no payments, banking or exchange business: the FY2021 10-K does not mention cryptocurrency or blockchain",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'a global company focused on delivering products and solutions that provide better care for a better world' 'We operate in highly competitive domestic and international markets against well-known, branded products and low-cost or private label products.' 'Significant increases in prices for raw materials, energy, transportation or other necessary supplies or services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2021 10-K, which does not use 'cyclical', so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty; ECOMMERCE read on the 10-K: out of scope, a sales channel for goods Kimberly-Clark makes, not a shop, mall or distributor it runs: household products are sold to retailers 'as well as through other distributors and e-commerce', and 'a growing e-commerce marketplace' is named among the uncertainties of its competitive strategy ('E-commerce potentially intensifies competition by simplifying distribution and lowering barriers to entry.') (the FY2021 10-K); STREAMING read on the 10-K: out of scope: the FY2021 10-K does not use the word; ENERGY_TRANSITION read on the 10-K: out of scope, a buyer of energy with no oil, gas or coal reserves: 'Our manufacturing operations utilize electricity, natural gas and petroleum-based fuels.' (the FY2021 10-K); EV read on the 10-K: out of scope, no maker of vehicles, car parts or fuel: the FY2021 10-K does not mention electric vehicles; CRYPTO read on the 10-K: out of scope, no payments, banking or exchange business: the FY2021 10-K does not mention cryptocurrency or blockchain. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.44x; +28% to EPP floor; model-vs-market gap -1.32; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.44,
+  "ratio_b_fmt": "4.44x",
+  "epp": 98.6,
+  "epp_gap_pct": 28.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.1,
+  "adj_composite": 2.45,
+  "market_composite": 3.77,
+  "adj_gap": -1.32,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 5.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.7,
+    "pe": 16.7,
+    "price": 62,
+    "desc": "EPS -20.2%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.73,
+    "pe": 19.5,
+    "price": 131,
+    "desc": "EPS +7.8%/yr (FY22 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.73,
+    "pe": 21.0,
+    "price": 141,
+    "desc": "EPS +7.8%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.79,
+    "pe": 22.0,
+    "price": 149,
+    "desc": "EPS +8.2%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.44,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.76,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 14.71,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 6.32,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.44,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.44,
+   "epp_gap_pct": 9.0,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.44,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "KMB (retrospective, 2022-09-02) ✕ AVOID — Ratio B 4.44x (51.0% downside to Bear $62 / +11.5% upside to Bull $141) | Adj composite 2.45 vs market 3.77: gap -1.32 [OVERVALUED] | +28% above the EPP floor $99 (17x FY22E $5.80) | Conservative 2-yr case: +5.0% total (+2.5%/yr) | At 21.8x FY22E the 15% hurdle price $167 sits above the BULL case; organic sales +9.2% and volume -1.0% in Q2 2022, forward revenues +5-7% (FY22 organic sales guide); no disruption theme in the registry is live for a health and hygiene products company on this date.",
+ "sources": [
+  {
+   "id": "KC90",
+   "published": "2022-02-11",
+   "filed": "accepted 2022-02-10 16:44 ET, after the close: counts from 2022-02-11",
+   "title": "Kimberly-Clark FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578522000010/0000055785-22-000010.txt",
+   "supports": "three years of statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC89",
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 08:07 ET, before the open",
+   "title": "Kimberly-Clark Q4 2021 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578522000006/0000055785-22-000006.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC64",
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 12:05 ET, during the session",
+   "title": "Kimberly-Clark FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000017/0000055785-17-000017.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC69",
+   "published": "2018-02-08",
+   "filed": "accepted 2018-02-08 10:52 ET, during the session",
+   "title": "Kimberly-Clark FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578518000014/0000055785-18-000014.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC75",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-07 10:35 ET, during the session",
+   "title": "Kimberly-Clark FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578519000013/0000055785-19-000013.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC80",
+   "published": "2020-02-14",
+   "filed": "accepted 2020-02-13 16:28 ET, after the close: counts from 2020-02-14",
+   "title": "Kimberly-Clark FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578520000016/0000055785-20-000016.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC85",
+   "published": "2021-02-11",
+   "filed": "accepted 2021-02-11 13:31 ET, during the session",
+   "title": "Kimberly-Clark FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578521000016/0000055785-21-000016.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC54",
+   "published": "2015-02-18",
+   "filed": "accepted 2015-02-18 09:11 ET, before the open",
+   "title": "Kimberly-Clark FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578515000014/0000055785-15-000014.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC59",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 11:19 ET, during the session",
+   "title": "Kimberly-Clark FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578516000138/0000055785-16-000138.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC40",
+   "published": "2013-01-25",
+   "filed": "accepted 2013-01-25 09:20 ET, before the open",
+   "title": "Kimberly-Clark Q4 2012 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578513000005/0000055785-13-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC53",
+   "published": "2015-01-23",
+   "filed": "accepted 2015-01-23 08:41 ET, before the open",
+   "title": "Kimberly-Clark Q4 2014 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578515000005/0000055785-15-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC58",
+   "published": "2016-01-25",
+   "filed": "accepted 2016-01-25 08:50 ET, before the open",
+   "title": "Kimberly-Clark Q4 2015 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578516000126/0000055785-16-000126.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC63",
+   "published": "2017-01-24",
+   "filed": "accepted 2017-01-24 08:40 ET, before the open",
+   "title": "Kimberly-Clark Q4 2016 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578517000007/0000055785-17-000007.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC68",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-23 08:25 ET, before the open",
+   "title": "Kimberly-Clark Q4 2017 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578518000005/0000055785-18-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC74",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-23 08:29 ET, before the open",
+   "title": "Kimberly-Clark Q4 2018 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578519000004/0000055785-19-000004.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC79",
+   "published": "2020-01-23",
+   "filed": "accepted 2020-01-23 08:51 ET, before the open",
+   "title": "Kimberly-Clark Q4 2019 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578520000007/0000055785-20-000007.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC84",
+   "published": "2021-01-25",
+   "filed": "accepted 2021-01-25 08:36 ET, before the open",
+   "title": "Kimberly-Clark Q4 2020 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578521000007/0000055785-21-000007.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC91",
+   "published": "2022-04-22",
+   "filed": "accepted 2022-04-22 08:22 ET, before the open",
+   "title": "Kimberly-Clark Q1 2022 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578522000032/0000055785-22-000032.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC92",
+   "published": "2022-07-26",
+   "filed": "accepted 2022-07-26 08:19 ET, before the open",
+   "title": "Kimberly-Clark Q2 2022 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578522000053/0000055785-22-000053.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC14",
+   "published": "2007-07-24",
+   "filed": "accepted 2007-07-24 09:01 ET, before the open",
+   "title": "Kimberly-Clark Q2 2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578507000139/0000055785-07-000139.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-09-02",
+   "title": "Yahoo Finance daily prices, Kimberly-Clark Corporation common stock (NYSE: KMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KMB/history",
+   "supports": "close $126.48 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2012-09-04 (prices as traded on each day; the days before 2014-11-03 with the health care business)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

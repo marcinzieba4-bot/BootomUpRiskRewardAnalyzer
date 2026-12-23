@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  KO  ·  The Coca-Cola Company  ·  $37.05  ·  RETROSPECTIVE as of 2013-01-25
+  Signal: ✕ AVOID   Ratio B: 3.02x   Adj gap: -0.51  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2013-01-25; latest print Q3 2012 (Oct 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Eurasia and Africa            $  2.85  $ 2.85  $ 3.46    +0.00    +0.61
+    +10.8% revenue in FY11
+  Europe                        $  5.06  $ 5.06  $ 6.15    +0.00    +1.09
+    +8.0% revenue in FY11
+  Latin America                 $  4.67  $ 4.67  $ 5.67    +0.00    +1.00
+    +13.5% revenue in FY11
+  North America                 $ 21.79  $21.79  $26.47    +0.00    +4.68
+    +84.6% revenue in FY11
+  Pacific                       $  5.78  $ 5.78  $ 7.02    +0.00    +1.24
+    +10.4% revenue in FY11
+  Bottling Investments          $  9.01  $ 9.01  $10.95    +0.00    +1.94
+    +3.5% revenue in FY11
+  Corporate                     $  0.17  $ 0.17  $ 0.20    +0.00    +0.03
+    +72.8% revenue in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 49.33  $49.33  $59.92    +0.00   +10.59
+  FY2012E = FY11 $46.542B × (1 + 6.0%: the Q3 2012 net revenue growth excluding currency (no revenue guide), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY11 revenues from third parties by operating segment (FY2011 10-K)
+  Q3 2012 (Oct 16): net revenue $12.340B +0.8% YoY (+6% excluding currency); unit case volume +4%;
+  gross margin 60.67% (+47.5bp); operating margin 22.63% (+14.8bp); EPS $0.50 vs $0.48 (+4.2%)
+  Revenue: net operating revenues $12,340M vs $12,248M a year earlier; +6% excluding currency ('% Change - Currency Neutral After Considering Items (Non-GAAP): net operating revenues 6'); unit case volume +4% ('The Coca-Cola Company reported strong worldwide volume growth of 4% in the third quarter'); operating income as reported $2,793M vs $2,754M (after items impacting comparability, a hedge mark-to-market among them, $2,790M vs $2,966M); diluted EPS as reported $0.50 vs $0.48 (after those items $0.51 vs $0.52); diluted shares 4,587M
+  FY12: no revenue, EPS or margin guide in numbers; the latest outlook sentence (Q3 2012 release, 2012-10-16, display only): 'we estimate currency will have a mid single-digit unfavorable impact on operating income in the fourth quarter and for the full year.' — a currency effect on operating income, no field; BASE takes Q3 2012 net revenue growth excluding currency
+
+  FY2012E EPS check:  $49.330B × 24.6% pre-tax × (1−24.5%) ÷ 4.587B  =  $2.00  (FY2012E: no EPS guide in numbers, FY11's GAAP $1.85 stands (the company's $1.92 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  FY2014E BEAR check: $49.330B × 24.6% ÷ 4.519B  =  $2.03  (scenario $0.99)
+  FY2014E BULL check: $59.920B × 25.0% ÷ 4.519B  =  $2.50  (scenario $2.21)
+  Every 1pp of pre-tax margin ≈ $0.081 EPS ≈ $1.53/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Unit case volume growth                +0.0%     ≥2.0%     ≥4.0%     ≥9.0%     +4.0%  ▲ BULL  ███░
+  Gross margin change                 -440.0bp  ≥-190.0bp   ≥70.0bp  ≥430.0bp   +47.5bp  ◦ BASE  ██░░
+  Net revenue growth                     -8.0%    ≥-2.0%     ≥4.0%    ≥12.0%     +0.8%  ◦ BASE  ██░░
+  SG&A growth less revenue growth       +7.0pp    ≤5.0pp    ≤2.0pp   ≤-3.0pp    +1.6pp  ▲ BULL  ███░
+  Operating margin change             -1330.0bp  ≥-670.0bp  ≥-10.0bp  ≥920.0bp   +14.8bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.03 / 4.00  (back-solved from $37.05 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.52  →  Gap -0.51  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 unit case volume +5%, net operating revenues $46.542B (+32.5%) (FY2011 10-K); Q3 unit case volume +4% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.0x FY12E vs a 18.9x 10-yr median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    -  Growth vs own history: Q3 2012 net revenue growth excluding currency (no revenue guide) +6% vs a 7.5% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  Cash, short-term investments and marketable securities $18.083B, loans, notes and long-term debt $32.730B (Q3 2012), FY11 free cash flow $6.554B (operating cash flow $9,474M less purchases of property, plant and equipment $2,920M (FY2011 10-K)), dividend $1.02 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Unit case volume growth                +4.0%     +0.0%   -4.0%  Consumers cut back or switch
+  Gross margin change                  +47.5bp  -440.0bp  -487.5bp  Input costs, bottler consolidation
+  Net revenue growth                     +0.8%     -8.0%   -8.8%  A stronger dollar, weaker pricing
+  SG&A growth less revenue growth       +1.6pp    +7.0pp  +5.4pp  Marketing outruns revenue
+  Operating margin change              +14.8bp  -1330.0bp  -1344.8bp  Costs outrun concentrate pricing
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20.92  (model)  /  $12.77 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: unit case volume went from +4% (Q2 2012) to +4% YoY (Q3 2012), net revenue +0.8%;
+  the bear case needs volume stalling while SG&A (+1.6pp against revenue now) outruns
+  sales, with the operating margin (+14.8bp now) giving way. A beverage company's trouble shows up in unit cases
+  before earnings; the bear needs consumers to turn away or bottlers to cut.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.85  (FY2012E: no EPS guide in numbers, FY11's GAAP $1.85 stands (the company's $1.92 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2003 19.0x, 2004 18.8x, 2005 18.6x, 2006 16.9x, 2007 17.0x, 2008 13.0x, 2009 12.4x, 2010 9.9x, 2011 16.6x, 2012 18.1x, 2013 20.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31.45/share
+  Current $37.05 vs Updated EPP $31.45:  +18%  moderate distance to floor
+  Bear $12.77 vs Updated EPP $31.45:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Unit case volume growth                        2.0       -2.0   BASE floor (vs +4 now)
+  Gross margin change                         -190.0     -237.5   BASE floor (vs +48 now)
+  Net revenue growth                            -2.0       -2.8   BASE floor (vs +1 now)
+  SG&A growth less revenue growth                5.0       +3.4   BASE floor (vs +2 now)
+  Operating margin change                     -670.0     -684.8   BASE floor (vs +15 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.85 × (1+4.7%)² = $2.03
+  At 18x P/E (conservative):  $36.53/share
+  + Cumul. dividends (2yr):  +$2.10/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $36.53  (▼0.52 from $37.05)
+  Conservative total return:  +4% over 2yr  = +2%/yr
+
+  4.7% EPS growth is what is left once the premium multiple (20.0x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2014E EPS of $1.94,
+  i.e. 2.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $33.51  –  $40.67  (at 49th pct of range)
+  Annual dividend:      $1.02/share  (yield 2.8%)
+  Realized vol:         13% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $32.16  –  $41.94  ($37.05 ± 13%)
+  2-sigma range (1yr):  $27.27  –  $46.83
+  ────────────────────────────────────────────────────────────
+  Bear $12.77 requires:  ~5.0σ price move  (unusual — requires fundamental break)
+  A concentrate and bottling business sold in more than 200 countries: the stock is +10% off its January
+  low (52 weeks) while unit case volume went from +4% (Q2 2012) to +4% YoY (Q3 2012), net revenue +0.8%.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.99   12.9x  $  12.77     9.3%      4.4%    +4.8pp  EPS -26.9%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        2.11   18.9x  $  39.88    32.4%     15.5%   +16.9pp  EPS +6.7%/yr (Q3 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        2.21   20.4x  $  45.08    49.1%     54.1%    -5.0pp  EPS +9.3%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.97   23.1x  $  68.61     9.3%     26.0%   -16.7pp  EPS +26.7%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $42.58  /  Market EV: $48.95  /  Current: $37.05
+  Conservative EV (2yr, ④): $36.53 + $2.10 divs = $38.63 total value
+  Downside (→ Bear $12.77): 65.5%   Upside (→ Bull $45.08): 21.7%   Ratio B 3.02x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $37.05 the market needs $49.00 in two years —
+  above the BULL case. That is a market composite of 3.03 against a model
+  read of 2.52: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.02x     +18%    -0.51  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.42x     +18%    -0.07  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     5.56x     +18%    -0.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.54x     +18%    -0.42  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.69x     +18%    -0.60  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.02x     +18%    -0.21  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.02x      +0%    -0.51  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.02x     +18%    -0.19  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (mid-February) — net revenue against the Q3 2012 net revenue growth excluding currency (no revenue guide): +6% YoY
+  (2) Gross margin — +47.5bp in Q3 2012: input costs and consolidated bottlers against pricing
+  (3) A numeric FY12 guide — none in scope: Coca-Cola gives no revenue, EPS or margin outlook in numbers
+  (4) Price, mix, currency and bottlers bought or sold — unit case volume +4% in Q3 2012 against net revenue +0.8%: no figure stated for structural changes
+  (5) Capital structure at 20x — dividend $0.255 a quarter; repurchases: 'Year-to-date net share repurchases totaled $2.3 billion.' (Q3 2012 release)
+  ✕ AVOID  |  EPP floor $31.45  |  ADD below ~$33.90  |  TRIM above $45.08
+════════════════════════════════════════════════════════════════════════
+

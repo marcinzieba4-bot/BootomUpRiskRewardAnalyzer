@@ -1,0 +1,319 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KO",
+ "company": "The Coca-Cola Company",
+ "as_of": "2013-01-11",
+ "price_date": "2013-01-11",
+ "price": 36.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage company signals with Coca-Cola's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Coca-Cola Company is the world's largest beverage company.' 'The nonalcoholic beverage segment of the commercial beverage industry is highly competitive.' 'Obesity and other health concerns may reduce demand for some of our products.' (the FY2011 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); no live disruption theme covers a beverage company (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; the FY2011 10-K does not contain the word cloud (asserted)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Coca-Cola Company is the world's largest beverage company.' 'The nonalcoholic beverage segment of the commercial beverage industry is highly competitive.' 'Obesity and other health concerns may reduce demand for some of our products.' (the FY2011 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); no live disruption theme covers a beverage company (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; the FY2011 10-K does not contain the word cloud (asserted)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.95x; +17% to EPP floor; model-vs-market gap -0.50; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.95,
+  "ratio_b_fmt": "2.95x",
+  "epp": 31.45,
+  "epp_gap_pct": 17.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.02,
+  "adj_composite": 2.52,
+  "market_composite": 3.02,
+  "adj_gap": -0.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.99,
+    "pe": 12.9,
+    "price": 12.77,
+    "desc": "EPS -26.9%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.11,
+    "pe": 18.9,
+    "price": 39.88,
+    "desc": "EPS +6.7%/yr (Q3 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.21,
+    "pe": 20.4,
+    "price": 45.08,
+    "desc": "EPS +9.3%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.97,
+    "pe": 23.1,
+    "price": 68.61,
+    "desc": "EPS +26.7%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.37,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.49,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.59,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.2,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": -0.2,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 17.4,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KO (retrospective, 2013-01-11) ✕ AVOID — Ratio B 2.95x (65.4% downside to Bear $12.77 / +22.1% upside to Bull $45.08) | Adj composite 2.52 vs market 3.02: gap -0.50 [OVERVALUED] | +17% above the EPP floor $31.45 (17x FY12E $1.85) | Conservative 2-yr case: +4.7% total (+2.3%/yr) | At 20.0x FY12E the 15% hurdle price $48.81 sits above the BULL case; net revenue +0.8% YoY in Q3 2012, forward revenues +6% (Q3 2012 net revenue growth excluding currency (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "KO46",
+   "published": "2012-08-23",
+   "filed": "accepted 2012-08-23 13:59 ET, during the session",
+   "title": "Coca-Cola 8-K of 2012-08-23 (exhibit 99.1): share and per-share data for the split",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134412000040/0000021344-12-000040.txt",
+   "supports": "FY2011 per share as recast"
+  },
+  {
+   "id": "KO42",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-23 14:07 ET, during the session",
+   "title": "The Coca-Cola Company FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134412000007/0000021344-12-000007.txt",
+   "supports": "history vintage FY2011 (2007-2011); the dividend; the 'why'"
+  },
+  {
+   "id": "KO9",
+   "published": "2004-02-11",
+   "filed": "accepted 2004-02-11 07:10 ET, before the open",
+   "title": "Coca-Cola Q4 2003 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746904003942/0001047469-04-003942.txt",
+   "supports": "2002's EPS after items impacting comparability; rule T: operating margin 2003"
+  },
+  {
+   "id": "KO10",
+   "published": "2005-02-16",
+   "filed": "accepted 2005-02-16 07:22 ET, before the open",
+   "title": "Coca-Cola Q4 2004 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746905004004/0001047469-05-004004.txt",
+   "supports": "2003's EPS after items impacting comparability; rule T: operating margin 2004"
+  },
+  {
+   "id": "KO11",
+   "published": "2006-02-07",
+   "filed": "accepted 2006-02-07 07:09 ET, before the open",
+   "title": "Coca-Cola Q4 2005 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465906006325/0001104659-06-006325.txt",
+   "supports": "2004's EPS after items impacting comparability; rule T: operating margin 2005"
+  },
+  {
+   "id": "KO12",
+   "published": "2007-02-14",
+   "filed": "accepted 2007-02-14 07:22 ET, before the open",
+   "title": "Coca-Cola Q4 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465907010602/0001104659-07-010602.txt",
+   "supports": "2005's and 2006's EPS after items impacting comparability; rule T: operating margin 2006"
+  },
+  {
+   "id": "KO13",
+   "published": "2007-02-21",
+   "filed": "accepted 2007-02-21 15:53 ET, during the session",
+   "title": "The Coca-Cola Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746907001328/0001047469-07-001328.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006, unit case volume 2005 and 2006; the dividend; the 'why'"
+  },
+  {
+   "id": "KO16",
+   "published": "2008-02-13",
+   "filed": "accepted 2008-02-13 07:12 ET, before the open",
+   "title": "Coca-Cola Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312508028404/0001193125-08-028404.txt",
+   "supports": "Q4 2007: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO17",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 16:13 ET, after the close: counts from 2008-02-29",
+   "title": "The Coca-Cola Company FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312508041768/0001193125-08-041768.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "KO22",
+   "published": "2009-02-12",
+   "filed": "accepted 2009-02-12 08:05 ET, before the open",
+   "title": "Coca-Cola Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465909008570/0001104659-09-008570.txt",
+   "supports": "Q4 2008: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO23",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-26 14:42 ET, during the session",
+   "title": "The Coca-Cola Company FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746909001875/0001047469-09-001875.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "KO30",
+   "published": "2010-02-09",
+   "filed": "accepted 2010-02-09 07:34 ET, before the open",
+   "title": "Coca-Cola Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465910005529/0001104659-10-005529.txt",
+   "supports": "Q4 2009: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO31",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 09:39 ET, during the session",
+   "title": "The Coca-Cola Company FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746910001476/0001047469-10-001476.txt",
+   "supports": "history vintage FY2009 (2005-2009); the dividend; the 'why'; the agreement with Coca-Cola Enterprises"
+  },
+  {
+   "id": "KO37",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 11:29 ET, during the session",
+   "title": "The Coca-Cola Company FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746911001506/0001047469-11-001506.txt",
+   "supports": "history vintage FY2010 (2006-2010); the dividend; the 'why'"
+  },
+  {
+   "id": "KO41",
+   "published": "2012-02-07",
+   "filed": "accepted 2012-02-07 08:22 ET, before the open",
+   "title": "Coca-Cola Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465912007148/0001104659-12-007148.txt",
+   "supports": "Q4 2011: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO43",
+   "published": "2012-04-17",
+   "filed": "accepted 2012-04-17 09:14 ET, before the open",
+   "title": "Coca-Cola Q1 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134412000017/0000021344-12-000017.txt",
+   "supports": "Q1 2012: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO44",
+   "published": "2012-07-17",
+   "filed": "accepted 2012-07-17 08:08 ET, before the open",
+   "title": "Coca-Cola Q2 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134412000034/0000021344-12-000034.txt",
+   "supports": "Q2 2012: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO47",
+   "published": "2012-10-16",
+   "filed": "accepted 2012-10-16 07:54 ET, before the open",
+   "title": "Coca-Cola Q3 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134412000048/0000021344-12-000048.txt",
+   "supports": "Q3 2012: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO45",
+   "published": "2012-07-27",
+   "filed": "accepted 2012-07-27 13:57 ET, during the session",
+   "title": "Coca-Cola 8-K of 2012-07-27 (Item 5.03): the two-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465912051772/0001104659-12-051772.txt",
+   "supports": "the split's record and distribution dates"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-01-11",
+   "title": "Yahoo Finance daily prices, KO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KO/history",
+   "supports": "close $36.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-01-13"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

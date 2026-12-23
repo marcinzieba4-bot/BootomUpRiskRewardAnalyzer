@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDLZ",
+ "company": "Mondelēz International, Inc.",
+ "as_of": "2026-12-11",
+ "price_date": "2026-12-11",
+ "price": 64.59,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals with the company's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our core business is making and selling chocolate, biscuits and baked snacks, with additional businesses in adjacent, locally relevant categories including gum & candy, cheese & grocery and powdered beverages around the world.' 'We operate in a highly competitive industry where we face risks related to the execution of our strategy as well as our ability or willingness to respond, timely or otherwise, to channel shifts, pricing and other competitive pressures.' (the FY2025 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': not this company's business (packaged food); the FY2025 10-K names the cloud only for its own systems ('Our use of technologies such as cloud-based services and applications continues to evolve'); ECOMMERCE: the company makes packaged food and sells it through retailers, so it is not a business e-commerce displaces, and no heading of the FY2025 10-K's risk factors names e-commerce (the competition risk's names 'channel shifts'); a sentence there does: 'The rapid growth of some channels, such as discounters and digital commerce, may impact our current operations or strategies more quickly than we planned for, create consumer price deflation, alter the buying behavior of consumers or disrupt our retail customer relationships.'; STREAMING: the FY2025 10-K does not contain the word streaming; ENERGY_TRANSITION: the FY2025 10-K says 'Decreased agricultural productivity caused by such physical risks has limited and in the future may continue to limit the availability of the commodities we purchase and use', a risk to its ingredients, and the company holds no fuel reserves; EV: the FY2025 10-K does not mention electric vehicles, and the company makes no vehicle, vehicle part or fuel; CRYPTO: the FY2025 10-K does not mention cryptocurrencies, blockchain or digital currencies, and the company runs no payment or trading network; GENAI: the FY2025 10-K names artificial intelligence as a tool, and as a risk to its brands, its data security and its compliance costs ('the rapid evolution and increased adoption of artificial intelligence may intensify our cybersecurity risks'), not as a substitute for its products; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': in scope, as it names snacks, and the FY2025 10-K names it among the shifts in consumer preferences ('For example, consumers have increasingly focused on well-being, including by reducing their consumption of sodium, processed foods and foods with added sugar, using weight-loss drugs and examining the source and authenticity of ingredients in the foods they consume.'), so it is on the watch list: company-acknowledged, no market read, text only",
+  "theme_watch": [
+   {
+    "theme": "GLP1",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the company's own FY2025 10-K, under 'We must correctly predict, identify, interpret and meet changes in consumer preferences and demand and offer new and improved products that meet those changes.', says 'For example, consumers have increasingly focused on well-being, including by reducing their consumption of sodium, processed foods and foods with added sugar, using weight-loss drugs and examining the source and authenticity of ingredients in the foods they consume.' The stock trades at 34.2x FY26E — a premium. Re-file as DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs into Mondelēz International's own multiple."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our core business is making and selling chocolate, biscuits and baked snacks, with additional businesses in adjacent, locally relevant categories including gum & candy, cheese & grocery and powdered beverages around the world.' 'We operate in a highly competitive industry where we face risks related to the execution of our strategy as well as our ability or willingness to respond, timely or otherwise, to channel shifts, pricing and other competitive pressures.' (the FY2025 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': not this company's business (packaged food); the FY2025 10-K names the cloud only for its own systems ('Our use of technologies such as cloud-based services and applications continues to evolve'); ECOMMERCE: the company makes packaged food and sells it through retailers, so it is not a business e-commerce displaces, and no heading of the FY2025 10-K's risk factors names e-commerce (the competition risk's names 'channel shifts'); a sentence there does: 'The rapid growth of some channels, such as discounters and digital commerce, may impact our current operations or strategies more quickly than we planned for, create consumer price deflation, alter the buying behavior of consumers or disrupt our retail customer relationships.'; STREAMING: the FY2025 10-K does not contain the word streaming; ENERGY_TRANSITION: the FY2025 10-K says 'Decreased agricultural productivity caused by such physical risks has limited and in the future may continue to limit the availability of the commodities we purchase and use', a risk to its ingredients, and the company holds no fuel reserves; EV: the FY2025 10-K does not mention electric vehicles, and the company makes no vehicle, vehicle part or fuel; CRYPTO: the FY2025 10-K does not mention cryptocurrencies, blockchain or digital currencies, and the company runs no payment or trading network; GENAI: the FY2025 10-K names artificial intelligence as a tool, and as a risk to its brands, its data security and its compliance costs ('the rapid evolution and increased adoption of artificial intelligence may intensify our cybersecurity risks'), not as a substitute for its products; GLP1 (from 2023-08-08), scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': in scope, as it names snacks, and the FY2025 10-K names it among the shifts in consumer preferences ('For example, consumers have increasingly focused on well-being, including by reducing their consumption of sodium, processed foods and foods with added sugar, using weight-loss drugs and examining the source and authenticity of ingredients in the foods they consume.'), so it is on the watch list: company-acknowledged, no market read, text only. durable franchise (obsolescence risk 2/5); price rich; Ratio B 38.01x; +101% to EPP floor; model-vs-market gap -0.67; conservative 2yr -30%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 38.01,
+  "ratio_b_fmt": "38.01x",
+  "epp": 32.13,
+  "epp_gap_pct": 101.0,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.75,
+  "sca": -0.036,
+  "adj_composite": 2.514,
+  "market_composite": 3.18,
+  "adj_gap": -0.67,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -30.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.58,
+    "pe": 18.5,
+    "price": 11,
+    "desc": "EPS -44.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.01,
+    "pe": 21.3,
+    "price": 43,
+    "desc": "EPS +3.2%/yr (FY26 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.15,
+    "pe": 30.5,
+    "price": 66,
+    "desc": "EPS +6.6%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.98,
+    "pe": 33.5,
+    "price": 133,
+    "desc": "EPS +45.0%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 38.01,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 7.23,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 15.72,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 38.01,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 38.01,
+   "epp_gap_pct": 70.9,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 38.01,
+   "epp_gap_pct": 101.0,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -30.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MDLZ (retrospective, 2026-12-11) ✕ AVOID — Ratio B 38.01x (83.0% downside to Bear $11 / +2.2% upside to Bull $66) | Adj composite 2.51 vs market 3.18: gap -0.67 [OVERVALUED] | +101% above the EPP floor $32 (17x FY26E $1.89) | Conservative 2-yr case: -30.5% total (-15.2%/yr) | At 34.2x FY26E the 15% hurdle price $85 sits above the BULL case; organic net revenues +2.1% and volume/mix +1.8pp in Q3 FY26, forward revenues +0-2% (FY26 organic net revenue guide); GLP-1 drugs are live and company-acknowledged; no dated evidence ties the multiple to them.",
+ "sources": [
+  {
+   "id": "KFT148",
+   "published": "2026-02-04",
+   "filed": "accepted 2026-02-04 12:39 ET, during the session",
+   "title": "Mondelēz International, Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/0001628280-26-005345.txt",
+   "supports": "the statements of its three fiscal years; history vintage"
+  },
+  {
+   "id": "KFT57",
+   "published": "2012-10-02",
+   "filed": "accepted 2012-10-01 17:12 ET, after the close: counts from 2012-10-02",
+   "title": "Mondelēz International, Inc. 8-K: the spin-off of Kraft Foods Group completed; the change of name (Items 1.01, 2.01, 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512411522/0001193125-12-411522.txt",
+   "supports": "the spin-off, effective after the close of 2012-10-01, and the company's name"
+  },
+  {
+   "id": "KFT140",
+   "published": "2026-02-04",
+   "filed": "accepted 2026-02-03 16:17 ET, after the close: counts from 2026-02-04",
+   "title": "Mondelēz International, Inc. Q4 FY25 results (October - December 2025; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005016/0001628280-26-005016.txt",
+   "supports": "Q4 FY25: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares, the fiscal year; the outlook"
+  },
+  {
+   "id": "KFT141",
+   "published": "2026-04-29",
+   "filed": "accepted 2026-04-28 16:07 ET, after the close: counts from 2026-04-29",
+   "title": "Mondelēz International, Inc. Q1 FY26 results (January - March 2026; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026027915/0001628280-26-027915.txt",
+   "supports": "Q1 FY26: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT142",
+   "published": "2026-07-29",
+   "filed": "accepted 2026-07-28 16:09 ET, after the close: counts from 2026-07-29",
+   "title": "Mondelēz International, Inc. Q2 FY26 results (April - June 2026; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026050157/0001628280-26-050157.txt",
+   "supports": "Q2 FY26: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT143",
+   "published": "2026-10-30",
+   "filed": "accepted 2026-10-29 16:09 ET, after the close: counts from 2026-10-30",
+   "title": "Mondelēz International, Inc. Q3 FY26 results (July - September 2026; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026068233/0001628280-26-068233.txt",
+   "supports": "Q3 FY26: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT149",
+   "published": "2026-07-29",
+   "filed": "accepted 2026-07-28 16:18 ET, after the close: counts from 2026-07-29",
+   "title": "Mondelēz International, Inc. Q2 FY26 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026050179/0001628280-26-050179.txt",
+   "supports": "the dividend declared on 2026-07-28"
+  },
+  {
+   "id": "KFT56",
+   "published": "2012-09-14",
+   "filed": "accepted 2012-09-14 08:37 ET, before the open",
+   "title": "Kraft Foods Inc. 8-K: trading of the two companies' shares through the spin-off (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512391742/0001193125-12-391742.txt",
+   "supports": "the symbol MDLZ from 2012-10-02"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-12-11",
+   "title": "Yahoo Finance daily prices, Mondelēz International, Inc. common stock (NASDAQ: MDLZ) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDLZ/history",
+   "supports": "close $64.59 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-12-12"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2027 after 2026 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
