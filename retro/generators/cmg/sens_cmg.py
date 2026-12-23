@@ -2,7 +2,7 @@
 """How far each CMG judgement call moves the classes: rebuild the dates with one encoding changed (in memory, into a scratch folder)
 and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31
+    python3 retro/generators/cmg/sens_cmg.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31 adds that range's calls
 
 PART of PARTS (1 2, then 2 2) runs a share of the list, so that no run is long.
 """
@@ -84,6 +84,14 @@ V = [("base", None, None, None),
      ("the P/E window without the first six months of trading", None, (WIN, 'window = [d for d in days if d >= "2006-07-26"]'), None),
      ("rule T on 2002-2006, without the prospectus's 2001", None, None,
       (('-60.0, 90.0, 230.0, 540.0', '0.0, 120.0, 240.0, 540.0'), ('11.0, 31.0, 52.0, 94.0', '13.0, 31.0, 49.0, 56.0'), ('20.0, 260.0, 500.0, 1160.0', '140.0, 260.0, 380.0, 1020.0')))]
+if END > "2010":              # the calls of 2010-2013
+    prelim = '    if [w for w in facts["quarter_words"] if w["published"] <= as_of and w["quarter"] not in {p["quarter"] for p in public}]:\n'
+    V += [("the EPS of FY11 without the $0.05 investment loss ($6.81)", lambda f: eps(f, {"2011": 6.81}), None, None),
+          ("the EPS of FY12 with the $0.10 of 2012 tax credits booked in 2013 ($8.85)", lambda f: eps(f, {"2012": 8.85}), None, None),
+          ("the preliminary Q4 2012 figures as fields: $6.80 plus $1.92-1.97, revenue +17.2%", None,
+           ((NOW, NOW + prelim + "        eps_now = 8.745\n"), (FWD, FWD + "\n" + prelim + "        fwd = [17.2] * 2")), None),
+          ("the net share change since FY06, after the listing year", None, None,
+           (BB, "BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[2006], max(SHARES_HIST) - 2006)"))]
 for lab, n in (("BEAR", 1), ("XBULL", 4)):
     V.append((f"every data signal at {lab}", None, None, (SCORE, SCORE + f"    if xbull_f != 4.0:\n        return {n}\n")))
 

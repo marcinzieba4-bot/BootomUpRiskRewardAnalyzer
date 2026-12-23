@@ -5433,4 +5433,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: comparable restaurant sales, restaurant level margin, revenue, restaurants in operation, operating margin; rule T on 2001-2006.
   CHEAP 91, FAIR 8, RICH 6; BUY on all 105. BULL (+77% to +131%/yr) starts at the first profit, $0.24, and carries most CHEAP calls (a known limitation).
   Every release is after the close: two count on their week's last day (2008-02-15, 2009-10-23). Kind DURABLE, risk 2; no theme live.
+  2010-2013: 209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_cmg_2010.py` on top of `gen_cmg.py` (check with the later one). README "CMG 2010-2013".
+  EPS as reported ($3.95, $5.64, $6.76, $8.75), 2005 kept at $0.66; still no guide in numbers. Each year from the latest 10-K that reports it (2004: FY2008 10-K).
+  The preliminary Q4 2012 results (8-K, public 2013-01-22) are words until the print (`quarter_words`); as fields they would move 2 dates to CHEAP.
+  CLOUD (2012-10-30) read on the FY2011 and FY2012 10-Ks: out of scope. Next: ECOMMERCE from 2015-01-01 needs `theme_reads` and `THEMES_READ`.
+  RICH 162, CHEAP 29, FAIR 18; BUY 193, ACCUMULATE 16. The tier carries no information: BULL starts at 2004's $0.24.
 <!-- CMG notes end -->

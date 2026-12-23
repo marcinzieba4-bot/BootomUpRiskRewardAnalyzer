@@ -8356,6 +8356,10 @@ try:
                  prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED",
                  prev_fy_growth=-60.0, prev_fy_comps=-60, prev_fy_restaurants=1, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", cash_m=9999.0, debt_m=9999.0, fcf_m=-9999.0, margin_signal_name="PLANTED")
+        # CMG 2010-2013: also a later cash label and cloud reading, and later words on the fourth quarters from the cutoff's year on
+        v.update(cash_label="PLANTED", theme_reads={"CLOUD": "PLANTED"})
+        f["quarter_words"] = [x for x in f["quarter_words"] if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "quarter": f"Q4 {int(cutoff[:4]) + n}", "words": ["PLANTED"]} for n in (-1, 0, 1)]
         for k in ("capital_returns", "share_classes"):
             f[k] = [x for x in f[k] if x["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})

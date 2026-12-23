@@ -21,6 +21,11 @@ built or scored):
   - guided margin step: none; the margin signal takes the latest quarter's operating-margin change;
   - dividend: none.
 
+2010-2013 adds three encodings (decided before any of its dates was built or scored): words on one quarter, published before its print
+('quarter_words', the preliminary Q4 2012 results), are shown until that print and give no field (the COST rule); a vintage names its cash
+line in its 10-K's terms ('cash_label'); and from CLOUD's 2012-10-30 the 'why' quotes both live themes' scopes and what the vintage 10-K
+says of the cloud ('theme_reads', the SBUX and COST rule): CLOUD is scoped to on-premise IT, so the watch list stays empty.
+
 The kind is DURABLE. The builder refuses guides, events, splits and changes of company name until their encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a print, where it is the first
@@ -28,6 +33,7 @@ trading day after it (the print's own day if it falls on the week's last trading
 
 Usage
   python3 retro/build_cmg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_cmg.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CMG/<AS_OF>
 """
 import argparse
@@ -56,7 +62,7 @@ ENGINE_THRESHOLDS = {"comps": (7, 10, 14, 24), "rl_margin": (-60, 90, 230, 540),
                      "op_margin": (20, 260, 500, 1160)}
 RULE_T_KEYS = {"comps": 1, "rl_margin": 10, "revenue": 1, "restaurants": 1, "op_margin": 10}       # rounding unit
 # the live themes this builder has read for a restaurant company
-THEMES_READ = ["OFFSHORE"]
+THEMES_READ = ["OFFSHORE", "CLOUD"]
 COSTS = ("food", "labor", "occupancy", "other")
 growth = lambda a, b: (b / a - 1) * 100
 rl_margin = lambda t: (t["rev"] - sum(t[k] for k in COSTS)) / t["rev"] * 100      # revenue less restaurant operating costs, over revenue
@@ -166,6 +172,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert str(cur_fy) in look, (as_of, "the latest print gives no outlook for the current fiscal year")
     guide_text = (f"No {fy_now} EPS, revenue or margin guide in numbers. Outlook ({latest['source']}), components, no field: "
                   + "; ".join(f"{y}: " + ", ".join(f"'{w}'" for w in ws) for y, ws in sorted(look.items()) if int(y) >= cur_fy))
+    said = [w for w in facts.get("quarter_words", []) if w["published"] <= as_of and w["quarter"] not in {p["quarter"] for p in public}]
+    for w in said:                           # words on one quarter stand until its print; a quarter's range is no fiscal-year guide
+        guide_text += f"; preliminary {w['quarter']} figures, no field: " + ", ".join(f"'{x}'" for x in w["words"]) + f" ({w['source']})"
     margin_guided = False                    # no margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -214,6 +223,11 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE, the one theme live, "
            f"is scoped to '{live[0][2]}'), so the watch list is empty")
+    if len(live) == 2:                       # CLOUD, live from 2012-10-30: out of scope, read on the vintage 10-K's own words
+        assert "CLOUD" in h.get("theme_reads", {}), (as_of, "CLOUD is live: the vintage needs its 10-K's cloud reading")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date ("
+               + "; ".join(f"{k} is scoped to '{sc}'" for _, k, sc in live)
+               + f"; Chipotle sells meals in its restaurants, not IT, and {h['theme_reads']['CLOUD']}), so the watch list is empty")
     cat3 = f"(3) {fy_now} EPS against {fy_last}'s ${money(eps_now)} — the company gives no fiscal-year EPS guide in numbers"
     cat4 = (f"(4) Food costs — {latest['food_pct']:.1f}% of revenue in {latest['quarter']} against {latest['food_pct_prior']:.1f}% a year before; "
             f"labor {latest['labor_pct']:.1f}% against {latest['labor_pct_prior']:.1f}%")
@@ -228,7 +242,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the {'open' if late else 'close'})"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], ret["source"], share["source"]]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [w["source"] for w in said] + [public[i - 1]["source"], ret["source"], share["source"]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "CG0", "published": as_of, "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/CMG/history",
@@ -323,7 +337,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(L["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_growth']:+.1f}% on comparable restaurant sales {h['prev_fy_comps']:+g}%, {h['prev_fy_restaurants']} company-operated restaurants at the year's end; {L['quarter'].split()[0]} restaurants {L['restaurants_pct']:+.1f}%")}
-BALANCE_TEXT    = {R(f"Balance sheet ({h['published_note']}): cash and securities ${h['cash_m']:.1f}M, deemed landlord financing ${h['debt_m']:.1f}M, free cash flow ${h['fcf_m']:.1f}M, no dividend")}
+BALANCE_TEXT    = {R(f"Balance sheet ({h['published_note']}): {h.get('cash_label', 'cash and securities')} ${h['cash_m']:.1f}M, deemed landlord financing ${h['debt_m']:.1f}M, free cash flow ${h['fcf_m']:.1f}M, no dividend")}
 VOLUMES_TEXT    = {R("; ".join(vol_bits))}
 CAPITAL_RETURN  = {R(ret["text"])}
 THEME_FACTORS   = {R(factors)}

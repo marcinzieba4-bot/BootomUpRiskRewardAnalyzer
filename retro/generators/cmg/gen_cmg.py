@@ -12,7 +12,7 @@ typed; every quoted sentence is asserted present in its own filing word for word
     python3 -I retro/generators/cmg/gen_cmg.py --filings <dir> [--out retro/facts/CMG.json] [--check]
     python3 -I retro/tools/verbatim.py <dir>/checklist_cmg.json
 
-To extend the sheet: add the new filings to SRC, a vintage() per 10-K, a prt() per release, and move CUT.
+2010-2013 is gen_cmg_2010.py, which loads this file; --check here then reports a difference, because the sheet holds the later range too.
 """
 import argparse
 import datetime as dt

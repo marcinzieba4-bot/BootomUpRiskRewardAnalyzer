@@ -2,7 +2,7 @@
 """CMG controls (retro/README.md, "CMG"): alter one value of each fact published by END and check that no model dated before its publication
 changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
-    python3 retro/generators/cmg/controls_cmg.py [START END]      # default 2008-01-01 2009-12-31
+    python3 retro/generators/cmg/controls_cmg.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31
 """
 import contextlib, copy, functools, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -54,6 +54,12 @@ for i, v in enumerate(facts0["history_vintages"]):
 for k in ("capital_returns", "share_classes"):
     for i, d in enumerate(facts0[k]):
         C.append((f"{k.replace('_', ' ')} of {d['published']}", d["published"], lambda f, i=i, k=k: f[k][i].update(text="CTRL")))
+for i, d in enumerate(facts0.get("quarter_words", [])):
+    C.append((f"{d['quarter']} preliminary words", d["published"], lambda f, i=i: f["quarter_words"][i].update(words=["CTRL"])))
+for i, v in enumerate(facts0["history_vintages"]):
+    if v.get("theme_reads"):                    # read from the later of the vintage's date and CLOUD's first live date
+        C.append((f"{v['fy_label']} vintage, its cloud reading", max(v["published"], B.TAXO["themes"]["CLOUD"]["live_from"]),
+                  lambda f, i=i: f["history_vintages"][i]["theme_reads"].update(CLOUD="CTRL")))
 C = [c for c in C if (START if START > "2008-01-01" else "") <= c[1] <= END]       # a later range alters the facts of its own years
 base = build_all(facts0)
 

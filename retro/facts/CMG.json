@@ -127,6 +127,167 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312509259436/0001193125-09-259436-index.htm",
    "supports": "the Class B shares converted one for one into a single class of common stock, NYSE: CMG",
    "filed": "accepted 2009-12-23 17:22 ET (after the close), so dated the next trading day"
+  },
+  "CG19": {
+   "published": "2010-02-12",
+   "title": "Chipotle Q4 2009 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510028723/0001193125-10-028723-index.htm",
+   "supports": "Q4 2009 and full-year 2009 results; outlook for 2010",
+   "filed": "accepted 2010-02-11 16:14 ET (after the close), so dated the next trading day"
+  },
+  "CG20": {
+   "published": "2010-02-19",
+   "title": "Chipotle FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510035029/0001193125-10-035029-index.htm",
+   "supports": "five-year selected data, 2005-2009; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2010-02-19 13:29 ET (during market hours)"
+  },
+  "CG21": {
+   "published": "2010-04-22",
+   "title": "Chipotle Q1 2010 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510088901/0001193125-10-088901-index.htm",
+   "supports": "Q1 2010 results; outlook for 2010",
+   "filed": "accepted 2010-04-21 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG22": {
+   "published": "2010-07-23",
+   "title": "Chipotle Q2 2010 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510163828/0001193125-10-163828-index.htm",
+   "supports": "Q2 2010 results; outlook for 2010",
+   "filed": "accepted 2010-07-22 16:14 ET (after the close), so dated the next trading day"
+  },
+  "CG23": {
+   "published": "2010-07-27",
+   "title": "Chipotle Q2 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510167036/0001193125-10-167036-index.htm",
+   "supports": "the additional $100 million of share repurchases announced on July 22, 2010",
+   "filed": "accepted 2010-07-27 11:55 ET (during market hours)"
+  },
+  "CG24": {
+   "published": "2010-10-22",
+   "title": "Chipotle Q3 2010 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510233682/0001193125-10-233682-index.htm",
+   "supports": "Q3 2010 results; outlook for 2010 and 2011",
+   "filed": "accepted 2010-10-21 16:23 ET (after the close), so dated the next trading day"
+  },
+  "CG25": {
+   "published": "2011-02-11",
+   "title": "Chipotle Q4 2010 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511030662/0001193125-11-030662-index.htm",
+   "supports": "Q4 2010 and full-year 2010 results; outlook for 2011",
+   "filed": "accepted 2011-02-10 16:17 ET (after the close), so dated the next trading day"
+  },
+  "CG26": {
+   "published": "2011-02-17",
+   "title": "Chipotle FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511039010/0001193125-11-039010-index.htm",
+   "supports": "five-year selected data, 2006-2010; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2011-02-17 15:19 ET (during market hours)"
+  },
+  "CG27": {
+   "published": "2011-04-21",
+   "title": "Chipotle Q1 2011 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511103906/0001193125-11-103906-index.htm",
+   "supports": "Q1 2011 results; outlook for 2011",
+   "filed": "accepted 2011-04-20 17:44 ET (after the close), so dated the next trading day"
+  },
+  "CG28": {
+   "published": "2011-07-20",
+   "title": "Chipotle Q2 2011 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511191338/0001193125-11-191338-index.htm",
+   "supports": "Q2 2011 results; outlook for 2011",
+   "filed": "accepted 2011-07-19 16:13 ET (after the close), so dated the next trading day"
+  },
+  "CG29": {
+   "published": "2011-10-21",
+   "title": "Chipotle Q3 2011 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511276032/0001193125-11-276032-index.htm",
+   "supports": "Q3 2011 results; outlook for 2011 and 2012",
+   "filed": "accepted 2011-10-20 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG30": {
+   "published": "2012-02-02",
+   "title": "Chipotle Q4 2011 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512034342/0001193125-12-034342-index.htm",
+   "supports": "Q4 2011 and full-year 2011 results; outlook for 2012; an additional $100 million of share repurchases",
+   "filed": "accepted 2012-02-01 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG31": {
+   "published": "2012-02-13",
+   "title": "Chipotle FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512052969/0001193125-12-052969-index.htm",
+   "supports": "five-year selected data, 2007-2011; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2012-02-10 17:21 ET (after the close), so dated the next trading day"
+  },
+  "CG32": {
+   "published": "2012-04-20",
+   "title": "Chipotle Q1 2012 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512170678/0001193125-12-170678-index.htm",
+   "supports": "Q1 2012 results; outlook for 2012",
+   "filed": "accepted 2012-04-19 16:09 ET (after the close), so dated the next trading day"
+  },
+  "CG33": {
+   "published": "2012-07-20",
+   "title": "Chipotle Q2 2012 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512307477/0001193125-12-307477-index.htm",
+   "supports": "Q2 2012 results; outlook for 2012",
+   "filed": "accepted 2012-07-19 16:16 ET (after the close), so dated the next trading day"
+  },
+  "CG34": {
+   "published": "2012-10-19",
+   "title": "Chipotle Q3 2012 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512427225/0001193125-12-427225-index.htm",
+   "supports": "Q3 2012 results; outlook for 2012 and 2013; an additional $100 million of share repurchases",
+   "filed": "accepted 2012-10-18 16:13 ET (after the close), so dated the next trading day"
+  },
+  "CG35": {
+   "published": "2012-11-23",
+   "title": "Chipotle 8-K, share repurchases, November 20, 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312512479073/0001193125-12-479073-index.htm",
+   "supports": "a further $100 million of share repurchases",
+   "filed": "accepted 2012-11-21 17:55 ET (after the close), so dated the next trading day"
+  },
+  "CG36": {
+   "published": "2013-01-22",
+   "title": "Chipotle 8-K, preliminary results for Q4 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513017524/0001193125-13-017524-index.htm",
+   "supports": "ranges and preliminary figures for Q4 2012",
+   "filed": "accepted 2013-01-18 16:58 ET (after the close), so dated the next trading day"
+  },
+  "CG37": {
+   "published": "2013-02-06",
+   "title": "Chipotle Q4 2012 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513039155/0001193125-13-039155-index.htm",
+   "supports": "Q4 2012 and full-year 2012 results; outlook for 2013; an additional $100 million of share repurchases",
+   "filed": "accepted 2013-02-05 18:34 ET (after the close), so dated the next trading day"
+  },
+  "CG38": {
+   "published": "2013-02-11",
+   "title": "Chipotle FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513046377/0001193125-13-046377-index.htm",
+   "supports": "five-year selected data, 2008-2012; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2013-02-08 17:19 ET (after the close), so dated the next trading day"
+  },
+  "CG39": {
+   "published": "2013-04-19",
+   "title": "Chipotle Q1 2013 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513161142/0001193125-13-161142-index.htm",
+   "supports": "Q1 2013 results; outlook for 2013",
+   "filed": "accepted 2013-04-18 17:57 ET (after the close), so dated the next trading day"
+  },
+  "CG40": {
+   "published": "2013-07-19",
+   "title": "Chipotle Q2 2013 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513294493/0001193125-13-294493-index.htm",
+   "supports": "Q2 2013 results; outlook for 2013",
+   "filed": "accepted 2013-07-18 17:58 ET (after the close), so dated the next trading day"
+  },
+  "CG41": {
+   "published": "2013-10-18",
+   "title": "Chipotle Q3 2013 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513402765/0001193125-13-402765-index.htm",
+   "supports": "Q3 2013 results; outlook for 2013 and 2014",
+   "filed": "accepted 2013-10-17 17:57 ET (after the close), so dated the next trading day"
   }
  },
  "rule_t": {
@@ -863,6 +1024,419 @@
     "cfo": 198507,
     "capex": 152101
    }
+  },
+  {
+   "published": "2010-02-19",
+   "published_note": "FY2009 10-K",
+   "fy_label": "FY09",
+   "sources": [
+    "CG3",
+    "CG13",
+    "CG20"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2004": 0.24,
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95
+   },
+   "eps_gaap": {
+    "2004": 0.24,
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95
+   },
+   "eps_sources": {
+    "2004": "CG13",
+    "2005": "CG3",
+    "2006": "CG20",
+    "2007": "CG20",
+    "2008": "CG20",
+    "2009": "CG20"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2004": 470.721,
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417
+   },
+   "diluted_shares_m": {
+    "2004": 25.52,
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY05 from the FY2008 10-K), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the history starts with FY04, the first year after losses",
+   "prev_fy_op_margin": 13.42,
+   "prev_fy_op_margin_note": "FY09 income from operations over total revenue (CG20)",
+   "prev_fy_pretax_margin": 13.45,
+   "prev_fy_pretax_margin_note": "FY09 income before income taxes over total revenue (CG20)",
+   "prev_fy_growth": 14.0,
+   "prev_fy_comps": 2.2,
+   "prev_fy_restaurants": 956,
+   "tax_rate": 0.3789,
+   "tax_note": "FY09 provision over income before income taxes (CG20)",
+   "groups": [
+    [
+     "Restaurant sales",
+     1518.417,
+     14.0
+    ]
+   ],
+   "groups_basis": "FY09 revenue by line of the statement of income",
+   "cash_m": 269.6,
+   "debt_m": 3.9,
+   "fcf_m": 143.5,
+   "why": "A restaurant company (the FY2009 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'all report into a single segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment in the wake of the economic downturn was widely reported in 2009 and according to some forecasts will continue during 2010.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 1518417,
+     "food": 466027,
+     "labor": 385072,
+     "occupancy": 114218,
+     "other": 174581,
+     "op": 203705
+    },
+    "pretax": 204225,
+    "tax": 77380,
+    "cfo": 260673,
+    "capex": 117198
+   }
+  },
+  {
+   "published": "2011-02-17",
+   "published_note": "FY2010 10-K",
+   "fy_label": "FY10",
+   "sources": [
+    "CG3",
+    "CG13",
+    "CG20",
+    "CG26"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2004": 0.24,
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64
+   },
+   "eps_gaap": {
+    "2004": 0.24,
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64
+   },
+   "eps_sources": {
+    "2004": "CG13",
+    "2005": "CG3",
+    "2006": "CG26",
+    "2007": "CG26",
+    "2008": "CG26",
+    "2009": "CG26",
+    "2010": "CG26"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2004": 470.721,
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922
+   },
+   "diluted_shares_m": {
+    "2004": 25.52,
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY06 from the FY2008 and FY2009 10-Ks), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the history starts with FY04, the first year after losses",
+   "prev_fy_op_margin": 15.68,
+   "prev_fy_op_margin_note": "FY10 income from operations over total revenue (CG26)",
+   "prev_fy_pretax_margin": 15.74,
+   "prev_fy_pretax_margin_note": "FY10 income before income taxes over total revenue (CG26)",
+   "prev_fy_growth": 20.9,
+   "prev_fy_comps": 9.4,
+   "prev_fy_restaurants": 1084,
+   "tax_rate": 0.3808,
+   "tax_note": "FY10 provision over income before income taxes (CG26)",
+   "groups": [
+    [
+     "Revenue",
+     1835.922,
+     20.9
+    ]
+   ],
+   "groups_basis": "FY10 revenue by line of the statement of income",
+   "cash_m": 349.6,
+   "debt_m": 3.8,
+   "fcf_m": 176.0,
+   "why": "A restaurant company (the FY2010 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'all report into a single segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment in the wake of the economic downturn has been widely reported over the past two years and according to some forecasts will continue during 2011.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 1835922,
+     "food": 561107,
+     "labor": 453573,
+     "occupancy": 128933,
+     "other": 202904,
+     "op": 287831
+    },
+    "pretax": 289061,
+    "tax": 110080,
+    "cfo": 289191,
+    "capex": 113215
+   },
+   "cash_label": "cash and short-term investments"
+  },
+  {
+   "published": "2012-02-13",
+   "published_note": "FY2011 10-K",
+   "fy_label": "FY11",
+   "sources": [
+    "CG3",
+    "CG13",
+    "CG20",
+    "CG26",
+    "CG31"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2004": 0.24,
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76
+   },
+   "eps_gaap": {
+    "2004": 0.24,
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76
+   },
+   "eps_sources": {
+    "2004": "CG13",
+    "2005": "CG3",
+    "2006": "CG26",
+    "2007": "CG31",
+    "2008": "CG31",
+    "2009": "CG31",
+    "2010": "CG31",
+    "2011": "CG31"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2004": 470.721,
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548
+   },
+   "diluted_shares_m": {
+    "2004": 25.52,
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY07 from the FY2008, FY2009 and FY2010 10-Ks), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the history starts with FY04, the first year after losses",
+   "prev_fy_op_margin": 15.45,
+   "prev_fy_op_margin_note": "FY11 income from operations over total revenue (CG31)",
+   "prev_fy_pretax_margin": 15.41,
+   "prev_fy_pretax_margin_note": "FY11 income before income taxes over total revenue (CG31)",
+   "prev_fy_growth": 23.6,
+   "prev_fy_comps": 11.2,
+   "prev_fy_restaurants": 1230,
+   "tax_rate": 0.3854,
+   "tax_note": "FY11 provision over income before income taxes (CG31)",
+   "groups": [
+    [
+     "Revenue",
+     2269.548,
+     23.6
+    ]
+   ],
+   "groups_basis": "FY11 revenue by line of the statement of income",
+   "cash_m": 456.2,
+   "debt_m": 3.7,
+   "fcf_m": 259.9,
+   "why": "A restaurant company (the FY2011 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment in the wake of the economic downturn has been widely reported over the past three years and according to some forecasts will continue during 2012.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 2269548,
+     "food": 738720,
+     "labor": 543119,
+     "occupancy": 147274,
+     "other": 251208,
+     "op": 350562
+    },
+    "pretax": 349705,
+    "tax": 134760,
+    "cfo": 411096,
+    "capex": 151147
+   },
+   "cash_label": "cash and short-term investments",
+   "theme_reads": {
+    "CLOUD": "the FY2011 10-K does not contain the word cloud"
+   }
+  },
+  {
+   "published": "2013-02-11",
+   "published_note": "FY2012 10-K",
+   "fy_label": "FY12",
+   "sources": [
+    "CG3",
+    "CG13",
+    "CG20",
+    "CG26",
+    "CG31",
+    "CG38"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2004": 0.24,
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75
+   },
+   "eps_gaap": {
+    "2004": 0.24,
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75
+   },
+   "eps_sources": {
+    "2004": "CG13",
+    "2005": "CG3",
+    "2006": "CG26",
+    "2007": "CG31",
+    "2008": "CG38",
+    "2009": "CG38",
+    "2010": "CG38",
+    "2011": "CG38",
+    "2012": "CG38"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2004": 470.721,
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224
+   },
+   "diluted_shares_m": {
+    "2004": 25.52,
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY08 from the FY2008, FY2009, FY2010 and FY2011 10-Ks), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the history starts with FY04, the first year after losses",
+   "prev_fy_op_margin": 16.69,
+   "prev_fy_op_margin_note": "FY12 income from operations over total revenue (CG38)",
+   "prev_fy_pretax_margin": 16.76,
+   "prev_fy_pretax_margin_note": "FY12 income before income taxes over total revenue (CG38)",
+   "prev_fy_growth": 20.3,
+   "prev_fy_comps": 7.1,
+   "prev_fy_restaurants": 1410,
+   "tax_rate": 0.3926,
+   "tax_note": "FY12 provision over income before income taxes (CG38)",
+   "groups": [
+    [
+     "Revenue",
+     2731.224,
+     20.3
+    ]
+   ],
+   "groups_basis": "FY12 revenue by line of the statement of income",
+   "cash_m": 472.9,
+   "debt_m": 3.5,
+   "fcf_m": 222.9,
+   "why": "A restaurant company (the FY2012 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment has been reported to be impacting the economy to various degrees since the economic crisis of 2008 and 2009, and according to some forecasts will continue to do so during 2013.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 2731224,
+     "food": 891003,
+     "labor": 641836,
+     "occupancy": 171435,
+     "other": 286610,
+     "op": 455865
+    },
+    "pretax": 457685,
+    "tax": 179685,
+    "cfo": 419963,
+    "capex": 197037
+   },
+   "cash_label": "cash and short-term investments",
+   "theme_reads": {
+    "CLOUD": "the FY2012 10-K does not contain the word cloud"
+   }
   }
  ],
  "prints": [
@@ -1474,6 +2048,992 @@
    },
    "note": "",
    "next_print": "Q4 2009 results"
+  },
+  {
+   "quarter": "Q4 2009",
+   "q": 4,
+   "fy": 2009,
+   "published": "2010-02-12",
+   "source": "CG19",
+   "release_time": "accepted 2010-02-11 16:14 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 387544,
+     "food": 116463,
+     "labor": 99697,
+     "occupancy": 30417,
+     "other": 45955,
+     "op": 50385
+    },
+    "prior": {
+     "rev": 345344,
+     "food": 110944,
+     "labor": 91783,
+     "occupancy": 28351,
+     "other": 41369,
+     "op": 27874
+    },
+    "restaurants": 956,
+    "restaurants0": 837
+   },
+   "revenue_m": 387.544,
+   "revenue_pct": 12.2,
+   "comps_pct": 2.0,
+   "comps_prior": 3.5,
+   "rl_margin": 24.52,
+   "rl_margin_bp": 340.8,
+   "op_margin": 13.0,
+   "op_margin_bp": 493.0,
+   "restaurants": 956,
+   "restaurants_pct": 14.2,
+   "avg_sales_k": 1728,
+   "eps_q": 0.99,
+   "eps_q_prior": 0.52,
+   "diluted_shares_m": 31.904,
+   "food_pct": 30.1,
+   "food_pct_prior": 32.1,
+   "labor_pct": 25.7,
+   "labor_pct_prior": 26.6,
+   "driver": "Comparable restaurant sales growth was driven by the impact of menu price increases taken in the 4th quarter of 2008.",
+   "outlook": {
+    "2010": [
+     "120-130 new restaurant openings",
+     "Flat comparable restaurant sales",
+     "An effective tax rate of approximately 38.5%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2010 results",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 3.95,
+    "revenue_usd_m": 1518.417,
+    "diluted_shares_m": 32.102,
+    "normalization_note": "FY09 $3.95 as reported (CG19)",
+    "op_margin": 13.42,
+    "op_margin_note": "FY09 income from operations over total revenue (CG19)",
+    "pretax_margin": 13.45,
+    "pretax_margin_note": "FY09 income before income taxes over total revenue (CG19)",
+    "growth": 14.0,
+    "comps": 2.2,
+    "restaurants": 956,
+    "tax_rate": 0.3789,
+    "tax_note": "FY09 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "q": 1,
+   "fy": 2010,
+   "published": "2010-04-22",
+   "source": "CG21",
+   "release_time": "accepted 2010-04-21 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 409686,
+     "food": 123908,
+     "labor": 104017,
+     "occupancy": 31088,
+     "other": 43678,
+     "op": 61296
+    },
+    "prior": {
+     "rev": 354456,
+     "food": 109884,
+     "labor": 93567,
+     "occupancy": 26957,
+     "other": 40663,
+     "op": 41189
+    },
+    "restaurants": 976,
+    "restaurants0": 862
+   },
+   "revenue_m": 409.686,
+   "revenue_pct": 15.6,
+   "comps_pct": 4.3,
+   "comps_prior": 2.2,
+   "rl_margin": 26.12,
+   "rl_margin_bp": 259.2,
+   "op_margin": 14.96,
+   "op_margin_bp": 334.1,
+   "restaurants": 976,
+   "restaurants_pct": 13.2,
+   "avg_sales_k": 1736,
+   "eps_q": 1.19,
+   "eps_q_prior": 0.78,
+   "diluted_shares_m": 31.814,
+   "food_pct": 30.2,
+   "food_pct_prior": 31.0,
+   "labor_pct": 25.4,
+   "labor_pct_prior": 26.4,
+   "driver": "Comparable restaurant sales growth was driven by increased traffic in the quarter.",
+   "outlook": {
+    "2010": [
+     "120-130 new restaurant openings",
+     "Mid single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.5%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2010 results"
+  },
+  {
+   "quarter": "Q2 2010",
+   "q": 2,
+   "fy": 2010,
+   "published": "2010-07-23",
+   "source": "CG22",
+   "release_time": "accepted 2010-07-22 16:14 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 466841,
+     "food": 141922,
+     "labor": 114790,
+     "occupancy": 31772,
+     "other": 52968,
+     "op": 74959
+    },
+    "prior": {
+     "rev": 388836,
+     "food": 120207,
+     "labor": 95389,
+     "occupancy": 28167,
+     "other": 43845,
+     "op": 57322
+    },
+    "restaurants": 1001,
+    "restaurants0": 886
+   },
+   "revenue_m": 466.841,
+   "revenue_pct": 20.1,
+   "comps_pct": 8.7,
+   "comps_prior": 1.7,
+   "rl_margin": 26.86,
+   "rl_margin_bp": 82.5,
+   "op_margin": 16.06,
+   "op_margin_bp": 131.5,
+   "restaurants": 1001,
+   "restaurants_pct": 13.0,
+   "avg_sales_k": 1763,
+   "eps_q": 1.46,
+   "eps_q_prior": 1.1,
+   "diluted_shares_m": 31.802,
+   "food_pct": 30.4,
+   "food_pct_prior": 30.9,
+   "labor_pct": 24.6,
+   "labor_pct_prior": 24.5,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter.",
+   "outlook": {
+    "2010": [
+     "120-130 new restaurant openings",
+     "Mid to high single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.4%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2010 results"
+  },
+  {
+   "quarter": "Q3 2010",
+   "q": 3,
+   "fy": 2010,
+   "published": "2010-10-22",
+   "source": "CG24",
+   "release_time": "accepted 2010-10-21 16:23 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 476874,
+     "food": 145688,
+     "labor": 115234,
+     "occupancy": 32096,
+     "other": 51977,
+     "op": 77584
+    },
+    "prior": {
+     "rev": 387581,
+     "food": 119473,
+     "labor": 96419,
+     "occupancy": 28677,
+     "other": 44118,
+     "op": 54809
+    },
+    "restaurants": 1023,
+    "restaurants0": 911
+   },
+   "revenue_m": 476.874,
+   "revenue_pct": 23.0,
+   "comps_pct": 11.4,
+   "comps_prior": 2.7,
+   "rl_margin": 27.65,
+   "rl_margin_bp": 213.9,
+   "op_margin": 16.27,
+   "op_margin_bp": 212.8,
+   "restaurants": 1023,
+   "restaurants_pct": 12.3,
+   "avg_sales_k": 1806,
+   "eps_q": 1.52,
+   "eps_q_prior": 1.08,
+   "diluted_shares_m": 31.629,
+   "food_pct": 30.6,
+   "food_pct_prior": 30.8,
+   "labor_pct": 24.2,
+   "labor_pct_prior": 24.9,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter.",
+   "outlook": {
+    "2010": [
+     "120-130 new restaurant openings",
+     "High single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.3%"
+    ],
+    "2011": [
+     "135-145 new restaurant openings",
+     "Low single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.4%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2010 results"
+  },
+  {
+   "quarter": "Q4 2010",
+   "q": 4,
+   "fy": 2010,
+   "published": "2011-02-11",
+   "source": "CG25",
+   "release_time": "accepted 2011-02-10 16:17 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 482521,
+     "food": 149589,
+     "labor": 119532,
+     "occupancy": 33977,
+     "other": 54281,
+     "op": 73992
+    },
+    "prior": {
+     "rev": 387544,
+     "food": 116463,
+     "labor": 99697,
+     "occupancy": 30417,
+     "other": 45955,
+     "op": 50385
+    },
+    "restaurants": 1084,
+    "restaurants0": 956
+   },
+   "revenue_m": 482.521,
+   "revenue_pct": 24.5,
+   "comps_pct": 12.6,
+   "comps_prior": 2.0,
+   "rl_margin": 25.94,
+   "rl_margin_bp": 141.9,
+   "op_margin": 15.33,
+   "op_margin_bp": 233.3,
+   "restaurants": 1084,
+   "restaurants_pct": 13.4,
+   "avg_sales_k": 1840,
+   "eps_q": 1.47,
+   "eps_q_prior": 0.99,
+   "diluted_shares_m": 31.702,
+   "food_pct": 31.0,
+   "food_pct_prior": 30.1,
+   "labor_pct": 24.8,
+   "labor_pct_prior": 25.7,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter.",
+   "outlook": {
+    "2011": [
+     "135-145 new restaurant openings",
+     "Low single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.3%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2011 results",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 5.64,
+    "revenue_usd_m": 1835.922,
+    "diluted_shares_m": 31.735,
+    "normalization_note": "FY10 $5.64 as reported (CG25)",
+    "op_margin": 15.68,
+    "op_margin_note": "FY10 income from operations over total revenue (CG25)",
+    "pretax_margin": 15.74,
+    "pretax_margin_note": "FY10 income before income taxes over total revenue (CG25)",
+    "growth": 20.9,
+    "comps": 9.4,
+    "restaurants": 1084,
+    "tax_rate": 0.3808,
+    "tax_note": "FY10 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "q": 1,
+   "fy": 2011,
+   "published": "2011-04-21",
+   "source": "CG27",
+   "release_time": "accepted 2011-04-20 17:44 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 509384,
+     "food": 162908,
+     "labor": 125288,
+     "occupancy": 35315,
+     "other": 57385,
+     "op": 74821
+    },
+    "prior": {
+     "rev": 409686,
+     "food": 123908,
+     "labor": 104017,
+     "occupancy": 31088,
+     "other": 43678,
+     "op": 61296
+    },
+    "restaurants": 1095,
+    "restaurants0": 976
+   },
+   "revenue_m": 509.384,
+   "revenue_pct": 24.3,
+   "comps_pct": 12.4,
+   "comps_prior": 4.3,
+   "rl_margin": 25.22,
+   "rl_margin_bp": -89.2,
+   "op_margin": 14.69,
+   "op_margin_bp": -27.3,
+   "restaurants": 1095,
+   "restaurants_pct": 12.2,
+   "avg_sales_k": 1885,
+   "eps_q": 1.46,
+   "eps_q_prior": 1.19,
+   "diluted_shares_m": 31.717,
+   "food_pct": 32.0,
+   "food_pct_prior": 30.2,
+   "labor_pct": 24.6,
+   "labor_pct_prior": 25.4,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter.",
+   "outlook": {
+    "2011": [
+     "135-145 new restaurant openings",
+     "Mid single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 38.3%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2011 results"
+  },
+  {
+   "quarter": "Q2 2011",
+   "q": 2,
+   "fy": 2011,
+   "published": "2011-07-20",
+   "source": "CG28",
+   "release_time": "accepted 2011-07-19 16:13 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 571561,
+     "food": 188121,
+     "labor": 137705,
+     "occupancy": 36195,
+     "other": 62221,
+     "op": 83863
+    },
+    "prior": {
+     "rev": 466841,
+     "food": 141922,
+     "labor": 114790,
+     "occupancy": 31772,
+     "other": 52968,
+     "op": 74959
+    },
+    "restaurants": 1131,
+    "restaurants0": 1001
+   },
+   "revenue_m": 571.561,
+   "revenue_pct": 22.4,
+   "comps_pct": 10.0,
+   "comps_prior": 8.7,
+   "rl_margin": 25.77,
+   "rl_margin_bp": -108.4,
+   "op_margin": 14.67,
+   "op_margin_bp": -138.4,
+   "restaurants": 1131,
+   "restaurants_pct": 13.0,
+   "avg_sales_k": 1927,
+   "eps_q": 1.59,
+   "eps_q_prior": 1.46,
+   "diluted_shares_m": 31.761,
+   "food_pct": 32.9,
+   "food_pct_prior": 30.4,
+   "labor_pct": 24.1,
+   "labor_pct_prior": 24.6,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter.",
+   "outlook": {
+    "2011": [
+     "135-145 new restaurant openings",
+     "High single to low double digit comparable restaurant sales growth for the full year",
+     "An effective tax rate of approximately 38.2%"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'The loss resulted in a pre-tax charge of $2.4 million, or a diluted EPS impact of 5 cents.'",
+   "next_print": "Q3 2011 results"
+  },
+  {
+   "quarter": "Q3 2011",
+   "q": 3,
+   "fy": 2011,
+   "published": "2011-10-21",
+   "source": "CG29",
+   "release_time": "accepted 2011-10-20 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 591854,
+     "food": 195793,
+     "labor": 138046,
+     "occupancy": 37117,
+     "other": 63167,
+     "op": 98010
+    },
+    "prior": {
+     "rev": 476874,
+     "food": 145688,
+     "labor": 115234,
+     "occupancy": 32096,
+     "other": 51977,
+     "op": 77584
+    },
+    "restaurants": 1163,
+    "restaurants0": 1023
+   },
+   "revenue_m": 591.854,
+   "revenue_pct": 24.1,
+   "comps_pct": 11.3,
+   "comps_prior": 11.4,
+   "rl_margin": 26.65,
+   "rl_margin_bp": -100.5,
+   "op_margin": 16.56,
+   "op_margin_bp": 29.1,
+   "restaurants": 1163,
+   "restaurants_pct": 13.7,
+   "avg_sales_k": 1973,
+   "eps_q": 1.9,
+   "eps_q_prior": 1.52,
+   "diluted_shares_m": 31.832,
+   "food_pct": 33.1,
+   "food_pct_prior": 30.6,
+   "labor_pct": 23.3,
+   "labor_pct_prior": 24.2,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter as well as the impact of menu price increases implemented between March and August.",
+   "outlook": {
+    "2011": [
+     "Openings at or above the high end of our 135-145 opening range",
+     "Low double digit comparable restaurant sales growth for the full year",
+     "An effective tax rate of approximately 38.4%"
+    ],
+    "2012": [
+     "155-165 new restaurant openings",
+     "Low single digit comparable restaurant sales growth",
+     "An effective tax rate of approximately 39.2%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2011 results"
+  },
+  {
+   "quarter": "Q4 2011",
+   "q": 4,
+   "fy": 2011,
+   "published": "2012-02-02",
+   "source": "CG30",
+   "release_time": "accepted 2012-02-01 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 596749,
+     "food": 191898,
+     "labor": 142080,
+     "occupancy": 38647,
+     "other": 68435,
+     "op": 93868
+    },
+    "prior": {
+     "rev": 482521,
+     "food": 149589,
+     "labor": 119532,
+     "occupancy": 33977,
+     "other": 54281,
+     "op": 73992
+    },
+    "restaurants": 1230,
+    "restaurants0": 1084
+   },
+   "revenue_m": 596.749,
+   "revenue_pct": 23.7,
+   "comps_pct": 11.1,
+   "comps_prior": 12.6,
+   "rl_margin": 26.09,
+   "rl_margin_bp": 15.4,
+   "op_margin": 15.73,
+   "op_margin_bp": 39.5,
+   "restaurants": 1230,
+   "restaurants_pct": 13.5,
+   "avg_sales_k": 2013,
+   "eps_q": 1.81,
+   "eps_q_prior": 1.47,
+   "diluted_shares_m": 31.784,
+   "food_pct": 32.2,
+   "food_pct_prior": 31.0,
+   "labor_pct": 23.8,
+   "labor_pct_prior": 24.8,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter as well as the impact of menu price increases implemented between March and August.",
+   "outlook": {
+    "2012": [
+     "155-165 new restaurant openings",
+     "Mid-single digit comparable restaurant sales growth",
+     "Food inflation of mid-single digits from the fourth quarter food cost level",
+     "An effective tax rate of approximately 39.3%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2012 results",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 6.76,
+    "revenue_usd_m": 2269.548,
+    "diluted_shares_m": 31.775,
+    "normalization_note": "FY11 $6.76 as reported (CG30)",
+    "op_margin": 15.45,
+    "op_margin_note": "FY11 income from operations over total revenue (CG30)",
+    "pretax_margin": 15.41,
+    "pretax_margin_note": "FY11 income before income taxes over total revenue (CG30)",
+    "growth": 23.6,
+    "comps": 11.2,
+    "restaurants": 1230,
+    "tax_rate": 0.3854,
+    "tax_note": "FY11 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "q": 1,
+   "fy": 2012,
+   "published": "2012-04-20",
+   "source": "CG32",
+   "release_time": "accepted 2012-04-19 16:09 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 640603,
+     "food": 206590,
+     "labor": 151985,
+     "occupancy": 40509,
+     "other": 66179,
+     "op": 102224
+    },
+    "prior": {
+     "rev": 509384,
+     "food": 162908,
+     "labor": 125288,
+     "occupancy": 35315,
+     "other": 57385,
+     "op": 74821
+    },
+    "restaurants": 1262,
+    "restaurants0": 1095
+   },
+   "revenue_m": 640.603,
+   "revenue_pct": 25.8,
+   "comps_pct": 12.7,
+   "comps_prior": 12.4,
+   "rl_margin": 27.37,
+   "rl_margin_bp": 214.7,
+   "op_margin": 15.96,
+   "op_margin_bp": 126.9,
+   "restaurants": 1262,
+   "restaurants_pct": 15.3,
+   "avg_sales_k": 2072,
+   "eps_q": 1.97,
+   "eps_q_prior": 1.46,
+   "diluted_shares_m": 31.846,
+   "food_pct": 32.2,
+   "food_pct_prior": 32.0,
+   "labor_pct": 23.7,
+   "labor_pct_prior": 24.6,
+   "driver": "Comparable restaurant sales growth was primarily driven by increased traffic in the quarter as well as the impact of menu price increases implemented last year.",
+   "outlook": {
+    "2012": [
+     "155-165 new restaurant openings",
+     "Mid-single digit comparable restaurant sales growth",
+     "Food inflation of mid-single digits",
+     "An effective tax rate of approximately 39.0%"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'This includes a one-time catch-up adjustment of $5.6 million related to performance shares issued in 2010.'",
+   "next_print": "Q2 2012 results"
+  },
+  {
+   "quarter": "Q2 2012",
+   "q": 2,
+   "fy": 2012,
+   "published": "2012-07-20",
+   "source": "CG33",
+   "release_time": "accepted 2012-07-19 16:16 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 690932,
+     "food": 221517,
+     "labor": 159895,
+     "occupancy": 41758,
+     "other": 66353,
+     "op": 133790
+    },
+    "prior": {
+     "rev": 571561,
+     "food": 188121,
+     "labor": 137705,
+     "occupancy": 36195,
+     "other": 62221,
+     "op": 83863
+    },
+    "restaurants": 1316,
+    "restaurants0": 1131
+   },
+   "revenue_m": 690.932,
+   "revenue_pct": 20.9,
+   "comps_pct": 8.0,
+   "comps_prior": 10.0,
+   "rl_margin": 29.15,
+   "rl_margin_bp": 337.5,
+   "op_margin": 19.36,
+   "op_margin_bp": 469.1,
+   "restaurants": 1316,
+   "restaurants_pct": 16.4,
+   "avg_sales_k": 2106,
+   "eps_q": 2.56,
+   "eps_q_prior": 1.59,
+   "diluted_shares_m": 31.951,
+   "food_pct": 32.1,
+   "food_pct_prior": 32.9,
+   "labor_pct": 23.1,
+   "labor_pct_prior": 24.1,
+   "driver": "Comparable restaurant sales growth was primarily driven by the impact of menu price increases, most of which were taken in 2011, as well as from increased traffic.",
+   "outlook": {
+    "2012": [
+     "155-165 new restaurant openings",
+     "Mid-single digit comparable restaurant sales growth for the full year",
+     "An effective tax rate of approximately 39.0%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2012 results"
+  },
+  {
+   "quarter": "Q3 2012",
+   "q": 3,
+   "fy": 2012,
+   "published": "2012-10-19",
+   "source": "CG34",
+   "release_time": "accepted 2012-10-18 16:13 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 700528,
+     "food": 228566,
+     "labor": 162655,
+     "occupancy": 43777,
+     "other": 73728,
+     "op": 117663
+    },
+    "prior": {
+     "rev": 591854,
+     "food": 195793,
+     "labor": 138046,
+     "occupancy": 37117,
+     "other": 63167,
+     "op": 98010
+    },
+    "restaurants": 1350,
+    "restaurants0": 1163
+   },
+   "revenue_m": 700.528,
+   "revenue_pct": 18.4,
+   "comps_pct": 4.8,
+   "comps_prior": 11.3,
+   "rl_margin": 27.38,
+   "rl_margin_bp": 72.9,
+   "op_margin": 16.8,
+   "op_margin_bp": 23.7,
+   "restaurants": 1350,
+   "restaurants_pct": 16.1,
+   "avg_sales_k": 2119,
+   "eps_q": 2.27,
+   "eps_q_prior": 1.9,
+   "diluted_shares_m": 31.846,
+   "food_pct": 32.6,
+   "food_pct_prior": 33.1,
+   "labor_pct": 23.2,
+   "labor_pct_prior": 23.3,
+   "driver": "Comparable restaurant sales growth was primarily driven by the impact of increased traffic and to a lesser extent by menu price increases taken in the Pacific Region in 2012.",
+   "outlook": {
+    "2012": [
+     "New restaurant openings at, or above, the previously announced range of 155-165",
+     "Mid-single digit comparable restaurant sales growth for the full year",
+     "An effective tax rate of approximately 39.0%"
+    ],
+    "2013": [
+     "165-180 new restaurant openings",
+     "Flat to low-single digit comparable restaurant sales",
+     "Approximately the same effective tax rate as 2012"
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2012 results"
+  },
+  {
+   "quarter": "Q4 2012",
+   "q": 4,
+   "fy": 2012,
+   "published": "2013-02-06",
+   "source": "CG37",
+   "release_time": "accepted 2013-02-05 18:34 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 699161,
+     "food": 234330,
+     "labor": 167301,
+     "occupancy": 45391,
+     "other": 80350,
+     "op": 102188
+    },
+    "prior": {
+     "rev": 596749,
+     "food": 191898,
+     "labor": 142080,
+     "occupancy": 38647,
+     "other": 68435,
+     "op": 93868
+    },
+    "restaurants": 1410,
+    "restaurants0": 1230
+   },
+   "revenue_m": 699.161,
+   "revenue_pct": 17.2,
+   "comps_pct": 3.8,
+   "comps_prior": 11.1,
+   "rl_margin": 24.57,
+   "rl_margin_bp": -151.9,
+   "op_margin": 14.62,
+   "op_margin_bp": -111.4,
+   "restaurants": 1410,
+   "restaurants_pct": 14.6,
+   "avg_sales_k": 2113,
+   "eps_q": 1.95,
+   "eps_q_prior": 1.81,
+   "diluted_shares_m": 31.486,
+   "food_pct": 33.5,
+   "food_pct_prior": 32.2,
+   "labor_pct": 23.9,
+   "labor_pct_prior": 23.8,
+   "driver": "Comparable restaurant sales growth was primarily driven by the impact of increased traffic.",
+   "outlook": {
+    "2013": [
+     "165 – 180 new restaurant openings",
+     "Flat to low single digit comparable restaurant sales excluding additional menu price increases",
+     "An effective full year tax rate of approximately 38.5%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2013 results",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 8.75,
+    "revenue_usd_m": 2731.224,
+    "diluted_shares_m": 31.783,
+    "normalization_note": "FY12 $8.75 as reported (CG37)",
+    "op_margin": 16.69,
+    "op_margin_note": "FY12 income from operations over total revenue (CG37)",
+    "pretax_margin": 16.76,
+    "pretax_margin_note": "FY12 income before income taxes over total revenue (CG37)",
+    "growth": 20.3,
+    "comps": 7.1,
+    "restaurants": 1410,
+    "tax_rate": 0.3926,
+    "tax_note": "FY12 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "q": 1,
+   "fy": 2013,
+   "published": "2013-04-19",
+   "source": "CG39",
+   "release_time": "accepted 2013-04-18 17:57 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 726751,
+     "food": 239589,
+     "labor": 171469,
+     "occupancy": 47620,
+     "other": 76656,
+     "op": 120044
+    },
+    "prior": {
+     "rev": 640603,
+     "food": 206590,
+     "labor": 151985,
+     "occupancy": 40509,
+     "other": 66179,
+     "op": 102224
+    },
+    "restaurants": 1458,
+    "restaurants0": 1262
+   },
+   "revenue_m": 726.751,
+   "revenue_pct": 13.4,
+   "comps_pct": 1.0,
+   "comps_prior": 12.7,
+   "rl_margin": 26.34,
+   "rl_margin_bp": -103.2,
+   "op_margin": 16.52,
+   "op_margin_bp": 56.0,
+   "restaurants": 1458,
+   "restaurants_pct": 15.5,
+   "avg_sales_k": 2105,
+   "eps_q": 2.45,
+   "eps_q_prior": 1.97,
+   "diluted_shares_m": 31.229,
+   "food_pct": 33.0,
+   "food_pct_prior": 32.2,
+   "labor_pct": 23.6,
+   "labor_pct_prior": 23.7,
+   "driver": "Comparable restaurant sales growth was driven primarily by increased traffic partially offset by a loss of trading days in the quarter as compared to the first quarter of 2012.",
+   "outlook": {
+    "2013": [
+     "165 – 180 new restaurant openings",
+     "Flat to low single digit comparable restaurant sales excluding any potential menu price increases",
+     "An effective full year tax rate of approximately 38.5% (36.3% in the first quarter, and approximately 39.1% for the remainder of 2013)."
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Income taxes in the first quarter benefited by about $3.3 million related to 2012 tax credits, which represents an earnings per share benefit of $.10 per share.'",
+   "next_print": "Q2 2013 results"
+  },
+  {
+   "quarter": "Q2 2013",
+   "q": 2,
+   "fy": 2013,
+   "published": "2013-07-19",
+   "source": "CG40",
+   "release_time": "accepted 2013-07-18 17:58 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 816786,
+     "food": 270510,
+     "labor": 185804,
+     "occupancy": 48564,
+     "other": 86296,
+     "op": 146418
+    },
+    "prior": {
+     "rev": 690932,
+     "food": 221517,
+     "labor": 159895,
+     "occupancy": 41758,
+     "other": 66353,
+     "op": 133790
+    },
+    "restaurants": 1502,
+    "restaurants0": 1316
+   },
+   "revenue_m": 816.786,
+   "revenue_pct": 18.2,
+   "comps_pct": 5.5,
+   "comps_prior": 8.0,
+   "rl_margin": 27.62,
+   "rl_margin_bp": -152.8,
+   "op_margin": 17.93,
+   "op_margin_bp": -143.8,
+   "restaurants": 1502,
+   "restaurants_pct": 14.1,
+   "avg_sales_k": 2119,
+   "eps_q": 2.82,
+   "eps_q_prior": 2.56,
+   "diluted_shares_m": 31.176,
+   "food_pct": 33.1,
+   "food_pct_prior": 32.1,
+   "labor_pct": 22.7,
+   "labor_pct_prior": 23.1,
+   "driver": "Comparable restaurant sales growth was driven by increased traffic and from the benefit of one additional trading day in the quarter as compared to the second quarter of 2012.",
+   "outlook": {
+    "2013": [
+     "165 – 180 new restaurant openings",
+     "Low to mid single digit comparable restaurant sales",
+     "An effective full year tax rate of approximately 38.9% (39.4% for the remainder of 2013)."
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Income taxes were negatively impacted by non-recurring tax adjustments that reduced earnings by $0.03 per share.'",
+   "next_print": "Q3 2013 results"
+  },
+  {
+   "quarter": "Q3 2013",
+   "q": 3,
+   "fy": 2013,
+   "published": "2013-10-18",
+   "source": "CG41",
+   "release_time": "accepted 2013-10-17 17:57 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 826907,
+     "food": 277503,
+     "labor": 188709,
+     "occupancy": 50128,
+     "other": 89060,
+     "op": 137154
+    },
+    "prior": {
+     "rev": 700528,
+     "food": 228566,
+     "labor": 162655,
+     "occupancy": 43777,
+     "other": 73728,
+     "op": 117663
+    },
+    "restaurants": 1539,
+    "restaurants0": 1350
+   },
+   "revenue_m": 826.907,
+   "revenue_pct": 18.0,
+   "comps_pct": 6.2,
+   "comps_prior": 4.8,
+   "rl_margin": 26.79,
+   "rl_margin_bp": -59.2,
+   "op_margin": 16.59,
+   "op_margin_bp": -21.0,
+   "restaurants": 1539,
+   "restaurants_pct": 14.0,
+   "avg_sales_k": 2140,
+   "eps_q": 2.66,
+   "eps_q_prior": 2.27,
+   "diluted_shares_m": 31.296,
+   "food_pct": 33.6,
+   "food_pct_prior": 32.6,
+   "labor_pct": 22.8,
+   "labor_pct_prior": 23.2,
+   "driver": "Comparable restaurant sales growth was driven by increased traffic.",
+   "outlook": {
+    "2013": [
+     "165 – 180 new restaurant openings",
+     "Mid single digit comparable restaurant sales",
+     "An effective full year tax rate of approximately 38.9% (39.3% for the remainder of 2013)."
+    ],
+    "2014": [
+     "180 – 195 new restaurant openings",
+     "Low single digit comparable restaurant sales excluding any menu price increases",
+     "An estimated effective tax rate of 39.9%, which excludes federal work opportunity and R&D tax credits, which have not been renewed for 2014."
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2013 results"
   }
  ],
  "guides": [],
@@ -1497,6 +3057,31 @@
    "published": "2009-11-10",
    "source": "CG17",
    "text": "a second program: 'The repurchases, if any, will be limited to a total aggregate purchase price of $100 million, exclusive of commissions.' (8-K, November 2009); no dividend"
+  },
+  {
+   "published": "2010-07-27",
+   "source": "CG23",
+   "text": "'On July 22, 2010, the Company announced that their Board of Directors has authorized the expenditure of up to an additional $100 million to repurchase shares of common stock.' (Q2 2010 10-Q); no dividend"
+  },
+  {
+   "published": "2012-02-02",
+   "source": "CG30",
+   "text": "'Our Board of Directors has approved the expenditure of up to an additional $100 million to repurchase shares of our common stock exclusive of commissions.' (Q4 2011 release); no dividend"
+  },
+  {
+   "published": "2012-10-19",
+   "source": "CG34",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million to repurchase shares of our common stock exclusive of commissions.' (Q3 2012 release); no dividend"
+  },
+  {
+   "published": "2012-11-23",
+   "source": "CG35",
+   "text": "'it has added an additional $100 million to the existing $100 million repurchase plan previously announced on October 18, 2012' (8-K, November 2012); no dividend"
+  },
+  {
+   "published": "2013-02-06",
+   "source": "CG37",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q4 2012 release); no dividend"
   }
  ],
  "share_classes": [
@@ -1514,5 +3099,18 @@
  "dividends": [],
  "splits": [],
  "events": [],
- "company_names": []
+ "company_names": [],
+ "quarter_words": [
+  {
+   "published": "2013-01-22",
+   "source": "CG36",
+   "quarter": "Q4 2012",
+   "words": [
+    "Diluted earnings per share expected to be in the range of $1.92 to $1.97",
+    "Revenue expected to increase 17.2% to $699.2 million",
+    "Comparable restaurant sales expected to increase 3.8%",
+    "Restaurant level operating margin expected to be about 24.6%, a decrease of 150 basis points compared to the fourth quarter of 2011"
+   ]
+  }
+ ]
 }
