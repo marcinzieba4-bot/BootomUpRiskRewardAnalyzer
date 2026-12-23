@@ -91094,6 +91094,9 @@ across the 20-Fs.
 **Extending to 2010 and later.** Write a `gen_eni_2010.py` that runs `gen_eni.py`, requires its output and appends. The Q4 2009 release is due on 2010-02-12 (financial calendar of
 December 2009). Watch for: the 2009 dividend, the one-off test for 2009, Eni's own later changes in how it reports volumes, Snam as a discontinued operation (IFRS 5 restates sales and margins),
 CLOUD from 2012-10-30 and ENERGY_TRANSITION from 2015-12-12, which names oil and gas.
+Practical notes: a release's tables put the year-ago quarter first and the quarter third, but a first quarter's after the label (`quarter()` handles both); a footnote number beside a label can look
+like a figure (`row()` drops it). The checkout is a partial clone, so `git grep` or `git archive` over the whole tree fetches files one at a time: search `retro/facts`, `retro/templates` and the
+builders instead, and read an older model with `git show`.
 
 The hindsight results are in `staging/retrospective/ENI/FINDINGS.md`: hypotheses, never inputs.
 
