@@ -99854,6 +99854,9 @@ operating profit). Models of each vintage were read by eye for sentences about l
 models hold planted text: 5, 18, 20, 31, 44, 47, 57, 66, 70, 83, 93, 96, 99 and 105 models before 2008-02-05, 05-06, 05-21, 08-05, 11-04, 11-25, 2009-02-03, 04-07, 05-05, 08-04, 10-12, 11-03,
 11-24 and 2010-01-01. Positive controls: a print, a vintage and a guide planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
+**After the outcomes were computed,** one text change: the title of source `EM16` says "figures" instead of "results", the word by which the series table finds the latest results. The models were rebuilt and
+re-validated; nothing but that title changed in any model, report or analysis (54 dates), and the scans, the controls and the firewall passed again.
+
 **Regression.** The shared files gain only EMR's entries; no shared code changes.
 
 **Judgement calls that could carry hindsight.** The session knew that demand collapsed in 2009 and recovered from 2010.
@@ -99869,6 +99872,8 @@ models hold planted text: 5, 18, 20, 31, 44, 47, 57, 66, 70, 83, 93, 96, 99 and 
 10-Q gives FY2010 ranges for EPS ($2.20-2.40) and sales; the end of the Avocent note once a filing reports the completion (`ends`); earnings "attributable to common stockholders"
 after the 2009 consolidation standard; more discontinued operations and segment recasts; the ten-year cut, which drops 2000 with FY2010's figures; and the
 themes that go live from 2012, each of which needs a `theme_reads` entry per vintage.
+
+The hindsight results are in `staging/retrospective/EMR/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of EMR -->
 

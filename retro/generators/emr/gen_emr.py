@@ -61,7 +61,7 @@ SRC = {
     "EM13": ("0000950138-08-000071", "eightk", "Q1 FY2008 results (8-K)", "the Q1 FY2008 print and the FY2008 guide"),
     "EM14": ("0000950138-08-000336", "eightk", "Q2 FY2008 results (8-K)", "the Q2 FY2008 print and the FY2008 guide"),
     "EM15": ("0001144204-08-026482", "tenq", "Q2 FY2008 Form 10-Q", "FY2007 EPS from continuing operations without the European appliance motor and pump business"),
-    "EM16": ("0000950138-08-000375", "eightk", "April 2008 orders and reclassified FY2007 results (8-K)", "FY2007 without the European appliance motor and pump business; the FY2008 guide reaffirmed; orders"),
+    "EM16": ("0000950138-08-000375", "eightk", "April 2008 orders and reclassified FY2007 figures (8-K)", "FY2007 without the European appliance motor and pump business; the FY2008 guide reaffirmed; orders"),
     "EM17": ("0000950138-08-000543", "eightk", "Q3 FY2008 results (8-K)", "the Q3 FY2008 print and the FY2008 guide"),
     "EM18": ("0001144204-08-044085", "tenq", "Q3 FY2008 Form 10-Q", "the FY2008 underlying sales outlook"),
     "EM19": ("0000950138-08-000781", "eightk", "Q4 and full-year FY2008 results (8-K)", "the Q4 FY2008 print, the FY2008 figures and the $0.33 dividend"),
