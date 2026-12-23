@@ -194,3 +194,63 @@ Not in the split: three FAIR dates of March and April 2024 (1 of 3 right) and on
 
 **Limits.** Three independent two-year spans at most, and the 2025-2026 dates are open: their verdict can still change. The split by EPS anchor was made after looking
 at the outcomes.
+
+# PSX across 2012-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py PSX` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 648 scored dates overlap heavily:
+they span about seven separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 231 | 119 (52%) | 49% | +34.5% | -12.6 | 41% |
+| FAIR | 50 | 16 (32%) | 39% | +29.1% | +6.6 | 54% |
+| RICH | 367 | 203 (55%) | 51% | +21.4% | -4.3 | 41% |
+| All | 648 | 338 (52%) |  | +24.9% | -4.9 | 42% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2012 | 38.30-53.47 | 0/0/22 | +73.3% | +33.6 | 21 | 1 of 22 |
+| 2013 | 50.58-77.13 | 0/1/52 | +38.0% | +3.6 | 32 | 19 of 53 |
+| 2014 | 65.68-87.51 | 0/0/52 | +9.4% | -4.8 | 1 | 34 of 52 |
+| 2015 | 60.83-92.76 | 0/0/53 | +9.8% | -12.2 | 1 | 48 of 53 |
+| 2016 | 74.85-89.41 | 0/0/52 | +41.2% | +1.5 | 32 | 19 of 52 |
+| 2017 | 76.35-101.15 | 0/0/52 | +24.4% | +1.3 | 7 | 24 of 52 |
+| 2018 | 82.38-122.59 | 0/0/52 | -32.7% | -51.5 | 0 | 52 of 52 |
+| 2019 | 80.80-119.70 | 47/1/4 | -15.8% | -64.7 | 0 | 4 of 52 |
+| 2020 | 46.66-108.49 | 23/19/11 | +50.1% | +14.4 | 41 | 26 of 53 |
+| 2021 | 65.95-91.48 | 22/14/16 | +48.1% | +45.5 | 34 | 27 of 52 |
+| 2022 | 75.99-111.30 | 42/9/1 | +65.4% | +29.9 | 44 | 44 of 52 |
+| 2023 | 90.86-134.06 | 49/3/0 | +24.6% | -25.4 | 12 | 12 of 52 |
+| 2024 | 110.37-170.75 | 48/3/0 | +38.2% | -1.3 | 27 | 28 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 198 | +33.2% | -15.9 | 39% |
+| tier ACCUMULATE | 75 | +41.2% | +16.0 | 60% |
+| tier WATCHLIST | 67 | +16.3% | -4.6 | 40% |
+| tier AVOID | 308 | +19.9% | -4.8 | 39% |
+| price below the EPP floor | 91 | +28.8% | -18.6 | 26% |
+| price above the EPP floor | 557 | +24.3% | -3.0 | 44% |
+| CHEAP on the highest EPS of the history | 103 | +7.1% | -40.0 | 1% |
+| CHEAP on a lower EPS | 128 | +68.2% | +41.7 | 73% |
+| label holds in every robustness variant | 486 | +21.9% | -7.0 | 37% |
+| label changes in some variant | 162 | +35.2% | +11.3 | 56% |
+
+- **The labels barely beat their base rates.** CHEAP was right on 52% of its dates against 49% for calling every date CHEAP, RICH on 55% against 51%;
+  FAIR (32% against 39%) did worse.
+- **The EPS behind CHEAP decided the result.** On the highest EPS of the history CHEAP was right on 12 of 103 dates and 1 beat SPY. On a lower EPS it
+  was right on 107 of 128. This is the clearest split in PSX's history.
+- **The two failures are the same event twice:** 47 of those 103 dates are in 2019, on 2018's record $11.71, and 48 in 2023, on 2022's record $18.79.
+- **The entry price ranked the returns best (Spearman -0.43), then the P/E percentile and Ratio B (-0.25 each) and the EPP gap (-0.22).** The adjusted
+  gap (+0.06) says nothing, and the proxy composite (-0.12) has the wrong sign and is wrong inside eight of thirteen years. Read the year counts with
+  care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all dates is the harder
+  test.
+- **The EPP floor pointed the wrong way:** 26% of the 91 dates below it beat SPY and 44% of the 557 above it. The floor is a multiple of the EPS in
+  use, so record earnings lift it: 2023 had 48 dates below the floor and 1 beat SPY.
+- **The tiers do not rank:** ACCUMULATE did best (60% beat SPY), the others are level at 39-40%.
+- **The kind** is CYCLICAL throughout.
+- **Not scored yet:** 47 RICH dates from 2025-01-31 returned a median of +69.0% in one year and all 47 beat SPY.
+- **Hypotheses, to test elsewhere and never to fold into PSX's method:** (1) for a refiner, CHEAP on a record year is a warning and CHEAP after EPS
+  has fallen is a signal; (2) RICH on low earnings is the mirror image of the first point.

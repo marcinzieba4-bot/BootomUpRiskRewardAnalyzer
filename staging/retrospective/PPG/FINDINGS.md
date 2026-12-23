@@ -425,3 +425,69 @@ Written on 2026-12-23, after the build, checks, README part and firewall result 
 - **The recast barely mattered:** the business sold in December 2024 moves 10 classes, all in 2025-2026, too late for a two-year result.
 - **Scenario landing over two years:** nearest BASE on 144 dates, BEAR on 7, BULL on 4, XBULL on none.
 - **The dates overlap,** as before: weekly dates over two-year horizons are a handful of independent observations. No hit rate here is a statistic.
+
+## PPG across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py PPG` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 260 | 140 (54%) | 41% | +25.6% | -6.9 | 38% |
+| FAIR | 163 | 59 (36%) | 29% | +12.5% | -12.0 | 26% |
+| RICH | 464 | 283 (61%) | 59% | +7.0% | -8.9 | 39% |
+| All | 887 | 482 (54%) |  | +14.2% | -9.3 | 36% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 38.52-67.77 | 50/2/0 | +15.7% | +26.1 | 13 | 51 of 52 |
+| 2009 | 29.42-61.30 | 13/2/38 | +98.3% | +52.3 | 51 | 13 of 53 |
+| 2010 | 58.34-84.07 | 0/0/52 | +63.5% | +35.5 | 52 | 0 of 52 |
+| 2011 | 68.82-95.34 | 2/13/37 | +86.6% | +56.7 | 52 | 2 of 52 |
+| 2012 | 84.76-133.26 | 16/18/18 | +92.8% | +48.0 | 52 | 16 of 52 |
+| 2013 | 131.73-189.66 | 0/7/46 | +49.2% | +16.1 | 32 | 17 of 53 |
+| 2014 | 181.60-231.59 | 0/0/52 | +5.8% | -6.7 | 0 | 45 of 52 |
+| 2015 | 88.34-236.77 | 0/9/44 | -0.5% | -20.9 | 0 | 49 of 53 |
+| 2016 | 91.78-115.35 | 3/38/11 | +8.0% | -27.1 | 0 | 19 of 52 |
+| 2017 | 95.59-117.93 | 0/50/2 | +10.3% | -12.1 | 0 | 38 of 52 |
+| 2018 | 95.09-121.47 | 46/2/4 | +9.8% | -10.5 | 10 | 16 of 52 |
+| 2019 | 99.91-133.31 | 52/0/0 | +39.0% | -8.6 | 34 | 34 of 52 |
+| 2020 | 79.72-147.78 | 31/7/15 | +17.8% | -14.9 | 14 | 30 of 53 |
+| 2021 | 134.71-182.33 | 6/7/39 | -10.2% | -14.1 | 0 | 44 of 52 |
+| 2022 | 110.02-167.71 | 40/7/5 | +6.8% | -32.6 | 0 | 7 of 52 |
+| 2023 | 120.72-149.74 | 1/1/50 | -16.5% | -62.3 | 0 | 50 of 52 |
+| 2024 | 119.24-145.94 | 0/0/51 | -8.1% | -47.9 | 0 | 51 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 243 | +19.0% | -8.8 | 33% |
+| tier ACCUMULATE | 31 | +104.2% | +60.7 | 61% |
+| tier WATCHLIST | 144 | +14.1% | -11.6 | 28% |
+| tier AVOID | 469 | +8.1% | -8.7 | 39% |
+| price below the EPP floor | 91 | +47.3% | +29.9 | 88% |
+| price above the EPP floor | 796 | +12.2% | -11.4 | 30% |
+| CHEAP on the highest EPS of the history | 200 | +29.9% | -2.5 | 44% |
+| CHEAP on a lower EPS | 60 | +11.1% | -23.1 | 22% |
+| label holds in every robustness variant | 469 | +17.0% | -7.6 | 40% |
+| label changes in some variant | 418 | +12.2% | -11.3 | 32% |
+
+- **CHEAP added information, RICH hardly any.** CHEAP was right on 54% of its dates against 41% for calling every date CHEAP, FAIR on 36% against 29%,
+  RICH on 61% against 59%.
+- **The period decided more than the label.** All 261 dates of 2008-2012 beat SPY over two years; of the 573 dates from 2014 to 2024, 26 did. RICH was
+  therefore wrong on every date of 2010 and right on 106 of 106 in 2022-2024.
+- **The entry price ranked the returns best (Spearman -0.63), then the EPP gap (-0.37), the P/E percentile (-0.33) and Ratio B (-0.23); the adjusted
+  gap (+0.28) and the proxy composite (+0.13) also have the right sign.** The price figure mostly restates the point above: the price rose while the
+  later returns fell.
+- **Below the EPP floor 80 of 91 dates beat SPY, above it 241 of 796.** 76 of the 91 are in 2008 and 2009 and all of those beat SPY; in 2020 it was 1
+  of 11.
+- **The tiers do not rank:** BUY beat SPY on 33% of its dates, AVOID on 39%.
+- **CHEAP worked on record earnings and failed on lower ones:** right on 127 of 200 dates when the EPS in use was the highest of the history, on 13 of
+  60 when it was not. 40 of those 60 are 2022 dates, so this is close to one episode. Labels that hold in every robustness variant were right on 62%
+  of dates, the others on 46%.
+- **The kind** is DURABLE throughout.
+- **Not scored yet:** 27 RICH dates from late December 2024 returned a median of +2.0% in one year and 1 beat SPY; 25 FAIR dates returned +11.4% and 8
+  did.
+- **Hypotheses, to test elsewhere and never to fold into PPG's method:** (1) for a slow-growing industrial, CHEAP on record EPS is worth more than
+  CHEAP after EPS has slipped; (2) a price below the floor is a crisis reading, useful in a market-wide fall and rare otherwise.

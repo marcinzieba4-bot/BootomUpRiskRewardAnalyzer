@@ -501,3 +501,65 @@ drawdown -17.5 -16.4
 3y: none yet
 1y range 2.8 26.7 excess 2y -34.2 5.1
 drawdown -20.3 -16.4
+
+# ECL across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py ECL` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 886 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 313 | 261 (83%) | 59% | +42.7% | +12.4 | 75% |
+| FAIR | 55 | 41 (75%) | 50% | +53.8% | +12.2 | 85% |
+| RICH | 518 | 302 (58%) | 41% | +22.4% | -6.6 | 36% |
+| All | 886 | 604 (68%) |  | +30.1% | +1.6 | 52% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 32.77-50.35 | 47/0/5 | +6.6% | +10.9 | 10 | 45 of 52 |
+| 2009 | 29.90-47.05 | 53/0/0 | +38.6% | -3.1 | 31 | 43 of 53 |
+| 2010 | 41.79-52.06 | 52/0/0 | +41.0% | +15.8 | 47 | 48 of 52 |
+| 2011 | 44.53-57.81 | 52/0/0 | +69.2% | +40.8 | 52 | 52 of 52 |
+| 2012 | 58.29-72.72 | 37/2/13 | +67.9% | +26.9 | 52 | 37 of 52 |
+| 2013 | 72.81-107.61 | 19/2/32 | +32.8% | -0.7 | 27 | 36 of 53 |
+| 2014 | 99.35-118.07 | 26/2/23 | +9.8% | -3.1 | 0 | 28 of 51 |
+| 2015 | 101.33-122.10 | 14/2/37 | +15.5% | -5.7 | 0 | 43 of 53 |
+| 2016 | 102.13-124.05 | 1/3/48 | +28.3% | -8.9 | 11 | 34 of 52 |
+| 2017 | 118.40-135.33 | 0/0/52 | +47.8% | +21.9 | 49 | 0 of 52 |
+| 2018 | 127.86-160.49 | 0/0/52 | +39.5% | +17.6 | 40 | 1 of 52 |
+| 2019 | 146.67-206.81 | 0/0/52 | +21.5% | -28.6 | 7 | 45 of 52 |
+| 2020 | 141.88-229.56 | 1/0/52 | -14.8% | -44.1 | 0 | 52 of 53 |
+| 2021 | 204.51-235.67 | 0/0/52 | -19.6% | -20.3 | 0 | 52 of 52 |
+| 2022 | 137.23-229.87 | 10/26/16 | +51.0% | +11.9 | 39 | 39 of 52 |
+| 2023 | 146.02-198.35 | 1/18/33 | +53.7% | +7.7 | 52 | 12 of 52 |
+| 2024 | 195.25-261.46 | 0/0/51 | +21.2% | -15.7 | 9 | 37 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 368 | +40.8% | +8.6 | 70% |
+| tier ACCUMULATE | 108 | +28.9% | +0.3 | 50% |
+| tier WATCHLIST | 117 | +41.0% | +11.9 | 71% |
+| tier AVOID | 293 | +14.1% | -18.8 | 24% |
+| price below the EPP floor | 165 | +45.0% | +15.7 | 77% |
+| price above the EPP floor | 721 | +24.7% | -1.3 | 47% |
+| CHEAP on the highest EPS of the history | 302 | +42.0% | +12.1 | 74% |
+| CHEAP on a lower EPS | 11 | +75.5% | +16.4 | 100% |
+| label holds in every robustness variant | 565 | +31.0% | +2.7 | 52% |
+| label changes in some variant | 321 | +28.3% | +0.9 | 53% |
+
+- **Every label beat its base rate.** CHEAP was right on 83% of its dates against 59% for calling every date CHEAP, FAIR on 75% against 50%, RICH on
+  58% against 41%.
+- **The CHEAP evidence is mostly one recovery.** 300 of the 313 scored CHEAP dates fall in 2008-2015. Of the other 13, 11 held.
+- **RICH failed for two years in a row:** it held on 1 of 104 dates in 2017 and 2018. It then held on 149 of 156 from 2019 to 2021.
+- **The EPP gap (Spearman -0.52), Ratio B (-0.51) and the P/E percentile (-0.47) ranked the returns, with the adjusted gap (+0.38) and the entry price
+  (-0.36) behind them.** The percentile is right inside all seventeen years. The proxy composite (-0.23) has the wrong sign and is wrong inside
+  twelve. Read the year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The
+  figure across all dates is the harder test.
+- **The tiers rank at the ends:** BUY beat SPY on 70% of its dates (median +40.8%), AVOID on 24% (median +14.1%). WATCHLIST (71%) did as well as BUY.
+- **Below the EPP floor 127 of 165 dates beat SPY, above it 338 of 721.** All 165 lie in 2008-2012, and in 2009 only 18 of 47 beat SPY.
+- **The kind** is DURABLE throughout.
+- **Not scored yet:** 48 RICH dates from late December 2024 returned a median of +5.5% in one year and 12 beat SPY.
+- **Hypotheses, to test elsewhere and never to fold into ECL's method:** (1) the method suits a company with steady EPS growth and few one-off years,
+  because last year's EPS is then a fair anchor; (2) RICH near the median multiple is weak evidence, RICH far above it is not.
