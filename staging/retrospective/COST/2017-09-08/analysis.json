@@ -1,0 +1,276 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "COST",
+ "company": "Costco Wholesale Corporation",
+ "as_of": "2017-09-08",
+ "price_date": "2017-09-08",
+ "price": 157.31,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); membership-warehouse signals with Costco's rule-T thresholds; fiscal years ending on the Sunday nearest August 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A membership warehouse operator (the FY2016 10-K: 'We operate membership warehouses based on the concept that offering our members low prices on a limited selection of nationally branded and private-label products in a wide range of merchandise categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, location, and customer service'; next to other warehouse clubs 'We compete on a worldwide basis with global, national, and regional wholesalers and retailers, including supermarkets, supercenters, department and specialty stores, gasoline stations, internet retailers, and operators selling a single category or narrow range of merchandise'. 'Competitors such as Wal-Mart, Target, Kroger, and Amazon.com are among our significant general merchandise retail competitors.' Its risk factors: 'Higher energy and gasoline costs, inflation, levels of unemployment, healthcare costs, consumer debt levels, foreign-currency exchange rates, unsettled financial markets, weaknesses in housing and real estate markets, reduced consumer confidence, changes related to government fiscal and tax policies, sovereign debt crises, and other economic factors could adversely affect demand for our products and services'; ECOMMERCE is live (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') and its competition risk factor puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live themes are out of scope (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2016 10-K names the cloud once, as a service it buys ('entrust that information to third-party business associates, including cloud service providers that perform activities for us'); STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2016 10-K does not contain the word streaming; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2016 10-K speaks of fuel as a retailer ('We also sell a substantial amount of gasoline, the demand for which could be impacted by concerns about climate change'), not of reserves or refining; Costco sells goods in its warehouses and online, and fuel at its gas stations)",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Costco's own FY2016 10-K says 'The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop with digital devices, which has enhanced competition.' At the same time it sells online itself: 'Net sales for our online business were approximately 4% of our net sales in 2016 and 3% in 2015 and 2014, respectively.' The stock trades at 29.5x FY17E — a premium. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that does not name Costco. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Costco's warehouse sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A membership warehouse operator (the FY2016 10-K: 'We operate membership warehouses based on the concept that offering our members low prices on a limited selection of nationally branded and private-label products in a wide range of merchandise categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, location, and customer service'; next to other warehouse clubs 'We compete on a worldwide basis with global, national, and regional wholesalers and retailers, including supermarkets, supercenters, department and specialty stores, gasoline stations, internet retailers, and operators selling a single category or narrow range of merchandise'. 'Competitors such as Wal-Mart, Target, Kroger, and Amazon.com are among our significant general merchandise retail competitors.' Its risk factors: 'Higher energy and gasoline costs, inflation, levels of unemployment, healthcare costs, consumer debt levels, foreign-currency exchange rates, unsettled financial markets, weaknesses in housing and real estate markets, reduced consumer confidence, changes related to government fiscal and tax policies, sovereign debt crises, and other economic factors could adversely affect demand for our products and services'; ECOMMERCE is live (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') and its competition risk factor puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live themes are out of scope (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2016 10-K names the cloud once, as a service it buys ('entrust that information to third-party business associates, including cloud service providers that perform activities for us'); STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2016 10-K does not contain the word streaming; ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2016 10-K speaks of fuel as a retailer ('We also sell a substantial amount of gasoline, the demand for which could be impacted by concerns about climate change'), not of reserves or refining; Costco sells goods in its warehouses and online, and fuel at its gas stations). durable franchise (obsolescence risk 2/5); price rich; Ratio B 8.39x; +48% to EPP floor; model-vs-market gap -1.80; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 8.39,
+  "ratio_b_fmt": "8.39x",
+  "epp": 106.6,
+  "epp_gap_pct": 47.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.05,
+  "sca": 0.016,
+  "adj_composite": 1.966,
+  "market_composite": 3.77,
+  "adj_gap": -1.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.89,
+    "pe": 19.6,
+    "price": 76,
+    "desc": "EPS -14.5%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.25,
+    "pe": 23.8,
+    "price": 149,
+    "desc": "EPS +8.3%/yr (Q3 sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.25,
+    "pe": 26.7,
+    "price": 167,
+    "desc": "EPS +8.3%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.48,
+    "pe": 29.5,
+    "price": 221,
+    "desc": "EPS +18.4%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 8.39,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.78,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 5.33,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 17.76,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 8.39,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 8.39,
+   "epp_gap_pct": 28.3,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 8.39,
+   "epp_gap_pct": 47.6,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "COST (retrospective, 2017-09-08) ✕ AVOID — Ratio B 8.39x (51.7% downside to Bear $76 / +6.2% upside to Bull $167) | Adj composite 1.97 vs market 3.77: gap -1.80 [OVERVALUED] | +48% above the EPP floor $107 (20x FY17E $5.33) | Conservative 2-yr case: -9.3% total (-4.7%/yr) | At 29.5x FY17E the 15% hurdle price $208 sits above the BULL case; comparable sales +5.0% in Q3 FY17, forward sales +7.9% (no FY17 net sales guide in numbers, Q3 FY17 net sales); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CO20",
+   "published": "2009-10-16",
+   "title": "Costco Q4 FY2009 results and FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312509208963/0001193125-09-208963-index.htm",
+   "supports": "five-year selected data, fiscal 2005-2009; the fourth quarter in the quarterly table; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2009-10-16 12:41 ET (during market hours)"
+  },
+  {
+   "id": "CO27",
+   "published": "2010-10-18",
+   "title": "Costco FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312510230379/0001193125-10-230379-index.htm",
+   "supports": "five-year selected data, fiscal 2006-2010; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2010-10-15 18:40 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO33",
+   "published": "2011-10-17",
+   "title": "Costco FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312511271844/0001193125-11-271844-index.htm",
+   "supports": "five-year selected data, fiscal 2007-2011; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2011-10-14 17:04 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO39",
+   "published": "2012-10-22",
+   "title": "Costco FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312512428890/0001193125-12-428890-index.htm",
+   "supports": "five-year selected data, fiscal 2008-2012; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2012-10-19 17:26 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO46",
+   "published": "2013-10-16",
+   "title": "Costco FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000144530513002422/0001445305-13-002422-index.htm",
+   "supports": "five-year selected data, fiscal 2009-2013; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2013-10-16 15:39 ET (during market hours)"
+  },
+  {
+   "id": "CO52",
+   "published": "2014-10-16",
+   "title": "Costco FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983214000021/0000909832-14-000021-index.htm",
+   "supports": "five-year selected data, fiscal 2010-2014; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2014-10-15 17:30 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO59",
+   "published": "2015-10-14",
+   "title": "Costco FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983215000014/0000909832-15-000014-index.htm",
+   "supports": "five-year selected data, fiscal 2011-2015; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2015-10-13 18:50 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO65",
+   "published": "2016-10-12",
+   "title": "Costco FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983216000032/0000909832-16-000032-index.htm",
+   "supports": "five-year selected data, fiscal 2012-2016; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2016-10-11 19:26 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO64",
+   "published": "2016-09-30",
+   "title": "Costco Q4 FY2016 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312516725850/0001193125-16-725850-index.htm",
+   "supports": "Q4 FY16 and fiscal 2016 results",
+   "filed": "accepted 2016-09-29 17:01 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO66",
+   "published": "2016-12-08",
+   "title": "Costco Q1 FY2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312516787613/0001193125-16-787613-index.htm",
+   "supports": "Q1 FY17 results",
+   "filed": "accepted 2016-12-07 18:09 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO67",
+   "published": "2017-03-03",
+   "title": "Costco Q2 FY2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312517069544/0001193125-17-069544-index.htm",
+   "supports": "Q2 FY17 results; the membership fee increase of June 1, 2017",
+   "filed": "accepted 2017-03-03 14:47 ET (during market hours)"
+  },
+  {
+   "id": "CO69",
+   "published": "2017-05-26",
+   "title": "Costco Q3 FY2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312517184018/0001193125-17-184018-index.htm",
+   "supports": "Q3 FY17 results",
+   "filed": "accepted 2017-05-25 18:27 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO68",
+   "published": "2017-04-26",
+   "title": "Costco 8-K, dividend and special dividend of April 25, 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312517139196/0001193125-17-139196-index.htm",
+   "supports": "the quarterly dividend raised to $.50; the special cash dividend of $7.00 per share",
+   "filed": "accepted 2017-04-26 15:15 ET (during market hours)"
+  },
+  {
+   "id": "CO0",
+   "published": "2017-09-08",
+   "title": "Yahoo Finance daily prices, COST and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/COST/history",
+   "supports": "close $157.31 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

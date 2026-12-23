@@ -4,15 +4,18 @@ and classify offline with retro_tool's own classifier. No outcome is read.
 
     python3 retro/generators/cost/sens_cost.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31
 
-From 2010 on the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
+From 2010 on, and again from 2014 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
 """
-import collections, contextlib, copy, io, json, multiprocessing, os, re, runpy, shutil, sys, types
+import collections, contextlib, copy, functools, io, json, multiprocessing, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT = sys.argv[1]
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_cost as B  # noqa: E402
 import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
+
+T.chart = functools.lru_cache(None)(T.chart)          # pure functions, cached for speed
+B.fiscal_year = functools.lru_cache(None)(B.fiscal_year)
 
 START, END = sys.argv[2:4] if len(sys.argv) > 3 else ("2008-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
@@ -32,6 +35,7 @@ def module(*pairs):
     m = types.ModuleType("variant")
     m.__file__ = B.__file__
     exec(compile(src, B.__file__, "exec"), m.__dict__)
+    m.fiscal_year = functools.lru_cache(None)(m.fiscal_year)
     return m
 
 
@@ -110,6 +114,31 @@ if START >= "2010":          # ── 2010-2013: the calls of that range (retro/
           ("    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}\n",
            "    px = {d: tuple(v * fx * (1 - 7 / raw['2012-12-05'][2] if d < '2012-12-06' <= as_of else 1) for v in hlc) for d, hlc in raw.items()}\n"), None),
          *[v for v in V if v[0].startswith(("BASE growth 3", "a five-year", "every data"))]]
+if START >= "2014":          # ── 2014-2017: the calls of that range (retro/README.md, "COST 2014-2017") ──
+    ex = lambda p: float(re.search(r"([+-][\d.]+)%$", p["comps_ex"]).group(1))
+    SPECIAL = {"2012-12-06": 7, "2015-02-05": 5, "2017-05-08": 7}      # Yahoo's ex-dates
+    many = lambda t: (lambda f: eps(f, t))
+
+    def early(f):            # the Q2 FY14 release at its own date instead of its 8-K's
+        next(p for p in f["prints"] if p["quarter"] == "Q2 FY14")["published"] = f["sources"]["CO48"]["published"] = "2014-03-06"
+
+    keep = [v for v in V if v[0].startswith(("BASE growth 3", "a five-year", "every data", "fiscal 2007 as", "fiscal 2005 as", "fiscal 2013 without", "fiscal 2012 at"))]
+    V = [V[0], *keep,
+         ("fiscal 2015 without the dividend's tax benefit ($5.24)", many({"2015": 5.24}), None, None),
+         ("fiscal 2017 without its tax benefit and legal and other matters ($5.82)", many({"2017": 5.82}), None, None),
+         ("fiscal 2017 at 52/53 of its 53-week EPS ($5.97)", many({"2017": 5.97}), None, None),
+         ("fiscal 2013, 2015 and 2017 without their priced items", many({"2013": 4.49, "2015": 5.24, "2017": 5.82}), None, None),
+         ("Q4 FY17 growth at equal weeks", lambda f: growth(f, {"Q4 FY17": scale(16, 17)}), NOCHECK, None),
+         ("the Q2 FY14 release at its own date, March 6, 2014", early, None, None),
+         ("BASE growth plus the comps' stated currency and gasoline effect", None,
+          (RATE, 'fwd = [round(latest["sales_pct"] + float(__import__("re").search(r"([+-][\\d.]+)%$", latest["comps_ex"]).group(1)) - latest["comps_pct"], 1)] * 2'), None),
+         ("comparable sales without currency and gasoline as the signal", lambda f: [p.update(comps_pct=ex(p)) for p in f["prints"] if p["published"] >= "2010"], None, None),
+         ("closes before each special dividend's ex-date less the dividend, in proportion", None,
+          ("    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}\n",
+           "    _cut = lambda d: math.prod(1 - a / raw[max(x for x in raw if x < e)][2] for e, a in %r.items() if d < e <= as_of)\n"
+           "    _f = {e: _cut(e) for e in [min(raw)] + sorted(%r)}\n"
+           "    px = {d: tuple(v * fx * _f[max(e for e in _f if e <= d)] for v in hlc) for d, hlc in raw.items()}\n" % (SPECIAL, SPECIAL)), None),
+         ("ECOMMERCE left off the watch list", None, ('    if "ECOMMERCE" in [k for _, k, _ in live]:\n', '    if False:\n'), None)]
 if len(sys.argv) > 5:
     part, parts = int(sys.argv[4]), int(sys.argv[5])
     V = [V[0]] + V[1:][part - 1::parts]

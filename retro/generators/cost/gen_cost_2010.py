@@ -257,7 +257,7 @@ def fy_actual(sid, fy, words):
             "diluted_shares_m": round(c("Diluted", 1) / 1000, 3), "normalization_note": f"{f2} ${c('Diluted'):.2f} as reported ({sid}{words})",
             "op_margin": r2(y["op"] / y["ns"] * 100), "op_margin_note": f"{f2} operating income over net sales ({sid})",
             "pretax_margin": r2(pt * 1000 / y["ns"] * 100), "pretax_margin_note": f"{f2} income before income taxes over net sales ({sid})",
-            "sales_growth": r1(pct(row(sid, "Net sales", n=4)[3] * 1000, y["ns"])), "comps": row(sid, "Total Company", n=2)[1], "warehouses": None,
+            "sales_growth": r1(pct(row(sid, "Net sales", n=4)[3] * 1000, y["ns"])), "comps": row(sid, "Total Company")[1], "warehouses": None,
             "tax_rate": round(tax / pt, 4), "tax_note": f"{f2} provision over income before income taxes"}
 
 
