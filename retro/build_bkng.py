@@ -166,7 +166,8 @@ def on_basis(facts, as_of):
     share basis predates it and multiplies share counts by it (the NFLX, NVDA and GOOG helper). A figure's basis is its filing's date (a history
     year's, the filing it comes from: 'eps_sources', 'shares_sources'). The one-for-six reverse split effective 2003-06-16 precedes the P/E window
     and every filing whose per-share figures a model reads, so it changes nothing (asserted); (2022-2026) the twenty-five-for-one split effective
-    2026-04-06 divides every per-share figure published before it by 25 from that day. Without a split in the window the sheet is returned as it is."""
+    2026-04-06 divides every per-share figure published before it by 25 from that day. Only facts public on
+    AS_OF are read. Without a split in the window the sheet is returned as it is."""
     due = [s for s in facts["splits"] if s["effective"] <= as_of]
     early = [s for s in due if s["effective"] < facts["history_vintages"][0]["pe_window_start"]]
     for x in facts["history_vintages"] + facts["prints"] + facts["guides"] + facts["dividends"]:
@@ -177,9 +178,10 @@ def on_basis(facts, as_of):
         return facts, []
     f = copy.deepcopy(facts)
     k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    public = lambda key: [x for x in f[key] if x["published"] <= as_of]
     pub = lambda v, kind, y: f["sources"][v[kind][y]]["published"]
     name = " and ".join(s["label"] for s in splits)
-    for v in f["history_vintages"]:
+    for v in public("history_vintages"):
         for kind, src, op in (("eps_normalized", "eps_sources", lambda x, r: x / r), ("diluted_shares_m", "shares_sources", lambda x, r: x * r)):
             for y in v[kind]:
                 r = k(pub(v, src, y))
@@ -192,7 +194,7 @@ def on_basis(facts, as_of):
                                        f"FY{ys[0][2:]}-FY{ys[-1][2:]}, the dollar figures of this note as first published")
         if v.get("dividend_annual"):
             v["dividend_annual"] /= k(v["published"])
-    for p in f["prints"]:
+    for p in public("prints"):
         r = k(p["published"])
         if r == 1:
             continue
@@ -208,11 +210,11 @@ def on_basis(facts, as_of):
                 a["eps_normalized"] /= r
             a["diluted_shares_m"] *= r
             a["normalization_note"] += f" (÷{r:g} for the split)"
-    for g in f["guides"]:
+    for g in public("guides"):
         r = k(g["published"])
         if r != 1 and g.get("eps_guide") is not None:
             g["eps_guide"] = [x / r for x in g["eps_guide"]]
-    for d in f["dividends"]:
+    for d in public("dividends"):
         r = k(d["published"])
         if r != 1:
             d["quarterly"], d["note"] = d["quarterly"] / r, d["note"] + f", ÷{r:g} for the {name} split"
