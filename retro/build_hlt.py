@@ -4,6 +4,7 @@ HLT (Hilton Worldwide Holdings Inc.) retrospective builder: the buildability gat
 
     python3 retro/build_hlt.py --weekly 2013-12-12 2017-12-31      # 11 refused (2013-12-13 .. 2014-02-21), 201 built (2014-02-28 .. 2017-12-29)
     python3 retro/build_hlt.py --weekly 2018-01-01 2021-12-31      # 209 built
+    python3 retro/build_hlt.py --weekly 2022-01-03 2026-12-18      # 259 built
     python3 retro/build_hlt.py --gate-md                           # rewrite staging/retrospective/HLT/GATE.md (from 2008-01-04)
     python3 retro/build_hlt.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_hlt.py 2014-02-28                          # one date
@@ -28,6 +29,8 @@ the year and the next quarter: the quarter's is method r2's revenue guide in BAS
 On 2017-01-04 a 1-for-3 reverse split and the spin-offs of Park Hotels & Resorts and Hilton Grand Vacations meet in one Yahoo factor
 (1000:2052). The split restates every per-share fact published before it ('splits', a ratio of 1/3); the spin-offs are a distribution
 ('distributions'): their part of the factor is undone, so earlier prices are the prices as traded, times three (the HON encoding).
+From May 2022 the outlook gives EPS, RevPAR and Adjusted EBITDA but no fee growth: EPS is the guide's midpoint, and BASE the latest quarter's
+growth of the management and franchise fee lines, as where no guide is in force. The exchange is the dated listing's (Nasdaq from 2026-11-05).
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
 after its 'published' date (a release before the open on the week's last trading day meets that day's close).
 """
@@ -50,8 +53,8 @@ FACTS = os.path.join(HERE, "facts", "HLT.json")
 ENGINE = os.path.join(HERE, "templates", "hlt_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "HLT")
 SYMBOL = "HLT"
-GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"      # the filings were read to this date: later dates need new facts first
+GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
+LAST_BUILT = "2026-12-18"      # the filings were read to this date: later dates need new facts first
 PRE_PRINT_END = "2014-02-23"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revpar": (5, 5, 6, 6), "fees": (-29, -10, 8, 13), "revenue": (-35, -15, 6, 9), "occupancy": (70, 130, 190, 210),
@@ -59,14 +62,17 @@ ENGINE_THRESHOLDS = {"revpar": (5, 5, 6, 6), "fees": (-29, -10, 8, 13), "revenue
 RULE_T_KEYS = {"revpar": (1, False), "fees": (1, False), "revenue": (1, False), "occupancy": (10, False), "ebitda_margin": (10, False)}
 DERIVED = ("sales_b", "sales_pct", "fees_pct", "revpar_pct", "occupancy", "occupancy_bp", "ebitda_margin", "ebitda_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "shares_note", "shares_source", "next_print",
-              "guide", "prior_quarter", "fy_actual", "comparison_note", *DERIVED}
-GUIDE_KEYS = {"fy", "eps", "fees", "revpar", "quarter", "q_eps", "q_fees", "q_revpar", "q_fees_quote"}
+              "guide", "prior_quarter", "fy_actual", "comparison_note", "no_guide_note", *DERIVED}
+GUIDE_KEYS = {"fy", "eps", "revpar", "quarter", "q_eps", "q_revpar"}
+GUIDE_FEES = {"fees", "q_fees", "q_fees_quote"}                 # the fee guide: all three, or (from Q1 2022) none
 GUIDE_EXTRA = {"eps_basis", "eps_adj", "q_eps_adj", "caveat"}   # from Q4 2017: the EPS basis, the adjusted ranges beside it, a stated exclusion
+GUIDE_SHOWN = {"measure", "aebitda", "q_aebitda", "units", "q_revpar_words"}   # from Q1 2022, display only
 GUIDE_FIELDS = {"eps", "fees", "revpar", "q_eps", "q_fees", "q_revpar"}
 WITHDRAWAL_KEYS = {"published", "source", "doc", "fy", "withdrawn", "withdrawn_quote"}
-# the themes live by 2021-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+# the themes live by 2026-12-18 (OFFSHORE names IT services; the others are read on the 10-Ks' words)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
+LISTING_KEYS = {"published", "effective", "exchange", "source", "quote"}
 
 
 def trading_days(symbol):
@@ -147,8 +153,11 @@ def check_print(p):
     if g is None:                # a release without an outlook: the no-guide rules apply (the LOW, RCL and MAR 2020 rule)
         assert "mf_fees_m" in p["raw"], (p["quarter"], "a print without a guide needs its management and franchise fee lines")
     else:
-        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_EXTRA, (p["quarter"], sorted(set(g) ^ GUIDE_KEYS), "a guide field with no encoding yet, or a guide left out")
-        assert all(len(g[k]) == 2 and g[k][0] <= g[k][1] for k in GUIDE_FIELDS), p["quarter"]
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_FEES | GUIDE_EXTRA | GUIDE_SHOWN, (p["quarter"], sorted(set(g) ^ GUIDE_KEYS), "a guide field with no encoding yet, or a guide left out")
+        assert not set(g) & GUIDE_FEES or GUIDE_FEES <= set(g), (p["quarter"], "part of a fee guide")
+        assert GUIDE_FEES <= set(g) or "mf_fees_m" in p["raw"], (p["quarter"], "a guide without fees needs the quarter's own fee lines")
+        assert (g["q_revpar"] is None) == ("q_revpar_words" in g), (p["quarter"], "a RevPAR guide in words only")
+        assert all(len(g[k]) == 2 and g[k][0] <= g[k][1] for k in GUIDE_FIELDS & set(g) if g[k] is not None), p["quarter"]
         assert g["fy"] == p["fy"] + (p["q"] == 4) and g["quarter"] == f"Q{p['q'] % 4 + 1} {g['fy']}", (p["quarter"], "the guide's periods")
     d = derived(p["raw"])
     for k in DERIVED:
@@ -285,6 +294,10 @@ def build(as_of, facts, raw, spx, engine, out):
             gone_guide = x
             g = None if latest["published"] <= x["published"] else g
     pr = lambda r: "0%" if r[0] == r[1] == 0 else (f"{r[0]:+g}%" if r[0] == r[1] else f"{r[0]:+g}% to {r[1]:+g}%") if r[0] else f"0% to {r[1]:+g}%"
+    rw = latest["raw"]
+    growth = round(round((rw["mf_fees_m"] / rw["mf_fees_prior_m"] - 1) * 100, 2), 1) if "mf_fees_m" in rw else None
+    own_fees = (f"no fee guide in force: the latest quarter's management and franchise fees, ${rw['mf_fees_m']:,.0f}M against ${rw['mf_fees_prior_m']:,.0f}M ({src_doc})"
+                if growth is not None else None)
     if g:
         # ── current-FY EPS: the midpoint of the year's guide, from the latest release: adjusted for special items, and GAAP ("before special
         #    items") once the company's adjusted figure leaves out more than one-offs ──
@@ -292,20 +305,33 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_rng = f"${money(g['eps'][0])}-{money(g['eps'][1])}"
         restated = latest["published"] < min([x["effective"] for x in facts["splits"] if x["effective"] <= as_of], default="")
         eps_now = round(sum(g["eps"]) / 2, 4)
-        measure = "before special items (GAAP)" if gaap else "adjusted for special items"
+        measure = g.get("measure") or ("before special items (GAAP)" if gaap else "adjusted for special items")
         eps_label = f"{fy_e} EPS {measure}, guide midpoint of {eps_rng}" + (", on the reverse split's basis" if restated else "")
-        # ── forward growth: the next quarter's guide of management and franchise fee growth, as the release states it (the MAR rule) ──
         assert g["quarter"] == next_q
-        fwd = g["q_fees"]
-        fwd_label, fwd_short, fwd_period = f"{g['quarter']} fee guide", f"{g['quarter'][:2]} fee guide", g["quarter"]
-        fwd_comment = f"next-quarter growth of management and franchise fees: '{g['q_fees_quote']}' ({src_doc})"
         beside = f" (${money(g['eps_adj'][0])}-{money(g['eps_adj'][1])} adjusted for special items)" if gaap else ""
-        guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} {measure}{beside}, management and franchise fees {pr(g['fees'])}, system-wide RevPAR {pr(g['revpar'])}; "
-                      f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {pr(g['q_revpar'])}")
+        revpar_guide = pr(g["q_revpar"]) if g["q_revpar"] else f"'{g['q_revpar_words']}'"
+        if "q_fees" in g:
+            # ── forward growth: the next quarter's guide of management and franchise fee growth, as the release states it (the MAR rule) ──
+            fwd = g["q_fees"]
+            fwd_label, fwd_short, fwd_period = f"{g['quarter']} fee guide", f"{g['quarter'][:2]} fee guide", g["quarter"]
+            fwd_comment = f"next-quarter growth of management and franchise fees: '{g['q_fees_quote']}' ({src_doc})"
+            guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} {measure}{beside}, management and franchise fees {pr(g['fees'])}, system-wide RevPAR {pr(g['revpar'])}; "
+                          f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {pr(g['q_revpar'])}")
+            year_fees = g["fees"]
+            year_fees_text = f"the {fy_now} guide of management and franchise fees, {pr(g['fees'])}, applied to total revenues (display)"
+        else:
+            # ── an outlook without fees or revenues: the latest quarter's growth of the fee lines, as where no guide is in force (the MAR 2020 rule) ──
+            fwd = [growth, growth]
+            fwd_label, fwd_short, fwd_period, fwd_comment = f"{per} fee growth", f"{per[:2]} fee growth", next_q, own_fees
+            ebitda = lambda r: f"Adjusted EBITDA ${r[0]:,.0f}-{r[1]:,.0f} million"
+            un = g["units"]
+            guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} {measure}{beside}, system-wide RevPAR {pr(g['revpar'])}, {ebitda(g['aebitda'])}, net unit growth "
+                          + (f"about {un[0]:g}%" if un[0] == un[1] else f"{un[0]:g}-{un[1]:g}%")
+                          + f"; {g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, RevPAR {revpar_guide}, {ebitda(g['q_aebitda'])}; no fee or revenue guide")
+            year_fees = fwd
+            year_fees_text = f"{fwd_label} {pr(fwd)}, applied to total revenues (no {fy_now} fee guide in force; display)"
         if g.get("caveat"):
             guide_text += f"; '{g['caveat']}'"
-        revpar_guide, year_fees = pr(g["q_revpar"]), g["fees"]
-        year_fees_text = f"the {fy_now} guide of management and franchise fees, {pr(g['fees'])}, applied to total revenues (display)"
         eps_guide_text = f"The {fy_now} EPS guide \u2014 {eps_rng} {measure} ({src_doc})"
     else:
         # ── no guide in numbers: the last full year in the history stands, and the latest quarter's growth of the guided fee lines (the MAR 2020 rule) ──
@@ -313,13 +339,12 @@ def build(as_of, facts, raw, spx, engine, out):
         stands = f"FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
         why_none = f"the outlook withdrawn ({gone_guide['doc']})" if gone_guide else "no guide in numbers"
         eps_label = f"{fy_e}: {why_none}, {stands}" + "".join(f"; FY{y % 100:02d} was a loss" for y in range(last_fy + 1, cur_fy))
-        rw = latest["raw"]
-        growth = round(round((rw["mf_fees_m"] / rw["mf_fees_prior_m"] - 1) * 100, 2), 1)
         fwd = [growth, growth]
         fwd_label, fwd_short, fwd_period = f"{per} fee growth", f"{per[:2]} fee growth", next_q
-        fwd_comment = (f"no fee guide in force: the latest quarter's management and franchise fees, ${rw['mf_fees_m']:,.0f}M against ${rw['mf_fees_prior_m']:,.0f}M ({src_doc})")
+        fwd_comment = own_fees
         guide_text = (f"{fy_now}: " + (f"the outlook withdrawn ({gone_guide['source']}, {gone_guide['published']}: '{gone_guide['withdrawn_quote']}')" if gone_guide else "no guide yet")
-                      + ("" if latest["guide"] else f"; the {src_doc} gives no outlook"))
+                      + ("" if latest["guide"] else f"; the {src_doc} gives no outlook")
+                      + (f" but unit growth: '{latest['no_guide_note']}'" if latest.get("no_guide_note") else ""))
         revpar_guide, year_fees = "none in force", fwd
         year_fees_text = f"{fwd_label} {pr(fwd)}, applied to total revenues (no {fy_now} fee guide in force; display)"
         eps_guide_text = f"A numeric {fy_now} EPS guide \u2014 " + (f"withdrawn ({gone_guide['doc']})" if gone_guide else "none yet")
@@ -387,6 +412,11 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
     company = facts["company"]
+    moved = [x for x in facts.get("listings", []) if x["published"] <= as_of and x["effective"] <= as_of]   # display only (the PEP 2017 encoding)
+    assert all(set(x) == LISTING_KEYS for x in moved)
+    exchange = moved[-1]["exchange"] if moved else "NYSE"
+    assert engine.count("NYSE: HLT") == 1
+    engine = engine.replace("NYSE: HLT", f"{exchange}: HLT")
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]   # the latest declared rate, annualized; none declared: 0
     if divs:
         div = divs[-1]
@@ -416,10 +446,11 @@ def build(as_of, facts, raw, spx, engine, out):
     ids += [gone_guide["source"]] if gone_guide else []
     ids += [r["source"] for r in reads][-1:] + [x["source"] for x in progs][-1:]
     ids += [facts["listing"]["source"]] + [d["source"] for d in divs[-1:]] + [x["source"] for x in state.values()] + split_ids
+    ids += [x["source"] for x in moved]
     ids += [latest["shares_source"]] if latest.get("shares_source") else []
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": "Yahoo Finance daily prices, Hilton Worldwide Holdings common stock (NYSE: HLT) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, Hilton Worldwide Holdings common stock ({exchange}: HLT) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/HLT/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, the range {'since the listing' if since else 'of 52 weeks'}, realized vol, beta, the {window_label} P/E "
                                 f"distribution from the listing ({listing})"})
@@ -451,7 +482,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 HLT Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} (NYSE: HLT)  ·  {"Hotel management and franchising, owned and leased hotels" + ("" if dists else ", and timeshare")}
+{company} ({exchange}: HLT)  ·  {"Hotel management and franchising, owned and leased hotels" + ("" if dists else ", and timeshare")}
 Generated by retro/build_hlt.py from retro/facts/HLT.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -480,7 +511,7 @@ PIT_PROFILE = {{
 
 # ── FACTS: market (prices truncated at AS_OF, as traded on each day, from the listing) ──
 LISTING_DATE    = "{listing}"   # first regular-way trading day (NYSE)
-CURRENT_PRICE   = {close:.2f}   # USD, NYSE close {as_of}
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below

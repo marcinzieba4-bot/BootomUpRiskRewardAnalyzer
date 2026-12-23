@@ -2,11 +2,13 @@
 """Controls for the HLT models (retro/README.md, "HLT"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/hlt/controls_hlt.py [--from 2014-02-24] [--to 2017-12-31] [--part 1/4]        (2018-2021: --from 2017-10-01 --to 2021-12-31)
+    python3 retro/generators/hlt/controls_hlt.py [--from 2014-02-24] [--to 2017-12-31] [--part 1/4]        (2018-2021: --from 2017-10-01 --to 2021-12-31;
+                                                                                                      2022-2026: --from 2021-10-01 --to 2026-12-18)
 
 One control per fact: each print's RevPAR growth, fee line, revenues, occupancy and Adjusted EBITDA, its adjusted quarter EPS, its comparison
 note, the fee lines and the withdrawal that stand where no guide does, the EPS and fee ranges it guides for the year and the fee range for the next quarter; each dividend, the repurchase program, each deal,
-the reverse split's source and the distributions' name (from their effective date), each theme reading (from its theme's live date), and each
+the reverse split's source and the distributions' name (from their effective date), each theme reading (from its theme's live date), the listing's exchange (from its
+effective date), and each
 vintage's last EPS and last revenue. A later fact can stand in front of a changed one (reported as inert). Nothing on disk changes.
 """
 import argparse
@@ -62,13 +64,21 @@ def main():
         for name, key, by in (("RevPAR", "revpar_pct", 1), ("fees and other", "fees_m", 20), ("revenues", "rev_m", 100), ("occupancy change", "occupancy_pts", 1),
                               ("Adjusted EBITDA", "aebitda_m", 20), ("adjusted quarter EPS", "eps_adj", 1)):
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
-        if p["guide"] is None:       # no outlook: BASE reads the quarter's own management and franchise fees
+        if p["guide"] is None or "q_fees" not in p["guide"]:       # no fee guide: BASE reads the quarter's own management and franchise fees
             ctl.append((f"{p['quarter']} management and franchise fees", p["published"], lambda f, i=i: bump(f["prints"][i], "mf_fees_m", 20)))
         for name, key, v in () if p["guide"] is None else (("year's EPS guide", "eps", [8.0, 9.0]), ("year's fee guide", "fees", [50.0, 60.0]), ("quarter's fee guide", "q_fees", [50.0, 60.0]),
-                             ("quarter's RevPAR guide", "q_revpar", [50.0, 60.0])):
+                             ("quarter's RevPAR guide", "q_revpar", [50.0, 60.0]), ("quarter's Adjusted EBITDA guide", "q_aebitda", [1.0, 2.0])):
+            if key not in p["guide"]:
+                continue
+            if p["guide"][key] is None:      # a RevPAR guide in words
+                key, v = "q_revpar_words", "CONTROL"
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, v=v: f["prints"][i]["guide"].update({k: v})))
         if p.get("comparison_note"):
             ctl.append((f"{p['quarter']} comparison note", p["published"], lambda f, i=i: f["prints"][i].update(comparison_note="CONTROL")))
+        if p.get("no_guide_note"):
+            ctl.append((f"{p['quarter']} words beside no guide", p["published"], lambda f, i=i: f["prints"][i].update(no_guide_note="CONTROL")))
+        if (p["guide"] or {}).get("caveat"):
+            ctl.append((f"{p['quarter']} outlook's caveat", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(caveat="CONTROL")))
         if p.get("fy_actual"):   # superseded on every built date by the 10-K, which came on the release's day or the day after
             ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(note="CONTROL")))
     for k, x in enumerate(facts["guides"]):      # a withdrawal removed: the outlook it voids stands again
@@ -93,6 +103,8 @@ def main():
         ctl.append((f"split effective {x['effective']}: its source", x["effective"], lambda f, k=k: f["splits"][k].update(source="HLT1")))
     for k, x in enumerate(facts["distributions"]):
         ctl.append((f"distributions effective {x['effective']}", x["effective"], lambda f, k=k: f["distributions"][k].update(name="CONTROL")))
+    for k, x in enumerate(facts.get("listings", [])):
+        ctl.append((f"listing effective {x['effective']}", x["effective"], lambda f, k=k: f["listings"][k].update(exchange="CONTROL")))
     live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
     for k, r in enumerate(facts["theme_reads"]):
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),

@@ -57,6 +57,18 @@ def base_of(f):
     return b
 
 
+def to_2021(f):
+    """A sheet without what gen_hlt_2226.py appends: every fact published by 2021-12-31."""
+    b = copy.deepcopy(f)
+    b["sources"] = {k: v for k, v in b["sources"].items() if v["published"] <= CUT}
+    for k in LISTS:
+        b[k] = [x for x in b[k] if x["published"] <= CUT]
+    b.pop("adds_nothing_2226", None)
+    b.pop("listings", None)
+    return b
+
+
+COMMITTED = to_2021(COMMITTED)
 BASE = base_of(COMMITTED)
 if not A.check:
     assert BASE == COMMITTED, "the committed sheet already holds 2018-2021: run with --check, or start from the 2013-2017 sheet"
@@ -514,6 +526,8 @@ if A.check:
     assert f == COMMITTED, "the regenerated sheet differs from the committed one"
     print("the regenerated sheet equals the committed one")
 else:
+    with open(OUT, encoding="utf-8") as fh:
+        assert json.load(fh) == COMMITTED, "the committed sheet already holds 2022-2026: run with --check"
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(f, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
