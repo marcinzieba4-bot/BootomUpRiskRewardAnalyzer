@@ -4794,6 +4794,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   display only; ECOMMERCE and STREAMING out of scope, ENERGY_TRANSITION on the watch list from 2015-12-18 (text only; the builder now refuses from EV,
   2020-01-01); RICH 201, FAIR 8; excluding 2015 too would move 25 classes, 2009 out 10, production growth as BASE 0. The tax law of December 2017 is in no
   filing of the range.
+  2018-2021 (`gen_cvx_2018.py` appends, `sens_cvx_2018.py`; 209 dates, 2018-01-05 to 2021-12-31, none refused): the release of 2020-01-31 first publishes EPS without
+  special items and currency effects (2019 $6.27, 2018 $8.07), used from that day only; FY2020, a loss on both figures, excluded, so FY19's $6.27 anchors 2020 and 2021; Anadarko, Noble,
+  impairments and COVID-19 are text only; ENERGY_TRANSITION stays on the watch list after 2020-08-31 (the Dow evidence names ExxonMobil), EV and CRYPTO not recorded; the
+  builder now refuses from GENAI (2022-11-30). RICH 184, CHEAP 23, FAIR 2; the CHEAP dates (from 2021-07-30) come from revenue growth of +178% on the 2020 trough quarter.
+  Excluding 2016 decides 79 classes, production growth as BASE 39, GAAP for 2019 18 to 25. Build the range in one `--weekly` call.
 <!-- CVX notes end -->
 <!-- PSX notes start -->
   PSX (Phillips 66, NYSE: PSX, CIK 1534701), the hundred-and-twentieth ticker, sits in `staging/retrospective/PSX` (2012-08-02 to 2013-12-31,

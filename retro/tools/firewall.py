@@ -6847,7 +6847,8 @@ try:
             q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
                 "fy": y0 + 1 + k, "fy_label": "FY99", "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
                 "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "production_pct": -60.0,
-                "production_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", **extra})
+                "production_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                "restates": {y: 0.01 for y in v0["eps_normalized"]}, **extra})   # and restating every earlier year (CVX 2018-2021)
             f["prints"].append(q4)
         v.update(source=last["source"], business_line="PLANTED", normalization="PLANTED", prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_production_pct=-60.0,
@@ -6866,7 +6867,8 @@ try:
         v["cloud_words"] = "PLANTED"           # a later 10-K's words on cloud, and a later statement of every company matter (CVX 2010-2013)
         for key in dict.fromkeys([m["key"] for m in f.get("company_matters", [])] + ["PLANTED"]):
             f.setdefault("company_matters", []).append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
-        v.update(why_theme_tail=True, theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING")})   # a later 10-K's reading of the
+        v.update(why_theme_tail=True, theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO")},
+                 theme_own_words={"CLOUD": ["PLANTED", "PLANTED"]}, fuel_retail_words="PLANTED")   # a later 10-K's reading of the
         # live themes, and its own words on greenhouse-gas regulation (CVX 2014-2017)
         f["events"].append({"id": last["source"], "published": later, "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
                             **{k: "PLANTED" for k in ("doc", "heading", "risk_quote", "risk_short", "offering", "offering_short")}})
