@@ -80012,7 +80012,9 @@ Controls and checks (before any outcome):
 - **Leak scan:** 1 hit in 109,410 (model, later token) pairs, "26.68" on 2022-09-23, that day's close. Positive control in 259 of 259. **Forward references:** 0.
   **Self-text scan:** 1 miss in 789 tokens, the method words "AAPL FY2002".
 - **Regression:** the 732 models of 2008-2021 rebuild byte for byte. No shared code changed.
-- **Firewall:** run after the build, validation outputs and this section are committed and pushed; the result is added here before any outcome.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 41 cutoffs (the 37 source
+  dates of the range from 2022-01-26 to 2026-11-05, 2022-01-01, the theme dates 2022-11-30 and 2023-08-08, and 2026-12-19: 732 to 991 dates each), 0 files
+  changed and no planted text. Some runs first overlapped after a time limit; those cutoffs were run again one at a time.
 
 Seen in the build (method behaviour, not tuned): **212 RICH, 28 CHEAP and 19 FAIR; 212 AVOID, 19 BUY, 16 WATCHLIST and 12 ACCUMULATE; 211 dates keep one
 class in all eight robustness variants.** The last date, 2026-12-18 ($50.89, 33.5x FY25's $1.52), is RICH and AVOID.
