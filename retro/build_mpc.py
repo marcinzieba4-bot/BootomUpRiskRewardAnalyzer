@@ -5,6 +5,7 @@ MPC (Marathon Petroleum Corporation) retrospective builder: the buildability gat
     python3 retro/build_mpc.py --weekly 2011-07-01 2013-12-31      # 12 refused (2011-07-01 .. 2011-09-16), 120 built (2011-09-23 .. 2013-12-31)
     python3 retro/build_mpc.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
     python3 retro/build_mpc.py --weekly 2018-01-01 2021-12-31      # 209 built (2018-01-05 .. 2021-12-31)
+    python3 retro/build_mpc.py --weekly 2022-01-03 2026-12-18      # the last range (2022-01-07 .. 2026-12-18)
     python3 retro/build_mpc.py --gate-md                           # rewrite staging/retrospective/MPC/GATE.md (every range)
     python3 retro/build_mpc.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_mpc.py 2011-09-23                          # one date
@@ -32,7 +33,7 @@ release, 2012 from the Q4 2012 release), else GAAP diluted EPS (the XOM rule); n
 revenue, EPS or margin in numbers, so current-FY EPS is the last full year's, and BASE is the latest quarter's sales growth as reported plus
 the net buyback (none until two share counts of the company's own span a year), with no margin step.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
-after its 'published' date (every release of 2011-2021 came before the open).
+after its 'published' date (every release of 2011-2026 came before the open).
 
 2014-2017 (retro/README.md, "MPC 2014-2017"): from 2014 no release publishes an adjusted EPS, so those years are GAAP; the two-for-one split
 effective 2015-06-11 restates every per-share fact published before it (on_share_basis, the UNP rule); a deal's text is pending from its
@@ -43,6 +44,9 @@ agreement's filing and closed until the next 10-K; ENERGY_TRANSITION, whose scop
 2019; 2020 is a loss on the company's own figure too and leaves the EPS history (method r2), so 2019's stands through 2021; from the Q3 2020
 release revenues are those of continuing operations, without Speedway; once its sale has closed a release prints no Speedway volumes (n/r,
 scored BASE); EV, whose scope names fuel retail, is on the watch list from its live date; a planned separation is text until a sale replaces it.
+
+2022-2026 (retro/README.md, "MPC 2022-2026"): every year from 2021 is the company's adjusted figure (2021's leaves out the gain on Speedway); 2020
+stays out; no release prints Speedway volumes (n/r, scored BASE); GENAI and GLP1 are read as out of scope on the 10-Ks.
 """
 import argparse
 import copy
@@ -63,8 +67,9 @@ FACTS = os.path.join(HERE, "facts", "MPC.json")
 ENGINE = os.path.join(HERE, "templates", "mpc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MPC")
 SYMBOL = "MPC"
-GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"   # the filings were read to 2021-12-31: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31"), ("2018-01-01", "2021-12-31"),
+               ("2022-01-03", "2026-12-18")]
+LAST_BUILT = "2026-12-18"   # the last complete week when the filings were read (2026-12-23): later dates need new facts first
 PRE_PRINT_END = "2011-07-31"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (-8, 0, 8, 16), "gallons": (0, 1, 1, 2), "revenue": (-68, -30, 8, 37), "pipeline": (-10, -5, 0, 5),
@@ -74,8 +79,8 @@ DERIVED = ("sales_b", "sales_pct", "thru_pct", "gallons_pct", "pipe_pct", "preta
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "eps_adjusted", "shares_note", "next_print",
               "guide", "prior_quarter", "fy_actual", "production_note", "items_note", "midstream", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "none_given", "shown_only"}
-# the themes live by 2021-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words, ENERGY_TRANSITION and EV in scope)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+# the themes live by 2026-12-18 (OFFSHORE names IT services; the others are read on the 10-Ks' words, ENERGY_TRANSITION and EV in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote", "replaces"}
 SPEEDWAY_SALE = "Speedway sale"   # once closed, the models no longer describe a fuel retailer
 
@@ -226,7 +231,7 @@ def on_share_basis(facts, as_of):
             old = [y for y in sorted(v["eps_normalized"]) if v.get("eps_published", {}).get(y, v["published"]) < s["effective"]]
             if old:
                 v["normalization"] += (f"; per share \u00f7{s['ratio']} for the {s['ratio']}-for-1 split effective {s['effective']} ({s['source']}) on "
-                                       f"{old[0]}-{old[-1]} (published before it)")
+                                       f"{old[0]}{f'-{old[-1]}' if len(old) > 1 else ''} (published before it)")
     for p in f["prints"]:
         r = k(p["published"])
         w = p["raw"]
