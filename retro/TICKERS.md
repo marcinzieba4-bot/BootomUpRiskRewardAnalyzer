@@ -5541,7 +5541,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FER (in progress)
 <!-- FER notes end -->
 <!-- EMR notes start -->
-  EMR (in progress)
+  EMR (Emerson Electric Co., NYSE: EMR, CIK 32604), the hundred-and-fifty-third ticker, sits in `staging/retrospective/EMR/`: 105 weekly dates, 2008-01-04 to 2009-12-31, none
+  refused. The fiscal year ends on September 30. EPS is diluted EPS from continuing operations; 2001 and 2005 use the company's own figures without a repositioning charge and a
+  tax on repatriated earnings. Figures published before the 2-for-1 split of 2006-12-12 are halved once. FY2007 is recast in May 2008 (a motor business leaves).
+  Current-year EPS is the midpoint of the latest EPS range; FY2010 has none in 2009. BASE takes the underlying sales range (without currency and deals), and from 2009-11-04 the
+  next quarter's range. Operating margin ranges give a guided step against the base each was given on. The monthly order 8-Ks are display only.
+  Signals: underlying sales, EPS, net sales, operating margin and pre-tax margin. DURABLE: no 10-K read says "cyclical". Classes: CHEAP 78, RICH 24, FAIR 3.
+  Generator `retro/generators/emr/gen_emr.py`, builder `retro/build_emr.py`; details and what to watch for in the next range are in `retro/README.md`, "EMR".
 <!-- EMR notes end -->
 <!-- TDG notes start -->
   TDG (in progress)
