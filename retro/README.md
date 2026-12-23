@@ -95965,7 +95965,7 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of TSLA -->
 
-## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2017
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2021
 
 The HD series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/HD.json`), generator (`retro/generators/hd/gen_hd.py`), builder
 (`retro/build_hd.py`) and engine (`retro/templates/hd_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
@@ -96274,6 +96274,119 @@ Judgement calls that could carry hindsight:
 **For the next range (2018-2021).** Start with the week of 2018-01-01 (2017-12-29 covers the last week of 2017), the Q4 FY17 release and the FY2017 10-K. Append in a fourth generator. Check in the filings: fiscal 2017 for
 one-offs, the December 2017 tax law included; the length of fiscal 2018; any new accounting standard that moves sales, margins or the summary's older years; whether the five-year summary survives; whether guides stay on GAAP
 and stay in numbers (the builder's `withdrawn` rule is still unused); EV and CRYPTO as themes.
+
+### HD 2018-2021: the tax law, a new revenue standard, a 53rd week, the guide suspended in 2020 and none in 2021, HD Supply bought back
+
+Everything not named here follows the 2008-2017 rules above.
+
+```bash
+python3 -I retro/generators/hd/gen_hd_2018.py --filings <dir> --check       # the docstring lists the downloads; earlier facts must hash to the 2008-2017 sheet
+python3 retro/build_hd.py --weekly 2018-01-01 2021-12-31                    # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/hd/controls_hd.py 2018-01-01 2021-12-31            # about five minutes
+python3 retro/generators/hd/sens_hd_2018.py <scratch>                       # about three minutes
+```
+
+`gen_hd_2014.py --check` reports DIFFERS since this range was appended, by design. The 2008-2017 facts hash to `a75a2fc4...` in the new sheet.
+
+Read: the FY2017 to FY2020 10-Ks, the 16 earnings releases, the 12 10-Qs (dividends, repurchases, outlook words), every other 8-K of the range, screened by item and first page, and the note prospectuses and proxy statement of
+March and April 2020 for the pandemic and the guidance. 436 strings pass `verbatim.py`. Yahoo's closes match the FY2017 10-K's quarterly highs and lows to the cent; the later 10-Ks print no such table. No 10-K or release of the range
+restates a year's sales, EPS or shares (asserted). Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **Release timing.** All 16 earnings 8-Ks were accepted before the open. The four 10-Ks came after the close: they count from 2018-03-23, 2019-03-29, 2020-03-26 and 2021-03-25.
+- **History.** Each 10-K still has a five-year summary. An older year comes from the last 10-K that reports it: 2008 to 2012 from the FY2012 to FY2016 10-Ks in turn, 2013 to 2015 from the FY2017 to FY2019 10-Ks.
+- **EPS** is as reported in all four years: 2017 $7.29, 2018 $9.73, 2019 $10.25, 2020 $11.94. The company gives the size of each one-off and no year's EPS without them, so they stay in (the rule of 2014-2016):
+
+  | Fiscal year | In the reported EPS |
+  |---|---|
+  | 2017 | -$0.11 tax charge from the Tax Act, -$0.06 bonus to hourly associates |
+  | 2018 | +$0.21 from the 53rd week, -$0.16 impairment of Interline Brands trade names |
+  | 2019 | +$0.17 tax benefits |
+  | 2020 | -$0.60 of pandemic pay and benefits in the first quarter, -$0.09 costs of buying HD Supply |
+
+  None comes near half of a year's income. No year is a loss, distorted or excluded. The FY2018 10-K also sizes the lower tax rate, +$1.48 in 2018; that is a lasting change, not a one-off.
+- **The Tax Act** first enters with the Q4 FY17 release (2018-02-20). The company announced the charge and the bonus on January 25, 2018, but filed nothing that day.
+- **Guides.** All are GAAP, and the percent change is from the prior year's reported EPS. It agrees with the printed dollars within 1.5 cents, except "approximately 28.0 percent to $9.31" (2.1 cents); the dollars are used.
+
+  | Fiscal year | EPS guide, by release | Net sales | Operating margin |
+  |---|---|---|---|
+  | 2018 | $9.31, 9.31, 9.42, 9.75 | +6.5, 6.7, 7.0, 7.2% | "approximately 14.5 percent" |
+  | 2019 | $10.03 all year | +3.3, 3.3, 2.3, 1.8% | "approximately 14.4 percent" |
+  | 2020 | $10.45, suspended on 2020-05-19 | +3.5-4.0%, suspended | "approximately 14.0 percent", suspended |
+  | 2021 | none | none | words |
+
+  - The margin guides are levels, stepped from the prior year's reported margin (the fiscal 2010 encoding): -5 bp from 14.55%, +5 bp from 14.35%, -37 bp from 14.37%.
+  - The fiscal 2020 financial targets that the releases of February 2018 and 2019 repeat are for later years and set no guide.
+- **The guide suspended.** The Q1 FY20 release says "the Company is suspending its previously communicated fiscal 2020 guidance". That voids every earlier figure for the year (`withdrawn`, the LOW, WMT and TGT rule, first used here): fiscal
+  2019's $10.25 stands as the current-year EPS, BASE takes the latest quarter's sales growth, and there is no margin step. No filing between February and May 2020 says so earlier: the FY2019 10-K, the prospectuses of March 2020
+  and the proxy statement speak of the pandemic but not of the guide. So $10.45 stands to 2020-05-15.
+- **Fiscal 2021 has no guide.** The Q4 FY20 release: "the Company is not providing guidance for fiscal 2021". It adds that if the demand of the second half of 2020 persisted, that "would imply flat to slightly positive comparable sales
+  growth and operating margin of at least 14 percent". A condition and a one-sided bound are words: they are shown and set no field. Fiscal 2020's $11.94 stands to the end of the range. No 2021 release gives a figure (asserted).
+- **The 53rd week.** Fiscal 2018 ended 2019-02-03. Its guides include the week ($0.19, about $1.6 billion) and fiscal 2019's sales guides are measured against 53 weeks; both stand as published (the 2012 rule). The releases give
+  the week's sales in dollars only, so the reported growth stands: +10.9% in Q4 FY18, -2.7% in Q4 FY19. Comparable sales leave the week out.
+- **The revenue standard ASU 2014-09** is adopted in Q1 FY18 without recasting earlier years. It moves gross margin up by about half a point and leaves operating income and EPS alone. Each fiscal 2018 release prints the year-ago
+  quarter on the new standard in a pro forma table. The margin changes use that table, like with like (the encoding of the FY2004 10-K's pro forma figures and of the 2015 shipping costs). Against the reported year-ago margins, gross
+  margin would rise 19 to 41 bp in quarters where it fell 10 to 28 bp. Sales growth stays the releases' own headline figure.
+- **HD Supply bought back.** The 8-K of 2020-11-16 announces the purchase for about $8 billion; it changes no guided number and enters as words beside the Q3 FY20 print, with the 8-K cited (`extra_sources`, new in the builder). Net
+  sales include it from December 24, 2020; the prints since then say so. No release gives its size.
+- **Product lines.** The segment bridge has the 10-Ks' merchandising departments: 15 to fiscal 2018, 14 from fiscal 2019 (electrical and lighting joined), each time in dollars that add up to net sales (asserted).
+- **Dividends** change with the release that declares them: $1.03 a quarter (2018-02-20), $1.36 (2019-02-26), $1.50 (2020-02-25), $1.65 (2021-02-23).
+- **ECOMMERCE** stays on the watch list on all 209 dates, in each 10-K's words. FY2017 to FY2019: "online and multichannel retailers are increasingly focusing on delivery services". The FY2020 10-K drops that sentence; its risk factor says "The
+  internet facilitates competitive entry, price transparency, and comparison shopping, increasing the level of competition we face". Online sales: 6.7%, 7.9%, 9.3%, then 14.4% of net sales.
+- **EV (live from 2020-01-01) and CRYPTO (2020-10-21)** are not recorded. Their scopes (vehicles, parts and fuel retail; payments, banks and exchanges) don't cover a home improvement retailer, and no 10-K of the range has a word of either
+  (asserted), nor of streaming. "Cloud" appears from the FY2018 10-K, for the company's own systems and an accounting standard only. DURABLE, risk 2, unchanged.
+- **Adds nothing:** the debt offerings, officer, director, bylaw and voting 8-Ks, the credit facility ended in January 2021, the mini-tender notice of June 2021, the closing of the HD Supply purchase (2020-12-28), the investor conference of
+  December 2017 (nothing filed). The fiscal 2020 outlook that the Q4 FY19 release "reiterates" is in no earlier filing. The suspension of repurchases on March 13, 2020 is first in the Q1 FY20 10-Q; the FY2020 vintage states it.
+- **Anachronism list:** The Home Depot Pro (2019-03-28), dated by EDGAR full-text search under Home Depot's CIK. The scan of the other tickers' models is the coordinating session's.
+
+**Checks.** `run` passes on 209 of 209 dates, without a warning. The 522 earlier models rebuild byte for byte. `leak_scan --show 9999`: 12 hits, all the $12.75 billion inventory of January 2018, which equals a later quarter's operating margin.
+`forward_refs`: 0. `selftext`: 4, the plural "10-Ks". Controls: 49 altered facts, none changes an earlier date, all 49 change the first weekly date on or after publication. Firewall: 0 files changed and no planted text at 27 cutoffs: 2018-01-01, each of the 21 source dates of the
+range, 2020-01-01 (EV), 2020-10-21 (CRYPTO), 2020-12-21 and 2021-04-14 (the registry's market events for both) and 2022-01-01. The planted later facts now include a suspended guide and a print's second source. All but the first cutoff ran
+in four separate full copies of the checkout, one run at a time in each.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 125, CHEAP 60, FAIR 24; BUY 64, WATCHLIST 61, ACCUMULATE 47, AVOID 37.** CHEAP runs from 2018-03-02 to 2018-04-20 (8 dates), 2018-10-19 to 2019-03-29 (24), 2019-05-03 to 2019-05-31 (5), 2020-03-13 to 2020-04-17 (6), 2021-02-24 to 2021-03-19 (4)
+  and 2021-05-19 to 2021-08-13 (13).
+- **The multiple** runs from 14.6x (2020-03-20) to 34.8x (2021-12-10), the 6th to 100th percentile of its own ten years. Its median rises from 17.5x to 20.6x.
+- **BEAR loosens as 2008 leaves the history:** -21.6%/yr to 2018-02-16, -6.7%/yr on the Q4 FY17 release (fiscal 2009), flat from the Q4 FY18 release (2019-02-27), because no year from 2010 on has a lower EPS.
+- **BASE without a guide is one pandemic quarter's growth.** It is +5.8% to +13.0%/yr on the guides, then +11.8% (2020-05-20), +28.1% (2020-08-19), +29.4% (2021-02-24) and +37.0%/yr (2021-05-19), and back to +12.4% in August 2021. The method applies such a rate for two years.
+  BULL and XBULL take BASE's rate then (their floor). The 17 CHEAP dates of 2021 rest on it.
+- **The other side:** while no guide stands, the year's EPS lags what the quarters report ($4.02 in Q2 FY20 alone against $10.25 for the year), which stretches the multiple. The two pull in opposite directions.
+- **All robustness variants agree** on 116 of 209 dates: 25 in 2018, 32 in 2019, 27 in 2020, 32 in 2021.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 104 | 0 |
+| every data signal at its BEAR value | 83 | 0 |
+| a five-year P/E window | 51 (31 to CHEAP, 20 RICH to FAIR) | 118 |
+| no sales growth assumed where no guide stands | 33 (to RICH, 15 of them from CHEAP) | 47 |
+| the last four quarters' EPS where no guide stands (derived) | 24 (11 RICH to FAIR, 13 to CHEAP) | 42 |
+| the February 2021 words read as a guide: flat sales, a 14% margin | 18 (15 CHEAP and 3 FAIR to RICH, 2021-03-12 to 2021-08-13) | 23 |
+| the fiscal 2020 guide standing after its suspension | 15 (FAIR to RICH, from 2020-09-04) | 26 |
+| every year's EPS as reported ($1.37, $1.55, $2.01, $3.00) | 15 | 46 |
+| fiscal 2018 and its guides without the 53rd week, fiscal 2019's sales guides on equal weeks (derived) | 13 | 9 |
+| the latest quarter's sales growth, not the fiscal-year guide | 12 | 0 |
+| fiscal 2008 at the reported $1.37 | 10 (to CHEAP) | 33 |
+| fiscal 2017, 2018 and 2020 without the one-offs of a stated per-share size ($7.46, $9.89, $12.63, derived) | 9 | 19 |
+| EPP floor at the 10th-percentile P/E | 6 | 0 |
+| the 2018 quarters' margins against the reported year-ago ones | 5 (RICH to FAIR) | 0 |
+| Q4 FY18 and Q4 FY19 sales growth on equal weeks (+3.8%, +4.0%, derived) | 5 | 0 |
+| no guided margin step | 2 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- fiscal 2019's and 2020's EPS standing while no guide is given, and the pandemic quarters' growth taken as BASE: frozen rules (LOW, WMT and TGT met the same case), but a builder knows how long that demand lasted. The first makes
+  the dates look dearer, the second cheaper;
+- the February 2021 sentence read as words, not a guide: a builder knows that 2021 beat it. As a guide it would turn 15 CHEAP dates of 2021 RICH;
+- the one-offs of 2017 to 2020 left in, because the company prints their size but no adjusted year;
+- the year-ago margins on the new revenue standard: the company's own columns, like with like;
+- EV and CRYPTO not recorded, and ECOMMERCE kept a watch item in the FY2020 10-K's milder words.
+
+**For the next range (2022-2026).** Start with the week of 2022-01-03 (2021-12-31 covers the last week of 2021), the Q4 FY21 release and the FY2021 10-K. Append in a fifth generator. Check in the filings: whether a fiscal 2022 guide comes back and
+in what form (a figure ends the no-guide rules; words don't); the length of each fiscal year; whether the five-year summary survives (Item 6 is no longer required; if it goes, the ACN rule: the income statement's three years, older
+ones from the last 10-K that reports them); the company's first adjusted EPS, if any, and whether its guides follow it; acquisitions; new reporting segments; GENAI from 2022-11-30 and GLP1 from 2023-08-08; whether the 10-Ks still
+size online sales and speak of online competition (the builder needs both in each year's event).
 
 <!-- end of HD -->
 
