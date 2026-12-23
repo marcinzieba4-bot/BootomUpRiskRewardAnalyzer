@@ -5204,7 +5204,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
   throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
   its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
-  refuses dates after 2021, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  refuses dates after 2026-12-18, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
   every outcome.json are hindsight.
   2010-2013 (209 dates to 2013-12-31, none refused; RICH 99, CHEAP 85, FAIR 25): FY2009 is a loss on the company's own figure ($0.10) and excluded with its days
   from 2010-01-28, so 2008's republished $5.35 stands until FY10's $1.62 (2011-01-27); 2010-2012 are GAAP ($1.62, $3.69, $3.75), no filing giving a figure without their items.
@@ -5219,6 +5219,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $5.70). FY2020 is a loss on the company's own figure ($3.12) and excluded from 2021-01-28, so 2019's $5.70 stands through 2021. The 23 CHEAP dates from 2021-07-30 are an artefact: BASE takes a quarter's +167% and +87% revenue
   rebound. 2008 leaves with the FY2018 10-K, 2009 with FY2019's. VLP has no revenue from customers, so no bridge line; renewable diesel has one from the FY2019 10-K. ENERGY_TRANSITION is not re-filed after 2020-08-31. EV is on the
   watch list from the FY2020 10-K (2021-02-23), CRYPTO out of scope. The 8-K of 2020-04-13 gives Q1 2020 in dollars only and feeds nothing.
+  2022-2026 (259 dates to 2026-12-18, the last complete week, none refused; RICH 141, CHEAP 108, FAIR 10; last date RICH, AVOID): the company's figures without special items, $2.81, $29.16, $24.90 (then $24.96 from 2025-01-30), $8.48,
+  $10.61. FY2020 never returns: no filing gives it a profit. The class turns with the last full year's EPS (CHEAP from 2023-01-27, RICH from 2025-01-31); on the four latest quarters 84 classes would differ, the last date among them. From
+  the FY2021 10-K each vintage has three years of its own. The 2025 impairment of the California refineries is out of EPS and in the Q1 2025 margin; Benicia's end and the agreed Houston purchase are text. GENAI and GLP1 are out of scope (the 10-Ks
+  from FY2023 name artificial intelligence as a user of electricity). ENERGY_TRANSITION and EV stay on the watch list. The series is complete: 990 dates from 2008-01-04, closed in FINDINGS.md; an extension starts with the Q4 2026 release.
 <!-- VLO notes end -->
 <!-- MPC notes start -->
   MPC (Marathon Petroleum Corporation, NYSE: MPC, CIK 1510295), the hundred-and-thirty-sixth ticker, sits in `staging/retrospective/MPC`

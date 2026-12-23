@@ -1,0 +1,371 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VLO",
+ "company": "Valero Energy Corporation",
+ "as_of": "2022-10-26",
+ "price_date": "2022-10-26",
+ "price": 126.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Valero: 'Our 15 petroleum refineries are located in the U.S., Canada, and the U.K., and they have a combined feedstock throughput capacity of approximately 3.2 million BPD.'; 'Approximately 7,000 outlets carry our brand names.'; 'Our 12 ethanol plants are located in the Mid-Continent region of the U.S., and they have a combined ethanol production capacity of approximately 1.6 billion gallons per year.' 'DGD, which owns a renewable diesel plant located in the Gulf Coast region of the U.S.' Its first risk factor: 'Our financial results are affected by volatile margins, which are dependent upon factors beyond our control, including the price of crude oil, corn, and other feedstocks and the market price at which we can sell our products.' 'Historically, refining and ethanol margins have been volatile, and we believe they will continue to be volatile'; and 'new environmental, health, and safety laws and regulations are continuously being enacted or proposed' (its own FY2021 10-K): earnings that move with refining margins, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a refiner, and the FY2021 10-K does not contain the words cloud, e-commerce, streaming or crypto; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the 10-K's words on climate rules, 'Many state, provincial, and national governments across the world have imposed, and may impose in the future, increases in fuel economy standards, low-carbon fuel standards, restrictions on vehicles using liquid fuel, and other policies or regulations (such as tariffs, tax incentives, or subsidies) aimed at steering the public towards less petroleum-dependent modes of transportation, which could reduce demand for our liquid fuels.', put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; the same 10-K says that 'The Paris Agreement requires countries to review and “represent a progression” in their nationally determined contributions, which set emissions reduction goals every five years beginning in 2020.'; its risk factor 'Investor and market sentiment towards climate change, fossil fuels, GHG emissions, environmental justice, and other ESG matters could adversely affect our business, cost of capital, and the price of our common stock and debt securities.' says what could happen, not that the market prices it; the theme registry dates the first market pricing to 2020-08-31, when ExxonMobil left the Dow Jones Industrial Average: that evidence names no Valero fact, so the stock is not re-filed; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Valero sells fuel to branded outlets ('These sites are independently owned and are supplied by us under multi-year contracts.'), and the FY2021 10-K names electric vehicles as a cause of lower demand for its products, so it is on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; shown only, no field: coker at Port Arthur: 'The Port Arthur Coker project, which is expected to increase the refinery’s utilization rate and improve turnaround efficiency, is still expected to be completed in the first half of 2023.' (Q1 2022 release); war in Ukraine: 'In late February 2022, Russia began an invasion and military attack on Ukraine.' (10-Q for Q1 2022); share purchase authorization: 'has approved a new share purchase authorization of up to $2.5 billion of its common stock, which replaces its previous purchase authorization announced on January 23, 2018.' (8-K of 2022-07-07); renewable diesel: 'The DGD project adjacent to the Port Arthur refinery (DGD 3), which is expected to have renewable diesel production capacity of 470 million gallons per year, is currently in the start-up process and is expected to be operational in November.' (Q3 2022 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Valero's own FY2021 10-K says 'Many state, provincial, and national governments across the world have imposed, and may impose in the future, increases in fuel economy standards, low-carbon fuel standards, restrictions on vehicles using liquid fuel, and other policies or regulations (such as tariffs, tax incentives, or subsidies) aimed at steering the public towards less petroleum-dependent modes of transportation, which could reduce demand for our liquid fuels.'. The stock trades at 45.1x FY22E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Valero's refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Valero's own FY2021 10-K says 'A reduction in the demand for our products could result from a transition to alternative fuel vehicles by consumers, such as electric vehicles (EVs) and hybrid vehicles, whether as a result of technological or scientific advances, government mandates, or consumer or investor sentiment towards fossil fuels and GHG emissions.'. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles in Valero's fuel demand specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Valero: 'Our 15 petroleum refineries are located in the U.S., Canada, and the U.K., and they have a combined feedstock throughput capacity of approximately 3.2 million BPD.'; 'Approximately 7,000 outlets carry our brand names.'; 'Our 12 ethanol plants are located in the Mid-Continent region of the U.S., and they have a combined ethanol production capacity of approximately 1.6 billion gallons per year.' 'DGD, which owns a renewable diesel plant located in the Gulf Coast region of the U.S.' Its first risk factor: 'Our financial results are affected by volatile margins, which are dependent upon factors beyond our control, including the price of crude oil, corn, and other feedstocks and the market price at which we can sell our products.' 'Historically, refining and ethanol margins have been volatile, and we believe they will continue to be volatile'; and 'new environmental, health, and safety laws and regulations are continuously being enacted or proposed' (its own FY2021 10-K): earnings that move with refining margins, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a refiner, and the FY2021 10-K does not contain the words cloud, e-commerce, streaming or crypto; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the 10-K's words on climate rules, 'Many state, provincial, and national governments across the world have imposed, and may impose in the future, increases in fuel economy standards, low-carbon fuel standards, restrictions on vehicles using liquid fuel, and other policies or regulations (such as tariffs, tax incentives, or subsidies) aimed at steering the public towards less petroleum-dependent modes of transportation, which could reduce demand for our liquid fuels.', put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; the same 10-K says that 'The Paris Agreement requires countries to review and “represent a progression” in their nationally determined contributions, which set emissions reduction goals every five years beginning in 2020.'; its risk factor 'Investor and market sentiment towards climate change, fossil fuels, GHG emissions, environmental justice, and other ESG matters could adversely affect our business, cost of capital, and the price of our common stock and debt securities.' says what could happen, not that the market prices it; the theme registry dates the first market pricing to 2020-08-31, when ExxonMobil left the Dow Jones Industrial Average: that evidence names no Valero fact, so the stock is not re-filed; EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Valero sells fuel to branded outlets ('These sites are independently owned and are supplied by us under multi-year contracts.'), and the FY2021 10-K names electric vehicles as a cause of lower demand for its products, so it is on the watch list, company-acknowledged, with no dated evidence that the market prices it for Valero; shown only, no field: coker at Port Arthur: 'The Port Arthur Coker project, which is expected to increase the refinery’s utilization rate and improve turnaround efficiency, is still expected to be completed in the first half of 2023.' (Q1 2022 release); war in Ukraine: 'In late February 2022, Russia began an invasion and military attack on Ukraine.' (10-Q for Q1 2022); share purchase authorization: 'has approved a new share purchase authorization of up to $2.5 billion of its common stock, which replaces its previous purchase authorization announced on January 23, 2018.' (8-K of 2022-07-07); renewable diesel: 'The DGD project adjacent to the Port Arthur refinery (DGD 3), which is expected to have renewable diesel production capacity of 470 million gallons per year, is currently in the start-up process and is expected to be operational in November.' (Q3 2022 release). cyclical (obsolescence risk 2/5); price rich; +351% to EPP floor; model-vs-market gap -1.34; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 28.1,
+  "epp_gap_pct": 351.0,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.5,
+  "sca": 0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.64,
+  "adj_gap": -1.34,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -26.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.46,
+    "pe": 6.9,
+    "price": 3,
+    "desc": "EPS -59.7%/yr (worst year FY12-FY21 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.68,
+    "pe": 13.7,
+    "price": 92,
+    "desc": "EPS +54.1%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 6.68,
+    "pe": 17.0,
+    "price": 114,
+    "desc": "EPS +54.1%/yr (FY12-FY21 ex-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.68,
+    "pe": 28.7,
+    "price": 192,
+    "desc": "EPS +54.1%/yr (best 2-yr run FY12-FY21 ex-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.88,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.44,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 246.9,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 351.0,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -26.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "VLO (retrospective, 2022-10-26) ✕ AVOID — Ratio B infx (97.6% downside to Bear $3 / +-10.1% upside to Bull $114) | Adj composite 2.30 vs market 3.64: gap -1.34 [OVERVALUED] | +351% above the EPP floor $28 (10x FY22E $2.81) | Conservative 2-yr case: -26.9% total (-13.5%/yr) | At 45.1x FY22E the 15% hurdle price $168 sits above the BULL case; throughput margin per barrel +111.9% in Q3 2022, forward revenues +50.6% (no Q4 2022 revenue guide, Q3 2022 revenue as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to them.",
+ "sources": [
+  {
+   "id": "VL113",
+   "published": "2022-02-22",
+   "title": "Valero FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000007/vlo-20211231.htm",
+   "filed": "2022-02-22 14:55 ET, during the session",
+   "supports": "FY2021 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL112",
+   "published": "2022-01-27",
+   "title": "Valero Q4 2021 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000003/a12312021exh9901earningsre.htm",
+   "filed": "2022-01-27 08:26 ET, before the open",
+   "supports": "Q4 2021 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL107",
+   "published": "2021-02-23",
+   "title": "Valero FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500221000051/vlo-20201231.htm",
+   "filed": "2021-02-23 15:43 ET, during the session",
+   "supports": "FY2020 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL106",
+   "published": "2021-01-28",
+   "title": "Valero Q4 2020 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500221000012/a12312020exh9901earningsre.htm",
+   "filed": "2021-01-28 08:23 ET, before the open",
+   "supports": "Q4 2020 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL101",
+   "published": "2020-02-26",
+   "title": "Valero FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500220000007/vloform10-kx12312019.htm",
+   "filed": "2020-02-26 14:08 ET, during the session",
+   "supports": "FY2019 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL100",
+   "published": "2020-01-30",
+   "title": "Valero Q4 2019 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500220000004/vloq42019earningsrelease.htm",
+   "filed": "2020-01-30 08:32 ET, before the open",
+   "supports": "Q4 2019 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL96",
+   "published": "2019-03-01",
+   "title": "Valero FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500219000008/vloform10-kx12312018.htm",
+   "filed": "2019-02-28 16:06 ET, after the close",
+   "supports": "FY2018 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL95",
+   "published": "2019-01-31",
+   "title": "Valero Q4 2018 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500219000002/vloq42018earningsrelease.htm",
+   "filed": "2019-01-31 07:39 ET, before the open",
+   "supports": "Q4 2018 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL89",
+   "published": "2018-02-28",
+   "title": "Valero FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500218000010/vloform10-kx12312017.htm",
+   "filed": "2018-02-28 14:24 ET, during the session",
+   "supports": "FY2017 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL88",
+   "published": "2018-02-01",
+   "title": "Valero Q4 2017 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500218000003/vloq42017earningsrelease.htm",
+   "filed": "2018-02-01 08:25 ET, before the open",
+   "supports": "Q4 2017 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL83",
+   "published": "2017-02-23",
+   "title": "Valero FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500217000009/vloform10-kx12312016.htm",
+   "filed": "2017-02-23 15:34 ET, during the session",
+   "supports": "FY2016 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL82",
+   "published": "2017-01-31",
+   "title": "Valero Q4 2016 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500217000004/vloq42016earningsrelease.htm",
+   "filed": "2017-01-31 08:39 ET, before the open",
+   "supports": "Q4 2016 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL78",
+   "published": "2016-02-25",
+   "title": "Valero FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500216000069/vloform10-kx12312015.htm",
+   "filed": "2016-02-25 14:49 ET, during the session",
+   "supports": "FY2015 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL77",
+   "published": "2016-01-28",
+   "title": "Valero Q4 2015 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500216000066/vloq42015earningsrelease.htm",
+   "filed": "2016-01-28 08:50 ET, before the open",
+   "supports": "Q4 2015 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL73",
+   "published": "2015-02-26",
+   "title": "Valero FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000009/vloform10-kx12312014.htm",
+   "filed": "2015-02-26 14:18 ET, during the session",
+   "supports": "FY2014 history vintage: selected data, statements, operating highlights, segment note, risk factors"
+  },
+  {
+   "id": "VL72",
+   "published": "2015-01-29",
+   "title": "Valero Q4 2014 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500215000002/vlo4q2014earningsrelease.htm",
+   "filed": "2015-01-29 08:41 ET, before the open",
+   "supports": "Q4 2014 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL114",
+   "published": "2022-04-26",
+   "title": "Valero Q1 2022 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000021/a3312022exh9901earningsrel.htm",
+   "filed": "2022-04-26 08:22 ET, before the open",
+   "supports": "Q1 2022 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL117",
+   "published": "2022-07-28",
+   "title": "Valero Q2 2022 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000043/a6302022exh9901earningsrel.htm",
+   "filed": "2022-07-28 08:23 ET, before the open",
+   "supports": "Q2 2022 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL118",
+   "published": "2022-10-25",
+   "title": "Valero Q3 2022 results (8-K, exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000047/a9302022exh9901earningsrel.htm",
+   "filed": "2022-10-25 08:32 ET, before the open",
+   "supports": "Q3 2022 results, refining operating highlights, capital spending"
+  },
+  {
+   "id": "VL115",
+   "published": "2022-04-28",
+   "title": "Valero 10-Q for Q1 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000103500222000024/vlo-20220331.htm",
+   "filed": "2022-04-27 18:41 ET, after the close",
+   "supports": "the war in Ukraine"
+  },
+  {
+   "id": "VL116",
+   "published": "2022-07-08",
+   "title": "Valero share purchase authorization (8-K of 2022-07-07)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312522189546/d341559d8k.htm",
+   "filed": "2022-07-07 17:10 ET, after the close",
+   "supports": "a new authorization to purchase shares"
+  },
+  {
+   "id": "VL9",
+   "published": "2005-03-14",
+   "title": "Valero FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013405004779/d23170e10vk.htm",
+   "filed": "2005-03-11 19:04 ET, after the close",
+   "supports": "2000 EPS and revenue; 2002 diluted shares; the 2004 split; rule T"
+  },
+  {
+   "id": "VL11",
+   "published": "2006-03-02",
+   "title": "Valero FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000095013406004061/d32462e10vk.htm",
+   "filed": "2006-03-01 17:14 ET, after the close",
+   "supports": "2001 EPS and revenue; 2003 diluted shares; the 2005 split; rule T"
+  },
+  {
+   "id": "VL59",
+   "published": "2013-05-01",
+   "title": "Valero 8-K of 2013-05-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000119312513190133/d530234d8k.htm",
+   "filed": "2013-05-01 09:02 ET, before the open",
+   "supports": "the distribution of the retail business, its terms and its completion"
+  },
+  {
+   "id": "C0",
+   "published": "2022-10-26",
+   "title": "Yahoo Finance daily prices, VLO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VLO/history",
+   "supports": "close $126.74 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution (days before 2013-05-02 as traded, with the retail business)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2023 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
