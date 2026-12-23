@@ -8323,6 +8323,9 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_quote": "PLANTED",
                                 "eps_guide_note": "PLANTED", "note": "PLANTED"})
         f.setdefault("guidance_policy", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+        # (2010-2013) a later repurchase authorization, and a later vintage's reading of a live theme
+        f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED"})
+        v["theme_reads"] = {"CLOUD": "PLANTED"}
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1

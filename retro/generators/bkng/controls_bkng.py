@@ -9,7 +9,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone; here each print's revenues are raised 10% with every derived field
 re-derived (build_bkng.py checks each print against its raw figures), each Q4 print's full-year EPS is raised by $0.10, each vintage's
 last-year EPS and revenue are raised, each fiscal-year EPS range by $0.10, each next-quarter revenue growth guide by 5 points, and each
-guidance-policy sentence's text is changed. --part i/n runs every n-th control, so that parts can run side by side.
+guidance-policy and repurchase-authorization sentence's text is changed. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01
+--end 2013-12-31. --part i/n runs every n-th control, so that parts can run side by side.
 """
 import argparse
 import contextlib
@@ -88,6 +89,10 @@ for i, x in enumerate(facts0.get("guidance_policy", [])):
     if inside(x):
         cs.append((f"guidance policy of {x['published']}, text changed", x["published"],
                    lambda f, i=i: f["guidance_policy"][i].update(quote="CONTROL")))
+for i, x in enumerate(facts0.get("buyback_programs", [])):
+    if inside(x):
+        cs.append((f"repurchase authorization of {x['published']}, text changed", x["published"],
+                   lambda f, i=i: f["buyback_programs"][i].update(quote="CONTROL")))
 k, n = map(int, a.part.split("/"))
 cs = cs[k - 1::n]
 try:

@@ -1,0 +1,255 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "priceline.com Incorporated",
+ "as_of": "2013-10-18",
+ "price_date": "2013-10-18",
+ "price": 1048.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a leading online travel company that offers our customers hotel and accommodation reservations at over 295,000 properties worldwide (as of February 25, 2013) through the Booking.com, priceline.com and Agoda.com brands.' 'The market for the travel reservation services we offer is intensely competitive, and current and new competitors can launch new services at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions when consumers engage in less discretionary spending, are concerned about unemployment or inflation, have reduced access to credit or experience other concerns or effects that reduce their ability or willingness to travel.' 'Accordingly, the recent worldwide recession led to a weakening in the fundamental demand for our services and an increase in the number of customers who canceled existing travel reservations with us.' (FY2012 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope: OFFSHORE is scoped to IT services, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', where priceline.com sells travel reservations and its FY2012 10-K does not name cloud computing; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a leading online travel company that offers our customers hotel and accommodation reservations at over 295,000 properties worldwide (as of February 25, 2013) through the Booking.com, priceline.com and Agoda.com brands.' 'The market for the travel reservation services we offer is intensely competitive, and current and new competitors can launch new services at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions when consumers engage in less discretionary spending, are concerned about unemployment or inflation, have reduced access to credit or experience other concerns or effects that reduce their ability or willingness to travel.' 'Accordingly, the recent worldwide recession led to a weakening in the fundamental demand for our services and an increase in the number of customers who canceled existing travel reservations with us.' (FY2012 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope: OFFSHORE is scoped to IT services, and CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', where priceline.com sells travel reservations and its FY2012 10-K does not name cloud computing; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.79x; +153% to EPP floor; model-vs-market gap -0.72; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.79,
+  "ratio_b_fmt": "0.79x",
+  "epp": 414.9,
+  "epp_gap_pct": 152.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.85,
+  "sca": -0.044,
+  "adj_composite": 1.606,
+  "market_composite": 2.33,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 27.66,
+    "pe": 14.1,
+    "price": 390.01,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 42.69,
+    "pe": 23.0,
+    "price": 981.87,
+    "desc": "EPS +24.2%/yr (Q3 2013 guide YoY + margin + buyback); P/E at its 7.8-yr median"
+   },
+   "BULL": {
+    "eps": 71.37,
+    "pe": 26.4,
+    "price": 1884.17,
+    "desc": "EPS +60.6%/yr (FY06-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 89.6,
+    "pe": 33.5,
+    "price": 3001.6,
+    "desc": "EPS +80.0%/yr (best 2-yr run FY06-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -9.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.86,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 110.5,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 152.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "PCLN (retrospective, 2013-10-18) ◎ ACCUMULATE — Ratio B 0.79x (62.8% downside to Bear $390.01 / +79.7% upside to Bull $1884.17) | Adj composite 1.61 vs market 2.33: gap -0.72 [OVERVALUED] | +153% above the EPP floor $414.90 (15x FY13E $27.66) | Conservative 2-yr case: -9.3% total (-4.7%/yr) | At 37.9x FY13E the 15% hurdle price $1,386.31 sits between the BASE and BULL cases; revenue +26.6% YoY in Q2 2013, forward revenues +23-30% (Q3 2013 revenue guide (Q2 2013 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC36",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 17:40 ET, after the close: counts from 2013-02-27",
+   "title": "priceline.com FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000011/0001075531-13-000011.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "PC30",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 16:59 ET, after the close: counts from 2012-02-28",
+   "title": "priceline.com FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553112000005/0001075531-12-000005.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "PC25",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:08 ET, after the close: counts from 2011-02-28",
+   "title": "priceline.com FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911010302/0001104659-11-010302.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "PC20",
+   "published": "2010-02-19",
+   "filed": "accepted 2010-02-18 19:16 ET, after the close: counts from 2010-02-19",
+   "title": "priceline.com FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465910008002/0001104659-10-008002.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "PC15",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 16:05 ET, after the close: counts from 2009-02-23",
+   "title": "priceline.com FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909011154/0001104659-09-011154.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC37",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 16:07 ET, after the close: counts from 2013-02-27",
+   "title": "priceline.com Q4 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000010/0001075531-13-000010.txt",
+   "supports": "Q4 2012 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC38",
+   "published": "2013-05-10",
+   "filed": "accepted 2013-05-09 16:07 ET, after the close: counts from 2013-05-10",
+   "title": "priceline.com Q1 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000026/0001075531-13-000026.txt",
+   "supports": "Q1 2013 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC41",
+   "published": "2013-08-09",
+   "filed": "accepted 2013-08-08 16:06 ET, after the close: counts from 2013-08-09",
+   "title": "priceline.com Q2 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000044/0001075531-13-000044.txt",
+   "supports": "Q2 2013 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC39",
+   "published": "2013-05-21",
+   "filed": "accepted 2013-05-21 10:04 ET, during the session",
+   "title": "priceline.com 8-K on the completion of the KAYAK merger",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000030/0001075531-13-000030.txt",
+   "supports": "the closing of the KAYAK merger"
+  },
+  {
+   "id": "PC40",
+   "published": "2013-05-30",
+   "filed": "accepted 2013-05-29 16:13 ET, after the close: counts from 2013-05-30",
+   "title": "priceline.com press release on a share repurchase authorization (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000032/0001075531-13-000032.txt",
+   "supports": "the repurchase authorization"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-10-18",
+   "title": "Yahoo Finance daily prices, PCLN (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $1048.25 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 7.8-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

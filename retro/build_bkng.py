@@ -33,7 +33,7 @@ trading day has no later day in its week and meets that day's close (release_tim
 Output goes to staging/retrospective/BKNG until the series is added to the archive (--out archive/retrospective/BKNG).
 
 Usage
-  python3 retro/build_bkng.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_bkng.py --weekly 2008-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BKNG/<AS_OF>
 """
 import argparse
@@ -109,12 +109,17 @@ def check_print(p):
     """Re-derive a print's growth rates, margins and changes from its raw published figures ($ thousands; they must match)."""
     r = p["raw"]
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+    if "nights_stated_pct" in r:      # (2010-2013) a release that rounds its levels: the growth rates are the ones it states
+        for k in ("bookings", "nights"):
+            unit = {"bookings": 1000, "nights": 100}[k]       # $1 million; 0.1 million nights
+            a, b, g = r[f"{k}_prior_k"], r[f"{k}_k"], r[f"{k}_stated_pct"]
+            assert (b - unit / 2) / (a + unit / 2) - 1.0006 <= g / 100 <= (b + unit / 2) / (a - unit / 2) - 0.9994, (p["quarter"], k, g)
     gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
     om, om0 = r["op_income_k"] / r["sales_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
     want = dict(sales_b=round(r["sales_k"] / 1e6, 4), sales_pct=pct(r["sales_prior_k"], r["sales_k"]),
                 seq_pct=pct(r["sales_prev_q_k"], r["sales_k"]), bookings_b=round(r["bookings_k"] / 1e6, 4),
-                bookings_pct=pct(r["bookings_prior_k"], r["bookings_k"]), nights_m=round(r["nights_k"] / 1000, 3),
-                nights_pct=pct(r["nights_prior_k"], r["nights_k"]), gross_margin=round(gm + 0.0, 2),
+                bookings_pct=r.get("bookings_stated_pct", pct(r["bookings_prior_k"], r["bookings_k"])), nights_m=round(r["nights_k"] / 1000, 3),
+                nights_pct=r.get("nights_stated_pct", pct(r["nights_prior_k"], r["nights_k"])), gross_margin=round(gm + 0.0, 2),
                 gross_margin_bp=round((gm - gm0) * 100 + 0.0, 1),
                 adv_gap=round((r["advertising_k"] / r["advertising_prior_k"] - r["gross_profit_k"] / r["gross_profit_prior_k"]) * 100 + 0.0, 1),
                 op_margin=round(om + 0.0, 2), op_margin_bp=round((om - om0) * 100 + 0.0, 1),
@@ -264,9 +269,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if ge and ge["published"] < latest["published"]:      # the latest release guides the next quarter only: the last range stands
         ytd = f"; the nine months' GAAP EPS are ${latest['ytd_eps']:.2f}" if latest.get("ytd_eps") is not None else ""
         bits += [f"the {latest['quarter']} release states no {fy_now} range, so the {ge['doc']}'s stands (the last numeric range){ytd}"]
-    pol = [x for x in facts.get("guidance_policy", []) if x["published"] <= as_of]
+    # the sentence that no yearly EPS guidance is given speaks for the fiscal years guided when it was made (made in 2008 and 2009)
+    pol = [x for x in facts.get("guidance_policy", []) if x["published"] <= as_of and cur_fy - int(x["published"][:4]) < 1]
     if pol and not fy_guides:
         bits += [f"the releases guide the next quarter only: '{pol[-1]['quote']}' ({pol[-1]['doc']})"]
+    elif not fy_guides:
+        bits += [f"the {latest['quarter']} release guides the next quarter only"]
     guide_text = (f"{next_q} outlook: {q_text}; {fy_now} guide" + (f" ({', '.join(dict.fromkeys(g['doc'] for g in fy_guides))})" if fy_guides else "")
                   + ": " + "; ".join(bits) + "; no margin guide")
     cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else
@@ -318,26 +326,39 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  room prices first, then in gross bookings, gross profit and the margin.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(k for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    assert live == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme "
-           "live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a "
-           "competitive field, not a theme")
+    if live == ["CLOUD", "OFFSHORE"]:      # (2010-2013) CLOUD, live from 2012-10-30: out of scope, read on the vintage 10-K's own words
+        cl, reads = TAXO["themes"]["CLOUD"], h.get("theme_reads", {})
+        assert "CLOUD" in reads, (as_of, "CLOUD is live: the vintage needs its 10-K's cloud reading")
+        why = (h["why"] + f"; the disruption themes live in taxonomy_eras.json on this date are out of scope: OFFSHORE is scoped to IT services, "
+               f"and CLOUD (live from {cl['live_from']}) to '{cl['scope']}', where priceline.com sells travel reservations and "
+               f"{reads['CLOUD']}; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not "
+               "a theme")
+    else:
+        assert live == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme "
+               "live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a "
+               "competitive field, not a theme")
     cat4 = (f"(4) Advertising — {latest['adv_pct']:+.1f}% YoY in {latest['quarter']} against gross profit {latest['gp_pct']:+.1f}%: "
             "what the traffic costs")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     # a print dated AS_OF occurs only in a week with no trading day after it: its 8-K was accepted before that day's close (before the
-    # open, or during the session: the release itself is dated the evening before)
+    # open, or during the session: the release itself is dated the evening before), or after the close of the day before (2010-2013)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         when = same_day[-1]["release_time"].split(":")[0]
-        assert when in ("before the open", "during the session") and same_day[-1]["last_day_of_week"], (as_of, same_day[-1]["quarter"], when)
-        tag = f"(day of the {same_day[-1]['quarter']} print, " + ("public before the open)" if when == "before the open" else "filed during the session)")
+        assert when in ("before the open", "during the session", "after the close") and same_day[-1]["last_day_of_week"], \
+            (as_of, same_day[-1]["quarter"], when)
+        tag = f"(day of the {same_day[-1]['quarter']} print, " + (
+            "public before the open)" if when == "before the open" else "filed during the session)" if when == "during the session"
+            else "public since the evening before)")
 
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
+    # (2010-2013) the repurchase authorizations announced since the vintage's 10-K (display only; the next 10-K's own words replace them)
+    bb = [x for x in facts.get("buyback_programs", []) if h["published"] < x["published"] <= as_of]
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
-           + [public[i - 1]["source"]] + guide_ids + guide_src)
+           + [public[i - 1]["source"]] + guide_ids + guide_src + [s for s in latest.get("extra_sources", [])] + [x["source"] for x in bb])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} (series key {SYMBOL}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
@@ -356,7 +377,8 @@ def build(as_of, facts, raw, spx, engine, out):
     share_gain = (f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, gross bookings {h['prev_fy_bookings_growth']:+.1f}%, "
                   f"gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} gross bookings {latest['bookings_pct']:+.1f}% "
                   f"YoY, room-nights {latest['nights_pct']:+.1f}%")
-    cash_return = h["cash_return_text"]
+    cash_return = h["cash_return_text"] + "".join(
+        f"; since then: '{x['quote']}' (the company's press release, 8-K of {x['published']})" for x in bb)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
