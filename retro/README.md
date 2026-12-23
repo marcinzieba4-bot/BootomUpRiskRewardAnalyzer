@@ -91144,7 +91144,8 @@ year-ago quarter equals that quarter's own release (without items too), that qua
 23 warnings are forward years inside quotations. Controls: 43, none changes an earlier date, none inert. `leak_scan`: 7 hits, read and false (a 52-week low, a year's revenue and a close that equal later figures); positive control 209 of 209.
 `forward_refs`: 2, both quotations ("as we move into 2011", "as we enter 2013"). `selftext`: 28 misses in 614 tokens, all the sheet's own source prefix "HL". Models of each vintage were read by eye.
 
-**Firewall:** pending.
+**Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At 23 cutoffs, the range's first day (2010-01-01), the 20 source dates, CLOUD's 2012-10-30 and 2014-01-01, 0 files changed and
+0 models hold planted text (105 to 314 models before each). The controls above are its counterpart: every altered fact reaches the dates after its publication.
 
 **Judgement calls that could carry hindsight.** The session knew of the shale boom, the settlement of the Macondo claims and the price of oil after 2013.
 - 2012 stays at GAAP $2.78 although the company takes the Macondo charge out of its quarter (13 classes, all in 2013): the section's rule asks for a full-year figure that the company publishes.
