@@ -5365,6 +5365,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   apart (fiscal 2008 $1.78, reported $1.37); fiscal 2009's guide is GAAP ($1.27) until the adjusted one of 2009-08-18. Inventory growth is n/r for Q3 and Q4 FY07.
   CHEAP 62, FAIR 11, RICH 32; BUY on 94. A five-year P/E window moves 67 classes, no encoding choice more than 7. Next: Q4 FY09 and the FY2009 10-K
   (from 2010-03-26). Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_hd_2010.py` appends to the sheet). EPS stays the company's figure without its one-offs (2009 $1.66, 2010 $2.03,
+  2012 $3.10); the guides are GAAP except the Q3 FY12 release's adjusted $3.03. Fiscal 2010's margin guide is a level (8%), stepped from the reported 7.26%. The 10-year summary ends
+  with the FY2009 10-K. Fiscal 2012 has 53 weeks: its sales guides stand as published. CLOUD read: the word is in no filing. CHEAP 18, FAIR 46, RICH 145; BUY 13; RICH and AVOID on every
+  date from 2012-06-08. No guided margin step moves 47 classes, the step's base 8. Next: Q4 FY13 (2014-02-25) and the FY2013 10-K (from 2014-03-28).
 <!-- HD notes end -->
 <!-- MCD notes start -->
   MCD (in progress)
