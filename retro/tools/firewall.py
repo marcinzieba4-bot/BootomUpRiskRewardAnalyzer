@@ -152,6 +152,15 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE"; to 2014-01-01: "IBE 2010-2013"; to 2018-01-01: "IBE 2014-2017"; to 2022-01-01: "IBE 2018-2021"; to 2026-12-12: "IBE 2022-2026")
     python3 retro/tools/firewall.py 2026-12-19 SGO          # the SGO series (Compagnie de Saint-Gobain, Euronext Paris; retro/README.md, "SGO")
+    python3 retro/tools/firewall.py 2009-01-01 COST         # the COST series (Costco Wholesale Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 KO           # the KO series (The Coca-Cola Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 KMB          # the KMB series (Kimberly-Clark Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 CL           # the CL series (Colgate-Palmolive Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
+    python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2010-01-01 BAS          # the BAS series (BASF, Xetra; retro/README.md, "BAS")
     python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
@@ -629,6 +638,15 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "SGO": "staging/retrospective/SGO",
           "SLB": "staging/retrospective/SLB",
           "CVX": "staging/retrospective/CVX",
+          "COST": "staging/retrospective/COST",
+          "KO": "staging/retrospective/KO",
+          "KMB": "staging/retrospective/KMB",
+          "CL": "staging/retrospective/CL",
+          "KHC": "staging/retrospective/KHC",
+          "TGT": "staging/retrospective/TGT",
+          "MO": "staging/retrospective/MO",
+          "MDLZ": "staging/retrospective/MDLZ",
+          "OR": "staging/retrospective/OR",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1048,6 +1066,24 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      cu_note="PLANTED", cost_note="PLANTED", eps_note="PLANTED", adj_note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                      gap_text="PLANTED",                                       # the 2010-2013 print field (FCX 2010-2013)
                      raw=dict(rev_m=4, rev_prior_m=10, pretax_m=-2, pretax_prior_m=5, cu_mlb=4, cu_prior_mlb=10, cost_c=1000, cost_prior_c=1)),
+         # <COST plant>
+         # </COST plant>
+         # <KO plant>
+         # </KO plant>
+         # <KMB plant>
+         # </KMB plant>
+         # <CL plant>
+         # </CL plant>
+         # <KHC plant>
+         # </KHC plant>
+         # <TGT plant>
+         # </TGT plant>
+         # <MO plant>
+         # </MO plant>
+         # <MDLZ plant>
+         # </MDLZ plant>
+         # <OR plant>
+         # </OR plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1313,6 +1349,24 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "NEE": dict(display="PLANTED", unused="PLANTED"),
                "NEM": dict(display="PLANTED", unused="PLANTED"),
                "FCX": dict(display="PLANTED", unused="PLANTED"),
+               # <COST guide plant>
+               # </COST guide plant>
+               # <KO guide plant>
+               # </KO guide plant>
+               # <KMB guide plant>
+               # </KMB guide plant>
+               # <CL guide plant>
+               # </CL guide plant>
+               # <KHC guide plant>
+               # </KHC guide plant>
+               # <TGT guide plant>
+               # </TGT guide plant>
+               # <MO guide plant>
+               # </MO guide plant>
+               # <MDLZ guide plant>
+               # </MDLZ guide plant>
+               # <OR guide plant>
+               # </OR guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -6886,6 +6940,24 @@ try:
         e = copy.deepcopy(max((e for e in f["events"] if e["theme"] == theme and e["published"] < cutoff), key=lambda e: e["published"]))
         e.update(published=later, doc="PLANTED")
         f["events"].append(e)
+    # <COST firewall block>
+    # </COST firewall block>
+    # <KO firewall block>
+    # </KO firewall block>
+    # <KMB firewall block>
+    # </KMB firewall block>
+    # <CL firewall block>
+    # </CL firewall block>
+    # <KHC firewall block>
+    # </KHC firewall block>
+    # <TGT firewall block>
+    # </TGT firewall block>
+    # <MO firewall block>
+    # </MO firewall block>
+    # <MDLZ firewall block>
+    # </MDLZ firewall block>
+    # <OR firewall block>
+    # </OR firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

@@ -86193,6 +86193,60 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging
+
+<!-- COST section: in progress -->
+
+<!-- end of COST -->
+
+## KO (The Coca-Cola Company): the hundred-and-twenty-fifth ticker, in staging
+
+<!-- KO section: in progress -->
+
+<!-- end of KO -->
+
+## KMB (Kimberly-Clark Corporation): the hundred-and-twenty-sixth ticker, in staging
+
+<!-- KMB section: in progress -->
+
+<!-- end of KMB -->
+
+## CL (Colgate-Palmolive Company): the hundred-and-twenty-seventh ticker, in staging
+
+<!-- CL section: in progress -->
+
+<!-- end of CL -->
+
+## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging
+
+<!-- KHC section: in progress -->
+
+<!-- end of KHC -->
+
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging
+
+<!-- TGT section: in progress -->
+
+<!-- end of TGT -->
+
+## MO (Altria Group, Inc.): the hundred-and-thirtieth ticker, in staging
+
+<!-- MO section: in progress -->
+
+<!-- end of MO -->
+
+## MDLZ (Kraft Foods Inc., later Mondelēz International, Inc.): the hundred-and-thirty-first ticker, in staging
+
+<!-- MDLZ section: in progress -->
+
+<!-- end of MDLZ -->
+
+## OR (L'Oréal S.A.): the hundred-and-thirty-second ticker, in staging
+
+<!-- OR section: in progress -->
+
+<!-- end of OR -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

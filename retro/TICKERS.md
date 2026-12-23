@@ -4913,3 +4913,30 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP 127, RICH 76, FAIR 56; last date CHEAP, BUY. The largest calls: the test without fair value changes 132 classes (FY17 and FY18 back in), core figures from FY2021 66, production behind BASE 79. From August 2026
   CHEAP rests on Coterra's revenue without its shares: on revenue a share all 20 dates are RICH. Next: test FY2026 for one-offs, the Eagle Ford sale's closing.
 <!-- DVN notes end -->
+<!-- COST notes start -->
+  COST (in progress)
+<!-- COST notes end -->
+<!-- KO notes start -->
+  KO (in progress)
+<!-- KO notes end -->
+<!-- KMB notes start -->
+  KMB (in progress)
+<!-- KMB notes end -->
+<!-- CL notes start -->
+  CL (in progress)
+<!-- CL notes end -->
+<!-- KHC notes start -->
+  KHC (in progress)
+<!-- KHC notes end -->
+<!-- TGT notes start -->
+  TGT (in progress)
+<!-- TGT notes end -->
+<!-- MO notes start -->
+  MO (in progress)
+<!-- MO notes end -->
+<!-- MDLZ notes start -->
+  MDLZ (in progress)
+<!-- MDLZ notes end -->
+<!-- OR notes start -->
+  OR (in progress)
+<!-- OR notes end -->
