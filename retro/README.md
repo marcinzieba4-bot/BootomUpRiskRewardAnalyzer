@@ -99978,7 +99978,7 @@ statement. Models of each vintage were read by eye.
 first day and the day before its first model, every print, 10-K and guide date, the deal dates 2010-05-05, 2010-09-09 and 2013-11-25, CLOUD's 2012-10-30 and 2014-01-01. The plants now include the fields added here.
 Positive controls: a print, a guide and a vintage planted on 2012-03-06 reach 2012-03-09 and not 2012-03-02, and a source dated after AS_OF is refused.
 
-**Regression.** Shared files gain only EMR's entries. No anachronism entry was added; the four of 2008-2009 hold (Chloride first appears in a model on 2010-05-07, after its 2010-05-05 filing).
+**Regression.** Shared files gain only EMR's entries. No anachronism entry was added; the four of 2008-2009 hold (Chloride first appears in the model of 2010-05-05, the day of the 10-Q that names it, accepted before the close).
 
 **Judgement calls that could carry hindsight.** The session knew the recovery, the 2011 fall in the share price and the later sale of Network Power.
 - The company's EPS without the impairments (14 classes, 24 tiers) and the pre-tax margin before them (8 classes): the ACN rule for EPS, this section's extension for the margin.
