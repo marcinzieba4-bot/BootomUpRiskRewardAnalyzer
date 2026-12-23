@@ -86193,7 +86193,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
-## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2021
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2026
 
 The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
 by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
@@ -86608,6 +86608,103 @@ Judgement calls that could carry hindsight:
 For the next range (2022-2026): write `gen_cost_2022.py` the same way on top of `gen_cost_2018.py`; the next source id is `CO99`. The history starts from the FY2021 10-K (fiscal 2012-2021), and
 that 10-K has no five-year table: check the next ones, and without one keep each year older than the three of the statement of income from the 10-K that last reported it. GENAI
 (2022-11-30) and GLP1 (2023-08-08) go live: `THEMES_READ` and each vintage's `theme_reads`.
+
+### COST 2022-2026: a 53-week year, two more special dividends, EV on the watch list, GENAI and GLP1 out of scope, every date RICH
+
+259 dates, 2022-01-07 to 2026-12-18 (the last complete week), none refused; the 731 models of 2008-2021 rebuild byte for byte. Built without opening their outcomes,
+series or findings. `gen_cost_2022.py` loads `gen_cost_2018.py`, which regenerates the 2008-2021 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2022.py --filings DIR     # writes the sheet and DIR/checklist_cost_2022.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2022.json     # 484/484
+python3 retro/build_cost.py --weekly 2022-01-03 2026-12-18          # 259 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/202[2-6]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2022-01-03 2026-12-18                 # 118 controls, about five minutes
+python3 retro/generators/cost/sens_cost.py SCRATCH 2022-01-03 2026-12-18 1 3         # then 2 3 and 3 3: the calls below, in three parts
+for c in 2022-01-01 2022-03-04 2022-04-14 2022-05-27 2022-09-23 2022-10-05 2022-11-30 2022-12-09 2023-03-03 2023-04-20 2023-05-26 2023-08-08 \
+         2023-09-27 2023-10-11 2023-12-15 2024-03-08 2024-04-11 2024-05-31 2024-07-11 2024-09-27 2024-10-09 2024-12-13 2025-03-07 2025-04-17 \
+         2025-05-30 2025-09-26 2025-10-08 2025-12-12 2026-03-06 2026-04-16 2026-05-29 2026-09-25 2026-10-07 2026-11-11 2026-12-11 2026-12-19; do
+  python3 retro/tools/firewall.py $c COST; done                     # up to a minute a cutoff by now: batches of five, one at a time
+```
+
+`--check` of the four earlier generators now reports a difference, because the sheet on disk holds the later range too; use `gen_cost_2022.py --check`.
+
+Read: the twenty earnings releases of Q2 FY22 to Q1 FY27; the same passages of the FY2022 to FY2026 10-Ks as before; every other 8-K of 2022-2026 by its
+release or item. The 10-Qs were searched for forecasts (no figure for EPS, sales or margin) and for the themes. **Not read:** the proxy statements, the
+conference calls and the sales recordings. Sources `CO99`-`CO130`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **EPS of fiscal 2022-2026 as reported:** $13.14, $14.16, $16.56, $18.21, $20.76. The releases price single items, but none gives the year's EPS without them (the rule
+  since fiscal 2011). No year is excluded: every listed item is a small part of its year.
+  - fiscal 2022: a tax benefit of $0.21, an asset write-off of $0.20 and an employee-benefit charge of $0.13;
+  - fiscal 2023: charter shipping charges of $0.15 and $0.50, and a tax benefit of $0.12;
+  - fiscal 2024: tax benefits of $0.10, $0.21 (the special dividend) and $0.14 (a transfer pricing settlement);
+  - fiscal 2025: a tax benefit of $0.22. Fiscal 2026: one of $0.16, and $0.15 of tariff refunds.
+- **Fiscal 2023 has 53 weeks,** as published. Q4 FY23 (17 weeks against 16) grows 9.4% and sets BASE to 2023-12-08; Q4 FY24 (16 against 17) grows 1.0% and sets it from
+  2024-09-27 to 2024-12-06. The comparable sales of fiscal 2024 compare equal retail weeks, as the releases say.
+- **No 10-K of the range has a five-year table** (the ACN rule): each supplies three years from its statement of income, and an older year stays with the last 10-K that reported it. No
+  year is restated. From FY2025 the segment table runs by segment; the bridge's lines are the same.
+- **Still no guide in numbers** for a year's EPS, sales or margin, in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **The membership fee increase of September 1, 2024** came on the dividend 8-K of 2024-07-10, not in an earnings release: words and no field, shown on 2024-07-12 to 2024-09-20, until
+  the print of the quarter in which it took effect. The June 2024 sales in the same release stay out (the monthly-sales rule), like March's in the dividend 8-K of 2024-04-10.
+- **Release timing.** Two releases reached EDGAR during market hours the day after their own date (2022-03-04 and 2022-09-23, both Fridays) and meet that day's close; the others were
+  accepted after the close and are dated the next trading day. The 10-Ks are dated 2022-10-05, 2023-10-11, 2024-10-09, 2025-10-08 and 2026-10-07.
+- **Dividends** from the first filing that states each rate: $3.60 (2022-04-14), $4.08 (2023-04-20), $4.64 (2024-04-11), $5.20 (2025-04-17), $5.88 (2026-04-16).
+- **Two special dividends,** $15.00 (public 2023-12-15, in the Q1 FY24 release) and $30.00 (2026-11-11), are words beside the rate until the next one, as before.
+- **Digitally-enabled sales** replace e-commerce in the releases from Q1 FY26 and in the FY2026 10-K: each note and share keeps the filing's own name (the two are not comparable).
+- **ECOMMERCE stays on the watch list** in each 10-K's competition risk factor, against its share of online sales: 7%, 6%, 7%, 7%, then 11% digitally enabled. Text only.
+- **EV joins it from 2022-10-07.** Its scope names fuel retail, Costco sells gasoline, and the FY2022 10-K is the first with the company's own words: "public policies aimed at increasing
+  the adoption of zero-emission and alternative fuel vehicles ... may adversely impact our profitability". By the rule stated for 2018-2021 (a watch item needs those words; the PSX
+  reading) it is company-acknowledged, with no market read: an entry in the text, no factor, no signal. The previous section's note that no 10-K named electric vehicles stands: the FY2021 10-K does not contain "zero-emission".
+- **GENAI (live from 2022-11-30) is out of scope:** its registered scope names no retailer (the WMT and LOW reading). The FY2022 and FY2023 10-Ks do not name artificial intelligence;
+  FY2024 and FY2025 name competitors' "faster adoption" of it; FY2026 says that "the emergence of AI tools may change consumer shopping habits". The words are shown.
+- **GLP1 (live from 2023-08-08) is out of scope:** its scope names snacks and beverages, which Costco sells, but no 10-K names the drugs or obesity. CLOUD, STREAMING, ENERGY_TRANSITION and
+  CRYPTO as before.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the repurchase authorizations ($4 billion in January 2023 and November 2026), the changes of chief executive and chief financial
+  officer, and the officer, director, bylaw, pay and vote 8-Ks. No filing of the range changes the name, symbol, exchange, segments or share count basis.
+
+Checks, all before any outcome: `retro_tool run` passes on 259 of 259 dates, with 3 year warnings (December 2023), all the special dividend's own "payable January 12, 2024". Verbatim 484/484.
+Leak scan: 0 hits in 122,921 pairs (positive control 259 of 259). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 355 tokens with `--allow GLP` (the reading's own word for the drugs no
+10-K names). Controls: 118, none changes an earlier date, all change the first date on or after publication. **Firewall:** 0 files changed and no planted text at all 36 cutoffs; COST's
+block now also plants the GENAI and GLP1 readings. A first pass overlapped two batches for nine cutoffs; the tool refused six of them, and all nine were run again alone.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 259.** Tiers: AVOID 249, WATCHLIST 10 (2022-09-23 to 2022-10-14, 2022-12-16 to 2022-12-30, 2026-09-25 to 2026-10-09). RICH runs unbroken from 2010-09-10 to the end.
+- **The last date, 2026-12-18: RICH, AVOID.** $1,041.02 is 50.1x fiscal 2026's $20.76, the 89th percentile of its ten years; Ratio B 2.97x, adjusted gap -0.99, floor $602.
+- The price is 34.6x (2022-10-14) to 64.7x (2025-02-14) the last full year's EPS, never below the 78th percentile of its own ten years.
+- Ratio B is infinite on 141 dates (2022: 29, 2023: 4, 2024: 52, 2025: 39, 2026: 17). The adjusted gap runs from -2.30 (2023-09-08) to -0.99 (2026-12-18).
+- The proxy composite is 2.50 and 2.35 to Q3 FY22, 2.20 on Q4, 1.65-1.90 on Q1 to Q3 FY23, 2.50 on Q4, 2.05-2.55 in fiscal 2024, 2.20-2.55 in 2025, 2.15-2.50 in 2026 and 2.55 on Q1 FY27.
+- Robustness: RICH in all eight variants on 250 dates; the other nine read FAIR in some.
+
+How far each call moves the classes (the 259 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2022 without its priced items ($13.26) | 0 | 2 |
+| fiscal 2023 without its charter shipping charges and tax benefit ($14.69) | 0 | 0 |
+| fiscal 2024 without its tax benefits ($16.11) | 0 | 0 |
+| fiscal 2025 without its tax benefit ($17.99) | 0 | 0 |
+| fiscal 2026 without its tax benefit and tariff refunds ($20.45) | 0 | 1 |
+| fiscal 2013, 2015 and 2017 to 2026 without their priced items | 0 | 7 |
+| fiscal 2023 at 52/53 of its EPS ($13.89) | 0 | 0 |
+| Q4 FY23 and Q4 FY24 growth at equal weeks | 0 | 0 |
+| Q3 FY23 margins without the charter shipping charge | 0 | 0 |
+| current-FY EPS as the last four quarters' EPS | 0 | 8 |
+| closes before each special dividend reduced in proportion | 0 | 7 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 3 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE, or EV, left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 0 | 3 / 5 |
+| a five-year P/E window | 8 | 102 |
+| every data signal at BEAR / at XBULL | 0 / 12 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- the ten-year window (method r2) and last year's EPS (the rollover rule): with no guide in numbers a growing company is always priced on old earnings, and a five-year window would move 8 classes and 102 tiers;
+- EV on the watch list and GENAI and GLP1 off it, by a builder who knows how those themes developed: the 10-Ks' words and the registered scopes decide, text only;
+- fiscal 2022 to 2026 with their priced items, the 53-week year as published, and the fee increase as words (no class each);
+- ECOMMERCE as a watch item, DURABLE rather than CYCLICAL (class label only), and the unread documents.
+
+This is the last range. To extend it, add a generator on top of `gen_cost_2022.py` (next source id `CO131`) and start `--weekly` on the Monday after 2026-12-18.
 
 <!-- end of COST -->
 
