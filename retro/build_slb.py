@@ -36,6 +36,12 @@ theme, any event, change of name or split is refused until its encoding is decid
   - businesses sold (OneStim, Drilling Tools) or put into a joint venture (Sensia) leave growth as published; the words are display only,
   - a statement in words filed on the day of a release is shown with it (the change of chief executive, 2019-07-19).
 
+2022-2026 (retro/README.md, "SLB 2022-2026"; no earlier model changes):
+  - the change of name to SLB Limited ('company_names', the ACN encoding) applies from the filing that says it has taken effect,
+  - from the Q3 2025 release Digital stands alone and 'All Other' holds the rest of Digital & Integration; the sum is unchanged,
+  - a one-sided bound ('full-year revenue of at least $27 billion') and a range for one quarter's segment margin set no field ('bound_note'),
+  - acquired revenue (the Aker subsea business, ChampionX) stays in growth as published, like Smith and Cameron.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day; every release of 2007-2013 came before the open on
 that day (a Friday, or 2011-04-21, the Thursday before Good Friday), so it meets its close. From Q2 2014 to Q3 2016 the releases came
 after a Thursday's close and count from the Friday; from Q4 2016 on they come before the open again.
@@ -45,6 +51,7 @@ Usage
   python3 retro/build_slb.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_slb.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
   python3 retro/build_slb.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_slb.py --weekly 2022-01-01 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_slb.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SLB/20*/ --no-index
 """
@@ -78,7 +85,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "gross_margin", "gross_margin_bp", "ofs_margin", "ofs_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior",
               "eps_gaap", "eps_gaap_prior", "charges_note", "na_quote", "areas_note", "diluted_shares_m", "net_debt_m", "net_debt_date",
               "capex_quote", "outlook", "buyback_quote", "next_print", "fy_actual", "segments_note", "deal_note", "areas_basis", "area_update",
-              "year_ago_sources"}
+              "year_ago_sources", "bound_note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 RESTATE_KEYS = {"eps_normalized", "eps_gaap", "revenue_usd_b", "note"}
@@ -162,8 +169,7 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [as_public(p, as_of) for p in facts["prints"] if p["published"] <= as_of]
     for p in public:
         check_print(p)
-    for k in ("events", "company_names"):
-        assert not [x for x in facts[k] if x["published"] <= as_of], (k, "needs its encoding first")
+    assert not [x for x in facts["events"] if x["published"] <= as_of], "an event needs its encoding first"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -215,11 +221,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short = f"no {next_q} revenue guide, {latest['quarter']} revenue as reported", f"{latest['quarter'][:2]} revenue"
     gs = [g for g in facts["guides"] if g["published"] <= as_of]
     for g in gs:
-        assert set(g) - {"revenue_guide"} == GUIDE_KEYS and set(g.get("revenue_guide", REVENUE_GUIDE_KEYS)) == REVENUE_GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) - {"revenue_guide", "bound_note"} == GUIDE_KEYS and set(g.get("revenue_guide", REVENUE_GUIDE_KEYS)) == REVENUE_GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     gs = [g for g in gs if g["published"] >= latest["published"]]         # a statement in words from the day of the latest release on, display only
     guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
                   f"release's outlook, in words, display only: '{latest['outlook']}'"
-                  + "".join(f"; the {g['doc']}, in words, display only: '{g['display']}'" for g in gs))
+                  + (f" ({latest['bound_note']}, so it sets nothing)" if "bound_note" in latest else "")
+                  + "".join(f"; the {g['doc']}, in words, display only: '{g['display']}'" + (f" ({g['bound_note']}, so it sets nothing)" if "bound_note" in g else "") for g in gs))
     fwd_note = "no revenue guide: the latest quarter's revenue growth, as reported"
     gq = [g for g in gs if g.get("revenue_guide", {}).get("quarter") == next_q]
     if gq:                                         # the next quarter's revenue guided in numbers, against the year-ago quarter's release
@@ -292,8 +299,12 @@ def build(as_of, facts, raw, spx, engine, out):
         assert evening or "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day after the {same_day[-1]['quarter']} print)" if evening else f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs] + [g["revenue_guide"]["prior_source"] for g in gq] + latest.get("year_ago_sources", [])
+    exchange = h["exchange"]
+    # a change of company name filed after the vintage (SLB Limited replaced Schlumberger Limited on 2025-10-07)
+    assert all(set(n) == {"published", "name", "source"} for n in facts["company_names"]), "company_names"
+    renames = [n for n in facts["company_names"] if h["published"] < n["published"] <= as_of]
+    company = renames[-1]["name"] if renames else h["company"]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs] + [g["revenue_guide"]["prior_source"] for g in gq] + latest.get("year_ago_sources", []) + [n["source"] for n in renames]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",

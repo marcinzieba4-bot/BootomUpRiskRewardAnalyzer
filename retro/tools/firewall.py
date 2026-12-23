@@ -1081,7 +1081,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      capex_quote="PLANTED", outlook="PLANTED", buyback_quote="PLANTED", next_print="PLANTED",
                      raw={**{k + s_: 1.0 for k in ("rev", "cogs", "ptx", "pt_gaap", "ofs", "wg", "ofs_inc", "wg_inc") for s_ in ("_m", "_prior_m")},
                           "na_m": 0.1, "na_yoy_pct": -60},
-                     segments_note="PLANTED", deal_note="PLANTED", areas_basis="PLANTED"),   # the last three: SLB 2010-2013
+                     segments_note="PLANTED", deal_note="PLANTED", areas_basis="PLANTED", bound_note="PLANTED"),   # SLB 2010-2013; the last: SLB 2022-2026
          "NOV": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", next_print="PLANTED", op_note="PLANTED reported: PLANTED",
                      raw={**{f"{k}{s_}": (1.0 if s_ == "_m" else 99.0) for k in ("sales", "gp", "op", "opx", "pbt", "np", "dc", "bio")
                              for s_ in ("_m", "_prior_m")}, "eps_q": 0.01, "eps_q_prior": 9.99}),   # (NOV 2008-2009) rates derived in the block
@@ -6830,11 +6830,11 @@ try:
         v.update(company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", pe_window_start="2099-01-01", prev_fy_sales_growth=-60.0, prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
-                 groups_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+                 groups_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             for n in range(1, 5):                            # with an absurd revenue guide for each of the year's quarters (SLB 2014-2017)
-                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED",
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED", "bound_note": "PLANTED",
                                     "revenue_guide": {"quarter": f"Q{n} {y}", "revenue_m": 1.0, "prior_m": 99999.0, "prior_source": last["source"]}})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     if TICKER == "CVX":    # absurd full-year actuals on the planted print and on a later Q4 print whose year is excluded; a later vintage whose
