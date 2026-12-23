@@ -96134,6 +96134,8 @@ hold planted text: 6, 8, 16, 29, 42, 58, 59, 68, 81, 94, 97, 103 and 105 models,
 - the vintage's `sources`, which name only the Q4 2006 release and its own 10-K: add the older 10-K once a year comes from it;
 - the themes that go live from 2012, each of which needs a reading per vintage (the builder refuses until then).
 
+The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of CMG -->
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
