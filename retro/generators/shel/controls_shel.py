@@ -12,6 +12,7 @@ from 2018 its words on electric vehicles and each release's outlook. --part K/N 
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import multiprocessing
@@ -22,6 +23,9 @@ import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 import build_shel as B  # noqa: E402
+
+# the builder only reads the decoded price data and the theme registry: parsed once here instead of once a model (the models are the same)
+B.retro_tool.chart, B.retro_tool.load_taxonomy = functools.cache(B.retro_tool.chart), functools.cache(B.retro_tool.load_taxonomy)
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-01-01")
