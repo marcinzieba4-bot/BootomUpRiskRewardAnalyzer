@@ -5149,7 +5149,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   VLO (in progress)
 <!-- VLO notes end -->
 <!-- MPC notes start -->
-  MPC (in progress)
+  MPC (Marathon Petroleum Corporation, NYSE: MPC, CIK 1510295), the hundred-and-thirty-sixth ticker, sits in `staging/retrospective/MPC`
+  (2011-09-23 to 2013-12-31, 120 dates: RICH 82, FAIR 21, CHEAP 17; 194 earlier weekly dates from 2008 refused, see its GATE.md). Spun off from
+  Marathon Oil; regular-way trading from 2011-07-01 (when-issued days not read). The first date rests on the S-4 of 2011-09-21, whose selected data
+  prints 2006-2010 EPS on the distributed shares; the Form 10's pro forma EPS is unused. EPS is the company's adjusted figure once published for a
+  whole year (2010 $1.87, 2011 $6.72, 2012 $9.79), GAAP before. No guide in numbers: the last year's EPS stands and BASE is the latest quarter's
+  reported revenue growth. The 2009 trough sets BEAR (-63%/yr): leaving 2006-2009 out moves 91 classes. The Galveston Bay purchase is in 2013's
+  growth as reported (15 classes). Yahoo's 2015 split is undone by the builder and named in no model; encode it for 2014-2017. CYCLICAL. Keep
+  Marathon Oil's facts and prices out. Method, checks and calls: retro/README.md, "MPC". FINDINGS.md and every outcome.json are hindsight.
 <!-- MPC notes end -->
 <!-- ENI notes start -->
   ENI (in progress)
