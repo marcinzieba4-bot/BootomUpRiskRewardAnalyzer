@@ -5175,6 +5175,252 @@
     "note": "the October 2019 Northern California wildfire (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Afinitor",
+    "first_seen": "2008-07-18",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-08-046283; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Ilaris",
+    "first_seen": "2009-04-27",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-09-026234; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Onbrez",
+    "first_seen": "2009-09-29",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-09-056655; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Zortress",
+    "first_seen": "2010-01-26",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001047469-10-000310; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Tekamlo",
+    "first_seen": "2010-08-27",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-10-046153; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Gilenya",
+    "first_seen": "2010-09-10",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-10-047982; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Votubia",
+    "first_seen": "2010-10-21",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-10-053014; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Bexsero",
+    "first_seen": "2010-12-23",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-10-064117; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Arcapta",
+    "first_seen": "2011-01-27",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001047469-11-000325; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Seebri",
+    "first_seen": "2011-09-29",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-11-053857; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Signifor",
+    "first_seen": "2012-01-20",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-12-003012; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Jakavi",
+    "first_seen": "2012-04-20",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-12-026648; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Jetrea",
+    "first_seen": "2012-07-19",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-12-000045; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Ultibro",
+    "first_seen": "2013-07-26",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-13-056867; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Tafinlar",
+    "first_seen": "2014-04-22",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-14-029026; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Mekinist",
+    "first_seen": "2014-04-22",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-14-029026; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Zykadia",
+    "first_seen": "2014-04-29",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-14-031947; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Cosentyx",
+    "first_seen": "2014-11-21",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-14-082572; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Farydak",
+    "first_seen": "2015-04-23",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-15-000043; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Entresto",
+    "first_seen": "2015-07-21",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-15-000055; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Odomzo",
+    "first_seen": "2015-07-21",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-15-000055; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Kisqali",
+    "first_seen": "2017-03-14",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-17-001494; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Rydapt",
+    "first_seen": "2017-07-18",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-17-000062; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Kymriah",
+    "first_seen": "2017-08-30",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-17-005301; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Lutathera",
+    "first_seen": "2017-10-30",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001047469-17-006650; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Luxturna",
+    "first_seen": "2018-04-09",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-18-023096; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Zolgensma",
+    "first_seen": "2019-01-30",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-19-000002; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Mayzent",
+    "first_seen": "2019-01-30",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-19-000002; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Xiidra",
+    "first_seen": "2019-05-09",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-19-003156; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Piqray",
+    "first_seen": "2019-05-28",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-19-003629; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Beovu",
+    "first_seen": "2019-10-08",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-19-006403; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Adakveo",
+    "first_seen": "2019-11-15",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-19-007596; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Tabrecta",
+    "first_seen": "2020-05-12",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-20-003608; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Kesimpta",
+    "first_seen": "2020-08-20",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-20-006020; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Leqvio",
+    "first_seen": "2020-10-16",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-20-007068; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Scemblix",
+    "first_seen": "2022-02-02",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001370368-22-000009; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Pluvicto",
+    "first_seen": "2022-03-24",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-22-002080; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Fabhalta",
+    "first_seen": "2023-12-06",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-23-007448; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Vanrafia",
+    "first_seen": "2025-04-03",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-25-001979; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Rhapsido",
+    "first_seen": "2025-09-30",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-25-006196; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Itvisma",
+    "first_seen": "2025-11-25",
+    "approx": true,
+    "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-25-007547; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "Fire Victim Trust",
     "first_seen": "2019-12-09",
     "approx": true,
