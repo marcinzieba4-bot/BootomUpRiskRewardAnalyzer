@@ -7,6 +7,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/lin/controls_lin.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
     python3 retro/generators/lin/controls_lin.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
     python3 retro/generators/lin/controls_lin.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+    python3 retro/generators/lin/controls_lin.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_lin.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
