@@ -99850,7 +99850,8 @@ How far each call moves the classes (`sens_tt.py`; no outcome consulted):
 10-K, and that each Q4 release and the 10-K after it agree. `retro_tool run` passes on all 105 with no warning. Controls: 55, none changes an earlier date, 1 inert (the margin of the superseded Q2 2007 print). `leak_scan`: 3 hits, read and false (the
 source label of a sentence that the Q4 2008 release, already public, had supplied); positive control 105 of 105. `forward_refs`: 0. `selftext`: 6 misses in 367 tokens, all the sheet's own words ("IR", "10-Ks"). Models of each vintage were read by eye.
 
-<!-- TT firewall result -->
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 16 cutoffs above 0 files changed and 0 models hold planted text: 6, 8, 17, 22, 30, 41, 42, 50, 58, 61, 65, 68, 78, 81, 94 and 105 models before each. Positive
+controls: a print, a vintage and a guide planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only TT's entries; no shared code changes.
 
