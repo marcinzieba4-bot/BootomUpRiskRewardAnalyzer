@@ -779,6 +779,342 @@
    "title": "TransDigm Group Incorporated, SCHROTH sale agreement (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022117000062/0001260221-17-000062.txt",
    "supports": "the agreed sale of SCHROTH Safety Products"
+  },
+  "TD112": {
+   "published": "2018-01-29",
+   "filed": "accepted by EDGAR 2018-01-26 16:13 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, SCHROTH sale completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000008/0001260221-18-000008.txt",
+   "supports": "the completed sale of SCHROTH Safety Products"
+  },
+  "TD113": {
+   "published": "2018-02-06",
+   "filed": "accepted by EDGAR 2018-02-06 07:27 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000012/0001260221-18-000012.txt",
+   "supports": "the Q1 FY18 print and the FY2018 guide"
+  },
+  "TD114": {
+   "published": "2018-02-07",
+   "filed": "accepted by EDGAR 2018-02-07 12:10 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Q1 FY18 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000014/0001260221-18-000014.txt",
+   "supports": "the Q1 FY18 organic sales growth"
+  },
+  "TD115": {
+   "published": "2018-03-16",
+   "filed": "accepted by EDGAR 2018-03-15 16:13 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Kirkhill purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000016/0001260221-18-000016.txt",
+   "supports": "the purchase of the Kirkhill elastomers business"
+  },
+  "TD116": {
+   "published": "2018-03-19",
+   "filed": "accepted by EDGAR 2018-03-19 09:07 ET, before the open",
+   "title": "TransDigm Group Incorporated, Extant agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000018/0001260221-18-000018.txt",
+   "supports": "the purchase of Extant Components"
+  },
+  "TD117": {
+   "published": "2018-05-01",
+   "filed": "accepted by EDGAR 2018-05-01 07:31 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000029/0001260221-18-000029.txt",
+   "supports": "the Q2 FY18 print, the FY2018 guide and the planned financing"
+  },
+  "TD118": {
+   "published": "2018-07-13",
+   "filed": "accepted by EDGAR 2018-07-13 09:02 ET, before the open",
+   "title": "TransDigm Group Incorporated, Skandia purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000041/0001260221-18-000041.txt",
+   "supports": "the purchase of Skandia"
+  },
+  "TD119": {
+   "published": "2018-08-07",
+   "filed": "accepted by EDGAR 2018-08-07 07:27 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000048/0001260221-18-000048.txt",
+   "supports": "the Q3 FY18 print, the FY2018 guide and the debt raised in the quarter"
+  },
+  "TD120": {
+   "published": "2018-10-02",
+   "filed": "accepted by EDGAR 2018-10-01 17:17 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, NavCom assets purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000053/0001260221-18-000053.txt",
+   "supports": "the purchase of assets of NavCom Defense Electronics"
+  },
+  "TD121": {
+   "published": "2018-10-10",
+   "filed": "accepted by EDGAR 2018-10-10 09:44 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Esterline agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000055/0001260221-18-000055.txt",
+   "supports": "the agreed purchase of Esterline Technologies"
+  },
+  "TD122": {
+   "published": "2018-11-06",
+   "filed": "accepted by EDGAR 2018-11-06 07:29 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000068/0001260221-18-000068.txt",
+   "supports": "the Q4 FY18 print, the FY2018 figures without the one-time tax benefit and the FY2019 guide"
+  },
+  "TD123": {
+   "published": "2018-11-09",
+   "filed": "accepted by EDGAR 2018-11-09 15:20 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2018 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000070/0001260221-18-000070.txt",
+   "supports": "the FY2018 history vintage; the business and risk sentences"
+  },
+  "TD124": {
+   "published": "2019-01-29",
+   "filed": "accepted by EDGAR 2019-01-29 08:00 ET, before the open",
+   "title": "TransDigm Group Incorporated, Preliminary Q1 FY19 figures (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312519019743/0001193125-19-019743.txt",
+   "supports": "preliminary sales and EBITDA As Defined of Q1 FY19"
+  },
+  "TD125": {
+   "published": "2019-02-05",
+   "filed": "accepted by EDGAR 2019-02-05 07:28 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY19 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000004/0001260221-19-000004.txt",
+   "supports": "the Q1 FY19 print and the FY2019 guide"
+  },
+  "TD126": {
+   "published": "2019-02-14",
+   "filed": "accepted by EDGAR 2019-02-13 16:42 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Notes for the Esterline purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312519038136/0001193125-19-038136.txt",
+   "supports": "the secured and subordinated notes of February 2019"
+  },
+  "TD127": {
+   "published": "2019-03-15",
+   "filed": "accepted by EDGAR 2019-03-14 17:04 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Esterline purchase completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000011/0001260221-19-000011.txt",
+   "supports": "the completed purchase of Esterline Technologies"
+  },
+  "TD128": {
+   "published": "2019-05-07",
+   "filed": "accepted by EDGAR 2019-05-07 07:22 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY19 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000013/0001260221-19-000013.txt",
+   "supports": "the Q2 FY19 print and the FY2019 guide"
+  },
+  "TD129": {
+   "published": "2019-07-22",
+   "filed": "accepted by EDGAR 2019-07-22 08:34 ET, before the open",
+   "title": "TransDigm Group Incorporated, Souriau-Sunbank offer (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000022/0001260221-19-000022.txt",
+   "supports": "the agreed sale of Souriau-Sunbank"
+  },
+  "TD130": {
+   "published": "2019-08-06",
+   "filed": "accepted by EDGAR 2019-08-06 07:22 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY19 results and special dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000028/0001260221-19-000028.txt",
+   "supports": "the Q3 FY19 print, the FY2019 guide and the special dividend of $30.00"
+  },
+  "TD131": {
+   "published": "2019-08-07",
+   "filed": "accepted by EDGAR 2019-08-07 09:02 ET, before the open",
+   "title": "TransDigm Group Incorporated, Esterline Interface Technologies agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000031/0001260221-19-000031.txt",
+   "supports": "the agreed sale of Esterline Interface Technologies"
+  },
+  "TD132": {
+   "published": "2019-09-23",
+   "filed": "accepted by EDGAR 2019-09-20 16:13 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Esterline Interface Technologies sale completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000036/0001260221-19-000036.txt",
+   "supports": "the completed sale of Esterline Interface Technologies"
+  },
+  "TD133": {
+   "published": "2019-10-29",
+   "filed": "accepted by EDGAR 2019-10-29 09:12 ET, before the open",
+   "title": "TransDigm Group Incorporated, Preliminary Q4 FY19 figures (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312519277150/0001193125-19-277150.txt",
+   "supports": "preliminary FY2019 figures from continuing operations"
+  },
+  "TD134": {
+   "published": "2019-11-14",
+   "filed": "accepted by EDGAR 2019-11-13 17:25 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Subordinated notes (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312519291206/0001193125-19-291206.txt",
+   "supports": "the subordinated notes of November 2019"
+  },
+  "TD135": {
+   "published": "2019-11-19",
+   "filed": "accepted by EDGAR 2019-11-19 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY19 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000040/0001260221-19-000040.txt",
+   "supports": "the Q4 FY19 print, the FY2019 figures and the FY2020 guide"
+  },
+  "TD136": {
+   "published": "2019-11-19",
+   "filed": "accepted by EDGAR 2019-11-19 15:57 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000043/0001260221-19-000043.txt",
+   "supports": "the FY2019 history vintage; the business and risk sentences"
+  },
+  "TD137": {
+   "published": "2019-12-20",
+   "filed": "accepted by EDGAR 2019-12-20 08:20 ET, before the open",
+   "title": "TransDigm Group Incorporated, Souriau-Sunbank sale completed and special dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000045/0001260221-19-000045.txt",
+   "supports": "the completed sale of Souriau-Sunbank and the special dividend of $32.50"
+  },
+  "TD138": {
+   "published": "2020-01-23",
+   "filed": "accepted by EDGAR 2020-01-23 08:28 ET, before the open",
+   "title": "TransDigm Group Incorporated, Preliminary Q1 FY20 figures (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000002/0001260221-20-000002.txt",
+   "supports": "preliminary sales and EBITDA As Defined of Q1 FY20"
+  },
+  "TD139": {
+   "published": "2020-02-04",
+   "filed": "accepted by EDGAR 2020-02-04 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY20 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000005/0001260221-20-000005.txt",
+   "supports": "the Q1 FY20 print and the FY2020 guide"
+  },
+  "TD140": {
+   "published": "2020-04-02",
+   "filed": "accepted by EDGAR 2020-04-02 09:07 ET, before the open",
+   "title": "TransDigm Group Incorporated, COVID-19 and notes (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000020/0001260221-20-000020.txt",
+   "supports": "the company's words on the pandemic and the workforce reduction"
+  },
+  "TD141": {
+   "published": "2020-04-09",
+   "filed": "accepted by EDGAR 2020-04-08 16:47 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Secured notes completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000026/0001260221-20-000026.txt",
+   "supports": "the secured notes of April 2020"
+  },
+  "TD142": {
+   "published": "2020-04-20",
+   "filed": "accepted by EDGAR 2020-04-17 16:29 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Additional secured notes completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000036/0001260221-20-000036.txt",
+   "supports": "the additional secured notes of April 2020"
+  },
+  "TD143": {
+   "published": "2020-05-05",
+   "filed": "accepted by EDGAR 2020-05-05 07:21 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY20 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000044/0001260221-20-000044.txt",
+   "supports": "the Q2 FY20 print and the withdrawal of the FY2020 guide"
+  },
+  "TD144": {
+   "published": "2020-08-04",
+   "filed": "accepted by EDGAR 2020-08-04 07:20 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY20 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000085/0001260221-20-000085.txt",
+   "supports": "the Q3 FY20 print"
+  },
+  "TD145": {
+   "published": "2020-11-12",
+   "filed": "accepted by EDGAR 2020-11-12 07:26 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY20 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000095/0001260221-20-000095.txt",
+   "supports": "the Q4 FY20 print and the FY2020 figures; no FY2021 guide"
+  },
+  "TD146": {
+   "published": "2020-11-12",
+   "filed": "accepted by EDGAR 2020-11-12 13:58 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2020 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000099/0001260221-20-000099.txt",
+   "supports": "the FY2020 history vintage; the business and risk sentences"
+  },
+  "TD147": {
+   "published": "2020-11-24",
+   "filed": "accepted by EDGAR 2020-11-24 09:17 ET, before the open",
+   "title": "TransDigm Group Incorporated, Cobham Aero Connectivity agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000103/0001260221-20-000103.txt",
+   "supports": "the agreed purchase of Cobham Aero Connectivity"
+  },
+  "TD148": {
+   "published": "2021-01-05",
+   "filed": "accepted by EDGAR 2021-01-05 08:45 ET, before the open",
+   "title": "TransDigm Group Incorporated, Cobham Aero Connectivity purchase completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000006/0001260221-21-000006.txt",
+   "supports": "the completed purchase of Cobham Aero Connectivity"
+  },
+  "TD149": {
+   "published": "2021-01-21",
+   "filed": "accepted by EDGAR 2021-01-20 16:10 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Subordinated notes (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312521012416/0001193125-21-012416.txt",
+   "supports": "the subordinated notes of January 2021"
+  },
+  "TD150": {
+   "published": "2021-02-09",
+   "filed": "accepted by EDGAR 2021-02-09 07:20 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY21 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000024/0001260221-21-000024.txt",
+   "supports": "the Q1 FY21 print"
+  },
+  "TD151": {
+   "published": "2021-03-01",
+   "filed": "accepted by EDGAR 2021-03-01 08:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, ScioTeq and TREALITY agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000031/0001260221-21-000031.txt",
+   "supports": "the agreed sale of ScioTeq and TREALITY"
+  },
+  "TD152": {
+   "published": "2021-04-22",
+   "filed": "accepted by EDGAR 2021-04-21 16:17 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Subordinated notes (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312521124723/0001193125-21-124723.txt",
+   "supports": "the subordinated notes of April 2021"
+  },
+  "TD153": {
+   "published": "2021-05-11",
+   "filed": "accepted by EDGAR 2021-05-11 07:18 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY21 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000057/0001260221-21-000057.txt",
+   "supports": "the Q2 FY21 print"
+  },
+  "TD154": {
+   "published": "2021-07-01",
+   "filed": "accepted by EDGAR 2021-06-30 16:33 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, ScioTeq and TREALITY sale completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000075/0001260221-21-000075.txt",
+   "supports": "the completed sale of ScioTeq and TREALITY"
+  },
+  "TD155": {
+   "published": "2021-08-10",
+   "filed": "accepted by EDGAR 2021-08-10 07:17 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY21 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000103/0001260221-21-000103.txt",
+   "supports": "the Q3 FY21 print"
+  },
+  "TD156": {
+   "published": "2021-08-11",
+   "filed": "accepted by EDGAR 2021-08-11 13:08 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Approach to Meggitt (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000115/0001260221-21-000115.txt",
+   "supports": "the approach to Meggitt"
+  },
+  "TD157": {
+   "published": "2021-09-07",
+   "filed": "accepted by EDGAR 2021-09-07 08:04 ET, before the open",
+   "title": "TransDigm Group Incorporated, No offer for Meggitt (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000125/0001260221-21-000125.txt",
+   "supports": "the end of the approach to Meggitt"
+  },
+  "TD158": {
+   "published": "2021-11-16",
+   "filed": "accepted by EDGAR 2021-11-16 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY21 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000129/0001260221-21-000129.txt",
+   "supports": "the Q4 FY21 print and the FY2021 figures; no full FY2022 guide"
+  },
+  "TD159": {
+   "published": "2021-11-17",
+   "filed": "accepted by EDGAR 2021-11-16 17:10 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2021 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000134/0001260221-21-000134.txt",
+   "supports": "the FY2021 history vintage; the business and risk sentences"
   }
  },
  "listings": [
@@ -1172,6 +1508,216 @@
    "source": "TD111",
    "text": "an agreement to sell SCHROTH Safety Products after a Department of Justice inquiry",
    "quote": "the Company has agreed to sell SCHROTH Safety Products in a management buyout (MBO)"
+  },
+  {
+   "published": "2018-01-29",
+   "filed": "accepted by EDGAR 2018-01-26 16:13 ET, after the close: counts from the next trading day",
+   "source": "TD112",
+   "text": "SCHROTH Safety Products sold in a management buyout for about $61 million",
+   "quote": "for approximately $61.4 million, subject to a working capital adjustment"
+  },
+  {
+   "published": "2018-03-16",
+   "filed": "accepted by EDGAR 2018-03-15 16:13 ET, after the close: counts from the next trading day",
+   "source": "TD115",
+   "text": "the Kirkhill elastomers business bought from Esterline Technologies for $50 million",
+   "quote": "for a total purchase price of $50 million in cash"
+  },
+  {
+   "published": "2018-03-19",
+   "filed": "accepted by EDGAR 2018-03-19 09:07 ET, before the open",
+   "source": "TD116",
+   "text": "an agreement to buy Extant Components (licensed aftermarket parts) for about $525 million",
+   "quote": "for approximately $525 million"
+  },
+  {
+   "published": "2018-05-01",
+   "filed": "accepted by EDGAR 2018-05-01 07:31 ET, before the open",
+   "source": "TD117",
+   "text": "a further $700 million of term loans and about $500 million of subordinated debt planned",
+   "quote": "incur $700 million in additional tranche E term loans"
+  },
+  {
+   "published": "2018-07-13",
+   "filed": "accepted by EDGAR 2018-07-13 09:02 ET, before the open",
+   "source": "TD118",
+   "text": "Skandia (seating foam for business jets) bought for about $84 million",
+   "quote": "for a total purchase price of approximately $84 million, including the assumption of debt"
+  },
+  {
+   "published": "2018-08-07",
+   "filed": "accepted by EDGAR 2018-08-07 07:27 ET, before the open",
+   "source": "TD119",
+   "text": "$1.2 billion of term loans and subordinated notes raised in the quarter",
+   "quote": "TransDigm successfully raised $1.2 billion of incremental debt"
+  },
+  {
+   "published": "2018-10-02",
+   "filed": "accepted by EDGAR 2018-10-01 17:17 ET, after the close: counts from the next trading day",
+   "source": "TD120",
+   "text": "assets of NavCom Defense Electronics bought for about $27 million",
+   "quote": "for approximately $27 million"
+  },
+  {
+   "published": "2018-10-10",
+   "filed": "accepted by EDGAR 2018-10-10 09:44 ET, during market hours",
+   "source": "TD121",
+   "text": "an agreement to buy Esterline Technologies (avionics, sensors, advanced materials) for about $4.0 billion with cash and new term loans",
+   "quote": "for $122.50 per share in cash"
+  },
+  {
+   "published": "2019-01-29",
+   "filed": "accepted by EDGAR 2019-01-29 08:00 ET, before the open",
+   "source": "TD124",
+   "text": "preliminary first-quarter figures ahead of an offering: net sales of $993 million and EBITDA As Defined of $487 million",
+   "quote": "Sales of $993 million"
+  },
+  {
+   "published": "2019-02-14",
+   "filed": "accepted by EDGAR 2019-02-13 16:42 ET, after the close: counts from the next trading day",
+   "source": "TD126",
+   "text": "$4.0 billion of secured notes issued to pay for Esterline, and $550 million of subordinated notes",
+   "quote": "$4.0 billion combined aggregate principal amount of 6.25% Senior Secured Notes due 2026"
+  },
+  {
+   "published": "2019-03-15",
+   "filed": "accepted by EDGAR 2019-03-14 17:04 ET, after the close: counts from the next trading day",
+   "source": "TD127",
+   "text": "the Esterline purchase completed",
+   "quote": "the Company completed its previously announced acquisition of Esterline"
+  },
+  {
+   "published": "2019-07-22",
+   "filed": "accepted by EDGAR 2019-07-22 08:34 ET, before the open",
+   "source": "TD129",
+   "text": "a binding offer from Eaton to buy Souriau-Sunbank (connectors, bought with Esterline) for about $920 million",
+   "quote": "in a transaction valued at approximately $920 million"
+  },
+  {
+   "published": "2019-08-06",
+   "filed": "accepted by EDGAR 2019-08-06 07:22 ET, before the open",
+   "source": "TD130",
+   "text": "a special dividend of $30.00 a share declared (not a rate)",
+   "quote": "a special cash dividend of $30.00 on each outstanding share of common stock"
+  },
+  {
+   "published": "2019-08-07",
+   "filed": "accepted by EDGAR 2019-08-07 09:02 ET, before the open",
+   "source": "TD131",
+   "text": "an agreement to sell Esterline Interface Technologies for about $190 million",
+   "quote": "for approximately $190 million"
+  },
+  {
+   "published": "2019-09-23",
+   "filed": "accepted by EDGAR 2019-09-20 16:13 ET, after the close: counts from the next trading day",
+   "source": "TD132",
+   "text": "the sale of Esterline Interface Technologies completed",
+   "quote": "completed the divestiture of its Esterline Interface Technology group of businesses"
+  },
+  {
+   "published": "2019-10-29",
+   "filed": "accepted by EDGAR 2019-10-29 09:12 ET, before the open",
+   "source": "TD133",
+   "text": "preliminary fiscal 2019 figures without the two businesses being sold: net sales of $5,205 to $5,225 million and EBITDA As Defined of $2,405 to $2,415 million",
+   "quote": "Net sales of $5,205 million to $5,225 million"
+  },
+  {
+   "published": "2019-11-14",
+   "filed": "accepted by EDGAR 2019-11-13 17:25 ET, after the close: counts from the next trading day",
+   "source": "TD134",
+   "text": "$2.65 billion of subordinated notes issued",
+   "quote": "issued $2.65 billion in aggregate principal amount of 5.50% Senior Subordinated Notes due 2027"
+  },
+  {
+   "published": "2019-12-20",
+   "filed": "accepted by EDGAR 2019-12-20 08:20 ET, before the open",
+   "source": "TD137",
+   "text": "the Souriau-Sunbank sale completed and a special dividend of $32.50 a share declared (not a rate)",
+   "quote": "a special cash dividend of $32.50 on each outstanding share of common stock"
+  },
+  {
+   "published": "2020-01-23",
+   "filed": "accepted by EDGAR 2020-01-23 08:28 ET, before the open",
+   "source": "TD138",
+   "text": "preliminary first-quarter figures ahead of a refinancing: net sales of $1,465 million and EBITDA As Defined of $681 million",
+   "quote": "Net sales from continuing operations of $1,465 million"
+  },
+  {
+   "published": "2020-04-02",
+   "filed": "accepted by EDGAR 2020-04-02 09:07 ET, before the open",
+   "source": "TD140",
+   "text": "on COVID-19 the company 'will reduce its workforce by up to 15%' and expects 'a significant adverse impact on its sales, EBITDA As Defined, and net income for the third quarter'; no figure given",
+   "quote": "will reduce its workforce by up to 15%"
+  },
+  {
+   "published": "2020-04-09",
+   "filed": "accepted by EDGAR 2020-04-08 16:47 ET, after the close: counts from the next trading day",
+   "source": "TD141",
+   "text": "$1.1 billion of secured notes issued",
+   "quote": "private offering of $1.1 billion aggregate principal amount of 8.00% Senior Secured Notes due 2025"
+  },
+  {
+   "published": "2020-04-20",
+   "filed": "accepted by EDGAR 2020-04-17 16:29 ET, after the close: counts from the next trading day",
+   "source": "TD142",
+   "text": "a further $400 million of secured notes issued",
+   "quote": "private offering of an additional $400 million aggregate principal amount of 6.25% Senior Secured Notes due 2026"
+  },
+  {
+   "published": "2020-11-24",
+   "filed": "accepted by EDGAR 2020-11-24 09:17 ET, before the open",
+   "source": "TD147",
+   "text": "an agreement to buy Cobham Aero Connectivity (antennas and radios) for about $965 million in cash",
+   "quote": "for approximately $965 million in cash, including tax benefits"
+  },
+  {
+   "published": "2021-01-05",
+   "filed": "accepted by EDGAR 2021-01-05 08:45 ET, before the open",
+   "source": "TD148",
+   "text": "substantially all of the Cobham Aero Connectivity purchase completed",
+   "quote": "has completed substantially all of its acquisition of Cobham Aero Connectivity"
+  },
+  {
+   "published": "2021-01-21",
+   "filed": "accepted by EDGAR 2021-01-20 16:10 ET, after the close: counts from the next trading day",
+   "source": "TD149",
+   "text": "$1.2 billion of subordinated notes issued to replace older ones",
+   "quote": "issued $1,200 million in aggregate principal amount of 4.625% Senior Subordinated Notes due 2029"
+  },
+  {
+   "published": "2021-03-01",
+   "filed": "accepted by EDGAR 2021-03-01 08:05 ET, before the open",
+   "source": "TD151",
+   "text": "an agreement to sell ScioTeq and TREALITY (visual displays, bought with Esterline) for about $200 million",
+   "quote": "in a transaction valued at approximately $200 million"
+  },
+  {
+   "published": "2021-04-22",
+   "filed": "accepted by EDGAR 2021-04-21 16:17 ET, after the close: counts from the next trading day",
+   "source": "TD152",
+   "text": "$750 million of subordinated notes issued to replace older ones",
+   "quote": "issued $750 million in aggregate principal amount of 4.875% Senior Subordinated Notes due 2029"
+  },
+  {
+   "published": "2021-07-01",
+   "filed": "accepted by EDGAR 2021-06-30 16:33 ET, after the close: counts from the next trading day",
+   "source": "TD154",
+   "text": "the sale of ScioTeq and TREALITY completed",
+   "quote": "announced today that it has completed the divestiture of its ScioTeq and TREALITY Simulation Visual Systems businesses"
+  },
+  {
+   "published": "2021-08-11",
+   "filed": "accepted by EDGAR 2021-08-11 13:08 ET, during market hours",
+   "source": "TD156",
+   "text": "an approach to Meggitt about a possible cash offer",
+   "quote": "TransDigm made an approach to Meggitt regarding a possible acquisition"
+  },
+  {
+   "published": "2021-09-07",
+   "filed": "accepted by EDGAR 2021-09-07 08:04 ET, before the open",
+   "source": "TD157",
+   "text": "the company does not intend to make an offer for Meggitt",
+   "quote": "it does not intend to make a firm offer for Meggitt PLC"
   }
  ],
  "history_vintages": [
@@ -2123,6 +2669,376 @@
    "kind_text": "An indebted aircraft components maker",
    "why": "the FY2017 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 55% of our net sales in fiscal year 2017 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
    "aftermarket_pct": 55
+  },
+  {
+   "fy_label": "FY18",
+   "published": "2018-11-09",
+   "filed": "accepted by EDGAR 2018-11-09 15:20 ET, during market hours",
+   "sources": [
+    "TD123",
+    "TD122"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2018": "2018-09-30",
+    "2017": "2017-09-30",
+    "2016": "2016-09-30",
+    "2015": "2015-09-30",
+    "2014": "2014-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2009": 3.1,
+    "2010": 2.52,
+    "2011": 2.8,
+    "2012": 5.97,
+    "2015": 7.84,
+    "2016": 10.39,
+    "2017": 8.45,
+    "2018": 13.65
+   },
+   "eps_first_excluded": {},
+   "eps_excluded": {
+    "2013": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone",
+    "2014": "$3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone"
+   },
+   "revenue_usd_b": {
+    "2009": 0.761552,
+    "2010": 0.827654,
+    "2011": 1.206021,
+    "2012": 1.700208,
+    "2013": 1.9244,
+    "2014": 2.372906,
+    "2015": 2.707115,
+    "2016": 3.171411,
+    "2017": 3.504286,
+    "2018": 3.811126
+   },
+   "diluted_shares_m": {
+    "2009": 52.539,
+    "2010": 52.923,
+    "2011": 53.333,
+    "2012": 53.882,
+    "2013": 55.08,
+    "2014": 56.993,
+    "2015": 56.606,
+    "2016": 56.157,
+    "2017": 55.53,
+    "2018": 55.597
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2018 10-K; FY09, FY10, FY11, FY12 as the latest earlier 10-K to give each; continuing operations, so FY2011 leaves out $0.37 of discontinued operations, FY2017 a loss of $0.57 and FY2018 a loss of $0.08 from discontinued operations; FY2018 is $13.65, without the one-time tax benefit of $2.63 a share, as the company gives it in its Q4 release ($16.28 GAAP); the ten fiscal years FY2009 to FY2018; FY2013 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone; FY2014 is excluded: $3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2018 10-K)",
+   "prev_fy_op_margin": 49.24,
+   "prev_fy_op_margin_note": "FY18 EBITDA As Defined $1,876.6M on net sales $3,811.1M",
+   "check_pretax_margin": 25.86,
+   "check_pretax_note": "FY18 income before income taxes $985.6M on net sales",
+   "tax_rate": 0.0244,
+   "tax_note": "FY18 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 8.8,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2018 10-K)",
+   "fcf_m": 948.8,
+   "fcf_label": "FY18",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2018, our total indebtedness, excluding approximately $17.5 million of letters of credit outstanding, was approximately $12.9 billion', '116.3% of our total book capitalization as a result of our prior year special dividends being funded, in part, with indebtedness' (the FY2018 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     60
+    ],
+    [
+     "Defense aerospace",
+     35
+    ],
+    [
+     "Other industries",
+     5
+    ]
+   ],
+   "groups_basis": "FY18 approximate shares of net sales (the FY2018 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2018 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2018 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 60
+  },
+  {
+   "fy_label": "FY19",
+   "published": "2019-11-19",
+   "filed": "accepted by EDGAR 2019-11-19 15:57 ET, during market hours",
+   "sources": [
+    "TD136",
+    "TD122"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2019": "2019-09-30",
+    "2018": "2018-09-30",
+    "2017": "2017-09-30",
+    "2016": "2016-09-30",
+    "2015": "2015-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2010": 2.52,
+    "2011": 2.8,
+    "2012": 5.97,
+    "2015": 7.84,
+    "2016": 10.39,
+    "2017": 8.45,
+    "2018": 13.65,
+    "2019": 12.94
+   },
+   "eps_first_excluded": {},
+   "eps_excluded": {
+    "2013": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone",
+    "2014": "$3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone"
+   },
+   "revenue_usd_b": {
+    "2010": 0.827654,
+    "2011": 1.206021,
+    "2012": 1.700208,
+    "2013": 1.9244,
+    "2014": 2.372906,
+    "2015": 2.707115,
+    "2016": 3.171411,
+    "2017": 3.504286,
+    "2018": 3.811126,
+    "2019": 5.223203
+   },
+   "diluted_shares_m": {
+    "2010": 52.923,
+    "2011": 53.333,
+    "2012": 53.882,
+    "2013": 55.08,
+    "2014": 56.993,
+    "2015": 56.606,
+    "2016": 56.157,
+    "2017": 55.53,
+    "2018": 55.597,
+    "2019": 56.265
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2019 10-K; FY10, FY11, FY12 as the latest earlier 10-K to give each; continuing operations, so FY2011 leaves out $0.37 of discontinued operations, FY2017 a loss of $0.57, FY2018 a loss of $0.08 and FY2019 income of $0.90 from discontinued operations; FY2018 is $13.65, without the one-time tax benefit of $2.63 a share, as the company gives it in its Q4 release ($16.28 GAAP); the ten fiscal years FY2010 to FY2019; FY2013 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone; FY2014 is excluded: $3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2019 10-K)",
+   "prev_fy_op_margin": 46.31,
+   "prev_fy_op_margin_note": "FY19 EBITDA As Defined $2,418.8M on net sales $5,223.2M",
+   "check_pretax_margin": 20.35,
+   "check_pretax_note": "FY19 income before income taxes $1,062.9M on net sales",
+   "tax_rate": 0.2089,
+   "tax_note": "FY19 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 37.1,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2019 10-K)",
+   "fcf_m": 913.9,
+   "fcf_label": "FY19",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2019, our total indebtedness, excluding approximately $41.5 million of letters of credit outstanding, was approximately $16.9 billion', '120.7% of our total book capitalization as a result of special dividends being funded, in part, with indebtedness and the addition of approximately $4.0 billion in net new incremental borrowings during fiscal 2019 in connection with the financing of the Esterline acquisition' (the FY2019 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     58
+    ],
+    [
+     "Defense aerospace",
+     37
+    ],
+    [
+     "Other industries",
+     5
+    ]
+   ],
+   "groups_basis": "FY19 approximate shares of net sales (the FY2019 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2019 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 52% of our net sales in fiscal year 2019 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 52
+  },
+  {
+   "fy_label": "FY20",
+   "published": "2020-11-12",
+   "filed": "accepted by EDGAR 2020-11-12 13:58 ET, during market hours",
+   "sources": [
+    "TD146",
+    "TD122"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2020": "2020-09-30",
+    "2019": "2019-09-30",
+    "2018": "2018-09-30",
+    "2017": "2017-09-30",
+    "2016": "2016-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2011": 2.8,
+    "2012": 5.97,
+    "2015": 7.84,
+    "2016": 10.39,
+    "2017": 8.45,
+    "2018": 13.65,
+    "2019": 12.94,
+    "2020": 8.14
+   },
+   "eps_first_excluded": {},
+   "eps_excluded": {
+    "2013": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone",
+    "2014": "$3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone"
+   },
+   "revenue_usd_b": {
+    "2011": 1.206021,
+    "2012": 1.700208,
+    "2013": 1.9244,
+    "2014": 2.372906,
+    "2015": 2.707115,
+    "2016": 3.171,
+    "2017": 3.504,
+    "2018": 3.811,
+    "2019": 5.223,
+    "2020": 5.103
+   },
+   "diluted_shares_m": {
+    "2011": 53.333,
+    "2012": 53.882,
+    "2013": 55.08,
+    "2014": 56.993,
+    "2015": 56.606,
+    "2016": 56.1,
+    "2017": 55.6,
+    "2018": 55.6,
+    "2019": 56.3,
+    "2020": 57.3
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2020 10-K; FY11, FY12, FY15 as the latest earlier 10-K to give each; continuing operations, so FY2011 leaves out $0.37 of discontinued operations, FY2017 a loss of $0.57, FY2018 a loss of $0.08, FY2019 income of $0.90 and FY2020 income of $0.82 from discontinued operations; FY2018 is $13.65, without the one-time tax benefit of $2.63 a share, as the company gives it in its Q4 release ($16.28 GAAP); the ten fiscal years FY2011 to FY2020; FY2013 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone; FY2014 is excluded: $3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2020 10-K)",
+   "prev_fy_op_margin": 44.64,
+   "prev_fy_op_margin_note": "FY20 EBITDA As Defined $2,278M on net sales $5,103M",
+   "check_pretax_margin": 14.5,
+   "check_pretax_note": "FY20 income before income taxes $740M on net sales",
+   "tax_rate": 0.1176,
+   "tax_note": "FY20 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": -2.3,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2020 10-K)",
+   "fcf_m": 1108.0,
+   "fcf_label": "FY20",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2020, our total indebtedness, excluding approximately $39.4 million of letters of credit outstanding, was approximately $20.0 billion', '124.8% of our total book capitalization' (the FY2020 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     52
+    ],
+    [
+     "Defense aerospace",
+     43
+    ],
+    [
+     "Other industries",
+     5
+    ]
+   ],
+   "groups_basis": "FY20 approximate shares of net sales (the FY2020 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2020 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 49% of our net sales in fiscal year 2020 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 49
+  },
+  {
+   "fy_label": "FY21",
+   "published": "2021-11-17",
+   "filed": "accepted by EDGAR 2021-11-16 17:10 ET, after the close: counts from the next trading day",
+   "sources": [
+    "TD159",
+    "TD122"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2021": "2021-09-30",
+    "2020": "2020-09-30",
+    "2019": "2019-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2012": 5.97,
+    "2015": 7.84,
+    "2016": 10.39,
+    "2017": 8.45,
+    "2018": 13.65,
+    "2019": 12.94,
+    "2020": 8.14,
+    "2021": 10.41
+   },
+   "eps_first_excluded": {},
+   "eps_excluded": {
+    "2013": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone",
+    "2014": "$3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone"
+   },
+   "revenue_usd_b": {
+    "2012": 1.700208,
+    "2013": 1.9244,
+    "2014": 2.372906,
+    "2015": 2.707115,
+    "2016": 3.171,
+    "2017": 3.504,
+    "2018": 3.811,
+    "2019": 5.223,
+    "2020": 5.103,
+    "2021": 4.798
+   },
+   "diluted_shares_m": {
+    "2012": 53.882,
+    "2013": 55.08,
+    "2014": 56.993,
+    "2015": 56.606,
+    "2016": 56.1,
+    "2017": 55.6,
+    "2018": 55.6,
+    "2019": 56.3,
+    "2020": 57.3,
+    "2021": 58.4
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2021 10-K; FY12, FY15, FY16, FY17, FY18 as the latest earlier 10-K to give each; continuing operations, so FY2017 leaves out a loss of $0.57, FY2018 a loss of $0.08, FY2019 income of $0.90 and FY2020 income of $0.82 from discontinued operations; FY2018 is $13.65, without the one-time tax benefit of $2.63 a share, as the company gives it in its Q4 release ($16.28 GAAP); the ten fiscal years FY2012 to FY2021; FY2013 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone; FY2014 is excluded: $3.16 GAAP, distorted by $2.22 a share of dividend equivalents to option holders on a special dividend and $1.58 of refinancing costs, together more than the figure itself; no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2021 10-K)",
+   "prev_fy_op_margin": 45.62,
+   "prev_fy_op_margin_note": "FY21 EBITDA As Defined $2,189M on net sales $4,798M",
+   "check_pretax_margin": 14.9,
+   "check_pretax_note": "FY21 income before income taxes $715M on net sales",
+   "tax_rate": 0.0476,
+   "tax_note": "FY21 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": -6.0,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2021 10-K)",
+   "fcf_m": 808.0,
+   "fcf_label": "FY21",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2021, our total indebtedness, excluding approximately $31 million of letters of credit outstanding, was approximately $20 billion', '117.1% of our total book capitalization' (the FY2021 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     43
+    ],
+    [
+     "Defense aerospace",
+     50
+    ],
+    [
+     "Other industries",
+     7
+    ]
+   ],
+   "groups_basis": "FY21 approximate shares of net sales (the FY2021 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2021 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 50% of our net sales in fiscal year 2021 were generated from aftermarket net sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 50
   }
  ],
  "prints": [
@@ -4748,6 +5664,1000 @@
     "tax_note": "FY17 income tax provision over income before income taxes",
     "normalization_note": "FY17 $8.45, GAAP diluted from continuing operations ($7.88 with discontinued operations), after $2.87 a share of dividend equivalents; $0.50 a share of refinancing costs, from the Q4 release"
    }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-02-06",
+   "source": "TD113",
+   "release": "2018-02-06",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 847960.0,
+    "sales_prior_k": 814018.0,
+    "gp_k": 476650.0,
+    "gp_prior_k": 444255.0,
+    "int_k": 160933.0,
+    "int_prior_k": 146004.0,
+    "ebitda_k": 401533.0,
+    "ebitda_prior_k": 381195.0,
+    "ni_k": 314775.0,
+    "ni_prior_k": 118871.0,
+    "eps_q": 4.6,
+    "eps_q_prior": 0.41,
+    "dil_sh_k": 55600.0,
+    "dil_sh_prior_k": 56524.0,
+    "adj_eps_q": 5.58,
+    "adj_eps_q_prior": 2.52
+   },
+   "rows": {
+    "sales_k": "NET SALES | 847,960 | 814,018",
+    "gp_k": "GROSS PROFIT | 476,650 | 444,255",
+    "int_k": "INTEREST EXPENSE - NET | 160,933 | 146,004",
+    "ebitda_k": "EBITDA As Defined | 401,533 | 381,195",
+    "ni_k": "NET INCOME | 314,775 | 118,871",
+    "eps": "Net earnings per share from continuing operations--basic and diluted | 4.60 | 0.41",
+    "shares": "Total shares for basic and diluted earnings per share | 55,600 | 56,524",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 5.58 | 2.52",
+    "cash": "Cash and cash equivalents | 857,862 | 650,561",
+    "debt": "Long-term debt, net of debt issuance costs and OID | 11,378,320 | 11,393,620"
+   },
+   "sales_m": 847.96,
+   "sales_pct": 4.2,
+   "organic_pct": null,
+   "organic_quote": "Net sales for the quarter rose 4.2%, or $33.9 million, to $848.0 million from $814.0 million in the comparable quarter a year ago.",
+   "ebitda_m": 47.35,
+   "ebitda_bp": 52.0,
+   "gm": 56.21,
+   "gm_bp": 163.0,
+   "int_share": 18.98,
+   "int_bp": 104.0,
+   "eps_q": 4.6,
+   "eps_q_prior": 0.41,
+   "diluted_shares_m": 55.6,
+   "sales_note": "net sales $848.0M against $814.0M, with no organic growth in the release",
+   "margin_note": "EBITDA As Defined $401.5M and gross profit $476.6M",
+   "cash_note": "cash $857.9M, long-term debt $11,378.3M",
+   "eps_note": "$4.60 GAAP diluted from continuing operations after a one-time net benefit of $147.1 million from the tax act and $1.01 a share of dividend equivalents to option holders; the company's adjusted $5.58 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "our commercial transport aftermarket revenues up low double-digit percent, offset slightly by lower growth in the business jet and helicopter aftermarket",
+   "next_print": "Q2 FY18 print (May 2018)",
+   "organic_later": {
+    "published": "2018-02-07",
+    "source": "TD114",
+    "pct": 3.0,
+    "quote": "Organic sales | 838.1 | 814.0 | 24.1 | 3.0%"
+   }
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-05-01",
+   "source": "TD117",
+   "release": "2018-05-01",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 933070.0,
+    "sales_prior_k": 868728.0,
+    "gp_k": 534074.0,
+    "gp_prior_k": 489437.0,
+    "int_k": 161266.0,
+    "int_prior_k": 147842.0,
+    "ebitda_k": 463123.0,
+    "ebitda_prior_k": 421676.0,
+    "ni_k": 196278.0,
+    "ni_prior_k": 155505.0,
+    "eps_q": 3.63,
+    "eps_q_prior": 2.78,
+    "dil_sh_k": 55605.0,
+    "dil_sh_prior_k": 55894.0,
+    "adj_eps_q": 3.79,
+    "adj_eps_q_prior": 3.03
+   },
+   "rows": {
+    "sales_k": "NET SALES | 933,070 | 868,728 | 1,781,030 | 1,682,746",
+    "gp_k": "GROSS PROFIT | 534,074 | 489,437 | 1,010,724 | 933,692",
+    "int_k": "INTEREST EXPENSE - NET | 161,266 | 147,842 | 322,199 | 293,846",
+    "ebitda_k": "EBITDA As Defined | 463,123 | 421,676 | 864,656 | 802,870",
+    "ni_k": "NET INCOME | 196,278 | 155,505 | 511,053 | 274,376",
+    "eps": "Net earnings per share from continuing operations--basic and diluted | 3.63 | 2.78 | 8.23 | 3.17",
+    "shares": "Total shares for basic and diluted earnings per share | 55,605 | 55,894 | 55,599 | 56,211",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 3.79 | 3.03 | 9.37 | 5.55",
+    "cash": "Cash and cash equivalents | 1,011,007 | 650,561",
+    "debt": "Long-term debt, net of debt issuance costs, OID and premium | 11,365,790 | 11,393,620"
+   },
+   "sales_m": 933.07,
+   "sales_pct": 7.4,
+   "organic_pct": 6.6,
+   "organic_quote": "Organic sales growth was 6.6%.",
+   "ebitda_m": 49.63,
+   "ebitda_bp": 109.0,
+   "gm": 57.24,
+   "gm_bp": 90.0,
+   "int_share": 17.28,
+   "int_bp": 26.0,
+   "eps_q": 3.63,
+   "eps_q_prior": 2.78,
+   "diluted_shares_m": 55.605,
+   "sales_note": "net sales $933.1M against $868.7M, organic: 'Organic sales growth was 6.6%.'",
+   "margin_note": "EBITDA As Defined $463.1M and gross profit $534.1M",
+   "cash_note": "cash $1,011.0M, long-term debt $11,365.8M",
+   "eps_note": "$3.63 GAAP diluted from continuing operations; the company's adjusted $3.79 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The commercial aftermarket revenues were again quite encouraging.",
+   "next_print": "Q3 FY18 print (August 2018)"
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-08-07",
+   "source": "TD119",
+   "release": "2018-08-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 980662.0,
+    "sales_prior_k": 897655.0,
+    "gp_k": 569520.0,
+    "gp_prior_k": 519696.0,
+    "int_k": 167577.0,
+    "int_prior_k": 152141.0,
+    "ebitda_k": 487141.0,
+    "ebitda_prior_k": 447588.0,
+    "ni_k": 217246.0,
+    "ni_prior_k": 169053.0,
+    "eps_q": 3.91,
+    "eps_q_prior": 3.09,
+    "dil_sh_k": 55597.0,
+    "dil_sh_prior_k": 54890.0,
+    "adj_eps_q": 4.01,
+    "adj_eps_q_prior": 3.37
+   },
+   "rows": {
+    "sales_k": "NET SALES | 980,662 | 897,655 | 2,761,692 | 2,580,401",
+    "gp_k": "GROSS PROFIT | 569,520 | 519,696 | 1,580,244 | 1,453,388",
+    "int_k": "INTEREST EXPENSE - NET | 167,577 | 152,141 | 489,776 | 445,986",
+    "ebitda_k": "EBITDA As Defined | 487,141 | 447,588 | 1,351,797 | 1,250,458",
+    "ni_k": "NET INCOME | 217,246 | 169,053 | 728,299 | 443,429",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 3.91 | 3.09 | 12.14 | 6.25",
+    "shares": "Total shares for basic and diluted earnings per share | 55,597 | 54,890 | 55,598 | 55,773",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.01 | 3.37 | 13.44 | 8.94",
+    "cash": "Cash and cash equivalents | 1,853,373 | 650,561",
+    "debt": "Long-term debt | 12,516,010 | 11,393,620"
+   },
+   "sales_m": 980.662,
+   "sales_pct": 9.2,
+   "organic_pct": 4.4,
+   "organic_quote": "Organic sales growth was 4.4%.",
+   "ebitda_m": 49.67,
+   "ebitda_bp": -19.0,
+   "gm": 58.08,
+   "gm_bp": 19.0,
+   "int_share": 17.09,
+   "int_bp": 14.0,
+   "eps_q": 3.91,
+   "eps_q_prior": 3.09,
+   "diluted_shares_m": 55.597,
+   "sales_note": "net sales $980.7M against $897.7M, organic: 'Organic sales growth was 4.4%.'",
+   "margin_note": "EBITDA As Defined $487.1M and gross profit $569.5M",
+   "cash_note": "cash $1,853.4M, long-term debt $12,516.0M",
+   "eps_note": "$3.91 GAAP diluted from continuing operations; the company's adjusted $4.01 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Third quarter revenue in each of our major markets of commercial OEM, commercial aftermarket and defense grew sequentially and over the prior year.",
+   "next_print": "Q4 FY18 print (November 2018)"
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2018-11-06",
+   "source": "TD122",
+   "release": "2018-11-06",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1049434.0,
+    "sales_prior_k": 923885.0,
+    "gp_k": 597266.0,
+    "gp_prior_k": 531239.0,
+    "int_k": 173232.0,
+    "int_prior_k": 156603.0,
+    "ebitda_k": 524761.0,
+    "ebitda_prior_k": 460105.0,
+    "ni_k": 228763.0,
+    "ni_prior_k": 153458.0,
+    "eps_q": 4.14,
+    "eps_q_prior": 2.21,
+    "dil_sh_k": 55595.0,
+    "dil_sh_prior_k": 54796.0,
+    "adj_eps_q": 4.44,
+    "adj_eps_q_prior": 3.48
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,049,434 | 923,885 | 3,811,126 | 3,504,286",
+    "gp_k": "GROSS PROFIT | 597,266 | 531,239 | 2,177,510 | 1,984,627",
+    "int_k": "INTEREST EXPENSE - NET | 173,232 | 156,603 | 663,008 | 602,589",
+    "ebitda_k": "EBITDA As Defined | 524,761 | 460,105 | 1,876,558 | 1,710,563",
+    "ni_k": "NET INCOME | 228,763 | 153,458 | 957,062 | 596,887",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 4.14 | 2.21 | 16.28 | 8.45",
+    "shares": "Total shares for basic and diluted earnings per share | 55,595 | 54,796 | 55,597 | 55,530",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.44 | 3.48 | 17.83 | 12.38",
+    "cash": "Cash and cash equivalents | 2,073,017 | 650,561",
+    "debt": "Long-term debt | 12,501,946 | 11,393,620"
+   },
+   "sales_m": 1049.434,
+   "sales_pct": 13.6,
+   "organic_pct": 7.7,
+   "organic_quote": "Organic sales growth was 7.7%.",
+   "ebitda_m": 50.0,
+   "ebitda_bp": 20.0,
+   "gm": 56.91,
+   "gm_bp": -59.0,
+   "int_share": 16.51,
+   "int_bp": -44.0,
+   "eps_q": 4.14,
+   "eps_q_prior": 2.21,
+   "diluted_shares_m": 55.595,
+   "sales_note": "net sales $1,049.4M against $923.9M, organic: 'Organic sales growth was 7.7%.'",
+   "margin_note": "EBITDA As Defined $524.8M and gross profit $597.3M",
+   "cash_note": "cash $2,073.0M, long-term debt $12,501.9M",
+   "eps_note": "$4.14 GAAP diluted from continuing operations; the company's adjusted $4.44 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Our commercial aftermarket and defense revenues were both stronger than originally anticipated, partially offset by slightly weaker commercial OEM revenues.",
+   "next_print": "Q1 FY19 print (February 2019)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 13.65,
+    "revenue_usd_b": 3.811126,
+    "diluted_shares_m": 55.597,
+    "op_margin": 49.24,
+    "op_margin_note": "FY18 EBITDA As Defined $1,876.6M on net sales $3,811.1M, from the Q4 release",
+    "pretax_margin": 25.86,
+    "pretax_margin_note": "FY18 income before income taxes $985.6M on net sales, from the Q4 release",
+    "sales_growth": 8.8,
+    "tax_rate": 0.0244,
+    "tax_note": "FY18 income tax provision over income before income taxes",
+    "normalization_note": "FY18 $13.65, diluted from continuing operations without the one-time tax benefit of $2.63 a share, as the company gives it ($16.28 GAAP), after $1.01 a share of dividend equivalents; $0.10 a share of refinancing costs, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-02-05",
+   "source": "TD125",
+   "release": "2019-02-05",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 993302.0,
+    "sales_prior_k": 847960.0,
+    "gp_k": 564117.0,
+    "gp_prior_k": 476650.0,
+    "int_k": 172000.0,
+    "int_prior_k": 160933.0,
+    "ebitda_k": 486688.0,
+    "ebitda_prior_k": 401533.0,
+    "ni_k": 196042.0,
+    "ni_prior_k": 314775.0,
+    "eps_q": 3.05,
+    "eps_q_prior": 4.6,
+    "dil_sh_k": 56266.0,
+    "dil_sh_prior_k": 55600.0,
+    "adj_eps_q": 3.85,
+    "adj_eps_q_prior": 5.58
+   },
+   "rows": {
+    "sales_k": "NET SALES | 993,302 | 847,960",
+    "gp_k": "GROSS PROFIT | 564,117 | 476,650",
+    "int_k": "INTEREST EXPENSE - NET | 172,000 | 160,933",
+    "ebitda_k": "EBITDA As Defined | 486,688 | 401,533",
+    "ni_k": "NET INCOME | 196,042 | 314,775",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 3.05 | 4.60",
+    "shares": "Total shares for basic and diluted earnings per share | 56,266 | 55,600",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 3.85 | 5.58",
+    "cash": "Cash and cash equivalents | 2,337,316 | 2,073,017",
+    "debt": "Long-term debt | 12,507,616 | 12,501,946"
+   },
+   "sales_m": 993.302,
+   "sales_pct": 17.1,
+   "organic_pct": 11.6,
+   "organic_quote": "Organic sales growth was 11.6%.",
+   "ebitda_m": 49.0,
+   "ebitda_bp": 165.0,
+   "gm": 56.79,
+   "gm_bp": 58.0,
+   "int_share": 17.32,
+   "int_bp": -166.0,
+   "eps_q": 3.05,
+   "eps_q_prior": 4.6,
+   "diluted_shares_m": 56.266,
+   "sales_note": "net sales $993.3M against $848.0M, organic: 'Organic sales growth was 11.6%.'",
+   "margin_note": "EBITDA As Defined $486.7M and gross profit $564.1M",
+   "cash_note": "cash $2,337.3M, long-term debt $12,507.6M",
+   "eps_note": "$3.05 GAAP diluted from continuing operations after $0.43 a share of dividend equivalents to option holders; the company's adjusted $3.85 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Total revenue ran ahead of our expectations and bookings, or incoming orders, outpaced revenue in all major market channels.",
+   "next_print": "Q2 FY19 print (May 2019)"
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-05-07",
+   "source": "TD128",
+   "release": "2019-05-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1195938.0,
+    "sales_prior_k": 933070.0,
+    "gp_k": 659320.0,
+    "gp_prior_k": 534074.0,
+    "int_k": 201409.0,
+    "int_prior_k": 161266.0,
+    "ebitda_k": 571758.0,
+    "ebitda_prior_k": 463123.0,
+    "ni_k": 202408.0,
+    "ni_prior_k": 196278.0,
+    "eps_q": 3.6,
+    "eps_q_prior": 3.63,
+    "dil_sh_k": 56265.0,
+    "dil_sh_prior_k": 55605.0,
+    "adj_eps_q": 4.21,
+    "adj_eps_q_prior": 3.79
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,195,938 | 933,070 | 2,189,240 | 1,781,030",
+    "gp_k": "GROSS PROFIT | 659,320 | 534,074 | 1,223,437 | 1,010,724",
+    "int_k": "INTEREST EXPENSE - NET | 201,409 | 161,266 | 373,409 | 322,199",
+    "ebitda_k": "EBITDA As Defined | 571,758 | 463,123 | 1,058,446 | 864,656",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 202,408 | 196,278 | 398,450 | 511,053",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 3.60 | 3.63 | 6.65 | 8.23",
+    "shares": "Total shares for basic and diluted earnings per share | 56,265 | 55,605 | 56,265 | 55,599",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.21 | 3.79 | 8.06 | 9.37",
+    "cash": "Cash and cash equivalents | 2,441,336 | 2,073,017",
+    "debt": "Long-term debt | 16,509,181 | 12,501,946"
+   },
+   "sales_m": 1195.938,
+   "sales_pct": 28.2,
+   "organic_pct": 11.0,
+   "organic_quote": "Organic sales growth was 11.0%.",
+   "ebitda_m": 47.81,
+   "ebitda_bp": -182.0,
+   "gm": 55.13,
+   "gm_bp": -211.0,
+   "int_share": 16.84,
+   "int_bp": -44.0,
+   "eps_q": 3.6,
+   "eps_q_prior": 3.63,
+   "diluted_shares_m": 56.265,
+   "sales_note": "net sales $1,195.9M against $933.1M, organic: 'Organic sales growth was 11.0%.'",
+   "margin_note": "EBITDA As Defined $571.8M and gross profit $659.3M",
+   "cash_note": "cash $2,441.3M, long-term debt $16,509.2M",
+   "eps_note": "$3.60 GAAP diluted from continuing operations; the company's adjusted $4.21 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Organic revenue growth was 11% in the quarter driven by good growth across all major end markets.",
+   "next_print": "Q3 FY19 print (August 2019)"
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-08-06",
+   "source": "TD130",
+   "release": "2019-08-06",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1658319.0,
+    "sales_prior_k": 980662.0,
+    "gp_k": 761474.0,
+    "gp_prior_k": 569520.0,
+    "int_k": 241292.0,
+    "int_prior_k": 167577.0,
+    "ebitda_k": 690997.0,
+    "ebitda_prior_k": 487141.0,
+    "ni_k": 144450.0,
+    "ni_prior_k": 217246.0,
+    "eps_q": 2.57,
+    "eps_q_prior": 3.91,
+    "dil_sh_k": 56265.0,
+    "dil_sh_prior_k": 55597.0,
+    "adj_eps_q": 4.95,
+    "adj_eps_q_prior": 4.01
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,658,319 | 980,662 | 3,847,559 | 2,761,692",
+    "gp_k": "GROSS PROFIT | 761,474 | 569,520 | 1,984,911 | 1,580,244",
+    "int_k": "INTEREST EXPENSE - NET | 241,292 | 167,577 | 614,701 | 489,776",
+    "ebitda_k": "EBITDA As Defined | 690,997 | 487,141 | 1,749,443 | 1,351,797",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 144,450 | 217,246 | 542,900 | 728,299",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 2.57 | 3.91 | 9.22 | 12.14",
+    "shares": "Total shares for basic and diluted earnings per share | 56,265 | 55,597 | 56,265 | 55,598",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.95 | 4.01 | 13.01 | 13.44",
+    "cash": "Cash and cash equivalents | 2,716,812 | 2,073,017",
+    "debt": "Long-term debt | 16,495,885 | 12,501,946"
+   },
+   "sales_m": 1658.319,
+   "sales_pct": 69.1,
+   "organic_pct": 11.8,
+   "organic_quote": "Organic sales growth was 11.8%.",
+   "ebitda_m": 41.67,
+   "ebitda_bp": -800.0,
+   "gm": 45.92,
+   "gm_bp": -1216.0,
+   "int_share": 14.55,
+   "int_bp": -254.0,
+   "eps_q": 2.57,
+   "eps_q_prior": 3.91,
+   "diluted_shares_m": 56.265,
+   "sales_note": "net sales $1,658.3M against $980.7M, organic: 'Organic sales growth was 11.8%.'",
+   "margin_note": "EBITDA As Defined $691.0M and gross profit $761.5M",
+   "cash_note": "cash $2,716.8M, long-term debt $16,495.9M",
+   "eps_note": "$2.57 GAAP diluted from continuing operations; the company's adjusted $4.95 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Our legacy business continues to thrive driven by continued growth across all major end markets.",
+   "next_print": "Q4 FY19 print (November 2019)"
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2019-11-19",
+   "source": "TD135",
+   "release": "2019-11-19",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1541320.0,
+    "sales_prior_k": 1049434.0,
+    "gp_k": 882082.0,
+    "gp_prior_k": 597266.0,
+    "int_k": 245297.0,
+    "int_prior_k": 173232.0,
+    "ebitda_k": 707150.0,
+    "ebitda_prior_k": 524761.0,
+    "ni_k": 346870.0,
+    "ni_prior_k": 228763.0,
+    "eps_q": 4.08,
+    "eps_q_prior": 4.14,
+    "dil_sh_k": 56265.0,
+    "dil_sh_prior_k": 55595.0,
+    "adj_eps_q": 5.62,
+    "adj_eps_q_prior": 4.44
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,541,320 | 1,049,434 | 5,223,203 | 3,811,126",
+    "gp_k": "GROSS PROFIT | 882,082 | 597,266 | 2,809,271 | 2,177,510",
+    "int_k": "INTEREST EXPENSE - NET | 245,297 | 173,232 | 859,753 | 663,008",
+    "ebitda_k": "EBITDA As Defined | 707,150 | 524,761 | 2,418,801 | 1,876,558",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 346,870 | 228,763 | 889,770 | 957,062",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 4.08 | 4.14 | 12.94 | 16.28",
+    "shares": "Total shares for basic and diluted earnings per share | 56,265 | 55,595 | 56,265 | 55,597",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 5.62 | 4.44 | 18.27 | 17.83",
+    "cash": "Cash and cash equivalents | 1,467,486 | 2,073,017",
+    "debt": "Long-term debt | 16,469,221 | 12,501,946"
+   },
+   "sales_m": 1541.32,
+   "sales_pct": 46.9,
+   "organic_pct": 8.0,
+   "organic_quote": "Organic sales growth was 8.0%.",
+   "ebitda_m": 45.88,
+   "ebitda_bp": -412.0,
+   "gm": 57.23,
+   "gm_bp": 32.0,
+   "int_share": 15.91,
+   "int_bp": -60.0,
+   "eps_q": 4.08,
+   "eps_q_prior": 4.14,
+   "diluted_shares_m": 56.265,
+   "sales_note": "net sales $1,541.3M against $1,049.4M, organic: 'Organic sales growth was 8.0%.'",
+   "margin_note": "EBITDA As Defined $707.1M and gross profit $882.1M",
+   "cash_note": "cash $1,467.5M, long-term debt $16,469.2M",
+   "eps_note": "$4.08 GAAP diluted from continuing operations after $1.54 a share of dividend equivalents to option holders; the company's adjusted $5.62 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Our consolidated business performed exceptionally well in the fourth quarter with good growth in all major end markets.",
+   "next_print": "Q1 FY20 print (February 2020)",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 12.94,
+    "revenue_usd_b": 5.223203,
+    "diluted_shares_m": 56.265,
+    "op_margin": 46.31,
+    "op_margin_note": "FY19 EBITDA As Defined $2,418.8M on net sales $5,223.2M, from the Q4 release",
+    "pretax_margin": 20.35,
+    "pretax_margin_note": "FY19 income before income taxes $1,062.9M on net sales, from the Q4 release",
+    "sales_growth": 37.1,
+    "tax_rate": 0.2089,
+    "tax_note": "FY19 income tax provision over income before income taxes",
+    "normalization_note": "FY19 $12.94, GAAP diluted from continuing operations ($13.84 with discontinued operations), after $1.97 a share of dividend equivalents; $0.04 a share of refinancing costs, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-02-04",
+   "source": "TD139",
+   "release": "2020-02-04",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1465000.0,
+    "sales_prior_k": 993000.0,
+    "gp_k": 801000.0,
+    "gp_prior_k": 564000.0,
+    "int_k": 248000.0,
+    "int_prior_k": 172000.0,
+    "ebitda_k": 681000.0,
+    "ebitda_prior_k": 487000.0,
+    "ni_k": 304000.0,
+    "ni_prior_k": 196000.0,
+    "eps_q": 0.83,
+    "eps_q_prior": 3.05,
+    "dil_sh_k": 57400.0,
+    "dil_sh_prior_k": 56300.0,
+    "adj_eps_q": 4.93,
+    "adj_eps_q_prior": 3.85
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,465 | 993",
+    "gp_k": "GROSS PROFIT | 801 | 564",
+    "int_k": "INTEREST EXPENSE - NET | 248 | 172",
+    "ebitda_k": "EBITDA As Defined | 681 | 487",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 304 | 196",
+    "eps": "Earnings per share from continuing operations - basic and diluted | 0.83 | 3.05",
+    "shares": "Total shares for basic and diluted earnings per share | 57.4 | 56.3",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.93 | 3.85",
+    "cash": "Cash and cash equivalents (1) | 4,194 | 1,467",
+    "debt": "Long-term debt | 17,952 | 16,469"
+   },
+   "sales_m": 1465.0,
+   "sales_pct": 47.5,
+   "organic_pct": 8.7,
+   "organic_quote": "Organic sales growth was 8.7%.",
+   "ebitda_m": 46.48,
+   "ebitda_bp": -256.0,
+   "gm": 54.68,
+   "gm_bp": -212.0,
+   "int_share": 16.93,
+   "int_bp": -39.0,
+   "eps_q": 0.83,
+   "eps_q_prior": 3.05,
+   "diluted_shares_m": 57.4,
+   "sales_note": "net sales $1,465M against $993M, organic: 'Organic sales growth was 8.7%.'",
+   "margin_note": "EBITDA As Defined $681M and gross profit $801M",
+   "cash_note": "cash $4,194M, long-term debt $17,952M",
+   "eps_note": "$0.83 GAAP diluted from continuing operations after $3.22 a share of dividend equivalents to option holders and $0.30 of refinancing costs; the company's adjusted $4.93 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Currently we do not anticipate a material impact to our consolidated financial results from the evolving 737 Max situation and other global concerns.",
+   "next_print": "Q2 FY20 print (May 2020)"
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-05-05",
+   "source": "TD143",
+   "release": "2020-05-05",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1443000.0,
+    "sales_prior_k": 1168000.0,
+    "gp_k": 818000.0,
+    "gp_prior_k": 650000.0,
+    "int_k": 252000.0,
+    "int_prior_k": 202000.0,
+    "ebitda_k": 675000.0,
+    "ebitda_prior_k": 566000.0,
+    "ni_k": 319000.0,
+    "ni_prior_k": 202000.0,
+    "eps_q": 5.63,
+    "eps_q_prior": 3.56,
+    "dil_sh_k": 57400.0,
+    "dil_sh_prior_k": 56300.0,
+    "adj_eps_q": 5.1,
+    "adj_eps_q_prior": 4.16
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,443 | 1,168 | 2,908 | 2,161",
+    "gp_k": "GROSS PROFIT | 818 | 650 | 1,620 | 1,214",
+    "int_k": "INTEREST EXPENSE - NET | 252 | 202 | 501 | 374",
+    "ebitda_k": "EBITDA As Defined | 675 | 566 | 1,356 | 1,053",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 319 | 202 | 623 | 398",
+    "eps": "Earnings per share from continuing operations - basic and diluted | 5.63 | 3.56 | 6.45 | 6.61",
+    "shares": "Total shares for basic and diluted earnings per share | 57.4 | 56.3 | 57.4 | 56.3",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 5.10 | 4.16 | 10.03 | 8.00",
+    "cash": "Cash and cash equivalents | 2,668 | 1,467",
+    "debt": "Long-term debt | 17,933 | 16,469"
+   },
+   "sales_m": 1443.0,
+   "sales_pct": 23.5,
+   "organic_pct": 4.8,
+   "organic_quote": "Organic sales growth was 4.8%.",
+   "ebitda_m": 46.78,
+   "ebitda_bp": -168.0,
+   "gm": 56.69,
+   "gm_bp": 104.0,
+   "int_share": 17.46,
+   "int_bp": 17.0,
+   "eps_q": 5.63,
+   "eps_q_prior": 3.56,
+   "diluted_shares_m": 57.4,
+   "sales_note": "net sales $1,443M against $1,168M, organic: 'Organic sales growth was 4.8%.'",
+   "margin_note": "EBITDA As Defined $675M and gross profit $818M",
+   "cash_note": "cash $2,668M, long-term debt $17,933M",
+   "eps_note": "$5.63 GAAP diluted from continuing operations; the company's adjusted $5.10 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "the Company currently expects the COVID-19 pandemic to have a significant adverse impact on its sales, EBITDA As Defined and net income for the remainder of fiscal 2020",
+   "next_print": "Q3 FY20 print (August 2020)"
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-08-04",
+   "source": "TD144",
+   "release": "2020-08-04",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1022000.0,
+    "sales_prior_k": 1521000.0,
+    "gp_k": 491000.0,
+    "gp_prior_k": 713000.0,
+    "int_k": 262000.0,
+    "int_prior_k": 241000.0,
+    "ebitda_k": 424000.0,
+    "ebitda_prior_k": 659000.0,
+    "ni_k": -6000.0,
+    "ni_prior_k": 145000.0,
+    "eps_q": -0.09,
+    "eps_q_prior": 2.27,
+    "dil_sh_k": 57300.0,
+    "dil_sh_prior_k": 56300.0,
+    "adj_eps_q": 1.54,
+    "adj_eps_q_prior": 4.65
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,022 | 1,521 | 3,930 | 3,682",
+    "gp_k": "GROSS PROFIT | 491 | 713 | 2,111 | 1,927",
+    "int_k": "INTEREST EXPENSE - NET | 262 | 241 | 762 | 614",
+    "ebitda_k": "EBITDA As Defined | 424 | 659 | 1,780 | 1,712",
+    "ni_k": "NET (LOSS) INCOME ATTRIBUTABLE TO TD GROUP | (6) | 145 | 617 | 543",
+    "eps": "(Loss) Earnings per share from continuing operations - basic and diluted | (0.09) | 2.27 | 6.38 | 8.87",
+    "shares": "Total shares for basic and diluted (loss) earnings per share | 57.3 | 56.3 | 57.4 | 56.3",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.54 | 4.65 | 11.57 | 12.64",
+    "cash": "Cash and cash equivalents | 4,549 | 1,467",
+    "debt": "Long-term debt | 19,410 | 16,469"
+   },
+   "sales_m": 1022.0,
+   "sales_pct": -32.8,
+   "organic_pct": -32.8,
+   "organic_quote": "In the current quarter, all sales represent organic sales.",
+   "ebitda_m": 41.49,
+   "ebitda_bp": -184.0,
+   "gm": 48.04,
+   "gm_bp": 116.0,
+   "int_share": 25.64,
+   "int_bp": 980.0,
+   "eps_q": -0.09,
+   "eps_q_prior": 2.27,
+   "diluted_shares_m": 57.3,
+   "sales_note": "net sales $1,022M against $1,521M, organic: 'In the current quarter, all sales represent organic sales.' (-32.8% organic on the release's figures)",
+   "margin_note": "EBITDA As Defined $424M and gross profit $491M",
+   "cash_note": "cash $4,549M, long-term debt $19,410M",
+   "eps_note": "$(0.09) GAAP diluted from continuing operations; the company's adjusted $1.54 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Throughout our third fiscal quarter much of the global fleet was grounded and there was a substantial reduction in both passenger demand and air traffic",
+   "next_print": "Q4 FY20 print (November 2020)"
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2020-11-12",
+   "source": "TD145",
+   "release": "2020-11-12",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1173000.0,
+    "sales_prior_k": 1541000.0,
+    "gp_k": 536000.0,
+    "gp_prior_k": 882000.0,
+    "int_k": 267000.0,
+    "int_prior_k": 245000.0,
+    "ebitda_k": 498000.0,
+    "ebitda_prior_k": 707000.0,
+    "ni_k": 82000.0,
+    "ni_prior_k": 347000.0,
+    "eps_q": 1.76,
+    "eps_q_prior": 4.08,
+    "dil_sh_k": 57300.0,
+    "dil_sh_prior_k": 56300.0,
+    "adj_eps_q": 2.89,
+    "adj_eps_q_prior": 5.62
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,173 | 1,541 | 5,103 | 5,223",
+    "gp_k": "GROSS PROFIT | 536 | 882 | 2,647 | 2,809",
+    "int_k": "INTEREST EXPENSE - NET | 267 | 245 | 1,029 | 859",
+    "ebitda_k": "EBITDA As Defined | 498 | 707 | 2,278 | 2,419",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 82 | 347 | 699 | 890",
+    "eps": "Earnings per share from continuing operations - basic and diluted | 1.76 | 4.08 | 8.14 | 12.94",
+    "shares": "Total shares for basic and diluted earnings per share | 57.3 | 56.3 | 57.3 | 56.3",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 2.89 | 5.62 | 14.47 | 18.27",
+    "cash": "Cash and cash equivalents | 4,717 | 1,467",
+    "debt": "Long-term debt | 19,384 | 16,469"
+   },
+   "sales_m": 1173.0,
+   "sales_pct": -23.9,
+   "organic_pct": -23.9,
+   "organic_quote": "In the current quarter, all sales represent organic sales.",
+   "ebitda_m": 42.46,
+   "ebitda_bp": -342.0,
+   "gm": 45.69,
+   "gm_bp": -1155.0,
+   "int_share": 22.76,
+   "int_bp": 686.0,
+   "eps_q": 1.76,
+   "eps_q_prior": 4.08,
+   "diluted_shares_m": 57.3,
+   "sales_note": "net sales $1,173M against $1,541M, organic: 'In the current quarter, all sales represent organic sales.' (-23.9% organic on the release's figures)",
+   "margin_note": "EBITDA As Defined $498M and gross profit $536M",
+   "cash_note": "cash $4,717M, long-term debt $19,384M",
+   "eps_note": "$1.76 GAAP diluted from continuing operations; the company's adjusted $2.89 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Throughout our fourth fiscal quarter, both passenger demand and air traffic remained depressed due to the COVID-19 pandemic.",
+   "next_print": "Q1 FY21 print (February 2021)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 8.14,
+    "revenue_usd_b": 5.103,
+    "diluted_shares_m": 57.3,
+    "op_margin": 44.64,
+    "op_margin_note": "FY20 EBITDA As Defined $2,278M on net sales $5,103M, from the Q4 release",
+    "pretax_margin": 14.5,
+    "pretax_margin_note": "FY20 income before income taxes $740M on net sales, from the Q4 release",
+    "sales_growth": -2.3,
+    "tax_rate": 0.1176,
+    "tax_note": "FY20 income tax provision over income before income taxes",
+    "normalization_note": "FY20 $8.14, GAAP diluted from continuing operations ($8.96 with discontinued operations), after $3.22 a share of dividend equivalents; $0.40 a share of refinancing costs, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-02-09",
+   "source": "TD150",
+   "release": "2021-02-09",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1108000.0,
+    "sales_prior_k": 1465000.0,
+    "gp_k": 541000.0,
+    "gp_prior_k": 801000.0,
+    "int_k": 267000.0,
+    "int_prior_k": 248000.0,
+    "ebitda_k": 474000.0,
+    "ebitda_prior_k": 681000.0,
+    "ni_k": 50000.0,
+    "ni_prior_k": 304000.0,
+    "eps_q": -0.42,
+    "eps_q_prior": 0.83,
+    "dil_sh_k": 54700.0,
+    "dil_sh_prior_k": 57400.0,
+    "adj_eps_q": 1.97,
+    "adj_eps_q_prior": 4.93
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,108 | 1,465",
+    "gp_k": "GROSS PROFIT | 541 | 801",
+    "int_k": "INTEREST EXPENSE—NET | 267 | 248",
+    "ebitda_k": "EBITDA As Defined | 474 | 681",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 50 | 304",
+    "eps": "(Loss) Earnings per share from continuing operations—basic and diluted | (0.42) | 0.83",
+    "shares": "Total shares for basic and diluted (loss) earnings per share (1) | 54.7 | 57.4",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.97 | 4.93",
+    "cash": "Cash and cash equivalents | 4,907 | 4,717",
+    "debt": "Long-term debt | 19,394 | 19,384"
+   },
+   "sales_m": 1108.0,
+   "sales_pct": -24.4,
+   "organic_pct": -24.4,
+   "organic_quote": "In the current quarter, all sales represent organic sales.",
+   "ebitda_m": 42.78,
+   "ebitda_bp": -370.0,
+   "gm": 48.83,
+   "gm_bp": -585.0,
+   "int_share": 24.1,
+   "int_bp": 717.0,
+   "eps_q": -0.42,
+   "eps_q_prior": 0.83,
+   "diluted_shares_m": 54.7,
+   "sales_note": "net sales $1,108M against $1,465M, organic: 'In the current quarter, all sales represent organic sales.' (-24.4% organic on the release's figures)",
+   "margin_note": "EBITDA As Defined $474M and gross profit $541M",
+   "cash_note": "cash $4,907M, long-term debt $19,394M",
+   "eps_note": "$(0.42) GAAP diluted from continuing operations after $1.32 a share of dividend equivalents to option holders; the company's adjusted $1.97 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "the recovery is expected to continue to be slow and uneven",
+   "next_print": "Q2 FY21 print (May 2021)"
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-05-11",
+   "source": "TD153",
+   "release": "2021-05-11",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1194000.0,
+    "sales_prior_k": 1443000.0,
+    "gp_k": 592000.0,
+    "gp_prior_k": 818000.0,
+    "int_k": 268000.0,
+    "int_prior_k": 252000.0,
+    "ebitda_k": 519000.0,
+    "ebitda_prior_k": 675000.0,
+    "ni_k": 104000.0,
+    "ni_prior_k": 319000.0,
+    "eps_q": 1.79,
+    "eps_q_prior": 5.63,
+    "dil_sh_k": 58400.0,
+    "dil_sh_prior_k": 57400.0,
+    "adj_eps_q": 2.58,
+    "adj_eps_q_prior": 5.1
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,194 | 1,443 | 2,301 | 2,908",
+    "gp_k": "GROSS PROFIT | 592 | 818 | 1,132 | 1,620",
+    "int_k": "INTEREST EXPENSE—NET | 268 | 252 | 535 | 501",
+    "ebitda_k": "EBITDA As Defined | 519 | 675 | 993 | 1,356",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 104 | 319 | 154 | 623",
+    "eps": "Earnings per share from continuing operations—basic and diluted | 1.79 | 5.63 | 1.40 | 6.45",
+    "shares": "Total shares for basic and diluted earnings per share | 58.4 | 57.4 | 58.4 | 57.4",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 2.58 | 5.10 | 4.55 | 10.03",
+    "cash": "Cash and cash equivalents | 4,072 | 4,717",
+    "debt": "Long-term debt | 19,402 | 19,384"
+   },
+   "sales_m": 1194.0,
+   "sales_pct": -17.3,
+   "organic_pct": -20.2,
+   "organic_quote": "Acquisition sales growth over the comparable quarter a year ago was $43 million, primarily attributable to Cobham Aero Connectivity.",
+   "ebitda_m": 43.47,
+   "ebitda_bp": -331.0,
+   "gm": 49.58,
+   "gm_bp": -711.0,
+   "int_share": 22.45,
+   "int_bp": 499.0,
+   "eps_q": 1.79,
+   "eps_q_prior": 5.63,
+   "diluted_shares_m": 58.4,
+   "sales_note": "net sales $1,194M against $1,443M, organic: 'Acquisition sales growth over the comparable quarter a year ago was $43 million, primarily attributable to Cobham Aero Connectivity.' (-20.2% organic on the release's figures)",
+   "margin_note": "EBITDA As Defined $519M and gross profit $592M",
+   "cash_note": "cash $4,072M, long-term debt $19,402M",
+   "eps_note": "$1.79 GAAP diluted from continuing operations after $0.32 a share of refinancing costs; the company's adjusted $2.58 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The commercial aerospace industry has continued to show signs of recovery in recent months",
+   "next_print": "Q3 FY21 print (August 2021)"
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-08-10",
+   "source": "TD155",
+   "release": "2021-08-10",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1218000.0,
+    "sales_prior_k": 1022000.0,
+    "gp_k": 655000.0,
+    "gp_prior_k": 491000.0,
+    "int_k": 263000.0,
+    "int_prior_k": 262000.0,
+    "ebitda_k": 559000.0,
+    "ebitda_prior_k": 424000.0,
+    "ni_k": 317000.0,
+    "ni_prior_k": -6000.0,
+    "eps_q": 5.43,
+    "eps_q_prior": -0.09,
+    "dil_sh_k": 58400.0,
+    "dil_sh_prior_k": 57300.0,
+    "adj_eps_q": 3.33,
+    "adj_eps_q_prior": 1.54
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,218 | 1,022 | 3,519 | 3,930",
+    "gp_k": "GROSS PROFIT | 655 | 491 | 1,788 | 2,111",
+    "int_k": "INTEREST EXPENSE—NET | 263 | 262 | 798 | 762",
+    "ebitda_k": "EBITDA As Defined | 559 | 424 | 1,552 | 1,780",
+    "ni_k": "NET INCOME (LOSS) ATTRIBUTABLE TO TD GROUP | 317 | (6) | 471 | 617",
+    "eps": "Earnings (Loss) per share from continuing operations—basic and diluted | 5.43 | (0.09) | 6.83 | 6.38",
+    "shares": "Total shares for basic and diluted earnings (loss) per share | 58.4 | 57.3 | 58.4 | 57.4",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 3.33 | 1.54 | 7.88 | 11.57",
+    "cash": "Cash and cash equivalents | 4,529 | 4,717",
+    "debt": "Long-term debt | 19,384 | 19,384"
+   },
+   "sales_m": 1218.0,
+   "sales_pct": 19.2,
+   "organic_pct": 15.1,
+   "organic_quote": "Organic sales growth was 15.1%.",
+   "ebitda_m": 45.89,
+   "ebitda_bp": 440.0,
+   "gm": 53.78,
+   "gm_bp": 574.0,
+   "int_share": 21.59,
+   "int_bp": -405.0,
+   "eps_q": 5.43,
+   "eps_q_prior": -0.09,
+   "diluted_shares_m": 58.4,
+   "sales_note": "net sales $1,218M against $1,022M, organic: 'Organic sales growth was 15.1%.'",
+   "margin_note": "EBITDA As Defined $559M and gross profit $655M",
+   "cash_note": "cash $4,529M, long-term debt $19,384M",
+   "eps_note": "$5.43 GAAP diluted from continuing operations after a net gain of about $68 million on businesses sold and the release of a tax allowance; the company's adjusted $3.33 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "We also saw another quarter of sequential improvement in our commercial aftermarket revenues",
+   "next_print": "Q4 FY21 print (November 2021)"
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2021-11-16",
+   "source": "TD158",
+   "release": "2021-11-16",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 1279000.0,
+    "sales_prior_k": 1173000.0,
+    "gp_k": 725000.0,
+    "gp_prior_k": 536000.0,
+    "int_k": 261000.0,
+    "int_prior_k": 267000.0,
+    "ebitda_k": 636000.0,
+    "ebitda_prior_k": 498000.0,
+    "ni_k": 209000.0,
+    "ni_prior_k": 82000.0,
+    "eps_q": 3.58,
+    "eps_q_prior": 1.76,
+    "dil_sh_k": 58400.0,
+    "dil_sh_prior_k": 57300.0,
+    "adj_eps_q": 4.25,
+    "adj_eps_q_prior": 2.89
+   },
+   "rows": {
+    "sales_k": "NET SALES | 1,279 | 1,173 | 4,798 | 5,103",
+    "gp_k": "GROSS PROFIT | 725 | 536 | 2,513 | 2,647",
+    "int_k": "INTEREST EXPENSE—NET | 261 | 267 | 1,059 | 1,029",
+    "ebitda_k": "EBITDA As Defined | 636 | 498 | 2,189 | 2,278",
+    "ni_k": "NET INCOME ATTRIBUTABLE TO TD GROUP | 209 | 82 | 680 | 699",
+    "eps": "Earnings per share from continuing operations—basic and diluted | 3.58 | 1.76 | 10.41 | 8.14",
+    "shares": "Total shares for basic and diluted earnings per share | 58.4 | 57.3 | 58.4 | 57.3",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 4.25 | 2.89 | 12.13 | 14.47",
+    "cash": "Cash and cash equivalents | 4,787 | 4,717",
+    "debt": "Long-term debt | 19,372 | 19,384"
+   },
+   "sales_m": 1279.0,
+   "sales_pct": 9.0,
+   "organic_pct": 10.0,
+   "organic_quote": "Organic sales growth was 10.0%.",
+   "ebitda_m": 49.73,
+   "ebitda_bp": 727.0,
+   "gm": 56.68,
+   "gm_bp": 1099.0,
+   "int_share": 20.41,
+   "int_bp": -235.0,
+   "eps_q": 3.58,
+   "eps_q_prior": 1.76,
+   "diluted_shares_m": 58.4,
+   "sales_note": "net sales $1,279M against $1,173M, organic: 'Organic sales growth was 10.0%.'",
+   "margin_note": "EBITDA As Defined $636M and gross profit $725M",
+   "cash_note": "cash $4,787M, long-term debt $19,372M",
+   "eps_note": "$3.58 GAAP diluted from continuing operations; the company's adjusted $4.25 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The recovery remains primarily driven by domestic air travel",
+   "next_print": "Q1 FY22 print (February 2022)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 10.41,
+    "revenue_usd_b": 4.798,
+    "diluted_shares_m": 58.4,
+    "op_margin": 45.62,
+    "op_margin_note": "FY21 EBITDA As Defined $2,189M on net sales $4,798M, from the Q4 release",
+    "pretax_margin": 14.9,
+    "pretax_margin_note": "FY21 income before income taxes $715M on net sales, from the Q4 release",
+    "sales_growth": -6.0,
+    "tax_rate": 0.0476,
+    "tax_note": "FY21 income tax provision over income before income taxes",
+    "normalization_note": "FY21 $10.41, GAAP diluted from continuing operations, after $1.24 a share of dividend equivalents; $0.51 a share of refinancing costs, from the Q4 release"
+   }
   }
  ],
  "guides": [
@@ -5636,6 +7546,208 @@
     12.78,
     13.42
    ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-06",
+   "source": "TD113",
+   "doc": "Q1 FY18 release",
+   "quote": "Earnings per share from continuing operations are expected to be in the range of $15.29 to $15.93 per share",
+   "eps_guide": [
+    15.29,
+    15.93
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations, the one-time tax benefit included",
+   "rev_guide_usd_b": [
+    3.645,
+    3.725
+   ],
+   "display": "for fiscal 2018 the Q1 FY18 release also gives net income from continuing operations $906-942M, EBITDA As Defined $1805-1855M and the company's adjusted EPS $16.95-17.59 (display only); it assumes no purchases and includes the one-time tax benefit booked in the quarter",
+   "adj_eps_guide": [
+    16.95,
+    17.59
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-05-01",
+   "source": "TD117",
+   "doc": "Q2 FY18 release",
+   "quote": "Earnings per share from continuing operations are expected to be in the range of $15.22 to $15.86 per share",
+   "eps_guide": [
+    15.22,
+    15.86
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations, the one-time tax benefit included",
+   "rev_guide_usd_b": [
+    3.74,
+    3.82
+   ],
+   "display": "for fiscal 2018 the Q2 FY18 release also gives net income from continuing operations $902-938M, EBITDA As Defined $1830-1880M and the company's adjusted EPS $17.35-17.99 (display only); it includes the Kirkhill and Extant purchases",
+   "adj_eps_guide": [
+    17.35,
+    17.99
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-08-07",
+   "source": "TD119",
+   "doc": "Q3 FY18 release",
+   "quote": "Earnings per share from continuing operations are expected to be in the range of $15.68 to $16.00 per share",
+   "eps_guide": [
+    15.68,
+    16.0
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations, the one-time tax benefit included",
+   "rev_guide_usd_b": [
+    3.78,
+    3.82
+   ],
+   "display": "for fiscal 2018 the Q3 FY18 release also gives net income from continuing operations $928-946M, EBITDA As Defined $1860-1880M and the company's adjusted EPS $17.45-17.77 (display only); it assumes no further purchases",
+   "adj_eps_guide": [
+    17.45,
+    17.77
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2018-11-06",
+   "source": "TD122",
+   "doc": "Q4 FY18 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $14.56 to $15.24 per share",
+   "eps_guide": [
+    14.56,
+    15.24
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    4.125,
+    4.215
+   ],
+   "display": "for fiscal 2019 the Q4 FY18 release also gives net income from continuing operations $843-881M, EBITDA As Defined $2045-2095M and the company's adjusted EPS $15.92-16.60 (display only); it excludes the pending Esterline purchase",
+   "adj_eps_guide": [
+    15.92,
+    16.6
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-05",
+   "source": "TD125",
+   "doc": "Q1 FY19 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $14.76 to $15.44 per share",
+   "eps_guide": [
+    14.76,
+    15.44
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    4.145,
+    4.235
+   ],
+   "display": "for fiscal 2019 the Q1 FY19 release also gives net income from continuing operations $855-893M, EBITDA As Defined $2065-2115M and the company's adjusted EPS $16.42-17.10 (display only); it excludes the pending Esterline purchase and its financing",
+   "adj_eps_guide": [
+    16.42,
+    17.1
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-07",
+   "source": "TD128",
+   "doc": "Q2 FY19 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $11.75 to $12.43 per share",
+   "eps_guide": [
+    11.75,
+    12.43
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    5.395,
+    5.485
+   ],
+   "display": "for fiscal 2019 the Q2 FY19 release also gives net income from continuing operations $686-724M, EBITDA As Defined $2325-2365M and the company's adjusted EPS $16.47-17.15 (display only); it includes 6.5 months of Esterline",
+   "adj_eps_guide": [
+    16.47,
+    17.15
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-06",
+   "source": "TD130",
+   "doc": "Q3 FY19 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $13.19 to $13.51 per share",
+   "eps_guide": [
+    13.19,
+    13.51
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    5.5,
+    5.55
+   ],
+   "display": "for fiscal 2019 the Q3 FY19 release also gives net income from continuing operations $767-785M, EBITDA As Defined $2425-2445M and the company's adjusted EPS $17.93-18.25 (display only); it includes Esterline and Souriau-Sunbank, for which Eaton has made a binding offer",
+   "adj_eps_guide": [
+    17.93,
+    18.25
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2019-11-19",
+   "source": "TD135",
+   "doc": "Q4 FY19 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $16.30 to $17.70 per share",
+   "eps_guide": [
+    16.3,
+    17.7
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    6.175,
+    6.325
+   ],
+   "display": "for fiscal 2020 the Q4 FY19 release also gives net income from continuing operations $1000-1080M, EBITDA As Defined $2775-2875M and the company's adjusted EPS $19.80-21.20 (display only); it has Esterline for the full year, without the businesses in discontinued operations",
+   "adj_eps_guide": [
+    19.8,
+    21.2
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-04",
+   "source": "TD139",
+   "doc": "Q1 FY20 release",
+   "quote": "Earnings per share from continuing operations is expected to be in the range of $14.20 to $15.60 per share",
+   "eps_guide": [
+    14.2,
+    15.6
+   ],
+   "eps_guide_note": "GAAP diluted from continuing operations",
+   "rev_guide_usd_b": [
+    6.175,
+    6.325
+   ],
+   "display": "for fiscal 2020 the Q1 FY20 release also gives net income from continuing operations $1000-1080M, EBITDA As Defined $2775-2875M and the company's adjusted EPS $19.80-21.20 (display only); it keeps the sales range and lowers EPS for the dividend equivalents on the special dividend of December 2019",
+   "adj_eps_guide": [
+    19.8,
+    21.2
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-05-05",
+   "source": "TD143",
+   "doc": "Q2 FY20 release",
+   "quote": "Fiscal 2020 financial guidance withdrawn due to COVID-19 pandemic.",
+   "eps_guide": null,
+   "eps_guide_note": "withdrawn",
+   "rev_guide_usd_b": null,
+   "display": "the Q2 FY20 release: 'Fiscal 2020 financial guidance withdrawn due to COVID-19 pandemic.'",
+   "adj_eps_guide": null,
+   "withdrawn": true
   }
  ],
  "one_off_tests": [
@@ -5731,6 +7843,58 @@
     "refinancing costs": 0.5
    },
    "share_of_eps_without_them": 0.715,
+   "excluded": false
+  },
+  {
+   "fy": 2018,
+   "published": "2018-11-06",
+   "source": "TD122",
+   "eps": 13.65,
+   "items": {
+    "dividend equivalents": 1.01,
+    "refinancing costs": 0.1
+   },
+   "share_of_eps_without_them": 0.925,
+   "excluded": false,
+   "eps_as_reported": 16.28,
+   "benefits": {
+    "one-time tax benefit": 2.63
+   }
+  },
+  {
+   "fy": 2019,
+   "published": "2019-11-19",
+   "source": "TD135",
+   "eps": 12.94,
+   "items": {
+    "dividend equivalents": 1.97,
+    "refinancing costs": 0.04
+   },
+   "share_of_eps_without_them": 0.866,
+   "excluded": false
+  },
+  {
+   "fy": 2020,
+   "published": "2020-11-12",
+   "source": "TD145",
+   "eps": 8.14,
+   "items": {
+    "dividend equivalents": 3.22,
+    "refinancing costs": 0.4
+   },
+   "share_of_eps_without_them": 0.692,
+   "excluded": false
+  },
+  {
+   "fy": 2021,
+   "published": "2021-11-16",
+   "source": "TD158",
+   "eps": 10.41,
+   "items": {
+    "dividend equivalents": 1.24,
+    "refinancing costs": 0.51
+   },
+   "share_of_eps_without_them": 0.856,
    "excluded": false
   }
  ],
@@ -6070,6 +8234,111 @@
    "refinancing_a_share_to_date": 0.0,
    "eps_over_net_income_a_share": 0.921,
    "void": false
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-06",
+   "source": "TD113",
+   "eps_mid": 15.61,
+   "net_income_mid_m": 924.0,
+   "shares_m": 55.6,
+   "refinancing_a_share_to_date": 0.03,
+   "eps_over_net_income_a_share": 0.938,
+   "void": false,
+   "one_time_tax_benefit_a_share": 2.65,
+   "eps_over_eps_without_benefit": 1.204
+  },
+  {
+   "fy": 2018,
+   "published": "2018-05-01",
+   "source": "TD117",
+   "eps_mid": 15.54,
+   "net_income_mid_m": 920.0,
+   "shares_m": 55.6,
+   "refinancing_a_share_to_date": 0.03,
+   "eps_over_net_income_a_share": 0.937,
+   "void": false,
+   "one_time_tax_benefit_a_share": 2.65,
+   "eps_over_eps_without_benefit": 1.206
+  },
+  {
+   "fy": 2018,
+   "published": "2018-08-07",
+   "source": "TD119",
+   "eps_mid": 15.84,
+   "net_income_mid_m": 937.0,
+   "shares_m": 55.6,
+   "refinancing_a_share_to_date": 0.1,
+   "eps_over_net_income_a_share": 0.934,
+   "void": false,
+   "one_time_tax_benefit_a_share": 2.65,
+   "eps_over_eps_without_benefit": 1.201
+  },
+  {
+   "fy": 2019,
+   "published": "2018-11-06",
+   "source": "TD122",
+   "eps_mid": 14.9,
+   "net_income_mid_m": 862.0,
+   "shares_m": 56.3,
+   "refinancing_a_share_to_date": 0.0,
+   "eps_over_net_income_a_share": 0.973,
+   "void": false
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-05",
+   "source": "TD125",
+   "eps_mid": 15.1,
+   "net_income_mid_m": 874.0,
+   "shares_m": 56.3,
+   "refinancing_a_share_to_date": 0.01,
+   "eps_over_net_income_a_share": 0.972,
+   "void": false
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-07",
+   "source": "TD128",
+   "eps_mid": 12.09,
+   "net_income_mid_m": 705.0,
+   "shares_m": 56.3,
+   "refinancing_a_share_to_date": 0.05,
+   "eps_over_net_income_a_share": 0.962,
+   "void": false
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-06",
+   "source": "TD130",
+   "eps_mid": 13.35,
+   "net_income_mid_m": 776.0,
+   "shares_m": 56.3,
+   "refinancing_a_share_to_date": 0.04,
+   "eps_over_net_income_a_share": 0.966,
+   "void": false
+  },
+  {
+   "fy": 2020,
+   "published": "2019-11-19",
+   "source": "TD135",
+   "eps_mid": 17.0,
+   "net_income_mid_m": 1040.0,
+   "shares_m": 57.4,
+   "refinancing_a_share_to_date": 0.0,
+   "eps_over_net_income_a_share": 0.938,
+   "void": false
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-04",
+   "source": "TD139",
+   "eps_mid": 14.9,
+   "net_income_mid_m": 1040.0,
+   "shares_m": 57.4,
+   "refinancing_a_share_to_date": 0.3,
+   "eps_over_net_income_a_share": 0.809,
+   "void": false
   }
  ],
  "special_dividends": [
@@ -6108,6 +8377,18 @@
    "source": "TD108",
    "amount": 22.0,
    "month": "August 2017"
+  },
+  {
+   "published": "2019-08-06",
+   "source": "TD130",
+   "amount": 30.0,
+   "month": "August 2019"
+  },
+  {
+   "published": "2019-12-20",
+   "source": "TD137",
+   "amount": 32.5,
+   "month": "December 2019"
   }
  ],
  "theme_readings": [
@@ -6236,6 +8517,160 @@
    "source": "TD110",
    "reading": "out of scope",
    "why": "the 10-K names no climate rule, emission limit or renewable energy as a risk, and the company holds no oil, gas or coal; its one mention of fuel is that higher fuel prices have hurt airlines"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2018-11-09",
+   "source": "TD123",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2018-11-09",
+   "source": "TD123",
+   "reading": "out of scope",
+   "why": "the 10-K names no e-commerce, and the company sells aircraft components to aircraft makers, airlines, distributors and governments, not through shops"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2018-11-09",
+   "source": "TD123",
+   "reading": "out of scope",
+   "why": "the 10-K names no television or streaming, and the company sells aircraft components"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2018-11-09",
+   "source": "TD123",
+   "reading": "out of scope",
+   "why": "the 10-K names no climate rule, emission limit or renewable energy as a risk, and the company holds no oil, gas or coal; its one mention of fuel is that higher fuel prices have hurt airlines"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no e-commerce, and the company sells aircraft components to aircraft makers, airlines, distributors and governments, not through shops"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no television or streaming, and the company sells aircraft components"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no climate rule, emission limit or renewable energy as a risk, and the company holds no oil, gas or coal; its one mention of fuel is that higher fuel prices have hurt airlines"
+  },
+  {
+   "theme": "EV",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no electric vehicle and no car or engine maker as a customer; the company sells aircraft components"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2019-11-19",
+   "source": "TD136",
+   "reading": "out of scope",
+   "why": "the 10-K names no cryptocurrency, and the company sells aircraft components, not payments or finance"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no e-commerce, and the company sells aircraft components to aircraft makers, airlines, distributors and governments, not through shops"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no television or streaming, and the company sells aircraft components"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no climate rule, emission limit or renewable energy as a risk, and the company holds no oil, gas or coal; its one mention of fuel is that higher fuel prices have hurt airlines"
+  },
+  {
+   "theme": "EV",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no electric vehicle and no car or engine maker as a customer; the company sells aircraft components"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2020-11-12",
+   "source": "TD146",
+   "reading": "out of scope",
+   "why": "the 10-K names no cryptocurrency, and the company sells aircraft components, not payments or finance"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names no e-commerce, and the company sells aircraft components to aircraft makers, airlines, distributors and governments, not through shops"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names no television or streaming, and the company sells aircraft components"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names climate rules as a cost of compliance ('Climate-related regulations designed to address climate change may result in additional compliance costs.'), not as a threat to demand for its products, and the company holds no oil, gas or coal"
+  },
+  {
+   "theme": "EV",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names no electric vehicle and no car or engine maker as a customer; the company sells aircraft components"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2021-11-17",
+   "source": "TD159",
+   "reading": "out of scope",
+   "why": "the 10-K names no cryptocurrency, and the company sells aircraft components, not payments or finance"
   }
  ],
  "recast_year_ago": [
@@ -6411,6 +8846,137 @@
     "eps_q": [
      2.52,
      2.88
+    ]
+   }
+  },
+  {
+   "quarter": "Q1 FY17",
+   "source": "TD113",
+   "published": "2018-02-06",
+   "own_release_and_recast": {
+    "ebitda_k": [
+     384950.0,
+     381195.0
+    ],
+    "adj_eps_q": [
+     2.57,
+     2.52
+    ]
+   }
+  },
+  {
+   "quarter": "Q2 FY17",
+   "source": "TD117",
+   "published": "2018-05-01",
+   "own_release_and_recast": {
+    "sales_k": [
+     873232.0,
+     868728.0
+    ],
+    "gp_k": [
+     491088.0,
+     489437.0
+    ],
+    "ebitda_k": [
+     421215.0,
+     421676.0
+    ],
+    "adj_eps_q": [
+     3.02,
+     3.03
+    ]
+   }
+  },
+  {
+   "quarter": "Q3 FY17",
+   "source": "TD119",
+   "published": "2018-08-07",
+   "own_release_and_recast": {
+    "sales_k": [
+     907667.0,
+     897655.0
+    ],
+    "gp_k": [
+     521771.0,
+     519696.0
+    ],
+    "int_k": [
+     152227.0,
+     152141.0
+    ],
+    "ebitda_k": [
+     442883.0,
+     447588.0
+    ],
+    "eps_q": [
+     3.08,
+     3.09
+    ],
+    "adj_eps_q": [
+     3.3,
+     3.37
+    ]
+   }
+  },
+  {
+   "quarter": "Q2 FY19",
+   "source": "TD143",
+   "published": "2020-05-05",
+   "own_release_and_recast": {
+    "sales_k": [
+     1195938.0,
+     1168000.0
+    ],
+    "gp_k": [
+     659320.0,
+     650000.0
+    ],
+    "int_k": [
+     201409.0,
+     202000.0
+    ],
+    "ebitda_k": [
+     571758.0,
+     566000.0
+    ],
+    "eps_q": [
+     3.6,
+     3.56
+    ],
+    "adj_eps_q": [
+     4.21,
+     4.16
+    ]
+   }
+  },
+  {
+   "quarter": "Q3 FY19",
+   "source": "TD144",
+   "published": "2020-08-04",
+   "own_release_and_recast": {
+    "sales_k": [
+     1658319.0,
+     1521000.0
+    ],
+    "gp_k": [
+     761474.0,
+     713000.0
+    ],
+    "ebitda_k": [
+     690997.0,
+     659000.0
+    ],
+    "ni_k": [
+     144450.0,
+     145000.0
+    ],
+    "eps_q": [
+     2.57,
+     2.27
+    ],
+    "adj_eps_q": [
+     4.95,
+     4.65
     ]
    }
   }
