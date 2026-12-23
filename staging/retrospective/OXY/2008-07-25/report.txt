@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  OXY  ·  Occidental Petroleum Corporation  ·  $75.71  ·  RETROSPECTIVE as of 2008-07-25
+  Signal: ◎ ACCUMULATE   Ratio B: 0.77x   Adj gap: +1.18  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2008-07-25; latest print Q2 2008 (Jul 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil and Gas                   $ 22.45  $22.45  $30.39    +0.00    +7.94
+    +14.2% revenue in FY07
+  Chemical                      $  7.52  $ 7.52  $10.18    +0.00    +2.66
+    -3.1% revenue in FY07
+  Other                         $  0.33  $ 0.33  $ 0.44    +0.00    +0.11
+    +18.8% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 30.30  $30.30  $41.01    +0.00   +10.71
+  FY2008E = FY07 $18.784B × (1 + 61.3%: the Q2 2008 revenue growth (no revenue guide), YoY, applied to the year (no FY08 revenue guide)); split pro rata to FY07 net sales by segment (FY2007 10-K)
+  Q2 2008 (Jul 24): net sales $7.116B +61.3% YoY; production 588 MBOE a day (+5.4%); chemical net sales $1.386B (+12.8%);
+  pre-tax margin 55.80% (+935.2bp); EPS $2.79 vs $1.12 (+149.1%)
+  Revenue: net sales $7,116M vs $4,411M a year earlier; production 588 thousand BOE a day vs 558; chemical net sales $1,386M vs $1,229M; core results per diluted share $2.79 vs $1.12 (GAAP from continuing operations $2.78 vs $1.36); diluted shares 826M
+  FY08 outlook (display only; BASE takes Q2 2008 net sales growth): 'Production is expected to be 610,000 BOE per day in the second half of 2008 and total growth in 2008 will be 6%.' (Q2 2008 remarks, 2008-07-24) — a volume outlook, no input of method r2 (the XOM production rule); 'We expect oil and gas production to be in the range of 590,000 to 600,000 BOE per day during the third quarter, at approximately $125 WTI price.' (Q2 2008 remarks, 2008-07-24) — a volume outlook, no input of method r2 (the XOM production rule); 'We expect chemical segment earnings for the third quarter to be similar to the second quarter results with a range of $135 to $150' (Q2 2008 remarks, 2008-07-24) — one segment's earnings, no input of method r2 (the MSFT segment rule)
+
+  FY2008E EPS check:  $30.300B × 45.7% pre-tax × (1−40.9%) ÷ 0.826B  =  $9.91  (FY2008E: no EPS guide in numbers, FY07's $5.25 (core results per diluted share) stands)
+  FY2010E BEAR check: $30.300B × 45.7% ÷ 0.860B  =  $9.52  (scenario $3.31)
+  FY2010E BULL check: $41.010B × 46.1% ÷ 0.860B  =  $12.99  (scenario $13.31)
+  Every 1pp of pre-tax margin ≈ $0.217 EPS ≈ $1.95/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil and gas production                -11.0%    ≥-3.0%     ≥5.0%    ≥14.0%     +5.4%  ▲ BULL  ███░
+  Chemical net sales                    -66.0%   ≥-32.0%     ≥3.0%    ≥26.0%    +12.8%  ▲ BULL  ███░
+  Revenue growth                        -53.0%   ≥-18.0%    ≥16.0%    ≥52.0%    +61.3%  ★ XBULL  ████
+  EPS growth                            -85.0%   ≥-21.0%    ≥44.0%   ≥422.0%   +149.1%  ▲ BULL  ███░
+  Pre-tax margin change               -1850.0bp  ≥-720.0bp  ≥420.0bp  ≥1090.0bp  +935.2bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $75.71 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.90  →  Gap +1.18  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 production 570 thousand BOE a day (+4.6%), chemical net sales $4.664B (-3.1%) (FY2007 10-K); Q2 588 and $1.386B (+5.4% and +12.8% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.4x FY08E vs a 9.0x 9.6-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2008 revenue growth (no revenue guide) +61.3% vs a 20.6% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $1.500B, total debt $1.800B (Q2 2008), FY07 free cash flow $3.301B (operating cash flow $6,798M less capital expenditures $3,497M (FY2007 10-K)), dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil and gas production                 +5.4%    -11.0%  -16.4%  Decline, contract terms and disruptions
+  Chemical net sales                    +12.8%    -66.0%  -78.8%  Housing and industrial demand fall
+  Revenue growth                        +61.3%    -53.0%  -114.3%  Oil and gas prices fall
+  EPS growth                           +149.1%    -85.0%  -234.1%  Prices fall faster than costs and taxes
+  Pre-tax margin change               +935.2bp  -1850.0bp  -2785.2bp  Costs and impairments outrun prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$54.98  (model)  /  $21.18 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: production went from +8.4% (Q1 2008) to +5.4% YoY (Q2 2008), revenue +61.3%;
+  the bear case needs revenue (+61.3% now) falling faster than costs and taxes,
+  with the pre-tax margin (+935.2bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.25  (FY2008E: no EPS guide in numbers, FY07's $5.25 (core results per diluted share) stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 1999 21.4x, 2000 4.4x, 2001 6.5x, 2002 8.8x, 2003 6.4x, 2004 6.7x, 2005 6.1x, 2006 8.8x, 2007 8.2x, 2008 12.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $36.75/share
+  Current $75.71 vs Updated EPP $36.75:  +106%  ⚠ far above floor — large drawdown room
+  Bear $21.18 vs Updated EPP $36.75:  -42%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil and gas production                        -3.0       -8.4   BASE floor (vs +5 now)
+  Chemical net sales                           -32.0      -44.8   BASE floor (vs +13 now)
+  Revenue growth                               -18.0      -79.3   BASE floor (vs +61 now)
+  EPS growth                                   -21.0     -170.1   BASE floor (vs +149 now)
+  Pre-tax margin change                       -720.0    -1655.2   BASE floor (vs +935 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.25 × (1+57.3%)² = $12.98
+  At 9x P/E (conservative):  $116.84/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $116.84  (▲41.13 from $75.71)
+  Conservative total return:  +58% over 2yr  = +29%/yr
+
+  57.3% EPS growth is what is left once the premium multiple (14.4x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2010E EPS of $8.12,
+  i.e. 24.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.66  –  $100.04  (at 51th pct of range)
+  Annual dividend:      $1.28/share  (yield 1.7%)
+  Realized vol:         39% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $45.88  –  $105.54  ($75.71 ± 39%)
+  2-sigma range (1yr):  $16.05  –  $135.37
+  ────────────────────────────────────────────────────────────
+  Bear $21.18 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An oil and gas producer with a chemicals business, whose revenue follows prices: the stock is +43% off its August
+  low (52 weeks) while production went from +8.4% (Q1 2008) to +5.4% YoY (Q2 2008), revenue +61.3%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.31    6.4x  $  21.18     4.6%     35.2%   -30.7pp  EPS -20.6%/yr (worst year FY99-FY07, capped at 0%); P/E to its 10th pct
+  BASE       13.31    9.0x  $ 119.79    15.9%     48.3%   -32.4pp  EPS +59.3%/yr (Q2 revenue YoY + margin + buyback); P/E at its 9.6-yr median
+  BULL       13.31   11.0x  $ 146.41    55.5%     13.8%   +41.6pp  EPS +59.3%/yr (FY99-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      25.49   21.7x  $ 553.13    24.1%      2.6%   +21.5pp  EPS +120.3%/yr (best 2-yr run FY99-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $234.51  /  Market EV: $100.09  /  Current: $75.71
+  Conservative EV (2yr, ④): $116.84 + $2.64 divs = $119.48 total value
+  Downside (→ Bear $21.18): 72.0%   Upside (→ Bull $146.41): 93.4%   Ratio B 0.77x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $75.71 the market needs $100.13 in two years —
+  at or below the BASE case. That is a market composite of 1.72 against a model
+  read of 2.90: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.77x    +106%    +1.18  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.24x    +106%    +1.47  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.27x    +106%    +0.77  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.72x    +106%    +1.21  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.83x    +106%    +1.15  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.77x    +106%    +1.48  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.77x     +44%    +1.28  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.77x    +106%    +1.27  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — revenue against the Q2 2008 revenue growth (no revenue guide): +61.3% YoY
+  (2) Pre-tax margin — +935bp in Q2 2008: what must hold if oil and gas prices do not
+  (3) The FY08 outlook — production volumes and chemical earnings, not revenue or EPS (Q2 2008 remarks): oil and gas prices set revenue
+  (4) Volumes — production +5.4% and chemical net sales +12.8% in Q2 2008 against net sales +61.3%: the gap is mostly oil and gas prices
+  (5) Capital structure at 14x — dividend raised to $0.32 a quarter; a repurchase program of 75 million shares
+  ◎ ACCUMULATE  |  EPP floor $36.75  |  ADD below ~$101.82  |  TRIM above $146.41
+════════════════════════════════════════════════════════════════════════
+

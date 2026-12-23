@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ENI  ·  Eni S.p.A.  ·  €10.84  ·  RETROSPECTIVE as of 2022-07-15
+  Signal: ◉ BUY   Ratio B: 0.09x   Adj gap: +2.15  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2022-07-15; latest print Q1 2022 (Apr 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E net sales, EUR bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Exploration & Production  €    39.2  €  39.2  €  35.8      +0.0      -3.4
+    +60.0% net sales in FY21
+  Global Gas & LNG Portfol  €    37.6  €  37.6  €  34.3      +0.0      -3.3
+    +195.6% net sales in FY21
+  Refining & Marketing and  €    72.8  €  72.8  €  66.5      +0.0      -6.3
+    +59.3% net sales in FY21
+  Plenitude & Power         €    20.2  €  20.2  €  18.4      +0.0      -1.8
+    +48.4% net sales in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   169.8  € 169.8  € 155.0      +0.0     -14.8
+  FY2022E = FY21 €76.58B × (1 + 121.7%: Q1 2022 net sales growth, applied to the year (no FY22 sales guide)); split pro rata to FY21 sales from operations, inter-segment sales included (20-F for FY2021; corporate and other activities and eliminations not shown)
+  Q1 2022 (Apr 29): net sales €32.13B +121.7%; oil-equivalent production -2.9%; natural gas sales +4.5%;
+  refining throughputs -5.2%; pre-tax margin 18.31% (+616.4bp); EPS €1.00 vs €0.24
+  Volumes: oil-equivalent production -2.9% ('1,654 vs 1,704 thousand barrels of oil equivalent a day'); natural gas sales 18.26 vs 17.48 billion cubic metres; refining throughputs 6.07 vs 6.40 million tonnes; sales from operations €32,129M vs €14,494M; profit before income taxes €5,884M vs €1,761M; the company's adjusted net result (before inventory holding gains or losses and special items) €3,270M vs €270M, shown only
+  FY22: no earnings, sales or margin guide (BASE takes Q1 2022 net sales growth); production outlook (Q1 2022 release): 'Hydrocarbon production is confirmed as expected at 1.7 million boe/d at the Company’s price deck of 80 $/bbl in 2022' (display only: method r2 has no volume input)
+
+  FY2022E EPS check:  €169.8B × 13.9% pre-tax × (1−45.3%) ÷ 3.547B  =  €3.65  (FY2022E: no EPS guide, FY21's €1.60 stands)
+  FY2024E BEAR check: €169.8B × 13.9% ÷ 3.537B  =  €3.66  (scenario €0.14)
+  FY2024E BULL check: €155.0B × 14.3% ÷ 3.537B  =  €3.44  (scenario €7.87)
+  Every 1pp of pre-tax margin ≈ €0.26 EPS ≈ €3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -3.0%    ≥2.0%    ≥6.0%   ≥15.0%     -2.9%  ⚠ BEAR  █░░░
+  Worldwide natural gas sales         +0.0%    ≥2.0%    ≥4.0%   ≥14.0%     +4.5%  ▲ BULL  ███░
+  Revenue growth                     -29.0%  ≥-10.0%    ≥9.0%   ≥55.0%   +121.7%  ★ XBULL  ████
+  Refining throughputs               -10.0%   ≥-6.0%   ≥-2.0%   ≥10.0%     -5.2%  ◦ BASE  ██░░
+  Pre-tax margin change             -630.0bp  ≥-280.0bp  ≥70.0bp  ≥470.0bp  +616.4bp  ★ XBULL  ████
+  Energy transition: oil and gas reserves, refining   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.60 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from €11 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.15  →  Gap +2.15  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +74.1%, oil-equivalent production -2.7% (1,566 thousand barrels of oil equivalent a day available for sale vs 1,609, 20-F for FY2021); Q1 pre-tax margin 18.31% (+616bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.8x FY22E vs a 12.9x 10-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 median (12th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no Q2 2022 sales guide, Q1 2022 net sales as reported +121.7% vs a -7.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 year-end cash and cash equivalents €8.27B, FY21 free cash flow €7.63B, dividend €0.88 a year, €400M of purchases of treasury shares and €2,358M of dividends paid to Eni's shareholders in FY21  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production            -2.9%     -3.0%   -0.1%  Field decline and entitlements outrun…
+  Worldwide natural gas sales          +4.5%     +0.0%   -4.5%  European gas demand or market share f…
+  Revenue growth                     +121.7%    -29.0%  -150.7%  Crude, gas and product prices fall to…
+  Refining throughputs                 -5.2%    -10.0%   -4.8%  Weak refining margins or outages cut …
+  Pre-tax margin change             +616.4bp  -630.0bp  -1246.4bp  Costs stay up while prices and margin…
+  Energy transition: oil and gas reserves, refining    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€32  (model)  /  €1 (defined)
+  Bear probability (proxy model):  7.5%
+
+  KEY TRIGGER: oil-equivalent production went from +1.4% (Q4 2021) to -2.9% (Q1 2022);
+  the bear case needs a commodity-price fall that the pre-tax margin (+616.4bp now)
+  and natural gas sales (+4.5% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas prices to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €1.60  (FY2022E: no EPS guide, FY21's €1.60 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2012 11.4x, 2013 9.6x, 2014 27.7x, 2017 13.8x, 2018 11.6x, 2021 5.1x, 2022 6.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €18/share
+  Current €11 vs Updated EPP €18:  -38%  ✓ BELOW panic floor — deep-value zone
+  Bear €1 vs Updated EPP €18:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                    2.0       +4.9   BASE floor (vs -3 now)
+  Worldwide natural gas sales                  2.0       -2.5   BASE floor (vs +4 now)
+  Revenue growth                             -10.0     -131.7   BASE floor (vs +122 now)
+  Refining throughputs                        -6.0       -0.8   BASE floor (vs -5 now)
+  Pre-tax margin change                     -280.0     -896.4   BASE floor (vs +616 now)
+  Energy transition: oil and gas reserves, refining             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €1.60 × (1+119.9%)² = €7.73
+  At 12x P/E (conservative):  €93/share
+  + Cumul. dividends (2yr):  +€1.81/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €93  (▲82 from €11)
+  Conservative total return:  +773% over 2yr  = +386%/yr
+
+  At 6.8x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2024E EPS of €0.75,
+  i.e. -31.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €9.33  –  €14.85  (at 27th pct of range)
+  Annual dividend:      €0.88/share  (yield 8.1%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 0.32
+  1-sigma range (1yr):  €8  –  €14  (€11 ± 29%)
+  2-sigma range (1yr):  €5  –  €17
+  ────────────────────────────────────────────────────────────
+  Bear €1 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a 0.3 beta: the stock is +15% off its July
+  low while oil-equivalent production went from +1.4% (Q4 2021) to -2.9% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.14   6.5x  €      1     7.5%     72.2%   -64.7pp  EPS -70.0%/yr (worst year FY12-FY21 ex-FY15 ex-FY16 ex-FY19 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        7.87  12.9x  €    102    26.3%     20.7%    +5.6pp  EPS +121.9%/yr (Q1 net sales + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 median
+  BULL        7.87  14.9x  €    117    55.7%      5.9%   +49.7pp  EPS +121.9%/yr (FY12-FY21 ex-FY15 ex-FY16 ex-FY19 ex-FY20 CAGR); P/E holds its 75th pct
+  XBULL       7.87  36.3x  €    286    10.5%      1.1%    +9.4pp  EPS +121.9%/yr (best 2-yr run FY12-FY21 ex-FY15 ex-FY16 ex-FY19 ex-FY20); P/E at its 90th pct
+
+  Proxy EV (2yr): €122  /  Market EV: €32  /  Current: €11
+  Conservative EV (2yr, ④): €93 + €1.81 divs = €95 total value
+  Downside (→ Bear €1): 90.8%   Upside (→ Bull €117): 979.3%   Ratio B 0.09x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €11 the market needs €14 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 3.15: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.09x     -38%    +2.15  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.04x     -38%    +2.15  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.11x     -38%    +2.05  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.09x     -38%    +2.15  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.10x     -38%    +2.15  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.09x     -38%    +2.45  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.09x     -52%    +2.15  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.09x     -38%    +2.15  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print (late July) — the next read on oil-equivalent production (-2.9% now); no guide to read it against
+  (2) Pre-tax margin — +616.4bp in Q1 2022: realizations against costs, and refining margins
+  (3) The FY22 production outlook — 'Hydrocarbon production is confirmed as expected at 1.7 million boe/d at the Company’s price deck of 80 $/bbl in 2022' (Q1 2022 release; display only): no earnings or sales guide
+  (4) Capital expenditures — €1,364M vs €1,139M in Q1 2022: the projects the volumes need
+  (5) Capital return at 7x — dividend €0.88 a year; €400M of purchases of treasury shares and €2,358M of dividends paid to Eni's shareholders in FY21: management's own read of the multiple
+  ◉ BUY  |  EPP floor €18  |  ADD below ~€87  |  TRIM above €117
+════════════════════════════════════════════════════════════════════════
+

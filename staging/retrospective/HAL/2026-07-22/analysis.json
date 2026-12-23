@@ -1,0 +1,327 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HAL",
+ "company": "Halliburton Company",
+ "as_of": "2026-07-22",
+ "price_date": "2026-07-22",
+ "price": 33.03,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2025 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services') and among those its Landmark software line sells ('provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights'), not as a rival to its products; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2025 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2025 10-K does not contain the word 'streaming', and Halliburton has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2025 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in or the adoption or enactment of laws, regulations, treaties or international agreements related to greenhouse gases, climate change, or alternative energy sources, including changes that may make it more expensive to explore for and produce oil and natural gas, may negatively impact demand for our services and products'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Halliburton makes no vehicles or parts for them and sells no fuel; the FY2025 10-K names 'increased demand for alternative energy and use of electric vehicles' among the factors in the demand for its customers' oil and gas; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2025 10-K names no cryptocurrency or blockchain, and Halliburton has no payments, banking or exchange business; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: the FY2025 10-K does not contain the word 'generative' and names artificial intelligence as something its Landmark software line sells ('provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights'), and among the trends its products must keep up with ('technology trends, including artificial intelligence and machine learning'); the core of its revenue is work and equipment at the well, which the FY2025 10-K does not describe as open to substitution by software; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2025 10-K names no such drug, and Halliburton sells no food, drink or medical device)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development, and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2025 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services') and among those its Landmark software line sells ('provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights'), not as a rival to its products; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2025 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2025 10-K does not contain the word 'streaming', and Halliburton has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2025 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in or the adoption or enactment of laws, regulations, treaties or international agreements related to greenhouse gases, climate change, or alternative energy sources, including changes that may make it more expensive to explore for and produce oil and natural gas, may negatively impact demand for our services and products'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Halliburton makes no vehicles or parts for them and sells no fuel; the FY2025 10-K names 'increased demand for alternative energy and use of electric vehicles' among the factors in the demand for its customers' oil and gas; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2025 10-K names no cryptocurrency or blockchain, and Halliburton has no payments, banking or exchange business; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: the FY2025 10-K does not contain the word 'generative' and names artificial intelligence as something its Landmark software line sells ('provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights'), and among the trends its products must keep up with ('technology trends, including artificial intelligence and machine learning'); the core of its revenue is work and equipment at the well, which the FY2025 10-K does not describe as open to substitution by software; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2025 10-K names no such drug, and Halliburton sells no food, drink or medical device). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.81x; +24% to EPP floor; model-vs-market gap +0.31; conservative 2yr +33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.81,
+  "ratio_b_fmt": "0.81x",
+  "epp": 26.62,
+  "epp_gap_pct": 24.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.139,
+  "adj_composite": 2.139,
+  "market_composite": 1.83,
+  "adj_gap": 0.31,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 33.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.66,
+    "pe": 10.1,
+    "price": 7,
+    "desc": "EPS -47.6%/yr (worst year FY17-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.61,
+    "pe": 17.0,
+    "price": 44,
+    "desc": "EPS +3.8%/yr (Q2 revenue + margin + buyback); P/E at its 9.5-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 2.87,
+    "pe": 22.6,
+    "price": 65,
+    "desc": "EPS +8.9%/yr (FY17-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.0,
+    "pe": 34.0,
+    "price": 272,
+    "desc": "EPS +81.9%/yr (best 2-yr run FY17-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.69,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.81,
+   "epp_gap_pct": -2.5,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 24.1,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 33.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "HAL (retrospective, 2026-07-22) ◎ ACCUMULATE — Ratio B 0.81x (78.8% downside to Bear $7 / +96.8% upside to Bull $65) | Adj composite 2.14 vs market 1.83: gap +0.31 [MODESTLY UNDERVALUED] | +24% above the EPP floor $27 (11x FY26E $2.42) | Conservative 2-yr case: +33.3% total (+16.7%/yr) | At 13.6x FY26E the 15% hurdle price $44 sits at or below the BASE case; North America revenue +0.8% and revenue outside North America +5.8% in Q2 2026, forward revenues +3.7% (no Q3 2026 revenue guide, Q2 2026 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "HL110",
+   "published": "2026-02-06",
+   "filed": "accepted 2026-02-06 13:48 ET, before the close",
+   "title": "Halliburton Company, FY2025 Form 10-K (accession 0000045012-26-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000015/hal-20251231.htm",
+   "supports": "the FY2025 history vintage: 2023-2025; the business and demand sentences"
+  },
+  {
+   "id": "HL109",
+   "published": "2026-01-21",
+   "filed": "accepted 2026-01-21 06:49 ET, before the open",
+   "title": "Halliburton Company, Q4 and full-year 2025 results (8-K) (accession 0000045012-26-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000008/livemastererdocument.htm",
+   "supports": "the Q4 2025 print and the 2025 figures"
+  },
+  {
+   "id": "HL105",
+   "published": "2025-02-12",
+   "filed": "accepted 2025-02-12 15:03 ET, before the close",
+   "title": "Halliburton Company, FY2024 Form 10-K (accession 0000045012-25-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000010/hal-20241231.htm",
+   "supports": "the FY2024 history vintage: 2022-2024; the business and demand sentences"
+  },
+  {
+   "id": "HL104",
+   "published": "2025-01-22",
+   "filed": "accepted 2025-01-22 07:01 ET, before the open",
+   "title": "Halliburton Company, Q4 and full-year 2024 results (8-K) (accession 0000045012-25-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501225000007/hal_12312024-erex99.htm",
+   "supports": "the Q4 2024 print and the 2024 figures"
+  },
+  {
+   "id": "HL99",
+   "published": "2024-02-06",
+   "filed": "accepted 2024-02-06 14:42 ET, before the close",
+   "title": "Halliburton Company, FY2023 Form 10-K (accession 0000045012-24-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000007/hal-20231231.htm",
+   "supports": "the FY2023 history vintage: 2021-2023; the business and demand sentences"
+  },
+  {
+   "id": "HL98",
+   "published": "2024-01-23",
+   "filed": "accepted 2024-01-23 07:14 ET, before the open",
+   "title": "Halliburton Company, Q4 and full-year 2023 results (8-K) (accession 0000045012-24-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501224000003/hal_12312023-erex99.htm",
+   "supports": "the Q4 2023 print, the 2023 figures and the $0.17 quarterly dividend"
+  },
+  {
+   "id": "HL94",
+   "published": "2023-02-07",
+   "filed": "accepted 2023-02-07 13:18 ET, before the close",
+   "title": "Halliburton Company, FY2022 Form 10-K (accession 0000045012-23-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501223000011/hal-20221231.htm",
+   "supports": "the FY2022 history vintage: 2020-2022; the business and demand sentences"
+  },
+  {
+   "id": "HL93",
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-24 16:22 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2022 results (8-K) (accession 0000045012-23-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501223000006/hal-20230124.htm",
+   "supports": "the Q4 2022 print, the 2022 figures and the $0.16 quarterly dividend"
+  },
+  {
+   "id": "HL89",
+   "published": "2022-02-04",
+   "filed": "accepted 2022-02-04 13:14 ET, before the close",
+   "title": "Halliburton Company, FY2021 Form 10-K (accession 0000045012-22-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000013/hal-20211231.htm",
+   "supports": "the FY2021 history vintage: 2019-2021; the business and demand sentences"
+  },
+  {
+   "id": "HL88",
+   "published": "2022-01-25",
+   "filed": "accepted 2022-01-24 16:16 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2021 results (8-K) (accession 0000045012-22-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501222000008/hal-20220124.htm",
+   "supports": "the Q4 2021 print, the 2021 figures and the $0.12 quarterly dividend"
+  },
+  {
+   "id": "HL84",
+   "published": "2021-02-08",
+   "filed": "accepted 2021-02-05 17:09 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2020 Form 10-K (accession 0000045012-21-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000009/hal-20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business and demand sentences"
+  },
+  {
+   "id": "HL83",
+   "published": "2021-01-20",
+   "filed": "accepted 2021-01-19 16:39 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2020 results (8-K) (accession 0000045012-21-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000002/hal-20210119.htm",
+   "supports": "the Q4 2020 print and the 2020 figures"
+  },
+  {
+   "id": "HL78",
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-11 16:57 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2019 Form 10-K (accession 0000045012-20-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000031/hal12312019-10k.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and demand sentences"
+  },
+  {
+   "id": "HL77",
+   "published": "2020-01-22",
+   "filed": "accepted 2020-01-21 16:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2019 results (8-K) (accession 0000045012-20-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000023/hal12312019-er8k.htm",
+   "supports": "the Q4 2019 print and the 2019 figures"
+  },
+  {
+   "id": "HL73",
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-13 15:07 ET, before the close",
+   "title": "Halliburton Company, FY2018 Form 10-K (accession 0000045012-19-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000044/hal12312018-10k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and demand sentences"
+  },
+  {
+   "id": "HL72",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-22 17:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2018 results (8-K) (accession 0000045012-19-000037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000037/hal_12312018-er8k.htm",
+   "supports": "the Q4 2018 print and the 2018 figures"
+  },
+  {
+   "id": "HL67",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2017 results (8-K) (accession 0000045012-18-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000045/hal_12312017-er8k.htm",
+   "supports": "the Q4 2017 print and the 2017 figures"
+  },
+  {
+   "id": "HL62",
+   "published": "2017-01-23",
+   "filed": "accepted 2017-01-23 15:25 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2016 results (8-K) (accession 0000045012-17-000039)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501217000039/hal_12312016-er8k.htm",
+   "supports": "the Q4 2016 print and the 2016 figures"
+  },
+  {
+   "id": "HL111",
+   "published": "2026-04-21",
+   "filed": "accepted 2026-04-21 06:50 ET, before the open",
+   "title": "Halliburton Company, Q1 2026 results (8-K) (accession 0000045012-26-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000036/livemastererdocument.htm",
+   "supports": "the Q1 2026 print"
+  },
+  {
+   "id": "HL112",
+   "published": "2026-07-21",
+   "filed": "accepted 2026-07-21 06:53 ET, before the open",
+   "title": "Halliburton Company, Q2 2026 results (8-K) (accession 0000045012-26-000057)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000057/livemastererdocument.htm",
+   "supports": "the Q2 2026 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-07-22",
+   "title": "Yahoo Finance daily prices, Halliburton Company common stock (NYSE: HAL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HAL/history",
+   "supports": "close $33.03 as traded on AS_OF, 52-week range, realized vol, beta, the 9.5-yr ex-FY16 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

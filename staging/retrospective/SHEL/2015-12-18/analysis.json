@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2015-12-18",
+ "price_date": "2015-12-18",
+ "price": 43.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2014 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2014 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; shown only, no field: scrip dividend: 'In March 2015, we announced that the Scrip Dividend Programme is being reintroduced with effect from the first quarter 2015 interim dividend onwards.' (FY2014 20-F); asset sales: 'Shell expects asset sales to increase and to total $30 billion for the period 2016 to 2018.' (6-K of 2015-04-08); share buybacks: 'Shell expects to commence a share buyback programme in 2017 of at least $25 billion for the period 2017 to 2020, with the number of shares to be repurchased under this programme intended to offset the shares issued under the Shell scrip dividend programme, and to significantly reduce the equity issued in connection with the Combination.' (6-K of 2015-04-08); capital investment plan: '2015 capital investment is expected to be around $30 billion, a reduction of $3 billion since Shell's last update in April, and $7 billion from 2014 levels, reflecting cost reductions, project cancellations and re-phasing of growth options.' (6-K of 2015-07-30); Alaska: 'We have halted exploration activities offshore Alaska, and stopped the construction of the Carmon Creek in-situ oil project in Canada.' (Q3 2015 release); Carmon Creek: 'This net charge included $4,616 million related to impairments, redundancy and restructuring, and other items such as contract provisions and well write-offs associated with management’s decision to cease Alaska drilling activities for the foreseeable future and the Carmon Creek project.' (Q3 2015 release); job reductions: 'We have now announced some 7,500 staff and direct contractor headcount reductions in Shell in 2015.' (6-K of 2015-11-04); upstream organisation: 'Shell is announcing a new, simpler upstream organisation that reflects recent changes in the company’s portfolio, facilitates our planning for the integration of BG post-completion of the recommended combination and that will facilitate subsequent streamlining of the portfolio.' (6-K of 2015-11-04); BG Group: 'Following previously announced approvals in Brazil, the EU and Australia, MOFCOM clearance marks the final pre-conditional approval required for the combination.' (6-K of 2015-12-14)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2014 20-F names as a risk factor 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' and says 'If we are unable to find economically viable, as well as publicly acceptable, solutions that reduce our CO2 emissions for new and existing projects or products, we may experience additional costs, delayed projects, reduced production and reduced demand for hydrocarbons.' Of its lower-carbon businesses: 'Raízen, our joint venture in Brazil, produces ethanol from sugar cane, and manages a retail network. With an annual production capacity of more than 2 billion litres, it is one of the largest biofuel producers in the world.' The stock trades at 9.3x FY15E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2014 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2014 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; shown only, no field: scrip dividend: 'In March 2015, we announced that the Scrip Dividend Programme is being reintroduced with effect from the first quarter 2015 interim dividend onwards.' (FY2014 20-F); asset sales: 'Shell expects asset sales to increase and to total $30 billion for the period 2016 to 2018.' (6-K of 2015-04-08); share buybacks: 'Shell expects to commence a share buyback programme in 2017 of at least $25 billion for the period 2017 to 2020, with the number of shares to be repurchased under this programme intended to offset the shares issued under the Shell scrip dividend programme, and to significantly reduce the equity issued in connection with the Combination.' (6-K of 2015-04-08); capital investment plan: '2015 capital investment is expected to be around $30 billion, a reduction of $3 billion since Shell's last update in April, and $7 billion from 2014 levels, reflecting cost reductions, project cancellations and re-phasing of growth options.' (6-K of 2015-07-30); Alaska: 'We have halted exploration activities offshore Alaska, and stopped the construction of the Carmon Creek in-situ oil project in Canada.' (Q3 2015 release); Carmon Creek: 'This net charge included $4,616 million related to impairments, redundancy and restructuring, and other items such as contract provisions and well write-offs associated with management’s decision to cease Alaska drilling activities for the foreseeable future and the Carmon Creek project.' (Q3 2015 release); job reductions: 'We have now announced some 7,500 staff and direct contractor headcount reductions in Shell in 2015.' (6-K of 2015-11-04); upstream organisation: 'Shell is announcing a new, simpler upstream organisation that reflects recent changes in the company’s portfolio, facilitates our planning for the integration of BG post-completion of the recommended combination and that will facilitate subsequent streamlining of the portfolio.' (6-K of 2015-11-04); BG Group: 'Following previously announced approvals in Brazil, the EU and Australia, MOFCOM clearance marks the final pre-conditional approval required for the combination.' (6-K of 2015-12-14). durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.84x; +32% to EPP floor; model-vs-market gap -0.64; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.84,
+  "ratio_b_fmt": "3.84x",
+  "epp": 33.04,
+  "epp_gap_pct": 32.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.005,
+  "adj_composite": 2.105,
+  "market_composite": 2.74,
+  "adj_gap": -0.64,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.08,
+    "pe": 7.0,
+    "price": 8,
+    "desc": "EPS -52.1%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.95,
+    "pe": 8.8,
+    "price": 17,
+    "desc": "EPS -35.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.24,
+    "pe": 12.6,
+    "price": 53,
+    "desc": "EPS +-5.2%/yr (FY05-FY14 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.48,
+    "pe": 14.7,
+    "price": 169,
+    "desc": "EPS +55.9%/yr (best 2-yr run FY05-FY14); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.16,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.43,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": -7.4,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 32.3,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "RDS.A (retrospective, 2015-12-18) ✕ AVOID — Ratio B 3.84x (81.7% downside to Bear $8 / +21.3% upside to Bull $53) | Adj composite 2.10 vs market 2.74: gap -0.64 [OVERVALUED] | +32% above the EPP floor $33 (7x FY15E $4.72) | Conservative 2-yr case: +4.1% total (+2.1%/yr) | At 9.3x FY15E the 15% hurdle price $58 sits above the BULL case; oil-equivalent production +3.2% in Q3 2015, forward revenues -36.3% (no Q4 2015 revenue guide, Q3 2015 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "RS92",
+   "published": "2015-03-12",
+   "title": "Royal Dutch Shell FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515088212/d798573d20f.htm",
+   "filed": "2015-03-12 06:45 ET, before the open",
+   "supports": "FY2014 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS76",
+   "published": "2014-03-13",
+   "title": "Royal Dutch Shell FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514096790/d605787d20f.htm",
+   "filed": "2014-03-13 08:35 ET, before the open",
+   "supports": "FY2013 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS63",
+   "published": "2013-03-14",
+   "title": "Royal Dutch Shell FY2012 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513106084/d449950d20f.htm",
+   "filed": "2013-03-14 06:30 ET, before the open",
+   "supports": "FY2012 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  {
+   "id": "RS53",
+   "published": "2012-03-15",
+   "title": "Royal Dutch Shell FY2011 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012312004791/u11387e20vf.htm",
+   "filed": "2012-03-15 06:13 ET, before the open",
+   "supports": "FY2011 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  {
+   "id": "RS44",
+   "published": "2011-03-15",
+   "title": "Royal Dutch Shell FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012311025398/u09838e20vf.htm",
+   "filed": "2011-03-15 07:49 ET, before the open",
+   "supports": "FY2010 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  {
+   "id": "RS33",
+   "published": "2010-03-16",
+   "title": "Royal Dutch Shell FY2009 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310024947/u07660e20vf.htm",
+   "filed": "2010-03-16 06:10 ET, before the open",
+   "supports": "FY2009 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  {
+   "id": "RS89",
+   "published": "2015-01-29",
+   "title": "Royal Dutch Shell Q4 2014 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515024615/d862412d6k.htm",
+   "filed": "2015-01-29 08:40 ET, before the open",
+   "supports": "Q4 2014 results, volumes, capital investment"
+  },
+  {
+   "id": "RS95",
+   "published": "2015-04-30",
+   "title": "Royal Dutch Shell Q1 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515159945/d919389dex992.htm",
+   "filed": "2015-04-30 11:19 ET, during the session",
+   "supports": "Q1 2015 results, volumes, capital investment"
+  },
+  {
+   "id": "RS98",
+   "published": "2015-07-30",
+   "title": "Royal Dutch Shell Q2 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515269426/d74562dex992.htm",
+   "filed": "2015-07-30 08:18 ET, before the open",
+   "supports": "Q2 2015 results, volumes, capital investment"
+  },
+  {
+   "id": "RS102",
+   "published": "2015-10-29",
+   "title": "Royal Dutch Shell Q3 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515357517/d31047dex992.htm",
+   "filed": "2015-10-29 12:20 ET, during the session",
+   "supports": "Q3 2015 results, volumes, capital investment"
+  },
+  {
+   "id": "RS101",
+   "published": "2015-10-29",
+   "title": "Royal Dutch Shell Q3 2015 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515357240/d83105d6k.htm",
+   "filed": "2015-10-29 09:16 ET, before the open",
+   "supports": "the Q3 2015 interim dividend per share"
+  },
+  {
+   "id": "RS93",
+   "published": "2015-04-08",
+   "title": "Royal Dutch Shell, recommended cash and share offer for BG Group (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000261/htm_9372.htm",
+   "filed": "2015-04-08 06:15 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "RS96",
+   "published": "2015-07-30",
+   "title": "Royal Dutch Shell, planning for a prolonged downturn (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000506/htm_9619.htm",
+   "filed": "2015-07-30 07:48 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "RS103",
+   "published": "2015-11-04",
+   "title": "Royal Dutch Shell, management day of November 2015 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515365218/d28937d6k.htm",
+   "filed": "2015-11-04 07:27 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "RS104",
+   "published": "2015-12-14",
+   "title": "Royal Dutch Shell, Chinese clearance of the BG combination (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515402127/d30518d6k.htm",
+   "filed": "2015-12-14 09:36 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "C0",
+   "published": "2015-12-18",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $43.71 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016, 2017, 2018, 2020 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

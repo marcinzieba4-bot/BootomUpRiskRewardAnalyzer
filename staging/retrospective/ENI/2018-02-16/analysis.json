@@ -1,0 +1,285 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2018-02-16",
+ "price_date": "2018-02-16",
+ "price": 13.63,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower oil prices from period to period negatively affect the Group’s consolidated results of operations and cash flow, because revenues are price sensitive'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2016): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2016 nor the Q4 2017 release contains the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': that risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Eni; shown only, no field: Kashagan: 'restarted production at the Kashagan field with the completion of works to fully replace the damaged pipelines following the gas leak occurred at the end of 2013' (20-F for FY2016); Val d'Agri: 'Eni resumed operations at the Val d'Agri Oil Center (COVA) following approval from the Regional Council of the Basilicata Region' (Q2 2017 release); Italian refineries: 'Rome Prosecutor ordered the preventive seizure of the measurement devices for oil products in the company’s refineries and storages in Italy' (press release of 2017-11-22); Mozambique, Area 4: 'Eni has completed today the sale of a 25 percent indirect interest in the natural gas-rich Area 4 of the Rovuma Basin to ExxonMobil Development Africa B.V.' (press release of 2017-12-13); block OPL 245, Nigeria: 'the decision made by the preliminary hearing judge at the court of Milan to send the company, its chief executive and a number of managers to trial on a charge of international corruption' (press release of 2017-12-20)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Eni's own 20-F for FY2016 names as a risk factor 'Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas' and says 'The worldwide goal to limit global warming has led to the need to gradually reduce fossil fuel use notably through the diversification of the energy mix.' The stock trades at 14.3x FY18E: a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Eni's reserves and refining specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower oil prices from period to period negatively affect the Group’s consolidated results of operations and cash flow, because revenues are price sensitive'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, 'Changes in environmental requirements related to GHG and climate change may negatively impact demand for oil and natural gas' (its own 20-F for FY2016): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' and ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' and STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and neither its own 20-F for FY2016 nor the Q4 2017 release contains the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': that risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Eni; shown only, no field: Kashagan: 'restarted production at the Kashagan field with the completion of works to fully replace the damaged pipelines following the gas leak occurred at the end of 2013' (20-F for FY2016); Val d'Agri: 'Eni resumed operations at the Val d'Agri Oil Center (COVA) following approval from the Regional Council of the Basilicata Region' (Q2 2017 release); Italian refineries: 'Rome Prosecutor ordered the preventive seizure of the measurement devices for oil products in the company’s refineries and storages in Italy' (press release of 2017-11-22); Mozambique, Area 4: 'Eni has completed today the sale of a 25 percent indirect interest in the natural gas-rich Area 4 of the Rovuma Basin to ExxonMobil Development Africa B.V.' (press release of 2017-12-13); block OPL 245, Nigeria: 'the decision made by the preliminary hearing judge at the court of Milan to send the company, its chief executive and a number of managers to trial on a charge of international corruption' (press release of 2017-12-20). cyclical (obsolescence risk 2/5); price rich; Ratio B 3.75x; +59% to EPP floor; model-vs-market gap -0.42; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.75,
+  "ratio_b_fmt": "3.75x",
+  "epp": 8.55,
+  "epp_gap_pct": 59.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.2,
+  "sca": 0.118,
+  "adj_composite": 2.217,
+  "market_composite": 2.64,
+  "adj_gap": -0.42,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 11.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.09,
+    "pe": 9.2,
+    "price": 1,
+    "desc": "EPS -70.0%/yr (worst year FY08-FY17 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.17,
+    "pe": 12.7,
+    "price": 15,
+    "desc": "EPS +11.1%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 1.17,
+    "pe": 14.2,
+    "price": 17,
+    "desc": "EPS +11.1%/yr (FY08-FY17 ex-FY15 ex-FY16 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.18,
+    "pe": 34.5,
+    "price": 41,
+    "desc": "EPS +11.4%/yr (best 2-yr run FY08-FY17 ex-FY15 ex-FY16); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 59.4,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 11.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 9.22,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -1.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.33,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 19.6,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 59.4,
+   "adj_gap": -0.2,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2018-02-16) ✕ AVOID — Ratio B 3.75x (92.7% downside to Bear €1 / +24.7% upside to Bull €17) | Adj composite 2.22 vs market 2.64: gap -0.42 [MODESTLY OVERVALUED] | +59% above the EPP floor €9 (9x FY18E €0.95) | Conservative 2-yr case: +11.7% total (+5.8%/yr) | At 14.3x FY18E the 15% hurdle price €18 sits above the BULL case; oil-equivalent production +1.9% in Q4 2017, forward revenues +11% (no Q1 2018 sales guide, Q4 2017 net sales as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "EN101",
+   "published": "2017-03-23",
+   "title": "Eni 20-F for FY2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000442/t1700553-20f.htm",
+   "filed": "accepted by EDGAR 2017-03-22 21:12 Milan time, after the 17:30 close",
+   "supports": "FY2016 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN89",
+   "published": "2016-04-13",
+   "title": "Eni 20-F for FY2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143516000022/sj0416eni20f.htm",
+   "filed": "accepted by EDGAR 2016-04-12 21:26 Milan time, after the 17:30 close",
+   "supports": "FY2015 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN80",
+   "published": "2015-04-07",
+   "title": "Eni 20-F for FY2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143515000006/sj0415eni20f2014.htm",
+   "filed": "accepted by EDGAR 2015-04-02 20:52 Milan time, after the 17:30 close",
+   "supports": "FY2014 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN68",
+   "published": "2014-04-11",
+   "title": "Eni 20-F for FY2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143514000005/sj0414eni20f2013.htm",
+   "filed": "accepted by EDGAR 2014-04-10 21:14 Milan time, after the 17:30 close",
+   "supports": "FY2013 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN57",
+   "published": "2013-04-09",
+   "title": "Eni 20-F for FY2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000004/sj0413eni20f2012.htm",
+   "filed": "accepted by EDGAR 2013-04-09 17:23 Milan time, before the close",
+   "supports": "FY2012 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN44",
+   "published": "2012-04-10",
+   "title": "Eni 20-F for FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000005/sj0412en20f2011.htm",
+   "filed": "accepted by EDGAR 2012-04-05 17:56 Milan time, after the 17:30 close",
+   "supports": "FY2011 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN99",
+   "published": "2017-03-01",
+   "title": "Eni Q4 2016 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000167276417000027/t1700943_6k.htm",
+   "filed": "dated 2017-03-01",
+   "supports": "Q4 2016 results, operating data, outlook"
+  },
+  {
+   "id": "EN102",
+   "published": "2017-05-10",
+   "title": "Eni Q1 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717000989/t1701752_6k.htm",
+   "filed": "dated 2017-05-10",
+   "supports": "Q1 2017 results, operating data, outlook"
+  },
+  {
+   "id": "EN103",
+   "published": "2017-07-28",
+   "title": "Eni Q2 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001135/c471788_6-k.htm",
+   "filed": "dated 2017-07-28",
+   "supports": "Q2 2017 results, operating data, outlook"
+  },
+  {
+   "id": "EN104",
+   "published": "2017-10-27",
+   "title": "Eni Q3 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001468/c477887_6k.htm",
+   "filed": "dated 2017-10-27",
+   "supports": "Q3 2017 results, operating data, outlook"
+  },
+  {
+   "id": "EN108",
+   "published": "2018-02-16",
+   "title": "Eni Q4 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000309/c486374_6k.htm",
+   "filed": "dated 2018-02-16",
+   "supports": "Q4 2017 results, operating data, outlook"
+  },
+  {
+   "id": "EN105",
+   "published": "2017-11-23",
+   "title": "Eni, seizure of measurement devices in the Italian refineries (press release of 2017-11-22)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494717001715/form6k-19119_eni.htm",
+   "filed": "dated 2017-11-22, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN106",
+   "published": "2017-12-14",
+   "title": "Eni, sale of an interest in Area 4, Mozambique, completed (press release of 2017-12-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000009/form6k-19245_eni.htm",
+   "filed": "dated 2017-12-13, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN107",
+   "published": "2017-12-21",
+   "title": "Eni, decision of the preliminary hearing judge on OPL 245 (press release of 2017-12-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000009/form6k-19245_eni.htm",
+   "filed": "dated 2017-12-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2018-02-16",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €13.63 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY16 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

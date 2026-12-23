@@ -213,6 +213,51 @@ def add_unlisted_factor(symbol, data):
     return data
 
 
+def drop_unpaid_dividend(symbol, data):
+    """Take one dividend Eni never paid out of Yahoo's ENI.MI list, in the decoded chart only (the cache stays intact).
+
+    Yahoo lists EUR 0.50 (2010-05-24), EUR 0.50 (2010-09-20) and EUR 0.3625 (2010-10-18) for 2010. Eni's 20-F for FY2010 (EN33 in
+    retro/facts/ENI.json) prints EUR 3,622M of dividends paid to its shareholders in 2010, EUR 1.00 on each of 3,622M shares, and a dividend of EUR 1.00
+    for the year; the releases of 2010-02-12 and 2010-07-28 (EN22, EN28) give the two payments of EUR 0.50. EUR 0.3625 is EUR 0.50 less
+    27.5%. Scoring only: no model reads dividends from Yahoo (retro/README.md, "ENI 2010-2013").
+    """
+    if symbol != "ENI.MI":
+        return data
+    ex, amount = "2010-10-18", 0.3625
+    offset = data["meta"]["gmtoffset"]
+    divs = data.get("events", {}).get("dividends", {})
+    hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+    if len(hits) != 1 or abs(divs[hits[0]]["amount"] - amount) > 1e-6:
+        raise ValueError(f"Yahoo's ENI.MI list no longer holds exactly one dividend of {amount} on {ex} "
+                         f"({[divs[k]['amount'] for k in hits]}): review this correction")
+    del divs[hits[0]]
+    return data
+
+
+def add_unlisted_dividend(symbol, data):
+    """Add the one dividend Shell paid that Yahoo's SHEL list lacks, in the decoded chart only (the cache stays intact).
+
+    Shell's interim dividend for the fourth quarter of 2021 was US$ 0.24 per ordinary share, $0.48 an ADS, with an ex-date of 2022-02-17 for the ADSs
+    (6-K 0001171843-22-000724 of 2022-02-03). Yahoo goes from 2021-11-10 to 2022-05-19 without it. Its other 27 dividends with ex-dates in 2018-2024 have the
+    amounts and dates that Shell's announcements give. Scoring only: no model reads dividends from Yahoo, and the source is dated after the models of
+    2018-2021, so it is in no fact sheet (retro/README.md, "SHEL 2018-2021").
+    """
+    if symbol != "SHEL":
+        return data
+    ex, amount = "2022-02-17", 0.48
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    divs = data.setdefault("events", {}).setdefault("dividends", {})
+    listed = [(day(v["date"]), v["amount"]) for v in divs.values() if "2022-02-01" <= day(v["date"]) <= "2022-03-31"]
+    if listed:
+        raise ValueError(f"Yahoo now lists a SHEL dividend for the fourth quarter of 2021 itself ({listed}): review this correction")
+    stamp = [t for t in data["timestamp"] if day(t) == ex]
+    if len(stamp) != 1:
+        raise ValueError(f"No SHEL trading day on {ex}: review this correction")
+    divs[str(stamp[0])] = {"amount": amount, "date": stamp[0]}
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -235,7 +280,8 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0]))
+        return add_unlisted_dividend(symbol, drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(
+            symbol, json.load(fh)["chart"]["result"][0]))))
 
 
 def split_factor(d, date):
@@ -249,6 +295,24 @@ def split_factor(d, date):
     return f
 
 
+def add_sandoz_distribution(symbol, data, divs):
+    """Add the Sandoz spin-off to the dividend list of NVS, for scoring only (the cache and chart() stay as they are).
+
+    Novartis distributed Sandoz Group AG on 2023-10-04, "with each holder receiving one Sandoz share for every five Novartis shares or one Sandoz
+    ADR for every five Novartis ADRs, held at the close of business on October 3, 2023" (Form 6-K of 2023-10-04, 0001171843-23-006034; NT90 in
+    retro/facts/NOT.json). Yahoo books no factor, split or dividend for it, so a return across that day would lack its value. The amount is the
+    first close of the Sandoz ADR (Yahoo's SDZNY, $26.52 on 2023-10-04) divided by five. No model reads this list (retro/README.md, "NOT 2022-2026").
+    """
+    if symbol != "NVS":
+        return divs
+    ex, amount = "2023-10-04", 26.52 / 5
+    day = lambda t: dt.datetime.fromtimestamp(t + data["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+    listed = [day(v["date"]) for kind in data.get("events", {}).values() for v in kind.values()]
+    if any("2023-09-25" <= d <= "2023-10-15" for d in listed):
+        raise ValueError(f"Yahoo now lists an NVS event near {ex} itself: review this correction")
+    return sorted(divs + [(ex, amount)])
+
+
 def fetch_prices(symbol, as_traded=False):
     """{date: close} and [(ex_date, amount)] for the full history. as_traded undoes later splits, so a close is the
     price printed that day (point in time); returns are computed on the split-adjusted series."""
@@ -259,7 +323,7 @@ def fetch_prices(symbol, as_traded=False):
     if as_traded:
         closes = {k: c * split_factor(d, k) for k, c in closes.items()}
     divs = sorted((day(v["date"]), v["amount"]) for v in d.get("events", {}).get("dividends", {}).values())
-    return closes, divs
+    return closes, add_sandoz_distribution(symbol, d, divs)
 
 
 def close_on_or_before(closes, date):

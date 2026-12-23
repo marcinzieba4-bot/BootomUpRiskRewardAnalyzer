@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ENI  ·  Eni S.p.A.  ·  €14.11  ·  RETROSPECTIVE as of 2018-03-23
+  Signal: ✕ AVOID   Ratio B: 4.54x   Adj gap: -0.56  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2018-03-23; latest print Q4 2017 (Feb 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E net sales, EUR bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Exploration & Production  €    15.8  €  15.8  €  14.2      +0.0      -1.6
+    -24.9% net sales in FY16
+  Gas & Power               €    40.1  €  40.1  €  36.2      +0.0      -3.9
+    -21.4% net sales in FY16
+  Refining & Marketing and  €    18.4  €  18.4  €  16.5      +0.0      -1.9
+    -17.3% net sales in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    74.3  €  74.3  €  66.9      +0.0      -7.4
+  FY2018E = FY17 €66.92B × (1 + 11.0%: Q4 2017 net sales growth, applied to the year (no FY18 sales guide)); split pro rata to FY16 net sales from operations, inter-segment sales included (20-F for FY2016; corporate and other activities and eliminations not shown)
+  Q4 2017 (Feb 16): net sales €17.55B +11.0%; oil-equivalent production +1.9%; natural gas sales -7.7%;
+  refining throughputs +3.5%; pre-tax margin 20.36% (+1380.3bp); EPS €0.58 vs €0.09
+  Volumes: oil-equivalent production +1.9% ('1,892 vs 1,856 thousand barrels of oil equivalent a day'); natural gas sales 21.48 vs 23.26 billion cubic metres; refining throughputs 6.18 vs 5.97 million tonnes; net sales from operations €17,547M vs €15,807M; profit before income taxes €3,572M vs €1,036M; the company's adjusted net result (before inventory holding gains or losses and special items) €975M vs €459M, shown only
+  FY18: no earnings, sales or margin guide (BASE takes Q4 2017 net sales growth); production outlook (Q4 2017 release): 'Expected a 3% growth rate in 2018 FY production' (display only: method r2 has no volume input)
+
+  FY2018E EPS check:  €74.3B × 10.2% pre-tax × (1−50.7%) ÷ 3.601B  =  €1.04  (FY2018E: no EPS guide, FY17's €0.94 from continuing operations stands)
+  FY2020E BEAR check: €74.3B × 10.2% ÷ 3.593B  =  €1.04  (scenario €0.08)
+  FY2020E BULL check: €66.9B × 10.6% ÷ 3.593B  =  €0.98  (scenario €1.16)
+  Every 1pp of pre-tax margin ≈ €0.10 EPS ≈ €1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -3.0%    ≥2.0%    ≥6.0%   ≥15.0%     +1.9%  ⚠ BEAR  █░░░
+  Worldwide natural gas sales         +0.0%    ≥2.0%    ≥4.0%   ≥14.0%     -7.7%  ⚠ BEAR  █░░░
+  Revenue growth                     -29.0%  ≥-10.0%    ≥9.0%   ≥55.0%    +11.0%  ▲ BULL  ███░
+  Refining throughputs               -10.0%   ≥-6.0%   ≥-2.0%   ≥10.0%     +3.5%  ▲ BULL  ███░
+  Pre-tax margin change             -630.0bp  ≥-280.0bp  ≥70.0bp  ≥470.0bp  +1380.3bp  ★ XBULL  ████
+  Energy transition: oil and gas reserves, refining   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.76 / 4.00  (back-solved from €14 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.20  →  Gap -0.56  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +20.0%, oil-equivalent production +3.2% (1,816 thousand barrels of oil equivalent a day vs 1,759, Q4 2017 release); Q4 pre-tax margin 20.36% (+1380bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.0x FY18E vs a 12.8x 10-yr ex-FY15 ex-FY16 median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no Q1 2018 sales guide, Q4 2017 net sales as reported +11% vs a -5.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY16 year-end cash and cash equivalents €5.67B, FY16 free cash flow €-1.51B, dividend €0.80 a year, no net purchase of treasury shares and €2,881M of dividends paid to Eni's shareholders in FY16  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production            +1.9%     -3.0%   -4.9%  Field decline and entitlements outrun…
+  Worldwide natural gas sales          -7.7%     +0.0%   +7.7%  European gas demand or market share f…
+  Revenue growth                      +11.0%    -29.0%  -40.0%  Crude, gas and product prices fall to…
+  Refining throughputs                 +3.5%    -10.0%  -13.5%  Weak refining margins or outages cut …
+  Pre-tax margin change             +1380.3bp  -630.0bp  -2010.3bp  Costs stay up while prices and margin…
+  Energy transition: oil and gas reserves, refining    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€5  (model)  /  €1 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: oil-equivalent production went from +5.4% (Q3 2017) to +1.9% (Q4 2017);
+  the bear case needs a commodity-price fall that the pre-tax margin (+1380.3bp now)
+  and natural gas sales (-7.7% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas prices to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.94  (FY2018E: no EPS guide, FY17's €0.94 from continuing operations stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2008 5.6x, 2009 9.9x, 2010 8.5x, 2011 9.4x, 2012 11.4x, 2013 9.6x, 2014 27.7x, 2017 13.8x, 2018 14.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €8/share
+  Current €14 vs Updated EPP €8:  +67%  ⚠ far above floor — large drawdown room
+  Bear €1 vs Updated EPP €8:  -88%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                    2.0       +0.1   BASE floor (vs +2 now)
+  Worldwide natural gas sales                  2.0       +9.7   BASE floor (vs -8 now)
+  Revenue growth                             -10.0      -21.0   BASE floor (vs +11 now)
+  Refining throughputs                        -6.0       -9.5   BASE floor (vs +4 now)
+  Pre-tax margin change                     -280.0    -1660.3   BASE floor (vs +1380 now)
+  Energy transition: oil and gas reserves, refining             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.94 × (1+9.1%)² = €1.12
+  At 12x P/E (conservative):  €13/share
+  + Cumul. dividends (2yr):  +€1.65/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €13  (▼1 from €14)
+  Conservative total return:  +7% over 2yr  = +3%/yr
+
+  9.1% EPS growth is what is left once the premium multiple (15.0x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2020E EPS of €1.04,
+  i.e. 5.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €12.94  –  €15.45  (at 47th pct of range)
+  Annual dividend:      €0.80/share  (yield 5.7%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  €12  –  €16  (€14 ± 14%)
+  2-sigma range (1yr):  €10  –  €18
+  ────────────────────────────────────────────────────────────
+  Bear €1 requires:  ~6.6σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a 0.4 beta: the stock is +9% off its July
+  low while oil-equivalent production went from +5.4% (Q3 2017) to +1.9% (Q4 2017).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.08   9.2x  €      1    14.7%      5.2%    +9.4pp  EPS -70.0%/yr (worst year FY08-FY17 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        1.16  12.8x  €     15    51.3%     18.3%   +33.0pp  EPS +11.1%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 median
+  BULL        1.16  14.4x  €     17    28.6%     63.9%   -35.3pp  EPS +11.1%/yr (FY08-FY17 ex-FY15 ex-FY16 CAGR); P/E holds its 75th pct
+  XBULL       1.17  34.5x  €     40     5.4%     12.5%    -7.1pp  EPS +11.4%/yr (best 2-yr run FY08-FY17 ex-FY15 ex-FY16); P/E at its 90th pct
+
+  Proxy EV (2yr): €15  /  Market EV: €19  /  Current: €14
+  Conservative EV (2yr, ④): €13 + €1.65 divs = €15 total value
+  Downside (→ Bear €1): 92.9%   Upside (→ Bull €17): 20.5%   Ratio B 4.54x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €14 the market needs €19 in two years —
+  above the BULL case. That is a market composite of 2.76 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.54x     +67%    -0.56  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.51x     +67%    +0.26  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    14.73x     +67%    -1.55  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.54x     +67%    -0.52  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.94x     +67%    -0.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.54x     +67%    -0.26  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.54x     +25%    -0.46  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.54x     +67%    -0.31  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 print (late April) — the next read on oil-equivalent production (+1.9% now); no guide to read it against
+  (2) Pre-tax margin — +1380.3bp in Q4 2017: realizations against costs, and refining margins
+  (3) The FY18 production outlook — 'Expected a 3% growth rate in 2018 FY production' (Q4 2017 release; display only): no earnings or sales guide
+  (4) Capital expenditures — €2,184M vs €2,250M in Q4 2017: the projects the volumes need
+  (5) Capital return at 15x — dividend €0.80 a year; no net purchase of treasury shares and €2,881M of dividends paid to Eni's shareholders in FY16: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €8  |  ADD below ~€13  |  TRIM above €17
+════════════════════════════════════════════════════════════════════════
+

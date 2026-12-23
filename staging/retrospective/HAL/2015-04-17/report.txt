@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $46.89  ·  RETROSPECTIVE as of 2015-04-17
+  Signal: ◎ ACCUMULATE   Ratio B: 0.92x   Adj gap: +0.59  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2015-04-17; latest print Q4 2014 (2015-01-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $    23.2  $  23.2  $  30.2      +0.0      +7.0
+    +15.7% revenues in FY14
+  Drilling and Evaluation   $    14.5  $  14.5  $  18.8      +0.0      +4.3
+    +6.1% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    37.7  $  37.7  $  49.0      +0.0     +11.3
+  FY2015E = FY14 $32.87B × (1 + 14.8%: no Q1 2015 revenue guide, Q4 2014 revenue as reported, applied to the year); split pro rata to FY14 revenue by segment, $M (HL51)
+  Q4 2014 (2015-01-20): total revenue $8.77B +14.8%; North America +23.7%, outside it +5.9%;
+  segment operating margin 17.42% (+65.4bp); operating margin 16.48% (+100.3bp); EPS $1.19 vs $0.93, continuing operations
+  Activity: outside North America, Latin America +5.5%, Europe/Africa/CIS -3.8%, Middle East/Asia +15.9%; operating income $1,445M vs $1,182M, of which the two segments $1,528M vs $1,281M; items: EPS and margins as the company states them before $129M of restructuring charges ($90M after tax) and $17M of costs of the agreed purchase of Baker Hughes ($19M after tax), and the year-ago ones before $38M of restructuring charges; EPS as reported $1.06, operating income as reported $1,299M, the year-ago one as reported $1,144M
+  FY15: no EPS, revenue or margin guide in numbers (BASE takes Q4 2014 revenue growth); the Q4 2014 release on its markets, in words, display only: 'We delivered an excellent 2014, but it is clear that 2015 will be a challenging year for the industry.'; the agreed purchase of Baker Hughes, whose business is in none of these figures (2014-11-18, display only): 'stockholders of Baker Hughes will receive, for each Baker Hughes share, a fixed exchange ratio of 1.12 Halliburton shares plus $19.00 in cash'
+
+  FY2015E EPS check:  $37.7B × 14.3% pre-tax × (1−27.1%) ÷ 0.850B  =  $4.64  (FY2015E: no EPS guide in numbers, FY14's $4.02 from continuing operations stands, before the items the company lists ($4.03 reported); the check's margin is FY14's as reported, items included)
+  FY2017E BEAR check: $37.7B × 14.3% ÷ 0.812B  =  $4.86  (scenario $0.78)
+  FY2017E BULL check: $49.0B × 14.7% ÷ 0.812B  =  $6.49  (scenario $5.51)
+  Every 1pp of pre-tax margin ≈ $0.32 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    +23.7%  ▲ BULL  ███░
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%     +5.9%  ◦ BASE  ██░░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%    +14.8%  ◦ BASE  ██░░
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp   +65.4bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  +100.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.80 / 4.00  (back-solved from $47 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.00  →  Adj composite 2.39  →  Gap +0.59  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +11.8%, Completion and Production +15.7%, Drilling and Evaluation +6.1%; Q4 segment operating margin 17.42% (+65bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.7x FY15E vs a 14.2x 10-yr median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    -  Growth vs own history: no Q1 2015 revenue guide, Q4 2014 revenue as reported +14.8% vs a 17.8% 9-yr median  (-0.30 × 20%  =  -0.060)
+    +  Net debt $5.55B at December 31, 2014 (the debt its release shows less cash and marketable securities), dividend $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               +23.7%    -80.0%  -103.7%  Gas drilling in the US and Canada falls
+  Revenue outside North America        +5.9%    -41.0%  -46.9%  Overseas spending follows oil prices
+  Revenue growth                      +14.8%    -66.0%  -80.8%  Customers cut exploration and drilling
+  Segment margin change              +65.4bp  -1980.0bp  -2045.4bp  Pricing falls faster than costs
+  Operating margin change           +100.3bp  -2030.0bp  -2130.3bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $8 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: North America revenue went from +21.7% (Q3 2014) to +23.7% (Q4 2014);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+5.9% now) and the operating margin (+100.3bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.02  (FY2015E: no EPS guide in numbers, FY14's $4.02 from continuing operations stands, before the items the company lists ($4.03 reported); the check's margin is FY14's as reported, items included)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2005 10.1x, 2006 13.0x, 2007 10.7x, 2008 4.6x, 2009 11.5x, 2010 10.7x, 2011 8.8x, 2012 8.9x, 2013 11.3x, 2014 9.4x, 2015 9.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40/share
+  Current $47 vs Updated EPP $40:  +17%  moderate distance to floor
+  Bear $8 vs Updated EPP $40:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      -55.7   BASE floor (vs +24 now)
+  Revenue outside North America              -18.0      -23.9   BASE floor (vs +6 now)
+  Revenue growth                             -26.0      -40.8   BASE floor (vs +15 now)
+  Segment margin change                     -840.0     -905.4   BASE floor (vs +65 now)
+  Operating margin change                   -860.0     -960.3   BASE floor (vs +100 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.02 × (1+15.1%)² = $5.32
+  At 14x P/E (conservative):  $75/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $75  (▲28 from $47)
+  Conservative total return:  +62% over 2yr  = +31%/yr
+
+  At 11.7x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2017E EPS of $3.24,
+  i.e. -10.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.21  –  $74.33  (at 26th pct of range)
+  Annual dividend:      $0.72/share  (yield 1.5%)
+  Realized vol (1yr):   34% annualized
+  Beta vs broad market: 1.49
+  1-sigma range (1yr):  $31  –  $63  ($47 ± 34%)
+  2-sigma range (1yr):  $15  –  $78
+  ────────────────────────────────────────────────────────────
+  Bear $8 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.5 beta: the stock is +26% off its January
+  low while North America revenue went from +21.7% (Q3 2014) to +23.7% (Q4 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.78  10.7x  $      8    14.7%     29.4%   -14.7pp  EPS -56.0%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        5.51  14.2x  $     78    51.3%     52.7%    -1.4pp  EPS +17.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.51  16.1x  $     89    28.6%     15.1%   +13.5pp  EPS +17.1%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.24  17.7x  $    181     5.4%      2.9%    +2.6pp  EPS +59.6%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $76  /  Market EV: $62  /  Current: $47
+  Conservative EV (2yr, ④): $75 + $1.48 divs = $76 total value
+  Downside (→ Bear $8): 82.9%   Upside (→ Bull $89): 89.8%   Ratio B 0.92x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $47 the market needs $62 in two years —
+  at or below the BASE case. That is a market composite of 1.80 against a model
+  read of 2.39: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.92x     +17%    +0.59  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.74x     +17%    +0.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.25x     +17%    +0.35  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.86x     +17%    +0.63  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.99x     +17%    +0.56  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.92x     +17%    +0.89  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.92x     -10%    +0.79  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.92x     +17%    +0.68  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2015 results (the next quarterly release) — the next read on North America revenue (+23.7% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — +65.4bp in Q4 2014: pricing and utilization against costs
+  (3) A FY15 guide — none in numbers; the Q4 2014 release: 'We delivered an excellent 2014, but it is clear that 2015 will be a challenging year for the industry'
+  (4) Capital expenditures — $3,283M in 2014 against $2,934M a year earlier
+  (5) Capital return at 12x — a dividend of $0.72 a year; the Q4 2014 release names no share repurchase: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $40  |  ADD below ~$66  |  TRIM above $89
+════════════════════════════════════════════════════════════════════════
+

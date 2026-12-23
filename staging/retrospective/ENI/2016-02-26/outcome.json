@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ENI",
+ "as_of": "2016-02-26",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (ENI, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2016-08-26",
+   "price": 13.61,
+   "dividends": 0.4,
+   "total_return_pct": 10.2,
+   "benchmark_total_return_pct": 12.5,
+   "excess_pct": -2.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2017-02-24",
+   "price": 14.3,
+   "dividends": 0.8,
+   "total_return_pct": 18.8,
+   "benchmark_total_return_pct": 23.7,
+   "excess_pct": -4.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2018-02-26",
+   "price": 13.86,
+   "dividends": 1.6,
+   "total_return_pct": 21.7,
+   "benchmark_total_return_pct": 47.2,
+   "excess_pct": -25.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2019-02-26",
+   "price": 15.21,
+   "dividends": 2.42,
+   "total_return_pct": 38.7,
+   "benchmark_total_return_pct": 50.6,
+   "excess_pct": -11.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-01-06",
+   "price": 15.72
+  },
+  "low": {
+   "date": "2016-11-14",
+   "price": 12.26
+  },
+  "max_drawdown_pct": -17.7,
+  "return_to_avg_price_m12_m24_pct": 10.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Eni: integrated major; Brent-driven, buyback",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

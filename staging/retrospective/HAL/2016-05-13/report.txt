@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $39.06  ·  RETROSPECTIVE as of 2016-05-13
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.10  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2016-05-13; latest print Q1 2016 (2016-05-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $     8.1  $   8.1  $   9.3      +0.0      +1.2
+    -32.4% revenues in FY15
+  Drilling and Evaluation   $     5.9  $   5.9  $   6.8      +0.0      +0.9
+    -21.1% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.0  $  14.0  $  16.1      +0.0      +2.1
+  FY2016E = FY15 $23.63B × (1 − 40.5%: no Q2 2016 revenue guide, Q1 2016 revenue as reported, applied to the year); split pro rata to FY15 revenue by segment, $M (HL56)
+  Q1 2016 (2016-05-03): total revenue $4.20B -40.5%; North America -49.4%, outside it -31.5%;
+  segment operating margin 6.46% (-443.8bp); operating margin 5.36% (-455.5bp); EPS $0.07 vs $0.49, continuing operations
+  Activity: outside North America, Latin America -43.0%, Europe/Africa/CIS -29.1%, Middle East/Asia -25.8%; operating income $225M vs $699M, of which the two segments $271M vs $768M; items: EPS and the operating margin as the company states them before $2,766M of impairments and other charges ($2,051M after tax) and $538M of costs of the ended purchase of Baker Hughes ($378M after tax), and EPS before $45M after tax of interest on the debt issued for it; the year-ago ones before $1,208M and $39M of the same two; EPS as reported $(2.81), operating income as reported $(3,079M), the year-ago one as reported $(548M)
+  FY16: no EPS, revenue or margin guide in numbers (BASE takes Q1 2016 revenue growth); the Q1 2016 release on its markets, in words, display only: 'The rig count declined to historic lows during the quarter, in the face of continued depressed commodity prices, which created further widespread pricing pressure and activity reductions for the company's products and services on a global basis.'; the purchase of Baker Hughes has ended (2016-05-04, display only): 'the parties agreed that the Company will pay Baker Hughes a termination fee of $3.5 billion'
+
+  FY2016E EPS check:  $14.0B × -4.0% pre-tax × (1−29.3%) ÷ 0.858B  =  $-0.46  (FY2016E: no EPS guide in numbers, FY15's $1.56 from continuing operations stands, before the items the company lists ($(0.78) reported); the check's margin is FY15's as reported, items included)
+  FY2018E BEAR check: $14.0B × -4.0% ÷ 0.817B  =  $-0.48  (scenario $0.23)
+  FY2018E BULL check: $16.1B × -3.6% ÷ 0.817B  =  $-0.50  (scenario $1.47)
+  Every 1pp of pre-tax margin ≈ $0.12 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    -49.4%  ⚠ BEAR  █░░░
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%    -31.5%  ⚠ BEAR  █░░░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%    -40.5%  ⚠ BEAR  █░░░
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp  -443.8bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  -455.5bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $39 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.15  →  Gap -2.10  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue -28.1%, Completion and Production -32.4%, Drilling and Evaluation -21.1%; Q1 segment operating margin 6.46% (-444bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.0x FY16E vs a 14.7x 10-yr median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q2 2016 revenue guide, Q1 2016 revenue as reported -40.5% vs a 14.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $5.80B at March 31, 2016 (the debt its release shows less cash and marketable securities), dividend $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               -49.4%    -80.0%  -30.6%  Gas drilling in the US and Canada falls
+  Revenue outside North America       -31.5%    -41.0%   -9.5%  Overseas spending follows oil prices
+  Revenue growth                      -40.5%    -66.0%  -25.5%  Customers cut exploration and drilling
+  Segment margin change             -443.8bp  -1980.0bp  -1536.2bp  Pricing falls faster than costs
+  Operating margin change           -455.5bp  -2030.0bp  -1574.5bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7  (model)  /  $3 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: North America revenue went from -54.4% (Q4 2015) to -49.4% (Q1 2016);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (-31.5% now) and the operating margin (-455.5bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.56  (FY2016E: no EPS guide in numbers, FY15's $1.56 from continuing operations stands, before the items the company lists ($(0.78) reported); the check's margin is FY15's as reported, items included)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2006 13.0x, 2007 10.7x, 2008 4.6x, 2009 11.5x, 2010 10.7x, 2011 8.8x, 2012 8.9x, 2013 11.3x, 2014 9.4x, 2015 21.4x, 2016 18.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $39 vs Updated EPP $16:  +150%  ⚠ far above floor — large drawdown room
+  Bear $3 vs Updated EPP $16:  -81%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      +17.4   BASE floor (vs -49 now)
+  Revenue outside North America              -18.0      +13.5   BASE floor (vs -32 now)
+  Revenue growth                             -26.0      +14.5   BASE floor (vs -40 now)
+  Segment margin change                     -840.0     -396.2   BASE floor (vs -444 now)
+  Operating margin change                   -860.0     -404.5   BASE floor (vs -456 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.56 × (1+0.0%)² = $1.56
+  At 14x P/E (conservative):  $22/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $22  (▼17 from $39)
+  Conservative total return:  -40% over 2yr  = -20%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (25.0x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2018E EPS of $2.68,
+  i.e. 31.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.64  –  $47.55  (at 57th pct of range)
+  Annual dividend:      $0.72/share  (yield 1.8%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 1.39
+  1-sigma range (1yr):  $25  –  $54  ($39 ± 37%)
+  2-sigma range (1yr):  $10  –  $68
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.4 beta: the stock is +37% off its January
+  low while North America revenue went from -54.4% (Q4 2015) to -49.4% (Q1 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.23  11.0x  $      3    57.2%      3.5%   +53.7pp  EPS -61.2%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        0.60  14.7x  $      9    31.9%     12.1%   +19.8pp  EPS -38.1%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        1.47  17.2x  $     25     9.1%     42.2%   -33.1pp  EPS -2.9%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.97  24.0x  $     95     1.7%     42.2%   -40.5pp  EPS +59.6%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $9  /  Market EV: $52  /  Current: $39
+  Conservative EV (2yr, ④): $22 + $1.48 divs = $23 total value
+  Downside (→ Bear $3): 92.3%   Upside (→ Bull $25): -36.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $39 the market needs $52 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +150%    -2.10  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +150%    -1.86  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +150%    -2.41  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +150%    -2.07  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +150%    -2.12  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +150%    -1.80  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +93%    -2.00  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +150%    -2.02  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2016 results (the next quarterly release) — the next read on North America revenue (-49.4% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — -443.8bp in Q1 2016: pricing and utilization against costs
+  (3) A FY16 guide — none in numbers; the Q1 2016 release: 'The rig count declined to historic lows during the quarter, in the face of continued depressed commodity prices, which created further widespread pricing pressure and activity reductions for the company's products and services on a global basis'
+  (4) Capital expenditures — $234M in Q1 2016 against $704M a year earlier
+  (5) Capital return at 25x — a dividend of $0.72 a year; the Q1 2016 release names no share repurchase: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $16  |  ADD below ~$8  |  TRIM above $25
+════════════════════════════════════════════════════════════════════════
+

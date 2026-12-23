@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  RO  ·  Roche Holding Ltd  ·  CHF 149.90  ·  RETROSPECTIVE as of 2009-05-08
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +1.88  [UNDERVALUED]
+  Point-in-time: 9 sources, latest published 2009-05-08; latest print Q1 2009 (Apr 16, first-quarter sales)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, CHF bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals                 38.8      38.8      43.4      +0.0      +4.6
+    +4.7% revenues in FY08
+  Diagnostics                     10.4      10.4      11.7      +0.0      +1.3
+    +10.5% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           49.2      49.2      55.1      +0.0      +5.9
+  FY2009E = FY08 CHF 45.62B × (1 + 8.0%: sales growth in local currencies in the first quarter of 2009, applied to the year); split pro rata to FY08 sales by division, growth in local currencies
+  Q1 2009 (Apr 16, first-quarter sales): first quarter of 2009 sales CHF 11.6B, +7.0% in francs, +8.0% in local currencies (Pharmaceuticals +8.0%, Diagnostics +8.0%);
+  FY 2008 results: operating margin before exceptional items 30.46% (-89.9bp); EPS before one-offs CHF 10.28 vs CHF 11.16 (-7.9%)
+  Growth read: sales in local currencies +8% in the first quarter of 2009, as stated; +7% in Swiss francs
+  FY09 outlook (first-quarter 2009 sales release): Full-year outlook to be updated to include impact of Genentech transaction and communicated with half-year results (no field filled)
+  Results: the full year 2008, from the annual report
+  Genentech: fully owned since March 2009, bought for about $46.8 billion; the net cash and minority interests of the FY08 accounts are from before it
+  Ventana: the tender offer closed on 19 February 2008; its sales join Diagnostics from then on
+  Tamiflu: without pandemic sales the Group grew 10% in local currencies in 2008
+
+  FY2009E EPS check:  CHF 49.2B × 19.7% net margin before one-offs ÷ 0.861B diluted shares  =  CHF 11.27  (FY2009E: no EPS target on this basis in francs, FY08's CHF 10.28 before one-offs stands)
+  FY2011E BEAR check: CHF 49.2B × 19.7% ÷ 0.861B  =  CHF 11.28  (scenario CHF 7.16)
+  FY2011E BULL check: CHF 55.1B × 20.1% ÷ 0.861B  =  CHF 12.89  (scenario CHF 12.01)
+  Every 1pp of operating margin ≈ CHF 0.44 EPS ≈ CHF 13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth in francs              -6.0%    ≥0.0%    ≥6.0%   ≥31.0%     +7.0%  ▲ BULL  ███░
+  Operating margin change           -510.0bp  ≥-200.0bp  ≥100.0bp  ≥250.0bp   -89.9bp  ◦ BASE  ██░░
+  Pharmaceuticals, local currencies   -11.0%    ≥1.0%   ≥13.0%   ≥25.0%     +8.0%  ◦ BASE  ██░░
+  Diagnostics, local currencies       +0.0%    ≥4.0%    ≥8.0%   ≥12.0%     +8.0%  ▲ BULL  ███░
+  EPS growth (before one-offs)       -49.0%  ≥-17.0%   ≥16.0%   ≥38.0%     -7.9%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from CHF 150 + 15% hurdle)
+  SCA adjustment:    +0.33  ·  EPP-distance adj +0.20  →  Adj composite 2.88  →  Gap +1.88  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 sales -1.1% in francs, operating profit -4.0%, EPS before one-offs -7.9%; Pharmaceuticals 79% of sales; FY 2008 operating margin 30.46% (-89.9bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.6x FY09E vs a 29.0x 10-yr median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY09 sales outlook in numbers, sales growth in local currencies in the first quarter of 2009 +8% vs a 4.0% 9-yr median  (+0.40 × 20%  =  +0.080)
+    +  FY08 year-end net cash CHF 16.68B, FY08 cash flow CHF 12.18B, CHF 8.62B after investment, dividend CHF 5.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth in francs               +7.0%     -6.0%  -13.0%  The franc rises, pandemic orders end
+  Operating margin change            -89.9bp  -510.0bp  -420.1bp  Research spending on slower sales
+  Pharmaceuticals, local currencies     +8.0%    -11.0%  -19.0%  Cancer medicines stop growing
+  Diagnostics, local currencies        +8.0%     +0.0%   -8.0%  Price pressure in diabetes care
+  EPS growth (before one-offs)         -7.9%    -49.0%  -41.1%  Margin falls, less financial income
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~CHF 208  (model)  /  CHF 140 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: local-currency sales growth went from +5.9% (full year 2008) to +8.0% (first quarter of 2009);
+  the bear case needs sales to weaken faster than costs can follow (operating
+  margin 30.46% in FY 2008, -89.9bp). Lost pandemic orders, price cuts and new competitors drive the decline;
+  the bear needs the cancer medicines and new tests to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          CHF 10.28  (FY2009E: no EPS target on this basis in francs, FY08's CHF 10.28 before one-offs stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 1999 49.5x, 2000 28.2x, 2001 21.2x, 2002 29.1x, 2003 31.3x, 2004 27.1x, 2005 19.5x, 2006 21.9x, 2007 18.8x, 2008 15.1x, 2009 12.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     CHF 216/share
+  Current CHF 150 vs Updated EPP CHF 216:  -31%  ✓ BELOW panic floor — deep-value zone
+  Bear CHF 140 vs Updated EPP CHF 216:  -35%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth in francs                       0.0       -7.0   BASE floor (vs +7 now)
+  Operating margin change                   -200.0     -110.1   BASE floor (vs -90 now)
+  Pharmaceuticals, local currencies             1.0       -7.0   BASE floor (vs +8 now)
+  Diagnostics, local currencies                4.0       -4.0   BASE floor (vs +8 now)
+  EPS growth (before one-offs)               -17.0       -9.1   BASE floor (vs -8 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   CHF 10.28 × (1+6.0%)² = CHF 11.56
+  At 29x P/E (conservative):  CHF 335/share
+  + Cumul. dividends (2yr):  +CHF 10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     CHF 335  (▲185 from CHF 150)
+  Conservative total return:  +130% over 2yr  = +65%/yr
+
+  At 14.6x the multiple is already near its 29x median, so the conservative
+  case is a growth question: breakeven at 29x needs FY2011E EPS of CHF 4.81,
+  i.e. -31.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        CHF 127.00  –  CHF 216.50  (at 26th pct of range)
+  Annual dividend:      CHF 5.00/share  (yield 3.3%)
+  Realized vol (1yr):   42% annualized
+  Beta vs broad market: 0.27
+  1-sigma range (1yr):  CHF 87  –  CHF 213  (CHF 150 ± 42%)
+  2-sigma range (1yr):  CHF 24  –  CHF 276
+  ────────────────────────────────────────────────────────────
+  Bear CHF 140 requires:  ~0.2σ price move  (within normal vol range)
+  A drug and diagnostics group with a 0.3 beta: the stock is +15% off its March
+  low while local-currency sales growth went from +5.9% (full year 2008) to +8.0% (first quarter of 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       CHF   Proxy%   Market%     Gap  Description
+  BEAR        7.16  19.6x       140    12.0%     72.2%   -60.2pp  EPS -16.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE       12.00  29.0x       348    42.0%     20.7%   +21.3pp  EPS +8.0%/yr (first quarter of 2009 in local currencies + margin + buyback); P/E at its 10-yr median
+  BULL       12.01  36.2x       435    38.7%      5.9%   +32.7pp  EPS +8.1%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      18.97  44.0x       835     7.3%      1.1%    +6.2pp  EPS +35.8%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): CHF 392  /  Market EV: CHF 208  /  Current: CHF 150
+  Conservative EV (2yr, ④): CHF 335 + CHF 10.30 divs = CHF 345 total value
+  Downside (→ Bear CHF 140): 6.6%   Upside (→ Bull CHF 435): 190.2%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from CHF 150 the market needs CHF 198 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 2.88: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x     -31%    +1.88  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.03x     -31%    +1.88  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.15x     -31%    +1.44  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.02x     -31%    +1.78  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x     -31%    +1.88  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     -31%    +2.18  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -39%    +1.88  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     -31%    +1.88  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2009 print (half-year results, July) — the next read on sales (+8.0% in local currencies now) and the outlook
+  (2) Operating margin — -89.9bp in FY 2008: cancer medicines and cost control against research spending
+  (3) The FY09 outlook: Full-year outlook to be updated to include impact of Genentech transaction and communicated with half-year results (first-quarter 2009 sales release)
+  (4) EPS before one-offs — CHF 10.28 in FY 2008 (-7.9%): what margin, financial income, tax and the minority interests leave
+  (5) Capital return at 15x — dividend CHF 5.00 a year: management's own read of the multiple
+  ◉ BUY  |  EPP floor CHF 216  |  ADD below ~CHF 296  |  TRIM above CHF 435
+════════════════════════════════════════════════════════════════════════
+

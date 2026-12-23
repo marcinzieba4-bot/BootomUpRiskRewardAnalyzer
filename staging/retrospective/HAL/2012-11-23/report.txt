@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $32.08  ·  RETROSPECTIVE as of 2012-11-23
+  Signal: ◉ BUY   Ratio B: 0.39x   Adj gap: +1.00  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2012-11-23; latest print Q3 2012 (2012-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $    16.4  $  16.4  $  19.3      +0.0      +2.9
+    +51.5% revenues in FY11
+  Drilling and Evaluation   $    10.5  $  10.5  $  12.4      +0.0      +1.9
+    +21.4% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    26.9  $  26.9  $  31.7      +0.0      +4.8
+  FY2012E = FY11 $24.83B × (1 + 8.6%: no Q4 2012 revenue guide, Q3 2012 revenue as reported, applied to the year); split pro rata to FY11 revenue by segment, $M (HL35)
+  Q3 2012 (2012-10-18): total revenue $7.11B +8.6%; North America +1.7%, outside it +18.6%;
+  segment operating margin 15.03% (-729.4bp); operating margin 13.81% (-691.4bp); EPS $0.67 vs $0.92, continuing operations
+  Activity: outside North America, Latin America +18.1%, Europe/Africa/CIS +13.8%, Middle East/Asia +24.3%; operating income $982M vs $1,357M, of which the two segments $1,069M vs $1,462M; items: EPS and margins as the company states them before a $48M acquisition-related charge ($30M after tax) and a $20M gain on a patent case ($13M after tax), and the year-ago margins before the $25M asset impairment; $21M after tax of strategic initiative costs stay in; EPS as reported $0.65, operating income as reported $954M, the year-ago one as reported $1,332M
+  FY12: no EPS, revenue or margin guide in numbers (BASE takes Q3 2012 revenue growth); the Q3 2012 release on its markets, in words, display only: 'Overall, our outlook for the international market has not changed, and we expect a gradual progression in margins as we ramp up activity on recent wins and new projects, introduce new technologies, increase pricing on select contracts, and continue to improve results in those markets where we have made strategic investments.'
+
+  FY2012E EPS check:  $26.9B × 17.9% pre-tax × (1−32.3%) ÷ 0.930B  =  $3.51  (FY2012E: no EPS guide in numbers, FY11's $3.26 from continuing operations stands)
+  FY2014E BEAR check: $26.9B × 17.9% ÷ 0.943B  =  $3.46  (scenario $0.63)
+  FY2014E BULL check: $31.7B × 18.3% ÷ 0.943B  =  $4.16  (scenario $5.07)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%     +1.7%  ◦ BASE  ██░░
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%    +18.6%  ▲ BULL  ███░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%     +8.6%  ◦ BASE  ██░░
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp  -729.4bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp  -691.4bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.55  →  Gap +1.00  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenue +38.1%, Completion and Production +51.5%, Drilling and Evaluation +21.4%; Q3 segment operating margin 15.03% (-729bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.8x FY12E vs a 15.3x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q4 2012 revenue guide, Q3 2012 revenue as reported +8.6% vs a 19.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $2.79B at September 30, 2012 (the debt its release shows less cash and marketable securities), dividend $0.36 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue                +1.7%    -80.0%  -81.7%  Gas drilling in the US and Canada falls
+  Revenue outside North America       +18.6%    -41.0%  -59.6%  Overseas spending follows oil prices
+  Revenue growth                       +8.6%    -66.0%  -74.6%  Customers cut exploration and drilling
+  Segment margin change             -729.4bp  -1980.0bp  -1250.6bp  Pricing falls faster than costs
+  Operating margin change           -691.4bp  -2030.0bp  -1338.6bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$26  (model)  /  $7 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: North America revenue went from +20.2% (Q2 2012) to +1.7% (Q3 2012);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+18.6% now) and the operating margin (-691.4bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.26  (FY2012E: no EPS guide in numbers, FY11's $3.26 from continuing operations stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2002 20.6x, 2003 18.1x, 2004 17.1x, 2005 9.3x, 2006 13.0x, 2007 10.7x, 2008 4.6x, 2009 11.5x, 2010 10.7x, 2011 8.8x, 2012 8.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $32 vs Updated EPP $33:  -2%  ✓ BELOW panic floor — deep-value zone
+  Bear $7 vs Updated EPP $33:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      -33.7   BASE floor (vs +2 now)
+  Revenue outside North America              -18.0      -36.6   BASE floor (vs +19 now)
+  Revenue growth                             -26.0      -34.6   BASE floor (vs +9 now)
+  Segment margin change                     -840.0     -110.6   BASE floor (vs -729 now)
+  Operating margin change                   -860.0     -168.6   BASE floor (vs -691 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.26 × (1+5.9%)² = $3.65
+  At 15x P/E (conservative):  $55/share
+  + Cumul. dividends (2yr):  +$0.74/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $55  (▲23 from $32)
+  Conservative total return:  +73% over 2yr  = +37%/yr
+
+  At 9.8x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2014E EPS of $2.09,
+  i.e. -19.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $26.28  –  $39.19  (at 45th pct of range)
+  Annual dividend:      $0.36/share  (yield 1.1%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 1.40
+  1-sigma range (1yr):  $22  –  $42  ($32 ± 32%)
+  2-sigma range (1yr):  $11  –  $53
+  ────────────────────────────────────────────────────────────
+  Bear $7 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.4 beta: the stock is +20% off its June
+  low while North America revenue went from +20.2% (Q2 2012) to +1.7% (Q3 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.63  10.4x  $      7    14.7%     48.9%   -34.2pp  EPS -56.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        3.79  15.3x  $     58    51.3%     38.1%   +13.2pp  EPS +7.9%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.07  19.0x  $     96    28.6%     10.9%   +17.7pp  EPS +24.8%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.37  22.7x  $    303     5.4%      2.1%    +3.3pp  EPS +102.5%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $75  /  Market EV: $42  /  Current: $32
+  Conservative EV (2yr, ④): $55 + $0.74 divs = $56 total value
+  Downside (→ Bear $7): 78.2%   Upside (→ Bull $96): 199.3%   Ratio B 0.39x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $32 the market needs $42 in two years —
+  at or below the BASE case. That is a market composite of 1.55 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.39x      -2%    +1.00  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.29x      -2%    +1.13  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.57x      -2%    +0.81  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.37x      -2%    +1.02  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.43x      -2%    +0.97  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.39x      -2%    +1.30  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.39x     -24%    +1.00  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.39x      -2%    +1.06  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2012 results (the next quarterly release) — the next read on North America revenue (+1.7% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — -729.4bp in Q3 2012: pricing and utilization against costs
+  (3) A FY12 guide — none in numbers; the Q3 2012 release: 'Overall, our outlook for the international market has not changed, and we expect a gradual progression in margins as we ramp up activity on recent wins and new projects, introduce new technologies, increase pricing on select contracts, and continue to improve results in those markets where we have made strategic investments'
+  (4) Capital expenditures — $2,519M in the first nine months of 2012 against $2,164M a year earlier
+  (5) Capital return at 10x — a dividend of $0.36 a year; the Q3 2012 release names no share repurchase: management's own read of the multiple
+  ◉ BUY  |  EPP floor $33  |  ADD below ~$49  |  TRIM above $96
+════════════════════════════════════════════════════════════════════════
+

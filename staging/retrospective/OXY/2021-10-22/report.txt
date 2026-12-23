@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  OXY  ·  Occidental Petroleum Corporation  ·  $33.93  ·  RETROSPECTIVE as of 2021-10-22
+  Signal: ◉ BUY   Ratio B: 0.14x   Adj gap: +1.80  [UNDERVALUED]
+  Point-in-time: 22 sources, latest published 2021-10-22; latest print Q2 2021 (Aug 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil and Gas                   $ 26.59  $26.59  $25.91    +0.00    -0.68
+    -6.3% revenue in FY20
+  Chemical                      $  7.60  $ 7.60  $ 7.40    +0.00    -0.20
+    -9.0% revenue in FY20
+  Midstream and marketing, net  $  2.06  $ 2.06  $ 2.00    +0.00    -0.06
+    -64.8% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 36.25  $36.25  $35.31    +0.00    -0.94
+  FY2021E = FY20 $17.809B × (1 + 103.5%: the Q2 2021 revenue growth (no revenue guide), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 net sales by segment (FY2020 10-K)
+  Q2 2021 (Aug 3): net sales $5.958B +103.5% YoY; production 1,203 MBOE a day (-12.4%); chemical net sales $1.187B (+40.3%);
+  pre-tax margin 2.40% (+28190.8bp); EPS $0.32 vs $(1.85) (+117.3%)
+  Revenue: net sales $5,958M vs $2,928M a year earlier; production 1,203 thousand BOE a day vs 1,373, continuing operations; chemical net sales $1,187M vs $846M; adjusted income per diluted share $0.32 vs $(1.85) (GAAP, net income of the common stockholders $(0.10) vs $(9.12)); diluted shares 934M
+  FY21 outlook (display only; BASE takes Q2 2021 net sales growth): '$2.9 billion capital budget to sustain 2021 production in line with the fourth quarter of 2020' (Q4 2020 release, 2021-02-23) — a volume outlook, no input of method r2 (the XOM production rule); 'OxyChem on track for record earnings with total year pre-tax guidance of $1.25 billion' (Q2 2021 release, 2021-08-04) — one segment's earnings, no input of method r2 (the MSFT segment rule); sales and purchases (2021-08-04, text only): a sale: 'Advanced divestiture progress with Permian Basin non-strategic acreage sale'
+
+  FY2021E EPS check:  $36.250B × -88.2% pre-tax × (1−13.8%) ÷ 0.934B  =  $-29.49  (FY2021E: no EPS guide in numbers, FY19's $1.45 (adjusted income per diluted share) stands (FY20 excluded: a loss))
+  FY2023E BEAR check: $36.250B × -88.2% ÷ 0.960B  =  $-28.71  (scenario $0.00)
+  FY2023E BULL check: $35.310B × -87.8% ÷ 0.960B  =  $-27.84  (scenario $5.93)
+  Every 1pp of pre-tax margin ≈ $0.334 EPS ≈ $6.32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil and gas production                -11.0%    ≥-3.0%     ≥5.0%    ≥14.0%    -12.4%  ⚠ BEAR  █░░░
+  Chemical net sales                    -66.0%   ≥-32.0%     ≥3.0%    ≥26.0%    +40.3%  ★ XBULL  ████
+  Revenue growth                        -53.0%   ≥-18.0%    ≥16.0%    ≥52.0%   +103.5%  ★ XBULL  ████
+  EPS growth                            -85.0%   ≥-21.0%    ≥44.0%   ≥422.0%   +117.3%  ▲ BULL  ███░
+  Pre-tax margin change               -1850.0bp  ≥-720.0bp  ≥420.0bp  ≥1090.0bp  +28190.8bp  ★ XBULL  ████
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.95 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $33.93 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj -0.10  →  Adj composite 3.02  →  Gap +1.80  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 production 1,320 thousand BOE a day (+34.0%), chemical net sales $3.733B (-9.0%) (FY2020 10-K); Q2 1,203 and $1.187B (-12.4% and +40.3% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.4x FY21E vs a 18.9x 10-yr ex-FY16 ex-FY20 median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    +  Growth vs own history: Q2 2021 revenue growth (no revenue guide) +103.5% vs a 0.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $4.569B, restricted cash $0.180B, total debt $36.003B (Q2 2021), FY20 free cash flow $1.307B (operating cash flow from continuing operations $3,842M less capital expenditures $2,535M (FY2020 10-K)), dividend $0.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil and gas production                -12.4%    -11.0%   +1.4%  Decline, contract terms and disruptions
+  Chemical net sales                    +40.3%    -66.0%  -106.3%  Housing and industrial demand fall
+  Revenue growth                       +103.5%    -53.0%  -156.5%  Oil and gas prices fall
+  EPS growth                           +117.3%    -85.0%  -202.3%  Prices fall faster than costs and taxes
+  Pre-tax margin change               +28190.8bp  -1850.0bp  -30040.8bp  Costs and impairments outrun prices
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$109.67  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  4.7%
+
+  KEY TRIGGER: production went from -22.3% (Q1 2021) to -12.4% YoY (Q2 2021), revenue +103.5%;
+  the bear case needs revenue (+103.5% now) falling faster than costs and taxes,
+  with the pre-tax margin (+28190.8bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.45  (FY2021E: no EPS guide in numbers, FY19's $1.45 (adjusted income per diluted share) stands (FY20 excluded: a loss))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2011 10.1x, 2012 10.4x, 2013 13.5x, 2014 15.1x, 2015 530.3x, 2017 65.2x, 2018 11.4x, 2019 25.8x, 2021 12.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18.85/share
+  Current $33.93 vs Updated EPP $18.85:  +80%  ⚠ far above floor — large drawdown room
+  Bear $0.00 vs Updated EPP $18.85:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil and gas production                        -3.0       +9.4   BASE floor (vs -12 now)
+  Chemical net sales                           -32.0      -72.3   BASE floor (vs +40 now)
+  Revenue growth                               -18.0     -121.5   BASE floor (vs +104 now)
+  EPS growth                                   -21.0     -138.3   BASE floor (vs +117 now)
+  Pre-tax margin change                       -720.0   -28910.8   BASE floor (vs +28191 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.45 × (1+100.1%)² = $5.81
+  At 18x P/E (conservative):  $104.56/share
+  + Cumul. dividends (2yr):  +$0.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $104.56  (▲70.63 from $33.93)
+  Conservative total return:  +208% over 2yr  = +104%/yr
+
+  100.1% EPS growth is what is left once the premium multiple (23.4x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2023E EPS of $1.88,
+  i.e. 13.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $8.52  –  $34.57  (at 98th pct of range)
+  Annual dividend:      $0.04/share  (yield 0.1%)
+  Realized vol:         66% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.68
+  1-sigma range (1yr):  $11.54  –  $56.32  ($33.93 ± 66%)
+  2-sigma range (1yr):  $-10.86  –  $78.72
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  An oil and gas producer with a chemicals business, whose revenue follows prices: the stock is +282% off its October
+  low (52 weeks) while production went from -22.3% (Q1 2021) to -12.4% YoY (Q2 2021), revenue +103.5%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00   12.4x  $   0.00     4.7%     72.2%   -67.5pp  EPS -97.5%/yr (worst year FY11-FY19 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        5.93   18.9x  $ 112.08    16.5%     20.7%    -4.2pp  EPS +102.1%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median
+  BULL        5.93   47.2x  $ 279.90    57.6%      5.9%   +51.7pp  EPS +102.1%/yr (FY11-FY19 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.75  580.2x  $6,237.15    21.2%      1.1%   +20.1pp  EPS +172.3%/yr (best 2-yr run FY11-FY19 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,501.05  /  Market EV: $109.67  /  Current: $33.93
+  Conservative EV (2yr, ④): $104.56 + $0.08 divs = $104.64 total value
+  Downside (→ Bear $0.00): 100.0%   Upside (→ Bull $279.90): 724.9%   Ratio B 0.14x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $33.93 the market needs $44.87 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.02: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.14x     +80%    +1.80  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     +80%    +2.02  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.43x     +80%    +1.60  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.13x     +80%    +1.80  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.14x     +80%    +1.80  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.14x     +80%    +2.11  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.14x     +46%    +1.80  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.14x     +80%    +1.80  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — revenue against the Q2 2021 revenue growth (no revenue guide): +103.5% YoY
+  (2) Pre-tax margin — +28191bp in Q2 2021: what must hold if oil and gas prices do not
+  (3) The FY21 outlook — production volumes and chemical earnings, not revenue or EPS (Q2 2021 release): oil and gas prices set revenue
+  (4) Volumes — production -12.4% and chemical net sales +40.3% in Q2 2021 against net sales +103.5%: the gap is mostly oil and gas prices
+  (5) Capital structure at 23x — dividend $0.01 a quarter; 'In 2020, no shares were purchased under the program.'
+  ◉ BUY  |  EPP floor $18.85  |  ADD below ~$95.27  |  TRIM above $279.90
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,348 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OXY",
+ "company": "Occidental Petroleum Corporation",
+ "as_of": "2019-02-14",
+ "price_date": "2019-02-14",
+ "price": 66.57,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); signals of an oil and gas producer with chemicals, with Occidental's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Volatile global and local commodity pricing strongly affect Occidental’s results of operations.' 'Occidental's financial results correlate closely to the prices it obtains for its products, particularly oil and, to a lesser extent, natural gas and NGLs, and its chemical products.' (the FY2017 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); the live themes, each with its registered scope, read on the FY2017 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, offshore delivery of consulting and IT services is not an oil and gas producer's business; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, the 10-K names cloud services once, as a network it uses: 'Use of the internet, cloud services and other public networks exposes Occidental’s business and that of other third parties with whom Occidental does business to cyber-attacks'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, the 10-K names neither e-commerce nor Amazon; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, the 10-K does not contain the word streaming; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope, the 10-K counts 2,598 million barrels of oil equivalent of proved oil and gas reserves and names climate policy as a risk; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for Occidental",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Occidental's own FY2017 10-K counts 2,598 million barrels of oil equivalent of proved reserves at the end of 2017 and says 'Consequently, government actions designed to reduce emissions of greenhouse gases could have an adverse effect on Occidental’s business, financial condition and results of operations.' The stock trades at 13.3x FY19E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Occidental's oil and gas reserves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Volatile global and local commodity pricing strongly affect Occidental’s results of operations.' 'Occidental's financial results correlate closely to the prices it obtains for its products, particularly oil and, to a lesser extent, natural gas and NGLs, and its chemical products.' (the FY2017 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); the live themes, each with its registered scope, read on the FY2017 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, offshore delivery of consulting and IT services is not an oil and gas producer's business; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, the 10-K names cloud services once, as a network it uses: 'Use of the internet, cloud services and other public networks exposes Occidental’s business and that of other third parties with whom Occidental does business to cyber-attacks'; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, the 10-K names neither e-commerce nor Amazon; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, the 10-K does not contain the word streaming; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope, the 10-K counts 2,598 million barrels of oil equivalent of proved oil and gas reserves and names climate policy as a risk; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for Occidental. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.51x; +11% to EPP floor; model-vs-market gap +2.12; conservative 2yr +116%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.51,
+  "ratio_b_fmt": "0.51x",
+  "epp": 60.12,
+  "epp_gap_pct": 10.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.0,
+  "sca": 0.338,
+  "adj_composite": 3.337,
+  "market_composite": 1.22,
+  "adj_gap": 2.12,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 115.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 11.8,
+    "price": 0.0,
+    "desc": "EPS -97.5%/yr (worst year FY09-FY18 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.42,
+    "pe": 15.7,
+    "price": 147.89,
+    "desc": "EPS +37.1%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 9.42,
+    "pe": 20.8,
+    "price": 195.94,
+    "desc": "EPS +37.1%/yr (FY09-FY18 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 37.16,
+    "pe": 563.4,
+    "price": 20935.94,
+    "desc": "EPS +172.3%/yr (best 2-yr run FY09-FY18 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.82,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 1.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.49,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -11.4,
+   "adj_gap": 2.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 10.7,
+   "adj_gap": 2.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 115.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "OXY (retrospective, 2019-02-14) ◉ BUY — Ratio B 0.51x (100.0% downside to Bear $0.00 / +194.3% upside to Bull $195.94) | Adj composite 3.34 vs market 1.22: gap +2.12 [UNDERVALUED] | +11% above the EPP floor $60.12 (12x FY19E $5.01) | Conservative 2-yr case: +115.7% total (+57.9%/yr) | At 13.3x FY19E the 15% hurdle price $88.04 sits at or below the BASE case; revenue +36.4% YoY in Q4 2018, forward revenues +36.4% (Q4 2018 revenue growth (no revenue guide)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "OX102",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-23 17:19 ET, after the close: counts from 2018-02-26",
+   "title": "Occidental Petroleum Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746818000005/0000797468-18-000005.txt",
+   "supports": "history vintage FY2017 (2013-2017); the dividend; the 'why'"
+  },
+  {
+   "id": "OX86",
+   "published": "2018-02-14",
+   "filed": "accepted 2018-02-13 16:16 ET, after the close: counts from 2018-02-14",
+   "title": "Occidental Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465918009023/0001104659-18-009023.txt",
+   "supports": "Q4 2017: net sales, chemical net sales, production, pre-tax income, core or adjusted results per share, cash and debt"
+  },
+  {
+   "id": "OX71",
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 06:55 ET, before the open",
+   "title": "Occidental Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465917007592/0001104659-17-007592.txt",
+   "supports": "Q4 2016: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX67",
+   "published": "2016-02-04",
+   "filed": "accepted 2016-02-04 07:05 ET, before the open",
+   "title": "Occidental Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465916093778/0001104659-16-093778.txt",
+   "supports": "Q4 2015: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX63",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-29 07:09 ET, before the open",
+   "title": "Occidental Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465915005176/0001104659-15-005176.txt",
+   "supports": "Q4 2014: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX59",
+   "published": "2014-01-30",
+   "filed": "accepted 2014-01-30 09:59 ET, during the session",
+   "title": "Occidental Q4 2013 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746814000002/0000797468-14-000002.txt",
+   "supports": "Q4 2013: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX47",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 11:29 ET, during the session",
+   "title": "Occidental Q4 2012 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746813000004/0000797468-13-000004.txt",
+   "supports": "Q4 2012: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX43",
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 11:29 ET, during the session",
+   "title": "Occidental Q4 2011 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746812000002/0000797468-12-000002.txt",
+   "supports": "Q4 2011: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX39",
+   "published": "2011-01-26",
+   "filed": "accepted 2011-01-26 11:29 ET, during the session",
+   "title": "Occidental Q4 2010 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746811000005/0000797468-11-000005.txt",
+   "supports": "Q4 2010: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX35",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 11:29 ET, during the session",
+   "title": "Occidental Q4 2009 results (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746810000002/0000797468-10-000002.txt",
+   "supports": "Q4 2009: net sales, chemical net sales, production, pre-tax income, core results per share, cash and debt"
+  },
+  {
+   "id": "OX90",
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-12 16:16 ET, after the close: counts from 2019-02-13",
+   "title": "Occidental Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465919007510/0001104659-19-007510.txt",
+   "supports": "Q4 2018: net sales, chemical net sales, production, pre-tax income, core or adjusted results per share, cash and debt"
+  },
+  {
+   "id": "OX78",
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-23 09:54 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746817000003/0000797468-17-000003.txt",
+   "supports": "history vintage FY2016 (2012-2016); the dividend; the 'why'"
+  },
+  {
+   "id": "OX77",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 12:08 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746816000017/0000797468-16-000017.txt",
+   "supports": "history vintage FY2015 (2011-2015); the dividend; the 'why'"
+  },
+  {
+   "id": "OX76",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-23 16:23 ET, after the close: counts from 2015-02-24",
+   "title": "Occidental Petroleum Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746815000003/0000797468-15-000003.txt",
+   "supports": "history vintage FY2014 (2010-2014); the dividend; the 'why'"
+  },
+  {
+   "id": "OX75",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-03-03 14:00 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746814000011/0000797468-14-000011.txt",
+   "supports": "history vintage FY2013 (2009-2013); the dividend; the 'why'"
+  },
+  {
+   "id": "OX54",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-26 14:26 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746813000011/0000797468-13-000011.txt",
+   "supports": "history vintage FY2012 (2008-2012); the dividend; the 'why'"
+  },
+  {
+   "id": "OX53",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-23 13:40 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746812000016/0000797468-12-000016.txt",
+   "supports": "history vintage FY2011 (2007-2011); the dividend; the 'why'"
+  },
+  {
+   "id": "OX52",
+   "published": "2011-02-24",
+   "filed": "accepted 2011-02-24 13:52 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746811000026/0000797468-11-000026.txt",
+   "supports": "history vintage FY2010 (2006-2010); the dividend; the 'why'"
+  },
+  {
+   "id": "OX89",
+   "published": "2018-11-06",
+   "filed": "accepted 2018-11-05 16:16 ET, after the close: counts from 2018-11-06",
+   "title": "Occidental Q3 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465918065986/0001104659-18-065986.txt",
+   "supports": "Q3 2018: net sales, chemical net sales, production, pre-tax income, core or adjusted results per share, cash and debt"
+  },
+  {
+   "id": "OX9",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-03-01 14:08 ET, during the session",
+   "title": "Occidental Petroleum Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746806000031/0000797468-06-000031.txt",
+   "supports": "rule T: 2002 against 2001 (net sales), 2004 against 2003; net sales 2001; diluted shares 2003"
+  },
+  {
+   "id": "OX19",
+   "published": "2006-07-21",
+   "filed": "accepted 2006-07-21 13:57 ET, during the session",
+   "title": "Occidental 8-K: dividend increase and 2-for-1 stock split (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000110465906048194/0001104659-06-048194.txt",
+   "supports": "the split of August 2006"
+  },
+  {
+   "id": "OX81",
+   "published": "2014-12-02",
+   "filed": "accepted 2014-12-01 16:25 ET, after the close: counts from 2014-12-02",
+   "title": "Occidental 8-K: completion of the spin-off of California Resources (Items 1.01, 2.01 and 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000079746814000082/0000797468-14-000082.txt",
+   "supports": "the distribution of 2014-11-30"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-02-14",
+   "title": "Yahoo Finance daily prices, OXY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OXY/history",
+   "supports": "close $66.57 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution from 2009-02-17 (days before 2014-12-01 as traded, with California Resources, the California oil and gas business) (days before 2016-02-25 as traded, with the California Resources shares kept at the spin-off)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2013-04-05",
+ "price_date": "2013-04-05",
+ "price": 17.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2011): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and neither its own 20-F for FY2011 nor the Q4 2012 release contains the word cloud, so the watch list is empty; shown only, no field: Libya: 'Currently, Eni’s production in Libya is flowing near pre-crisis levels' (20-F for FY2011); share buyback: 'the Board has introduced a new share buyback program' (press release of 2012-05-30); Galp Energia: 'it has concluded with Amorim Energia BV (\"Amorim Energia\") the sale of 41,462,532 shares, at the price of 14.25 euro per share, equal to 5% of the share capital of Galp Energia' (press release of 2012-07-20); Snam: 'has completed the sale of 1,013,619,522 shares of Snam S.p.A. (\"Snam\"), equal to a 30% minus one share of the voting share capital of the company, to Cassa Depositi e Prestiti' (press release of 2012-10-15); Mozambique, Area 4: 'signed an agreement in Beijing for Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of the 70% interest in Area 4, in Mozambique' (press release of 2013-03-14)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Eni 'engages in the oil and gas exploration and production, gas marketing operations, management of gas infrastructures, power generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2011): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' and CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an oil and gas producer, and neither its own 20-F for FY2011 nor the Q4 2012 release contains the word cloud, so the watch list is empty; shown only, no field: Libya: 'Currently, Eni’s production in Libya is flowing near pre-crisis levels' (20-F for FY2011); share buyback: 'the Board has introduced a new share buyback program' (press release of 2012-05-30); Galp Energia: 'it has concluded with Amorim Energia BV (\"Amorim Energia\") the sale of 41,462,532 shares, at the price of 14.25 euro per share, equal to 5% of the share capital of Galp Energia' (press release of 2012-07-20); Snam: 'has completed the sale of 1,013,619,522 shares of Snam S.p.A. (\"Snam\"), equal to a 30% minus one share of the voting share capital of the company, to Cassa Depositi e Prestiti' (press release of 2012-10-15); Mozambique, Area 4: 'signed an agreement in Beijing for Eni’s sale to CNPC of 28.57% of Eni East Africa’s shares, owner of the 70% interest in Area 4, in Mozambique' (press release of 2013-03-14). cyclical (obsolescence risk 2/5); price rich; +88% to EPP floor; model-vs-market gap -1.85; conservative 2yr -17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 9.28,
+  "epp_gap_pct": 88.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": -0.1,
+  "adj_composite": 1.75,
+  "market_composite": 3.6,
+  "adj_gap": -1.85,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -17.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.29,
+    "pe": 8.3,
+    "price": 2,
+    "desc": "EPS -50.2%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.41,
+    "pe": 9.4,
+    "price": 13,
+    "desc": "EPS +10.4%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.41,
+    "pe": 10.3,
+    "price": 15,
+    "desc": "EPS +10.4%/yr (FY03-FY12 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.83,
+    "pe": 14.6,
+    "price": 27,
+    "desc": "EPS +25.7%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.08,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -2.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -1.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 88.1,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ENI (retrospective, 2013-04-05) ✕ AVOID — Ratio B infx (88.5% downside to Bear €2 / +-14.1% upside to Bull €15) | Adj composite 1.75 vs market 3.60: gap -1.85 [OVERVALUED] | +88% above the EPP floor €9 (8x FY13E €1.16) | Conservative 2-yr case: -17.0% total (-8.5%/yr) | At 15.1x FY13E the 15% hurdle price €23 sits above the BULL case; oil-equivalent production +3.6% in Q4 2012, forward revenues +9.9% (no Q1 2013 sales guide, Q4 2012 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN44",
+   "published": "2012-04-10",
+   "title": "Eni 20-F for FY2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000005/sj0412en20f2011.htm",
+   "filed": "accepted by EDGAR 2012-04-05 17:56 Milan time, after the 17:30 close",
+   "supports": "FY2011 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN33",
+   "published": "2011-04-08",
+   "title": "Eni 20-F for FY2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143511000006/sj0411en20f10.htm",
+   "filed": "accepted by EDGAR 2011-04-07 19:33 Milan time, after the 17:30 close",
+   "supports": "FY2010 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN25",
+   "published": "2010-04-27",
+   "title": "Eni 20-F for FY2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143510000005/sj0410en20f.htm",
+   "filed": "accepted by EDGAR 2010-04-26 19:52 Milan time, after the 17:30 close",
+   "supports": "FY2009 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN17",
+   "published": "2009-05-15",
+   "title": "Eni 20-F for FY2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000006/sj0509en20f.htm",
+   "filed": "accepted by EDGAR 2009-05-14 18:55 Milan time, after the 17:30 close",
+   "supports": "FY2008 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN4",
+   "published": "2005-06-24",
+   "title": "Eni 20-F for FY2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143505000018/sj0605en20f2.htm",
+   "filed": "accepted by EDGAR 2005-06-24 16:13 Milan time, before the close",
+   "supports": "2000-2003 EPS and revenue, the last year under Italian GAAP; rule T"
+  },
+  {
+   "id": "EN41",
+   "published": "2012-02-15",
+   "title": "Eni Q4 2011 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000003/sj0212en6k.htm",
+   "filed": "dated 2012-02-15",
+   "supports": "Q4 2011 results, operating data, outlook"
+  },
+  {
+   "id": "EN45",
+   "published": "2012-04-27",
+   "title": "Eni Q1 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000007/sj0412en6k.htm",
+   "filed": "dated 2012-04-27",
+   "supports": "Q1 2012 results, operating data, outlook"
+  },
+  {
+   "id": "EN50",
+   "published": "2012-08-01",
+   "title": "Eni Q2 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000012/sj080112en6k.htm",
+   "filed": "dated 2012-08-01",
+   "supports": "Q2 2012 results, operating data, outlook"
+  },
+  {
+   "id": "EN53",
+   "published": "2012-10-30",
+   "title": "Eni Q3 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000018/sj1012en6k.htm",
+   "filed": "dated 2012-10-30",
+   "supports": "Q3 2012 results, operating data, outlook"
+  },
+  {
+   "id": "EN54",
+   "published": "2013-02-15",
+   "title": "Eni Q4 2012 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000002/sj0213en6k.htm",
+   "filed": "dated 2013-02-15",
+   "supports": "Q4 2012 results, operating data, outlook"
+  },
+  {
+   "id": "EN51",
+   "published": "2012-09-04",
+   "title": "Eni interim consolidated report at June 30, 2012 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000014/sj0812en6k.htm",
+   "filed": "6-K accepted 2012-09-04 12:34 Milan time",
+   "supports": "FY2011 with Snam as a discontinued operation"
+  },
+  {
+   "id": "EN55",
+   "published": "2013-03-15",
+   "title": "Eni, consolidated financial statements for 2012 (press release of 2013-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000003/sj0313en6k.htm",
+   "filed": "dated 2013-03-14, no hour given: used from the next trading day",
+   "supports": "FY2012 as approved by the Board"
+  },
+  {
+   "id": "EN48",
+   "published": "2012-05-31",
+   "title": "Eni, cancellation of treasury shares and buyback program (press release of 2012-05-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000008/sj053012en6k.htm",
+   "filed": "dated 2012-05-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN49",
+   "published": "2012-07-23",
+   "title": "Eni, sale of 5% of Galp Energia (press release of 2012-07-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000013/sj0712en6k.htm",
+   "filed": "dated 2012-07-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN52",
+   "published": "2012-10-16",
+   "title": "Eni, sale of an interest in Snam completed (press release of 2012-10-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143512000018/sj1012en6k.htm",
+   "filed": "dated 2012-10-15, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "EN56",
+   "published": "2013-03-15",
+   "title": "Eni, sale of an interest in Area 4, Mozambique (press release of 2013-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143513000003/sj0313en6k.htm",
+   "filed": "dated 2013-03-14, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  {
+   "id": "E0",
+   "published": "2013-04-05",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €17.46 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

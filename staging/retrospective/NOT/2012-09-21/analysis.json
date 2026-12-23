@@ -1,0 +1,265 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOT",
+ "company": "Novartis AG",
+ "as_of": "2012-09-21",
+ "price_date": "2012-09-21",
+ "price": 61.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); health care signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our patented pharmaceuticals businesses, and other key products, face, and will continue to face, important patent expirations and aggressive generic competition.' (FY2011 20-F); 'Loss of market exclusivity for one or more important products—including the loss of exclusivity on Diovan, our best-selling product, which began in the EU in 2011, and will continue in the US in 2012 and in Japan in 2013—will have a material adverse effect on our results of operations.' (FY2011 20-F)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our patented pharmaceuticals businesses, and other key products, face, and will continue to face, important patent expirations and aggressive generic competition.' (FY2011 20-F); 'Loss of market exclusivity for one or more important products—including the loss of exclusivity on Diovan, our best-selling product, which began in the EU in 2011, and will continue in the US in 2012 and in Japan in 2013—will have a material adverse effect on our results of operations.' (FY2011 20-F). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.84x; -10% to EPP floor; model-vs-market gap -0.68; conservative 2yr +19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.84,
+  "ratio_b_fmt": "0.84x",
+  "epp": 68.04,
+  "epp_gap_pct": -10.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.6,
+  "sca": 0.045,
+  "adj_composite": 1.845,
+  "market_composite": 2.52,
+  "adj_gap": -0.68,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 19.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.98,
+    "pe": 12.4,
+    "price": 37,
+    "desc": "EPS -11.3%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.8,
+    "pe": 18.8,
+    "price": 71,
+    "desc": "EPS +0.3%/yr (FY12 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.44,
+    "pe": 20.2,
+    "price": 90,
+    "desc": "EPS +8.3%/yr (FY02-FY11 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.07,
+    "pe": 21.2,
+    "price": 107,
+    "desc": "EPS +15.9%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.84,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.59,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 19.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.25,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.76,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.98,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.84,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.84,
+   "epp_gap_pct": -22.8,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.84,
+   "epp_gap_pct": -10.0,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "NVS (retrospective, 2012-09-21) ◎ ACCUMULATE — Ratio B 0.84x (39.6% downside to Bear $37 / +46.9% upside to Bull $90) | Adj composite 1.84 vs market 2.52: gap -0.68 [OVERVALUED] | -10% above the EPP floor $68 (18x FY12E $3.78) | Conservative 2-yr case: +19.1% total (+9.6%/yr) | At 16.2x FY12E the 15% hurdle price $81 sits between the BASE and BULL cases; US sales -1.8% in Q2 2012, forward revenues +0% (FY12 sales growth in constant currencies, guided); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NT3",
+   "published": "2005-01-28",
+   "filed": "2005-01-28 12:12 ET, during the session",
+   "title": "Novartis FY2004 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746905001778/a2150108z20-f.htm",
+   "supports": "selected financial data: 2000; diluted average shares 2002"
+  },
+  {
+   "id": "NT4",
+   "published": "2006-01-31",
+   "filed": "2006-01-30 16:08 ET, after the close",
+   "title": "Novartis FY2005 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746906001059/a2166684z20-f.htm",
+   "supports": "selected financial data: 2001; net sales by country 2003-2005; diluted average shares 2003"
+  },
+  {
+   "id": "NT5",
+   "published": "2007-01-31",
+   "filed": "2007-01-31 14:22 ET, during the session",
+   "title": "Novartis FY2006 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746907000510/a2175772z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT9",
+   "published": "2008-01-29",
+   "filed": "2008-01-28 16:40 ET, after the close",
+   "title": "Novartis FY2007 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746908000606/a2182117z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT14",
+   "published": "2009-01-28",
+   "filed": "2009-01-28 07:33 ET, before the open",
+   "title": "Novartis FY2008 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746909000435/a2190064z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT19",
+   "published": "2010-01-26",
+   "filed": "2010-01-26 09:27 ET, before the open",
+   "title": "Novartis FY2009 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746910000310/a2196017z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT24",
+   "published": "2011-01-27",
+   "filed": "2011-01-27 11:41 ET, during the session",
+   "title": "Novartis FY2010 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746911000325/a2201576z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT29",
+   "published": "2012-01-25",
+   "filed": "2012-01-25 10:03 ET, during the session",
+   "title": "Novartis FY2011 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000104746912000354/a2205643z20-f.htm",
+   "supports": "selected financial data, income and cash flow statements, balance sheet, net sales by division and by country, earnings per share note, risk factors, dividends"
+  },
+  {
+   "id": "NT28",
+   "published": "2012-01-25",
+   "filed": "released 2012-01-25 (dateline 'Basel, January 25, 2012'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q4 2011 results release (January 25, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036812000003/a120125-6k.htm",
+   "supports": "Q4 2011 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook"
+  },
+  {
+   "id": "NT30",
+   "published": "2012-04-24",
+   "filed": "released 2012-04-24 (dateline 'Basel, April 24, 2012'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q1 2012 results release (April 24, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036812000024/a120424-99_1.htm",
+   "supports": "Q1 2012 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036812000024/a120424-99_2.htm"
+  },
+  {
+   "id": "NT31",
+   "published": "2012-07-19",
+   "filed": "released 2012-07-19 (dateline 'Basel, July 19, 2012'); the text is read in the company's Form 6-K",
+   "title": "Novartis Q2 2012 results release (July 19, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036812000045/a120719-99_1.htm",
+   "supports": "Q2 2012 net sales, sales by region, cost of goods sold, income before taxes, earnings per share, growth in constant currencies, outlook; the statements in its financial report, https://www.sec.gov/Archives/edgar/data/1114448/000137036812000045/a120719-99_2.htm"
+  },
+  {
+   "id": "NT1",
+   "published": "2002-03-18",
+   "filed": "2002-03-18 (EDGAR gives the date alone)",
+   "title": "Novartis FY2001 Form 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1114448/000091205702010233/a2072042z20-f.htm",
+   "supports": "diluted average shares 1999-2000; the ADS split of 2000-05-11 and the ratio of one ADS to one share from 2001-05-07"
+  },
+  {
+   "id": "W0",
+   "published": "2012-09-21",
+   "title": "Yahoo Finance daily prices, NVS (New York) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NVS/history",
+   "supports": "close $61.26 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2013 after 2012 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

@@ -5146,3 +5146,211 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASE keeps the plain like-for-like rate; the "adjusted" one (IT order phasing, from 2024) is shown beside it (6 classes). The classes are fragile from September 2024: a three-year window moves 144, a five-year one 134, EPS as
   reported 47. Q1 2025 came out after the close before Good Friday, so it is dated 2025-04-22. GENAI, GLP1 read: neither applies. A later range starts from the 2026 annual results (February 2027).
 <!-- OR notes end -->
+<!-- HAL notes start -->
+  HAL (Halliburton Company, NYSE: HAL, CIK 45012), the hundred-and-thirty-third ticker, sits in `staging/retrospective/HAL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch on the SLB machinery (`build_hal.py`, `hal_engine.py.tmpl`, `retro/generators/hal/`). Prices as traded; the 2006 split is inside the window, so earlier per-share figures are halved in
+  the sheet; KBR left by a share exchange in 2007, so no price factor. EPS is GAAP diluted from continuing operations; 1998 (a loss) is excluded, so history and window start with 1999; 2002 is
+  the company's $0.445 before listed items. Recasts enter from the release that prints them (`restates`): 2006 without KBR ($2.07) on 2008-01-30, 2008 at $2.91 instead of $2.17 on 2009-04-22.
+  No guide in numbers: the last full year's EPS stands and BASE takes the latest quarter's revenue growth. Signals: revenue in and outside North America and in total, the segment and the operating
+  margin; rule T over 1997-2006 on the Energy Services Group (no KBR). The 8-Ks follow the releases by a day or more. CYCLICAL; no theme in scope; 11 later names join the anachronism list. CHEAP
+  and BUY on all 105 dates; a three-year window moves 22 classes, a five-year one none. Any HAL profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "HAL").
+  2010-2013 (209 dates, README "HAL 2010-2013", `gen_hal_2010.py`): RICH 98, CHEAP 76, FAIR 35. EPS stays GAAP ($1.28, $1.97, $3.26, $2.78 for 2009-2012: no full-year figure without items is published), so the
+  $300M Macondo charge stays in 2012 (13 classes, all in 2013) while the quarters use the company's figures without items; both margins do too, the year-ago one from Q3 2010 (`seg_prior_adj_m`, `corp_items_m`).
+  The FY2009 10-K recasts 2005 and 2006 ($2.01, $2.04); 1999 leaves the window on 2010-01-28. The last full year's EPS as anchor flips CHEAP to RICH in a week in January 2010; a three-year window moves 35 classes, a
+  five-year one 23. Dividend $0.125 from 2013-04-23. CLOUD read: does not apply. SandCastle, PermStim and Battle Red join the anachronism list. A later range starts with the Q4 2013 release (January 2014).
+  2014-2017 (208 dates, README "HAL 2014-2017", `gen_hal_2014.py`): RICH 152, CHEAP 38, FAIR 18. From the Q4 2013 release the company publishes full years without items and the section's rule uses them ($3.00, $3.15, $4.02,
+  $1.56 for 2012-2015; 72 classes against the reported figures). 2016 is a loss on that figure too ($(0.02)), so it leaves the history and the window (`eps_excluded`) and 2015's $1.56 stays the anchor through 2017. The year-ago
+  quarter without items comes from its own release where no table prints it. The Baker Hughes purchase (2014-11-18 to 2016-05-04), an operational update and a guide for one quarter's EPS are display only (`notes`, `quarter_guide`).
+  2018-2021 (209 dates, README "HAL 2018-2021", `gen_hal_2018.py`): RICH 123, CHEAP 61, FAIR 25. Full years stay the company's figures without items: $1.22, $1.90, $1.24, $0.65 for 2017-2020, though 2017, 2019 and 2020 are losses as
+  reported (107 classes against the reported figures). 2016 stays out: the Q4 2017 release repeats $(0.02). The 2018 revenue standard recasts nothing; Q3 and Q4 2017 operating income is $8M and $4M higher in the 2018 releases (`RECAST`).
+  Dividend $0.045 from 2020-07-24 (the 10-Q). A three-year window moves 84 classes, a five-year one 80, the last four quarters' EPS 62. EV and CRYPTO read: neither applies. EarthStar, InnerVue and ExpressFiber join the anachronism list.
+  2022-2026 (259 dates to 2026-12-18, README "HAL 2022-2026", `gen_hal_2022.py`): CHEAP 168, RICH 50, FAIR 41. Full years stay the company's figures without items: $1.08, $2.15, $3.13, $2.99, $2.42 for 2021-2025 (113 classes against the
+  reported figures). 2016 stays out until the FY2026 figures. The 10-Ks have no five-year table; the software upgrade (SAP S4) stays in, as the company keeps it. Dividend $0.12, $0.16 and $0.17 from the Q4 releases of 2022, 2023 and 2024.
+  A three-year window moves 153 classes, a five-year one 101. The early outlook for 2027 (Q3 2026) is display only. GENAI and GLP1 read: neither applies. StrataStar, Hedron, Octiv, Sensori and HyperSteer join the anachronism list.
+<!-- HAL notes end -->
+<!-- OXY notes start -->
+  OXY (Occidental Petroleum Corporation, NYSE: OXY, CIK 797468), the hundred-and-thirty-fourth ticker, sits in `staging/retrospective/OXY`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused). Its builder is `retro/build_oxy.py` (the COP builder), its sheet comes from
+  `retro/generators/oxy/gen_oxy.py`. The 2-for-1 split of August 2006 lies inside the window; two later Yahoo factors are undone and named in no model.
+  EPS is the company's per-share figure without significant items (core results: only one-offs on its lists). The history and P/E window start with
+  FY1999 (1997 and 1998 fail the one-off tests, dollars only). 1999's $0.345 is the largest call: 18 classes if excluded, 57 on a later dollar figure.
+  FY08's $8.95 anchors 2009. No guide is an input: the filed remarks' production and chemical earnings outlooks are display only; BASE takes net
+  sales growth (44 classes on production). Signals: production, chemical net sales, net sales, core EPS, pre-tax margin. DURABLE. RICH 52, CHEAP 40,
+  FAIR 13. Next: Q4 2009 and the FY2009 10-K; FY1999 leaves the ten years then, which moves BULL, XBULL and the window's top.
+  Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates, README "OXY 2010-2013", `gen_oxy_2010.py`): RICH 155, FAIR 44, CHEAP 10. FY1999 left the history with the Q4 2009 release. Core EPS $3.78 (2009, $3.92 without
+  Argentina from 2011-01-26), $5.72, $8.39, $7.09; no year excluded, no date refused. 2009's trough stands as 2010's earnings (52 RICH dates at 20-26x). A five-year P/E window moves 87 classes,
+  GAAP EPS 27. Sales and projects are text (`deals`) until a filing restates the figures or the next 10-K. CLOUD read: out of scope. Next: the Q4 2013 release (2014-01-30), the FY2013 10-K
+  (2014-03-03), the strategic review's separations, the Yahoo factor of 2014-12-01 (the builder refuses dates from there until it is encoded) and the themes from 2015.
+  2014-2017 (208 dates from 2014-01-10, README "OXY 2014-2017", `gen_oxy_2014.py`): RICH 207, FAIR 1. California Resources (2014-12-01, Yahoo 1.042) and the shares kept (2016-02-25, 1.0017) are `distributions`: prices stay
+  as traded, and EPS and net sales leave California from the Q4 2014 release. Core EPS $6.95 (2013, then $5.76), $4.83, $0.12; 2016 is a core loss, $(1.01), and excluded. The $0.12 stays by the rule and is the current EPS on
+  100 dates (489-646x, RICH by construction; 31 classes if left out, 46 on a mean, 72 on GAAP). ENERGY_TRANSITION on the watch list from 2015-12-18; ECOMMERCE, STREAMING and CLOUD out of scope. DURABLE. Next: the Q4 2017
+  release and the FY2017 10-K (the tax law of December 2017), EV and CRYPTO.
+  2018-2021 (209 dates, README "OXY 2018-2021", `gen_oxy_2018.py`): CHEAP 126, RICH 51, FAIR 32. Core or adjusted EPS $0.89 (2017), $5.01, $1.45 (2019, GAAP $(1.22)); 2020 is a loss on the company's own $(3.91) and excluded, so
+  $1.45 stands from 2020-02-28 to the end of 2021. From Q3 2019 the company's list also leaves out marks to market (25 classes if 2019 is left out, 6 at $1.60 with them in). FY2015's $0.12 keeps XBULL extreme (34 classes without it). Production
+  is that of continuing operations from Q3 2019. Anadarko, its financing, the sales and the warrants of 2020-08-03 (no Yahoo factor) are text. Dividend $0.11 (2020-05-06), then $0.01. EV and CRYPTO out of scope, ENERGY_TRANSITION on the
+  watch list, DURABLE. Next: the Q4 2021 release and the FY2021 10-K (a positive 2021 ends FY2019's stand), GENAI and GLP1.
+  2022-2026 (259 dates to 2026-12-18, README "OXY 2022-2026", `gen_oxy_2022.py`): CHEAP 199, RICH 37, FAIR 23; the last date is RICH, AVOID. Adjusted EPS $2.55 (2021), $9.35, $3.70, $3.46, $2.21, all profits; 2025 is restated to $1.67 without
+  OxyChem from 2026-05-06 (a print's `recast`; 16 classes if not). OxyChem, sold on 2026-01-02, leaves the figures with the Q4 2025 release: the chemical signal is n/r (BASE) on 44 dates. The Q4 2022 release repeats 2020's net sales in its 2021 columns;
+  the year-ago quarter comes from the Q4 2021 release. CrownRock (2024-08-01) is text until the Q3 2024 print. GAAP EPS moves 147 classes, a five-year window 84, FY2015's $0.12 left out 48. GENAI and GLP1 out of scope, ENERGY_TRANSITION on the watch
+  list, DURABLE. The section across all years is in FINDINGS.md (hindsight). Next: the Q4 2026 release and the FY2026 10-K.
+<!-- OXY notes end -->
+<!-- VLO notes start -->
+  VLO (Valero Energy Corporation, NYSE: VLO, CIK 1035002), the hundred-and-thirty-fifth ticker, sits in `staging/retrospective/VLO` (2008-01-04 to
+  2009-12-31, 105 dates, none refused; CHEAP 104, FAIR 1, tier BUY on all). Today's registrant trades from 1997-08-01, before the first P/E window starts.
+  EPS is the company's own figure without special items where a filing gives the year (1998 $1.14 and 2003 $5.14 before the splits, 2004 $6.66,
+  2005 $6.76, 2006 $8.30 then $8.02, 2007 $7.79, 2008 $5.42), GAAP otherwise. Two splits (2004-10-08, 2005-12-16) halve what was published before
+  each; undo Yahoo's 2013 factor and keep it out of every fact and model. No guide of a year in numbers: the last year's EPS stands and BASE is the
+  latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
+  throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
+  its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
+  refuses dates after 2026-12-18, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  every outcome.json are hindsight.
+  2010-2013 (209 dates to 2013-12-31, none refused; RICH 99, CHEAP 85, FAIR 25): FY2009 is a loss on the company's own figure ($0.10) and excluded with its days
+  from 2010-01-28, so 2008's republished $5.35 stands until FY10's $1.62 (2011-01-27); 2010-2012 are GAAP ($1.62, $3.69, $3.75), no filing giving a figure without their items.
+  Delaware City and Paulsboro leave the recast years as each filing prints them. The retail business (CST Brands) is a `distributions` record of 2013-05-02:
+  prices as traded, and EPS and revenue to 2012 still hold it, because Valero recast nothing. CLOUD is out of scope. The Q3 2012 release met a closed
+  exchange (2012-10-30) and counts from the 31st. The 10-Ks' price tables from 2009 give closes, not intraday extremes. The class follows the EPS anchor.
+  2014-2017 (208 dates to 2017-12-29, none refused; RICH 201, FAIR 6, CHEAP 1): FY2013-FY2016 are the company's figures without special items from each Q4 release ($4.42, then
+  $4.41; $6.68; $9.24; $3.72). The Aruba refinery leaves 2010-2012 with the FY2014 10-K of 2015-02-26 ($2.07, $4.11, $5.61, GAAP); 2009 stays out. BASE is negative from the Q3 2014
+  to the Q3 2016 print, because revenue follows the oil price. ENERGY_TRANSITION is on the watch list from 2015-12-18 (its scope names refining; text only); ECOMMERCE and STREAMING are
+  out of scope. Inventory write-downs stay in the pre-tax margin and out of EPS. The VLP segment (2017) is text until a 10-K gives a year with it. Start the build on 2014-01-06.
+  2018-2021 (209 dates to 2021-12-31, none refused; RICH 172, CHEAP 30, FAIR 7): 2017-2019 are the company's figures without special items ($4.96, without the tax-law benefit; $7.37, then $7.55 from 2020-01-30;
+  $5.70). FY2020 is a loss on the company's own figure ($3.12) and excluded from 2021-01-28, so 2019's $5.70 stands through 2021. The 23 CHEAP dates from 2021-07-30 are an artefact: BASE takes a quarter's +167% and +87% revenue
+  rebound. 2008 leaves with the FY2018 10-K, 2009 with FY2019's. VLP has no revenue from customers, so no bridge line; renewable diesel has one from the FY2019 10-K. ENERGY_TRANSITION is not re-filed after 2020-08-31. EV is on the
+  watch list from the FY2020 10-K (2021-02-23), CRYPTO out of scope. The 8-K of 2020-04-13 gives Q1 2020 in dollars only and feeds nothing.
+  2022-2026 (259 dates to 2026-12-18, the last complete week, none refused; RICH 141, CHEAP 108, FAIR 10; last date RICH, AVOID): the company's figures without special items, $2.81, $29.16, $24.90 (then $24.96 from 2025-01-30), $8.48,
+  $10.61. FY2020 never returns: no filing gives it a profit. The class turns with the last full year's EPS (CHEAP from 2023-01-27, RICH from 2025-01-31); on the four latest quarters 84 classes would differ, the last date among them. From
+  the FY2021 10-K each vintage has three years of its own. The 2025 impairment of the California refineries is out of EPS and in the Q1 2025 margin; Benicia's end and the agreed Houston purchase are text. GENAI and GLP1 are out of scope (the 10-Ks
+  from FY2023 name artificial intelligence as a user of electricity). ENERGY_TRANSITION and EV stay on the watch list. The series is complete: 990 dates from 2008-01-04, closed in FINDINGS.md; an extension starts with the Q4 2026 release.
+<!-- VLO notes end -->
+<!-- MPC notes start -->
+  MPC (Marathon Petroleum Corporation, NYSE: MPC, CIK 1510295), the hundred-and-thirty-sixth ticker, sits in `staging/retrospective/MPC`
+  (2011-09-23 to 2013-12-31, 120 dates: RICH 82, FAIR 21, CHEAP 17; 194 earlier weekly dates from 2008 refused, see its GATE.md). Spun off from
+  Marathon Oil; regular-way trading from 2011-07-01 (when-issued days not read). The first date rests on the S-4 of 2011-09-21, whose selected data
+  prints 2006-2010 EPS on the distributed shares; the Form 10's pro forma EPS is unused. EPS is the company's adjusted figure once published for a
+  whole year (2010 $1.87, 2011 $6.72, 2012 $9.79), GAAP before. No guide in numbers: the last year's EPS stands and BASE is the latest quarter's
+  reported revenue growth. The 2009 trough sets BEAR (-63%/yr): leaving 2006-2009 out moves 91 classes. The Galveston Bay purchase is in 2013's
+  growth as reported (15 classes). Yahoo's 2015 split is undone by the builder and named in no model; encode it for 2014-2017. CYCLICAL. Keep
+  Marathon Oil's facts and prices out. Method, checks and calls: retro/README.md, "MPC". FINDINGS.md and every outcome.json are hindsight.
+  2014-2017 (2014-01-10 to 2017-12-29, 208 dates: RICH 190, FAIR 18; none refused), built by `gen_mpc_1417.py`: the two-for-one split of 2015-06-11
+  is a `splits` record and halves every per-share fact published before it; EPS is adjusted for 2013 ($6.84) and GAAP from 2014 ($4.39, $5.26,
+  $2.21 on the split basis), because no later release publishes an adjusted figure; Hess's retail operations and MarkWest are in the growth rates
+  as reported (0 classes). Leaving 2006-2009 out moves 116 classes. ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE is read as
+  out of scope. Details: retro/README.md, "MPC 2014-2017".
+  2018-2021 (2018-01-05 to 2021-12-31, 209 dates: CHEAP 119, RICH 60, FAIR 30; none refused), built by `gen_mpc_1821.py`: 2017 GAAP $6.70 with the tax
+  law's $2.93 in it (52 classes), 2018 $5.28 then adjusted $6.78 and 2019 adjusted $4.94 from 2020-01-29, 2020 a loss on both figures and left out, so
+  $4.94 stands to the end. BASE is reported revenue growth, with Andeavor (from Q4 2018) and 2021's rebound in it (+144%/yr): read the CHEAP dates of
+  2019 and late 2021 with care. Speedway is discontinued from 2020-11-02 and sold 2021-05-14 (volumes n/r). EV is on the watch list from 2020-01-03.
+  Never build a weekly range across the end of 2013. Details: retro/README.md, "MPC 2018-2021".
+  2022-2026 (2022-01-07 to 2026-12-18, 259 dates: RICH 150, CHEAP 108, FAIR 1; none refused; the last range), built by `gen_mpc_2226.py`: adjusted EPS in every
+  year from 2021 ($2.45 without the Speedway gain, GAAP $15.24: 62 classes; then $26.16, $23.63, $9.51, $10.70), 2020 still left out. No guide, so the class
+  follows the age of last year's EPS: RICH in 2022 on $2.45, CHEAP in 2023-2024 on the best two years, RICH since February 2025. Speedway volumes n/r on every
+  date; a renewable diesel segment from Q4 2024; GENAI and GLP1 out of scope. Last date: RICH, AVOID. Details: retro/README.md, "MPC 2022-2026".
+<!-- MPC notes end -->
+<!-- ENI notes start -->
+  ENI (Eni S.p.A., Borsa Italiana: ENI, Yahoo ENI.MI, euros, CIK 1002242), the hundred-and-thirty-seventh ticker, sits in `staging/retrospective/ENI`
+  (2008-01-04 to 2009-12-30, 105 dates, none refused): the CVX rules on Milan trading days (`build_eni.py`, `eni_engine.py.tmpl`, `retro/generators/eni/`).
+  A release counts from its own dateline, not from the 6-K that collects it; five Friday releases meet that day's close on the company's own words. The FY2001 20-F is
+  on paper at EDGAR and read from a university archive. EPS is reported net profit per share: the adjusted figure also removes inventory holding gains, which
+  recur. Ten years across Italian GAAP (to 2003) and IFRS, as Eni prints them; no year excluded (2001 holds a €1,994M disposal gain). No guide of
+  earnings, sales or margin: the last full year stands, BASE is the quarter's reported sales growth, production outlooks are text. Signals: production, natural
+  gas sales, revenue, refining throughputs, pre-tax margin. CYCLICAL, no live theme; CHEAP 80, RICH 17, FAIR 8. Adjusted EPS moves 15 classes, IFRS
+  years only 16, BASE on production 23. The firewall needs the link `retro/.cache/ENI.json` to ENI.MI.json. The builder refuses events, splits, renames and
+  other live themes until encoded. `eni_signal_model.py` is a 2026 analysis, never an input (retro/README.md, "ENI").
+  2010-2013 (209 dates to 2013-12-30, none refused; `gen_eni_2010.py`): from the Q2 2012 release Snam is a discontinued operation, and sales, margins and EPS are those of
+  continuing operations (FY2012 €1.16; €2.15 in total, 1 class). The Board's March statements change the Q4 releases' year (`recasts`; FY2009 €1.27 to €1.21). Production
+  growth is the company's row net of new gas conversion rates. Matters are text only; CLOUD is out of scope. RICH 121, FAIR 71, CHEAP 17: the EPS anchor falls in
+  February 2010 and February 2013. BASE on production moves 83 classes, adjusted EPS 49. The next session needs readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION.
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_eni_2014.py`): FY2014 (special items above the profit), FY2015 and FY2016 (losses) are excluded, so earnings
+  of 2013 or 2014 anchor every date from 2014-02-14: €1.42, €0.96 once Saipem and Versalis are discontinued, €0.48 from the 20-F for FY2016, on whose figures FY2014 passes the
+  test and returns (41 classes: 35 CHEAP, 6 FAIR if it stayed out). RICH on all 208 dates, AVOID on all. Exploration on the successful-effort method from 2016.
+  ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE and STREAMING are out of scope. The builder stops when an excluded year would leave the ten. Next: EV,
+  CRYPTO and the energy transition's market-pricing date.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-30, none refused; `gen_eni_2018.py`): FY2019 (€0.04, special items above the profit) and FY2020 (a loss with and without them) are excluded, so FY2018's €1.15 anchors
+  2019-03-15 to the end of 2021. FY2015 stays out: two rows of the 20-F for FY2017 would leave a derived €0.01 (59 classes). RICH 143, CHEAP 53, FAIR 13; CHEAP from 2021-02-19, on sales growth of up to +99.8% in BASE from
+  2021-07-30 (an artefact of the no-guide rule). Refining throughputs of Q1 and Q2 2020 are the releases' comparison without ADNOC Refining (14 classes). From 2020-07-31 the dividend is the €0.36 floor, from 2021-07-30 €0.86, each
+  stated by a release. EV is on the watch list from 2020-01-03, CRYPTO out of scope, ENERGY_TRANSITION not re-filed. From the FY2025 history an excluded year (2015) leaves the ten: the builder stops there.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_eni_2022.py`): FY2021 to FY2025 pass the one-off test (FY2024 nearest: items 89% of the profit, 1 class) and FY2015 leaves the ten years with the FY2025 history.
+  CHEAP 111 (all of 2022 and 2023), FAIR 34, RICH 114 (one date in April 2024, then every date from 2024-10-25); the last date is RICH, AVOID. The company's adjusted EPS moves 105 classes, mostly away from RICH. On 51 dates of 2023-2024 the history has no two-year run and XBULL
+  is BULL's rate (`eni2_engine.py.tmpl`). The dividend changes with each May meeting's resolution; the €0.46 extraordinary one of 2026 is no part of it. From the Q1 2026 release Plenitude is a discontinued operation, while FY2025's EPS stands with
+  it. GENAI and GLP1 are out of scope. The Q4 2026 release will restate FY2025 without Plenitude, a loss on nine months' figures: decide its exclusion then.
+<!-- ENI notes end -->
+<!-- SHEL notes start -->
+  SHEL (Royal Dutch Shell plc, Class A ADR, NYSE: RDS.A on these dates; CIK 1306965, before 2005 Royal Dutch Petroleum, CIK 85486), the
+  hundred-and-thirty-eighth ticker, sits in `staging/retrospective/SHEL` (2008-01-04 to 2009-12-31, 105 dates, none refused). SHEL is the series
+  key only; models print `LISTED_SYMBOL`. Every per-share fact is on the ADR (two ordinary shares; one Royal Dutch New York share), and the 20-Fs'
+  New York price tables prove Yahoo's closes on both sides of the unification. The CVX machinery (`build_shel.py`, `shel_engine.py.tmpl`,
+  `retro/generators/shel/`). EPS is diluted from continuing operations: US GAAP 1999-2003, IFRS from 2004; 1999 and 2000 are 60% of the Group's
+  dollars over Royal Dutch's shares; 1998 is excluded, so history and window start in 1999. Current-cost-of-supplies EPS and identified items are
+  shown only. No numeric guide: the last full year's EPS stands and BASE takes the quarter's revenue growth. Dividend: the latest declaration x 4.
+  DURABLE (the 20-Fs' wording), no live theme. CHEAP and BUY on all 105 dates, resting on the long window: five years of prices, or IFRS years
+  only, would move 39-40 classes. Three later names in the anachronism list. **2010-2013** (`gen_shel_2010.py`, 209 dates to
+  2013-12-31, none refused): same encodings. EPS $4.08, $6.56, $9.94, $8.48. The history is cut to ten years at each Q4 release (1999 left on 2010-02-04).
+  2012 stays as first reported (the revised IAS 19 restates only quarters). Deals are text only (`company_matters`); CLOUD out of scope.
+  CHEAP 132, RICH 53, FAIR 24: BASE follows one quarter's revenue growth and often sets BULL too; IFRS years only would move 109 classes.
+  For 2014-2017 see the end of the README part "SHEL 2010-2013".
+  **2014-2017** (`gen_shel_2014.py`, 208 dates, 2014-01-10 to 2017-12-29, none refused): same encodings. EPS $5.20, $4.72, FY2015 excluded as distorted
+  ($6.8B of identified items against $1.9B of income), $1.16. 2012 is $8.52 from 2014-01-30 (revised IAS 19). The Q4 2014 release was corrected on 2015-01-30 and
+  2015-02-02 (`corrected` in the print). BG and the other deals are text only; ENERGY_TRANSITION on the watch list from 2015-12-18, ECOMMERCE and STREAMING out of
+  scope. RICH and AVOID on all 208 dates: the EPS history falls, so BULL lies below the price. Excluding 2016 too would move 24 classes. Build in one --weekly call (a
+  build by calendar year adds 2014-12-31). For 2018-2021 see the end of the README part "SHEL 2014-2017".
+  **2018-2021** (`gen_shel_2018.py`, 209 dates, 2018-01-05 to 2021-12-31, none refused): same encodings. EPS $3.12, $5.60, $3.90; FY2020 excluded as a loss (the company's
+  $1.24 is on the current-cost basis; taking it would move 29 classes), 2015 still out. Contracts reported net from 2020 cut that year's revenue growth, kept as reported (8 classes). The Q2 2019
+  report was filed after the close on 2019-08-02 and counts from 2019-08-05. EV on the watch list from 2020-01-03, CRYPTO out, nothing re-filed on 2020-08-31. CHEAP 104, RICH 72, FAIR 33, and fragile:
+  the CHEAP and BUY from 2021-07-30 is BASE at +84%/yr on one rebound quarter. Build in one
+  --weekly call. Scoring adds the $0.48 dividend of 2022-02-17 that Yahoo lacks (`add_unlisted_dividend`). For 2022-2026 see the end of the README part "SHEL 2018-2021".
+  **2022-2026** (`gen_shel_2022.py`, 259 dates, 2022-01-07 to 2026-12-18, none refused; the last range): same encodings. Shell plc from 2022-01-24, symbol SHEL from 2022-02-01 (`company_names`, `listings`).
+  EPS $5.14, $11.42, $5.70, $5.06, $6.00, none excluded; 2020 stays out, 2015 leaves with FY2025. Oil products sales have no total from the Q1 2024 release: "n/r", BASE, `shel2_engine.py.tmpl` (138 dates; Marketing volumes instead would move 6
+  classes, the last date's among them). 2025-05-02 is a release day (public before the open). ARC Resources and other deals are text only; GENAI and GLP1 out of scope. CHEAP 137, FAIR 88, RICH 34:
+  firm in 2022-2023, fragile from 2024. Last date CHEAP and ACCUMULATE. Build in one --weekly call; FINDINGS.md closes with the section across all years.
+<!-- SHEL notes end -->
+<!-- NOT notes start -->
+  NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
+  `staging/retrospective/NOT` (2008-01-04 to 2026-12-18): 990 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
+  (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
+  adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
+  year's EPS stands and BASE is the latest quarter's growth in local currencies. History and P/E window from 1999, the first year in dollars.
+  Releases count from their own dateline, not the later 6-K. DURABLE, no live theme; 41 later product names in the anachronism list. CHEAP 88, FAIR 12,
+  RICH 5; a five-year P/E window moves 35 classes, the largest call. For the firewall, link `retro/.cache/NOT.json` to `NVS.json` first
+  (retro/README.md, "NOT"). FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (`gen_not_2010.py`, 209 dates; the counts above are 2008-2009's): EPS $3.69, $4.26, $3.78, $3.89 as reported, core EPS shown only. Sales "in line
+  with" the year before are a figure, 0% (2012, and 2013 to the Q1 release); other outlooks are words. Alcon (from 2010-08-25) stays in growth. The Q2-Q4 2011
+  releases print no regions: both signals "n/r", scored BASE. IAS 19 restates the 2012 quarters only. CLOUD out of scope. CHEAP 128, FAIR 1, RICH 80;
+  core EPS moves 44 classes, a five-year window 41.
+  2014-2017 (`gen_not_2014.py`, 208 dates): EPS $3.70, $4.31, $2.88, $2.80 as reported, continuing operations. IAS 19 restates 2011-2012 (FY2013 20-F); Vaccines, OTC
+  and Animal Health leave the prints with the Q2 2014 release and 2010-2013 with the FY2014 20-F. "Broadly in line with" is 0% (2016, 2017). The FY2016 statements are
+  in the annual report 6-K (NT55). ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH and AVOID on all 208 dates; only the Group's total EPS, with the 2015
+  disposal gains, moves classes (52).
+  2018-2021 (`gen_not_2018.py`, 209 dates): EPS $3.25, $5.38, $3.08, $3.52 as reported, continuing operations. 2018 keeps the $5.7 billion gain on the GSK joint venture (below the one-off
+  test's limit of 2). The Alcon spin-off (2019-04-09) is a `distributions` record: prices as traded, Yahoo's factor undone. Alcon leaves the prints with the Q1 2019 release and 2015-2018
+  with the FY2019 20-F. All outlooks in words from 2018-01-25. EV and CRYPTO out of scope; the Roche share sale adds nothing before a results release holds it. RICH 167, CHEAP 33, FAIR 9:
+  every CHEAP and FAIR date is in 2019-04-12 to 2020-01-24 and turns RICH without the joint-venture gain.
+  2022-2026 (`gen_not_2022.py`, 259 dates): 2021 ($10.63) is excluded, as the $14.6 billion gain on the Roche shares exceeds the year's income without it: 2020's $3.52 stands for 2022, then $3.17, $4.10,
+  $5.87, $7.15 as reported. The Sandoz spin-off (2023-10-04) is a `distributions` record with a null `yahoo_ratio` (Yahoo lists no factor, closes as traded). Sandoz leaves the prints with the Q3 2023
+  release and 2021-2022 with the FY2023 20-F; from then the bridge uses therapeutic areas. All outlooks in words. The Q4 2024 release came on a Friday before the open, so 2025-01-31 uses it. GENAI and GLP1
+  out of scope. RICH 178, FAIR 44, CHEAP 37 (CHEAP only in 2025); 2021 kept as reported moves 86 classes, 2018 without its gain 48. For scoring alone, `fetch_prices` adds the Sandoz distribution
+  ($5.304 per ADS) that Yahoo leaves out.
+<!-- NOT notes end -->
+<!-- RHO notes start -->
+  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2026. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
+  of the annual reports, reprinted releases (worldpharmanews.com, pharmanews.eu, swiss-press.com), two files of assets.cwp.roche.com, tender offer exhibits on EDGAR. Never assets.roche.com (ai-train=no),
+  annualreports.com's PDFs or yumpu.com. Refused: 2008-04-18 to 07-18 (Q1 2008 sales not reached) and 2009-07-24 to 10-09 (H1 2009 results not reached); the gate is `unreached_prints` in the sheet.
+  EPS is diluted before the one-offs the company lists, amortisation kept: CHF 9.03, 11.16, 10.28 for 2006-2008, ten years back to 1997; Core EPS is not used. BASE is the latest growth in local currencies,
+  for the months of the year so far, as every outlook is words. Results stand at the last ones reached, named so. CHEAP and BUY on all 79; no single call moves a class, a three-year window with every
+  signal at BEAR and BASE at 0% moves 34. The bearer share's premium over the non-voting line (55% to 82% in 1997-2002) lifts the medians. Yahoo scales closes before 2000-06-08 by 0.97275 (Givaudan) without
+  listing it, and repeats closes on holidays: `load_series` in the builder corrects both.
+  2010-2013: 209 dates, none refused (README "RHO 2010-2013", `gen_rho_2010.py`). The company drops EPS "before exceptional items" after 2009: EPS is Core EPS with the amortisation column of its own table put back,
+  CHF 11.81, 12.30, 11.90, 13.21 for 2009-2012; 2012 restated to 13.08 on 2013-03-21 (IAS 19). CLOUD read, does not apply. CHEAP on all 209, BUY on 208. The class rests on the ten-year window: a five-year one moves 100
+  dates, EPS as reported 34, the non-voting line 12, impairments kept 7. New sources: vanslingerlandt.com (finance reports), marktpuls.ch, assets.cwp.roche.com/imported/en/med-cor-DATE-e.pdf (from 2011, figures only).
+  2014-2017: 208 dates, none refused (README "RHO 2014-2017", `gen_rho_2014.py`). EPS as before: CHF 13.88, 13.75, 12.51, 13.49 for 2013-2016. The half-year 2015 results stand at the full year 2014: the release gives no
+  amortisation and the report was not reached. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read, none applies. CHEAP on 11, FAIR on 10, RICH on 187 (every date from 2015-02-20): the high multiples of 2004-2007 leave the
+  window, the price does not move much. A five-year window moves 21 dates, EPS as reported 21, the non-voting line 21, Core EPS 14. New source: www.roche.com's releases (from 2016 on).
+  2018-2021: 209 dates, none refused (README "RHO 2018-2021", `gen_rho_2018.py`). EPS as before: CHF 13.99, 16.86, 18.57, 17.70 for 2017-2020; the lower US tax stays in. The half-year 2019 results stand at the full year 2018 (report not
+  reached). Six themes read (EV and CRYPTO new), none applies. The repurchase from Novartis (4 November 2021) is text only: no share count of the range leaves the shares out. CHEAP on 4, FAIR on 32, RICH on 173 (every date from
+  2020-04-03). The 36 dates off RICH sit near the median and most changes of basis move them; a five-year window moves 83, to spring 2020. The Finance and Half-Year Reports are on assets.cwp.roche.com (search limited to that host).
+  2022-2026: 207 dates, 52 refused (README "RHO 2022-2026", `gen_rho_2022.py`): 2024-02-02 to 2025-01-24, because the amortisation of 2023 is in no permitted document before the Finance Report 2024. EPS as before: CHF 18.25, 19.25, 17.74, 17.90,
+  18.77 for 2021-2025. Eight themes read (GENAI and GLP1 new), none applies. CHEAP on 61, FAIR on 5, RICH on 141 (every date from 2025-11-14). The CHEAP dates rest on impairments staying out of EPS (as reported 62 classes move). The repurchase enters the count
+  with the 2022 results. Yahoo's 10.799 of March 2026 is right: CHF 9.80 and CHF 0.999 of par value repaid. New sources: otcmarkets.com and via.ritzau.dk (the company's own files), pdf.dfcfw.com. Complete to 2026-12-18.
+<!-- RHO notes end -->
