@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMZN",
+ "company": "Amazon.com, Inc.",
+ "as_of": "2015-03-13",
+ "price_date": "2015-03-13",
+ "price": 370.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online retail signals with Amazon.com's rule-T thresholds; the P/E window over ten years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amazon.com opened its virtual doors on the World Wide Web in July 1995. We seek to be Earth’s most customer-centric company.' 'In each of our two geographic segments, we serve our primary customer sets, consisting of consumers, sellers, enterprises, and content creators.' 'Our businesses are rapidly evolving and intensely competitive, and we have many competitors in different industries, including retail, e-commerce services, digital content and electronic devices, and web and infrastructure computing services.' 'The Internet facilitates competitive entry and comparison shopping, and increased competition may reduce our sales and profits.' (FY2014 10-K); no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'). In the FY2014 10-K, 'We serve developers and enterprises of all sizes through AWS, which provides access to technology infrastructure that enables virtually any type of business.' puts the company on the side that sells the cloud service; 'We serve consumers through our retail websites and focus on selection, price, and convenience.' puts it on the side of online retail, which displaces physical retail. So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Amazon.com opened its virtual doors on the World Wide Web in July 1995. We seek to be Earth’s most customer-centric company.' 'In each of our two geographic segments, we serve our primary customer sets, consisting of consumers, sellers, enterprises, and content creators.' 'Our businesses are rapidly evolving and intensely competitive, and we have many competitors in different industries, including retail, e-commerce services, digital content and electronic devices, and web and infrastructure computing services.' 'The Internet facilitates competitive entry and comparison shopping, and increased competition may reduce our sales and profits.' (FY2014 10-K); no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'). In the FY2014 10-K, 'We serve developers and enterprises of all sizes through AWS, which provides access to technology infrastructure that enables virtually any type of business.' puts the company on the side that sells the cloud service; 'We serve consumers through our retail websites and focus on selection, price, and convenience.' puts it on the side of online retail, which displaces physical retail. So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +1396% to EPP floor; model-vs-market gap -1.39; conservative 2yr -88%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 24.78,
+  "epp_gap_pct": 1395.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.35,
+  "sca": -0.1,
+  "adj_composite": 1.95,
+  "market_composite": 3.34,
+  "adj_gap": -1.39,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -88.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.17,
+    "pe": 38.1,
+    "price": 6.48,
+    "desc": "EPS -45.8%/yr (worst year FY05-FY13 ex-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.71,
+    "pe": 63.0,
+    "price": 44.73,
+    "desc": "EPS +10.1%/yr (Q1 2015 guide YoY + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 0.71,
+    "pe": 131.0,
+    "price": 93.01,
+    "desc": "EPS +10.1%/yr (FY05-FY13 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.95,
+    "pe": 462.3,
+    "price": 901.49,
+    "desc": "EPS +82.0%/yr (best 2-yr run FY05-FY13 ex-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1295.8,
+   "adj_gap": -1.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 1395.5,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -88.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMZN (retrospective, 2015-03-13) ✕ AVOID — Ratio B infx (98.3% downside to Bear $6.48 / -74.9% upside to Bull $93.01) | Adj composite 1.95 vs market 3.34: gap -1.39 [OVERVALUED] | +1395% above the EPP floor $24.78 (42x FY15E $0.59) | Conservative 2-yr case: -88.3% total (-44.1%/yr) | At 628.1x FY15E the 15% hurdle price $490.09 sits above the BULL case; revenue +14.6% YoY in Q4 2014, forward revenues +5.9-16% (Q1 2015 net sales guide (Q4 2014 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMZ55",
+   "published": "2015-01-30",
+   "filed": "accepted 2015-01-29 19:38 ET, after the close: counts from 2015-01-30",
+   "title": "Amazon.com FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872415000006/0001018724-15-000006.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "AMZ54",
+   "published": "2014-01-31",
+   "filed": "accepted 2014-01-30 21:52 ET, after the close: counts from 2014-01-31",
+   "title": "Amazon.com FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872414000006/0001018724-14-000006.txt",
+   "supports": "history vintage FY2013; the 'why'"
+  },
+  {
+   "id": "AMZ37",
+   "published": "2013-01-30",
+   "filed": "accepted 2013-01-29 19:13 ET, after the close: counts from 2013-01-30",
+   "title": "Amazon.com FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/0001193125-13-028520.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "AMZ36",
+   "published": "2012-02-01",
+   "filed": "accepted 2012-01-31 21:58 ET, after the close: counts from 2012-02-01",
+   "title": "Amazon.com FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312512032846/0001193125-12-032846.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "AMZ35",
+   "published": "2011-01-28",
+   "filed": "accepted 2011-01-27 20:08 ET, after the close: counts from 2011-01-28",
+   "title": "Amazon.com FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312511016253/0001193125-11-016253.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "AMZ34",
+   "published": "2010-01-29",
+   "filed": "accepted 2010-01-28 21:42 ET, after the close: counts from 2010-01-29",
+   "title": "Amazon.com FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312510016098/0001193125-10-016098.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "AMZ62",
+   "published": "2015-01-30",
+   "filed": "accepted 2015-01-29 16:10 ET, after the close: counts from 2015-01-30",
+   "title": "Amazon.com Q4 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872415000004/0001018724-15-000004.txt",
+   "supports": "Q4 2014 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ61",
+   "published": "2014-10-24",
+   "filed": "accepted 2014-10-23 16:07 ET, after the close: counts from 2014-10-24",
+   "title": "Amazon.com Q3 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872414000053/0001018724-14-000053.txt",
+   "supports": "Q3 2014 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ59",
+   "published": "2014-04-25",
+   "filed": "accepted 2014-04-24 16:23 ET, after the close: counts from 2014-04-25",
+   "title": "Amazon.com Q1 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872414000012/0001018724-14-000012.txt",
+   "supports": "Q1 2014 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-03-13",
+   "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMZN/history",
+   "supports": "close $370.58 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY12 ex-FY14 P/E distribution from 2005-03-14"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  HLT  ·  Hilton Worldwide Holdings Inc.  ·  $124.75  ·  RETROSPECTIVE as of 2021-06-04
+  Signal: ✕ AVOID   Ratio B: 3.25x   Adj gap: -1.90  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2021-06-04; latest print Q1 2021 (2021-05-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Management and franchise  $   0.763  $ 0.763  $ 0.651    +0.000    -0.112
+    -50.8% revenues in 2020
+  Ownership                 $   0.282  $ 0.282  $ 0.241    +0.000    -0.041
+    -70.4% revenues in 2020
+  Hotel cost reimbursement  $   1.815  $ 1.815  $ 1.549    +0.000    -0.266
+    -52.4% revenues in 2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   2.860  $ 2.860  $ 2.441    +0.000    -0.419
+  FY2021E = FY20 $4.307B × (1 − 33.6%: Q1 2021 fee growth -33.6%, applied to total revenues (no FY21 fee guide in force; display)); split pro rata to 2020 revenues by segment, and the cost reimbursements of managed and franchised hotels (FY2020 10-K); fees between segments are in
+  Q1 2021 (2021-05-05): revenues $0.874B -54.5%; fees and other -33.3%; system-wide RevPAR -38.4%;
+  occupancy 43.9% (-1100bp); Adjusted EBITDA margin 55.0% (+25bp);
+  EPS $0.02 vs $0.74 adjusted for special items (GAAP $(0.39) vs $0.06)
+  Activity: fees and other revenues $297M against $445M, Adjusted EBITDA $198M against $363M, system-wide RevPAR $46.23 at comparable hotels in constant currency
+  FY21: no guide yet; the Q1 2021 release gives no outlook
+
+  FY2021E EPS check:  $2.860B × -16.6% net margin ÷ 0.278B  =  $-1.71  (FY2021E: no guide in numbers, FY19's $3.04 stands; FY20 was a loss)
+  FY2023E BEAR check: $2.860B × -16.6% ÷ 0.272B  =  $-1.74  (scenario $0.69)
+  FY2023E BULL check: $2.441B × -16.2% ÷ 0.272B  =  $-1.45  (scenario $4.23)
+  Every 1pp of net margin ≈ $0.10 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  System-wide RevPAR change           +5.0%    ≥5.0%    ≥6.0%    ≥6.0%    -38.4%  ⚠ BEAR  █░░░
+  Fee and other revenue growth       -29.0%  ≥-10.0%    ≥8.0%   ≥13.0%    -33.3%  ⚠ BEAR  █░░░
+  Total revenue growth               -35.0%  ≥-15.0%    ≥6.0%    ≥9.0%    -54.5%  ⚠ BEAR  █░░░
+  Occupancy change                  +70.0bp  ≥130.0bp  ≥190.0bp  ≥210.0bp  -1100.0bp  ⚠ BEAR  █░░░
+  Adjusted EBITDA margin change     +40.0bp  ≥110.0bp  ≥190.0bp  ≥310.0bp   +24.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   2.85 / 4.00  (back-solved from $125 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 0.95  →  Gap -1.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -54.4%; Q1 system-wide RevPAR -38.4%, fees and other -33.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 41.0x FY21E vs a 32.8x 7.5-yr ex-FY20 median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 2021 fee growth -33.6% vs a 6.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 free cash flow $0.66B (with $1.0 billion from loyalty points sold in advance), the dividend suspended; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  System-wide RevPAR change           -38.4%     +5.0%  +43.4%  Room rates cut as travel demand falls
+  Fee and other revenue growth        -33.3%    -29.0%   +4.3%  Room openings slow and RevPAR falls
+  Total revenue growth                -54.5%    -35.0%  +19.5%  Owned-hotel sales and reimbursements …
+  Occupancy change                  -1100.0bp   +70.0bp  +1170.0bp  New supply outruns demand for rooms
+  Adjusted EBITDA margin change      +24.9bp   +40.0bp  +15.1bp  Fixed hotel costs meet falling revenues
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a hot…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$37  (model)  /  $20 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: system-wide RevPAR growth went from -59.2% (Q4 2020) to -38.4% (Q1 2021);
+  the bear case needs fees (-33.3% now) and the Adjusted EBITDA
+  margin (+25bp now) to give way as well. RevPAR sets the cycle; one
+  quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.04  (FY2021E: no guide in numbers, FY19's $3.04 stands; FY20 was a loss)
+  Min viable P/E at panic:          28x  [median of calendar-year P/E lows: 2013 40.6x, 2014 30.1x, 2015 26.2x, 2016 44.4x, 2017 27.7x, 2018 25.5x, 2019 22.1x, 2021 32.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $85/share
+  Current $125 vs Updated EPP $85:  +47%  ⚠ far above floor — large drawdown room
+  Bear $20 vs Updated EPP $85:  -77%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  System-wide RevPAR change                    5.0      +43.4   BASE floor (vs -38 now)
+  Fee and other revenue growth               -10.0      +23.3   BASE floor (vs -33 now)
+  Total revenue growth                       -15.0      +39.5   BASE floor (vs -54 now)
+  Occupancy change                           130.0    +1230.0   BASE floor (vs -1100 now)
+  Adjusted EBITDA margin change              110.0      +85.1   BASE floor (vs +25 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.04 × (1+0.0%)² = $3.04
+  At 32x P/E (conservative):  $97/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $97  (▼27 from $125)
+  Conservative total return:  -22% over 2yr  = -11%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (41.0x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2023E EPS of $3.90,
+  i.e. 13.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $69.83  –  $132.69  (at 87th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         35% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 1.10
+  1-sigma range (1yr):  $81  –  $169  ($125 ± 35%)
+  2-sigma range (1yr):  $36  –  $213
+  ────────────────────────────────────────────────────────────
+  Bear $20 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A hotel company with a 1.1 beta: the stock is +75% off its June
+  low while system-wide RevPAR growth went from -59.2% (Q4 2020) to -38.4% (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.69  28.8x  $     20    72.2%      5.0%   +67.2pp  EPS -52.5%/yr (worst year FY11-FY19, capped at 0%); P/E to its 10th pct
+  BASE        1.38  32.8x  $     45    20.7%     17.6%    +3.1pp  EPS -32.5%/yr (Q1 fee growth + margin + buyback); P/E at its 7.5-yr ex-FY20 median
+  BULL        4.23  37.2x  $    157     5.9%     61.3%   -55.3pp  EPS +18.0%/yr (FY11-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.55  57.0x  $    373     1.1%     16.1%   -15.0pp  EPS +46.8%/yr (best 2-yr run FY11-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $37  /  Market EV: $165  /  Current: $125
+  Conservative EV (2yr, ④): $97 + $0.00 divs = $97 total value
+  Downside (→ Bear $20): 84.0%   Upside (→ Bull $157): 25.9%   Ratio B 3.25x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $125 the market needs $165 in two years —
+  above the BULL case. That is a market composite of 2.85 against a model
+  read of 0.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.25x     +47%    -1.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.89x     +47%    -1.47  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     7.42x     +47%    -2.28  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.81x     +47%    -1.85  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.74x     +47%    -1.94  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.25x     +47%    -1.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.25x     +32%    -1.80  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.25x     +47%    -1.75  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 results (the release date was not yet public) — the next read on system-wide RevPAR (-38.4% now), against the quarter's guide (none in force)
+  (2) Adjusted EBITDA margin — +25bp in Q1 2021: the mix of fees against owned hotels moves it
+  (3) A numeric FY21 EPS guide — none yet
+  (4) Free cash flow — FY20 $0.66B (with $1.0 billion from loyalty points sold in advance): operating cash flow less capital expenditures for property and equipment
+  (5) Capital return at 41x — the dividend suspended (HLT42, 2020-04-16) and a repurchase program with $2.0 billion added in March 2020, then suspended on 2020-03-26 (HLT43, 2020-05-07): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $85  |  ADD below ~$38  |  TRIM above $157
+════════════════════════════════════════════════════════════════════════
+

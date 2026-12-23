@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ABNB  ·  Airbnb, Inc.  ·  $118.15  ·  RETROSPECTIVE as of 2023-11-10
+  Signal: ◉ BUY   Ratio B: 0.37x   Adj gap: +0.10  [FAIRLY VALUED]
+  Point-in-time: 10 sources, latest published 2023-11-10; latest print Q3 2023 (2023-11-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                       FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $   4.757  $ 4.757  $ 4.757    +0.000    +0.000
+    +31.5% revenue in 2022
+  EMEA                      $   3.304  $ 3.304  $ 3.304    +0.000    +0.000
+    +51.4% revenue in 2022
+  Latin America             $   0.727  $ 0.727  $ 0.727    +0.000    +0.000
+    +49.2% revenue in 2022
+  Asia Pacific              $   0.703  $ 0.703  $ 0.703    +0.000    +0.000
+    +45.0% revenue in 2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   9.491  $ 9.491  $ 9.491    +0.000    +0.000
+  FY2023E = FY22 $8.399B × (1 + 13.0%: the midpoint of the Q4 2023 guide (+13%) on FY22 (display)); split pro rata to 2022 revenue by region (FY2022 10-K)
+  Q3 2023 (2023-11-02): revenue $3.397B +17.8%; nights booked 113.2M +13.5%; average daily rate $161.38 +3.2%;
+  gross margin 86.49% (+39.2bp); operating margin 44.04% (+232.6bp); EPS $6.63 vs $1.79 (GAAP)
+  The quarter is GAAP as the letter prints it; the nights line counts nights of stays and seats of experiences, net of cancellations
+  Q4 2023 outlook (Q3 2023 letter): revenue $2.13-2.17 billion, 12-14% growth; no EPS or GAAP margin guide in numbers
+
+  FY2023E EPS check:  $9.491B × 23.7% pre-tax × (1−4.8%) ÷ 0.660B  =  $3.24  (FY2023E: no EPS guide in a filing (Q3 2023 letter), so FY22's GAAP $2.79 stands (the rollover rule))
+  FY2025E BEAR check: $9.491B × 23.7% ÷ 0.660B  =  $3.24  (scenario $2.79)
+  FY2025E BULL check: $9.491B × 24.1% ÷ 0.660B  =  $3.30  (scenario $3.56)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Nights and Experiences Booked     -116.0%  ≥-41.0%   ≥35.0%   ≥74.0%    +13.5%  ◦ BASE  ██░░
+  Average daily rate                  -5.0%   ≥-1.0%    ≥3.0%   ≥26.0%     +3.2%  ▲ BULL  ███░
+  Revenue growth                    -102.0%  ≥-30.0%   ≥43.0%   ≥80.0%    +17.8%  ◦ BASE  ██░░
+  Gross margin change               -220.0bp  ≥-120.0bp  ≥-30.0bp  ≥660.0bp   +39.2bp  ▲ BULL  ███░
+  Operating margin change           -19650.0bp  ≥-9580.0bp  ≥490.0bp  ≥11340.0bp  +232.6bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $118 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 2.39  →  Gap +0.10  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +40.2%; Q3 nights booked +13.5%, daily rate +3.2%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 42.3x FY23E vs a 42.8x 1.9-yr median (46th percentile of its own range)  (+0.07 × 25%  =  +0.018)
+    ·  Growth vs own history: Q4 2023 revenue guide +12-14%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Free cash flow $4.25B over the four quarters to Q3 2023; cash and short-term investments $10.96B; no dividend; one share count in the history: no net buyback in BASE; text only: an Italian tax audit proposes to assess Airbnb's Irish subsidiary 779 million euros of host income tax not withheld (AB12, 2023-11-08)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Nights and Experiences Booked       +13.5%   -116.0%  -129.5%  Travel demand falls or guests book el…
+  Average daily rate                   +3.2%     -5.0%   -8.2%  Hosts cut prices to fill their listings
+  Revenue growth                      +17.8%   -102.0%  -119.8%  Fewer check-ins and a lower take rate
+  Gross margin change                +39.2bp  -220.0bp  -259.2bp  Payment processing and hosting costs …
+  Operating margin change           +232.6bp  -19650.0bp  -19882.6bp  Marketing and product spend outrun re…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme fits a travel marketplace
+
+  Bear composite:  1.00  →  Bear scenario price: ~$114  (model)  /  $97 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: growth in nights booked went from +11.0% (Q2 2023) to +13.5% (Q3 2023);
+  the bear case needs the daily rate (+3.2% now) and the operating
+  margin (+232.6bp now) to give way as well. Holiday and marketing timing
+  move a quarter; one quarter does not decide it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.79  (FY2023E: no EPS guide in a filing (Q3 2023 letter), so FY22's GAAP $2.79 stands (the rollover rule))
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2022 29.6x, 2023 30.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $84/share
+  Current $118 vs Updated EPP $84:  +41%  ⚠ far above floor — large drawdown room
+  Bear $97 vs Updated EPP $84:  +16%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Nights and Experiences Booked              -41.0      -54.5   BASE floor (vs +14 now)
+  Average daily rate                          -1.0       -4.2   BASE floor (vs +3 now)
+  Revenue growth                             -30.0      -47.8   BASE floor (vs +18 now)
+  Gross margin change                       -120.0     -159.2   BASE floor (vs +39 now)
+  Operating margin change                  -9580.0    -9812.6   BASE floor (vs +233 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.79 × (1+11.0%)² = $3.44
+  At 42x P/E (conservative):  $144/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $144  (▲26 from $118)
+  Conservative total return:  +22% over 2yr  = +11%/yr
+
+  At 42.3x the multiple is already near its 42x median, so the conservative
+  case is a growth question: breakeven at 42x needs FY2025E EPS of $2.81,
+  i.e. 0.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $81.91  –  $154.95  (at 50th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         43% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 1.65
+  1-sigma range (1yr):  $67  –  $169  ($118 ± 43%)
+  2-sigma range (1yr):  $16  –  $220
+  ────────────────────────────────────────────────────────────
+  Bear $97 requires:  ~0.4σ price move  (within normal vol range)
+  A travel marketplace with a 1.6 beta: the stock is +43% off its December
+  low while growth in nights booked went from +11.0% (Q2 2023) to +13.5% (Q3 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.79  34.6x  $     97    12.0%     13.1%    -1.1pp  Flat EPS (no EPS change in FY22 to measure: the 0% cap); P/E to its 10th pct
+  BASE        3.56  42.8x  $    152    42.0%     45.8%    -3.8pp  EPS +13.0%/yr (Q4 revenue guide + margin + buyback); P/E at its 1.9-yr median
+  BULL        3.56  49.4x  $    176    38.7%     34.5%    +4.1pp  EPS +13.0%/yr (no FY22 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       3.56  56.6x  $    201     7.3%      6.5%    +0.8pp  EPS +13.0%/yr (no 2-yr run in FY22: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $158  /  Market EV: $156  /  Current: $118
+  Conservative EV (2yr, ④): $144 + $0.00 divs = $144 total value
+  Downside (→ Bear $97): 17.9%   Upside (→ Bull $176): 49.0%   Ratio B 0.37x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $118 the market needs $156 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.29 against a model
+  read of 2.39: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.37x     +41%    +0.10  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.10x     +41%    +0.70  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.74x     +41%    -0.76  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.30x     +41%    +0.25  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.46x     +41%    -0.04  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.37x     +41%    +0.40  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.37x     +28%    +0.20  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.37x     +41%    +0.54  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2023 results (the release date was not yet public) — the next read on nights booked (+13.5% now) and the daily rate (+3.2% now), against the guide in (3)
+  (2) Margins — gross +39.2bp and operating +232.6bp in Q3 2023: marketing, product and support spending move them
+  (3) The Q4 2023 outlook — revenue $2.13-2.17 billion (12-14%); Adjusted EBITDA margin in words, shown only: 'we expect an Adjusted EBITDA margin for full-year 2023 that is approximately 150 bps higher than full-year 2022'
+  (4) Free cash flow — $4.25B over the four quarters to Q3 2023: operating cash flow less purchases of property and equipment
+  (5) Capital return at 42x — no dividend, a repurchase authorization of up to $2.5 billion of Class A stock (AB9, 2023-05-10): management's own read of the multiple
+  ◉ BUY  |  EPP floor $84  |  ADD below ~$129  |  TRIM above $176
+════════════════════════════════════════════════════════════════════════
+

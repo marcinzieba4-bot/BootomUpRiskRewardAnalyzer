@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $331.95  ·  RETROSPECTIVE as of 2018-04-20
+  Signal: ✕ AVOID   Ratio B: 7.54x   Adj gap: -1.59  [OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 11 sources, latest published 2018-04-20; latest print Q4 2017 (public 2018-02-07)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2018E revenue, USD m  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Revenue                       $  4803.2  $4803.2  $6288.1      +0.0    +1484.9
+    +14.7% in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4803.2  $4803.2  $6288.1      +0.0    +1484.9
+  FY2018E = FY17 $4,476.4M × (1 + 7.3%: Q4 2017 revenue growth applied to the year (no FY18 revenue guide in numbers)); split pro rata to FY17 revenue by line of the statement of income
+  Q4 2017 (public 2018-02-07): revenue $1110.1M +7.3%; comparable restaurant sales +0.9%; 2408 restaurants (+7.0%);
+  restaurant level margin 14.87% (+137.2bp); operating margin 5.41% (+245.5bp); diluted EPS $1.55 vs $0.55
+  'Comparable restaurant sales increased as a result of an increase in the average check, including a 2.4% impact from menu price increases taken in select restaurants during the second and fourth quarters of 2017, partially offset by a decrease in transactions.'; average restaurant sales $1.940M over twelve months; left in, no figure without it is published: 'Diluted earnings per share was $1.55, including a benefit of $0.21 per share resulting from changes in U.S. tax law, compared to $0.55 in the fourth quarter of 2016'
+  No FY18 EPS, revenue or margin guide in numbers. Outlook (CG71), components, no field: 2018: 'Comparable restaurant sales increases in the low single digits', '130 - 150 new restaurant openings', 'An estimated effective tax rate for the full year of between 30.0% and 31.0%, which includes an underlying effective tax rate of about 27% to 28%, plus the effect of prior year employee equity plans which may either expire without vesting (resulting in no tax deduction), or vest at lower realized values (resulting in a lower tax deduction). While we expect future underlying effective tax rates in the 27% to 28% range, these rates will be further impacted by volatility due to accounting for taxes associated with previous and future stock-based compensation awards as well as a deferred tax asset related to market-based performance stock awards which may not vest.'
+
+  FY2018E EPS check:  $4,803.2M × 6.16% pre-tax × (1−36.1%) ÷ 28.16M  =  $6.72  (FY2018E: no EPS guide in numbers, FY17's $6.17 stands)
+  FY2020E BEAR check: $4,803.2M × 6.16% ÷ 27.23M  =  $6.94  (scenario $0.02)
+  FY2020E BULL check: $6,288.1M × 6.56% ÷ 27.23M  =  $9.68  (scenario $7.64)
+  Every 1pp of pre-tax margin ≈ $1.09 EPS ≈ $45/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     +0.9%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  +137.2bp  ◦ BASE  ██░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%     +7.3%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%     +7.0%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp  +245.5bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   2.74 / 4.00  (back-solved from $332 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.15  →  Gap -1.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +14.7% on comparable restaurant sales +6.4%, 2408 company-operated restaurants at the year's end; Q4 restaurants +7.0%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 53.8x FY18E vs a 41.5x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY18 revenue guide in numbers, Q4 2017 revenue +7.3% vs a 17.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet (FY2017 10-K): cash and short-term investments $509.0M, deemed landlord financing $2.6M, free cash flow $250.3M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          +0.9%     +7.0%   +6.1%  Customer visits fall faster than pric…
+  Restaurant level margin change    +137.2bp   -60.0bp  -197.2bp  Food and labor costs outrun menu prices
+  Revenue growth                       +7.3%    +11.0%   +3.7%  Openings slow and comparable sales stall
+  Restaurants in operation             +7.0%    +13.0%   +6.0%  Fewer openings from a larger base
+  Operating margin change           +245.5bp   +20.0bp  -225.5bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$99  (model)  /  $0 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: comparable restaurant sales went from +1.0% (Q3 2017) to +0.9% (Q4 2017);
+  the bear case needs fewer customer visits while the restaurant level margin (+137.2bp now)
+  and new restaurants no longer cover it. The release: 'Comparable restaurant sales increased as a result of an increase in the average check, including a 2.4% impact from menu price increases taken in select restaurants during the second and fourth quarters of 2017, partially offset by a decrease in transactions.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.17  (FY2018E: no EPS guide in numbers, FY17's $6.17 stands)
+  Min viable P/E at panic:          31x  [median of calendar-year P/E lows: 2008 16.4x, 2009 12.0x, 2010 15.3x, 2011 32.2x, 2012 27.0x, 2013 26.8x, 2014 33.7x, 2015 31.8x, 2016 467.4x, 2017 43.5x, 2018 40.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $191/share
+  Current $332 vs Updated EPP $191:  +74%  ⚠ far above floor — large drawdown room
+  Bear $0 vs Updated EPP $191:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0       +9.1   BASE floor (vs +1 now)
+  Restaurant level margin change              90.0      -47.2   BASE floor (vs +137 now)
+  Revenue growth                              31.0      +23.7   BASE floor (vs +7 now)
+  Restaurants in operation                    19.0      +12.0   BASE floor (vs +7 now)
+  Operating margin change                    260.0      +14.5   BASE floor (vs +246 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.17 × (1+7.0%)² = $7.06
+  At 41x P/E (conservative):  $289/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $289  (▼42 from $332)
+  Conservative total return:  -13% over 2yr  = -6%/yr
+
+  7.0% EPS growth is what is left once the premium multiple (53.8x)
+  mean-reverts to 41x. Breakeven at 41x needs FY2020E EPS of $8.10,
+  i.e. 14.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $247.52  –  $499.00  (at 34th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $204  –  $460  ($332 ± 38%)
+  2-sigma range (1yr):  $76  –  $588
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A fast-casual restaurant company with a 0.9 beta: the stock is +32% off its February
+  low while comparable restaurant sales went from +1.0% (Q3 2017) to +0.9% (Q4 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.02  21.5x  $      0    65.1%      5.4%   +59.7pp  EPS -94.9%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        7.33  41.5x  $    304    26.0%     18.9%    +7.2pp  EPS +9.0%/yr (Q4 revenue + buyback); P/E at its 10-yr median
+  BULL        7.64  49.2x  $    376     7.5%     63.7%   -56.2pp  EPS +11.3%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.75  80.4x  $  1,186     1.4%     12.0%   -10.6pp  EPS +54.6%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $124  /  Market EV: $440  /  Current: $332
+  Conservative EV (2yr, ④): $289 + $0.00 divs = $289 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $376): 13.3%   Ratio B 7.54x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $332 the market needs $439 in two years —
+  above the BULL case. That is a market composite of 2.74 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.54x     +74%    -1.59  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.17x     +74%    -0.43  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +74%    -2.02  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.03x     +74%    -1.51  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         10.04x     +74%    -1.64  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.54x     +74%    -1.29  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.54x     +58%    -1.59  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.54x     +74%    -1.39  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 results — the next read on comparable restaurant sales (+0.9% now) and customer visits
+  (2) Restaurant level margin — +137.2bp in Q4 2017: menu prices against food, labor and occupancy costs
+  (3) FY18 EPS against FY17's $6.17 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 34.2% of revenue in Q4 2017 against 35.3% a year before; labor 27.5% against 27.5%
+  (5) Capital return at 54x — 'our Board announced the authorized repurchases of our common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, October 2017); no dividend
+  ✕ AVOID  |  EPP floor $191  |  ADD below ~$258  |  TRIM above $376
+════════════════════════════════════════════════════════════════════════
+

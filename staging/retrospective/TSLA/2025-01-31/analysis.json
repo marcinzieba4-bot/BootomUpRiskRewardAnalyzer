@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TSLA",
+ "company": "Tesla, Inc.",
+ "as_of": "2025-01-31",
+ "price_date": "2025-01-31",
+ "price": 404.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric vehicle signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2024 10-K: 'We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products.' It says 'an automotive industry that is generally competitive, cyclical and volatile': the industry's cycle; the 10-K does not call the company's own earnings cyclical, so the kind is DURABLE (label only); EV is live and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Tesla sells the battery-electric vehicles, so it is on the side that displaces, and EV stays on the watch list, never the disrupted franchise; ENERGY_TRANSITION is scoped to reserves and refining, which Tesla does not own (it sells solar and storage); CRYPTO is scoped to payments networks, banks and exchanges: the FY2024 10-K holds bitcoin as a treasury asset ('remeasurement of our bitcoin digital assets to fair value in 2024'), which is not a payments business at risk (text only); OFFSHORE, CLOUD, ECOMMERCE, STREAMING and GLP1 name no maker of vehicles; GENAI is scoped to software, services, information and mobility: autonomous driving is Tesla's own development ('we are increasingly focused on products and services based on AI, robotics and automation'), so it is on the side that would displace, and GENAI stays on the watch list",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live; Tesla on the displacing side",
+    "reason": "Live: battery-electric vehicles displace combustion powertrains, and they are Tesla's product. The FY2024 10-K names the condition ('Our future growth and success are dependent upon consumers’ demand for electric vehicles and specifically our vehicles') and the rivals ('many established and new automobile manufacturers have entered or have announced plans to enter the market for electric and other alternative fuel vehicles'). The stock trades at 198x FY25E, a premium within its own window. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing rivals' electric vehicles as a substitute for Tesla's."
+   },
+   {
+    "theme": "GENAI",
+    "status": "live; Tesla on the displacing side (autonomy)",
+    "reason": "Live: autonomous AI could replace driven vehicles in mobility. The FY2024 10-K has it as Tesla's own product line ('we are increasingly focused on products and services based on AI, robotics and automation') and says others have entered or plan to enter the electric vehicle market 'as well as the market for self-driving technology and other vehicle applications and software platforms'. No factor: label only. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing rivals' autonomy as a substitute for Tesla's vehicles."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2024 10-K: 'We design, develop, manufacture, sell and lease high-performance fully electric vehicles and energy generation and storage systems, and offer services related to our products.' It says 'an automotive industry that is generally competitive, cyclical and volatile': the industry's cycle; the 10-K does not call the company's own earnings cyclical, so the kind is DURABLE (label only); EV is live and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': Tesla sells the battery-electric vehicles, so it is on the side that displaces, and EV stays on the watch list, never the disrupted franchise; ENERGY_TRANSITION is scoped to reserves and refining, which Tesla does not own (it sells solar and storage); CRYPTO is scoped to payments networks, banks and exchanges: the FY2024 10-K holds bitcoin as a treasury asset ('remeasurement of our bitcoin digital assets to fair value in 2024'), which is not a payments business at risk (text only); OFFSHORE, CLOUD, ECOMMERCE, STREAMING and GLP1 name no maker of vehicles; GENAI is scoped to software, services, information and mobility: autonomous driving is Tesla's own development ('we are increasingly focused on products and services based on AI, robotics and automation'), so it is on the side that would displace, and GENAI stays on the watch list. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.54x; +116% to EPP floor; model-vs-market gap -0.29; conservative 2yr -47%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.54,
+  "ratio_b_fmt": "0.54x",
+  "epp": 187.68,
+  "epp_gap_pct": 115.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.65,
+  "sca": -0.092,
+  "adj_composite": 1.357,
+  "market_composite": 1.65,
+  "adj_gap": -0.29,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -46.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.46,
+    "pe": 49.1,
+    "price": 23,
+    "desc": "EPS -52.6%/yr (worst year FY20-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.05,
+    "pe": 106.8,
+    "price": 219,
+    "desc": "EPS +0.3%/yr (Q4 revenue + margin + buyback); P/E at its 5.1-yr median"
+   },
+   "BULL": {
+    "eps": 6.36,
+    "pe": 174.8,
+    "price": 1112,
+    "desc": "EPS +76.5%/yr (FY20-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 35.17,
+    "pe": 342.8,
+    "price": 12056,
+    "desc": "EPS +315.2%/yr (best 2-yr run FY20-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 115.6,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 115.6,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 115.6,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 115.6,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 115.6,
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 115.6,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 108.8,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 115.6,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -46.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TSLA (retrospective, 2025-01-31) ◉ BUY — Ratio B 0.54x (94.3% downside to Bear $23 / +174.8% upside to Bull $1112) | Adj composite 1.36 vs market 1.65: gap -0.29 [MODESTLY OVERVALUED] | +116% above the EPP floor $188 (92x FY25E $2.04) | Conservative 2-yr case: -46.6% total (-23.3%/yr) | At 198.3x FY25E the 15% hurdle price $535 sits between the BASE and BULL cases; revenue +2.1% and deliveries +2.3% in Q4 2024, forward revenues +2.1% (no FY25 revenue guide in numbers, Q4 2024 revenue as reported); EV is live with Tesla on the displacing side; no dated evidence prices it as a threat to Tesla.",
+ "sources": [
+  {
+   "id": "TS118",
+   "published": "2025-01-30",
+   "filed": "2025-01-29 20:42 ET (after the close)",
+   "accession": "0001628280-25-003063",
+   "title": "Tesla FY2024 10-K",
+   "supports": "the consolidated statements of operations: revenues by line, income from operations, taxes, net income per share and its weighted average shares for three years; Item 5: the dividend policy; Items 1, 1A and 7: the business, its industry, competition and digital assets, capital expenditures",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+  },
+  {
+   "id": "TS117",
+   "published": "2025-01-30",
+   "filed": "2025-01-29 16:09 ET (after the close)",
+   "accession": "0001628280-25-002993",
+   "title": "Tesla Q4 2024 and FY2024 update (8-K, exhibit 99.1)",
+   "supports": "the financial summary, the operational summary and the statement of operations; the text on revenue and prices; the outlook",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025002993/exhibit991.htm"
+  },
+  {
+   "id": "TS114",
+   "published": "2024-10-24",
+   "filed": "2024-10-23 16:09 ET (after the close)",
+   "accession": "0001628280-24-043432",
+   "title": "Tesla Q3 2024 update (8-K, exhibit 99.1)",
+   "supports": "the financial summary, the operational summary and the statement of operations; the text on revenue and prices; the outlook",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024043432/exhibit.htm"
+  },
+  {
+   "id": "TS65",
+   "published": "2020-08-12",
+   "filed": "2020-08-11 17:07 ET (after the close)",
+   "accession": "0001564590-20-039353",
+   "title": "Tesla 8-K of 2020-08-11 (exhibit 99.1, the five-for-one split)",
+   "supports": "the five-for-one split in the form of a stock dividend: record, distribution and trading dates",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459020039353/tsla-ex991_6.htm"
+  },
+  {
+   "id": "TS88",
+   "published": "2022-08-08",
+   "filed": "2022-08-05 16:11 ET (after the close)",
+   "accession": "0001564590-22-028207",
+   "title": "Tesla 8-K of 2022-08-05 (exhibit 99.1, the three-for-one split)",
+   "supports": "the three-for-one split in the form of a stock dividend: record, distribution and trading dates",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459022028207/tsla-ex991_6.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-01-31",
+   "title": "Yahoo Finance daily prices, Tesla, Inc. common stock (Nasdaq: TSLA) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TSLA/history",
+   "supports": "close $404.60 as traded on AS_OF, 52-week range, realized vol, beta, the 5.1-yr P/E distribution from the first year with income (2020-01-02); prices before 2020-08-31 on the five-for-one split's basis (TS65); prices before 2022-08-25 on the three-for-one split's basis (TS88)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2043 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

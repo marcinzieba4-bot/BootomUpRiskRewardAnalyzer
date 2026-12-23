@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  MCD  ·  McDonald's Corporation  ·  $166.30  ·  RETROSPECTIVE as of 2017-10-20
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.07  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2017-10-20; latest print Q2 FY17 (quarter ended June 30, 2017)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E total revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $     8.1  $   8.1  $   8.2      +0.0      +0.1
+    -4% ex-currency in FY16
+  International Lead        $     7.1  $   7.1  $   7.2      +0.0      +0.1
+    -1% ex-currency in FY16
+  High Growth               $     6.0  $   6.0  $   6.1      +0.0      +0.1
+    +4% ex-currency in FY16
+  Foundational/Corp.        $     2.9  $   2.9  $   3.0      +0.0      +0.1
+    +1% ex-currency in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    24.1  $  24.1  $  24.5      +0.0      +0.4
+  FY2017E = FY16 $24.62B × (1 − 2.0%: Q2 FY17 revenue growth excluding currency applied to the year (no FY17 revenue guide in numbers)); split pro rata to FY16 total revenues by segment, growth excluding currency translation
+  Q2 FY17 (quarter ended June 30, 2017): total revenues $6.05B -3.4% (-2% ex-currency); comparable sales +6.6%;
+  Systemwide sales +6% (+8% ex-currency); Company-operated margin 18.67% (+159.8bp), franchised margin 82.34%;
+  operating margin 37.94% (+828.2bp); EPS $1.70 vs $1.25
+  Segments (growth ex-currency): U.S. $2.05B -4%, International Lead Markets $1.81B +3%, High Growth Markets $1.68B +7%, Foundational Markets & Corporate $0.51B -32%; comparable sales a year earlier +3.1%; operating margin: one-off items are inside it as reported (strategic charges of $0.03 per share in this quarter, about $230 million a year earlier); EPS: 'the current quarter and prior year strategic charges of $0.03 and $0.20 per share, respectively' are inside both figures
+  FY17 outlook (Q2 FY17 release): 'The Company expects net restaurant additions to add approximately 1 percentage point to 2017 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2017 selling, general and administrative expenses to decrease about 7-8% in constant currencies'
+
+  FY2017E EPS check:  ($24.1B × 31.45% − $0.88B interest) × (1−31.7%) ÷ 0.819B  =  $5.58  (FY2017E EPS, FY16's figure standing (no numeric guide) $5.44)
+  FY2019E BEAR check: ($24.1B × 31.45% − interest) ÷ 0.757B  =  $6.04  (scenario $4.10)
+  FY2019E BULL check: ($24.5B × 31.85% − interest) ÷ 0.757B  =  $6.24  (scenario $6.11)
+  Every 1pp of operating margin ≈ $0.20 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global comparable sales             -7.0%   ≥-2.0%    ≥3.0%    ≥7.0%     +6.6%  ▲ BULL  ███░
+  Company-operated margin change    -370.0bp  ≥-200.0bp  ≥-40.0bp  ≥120.0bp  +159.8bp  ★ XBULL  ████
+  Revenue growth ex-currency          +1.0%    ≥4.0%    ≥8.0%   ≥12.0%     -2.0%  ⚠ BEAR  █░░░
+  Systemwide sales ex-currency        -3.0%    ≥2.0%    ≥7.0%   ≥10.0%     +8.0%  ▲ BULL  ███░
+  Operating margin change           -520.0bp  ≥-270.0bp  ≥-20.0bp  ≥200.0bp  +828.2bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.90 / 4.00
+  Market composite:   3.79 / 4.00  (back-solved from $166 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 2.72  →  Gap -1.07  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 total revenues -3.1% on comparable sales +3.8%, 36,899 restaurants; Q2 Company-operated margin 18.67% (+159.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.6x FY17E vs a 17.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY17 revenue guide, Q2 FY17 revenue ex-currency -2% vs a 2.0% 9-yr median  (-0.40 × 20%  =  -0.080)
+    +  Total debt $25.96B against a shareholders' deficit of $2.20B at the end of FY16, FY16 free cash flow $4.24B (cash provided by operations less capital expenditures), dividend $4.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global comparable sales              +6.6%     -7.0%  -13.6%  Guest counts and average check fall
+  Company-operated margin change    +159.8bp  -370.0bp  -529.8bp  Food and labor costs outrun prices
+  Revenue growth ex-currency           -2.0%     +1.0%   +3.0%  Comps stall while restaurants are sold
+  Systemwide sales ex-currency         +8.0%     -3.0%  -11.0%  Openings and comps both slow
+  Operating margin change           +828.2bp  -520.0bp  -1348.2bp  Restaurant margins fall, overhead doe…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$72  (model)  /  $58 (defined)
+  Bear probability (proxy model):  4.9%
+
+  KEY TRIGGER: comparable sales went from +4.0% (Q1 FY17) to +6.6% (Q2 FY17);
+  the bear case needs comparable sales to fall while restaurant margins (+159.8bp now)
+  shrink. Fewer guest visits with food and labor costs
+  still rising would do it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.44  (FY2017E EPS, FY16's figure standing (no numeric guide))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2007 17.3x, 2008 13.5x, 2009 12.4x, 2010 13.4x, 2011 13.8x, 2012 15.7x, 2013 16.2x, 2014 18.4x, 2015 18.5x, 2016 20.3x, 2017 22.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $166 vs Updated EPP $87:  +91%  ⚠ far above floor — large drawdown room
+  Bear $58 vs Updated EPP $87:  -33%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global comparable sales                     -2.0       -8.6   BASE floor (vs +7 now)
+  Company-operated margin change            -200.0     -359.8   BASE floor (vs +160 now)
+  Revenue growth ex-currency                   4.0       +6.0   BASE floor (vs -2 now)
+  Systemwide sales ex-currency                 2.0       -6.0   BASE floor (vs +8 now)
+  Operating margin change                   -270.0    -1098.2   BASE floor (vs +828 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.44 × (1+0.0%)² = $5.44
+  At 17x P/E (conservative):  $92/share
+  + Cumul. dividends (2yr):  +$8.32/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $92  (▼74 from $166)
+  Conservative total return:  -39% over 2yr  = -20%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (30.6x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2019E EPS of $9.29,
+  i.e. 30.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $110.83  –  $167.90  (at 97th pct of range)
+  Annual dividend:      $4.04/share  (yield 2.4%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.45
+  1-sigma range (1yr):  $145  –  $188  ($166 ± 13%)
+  2-sigma range (1yr):  $123  –  $210
+  ────────────────────────────────────────────────────────────
+  Bear $58 requires:  ~5.0σ price move  (unusual — requires fundamental break)
+  A restaurant franchisor with a 0.5 beta: the stock is +50% off its November
+  low while comparable sales went from +4.0% (Q1 FY17) to +6.6% (Q2 FY17).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.10  14.2x  $     58     4.9%      1.2%    +3.7pp  EPS -13.2%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        5.65  17.5x  $     99    17.1%      4.3%   +12.8pp  EPS +1.9%/yr (Q2 revenue ex-currency + margin + buyback); P/E at its 10-yr median
+  BULL        6.11  20.4x  $    125    59.5%     15.0%   +44.5pp  EPS +6.0%/yr (FY07-FY16 CAGR); P/E holds its 75th pct
+  XBULL       6.98  23.3x  $    163    18.5%     79.5%   -60.9pp  EPS +13.2%/yr (best 2-yr run FY07-FY16); P/E at its 90th pct
+
+  Proxy EV (2yr): $124  /  Market EV: $153  /  Current: $166
+  Conservative EV (2yr, ④): $92 + $8.32 divs = $101 total value
+  Downside (→ Bear $58): 65.1%   Upside (→ Bull $125): -24.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $166 the market needs $220 in two years —
+  above the BULL case. That is a market composite of 3.79 against a model
+  read of 2.72: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +91%    -1.07  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +91%    -1.08  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +91%    -1.05  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +91%    -1.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +91%    -1.04  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +91%    -0.77  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +61%    -1.07  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +91%    -1.07  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2017 results (due in October 2017) — the next read on comparable sales (+6.6% now) and the outlook
+  (2) Company-operated margin — +159.8bp in Q2 FY17: menu prices against food and labor costs, what must hold if comparable sales do not
+  (3) Revenue excluding currency — -2% in Q2 FY17 against Systemwide sales +8%: restaurants sold to franchisees leave revenue and keep paying rent and royalties
+  (4) Operating margin — 37.94% in Q2 FY17 (+828.2bp): where overhead shows first
+  (5) Capital return at 31x — Returned $1.8 billion to shareholders through share repurchases and dividends: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$84  |  TRIM above $125
+════════════════════════════════════════════════════════════════════════
+

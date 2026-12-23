@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  HLT  ·  Hilton Worldwide Holdings Inc.  ·  $140.63  ·  RETROSPECTIVE as of 2023-04-06
+  Signal: ◉ BUY   Ratio B: 0.50x   Adj gap: +2.50  [UNDERVALUED]
+  Point-in-time: 25 sources, latest published 2023-04-06; latest print Q4 2022 (2023-02-09)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Management and franchise  $   3.426  $ 3.426  $ 3.699    +0.000    +0.273
+    +44.8% revenues in 2022
+  Ownership                 $   1.408  $ 1.408  $ 1.520    +0.000    +0.112
+    +79.9% revenues in 2022
+  Hotel cost reimbursement  $   6.589  $ 6.589  $ 7.115    +0.000    +0.526
+    +50.6% revenues in 2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  11.423  $11.423  $12.334    +0.000    +0.911
+  FY2023E = FY22 $8.773B × (1 + 30.2%: Q4 2022 fee growth +30.2%, applied to total revenues (no FY23 fee guide in force; display)); split pro rata to 2022 revenues by segment, and the cost reimbursements of managed and franchised hotels (FY2022 10-K); fees between segments are in
+  Q4 2022 (2023-02-09): revenues $2.444B +33.1%; fees and other +30.4%; system-wide RevPAR +24.8%;
+  occupancy 67.0% (+550bp); Adjusted EBITDA margin 68.6% (+319bp);
+  EPS $1.59 vs $0.72 adjusted for special items (GAAP $1.21 vs $0.52)
+  Activity: fees and other revenues $720M against $552M, Adjusted EBITDA $740M against $512M, system-wide RevPAR $101.72 at comparable hotels in constant currency
+  FY23 guide (Q4 2022 release): EPS $5.10-5.36 (GAAP) ($5.42-5.68 adjusted for special items), system-wide RevPAR +4% to +8%, Adjusted EBITDA $2,800-2,900 million, net unit growth 5-5.5%; Q1 2023: EPS $1.00-1.06, RevPAR +23% to +27%, Adjusted EBITDA $590-610 million; no fee or revenue guide
+
+  FY2023E EPS check:  $11.423B × 14.3% net margin ÷ 0.272B  =  $6.01  (FY2023E EPS (GAAP), guide midpoint of $5.10-5.36)
+  FY2025E BEAR check: $11.423B × 14.3% ÷ 0.266B  =  $6.15  (scenario $1.18)
+  FY2025E BULL check: $12.334B × 14.7% ÷ 0.266B  =  $6.83  (scenario $9.03)
+  Every 1pp of net margin ≈ $0.42 EPS ≈ $14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  System-wide RevPAR change           +5.0%    ≥5.0%    ≥6.0%    ≥6.0%    +24.8%  ★ XBULL  ████
+  Fee and other revenue growth       -29.0%  ≥-10.0%    ≥8.0%   ≥13.0%    +30.4%  ★ XBULL  ████
+  Total revenue growth               -35.0%  ≥-15.0%    ≥6.0%    ≥9.0%    +33.1%  ★ XBULL  ████
+  Occupancy change                  +70.0bp  ≥130.0bp  ≥190.0bp  ≥210.0bp  +550.0bp  ★ XBULL  ████
+  Adjusted EBITDA margin change     +40.0bp  ≥110.0bp  ≥190.0bp  ≥310.0bp  +319.2bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.70 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $141 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 4.05  →  Gap +2.50  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenues +51.6%; Q4 system-wide RevPAR +24.8%, fees and other +30.4%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 26.9x FY23E vs a 32.7x 9.3-yr ex-FY20 median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2022 fee growth +30.2% vs a 7.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY22 free cash flow $1.64B, dividend $0.60 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  System-wide RevPAR change           +24.8%     +5.0%  -19.8%  Room rates cut as travel demand falls
+  Fee and other revenue growth        +30.4%    -29.0%  -59.4%  Room openings slow and RevPAR falls
+  Total revenue growth                +33.1%    -35.0%  -68.1%  Owned-hotel sales and reimbursements …
+  Occupancy change                  +550.0bp   +70.0bp  -480.0bp  New supply outruns demand for rooms
+  Adjusted EBITDA margin change     +319.2bp   +40.0bp  -279.2bp  Fixed hotel costs meet falling revenues
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a hot…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$116  (model)  /  $33 (defined)
+  Bear probability (proxy model):  1.4%
+
+  KEY TRIGGER: system-wide RevPAR growth went from +29.9% (Q3 2022) to +24.8% (Q4 2022);
+  the bear case needs fees (+30.4% now) and the Adjusted EBITDA
+  margin (+319bp now) to give way as well. RevPAR sets the cycle; one
+  quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.23  (FY2023E EPS (GAAP), guide midpoint of $5.10-5.36)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2013 40.6x, 2014 30.1x, 2015 26.2x, 2016 44.4x, 2017 27.7x, 2018 25.5x, 2019 22.1x, 2021 67.6x, 2022 24.2x, 2023 23.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $136/share
+  Current $141 vs Updated EPP $136:  +3%  moderate distance to floor
+  Bear $33 vs Updated EPP $136:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  System-wide RevPAR change                    5.0      -19.8   BASE floor (vs +25 now)
+  Fee and other revenue growth               -10.0      -40.4   BASE floor (vs +30 now)
+  Total revenue growth                       -15.0      -48.1   BASE floor (vs +33 now)
+  Occupancy change                           130.0     -420.0   BASE floor (vs +550 now)
+  Adjusted EBITDA margin change              110.0     -209.2   BASE floor (vs +319 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.23 × (1+29.4%)² = $8.75
+  At 32x P/E (conservative):  $280/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $280  (▲139 from $141)
+  Conservative total return:  +100% over 2yr  = +50%/yr
+
+  At 26.9x the multiple is already near its 32x median, so the conservative
+  case is a growth question: breakeven at 32x needs FY2025E EPS of $4.36,
+  i.e. -8.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $108.41  –  $167.99  (at 54th pct of range)
+  Annual dividend:      $0.60/share  (yield 0.4%)
+  Realized vol:         34% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 1.08
+  1-sigma range (1yr):  $93  –  $188  ($141 ± 34%)
+  2-sigma range (1yr):  $45  –  $236
+  ────────────────────────────────────────────────────────────
+  Bear $33 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A hotel company with a 1.1 beta: the stock is +28% off its July
+  low while system-wide RevPAR growth went from +29.9% (Q3 2022) to +24.8% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.18  28.1x  $     33     1.4%     48.9%   -47.5pp  EPS -52.5%/yr (worst year FY13-FY22 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        9.03  32.7x  $    295     4.9%     38.1%   -33.2pp  EPS +31.4%/yr (Q4 fee growth + margin + buyback); P/E at its 9.3-yr ex-FY20 median
+  BULL        9.03  39.7x  $    358    17.1%     10.9%    +6.2pp  EPS +31.4%/yr (FY13-FY22 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.27  82.0x  $    924    76.6%      2.1%   +74.5pp  EPS +46.8%/yr (best 2-yr run FY13-FY22 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $784  /  Market EV: $187  /  Current: $141
+  Conservative EV (2yr, ④): $280 + $1.24 divs = $281 total value
+  Downside (→ Bear $33): 76.5%   Upside (→ Bull $358): 154.6%   Ratio B 0.50x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $141 the market needs $186 in two years —
+  at or below the BASE case. That is a market composite of 1.55 against a model
+  read of 4.05: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.50x      +3%    +2.50  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.17x      +3%    +2.71  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.70x      +3%    +2.38  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.47x      +3%    +2.52  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.52x      +3%    +2.48  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.50x      +3%    +2.80  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.50x      -7%    +2.70  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.50x      +3%    +2.57  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 results (the release date was not yet public) — the next read on system-wide RevPAR (+24.8% now), against the quarter's guide (+23% to +27%)
+  (2) Adjusted EBITDA margin — +319bp in Q4 2022: the mix of fees against owned hotels moves it
+  (3) The FY23 EPS guide — $5.10-5.36 (GAAP) (Q4 2022 release)
+  (4) Free cash flow — FY22 $1.64B: operating cash flow less capital expenditures for property and equipment
+  (5) Capital return at 27x — a dividend of $0.60 a year ($0.15 a quarter) and a repurchase program with $2.5 billion added in November 2022 (HLT56, 2023-02-09): management's own read of the multiple
+  ◉ BUY  |  EPP floor $136  |  ADD below ~$251  |  TRIM above $358
+════════════════════════════════════════════════════════════════════════
+

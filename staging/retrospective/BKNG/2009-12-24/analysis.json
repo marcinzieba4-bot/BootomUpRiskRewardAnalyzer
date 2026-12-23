@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "priceline.com Incorporated",
+ "as_of": "2009-12-24",
+ "price_date": "2009-12-24",
+ "price": 228.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a leading global online travel company that offers our customers a broad range of travel services, including hotel rooms, car rentals, airline tickets, vacation packages, cruises and destination services.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of leisure travel services tend to decline during general economic downturns and recessions.' 'Accordingly, the current worldwide recession has led to a weakening in the fundamental demand for our services and an increase in the number of customers who cancel existing travel reservations with us.' (FY2008 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a leading global online travel company that offers our customers a broad range of travel services, including hotel rooms, car rentals, airline tickets, vacation packages, cruises and destination services.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of leisure travel services tend to decline during general economic downturns and recessions.' 'Accordingly, the current worldwide recession has led to a weakening in the fundamental demand for our services and an increase in the number of customers who cancel existing travel reservations with us.' (FY2008 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.84x; +377% to EPP floor; model-vs-market gap -1.51; conservative 2yr -45%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.84,
+  "ratio_b_fmt": "3.84x",
+  "epp": 47.76,
+  "epp_gap_pct": 377.4,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.5,
+  "sca": -0.072,
+  "adj_composite": 2.128,
+  "market_composite": 3.64,
+  "adj_gap": -1.51,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -44.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.98,
+    "pe": 14.3,
+    "price": 56.91,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.91,
+    "pe": 22.6,
+    "price": 133.57,
+    "desc": "EPS +21.9%/yr (Q4 2009 guide YoY + margin + buyback); P/E at its 4.0-yr median"
+   },
+   "BULL": {
+    "eps": 9.43,
+    "pe": 28.9,
+    "price": 272.53,
+    "desc": "EPS +53.9%/yr (FY06-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.43,
+    "pe": 34.8,
+    "price": 328.16,
+    "desc": "EPS +53.9%/yr (best 2-yr run FY06-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.21,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.75,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 281.9,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.84,
+   "epp_gap_pct": 377.4,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCLN (retrospective, 2009-12-24) ✕ AVOID — Ratio B 3.84x (75.0% downside to Bear $56.91 / +19.5% upside to Bull $272.53) | Adj composite 2.13 vs market 3.64: gap -1.51 [OVERVALUED] | +377% above the EPP floor $47.76 (12x FY09E $3.98) | Conservative 2-yr case: -44.8% total (-22.4%/yr) | At 57.3x FY09E the 15% hurdle price $301.53 sits above the BULL case; revenue +30.1% YoY in Q3 2009, forward revenues +24-28% (Q4 2009 revenue guide (Q3 2009 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC15",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 16:05 ET, after the close: counts from 2009-02-23",
+   "title": "priceline.com FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909011154/0001104659-09-011154.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC14",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 08:49 ET, before the open",
+   "title": "priceline.com Q4 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909010611/0001104659-09-010611.txt",
+   "supports": "Q4 2008 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC16",
+   "published": "2009-05-12",
+   "filed": "accepted 2009-05-11 16:12 ET, after the close: counts from 2009-05-12",
+   "title": "priceline.com Q1 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909031509/0001104659-09-031509.txt",
+   "supports": "Q1 2009 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC17",
+   "published": "2009-08-10",
+   "filed": "accepted 2009-08-10 10:31 ET, during the session",
+   "title": "priceline.com Q2 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909048437/0001104659-09-048437.txt",
+   "supports": "Q2 2009 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC18",
+   "published": "2009-11-11",
+   "filed": "accepted 2009-11-10 16:20 ET, after the close: counts from 2009-11-11",
+   "title": "priceline.com Q3 2009 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909064036/0001104659-09-064036.txt",
+   "supports": "Q3 2009 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-12-24",
+   "title": "Yahoo Finance daily prices, PCLN (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $228.00 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 4.0-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

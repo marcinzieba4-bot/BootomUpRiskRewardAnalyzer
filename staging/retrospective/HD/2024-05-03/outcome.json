@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "HD",
+ "as_of": "2024-05-03",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (HD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-11-01",
+   "price": 392.59,
+   "dividends": 4.5,
+   "total_return_pct": 15.8,
+   "benchmark_total_return_pct": 12.4,
+   "excess_pct": 3.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-05-02",
+   "price": 364.52,
+   "dividends": 9.05,
+   "total_return_pct": 9.0,
+   "benchmark_total_return_pct": 12.3,
+   "excess_pct": -3.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-05-01",
+   "price": 323.88,
+   "dividends": 18.28,
+   "total_return_pct": -0.2,
+   "benchmark_total_return_pct": 43.8,
+   "excess_pct": -44.0,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-12-06",
+   "price": 431.37
+  },
+  "low": {
+   "date": "2026-04-07",
+   "price": 318.77
+  },
+  "max_drawdown_pct": -26.1,
+  "return_to_avg_price_m12_m24_pct": 7.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Home Depot: home-improvement leader; frozen housing market is cyclical",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

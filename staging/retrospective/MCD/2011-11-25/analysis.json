@@ -1,0 +1,289 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MCD",
+ "company": "McDonald's Corporation",
+ "as_of": "2011-11-25",
+ "price_date": "2011-11-25",
+ "price": 92.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A global fast-food franchisor that also runs restaurants itself (the FY2010 10-K: 'About 80% of the restaurants at year-end 2010 were franchised.'). The same 10-K calls its market 'highly fragmented and competitive' and says 'Unfavorable conditions can depress sales in a given market'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A global fast-food franchisor that also runs restaurants itself (the FY2010 10-K: 'About 80% of the restaurants at year-end 2010 were franchised.'). The same 10-K calls its market 'highly fragmented and competitive' and says 'Unfavorable conditions can depress sales in a given market'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.54x; +55% to EPP floor; model-vs-market gap -0.69; conservative 2yr -6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.54,
+  "ratio_b_fmt": "3.54x",
+  "epp": 59.54,
+  "epp_gap_pct": 54.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.022,
+  "adj_composite": 2.572,
+  "market_composite": 3.26,
+  "adj_gap": -0.69,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -6.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.66,
+    "pe": 13.7,
+    "price": 50,
+    "desc": "EPS -10.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.56,
+    "pe": 15.6,
+    "price": 87,
+    "desc": "EPS +10.2%/yr (Q3 revenue ex-currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.0,
+    "pe": 17.4,
+    "price": 104,
+    "desc": "EPS +14.4%/yr (FY01-FY10 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.84,
+    "pe": 19.7,
+    "price": 154,
+    "desc": "EPS +30.8%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.54,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.51,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -6.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 22.68,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.52,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.84,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.54,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.54,
+   "epp_gap_pct": 25.7,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.54,
+   "epp_gap_pct": 54.7,
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -6.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MCD (retrospective, 2011-11-25) ✕ AVOID — Ratio B 3.54x (45.7% downside to Bear $50 / +12.9% upside to Bull $104) | Adj composite 2.57 vs market 3.26: gap -0.69 [OVERVALUED] | +55% above the EPP floor $60 (13x FY11E $4.58) | Conservative 2-yr case: -6.5% total (-3.2%/yr) | At 20.1x FY11E the 15% hurdle price $122 sits above the BULL case; comparable sales +5.0% in Q3 FY11, forward revenue +8% (no FY11 revenue guide, Q3 FY11 revenue ex-currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MC38",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 11:12 ET, during the session",
+   "title": "McDonald's Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511046701/0001193125-11-046701.txt",
+   "supports": "history vintage FY2010 (2005-2010); segments; the 'why'"
+  },
+  {
+   "id": "MC6",
+   "published": "2002-01-25",
+   "filed": "filed 2002-01-25 (EDGAR gives the date only; counted as before the open)",
+   "title": "McDonald's Corporation Q4 2001 results release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000095016802000062/0000950168-02-000062.txt",
+   "supports": "2001 EPS and operating income excluding special items"
+  },
+  {
+   "id": "MC8",
+   "published": "2003-01-28",
+   "filed": "accepted 2003-01-28 11:01 ET, during the session",
+   "title": "McDonald's Corporation Q4 2002 results release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000104746903002818/0001047469-03-002818.txt",
+   "supports": "2002 EPS excluding charges"
+  },
+  {
+   "id": "MC14",
+   "published": "2009-02-25",
+   "filed": "accepted 2009-02-25 11:06 ET, during the session",
+   "title": "McDonald's Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312509037008/0001193125-09-037008.txt",
+   "supports": "history vintage FY2008 (2003-2008); segments; the 'why'"
+  },
+  {
+   "id": "MC32",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 10:45 ET, during the session",
+   "title": "McDonald's Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312510042025/0001193125-10-042025.txt",
+   "supports": "history vintage FY2009 (2004-2009); segments; the 'why'"
+  },
+  {
+   "id": "MC9",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 12:08 ET, during the session",
+   "title": "McDonald's Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312504035282/0001193125-04-035282.txt",
+   "supports": "rule T: 2002 against 2001 (margins), 2001 comparable sales, 2002 revenue growth in constant currencies; special charges of 2001 and 2002; 2001 diluted shares"
+  },
+  {
+   "id": "MC10",
+   "published": "2005-03-04",
+   "filed": "accepted 2005-03-04 15:02 ET, during the session",
+   "title": "McDonald's Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312505042609/0001193125-05-042609.txt",
+   "supports": "rule T: 2003 against 2002 (margins), 2002 comparable sales, 2002 Systemwide sales and 2003 revenue growth in constant currencies; 2002 diluted shares"
+  },
+  {
+   "id": "MC11",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-27 15:04 ET, during the session",
+   "title": "McDonald's Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312506039862/0001193125-06-039862.txt",
+   "supports": "rule T: 2004 against 2003 (margins), 2003 comparable sales, growth in constant currencies 2003 and 2004; 2003 diluted shares"
+  },
+  {
+   "id": "MC12",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-26 15:51 ET, during the session",
+   "title": "McDonald's Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312507039707/0001193125-07-039707.txt",
+   "supports": "history vintage FY2006 (1997-2006); rule T: 2005 and 2006; segments; the 'why'"
+  },
+  {
+   "id": "MC13",
+   "published": "2008-02-25",
+   "filed": "accepted 2008-02-25 13:18 ET, during the session",
+   "title": "McDonald's Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312508037220/0001193125-08-037220.txt",
+   "supports": "history vintage FY2007 (1998-2007), 2007 without the Latam transaction; segments; the 'why'"
+  },
+  {
+   "id": "MC37",
+   "published": "2011-01-24",
+   "filed": "accepted 2011-01-24 08:08 ET, before the open",
+   "title": "McDonald's Corporation Q4 2010 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511012490/0001193125-11-012490.txt",
+   "supports": "Q4 FY10 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC39",
+   "published": "2011-04-21",
+   "filed": "accepted 2011-04-21 08:12 ET, before the open",
+   "title": "McDonald's Corporation Q1 2011 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511104518/0001193125-11-104518.txt",
+   "supports": "Q1 FY11 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC41",
+   "published": "2011-07-22",
+   "filed": "accepted 2011-07-22 08:04 ET, before the open",
+   "title": "McDonald's Corporation Q2 2011 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511194229/0001193125-11-194229.txt",
+   "supports": "Q2 FY11 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC43",
+   "published": "2011-10-21",
+   "filed": "accepted 2011-10-21 08:23 ET, before the open",
+   "title": "McDonald's Corporation Q3 2011 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511276724/0001193125-11-276724.txt",
+   "supports": "Q3 FY11 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC42",
+   "published": "2011-09-26",
+   "filed": "accepted 2011-09-26 11:21 ET, during the session",
+   "title": "McDonald's Corporation dividend release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390811000067/0000063908-11-000067.txt",
+   "supports": "$0.70 a quarter"
+  },
+  {
+   "id": "MC0",
+   "published": "2011-11-25",
+   "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MCD/history",
+   "supports": "close $92.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2012 after 2011 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

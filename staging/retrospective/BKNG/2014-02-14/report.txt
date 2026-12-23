@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCLN  ·  priceline.com Incorporated  ·  $1,279.98  ·  RETROSPECTIVE as of 2014-02-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.30x   Adj gap: -0.80  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-02-14; latest print Q3 2013 (Nov 07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Merchant revenues             $  2.58  $ 2.58  $ 4.31    +0.00    +1.73
+    +5.0% revenue in FY12
+  Agency revenues               $  3.85  $ 3.85  $ 6.44    +0.00    +2.59
+    +34.4% revenue in FY12
+  Other revenues                $  0.02  $ 0.02  $ 0.03    +0.00    +0.01
+    +12.3% revenue in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  6.45  $ 6.45  $10.78    +0.00    +4.33
+  FY2013E = FY12 $5.261B × (1 + 22.5%: the Q4 2013 revenue guide (Q3 2013 release), YoY, applied to the year (no FY13 revenue guide)); split pro rata to FY12 revenues (FY2012 10-K: merchant, agency and other), growth on the year before; the statement prints an extraneous amount in two rows, left out here
+  Q3 2013 (Nov 07): revenue $2.270B +33.0% YoY (+35.1% QoQ); gross bookings $10.765B +37.5% (international +41.8%, +41.0% excluding currency);
+  hotel room-nights 74.800M +35.6%; advertising +49.4% against gross profit +42.4% (gap +6.9pp);
+  gross margin 87.63% (+578.4bp); operating margin 46.12% (+183.9bp); EPS $15.72 vs $11.66
+  Revenue: revenues $2,269.9M vs $1,706.3M a year earlier, $1,680.2M the quarter before; gross profit $1,989.1M vs $1,396.5M; gross bookings $10,765M vs $7,831M (international +41.8%, +41.0% excluding the currency impact, as the release states them); hotel room-nights 74.8M vs 55.2M (levels as the release rounds them; the growth rates are the release's own); advertising (offline and online) $573.1M vs $383.6M; GAAP diluted EPS $15.72 vs $11.66; the release's non-GAAP net income excludes stock-based compensation and amortization, which recur, so GAAP is used; diluted shares 53.0M; the figures include KAYAK from its closing: 'On May 21, 2013, priceline.com Incorporated ... completed the merger contemplated by the Agreement and Plan of Merger by and among priceline.com, KAYAK, and Merger Sub, dated as of November 8, 2012' (the 8-K of that day); 'KAYAK is a leading travel meta-search service that allows consumers to easily compare airline ticket, hotel room reservation and rental car reservation information from hundreds of travel websites at once through its websites and mobile apps.' (the release)
+  Q4 2013 outlook: Q4 2013 revenue +19% to +26% YoY, the growth the release states ('Year-over-year increase in revenue of approximately 19% - 26%'); display only: Year-over-year increase in total gross travel bookings of approximately 27% - 34% (an increase of approximately 26% - 33% on a local currency basis); Year-over-year increase in international gross travel bookings of approximately 29% - 36% (an increase of approximately 28% - 35% on a local currency basis); Year-over-year increase in domestic gross travel bookings of approximately 17% - 24%; Year-over-year increase in gross profit of approximately 30% - 37%; Adjusted EBITDA of approximately $510 million to $540 million; Non-GAAP net income per diluted share between $7.80 and $8.30; 'The Group estimates GAAP net income per diluted share between $6.40 and $6.90 for the 4th quarter 2013.'; FY13 guide: no FY13 EPS range in numbers; no FY13 revenue guide; the Q3 2013 release guides the next quarter only; no margin guide
+
+  FY2013E EPS check:  $6.450B × 33.5% pre-tax × (1−19.2%) ÷ 0.053B  =  $32.93  (FY2013E: no numeric EPS guide, FY12's $27.66 stands)
+  FY2015E BEAR check: $6.450B × 33.5% ÷ 0.055B  =  $31.49  (scenario $27.66)
+  FY2015E BULL check: $10.780B × 33.9% ÷ 0.055B  =  $53.25  (scenario $71.37)
+  Every 1pp of pre-tax margin ≈ $0.983 EPS ≈ $22.91/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Gross bookings growth                 -52.0%    ≥-5.0%    ≥41.0%    ≥52.0%    +37.5%  ◦ BASE  ██░░
+  Hotel room-night growth               +22.0%    ≥37.0%    ≥51.0%   ≥240.0%    +35.6%  ⚠ BEAR  █░░░
+  Gross margin change                 -550.0bp  ≥-70.0bp  ≥420.0bp  ≥1560.0bp  +578.4bp  ▲ BULL  ███░
+  Advertising vs gross profit growth   +18.0pp   ≤13.0pp    ≤9.0pp  ≤-167.0pp    +6.9pp  ▲ BULL  ███░
+  Operating margin change             -510.0bp  ≥-110.0bp  ≥280.0bp  ≥19410.0bp  +183.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   2.60 / 4.00  (back-solved from $1,279.98 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.80  →  Gap -0.80  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 revenues +20.8%, gross bookings +31.4%, gross margin 77.6%; Q3 gross bookings +37.5% YoY, room-nights +35.6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 46.3x FY13E vs a 23.3x 8.1-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2013 revenue guide (Q3 2013 release) +19-26% vs a 28.7% 6-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $6.584B (Q3 2013), convertible senior notes $2.306B on the balance sheet, FY12 free cash flow $1.731B (operating cash $1,785.8M less additions to property and equipment $55.2M, FY2012 10-K), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Gross bookings growth                 +37.5%    -52.0%  -89.5%  Travel demand, prices or currencies c…
+  Hotel room-night growth               +35.6%    +22.0%  -13.6%  Hotel volume slows: fewer commissions
+  Gross margin change                 +578.4bp  -550.0bp  -1128.4bp  The mix turns back to low-margin merc…
+  Advertising vs gross profit growth    +6.9pp   +18.0pp  +11.1pp  Search traffic costs more than it earns
+  Operating margin change             +183.9bp  -510.0bp  -693.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$630.13  (model)  /  $395.54 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: revenue went from +26.6% (Q2 2013) to +33.0% YoY (Q3 2013), +35.1% on the quarter before;
+  the bear case needs gross bookings growth (+37.5% YoY now) and the operating
+  margin (+183.9bp now) giving way. Weaker travel demand shows up in room nights and
+  room prices first, then in gross bookings, gross profit and the margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $27.66  (FY2013E: no numeric EPS guide, FY12's $27.66 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2006 13.1x, 2007 13.9x, 2008 12.6x, 2009 6.7x, 2010 16.9x, 2011 19.8x, 2012 17.2x, 2013 23.1x, 2014 40.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $442.56/share
+  Current $1,279.98 vs Updated EPP $442.56:  +189%  ⚠ far above floor — large drawdown room
+  Bear $395.54 vs Updated EPP $442.56:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Gross bookings growth                         -5.0      -42.5   BASE floor (vs +38 now)
+  Hotel room-night growth                       37.0       +1.4   BASE floor (vs +36 now)
+  Gross margin change                          -70.0     -648.4   BASE floor (vs +578 now)
+  Advertising vs gross profit growth            13.0       +6.1   BASE floor (vs +7 now)
+  Operating margin change                     -110.0     -293.9   BASE floor (vs +184 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $27.66 × (1+18.2%)² = $38.66
+  At 23x P/E (conservative):  $889.28/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $889.28  (▼390.70 from $1,279.98)
+  Conservative total return:  -31% over 2yr  = -15%/yr
+
+  18.2% EPS growth is what is left once the premium multiple (46.3x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2015E EPS of $55.65,
+  i.e. 41.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $665.05  –  $1,284.70  (at 99th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         23% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.26
+  1-sigma range (1yr):  $983.02  –  $1,576.94  ($1,279.98 ± 23%)
+  2-sigma range (1yr):  $686.07  –  $1,873.89
+  ────────────────────────────────────────────────────────────
+  Bear $395.54 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  An online travel agent priced on its growth: the stock is +91% off its February
+  low (52 weeks) while revenue went from +26.6% (Q2 2013) to +33.0% YoY (Q3 2013), +35.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       27.66   14.3x  $ 395.54    16.3%      7.5%    +8.7pp  EPS +0.0%/yr (worst year FY06-FY12, capped at 0%); P/E to its 10th pct
+  BASE       39.98   23.3x  $ 931.53    56.8%     26.3%   +30.5pp  EPS +20.2%/yr (Q4 2013 guide YoY + margin + buyback); P/E at its 8.1-yr median
+  BULL       71.37   27.5x  $1,962.68    22.7%     55.7%   -33.0pp  EPS +60.6%/yr (FY06-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      89.60   35.0x  $3,136.00     4.3%     10.5%    -6.2pp  EPS +80.0%/yr (best 2-yr run FY06-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,172.88  /  Market EV: $1,696.86  /  Current: $1,279.98
+  Conservative EV (2yr, ④): $889.28 + $0.00 divs = $889.28 total value
+  Downside (→ Bear $395.54): 69.1%   Upside (→ Bull $1962.68): 53.3%   Ratio B 1.30x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $1,279.98 the market needs $1,692.77 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.60 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.30x    +189%    -0.80  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.63x    +189%    -0.48  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.56x    +189%    -1.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.18x    +189%    -0.75  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.44x    +189%    -0.85  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.30x    +189%    -0.50  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.30x    +144%    -0.80  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.30x    +189%    -0.66  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2013 print (February) — revenue against the Q4 2013 revenue guide (Q3 2013 release): +19-26% YoY
+  (2) Hotel room-nights — +35.6% YoY in Q3 2013: volume without the price and currency swings in gross bookings
+  (3) A numeric FY13 EPS guide — none given
+  (4) Advertising — +49.4% YoY in Q3 2013 against gross profit +42.4%: what the traffic costs
+  (5) Capital structure at 46x — 'As of December 31, 2012, we had remaining authorizations from our Board of Directors to repurchase $459.2 million of our common stock.' (FY2012 10-K); no dividend; since then: 'Board of Directors authorized the repurchase of up to an additional $1 billion of priceline.com’s common stock, concurrently with the consummation of the offering and thereafter from time to time.' (the company's press release, 8-K of 2013-05-30)
+  ◐ WATCHLIST  |  EPP floor $442.56  |  ADD below ~$791.80  |  TRIM above $1,962.68
+════════════════════════════════════════════════════════════════════════
+

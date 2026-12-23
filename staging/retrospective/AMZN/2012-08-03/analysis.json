@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMZN",
+ "company": "Amazon.com, Inc.",
+ "as_of": "2012-08-03",
+ "price_date": "2012-08-03",
+ "price": 234.97,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online retail signals with Amazon.com's rule-T thresholds; the P/E window from FY2004",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amazon.com opened its virtual doors on the World Wide Web in July 1995 and offers Earth’s Biggest Selection.' 'We seek to be Earth’s most customer-centric company for four primary customer sets: consumers, sellers, enterprises, and content creators.' 'Our businesses are rapidly evolving and intensely competitive.' 'The Internet facilitates competitive entry and comparison shopping, and increased competition may reduce our sales and profits.' (FY2011 10-K); no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Amazon.com opened its virtual doors on the World Wide Web in July 1995 and offers Earth’s Biggest Selection.' 'We seek to be Earth’s most customer-centric company for four primary customer sets: consumers, sellers, enterprises, and content creators.' 'Our businesses are rapidly evolving and intensely competitive.' 'The Internet facilitates competitive entry and comparison shopping, and increased competition may reduce our sales and profits.' (FY2011 10-K); no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +329% to EPP floor; model-vs-market gap -1.16; conservative 2yr -53%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 54.8,
+  "epp_gap_pct": 328.8,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.35,
+  "sca": -0.082,
+  "adj_composite": 1.968,
+  "market_composite": 3.13,
+  "adj_gap": -1.16,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -53.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.4,
+    "pe": 32.1,
+    "price": 12.84,
+    "desc": "EPS -45.8%/yr (worst year FY04-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.1,
+    "pe": 54.8,
+    "price": 115.08,
+    "desc": "EPS +23.9%/yr (Q3 2012 guide YoY + margin + buyback); P/E at its 8.6-yr median"
+   },
+   "BULL": {
+    "eps": 2.1,
+    "pe": 81.2,
+    "price": 170.52,
+    "desc": "EPS +23.9%/yr (FY04-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.54,
+    "pe": 140.4,
+    "price": 637.42,
+    "desc": "EPS +82.0%/yr (best 2-yr run FY04-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.65,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 298.9,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 328.8,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMZN (retrospective, 2012-08-03) ✕ AVOID — Ratio B infx (94.5% downside to Bear $12.84 / -27.4% upside to Bull $170.52) | Adj composite 1.97 vs market 3.13: gap -1.16 [OVERVALUED] | +329% above the EPP floor $54.80 (40x FY12E $1.37) | Conservative 2-yr case: -53.2% total (-26.6%/yr) | At 171.5x FY12E the 15% hurdle price $310.75 sits above the BULL case; revenue +29.5% YoY in Q2 2012, forward revenues +18.6-31.5% (Q3 2012 net sales guide (Q2 2012 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMZ36",
+   "published": "2012-02-01",
+   "filed": "accepted 2012-01-31 21:58 ET, after the close: counts from 2012-02-01",
+   "title": "Amazon.com FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312512032846/0001193125-12-032846.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "AMZ35",
+   "published": "2011-01-28",
+   "filed": "accepted 2011-01-27 20:08 ET, after the close: counts from 2011-01-28",
+   "title": "Amazon.com FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312511016253/0001193125-11-016253.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "AMZ34",
+   "published": "2010-01-29",
+   "filed": "accepted 2010-01-28 21:42 ET, after the close: counts from 2010-01-29",
+   "title": "Amazon.com FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312510016098/0001193125-10-016098.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "AMZ12",
+   "published": "2009-01-30",
+   "filed": "accepted 2009-01-29 18:48 ET, after the close: counts from 2009-01-30",
+   "title": "Amazon.com FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312509014406/0001193125-09-014406.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "AMZ7",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-25 17:25 ET, after the close: counts from 2004-02-26",
+   "title": "Amazon.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312504029488/0001193125-04-029488.txt",
+   "supports": "rule T: annual figures of 1997-2006; FY2003's currency gain on intercompany balances"
+  },
+  {
+   "id": "AMZ8",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 06:20 ET, before the open",
+   "title": "Amazon.com FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312505047032/0001193125-05-047032.txt",
+   "supports": "rule T: annual figures of 1997-2006; FY2004's income tax benefit"
+  },
+  {
+   "id": "AMZ46",
+   "published": "2012-02-01",
+   "filed": "accepted 2012-01-31 16:08 ET, after the close: counts from 2012-02-01",
+   "title": "Amazon.com Q4 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312512032057/0001193125-12-032057.txt",
+   "supports": "Q4 2011 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ47",
+   "published": "2012-04-27",
+   "filed": "accepted 2012-04-26 16:39 ET, after the close: counts from 2012-04-27",
+   "title": "Amazon.com Q1 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312512186222/0001193125-12-186222.txt",
+   "supports": "Q1 2012 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ48",
+   "published": "2012-07-27",
+   "filed": "accepted 2012-07-26 16:08 ET, after the close: counts from 2012-07-27",
+   "title": "Amazon.com Q2 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312512316828/0001193125-12-316828.txt",
+   "supports": "Q2 2012 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ45",
+   "published": "2011-10-26",
+   "filed": "accepted 2011-10-25 16:13 ET, after the close: counts from 2011-10-26",
+   "title": "Amazon.com Q3 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312511280254/0001193125-11-280254.txt",
+   "supports": "Q3 2011 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-08-03",
+   "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMZN/history",
+   "supports": "close $234.97 as traded on AS_OF, 52-week range, realized vol, beta, the 8.6-yr P/E distribution from 2004-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

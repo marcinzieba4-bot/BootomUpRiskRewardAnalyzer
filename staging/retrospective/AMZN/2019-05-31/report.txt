@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMZN  ·  Amazon.com, Inc.  ·  $1,775.07  ·  RETROSPECTIVE as of 2019-05-31
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +1.29  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2019-05-31; latest print Q1 2019 (Apr 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $164.41  $164.41  $271.16    +0.00   +106.75
+    +33.2% revenue in FY18
+  International                 $ 76.60  $76.60  $126.34    +0.00   +49.74
+    +21.3% revenue in FY18
+  AWS                           $ 29.84  $29.84  $49.21    +0.00   +19.37
+    +46.9% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $270.85  $270.85  $446.71    +0.00   +175.86
+  FY2019E = FY18 $232.887B × (1 + 16.3%: the Q2 2019 net sales guide (Q1 2019 release), YoY, applied to the year (no FY19 net sales guide)); split pro rata to FY18 net sales by segment (FY2018 10-K), growth on the year before
+  Q1 2019 (Apr 25): revenue $59.700B +17.0% YoY (-17.5% QoQ); inventories +18.7%; operating expenses +16.6%;
+  gross margin 43.18% (+339.8bp); operating margin 7.40% (+362.8bp); EPS $7.09 vs $3.27
+  Q1 2019: net sales $59,700M vs $51,042M a year earlier (+19% excluding changes in foreign exchange rates, the release), $72,383M the quarter before; fulfillment, marketing, technology and content, and general and administrative expenses $21,365M vs $18,317M; inventories $16,432M vs $13,840M a year earlier; operating income $4,420M vs $1,927M; GAAP diluted EPS $7.09 vs $3.27; diluted shares 502M
+  Q2 2019 outlook: Q2 2019 net sales $59,500-63,500M ('Net sales are expected to be between $59.5 billion and $63.5 billion, or to grow between 13% and 20% compared with second quarter 2018.') against Q2 2018's $52,886M: +12.5% to +20.1% YoY, +14% to +21.6% excluding the currency effect ('This guidance anticipates an unfavorable impact of approximately 150 basis points from foreign exchange rates.'); operating income $2,600-3,600M, display only ('Operating income is expected to be between $2.6 billion and $3.6 billion, compared with $3.0 billion in second quarter 2018.'); FY19: no full-year guide in numbers; no EPS guide; no margin guide (none is derived from two guided figures)
+
+  FY2019E EPS check:  $270.850B × 4.8% pre-tax × (1−10.6%) ÷ 0.502B  =  $23.35  (FY2019E: no EPS guide in any filing, FY18's $20.14 stands)
+  FY2021E BEAR check: $270.850B × 4.8% ÷ 0.516B  =  $22.72  (scenario $5.91)
+  FY2021E BULL check: $446.710B × 5.2% ÷ 0.516B  =  $40.57  (scenario $33.50)
+  Every 1pp of pre-tax margin ≈ $4.824 EPS ≈ $669.50/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -7.0%    ≥13.0%    ≥33.0%   ≥839.0%    +17.0%  ◦ BASE  ██░░
+  Gross margin change                 -790.0bp  ≥-420.0bp  ≥-50.0bp  ≥600.0bp  +339.8bp  ▲ BULL  ███░
+  Opex growth less net sales          +143.0pp   ≤61.0pp  ≤-20.0pp  ≤-328.0pp    -0.3pp  ◦ BASE  ██░░
+  Inventory growth less net sales     +1252.0pp  ≤633.0pp   ≤13.0pp  ≤-89.0pp    +1.8pp  ▲ BULL  ███░
+  Operating margin change             -4200.0bp  ≥-1910.0bp  ≥380.0bp  ≥1890.0bp  +362.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.36 / 4.00  (back-solved from $1,775.07 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.20  →  Adj composite 2.65  →  Gap +1.29  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net sales +30.9%, gross margin 40.2%; Q1 net sales +17.0% YoY (+19% excluding exchange rates)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 88.1x FY19E vs a 138.8x 10-yr ex-FY12 ex-FY14 median (32nd percentile of its own range)  (+0.30 × 25%  =  +0.075)
+    -  Growth vs own history: Q2 2019 net sales guide excluding the currency effect it states (Q1 2019 release) +14-21.6% vs a 27.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $37.020B and long-term debt $23.322B (Q1 2019), FY18 free cash flow $19.400B (operating cash flow less purchases of property and equipment, net of proceeds from incentives, the company's definition), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +17.0%     -7.0%  -24.0%  Customers spend less or shop elsewhere
+  Gross margin change                 +339.8bp  -790.0bp  -1129.8bp  Lower prices and free shipping cost more
+  Opex growth less net sales            -0.3pp  +143.0pp  +143.3pp  Fulfillment and technology outgrow sales
+  Inventory growth less net sales       +1.8pp  +1252.0pp  +1250.2pp  Inventory builds ahead of demand
+  Operating margin change             +362.8bp  -4200.0bp  -4562.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,899.21  (model)  /  $297.86 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +19.7% (Q4 2018) to +17.0% YoY (Q1 2019), -17.5% on the quarter before;
+  the bear case needs net sales growth and the gross margin (+339.8bp
+  now) giving way. Lower prices, free shipping and fulfillment
+  costs reach the margins first; the EPS follows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $20.14  (FY2019E: no EPS guide in any filing, FY18's $20.14 stands)
+  Min viable P/E at panic:          98x  [median of calendar-year P/E lows: 2009 37.1x, 2010 42.9x, 2011 117.5x, 2013 420.7x, 2015 229.6x, 2016 98.4x, 2017 122.5x, 2018 59.0x, 2019 74.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1,973.72/share
+  Current $1,775.07 vs Updated EPP $1,973.72:  -10%  ✓ BELOW panic floor — deep-value zone
+  Bear $297.86 vs Updated EPP $1,973.72:  -85%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                              13.0       -4.0   BASE floor (vs +17 now)
+  Gross margin change                         -420.0     -759.8   BASE floor (vs +340 now)
+  Opex growth less net sales                    61.0      +61.3   BASE floor (vs -0 now)
+  Inventory growth less net sales              633.0     +631.2   BASE floor (vs +2 now)
+  Operating margin change                    -1910.0    -2272.8   BASE floor (vs +363 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $20.14 × (1+14.4%)² = $26.38
+  At 138x P/E (conservative):  $3,639.90/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $3,639.90  (▲1,864.83 from $1,775.07)
+  Conservative total return:  +105% over 2yr  = +53%/yr
+
+  At 88.1x the multiple is already near its 138x median, so the conservative
+  case is a growth question: breakeven at 138x needs FY2021E EPS of $12.86,
+  i.e. -20.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1,307.00  –  $2,050.50  (at 63th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         35% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.87
+  1-sigma range (1yr):  $1,152.02  –  $2,398.12  ($1,775.07 ± 35%)
+  2-sigma range (1yr):  $528.97  –  $3,021.17
+  ────────────────────────────────────────────────────────────
+  Bear $297.86 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  An online retailer priced on its growth: the stock is +32% off its December
+  low (52 weeks) while revenue went from +19.7% (Q4 2018) to +17.0% YoY (Q1 2019), -17.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.91   50.4x  $ 297.86    12.0%     64.3%   -52.3pp  EPS -45.8%/yr (worst year FY09-FY18 ex-FY12 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE       27.31  138.8x  $3,790.63    42.0%     26.6%   +15.4pp  EPS +16.4%/yr (Q2 2019 guide YoY ex-FX + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY14 median
+  BULL       33.50  194.4x  $6,512.40    38.7%      7.6%   +31.0pp  EPS +29.0%/yr (FY09-FY18 ex-FY12 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      99.09  462.3x  $45,809.31     7.3%      1.4%    +5.9pp  EPS +121.8%/yr (best 2-yr run FY09-FY18 ex-FY12 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $7,489.79  /  Market EV: $2,355.56  /  Current: $1,775.07
+  Conservative EV (2yr, ④): $3,639.90 + $0.00 divs = $3,639.90 total value
+  Downside (→ Bear $297.86): 83.2%   Upside (→ Bull $6512.40): 266.9%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $1,775.07 the market needs $2,347.53 in two years —
+  at or below the BASE case. That is a market composite of 1.36 against a model
+  read of 2.65: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     -10%    +1.29  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.10x     -10%    +1.43  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -10%    +0.90  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.30x     -10%    +1.31  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.33x     -10%    +1.28  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     -10%    +1.59  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     -13%    +1.29  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     -10%    +1.34  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (July) — revenue against the Q2 2019 net sales guide excluding the currency effect it states (Q1 2019 release): +14-21.6% YoY
+  (2) Gross margin — +339.8bp in Q1 2019: lower prices and free shipping against volume
+  (3) The Q2 2019 operating income guide — $2,600-3,600M (Q1 2019 release)
+  (4) Operating margin — 7.40% in Q1 2019 (+363bp YoY): what growth, lower prices and technology spending leave
+  (5) Capital structure at 88x — 'In February 2016, the Board of Directors authorized a program to repurchase up to $5.0 billion of our common stock, with no fixed expiration.' 'There were no repurchases of common stock in 2016, 2017, or 2018.' (FY2018 10-K); no dividend
+  ◉ BUY  |  EPP floor $1,973.72  |  ADD below ~$3,222.04  |  TRIM above $6,512.40
+════════════════════════════════════════════════════════════════════════
+

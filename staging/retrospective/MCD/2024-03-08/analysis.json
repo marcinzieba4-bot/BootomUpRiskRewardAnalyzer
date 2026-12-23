@@ -1,0 +1,250 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MCD",
+ "company": "McDonald's Corporation",
+ "as_of": "2024-03-08",
+ "price_date": "2024-03-08",
+ "price": 292.55,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A global fast-food franchisor that also runs restaurants itself (the FY2023 10-K: 'Approximately 95% of the restaurants at year-end 2023 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It names artificial intelligence as a tool and a risk to its systems or property, not as a substitute for its food ('the artificial intelligence tools we are incorporating into certain aspects of our restaurant operations may not generate the intended efficiencies'). It does not say demand is cyclical, and no disruption theme is live for a restaurant company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A global fast-food franchisor that also runs restaurants itself (the FY2023 10-K: 'Approximately 95% of the restaurants at year-end 2023 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It names artificial intelligence as a tool and a risk to its systems or property, not as a substitute for its food ('the artificial intelligence tools we are incorporating into certain aspects of our restaurant operations may not generate the intended efficiencies'). It does not say demand is cyclical, and no disruption theme is live for a restaurant company. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.96x; +22% to EPP floor; model-vs-market gap -0.02; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.96,
+  "ratio_b_fmt": "1.96x",
+  "epp": 238.8,
+  "epp_gap_pct": 22.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.7,
+  "sca": 0.17,
+  "adj_composite": 2.87,
+  "market_composite": 2.89,
+  "adj_gap": -0.02,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 12.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.11,
+    "pe": 19.9,
+    "price": 141,
+    "desc": "EPS -22.8%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.28,
+    "pe": 23.4,
+    "price": 334,
+    "desc": "EPS +9.4%/yr (Q4 revenue ex-currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.61,
+    "pe": 25.3,
+    "price": 370,
+    "desc": "EPS +10.6%/yr (FY14-FY23 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 19.93,
+    "pe": 28.2,
+    "price": 562,
+    "desc": "EPS +29.2%/yr (best 2-yr run FY14-FY23); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 12.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.13,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 12.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.28,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 6.5,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 12.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MCD (retrospective, 2024-03-08) ✕ AVOID — Ratio B 1.96x (51.8% downside to Bear $141 / +26.5% upside to Bull $370) | Adj composite 2.87 vs market 2.89: gap -0.02 [FAIRLY VALUED] | +23% above the EPP floor $239 (20x FY24E $11.94) | Conservative 2-yr case: +12.9% total (+6.5%/yr) | At 24.5x FY24E the 15% hurdle price $387 sits above the BULL case; comparable sales +3.4% in Q4 FY23, forward revenue +6% (no FY24 revenue guide, Q4 FY23 revenue ex-currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MC129",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-22 12:31 ET, during the session",
+   "title": "McDonald's Corporation FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/0000063908-24-000072.txt",
+   "supports": "history vintage FY2023 (2021-2023); segments; the 'why'"
+  },
+  {
+   "id": "MC97",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-22 09:48 ET, during the session",
+   "title": "McDonald's Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390819000010/0000063908-19-000010.txt",
+   "supports": "history vintage FY2018 (2013-2018); segments; the 'why'"
+  },
+  {
+   "id": "MC104",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 11:58 ET, during the session",
+   "title": "McDonald's Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390820000022/0000063908-20-000022.txt",
+   "supports": "history vintage FY2019 (2015-2019); segments; the 'why'"
+  },
+  {
+   "id": "MC112",
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-23 13:50 ET, during the session",
+   "title": "McDonald's Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/0000063908-21-000013.txt",
+   "supports": "history vintage FY2020 (2016-2020); segments; the 'why'"
+  },
+  {
+   "id": "MC118",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-24 16:19 ET, after the close: counts from 2022-02-25",
+   "title": "McDonald's Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/0000063908-22-000011.txt",
+   "supports": "history vintage FY2021 (2017-2021); segments; the 'why'"
+  },
+  {
+   "id": "MC124",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-24 12:34 ET, during the session",
+   "title": "McDonald's Corporation FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/0000063908-23-000012.txt",
+   "supports": "history vintage FY2022 (2020-2022); segments; the 'why'"
+  },
+  {
+   "id": "MC83",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 12:16 ET, during the session",
+   "title": "McDonald's Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390817000017/0000063908-17-000017.txt",
+   "supports": "history vintage FY2016 (2011-2016); segments; the 'why'"
+  },
+  {
+   "id": "MC91",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 12:45 ET, during the session",
+   "title": "McDonald's Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000010/0000063908-18-000010.txt",
+   "supports": "history vintage FY2017 (2012-2017); segments; the 'why'"
+  },
+  {
+   "id": "MC128",
+   "published": "2024-02-05",
+   "filed": "accepted 2024-02-05 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q4 2023 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000029/0000063908-24-000029.txt",
+   "supports": "Q4 FY23 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC127",
+   "published": "2023-10-30",
+   "filed": "accepted 2023-10-30 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q3 2023 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000098/0000063908-23-000098.txt",
+   "supports": "Q3 FY23 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC0",
+   "published": "2024-03-08",
+   "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MCD/history",
+   "supports": "close $292.55 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2078 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

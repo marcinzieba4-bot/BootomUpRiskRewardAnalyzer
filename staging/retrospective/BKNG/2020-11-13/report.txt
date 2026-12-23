@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  BKNG  ·  Booking Holdings Inc.  ·  $2,052.87  ·  RETROSPECTIVE as of 2020-11-13
+  Signal: ◉ BUY   Ratio B: 0.22x   Adj gap: -0.25  [MODESTLY OVERVALUED]
+  Point-in-time: 15 sources, latest published 2020-11-13; latest print Q3 2020 (Nov 05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Merchant revenues             $  2.01  $ 2.01  $ 2.85    +0.00    +0.84
+    +28.2% revenue in FY19
+  Agency revenues               $  5.30  $ 5.30  $ 7.54    +0.00    +2.24
+    -3.5% revenue in FY19
+  Advertising and other revenu  $  0.59  $ 0.59  $ 0.83    +0.00    +0.24
+    +5.6% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.90  $ 7.90  $11.22    +0.00    +3.32
+  FY2020E = FY19 $15.066B × (1 − 47.6%: the Q3 2020 revenue growth (no Q4 2020 guide in numbers), YoY, applied to the year (no FY20 revenue guide)); split pro rata to FY19 revenues (FY2019 10-K: merchant, agency, and advertising and other), growth on the year before
+  Q3 2020 (Nov 05): revenue $2.640B -47.6% YoY (+319.0% QoQ); gross bookings $13.382B -47.1% (-48.0% excluding currency);
+  hotel room-nights 127.000M -43.1%; advertising -48.3% against total revenues -47.6% (gap -0.7pp);
+  gross margin n/r (no cost of revenues or gross profit is published); operating margin 11.93% (-3509.2bp); EPS $19.49 vs $45.54
+  Revenue: total revenues $2,640M vs $5,040M a year earlier, $630M the quarter before; gross bookings $13,382M vs $25,281M (-48.0% at constant currency, as the release states it); room nights 127M vs 223M (levels as the release rounds them; the growth rates are the release's own); advertising (the marketing expenses, performance and brand together) $731M vs $1,415M; GAAP diluted EPS $19.49 vs $45.54; the release's non-GAAP net income excludes the amortization of intangibles and of debt discount, and the gains and losses on equity securities, which recur, so GAAP is used; diluted shares 41.1M; 'Net income for the 3rd quarter of 2020 includes an unrealized gain on marketable equity securities of $730 million while the 3rd quarter of 2019 includes an unrealized loss on marketable equity securities of $49 million. Additionally, the Company recorded an impairment charge of $573 million for OpenTable and KAYAK goodwill and unrecognized tax benefits of $64 million related to French and Italian tax matters in the 3rd quarter of 2020.' (the release); the statements present no cost of revenues or gross profit, so the gross margin has no value (the signal scores BASE) and advertising is set against total revenues; the operating income holds the $573 million goodwill impairment; no filing states an operating income excluding only it, so the operating margin keeps it
+  Q4 2020 outlook: Q4 2020: no revenue guide in numbers; the latest quarter's revenue growth stands in (the UNP rule); FY20 guide: no FY20 EPS range in numbers; no FY20 revenue guide; the Q3 2020 release gives no guide in numbers; no margin guide
+
+  FY2020E EPS check:  $7.900B × 39.5% pre-tax × (1−18.3%) ÷ 0.041B  =  $62.11  (FY2020E: no numeric EPS guide, FY19's $111.82 stands)
+  FY2022E BEAR check: $7.900B × 39.5% ÷ 0.040B  =  $64.38  (scenario $83.18)
+  FY2022E BULL check: $11.220B × 39.9% ÷ 0.040B  =  $92.36  (scenario $189.76)
+  Every 1pp of pre-tax margin ≈ $1.570 EPS ≈ $38.47/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Gross bookings growth                 -52.0%    ≥-5.0%    ≥41.0%    ≥52.0%    -47.1%  ⚠ BEAR  █░░░
+  Hotel room-night growth               +22.0%    ≥37.0%    ≥51.0%   ≥240.0%    -43.1%  ⚠ BEAR  █░░░
+  Gross margin change                 -550.0bp  ≥-70.0bp  ≥420.0bp  ≥1560.0bp       n/r  ◦ BASE  ██░░
+  Advertising vs gross profit growth   +18.0pp   ≤13.0pp    ≤9.0pp  ≤-167.0pp    -0.7pp  ▲ BULL  ███░
+  Operating margin change             -510.0bp  ≥-110.0bp  ≥280.0bp  ≥19410.0bp  -3509.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.20 / 4.00  (back-solved from $2,052.87 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap -0.25  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +3.7%, gross bookings +4.0%; Q3 gross bookings -47.1% YoY, room-nights -43.1%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.4x FY20E vs a 24.5x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2020 revenue growth (no Q4 2020 guide in numbers) -47.6% vs a 18.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $11.197B (Q3 2020), convertible and other senior notes $11.808B on the balance sheet, FY19 free cash flow $4.497B (operating cash $4,865M less additions to property and equipment $368M, FY2019 10-K), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Gross bookings growth                 -47.1%    -52.0%   -4.9%  Travel demand, prices or currencies c…
+  Hotel room-night growth               -43.1%    +22.0%  +65.1%  Hotel volume slows: fewer commissions
+  Gross margin change                      n/r  -550.0bp     n/r  The mix turns back to low-margin merc…
+  Advertising vs gross profit growth    -0.7pp   +18.0pp  +18.7pp  Search traffic costs more than it earns
+  Operating margin change             -3509.2bp  -510.0bp  +2999.2bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,579.39  (model)  /  $1,355.83 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from -83.6% (Q2 2020) to -47.6% YoY (Q3 2020), +319.0% on the quarter before;
+  the bear case needs gross bookings growth (-47.1% YoY now) and the operating
+  margin (-3509.2bp now) giving way. Weaker travel demand shows up in room nights and
+  room prices first, then in gross bookings, gross profit and the margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $111.82  (FY2020E: no numeric EPS guide, FY19's $111.82 stands)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2010 38.1x, 2011 19.8x, 2012 17.2x, 2013 17.7x, 2014 22.8x, 2015 20.2x, 2016 22.8x, 2017 31.5x, 2018 19.4x, 2019 14.8x, 2020 10.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $2,124.58/share
+  Current $2,052.87 vs Updated EPP $2,124.58:  -3%  ✓ BELOW panic floor — deep-value zone
+  Bear $1,355.83 vs Updated EPP $2,124.58:  -36%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Gross bookings growth                         -5.0      +42.1   BASE floor (vs -47 now)
+  Hotel room-night growth                       37.0      +80.1   BASE floor (vs -43 now)
+  Gross margin change                          -70.0        n/r   BASE floor (n/r now)
+  Advertising vs gross profit growth            13.0      +13.7   BASE floor (vs -1 now)
+  Operating margin change                     -110.0    +3399.2   BASE floor (vs -3509 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $111.82 × (1+0.0%)² = $111.82
+  At 24x P/E (conservative):  $2,683.68/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $2,683.68  (▲630.81 from $2,052.87)
+  Conservative total return:  +31% over 2yr  = +15%/yr
+
+  At 18.4x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2022E EPS of $85.54,
+  i.e. -12.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1,107.29  –  $2,128.02  (at 93th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         51% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $1,001.80  –  $3,103.94  ($2,052.87 ± 51%)
+  2-sigma range (1yr):  $-49.27  –  $4,155.01
+  ────────────────────────────────────────────────────────────
+  Bear $1,355.83 requires:  ~0.7σ price move  (within normal vol range)
+  An online travel agent priced on its growth: the stock is +78% off its March
+  low (52 weeks) while revenue went from -83.6% (Q2 2020) to -47.6% YoY (Q3 2020), +319.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       83.18   16.3x  $1,355.83    44.8%     14.7%   +30.1pp  EPS -13.8%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       32.82   24.5x  $ 804.09    41.2%     51.3%   -10.1pp  EPS -45.8%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL      189.76   27.8x  $5,275.33    11.8%     28.6%   -16.8pp  EPS +30.3%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     298.83   36.0x  $10,757.88     2.2%      5.4%    -3.2pp  EPS +63.5%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,800.73  /  Market EV: $2,702.77  /  Current: $2,052.87
+  Conservative EV (2yr, ④): $2,683.68 + $0.00 divs = $2,683.68 total value
+  Downside (→ Bear $1355.83): 34.0%   Upside (→ Bull $5275.33): 157.0%   Ratio B 0.22x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $2,052.87 the market needs $2,714.92 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.20 against a model
+  read of 1.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.22x      -3%    -0.25  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x      -3%    -0.10  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.30x      -3%    -0.36  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.19x      -3%    -0.23  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.24x      -3%    -0.27  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.22x      -3%    +0.05  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.22x     -17%    -0.25  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.22x      -3%    -0.19  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print (February) — revenue against the Q3 2020 revenue growth (no Q4 2020 guide in numbers): -47.6% YoY
+  (2) Hotel room-nights — -43.1% YoY in Q3 2020: volume without the price and currency swings in gross bookings
+  (3) A numeric FY20 EPS guide — none given
+  (4) Advertising — -48.3% YoY in Q3 2020 against total revenues -47.6%: what the traffic costs
+  (5) Capital structure at 18x — 'At December 31, 2019, we had a remaining aggregate amount of $11.5 billion authorized by our Board of Directors to repurchase our common stock.' (FY2019 10-K); no dividend; since then: 'The Company has not repurchased any shares in the second quarter of 2020 and does not intend to initiate any repurchases until it has better visibility into the shape and timing of a recovery from the COVID-19 pandemic.' (Q1 2020 10-Q)
+  ◉ BUY  |  EPP floor $2,124.58  |  ADD below ~$683.48  |  TRIM above $5,275.33
+════════════════════════════════════════════════════════════════════════
+

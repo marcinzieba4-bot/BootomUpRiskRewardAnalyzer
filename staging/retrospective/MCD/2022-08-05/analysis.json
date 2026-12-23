@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MCD",
+ "company": "McDonald's Corporation",
+ "as_of": "2022-08-05",
+ "price_date": "2022-08-05",
+ "price": 259.23,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A global fast-food franchisor that also runs restaurants itself (the FY2021 10-K: 'Approximately 93% of the restaurants at year-end 2021 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A global fast-food franchisor that also runs restaurants itself (the FY2021 10-K: 'Approximately 93% of the restaurants at year-end 2021 were franchised'). The same 10-K says 'We compete primarily in the IEO segment, which is highly competitive' (informal eating out), names 'online retailers' last among its competitors and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company. durable franchise (obsolescence risk 2/5); price rich; Ratio B 20.88x; +55% to EPP floor; model-vs-market gap -1.09; conservative 2yr -10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 20.88,
+  "ratio_b_fmt": "20.88x",
+  "epp": 167.04,
+  "epp_gap_pct": 55.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": 0.1,
+  "adj_composite": 2.5,
+  "market_composite": 3.59,
+  "adj_gap": -1.09,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.53,
+    "pe": 17.6,
+    "price": 97,
+    "desc": "EPS -22.8%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.52,
+    "pe": 22.2,
+    "price": 234,
+    "desc": "EPS +6.5%/yr (Q2 revenue ex-currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.52,
+    "pe": 25.4,
+    "price": 267,
+    "desc": "EPS +6.5%/yr (FY12-FY21 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.48,
+    "pe": 28.5,
+    "price": 384,
+    "desc": "EPS +20.5%/yr (best 2-yr run FY12-FY21); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 20.88,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.66,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 10.1,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 20.88,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -0.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 20.88,
+   "epp_gap_pct": 33.0,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 20.88,
+   "epp_gap_pct": 55.2,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MCD (retrospective, 2022-08-05) ✕ AVOID — Ratio B 20.88x (62.6% downside to Bear $97 / +3.0% upside to Bull $267) | Adj composite 2.50 vs market 3.59: gap -1.09 [OVERVALUED] | +55% above the EPP floor $167 (18x FY22E $9.28) | Conservative 2-yr case: -9.7% total (-4.8%/yr) | At 27.9x FY22E the 15% hurdle price $343 sits above the BULL case; comparable sales +9.7% in Q2 FY22, forward revenue +3% (no FY22 revenue guide, Q2 FY22 revenue ex-currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MC118",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-24 16:19 ET, after the close: counts from 2022-02-25",
+   "title": "McDonald's Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/0000063908-22-000011.txt",
+   "supports": "history vintage FY2021 (2017-2021); segments; the 'why'"
+  },
+  {
+   "id": "MC91",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 12:45 ET, during the session",
+   "title": "McDonald's Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000010/0000063908-18-000010.txt",
+   "supports": "history vintage FY2017 (2012-2017); segments; the 'why'"
+  },
+  {
+   "id": "MC97",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-22 09:48 ET, during the session",
+   "title": "McDonald's Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390819000010/0000063908-19-000010.txt",
+   "supports": "history vintage FY2018 (2013-2018); segments; the 'why'"
+  },
+  {
+   "id": "MC104",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 11:58 ET, during the session",
+   "title": "McDonald's Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390820000022/0000063908-20-000022.txt",
+   "supports": "history vintage FY2019 (2015-2019); segments; the 'why'"
+  },
+  {
+   "id": "MC112",
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-23 13:50 ET, during the session",
+   "title": "McDonald's Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/0000063908-21-000013.txt",
+   "supports": "history vintage FY2020 (2016-2020); segments; the 'why'"
+  },
+  {
+   "id": "MC67",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 14:40 ET, during the session",
+   "title": "McDonald's Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390815000016/0000063908-15-000016.txt",
+   "supports": "history vintage FY2014 (2009-2014); segments; the 'why'"
+  },
+  {
+   "id": "MC75",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 15:46 ET, during the session",
+   "title": "McDonald's Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390816000103/0000063908-16-000103.txt",
+   "supports": "history vintage FY2015 (2010-2015); segments; the 'why'"
+  },
+  {
+   "id": "MC83",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 12:16 ET, during the session",
+   "title": "McDonald's Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390817000017/0000063908-17-000017.txt",
+   "supports": "history vintage FY2016 (2011-2016); segments; the 'why'"
+  },
+  {
+   "id": "MC117",
+   "published": "2022-01-27",
+   "filed": "accepted 2022-01-27 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q4 2021 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000002/0000063908-22-000002.txt",
+   "supports": "Q4 FY21 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC119",
+   "published": "2022-04-28",
+   "filed": "accepted 2022-04-28 07:01 ET, before the open",
+   "title": "McDonald's Corporation Q1 2022 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000013/0000063908-22-000013.txt",
+   "supports": "Q1 FY22 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC121",
+   "published": "2022-07-26",
+   "filed": "accepted 2022-07-26 07:02 ET, before the open",
+   "title": "McDonald's Corporation Q2 2022 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000034/0000063908-22-000034.txt",
+   "supports": "Q2 FY22 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC115",
+   "published": "2021-09-27",
+   "filed": "accepted 2021-09-24 16:32 ET, after the close: counts from 2021-09-27",
+   "title": "McDonald's Corporation dividend release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000034/0000063908-21-000034.txt",
+   "supports": "$1.38 a quarter"
+  },
+  {
+   "id": "MC0",
+   "published": "2022-08-05",
+   "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MCD/history",
+   "supports": "close $259.23 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

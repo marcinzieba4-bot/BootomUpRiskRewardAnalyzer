@@ -423,6 +423,46 @@
     "first_seen": "2017-09-12"
    },
    {
+    "term": "Tesla, Inc.",
+    "first_seen": "2017-02-01"
+   },
+   {
+    "term": "Tesla Semi",
+    "first_seen": "2017-11-02"
+   },
+   {
+    "term": "Megapack",
+    "first_seen": "2019-10-24"
+   },
+   {
+    "term": "Cybertruck",
+    "first_seen": "2020-01-30"
+   },
+   {
+    "term": "Gigafactory Texas",
+    "first_seen": "2020-07-28"
+   },
+   {
+    "term": "Tesla Vision",
+    "first_seen": "2021-04-27"
+   },
+   {
+    "term": "Megafactory",
+    "first_seen": "2021-10-25"
+   },
+   {
+    "term": "Cybercab",
+    "first_seen": "2024-10-24"
+   },
+   {
+    "term": "Megapack 3",
+    "first_seen": "2025-10-23"
+   },
+   {
+    "term": "Next Gen Roadster",
+    "first_seen": "2026-10-22"
+   },
+   {
     "term": "iPhone X",
     "first_seen": "2017-09-12"
    },
@@ -692,6 +732,34 @@
     "first_seen": "2021-06-07"
    },
    {
+    "term": "Pro Xtra",
+    "first_seen": "2014-03-27"
+   },
+   {
+    "term": "Compact Power Equipment",
+    "first_seen": "2017-08-22"
+   },
+   {
+    "term": "SRS Distribution",
+    "first_seen": "2024-03-28"
+   },
+   {
+    "term": "Blinds.com",
+    "first_seen": "2014-03-27"
+   },
+   {
+    "term": "Interline Brands",
+    "first_seen": "2015-08-18"
+   },
+   {
+    "term": "The Home Depot Pro",
+    "first_seen": "2019-03-28"
+   },
+   {
+    "term": "GMS Inc.",
+    "first_seen": "2025-06-30"
+   },
+   {
     "term": "iPhone 13",
     "first_seen": "2021-09-14"
    },
@@ -952,6 +1020,94 @@
     "term": "agentic",
     "first_seen": "2024-01-01",
     "approx": true
+   },
+   {
+    "term": "Create Your Taste",
+    "first_seen": "2015-02-24"
+   },
+   {
+    "term": "Experience of the Future",
+    "first_seen": "2014-10-21"
+   },
+   {
+    "term": "McPick",
+    "first_seen": "2016-04-22"
+   },
+   {
+    "term": "Velocity Growth Plan",
+    "first_seen": "2017-04-13"
+   },
+   {
+    "term": "Accelerating the Arches",
+    "first_seen": "2020-11-09"
+   },
+   {
+    "term": "Ready on Arrival",
+    "first_seen": "2023-12-06"
+   },
+   {
+    "term": "International Lead Markets",
+    "first_seen": "2015-05-04"
+   },
+   {
+    "term": "Foundational Markets",
+    "first_seen": "2015-05-04"
+   },
+   {
+    "term": "All Day Breakfast",
+    "first_seen": "2015-07-23"
+   },
+   {
+    "term": "International Operated Markets",
+    "first_seen": "2018-09-24"
+   },
+   {
+    "term": "Dynamic Yield",
+    "first_seen": "2019-04-30"
+   },
+   {
+    "term": "MyMcDonald",
+    "first_seen": "2020-11-09"
+   },
+   {
+    "term": "International Developmental Licensed",
+    "first_seen": "2018-09-24"
+   },
+   {
+    "term": "Apprente",
+    "first_seen": "2019-10-22"
+   },
+   {
+    "term": "Famous Orders",
+    "first_seen": "2020-11-09"
+   },
+   {
+    "term": "McD Tech Labs",
+    "first_seen": "2022-01-27"
+   },
+   {
+    "term": "Accelerating the Organization",
+    "first_seen": "2023-01-06"
+   },
+   {
+    "term": "McCrispy",
+    "first_seen": "2023-02-24"
+   },
+   {
+    "term": "Best Burger",
+    "first_seen": "2023-12-06"
+   },
+   {
+    "term": "McDonald’s > NEXT",
+    "first_seen": "2026-08-04"
+   },
+   {
+    "term": "ArchIQ",
+    "first_seen": "2026-09-23"
+   },
+   {
+    "term": "Make It Golden",
+    "first_seen": "2026-09-23"
    },
    {
     "term": "OpenAI Sora",
@@ -1248,6 +1404,18 @@
     "first_seen": "2020-08-12",
     "approx": true,
     "note": "A Phillips 66 refinery conversion; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
+   },
+   {
+    "term": "Co-Host Network",
+    "first_seen": "2024-11-07",
+    "approx": true,
+    "note": "Airbnb's service matching hosts with co-hosts; first in the Airbnb 8-Ks, 10-Qs and 10-Ks of 2020-12 to 2026-11 in its Q3 2024 letter (8-K accepted 2024-11-07 16:00 ET); no existing fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Nights and Seats Booked",
+    "first_seen": "2025-08-06",
+    "approx": true,
+    "note": "Airbnb's name for Nights and Experiences Booked from its Q2 2025 letter (8-K accepted 2025-08-06 16:01 ET); the first in its 8-Ks, 10-Qs and 10-Ks of 2020-12 to 2026-11; no existing fact sheet, builder or template contains it"
    },
    {
     "term": "Pinnacle Midland",
@@ -1564,6 +1732,126 @@
     "note": "the company's 2022-2025 performance program; first in a Royal Caribbean filing in its Q3 2022 earnings 8-K (accepted 2022-11-03 08:24 ET, before the open)"
    },
    {
+    "term": "Prime Instant Video",
+    "first_seen": "2011-04-26",
+    "approx": true,
+    "note": "the video streaming service (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001193125-11-109578; not read beyond the search result"
+   },
+   {
+    "term": "Fire Phone",
+    "first_seen": "2014-07-24",
+    "approx": true,
+    "note": "the smartphone (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-14-000023; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Echo",
+    "first_seen": "2015-04-23",
+    "approx": true,
+    "note": "the voice-controlled speaker (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-15-000036; not read beyond the search result"
+   },
+   {
+    "term": "Prime Day",
+    "first_seen": "2015-07-23",
+    "approx": true,
+    "note": "the July sales event (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-15-000085; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Go",
+    "first_seen": "2017-02-02",
+    "approx": true,
+    "note": "the checkout-free store (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000003; not read beyond the search result"
+   },
+   {
+    "term": "Echo Show",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "the speaker with a screen (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000098; not read beyond the search result"
+   },
+   {
+    "term": "HQ2",
+    "first_seen": "2017-10-26",
+    "approx": true,
+    "note": "the second headquarters (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000131; not read beyond the search result"
+   },
+   {
+    "term": "Prime Wardrobe",
+    "first_seen": "2018-04-18",
+    "approx": true,
+    "note": "the try-before-you-buy service (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001193125-18-121161; not read beyond the search result"
+   },
+   {
+    "term": "Project Kuiper",
+    "first_seen": "2020-10-29",
+    "approx": true,
+    "note": "the satellite broadband programme (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-20-000028; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Pharmacy",
+    "first_seen": "2021-02-02",
+    "approx": true,
+    "note": "the online pharmacy (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-21-000002; not read beyond the search result"
+   },
+   {
+    "term": "The Climate Pledge",
+    "first_seen": "2019-10-24",
+    "approx": true,
+    "note": "the net-zero commitment (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-19-000087; not read beyond the search result"
+   },
+   {
+    "term": "Echo Frames",
+    "first_seen": "2019-10-24",
+    "approx": true,
+    "note": "the audio glasses (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-19-000087; not read beyond the search result"
+   },
+   {
+    "term": "Trainium",
+    "first_seen": "2021-02-02",
+    "approx": true,
+    "note": "the machine-learning chip (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-21-000002; not read beyond the search result"
+   },
+   {
+    "term": "Buy with Prime",
+    "first_seen": "2022-04-28",
+    "approx": true,
+    "note": "the checkout for other shops (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-22-000011; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Bedrock",
+    "first_seen": "2023-04-27",
+    "approx": true,
+    "note": "the AWS model service (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-23-000006; not read beyond the search result"
+   },
+   {
+    "term": "Prime Big Deal Days",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the October sales event (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-23-000016; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Haul",
+    "first_seen": "2025-02-06",
+    "approx": true,
+    "note": "the low-price store (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-25-000002; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Nova",
+    "first_seen": "2025-02-06",
+    "approx": true,
+    "note": "the company's own AI models (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-25-000002; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Leo",
+    "first_seen": "2026-02-05",
+    "approx": true,
+    "note": "the satellite network's new name (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-26-000002; not read beyond the search result"
+   },
+   {
+    "term": "Alexa for Shopping",
+    "first_seen": "2026-07-30",
+    "approx": true,
+    "note": "the shopping assistant (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-26-000024; not read beyond the search result"
+   },
+   {
     "term": "Celebrity River Cruises",
     "first_seen": "2025-01-28",
     "note": "Celebrity's river-cruise brand; first in a Royal Caribbean filing in its Q4 2024 earnings 8-K (accepted 2025-01-28 06:33 ET, before the open)"
@@ -1862,6 +2150,91 @@
     "term": "Camzyos",
     "first_seen": "2022-04-29",
     "note": "the brand name of mavacamten (from MyoKardia); first in a Bristol-Myers Squibb filing in its Q1 2022 earnings 8-K (accepted 2022-04-29 07:42 ET, before the open), EDGAR full-text search"
+   },
+   {
+    "term": "Canopy by Hilton",
+    "first_seen": "2014-10-31",
+    "note": "a Hilton brand; first in a Hilton filing in its Q3 2014 release (8-K accepted 2014-10-31 06:43 ET, before the open)"
+   },
+   {
+    "term": "Tru by Hilton",
+    "first_seen": "2016-02-26",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2015 release (8-K accepted 2016-02-26 06:05 ET, before the open)"
+   },
+   {
+    "term": "Park Hotels & Resorts",
+    "first_seen": "2016-06-02",
+    "note": "the company spun off from Hilton on 2017-01-03; first in its Form 10 and a Hilton 8-K of 2016-06-02 (accepted 06:34 ET, before the open)"
+   },
+   {
+    "term": "Tapestry Collection by Hilton",
+    "first_seen": "2017-02-15",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2016 release (8-K accepted 2017-02-15 06:04 ET, before the open)"
+   },
+   {
+    "term": "Motto by Hilton",
+    "first_seen": "2018-10-24",
+    "note": "a Hilton brand; first in a Hilton filing in its Q3 2018 release (8-K accepted 2018-10-24 06:07 ET, before the open)"
+   },
+   {
+    "term": "LXR Hotels & Resorts",
+    "first_seen": "2019-02-13",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2018 release (8-K accepted 2019-02-13 06:07 ET, before the open)"
+   },
+   {
+    "term": "Tempo by Hilton",
+    "first_seen": "2020-02-11",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2019 release (8-K accepted 2020-02-11 06:02 ET, before the open)"
+   },
+   {
+    "term": "Signia by Hilton",
+    "first_seen": "2020-02-11",
+    "note": "a Hilton brand (Signia Hilton in the Q1 2019 release); first under this name in a Hilton filing in its FY2019 10-K (accepted 2020-02-11 11:17 ET, during the session)"
+   },
+   {
+    "term": "Hilton CleanStay",
+    "first_seen": "2020-08-06",
+    "note": "a Hilton cleaning programme of the pandemic; first in a Hilton filing in its Q2 2020 release (8-K accepted 2020-08-06 06:02 ET, before the open)"
+   },
+   {
+    "term": "Spark by Hilton",
+    "first_seen": "2023-02-09",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2022 release (8-K accepted 2023-02-09 06:01 ET, before the open)"
+   },
+   {
+    "term": "Project H3",
+    "first_seen": "2023-07-26",
+    "note": "the working title of a Hilton brand; first in a Hilton filing in its Q2 2023 release (8-K accepted 2023-07-26 06:02 ET, before the open)"
+   },
+   {
+    "term": "LivSmart Studios",
+    "first_seen": "2024-02-07",
+    "note": "a Hilton brand; first in a Hilton filing in its FY2023 10-K (accepted 2024-02-07 10:10 ET, during the session)"
+   },
+   {
+    "term": "Graduate by Hilton",
+    "first_seen": "2024-08-07",
+    "note": "a Hilton brand name; first in a Hilton filing in its Q2 2024 release (8-K accepted 2024-08-07 06:02 ET, before the open)"
+   },
+   {
+    "term": "Outset Collection",
+    "first_seen": "2025-10-22",
+    "note": "a Hilton brand; first in a Hilton filing in its Q3 2025 release (8-K accepted 2025-10-22 06:01 ET, before the open)"
+   },
+   {
+    "term": "Apartment Collection by Hilton",
+    "first_seen": "2026-02-11",
+    "note": "a Hilton brand; first in a Hilton filing in its Q4 2025 release (8-K accepted 2026-02-11 06:01 ET, before the open)"
+   },
+   {
+    "term": "Select by Hilton",
+    "first_seen": "2026-04-28",
+    "note": "a Hilton brand; first in a Hilton filing in its Q1 2026 release (8-K accepted 2026-04-28 06:02 ET, before the open)"
+   },
+   {
+    "term": "Undergraduate by Hilton",
+    "first_seen": "2026-07-28",
+    "note": "a Hilton brand; first in a Hilton filing in its Q2 2026 release (8-K accepted 2026-07-28 06:01 ET, before the open)"
    },
    {
     "term": "Sotyktu",
@@ -2164,6 +2537,16 @@
     "note": "Google's AI research notebook (2023); first in a Google or Alphabet filing in the FY2024 10-K (accepted 2025-02-04 20:41 ET, after the close), EDGAR full-text search"
    },
    {
+    "term": "The Priceline Group Inc.",
+    "first_seen": "2014-04-01",
+    "note": "the later name of priceline.com Incorporated (BKNG); the 8-K of the name change (accepted 2014-04-01 08:17 ET, before the open); EDGAR full-text search under CIK 1075531 finds 'Priceline Group' alone in earlier contract exhibits, so the whole name is the term"
+   },
+   {
+    "term": "Booking Holdings",
+    "first_seen": "2018-02-22",
+    "note": "the later name of The Priceline Group Inc. (BKNG); first in the 8-K of the name change (accepted 2018-02-21 16:14 ET, after the close), EDGAR full-text search"
+   },
+   {
     "term": "Gemini Enterprise",
     "first_seen": "2025-10-30",
     "note": "Google Cloud's AI agent platform (2025); first in a Google or Alphabet filing in the Q3 2025 10-Q (accepted 2025-10-29 21:55 ET, after the close), EDGAR full-text search"
@@ -2462,6 +2845,46 @@
     "term": "Optum360",
     "first_seen": "2013-10-17",
     "note": "first in UnitedHealth Group's Q3 2013 release (8-K accepted 2013-10-17 06:06 ET, before the open; EDGAR full-text search, CIK 731766)"
+   },
+   {
+    "term": "ShopHouse",
+    "first_seen": "2011-10-21",
+    "note": "Chipotle Mexican Grill's Southeast Asian restaurant concept; first in the Q3 2011 release (8-K accepted 2011-10-20 16:12 ET, after the close; EDGAR full-text search, CIK 1058090)"
+   },
+   {
+    "term": "Pizzeria Locale",
+    "first_seen": "2014-01-31",
+    "note": "the pizza restaurants Chipotle Mexican Grill invested in; first in the Q4 2013 release (8-K accepted 2014-01-30 17:50 ET, after the close; EDGAR full-text search, CIK 1058090)"
+   },
+   {
+    "term": "Chiptopia",
+    "first_seen": "2016-07-22",
+    "note": "Chipotle Mexican Grill's summer 2016 rewards program; first in the Q2 2016 release (8-K accepted 2016-07-21 16:14 ET, after the close; EDGAR full-text search, CIK 1058090)"
+   },
+   {
+    "term": "Chipotlane",
+    "first_seen": "2019-02-08",
+    "note": "Chipotle Mexican Grill's digital order drive-through lane; first in the FY2018 10-K among its 8-K, 10-Q and 10-K filings (accepted 2019-02-07 21:44 ET, after the close; CIK 1058090)"
+   },
+   {
+    "term": "Cultivate Next",
+    "first_seen": "2022-07-27",
+    "note": "Chipotle Mexican Grill's venture fund; first in the Q2 2022 10-Q (accepted 2022-07-27 15:26 ET, during market hours; EDGAR full-text search, CIK 1058090)"
+   },
+   {
+    "term": "Tasty Made",
+    "first_seen": "2017-02-07",
+    "note": "Chipotle Mexican Grill's burger restaurant; first in the FY2016 10-K among its 8-K, 10-Q and 10-K filings (accepted 2017-02-06 19:05 ET, after the close; CIK 1058090)"
+   },
+   {
+    "term": "Chipotle Rewards",
+    "first_seen": "2019-02-08",
+    "note": "Chipotle Mexican Grill's loyalty program; first in the FY2018 10-K among its 8-K, 10-Q and 10-K filings (accepted 2019-02-07 21:44 ET, after the close; CIK 1058090)"
+   },
+   {
+    "term": "Autocado",
+    "first_seen": "2024-04-23",
+    "note": "the avocado-processing machine Chipotle Mexican Grill developed with Vebu; first in the 2024 proxy statement among its 8-K, 10-Q, 10-K and proxy filings (accepted 2024-04-23 09:01 ET, before the open; CIK 1058090)"
    },
    {
     "term": "OptumCare",
