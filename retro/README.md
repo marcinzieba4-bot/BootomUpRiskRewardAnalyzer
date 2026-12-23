@@ -99713,7 +99713,35 @@ The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses
 
 ## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging
 
-<!-- FER section: in progress -->
+### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up; no model is built yet)
+
+Yahoo's FER.MC lists no factor. Its closes belong to two companies in turn, each checked against closes that company printed:
+
+| Stretch | Whose share | Evidence |
+|---|---|---|
+| 2000-01-03 to 2004-10-26 | Grupo Ferrovial, S.A. (ISIN ES0162601019) | the 2003 year-end close of EUR 27.78 in its Informe Anual 2007 is Yahoo's |
+| 2004-10-27 to 2009-12-04 | **Cintra**, S.A. (ISIN ES0118900010) | below |
+| from 2009-12-07 | Ferrovial, S.A. (the renamed Cintra, same ISIN), with the shares issued to Grupo Ferrovial's holders | Sociedad de Bolsas, Instruccion Operativa 124/2009 (CNMV notice 117120, 2009-12-03) |
+
+- **The switch falls on Cintra's first trading day.** Yahoo goes from 35.30 (2004-10-26) to 7.85 (2004-10-27). Cintra's FY2004 report puts its
+  listing on 27 October 2004 at EUR 8.24, and its closes of October to December 2004 (7.75, 7.70, 8.08) are Yahoo's.
+- **All twelve month-end closes of 2007** in Cintra's FY2007 report (CNMV 10306, "Fuente Bolsas de Madrid") equal Yahoo's to the cent.
+- **Grupo Ferrovial's own year-end closes do not:** 39.32 (2004), 58.5, 73.95, 48.12 (2007) and 19.58 (2008) in its Informes Anuales 2007 and
+  2008; Yahoo has 8.08, 9.77, 12.70, 10.33 and 5.32.
+- **One filing prints both.** The merger's equivalent document (CNMV 116994, 2009-12-01) gives, at 30 April 2009, Grupo Ferrovial 22.07 and Cintra
+  4.16. Yahoo has 4.16. Four times the Cintra price is not a substitute either (16.64 against 22.07).
+- **The last days.** Grupo Ferrovial was excluded from trading on 2009-12-04, after the session of 2009-12-03; the 733,510,255 shares of Ferrovial, S.A.
+  were admitted on 2009-12-07. Four Cintra shares were given for one of Grupo Ferrovial.
+
+**No public daily record of Grupo Ferrovial's closes was reached for 2004-10-27 to 2009-12-03.** Bolsa de Madrid's bulletins are listed from 2021 only
+(the addresses tried for 2007-2018 answer 404), its company page is gone (410), Yahoo's search lists no other Ferrovial line of the time, web.archive.org is not reachable from this
+environment, and www.ferrovial.com's investor pages answered the browser with 403 and were left alone. The company's reports and the merger document
+print year-ends, an average and single days, not a weekly series.
+
+**Consequence (data reachability).** Of the 105 weekly dates of 2008-2009, counted by last trading day of the week, the 101 from 2008-01-04 to 2009-12-04 have no price of the company
+whose accounts the series follows. 2009-12-11 is the first weekly date with a close of the merged share; 2009-12-18, 12-23 and 12-30 follow. Whether
+those four pass the EPS and P/E-window rules is not decided here: the last full year published by then is a loss (FY2008, EUR -6.04), the positive
+years are per Grupo Ferrovial share (four new shares each), and the P/E window has no Grupo Ferrovial closes for five years.
 
 <!-- end of FER -->
 
