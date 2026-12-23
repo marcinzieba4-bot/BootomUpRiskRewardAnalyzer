@@ -96099,6 +96099,8 @@ expenses and the outlook of the superseded Q2 2007 print); a planted print and v
 - **The monthly releases left out of the signals** (2 classes): a reader on those dates knew a later month than the model does.
 - The last full year as the anchor (24), DURABLE (the label only), and the unread documents listed above.
 
+The hindsight results are in `staging/retrospective/MCD/FINDINGS.md`: hypotheses, never inputs.
+
 **For the next range (2010-2013).** Start at the Q4 2009 release (2010-01-22) and the FY2009 10-K (2010-02-26), and extend `K`, `REL`, `DIV`, `QW` and `CUT` in the generator.
 - The FY2009 10-K drops 1999 from the ten years and has a 6-year summary, so 2000-2003 keep the FY2007 and FY2008 10-Ks' figures.
 - The Q4 2009 release has the Latam liability benefit announced on 2009-12-09; 2009 also holds the Redbox gain.
