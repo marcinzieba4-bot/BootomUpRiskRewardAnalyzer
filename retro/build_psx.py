@@ -3,6 +3,7 @@
 PSX (Phillips 66) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_psx.py --weekly 2012-01-01 2013-12-31      # 30 refused (2012-01-06 .. 2012-07-27), 75 built (2012-08-02 .. 2013-12-31)
+    python3 retro/build_psx.py --weekly 2014-01-01 2017-12-31      # 209 built (2014-01-03 .. 2017-12-29)
     python3 retro/build_psx.py --gate-md                           # rewrite staging/retrospective/PSX/GATE.md (every range)
     python3 retro/build_psx.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_psx.py 2012-08-02                          # one date
@@ -29,7 +30,13 @@ EPS is the company's adjusted EPS (named special items out) where a filing publi
 in numbers, so current-FY EPS is the last full year's, and BASE is the latest quarter's sales growth as reported plus the net buyback (none
 until two share counts of the company's own span a year), with no margin step.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
-after its 'published' date (every release came before the open on a Wednesday, so those weeks are dated the Thursday).
+after its 'published' date (every release of 2012-2013 came before the open on a Wednesday, so those weeks are dated the Thursday). A
+Friday release of 2015-2017 has no trading day after it in its week: accepted before the open or during the session, it was public before
+that day's close and dates its own Friday (the CAT, LYB and C rule).
+
+2014-2017 (retro/README.md, "PSX 2014-2017"): each 10-K and Q4 release recasts or repeats earlier years as published; from the Q4 2013
+release two share counts of the company's own give a net buyback; the PSPI exchange is text, pending to its closing (2014-02-27), then
+closed until the next 10-K; ENERGY_TRANSITION, whose scope names refining, is on the watch list from its live date (the XOM and LYB rule).
 """
 import argparse
 import datetime as dt
@@ -49,8 +56,8 @@ FACTS = os.path.join(HERE, "facts", "PSX.json")
 ENGINE = os.path.join(HERE, "templates", "psx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PSX")
 SYMBOL = "PSX"
-GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"   # the filings were read to 2013-12-31: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
+LAST_BUILT = "2017-12-31"   # the filings were read to 2017-12-31: later dates need the next batch's facts first
 PRE_PRINT_END = "2012-07-29"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"prod": (-4, -2, -1, 0), "products": (2, 2, 3, 3), "revenue": (-95, -34, 27, 34), "chem": (-1, 3, 7, 11),
@@ -60,7 +67,8 @@ DERIVED = ("sales_b", "sales_pct", "prod_pct", "products_pct", "chem_pct", "pret
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "products_label", "eps_adjusted",
               "shares_note", "next_print", "guide", "prior_quarter", "fy_actual", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "none_given", "shown_only"}
-LIVE_READ = {"OFFSHORE", "CLOUD"}   # the themes live by 2013-12-31 (OFFSHORE names IT services; CLOUD read on the filings' words)
+# the themes live by 2017-12-31 (OFFSHORE names IT services; the others read on the filings' words, ENERGY_TRANSITION in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -146,7 +154,7 @@ def check_print(p):
     d = derived(p["raw"])
     for k in DERIVED:
         assert abs(p[k] - d[k]) < 1e-9, (p["quarter"], k, p[k], d[k])
-    assert "before the open" in p["release_time"], p["quarter"]
+    assert "before the open" in p["release_time"] or "during the session" in p["release_time"], (p["quarter"], "released after the close")
 
 
 def history(as_of, facts):
@@ -171,7 +179,9 @@ def history(as_of, facts):
             assert ry in h["eps_normalized"], (p["quarter"], ry, "a restated year outside the history")
             h["eps_normalized"][ry] = e
         h["revenue_usd_b"] = {**h["revenue_usd_b"], y: round(a["revenue_m"] / 1000, 4)}
+        h["revenue_usd_b"].update(a.get("restates_revenue_usd_b", {}))   # a year the release's own table recasts
         h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
+        h.update({k: a[k] for k in ("revenue_note", "shares_note") if k in a})
         h.update(prev_fy_pretax_margin=a["pretax_margin"], check_year=a["fy"], tax_rate=a["tax_rate"], prev_fy_sales_growth=a["sales_growth"],
                  fy_label=f"FY{a['fy'] % 100:02d}")
         h["normalization"] = h["normalization"].replace("so GAAP stands", "so GAAP stood until the next Q4 release")
@@ -265,21 +275,41 @@ def build(as_of, facts, raw, spx, engine, out):
            f"and refining and petrochemical margins. Risk factors also say: '{h['energy_quote']}'")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
+    et = next((x for x in live if x[1] == "ENERGY_TRANSITION"), None)   # its scope names refining: read apart, below
+    live = [x for x in live if x is not et]
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the PSX filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
-    why += (f"; of the live disruption themes, {scopes}: none names a refining, midstream or chemicals business, so the watch list is empty")
+    why += (f"; of the live disruption themes, {scopes}: none names a refining, midstream or chemicals business"
+            + (", so the watch list is empty" if not et else ""))
     reads = [r for r in facts["theme_reads"] if r["published"] <= as_of and r["theme"] in live_k]
-    for k in sorted({r["theme"] for r in reads}):
+    for k in sorted({r["theme"] for r in reads} - {"ENERGY_TRANSITION"}):
         r = [x for x in reads if x["theme"] == k][-1]
         why += f"; {k} read on the filings ({r['source']}, {r['published']}): {r['reading']}"
     assert all(k == "OFFSHORE" or any(r["theme"] == k for r in reads) for k in live_k), (as_of, "a live theme with no reading")
-    stage = "none"
+    stage, watch = "none", []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a refiner and chemicals maker"
     theme_summary = "no theme in the registry is live for a refining, midstream and chemicals company on this date; none has dated evidence"
+    if et:
+        # ENERGY_TRANSITION is live from 2015-12-12 and its scope names refining: on the watch list in the latest 10-K's own words, with no
+        # market read (the XOM, KMI and LYB rule); text and labels only, no factor pair, the theme slot stays at 2/4
+        t = [x for x in reads if x["theme"] == "ENERGY_TRANSITION"][-1]
+        val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
+        stage = "transition"
+        watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the {t['doc']} says '{t['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
+                             f"{val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing "
+                             "decarbonisation of Phillips 66's refining specifically.")}]
+        sig_name = "Energy transition: refined product demand"
+        trigger = "Climate rules raise refining costs and cut demand for refined products"
+        theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; ENERGY_TRANSITION is live (from 2015-12-12, scoped to '{et[2]}'): '{t['refining_quote']}' ({t['doc']}, {t['source']}, "
+                f"{t['published']}), and its climate-rule words, '{t['transition_quote']}', put the theme on the watch list, "
+                "company-acknowledged, with no dated evidence that the market prices it for Phillips 66")
     key_tail = ("Refining margins, crude discounts and natural gas liquids\n"
                 "  prices set the cycle; one quarter's special items do not.")
     cat3 = f"(3) The {fy_now} outlook — no revenue, EPS or margin guide in numbers in a filing"
-    cat4 = f"(4) Free cash flow — {h['fcf_label']} ${h['fcf_b']:.2f}B: operating cash flow less capital expenditures and investments"
+    fcf = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"   # a negative figure in parentheses, as the filings print it
+    cat4 = f"(4) Free cash flow — {h['fcf_label']} {fcf}: operating cash flow less capital expenditures and investments"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{fwd_period} print)"
@@ -297,11 +327,15 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     buy_txt = "net share change in BASE" if len(shares) > 1 else "no share counts of its own two years apart yet: no net buyback in BASE"
     balance_tail = f", dividend ${div['annual']:.2f} a year; {buy_txt}"
-    state = {}   # a deal is text while pending (its agreement's filing); a closed one needs its encoding first
+    state = {}   # a deal is text while pending (its agreement's filing), then, once closed, until the next vintage
     for x in [x for x in facts["deals"] if x["published"] <= as_of]:
-        assert set(x) <= DEAL_KEYS and x["status"] == "agreed", (x, "needs its encoding first")
+        assert set(x) <= DEAL_KEYS and x["status"] in ("agreed", "closed"), (x, "needs its encoding first")
         state[x["deal"]] = x
+    state = {k: x for k, x in state.items() if x["status"] == "agreed" or x["published"] >= h["published"]}
     for x in state.values():
+        if x["status"] == "closed":
+            balance_tail += f"; closed, text only: the {x['deal']} exchange ({x['source']}, {x['published']}: '{x['quote']}')"
+            continue
         balance_tail += f"; pending, text only: the {x['deal']} agreement ({x['source']}, {x['published']}: '{x['quote']}')"
     ids = [h["source"]] + h.get("also_sources", []) + [p["source"] for p in prints] + ["PSX1"]   # PSX1: rule T's years
     if i > 0:
@@ -358,7 +392,7 @@ PIT_PROFILE = {{
     "kind": "CYCLICAL",
     "risk": 2,
     "why": {R(why)},
-    "theme_watch": [],
+    "theme_watch": {R(watch)},
     "evidence": [],
 }}
 
@@ -411,7 +445,7 @@ GROUPS          = {R([tuple(x) for x in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}%; {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B" + balance_tail)}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow {fcf}" + balance_tail)}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(capital_return)}
 THEME_FACTORS   = []
