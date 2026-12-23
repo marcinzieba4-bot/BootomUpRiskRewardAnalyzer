@@ -30,14 +30,21 @@ theme, any event, change of name or split is refused until its encoding is decid
   - one filing guides the next quarter's revenue in numbers (the 8-K of 2016-04-12, for Q1 2016: 'revenue_guide'); until that
     quarter's release BASE and the growth factor take its growth on the year-ago quarter (method r2's own rule).
 
+2018-2021 (retro/README.md, "SLB 2018-2021"; no earlier model changes):
+  - the groups are the four product groups to the Q3 2020 release and the four Divisions from the Q4 2020 one; both add to revenue and to one
+    pretax segment operating income, so Oilfield Services keeps its meaning,
+  - businesses sold (OneStim, Drilling Tools) or put into a joint venture (Sensia) leave growth as published; the words are display only,
+  - a statement in words filed on the day of a release is shown with it (the change of chief executive, 2019-07-19).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day; every release of 2007-2013 came before the open on
 that day (a Friday, or 2011-04-21, the Thursday before Good Friday), so it meets its close. From Q2 2014 to Q3 2016 the releases came
-after a Thursday's close and count from the Friday.
+after a Thursday's close and count from the Friday; from Q4 2016 on they come before the open again.
 
 Usage
   python3 retro/build_slb.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_slb.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_slb.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
+  python3 retro/build_slb.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_slb.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SLB/20*/ --no-index
 """
@@ -209,7 +216,7 @@ def build(as_of, facts, raw, spx, engine, out):
     gs = [g for g in facts["guides"] if g["published"] <= as_of]
     for g in gs:
         assert set(g) - {"revenue_guide"} == GUIDE_KEYS and set(g.get("revenue_guide", REVENUE_GUIDE_KEYS)) == REVENUE_GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
-    gs = [g for g in gs if g["published"] > latest["published"]]          # a statement in words between two releases, display only
+    gs = [g for g in gs if g["published"] >= latest["published"]]         # a statement in words from the day of the latest release on, display only
     guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
                   f"release's outlook, in words, display only: '{latest['outlook']}'"
                   + "".join(f"; the {g['doc']}, in words, display only: '{g['display']}'" for g in gs))
