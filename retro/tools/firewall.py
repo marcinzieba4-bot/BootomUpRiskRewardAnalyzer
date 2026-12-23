@@ -156,6 +156,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 KO           # the KO series (The Coca-Cola Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 KMB          # the KMB series (Kimberly-Clark Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CL           # the CL series (Colgate-Palmolive Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 CL           # CL 2010-2013: also an organic volume, a growth range and the CLOUD note
     python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
@@ -1074,12 +1075,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # </KMB plant>
          # <CL plant>
          "CL": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
-                    organic_pct=-60.0, volume_pct=-50.0, price_pct=-10.0, fx_pct=-60.0, op_margin=-50.0, op_margin_bp=-9999.0,
+                    organic_pct=-60.0, volume_pct=-50.0, organic_volume_pct=-50.0, price_pct=-10.0, fx_pct=-60.0, op_margin=-50.0, op_margin_bp=-9999.0,
                     gross_margin=1.0, gross_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0,
                     note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                     raw=dict(rev_m=4, rev_prior_m=10, ex_rev_m=4, ex_rev_prior_m=10, ex_cogs_m=4, ex_cogs_prior_m=1, ex_oi_m=-2, ex_oi_prior_m=5,
                              eps_q=0.01, eps_q_prior=9.99, eps_gaap=0.01, eps_gaap_prior=9.99, dil_sh_m=1.0, volume_pct=-50.0, price_pct=-10.0,
-                             fx_pct=-60.0, ex_divest_pct=-99.0, organic_stated=None)),
+                             fx_pct=-60.0, ex_divest_pct=-99.0, organic_stated=None, organic_volume_pct=-50.0)),
          # </CL plant>
          # <KHC plant>
          # </KHC plant>
@@ -1363,7 +1364,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <KMB guide plant>
                # </KMB guide plant>
                # <CL guide plant>
-               "CL": dict(eps_words="PLANTED", gm_words="PLANTED"),
+               "CL": dict(eps_words="PLANTED", gm_words="PLANTED", eps_growth=[-90, -80], growth_base=0.1, eps_guide=[0.01, 0.02]),
                # </CL guide plant>
                # <KHC guide plant>
                # </KHC guide plant>
@@ -6957,7 +6958,8 @@ try:
     # <CL firewall block>
     if TICKER == "CL":     # absurd full-year actuals (with the year before restated) on the planted print for the year after the latest
                            # vintage before CUTOFF, a later vintage whose every text and figure the models quote is planted, later words
-                           # for every guided year, the cutoff's year and the next, and a later dividend rate (CL 2008-2009)
+                           # for every guided year, the cutoff's year and the next, and a later dividend rate (CL 2008-2009);
+                           # from CL 2010-2013 the CLOUD note, an organic volume and a growth range too
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"])
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
@@ -6968,7 +6970,7 @@ try:
                  prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
                  prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED", ocf_b=99.0,
                  capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
-                 groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99", why="PLANTED",
+                 groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99", why="PLANTED", cloud_note="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
         v["shares_published"]["2099"] = later
