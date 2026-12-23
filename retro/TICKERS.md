@@ -4628,6 +4628,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   is text only (`pending_deals`) from Praxair's own 8-Ks: 2016-12-20, 2017-06-02, 2017-09-28, and the Q3 2017 release; no filing read mentions the ended talks of 2016. No sales outlook after April 2015: that guide stands to 2016-01-22, then
   BASE takes the latest quarter's sales growth without currency. Q4 2016 has none ("n/r", 13 dates; BASE uses Q3 2016's). Q4 2013 and Q4 2014 state the growth itself (`lc_stated`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as
   out of scope (`theme_reads`): the 10-Ks name no reserves or refinery of its own. All 209 dates RICH; GAAP EPS moves 23 classes, sales guides without currency 9, a five-year window 8. The Q4 2017 release (2018-01-25) opens the next range.
+  LIN 2018-2021 (2018-01-05 to 2021-12-31, 209 dates, none refused; `gen_lin_2018.py`, README "LIN 2018-2021"): Praxair, PX, to 2018-10-30, then Linde plc, NYSE: LIN (CIK 1707925), one share for one; Praxair is the accounting
+  acquirer, so its history continues. EPS 2017 $5.85 (without the tax law's charge); FY2018 excluded (one-off gain; "ex-FY18"); 2019 $4.00 and 2020 $4.70 at GAAP, as the adjusted figures also leave out recurring purchase accounting.
+  The adjusted EPS ranges are display only (`adj_eps_guide`), so last year's EPS stands. Each print has a `basis`: 2019 compares pro forma with pro forma, 2020 on as reported; Q4 2018 (from the 10-K) is n/r throughout.
+  `completed_deals` replaces the pending text at the close. EV and CRYPTO are out of scope. All 209 dates RICH and AVOID; FY2018 at GAAP moves 47 classes, 2019 against Praxair alone 40, the adjusted EPS throughout 2.
 <!-- LIN notes end -->
 <!-- PPG notes start -->
   PPG (in progress)
