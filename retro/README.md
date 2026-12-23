@@ -94353,6 +94353,12 @@ So 2022's RICH rests on one call, 2021 left out, which follows the frozen test: 
 Judgement calls that could carry hindsight (all made before any NOT outcome was computed): 2021 left out rather than kept at $10.63 or used at a derived figure; $3.86 not read as a figure without the one-off alone;
 2018 still kept with its gain; reported rather than core EPS; the pre-spin prices kept with Sandoz's value; the seam at 2021 left as published; and the latest quarter's growth rather than the outlook's words.
 
+**Scoring (labels only, added after the models were committed).** Yahoo's NVS series books no factor, split or dividend for Sandoz, so `fetch_prices` in `retro/retro_tool.py` adds one distribution to the dividend list of NVS
+(`add_sandoz_distribution`): 2023-10-04, $5.304 per ADS, a fifth of the Sandoz ADR's first close ($26.52, Yahoo's SDZNY). The ratio is the company's own (NT90, one Sandoz ADR for five Novartis ADRs). It raises an error if Yahoo ever lists an event near that
+day. No builder reads the list: all 990 dates rebuild and re-run with 0 changed `model.py`, `report.txt` and `analysis.json`, and the other symbols pass through untouched. Re-scoring changed 65 merged outcome files (2020-10-09 to 2021-12-31): dividends, total return and
+excess on 65 three-year and 13 two-year horizons, by 5.4 to 6.7 points, and no call check. The outcomes use closes to 2026-12-21, the last complete one on 2026-12-23. Yahoo's other NVS dividends of 2019-2026 are all there; against the 20-Fs' dollar figures at the payment date they differ by at most 2.5%, except
+2021's, $3.378 against $3.20 (+5.6%, $0.18), which is left as it is. Those of 2019 and 2026 have no such figure in the filings read for this range.
+
 <!-- end of NOT -->
 
 ## RHO (Roche Holding Ltd): the hundred-and-fortieth ticker, in staging, 2008-2021 (26 dates of 2008-2009 refused: data reachability)
