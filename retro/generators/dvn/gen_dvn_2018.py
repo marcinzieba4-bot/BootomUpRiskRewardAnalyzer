@@ -425,7 +425,7 @@ L15 = ("a loss: $(31.72) a diluted share from continuing operations, recast to t
 L16 = "a loss: $(2.09) a diluted share from continuing operations, recast to the successful efforts method; the 10-K's core figure is a loss too, $(0.73)" + OUT
 D17 = ("distorted by one-off benefits: $1.70 a diluted share, $898M, of which the items the FY2017 10-K lists (asset sale gains, U.S. tax reform, a valuation allowance, a legal "
        "entity restructuring and fair value changes, less impairments) are $471M after tax; reported earnings are 2.10 times the $427M without them, over the double of the "
-       "AVGO FY2018 mirror of the AAPL FY2002 test; the core $0.81 also removes " + CORE_RULE)
+       "AAPL FY2002 test's mirror (the AVGO rule); the core $0.81 also removes " + CORE_RULE)
 K17, S17 = vintage("0001564590-18-002582", 2017, 5, {"2013": (-2.34, L13), "2014": (-2.08, L14), "2015": (-31.72, L15), "2016": (-2.09, L16), "2017": (1.70, D17)}, C17,
                    lambda p: [core(p, 2017, "Earnings attributable to Devon (GAAP) | 896 | 1,078 | 898 | 1.70", "Core earnings attributable to Devon (Non-GAAP) | 686 | 510 | 427 | 0.81", "excluded")],
                    groups17, (0, ""), (0, "the FY2017 10-K does not contain the word 'cloud'"), "FY12-FY16 excluded: losses; FY17 excluded: one-off benefits over half its earnings")
@@ -449,7 +449,7 @@ quote(K18, "Customer’s Accounting for Implementation Costs Incurred in a Cloud
 B19 = " a diluted share from continuing operations, successful efforts, EnLink, Canada and the Barnett Shale discontinued"
 D18 = ("distorted by one-off benefits once Canada and the Barnett Shale are discontinued: $1.42 a diluted share, $714M, of which the items the FY2019 10-K lists for the year (fair value "
        "changes and asset sale gains, less impairments, debt retirement and restructuring) are $427M after tax; reported earnings are 2.49 times the $287M without them, over the double "
-       "of the AVGO FY2018 mirror of the AAPL FY2002 test; the core $0.57 also removes " + CORE_RULE)
+       "of the AAPL FY2002 test's mirror (the AVGO rule); the core $0.57 also removes " + CORE_RULE)
 D17B = ("distorted once Canada and the Barnett Shale are discontinued: $0.06 a diluted share, $33M, under half of the $72M without the items the FY2019 10-K lists for the year (impairments "
         "and fair value changes, less asset sale gains; the AAPL FY2002 test); the core $0.13 also removes " + CORE_RULE)
 L19 = ("a loss: $(0.21)" + B19 + ", after fair value changes in financial instruments of $480M after tax; the 10-K's core $1.08 also removes " + CORE_RULE)
@@ -519,7 +519,7 @@ SBC = src(ABC, "Devon 8-K: Barnett Shale sale completed (Item 2.01)", "a complet
 SVO = src(AVO, "Devon 8-K: stockholders approve the share issue for the merger (Item 5.07)", "a pending merger")
 SWC = src(AWC, "Devon 8-K: merger with WPX Energy completed (Item 2.01)", "a completed merger, paid in shares")
 Q220 = path("0001564590-20-036568", "10-Q__*.rows.txt")
-FX = "; the rate counts the fixed dividend only: the variable one is set each quarter on the cash flow of the quarter before (the FANG rule)"
+FX = "; the rate counts the fixed dividend only: the variable one is set each quarter on the cash flow of the quarter before, and special dividends are no rate either (the LYB rule)"
 P119A, P418A, P419A, P320A, P420A, P121A, P221A, P321A = (path(a, "EX-99.1__*.rows.txt") for a in ("0001193125-19-129498", "0001193125-19-044388", "0001193125-20-040578", "0001193125-20-281183",
                                                           "0001193125-21-045354", "0001193125-21-150039", "0001193125-21-234972", "0001193125-21-316952"))
 R08 = quote(P118, "approved a 33 percent increase to its quarterly common stock dividend to $0.08 per share, compared to the prior rate of $0.06 per share.")

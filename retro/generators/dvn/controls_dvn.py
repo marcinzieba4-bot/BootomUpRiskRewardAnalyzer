@@ -5,6 +5,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/dvn/controls_dvn.py                              # 2008-2009
     python3 retro/generators/dvn/controls_dvn.py 2010-01-01 2013-12-31
     python3 retro/generators/dvn/controls_dvn.py 2014-01-01 2017-12-31
+    python3 retro/generators/dvn/controls_dvn.py 2018-01-01 2021-12-31      # or a year at a time, in parallel
 
 A print's control alters its production and re-derives its rate and the cost per Boe (build_dvn.py's check_print re-derives every rate from the raw
 figures; the FCX encoding), a Q4 print's also its full-year revenue; a vintage's last-year revenue, an forecast's quoted text and a
