@@ -83321,9 +83321,151 @@ theme is live), 0 change an earlier date; leak scan of all 991 models 104 hits o
 
 <!-- end of CVX -->
 
-## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging
+## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2013-12-31 (2008 to 2012-07-27: every date refused)
 
-<!-- PSX section: in progress -->
+The PSX series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/PSX.json`, generated from the filings by `retro/generators/psx/gen_psx.py`), builder (`retro/build_psx.py`, the ABBV
+new-listing builder with its gate) and engine (`retro/templates/psx_engine.py.tmpl`, with one volume signal per business). The method is
+still r2. No fact, parameter, outcome or finding of another ticker enters a PSX model; ConocoPhillips' prices and per-share history are never
+substituted, and COP's files (built in a session of its own) were not opened. Any PSX profile in `data/business_profiles.json`, `reports/`
+or `scripts/quality_classify.py` is a 2026 analysis and was not read. Outputs go to `staging/retrospective/PSX/`.
+
+```bash
+python3 retro/tools/edgar.py index 1534701 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1534701 <dir> --from 2011-11-01 --to 2013-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 424B3 S-3ASR
+python3 -I retro/generators/psx/gen_psx.py --filings <dir>                  # retro/facts/PSX.json and <dir>/checklist_psx.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_psx.json                 # 122/122
+python3 retro/build_psx.py --weekly 2012-01-01 2013-12-31                   # 30 refused (2012-01-06 .. 2012-07-27), 75 built
+python3 retro/build_psx.py --gate-md                                        # staging/retrospective/PSX/GATE.md: 314 dates, 239 refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PSX/20*/ --no-index
+python3 retro/generators/psx/controls_psx.py                                # 55 controls
+python3 retro/generators/psx/sens_psx.py <scratch>                          # the sensitivity below
+for c in 2012-04-06 2012-06-01 2012-08-02 2012-08-03 2012-10-31 2013-01-30 2013-02-22 2013-02-23 2013-05-01 2013-07-31 2013-10-30 \
+         2013-12-31 2014-01-01; do python3 retro/tools/firewall.py $c PSX; done
+```
+
+**What could be built.** The first buildable date is **2012-08-02**; this batch builds the 75 weekly dates to 2013-12-31. The 239 earlier
+weekly dates from 2008-01-04 are refused, each with its reason in `GATE.md`, and nothing was invented to fill them:
+
+- **2008-01-04 to 2012-04-27 (226 dates): no regular-way close.** Phillips 66 was ConocoPhillips' downstream business until its shares were
+  distributed after the close on 2012-04-30. "Phillips 66 begins regular trading on the New York Stock Exchange this morning under the
+  ticker symbol PSX." (press release of 2012-05-01). Yahoo's series starts on 2012-04-12 with when-issued days, which are not read (the
+  CTVA, PYPL, PM and DOW rule): 2012-04-13, 04-20 and 04-27 have a when-issued close only.
+- **2012-05-04 to 2012-07-27 (13 dates): a close, but no full year of PSX's own EPS.** The Form 10 (No. 3, 2012-04-05) prints no historical
+  earnings per share, only a pro forma 2011 figure ($6.62, on ConocoPhillips' share count): unused (the CTVA, DOW and ABBV rule). The Q1
+  2012 10-Q prints none either.
+- **2012-08-02 is the first date that passes.** The Q2 2012 release (8-K accepted 2012-08-01 09:07 ET) prints, in its supplemental income
+  statement, the diluted EPS of each quarter of 2011 and of the whole year, **$7.52**, on the 634.6 million shares distributed. That is a
+  company's own pre-separation year on its distributed shares, as its filing publishes it (the PYPL, PM and ABBV reading; ABBV's came in its
+  first 10-K, PSX's six months earlier). The release came before the open on a Wednesday, so its week is dated the Thursday.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-23 (the owner's
+email was not used). Read by the session's model, with no delegated transcription: the Form 10's information statement (selected data,
+MD&A, statements, segment note, risk factors), the six earnings releases of 2012-2013 with their supplemental data, the FY2012 10-K, and the
+10-Qs, other 8-Ks, S-4 and shelf registrations by item text and by search for guides, EPS and dividends. Every figure is read from its
+labelled row by script and every rate is computed; the 10-K's figures were asserted equal to the Form 10's and the releases' for every shared
+year. Source ids `PSX1`-`PSX10`. Decided on 2026-12-23, before any PSX model was built or any outcome computed:
+
+- **EPS: the company's adjusted figure where it is published for the whole year, GAAP otherwise (the XOM and ACN rule).** The Q4 2012 release
+  is the first filing with full-year adjusted EPS: 2012 **$8.46** (GAAP $6.48) and 2011 **$5.66** (GAAP $7.52). They remove named special items
+  only: gains and losses on asset sales, impairments, canceled projects, severance, claims and settlements, early debt retirement,
+  repositioning, hurricane costs. No line removes amortization, inventory or mark-to-market effects, so the LYB, PFE and AVGO objection
+  (a figure that also removes recurring items) does not apply. Turnaround expense, joint-venture earnings (WRB, CPChem, DCP) and
+  inventory effects stay in, as published.
+- **2011 before 2013-01-30 is GAAP, $7.52.** The first two releases give that year's special items in dollars only (a net $1,184M benefit
+  after tax, mostly pipeline sales); nothing is derived (the XOM 1997 rule). The Q4 2012 release then restates it (`restates_eps`).
+- **2010 is excluded.** Its listed one-offs ($1,174M Wilhelmshaven and $29M Yanbu impairments less $118M of gains, after tax) exceed its $735M of
+  net income (the AAPL FY2002 test). It lies before the listing, so it takes no day from the P/E window. 2011's benefits ($1,184M against
+  $3,591M without them) and 2009's ($88M) pass the mirror test; no filing lists items for 2008. The 10-K's 2008 ($4.19) and 2009 ($0.75)
+  stay at GAAP: a seam against the adjusted 2011 and 2012.
+- **No guide in numbers.** No filing guides revenue, EPS or a margin. So current-FY EPS is the last full year's (the rollover rule), BASE is
+  the latest quarter's sales growth as reported plus the net buyback, and there is no margin step (the XOM and LYB rule). Three numeric
+  statements are shown only: corporate costs for the second half of 2012, shale crude volumes for 2013, and added low-cost crude over twelve
+  months.
+- **Revenue is sales and other operating revenues**, excise taxes in, 2007 from the Form 10 and 2008-2012 from the 10-K. Total revenues and
+  other income, XOM's line, would put $1.6B of 2011 asset gains in the growth rate.
+- **No net buyback in BASE.** Every year to 2011 carries the distributed shares, assumed outstanding, which is not a count (the PM, PYPL and
+  ABBV reading); 2012 is the first count. The $2.0B program and its $1.0B addition are text.
+- **Signals** (the XOM pattern: one volume per business as the releases report it, each against the year-ago quarter of the same
+  release): refinery production (0.20), petroleum product sales (0.20), sales growth (0.15), CPChem's externally marketed volumes (0.15),
+  the pre-tax margin change (0.15), the theme slot at 2/4. From Q1 2013 the releases split Refining from Marketing and Specialties and give
+  only marketing's product sales; the signal takes that line under its own name. Realized refining margins would describe the business
+  better, but the filings public on 2012-08-02 give no worldwide figure for 2009 or 2010, so rule T cannot measure them.
+- **Thresholds by rule T** over the years the Form 10 reports:
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | refinery production | 2010-2011: -2.25, 0.43 % | -4 / -2 / -1 / 0 % |
+  | petroleum product sales | 2010-2011: 2.22, 2.89 % | 2 / 2 / 3 / 3 % |
+  | sales | 2008-2011: 23.19, -34.37, 30.05, 33.79 % | -95 / -34 / 27 / 34 % |
+  | CPChem marketed volumes | 2010-2011: 2.85, 11.18 % | -1 / 3 / 7 / 11 % |
+  | pre-tax margin change | 2010-2011: 14.8, 247.8 bp | -100 / 10 / 130 / 250 bp |
+
+- **Durability: CYCLICAL, risk 2** (the XOM reading), on both filings' words: "Our operating results and our future rate of growth are exposed
+  to the effects of changing commodity prices and refining and petrochemical margins." Neither filing uses the word "cyclical". The themes
+  live by 2013-12-31 (OFFSHORE, CLOUD) do not cover the business, so the watch list is empty; the renewable-fuels risk factor stays in the
+  "why" (ENERGY_TRANSITION is live only from 2015-12-12).
+- **Dividends:** $0.20 a quarter (Q2 2012 release), $0.25 (Q3 2012), $0.3125 (the Q4 2012 release's "$1.25 per share for 2013", an annual rate
+  the board approved; declared in February), $0.39 (Q3 2013).
+- **The PSPI exchange** (8-K accepted 2013-12-30 17:09 ET, so public 2013-12-31) is text on the last date only.
+- **Release timing.** All six releases came before the open on a Wednesday. The 10-K was accepted on Friday 2013-02-22 at 13:23 ET, during the
+  session, and dates its own week (the ABBV rule).
+- **Adds nothing:** the earlier Form 10 versions; the 8-K of 2012-11-02 (the Form 10's statements with a guarantor note, no EPS), the S-4 and
+  the shelf registrations; the 8-Ks on directors, votes, a record date and the severance plan; the 10-Qs beyond their releases, with the
+  Phillips 66 Partners offering they describe (no guided number).
+- **Names:** "Rodeo Renewed", "Pinnacle Midland" and "EPIC NGL" join the anachronism list; no existing model contains them.
+
+Controls and checks (before any outcome):
+- **Controls:** 55 of 55, each changing the first weekly date on or after its fact and none before.
+- **Leak scan:** 8,348 pairs, 3 hits, read and cleared: 2012 sales of $179.46B on 2013-01-31 to 2013-02-15 come from the Q4 2012 release, before
+  the 10-K repeats them. `forward_refs.py`: 0. `selftext.py`: 1 miss, "$1,085M", the computed net of 2010's listed items. No year after the
+  as-of date other than FY labels.
+- **`retro_tool run`:** passes on all 75 dates, no warnings.
+- **Firewall:** passes at the 13 cutoffs above: 0 refusals changed before any cutoff, 0 files changed and no planted text in the 1 to 75 models
+  before each. The planted vintage changes 9 of 9 and 7 of 7 refused dates after the first two cutoffs.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 74, FAIR 1 (2013-08-16); tiers AVOID 71, BUY 3, WATCHLIST 1.** All eight robustness variants agree on 61 dates; 14 dates
+  between 2013-06-28 and 2013-10-04 split between RICH and FAIR.
+- **The window is the stock's own rise.** The price went from $32 to $77 on two EPS anchors, so it sat at the 57th to 100th percentile of its own
+  range (medians of 4.4x to 6.8x).
+- **To 2013-01-25 one year of EPS** gives no growth to measure: BEAR is flat, and BULL and XBULL take BASE's rate (-11.1%, then -15.2%/yr), below the
+  price on every date.
+- **2013-01-31 to 2013-02-15 read RICH but tier BUY.** The Q4 release gives two years, $5.66 to $8.46, so BULL is +49.5%/yr and Ratio B 0.57-0.66,
+  while the adjusted gap is about -1.3. The two scales disagree; the class follows the gap.
+- **From the 10-K the 2009 trough sets the tails.** BEAR is 2008 to 2009's -82.1%/yr (a BEAR price of $1) and XBULL is 2009 to 2011's +174.7%/yr ($421
+  and up). BULL is the 2008-2012 rate of +19.2%/yr. Ratio B therefore measures a near-total loss as the downside on all 46 dates.
+
+Sensitivity (each call changed alone, the 75 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| the 10-K's 2008-2010 left out of the EPS history | 16 (RICH to FAIR, 2013-06-28 to 2013-10-31) | 46 |
+| BASE on refinery production growth instead of sales growth | 5 (RICH to FAIR) | 0 |
+| GAAP EPS in every year; the same with 2010 kept | 1 (2013-08-16) | 4 |
+| the when-issued days in the P/E window | 1 (2013-08-16) | 1 |
+| 2010 kept at GAAP; the distributed shares read as a count | 0 | 0 |
+| every signal at its BEAR value | 1 | 0 |
+| every signal at its XBULL value | 12 (RICH to FAIR) | 0 |
+
+The gate: counting the pro forma 2011 EPS would add 13 dates (2012-05-04 to 2012-07-27); not counting 2011 as the company's own year would
+refuse 26 built ones (2012-08-02 to 2013-01-25).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- 2011 on the distributed shares as PSX's first year of EPS (26 dates rest on it), and the pro forma figure left out (13 dates);
+- the 2008 and 2009 combined years in the history beside the listed company's (16 classes, 46 tiers: the call that matters most);
+- adjusted EPS for 2011 and 2012 (1 class), with GAAP for 2011 until the adjusted figure was public;
+- sales growth as BASE for a company whose earnings follow margins, not sales (5 classes against production);
+- the signals, with thresholds from only two annual values for four of the five;
+- CYCLICAL rather than DURABLE (the label only), and the non-earnings filings read for guided numbers only.
+
+**Ready to extend.** The sheet's lists are in date order; the builder refuses any guide in numbers, excluded latest year, closed deal, event,
+split, new theme or date after 2013-12-31 until it is encoded. A 2014-2017 batch starts with the Q4 2013 release and the FY2013 10-K, appended
+by a `gen_psx_1417.py` that asserts this sheet unchanged. It must decide whether PSPI's reclassification restates earlier years and when two
+share counts give a net buyback, and read ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015).
+
+The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of PSX -->
 
