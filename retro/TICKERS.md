@@ -4616,7 +4616,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   LIN (in progress)
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2013-12-31, 314 dates), a full-data batch: the JNJ machinery with SHW's
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2017-12-29, 523 dates), a full-data batch: the JNJ machinery with SHW's
   signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
   EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
   settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
@@ -4630,6 +4630,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and the history with the recast 8-K of 2013-07-29, a vintage of its own (2012 $6.44; the 2007-2008 seam stays, BEAR -61%/yr). `fx_words` holds a 10-Q's currency wording without a figure. CLOUD is out of
   scope. RICH 153, FAIR 38, CHEAP 18; the largest calls are 2006-2010 at adjusted EPS (48 classes) and 2009 alone (32). Next range: `gen_ppg_2014.py`, a `splits` record for 2015-06-15, `theme_reads` for
   the 2015 themes, FY2013's one-offs tested on the Q4 2013 release.
+  2014-2017 (209 dates, `gen_ppg_2014.py`, PP69-PP97): the split of 2015-06-15 is encoded (`splits`; pre-split per-share facts are halved from that day only, notes included by `halve_text`). Full years are
+  the company's figure without listed one-offs where a filing prints one on the vintage's basis (2013 $8.28, 2014 $9.75, 2015 $5.69, 2016 $5.82 against GAAP $2.11), else GAAP. Transitions, flat glass and fiber
+  glass leave with the releases of Q1 2014, Q3 2016 and Q2 2017; the last year's EPS stands until a full year is printed without them. No optical segment from Q1 2014: that signal is n/r and scores BASE.
+  RICH 109, FAIR 97, CHEAP 3; the 2007-2008 seam is the largest call (198 classes if the years before 2008 were dropped), then GAAP EPS (66). ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope.
+  Next range: `gen_ppg_2018.py`; the FY2017 10-K drops 2007 and so the seam; test FY2017's one-offs on the Q4 2017 release; `theme_reads` for EV and CRYPTO (2020).
 <!-- PPG notes end -->
 <!-- ECL notes start -->
   ECL (in progress)
