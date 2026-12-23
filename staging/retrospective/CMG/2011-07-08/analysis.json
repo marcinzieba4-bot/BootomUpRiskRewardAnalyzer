@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CMG",
+ "company": "Chipotle Mexican Grill, Inc.",
+ "as_of": "2011-07-08",
+ "price_date": "2011-07-08",
+ "price": 325.3,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals with Chipotle's rule-T thresholds; calendar fiscal years; the P/E window runs from the listing",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A restaurant company (the FY2010 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'all report into a single segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment in the wake of the economic downturn has been widely reported over the past two years and according to some forecasts will continue during 2011.'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A restaurant company (the FY2010 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'all report into a single segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'We compete with national and regional fast-casual, quick-service and casual dining restaurants.' Its risk factors: 'Negative consumer sentiment in the wake of the economic downturn has been widely reported over the past two years and according to some forecasts will continue during 2011.'; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.56x; +175% to EPP floor; model-vs-market gap -1.05; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.56,
+  "ratio_b_fmt": "0.56x",
+  "epp": 118.44,
+  "epp_gap_pct": 174.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.35,
+  "sca": -0.052,
+  "adj_composite": 1.098,
+  "market_composite": 2.15,
+  "adj_gap": -1.05,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -14.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.64,
+    "pe": 19.3,
+    "price": 109,
+    "desc": "Flat EPS (worst year FY04-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.22,
+    "pe": 35.6,
+    "price": 293,
+    "desc": "EPS +20.7%/yr (Q1 revenue less net share issuance); P/E at its 5.4-yr median"
+   },
+   "BULL": {
+    "eps": 16.15,
+    "pe": 44.0,
+    "price": 711,
+    "desc": "EPS +69.2%/yr (FY04-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.08,
+    "pe": 49.6,
+    "price": 1492,
+    "desc": "EPS +130.9%/yr (best 2-yr run FY04-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.92,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 140.3,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 174.7,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "CMG (retrospective, 2011-07-08) ◉ BUY — Ratio B 0.56x (66.5% downside to Bear $109 / +118.6% upside to Bull $711) | Adj composite 1.10 vs market 2.15: gap -1.05 [OVERVALUED] | +175% above the EPP floor $118 (21x FY11E $5.64) | Conservative 2-yr case: -14.5% total (-7.2%/yr) | At 57.7x FY11E the 15% hurdle price $430 sits between the BASE and BULL cases; comparable restaurant sales +12.4% in Q1 2011, forward revenue +24.3% (no FY11 revenue guide in numbers, Q1 2011 revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CG3",
+   "published": "2007-02-16",
+   "title": "Chipotle Q4 2006 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312507033032/0001193125-07-033032-index.htm",
+   "supports": "2005 diluted EPS without the reversal of the tax valuation allowance ($0.66)",
+   "filed": "accepted 2007-02-15 16:07 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG13",
+   "published": "2009-02-20",
+   "title": "Chipotle FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312509033199/0001193125-09-033199-index.htm",
+   "supports": "five-year selected data, 2004-2008; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2009-02-19 17:25 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG20",
+   "published": "2010-02-19",
+   "title": "Chipotle FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510035029/0001193125-10-035029-index.htm",
+   "supports": "five-year selected data, 2005-2009; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2010-02-19 13:29 ET (during market hours)"
+  },
+  {
+   "id": "CG26",
+   "published": "2011-02-17",
+   "title": "Chipotle FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511039010/0001193125-11-039010-index.htm",
+   "supports": "five-year selected data, 2006-2010; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2011-02-17 15:19 ET (during market hours)"
+  },
+  {
+   "id": "CG25",
+   "published": "2011-02-11",
+   "title": "Chipotle Q4 2010 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511030662/0001193125-11-030662-index.htm",
+   "supports": "Q4 2010 and full-year 2010 results; outlook for 2011",
+   "filed": "accepted 2011-02-10 16:17 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG27",
+   "published": "2011-04-21",
+   "title": "Chipotle Q1 2011 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312511103906/0001193125-11-103906-index.htm",
+   "supports": "Q1 2011 results; outlook for 2011",
+   "filed": "accepted 2011-04-20 17:44 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG23",
+   "published": "2010-07-27",
+   "title": "Chipotle Q2 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312510167036/0001193125-10-167036-index.htm",
+   "supports": "the additional $100 million of share repurchases announced on July 22, 2010",
+   "filed": "accepted 2010-07-27 11:55 ET (during market hours)"
+  },
+  {
+   "id": "CG18",
+   "published": "2009-12-24",
+   "title": "Chipotle 8-K, conversion of the Class B shares, December 21, 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312509259436/0001193125-09-259436-index.htm",
+   "supports": "the Class B shares converted one for one into a single class of common stock, NYSE: CMG",
+   "filed": "accepted 2009-12-23 17:22 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CG0",
+   "published": "2011-07-08",
+   "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CMG/history",
+   "supports": "close $325.30 as traded on AS_OF, 52-week range, realized vol, beta, the 5.4-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
