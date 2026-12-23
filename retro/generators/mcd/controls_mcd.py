@@ -3,7 +3,8 @@
 first weekly date on or after it does. Two more: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose
 source is dated after AS_OF is refused. In memory; nothing in the repository changes.
 
-    python3 retro/generators/mcd/controls_mcd.py [--from 2008-01-01] [--to 2009-12-31]
+    python3 retro/generators/mcd/controls_mcd.py [--from 2008-01-01] [--to 2009-12-31] [--facts-from 2007-01-01]
+    python3 retro/generators/mcd/controls_mcd.py --from 2010-01-01 --to 2013-12-31 --facts-from 2010-01-01
 """
 import argparse
 import contextlib
@@ -25,6 +26,7 @@ B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)
 ap = argparse.ArgumentParser()
 ap.add_argument("--from", dest="frm", default="2008-01-01")
 ap.add_argument("--to", default="2009-12-31")
+ap.add_argument("--facts-from", default="2007-01-01", help="alter only facts published from this date on")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -63,7 +65,7 @@ KINDS = {"comps": ("prints", lambda x: f"{x['quarter']} comparable sales", lambd
          "outlook": ("guides", lambda x: f"{x['doc']} outlook", lambda x: x.update(words="CTRL")),
          "words": ("quarter_words", lambda x: f"{x['doc']} words", lambda x: x.update(words="CTRL")),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.0))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if x["published"] <= a.to
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.facts_from <= x["published"] <= a.to
       and (k != "fy" or "fy_actual" in x) and (k != "restates" or "restates" in x.get("fy_actual", {}))]
 
 

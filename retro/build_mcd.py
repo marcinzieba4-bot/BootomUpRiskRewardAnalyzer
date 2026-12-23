@@ -16,7 +16,8 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
   - no margin guide in numbers: no guided step, and the margin signal takes the latest quarter's change,
   - a Q4 release extends the history, and restates the year before, until the next 10-K.
 The outlook's parts (openings, overhead, tax, capital spending) and the monthly sales releases are text or left out, never inputs.
-The kind is DURABLE. The builder refuses events, and guides in numbers, until their encoding is decided.
+The kind is DURABLE. The builder refuses events, and guides in numbers, until their encoding is decided. An outlook sentence on the results as a
+whole that gives no figure of its own (July 2012, July and October 2013) is text like the rest of the outlook.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -25,6 +26,7 @@ Output goes to staging/retrospective/MCD until the series is added to the archiv
 
 Usage
   python3 retro/build_mcd.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_mcd.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_mcd.py 2008-01-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MCD/<AS_OF>
 """
@@ -116,8 +118,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json that is live in this range is scoped to restaurants (OFFSHORE is scoped to IT services), so the
-    # watch list is empty and an event needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json that is live by the end of 2013 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
+    # on-premise computing, and no 10-K to FY2012 uses either word), so the watch list is empty and an event needs its encoding decided first
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the MCD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
