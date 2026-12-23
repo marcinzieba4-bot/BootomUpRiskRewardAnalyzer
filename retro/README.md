@@ -86217,7 +86217,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of CL -->
 
-## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2017-12-29 (2008 to 2017-02-10: every date refused)
+## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2021-12-31 (2008 to 2017-02-10: every date refused)
 
 The KHC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/KHC.json`, generated from the filings by `retro/generators/khc/gen_khc.py`), builder (`retro/build_khc.py`, the PSX
@@ -86348,6 +86348,113 @@ split, new theme or date after 2017-12-31 until it is encoded. A 2018-2021 batch
 tax law, decide what two years of EPS and share counts do to BULL and the buyback, and read EV and CRYPTO when they go live in 2020.
 
 The hindsight results are in `staging/retrospective/KHC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### KHC 2018-2021: 209 dates, 2018-01-05 to 2021-12-31, none refused; FY2017 and FY2018 out of the EPS history, FY2020 at the company's figure
+
+```bash
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2021-12-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3 "NT 10-K" "NT 10-Q"
+python3 -I retro/generators/khc/gen_khc.py --filings <dir>                  # the 2008-2017 sheet, then
+python3 -I retro/generators/khc/gen_khc_1821.py --filings <dir>             # appends; asserts every earlier fact unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc_1821.json            # 392/392
+python3 retro/build_khc.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 0 refused
+python3 retro/generators/khc/controls_khc.py --facts-from 2018-01-01 --to 2021-12-31 --after 6 --part 1/4   # ... 4/4: 229 controls
+python3 retro/generators/khc/sens_khc_1821.py <scratch>                     # the sensitivity below
+python3 retro/tools/firewall.py 2022-01-01 KHC                              # and the 30 other cutoffs named below
+```
+
+A full-data batch again: `www.sec.gov` served every document to the generic client name. The session's model read the sixteen quarters' releases,
+the FY2017-FY2020 10-Ks, the recast 8-Ks and the other 8-Ks by item. Source ids `KHC12`-`KHC40`. Decided on 2026-12-23, before any
+2018-2021 class was computed; signals, thresholds and engine are unchanged, and the 46 earlier models rebuild byte for byte.
+
+- **EPS stays GAAP, each year tested on its own Q4 release** (the AAPL FY2002 test and its mirror). The company's Adjusted EPS also removes integration
+  and restructuring expenses and commodity hedge marks, so it is not a figure excluding only one-offs (the NKE FY2007, BMY and SO reading), and the
+  reconciliation's per-share lines are not used to derive one (the CMCSA 2017 and 2009 rule):
+
+  | Year | GAAP | Adjusted | Test | In the history |
+  |---|---|---|---|---|
+  | 2016 | $2.81, restated to $2.78 | $3.33 | kept | GAAP |
+  | 2017 | $8.95, restated to $8.91 | $3.55 | $5.73 of it is U.S. Tax Reform: more than the rest of the year | **out** |
+  | 2018 | $(8.39), restated to $(8.36) | $3.53 | a loss, with $11.34 of impairment losses | **out** |
+  | 2019 | $1.58 | $2.85 | $1.54 of charges, $0.27 of benefits: 55% of the year without them | GAAP |
+  | 2020 | $0.29 | $2.88 | $2.59 of impairment losses: distorted | **$2.88** |
+
+  - **2017 and 2018** leave as the latest year when each is first reported (the NKE FY2018 and BMY rule) and stay a gap: their own days leave the
+    P/E window ("ex-FY17 ex-FY18"), their net sales and share counts stay. The brief lets a loss year out only while the company's own
+    figure without its one-offs is a loss; $3.53 is not a loss, but it is not such a figure either (BMY 2020, CTVA 2018, MAR 2020). A close call.
+  - **2020 at $2.88:** in that year the release prints restructuring and hedge marks as "—", so to the cent the figure removes only impairments, debt
+    extinguishment costs, a tax benefit and business sales. A published figure excluding only the one-offs exists, so the year is not dropped (the ACN
+    rule, applied per period as in PEP Q4 2007 and SO 2008-2015).
+- **The anchor.** 2016's $2.81 stands for every date to 2020-02-07 ($2.78 from 2019-06-14), 2019's $1.58 from 2020-02-14, 2020's $2.88 from 2021-02-12. No filing
+  gives an EPS, net sales or margin guide in numbers; the outlook words of 2020-2021 (organic net sales, Adjusted EBITDA) are quoted, not used.
+- **Little to measure growth on.** To 2020-02-07 one year of EPS: the bounds rule, as before. From then 2016 and 2019 have no consecutive year between them, so BEAR
+  stays at the 0% cap and BULL is the CAGR or BASE's rate; from 2021-02-12 one change (2019 to 2020, up) leaves BEAR at 0%.
+- **BASE:** the quarter's stated net sales growth less the stated currency effect, plus the net share change: -0.6%, -1.5%, +0.4%, +3.2%, +2.9% (Q4 2017 to
+  Q4 2018), -1.4% (Q2 2019), -3.1%, -4.5%, +4.4%, +5.3%, +6.3%, +6.0%, +2.5%, -2.8%, -2.7% (Q3 2021). Businesses sold stay in, as published.
+- **Two share counts give a buyback term** from the FY2017 10-K (1,226M to 1,228M: -0.2%/yr). 2018's 1,219M leaves out dilutive awards, as a loss year
+  prints it; it stays as published (the MS rule) and moves no class.
+- **Vintages:** the FY2017 10-K (2018-02-16, during the session of the release day, a Friday); the 8-K of **2018-03-27** (2017 recast for EMEA and the new revenue
+  standard: net sales $26,085M, EPS unchanged); the **late FY2018 10-K** (accepted Friday 2019-06-07 17:07 ET, so 2019-06-10), which restates 2015-2017; the
+  FY2019 10-K (2020-02-18); the 8-K of **2020-11-13** (public 2020-11-16: the segments of 2020, no consolidated figure changed); the FY2020 10-K (2021-02-17).
+- **The restatement.** The 8-K of 2019-05-06 says that the 2016 and 2017 statements should no longer be relied upon and gives preliminary effects ($(0.01) on 2016's EPS).
+  A preliminary estimate is no field: the published figures stand, with a text note, until the 10-K. Each quarter keeps its own release's figures.
+- **Q1 and Q2 2019 in one release** (2019-08-08), so Q4 2018 is the latest print for 24 weeks, 2019-02-22 to 2019-08-02. The release calls them preliminary;
+  the 10-Qs of 2019-08-13 repeat them, which the generator asserts.
+- **The dividend cut** to $0.40 a quarter was declared on 2019-02-21. No 8-K or exhibit filed that day or after states it; the FY2018 10-K does, so $2.50 a year
+  stands to 2019-06-07 and $1.60 from 2019-06-14. It reaches the yield and the conservative return only. No repurchase program.
+- **The operating margin signal is GAAP** and swings with the impairments: -22,646bp (Q4 2018), +21,423bp (Q4 2019), -3,160bp (Q2 2020), +3,881bp (Q2 2021).
+- **Themes, read on each 10-K:** EV (live 2020-01-01) and CRYPTO (2020-10-21) out of scope: no such words. CLOUD: from the FY2018 10-K only in accounting notes.
+  ECOMMERCE stays on the watch list in the same two sentences. DURABLE, risk 2: no 10-K says "cyclical".
+- **Text notes** (sales of the Canadian cheese, natural cheese and nuts businesses, the SEC inquiry and its settlement, the late 10-K, the COVID-19 preview) stand until the next
+  10-K, or until a later note or print replaces them. The closing of the natural cheese sale is in no filing of 2021, so no model tells of it.
+- **Adds nothing:** the investor day of 2020-09-15 (long-term targets), the debt, officer, vote and listing-notice 8-Ks. The list is in the fact sheet.
+
+Controls and checks (before any outcome):
+- **Controls:** 229, none changing an earlier date; 10 are inert, each behind a fact of the same day or a newer reading (the Q4 2017 year behind the 10-K, seven Q1 2019 figures
+  behind Q2 2019, the FY2018 10-K's CRYPTO reading). The 54 of 2017 still pass.
+- **Scans:** `leak_scan.py` 2 hits in 56,147 pairs, read and cleared (2019's and 2020's net sales, in the Q4 release days before the 10-K); `forward_refs.py` 0;
+  `selftext.py` 4 misses, all the theme name ENERGY_TRANSITION.
+- **`retro_tool run`:** passes on all 209 dates, no warnings.
+- **Firewall:** passes at 31 cutoffs, every source date of the range, 2018-01-01, 2020-01-01, 2020-10-21 and 2022-01-01: 0 files changed, no planted text. It now also plants an excluded
+  year, outlook words, a recast vintage and a replacing note.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 193, RICH 16; tier BUY on all 209.** RICH: 2018-01-05 to 2018-03-16, 2018-06-22 to 2018-07-13 and 2018-08-03. CHEAP on every date from 2018-08-10.
+- **CHEAP rests on 2016's multiples.** The window's upper half is 2016 at 25-32x, so BULL reads "back to about 30x" throughout, while EPS is held at the last kept year.
+  Against $2.81 the price fell from 28x to about 10x in May 2019; the falling earnings that the market was pricing enter only as BASE's sales growth.
+- **Robustness:** the class holds in all eight variants on 154 of the 209 dates; it moves in at least one on 19 dates of 2018, 31 of 2020 and 5 of early 2021, and on none of 2019.
+- **EPP floor:** 26x of 2016's EPS in January 2018 ($73), 15-18x through 2019 ($42 to $51), 10-11x in January 2020, 17x then 15x of $1.58 ($27, $24), 13x of $2.88 ($37)
+  from 2021-02-12. The price is at or below it on 100 dates.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2017 and 2018 at Adjusted EPS, the rest as built | **62** (30 CHEAP to RICH, 22 to FAIR; 10 RICH to CHEAP) | 91 |
+| 2018 alone at Adjusted EPS ($3.53) | **61** (47 CHEAP to FAIR, 14 to RICH; 2020-02-14 to 2021-10-22) | 93 |
+| 2020 at GAAP ($0.29) | 47 (every date from 2021-02-12 to RICH) | 47 |
+| 2017 at GAAP ($8.95) | 41 | 44 |
+| 2020 excluded ($1.58 stays the anchor) | 40 (27 to RICH, 13 to FAIR) | 35 |
+| 2019 at Adjusted EPS ($2.85) | 30 (to FAIR) | 0 |
+| the company's Adjusted EPS every year | 10 (RICH to CHEAP) | 7 |
+| 2017 alone at Adjusted EPS ($3.55) | 10 (RICH to CHEAP) | 0 |
+| 2019 excluded | 6 (to FAIR) | 0 |
+| BASE on growth as reported | 3 | 0 |
+| the operating margin signal at BASE | 2 | 0 |
+| BASE on organic growth; 2018's share count, or the excluded years' net sales, left out; the dividend cut from 2019-02-22 | 0 | 0 |
+| every signal at its BEAR / XBULL value | 68 / 16 | 0 / 0 |
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **2018 out as a loss although the company's Adjusted EPS is $3.53** (61 classes): decided by the reading that this series and BMY's, SO's and CTVA's already used;
+- **2020 at the company's $2.88 while 2017-2019 are not** (40 classes against leaving it out): a per-year test on what the figure removes, to the cent; in amounts the release
+  gives it also removes $3M and $4M after tax of restructuring and hedge income;
+- 2019 kept at GAAP at 55% of its EPS without the listed items, near the half (30 classes on Adjusted EPS);
+- the dividend cut dated by the 10-K, not by the day it was declared (no class); the preliminary restatement not used (no field).
+
+**Ready to extend.** The builder refuses dates after 2021-12-31 until `LAST_BUILT` moves, and any guide in numbers, repurchase program, split or new gap year in the window until
+it is encoded. A 2022-2026 batch starts with the Q4 2021 release (8-K of 2022-02-16) and the FY2021 10-K (2022-02-17, after the close).
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2018-2021" (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of KHC -->
 
