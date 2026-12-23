@@ -4937,6 +4937,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   dated `splits` record (effective 2013-05-16), so later per-share facts are on the new basis. Two segment recasts (2013-04-25, 2013-10-24) are vintages with
   `annual_published`. CLOUD is out of scope. RICH 110, CHEAP 93, FAIR 6; tiers BUY 126, WATCHLIST 43, AVOID 32, ACCUMULATE 8. A later range adds
   `gen_cl_2014.py` and needs a reading for ECOMMERCE, STREAMING and ENERGY_TRANSITION as they go live. Details: retro/README.md, "CL 2010-2013".
+  2014-2017: 208 more dates (2014-01-10 to 2017-12-29), `gen_cl_2014.py`; none refused. EPS as before ($2.84, $2.93, $2.81, $2.81); a growth range only for 2014,
+  words for the other years. From Q1 2016 the volume signal leaves out Venezuela's deconsolidation, as the company's column does; net sales keep it. The 2016-07-28
+  recast is a vintage. ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_reads`). RICH 208; tiers AVOID 195, WATCHLIST 13. A later range adds
+  `gen_cl_2018.py` and needs a reading for EV and CRYPTO as they go live. Details: retro/README.md, "CL 2014-2017".
 <!-- CL notes end -->
 <!-- KHC notes start -->
   KHC (in progress)
