@@ -5393,7 +5393,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   HLT (in progress)
 <!-- HLT notes end -->
 <!-- BKNG notes start -->
-  BKNG (in progress)
+  BKNG (priceline.com Incorporated, Nasdaq: PCLN on every date built, CIK 1075531; BKNG is only the series key), the hundred-and-forty-seventh
+  ticker, sits in `staging/retrospective/BKNG` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the NFLX machinery
+  (`build_bkng.py`, `bkng_engine.py.tmpl`, `retro/generators/bkng/`). GAAP EPS (the pro forma figures exclude recurring items); 1997-2002 are losses
+  and FY2005 leaves by the mirror test ($170.5M tax benefit) with FY2003-FY2004, so history and P/E window start with FY2006 (the bounds rule applies).
+  Current-FY EPS is the last yearly GAAP range's midpoint (Q3 releases guide the next quarter only; none for FY2009, so FY08's $3.98 stands). BASE
+  is the next quarter's revenue growth as the release states it (`growth_stated`). Signals: gross bookings, hotel room nights, gross margin,
+  advertising less gross profit growth, operating margin. DURABLE, no live theme. Closes proven against nine closing prices in the 8-Ks. RICH 43,
+  FAIR 34, CHEAP 28; the FY2005 reading moves 44-61 classes, the signals at BEAR 46, pro forma EPS 22 (retro/README.md, "BKNG"). Next range: the
+  FY2009 10-K restates FY2006-FY2008 for FSP APB 14-1, and FY2009's own tax benefit goes to the mirror test.
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
   CMG (Chipotle Mexican Grill, Inc., NYSE: CMG): 2008-01-04 to 2009-12-31, 105 dates, none refused. README "CMG"; generator `retro/generators/cmg/`.

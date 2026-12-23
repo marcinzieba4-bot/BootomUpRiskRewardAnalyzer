@@ -2224,6 +2224,16 @@
     "note": "Google's AI research notebook (2023); first in a Google or Alphabet filing in the FY2024 10-K (accepted 2025-02-04 20:41 ET, after the close), EDGAR full-text search"
    },
    {
+    "term": "The Priceline Group Inc.",
+    "first_seen": "2014-04-01",
+    "note": "the later name of priceline.com Incorporated (BKNG); the 8-K of the name change (accepted 2014-04-01 08:17 ET, before the open); EDGAR full-text search under CIK 1075531 finds 'Priceline Group' alone in earlier contract exhibits, so the whole name is the term"
+   },
+   {
+    "term": "Booking Holdings",
+    "first_seen": "2018-02-22",
+    "note": "the later name of The Priceline Group Inc. (BKNG); first in the 8-K of the name change (accepted 2018-02-21 16:14 ET, after the close), EDGAR full-text search"
+   },
+   {
     "term": "Gemini Enterprise",
     "first_seen": "2025-10-30",
     "note": "Google Cloud's AI agent platform (2025); first in a Google or Alphabet filing in the Q3 2025 10-Q (accepted 2025-10-29 21:55 ET, after the close), EDGAR full-text search"
