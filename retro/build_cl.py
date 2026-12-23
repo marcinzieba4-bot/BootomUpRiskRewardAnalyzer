@@ -33,8 +33,13 @@ PG rule); an 8-K that recasts the segments is a vintage of its own from its day 
 dividends announced since); a dividend counts from the first filing that states it, the 10-K included; a second 'splits' record restates the
 per-share facts published before its effective date (on_basis); CLOUD, live from 2012-10-30, is out of scope.
 
+From 2014 (retro/README.md, "CL 2014-2017"): ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on the 10-K in force
+('theme_reads', printed only once live) and are out of scope; from Q1 2016 the volume excluding divested businesses also leaves out the
+deconsolidation of the Venezuelan operations, as the releases define it; the segments recast on 2016-07-28 are a vintage of their own.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2009 came on a Friday.
+is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday; eight of 2014-2017 did, each before the open, so that
+Friday, the week's last trading day, is the date.
 
 Output goes to staging/retrospective/CL until the series is added to the archive (--out archive/retrospective/CL).
 
@@ -288,7 +293,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a consumer products company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    order = ["OFFSHORE", "CLOUD"]                  # each read for CL below (retro/README.md, "CL"); a later range adds its readings
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # each read for CL below (retro/README.md, "CL"); a later range adds its readings
     assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for CL first", live)
     trade = "consumer products"
     stage, watch, factors = "none", [], []
@@ -298,8 +303,10 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     if len(live) > 1:                              # (CL 2010-2013) from CLOUD's 2012-10-30: both live themes with their registered scopes
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: neither names one), "
-                f"so the watch list is empty; {h['cloud_note']}")
+        why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: "
+                f"{'neither' if len(live) == 2 else 'none'} names one), so the watch list is empty; {h['cloud_note']}")
+    for _, k, _ in live[2:]:                       # (CL 2014-2017) each later theme with the reading of the 10-K in force
+        why += f"; {k}: {h['theme_reads'][k]}"
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     cat3 = (f"(3) The {fy_now} outlook — EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}% ({ge['doc']})" if ge else
@@ -336,7 +343,9 @@ def build(as_of, facts, raw, spx, engine, out):
                    "eps_q_prior", "eps_pct")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     share_txt = "after the 1999 split" if len(done) < 2 else "after the 1999 and 2013 splits"
-    norm = h["normalization"] + (f"; {h['split_note']}; the figures quoted here are before it" if "split_note" in h else "")
+    before = [y for y in sorted(eps_hist) if crossed(h["eps_published"].get(str(y), latest["published"]))]     # a Q4 print's year: its own release
+    quoted = "are before it" if len(before) == len(eps_hist) or not before else f"for FY{before[0] % 100:02d}-FY{before[-1] % 100:02d} are before it"
+    norm = h["normalization"] + (f"; {h['split_note']}; the figures quoted here {quoted}" if "split_note" in h else "")
     note = latest["note"] + (" (per share before the two-for-one split)" if crossed(latest["published"]) else "")
     buy = h["cash_return_text"] + (" (a count set before the two-for-one split)" if crossed(h.get("annual_published", h["published"])) else "")
     activity = (f"Activity: {latest['quarter']} volume {latest['volume_pct']:+.1f}% excluding divested businesses, pricing {latest['price_pct']:+.1f}%, "

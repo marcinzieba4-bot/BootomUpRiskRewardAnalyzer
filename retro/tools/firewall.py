@@ -157,6 +157,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 KMB          # the KMB series (Kimberly-Clark Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 CL           # the CL series (Colgate-Palmolive Company) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 CL           # CL 2010-2013: also an organic volume, a growth range and the CLOUD note
+    python3 retro/tools/firewall.py 2018-01-01 CL           # CL 2014-2017: also the readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION
     python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MO           # its 2010-2013 dates (cutoffs at each print, vintage, guide 8-K, dividend and CLOUD)
@@ -7106,7 +7107,7 @@ try:
     if TICKER == "CL":     # absurd full-year actuals (with the year before restated) on the planted print for the year after the latest
                            # vintage before CUTOFF, a later vintage whose every text and figure the models quote is planted, later words
                            # for every guided year, the cutoff's year and the next, and a later dividend rate (CL 2008-2009);
-                           # from CL 2010-2013 the CLOUD note, an organic volume and a growth range too
+                           # from CL 2010-2013 the CLOUD note, an organic volume and a growth range too, from CL 2014-2017 the theme readings
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"])
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
@@ -7118,6 +7119,7 @@ try:
                  prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED", ocf_b=99.0,
                  capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99", why="PLANTED", cloud_note="PLANTED",
+                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
         v["shares_published"]["2099"] = later
