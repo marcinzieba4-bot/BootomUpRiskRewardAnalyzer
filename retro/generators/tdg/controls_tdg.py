@@ -5,6 +5,7 @@ after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/tdg/controls_tdg.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/tdg/controls_tdg.py --from 2010-01-01 --to 2013-12-31 --start 2009-01-01 --end 2013-12-31 --shard 1/4    # .. 4/4
+    python3 retro/generators/tdg/controls_tdg.py --from 2014-01-01 --to 2017-12-31 --start 2013-06-01 --end 2017-12-31 --shard 1/4    # .. 4/4
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.01, each vintage's last-year EPS
 and net sales, each guide's EPS range by $0.10 and its net sales guide by $50M (each field alone), and each capital event's text is changed.

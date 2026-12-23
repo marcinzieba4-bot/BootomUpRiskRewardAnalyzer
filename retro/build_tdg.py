@@ -197,7 +197,9 @@ def build(as_of, facts, raw, spx, engine, out):
         assert len(ys) == 11 and h["extended"], (as_of, "a vintage holds at most ten fiscal years")
         cut = lambda d: {k: v for k, v in d.items() if int(k) > ys[-1] - 10}
         h.update(eps_normalized=cut(h["eps_normalized"]), eps_excluded=cut(h["eps_excluded"]), revenue_usd_b=cut(h["revenue_usd_b"]),
-                 diluted_shares_m=cut(h["diluted_shares_m"]), eps_first_excluded={}, extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
+                 diluted_shares_m=cut(h["diluted_shares_m"]), eps_first_excluded={},
+                 normalization=f'{h["normalization"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)',
+                 extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
