@@ -47,9 +47,9 @@ for i, v in enumerate(facts0["history_vintages"]):
                   lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
-        k = next(k for k in ("eps_guide", "rev_guide", "fy_words") if k in g)
+        k = next(k for k in ("eps_guide", "rev_guide", "fy_words", "withdrawn_quote") if k in g)
         C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
-                  lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if k == "fy_words" else [x + 0.1 for x in f["guides"][i][k]]})))
+                  lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if k in ("fy_words", "withdrawn_quote") else [x + 0.1 for x in f["guides"][i][k]]})))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],

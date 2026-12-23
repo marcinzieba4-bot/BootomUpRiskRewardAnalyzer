@@ -88290,7 +88290,7 @@ The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2022-2026
 
 <!-- end of KHC -->
 
-## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2017
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2021
 
 The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
 (`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
@@ -88572,6 +88572,89 @@ Judgement calls that could carry hindsight:
 **For the next range (2018-2021).** Start with the Q4 FY17 release (fiscal 2017 has 53 weeks, a 14-week fourth quarter) and the FY2017 10-K; the window then starts at fiscal 2008, whose first-year diluted shares are in the
 FY2010 10-K. Watch for: tax-law items, new accounting standards that recast earlier years, a changed adjusted EPS definition or quarterly history posted outside the filings, and the fiscal years 2009-2012, whose
 adjusted figures stand only in the FY2011 to FY2014 10-Ks. EPS guides given only at a meeting stay out. The builder still has no encoding for next-quarter guides, margin guides or withdrawals.
+
+### TGT 2018-2021: new accounting standards, the 2020 guidance withdrawal, the pandemic quarters
+
+The third later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2018.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2017 sheet
+python3 retro/build_tgt.py --weekly 2018-01-01 2021-12-31                    # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/tgt/controls_tgt.py 2018-01-01 2021-12-31
+python3 retro/generators/tgt/sens_tgt_2018.py <scratch> 1/5                  # and 2/5 to 5/5
+```
+
+Read: the FY2017 to FY2020 10-Ks, the 16 earnings releases, the 8-Ks with items 1.01, 2.02, 7.01 or 8.01 (screened by item and exhibit), the 10-Qs for outlook words, and the note prospectuses of 2020
+for the pandemic and the guidance. 451 strings pass `verbatim.py`. Yahoo's closes match the FY2017 10-K's quarterly highs and lows to the cent; the later 10-Ks print no such table. Decided on 2026-12-23,
+before any outcome of these dates was computed:
+
+- **EPS** stays the company's adjusted EPS from continuing operations. Every release's definition was read again: it leaves out one-offs only (the Tax Act, tax matters, debt retirement losses, investment gains
+  and losses, an insurance recovery, the Dermstore gain).
+- **One-offs and losses, tested each year.** Reported against adjusted: 2017 $5.32/$4.71, 2018 $5.50/$5.39, 2019 $6.34/$6.39, 2020 $8.64/$9.42. None comes near half the year's income, no year is a loss, none is excluded.
+- **New accounting standards (revenue, leases, pensions; adopted on 2018-02-04).** Two filings recast earlier years, each a vintage from its own day:
+  - The 8-K of 2018-05-11 (11:35 ET, during the session of a weekly date): fiscal 2015-2017 total revenue ($74.494B, $70.271B, $72.714B), reported EPS, margins.
+  - The Q1 FY18 release (2018-05-23): the adjusted EPS of 2016 ($5.00, from $5.01) and 2017 ($4.69, from $4.71).
+  - The 10-K's own words (the 'why', e-commerce, cash flow, dividend) stay the FY2017 10-K's in both (`events_from`). No filing recasts 2014 and earlier, so 2015's revenue growth (+2.6%) crosses a seam, as published.
+- **Lines.** Total revenue is now sales plus other revenue (credit card profit sharing and the like), and it stays the growth line. Gross margin stays on sales. Earnings before interest and taxes are operating income less
+  net other expense, which is the company's own reconciliation; it equals the old line. They hold the $335M Dermstore gain (Q1 FY21), noted.
+- **The 53rd week.**
+  - Q4 FY17 has 14 weeks against 13. Its release gives the extra week's effect on that very growth rate, "5.6 percentage points", so it comes out: +4.4%, not +10.0%. This is the rule for a currency effect that a
+    release states. The previous session's note asks for a stated equal-week figure; the release states the effect and not the difference, so this is a reading. **It moves ten classes** (as reported: CHEAP).
+  - Q4 FY18 has 13 weeks against 14. Its release gives only dollars and a share of the year-ago sales, no points of this quarter's growth, so +0.0% stands (the Q4 FY12 and Q4 FY13 rule). On 13 weeks (+5.3%, derived)
+    six dates would be CHEAP.
+  - The quarters of fiscal 2018 compare with a calendar shifted by a week; they stand as reported.
+- **Guides.** Ranges of adjusted EPS: $5.15-5.45, $5.30-5.50 (fiscal 2018), $5.75-6.05, $5.90-6.20, $6.25-6.45 (2019), $6.70-7.00 (2020). No sales guide in numbers, so BASE takes the latest quarter's growth.
+- **The withdrawal.** The company withdrew the fiscal 2020 guide on March 25, 2020 in a press release that no filing of the day repeats. The prospectus supplement of 2020-03-26 speaks of COVID-19 and says nothing on the guide; it
+  enters as words. The first filing that states the withdrawal is the Q1 FY20 release (2020-05-20). So $6.85 stands on eight dates (2020-03-27 to 2020-05-15), then fiscal 2019's $6.39. The builder's new `withdrawn`
+  field voids every earlier guide of the year (the WMT, LOW and RCL encoding).
+- **Fiscal 2021 has no guide.** The Q4 FY20 release gives none; the 2021 releases give an operating margin "with the potential to reach 8 percent or somewhat higher", then "8 percent or higher": a one-sided bound,
+  so words, and no margin step. Fiscal 2020's $9.42 stands to the end of the range.
+- **Themes.** ECOMMERCE stays on the watch list in each new 10-K's words ("The retail industry's continuing migration to digital channels ..."). EV (vehicles, parts, fuel retail) and CRYPTO (payments, banks) don't cover a
+  discount retailer, and no filing read uses their words; nothing is recorded. The one "cloud" is the company's own payroll system. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.64 a quarter (Q2 FY18), $0.66 (Q2 FY19), $0.68 (Q2 FY20), $0.90 (Q2 FY21), each from that quarter's release, the first filing found to state it. The FY2020 10-K prints no quarterly rate.
+- **Adds nothing:** the officer, director, vote and bylaw 8-Ks, the debt offerings and tender offers, the credit agreements, the supplemental risk factor of 2020-05-20.
+- **Anachronism list:** Dermstore and Target Circle 360, dated by EDGAR full-text search.
+
+**Checks.** `run` passes on 209 of 209 dates (its year warnings are a tax rate of 0.2029 and the repurchases expected in 2021). The 522 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`:
+7, six year ends the 10-Ks state and the repurchases "in 2021" of the Q3 FY20 release. `selftext`: 0 misses. Controls: 49 altered facts, none changes an earlier date, all 49 change the first weekly date on or after
+publication. Firewall: 0 files changed at 26 cutoffs, the source dates of the range, its first day, the theme dates and 2022-01-01, with a withdrawal and a recast vintage among the planted facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 201, CHEAP 4, FAIR 4; AVOID 148, ACCUMULATE 25, WATCHLIST 24, BUY 12.** The eight other dates are 2018-12-07 to 2019-01-04, 2020-04-03, 2021-03-03 and 2021-03-12.
+- **The multiple** runs from 11.3x (2018-12-21) to 30.5x (2021-01-15) against a median of 14x. On 75 dates it is at the 99th percentile or above. The price is above the EPP floor on every date and above the BULL price on 63.
+- **The pandemic quarters.** With no guide, the year's EPS lags what each quarter reports ($3.38 in Q2 FY20 alone against $6.39 for the year), and that stretches the multiple. BASE takes the quarters' growth
+  as it is, up to +28.6%/yr. The two pull in opposite directions; the call stays RICH.
+- **The signals** (the proxy composite) are at 1.50 to 2.70 until May 2020 and 1.90 to 3.50 after it.
+- **The calls sit near a line** on 39 dates (14 in 2018, 17 in 2019, 5 in 2020, 3 in 2021), where at least one robustness variant gives another class.
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 61 | 0 |
+| a five-year P/E window | 15 (12 to CHEAP, 3 to FAIR) | 47 |
+| Q4 FY17 growth as reported, +10.0% on 14 weeks | 10 (RICH to CHEAP, 2018-03-07 to 2018-05-11) | 9 |
+| the last four quarters' adjusted EPS where no guide stands (derived) | 10 (5 to CHEAP, 5 to FAIR, from 2021-05-20) | 10 |
+| every data signal at its BEAR value | 7 | 0 |
+| no EPS guide read, last year's EPS standing | 6 (to RICH) | 59 |
+| Q4 FY18 growth on 13 weeks, +5.3% (derived) | 6 (RICH to CHEAP, 2019-03-06 to 2019-05-17) | 7 |
+| EPS as reported throughout, with the reported ranges | 4 | 42 |
+| the fiscal 2020 guide withdrawn from 2020-03-26 | 1 (FAIR to RICH, 2020-04-03) | 2 |
+| operating margin on operating income, net other income out | 1 (2020-03-27) | 0 |
+| no vintages from the two recasts of May 2018 | 0 | 1 |
+| the fiscal 2020 guide standing after the withdrawal | 0 | 0 |
+| the 8 percent margin of 2021-08-18 read as a guide | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- +4.4% for Q4 FY17 and +0.0% for Q4 FY18: two readings of one extra week, each on what its own release states. Both push toward RICH, 16 classes together;
+- $6.70-7.00 left standing for eight weeks after a withdrawal that the market knew of (one class);
+- fiscal 2019's and 2020's EPS standing through the pandemic, when the builder knows how far earnings ran (ten classes in 2021);
+- ECOMMERCE on the watch list and not re-filed (the class label only).
+
+**For the next range (2022-2026).** Start with the Q4 FY21 release and the FY2021 10-K; the window then starts at fiscal 2012, whose diluted shares are in the FY2014 10-K. Watch for: a fiscal 2022 guide given in numbers or in words
+only, sales guides in numbers (the builder reads `rev_guide`), an operating margin guide as a range (still no encoding), the 53-week year, and GENAI from 2022-11-30.
 
 <!-- end of TGT -->
 

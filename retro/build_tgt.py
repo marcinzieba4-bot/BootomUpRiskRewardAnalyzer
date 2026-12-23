@@ -21,6 +21,9 @@ growth; the gross margin is on retail sales, the company's own rate; the operati
 revenues. A monthly sales release is not a print: one filed with words on earnings is a dated guide in words, text only.
 From 2015 (retro/README.md, "TGT 2014-2017"): ECOMMERCE, live from 2015-01-01, joins the watch list in the words of the latest 10-K's risk
 factor on online retailing (the WMT encoding); the factor pair nets to zero and the theme signal stays at 2/4.
+From 2018 (retro/README.md, "TGT 2018-2021"): total revenues are sales and other revenue (the standards adopted on 2018-02-04; earnings
+before interest and taxes are operating income less net other expense); a recast 8-K is a vintage; an extra week whose effect a release
+gives in points of growth is taken out; a guide may withdraw its year ('withdrawn': the Q1 FY20 release).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -31,6 +34,7 @@ Usage
   python3 retro/build_tgt.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tgt.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_tgt.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_tgt.py 2008-02-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/<AS_OF>
 """
@@ -150,7 +154,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # 2015-01-01). The one encoding decided (retro/README.md, "TGT 2014-2017"; the WMT rule): each 10-K's risk factor on the move of retailing
     # online (ecommerce_company_acknowledged) puts ECOMMERCE on the watch list from the theme's live date, a 10-K's wording replaced by the
     # next 10-K's. Any other event kind needs its encoding decided first
-    events = [e for e in facts["events"] if e["published"] <= as_of and (h["published"] <= e["published"] or "doc" not in e)]
+    # a vintage from a recast 8-K ('events_from', retro/README.md, "TGT 2018-2021") keeps the wording of the 10-K it recasts
+    since = h.get("events_from", h["published"])
+    events = [e for e in facts["events"] if e["published"] <= as_of and (since <= e["published"] or "doc" not in e)]
     if any(e["kind"] != "ecommerce_company_acknowledged" for e in events):
         sys.exit(f"{as_of}: the TGT builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
     themes = retro_tool.load_taxonomy()["themes"]
@@ -189,7 +195,11 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year, each field from the latest guide that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    # a guide may withdraw fields of its year ('withdrawn': the Q1 FY20 release, the WMT, LOW and RCL rule): each is void in every earlier
+    # guide for that year, and so are earlier words about it, so only a later guide can state it again
+    wd = next((g for g in reversed(guides) if g.get("withdrawn")), None)
+    void = {k: wd["published"] for k in wd["withdrawn"] + ["fy_words"]} if wd else {}
+    stated = lambda k: next((g for g in reversed(guides) if k in g and g["published"] >= void.get(k, "")), None)
     ge, gr, gw, grw = stated("eps_guide"), stated("rev_guide"), stated("fy_words"), stated("rev_words")
     if gw and ge and gw["published"] < ge["published"]:
         gw = None                            # a later figure replaces words about an earlier one
@@ -201,7 +211,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e} EPS, guide {'midpoint' if ge['eps_guide'][0] != ge['eps_guide'][1] else 'figure'}"
     else:                                    # no numeric EPS guide: the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[cur_fy - 1]
-        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (no numeric guide)"
+        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (" + (f"the {wd['doc']} withdrew the guide)" if wd else "no numeric guide)")
     if gr:                                   # no next-quarter guide in numbers: the fiscal-year sales growth guide
         fwd, fwd_label, fwd_short, fwd_period = gr["rev_guide"], f"{fy_now} sales growth guide", f"{fy_now} guide", fy_now
         fwd_kind = "fiscal-year sales growth guide (no next-quarter guide in numbers)"
@@ -214,7 +224,8 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev = gr["rev_guide"] if gr else fwd
     fy_rev_label = (f"{fy_now} sales growth guide" if gr else f"{latest['quarter']} total revenue growth applied to the year (no {fy_now} sales guide in numbers)")
     if guides:
-        bits = [f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['eps_guide_note']}; {ge['doc']})" if ge else f"no {fy_now} EPS figure"]
+        bits = [f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['eps_guide_note']}; {ge['doc']})" if ge else
+                f"no {fy_now} EPS figure: '{wd['withdrawn_quote']}' ({wd['doc']})" if wd else f"no {fy_now} EPS figure"]
         if gr:
             bits.append(f"sales {pct_range(*gr['rev_guide'])} ({gr['rev_guide_note']}; {gr['doc']})")
         if gw:
@@ -296,7 +307,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: "
                           "company-acknowledged, with no dated evidence that the market prices it for Target")
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
-            f"(3) A numeric {fy_now} EPS guide — none yet")
+            f"(3) A numeric {fy_now} EPS guide again — the {wd['doc']} withdrew it" if wd else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
             f"where expense deleverage {'and card losses show' if card else 'shows'} first")
 

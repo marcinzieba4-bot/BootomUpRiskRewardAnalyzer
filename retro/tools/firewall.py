@@ -1423,7 +1423,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <KHC guide plant>
                # </KHC guide plant>
                # <TGT guide plant>
-               "TGT": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"]),
+               "TGT": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"],
+                           withdrawn=["eps_guide", "rev_guide"], withdrawn_quote="PLANTED"),    # a later withdrawal (TGT 2018-2021)
                # </TGT guide plant>
                # <MO guide plant>
                "MO": dict(basis="altria", measure="reported", eps_quote="PLANTED", note="PLANTED"),
@@ -7251,7 +7252,8 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", net_interest_b=99.0, net_interest_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED",
                  dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
-                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0}, card_business=not v.get("card_business", True))
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0}, card_business=not v.get("card_business", True),
+                 events_from="2099-01-01")        # a later recast 8-K's own field (TGT 2018-2021)
         if v0.get("why_theme_tail"):                # a later 10-K's words on online retailing (TGT 2014-2017)
             f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "ecommerce_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED",
                                 "risk_short": "PLANTED", "offering": "PLANTED", "offering_short": "PLANTED"})
