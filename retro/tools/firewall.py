@@ -1331,11 +1331,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # </FER plant>
          # <EMR plant>
          "EMR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0, underlying_pct=-60.0,
-                     underlying_quote="PLANTED", op_margin=-75.0, op_margin_bp=-10500.0, pt_margin=-100.0, pt_margin_bp=-12000.0, eps_q=0.01,
+                     underlying_quote="PLANTED", op_margin=-75.0, op_margin_bp=-10500.0, pt_margin=25.0, pt_margin_bp=5500.0, eps_q=0.01,
                      eps_q_prior=10.0, eps_pct=-99.9, segments_note="PLANTED", items_note="PLANTED", diluted_shares_m=1.0, net_debt_m=99999.0,
                      net_debt_date="PLANTED", capex_note="PLANTED", buyback_note="PLANTED", outlook="PLANTED", next_print="PLANTED",
                      raw=dict(sales=4, sales_prior=10, cogs=6, cogs_prior=6, sga=1, sga_prior=1, pt=-4, pt_prior=2, eps=0.01, eps_prior=10.0,
-                              underlying_pct=-60.0)),
+                              underlying_pct=-60.0, items=5, items_prior=-5)),
          # </EMR plant>
          # <TDG plant>
          # </TDG plant>
@@ -8486,7 +8486,7 @@ try:
     # <EMR firewall block>
     if TICKER == "EMR":    # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted,
                            # later recasts of every year, later guides for every guided year and the cutoff's year and the next (a next-quarter
-                           # range for each quarter too), later orders and deal notes, a later dividend, event and change of name (EMR 2008-2009)
+                           # range for each quarter too), later orders and deal notes, a later dividend, event and change of name (EMR 2008-2017)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         vt = dict(prev_fy_sales_growth=-60.0, prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99,
@@ -8500,7 +8500,7 @@ try:
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in v0["eps_normalized"]:
             f["recasts"].append({"published": later, "source": last["source"], "fy": int(y), "eps_normalized": 0.01, "revenue_usd_b": 0.01,
-                                 "diluted_shares_m": 1.0, "note": "PLANTED", "vintage": vt})
+                                 "diluted_shares_m": 1.0, "note": "PLANTED", "vintage": dict(vt, business_line="PLANTED")})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
             for qq in (1, 2, 3, 4):
