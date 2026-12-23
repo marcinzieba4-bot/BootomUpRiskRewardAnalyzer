@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $68.61 | ConocoPhillips Q3 2021 results | 3.10 | +2.00 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.2% | +75.3pp | +62.2% | ✓ |
 | 2021-12-23 | $71.19 | ConocoPhillips Q3 2021 results | 3.10 | +1.88 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.1% | +74.7pp | +56.4% | ✓ |
 | 2021-12-31 | $72.18 | ConocoPhillips Q3 2021 results | 3.10 | +1.88 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.1% | +70.3pp | +54.3% | ✓ |
+| 2022-01-07 | $80.64 | ConocoPhillips Q3 2021 results | 3.10 | +1.99 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +55.5% | +52.4pp | +38.1% | ✗ |
+| 2022-01-14 | $86.74 | ConocoPhillips Q3 2021 results | 3.10 | +2.00 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +39.0% | +33.7pp | +28.3% | ✗ |
+| 2022-01-21 | $82.72 | ConocoPhillips Q3 2021 results | 3.10 | +2.00 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +41.2% | +28.1pp | +34.3% | ✗ |
+| 2022-01-28 | $89.22 | ConocoPhillips Q3 2021 results | 3.10 | +1.78 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.8% | +22.5pp | +24.2% | ✗ |
+| 2022-02-04 | $91.87 | ConocoPhillips Q4 2021 results | 3.10 | +2.04 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.1% | +17.0pp | +20.5% | ✓ |
+| 2022-02-11 | $93.52 | ConocoPhillips Q4 2021 results | 3.10 | +1.93 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.9% | +11.2pp | +18.4% | ✓ |
+| 2022-02-18 | $89.63 | ConocoPhillips Q4 2021 results | 3.10 | +2.06 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.6% | +15.6pp | +23.6% | ✓ |
+| 2022-02-25 | $91.27 | ConocoPhillips Q4 2021 results | 3.10 | +2.05 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.3% | +13.3pp | +21.5% | ✓ |
+| 2022-03-04 | $100.27 | ConocoPhillips Q4 2021 results | 3.10 | +1.90 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.5% | -1.0pp | +10.7% | ✗ |
+| 2022-03-11 | $98.41 | ConocoPhillips Q4 2021 results | 3.10 | +1.91 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.5% | +1.7pp | +12.9% | ✓ |
+| 2022-03-18 | $99.60 | ConocoPhillips Q4 2021 results | 3.10 | +1.90 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.0% | +11.7pp | +12.0% | ✓ |
+| 2022-03-25 | $107.50 | ConocoPhillips Q4 2021 results | 3.10 | +1.88 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.0% | +8.3pp | +4.2% | ✓ |
+| 2022-04-01 | $100.58 | ConocoPhillips Q4 2021 results | 3.10 | +2.12 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.8% | +18.6pp | +11.9% | ✓ |
+| 2022-04-08 | $103.05 | ConocoPhillips Q4 2021 results | 3.10 | +2.10 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.2% | +18.3pp | +9.7% | ✓ |
+| 2022-04-14 | $101.37 | ConocoPhillips Q4 2021 results | 3.10 | +2.11 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.2% | +18.5pp | +11.9% | ✓ |
+| 2022-04-22 | $96.01 | ConocoPhillips Q4 2021 results | 3.10 | +2.15 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.0% | +23.6pp | +18.8% | ✓ |
+| 2022-04-29 | $95.52 | ConocoPhillips Q4 2021 results | 3.10 | +1.93 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.7% | +18.7pp | +19.9% | ✓ |
+| 2022-05-06 | $107.69 | ConocoPhillips Q1 2022 results | 2.95 | +1.66 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.0% | -5.8pp | +6.8% | ✗ |
+| 2022-05-13 | $102.91 | ConocoPhillips Q1 2022 results | 2.95 | +1.70 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.6% | -5.4pp | +12.2% | ✗ |
+| 2022-05-20 | $105.02 | ConocoPhillips Q1 2022 results | 2.95 | +1.68 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.9% | -15.5pp | +10.4% | ✗ |
+| 2022-05-27 | $114.60 | ConocoPhillips Q1 2022 results | 2.95 | +1.63 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.4% | -20.3pp | +1.4% | ✗ |
+| 2022-06-03 | $118.12 | ConocoPhillips Q1 2022 results | 2.95 | +1.61 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.2% | -27.5pp | -1.4% | ✗ |
+| 2022-06-10 | $116.83 | ConocoPhillips Q1 2022 results | 2.95 | +1.62 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.9% | -35.9pp | -0.2% | ✗ |
+| 2022-06-17 | $93.74 | ConocoPhillips Q1 2022 results | 2.95 | +1.85 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.7% | -26.0pp | +24.6% | ✗ |
+| 2022-06-24 | $90.91 | ConocoPhillips Q1 2022 results | 2.95 | +1.97 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.8% | -5.7pp | +28.6% | ✓ |
+| 2022-07-01 | $90.98 | ConocoPhillips Q1 2022 results | 2.95 | +1.92 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.1% | -11.5pp | +28.8% | ✓ |
+| 2022-07-08 | $86.46 | ConocoPhillips Q1 2022 results | 2.95 | +1.95 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.7% | -6.6pp | +35.7% | ✓ |
+| 2022-07-15 | $82.89 | ConocoPhillips Q1 2022 results | 2.95 | +2.19 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.5% | -0.8pp | +41.7% | ✓ |
+| 2022-07-22 | $88.13 | ConocoPhillips Q1 2022 results | 2.95 | +2.16 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.1% | -6.6pp | +33.4% | ✓ |
+| 2022-07-29 | $97.43 | ConocoPhillips Q1 2022 results | 2.95 | +1.99 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.8% | -14.7pp | +20.5% | ✗ |
+| 2022-08-05 | $92.85 | ConocoPhillips Q2 2022 results | 2.60 | +1.57 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.8% | -6.5pp | +26.3% | ✗ |
+| 2022-08-12 | $102.75 | ConocoPhillips Q2 2022 results | 2.60 | +1.51 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.2% | -11.8pp | +14.0% | ✗ |
+| 2022-08-19 | $105.14 | ConocoPhillips Q2 2022 results | 2.60 | +1.60 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.7% | -21.0pp | +11.3% | ✗ |
+| 2022-08-26 | $112.12 | ConocoPhillips Q2 2022 results | 2.60 | +1.38 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.2% | -32.5pp | +4.3% | ✗ |
+| 2022-09-02 | $110.26 | ConocoPhillips Q2 2022 results | 2.60 | +1.38 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.2% | -35.9pp | +5.9% | ✗ |
+| 2022-09-09 | $111.97 | ConocoPhillips Q2 2022 results | 2.60 | +1.60 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.2% | -35.4pp | +4.1% | ✗ |
+| 2022-09-16 | $113.13 | ConocoPhillips Q2 2022 results | 2.60 | +1.38 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.1% | -47.9pp | +2.7% | ✗ |
+| 2022-09-23 | $100.59 | ConocoPhillips Q2 2022 results | 2.60 | +1.41 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.9% | -40.6pp | +15.2% | ✗ |
+| 2022-09-30 | $102.34 | ConocoPhillips Q2 2022 results | 2.60 | +1.40 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.2% | -54.3pp | +12.9% | ✗ |
+| 2022-10-07 | $118.51 | ConocoPhillips Q2 2022 results | 2.60 | +1.60 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.1% | -57.1pp | -2.5% | ✗ |
+| 2022-10-14 | $117.96 | ConocoPhillips Q2 2022 results | 2.60 | +1.60 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.9% | -68.0pp | -2.3% | ✗ |
+| 2022-10-21 | $124.49 | ConocoPhillips Q2 2022 results | 2.60 | +1.55 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.7% | -69.2pp | -7.7% | ✗ |
+| 2022-10-28 | $127.17 | ConocoPhillips Q2 2022 results | 2.60 | +1.55 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.9% | -65.7pp | -9.9% | ✗ |
+| 2022-11-04 | $132.32 | ConocoPhillips Q3 2022 results | 2.65 | +1.18 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.1% | -67.1pp | -13.6% | ✗ |
+| 2022-11-11 | $133.96 | ConocoPhillips Q3 2022 results | 2.65 | +1.17 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -10.2% | -63.8pp | -14.7% | ✗ |
+| 2022-11-18 | $128.59 | ConocoPhillips Q3 2022 results | 2.65 | +1.30 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.5% | -57.4pp | -11.2% | ✗ |
+| 2022-11-25 | $126.81 | ConocoPhillips Q3 2022 results | 2.65 | +1.30 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.2% | -62.1pp | -10.0% | ✗ |
+| 2022-12-02 | $122.18 | ConocoPhillips Q3 2022 results | 2.65 | +1.33 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.8% | -58.5pp | -6.7% | ✗ |
+| 2022-12-09 | $110.02 | ConocoPhillips Q3 2022 results | 2.65 | +1.40 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.8% | -56.4pp | +3.5% | ✗ |
+| 2022-12-16 | $110.44 | ConocoPhillips Q3 2022 results | 2.65 | +1.40 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.8% | -64.2pp | +2.9% | ✗ |
+| 2022-12-23 | $117.05 | ConocoPhillips Q3 2022 results | 2.65 | +1.35 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.7% | -70.5pp | -3.3% | ✗ |
+| 2022-12-30 | $118.00 | ConocoPhillips Q3 2022 results | 2.65 | +1.35 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.8% | -69.2pp | -4.3% | ✗ |
+| 2023-01-06 | $118.23 | ConocoPhillips Q3 2022 results | 2.65 | +1.35 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.5% | -66.4pp | -4.8% | ✗ |
+| 2023-01-13 | $121.47 | ConocoPhillips Q3 2022 results | 2.65 | +1.34 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.4% | -57.7pp | -7.4% | ✗ |
+| 2023-01-20 | $121.80 | ConocoPhillips Q3 2022 results | 2.65 | +1.33 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.3% | -61.7pp | -7.7% | ✗ |
+| 2023-01-27 | $123.61 | ConocoPhillips Q3 2022 results | 2.65 | +1.33 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.2% | -62.4pp | -9.2% | ✗ |
+| 2023-02-03 | $108.11 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.4% | -50.7pp | +3.6% | ✗ |
+| 2023-02-10 | $115.06 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.4% | -59.0pp | -2.8% | ✗ |
+| 2023-02-17 | $104.12 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.5% | -53.6pp | +7.2% | ✗ |
+| 2023-02-24 | $105.25 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.8% | -53.3pp | +5.8% | ✗ |
+| 2023-03-03 | $108.64 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.0% | -55.8pp | +2.2% | ✗ |
+| 2023-03-10 | $104.22 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.9% | -52.7pp | +6.1% | ✗ |
+| 2023-03-17 | $94.39 | ConocoPhillips Q4 2022 results | 2.20 | +1.70 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.0% | -35.6pp | +16.8% | ✗ |
+| 2023-03-24 | $95.43 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.7% | -33.8pp | +15.1% | ✗ |
+| 2023-03-31 | $99.21 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.9% | -29.2pp | +10.3% | ✗ |
+| 2023-04-06 | $106.26 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.5% | -39.4pp | +2.4% | ✗ |
+| 2023-04-14 | $108.50 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.1% | -48.2pp | -0.7% | ✗ |
+| 2023-04-21 | $102.26 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.8% | -35.9pp | +4.6% | ✗ |
+| 2023-04-28 | $102.89 | ConocoPhillips Q4 2022 results | 2.20 | +1.53 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.2% | -38.9pp | +3.3% | ✗ |
+| 2023-05-05 | $100.37 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.0% | -46.0pp | +5.2% | ✗ |
+| 2023-05-12 | $99.43 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.5% | -45.5pp | +5.5% | ✗ |
+| 2023-05-19 | $102.60 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.1% | -50.5pp | +1.7% | ✗ |
+| 2023-05-26 | $101.85 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.5% | -50.7pp | +1.8% | ✗ |
+| 2023-06-02 | $102.35 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.5% | -50.2pp | +0.8% | ✗ |
+| 2023-06-09 | $103.89 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.5% | -51.3pp | -1.2% | ✗ |
+| 2023-06-16 | $104.92 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.8% | -42.7pp | -2.5% | ✗ |
+| 2023-06-23 | $100.46 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.8% | -43.5pp | +1.6% | ✗ |
+| 2023-06-30 | $103.61 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.2% | -49.8pp | -2.0% | ✗ |
+| 2023-07-07 | $103.23 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.2% | -48.9pp | -2.0% | ✗ |
+| 2023-07-14 | $107.09 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.1% | -48.3pp | -5.8% | ✗ |
+| 2023-07-21 | $112.89 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.7% | -55.9pp | -11.1% | ✗ |
+| 2023-07-28 | $115.93 | ConocoPhillips Q1 2023 results | 1.85 | +1.15 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.8% | -53.3pp | -13.7% | ✗ |
+| 2023-08-04 | $113.71 | ConocoPhillips Q2 2023 results | 1.85 | +0.91 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.7% | -57.1pp | -12.2% | ✗ |
+| 2023-08-11 | $117.81 | ConocoPhillips Q2 2023 results | 1.85 | +0.88 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.2% | -61.0pp | -15.5% | ✗ |
+| 2023-08-18 | $117.29 | ConocoPhillips Q2 2023 results | 1.85 | +0.88 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.2% | -64.8pp | -15.4% | ✗ |
+| 2023-08-25 | $116.52 | ConocoPhillips Q2 2023 results | 1.85 | +0.88 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.0% | -59.3pp | -15.1% | ✗ |
+| 2023-09-01 | $122.14 | ConocoPhillips Q2 2023 results | 1.85 | +0.84 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.5% | -59.6pp | -19.2% | ✗ |
+| 2023-09-08 | $122.72 | ConocoPhillips Q2 2023 results | 1.85 | +0.82 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.1% | -68.9pp | -19.8% | ✗ |
+| 2023-09-15 | $123.57 | ConocoPhillips Q2 2023 results | 1.85 | +0.82 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.9% | -71.8pp | -20.5% | ✗ |
+| 2023-09-22 | $119.16 | ConocoPhillips Q2 2023 results | 1.85 | +0.86 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.2% | -75.5pp | -17.9% | ✗ |
+| 2023-09-29 | $119.80 | ConocoPhillips Q2 2023 results | 1.85 | +0.85 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.9% | -73.5pp | -18.5% | ✗ |
+| 2023-10-06 | $115.33 | ConocoPhillips Q2 2023 results | 1.85 | +0.90 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.5% | -72.1pp | -15.6% | ✗ |
+| 2023-10-13 | $124.86 | ConocoPhillips Q2 2023 results | 1.85 | +0.80 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.1% | -81.0pp | -22.4% | ✗ |
+| 2023-10-20 | $124.06 | ConocoPhillips Q2 2023 results | 1.85 | +0.81 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -25.0% | -87.7pp | -22.2% | ✗ |
+| 2023-10-27 | $117.80 | ConocoPhillips Q2 2023 results | 1.85 | +0.87 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.6% | -89.9pp | -18.3% | ✗ |
+| 2023-11-03 | $119.75 | ConocoPhillips Q3 2023 results | 1.85 | +0.88 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.0% | -81.5pp | -19.9% | ✗ |
+| 2023-11-10 | $115.61 | ConocoPhillips Q3 2023 results | 1.85 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.5% | -76.4pp | -17.5% | ✗ |
+| 2023-11-17 | $114.59 | ConocoPhillips Q3 2023 results | 1.85 | +0.93 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.1% | -67.9pp | -17.1% | ✗ |
+| 2023-11-24 | $115.49 | ConocoPhillips Q3 2023 results | 1.85 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.7% | -68.7pp | -18.2% | ✗ |
+| 2023-12-01 | $115.23 | ConocoPhillips Q3 2023 results | 1.85 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.2% | -67.5pp | -18.3% | ✗ |
+| 2023-12-08 | $112.07 | ConocoPhillips Q3 2023 results | 1.85 | +0.94 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.5% | -63.2pp | -16.2% | ✗ |
+| 2023-12-15 | $114.54 | ConocoPhillips Q3 2023 results | 1.85 | +0.93 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.1% | -59.8pp | -18.1% | ✗ |
+| 2023-12-22 | $117.66 | ConocoPhillips Q3 2023 results | 1.85 | +0.89 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.3% | -63.0pp | -20.4% | ✗ |
+| 2023-12-29 | $116.07 | ConocoPhillips Q3 2023 results | 1.85 | +0.91 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.8% | -62.5pp | -19.3% | ✗ |
+| 2024-01-05 | $116.53 | ConocoPhillips Q3 2023 results | 1.85 | +0.90 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.5% | -59.5pp | -19.7% | ✗ |
+| 2024-01-12 | $111.70 | ConocoPhillips Q3 2023 results | 1.85 | +1.14 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.9% | -57.7pp | -16.3% | ✗ |
+| 2024-01-19 | $107.87 | ConocoPhillips Q3 2023 results | 1.85 | +1.15 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.1% | -49.5pp | -13.4% | ✗ |
+| 2024-01-26 | $112.23 | ConocoPhillips Q3 2023 results | 1.85 | +0.94 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.7% | -51.7pp | -16.9% | ✗ |
+| 2024-02-02 | $110.63 | ConocoPhillips Q3 2023 results | 1.85 | +1.15 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | -45.9pp | -15.7% | ✗ |
+| 2024-02-09 | $111.16 | ConocoPhillips Q4 2023 results | 1.85 | +0.35 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.5% | -37.9pp | -15.9% | ✗ |
+| 2024-02-16 | $110.57 | ConocoPhillips Q4 2023 results | 1.85 | +0.35 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.8% | -33.6pp | -15.3% | ✗ |
+| 2024-02-23 | $111.51 | ConocoPhillips Q4 2023 results | 1.85 | +0.34 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.2% | -33.0pp | -15.8% | ✗ |
+| 2024-03-01 | $114.24 | ConocoPhillips Q4 2023 results | 1.85 | +0.30 | 1.82x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +4.9% | -31.7pp | -17.7% | ✗ |
+| 2024-03-08 | $113.00 | ConocoPhillips Q4 2023 results | 1.85 | +0.32 | 1.75x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.2% | -25.0pp | -16.3% | ✗ |
+| 2024-03-15 | $120.04 | ConocoPhillips Q4 2023 results | 1.85 | +0.23 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +6.8% | -25.6pp | -20.8% | ✓ |
+| 2024-03-22 | $123.03 | ConocoPhillips Q4 2023 results | 1.85 | +0.20 | 2.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.3% | -18.9pp | -22.4% | ✓ |
+| 2024-03-28 | $127.28 | ConocoPhillips Q4 2023 results | 1.85 | +0.15 | 2.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.1% | -13.9pp | -24.5% | ✓ |
+| 2024-04-05 | $133.52 | ConocoPhillips Q4 2023 results | 1.85 | +0.07 | 3.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +2.5% | -26.8pp | -27.7% | ✓ |
+| 2024-04-12 | $131.20 | ConocoPhillips Q4 2023 results | 1.85 | +0.11 | 3.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -1.7% | -37.6pp | -25.8% | ✓ |
+| 2024-04-19 | $129.38 | ConocoPhillips Q4 2023 results | 1.85 | +0.13 | 3.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -5.4% | -51.7pp | -24.3% | ✓ |
+| 2024-04-26 | $130.24 | ConocoPhillips Q4 2023 results | 1.85 | +0.12 | 3.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -1.6% | -45.0pp | -24.3% | ✓ |
+| 2024-05-03 | $122.23 | ConocoPhillips Q1 2024 results | 2.00 | +0.60 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.0% | -37.8pp | -18.8% | ✓ |
+| 2024-05-10 | $121.91 | ConocoPhillips Q1 2024 results | 2.00 | +0.61 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -2.0% | -46.4pp | -18.1% | ✓ |
+| 2024-05-17 | $121.71 | ConocoPhillips Q1 2024 results | 2.00 | +0.62 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.8% | -36.5pp | -17.5% | ✓ |
+| 2024-05-24 | $117.25 | ConocoPhillips Q1 2024 results | 2.00 | +0.65 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +8.2% | -35.4pp | -13.8% | ✓ |
+| 2024-05-31 | $116.48 | ConocoPhillips Q1 2024 results | 2.00 | +0.67 | 1.97x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +3.4% | -42.8pp | -12.8% | ✗ |
+| 2024-06-07 | $112.00 | ConocoPhillips Q1 2024 results | 2.00 | +0.73 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.3% | -30.5pp | -8.8% | ✗ |
+| 2024-06-14 | $109.39 | ConocoPhillips Q1 2024 results | 2.00 | +0.75 | 1.56x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | -26.5pp | -6.1% | ✗ |
+| 2024-06-21 | $111.34 | ConocoPhillips Q1 2024 results | 2.00 | +0.73 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.5% | -37.3pp | -7.5% | ✗ |
+| 2024-06-28 | $114.38 | ConocoPhillips Q1 2024 results | 2.00 | +0.70 | 1.83x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -1.7% | -38.4pp | -9.7% | ✗ |
+| 2024-07-05 | $112.55 | ConocoPhillips Q1 2024 results | 2.00 | +0.71 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.2% | -38.2pp | -8.1% | ✗ |
+| 2024-07-12 | $113.14 | ConocoPhillips Q1 2024 results | 2.00 | +0.71 | 1.76x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.1% | -35.4pp | -8.3% | ✗ |
+| 2024-07-19 | $114.35 | ConocoPhillips Q1 2024 results | 2.00 | +0.69 | 1.83x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +5.9% | -32.1pp | -8.9% | ✗ |
+| 2024-07-26 | $110.86 | ConocoPhillips Q1 2024 results | 2.00 | +0.73 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.3% | -24.2pp | -5.6% | ✗ |
+| 2024-08-02 | $105.77 | ConocoPhillips Q2 2024 results | 2.00 | +0.88 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.0% | -23.0pp | -0.7% | ✗ |
+| 2024-08-09 | $108.61 | ConocoPhillips Q2 2024 results | 2.00 | +0.85 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +14.2% | -33.6pp | -2.8% | ✗ |
+| 2024-08-16 | $111.18 | ConocoPhillips Q2 2024 results | 2.00 | +0.82 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +19.1% | -23.6pp | -4.5% | ✗ |
+| 2024-08-23 | $111.40 | ConocoPhillips Q2 2024 results | 2.00 | +0.81 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +26.9% | -11.9pp | -4.0% | ✓ |
+| 2024-08-30 | $113.79 | ConocoPhillips Q2 2024 results | 2.00 | +0.79 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.2% | -18.8pp | -5.5% | ✗ |
+| 2024-09-06 | $106.02 | ConocoPhillips Q2 2024 results | 2.00 | +0.88 | 1.10x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +32.7% | -12.5pp | +2.1% | ✓ |
+| 2024-09-13 | $103.50 | ConocoPhillips Q2 2024 results | 2.00 | +0.90 | 1.02x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +39.0% | +0.4pp | +5.4% | ✓ |
+| 2024-09-20 | $109.87 | ConocoPhillips Q2 2024 results | 2.00 | +0.83 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +25.9% | -10.8pp | +0.0% | ✗ |
+| 2024-09-27 | $104.72 | ConocoPhillips Q2 2024 results | 2.00 | +0.89 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +27.8% | -9.8pp | +5.6% | ✗ |
+| 2024-10-04 | $114.54 | ConocoPhillips Q2 2024 results | 2.00 | +0.76 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.3% | -20.6pp | -2.9% | ✗ |
+| 2024-10-11 | $110.49 | ConocoPhillips Q2 2024 results | 2.00 | +0.82 | 1.24x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +27.2% | -9.7pp | +1.3% | ✗ |
+| 2024-10-18 | $105.67 | ConocoPhillips Q2 2024 results | 2.00 | +0.88 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +44.8% | +11.7pp | +7.0% | ✓ |
+| 2024-10-25 | $104.56 | ConocoPhillips Q2 2024 results | 2.00 | +0.90 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +50.4% | +16.6pp | +9.2% | ✓ |
+| 2024-11-01 | $107.84 | ConocoPhillips Q3 2024 results | 2.00 | +0.71 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.8% | +13.9pp | +7.1% | ✓ |
+| 2024-11-08 | $111.59 | ConocoPhillips Q3 2024 results | 2.00 | +0.67 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.2% | +1.8pp | +4.4% | ✓ |
+| 2024-11-15 | $112.32 | ConocoPhillips Q3 2024 results | 2.00 | +0.65 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.7% | +0.4pp | +4.6% | ✓ |
+| 2024-11-22 | $111.75 | ConocoPhillips Q3 2024 results | 2.00 | +0.66 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.7% | +9.4pp | +6.0% | ✓ |
+| 2024-11-29 | $108.34 | ConocoPhillips Q3 2024 results | 2.00 | +0.71 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.4% | +9.1pp | +10.0% | ✓ |
+| 2024-12-06 | $103.22 | ConocoPhillips Q3 2024 results | 2.00 | +0.77 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +39.5% | +17.2pp | +16.4% | ✗ |
+| 2024-12-13 | $101.02 | ConocoPhillips Q3 2024 results | 2.00 | +0.80 | 1.20x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +33.6% | +14.5pp | +19.7% | ✓ |
+| 2024-12-20 | $95.12 | ConocoPhillips Q3 2024 results | 2.00 | +1.05 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +43.4% | +17.8pp | +27.8% | ✓ |
+| 2024-12-27 | $96.92 | ConocoPhillips Q3 2024 results | 2.00 | +0.84 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +26.0% | - |
+| 2025-01-03 | $101.09 | ConocoPhillips Q3 2024 results | 2.00 | +0.80 | 1.20x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +21.2% | - |
+| 2025-01-10 | $101.92 | ConocoPhillips Q3 2024 results | 2.00 | +0.79 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +20.8% | - |
+| 2025-01-17 | $105.85 | ConocoPhillips Q3 2024 results | 2.00 | +0.73 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +16.8% | - |
+| 2025-01-24 | $101.83 | ConocoPhillips Q3 2024 results | 2.00 | +0.79 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +21.9% | - |
+| 2025-01-31 | $98.83 | ConocoPhillips Q3 2024 results | 2.00 | +0.82 | 1.12x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +26.1% | - |
+| 2025-02-07 | $98.36 | ConocoPhillips Q4 2024 results | 2.20 | +0.93 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.1% | - |
+| 2025-02-14 | $96.26 | ConocoPhillips Q4 2024 results | 2.20 | +0.95 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +30.3% | - |
+| 2025-02-21 | $97.94 | ConocoPhillips Q4 2024 results | 2.20 | +0.94 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +28.3% | - |
+| 2025-02-28 | $99.15 | ConocoPhillips Q4 2024 results | 2.20 | +0.92 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.1% | - |
+| 2025-03-07 | $90.63 | ConocoPhillips Q4 2024 results | 2.20 | +1.01 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.3% | - |
+| 2025-03-14 | $98.95 | ConocoPhillips Q4 2024 results | 2.20 | +0.92 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.8% | - |
+| 2025-03-21 | $101.92 | ConocoPhillips Q4 2024 results | 2.20 | +0.89 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +24.2% | - |
+| 2025-03-28 | $102.37 | ConocoPhillips Q4 2024 results | 2.20 | +0.88 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +23.5% | - |
+| 2025-04-04 | $86.29 | ConocoPhillips Q4 2024 results | 2.20 | +1.06 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.4% | - |
+| 2025-04-11 | $86.39 | ConocoPhillips Q4 2024 results | 2.20 | +1.06 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.2% | - |
+| 2025-04-17 | $88.98 | ConocoPhillips Q4 2024 results | 2.20 | +1.03 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +42.2% | - |
+| 2025-04-25 | $91.72 | ConocoPhillips Q4 2024 results | 2.20 | +1.00 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +38.1% | - |
+| 2025-05-02 | $91.41 | ConocoPhillips Q4 2024 results | 2.20 | +1.01 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +38.6% | - |
+| 2025-05-09 | $88.59 | ConocoPhillips Q1 2025 results | 2.20 | +1.22 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +43.3% | - |
+| 2025-05-16 | $92.43 | ConocoPhillips Q1 2025 results | 2.20 | +1.18 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +37.7% | - |
+| 2025-05-23 | $85.19 | ConocoPhillips Q1 2025 results | 2.20 | +1.44 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +49.6% | - |
+| 2025-05-30 | $85.35 | ConocoPhillips Q1 2025 results | 2.20 | +1.44 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +49.7% | - |
+| 2025-06-06 | $87.22 | ConocoPhillips Q1 2025 results | 2.20 | +1.23 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.9% | - |
+| 2025-06-13 | $96.96 | ConocoPhillips Q1 2025 results | 2.20 | +1.12 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +32.6% | - |
+| 2025-06-20 | $94.69 | ConocoPhillips Q1 2025 results | 2.20 | +1.14 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +36.3% | - |
+| 2025-06-27 | $90.17 | ConocoPhillips Q1 2025 results | 2.20 | +1.20 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +44.1% | - |
+| 2025-07-03 | $93.68 | ConocoPhillips Q1 2025 results | 2.20 | +1.16 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.7% | - |
+| 2025-07-11 | $95.61 | ConocoPhillips Q1 2025 results | 2.20 | +1.13 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +37.9% | - |
+| 2025-07-18 | $91.64 | ConocoPhillips Q1 2025 results | 2.20 | +1.18 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +44.8% | - |
+| 2025-07-25 | $94.95 | ConocoPhillips Q1 2025 results | 2.20 | +1.14 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +40.5% | - |
+| 2025-08-01 | $92.76 | ConocoPhillips Q1 2025 results | 2.20 | +1.16 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +44.7% | - |
+| 2025-08-08 | $93.91 | ConocoPhillips Q2 2025 results | 2.20 | +1.11 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +43.9% | - |
+| 2025-08-15 | $95.33 | ConocoPhillips Q2 2025 results | 2.20 | +1.08 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +42.3% | - |
+| 2025-08-22 | $96.78 | ConocoPhillips Q2 2025 results | 2.20 | +1.07 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +40.4% | - |
+| 2025-08-29 | $98.97 | ConocoPhillips Q2 2025 results | 2.20 | +1.03 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +37.6% | - |
+| 2025-09-05 | $92.95 | ConocoPhillips Q2 2025 results | 2.20 | +1.11 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.6% | - |
+| 2025-09-12 | $92.43 | ConocoPhillips Q2 2025 results | 2.20 | +1.12 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.4% | - |
+| 2025-09-19 | $91.92 | ConocoPhillips Q2 2025 results | 2.20 | +1.13 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +48.3% | - |
+| 2025-09-26 | $98.48 | ConocoPhillips Q2 2025 results | 2.20 | +1.03 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.2% | - |
+| 2025-10-03 | $94.16 | ConocoPhillips Q2 2025 results | 2.20 | +1.09 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.6% | - |
+| 2025-10-10 | $87.64 | ConocoPhillips Q2 2025 results | 2.20 | +1.18 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +58.3% | - |
+| 2025-10-17 | $86.48 | ConocoPhillips Q2 2025 results | 2.20 | +1.19 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +60.0% | - |
+| 2025-10-24 | $88.03 | ConocoPhillips Q2 2025 results | 2.20 | +1.17 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +56.0% | - |
+| 2025-10-31 | $88.86 | ConocoPhillips Q2 2025 results | 2.20 | +1.17 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +52.5% | - |
+| 2025-11-07 | $86.83 | ConocoPhillips Q3 2025 results | 2.20 | +1.22 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +55.2% | - |
+| 2025-11-14 | $91.37 | ConocoPhillips Q3 2025 results | 2.20 | +1.17 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.7% | - |
+| 2025-11-21 | $87.37 | ConocoPhillips Q3 2025 results | 2.20 | +1.21 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +52.6% | - |
+| 2025-11-28 | $88.69 | ConocoPhillips Q3 2025 results | 2.20 | +1.20 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +49.9% | - |
+| 2025-12-05 | $93.69 | ConocoPhillips Q3 2025 results | 2.20 | +1.13 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.1% | - |
+| 2025-12-12 | $95.54 | ConocoPhillips Q3 2025 results | 2.20 | +1.10 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +32.8% | - |
+| 2025-12-19 | $91.94 | ConocoPhillips Q3 2025 results | 2.20 | +1.16 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +44.0% | - |
+| 2025-12-26 | $91.54 | ConocoPhillips Q3 2025 results | 2.20 | +1.16 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $96.70 | ConocoPhillips Q3 2025 results | 2.20 | +1.09 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $97.51 | ConocoPhillips Q3 2025 results | 2.20 | +1.08 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-16 | $98.19 | ConocoPhillips Q3 2025 results | 2.20 | +1.07 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-23 | $98.35 | ConocoPhillips Q3 2025 results | 2.20 | +1.07 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $104.23 | ConocoPhillips Q3 2025 results | 2.20 | +0.99 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $107.62 | ConocoPhillips Q4 2025 results | 2.00 | +0.08 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-02-13 | $111.43 | ConocoPhillips Q4 2025 results | 2.00 | +0.04 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $110.53 | ConocoPhillips Q4 2025 results | 2.00 | +0.05 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $113.46 | ConocoPhillips Q4 2025 results | 2.00 | +0.02 | 1.36x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $117.07 | ConocoPhillips Q4 2025 results | 2.00 | -0.01 | 1.47x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $121.89 | ConocoPhillips Q4 2025 results | 2.00 | -0.07 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $126.92 | ConocoPhillips Q4 2025 results | 2.00 | -0.13 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $133.80 | ConocoPhillips Q4 2025 results | 2.00 | -0.21 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $130.52 | ConocoPhillips Q4 2025 results | 2.00 | -0.18 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $122.55 | ConocoPhillips Q4 2025 results | 2.00 | -0.07 | 1.70x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $116.04 | ConocoPhillips Q4 2025 results | 2.00 | -0.00 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $121.76 | ConocoPhillips Q4 2025 results | 2.00 | -0.06 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $123.19 | ConocoPhillips Q1 2026 results | 1.80 | -0.27 | 1.70x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $113.87 | ConocoPhillips Q1 2026 results | 1.80 | -0.17 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $122.41 | ConocoPhillips Q1 2026 results | 1.80 | -0.26 | 1.66x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $120.46 | ConocoPhillips Q1 2026 results | 1.80 | -0.24 | 1.58x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $113.98 | ConocoPhillips Q1 2026 results | 1.80 | -0.17 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $117.14 | ConocoPhillips Q1 2026 results | 1.80 | -0.21 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $116.98 | ConocoPhillips Q1 2026 results | 1.80 | -0.20 | 1.42x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $107.74 | ConocoPhillips Q1 2026 results | 1.80 | -0.12 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-06-26 | $105.96 | ConocoPhillips Q1 2026 results | 1.80 | -0.09 | 1.08x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-07-02 | $104.73 | ConocoPhillips Q1 2026 results | 1.80 | -0.08 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-07-10 | $109.04 | ConocoPhillips Q1 2026 results | 1.80 | -0.13 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-07-17 | $114.71 | ConocoPhillips Q1 2026 results | 1.80 | -0.18 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $120.26 | ConocoPhillips Q1 2026 results | 1.80 | -0.24 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $120.48 | ConocoPhillips Q1 2026 results | 1.80 | -0.24 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $117.61 | ConocoPhillips Q2 2026 results | 2.40 | +0.83 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-14 | $126.78 | ConocoPhillips Q2 2026 results | 2.40 | +0.77 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-21 | $134.87 | ConocoPhillips Q2 2026 results | 2.40 | +0.72 | 1.90x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-28 | $130.35 | ConocoPhillips Q2 2026 results | 2.40 | +0.75 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-04 | $134.26 | ConocoPhillips Q2 2026 results | 2.40 | +0.72 | 1.87x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-11 | $137.35 | ConocoPhillips Q2 2026 results | 2.40 | +0.70 | 1.98x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-18 | $131.83 | ConocoPhillips Q2 2026 results | 2.40 | +0.74 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-25 | $127.30 | ConocoPhillips Q2 2026 results | 2.40 | +0.77 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-02 | $126.75 | ConocoPhillips Q2 2026 results | 2.40 | +0.77 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-09 | $134.10 | ConocoPhillips Q2 2026 results | 2.40 | +0.73 | 1.79x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-16 | $146.51 | ConocoPhillips Q2 2026 results | 2.40 | +0.64 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-23 | $150.80 | ConocoPhillips Q2 2026 results | 2.40 | +0.51 | 2.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $154.03 | ConocoPhillips Q2 2026 results | 2.40 | +0.49 | 3.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $136.27 | ConocoPhillips Q3 2026 results | 2.40 | +0.66 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-13 | $142.28 | ConocoPhillips Q3 2026 results | 2.40 | +0.61 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $136.12 | ConocoPhillips Q3 2026 results | 2.40 | +0.66 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-27 | $136.80 | ConocoPhillips Q3 2026 results | 2.40 | +0.66 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-04 | $137.33 | ConocoPhillips Q3 2026 results | 2.40 | +0.65 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $128.37 | ConocoPhillips Q3 2026 results | 2.40 | +0.72 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-18 | $129.81 | ConocoPhillips Q3 2026 results | 2.40 | +0.71 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

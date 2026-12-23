@@ -1,6 +1,6 @@
-# COP 2008-2021: findings (HINDSIGHT)
+# COP 2008-2026: findings (HINDSIGHT)
 
-*2008-2009 first, then 2010-2013 and 2014-2017; 2018-2021 is the last section.*
+*2008-2009 first, then 2010-2013, 2014-2017 and 2018-2021; 2022-2026 is the last section.*
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the COP build was changed after they were computed (2026-12-23). Tables:
@@ -195,3 +195,52 @@ By distance to the EPP floor on the as-of date (the reading of 2008-2009 and 201
 5. **An oil company near its median multiple on good earnings was a poor buy a third time.** The 13 CHEAP dates of February to April 2019, at 13.8-15.5x FY2018's $4.54, returned a median of -17.7%.
 
 The four years are one oil-price peak, one collapse and one recovery: two or three episodes, not 209 independent observations.
+
+# 2022-2026
+
+Computed on 2026-12-23, after the 259 models, the README part and the firewall result were committed and pushed. Nothing was changed after them. Tables:
+`retro/generators/cop/findings_tables.py 2022,2023,2024,2025,2026`. **Only the 155 dates to 2024-12-20 have a two-year return;** the 104 from 2024-12-27 wait for theirs.
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 155 | +3.1% | -25.0% to +55.5% | 25 | 27 | -2.0% | 40 |
+| 2022 | 52 | +21.8% | -12.9% to +55.5% | 16 | 16 | +11.9% | 17 |
+| 2023 | 52 | -10.0% | -25.0% to +14.7% | 0 | 0 | -7.4% | 0 |
+| 2024 (to 12-20) | 51 | +9.2% | -9.5% to +50.4% | 9 | 11 | -8.3% | 23 |
+| CHEAP | 114 | -2.3% | -25.0% to +50.4% | 18 | 17 | +1.6% | 23 |
+| FAIR | 30 | +14.3% | -12.1% to +55.5% | 7 | 10 | -5.6% | 6 |
+| RICH | 11 | +5.8% | -5.4% to +10.1% | 0 | 0 | -22.4% | 11 |
+
+Over three years none of the 102 dates to 2023-12-15 cleared the hurdle and 2 beat SPY (-25.6% to +46.6%). The largest drawdown within two years was -38.1% (2023-04-14), the smallest -22.9% (2024-12-06).
+
+**CHEAP did worse than FAIR.** CHEAP held on 23 of 114 dates and BUY on 17 of 109. The start date explains more than the class:
+
+| Stretch | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| to 2022-07-29 | 30 | +33.6% | +4.2% to +55.5% | 16 | 16 |
+| 2022-08-05 to 2024-07-26 | 104 | -5.1% | -25.0% to +21.8% | 0 | 0 |
+| from 2024-08-02 | 21 | +27.8% | +14.2% to +50.4% | 9 | 11 |
+
+By distance to the EPP floor on the as-of date (the reading of the earlier ranges):
+
+| Price against the floor | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| below it (2023-02-03 to 2024-12-20) | 54 | -9.5% | -25.0% to +43.4% | 1 | 1 |
+| up to 25% above | 36 | +19.1% | -1.7% to +50.4% | 8 | 10 |
+| 25% to 50% above | 24 | +26.7% | -5.4% to +48.5% | 9 | 7 |
+| 50% to 75% above | 20 | +17.9% | -2.8% to +38.2% | 3 | 5 |
+| more than 75% above | 21 | -7.3% | -12.9% to +55.5% | 4 | 4 |
+
+One year only, incomplete: the 50 CHEAP dates of 2025 with a one-year return (to 2025-12-19) have a median of +36.3% (-1.2% to +77.1%); 39 beat SPY.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A low multiple on peak earnings was a trap.** The 53 dates on FY2022's $13.52 (7.0-9.2x, all CHEAP and BUY) had returns of -25.0% to +14.7%; none cleared the hurdle or beat SPY. The rule takes the last full year as current EPS, however far above the
+   quarters it stands. It is the mirror of 2018, when a year of near-zero earnings made the stock look dear.
+2. **The distance to the EPP floor failed here.** In 2009, 2016 and 2020 the dates at or below the floor were good entries; of the 54 here one cleared the hurdle. The floor is a trough multiple times current EPS, so peak earnings lift it above the price. The earlier
+   episodes were falls in the share price; here the anchor had risen.
+3. **2022's CHEAP rested on BASE growth of +80% to +175% a year** and held on 17 of 46 dates, none after 2022-07-22.
+4. **2024's RICH held on all 11 dates,** by the average price of months 12 to 24 (-22.4%), though the stock had recovered to a small gain at two years.
+5. **2025's CHEAP cannot be judged yet.** It rests on FY2017's $0.60 as the first year of the growth rate (`sens_cop_2022.py`), so even a good result would not support the arithmetic.
+
+The dates are one oil and gas price peak, its decline and the start of a recovery: two or three episodes, not 155 independent observations.
