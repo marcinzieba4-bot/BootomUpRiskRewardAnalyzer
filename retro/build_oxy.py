@@ -26,11 +26,15 @@ model was built or scored):
   - a year that is a loss on the company's own core results too (FY2016, FY2020) is excluded: its EPS and its own days leave the history and the
     window, and the last usable year's EPS stands (the XOM FY2020 and COP rule); a positive one stays, however small (FY2015).
 From the Q3 2019 release the company's figure is called adjusted income, and its list also holds marks to market; it stays the section's figure
-(the COP and CVX 2018-2021 reading).
+(the COP and CVX 2018-2021 reading). A print other than a Q4 one may restate a year the 10-K in force reports ('recast': FY2025 without
+OxyChem, from the Q1 2026 release); the restated figure stands from that print until the next 10-K.
+From the Q4 2025 release the chemical business (OxyChem, sold on 2026-01-02) is a discontinued operation and no release prints its net sales: that
+signal is None, scores BASE and prints n/r (the SPGI, META and MA rule), through no_chemicals() below, which makes the template None-tolerant.
 The kind is DURABLE (the MU rule). No disruption theme in taxonomy_eras.json is live for an oil and gas producer in 2008-2013: from CLOUD's
 live date (2012-10-30) the 'why' quotes the live themes' registered scopes and what the 10-K says of cloud (the NEM and COP 2010-2013
 reading); from ECOMMERCE's (2015-01-01) each live theme is read on the words of the 10-K in force ('theme_reads', the FCX and COP encoding),
-and ENERGY_TRANSITION (2015-12-12) goes on the watch list, company-acknowledged; EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope.
+and ENERGY_TRANSITION (2015-12-12) goes on the watch list, company-acknowledged; EV (2020-01-01), CRYPTO (2020-10-21), GENAI (2022-11-30) and
+GLP1 (2023-08-08) are out of scope.
 The builder refuses events, a change of name, any later live theme and any date on or after a Yahoo factor without its record until an
 encoding is decided.
 Sales, purchases, projects and the strategic review are dated records ('deals'), text only, in scope from their own filing until the next 10-K
@@ -123,8 +127,9 @@ def check_print(p):
     g = lambda a, b: pct(a, b) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a year-ago loss's absolute value (CAT)
     assert p["eps_q_prior"] != 0, (p["quarter"], "a year-ago EPS of zero needs its encoding first")
     m, m0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
+    assert (r["chem_m"] is None) == (r["chem_prior_m"] is None), (p["quarter"], "chemical net sales: both quarters or neither")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "prod_pct": pct(r["prod_prior_mboed"], r["prod_mboed"]),
-            "chem_pct": pct(r["chem_prior_m"], r["chem_m"]), "pretax_margin": round(m + 0.0, 2),
+            "chem_pct": None if r["chem_m"] is None else pct(r["chem_prior_m"], r["chem_m"]), "pretax_margin": round(m + 0.0, 2),
             "pretax_margin_prior": round(m0 + 0.0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": g(p["eps_q_prior"], p["eps_q"])}
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
@@ -163,6 +168,19 @@ def on_basis(facts, as_of):
                 a["note"] += f"; as published, divided by {r} for {of}"
     assert not [d for d in public(f["dividends"]) if k(d["published"]) != 1], "a dividend record before a split needs its encoding first"
     return f, [s["source"] for s in splits]
+
+
+def no_chemicals(engine):
+    """The template for a print without chemical net sales (None): the signal scores BASE and prints n/r; every rule, threshold and weight is unchanged."""
+    engine = engine.replace('float(LATEST["chem_pct"])', 'LATEST["chem_pct"]')      # None: no release reports the line any more
+    for a, b in (('f"BASE floor (vs {s[6]:+.0f} now)"', 'f"BASE floor (vs {\'n/r\' if s[6] is None else format(s[6], \'+.0f\')} now)"'),
+                 ("f\"chemical net sales ${L['chem_b']:.3f}B ({L['chem_pct']:+.1f}%);\"", '"chemical net sales n/r;"'),
+                 ("{_now(bv - cv, u):>6}", "{_now(None if cv is None else bv - cv, u):>6}"),
+                 ("{sval-sig[6]:>+9.1f}", "{'n/r' if sig[6] is None else format(sval - sig[6], '+.1f'):>9}"),
+                 ("An oil and gas producer with a chemicals business, whose revenue", "An oil and gas producer, whose revenue")):
+        assert engine.count(a) == 1, a
+        engine = engine.replace(a, b)
+    return engine
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -228,6 +246,13 @@ def build(as_of, facts, raw, spx, engine, out):
         for d in ("eps_excluded", "eps_first_excluded", "revenue_usd_b", "diluted_shares_m"):
             for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
                 del h[d][k]
+    # a print that restates a year of the 10-K in force ('recast'), from its own date until the next 10-K
+    for p in [p for p in facts["prints"] if vintages[-1]["published"] < p["published"] <= as_of and p.get("recast")]:
+        h = copy.deepcopy(h)
+        for yy, e in p["recast"]["eps"].items():
+            assert yy in h["eps_normalized"], (p["quarter"], yy, "restates a year outside the history")
+            h["eps_normalized"][yy] = e
+        h.update(last_eps_basis=p["recast"]["eps_basis"], normalization=f'{h["normalization"]}; {p["recast"]["note"]} ({p["source"]}, {p["published"]})')
     if [n for n in facts.get("company_names", []) if n["published"] <= as_of]:
         sys.exit(f"{as_of}: the OXY builder has no encoding for a change of company name; decide one first")
     first_fy = max(reported(h)) + 1
@@ -241,6 +266,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     latest = prints[-1]
+    chem = latest["raw"]["chem_m"] is not None                       # the release reports chemical net sales
+    if not chem:
+        engine = no_chemicals(engine)
+    assert chem or h["prev_fy_chem"] is None, (as_of, "a history with chemical net sales under a print without them needs its encoding first")
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -278,11 +307,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if guides:
         guide_text = f"{fy_now} outlook (display only; BASE takes {latest['quarter']} net sales growth): " + "; ".join(
             f"'{g['display']}' ({g['doc']}, {g['published']}) — {g['unused']}" for g in guides)
+        assert chem, (as_of, "an outlook without the chemical segment needs its words first")
         cat3 = f"(3) The {fy_now} outlook — production volumes and chemical earnings, not revenue or EPS ({guides[-1]['doc']}): oil and gas prices set revenue"
     else:
         guide_text = (f"{fy_now}: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "net sales growth)")
-        cat3 = f"(3) A {fy_now} outlook — none in scope: Occidental guides production and chemical earnings, not revenue or EPS"
+        cat3 = f"(3) A {fy_now} outlook — none in scope: Occidental guides production{' and chemical earnings' if chem else ''}, not revenue or EPS"
     deals = [x for x in facts.get("deals", []) if vintages[-1]["published"] < x["published"] <= as_of]     # since the 10-K in force: text only
     if deals:
         guide_text += f"; sales and purchases ({deals[-1]['published']}, text only): {deals[-1]['text']}"
@@ -338,7 +368,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  first; the bear needs prices to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert live and [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     for x in dists:
@@ -369,7 +399,7 @@ def build(as_of, facts, raw, spx, engine, out):
         first = "Occidental's history\n# starts with FY1999 (retro/README.md, OXY)."
         assert engine.count(first) == 1
         engine = engine.replace(first, f"Occidental's history\n# holds the ten fiscal years FY{min(eps_hist)}-FY{last_fy} (retro/README.md, OXY).")
-    cat4 = (f"(4) Volumes — production {latest['prod_pct']:+.1f}% and chemical net sales {latest['chem_pct']:+.1f}% in {latest['quarter']} against "
+    cat4 = (f"(4) Volumes — production {latest['prod_pct']:+.1f}%" + (f" and chemical net sales {latest['chem_pct']:+.1f}%" if chem else "") + f" in {latest['quarter']} against "
             f"net sales {latest['sales_pct']:+.1f}%: the gap is mostly oil and gas prices")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -382,7 +412,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
+    ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + latest.get("also_sources", []) + guide_ids
            + [dividend_src] + listing_ids + split_ids + [x["source"] for x in dists])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, OXY and S&P 500, truncated at AS_OF",
@@ -396,12 +426,15 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "prod_pct", "chem_pct", "pretax_margin", "margin_bp", "eps_q",
                    "eps_q_prior", "eps_pct")
     L = {k: latest.get(k) for k in latest_keys}
-    L["prod"], L["chem_b"] = latest["raw"]["prod_mboed"], round(latest["raw"]["chem_m"] / 1000, 3)
+    L["prod"], L["chem_b"] = latest["raw"]["prod_mboed"], round(latest["raw"]["chem_m"] / 1000, 3) if chem else None
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['prod_note']}; {latest['chem_note']}; {latest['eps_note']}; diluted shares "
                 f"{latest['diluted_shares_m']:,.0f}M" + (f"; shown only: {latest['adj_note']}" if latest.get("adj_note") else ""))
+    franchise = (f"Franchise: {h['fy_label']} production {h['prev_fy_prod']:,.0f} thousand BOE a day ({h['prev_fy_prod_pct']:+.1f}%)"
+                 + (f", chemical net sales ${h['prev_fy_chem'] / 1000:.3f}B ({h['prev_fy_chem_pct']:+.1f}%)" if chem else "") + f" ({h['franchise_source']}); {latest['quarter'].split()[0]} "
+                 + f"{latest['raw']['prod_mboed']:,.0f} " + (f"and ${latest['raw']['chem_m'] / 1000:.3f}B ({latest['prod_pct']:+.1f}% and {latest['chem_pct']:+.1f}% YoY)" if chem else f"({latest['prod_pct']:+.1f}% YoY)"))
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -480,7 +513,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} production {h['prev_fy_prod']:,.0f} thousand BOE a day ({h['prev_fy_prod_pct']:+.1f}%), chemical net sales ${h['prev_fy_chem'] / 1000:.3f}B ({h['prev_fy_chem_pct']:+.1f}%) ({h['franchise_source']}); {latest['quarter'].split()[0]} {latest['raw']['prod_mboed']:,.0f} and ${latest['raw']['chem_m'] / 1000:.3f}B ({latest['prod_pct']:+.1f}% and {latest['chem_pct']:+.1f}% YoY)")}
+SHARE_GAIN_TEXT = {R(franchise)}
 BALANCE_TEXT    = {R(f"Cash and cash equivalents ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(div["capital"])}

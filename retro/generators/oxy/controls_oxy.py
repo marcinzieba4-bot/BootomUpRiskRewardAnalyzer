@@ -3,12 +3,12 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/oxy/controls_oxy.py                           # 2008-2009
-    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2021 a year at a time: the models from six months before
+    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2026 a year at a time: the models from six months before
 
 A print's control alters its production and re-derives the rate (build_oxy.py's check_print re-derives every rate from the raw
 figures; the NEM encoding), a Q4 print's also its full-year EPS and, where it restates one, the year before; a vintage's last-year EPS, an
 outlook's or deal's quoted text and a dividend record's rate are altered as they stand. From 2014 also a year excluded as a loss (its reason),
-a restated revenue, a distribution (what it was of) and each 10-K's theme readings. The controls run in parallel processes.
+a restated revenue, a distribution (what it was of) and each 10-K's theme readings; in 2026 the year a print recasts. The controls run in parallel processes.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -46,6 +46,9 @@ inside = lambda x: START <= x["published"] <= END   # noqa: E731
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         C.append((f"{p['quarter']} print, its production", p["published"], lambda f, i=i: prod(f, i)))
+        for yy in p.get("recast", {}).get("eps", {}):
+            C.append((f"{p['quarter']} recast of {yy}", p["published"],
+                      lambda f, i=i, yy=yy: f["prints"][i]["recast"]["eps"].update({yy: f["prints"][i]["recast"]["eps"][yy] + 0.5})))
         if p.get("fy_actual"):
             if p["fy_actual"]["eps"] > 0:
                 C.append((f"{p['quarter']} full-year EPS", p["published"],
