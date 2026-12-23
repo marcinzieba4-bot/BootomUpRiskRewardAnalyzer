@@ -1074,7 +1074,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     gross_bp=-4000.0, sga_pct=900.0, sga_gap=960.0, op_margin=-50.0, op_margin_prior=50.0, margin_bp=-10000.0,
                     eps_q=0.01, eps_q_prior=9.99, eps_q_gaap=0.01, eps_q_gaap_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, cash_b=99.0,
                     debt_note="PLANTED", rev_note="PLANTED", volume_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
-                    next_print="PLANTED", rows=["PLANTED"],
+                    next_print="PLANTED", rows=["PLANTED"], basis="GAAP", cash_label="PLANTED",
                     raw=dict(rev_m=4, rev_prior_m=10, cogs_m=2, cogs_prior_m=1, sga_m=10, sga_prior_m=1, oi_m=-2, oi_prior_m=5,
                              oi_gaap_m=-2, oi_gaap_prior_m=5, stated_growth=-60, stated_currency=0)),
          # </KO plant>
@@ -6962,14 +6962,16 @@ try:
                   fy_actual={"fy": max(rep_y) + 1, "fy_label": "FY99", "eps": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                              "margin": -50.0, "margin_note": "PLANTED", "check_pretax_margin": -50.0, "check_note": "PLANTED", "tax_rate": 0.99,
                              "tax_note": "PLANTED", "sales_growth": -60.0, "volume": -60, "cash_b": 99.0, "fcf_b": 99.0, "fcf_note": "PLANTED",
-                             "note": "PLANTED"})
+                             "note": "PLANTED", "basis": "GAAP", "eps_company": 0.01})      # (2010-2013) the GAAP years' fields
         f["prints"].append(q4)
         v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_margin=-50.0, prev_fy_margin_note="PLANTED", check_pretax_margin=-50.0,
                  check_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_volume=-60,
                  franchise_source="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
                  margin_signal_name="PLANTED", pe_window_start="2099-01-01", why="PLANTED", one_off_test={"2099": "PLANTED"},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 eps_gaap={**v["eps_gaap"], "2099": 0.01}, kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE")
+                 eps_gaap={**v["eps_gaap"], "2099": 0.01}, kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE", cloud_note="PLANTED",
+                 eps_basis={y: "GAAP" for y in v["eps_normalized"]}, eps_company={y: 0.01 for y in v["eps_normalized"]},
+                 eps_company_sources=dict(v["eps_sources"]))
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["listings"] = [x for x in f["listings"] if x["published"] < cutoff] + [
@@ -6983,7 +6985,7 @@ try:
         f["deals"] = [x for x in f["deals"] if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "status": "PLANTED", "text": "PLANTED"}]
         for k in ("splits", "distributions"):
-            f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
+            f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "label": "PLANTED", "source": last["source"], "note": "PLANTED"})
     # </KO firewall block>
     # <KMB firewall block>
     # </KMB firewall block>
