@@ -31,6 +31,7 @@ results release of 2007-2009 came out before the open on a Wednesday.
 Usage
   python3 retro/build_de.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_de.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_de.py --weekly 2014-01-06 2017-12-29      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_de.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/20*/ --no-index
 """
@@ -169,6 +170,8 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             for gone_ in sorted(yy for yy in h["eps_normalized"] if int(yy) <= a["fy"] - 10):      # a company figure whose year leaves the ten leaves the note
                 h["normalization"] = re.sub(rf"\b{gone_} \(.*?\), (?=\d)", "", h["normalization"])
+                h["normalization"] = re.sub(rf"\b{gone_} \([^)]*\) and (\d{{4}} \([^)]*\)) are the company's own figures without special items, .*? halved",
+                                            r"\1 is the company's own figure without special items", h["normalization"])      # one company figure left
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
                 d = {**h[k], y: a[k]}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
