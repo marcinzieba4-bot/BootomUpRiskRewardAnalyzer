@@ -35,13 +35,20 @@ on or after a Yahoo factor without its record until an encoding is decided.
   - petroleum products sales are not reported after the separation: n/r, scored at BASE (the OKE Distribution and WMB rule);
   - announced and completed separations and disposals are text ('deals') until a filing restates the figures.
 
+2014-2017 (retro/README.md, "COP 2014-2017"):
+  - FY2015 and FY2016 are losses on the company's adjusted figure too: each is excluded from its Q4 print on ('eps_excluded', the XOM FY2020 and
+    FCX rule), its days leave the P/E window, and the last full year in the history, FY2014, stands as current EPS;
+  - from ECOMMERCE's live date (2015-01-01) the 'why' reads every live theme on the words of the 10-K in force ('theme_reads', the FCX 2014-2017
+    encoding); ENERGY_TRANSITION (2015-12-12), scoped to oil and gas reserves, goes on the watch list, company-acknowledged, with no market read;
+  - the kind follows the 10-K's own words (the MU rule): CYCLICAL from the FY2016 10-K, the first to call the business cyclical.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/COP until the series is added to the archive (--out archive/retrospective/COP).
 
 Usage
-  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
+  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COP/<AS_OF>
 """
 import argparse
@@ -281,7 +288,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
-    assert between == [], (as_of, "an excluded year needs its reason in the label")
+    assert all(excluded[y].startswith("a loss: ") for y in between), (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} ({h['last_eps_basis']}) stands" + gap_text
     # a distribution the history's last full year still holds: price without the business, EPS with it (the ABT and HON reading)
     held = [x for x in dists if h.get("year_source", h["published"]) < x["effective"]]
@@ -364,11 +371,29 @@ def build(as_of, facts, raw, spx, engine, out):
                     "  prices first; the bear needs them to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil company first", live)
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil company first", live)
     why = h["why"]
     if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the separation
         why += f"; {dists[-1]['why']}"
-    if len(live) > 1:                                # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEM and FCX 2010-2013 reading)
+    if len(live) > 2:                                # from ECOMMERCE's 2015-01-01: each live theme read on the words of the 10-K in force (the FCX 2014-2017 encoding)
+        rd = h["theme_reads"]
+        k10 = vintages[-1]["fy_label"].replace("FY", "FY20")       # the 10-K in force (a Q4 print's extension relabels the history)
+        why += f"; the live themes, each with its registered scope, read on the {k10} 10-K's own words: " + "; ".join(f"{k} ('{sc}'): {rd[k]}" for _, k, sc in live)
+        if live[-1][1] == "ENERGY_TRANSITION":       # scoped to oil, gas and coal reserves: company-acknowledged, no market read, no factor pair, the signal stays at 2/4
+            assert rd["ENERGY_TRANSITION"].startswith("in scope") and h["transition_quote"], (as_of, "the watch list's own words")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: ConocoPhillips' own {k10} 10-K {h['reserves_words']} and says '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
+                                 f"{val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of ConocoPhillips' oil and "
+                                 "gas reserves specifically.")}]
+            sig_name, trigger = "Energy transition: oil and gas reserves", "Decarbonisation strands oil and gas reserves"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += "; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for ConocoPhillips"
+        else:
+            why += "; no live theme is in scope, so the watch list is empty"
+    elif len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEM and FCX 2010-2013 reading)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's filing says of cloud")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no live theme of the registry reaches an oil and gas producer ({scopes}: none names one, and {h['cloud_words']}), so the watch list is empty")
