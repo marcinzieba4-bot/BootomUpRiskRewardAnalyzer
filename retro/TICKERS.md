@@ -5392,6 +5392,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   **2010-2013** (209 dates, none refused; `gen_mcd_2010.py`): EPS as reported in every new year ($4.11, $4.58, $5.27, $5.36), because no filing prints a figure without the listed items; still no guide in
   numbers; three outlook sentences on results as a whole are text; CLOUD is out of scope. RICH 130, FAIR 48, CHEAP 31. Every date from 2012-07-24 is RICH, while 25 dates of 2013 are BUY on the legacy tier: the
   FY2012 10-K drops 2002, so BEAR turns flat. Last year's EPS as the anchor lifts the P/E of a growing company (47 classes). Details: retro/README.md, "MCD 2010-2013".
+  **2014-2017** (208 dates, none refused; `gen_mcd_2014.py`): EPS as reported in every new year ($5.55, $4.82, $4.80, $5.44): the filings give 2014's $0.54 and 2015's $0.18 of one-offs in sizes and growth rates, not
+  in an EPS. Still no guide in numbers; the 2016 targets (Systemwide sales, operating income) are text. The 8-K of 2015-09-18 recasts the segments and is a vintage for the bridge only. ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION are out of scope. RICH on all 208 dates; AVOID 154, BUY 34 (all in 2014), ACCUMULATE 12, WATCHLIST 8. BASE turns negative in late 2014 and late 2017, because selling restaurants cuts revenue.
+  Details: retro/README.md, "MCD 2014-2017".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
   ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-18, 201 dates): the stock lists on 2020-12-10. 675 dates before it have no
