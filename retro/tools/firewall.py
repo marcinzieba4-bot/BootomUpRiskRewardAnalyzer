@@ -7952,6 +7952,8 @@ try:
                 x.update(quote="PLANTED | PLANTED | PLANTED")
             if g.get("eps_guide") is not None:
                 x.update(eps_guide=[0.01, 0.02], eps_quote="PLANTED", eps_guide_note="PLANTED")
+            if g.get("fy_growth_stated") is not None:      # (2022-2026) a yearly revenue guide in numbers
+                x.update(fy_growth_stated=-99.0, fy_quote="PLANTED")
             f["guides"].append(x)
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
@@ -7960,12 +7962,15 @@ try:
         f.setdefault("guidance_policy", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         # (2010-2013) a later repurchase authorization, and a later vintage's reading of a live theme
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED"})
-        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
         # (2018-2021) a later withdrawal of every quarter guided before CUTOFF, and a later company name
         for q in sorted({g["quarter"] for g in f["guides"] if g.get("quarter") and g["published"] < cutoff}):
             f["guides"].append({"fy": int(q[3:]), "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "quarter": q, "withdrawn": True, "quote": "PLANTED"})
         f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"], "quote": "PLANTED"})
+        # (2022-2026) a later dividend and a later split
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 99.9, "doc": "PLANTED", "note": "PLANTED"})
+        f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 7, "label": "PLANTED", "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1

@@ -47,7 +47,7 @@ with open(os.path.join(_tmp, "b.json"), encoding="utf-8") as fh:
 G.CUT = "2017-12-31"
 G.CHECK.clear()             # this batch's own checklist
 OLD_CUT = "2013-12-31"
-DATED = ("history_vintages", "prints", "guides", "guidance_policy", "buyback_programs", "company_names")
+DATED = ("history_vintages", "prints", "guides", "guidance_policy", "buyback_programs", "company_names", "dividends", "splits")
 
 
 def upto(sheet, cut):
