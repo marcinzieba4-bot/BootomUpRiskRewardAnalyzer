@@ -2,11 +2,14 @@
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | running |
+| DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | checked and merged (105) |
+| DE | 2010-2013 | session_01XUZFMm7561GeQvyGfHFxje | 2026-12-23 22:22 | running |
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | running |
-| FER | 2008-2013 (was 2008-2009; same branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | running |
-| EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | running |
+| FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
+| FER | 2014-2017 | session_01XUZFMhsFo6UCrspm8KB18P | 2026-12-23 22:20 | running |
+| EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
+| EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | running |
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | checked and merged (105) |
 | TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
@@ -29,3 +32,5 @@
   ff2e719af). Decided by the TMUS / KHC / PSX / CTVA / DOW rule: the series and its P/E window start on 2009-12-07; no Cintra close and no predecessor EPS
   enters. All 105 dates of 2008-2009 are refused (101 without a close, 4 without a positive full-year EPS on the merged share), so the session goes on to 2013.
   OPEN, for the owner: 2008-2009 as Cintra (another business), or official daily closes of Grupo Ferrovial, which would reopen the 101 dates.
+- 2026-12-23, FER: FY2010-FY2012 are out by the mirror test (FY2012: EUR 439M of listed gains against 271M). FY2012 decides 46 dates (2013-02-22 on); only netting
+  the impairments AND leaving out the derivative gain would keep it. Kept as the session decided.
