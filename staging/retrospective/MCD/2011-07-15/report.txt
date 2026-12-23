@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  MCD  ·  McDonald's Corporation  ·  $85.48  ·  RETROSPECTIVE as of 2011-07-15
+  Signal: ✕ AVOID   Ratio B: 1.92x   Adj gap: -0.79  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2011-07-15; latest print Q1 FY11 (quarter ended March 31, 2011)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E total revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $     8.7  $   8.7  $   9.8      +0.0      +1.1
+    +2% ex-currency in FY10
+  Europe                    $    10.2  $  10.2  $  11.5      +0.0      +1.3
+    +6% ex-currency in FY10
+  APMEA                     $     5.4  $   5.4  $   6.1      +0.0      +0.7
+    +9% ex-currency in FY10
+  Other Countries/Corp.     $     1.4  $   1.4  $   1.6      +0.0      +0.2
+    +4% ex-currency in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    25.7  $  25.7  $  29.0      +0.0      +3.3
+  FY2011E = FY10 $24.07B × (1 + 7.0%: Q1 FY11 revenue growth excluding currency applied to the year (no FY11 revenue guide in numbers)); split pro rata to FY10 total revenues by segment, growth excluding currency translation
+  Q1 FY11 (quarter ended March 31, 2011): total revenues $6.11B +8.9% (+7% ex-currency); comparable sales +4.2%;
+  Systemwide sales +8% (+6% ex-currency); Company-operated margin 17.72% (-47.8bp), franchised margin 81.91%;
+  operating margin 29.88% (+3.5bp); EPS $1.15 vs $1.00
+  Segments (growth ex-currency): U.S. $1.93B +3%, Europe $2.44B +8%, APMEA $1.40B +10%, Other Countries & Corporate $0.35B +10%; comparable sales a year earlier +4.2%; operating margin: impairment and other items are inside it as reported (none in the quarter, a net charge of $30.8M a year earlier); EPS: 'Foreign currency translation had a positive impact of $0.03 on 2011 diluted earnings per share for the quarter'; the year-ago quarter carried $0.03 per share of restaurant closing costs in Japan
+  FY11 outlook (Q1 FY11 release): 'the Company does not provide specific guidance on earnings per share'; 'The Company expects net restaurant additions to add approximately 1.5 percentage points to 2011 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2011 selling, general & administrative expenses to decrease about 2% in constant currencies'; Q2 FY11 (May 2011 sales release): 'currency translation is now expected to benefit second quarter earnings per share by $0.09 to $0.10'
+
+  FY2011E EPS check:  ($25.7B × 31.04% − $0.45B interest) × (1−29.3%) ÷ 1.055B  =  $5.04  (FY2011E EPS, FY10's figure standing (no numeric guide) $4.58)
+  FY2013E BEAR check: ($25.7B × 31.04% − interest) ÷ 1.010B  =  $5.27  (scenario $3.66)
+  FY2013E BULL check: ($29.0B × 31.44% − interest) ÷ 1.010B  =  $6.07  (scenario $6.00)
+  Every 1pp of operating margin ≈ $0.17 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global comparable sales             -7.0%   ≥-2.0%    ≥3.0%    ≥7.0%     +4.2%  ▲ BULL  ███░
+  Company-operated margin change    -370.0bp  ≥-200.0bp  ≥-40.0bp  ≥120.0bp   -47.8bp  ◦ BASE  ██░░
+  Revenue growth ex-currency          +1.0%    ≥4.0%    ≥8.0%   ≥12.0%     +7.0%  ◦ BASE  ██░░
+  Systemwide sales ex-currency        -3.0%    ≥2.0%    ≥7.0%   ≥10.0%     +6.0%  ◦ BASE  ██░░
+  Operating margin change           -520.0bp  ≥-270.0bp  ≥-20.0bp  ≥200.0bp    +3.5bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.04 / 4.00  (back-solved from $85 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.10  →  Adj composite 2.25  →  Gap -0.79  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 total revenues +5.8% on comparable sales +5.0%, 32,737 restaurants; Q1 Company-operated margin 17.72% (-47.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.7x FY11E vs a 15.6x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY11 revenue guide, Q1 FY11 revenue ex-currency +7% vs a 6.9% 9-yr median  (+0.01 × 20%  =  +0.002)
+    +  Total debt $11.51B against $14.63B of equity at the end of FY10, FY10 free cash flow $4.21B (cash provided by operations less capital expenditures), dividend $2.44 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global comparable sales              +4.2%     -7.0%  -11.2%  Guest counts and average check fall
+  Company-operated margin change     -47.8bp  -370.0bp  -322.2bp  Food and labor costs outrun prices
+  Revenue growth ex-currency           +7.0%     +1.0%   -6.0%  Comps stall while restaurants are sold
+  Systemwide sales ex-currency         +6.0%     -3.0%   -9.0%  Openings and comps both slow
+  Operating margin change             +3.5bp  -520.0bp  -523.5bp  Restaurant margins fall, overhead doe…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$62  (model)  /  $50 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: comparable sales went from +5.0% (Q4 FY10) to +4.2% (Q1 FY11);
+  the bear case needs comparable sales to fall while restaurant margins (-47.8bp now)
+  shrink. Fewer guest visits with food and labor costs
+  still rising would do it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.58  (FY2011E EPS, FY10's figure standing (no numeric guide))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2001 18.9x, 2002 11.7x, 2003 10.5x, 2004 13.7x, 2005 13.7x, 2006 13.9x, 2007 13.3x, 2008 13.5x, 2009 12.4x, 2010 13.4x, 2011 15.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $60/share
+  Current $85 vs Updated EPP $60:  +44%  ⚠ far above floor — large drawdown room
+  Bear $50 vs Updated EPP $60:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global comparable sales                     -2.0       -6.2   BASE floor (vs +4 now)
+  Company-operated margin change            -200.0     -152.2   BASE floor (vs -48 now)
+  Revenue growth ex-currency                   4.0       -3.0   BASE floor (vs +7 now)
+  Systemwide sales ex-currency                 2.0       -4.0   BASE floor (vs +6 now)
+  Operating margin change                   -270.0     -273.5   BASE floor (vs +4 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.58 × (1+7.2%)² = $5.26
+  At 15x P/E (conservative):  $79/share
+  + Cumul. dividends (2yr):  +$5.03/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79  (▼7 from $85)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  7.2% EPS growth is what is left once the premium multiple (18.7x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2013E EPS of $5.36,
+  i.e. 8.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.59  –  $86.46  (at 95th pct of range)
+  Annual dividend:      $2.44/share  (yield 2.9%)
+  Realized vol (1yr):   13% annualized
+  Beta vs broad market: 0.44
+  1-sigma range (1yr):  $74  –  $97  ($85 ± 13%)
+  2-sigma range (1yr):  $63  –  $108
+  ────────────────────────────────────────────────────────────
+  Bear $50 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A restaurant franchisor with a 0.4 beta: the stock is +23% off its July
+  low while comparable sales went from +5.0% (Q4 FY10) to +4.2% (Q1 FY11).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.66  13.7x  $     50    12.0%      4.4%    +7.6pp  EPS -10.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        5.46  15.6x  $     85    42.0%     15.4%   +26.7pp  EPS +9.2%/yr (Q1 revenue ex-currency + margin + buyback); P/E at its 10-yr median
+  BULL        6.00  17.3x  $    104    38.7%     53.6%   -15.0pp  EPS +14.4%/yr (FY01-FY10 CAGR); P/E holds its 75th pct
+  XBULL       7.84  20.2x  $    158     7.3%     26.6%   -19.3pp  EPS +30.8%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct
+
+  Proxy EV (2yr): $93  /  Market EV: $113  /  Current: $85
+  Conservative EV (2yr, ④): $79 + $5.03 divs = $84 total value
+  Downside (→ Bear $50): 41.5%   Upside (→ Bull $104): 21.7%   Ratio B 1.92x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $85 the market needs $113 in two years —
+  above the BULL case. That is a market composite of 3.04 against a model
+  read of 2.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.92x     +44%    -0.79  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.91x     +44%    -0.29  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.28x     +44%    -1.12  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.56x     +44%    -0.70  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.35x     +44%    -0.86  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.92x     +44%    -0.49  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.92x     +17%    -0.69  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.92x     +44%    -0.46  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2011 results (due in July 2011) — the next read on comparable sales (+4.2% now) and the outlook
+  (2) Company-operated margin — -47.8bp in Q1 FY11: menu prices against food and labor costs, what must hold if comparable sales do not
+  (3) Revenue excluding currency — +7% in Q1 FY11 against Systemwide sales +6%: restaurants sold to franchisees leave revenue and keep paying rent and royalties
+  (4) Operating margin — 29.88% in Q1 FY11 (+3.5bp): where overhead shows first
+  (5) Capital return at 19x — Returned $2.0 billion to shareholders through share repurchases and dividends: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $60  |  ADD below ~$72  |  TRIM above $104
+════════════════════════════════════════════════════════════════════════
+

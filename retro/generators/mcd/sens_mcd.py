@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""How far each MCD 2008-2009 judgement call moves the classes: rebuild the 105 dates with one encoding changed (into a scratch folder) and
+"""How far each MCD judgement call moves the classes: rebuild a range's dates with one encoding changed (into a scratch folder) and
 classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/mcd/sens_mcd.py SCRATCH
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH                              # 2008-2009, 105 dates
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH 2010-01-01 2013-12-31       # 2010-2013, 209 dates
 """
 import contextlib
 import copy
@@ -24,11 +25,11 @@ import retro_tool as T  # noqa: E402
 
 T.chart = functools.lru_cache(None)(T.chart)
 OUT = sys.argv[1]
+FROM, TO = sys.argv[2:4] if len(sys.argv) > 3 else ("2008-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series("MCD"), B.load_series("^GSPC")
-dates = B.weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])
-assert len(dates) == 105
+dates = B.weekly_dates(FROM, TO, sorted(raw), facts0["prints"])
 tax = T.load_taxonomy()
 
 
@@ -82,6 +83,21 @@ TTM = {QS[i]: round(sum(q[x] for x in QS[i - 3:i + 1]), 2) for i in range(3, len
 MONTHS = [(m["published"], m["comps_pct"]) for m in facts0["monthly_sales_not_used"]]
 KEYS = ("restaurant_margin_bp", "revenue_cc", "systemwide_cc", "op_margin_bp")
 sig = lambda v: [(f'float(LATEST["{k}"])', v) for k in KEYS] + [('3.0, 7.0, LATEST["comps_pct"]', f"3.0, 7.0, {v}")]
+
+
+def without_items():
+    """The operating margin change of Q4 2009 to Q1 2011 without impairment and other charges (credits), from the releases' own rows (derived)."""
+    f = copy.deepcopy(facts0)
+    items = {"Q4 FY09": (-62.0, 5.0), "Q1 FY10": (30.8, 1.2), "Q4 FY10": (-12.1, -62.0), "Q1 FY11": (0.0, 30.8)}
+    for p in f["prints"]:
+        if p["quarter"] in items:
+            r = p["raw"]
+            r["op_income_m"] = [round(o + i, 1) for o, i in zip(r["op_income_m"], items[p["quarter"]])]
+            m = [o / v for o, v in zip(r["op_income_m"], r["revenue_m"])]
+            p.update(op_margin=round(m[0] * 100, 2), op_margin_bp=round((m[0] - m[1]) * 1e4, 1))
+    return f
+
+
 FWD = '    fwd = [latest["revenue_cc"]] * 2\n'
 WIN = "d > minus_years(as_of, 10)]"
 V = [
@@ -92,7 +108,11 @@ V = [
     ("2003 without its charges too ($1.44, derived)", eps(y2003=1.44), engine0, []),
     ("2007 also without the $0.26 tax benefit ($2.97, derived)", eps(y2007=2.97), engine0, []),
     ("2008 without the $0.09 Pret gain ($3.67, derived)", eps(y2008=3.67), engine0, []),
-    ("every item the 10-Ks list per share out of 2003-2008 (derived)", eps(y2003=1.44, y2004=1.92, y2005=1.97, y2006=2.37, y2007=2.97, y2008=3.67), engine0, []),
+    ("every item the 10-Ks list per share out of 2003-2010 (derived)", eps(y2003=1.44, y2004=1.92, y2005=1.97, y2006=2.37, y2007=2.97, y2008=3.67, y2009=3.98, y2010=4.60), engine0, []),
+    ("2009 without its $0.13 of listed gains ($3.98, derived)", eps(y2009=3.98), engine0, []),
+    ("2010 without its $0.02 net charge ($4.60, derived)", eps(y2010=4.60), engine0, []),
+    ("operating margin change without impairment items, Q4 2009 to Q1 2011 (derived)", without_items(), engine0, []),
+    ("the July 2012 words on operating income as 6% growth in BASE", facts0, engine0, [(FWD, '    fwd = [6.0 if latest["quarter"] == "Q2 FY12" else latest["revenue_cc"]] * 2\n')]),
     ("the last four quarters' EPS as current-year EPS", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", f"    eps_now = {TTM!r}[latest['quarter']]\n")]),
     ("BASE on revenue growth as reported", facts0, engine0, [(FWD, '    fwd = [latest["revenue_pct"]] * 2\n')]),
     ("BASE on Systemwide sales growth excluding currency", facts0, engine0, [(FWD, '    fwd = [latest["systemwide_cc"]] * 2\n')]),
