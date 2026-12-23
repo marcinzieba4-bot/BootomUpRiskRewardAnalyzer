@@ -4775,3 +4775,18 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   apply; CYCLICAL kept on new wording. The annual documents are xHTML at the AMF. CHEAP 118, FAIR 43, RICH 98; EPS as reported would move 74 classes, the floors as margins 36, the former definition 24, 2020 left out of the growth measures 21.
   XBULL runs at +53.1% a year from 2023-02-24 (2020 to 2022). Last date 2026-12-18: RICH, ACCUMULATE. Next: the 2026 results of 2027-02-18 (after the close), the sale of the Nordic distribution businesses.
 <!-- SGO notes end -->
+<!-- CVX notes start -->
+  CVX (in progress)
+<!-- CVX notes end -->
+<!-- PSX notes start -->
+  PSX (in progress)
+<!-- PSX notes end -->
+<!-- COP notes start -->
+  COP (in progress)
+<!-- COP notes end -->
+<!-- SLB notes start -->
+  SLB (in progress)
+<!-- SLB notes end -->
+<!-- DVN notes start -->
+  DVN (in progress)
+<!-- DVN notes end -->

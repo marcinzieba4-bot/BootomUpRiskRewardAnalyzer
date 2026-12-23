@@ -83315,6 +83315,36 @@ theme is live), 0 change an earlier date; leak scan of all 991 models 104 hits o
 
 <!-- end of SGO -->
 
+## CVX (Chevron Corporation): the hundred-and-nineteenth ticker, in staging
+
+<!-- CVX section: in progress -->
+
+<!-- end of CVX -->
+
+## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging
+
+<!-- PSX section: in progress -->
+
+<!-- end of PSX -->
+
+## COP (ConocoPhillips): the hundred-and-twenty-first ticker, in staging
+
+<!-- COP section: in progress -->
+
+<!-- end of COP -->
+
+## SLB (Schlumberger Limited, later SLB): the hundred-and-twenty-second ticker, in staging
+
+<!-- SLB section: in progress -->
+
+<!-- end of SLB -->
+
+## DVN (Devon Energy Corporation): the hundred-and-twenty-third ticker, in staging
+
+<!-- DVN section: in progress -->
+
+<!-- end of DVN -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
