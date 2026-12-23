@@ -1,0 +1,250 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "UBER",
+ "company": "Uber Technologies, Inc.",
+ "as_of": "2026-07-10",
+ "price_date": "2026-07-10",
+ "price": 74.54,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); ride and delivery platform signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2025 10-K (UB19): 'is a technology platform that uses a massive network, leading technology, operational excellence and product expertise to power movement from point A to point B.' 'The mobility, delivery, and logistics industries are highly competitive, with well-established and low-cost alternatives that have been available for decades, low barriers to entry, low switching costs, and well-capitalized competitors in nearly every major geographic region.' 'Our business would be adversely affected if Drivers were classified as employees, workers or quasi-employees' 'We typically expect to experience seasonal impacts to our operating results'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (UB19, 2026-02-17): out of scope: a platform for rides, deliveries and freight, and the FY2025 10-K names cloud computing as a service that it buys; CRYPTO read on the filings (UB19, 2026-02-17): out of scope: not a payments network, and the FY2025 10-K contains no word 'cryptocurrency'; ECOMMERCE read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word 'e-commerce'; ENERGY_TRANSITION read on the filings (UB19, 2026-02-17): out of scope: the company holds no reserves and no refinery, and the FY2025 10-K names climate only among its operating and reporting risks; EV read on the filings (UB19, 2026-02-17): out of scope: the company builds no vehicles or parts and sells no fuel, and the FY2025 10-K names electric vehicles as a shift that it has to keep up with; GENAI read on the filings (UB19, 2026-02-17): on the watch list: the theme's scope names mobility, and the 10-K describes driverless fleets as rivals; GLP1 read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word on weight-loss drugs; STREAMING read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word 'streaming'",
+  "theme_watch": [
+   {
+    "theme": "GENAI",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2025 10-K says 'Waymo has introduced a commercialized ridehailing fleet of autonomous vehicles on its own platform' and 'use of autonomous vehicles could substantially reduce the cost of providing ridesharing, delivery, or logistics services, which could allow competitors to offer such services at a substantially lower price as compared to the price available to consumers on our platform.' The stock trades at 15.8x FY26E — near its own median. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing driverless rivals into Uber specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2025 10-K (UB19): 'is a technology platform that uses a massive network, leading technology, operational excellence and product expertise to power movement from point A to point B.' 'The mobility, delivery, and logistics industries are highly competitive, with well-established and low-cost alternatives that have been available for decades, low barriers to entry, low switching costs, and well-capitalized competitors in nearly every major geographic region.' 'Our business would be adversely affected if Drivers were classified as employees, workers or quasi-employees' 'We typically expect to experience seasonal impacts to our operating results'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; CLOUD read on the filings (UB19, 2026-02-17): out of scope: a platform for rides, deliveries and freight, and the FY2025 10-K names cloud computing as a service that it buys; CRYPTO read on the filings (UB19, 2026-02-17): out of scope: not a payments network, and the FY2025 10-K contains no word 'cryptocurrency'; ECOMMERCE read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word 'e-commerce'; ENERGY_TRANSITION read on the filings (UB19, 2026-02-17): out of scope: the company holds no reserves and no refinery, and the FY2025 10-K names climate only among its operating and reporting risks; EV read on the filings (UB19, 2026-02-17): out of scope: the company builds no vehicles or parts and sells no fuel, and the FY2025 10-K names electric vehicles as a shift that it has to keep up with; GENAI read on the filings (UB19, 2026-02-17): on the watch list: the theme's scope names mobility, and the 10-K describes driverless fleets as rivals; GLP1 read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word on weight-loss drugs; STREAMING read on the filings (UB19, 2026-02-17): out of scope: the FY2025 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.13x; +21% to EPP floor; model-vs-market gap +0.09; conservative 2yr +18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.13,
+  "ratio_b_fmt": "0.13x",
+  "epp": 61.49,
+  "epp_gap_pct": 21.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.2,
+  "adj_composite": 2.35,
+  "market_composite": 2.26,
+  "adj_gap": 0.09,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 18.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.73,
+    "pe": 14.8,
+    "price": 70,
+    "desc": "Flat EPS (no EPS change in FY25 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.72,
+    "pe": 16.9,
+    "price": 97,
+    "desc": "EPS +10.0%/yr (Q1 revenue growth, constant currency + margin + buyback); P/E at its 1.5-yr median"
+   },
+   "BULL": {
+    "eps": 5.72,
+    "pe": 19.2,
+    "price": 110,
+    "desc": "EPS +10.0%/yr (no FY25 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.72,
+    "pe": 20.0,
+    "price": 114,
+    "desc": "EPS +10.0%/yr (no 2-yr run in FY25: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 21.2,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 21.2,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -1.5,
+   "adj_gap": 0.29,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 21.2,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 18.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "UBER (retrospective, 2026-07-10) ◉ BUY — Ratio B 0.13x (6.1% downside to Bear $70 / +47.6% upside to Bull $110) | Adj composite 2.35 vs market 2.26: gap +0.09 [FAIRLY VALUED] | +21% above the EPP floor $61 (13x FY26E $4.73) | Conservative 2-yr case: +18.4% total (+9.2%/yr) | At 15.8x FY26E the 15% hurdle price $99 sits between the BASE and BULL cases; trips +20.0% and revenue +14.5% in Q1 2026, forward revenue +10% (Q1 2026 revenue growth in constant currency); driverless rivals are live and company-acknowledged; no dated evidence ties the multiple to them.",
+ "sources": [
+  {
+   "id": "UB19",
+   "published": "2026-02-17",
+   "filed": "2026-02-13 16:08 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm"
+  },
+  {
+   "id": "UB17",
+   "published": "2026-02-04",
+   "filed": "2026-02-04 06:56 ET (before the open)",
+   "title": "Uber Q4 2025 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000011/uberq425earningspressrelea.htm"
+  },
+  {
+   "id": "UB20",
+   "published": "2026-05-06",
+   "filed": "2026-05-06 06:56 ET (before the open)",
+   "title": "Uber Q1 2026 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000019/uberq126earningspressrelea.htm"
+  },
+  {
+   "id": "UB1",
+   "published": "2019-04-12",
+   "filed": "2019-04-11 16:05 ET (after the close)",
+   "title": "Uber Technologies, Inc. S-1, registration statement of the initial public offering",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752ds1.htm"
+  },
+  {
+   "id": "UB4",
+   "published": "2020-03-03",
+   "filed": "2020-03-02 16:12 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315120000010/fy2019q410kfinancialst.htm"
+  },
+  {
+   "id": "UB6",
+   "published": "2021-03-01",
+   "filed": "2021-03-01 08:06 ET (before the open)",
+   "title": "Uber Technologies, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315121000014/uber-20201231.htm"
+  },
+  {
+   "id": "UB8",
+   "published": "2022-02-25",
+   "filed": "2022-02-24 16:33 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315122000008/uber-20211231.htm"
+  },
+  {
+   "id": "UB10",
+   "published": "2023-02-22",
+   "filed": "2023-02-21 16:10 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315123000010/uber-20221231.htm"
+  },
+  {
+   "id": "UB12",
+   "published": "2024-02-16",
+   "filed": "2024-02-15 16:30 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315124000012/uber-20231231.htm"
+  },
+  {
+   "id": "UB14",
+   "published": "2025-02-18",
+   "filed": "2025-02-14 16:06 ET (after the close)",
+   "title": "Uber Technologies, Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/uber-20241231.htm"
+  },
+  {
+   "id": "UB21",
+   "published": "2026-05-07",
+   "filed": "2026-05-06 16:06 ET (after the close)",
+   "title": "Uber Technologies, Inc. Q1 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000022/uber-20260331.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-07-10",
+   "title": "Yahoo Finance daily prices, Uber common stock (NYSE: UBER) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/UBER/history",
+   "supports": "close $74.54 as traded on AS_OF, the 52-week range, realized vol, beta, the 1.5-yr P/E distribution (daily closes from 2025-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
