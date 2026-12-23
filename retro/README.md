@@ -86193,7 +86193,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
-## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2013
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2017
 
 The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
 by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
@@ -86411,6 +86411,105 @@ Judgement calls that could carry hindsight:
 
 For the next range (2014-2017): write `gen_cost_2014.py` the same way on top of `gen_cost_2010.py`, and dates from 2015-01-01 need `THEMES_READ` and each vintage's
 `theme_reads` for ECOMMERCE, STREAMING and ENERGY_TRANSITION. The existing branch for two live themes builds its text from CLOUD alone.
+
+### COST 2014-2017: ECOMMERCE on the watch list, two more special dividends, no guide in numbers, every date RICH
+
+208 dates, 2014-01-10 to 2017-12-29, none refused; the 314 models of 2008-2013 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2014.py` loads `gen_cost_2010.py`, which regenerates the 2008-2013 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2014.py --filings DIR     # writes the sheet and DIR/checklist_cost_2014.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2014.json     # 357/357
+python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31          # 208 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[4-7]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2014-01-06 2017-12-31                 # 71 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2014-01-06 2017-12-31 1 3         # then 2 3 and 3 3: the calls below, in three parts
+for c in 2014-01-01 2014-03-14 2014-04-30 2014-05-29 2014-10-08 2014-10-16 2014-12-10 2015-01-01 2015-02-02 2015-03-05 2015-04-20 2015-05-28 \
+         2015-08-04 2015-09-30 2015-10-14 2015-12-09 2015-12-12 2016-03-03 2016-04-18 2016-05-26 2016-09-30 2016-10-12 2016-12-08 2017-03-03 \
+         2017-04-26 2017-05-26 2017-10-06 2017-10-18 2017-12-15 2018-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`--check` of the two earlier generators now reports a difference, because the sheet on disk holds the later ranges too; use `gen_cost_2014.py --check`.
+
+Read: the sixteen earnings releases of Q2 FY14 to Q1 FY18; the same passages of the FY2014 to FY2017 10-Ks as before; every other 8-K of 2014-2017 by its
+release or item. The 10-Qs were searched for forecasts only (warehouse openings, no figure for EPS, sales or margin). **Not read:** the proxy statements, the
+conference calls and the sales recordings. Sources `CO48`-`CO72`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **Every Q4 release is on EDGAR** (2014-10-08, 2015-09-30, 2016-09-30, 2017-10-06), so each extends the history until its 10-K: dated 2014-10-16, 2015-10-14,
+  2016-10-12 and 2017-10-18, all accepted after the close of the day before.
+- **The Q2 FY14 release is dated March 6, 2014, but its 8-K was filed on 2014-03-14** (11:04 ET). The filing's date is the rule, so 2014-03-07 still rests on Q1 FY14.
+- **Releases accepted after the close** (six of the eleven from Q3 FY15 on) are dated the next trading day. Where that is a Friday, the week's last day, the date meets that
+  day's close (the MU rule): 2016-09-30, 2017-05-26, 2017-10-06 and 2017-12-15.
+- **EPS of fiscal 2014-2017 as reported:** $4.65, $5.37, $5.33, $6.08. The releases price single items, but none gives the year's EPS without them (the rule of fiscal
+  2011 and 2013): fiscal 2015 holds a tax benefit of $.13 on the special dividend paid to the 401(k) plan; fiscal 2017 one of $.19 and $.07 of "nonrecurring net
+  legal and other matters". Fiscal 2005 leaves the ten years with fiscal 2015's history and fiscal 2007 with fiscal 2017's. No year is excluded.
+- **Fiscal 2017 has 53 weeks,** as published. Q4 FY17 (17 weeks against 16) grows 15.8% and sets BASE to 2017-12-08, as Q4 FY12 did.
+- **Still no guide in numbers,** in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **Dividends** from the first filing that states each rate: $1.42 (2014-04-30), $1.60 (2015-04-20), $1.80 (2016-04-18), $2.00 (2017-04-26).
+- **Two special dividends,** $5.00 (public 2015-02-02) and $7.00 (2017-04-26, in the same 8-K as the new rate), are words beside the rate until the next one, as in
+  2012. Yahoo's closes are not adjusted for them: they equal the 10-Ks' quarterly closing highs and lows in the five quarters checked.
+- **Comparable sales abroad** are shown as Canada and Other International from the Q4 FY15 release, the first that splits them (`comps_ca`, `comps_oi`), and to a decimal from
+  Q4 FY17. The total company figure stays the signal. E-commerce comparable sales, published from Q4 FY17, go in the print's note.
+- **No sales release came on an 8-K of its own** in the range, so the monthly-sales rule leaves nothing out. The September and February figures inside the
+  Q4 and Q2 releases stay unused.
+- **ECOMMERCE, live from 2015-01-01, is on the watch list** from 2015-01-02 (the LOW and WMT encoding). Its scope is physical retail, and every 10-K from FY2014
+  says in its competition risk factor: "The evolution of retailing in online and mobile channels has improved the ability of customers to comparison shop with digital devices,
+  which has enhanced competition." The other side is the 10-K's own share of online sales (about 3%, then 4% of net sales). The factor pair nets to zero and
+  the theme signal stays at 2/4, so only text changes. The registry's market-pricing event (2017-06-16, Amazon and Whole Foods) does not name Costco: it is quoted from its
+  date and re-files nothing. DURABLE stands.
+- **CLOUD, STREAMING and ENERGY_TRANSITION are out of scope,** each read on the 10-K in force (`theme_reads`): cloud service providers are named once, as a service Costco buys;
+  the word streaming does not appear; on climate change the 10-Ks speak of demand for the gasoline Costco sells, not of reserves or refining.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the $4 billion repurchase reauthorization of 2015-04-17, the notes of February 2015 and May 2017 (the
+  balance sheet line stays the last 10-K's), the Citi and Visa card agreements of 2015-03-05, the 10-K/A of October 2016 (a purchase-obligations table), and the officer,
+  director, bylaw, pay, listing and vote 8-Ks. The membership fee increase announced on 2017-03-02 is in that print's note.
+
+Checks, all before any outcome: `retro_tool run` passes on 208 of 208 dates, with no year warning. Verbatim 357/357. Leak scan: 0 hits in 71,073 pairs (positive control
+208 of 208). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 252 tokens. Controls: 71, none changes an earlier date, all change the first date on or after publication.
+**Firewall:** 0 files changed and no planted text at all 30 cutoffs; COST's block now also plants the later theme readings and the split of comparable sales abroad.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 208.** Tiers: AVOID 203, WATCHLIST 5 (2017-10-06 to 2017-11-03). With 2011-2013, RICH now runs unbroken from 2010-09-10.
+- The price is 23.9x (2014-04-04) to 34.0x (2017-06-02) the last full year's EPS, never below the 74th percentile of its own ten years. With no guide in numbers, a growing
+  company is always priced on last year's EPS, and the window compares it with a decade that includes 2008-2010.
+- **The weakest RICH** is 2017-10-06 (adjusted gap -0.50): EPS steps from $5.33 to $6.08 and the 53rd week lifts BASE.
+- Ratio B is infinite on 89 dates (2014: 8, 2015: 45, 2016: 12, 2017: 24).
+- The proxy composite is 1.50-1.70 on Q1 to Q3 FY14, 2.05-2.25 to Q4 FY15, 1.90 and 1.70 on Q1 and Q2 FY16, 2.05 to Q1 FY17, 1.30 on Q2 FY17, then 2.05, 2.25 and 2.15.
+- Robustness: RICH in all eight variants on 203 dates; the other five read FAIR in some.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2007 as reported ($2.37) | 0 | 0 |
+| fiscal 2005 as reported ($2.18) | 0 | 0 |
+| fiscal 2013 without the tax benefit ($4.49) | 0 | 0 |
+| fiscal 2015 without the tax benefit ($5.24) | 1 | 0 |
+| fiscal 2017 without its tax benefit and other matters ($5.82) | 0 | 2 |
+| fiscal 2013, 2015 and 2017 without their priced items | 0 | 1 |
+| fiscal 2012 at 52/53 of its EPS ($3.82) | 0 | 0 |
+| fiscal 2017 at 52/53 of its EPS ($5.97) | 0 | 1 |
+| Q4 FY17 growth at equal weeks | 0 | 5 |
+| the Q2 FY14 release at its own date (one date) | 0 | 0 |
+| closes before each special dividend reduced in proportion | 0 | 5 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 0 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 4 | 3 / 4 |
+| a five-year P/E window | 5 | 8 |
+| every data signal at BEAR / at XBULL | 0 / 5 | 0 / 0 |
+
+Every class that moves is in October or early November 2017.
+
+Judgement calls that could carry hindsight:
+- ECOMMERCE as a watch item rather than a re-filed theme after 2017-06-16, for a retailer a builder knows did well: the LOW and WMT rule, class label only;
+- fiscal 2015 and 2017 with their tax benefits and legal items (1 and 0 classes), and the 53-week year as published;
+- the Q2 FY14 release at its filing date: a reader on 2014-03-07 knew results that date's model does not (no class);
+- DURABLE rather than CYCLICAL, and the unread documents.
+
+For the next range (2018-2021): write `gen_cost_2018.py` the same way on top of `gen_cost_2014.py`; the next source id is `CO73`. The history starts from the FY2017 10-K (fiscal 2008-2017).
+EV and CRYPTO go live in 2020: the builder refuses dates from then until `THEMES_READ` and each vintage's `theme_reads` cover them, and each 10-K needs its ECOMMERCE event. Test the fiscal
+year in which the tax law of December 2017 takes effect on its own Q4 release.
 
 <!-- end of COST -->
 
