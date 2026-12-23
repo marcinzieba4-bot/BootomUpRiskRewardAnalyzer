@@ -290,7 +290,7 @@ MON = "January February March April May June July August September October Novem
 AE = r"Adjusted diluted earnings per share( from continuing operations)?"
 
 
-def prt(sid, acc, q, fy, end, capital, capital_quotes, leaves="", om=None, extra=(), growth=None):
+def prt(sid, acc, q, fy, end, capital, capital_quotes, leaves="", om=None, extra=()):
     p = path(acc, "EX-99*.rows.txt")
     f2 = f"{fy % 100:02d}"
     quarter = f"Q{q} FY{f2}"
@@ -327,9 +327,6 @@ def prt(sid, acc, q, fy, end, capital, capital_quotes, leaves="", om=None, extra
     raw = {"rev_m": rv[0], "rev_prior_m": rv[1], "sales_m": sa[0], "sales_prior_m": sa[1], "card_m": cd[0], "card_prior_m": cd[1], "cogs_m": cg[0], "cogs_prior_m": cg[1],
            "ebit_m": eb[0], "ebit_prior_m": eb[1], "inv_m": iv[0], "inv_prior_m": iv[-1], "diluted_shares_m": sh[0]}
     gr = pct1(rv[1], rv[0])
-    if growth:                                   # the extra week's effect on the growth rate, in the release's own points, taken out (as a stated currency effect is)
-        assert gr == growth[0]
-        gr = raw["company_growth_pct"] = round(growth[0] - growth[1], 1)
     m, m0 = (sa[0] - cg[0]) / sa[0] * 100, (sa[1] - cg[1]) / sa[1] * 100
     o, o0 = eb[0] / rv[0] * 100, eb[1] / rv[1] * 100
     ip = pct1(iv[-1], iv[0])
@@ -345,8 +342,6 @@ def prt(sid, acc, q, fy, end, capital, capital_quotes, leaves="", om=None, extra
          "op_margin": round(o, 2), "op_margin_bp": round((o - o0) * 100, 1) + 0.0, "inventory_pct": ip, "inventory_gap_pp": round(ip - gr, 1) + 0.0, "comps_pct": comps, "comps_note": cn,
          "segments": seg, "eps_q": ad[0], "eps_q_prior": ad[1], "eps_q_gaap": e[0], "diluted_shares_m": sh[0], "cash_b": round(ca[0] / 1000, 3), "cash_return_text": capital,
          "next_print": NEXT[q].format(f=f2, g=f"{(fy + 1) % 100:02d}"), "eps_note": note, "quotes": quotes}
-    if growth:
-        d["growth_note"], d["growth_quote"] = growth[2], quote(p, growth[3])
     if om:
         d["op_margin_note"] = om[0]
         d["quotes"].append(quote(p, om[1]))
@@ -382,9 +377,9 @@ def prt(sid, acc, q, fy, end, capital, capital_quotes, leaves="", om=None, extra
 GUIDED = {f"TG{i}" for i in range(109, 118)}
 TX, DEBT, TA = "tax items", "the loss on debt extinguishment", "Tax Act items"
 prt("TG109", "0000027419-18-000003", 4, 2017, "2018-02-03", "$254 million of shares repurchased in the quarter, $1.0 billion in the year", ["Share repurchases totaling $254 million"],
-    f"the Tax Act's discrete benefit of $0.64, an insurance recovery and {TX}", extra=(("the quarter has 14 weeks against 13", "The fourth quarter and full year 2017 consisted of 14 weeks and 53 weeks, respectively"),),
-    growth=(10.0, 5.6, "13 weeks against 13: the reported +10.0% less the 5.6 points the release gives for the extra week",
-            "The extra week contributed 5.6 percentage points and 1.7 percentage points of the sales increase for the fourth quarter and full year 2017, respectively."))
+    f"the Tax Act's discrete benefit of $0.64, an insurance recovery and {TX}", extra=(("the quarter has 14 weeks against 13", "The fourth quarter and full year 2017 consisted of 14 weeks and 53 weeks, respectively"),
+           # the week stays in the growth, as published (the PEP Q4 2016 and Q4 2022 precedent, the AVGO rule): the release prints its effect, not a growth rate on equal weeks
+           ("the extra week added 5.6 points to the sales increase", "The extra week contributed 5.6 percentage points and 1.7 percentage points of the sales increase for the fourth quarter and full year 2017, respectively.")))
 CELL = "the quarter and its year-ago figures are on the accounting standards adopted on February 4, 2018"
 prt("TG110", "0000027419-18-000016", 1, 2018, "2018-05-05", "$494 million of shares repurchased in the quarter", ["Share repurchases totaling $494 million"], TX,
     extra=((CELL, "Beginning February 4, 2018, the Company adopted the new accounting standard for revenue recognition, leases and pensions."),))

@@ -22,8 +22,8 @@ revenues. A monthly sales release is not a print: one filed with words on earnin
 From 2015 (retro/README.md, "TGT 2014-2017"): ECOMMERCE, live from 2015-01-01, joins the watch list in the words of the latest 10-K's risk
 factor on online retailing (the WMT encoding); the factor pair nets to zero and the theme signal stays at 2/4.
 From 2018 (retro/README.md, "TGT 2018-2021"): total revenues are sales and other revenue (the standards adopted on 2018-02-04; earnings
-before interest and taxes are operating income less net other expense); a recast 8-K is a vintage; an extra week whose effect a release
-gives in points of growth is taken out; a guide may withdraw its year ('withdrawn': the Q1 FY20 release).
+before interest and taxes are operating income less net other expense); a recast 8-K is a vintage; an extra week stays in
+the growth as published; a guide may withdraw its year ('withdrawn': the Q1 FY20 release).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.

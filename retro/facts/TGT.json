@@ -6761,19 +6761,18 @@
     "ebit_prior_m": 1348.0,
     "inv_m": 8657.0,
     "inv_prior_m": 8309.0,
-    "diluted_shares_m": 545.9,
-    "company_growth_pct": 4.4
+    "diluted_shares_m": 545.9
    },
    "sales_b": 22.766,
-   "sales_pct": 4.4,
+   "sales_pct": 10.0,
    "gross_margin": 26.23,
    "gross_margin_bp": -36.5,
    "op_margin": 5.06,
    "op_margin_bp": -145.5,
    "inventory_pct": 4.2,
-   "inventory_gap_pp": -0.2,
+   "inventory_gap_pp": -5.8,
    "comps_pct": 3.6,
-   "comps_note": "comparable sales +3.6%; the quarter has 14 weeks against 13",
+   "comps_note": "comparable sales +3.6%; the quarter has 14 weeks against 13; the extra week added 5.6 points to the sales increase",
    "segments": [
     [
      "sales",
@@ -6791,10 +6790,9 @@
    "eps_note": "the company's adjusted figure, $2.02 as reported from continuing operations; it leaves out the Tax Act's discrete benefit of $0.64, an insurance recovery and tax items",
    "quotes": [
     "Share repurchases totaling $254 million",
-    "The fourth quarter and full year 2017 consisted of 14 weeks and 53 weeks, respectively"
+    "The fourth quarter and full year 2017 consisted of 14 weeks and 53 weeks, respectively",
+    "The extra week contributed 5.6 percentage points and 1.7 percentage points of the sales increase for the fourth quarter and full year 2017, respectively."
    ],
-   "growth_note": "13 weeks against 13: the reported +10.0% less the 5.6 points the release gives for the extra week",
-   "growth_quote": "The extra week contributed 5.6 percentage points and 1.7 percentage points of the sales increase for the fourth quarter and full year 2017, respectively.",
    "fy_actual": {
     "fy": 2017,
     "fy_label": "FY17",

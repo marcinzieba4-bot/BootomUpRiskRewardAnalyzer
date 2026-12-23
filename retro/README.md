@@ -86531,9 +86531,12 @@ before any outcome of these dates was computed:
 - **Lines.** Total revenue is now sales plus other revenue (credit card profit sharing and the like), and it stays the growth line. Gross margin stays on sales. Earnings before interest and taxes are operating income less
   net other expense, which is the company's own reconciliation; it equals the old line. They hold the $335M Dermstore gain (Q1 FY21), noted.
 - **The 53rd week.**
-  - Q4 FY17 has 14 weeks against 13. Its release gives the extra week's effect on that very growth rate, "5.6 percentage points", so it comes out: +4.4%, not +10.0%. This is the rule for a currency effect that a
-    release states. The previous session's note asks for a stated equal-week figure; the release states the effect and not the difference, so this is a reading. **It moves ten classes** (as reported: CHEAP).
-  - Q4 FY18 has 13 weeks against 14. Its release gives only dollars and a share of the year-ago sales, no points of this quarter's growth, so +0.0% stands (the Q4 FY12 and Q4 FY13 rule). On 13 weeks (+5.3%, derived)
+  - Q4 FY17 has 14 weeks against 13. Its release gives the extra week's effect ("5.6 percentage points" of the increase) but prints no growth rate on equal weeks. The reported +10.0% stands, the week in, as published
+    (PEP Q4 2016 and Q4 2022, the AVGO rule; TGT's own fiscal 2006 and 2012); the 5.6 points are in the print's note.
+  - **Corrected after the first build.** The first build took the 5.6 points out (+4.4%), and its ten dates from 2018-03-07 to 2018-05-11 read RICH. The coordinating session found that this broke the PEP precedent. The
+    correction was made on 2026-12-23 on that precedent alone. The outcomes existed by then and the builder had seen them; the coordinating session, which asked for it, had not looked at them. They were not
+    consulted for the change. It rebuilt the 11 dates to 2018-05-18 and no other model.
+  - Q4 FY18 has 13 weeks against 14. Its release prints no growth on equal weeks either, so +0.0% stands (the Q4 FY12 and Q4 FY13 rule). On 13 weeks (+5.3%, derived)
     six dates would be CHEAP.
   - The quarters of fiscal 2018 compare with a calendar shifted by a week; they stand as reported.
 - **Guides.** Ranges of adjusted EPS: $5.15-5.45, $5.30-5.50 (fiscal 2018), $5.75-6.05, $5.90-6.20, $6.25-6.45 (2019), $6.70-7.00 (2020). No sales guide in numbers, so BASE takes the latest quarter's growth.
@@ -86553,25 +86556,25 @@ before any outcome of these dates was computed:
 publication. Firewall: 0 files changed at 26 cutoffs, the source dates of the range, its first day, the theme dates and 2022-01-01, with a withdrawal and a recast vintage among the planted facts.
 
 Seen in the build (method behaviour, not tuned):
-- **RICH 201, CHEAP 4, FAIR 4; AVOID 148, ACCUMULATE 25, WATCHLIST 24, BUY 12.** The eight other dates are 2018-12-07 to 2019-01-04, 2020-04-03, 2021-03-03 and 2021-03-12.
+- **RICH 191, CHEAP 14, FAIR 4; AVOID 148, WATCHLIST 23, BUY 20, ACCUMULATE 18.** The 18 other dates are 2018-03-07 to 2018-05-11 (ten), 2018-12-07 to 2019-01-04, 2020-04-03, 2021-03-03 and 2021-03-12.
 - **The multiple** runs from 11.3x (2018-12-21) to 30.5x (2021-01-15) against a median of 14x. On 75 dates it is at the 99th percentile or above. The price is above the EPP floor on every date and above the BULL price on 63.
 - **The pandemic quarters.** With no guide, the year's EPS lags what each quarter reports ($3.38 in Q2 FY20 alone against $6.39 for the year), and that stretches the multiple. BASE takes the quarters' growth
   as it is, up to +28.6%/yr. The two pull in opposite directions; the call stays RICH.
 - **The signals** (the proxy composite) are at 1.50 to 2.70 until May 2020 and 1.90 to 3.50 after it.
-- **The calls sit near a line** on 39 dates (14 in 2018, 17 in 2019, 5 in 2020, 3 in 2021), where at least one robustness variant gives another class.
+- **The calls sit near a line** on 41 dates (16 in 2018, 17 in 2019, 5 in 2020, 3 in 2021), where at least one robustness variant gives another class.
 
 How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
 
 | Change | Classes | Tiers |
 |---|---|---|
-| every data signal at its XBULL value | 61 | 0 |
-| a five-year P/E window | 15 (12 to CHEAP, 3 to FAIR) | 47 |
-| Q4 FY17 growth as reported, +10.0% on 14 weeks | 10 (RICH to CHEAP, 2018-03-07 to 2018-05-11) | 9 |
+| every data signal at its XBULL value | 51 | 0 |
+| every data signal at its BEAR value | 17 (13 of them CHEAP to RICH) | 0 |
+| no EPS guide read, last year's EPS standing | 16 (to RICH) | 59 |
+| a five-year P/E window | 15 (12 to CHEAP, 3 to FAIR) | 40 |
+| Q4 FY17 growth +4.4%, the extra week's stated points taken out | 10 (CHEAP to RICH, 2018-03-07 to 2018-05-11) | 9 |
 | the last four quarters' adjusted EPS where no guide stands (derived) | 10 (5 to CHEAP, 5 to FAIR, from 2021-05-20) | 10 |
-| every data signal at its BEAR value | 7 | 0 |
-| no EPS guide read, last year's EPS standing | 6 (to RICH) | 59 |
+| EPS as reported throughout, with the reported ranges | 9 | 42 |
 | Q4 FY18 growth on 13 weeks, +5.3% (derived) | 6 (RICH to CHEAP, 2019-03-06 to 2019-05-17) | 7 |
-| EPS as reported throughout, with the reported ranges | 4 | 42 |
 | the fiscal 2020 guide withdrawn from 2020-03-26 | 1 (FAIR to RICH, 2020-04-03) | 2 |
 | operating margin on operating income, net other income out | 1 (2020-03-27) | 0 |
 | no vintages from the two recasts of May 2018 | 0 | 1 |
@@ -86581,13 +86584,13 @@ How far each call moves the classes (209 dates re-run with one input changed; no
 | EPP floor at the 10th-percentile P/E | 0 | 0 |
 
 Judgement calls that could carry hindsight:
-- +4.4% for Q4 FY17 and +0.0% for Q4 FY18: two readings of one extra week, each on what its own release states. Both push toward RICH, 16 classes together;
+- the extra week left in both ends, +10.0% for Q4 FY17 and +0.0% for Q4 FY18. The first carries all ten CHEAP dates of spring 2018, and it replaced a first reading after the outcomes existed (above);
 - $6.70-7.00 left standing for eight weeks after a withdrawal that the market knew of (one class);
 - fiscal 2019's and 2020's EPS standing through the pandemic, when the builder knows how far earnings ran (ten classes in 2021);
 - ECOMMERCE on the watch list and not re-filed (the class label only).
 
 **For the next range (2022-2026).** Start with the Q4 FY21 release and the FY2021 10-K; the window then starts at fiscal 2012, whose diluted shares are in the FY2014 10-K. Watch for: a fiscal 2022 guide given in numbers or in words
-only, sales guides in numbers (the builder reads `rev_guide`), an operating margin guide as a range (still no encoding), the 53-week year, and GENAI from 2022-11-30.
+only, sales guides in numbers (the builder reads `rev_guide`), an operating margin guide as a range (still no encoding), the 53-week year (as published, unless the release prints the equal-week growth itself), and GENAI from 2022-11-30.
 
 <!-- end of TGT -->
 

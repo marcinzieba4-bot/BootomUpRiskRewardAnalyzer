@@ -64,10 +64,8 @@ def reported(f):                                 # reported EPS from continuing 
         next(x for x in f["guides"] if x["source"] == sid)["eps_guide"] = r
 
 
-def as_reported_weeks(f):
-    p = P(f, "Q4 FY17")
-    growth(p, 10.0)
-    p.pop("growth_note")
+def points_out(f):                               # the 5.6 points the release gives for the extra week, out of the reported +10.0%
+    growth(P(f, "Q4 FY17"), 4.4)
 
 
 def weeks13(f):                                  # the $1,167M of the extra week, a figure of the Q4 FY18 release, out of the year-ago quarter
@@ -113,7 +111,7 @@ variant("no EPS guide read, the last full year's EPS standing", lambda f: f.upda
 variant("the last four quarters' adjusted EPS where no guide stands, fiscal 2020 and 2021 (derived)", twelve_months)
 variant("the fiscal 2020 guide withdrawn from 2020-03-26, before a filing says so", withdrawn_early)
 variant("the fiscal 2020 guide standing after the withdrawal", stands)
-variant("Q4 FY17 growth as reported, +10.0% on 14 weeks", as_reported_weeks)
+variant("Q4 FY17 growth +4.4%, the extra week's stated points taken out", points_out)
 variant("Q4 FY18 growth on 13 weeks, +5.3% (derived)", weeks13)
 variant("no vintages from the two recasts of May 2018", no_recasts)
 variant("operating margin on operating income, net other income out", operating_income)
