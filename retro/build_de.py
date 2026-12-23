@@ -11,12 +11,12 @@ farm and construction equipment signals (retro/templates/de_engine.py.tmpl) and 
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs (decided before any DE model was built; retro/README.md, "DE"):
-  - EPS history: GAAP diluted EPS from continuing operations, the ten years of the 10-K's own table; 2001 (a loss at GAAP) and 2002 use the
-    company's figures without special items (the ACN rule),
+  - EPS history: GAAP diluted EPS from continuing operations, the ten years of the 10-K's own table; 2001 (a loss at GAAP), 2002 and, on dates from
+    2010 on, 2006 and 2009 use the company's figures without special items (the ACN rule),
   - current-FY EPS: the latest outlook for the year's consolidated GAAP net income in dollars, over the diluted shares of the release that gives it
     (the KMI, OKE, TRGP and VMC rule); a release without a full-year figure leaves the last one standing,
   - forward growth: the outlook for the next quarter's equipment net sales, less the currency effect it says it includes (method r2's first
-    choice, a local-currency guide); an outlook that states no currency effect is used as published,
+    choice, a local-currency guide), a range at its midpoint; an outlook that states no currency effect is used as published,
   - guided margin step: none (no margin outlook in numbers); the margin signal uses the latest quarter's change,
   - the outlook for the full year's equipment sales sets the segment bridge only, with credit and other revenues held at the last year's level.
 The revenue history and the pretax margin are the consolidated company's, credit included; the outlook, two divisions' sales and the equipment margin
@@ -30,6 +30,7 @@ results release of 2007-2009 came out before the open on a Wednesday.
 
 Usage
   python3 retro/build_de.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_de.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_de.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/20*/ --no-index
 """
@@ -67,8 +68,11 @@ FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 GUIDE_KEYS = {"published", "source", "doc", "fy", "next_q", "q_sales_pct", "q_currency_pp", "q_sales_lc", "fy_sales_pct", "fy_currency_pp", "ni_m", "shares_m",
               "eps", "quotes"}
+GUIDE_OPT = {"q_sales_range", "fy_sales_range", "currency_source", "currency_quote"}      # a range in percent; a currency effect only the slides of the same 8-K state
 NOTE_KEYS = {"published", "source", "topic", "text", "quote"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+usd_b = lambda m: f"${m / 1000:.1f}B" if m % 100 == 0 else f"${m / 1000:.3f}".rstrip("0") + "B"      # "$2.1B", "$2.65B", "$3.275B"
+span = lambda r, v: f"{v:+d}%" if not r else f"{r[0]:+d} to {r[1]:+d}%"                              # "+15%", "+16 to +18%"
 
 
 def num_lit(t, as_of):
@@ -116,7 +120,10 @@ def check_print(p):
 
 def check_guide(g):
     """Re-derive an outlook's local-currency growth and its EPS from the published figures."""
-    assert set(g) == GUIDE_KEYS, (g["doc"], sorted(set(g) ^ GUIDE_KEYS), "an outlook field with no encoding yet")
+    assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPT, (g["doc"], sorted(set(g) ^ GUIDE_KEYS), "an outlook field with no encoding yet")
+    for k in ("q_sales", "fy_sales"):              # a range: its midpoint is the stored percentage
+        a, b = g.get(k + "_range", [g[k + "_pct"]] * 2)
+        assert a <= b and a + b == 2 * g[k + "_pct"], (g["doc"], k, "midpoint")
     assert g["q_sales_lc"] == g["q_sales_pct"] - (g["q_currency_pp"] or 0), (g["doc"], "currency")
     assert (g["ni_m"] is None) == (g["eps"] is None) and (g["eps"] is None or abs(g["eps"] - g["ni_m"] / g["shares_m"]) < 6e-4), (g["doc"], "net income over shares")
 
@@ -141,6 +148,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]
+    c_ = facts.get("history_company_eps")          # years the company states without one-offs in its slides (2006, 2009): in the FY2009 vintage from 2010 on;
+    if c_ and h["sources"][0] == c_["vintage"] and as_of >= c_["applied_from"]:      # the 2008-2009 models were built without them (README, "DE 2010-2013")
+        d = {**h["eps_detail"], **c_["eps_detail"]}
+        h = {**h, "eps_detail": d, "eps_normalized": {y: round(x["printed"] / x["divided_by"], 4) for y, x in d.items()}, "normalization": c_["normalization"], "sources": c_["sources"]}
     for k in ("eps", "shares"):                    # the split: every figure printed before it is converted once, every later one not at all
         for y, d in h[f"{k}_detail"].items():
             f = d["divided_by"] if k == "eps" else d["times"]
@@ -159,6 +170,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert p["q"] != 4 or a, (p["quarter"], "a Q4 print needs its full-year actuals")
         if a and a["fy"] > max(reported(h)):       # never a year older than the vintage's ten
             y = str(a["fy"])
+            for gone_ in sorted(yy for yy in h["eps_normalized"] if int(yy) <= a["fy"] - 10):      # a company figure whose year leaves the ten leaves the note
+                h["normalization"] = re.sub(rf"\b{gone_} \(.*?\), (?=\d)", "", h["normalization"])
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
                 d = {**h[k], y: a[k]}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
@@ -184,7 +197,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if ni:
         n_ = ni[0]
         eps_now = n_["eps"]
-        eps_label = f"{fy_e}: net income outlook of about ${n_['ni_m'] / 1000:.1f}B over {n_['shares_m']:.1f}M diluted shares, {n_['doc']}"
+        eps_label = f"{fy_e}: net income outlook of about {usd_b(n_['ni_m'])} over {n_['shares_m']:.1f}M diluted shares, {n_['doc']}"
     else:
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no net income outlook for the year in use, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -192,14 +205,16 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── forward growth: the outlook for the next quarter's equipment net sales, without the currency effect it includes ──
     g_ = guides[-1]
     assert g_["published"] == latest["published"] and g_["next_q"] == next_q and g_["fy"] == cur_fy, (as_of, "the latest release's outlook")
-    fwd = [g_["q_sales_lc"]] * 2
-    cur_ = "no currency effect stated" if g_["q_currency_pp"] is None else f"about {g_['q_sales_pct']:+d}% as reported, currency {g_['q_currency_pp']:+d} points"
+    fwd = [x - (g_["q_currency_pp"] or 0) for x in g_.get("q_sales_range", [g_["q_sales_pct"]] * 2)]
+    cur_ = "no currency effect stated" if g_["q_currency_pp"] is None else f"about {span(g_.get('q_sales_range'), g_['q_sales_pct'])} as reported, currency {g_['q_currency_pp']:+d} points"
     fwd_label, fwd_short = f"{next_q} equipment sales outlook ({cur_})", f"{next_q[:2]} sales outlook"
     fy_g = g_["fy_sales_pct"]
-    fy_gs = f"about {fy_g:+d}%" if fy_g else "about flat"
+    fy_gs = f"about {span(g_.get('fy_sales_range'), fy_g)}" if fy_g else "about flat"
     guide_text = f"{fy_now} outlook of the {g_['doc']}: " + " ".join(f"'{q}'" for q in g_["quotes"])
     if ni and ni[0] is not g_:
         guide_text += f"; it gives no net income for the full year, so the {ni[0]['doc']}'s stands"
+    if "currency_quote" in g_:
+        guide_text += f"; the slides of the same 8-K: '{g_['currency_quote']}'"
     guide_text += f"; on markets and costs: '{latest['outlook'].rstrip('.')}'"
     # the sheet's notes, display only: costs announced after an outlook, until the next release
     notes = [x for x in facts.get("notes", []) if x["published"] <= as_of]
@@ -260,7 +275,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + shown]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + shown] + [g_[k] for k in ("currency_source",) if k in g_]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -358,7 +373,7 @@ THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers farm and construction equipment"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
 KEY_TRIGGER_TAIL     = "Farm\\n  equipment sales are 'affected by total farm cash receipts', by the company's own account."
-CATALYST_3      = {R(f"(3) {fy_now} outlook — equipment sales {fy_gs}" + (f", net income about ${ni[0]['ni_m'] / 1000:.1f}B" if ni else "") + ": whether the next release raises or cuts it")}
+CATALYST_3      = {R(f"(3) {fy_now} outlook — equipment sales {fy_gs}" + (f", net income about {usd_b(ni[0]['ni_m'])}" if ni else "") + ": whether the next release raises or cuts it")}
 CATALYST_4      = {R(f"(4) Capital expenditures — {latest['capex_note']}")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)

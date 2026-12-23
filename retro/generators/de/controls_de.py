@@ -2,6 +2,7 @@
 """Controls for the DE series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date of the
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
+    python3 retro/generators/de/controls_de.py --start 2010-01-01 --end 2013-12-31 --from 2009-08-01 --to 2013-12-31      # the DE 2010-2013 range
     python3 retro/generators/de/controls_de.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
 
 A print's control raises equipment, farm division and total sales by a tenth of equipment sales (the rates re-derived, as the builder checks them), its text control
@@ -62,6 +63,23 @@ def bump_ni(g):
     g["eps"] = round(g["ni_m"] / g["shares_m"], 3)
 
 
+def bump_guide(g):
+    g.update(q_sales_pct=g["q_sales_pct"] + 5, q_sales_lc=g["q_sales_lc"] + 5)
+    if "q_sales_range" in g:
+        g["q_sales_range"] = [x + 5 for x in g["q_sales_range"]]
+
+
+def bump_company(y):
+    """The company's own figure of year y without one-offs, up $0.50 as printed, wherever the sheet holds it."""
+    def fn(f):
+        for d in [f["history_company_eps"]["eps_detail"]] + [v["eps_detail"] for v in f["history_vintages"]]:
+            if y in d and d[y]["basis"] != "GAAP":
+                d[y]["printed"] += 0.5
+        for v in f["history_vintages"]:
+            v["eps_normalized"] = {k: round(d["printed"] / d["divided_by"], 4) for k, d in v["eps_detail"].items()}
+    return fn
+
+
 def bump_vintage(v):
     y = max(v["eps_normalized"])
     v["eps_normalized"][y] = round(v["eps_normalized"][y] + 0.1, 4)
@@ -71,7 +89,7 @@ def bump_vintage(v):
 
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
-         "guide": ("guides", lambda x: f"{x['doc']}, next quarter's sales +5 points", lambda x: x.update(q_sales_pct=x["q_sales_pct"] + 5, q_sales_lc=x["q_sales_lc"] + 5)),
+         "guide": ("guides", lambda x: f"{x['doc']}, next quarter's sales +5 points", bump_guide),
          "ni": ("guides", lambda x: f"{x['doc']}, net income outlook +$100M", bump_ni),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
@@ -80,7 +98,14 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, sales +10%", bump
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "ni" or x["ni_m"])]
 
 
+CS += [("company", y) for y in facts0.get("history_company_eps", {}).get("eps_detail", {}) if a.frm <= facts0["history_company_eps"]["applied_from"] <= a.to]
+
+
 def control(c):
+    if c[0] == "company":
+        f = copy.deepcopy(facts0)
+        bump_company(c[1])(f)
+        return f"the company's {c[1]} EPS without one-offs +0.50", facts0["history_company_eps"]["applied_from"], build_all(f)
     key, name, fn = KINDS[c[0]]
     f = copy.deepcopy(facts0)
     fn(f[key][c[1]])
