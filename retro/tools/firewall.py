@@ -1261,6 +1261,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <BKNG plant>
          # </BKNG plant>
          # <CMG plant>
+         "CMG": dict(quarter="Q1 2099", fy=2099, q=1, release_time="PLANTED",
+                     raw=dict(cur=dict(rev=1000, food=900, labor=900, occupancy=900, other=900, op=-9000), prior=dict(rev=100000, food=1, labor=1, occupancy=1, other=1, op=90000),
+                              restaurants=1, restaurants0=100),
+                     revenue_m=1.0, revenue_pct=-99.0, comps_pct=-60, comps_prior=60, rl_margin=-260.0, rl_margin_bp=-36000.0, op_margin=-900.0,
+                     op_margin_bp=-99000.0, restaurants=1, restaurants_pct=-99.0, avg_sales_k=1, eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0,
+                     food_pct=90.0, food_pct_prior=0.0, labor_pct=90.0, labor_pct_prior=0.0, driver="PLANTED",
+                     outlook={str(y): ["PLANTED"] for y in range(2006, 2030)}, note="PLANTED", next_print="PLANTED"),
          # </CMG plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -7930,6 +7937,26 @@ try:
     # <BKNG firewall block>
     # </BKNG firewall block>
     # <CMG firewall block>
+    if TICKER == "CMG":    # a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later vintage whose every
+                           # text and figure the models quote is planted; a later capital return and share class; a later split and event (CMG 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=y0 + 1, q=4, fy_actual={
+            "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_m": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+            "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "growth": -60.0, "comps": -60,
+            "restaurants": 1, "tax_rate": 0.99, "tax_note": "PLANTED"})
+        f["prints"].append(q4)
+        v.update(company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", published_note="PLANTED", fy_label="FY99", why="PLANTED",
+                 listing="2099-01-01", eps_first_excluded={"2004": -9.99, "2005": -9.99}, eps_normalized={y: 0.01 for y in v["eps_normalized"]},
+                 revenue_usd_m={y: 0.01 for y in v["revenue_usd_m"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
+                 prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED",
+                 prev_fy_growth=-60.0, prev_fy_comps=-60, prev_fy_restaurants=1, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", cash_m=9999.0, debt_m=9999.0, fcf_m=-9999.0, margin_signal_name="PLANTED")
+        for k in ("capital_returns", "share_classes"):
+            f[k] = [x for x in f[k] if x["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </CMG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
