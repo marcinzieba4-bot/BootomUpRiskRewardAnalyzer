@@ -4,11 +4,12 @@ the range, and require that no model dated before the fact's publication changes
 changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/kmb/controls_kmb.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
-    (2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31)
+    (2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31;
+     2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31)
 
 Each print's net sales are raised 10% with every derived field re-derived (a Q4 print's full-year EPS +$0.01 as well), each vintage's
 last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words: their text), and each
-dividend set to $0.99 a quarter. The controls run in four processes.
+dividend set to $0.99 a quarter; each statement of the spin-off its text, each theme reading its text, the distribution removed. The controls run in four processes.
 """
 import argparse
 import contextlib
@@ -63,6 +64,12 @@ def bump_vintage(v):
     v["revenue_usd_b"][y] = round(v["revenue_usd_b"][y] + 0.5, 4)
 
 
+def bump_reads(v):
+    """A vintage's readings of the themes live from 2015: text on the dates each is live."""
+    for k in v.get("theme_reads", {}):
+        v["theme_reads"][k] += " (control)"
+
+
 def bump_guide(g):
     if g["kind"] == "eps":
         g["eps_guide"] = [round(x + 0.10, 4) for x in g["eps_guide"]]
@@ -76,14 +83,20 @@ def bump_guide(g):
 LISTS = [("prints", bump_print, lambda x: f"{x['quarter']} print, net sales +10%"),
          ("history_vintages", bump_vintage, lambda x: f"{x['fy_label']} vintage, last year's EPS +0.01 and net sales +0.5"),
          ("guides", bump_guide, lambda x: f"FY{x['fy']} {x['kind']} guide ({x['doc']})"),
-         ("dividends", lambda x: x.update(quarterly=0.99), lambda x: "dividend, $0.99 a quarter")]
+         ("dividends", lambda x: x.update(quarterly=0.99), lambda x: "dividend, $0.99 a quarter"),
+         ("spin_off_updates", lambda x: x.update(text=x["text"] + " (control)"), lambda x: f"spin-off statement ({x['doc']})")]
 CS = [(k, i, name(x), x["published"]) for k, _, name in LISTS for i, x in enumerate(facts0[k]) if a.frm <= x["published"] <= a.to]
 BUMP = {k: fn for k, fn, _ in LISTS}
+CS += [("reads", i, f"{v['fy_label']} vintage, theme readings", v["published"]) for i, v in enumerate(facts0["history_vintages"])
+       if a.frm <= v["published"] <= a.to and "theme_reads" in v]
 
 
 def one(c):
     f = copy.deepcopy(facts0)
-    BUMP[c[0]](f[c[0]][c[1]])
+    if c[0] == "reads":
+        bump_reads(f["history_vintages"][c[1]])
+    else:
+        BUMP[c[0]](f[c[0]][c[1]])
     r = build_all(f)
     return [d for d in dates if r[d] != BASE[d]]
 
