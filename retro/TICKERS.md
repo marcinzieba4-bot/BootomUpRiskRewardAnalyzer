@@ -4803,5 +4803,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   moves classes (7). Any SLB profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "SLB").
 <!-- SLB notes end -->
 <!-- DVN notes start -->
-  DVN (in progress)
+  DVN (Devon Energy Corporation, NYSE: DVN, CIK 1090012), the hundred-and-twenty-third ticker, sits in `staging/retrospective/DVN`
+  (2008-01-04 to 2009-12-31, 105 dates, none refused). Its builder is `retro/build_dvn.py` (the FCX builder), its sheet comes from
+  `retro/generators/dvn/gen_dvn.py`. The 2-for-1 split of November 2004 precedes every fact used. EPS is GAAP diluted from continuing operations;
+  the history and P/E window start with FY2003 (FY2001 and FY2002 fail the one-off test on full cost write-downs). FY2008 (a loss) is
+  excluded: the company's $9.91 also removes derivative marks and includes discontinued operations. So FY07's $6.97 anchors all of 2009;
+  using $9.91 would move 36 classes. No guide is an input: production forecasts are display only and BASE takes the quarter's revenue
+  growth, derivative gains and losses in it as published (16 classes without them). Signals: production, lease operating expense per Boe,
+  revenue, EPS, pre-tax margin. RICH 77, CHEAP 26, FAIR 2. Next: Q4 2009 and the FY2009 10-K, international operations discontinued.
+  Outcomes and FINDINGS.md are hindsight only.
 <!-- DVN notes end -->
