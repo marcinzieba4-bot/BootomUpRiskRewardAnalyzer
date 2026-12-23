@@ -7474,15 +7474,16 @@ try:
     # <VLO firewall block>
     if TICKER == "VLO":    # a later Q4 print with absurd full-year actuals restating every earlier year; a 10-Q changing the figures of the last print
                            # before the cutoff; a later vintage whose every text and figure the models quote is planted; a later interim update, a later
-                           # statement of every company matter, a later dividend and split; no guide (the builder refuses one) (VLO 2008-2009)
+                           # statement of every company matter, a later dividend and split; no guide (the builder refuses one) (VLO 2008-2009); a
+                           # later vintage excluding other years, its cloud words, and a later distribution (VLO 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        y0 = max([int(y) for y in {**v0["eps_normalized"], **v0.get("eps_excluded", {})}] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last.pop("restated", None)
         q4 = copy.deepcopy(last)
         q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={
             "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
             "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "throughput_pct": -60.0, "throughput_note": "PLANTED",
-            "tax_rate": 0.99, "tax_note": "PLANTED", "restates": {y: 0.01 for y in v0["eps_normalized"]}})
+            "tax_rate": 0.99, "tax_note": "PLANTED", "excluded_note": "PLANTED", "restates": {y: 0.01 for y in v0["eps_normalized"]}})
         f["prints"].append(q4)
         f["guides"] = []
         lp = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
@@ -7494,12 +7495,15 @@ try:
                  fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
                  margin_signal_name="PLANTED", pe_window_start="2099-01-01", dividend_annual=9.99, dividend_note="PLANTED",
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]},
-                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_excluded={"2003": "PLANTED", "2010": "PLANTED"}, cloud_words="PLANTED")
         f["interim_updates"].append({"quarter": "PLANTED", "published": later, "source": last["source"], "quote": "PLANTED"})
         for key in dict.fromkeys([m["key"] for m in f["company_matters"]] + ["PLANTED"]):
             f["company_matters"].append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        f.setdefault("distributions", []).append({"published": later, "effective": later, "source": last["source"], "yahoo_factor": 10.0, "of": "PLANTED",
+                                                  "business_line": "PLANTED", "why": "PLANTED"})
     # </VLO firewall block>
     # <MPC firewall block>
     # </MPC firewall block>

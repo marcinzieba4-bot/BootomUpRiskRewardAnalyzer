@@ -4,11 +4,14 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing there is 'inert').
 
     python3 retro/generators/vlo/controls_vlo.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part 1/4]
+    python3 retro/generators/vlo/controls_vlo.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --quick     # 2010-2013
 
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its throughput by 10 thousand barrels a day; each Q4
 print's full-year EPS by $0.10 and an earlier year it restates by $0.10; the figure a 10-Q changed by $100M; each vintage's latest and
 earliest EPS by $0.01; the words of each interim update and company matter are replaced; each dividend is set to $0.99 a quarter.
---part K/N runs every Nth control only."""
+From 2010: the words on the excluded year and the business line after the distribution of the retail business are replaced too.
+--part K/N runs every Nth control only; --quick rebuilds each control up to the first weekly date on or after its publication only: every
+earlier date is still checked, only the count of later dates that change is left out."""
 import argparse
 import contextlib
 import copy
@@ -29,6 +32,7 @@ ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 ap.add_argument("--part", default="1/1")
+ap.add_argument("--quick", action="store_true")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -36,12 +40,13 @@ raw, spx = B.load_series("VLO"), B.load_series("^GSPC")
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 
 
-def build_all(f):
+def build_all(f, last=None):
     out = tempfile.mkdtemp()
+    ds = [d for d in dates if last is None or d <= last]
     with contextlib.redirect_stdout(io.StringIO()):
-        for d in dates:
+        for d in ds:
             B.build(d, f, raw, spx, engine, out)
-    res = {d: open(os.path.join(out, d, "model.py"), encoding="utf-8").read() for d in dates}
+    res = {d: open(os.path.join(out, d, "model.py"), encoding="utf-8").read() for d in ds}
     shutil.rmtree(out)
     return res
 
@@ -65,8 +70,11 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, revenue +$1,000M and throughput +10", p["published"], lambda f, i=i: raise_print(f["prints"][i])))
         if p.get("fy_actual"):
-            cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
-                eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+            if p["fy_actual"]["eps_normalized"] is None:
+                cs.append((f"{p['quarter']} print, the words on its excluded year", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+            else:
+                cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
+                    eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
             for y in p["fy_actual"].get("restates", {}):
                 cs.append((f"{p['quarter']} print, restated {y} EPS +$0.10", p["published"], lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"].update(
                     {y: round(f["prints"][i]["fy_actual"]["restates"][y] + 0.10, 2)})))
@@ -96,6 +104,9 @@ for i, d in enumerate(facts0["dividends"]):
 for i, m in enumerate(facts0.get("company_matters", [])):
     if inside(m):
         cs.append((f"company matter {m['key']} ({m['doc']}) replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
+for i, x in enumerate(facts0.get("distributions", [])):
+    if inside(x):
+        cs.append((f"distribution of {x['of']}, its business line replaced", x["effective"], lambda f, i=i: f["distributions"][i].update(business_line="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)
@@ -104,8 +115,8 @@ base = build_all(facts0)
 def one(i):
     f = copy.deepcopy(facts0)
     cs[i][2](f)
-    m = build_all(f)
-    return [d for d in dates if m[d] != base[d]]
+    m = build_all(f, next((d for d in dates if d >= cs[i][1]), None) if a.quick else None)
+    return [d for d in m if m[d] != base[d]]
 
 
 if __name__ == "__main__":
