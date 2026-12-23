@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $39.20 | Devon Q3 2021 results | 3.15 | +2.16 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.0% | +30.1pp | +31.0% | ✓ |
 | 2021-12-23 | $42.05 | Devon Q3 2021 results | 3.15 | +2.25 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.1% | +24.7pp | +21.4% | ✓ |
 | 2021-12-31 | $44.05 | Devon Q3 2021 results | 3.15 | +2.04 | 0.07x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +21.1% | +18.3pp | +15.4% | ✗ |
+| 2022-01-07 | $48.89 | Devon Q3 2021 results | 3.15 | +1.93 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.4% | +7.2pp | +3.5% | ✓ |
+| 2022-01-14 | $50.39 | Devon Q3 2021 results | 3.15 | +2.05 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.8% | -4.5pp | -0.3% | ✗ |
+| 2022-01-21 | $46.12 | Devon Q3 2021 results | 3.15 | +2.05 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.3% | -6.8pp | +8.1% | ✗ |
+| 2022-01-28 | $51.55 | Devon Q3 2021 results | 3.15 | +2.15 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.7% | -14.9pp | -4.2% | ✗ |
+| 2022-02-04 | $52.87 | Devon Q3 2021 results | 3.15 | +2.05 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.7% | -19.7pp | -7.3% | ✗ |
+| 2022-02-11 | $54.11 | Devon Q3 2021 results | 3.15 | +2.11 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.3% | -25.0pp | -10.2% | ✗ |
+| 2022-02-17 | $55.25 | Devon Q4 2021 results | 2.95 | +1.85 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.8% | -24.0pp | -12.6% | ✗ |
+| 2022-02-25 | $55.20 | Devon Q4 2021 results | 2.95 | +1.85 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.9% | -24.9pp | -12.9% | ✗ |
+| 2022-03-04 | $59.57 | Devon Q4 2021 results | 2.95 | +1.75 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.0% | -33.6pp | -19.6% | ✗ |
+| 2022-03-11 | $58.64 | Devon Q4 2021 results | 2.95 | +1.85 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.4% | -33.2pp | -18.6% | ✗ |
+| 2022-03-18 | $58.27 | Devon Q4 2021 results | 2.95 | +1.73 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.7% | -24.0pp | -18.1% | ✗ |
+| 2022-03-25 | $62.50 | Devon Q4 2021 results | 2.95 | +1.85 | 0.11x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -9.6% | -27.3pp | -23.6% | ✗ |
+| 2022-04-01 | $60.35 | Devon Q4 2021 results | 2.95 | +1.75 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -3.2% | -21.4pp | -20.9% | ✗ |
+| 2022-04-08 | $62.37 | Devon Q4 2021 results | 2.95 | +1.85 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.3% | -21.2pp | -23.5% | ✗ |
+| 2022-04-14 | $62.56 | Devon Q4 2021 results | 2.95 | +1.84 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.7% | -22.4pp | -23.7% | ✗ |
+| 2022-04-22 | $58.07 | Devon Q4 2021 results | 2.95 | +1.95 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.7% | -17.7pp | -17.9% | ✗ |
+| 2022-04-29 | $58.17 | Devon Q4 2021 results | 2.95 | +1.95 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.1% | -22.9pp | -18.1% | ✗ |
+| 2022-05-04 | $67.74 | Devon Q1 2022 results | 3.00 | +1.02 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.3% | -36.6pp | -29.6% | ✗ |
+| 2022-05-13 | $68.70 | Devon Q1 2022 results | 3.00 | +1.04 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -16.5% | -49.4pp | -30.6% | ✗ |
+| 2022-05-20 | $69.92 | Devon Q1 2022 results | 3.00 | +1.02 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -17.8% | -57.2pp | -31.7% | ✗ |
+| 2022-05-27 | $75.80 | Devon Q1 2022 results | 3.00 | +0.90 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -26.6% | -57.3pp | -37.0% | ✗ |
+| 2022-06-03 | $77.02 | Devon Q1 2022 results | 3.00 | +0.89 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.2% | -60.9pp | -38.0% | ✗ |
+| 2022-06-10 | $74.06 | Devon Q1 2022 results | 3.00 | +1.01 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -28.0% | -68.8pp | -35.6% | ✗ |
+| 2022-06-17 | $58.02 | Devon Q1 2022 results | 3.00 | +1.42 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -9.8% | -62.5pp | -17.9% | ✗ |
+| 2022-06-24 | $53.77 | Devon Q1 2022 results | 3.00 | +1.52 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.8% | -41.8pp | -11.5% | ✗ |
+| 2022-07-01 | $55.11 | Devon Q1 2022 results | 3.00 | +1.53 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.5% | -48.0pp | -13.6% | ✗ |
+| 2022-07-08 | $54.48 | Devon Q1 2022 results | 3.00 | +1.55 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.6% | -48.9pp | -12.7% | ✗ |
+| 2022-07-15 | $52.71 | Devon Q1 2022 results | 3.00 | +1.59 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.6% | -45.7pp | -9.9% | ✗ |
+| 2022-07-22 | $55.19 | Devon Q1 2022 results | 3.00 | +1.56 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.3% | -47.1pp | -14.0% | ✗ |
+| 2022-07-29 | $62.85 | Devon Q1 2022 results | 3.00 | +1.35 | 0.37x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -16.9% | -52.3pp | -24.7% | ✗ |
+| 2022-08-02 | $60.63 | Devon Q2 2022 results | 2.75 | +1.39 | 0.18x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.6% | -52.5pp | -22.1% | ✗ |
+| 2022-08-12 | $65.55 | Devon Q2 2022 results | 2.75 | +1.35 | 0.20x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -20.8% | -48.8pp | -28.3% | ✗ |
+| 2022-08-19 | $68.51 | Devon Q2 2022 results | 2.75 | +1.32 | 0.22x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -24.5% | -60.2pp | -31.5% | ✗ |
+| 2022-08-26 | $72.77 | Devon Q2 2022 results | 2.75 | +1.29 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -29.0% | -70.6pp | -35.6% | ✗ |
+| 2022-09-02 | $70.34 | Devon Q2 2022 results | 2.75 | +1.31 | 0.22x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -27.0% | -74.1pp | -33.6% | ✗ |
+| 2022-09-09 | $68.51 | Devon Q2 2022 results | 2.75 | +1.33 | 0.20x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -32.3% | -69.9pp | -32.1% | ✗ |
+| 2022-09-16 | $66.82 | Devon Q2 2022 results | 2.75 | +1.35 | 0.19x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -32.5% | -81.6pp | -30.7% | ✗ |
+| 2022-09-23 | $57.69 | Devon Q2 2022 results | 2.75 | +1.77 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -19.3% | -77.8pp | -20.0% | ✗ |
+| 2022-09-30 | $60.13 | Devon Q2 2022 results | 2.75 | +1.65 | 0.16x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -25.9% | -90.3pp | -23.5% | ✗ |
+| 2022-10-07 | $72.04 | Devon Q2 2022 results | 2.75 | +1.32 | 0.22x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -33.3% | -93.5pp | -36.2% | ✗ |
+| 2022-10-14 | $68.02 | Devon Q2 2022 results | 2.75 | +1.35 | 0.20x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -29.0% | -96.1pp | -32.6% | ✗ |
+| 2022-10-21 | $74.29 | Devon Q2 2022 results | 2.75 | +1.30 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -38.7% | -98.3pp | -38.5% | ✗ |
+| 2022-10-28 | $76.01 | Devon Q2 2022 results | 2.75 | +1.29 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -42.1% | -94.8pp | -40.1% | ✗ |
+| 2022-11-03 | $70.73 | Devon Q3 2022 results | 2.40 | +0.28 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.1% | -95.7pp | -35.8% | ✗ |
+| 2022-11-11 | $71.80 | Devon Q3 2022 results | 2.40 | +0.26 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.1% | -91.8pp | -37.0% | ✗ |
+| 2022-11-18 | $69.62 | Devon Q3 2022 results | 2.40 | +0.36 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.5% | -88.4pp | -35.2% | ✗ |
+| 2022-11-25 | $68.35 | Devon Q3 2022 results | 2.40 | +0.39 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.0% | -87.9pp | -34.2% | ✗ |
+| 2022-12-02 | $68.46 | Devon Q3 2022 results | 2.40 | +0.39 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -37.1% | -88.8pp | -34.5% | ✗ |
+| 2022-12-09 | $59.62 | Devon Q3 2022 results | 2.40 | +0.64 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -33.6% | -90.8pp | -25.0% | ✗ |
+| 2022-12-16 | $60.08 | Devon Q3 2022 results | 2.40 | +0.63 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.6% | -99.9pp | -25.9% | ✗ |
+| 2022-12-23 | $62.51 | Devon Q3 2022 results | 2.40 | +0.57 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -43.5% | -102.4pp | -29.3% | ✗ |
+| 2022-12-30 | $61.51 | Devon Q3 2022 results | 2.40 | +0.60 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -41.0% | -98.4pp | -28.5% | ✗ |
+| 2023-01-06 | $61.23 | Devon Q3 2022 results | 2.40 | +0.72 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -37.8% | -94.8pp | -28.5% | ✗ |
+| 2023-01-13 | $63.59 | Devon Q3 2022 results | 2.40 | +0.68 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -35.4% | -84.7pp | -31.4% | ✗ |
+| 2023-01-20 | $64.75 | Devon Q3 2022 results | 2.40 | +0.67 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.7% | -89.1pp | -32.7% | ✗ |
+| 2023-01-27 | $65.27 | Devon Q3 2022 results | 2.40 | +0.67 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.3% | -90.4pp | -33.4% | ✗ |
+| 2023-02-03 | $60.85 | Devon Q3 2022 results | 2.40 | +0.80 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -37.4% | -85.7pp | -28.8% | ✗ |
+| 2023-02-10 | $63.54 | Devon Q3 2022 results | 2.40 | +0.73 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.3% | -90.9pp | -32.1% | ✗ |
+| 2023-02-16 | $55.72 | Devon Q4 2022 results | 1.65 | +0.45 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.1% | -82.8pp | -22.8% | ✗ |
+| 2023-02-24 | $55.00 | Devon Q4 2022 results | 1.65 | +0.48 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -24.3% | -78.4pp | -22.0% | ✗ |
+| 2023-03-03 | $56.67 | Devon Q4 2022 results | 1.65 | +0.41 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.7% | -79.5pp | -24.6% | ✗ |
+| 2023-03-10 | $51.76 | Devon Q4 2022 results | 1.65 | +0.80 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.6% | -74.4pp | -17.9% | ✗ |
+| 2023-03-17 | $46.15 | Devon Q4 2022 results | 1.65 | +0.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -16.0% | -64.5pp | -8.4% | ✗ |
+| 2023-03-24 | $46.57 | Devon Q4 2022 results | 1.65 | +0.80 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -12.8% | -61.3pp | -9.8% | ✗ |
+| 2023-03-31 | $50.61 | Devon Q4 2022 results | 1.65 | +0.80 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.1% | -59.2pp | -17.4% | ✗ |
+| 2023-04-06 | $52.91 | Devon Q4 2022 results | 1.65 | +0.42 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.7% | -64.5pp | -21.6% | ✗ |
+| 2023-04-14 | $55.70 | Devon Q4 2022 results | 1.65 | +0.31 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -41.8% | -75.9pp | -26.5% | ✗ |
+| 2023-04-21 | $53.63 | Devon Q4 2022 results | 1.65 | +0.39 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -38.2% | -66.2pp | -24.5% | ✗ |
+| 2023-04-28 | $53.43 | Devon Q4 2022 results | 1.65 | +0.40 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -34.1% | -69.9pp | -25.0% | ✗ |
+| 2023-05-05 | $50.36 | Devon Q4 2022 results | 1.65 | +0.80 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.9% | -71.8pp | -21.2% | ✗ |
+| 2023-05-10 | $48.11 | Devon Q1 2023 results | 1.80 | +0.73 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -24.8% | -64.8pp | -18.2% | ✗ |
+| 2023-05-19 | $49.20 | Devon Q1 2023 results | 1.80 | +0.95 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.1% | -71.5pp | -20.8% | ✗ |
+| 2023-05-26 | $48.07 | Devon Q1 2023 results | 1.80 | +0.95 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.5% | -68.7pp | -19.6% | ✗ |
+| 2023-06-02 | $48.53 | Devon Q1 2023 results | 1.80 | +0.95 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -28.3% | -70.0pp | -21.0% | ✗ |
+| 2023-06-09 | $49.87 | Devon Q1 2023 results | 1.80 | +0.95 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.2% | -69.9pp | -23.7% | ✗ |
+| 2023-06-16 | $49.80 | Devon Q1 2023 results | 1.80 | +0.95 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -24.1% | -64.0pp | -24.1% | ✗ |
+| 2023-06-23 | $47.15 | Devon Q1 2023 results | 1.80 | +0.85 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -23.6% | -65.4pp | -20.2% | ✗ |
+| 2023-06-30 | $48.34 | Devon Q1 2023 results | 1.80 | +0.85 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.6% | -70.1pp | -22.8% | ✗ |
+| 2023-07-07 | $48.85 | Devon Q1 2023 results | 1.80 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.6% | -71.3pp | -24.1% | ✗ |
+| 2023-07-14 | $48.90 | Devon Q1 2023 results | 1.80 | +0.95 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.6% | -67.8pp | -24.6% | ✗ |
+| 2023-07-21 | $52.26 | Devon Q1 2023 results | 1.80 | +0.56 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -32.0% | -74.1pp | -30.1% | ✗ |
+| 2023-07-28 | $53.00 | Devon Q1 2023 results | 1.80 | +0.52 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.7% | -72.1pp | -31.6% | ✗ |
+| 2023-08-03 | $50.83 | Devon Q2 2023 results | 1.50 | +0.21 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.5% | -72.1pp | -29.1% | ✗ |
+| 2023-08-11 | $50.41 | Devon Q2 2023 results | 1.50 | +0.23 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -28.5% | -74.3pp | -28.9% | ✗ |
+| 2023-08-18 | $49.99 | Devon Q2 2023 results | 1.50 | +0.24 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.5% | -77.1pp | -28.8% | ✗ |
+| 2023-08-25 | $50.43 | Devon Q2 2023 results | 1.50 | +0.22 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.7% | -72.0pp | -29.8% | ✗ |
+| 2023-09-01 | $52.92 | Devon Q2 2023 results | 1.50 | -0.01 | 0.02x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -25.8% | -71.8pp | -33.5% | ✗ |
+| 2023-09-08 | $52.66 | Devon Q2 2023 results | 1.50 | +0.00 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -28.4% | -77.2pp | -33.3% | ✗ |
+| 2023-09-15 | $49.68 | Devon Q2 2023 results | 1.50 | +0.26 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.1% | -78.0pp | -29.6% | ✗ |
+| 2023-09-22 | $46.59 | Devon Q2 2023 results | 1.50 | +0.37 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -21.3% | -79.6pp | -25.2% | ✗ |
+| 2023-09-29 | $47.70 | Devon Q2 2023 results | 1.50 | +0.33 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -19.4% | -78.0pp | -27.1% | ✗ |
+| 2023-10-06 | $43.70 | Devon Q2 2023 results | 1.50 | +0.65 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.4% | -73.1pp | -20.7% | ✗ |
+| 2023-10-13 | $48.39 | Devon Q2 2023 results | 1.50 | +0.30 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -25.3% | -82.3pp | -28.7% | ✗ |
+| 2023-10-20 | $48.32 | Devon Q2 2023 results | 1.50 | +0.30 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.8% | -90.6pp | -29.0% | ✗ |
+| 2023-10-27 | $46.77 | Devon Q2 2023 results | 1.50 | +0.35 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -23.3% | -93.6pp | -26.9% | ✗ |
+| 2023-11-03 | $47.34 | Devon Q2 2023 results | 1.50 | +0.33 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -24.5% | -84.9pp | -28.0% | ✗ |
+| 2023-11-09 | $44.14 | Devon Q3 2023 results | 1.65 | +0.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -17.0% | -74.9pp | -23.1% | ✗ |
+| 2023-11-17 | $45.36 | Devon Q3 2023 results | 1.65 | +0.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -16.2% | -67.0pp | -25.3% | ✗ |
+| 2023-11-24 | $45.35 | Devon Q3 2023 results | 1.65 | +0.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.3% | -64.3pp | -25.5% | ✗ |
+| 2023-12-01 | $45.17 | Devon Q3 2023 results | 1.65 | +0.58 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -9.7% | -61.0pp | -25.2% | ✗ |
+| 2023-12-08 | $44.09 | Devon Q3 2023 results | 1.65 | +0.58 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.1% | -59.8pp | -23.3% | ✗ |
+| 2023-12-15 | $44.87 | Devon Q3 2023 results | 1.65 | +0.58 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.0% | -61.7pp | -24.5% | ✗ |
+| 2023-12-22 | $45.81 | Devon Q3 2023 results | 1.65 | +0.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -15.2% | -62.8pp | -25.9% | ✗ |
+| 2023-12-29 | $45.30 | Devon Q3 2023 results | 1.65 | +0.80 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.8% | -62.5pp | -24.9% | ✗ |
+| 2024-01-05 | $45.94 | Devon Q3 2023 results | 1.65 | +0.53 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -15.2% | -65.2pp | -25.8% | ✗ |
+| 2024-01-12 | $42.77 | Devon Q3 2023 results | 1.65 | +0.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.8% | -59.7pp | -20.2% | ✗ |
+| 2024-01-19 | $40.97 | Devon Q3 2023 results | 1.65 | +0.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.8% | -52.1pp | -16.8% | ✗ |
+| 2024-01-26 | $42.62 | Devon Q3 2023 results | 1.65 | +0.58 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.7% | -48.8pp | -19.9% | ✗ |
+| 2024-02-02 | $41.30 | Devon Q3 2023 results | 1.65 | +0.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.0% | -40.5pp | -17.1% | ✗ |
+| 2024-02-09 | $41.59 | Devon Q3 2023 results | 1.65 | +0.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.3% | -31.0pp | -17.3% | ✗ |
+| 2024-02-16 | $43.46 | Devon Q3 2023 results | 1.65 | +0.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.3% | -31.0pp | -20.5% | ✗ |
+| 2024-02-23 | $43.88 | Devon Q3 2023 results | 1.65 | +0.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.0% | -32.2pp | -20.9% | ✗ |
+| 2024-02-29 | $44.06 | Devon Q4 2023 results | 1.65 | -0.78 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.3% | -33.6pp | -21.0% | ✓ |
+| 2024-03-08 | $46.16 | Devon Q4 2023 results | 1.65 | -0.95 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -32.6pp | -24.1% | ✓ |
+| 2024-03-15 | $47.62 | Devon Q4 2023 results | 1.65 | -1.18 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.8% | -30.6pp | -26.0% | ✓ |
+| 2024-03-22 | $48.37 | Devon Q4 2023 results | 1.65 | -1.27 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.2% | -22.1pp | -26.6% | ✓ |
+| 2024-03-28 | $50.18 | Devon Q4 2023 results | 1.65 | -1.57 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -15.8pp | -28.7% | ✓ |
+| 2024-04-05 | $53.27 | Devon Q4 2023 results | 1.65 | -1.83 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.9% | -32.3pp | -32.4% | ✓ |
+| 2024-04-12 | $53.42 | Devon Q4 2023 results | 1.65 | -1.86 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.4% | -42.3pp | -31.9% | ✓ |
+| 2024-04-19 | $51.83 | Devon Q4 2023 results | 1.65 | -1.71 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -56.8pp | -29.2% | ✓ |
+| 2024-04-26 | $52.71 | Devon Q4 2023 results | 1.65 | -1.79 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.9% | -48.2pp | -29.8% | ✓ |
+| 2024-05-03 | $50.54 | Devon Q1 2024 results | 1.85 | -1.41 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -39.4pp | -26.0% | ✓ |
+| 2024-05-10 | $50.12 | Devon Q1 2024 results | 1.85 | -1.36 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.6% | -49.0pp | -24.7% | ✓ |
+| 2024-05-17 | $49.62 | Devon Q1 2024 results | 1.85 | -1.30 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -38.2pp | -23.4% | ✓ |
+| 2024-05-24 | $48.15 | Devon Q1 2024 results | 1.85 | -1.03 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.7% | -40.9pp | -20.4% | ✓ |
+| 2024-05-31 | $49.08 | Devon Q1 2024 results | 1.85 | -1.24 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -51.1pp | -21.4% | ✓ |
+| 2024-06-07 | $46.79 | Devon Q1 2024 results | 1.85 | -0.82 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.6% | -41.5pp | -17.0% | ✓ |
+| 2024-06-14 | $45.56 | Devon Q1 2024 results | 1.85 | -0.66 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +3.5% | -35.8pp | -14.3% | ✓ |
+| 2024-06-21 | $45.82 | Devon Q1 2024 results | 1.85 | -0.68 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -3.3% | -43.2pp | -14.5% | ✓ |
+| 2024-06-28 | $47.40 | Devon Q1 2024 results | 1.85 | -0.92 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.4% | -43.0pp | -16.9% | ✓ |
+| 2024-07-05 | $47.03 | Devon Q1 2024 results | 1.85 | -0.86 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.3% | -46.2pp | -15.9% | ✓ |
+| 2024-07-12 | $46.48 | Devon Q1 2024 results | 1.85 | -0.76 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.5% | -41.9pp | -14.6% | ✓ |
+| 2024-07-19 | $47.74 | Devon Q1 2024 results | 1.85 | -0.97 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.6% | -41.7pp | -16.4% | ✓ |
+| 2024-07-26 | $46.34 | Devon Q1 2024 results | 1.85 | -0.74 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.9% | -36.5pp | -13.4% | ✓ |
+| 2024-08-02 | $42.79 | Devon Q1 2024 results | 1.85 | -0.46 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +10.6% | -32.4pp | -5.7% | ✗ |
+| 2024-08-08 | $45.11 | Devon Q2 2024 results | 2.50 | +0.22 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.1% | -48.4pp | -10.1% | ✗ |
+| 2024-08-16 | $45.09 | Devon Q2 2024 results | 2.50 | +0.22 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.5% | -36.2pp | -9.5% | ✗ |
+| 2024-08-23 | $44.70 | Devon Q2 2024 results | 2.50 | +0.25 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.7% | -24.1pp | -8.1% | ✗ |
+| 2024-08-30 | $44.78 | Devon Q2 2024 results | 2.50 | +0.24 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.6% | -28.5pp | -7.7% | ✗ |
+| 2024-09-06 | $41.34 | Devon Q2 2024 results | 2.50 | +0.50 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +21.5% | -23.7pp | +0.5% | ✗ |
+| 2024-09-13 | $39.45 | Devon Q2 2024 results | 2.50 | +0.66 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.7% | -6.9pp | +6.0% | ✗ |
+| 2024-09-20 | $40.79 | Devon Q2 2024 results | 2.50 | +0.55 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.2% | -12.4pp | +3.3% | ✗ |
+| 2024-09-27 | $38.96 | Devon Q2 2024 results | 2.50 | +0.70 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.1% | -11.5pp | +8.7% | ✗ |
+| 2024-10-04 | $42.42 | Devon Q2 2024 results | 2.50 | +0.31 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.2% | -19.7pp | +0.4% | ✗ |
+| 2024-10-11 | $42.96 | Devon Q2 2024 results | 2.50 | +0.27 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.1% | -19.8pp | -0.2% | ✗ |
+| 2024-10-18 | $40.66 | Devon Q2 2024 results | 2.50 | +0.54 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +29.8% | -3.3pp | +6.3% | ✗ |
+| 2024-10-25 | $39.19 | Devon Q2 2024 results | 2.50 | +0.68 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.4% | +2.6pp | +11.2% | ✓ |
+| 2024-11-01 | $38.32 | Devon Q2 2024 results | 2.50 | +0.73 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.5% | +6.5pp | +14.7% | ✓ |
+| 2024-11-07 | $38.89 | Devon Q3 2024 results | 2.05 | +0.06 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.8% | -12.1pp | +13.7% | ✓ |
+| 2024-11-15 | $38.47 | Devon Q3 2024 results | 2.05 | +0.09 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +26.4% | -4.9pp | +15.4% | ✗ |
+| 2024-11-22 | $39.45 | Devon Q3 2024 results | 2.05 | +0.02 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.5% | -7.8pp | +12.9% | ✓ |
+| 2024-11-29 | $37.95 | Devon Q3 2024 results | 2.05 | +0.12 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +18.3% | -5.0pp | +17.6% | ✗ |
+| 2024-12-06 | $34.99 | Devon Q3 2024 results | 2.05 | +0.30 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.5% | +8.2pp | +28.0% | ✓ |
+| 2024-12-13 | $33.88 | Devon Q3 2024 results | 2.05 | +0.37 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | +7.0pp | +32.5% | ✓ |
+| 2024-12-20 | $30.77 | Devon Q3 2024 results | 2.05 | +0.57 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.0% | +14.4pp | +46.1% | ✓ |
+| 2024-12-27 | $31.20 | Devon Q3 2024 results | 2.05 | +0.54 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +44.5% | - |
+| 2025-01-03 | $33.93 | Devon Q3 2024 results | 2.05 | +0.37 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +33.3% | - |
+| 2025-01-10 | $35.99 | Devon Q3 2024 results | 2.05 | +0.24 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +26.2% | - |
+| 2025-01-17 | $37.95 | Devon Q3 2024 results | 2.05 | +0.10 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +20.2% | - |
+| 2025-01-24 | $35.96 | Devon Q3 2024 results | 2.05 | +0.22 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +27.2% | - |
+| 2025-01-31 | $34.10 | Devon Q3 2024 results | 2.05 | +0.34 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +34.6% | - |
+| 2025-02-07 | $33.15 | Devon Q3 2024 results | 2.05 | +0.40 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +38.7% | - |
+| 2025-02-14 | $34.64 | Devon Q3 2024 results | 2.05 | +0.30 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +32.8% | - |
+| 2025-02-20 | $38.55 | Devon Q4 2024 results | 2.25 | -0.94 | 4.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.4% | - |
+| 2025-02-28 | $36.22 | Devon Q4 2024 results | 2.25 | -0.62 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +27.3% | - |
+| 2025-03-07 | $34.71 | Devon Q4 2024 results | 2.25 | -0.45 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.0% | - |
+| 2025-03-14 | $34.55 | Devon Q4 2024 results | 2.25 | -0.43 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.7% | - |
+| 2025-03-21 | $36.15 | Devon Q4 2024 results | 2.25 | -0.62 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +27.6% | - |
+| 2025-03-28 | $36.76 | Devon Q4 2024 results | 2.25 | -0.69 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.2% | - |
+| 2025-04-04 | $29.31 | Devon Q4 2024 results | 2.25 | +0.20 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +56.7% | - |
+| 2025-04-11 | $28.23 | Devon Q4 2024 results | 2.25 | +0.31 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +62.4% | - |
+| 2025-04-17 | $30.31 | Devon Q4 2024 results | 2.25 | +0.09 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +51.3% | - |
+| 2025-04-25 | $31.35 | Devon Q4 2024 results | 2.25 | -0.03 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +46.2% | - |
+| 2025-05-02 | $31.44 | Devon Q4 2024 results | 2.25 | -0.04 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +45.4% | - |
+| 2025-05-08 | $31.93 | Devon Q1 2025 results | 2.40 | +0.76 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.9% | - |
+| 2025-05-16 | $33.26 | Devon Q1 2025 results | 2.40 | +0.68 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.0% | - |
+| 2025-05-23 | $31.16 | Devon Q1 2025 results | 2.40 | +0.91 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +45.9% | - |
+| 2025-05-30 | $30.26 | Devon Q1 2025 results | 2.40 | +0.97 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.4% | - |
+| 2025-06-06 | $32.29 | Devon Q1 2025 results | 2.40 | +0.73 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.9% | - |
+| 2025-06-13 | $35.11 | Devon Q1 2025 results | 2.40 | +0.51 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +29.6% | - |
+| 2025-06-20 | $34.29 | Devon Q1 2025 results | 2.40 | +0.60 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +33.0% | - |
+| 2025-06-27 | $32.25 | Devon Q1 2025 results | 2.40 | +0.73 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.7% | - |
+| 2025-07-03 | $33.23 | Devon Q1 2025 results | 2.40 | +0.68 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +38.0% | - |
+| 2025-07-11 | $33.97 | Devon Q1 2025 results | 2.40 | +0.62 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +35.5% | - |
+| 2025-07-18 | $32.85 | Devon Q1 2025 results | 2.40 | +0.70 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.5% | - |
+| 2025-07-25 | $32.94 | Devon Q1 2025 results | 2.40 | +0.69 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.3% | - |
+| 2025-08-01 | $32.14 | Devon Q1 2025 results | 2.40 | +0.74 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +44.2% | - |
+| 2025-08-07 | $32.39 | Devon Q2 2025 results | 2.55 | +0.18 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +43.6% | - |
+| 2025-08-15 | $33.69 | Devon Q2 2025 results | 2.55 | +0.01 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +38.2% | - |
+| 2025-08-22 | $35.16 | Devon Q2 2025 results | 2.55 | -0.22 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +32.1% | - |
+| 2025-08-29 | $36.10 | Devon Q2 2025 results | 2.55 | -0.34 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +28.6% | - |
+| 2025-09-05 | $34.76 | Devon Q2 2025 results | 2.55 | -0.17 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.1% | - |
+| 2025-09-12 | $34.77 | Devon Q2 2025 results | 2.55 | -0.17 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +32.5% | - |
+| 2025-09-19 | $33.96 | Devon Q2 2025 results | 2.55 | -0.03 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +34.9% | - |
+| 2025-09-26 | $36.99 | Devon Q2 2025 results | 2.55 | -0.44 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +23.5% | - |
+| 2025-10-03 | $34.56 | Devon Q2 2025 results | 2.55 | -0.14 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +31.8% | - |
+| 2025-10-10 | $32.50 | Devon Q2 2025 results | 2.55 | +0.18 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +39.4% | - |
+| 2025-10-17 | $31.74 | Devon Q2 2025 results | 2.55 | +0.37 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +41.1% | - |
+| 2025-10-24 | $32.97 | Devon Q2 2025 results | 2.55 | +0.11 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +33.8% | - |
+| 2025-10-31 | $32.49 | Devon Q2 2025 results | 2.55 | +0.18 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +32.5% | - |
+| 2025-11-07 | $33.70 | Devon Q3 2025 results | 2.05 | -0.65 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +26.7% | - |
+| 2025-11-14 | $35.84 | Devon Q3 2025 results | 2.05 | -0.94 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +18.0% | - |
+| 2025-11-21 | $35.65 | Devon Q3 2025 results | 2.05 | -0.91 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +18.4% | - |
+| 2025-11-28 | $37.06 | Devon Q3 2025 results | 2.05 | -1.05 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.1% | - |
+| 2025-12-05 | $37.47 | Devon Q3 2025 results | 2.05 | -1.10 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.7% | - |
+| 2025-12-12 | $37.52 | Devon Q3 2025 results | 2.05 | -1.11 | 4.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.6% | - |
+| 2025-12-19 | $35.84 | Devon Q3 2025 results | 2.05 | -0.94 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +17.4% | - |
+| 2025-12-26 | $35.67 | Devon Q3 2025 results | 2.05 | -0.93 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-02 | $37.87 | Devon Q3 2025 results | 2.05 | -1.04 | 4.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $35.76 | Devon Q3 2025 results | 2.05 | -0.84 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $36.20 | Devon Q3 2025 results | 2.05 | -0.88 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $38.64 | Devon Q3 2025 results | 2.05 | -1.20 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $40.21 | Devon Q3 2025 results | 2.05 | -1.33 | 8.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $43.81 | Devon Q3 2025 results | 2.05 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $44.66 | Devon Q3 2025 results | 2.05 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-19 | $44.66 | Devon Q4 2025 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $43.53 | Devon Q4 2025 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $44.48 | Devon Q4 2025 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $46.25 | Devon Q4 2025 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $48.66 | Devon Q4 2025 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $52.07 | Devon Q4 2025 results | 2.05 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $49.49 | Devon Q4 2025 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $47.79 | Devon Q4 2025 results | 2.05 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $44.23 | Devon Q4 2025 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $47.94 | Devon Q4 2025 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $50.56 | Devon Q4 2025 results | 2.05 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-07 | $45.31 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $49.49 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $47.22 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $44.49 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $44.28 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $45.31 | Devon Q1 2026 results | 2.05 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $42.12 | Devon Q1 2026 results | 2.05 | -1.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $42.21 | Devon Q1 2026 results | 2.05 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $40.47 | Devon Q1 2026 results | 2.05 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $42.23 | Devon Q1 2026 results | 2.05 | -1.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $43.83 | Devon Q1 2026 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $45.04 | Devon Q1 2026 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $45.13 | Devon Q1 2026 results | 2.05 | -1.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-06 | $43.11 | Devon Q2 2026 results | 3.40 | +1.87 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $45.85 | Devon Q2 2026 results | 3.40 | +1.83 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $49.10 | Devon Q2 2026 results | 3.40 | +1.78 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $47.35 | Devon Q2 2026 results | 3.40 | +1.81 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $48.06 | Devon Q2 2026 results | 3.40 | +1.80 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $50.23 | Devon Q2 2026 results | 3.40 | +1.66 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-09-18 | $48.61 | Devon Q2 2026 results | 3.40 | +1.79 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $47.05 | Devon Q2 2026 results | 3.40 | +1.82 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $47.65 | Devon Q2 2026 results | 3.40 | +1.81 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $48.26 | Devon Q2 2026 results | 3.40 | +1.80 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $50.73 | Devon Q2 2026 results | 3.40 | +1.66 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-23 | $51.39 | Devon Q2 2026 results | 3.40 | +1.65 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-30 | $52.15 | Devon Q2 2026 results | 3.40 | +1.64 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-06 | $42.21 | Devon Q3 2026 results | 2.80 | +1.18 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $46.58 | Devon Q3 2026 results | 2.80 | +1.08 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $41.54 | Devon Q3 2026 results | 2.80 | +1.21 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $42.84 | Devon Q3 2026 results | 2.80 | +1.16 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $43.59 | Devon Q3 2026 results | 2.80 | +1.15 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $40.91 | Devon Q3 2026 results | 2.80 | +1.23 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $40.93 | Devon Q3 2026 results | 2.80 | +1.23 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |

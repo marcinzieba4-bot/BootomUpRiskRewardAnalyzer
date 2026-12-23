@@ -1,6 +1,6 @@
 # DVN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31 (the 209 of 2010-2013, the 209 of 2014-2017 and the 209 of 2018-2021 have their own parts at the end), all Devon Energy Corporation (NYSE: DVN).
+Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31 (the 209 of 2010-2013, the 209 of 2014-2017 the 209 of 2018-2021 and the 259 of 2022-2026 have their own parts at the end), all Devon Energy Corporation (NYSE: DVN).
 They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
 point-in-time build, validation outputs, README section and firewall result were committed and pushed (`190976c4b2`), on 2026-12-23.
 The tables come from `retro/generators/dvn/findings_tables.py`. Weekly dates overlap: 105 rows are about one price cycle, not 105 tests.
@@ -305,3 +305,71 @@ Reading it (hypotheses):
 | latest print Q1 2021 (2021-05-06 to 2021-07-30) | 13 | +110.1% | +77.7% to +136.5% | 13 | 13 | +128.7% | 13 |
 | latest print Q2 2021 (2021-08-05 to 2021-10-29) | 13 | +92.8% | +30.0% to +126.1% | 12 | 13 | +91.0% | 13 |
 | latest print Q3 2021 (2021-11-04 to 2021-12-31) | 9 | +27.6% | +18.3% to +35.0% | 1 | 9 | +24.7% | 8 |
+
+## 2022-2026 (259 dates, added on 2026-12-23; hindsight)
+
+The 259 weekly dates from 2022-01-07 to 2026-12-18, scored only after their point-in-time build, validation outputs, README part and firewall result were committed and pushed
+(`0928575a78`). Labels and hypotheses, never inputs. The 155 dates to 2024-12-20 have a 2-year horizon; the 104 after them have none yet, and 52 of those have a 1-year one. The 155 overlapping weeks are one slide from the oil-price
+peak of 2022, not 155 tests.
+
+- **The 2-year call held on 30 of 155 dates:** CHEAP on 6 of 90, FAIR on 2 of 43, RICH on 22 of 22.
+- **No date to 2024-02-23 cleared the 15%/yr hurdle:** 101 of 112 lost money (median -24.1%, dividends in). Three of the 43 dates after it cleared, all from October 2024 on.
+- **CHEAP lost money on 67 of 90 dates** (median -15.2%). RICH, all in 2024, was right because the stock went nowhere (median -0.6%) while SPY gained.
+- **Peak earnings made the clearest false signal.** On FY22's $9.12 the stock stood at 4.5-6.2x and was CHEAP on 53 of 54 dates; 50 of the 54 lost money (median -24.3%). FY23 then earned $5.84.
+- **A price at or below the BEAR scenario was no floor:** the 30 dates with a Ratio B of zero or less returned -28.3% to +10.3%, and none cleared.
+- **One year on, the order turns.** The 51 dates of 2025 with a 1-year return were good whatever the class: medians of +34.1% on 20 CHEAP dates, +63.4% on 9 FAIR and +34.0% on 22 RICH, all 22 of which beat SPY.
+
+Reading it (hypotheses):
+- **The low multiple of a peak year is a warning, not a discount.** The method compares the price with the last full year. From August 2023 the latest quarters showed revenue falling 29% to 39%, BASE fell with them to -43.8% a year, and the class stayed CHEAP
+  because BULL took the growth from FY21 to FY22, +117.7% a year, from two years only.
+- **A rate between two years should not carry a BULL case.** The bounds rule lets it. A test on other tickers with one or two usable years would show whether this is general.
+- **The mirror of 2018-2021:** there an old high year made the stock CHEAP at $45 and at $6; here a fresh peak did, at $41 to $57. In both the anchor was above what Devon went on to earn.
+- **For use today:** the CHEAP and BUY of August to December 2026 rest on revenue growth that Coterra's consolidation brought, while the shares paid for it are in no input of BASE. On revenue a share the same dates are RICH. Until FY2026 is
+  reported, check earnings and free cash flow a share on the new count of about 1,146 million before using that class. This is one ticker; test it on other mergers paid in shares.
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-09-23) | 19 | -2.6% | -19.3% to +10.4% | 0 | 1 | -12.7% | 1 |
+| class FAIR, legacy tier BUY (2022-03-04 to 2022-12-30) | 32 | -28.0% | -43.5% to -2.3% | 0 | 0 | -30.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-11-11 to 2022-11-11) | 1 | -38.1% | -38.1% to -38.1% | 0 | 0 | -37.0% | 0 |
+| FY21E $5.10 (FY11's) (2022-01-07 to 2022-02-11) | 6 | +0.8% | -8.3% to +10.4% | 0 | 1 | -0.3% | 1 |
+| FY22E $4.19 (FY21's) (2022-02-17 to 2022-12-30) | 46 | -19.3% | -43.5% to +4.1% | 0 | 0 | -25.9% | 0 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-11) | 6 | +0.8% | -8.3% to +10.4% | 0 | 1 | -0.3% | 1 |
+| latest print Q4 2021 (2022-02-17 to 2022-04-29) | 11 | -5.7% | -12.0% to +4.1% | 0 | 0 | -18.6% | 0 |
+| latest print Q1 2022 (2022-05-04 to 2022-07-29) | 13 | -14.3% | -29.2% to +3.6% | 0 | 0 | -24.7% | 0 |
+| latest print Q2 2022 (2022-08-02 to 2022-10-28) | 13 | -29.0% | -42.1% to -18.6% | 0 | 0 | -32.1% | 0 |
+| latest print Q3 2022 (2022-11-03 to 2022-12-30) | 9 | -38.1% | -43.5% to -33.6% | 0 | 0 | -34.2% | 0 |
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 51 | -26.1% | -41.8% to -8.1% | 0 | 0 | -25.0% | 0 |
+| class FAIR, legacy tier BUY (2023-09-01 to 2023-09-01) | 1 | -25.8% | -25.8% to -25.8% | 0 | 0 | -33.5% | 0 |
+| FY22E $4.19 (FY21's) (2023-01-06 to 2023-02-10) | 6 | -37.4% | -39.3% to -34.7% | 0 | 0 | -31.4% | 0 |
+| FY23E $9.12 (FY22's) (2023-02-16 to 2023-12-29) | 46 | -25.6% | -41.8% to -8.1% | 0 | 0 | -24.6% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-10) | 6 | -37.4% | -39.3% to -34.7% | 0 | 0 | -31.4% | 0 |
+| latest print Q4 2022 (2023-02-16 to 2023-05-05) | 12 | -30.1% | -41.8% to -12.8% | 0 | 0 | -21.6% | 0 |
+| latest print Q1 2023 (2023-05-10 to 2023-07-28) | 12 | -26.6% | -32.0% to -23.6% | 0 | 0 | -22.8% | 0 |
+| latest print Q2 2023 (2023-08-03 to 2023-11-03) | 14 | -25.3% | -30.5% to -13.4% | 0 | 0 | -28.8% | 0 |
+| latest print Q3 2023 (2023-11-09 to 2023-12-29) | 8 | -14.3% | -17.0% to -8.1% | 0 | 0 | -24.9% | 0 |
+
+### 2024 (the 51 dates with a 2-year horizon)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-12-20) | 11 | +5.0% | -15.2% to +40.0% | 1 | 3 | -17.3% | 3 |
+| class RICH, legacy tier WATCHLIST (2024-02-29 to 2024-07-26) | 12 | +1.6% | -9.3% to +4.3% | 0 | 0 | -16.4% | 12 |
+| class RICH, legacy tier AVOID (2024-03-22 to 2024-05-31) | 10 | -2.9% | -10.4% to +8.2% | 0 | 0 | -26.6% | 10 |
+| class FAIR, legacy tier WATCHLIST (2024-08-02 to 2024-10-11) | 7 | +10.6% | +0.1% to +17.2% | 0 | 0 | -7.7% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2024-09-06 to 2024-11-29) | 9 | +26.4% | +18.3% to +41.5% | 2 | 2 | +8.7% | 2 |
+| class FAIR, legacy tier ACCUMULATE (2024-11-07 to 2024-11-22) | 2 | +13.8% | +10.5% to +13.8% | 0 | 0 | +13.7% | 2 |
+| FY23E $9.12 (FY22's) (2024-01-05 to 2024-02-23) | 8 | +3.0% | -15.2% to +10.3% | 0 | 0 | -19.9% | 0 |
+| FY24E $5.84 (FY23's) (2024-02-29 to 2024-12-20) | 43 | +5.2% | -10.4% to +41.5% | 3 | 5 | -13.4% | 29 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-23) | 8 | +3.0% | -15.2% to +10.3% | 0 | 0 | -19.9% | 0 |
+| latest print Q4 2023 (2024-02-29 to 2024-04-26) | 9 | +1.6% | -10.4% to +8.2% | 0 | 0 | -28.7% | 9 |
+| latest print Q1 2024 (2024-05-03 to 2024-08-02) | 14 | -0.6% | -9.3% to +10.6% | 0 | 0 | -16.4% | 13 |
+| latest print Q2 2024 (2024-08-08 to 2024-11-01) | 13 | +21.5% | +0.1% to +41.5% | 2 | 2 | +0.5% | 2 |
+| latest print Q3 2024 (2024-11-07 to 2024-12-20) | 7 | +26.2% | +10.5% to +40.0% | 1 | 3 | +17.6% | 5 |
