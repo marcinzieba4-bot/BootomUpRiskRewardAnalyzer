@@ -100062,6 +100062,8 @@ and a source dated after AS_OF is refused.
 **Extending to 2018 and later.** Add `gen_tdg_2018.py` the same way and move `STOP`. Watch for: the Tax Act of December 2017, first in the Q1 FY18 release (test FY2018 for one-off benefits, the AVGO FY2018 rule); revenue and lease accounting changes; later special dividends, with the one-off
 test on every year and guide; deals large enough to recast the segments; and the themes live from 2020-01-01 (EV first), each refused until it is read. FY2013 and FY2014 leave the ten years with FY2023 and FY2024.
 
+The hindsight results for 2014-2017 are in the same `FINDINGS.md`, in its last part.
+
 <!-- end of TDG -->
 
 ## PH (Parker-Hannifin Corporation): the hundred-and-fifty-fifth ticker, in staging
