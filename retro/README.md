@@ -99864,7 +99864,7 @@ re-validated; nothing but that title changed in any model, report or analysis (5
 - 2001 without its repositioning charge (6 classes, 33 tiers): the rule, on a figure printed in December 2001.
 - The monthly orders kept out of the rules (12 classes), although they turned before the quarters did, in both directions.
 - Underlying rather than reported sales ranges for BASE (6 classes).
-- The operating margin range of May 2009 left standing after August (with May 2008's, 4 classes).
+- The operating margin ranges of February 2008 and May 2009 left standing when a later EPS range came without one (4 classes, all in May and June 2008).
 - The next quarter's range over the year's from November 2009 (0 classes).
 - The sentence quoted from each release, picked by hand, and DURABLE rather than CYCLICAL (display and label only).
 
