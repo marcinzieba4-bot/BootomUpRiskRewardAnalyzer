@@ -6453,6 +6453,30 @@
     "term": "Global Architectural Coatings",
     "first_seen": "2025-01-31",
     "note": "PPG's reporting segment from its Q4 2024 release, 8-K 0000079879-25-000016, accepted 2025-01-30 18:36 ET, after the close (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "CSR Limited",
+    "first_seen": "2024-02-21",
+    "approx": true,
+    "note": "An Australian maker of building materials Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "OVNIVER",
+    "first_seen": "2024-08-15",
+    "approx": true,
+    "note": "A construction-chemicals company Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Lead & Grow",
+    "first_seen": "2025-10-06",
+    "approx": true,
+    "note": "A Saint-Gobain plan (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Xypex",
+    "first_seen": "2026-07-06",
+    "approx": true,
+    "note": "A waterproofing-admixture maker Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
    }
   ]
  }

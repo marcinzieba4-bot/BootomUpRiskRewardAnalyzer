@@ -4769,4 +4769,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and tax. 2018 and 2020 reported EPS is under half the recurring one: kept, on recurring EPS. No dividend from 2020-04-24 to 11-20. EV and CRYPTO do not apply; ECOMMERCE wording changes on 2021-03-19. The text of the 2018 document has a
   broken font map (`q18`). CHEAP 117, FAIR 12, RICH 80; EPS as reported would move 97 classes, a three-year window 45, 2021's growth against 2019 13. 2008 leaves the history on 2019-02-22, 2009 on 2020-02-28.
   Next: the 2021 results of 2022-02-24 (bases H2 2020 and FY2020), the 2021 document (xHTML, AMF D.22-0132), GCP, GENAI and GLP1 readings.
+  2022-2026 (259 dates, 991 in all; `gen_sgo_2022.py` appends, README "SGO 2022-2026"): recurring EPS 2021 €5.37, 2022 €6.47, 2023 €6.40, 2024 €6.96, 2025 €6.69. The 2024 results redefine recurring net income (amortisation of acquired
+  intangibles, acquisition costs and hyperinflation left out): 2023 becomes €6.75 with the 2024 document, 2022 and before are not restated (a seam); H2 2024 stays on the former definition. The 2023 margin range (9% to 11%) is the first objective to fill a field
+  (`margin_pct`), until July 2023; floors do not. Six results or sales releases reached the register late and count from their dateline. Four regions replace the five segments in the 2025 results. ECOMMERCE leaves the watch list on 2024-03-15; GENAI and GLP1 do not
+  apply; CYCLICAL kept on new wording. The annual documents are xHTML at the AMF. CHEAP 118, FAIR 43, RICH 98; EPS as reported would move 74 classes, the floors as margins 36, the former definition 24, 2020 left out of the growth measures 21.
+  XBULL runs at +53.1% a year from 2023-02-24 (2020 to 2022). Last date 2026-12-18: RICH, ACCUMULATE. Next: the 2026 results of 2027-02-18 (after the close), the sale of the Nordic distribution businesses.
 <!-- SGO notes end -->

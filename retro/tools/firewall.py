@@ -144,7 +144,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2010-01-01 IBE          # the IBE series (Iberdrola, S.A.; the CNMV's register; retro/README.md, "IBE"; to 2014-01-01: "IBE 2010-2013"; to 2018-01-01: "IBE 2014-2017"; to 2022-01-01: "IBE 2018-2021"; to 2026-12-12: "IBE 2022-2026")
-    python3 retro/tools/firewall.py 2022-01-01 SGO          # the SGO series (Compagnie de Saint-Gobain, Euronext Paris; retro/README.md, "SGO")
+    python3 retro/tools/firewall.py 2026-12-19 SGO          # the SGO series (Compagnie de Saint-Gobain, Euronext Paris; retro/README.md, "SGO")
     python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2010-01-01 BAS          # the BAS series (BASF, Xetra; retro/README.md, "BAS")
     python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
@@ -2358,11 +2358,11 @@ if TICKER == "SGO":   # (retro/README.md, "SGO") the model test (no gate: every 
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED",
-                                "translation": "PLANTED"})
+                                "translation": "PLANTED", "margin_pct": [90.0, 95.0]})      # a margin range, as in 2023
         for k in ("fine", "rights", "shares", "packaging", "basis", "sika", "cyber", "portfolio", "writedown", "asbestos"):      # shares, packaging from 2010, three from 2014, the last three from 2018
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
-        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # (SGO 2010-2013, 2014-2017, 2018-2021)
+        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):      # (SGO 2010-2013, 2014-2017, 2018-2021, 2022-2026)
             f.setdefault("theme_reads", []).append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED",
                                                     "searched": "PLANTED", "doc": "PLANTED", "quote": "PLANTED", "translation": "PLANTED",
                                                     "offering": "PLANTED"})

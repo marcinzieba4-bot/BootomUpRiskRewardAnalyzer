@@ -15,9 +15,11 @@ import copy
 import io
 import json
 import os
+import pickle
 import shutil
 import sys
 import tempfile
+import types
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
@@ -34,6 +36,7 @@ engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 _chart = B.retro_tool.chart(B.SYMBOL)      # read once: nothing here changes a price
 B.retro_tool.chart = lambda *a, **k: _chart
+B.copy = types.SimpleNamespace(deepcopy=lambda x: pickle.loads(pickle.dumps(x, -1)))      # the same copy, faster (plain JSON data)
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
 
