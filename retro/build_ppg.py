@@ -36,10 +36,17 @@ offer (no distribution, and Yahoo's closes carry no factor for it), out of the p
 chemicals signal is Optical and Specialty Materials alone, and OPTICAL_TEXT puts the engine's wording on it) and out of the history
 from the 8-K of 2013-07-29, a vintage of its own ('chem_label').
 
+2014-2017 (gen_ppg_2014.py) adds: the two-for-one split of 2015-06-15 ('splits'): from that day every per-share figure published before it
+is halved and every share count doubled, in the numbers (build_unp.on_basis) and in the notes (halve_text), and never on an earlier date;
+optical and specialty sales without a figure from the Q1 2014 release ('no_optical': the signal reads n/r and scores BASE, the engine's
+rule, and NO_OPTICAL_TEXT puts its wording on it); the Glass segment discontinued from the Q2 2017 release ('no_glass'); full-year net
+sales a filing recasts between two vintages (2013 on 2014-04-17, 2015 on 2016-09-16: 'history_restatements' without an EPS); the currency
+effect from the release itself where it states one ('doc'); and 'theme_reads' for ECOMMERCE, STREAMING and ENERGY_TRANSITION (out of scope).
+
 Output goes to staging/retrospective/PPG until the series is added to the archive (--out archive/retrospective/PPG).
 
 Usage
-  python3 retro/build_ppg.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_ppg.py --weekly 2008-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PPG/<AS_OF>
 """
 import argparse
@@ -47,6 +54,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -70,7 +78,25 @@ OPTICAL_TEXT = [('("Chemicals & optical sales growth", "% YoY"', '("Optical & sp
                 ("f\"chemicals and optical {_now(L['chem_pct'], '%')};", "f\"optical and specialty {_now(L['chem_pct'], '%')};"),
                 ("demand losses that chemicals and optical sales (", "demand losses that optical and specialty sales ("),
                 ("A coatings, chemicals and glass company with", "A coatings, optical materials and glass company with")]
+# from the first print without an optical and specialty segment (Q1 2014): the signal has no figure, so it reads n/r and scores BASE
+NO_OPTICAL_TEXT = [OPTICAL_TEXT[0], ('"Caustic soda and chlorine prices fall"', '"No segment reports it now: BASE"'),
+                   ("f\"chemicals and optical {_now(L['chem_pct'], '%')};", "f\"optical and specialty {_now(L['chem_pct'], '%')} (no such segment);"),
+                   ("demand losses that chemicals and optical sales ({_now(L['chem_pct'], '%')} now)\n  and the cost base no longer absorb.",
+                    "demand losses that prices\n  and the cost base no longer absorb."),
+                   ("A coatings, chemicals and glass company with", "A coatings and glass company with")]
+NO_GLASS_TEXT = [("A coatings and glass company with", "A coatings company with")]      # after NO_OPTICAL_TEXT, from the Q2 2017 print
 LATER_SPLITS = {"2015-06-15": 2.0}         # Yahoo's splits after every built date: prices are multiplied back to the AS_OF basis
+
+
+def halve_text(text, published, splits, as_of):
+    """A fact's own words on the AS_OF share basis: every per-share amount ($x.xx; sales are in $M or $B) published before a split effective
+    by AS_OF is divided by its ratio, and the note says so. Quotations in cents keep their words."""
+    for s in splits:
+        if published < s["effective"] <= as_of:
+            half = lambda x: f"{float(x) / s['ratio']:.3f}".removesuffix("0")
+            text = re.sub(r"\$\((\d+\.\d\d)\)|\$(\d+\.\d\d)(?![\dMB])", lambda m: f"$({half(m[1])})" if m[1] else f"${half(m[2])}", text) + \
+                f" [per-share amounts published before the {s['ratio']}-for-1 split effective {s['effective']} ({s['source']}), divided by {s['ratio']}]"
+    return text
 
 
 def fiscal_year(day):
@@ -122,14 +148,15 @@ def check_print(p):
     t, t0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1),
             "coat_pct": round((r["coat_m"] / r["coat_prior_m"] - 1) * 100, 1),
-            "chem_pct": round((r["chem_m"] / r["chem_prior_m"] - 1) * 100, 1),
+            "chem_pct": round((r["chem_m"] / r["chem_prior_m"] - 1) * 100, 1) if "chem_m" in r else None,
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": float(r["diluted_shares_m"])}
+    assert ("chem_m" in r) != bool(p.get("no_optical")), (p["quarter"], "a print without an optical segment says so")
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     # the coatings, chemicals and glass segments add to the quarter's net sales, this year and the year before
     for x in ("", "_prior"):
-        assert abs(r[f"coat{x}_m"] + r[f"chem{x}_m"] + r[f"glass{x}_m"] - r[f"rev{x}_m"]) < 1.5, (p["quarter"], "segments")
+        assert abs(r[f"coat{x}_m"] + r.get(f"chem{x}_m", 0.0) + r[f"glass{x}_m"] - r[f"rev{x}_m"]) < 1.5, (p["quarter"], "segments")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -154,6 +181,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # on_basis (the shared split helper) divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it
     # there and None comes back after (the NKE, XOM and JNJ encoding; no year is excluded in PPG
     # 2008-2009, and no split record exists)
+    splits = facts.get("splits", [])
     held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
     facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p
                                  for p in facts["prints"]]}
@@ -163,6 +191,9 @@ def build(as_of, facts, raw, spx, engine, out):
             p["fy_actual"]["eps_normalized"] = None
             assert not any(p["published"] < sp["effective"] <= as_of for sp in facts.get("splits", [])), \
                 (as_of, "a split after an excluded year: decide how its GAAP figure is restated first")
+    for x in facts["history_restatements"] + [g for g in facts["quarter_guides"]]:       # neither passes through on_basis: none in use may span a split
+        assert not (x.get("eps_normalized") or x.get("q_eps")) or not any(
+            x["published"] < sp["effective"] <= as_of and x["published"] > "2015-01-01" for sp in splits), (as_of, x["published"], "a per-share fact spans a split")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -214,6 +245,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
                      **({"revenue_label": a["revenue_label"]} if a.get("revenue_label") else {}))
+            assert not any(p["published"] < sp["effective"] <= as_of for sp in splits), (as_of, p["quarter"], "a restated year spans a split")
             if a.get("restates_eps"):         # a Q4 release that prints the year before restated (2007 with the automotive
                                               # glass business back in): the history takes it until the 10-K (the LMT, SPGI and CB rule)
                 h.update(eps_normalized={**h["eps_normalized"], **a["restates_eps"]},
@@ -252,7 +284,7 @@ def build(as_of, facts, raw, spx, engine, out):
         g_now = round(latest["sales_pct"] - cur[-1]["fx_pct"] + 0.0, 1)
         g_kind = "net sales growth less currency"
         fwd_kind = (f"no sales guide in numbers: {latest['quarter']} net sales {latest['sales_pct']:+.1f}% less the currency effect of "
-                    f"{cur[-1]['fx_pct']:+g} points its 10-Q states ({cur[-1]['source']}: {cur[-1]['note']})")
+                    f"{cur[-1]['fx_pct']:+g} points {cur[-1].get('doc', 'its 10-Q states')} ({cur[-1]['source']}: {cur[-1]['note']})")
     elif words := [x for x in facts.get("fx_words", []) if x["quarter"] == latest["quarter"] and x["published"] <= as_of]:
         g_now, g_kind = latest["sales_pct"], "net sales growth"
         fwd_kind = (f"no sales guide in numbers: {latest['quarter']} net sales growth as reported (its 10-Q gives no figure for the currency "
@@ -274,7 +306,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── dividend: the latest declared rate (each from the first filing that states it) ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
     divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
-    _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    div_pub, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    dividend_note = halve_text(dividend_note, div_pub, splits, as_of)
+    history_note = halve_text(h["normalization"], h["published"], splits, as_of)
+    if h.get("split_note") and h.get("eps_published"):       # a vintage after the split with years last reported before it: name them
+        ys = sorted(y for y, d in h["eps_published"].items() if any(d < sp["effective"] <= as_of for sp in splits))
+        history_note += f"; divided by the split's ratio here: {', '.join(ys)}, each published before it"
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -360,11 +397,16 @@ def build(as_of, facts, raw, spx, engine, out):
                    "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
-    volumes = (f"Segments: {latest['seg_note']}; {latest['eps_note']}" + (f"; {latest['note']}" if latest.get("note") else ""))
+    eps_note = halve_text(latest["eps_note"], latest["published"], splits, as_of)
+    volumes = (f"Segments: {latest['seg_note']}; {eps_note}" + (f"; {latest['note']}" if latest.get("note") else ""))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest segment
     lead = lead_v / sum(v for _, v, _ in groups) * 100
-    if latest.get("optical_only"):
-        for old, new in OPTICAL_TEXT:
+    business_line = h["business_line"] if not latest.get("no_glass") else "coatings and specialty materials"
+    chem_text = "" if h["prev_fy_chem_pct"] is None else f", {h.get('chem_label', 'chemicals and optical')} {pv(h['prev_fy_chem_pct'])}"
+    wording = OPTICAL_TEXT if latest.get("optical_only") else NO_OPTICAL_TEXT + (NO_GLASS_TEXT if latest.get("no_glass") else []) \
+        if latest.get("no_optical") else []
+    if wording:
+        for old, new in wording:
             assert engine.count(old) == 1, old
             engine = engine.replace(old, new)
     R = repr
@@ -372,7 +414,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 PPG Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} ({exchange}: PPG)  ·  {h["business_line"]}
+{company} ({exchange}: PPG)  ·  {business_line}
 Generated by retro/build_ppg.py from retro/facts/PPG.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -414,7 +456,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {history_note}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
@@ -441,7 +483,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}% (coatings {pv(h['prev_fy_coat_pct'])}, {h.get('chem_label', 'chemicals and optical')} {pv(h['prev_fy_chem_pct'])}), {lead_name} {lead:.0f}% of sales; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}% (coatings {pv(h['prev_fy_coat_pct'])}{chem_text}), {lead_name} {lead:.0f}% of sales; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents ${h['cash_b']:.2f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
