@@ -357,6 +357,7 @@ for q, sid, acc in PRINT_SPEC:
             "tax_note": f"FY{fy % 100:02d} effective rate: income tax expense ${tax[2]:,.0f}M / income from continuing operations before income tax expense ${pre[2]:,.0f}M"}
         if fy == 2007:                                    # the same sentence gives 2006 without Lima and without its gains
             P["fy_actual"]["restates"] = {"2006": 8.02}
+            P["fy_actual"]["normalization_note"] += ", so 2006 is $8.02 from this release, without the Lima refinery's earnings"
     PRINTS.append(P)
 
 # the Q3 2009 10-Q holds an accrual the release did not: from its date the quarter takes the 10-Q's figures (the GOOG Q3 2008 encoding)
@@ -475,7 +476,7 @@ for v in (2006, 2007, 2008):
     note = ("diluted EPS from continuing operations, each year from the latest filing that reports it; the company's own figure without its special items replaces it "
             f"where a filing publishes one for the whole year, on the share basis of that filing: {adj}"
             + ("; the 2005 figure still holds the Lima refinery, sold in 2007" if v >= 2007 else "")
-            + "; 1999 to 2002 are GAAP (no filing read gives another figure); no year is excluded"
+            + f"; {'1997 and ' if v == 2006 else ''}1999 to 2002 are GAAP (no filing read gives another figure); no year is excluded"
             + (" (1998 is a GAAP loss of $0.84 on the share basis of the FY1999 10-K)" if v < 2008 else " (1999 is the first of the ten years; 2008 is a GAAP loss of $2.16)"))
     VINTAGES.append({
         "published": pub(K[v]), "source": K[v],

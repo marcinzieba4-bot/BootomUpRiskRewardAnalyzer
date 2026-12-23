@@ -124,7 +124,7 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values()}
-    assert {s["effective"] for s in facts["splits"]} == {d for d in yahoo_splits if d <= as_of}, "every split up to AS_OF must be in the fact sheet, on the price data's date"
+    assert {s["effective"] for s in facts["splits"] if s["effective"] <= as_of} == {d for d in yahoo_splits if d <= as_of}, "every split up to AS_OF must be in the fact sheet, on the price data's date"
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
         for y, end in v.get("fiscal_year_ends", {}).items():

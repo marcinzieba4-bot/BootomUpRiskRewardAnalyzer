@@ -382,7 +382,7 @@
    "fcf_note": "operating cash flow $6,312M less capital expenditures $3,187M and deferred turnaround and catalyst costs $569M",
    "cash_return_text": "$2,020M of common stock purchases and $184M of dividends paid in FY06",
    "business_line": "Refining and Retail",
-   "normalization": "diluted EPS from continuing operations, each year from the latest filing that reports it; the company's own figure without its special items replaces it where a filing publishes one for the whole year, on the share basis of that filing: 1998 $1.14 (FY1999 10-K, before inventory write-downs of $1.98 a share); 2003 $5.14 (Q4 2003 release); 2004 $6.66 (Q4 2004 release); 2005 $6.76 (Q4 2006 release); 2006 $8.30 (Q4 2006 release); 1999 to 2002 are GAAP (no filing read gives another figure); no year is excluded (1998 is a GAAP loss of $0.84 on the share basis of the FY1999 10-K)",
+   "normalization": "diluted EPS from continuing operations, each year from the latest filing that reports it; the company's own figure without its special items replaces it where a filing publishes one for the whole year, on the share basis of that filing: 1998 $1.14 (FY1999 10-K, before inventory write-downs of $1.98 a share); 2003 $5.14 (Q4 2003 release); 2004 $6.66 (Q4 2004 release); 2005 $6.76 (Q4 2006 release); 2006 $8.30 (Q4 2006 release); 1997 and 1999 to 2002 are GAAP (no filing read gives another figure); no year is excluded (1998 is a GAAP loss of $0.84 on the share basis of the FY1999 10-K)",
    "groups": [
     [
      "Refining",
@@ -845,7 +845,7 @@
     "eps_normalized": 7.79,
     "revenue_usd_b": 95.327,
     "diluted_shares_m": 579.0,
-    "normalization_note": "FY07 $7.79, $7.72 at GAAP (Q4 2007 release: 'Excluding the special items discussed in Notes (4), (5) and (6) in the attached financial tables, income from continuing operations for 2007 was $4.5 billion or $7.79 per share versus income from continuing operations of $5.1 billion or $8.02 per share for 2006.')",
+    "normalization_note": "FY07 $7.79, $7.72 at GAAP (Q4 2007 release: 'Excluding the special items discussed in Notes (4), (5) and (6) in the attached financial tables, income from continuing operations for 2007 was $4.5 billion or $7.79 per share versus income from continuing operations of $5.1 billion or $8.02 per share for 2006.'), so 2006 is $8.02 from this release, without the Lima refinery's earnings",
     "pretax_margin": 7.06,
     "pretax_margin_note": "FY07 income from continuing operations before income tax expense $6,726M / operating revenues $95,327M (Q4 2007 release)",
     "sales_growth": 8.8,

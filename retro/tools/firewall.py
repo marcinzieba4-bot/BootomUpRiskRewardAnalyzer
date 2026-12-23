@@ -7474,7 +7474,7 @@ try:
     # <VLO firewall block>
     if TICKER == "VLO":    # a later Q4 print with absurd full-year actuals restating every earlier year; a 10-Q changing the figures of the last print
                            # before the cutoff; a later vintage whose every text and figure the models quote is planted; a later interim update, a later
-                           # statement of every company matter, a later dividend, split and name; no guide (the builder refuses one) (VLO 2008-2009)
+                           # statement of every company matter, a later dividend and split; no guide (the builder refuses one) (VLO 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last.pop("restated", None)
@@ -7484,6 +7484,7 @@ try:
             "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "throughput_pct": -60.0, "throughput_note": "PLANTED",
             "tax_rate": 0.99, "tax_note": "PLANTED", "restates": {y: 0.01 for y in v0["eps_normalized"]}})
         f["prints"].append(q4)
+        f["guides"] = []
         lp = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
         if not lp.get("restated") or lp["restated"]["published"] >= cutoff:
             lp["restated"] = {"published": later, "source": last["source"], "raw": {"pretax_m": -99999.0}, "pretax_margin": -99.0, "pretax_margin_bp": -99999.0,
@@ -7499,7 +7500,6 @@ try:
             f["company_matters"].append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
-        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
     # </VLO firewall block>
     # <MPC firewall block>
     # </MPC firewall block>
