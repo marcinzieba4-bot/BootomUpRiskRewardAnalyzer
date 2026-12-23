@@ -19,6 +19,7 @@ The method r2 inputs map as follows (retro/README.md, "OR"):
 
   python3 retro/build_or.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_or.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_or.py --weekly 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
 """
 import argparse
@@ -50,7 +51,10 @@ GUIDE_OPTIONAL = {"sales_lfl_pct",    # the year's like-for-like sales objective
                   "eps_words", "eps_translation"}      # the EPS objective of the same document: shown, never a field
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback")      # 'ysl': what acquisitions add to sales; the rest from 2010
+NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback",      # 'ysl': what acquisitions add to sales; the rest from 2010
+              "nestle", "inneov", "antitrust")      # from 2014
+THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
+                "ENERGY_TRANSITION": "oil, gas and coal"}      # what each live theme displaces: none sells cosmetics
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -107,7 +111,7 @@ def check_print(p):
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the yearly high, low and last price the document de référence prints."""
     pb = facts["price_basis"]
-    more = [facts["price_basis_2010_2013"]] if "price_basis_2010_2013" in facts else []      # (OR 2010-2013)
+    more = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017") if k in facts]
     of = lambda y: sorted(d for d in px if d[:4] == y)
     for y, x in [*pb["years"].items(), *(i for m in more for i in m["years"].items())]:
         if facts["sources"][x["source"]]["published"] <= as_of:
@@ -256,13 +260,15 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Consumers trading down and retailers cutting stocks drive the decline;\n  the bear needs new products and the new markets to stop covering it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    # (OR 2010-2013) CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
-    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
-    assert all(k == "OFFSHORE" or (k == "CLOUD" and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+    # CLOUD (live 2012-10-30), ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015) are read on the words of the document de référence in force
+    # (OR 2010-2013, OR 2014-2017): the latest reading public with the vintage, since a recast vintage brings no document of its own
+    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] <= h["published"]}
+    assert all(k == "OFFSHORE" or (k in THEME_SCOPES and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "OFFSHORE is scoped to IT services"
-    if any(k == "CLOUD" for _, k, _ in live):
-        scoped += f" and CLOUD to on-premise hardware, storage and databases; {reads['CLOUD']['text']}"
+    named = [k for _, k, _ in live if k != "OFFSHORE"]
+    for i, k in enumerate(named):
+        scoped += f"{' and' if len(named) == 1 else ';'} {k} to {THEME_SCOPES[k]}{';' if len(named) == 1 else ':'} {reads[k]['text']}"
     why = ("hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; " + h["why"]
            + f"; no disruption theme in the registry is live for a cosmetics company on this date ({scoped}), so the watch list is empty")
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
