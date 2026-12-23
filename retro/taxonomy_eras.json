@@ -1564,6 +1564,30 @@
     "note": "the company's 2022-2025 performance program; first in a Royal Caribbean filing in its Q3 2022 earnings 8-K (accepted 2022-11-03 08:24 ET, before the open)"
    },
    {
+    "term": "Prime Instant Video",
+    "first_seen": "2011-04-26",
+    "approx": true,
+    "note": "the video streaming service (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001193125-11-109578; not read beyond the search result"
+   },
+   {
+    "term": "Fire Phone",
+    "first_seen": "2014-07-24",
+    "approx": true,
+    "note": "the smartphone (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-14-000023; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Echo",
+    "first_seen": "2015-04-23",
+    "approx": true,
+    "note": "the voice-controlled speaker (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-15-000036; not read beyond the search result"
+   },
+   {
+    "term": "Prime Day",
+    "first_seen": "2015-07-23",
+    "approx": true,
+    "note": "the July sales event (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-15-000085; not read beyond the search result"
+   },
+   {
     "term": "Celebrity River Cruises",
     "first_seen": "2025-01-28",
     "note": "Celebrity's river-cruise brand; first in a Royal Caribbean filing in its Q4 2024 earnings 8-K (accepted 2025-01-28 06:33 ET, before the open)"

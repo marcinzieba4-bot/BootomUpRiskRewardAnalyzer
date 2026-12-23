@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMZN",
+ "company": "Amazon.com, Inc.",
+ "as_of": "2008-03-14",
+ "price_date": "2008-03-14",
+ "price": 68.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online retail signals with Amazon.com's rule-T thresholds; the P/E window from FY2004",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amazon.com, a Fortune 500 company, opened its virtual doors on the World Wide Web in July 1995.' 'We offer Earth’s Biggest Selection and seek to be Earth’s most customer-centric company for three primary customer sets: consumer customers, seller customers and developer customers.' 'Our market segments are rapidly evolving and intensely competitive.' 'Increased competition may reduce our sales and profits.' (FY2007 10-K); no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Amazon.com, a Fortune 500 company, opened its virtual doors on the World Wide Web in July 1995.' 'We offer Earth’s Biggest Selection and seek to be Earth’s most customer-centric company for three primary customer sets: consumer customers, seller customers and developer customers.' 'Our market segments are rapidly evolving and intensely competitive.' 'Increased competition may reduce our sales and profits.' (FY2007 10-K); no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.71x; +52% to EPP floor; model-vs-market gap +0.64; conservative 2yr +61%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.71,
+  "ratio_b_fmt": "0.71x",
+  "epp": 44.8,
+  "epp_gap_pct": 52.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.195,
+  "adj_composite": 2.445,
+  "market_composite": 1.8,
+  "adj_gap": 0.64,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 61.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.35,
+    "pe": 29.7,
+    "price": 10.39,
+    "desc": "EPS -43.9%/yr (worst year FY04-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.02,
+    "pe": 56.1,
+    "price": 113.32,
+    "desc": "EPS +34.4%/yr (Q1 2008 guide YoY + margin + buyback); P/E at its 4.2-yr median"
+   },
+   "BULL": {
+    "eps": 2.02,
+    "pe": 74.0,
+    "price": 149.48,
+    "desc": "EPS +34.4%/yr (FY04-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.02,
+    "pe": 83.2,
+    "price": 168.06,
+    "desc": "EPS +34.4%/yr (best 2-yr run FY04-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 61.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 41.7,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 52.3,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 61.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "AMZN (retrospective, 2008-03-14) ◉ BUY — Ratio B 0.71x (84.8% downside to Bear $10.39 / +119.1% upside to Bull $149.48) | Adj composite 2.44 vs market 1.80: gap +0.64 [UNDERVALUED] | +52% above the EPP floor $44.80 (40x FY08E $1.12) | Conservative 2-yr case: +61.1% total (+30.6%/yr) | At 60.9x FY08E the 15% hurdle price $90.22 sits at or below the BASE case; revenue +42.3% YoY in Q4 2007, forward revenues +31-37.6% (Q1 2008 net sales guide (Q4 2007 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMZ11",
+   "published": "2008-02-11",
+   "filed": "accepted 2008-02-08 21:43 ET, after the close: counts from 2008-02-11",
+   "title": "Amazon.com FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312508024707/0001193125-08-024707.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "AMZ7",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-25 17:25 ET, after the close: counts from 2004-02-26",
+   "title": "Amazon.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312504029488/0001193125-04-029488.txt",
+   "supports": "rule T: annual figures of 1997-2006; FY2003's currency gain on intercompany balances"
+  },
+  {
+   "id": "AMZ8",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 06:20 ET, before the open",
+   "title": "Amazon.com FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312505047032/0001193125-05-047032.txt",
+   "supports": "rule T: annual figures of 1997-2006; FY2004's income tax benefit"
+  },
+  {
+   "id": "AMZ25",
+   "published": "2008-01-31",
+   "filed": "accepted 2008-01-30 16:07 ET, after the close: counts from 2008-01-31",
+   "title": "Amazon.com Q4 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312508015472/0001193125-08-015472.txt",
+   "supports": "Q4 2007 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ24",
+   "published": "2007-10-24",
+   "filed": "accepted 2007-10-23 16:18 ET, after the close: counts from 2007-10-24",
+   "title": "Amazon.com Q3 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312507223857/0001193125-07-223857.txt",
+   "supports": "Q3 2007 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ22",
+   "published": "2007-04-25",
+   "filed": "accepted 2007-04-24 16:11 ET, after the close: counts from 2007-04-25",
+   "title": "Amazon.com Q1 2007 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312507088806/0001193125-07-088806.txt",
+   "supports": "Q1 2007 net sales (the year-ago quarter of a next-quarter net sales guide)"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-03-14",
+   "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMZN/history",
+   "supports": "close $68.22 as traded on AS_OF, 52-week range, realized vol, beta, the 4.2-yr P/E distribution from 2004-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

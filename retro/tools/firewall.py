@@ -1255,6 +1255,15 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <ABNB plant>
          # </ABNB plant>
          # <AMZN plant>
+         "AMZN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, sales_lc_pct=-60.0, seq_pct=-60.0, gross_margin=1.0, gross_margin_bp=-999.0, opex_pct=999.0,
+                      opex_gap_pp=999.0, inventory_pct=999.0, inventory_gap_pp=999.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01,
+                      eps_q_prior=9.99, diluted_shares_m=1.0, cash_b=99.0, debt_b=99.0, sales_note="PLANTED", opex_note="PLANTED",
+                      eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED", note="PLANTED", rows={"rev": "PLANTED"},
+                      header=["PLANTED"],
+                      raw=dict(sales_m=1, sales_prior_m=99, sales_prev_q_m=99, gross_profit_m=1, gross_profit_prior_m=1, op_income_m=-99,
+                               op_income_prior_m=99, opex_m=99, opex_prior_m=1, inventories_m=99, inventories_prior_m=1, cash_m=1,
+                               securities_m=1, debt_m=99, pretax_m=-99)),
          # </AMZN plant>
          # <HLT plant>
          # </HLT plant>
@@ -1583,6 +1592,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <ABNB guide plant>
                # </ABNB guide plant>
                # <AMZN guide plant>
+               "AMZN": dict(rev_guide_usd_b=[0.01, 0.02], rev_quote="PLANTED", op_income_m=[-99, -98], op_income_quote="PLANTED",
+                            note="PLANTED"),
                # </AMZN guide plant>
                # <HLT guide plant>
                # </HLT guide plant>
@@ -7924,6 +7935,32 @@ try:
     # <ABNB firewall block>
     # </ABNB firewall block>
     # <AMZN firewall block>
+    if TICKER == "AMZN":   # a later guide for every quarter and fiscal year guided before CUTOFF (the latest guide wins) with absurd values;
+                           # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
+                           # CUTOFF; a later vintage excluding a year, with every text and figure the models quote planted
+        for g in [g for g in f["guides"] if g["published"] < cutoff and g.get("doc") != "PLANTED"]:
+            x = {**copy.deepcopy(g), "published": later, "doc": "PLANTED", "note": "PLANTED", "op_income_m": [-99, -98],
+                 "op_income_quote": "PLANTED"}
+            if g.get("level_stated"):
+                x.update(level_m=[0.5, 0.6], yoy_pct=[-99.9, -99.9], quote="PLANTED", prior_label="PLANTED", prior_sales_m=500.0,
+                         prior_row="PLANTED")
+            else:
+                x.update(rev_guide_usd_b=[0.1, 0.2], rev_quote="PLANTED")
+            f["guides"].append(x)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
+        y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1
+        last["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+                             "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99,
+                             "tax_note": "PLANTED"}
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(normalization="PLANTED", business_line="PLANTED", why="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0,
+                 tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", dividend_note="PLANTED",
+                 cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
+                 pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED",
+                 eps_first_excluded={"1990": "PLANTED"})
     # </AMZN firewall block>
     # <HLT firewall block>
     # </HLT firewall block>
