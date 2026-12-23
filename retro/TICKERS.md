@@ -4616,7 +4616,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   LIN (in progress)
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2021-12-31, 732 dates), a full-data batch: the JNJ machinery with SHW's
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2026-12-18, 991 dates), a full-data batch: the JNJ machinery with SHW's
   signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
   EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
   settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
@@ -4639,6 +4639,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   `notices` shows the 8-K of 2018-05-10; earlier dates keep the figures as first published (0 classes). First fiscal-year `guides`: constant-currency sales for 2019 and 2020, an EPS range for 2019, net sales
   for Q3 2021, withdrawn on 2020-04-28 and 2021-09-07. The 2021 adjusted EPS leaves out amortization, which recurs, so FY20's $5.70 stands all year (17 classes). The 2007-2008 seam left with the FY2017 10-K
   (119 classes, toward CHEAP). CHEAP 135, RICH 58, FAIR 16. EV and CRYPTO out of scope. Next range: `gen_ppg_2022.py`; decide 2021's EPS basis on the Q4 2021 release; `theme_reads` for GENAI and GLP1.
+  2022-2026 (259 dates, `gen_ppg_2022.py`, PP130-PP163): 2021 and later are GAAP from continuing operations ($5.93, $4.33, $5.35, $5.72, $6.92), as the company's adjusted EPS leaves out amortization, which recurs,
+  and no filing prints the year without one-offs alone (HON's 2024 reading); 2015-2020 stay at the company's figures. That is the largest call: 125 classes with the amortization put back, 141 as printed. The fiscal-year
+  ranges are on that basis too, shown only. The U.S. and Canada architectural coatings business leaves with the Q4 2024 release (2025-01-31; 10 classes), which also starts three segments. No selected data from the FY2021
+  10-K: three income statement years each. Organic sales in words are shown (`rev_basis`). GENAI and GLP1 out of scope. RICH 134, CHEAP 78, FAIR 47; CHEAP, BUY on 2026-12-18. Next range: `gen_ppg_2027.py`.
 <!-- PPG notes end -->
 <!-- ECL notes start -->
   ECL (in progress)
