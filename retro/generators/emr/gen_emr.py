@@ -194,6 +194,7 @@ for sid, (acc, folder, title, supports) in SRC.items():
 pub = lambda sid: SOURCES[sid]["published"]
 f_ = lambda sid: 2 if pub(sid) < SPLIT else 1
 r4 = lambda v: round(v, 4)
+money = lambda v: f"{v:.2f}" if round(v, 2) == round(v, 4) else f"{v:.3f}"
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
 
 # ── Item 6 of the 10-Ks: five years of net sales and diluted EPS from continuing operations ──
@@ -457,7 +458,7 @@ GUIDES = [
           "The Company expects operating profit margin for the year to be in the range of 16.2 to 16.4 percent"],
           eps_guide=[3.05, 3.10], eps_note="continuing operations", reported=[11, 13], op_margin=[16.2, 16.4], op_margin_base=B07B),
     guide("EM18", 2008, "Q3 FY08 10-Q", ["underlying sales growth for fiscal 2008 is expected to be approximately 6 percent"], underlying=[6, 6]),
-    guide("EM20", 2009, "8-K of FY2009 outlook slides", ["EPS (continuing operations) +17% $3.11 $2.80 to $3.20", "Underlying* sales growth: -4% to +4%", "Operating Margin* +70 basis 16.5% 16.0 – 16.6%", "(5) to 3%"],
+    guide("EM20", 2009, "8-K of 2008-11-04", ["EPS (continuing operations) +17% $3.11 $2.80 to $3.20", "Underlying* sales growth: -4% to +4%", "Operating Margin* +70 basis 16.5% 16.0 – 16.6%", "(5) to 3%"],
           eps_guide=[2.80, 3.20], eps_note="continuing operations", underlying=[-4, 4], reported=[-5, 3], op_margin=[16.0, 16.6], op_margin_base=B08),
     guide("EM21", 2009, "FY2008 10-K", ["Reported sales are forecast to be in the range of $23.5 billion to $25.5 billion, or negative 5 percent to positive 3 percent compared to 2008 sales of $24.8 billion.", "Underlying sales growth is expected to be in the range of negative 4 percent to positive 4 percent",
           "the Company forecasts 2009 earnings per share in the range of $2.80 to $3.20."], eps_guide=[2.80, 3.20], eps_note="full-year earnings per share", underlying=[-4, 4], reported=[-5, 3]),
@@ -495,7 +496,7 @@ NOTES.append({"published": pub("EM26"), "source": "EM26", "topic": "deal", "text
               "quote": need("EM26", "Emerson agreed to acquire Avocent Corporation for approximately $1.2 billion in cash.")})
 
 # ── dividends ──
-DIV = [{"published": pub(s), "source": s, "quarterly": q, "quote": need(s, t), "note": f"${q:g} a quarter, {w}"} for s, q, t, w in (
+DIV = [{"published": pub(s), "source": s, "quarterly": q, "quote": need(s, t), "note": f"${money(q)} a quarter, {w}"} for s, q, t, w in (
     ("EM11", 0.30, "the Board of Directors has voted to increase the quarterly cash dividend by 14 percent from twenty-six and one-quarter cents ($0.2625) to thirty cents ($0.30) per share of common stock.", "raised in November 2007"),
     ("EM19", 0.33, "The Board of Directors yesterday voted to increase the quarterly cash dividend by 10 percent from thirty cents ($0.30) to thirty-three cents ($0.33) per share of common stock.", "raised in November 2008"),
     ("EM27", 0.335, "The Board of Directors voted yesterday to increase the quarterly cash dividend from thirty-three cents ($0.33) to thirty-three and a half cents ($0.335) per share of common stock, an increase of 1.5 percent.", "raised in November 2009"))]

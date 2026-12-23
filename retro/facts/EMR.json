@@ -2303,7 +2303,7 @@
    "fy": 2009,
    "published": "2008-11-05",
    "source": "EM20",
-   "doc": "8-K of FY2009 outlook slides",
+   "doc": "8-K of 2008-11-04",
    "quote": "EPS (continuing operations) +17% $3.11 $2.80 to $3.20 / Underlying* sales growth: -4% to +4% / Operating Margin* +70 basis 16.5% 16.0 – 16.6% / (5) to 3%",
    "eps_guide": [
     2.8,
@@ -2650,7 +2650,7 @@
    "source": "EM11",
    "quarterly": 0.3,
    "quote": "the Board of Directors has voted to increase the quarterly cash dividend by 14 percent from twenty-six and one-quarter cents ($0.2625) to thirty cents ($0.30) per share of common stock.",
-   "note": "$0.3 a quarter, raised in November 2007"
+   "note": "$0.30 a quarter, raised in November 2007"
   },
   {
    "published": "2008-11-04",
