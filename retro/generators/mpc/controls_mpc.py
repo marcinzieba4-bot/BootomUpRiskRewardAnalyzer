@@ -7,7 +7,8 @@ folder, and require that no model dated before the fact's publication changes an
 One control per fact: each print's refinery throughputs (its growth re-derived), Speedway gallons, revenues, pre-tax income and pipeline
 volumes, its
 adjusted quarter EPS (display) and its no-guide words shown, the Q4 release's full year (its EPS, a restated earlier year), each dividend, each
-repurchase program, each deal, each theme reading (from its theme's live date), and each vintage's last EPS and last revenue. A later fact
+repurchase program, each deal, the split's source (from its effective date), the words on a quarter's one-off items, each theme reading
+(from its theme's live date), and each vintage's last EPS and last revenue. A later fact
 can stand in front of a changed one (reported as inert). Nothing on disk changes.
 """
 import argparse
@@ -63,7 +64,7 @@ def main():
                               ("pre-tax income", "pti_m", 100), ("pipeline volumes", "pipe", 100)):
             ctl.append((f"{p['quarter']} {name}", p["published"],
                         lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
-        for k in ("production_note",):
+        for k in ("production_note", "items_note"):
             if p.get(k):
                 ctl.append((f"{p['quarter']} {k}", p["published"],
                             lambda f, i=i, k=k: f["prints"][i].update({k: "CONTROL"})))
@@ -95,6 +96,8 @@ def main():
                     lambda f, k=k, y=y: f["history_vintages"][k]["eps_normalized"].update({y: f["history_vintages"][k]["eps_normalized"][y] + 0.10})))
         ctl.append((f"{v['source']} vintage FY{y} revenue", v["published"],
                     lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
+    for k, x in enumerate(facts["splits"]):       # shown from its effective date (the vintage's basis note and the sources)
+        ctl.append((f"split effective {x['effective']}: its source", x["effective"], lambda f, k=k: f["splits"][k].update(source="MPC1")))
     live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
     for k, r in enumerate(facts["theme_reads"]):
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
