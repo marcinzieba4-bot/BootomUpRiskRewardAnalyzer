@@ -421,6 +421,172 @@ drawdown -29.7 -22.3
 1y range -7.8 19.1 excess 2y -15.8 11.4
 drawdown -28.9 -25.2
 
-<!-- XEL 2022-2026 findings go here -->
+# XEL 2022-2026: findings (HINDSIGHT)
 
-<!-- XEL all years findings go here -->
+**Everything below is hindsight.** It was written after the 259 models were built, validated, firewalled, committed and pushed
+(retro/README.md, "XEL 2022-2026"), and after the outcomes were computed. These are hypotheses for the live model, to be tested on other
+tickers and periods; none may feed `retro/facts/XEL.json`, `retro/build_xel.py`, the engine or any rule of any ticker (CLAUDE.md,
+"Tickers are separate"). Tables: `python3 retro/generators/xel/findings_tables.py 2022,2023,2024,2025,2026` (2-year total returns from
+`outcome.json`; "call held" is `call_check_2y`).
+
+## What happened, in one paragraph
+
+The stock (weekly closes on the built dates) went from $69.10 on 2022-01-07, through a low of $49.57 on 2024-03-01 (the Smokehouse Creek fire) and a
+high of $83.36 on 2026-02-27, to $77.96 on 2026-12-18. Of the 155 dates with a two-year result (to 2024-12-20), 115 made money (-24.3% to +77.2%,
+dividends in), 25 beat SPY and 46 cleared the 15%/yr hurdle (none in 2022, 14 of 52 in 2023, 32 of 51 in 2024). Calls held on 102 of 155: RICH 66 of
+77, CHEAP 33 of 70, FAIR 3 of 8. The 104 dates from 2024-12-27 have no two-year result yet.
+
+## Observations (hypotheses)
+
+1. **RICH in 2022 was right on every date.** 42 of 42 held, at 18.7-24.4x: the median two-year return was negative as interest rates rose and the
+   multiple fell to 14x, while EPS did what the guide said.
+2. **CHEAP failed on rising fuel costs and worked after the fire.** The 22 CHEAP dates from 2022-09-30 to 2023-04-21 rest on revenue growth of 11.6% to
+   20.8%, gas costs billed to customers: none held (median +8.2% in two years). With 2021's two that is 24 of 24 wrong. The 37 CHEAP dates of 2024 rest on a low multiple with
+   revenue flat or falling: 31 held (median +51.3%).
+3. **The mirror error: falling fuel costs made RICH of a cheap stock.** From 2023-07-28 to 2024-01-19 revenue fell 10-12% as gas prices came down; 21 of 26 dates
+   read RICH at 17.2-19.1x, all with a BUY tier, and returned a median of +31.6%; 11 of the 21 held. Hypothesis (that of 2008-2009,
+   2010-2013 and 2018-2021, now seen in both directions): for a utility that guides EPS a year ahead, revenue growth is the wrong BASE input.
+4. **The guide was the steady input again.** Actual EPS against the last midpoint: $2.96 and $2.96 (2021), $3.17 and $3.165, $3.35 and $3.345, $3.50 and
+   $3.55 (2024, the bottom of its range), $3.80 and $3.80 (2025).
+5. **The fire was the entry.** The four dates of 2024-02-23 to 2024-03-15 returned +48.0% to +77.2%, all ahead of SPY. The model read CHEAP before the fire
+   (from 2024-01-26) and after it: it did not see the risk, and it did not turn away at the low.
+6. **The one-off readings moved classes, not results of any size:** GAAP for 2023-2025 changes 11 classes, all from 2024-09-20 on.
+7. One-year results of the 52 dates still without two years (2024-12-27 to 2025-12-19): CHEAP 31 dates, median +17.4%; FAIR 5, +16.7%; RICH 16, +2.3%. The order is the
+   right one so far; few of them beat SPY (12 of 52).
+8. Scenario landings at two years: BULL 60, BASE 50, BEAR 45. Profile drift: today's profile reads XEL as DURABLE, risk 1; on these dates the filings
+   gave DURABLE, risk 2 and no theme in scope. Nothing of it enters any model.
+
+## Tables
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-09-23) | 28 | -16.4% | -24.3% to -1.9% | 0 | 0 | -19.2% | 28 |
+| class RICH, legacy tier WATCHLIST (2022-01-28 to 2022-06-17) | 7 | -18.4% | -22.7% to -7.2% | 0 | 0 | -10.7% | 7 |
+| class RICH, legacy tier ACCUMULATE (2022-02-11 to 2022-12-30) | 7 | +1.4% | -7.1% to +5.0% | 0 | 0 | -15.1% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2022-09-30 to 2022-11-18) | 2 | +8.6% | +8.4% to +8.6% | 0 | 0 | -9.8% | 0 |
+| class CHEAP, legacy tier BUY (2022-10-07 to 2022-11-11) | 6 | +11.1% | +5.1% to +14.2% | 0 | 0 | -4.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-11-25 to 2022-12-02) | 2 | +9.1% | +8.9% to +9.1% | 0 | 0 | -14.7% | 0 |
+| FY21E $2.96 (the Q3 2021 release's $2.94-2.98) (2022-01-07 to 2022-01-21) | 3 | -5.3% | -6.9% to -1.9% | 0 | 0 | -8.2% | 3 |
+| FY22E $3.15 (the Q4 2021 release's $3.10-3.20) (2022-01-28 to 2022-10-21) | 39 | -16.4% | -24.3% to +14.2% | 0 | 0 | -17.8% | 35 |
+| FY22E $3.165 (the Q3 2022 release's $3.14-3.19) (2022-10-28 to 2022-12-30) | 10 | +6.8% | +1.4% to +9.1% | 0 | 0 | -14.7% | 4 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | -5.3% | -6.9% to -1.9% | 0 | 0 | -8.2% | 3 |
+| latest print Q4 2021 (2022-01-28 to 2022-04-22) | 13 | -19.1% | -23.0% to -4.4% | 0 | 0 | -12.3% | 13 |
+| latest print Q1 2022 (2022-04-29 to 2022-07-22) | 13 | -19.2% | -24.3% to -10.2% | 0 | 0 | -18.5% | 13 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-21) | 13 | -12.1% | -18.2% to +14.2% | 0 | 0 | -22.2% | 9 |
+| latest print Q3 2022 (2022-10-28 to 2022-12-30) | 10 | +6.8% | +1.4% to +9.1% | 0 | 0 | -14.7% | 4 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -2.0% to +48.4%
+1y range -23.2 6.0 excess 2y -68.6 -5.1
+drawdown -37.4 -28.9
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2023-01-06 to 2023-05-12) | 3 | -2.6% | -4.6% to +4.7% | 0 | 0 | -16.3% | 3 |
+| class CHEAP, legacy tier ACCUMULATE (2023-01-20 to 2023-01-20) | 1 | +3.6% | +3.6% to +3.6% | 0 | 0 | -13.0% | 0 |
+| class CHEAP, legacy tier BUY (2023-01-27 to 2023-10-27) | 24 | +14.4% | +1.3% to +46.0% | 2 | 0 | -3.2% | 2 |
+| class RICH, legacy tier WATCHLIST (2023-04-28 to 2023-05-05) | 2 | +8.1% | +5.7% to +8.1% | 0 | 0 | -8.4% | 2 |
+| class FAIR, legacy tier BUY (2023-05-19 to 2023-10-06) | 4 | +47.6% | +16.1% to +48.9% | 3 | 0 | +20.9% | 2 |
+| class RICH, legacy tier BUY (2023-07-28 to 2023-12-29) | 18 | +33.6% | +20.1% to +47.5% | 9 | 0 | +16.9% | 9 |
+| FY22E $3.165 (the Q3 2022 release's $3.14-3.19) (2023-01-06 to 2023-01-20) | 3 | -2.6% | -4.6% to +3.6% | 0 | 0 | -16.3% | 2 |
+| FY23E $3.35 (the Q4 2022 release's $3.30-3.40) (2023-01-27 to 2023-10-20) | 39 | +16.1% | +1.3% to +48.9% | 8 | 0 | +2.3% | 11 |
+| FY23E $3.345 (the Q3 2023 release's $3.32-3.37) (2023-10-27 to 2023-12-29) | 10 | +39.9% | +26.1% to +46.0% | 6 | 0 | +17.9% | 5 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | -2.6% | -4.6% to +3.6% | 0 | 0 | -16.3% | 2 |
+| latest print Q4 2022 (2023-01-27 to 2023-04-21) | 13 | +7.2% | +1.3% to +17.0% | 0 | 0 | -10.5% | 0 |
+| latest print Q1 2023 (2023-04-28 to 2023-07-21) | 13 | +14.8% | +4.7% to +17.3% | 0 | 0 | +2.3% | 3 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-20) | 13 | +33.6% | +20.1% to +48.9% | 8 | 0 | +18.6% | 8 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | +39.9% | +26.1% to +46.0% | 6 | 0 | +17.9% | 5 |
+3y (51 dates with one): 0 of 52 cleared, 0 beat SPY; range +13.6% to +47.6%
+1y range -21.9 21.6 excess 2y -59.6 -9.3
+drawdown -33.4 -24.0
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2024-01-05 to 2024-12-20) | 11 | +23.8% | +15.2% to +34.6% | 1 | 1 | +15.8% | 9 |
+| class CHEAP, legacy tier BUY (2024-01-26 to 2024-10-18) | 37 | +51.3% | +19.3% to +77.2% | 31 | 24 | +37.6% | 31 |
+| class FAIR, legacy tier BUY (2024-09-20 to 2024-11-01) | 2 | +26.6% | +19.9% to +26.6% | 0 | 0 | +22.8% | 1 |
+| class RICH, legacy tier ACCUMULATE (2024-11-29 to 2024-11-29) | 1 | +18.6% | +18.6% to +18.6% | 0 | 0 | +7.5% | 1 |
+| FY23E $3.345 (the Q3 2023 release's $3.32-3.37) (2024-01-05 to 2024-01-19) | 3 | +28.0% | +23.2% to +34.6% | 1 | 0 | +18.2% | 2 |
+| FY24E $3.55 (the Q4 2023 release's $3.50-3.60) (2024-01-26 to 2024-12-20) | 48 | +45.7% | +15.2% to +77.2% | 31 | 25 | +30.9% | 40 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +28.0% | +23.2% to +34.6% | 1 | 0 | +18.2% | 2 |
+| latest print Q4 2023 (2024-01-26 to 2024-04-19) | 13 | +55.5% | +32.0% to +77.2% | 12 | 10 | +39.0% | 12 |
+| latest print Q1 2024 (2024-04-26 to 2024-07-26) | 14 | +54.7% | +48.5% to +64.2% | 14 | 14 | +40.0% | 14 |
+| latest print Q2 2024 (2024-08-02 to 2024-10-25) | 13 | +27.6% | +15.2% to +42.6% | 5 | 0 | +25.0% | 7 |
+| latest print Q3 2024 (2024-11-01 to 2024-12-20) | 8 | +23.8% | +17.6% to +26.6% | 0 | 1 | +14.7% | 7 |
+3y: none yet
+1y range 6.9 49.9 excess 2y -26.8 40.6
+drawdown -24.0 -13.1
+
+2025 and 2026: 104 dates from 2024-12-27 to 2026-12-18 have no two-year result yet.
+
+# XEL across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py XEL` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 886 scored dates overlap heavily:
+they span about eight separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 133 | 94 (71%) | 57% | +39.2% | -4.6 | 41% |
+| FAIR | 76 | 47 (62%) | 42% | +22.6% | +5.9 | 61% |
+| RICH | 677 | 313 (46%) | 43% | +26.4% | -3.0 | 47% |
+| All | 886 | 454 (51%) |  | +27.0% | -2.1 | 48% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 16.64-22.56 | 25/16/11 | +15.8% | +23.8 | 12 | 25 of 52 |
+| 2009 | 16.57-21.60 | 30/1/22 | +39.9% | +3.6 | 46 | 31 of 53 |
+| 2010 | 20.13-24.33 | 6/37/9 | +34.5% | +9.8 | 32 | 36 of 52 |
+| 2011 | 22.89-27.64 | 0/1/51 | +25.6% | -2.8 | 10 | 28 of 52 |
+| 2012 | 26.02-29.45 | 0/0/52 | +21.1% | -20.6 | 8 | 44 of 52 |
+| 2013 | 27.01-31.22 | 0/0/53 | +30.2% | -3.6 | 21 | 23 of 53 |
+| 2014 | 28.06-36.58 | 0/0/51 | +40.8% | +28.3 | 40 | 0 of 51 |
+| 2015 | 32.24-37.76 | 0/0/53 | +42.9% | +20.3 | 44 | 1 of 53 |
+| 2016 | 36.18-44.78 | 0/0/52 | +20.6% | -16.5 | 7 | 43 of 52 |
+| 2017 | 40.65-51.36 | 0/0/52 | +33.4% | +10.2 | 33 | 0 of 52 |
+| 2018 | 42.44-53.19 | 0/0/52 | +51.0% | +31.1 | 49 | 2 of 52 |
+| 2019 | 48.50-65.36 | 0/0/52 | +17.6% | -31.2 | 8 | 44 of 52 |
+| 2020 | 50.63-74.08 | 0/0/53 | +11.5% | -17.9 | 2 | 47 of 53 |
+| 2021 | 58.59-72.04 | 2/13/37 | -0.7% | -2.6 | 0 | 28 of 52 |
+| 2022 | 58.86-76.98 | 8/2/42 | -12.1% | -48.4 | 0 | 42 of 52 |
+| 2023 | 56.51-71.29 | 25/4/23 | +16.6% | -25.6 | 14 | 18 of 52 |
+| 2024 | 49.57-72.56 | 37/2/12 | +39.6% | -0.3 | 32 | 42 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 126 | +34.0% | -10.1 | 30% |
+| tier ACCUMULATE | 64 | +18.4% | -2.2 | 48% |
+| tier WATCHLIST | 124 | +31.4% | +7.8 | 60% |
+| tier AVOID | 572 | +25.6% | -2.5 | 48% |
+| price below the EPP floor | 81 | +45.4% | +3.8 | 53% |
+| price above the EPP floor | 805 | +24.7% | -2.9 | 47% |
+| CHEAP on the highest EPS of the history | 72 | +26.1% | -11.3 | 33% |
+| CHEAP on a lower EPS | 61 | +41.5% | -0.0 | 49% |
+| label holds in every robustness variant | 609 | +27.2% | -2.9 | 47% |
+| label changes in some variant | 277 | +26.6% | -0.6 | 48% |
+
+- **CHEAP added something, RICH almost nothing.** CHEAP was right on 71% of its 133 dates against 57% for calling every date CHEAP, FAIR on 62% of 76
+  against 42%. RICH, 677 of the 886 dates, was right on 46% against 43%: from 2011 to 2020 the series says RICH on all but one date, whatever came next.
+- **CHEAP worked after the EPS or the price had fallen, not on fuel bills.** On an EPS below the history's highest (2008-2010) it was right on 61 of 61 dates.
+  On the highest EPS it was right on 33 of 72: 31 of 37 in 2024, after the fall to 14x, and 2 of 35 otherwise, 24 of those misses on revenue lifted by gas
+  and power costs passed through to customers.
+- **The panic floor was the best single line.** 75 of the 81 dates below the EPP floor were right and 79 cleared the hurdle (2008-2010 and 2023-2024); they
+  beat SPY on 53%, so it marked a good absolute return more than a relative one. Above the floor 47% were right.
+- **The entry price ranked the returns best (Spearman -0.46), then the EPP gap (-0.37) and the P/E percentile (-0.28).** The adjusted gap (+0.05)
+  says nothing, and the proxy composite (-0.17) has the wrong sign and is wrong inside ten of seventeen years. Read the year counts with care: the
+  end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all dates is the harder test.
+- **The tiers do not rank:** WATCHLIST beat SPY most often (60%) and BUY least (30%), as 96 of BUY's 126 dates are in 2023-2024, when SPY rose fast.
+- **What moved the result was the market's rating of utilities:** the median date of 2018 made +51.0% in two years and that of 2022
+  lost 12.1%, on the same kind of guided EPS growth.
+- **The kind** is DURABLE throughout.
+- **Not scored yet:** 104 dates from 2024-12-27. After one year (52 dates) CHEAP stands at a median of +17.4%, FAIR +16.7%, RICH +2.3%.
+- **The last date, 2026-12-18:** CHEAP, tier BUY, at $77.96. It is a CHEAP on the highest EPS of the history (the weaker group above), on +6.6% revenue growth,
+  11% above the panic floor of $70.
+- **Hypotheses, to test elsewhere and never to fold into XEL's method:** (1) for a utility that guides EPS, take BASE growth from the EPS guide and not from
+  revenue, which moves with fuel prices in both directions; (2) a price at or under the panic floor is the signal to act on, more than the class; (3) a
+  standing RICH on a steadily growing utility carries no timing.
