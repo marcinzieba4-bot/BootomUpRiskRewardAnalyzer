@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  COP  ·  ConocoPhillips  ·  $108.50  ·  RETROSPECTIVE as of 2023-04-14
+  Signal: ◉ BUY   Ratio B: 0.19x   Adj gap: +1.53  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2023-04-14; latest print Q4 2022 (Feb 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Alaska                        $  9.70  $ 9.70  $10.52    +0.00    +0.82
+    +44.3% revenue in FY22
+  Lower 48                      $ 64.91  $64.91  $70.42    +0.00    +5.51
+    +80.6% revenue in FY22
+  Canada                        $  4.56  $ 4.56  $ 4.94    +0.00    +0.38
+    +48.9% revenue in FY22
+  Europe, Middle East and Nort  $ 13.83  $13.83  $15.00    +0.00    +1.17
+    +91.0% revenue in FY22
+  Asia Pacific                  $  3.20  $ 3.20  $ 3.47    +0.00    +0.27
+    +1.0% revenue in FY22
+  Corporate and Other           $  0.12  $ 0.12  $ 0.13    +0.00    +0.01
+    +28.0% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 96.32  $96.32  $104.48    +0.00    +8.16
+  FY2023E = FY22 $78.494B × (1 + 22.7%: the Q4 2022 revenue growth (no revenue guide), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 sales and other operating revenues by segment after intersegment eliminations (FY2022 10-K)
+  Q4 2022 (Feb 2): revenue $18.558B +22.7% YoY; E&P production 1,758 MBOE/D (+9.3%); petroleum products sales n/r;
+  pre-tax margin 28.21% (-46.8bp); EPS $2.71 vs $2.27 (+19.4%)
+  Revenue: sales and other operating revenues $18,558M vs $15,120M a year earlier; production 1,758 thousand BOE a day (equity affiliates in) vs 1,608; petroleum products sales no longer reported (Phillips 66 separated); diluted EPS on the company's adjusted earnings, $2.71 vs $2.27 (GAAP $2.61 vs $1.98); diluted shares 1,243M
+  FY23 outlook (FY2022 10-K, 2023-02-16, display only): 'First quarter 2023 production is expected to be 1.72 MMBOED to 1.76 MMBOED, which includes 35 MBOED of turnaround and stabilizer expansion in Eagle Ford.' — a production outlook, no input of method r2 (a volume, not revenue, EPS or a margin); BASE takes Q4 2022 revenue growth; projects: 'The company has received and is now reviewing the Bureau of Land Management’s final Supplemental Environmental Impact Statement for Willow Project, a major milestone in the permitting process that commenced in 2018.' and 'signed 20-year agreement for 5 MTPA of LNG offtake and executed agreement to purchase 30% equity stake in Phase 1 of Port Arthur LNG (PALNG).' (in no reported figure)
+
+  FY2023E EPS check:  $96.320B × 36.0% pre-tax × (1−33.8%) ÷ 1.243B  =  $18.44  (FY2023E: no EPS guide in numbers, FY22's $13.52 (the company's adjusted earnings; GAAP $14.57) stands)
+  FY2025E BEAR check: $96.320B × 36.0% ÷ 1.251B  =  $18.32  (scenario $8.45)
+  FY2025E BULL check: $104.480B × 36.4% ÷ 1.251B  =  $20.09  (scenario $20.24)
+  Every 1pp of pre-tax margin ≈ $0.513 EPS ≈ $6.72/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  E&P production                        -15.0%    ≥-3.0%     ≥9.0%    ≥49.0%     +9.3%  ▲ BULL  ███░
+  Petroleum products sales               -8.0%    ≥-2.0%     ≥3.0%   ≥129.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                        -63.0%   ≥-20.0%    ≥23.0%   ≥128.0%    +22.7%  ◦ BASE  ██░░
+  EPS growth                           -218.0%   ≥-76.0%    ≥66.0%   ≥204.0%    +19.4%  ◦ BASE  ██░░
+  Pre-tax margin change               -2090.0bp  ≥-920.0bp  ≥240.0bp  ≥890.0bp   -46.8bp  ◦ BASE  ██░░
+  Energy transition: oil and gas reserves    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $108.50 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.75  →  Gap +1.53  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 E&P production 1,738 thousand BOE a day (+10.9%) (FY2022 10-K); Q4 1,758 (+9.3% YoY); petroleum products sales no longer reported  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.0x FY23E vs a 13.1x 10-yr ex-FY15 ex-FY16 ex-FY20 median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2022 revenue growth (no revenue guide) +22.7% vs a -3.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $6.458B, total debt $16.643B (Q4 2022), FY22 free cash flow $18.155B (operating cash flow $28,314M less capital expenditures and investments $10,159M (FY2022 10-K)), dividend $2.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  E&P production                         +9.3%    -15.0%  -24.3%  Decline, downtime and lost concessions
+  Petroleum products sales                 n/r     -8.0%     n/r  Not reported since the separation
+  Revenue growth                        +22.7%    -63.0%  -85.7%  Oil and gas prices fall
+  EPS growth                            +19.4%   -218.0%  -237.4%  Oil and gas prices fall
+  Pre-tax margin change                -46.8bp  -2090.0bp  -2043.2bp  Costs, taxes and impairments outrun p…
+  Energy transition: oil and gas reserves    +2.0/4    +1.0/4  -1.0/4  Decarbonisation strands oil and gas r…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$190.35  (model)  /  $65.06 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: E&P production went from +13.6% (Q3 2022) to +9.3% YoY (Q4 2022), revenue +22.7%;
+  the bear case needs revenue (+22.7% now) falling faster than costs and taxes,
+  with the pre-tax margin (-46.8bp now) giving way. An oil and gas producer's downturn shows up in oil and gas
+  prices first; the bear needs them to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.52  (FY2023E: no EPS guide in numbers, FY22's $13.52 (the company's adjusted earnings; GAAP $14.57) stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 10.0x, 2014 11.6x, 2017 70.8x, 2018 11.5x, 2019 14.0x, 2021 6.6x, 2022 5.5x, 2023 7.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $135.20/share
+  Current $108.50 vs Updated EPP $135.20:  -20%  ✓ BELOW panic floor — deep-value zone
+  Bear $65.06 vs Updated EPP $135.20:  -52%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  E&P production                                -3.0      -12.3   BASE floor (vs +9 now)
+  Petroleum products sales                      -2.0        n/r   BASE floor (n/r now)
+  Revenue growth                               -20.0      -42.7   BASE floor (vs +23 now)
+  EPS growth                                   -76.0      -95.4   BASE floor (vs +19 now)
+  Pre-tax margin change                       -920.0     -873.2   BASE floor (vs -47 now)
+  Energy transition: oil and gas reserves             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.52 × (1+20.4%)² = $19.59
+  At 13x P/E (conservative):  $254.62/share
+  + Cumul. dividends (2yr):  +$4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $254.62  (▲146.12 from $108.50)
+  Conservative total return:  +139% over 2yr  = +69%/yr
+
+  At 8.0x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2025E EPS of $8.02,
+  i.e. -23.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $78.30  –  $138.49  (at 50th pct of range)
+  Annual dividend:      $2.04/share  (yield 1.9%)
+  Realized vol:         43% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.81
+  1-sigma range (1yr):  $61.52  –  $155.48  ($108.50 ± 43%)
+  2-sigma range (1yr):  $14.54  –  $202.46
+  ────────────────────────────────────────────────────────────
+  Bear $65.06 requires:  ~0.9σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows oil and gas prices: the stock is +33% off its July
+  low (52 weeks) while E&P production went from +13.6% (Q3 2022) to +9.3% YoY (Q4 2022), revenue +22.7%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        8.45    7.7x  $  65.06    14.7%     72.2%   -57.6pp  EPS -20.9%/yr (worst year FY13-FY22 ex-FY15 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE       20.24   13.1x  $ 265.14    51.3%     20.7%   +30.6pp  EPS +22.4%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY20 median
+  BULL       20.24   16.4x  $ 331.94    28.6%      5.9%   +22.7pp  EPS +22.4%/yr (FY13-FY22 ex-FY15 ex-FY16 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      80.89   75.9x  $6,139.55     5.4%      1.1%    +4.3pp  EPS +144.6%/yr (best 2-yr run FY13-FY22 ex-FY15 ex-FY16 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $572.39  /  Market EV: $190.35  /  Current: $108.50
+  Conservative EV (2yr, ④): $254.62 + $4.20 divs = $258.83 total value
+  Downside (→ Bear $65.06): 40.0%   Upside (→ Bull $331.94): 205.9%   Ratio B 0.19x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $108.50 the market needs $143.49 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.75: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.19x     -20%    +1.53  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     -20%    +1.75  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.31x     -20%    +1.30  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.18x     -20%    +1.58  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.21x     -20%    +1.70  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.19x     -20%    +1.83  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.19x     -38%    +1.53  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.19x     -20%    +1.53  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (early May) — revenue against the Q4 2022 revenue growth (no revenue guide): +22.7% YoY
+  (2) Pre-tax margin — -47bp in Q4 2022: what must hold if oil and gas prices do not
+  (3) The FY23 outlook — production volumes, not revenue or EPS (FY2022 10-K): oil and gas prices set revenue
+  (4) Volumes — E&P production +9.3% in Q4 2022 against revenue +22.7%: the gap is price, mix and purchased volumes
+  (5) Capital structure at 8x — 'In addition, the company announced a VROC of $0.60 per share, payable April 14, 2023, to stockholders of record at the close of business on March 29, 2023.' and 'ConocoPhillips announced its 2023 planned return of capital to shareholders of $11 billion.'; dividend $0.51 a quarter, the variable return of cash is declared apart and left out of the rate
+  ◉ BUY  |  EPP floor $135.20  |  ADD below ~$225.37  |  TRIM above $331.94
+════════════════════════════════════════════════════════════════════════
+
