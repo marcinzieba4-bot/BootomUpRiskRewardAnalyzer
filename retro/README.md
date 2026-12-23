@@ -83560,6 +83560,8 @@ SLB's plant gains restated years, later year-ago areas on public prints, the new
 - The outlook sentences and the statements between releases, picked by hand (display only); the 2013 goal read as words.
 - CYCLICAL kept and CLOUD out of scope (labels only).
 
+The hindsight results are in `staging/retrospective/SLB/FINDINGS.md`: hypotheses, never inputs.
+
 **Extending to 2014 and later.** Write `gen_slb_2014.py` the same way (BASE_SHA is the hash of this sheet). FY2013 comes in January 2014; its release may restate 2012 without the operations in Iran (`restates`). Test
 every later year for one-offs. Watch for a 10-K that drops the five-year table, quarters printed without year-ago areas, the theme that goes live in December 2015 (ENERGY_TRANSITION needs a
 `theme_reads` entry on the 10-K then current), and acquisitions paid in shares.
