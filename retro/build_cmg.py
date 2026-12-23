@@ -26,7 +26,13 @@ built or scored):
 line in its 10-K's terms ('cash_label'); and from CLOUD's 2012-10-30 the 'why' quotes both live themes' scopes and what the vintage 10-K
 says of the cloud ('theme_reads', the SBUX and COST rule): CLOUD is scoped to on-premise IT, so the watch list stays empty.
 
-The kind is DURABLE. The builder refuses guides, events, splits and changes of company name until their encoding is decided.
+2014-2017 adds four (decided the same way): a fiscal-year EPS guide in numbers ('guides', the 2017 target of the Q3 2016 release, a point) is
+the current-FY EPS once its year is the current one, and stands until a filing changes or withdraws it (the ADBE and UNH rule); before that
+it is shown, no field. Words on a quarter carry a label and may bring words on a year's outlook ('outlook_words'). From ECOMMERCE's
+2015-01-01 the 'why' reads every live theme on the vintage 10-K's own words: all are out of scope. A year older than the ten that a Q4
+release pushes out is named in the EPS comment.
+
+The kind is DURABLE. The builder refuses events, splits and changes of company name until their encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a print, where it is the first
 trading day after it (the print's own day if it falls on the week's last trading day and was public before the close).
@@ -34,6 +40,7 @@ trading day after it (the print's own day if it falls on the week's last trading
 Usage
   python3 retro/build_cmg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_cmg.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_cmg.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CMG/<AS_OF>
 """
 import argparse
@@ -62,7 +69,7 @@ ENGINE_THRESHOLDS = {"comps": (7, 10, 14, 24), "rl_margin": (-60, 90, 230, 540),
                      "op_margin": (20, 260, 500, 1160)}
 RULE_T_KEYS = {"comps": 1, "rl_margin": 10, "revenue": 1, "restaurants": 1, "op_margin": 10}       # rounding unit
 # the live themes this builder has read for a restaurant company
-THEMES_READ = ["OFFSHORE", "CLOUD"]
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
 COSTS = ("food", "labor", "occupancy", "other")
 growth = lambda a, b: (b / a - 1) * 100
 rl_margin = lambda t: (t["rev"] - sum(t[k] for k in COSTS)) / t["rev"] * 100      # revenue less restaurant operating costs, over revenue
@@ -114,7 +121,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if any(s["effective"] <= as_of for s in facts["splits"]) or any(d <= as_of for d in yahoo):
         sys.exit(f"{as_of}: a split since the listing needs its encoding first (the per-share facts published before it)")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
-    for kind in ("events", "guides", "distributions", "company_names", "dividends"):
+    for kind in ("events", "distributions", "company_names", "dividends"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the CMG builder has no encoding for {kind}; decide one first")
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -148,6 +155,9 @@ def build(as_of, facts, raw, spx, engine, out):
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     keep = sorted(int(y) for y in h["eps_normalized"])[-HISTORY_YEARS:]        # the ten fiscal years to the latest one
     trim = lambda d: {y: v for y, v in d.items() if int(y) in keep}
+    gone = [y for y in h["eps_normalized"] if int(y) not in keep]
+    if gone:                                 # a Q4 release's year has pushed the oldest one out of the ten
+        h["normalization"] += "; " + ", ".join(f"FY{y[2:]}" for y in gone) + " no longer in the ten years"
     h.update(eps_normalized=trim(h["eps_normalized"]), revenue_usd_m=trim(h["revenue_usd_m"]), diluted_shares_m=trim(h["diluted_shares_m"]))
     latest = prints[-1]
     i = public.index(latest)
@@ -163,6 +173,11 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── the current fiscal year: no EPS or revenue guide in numbers, so the last full year's EPS and the latest quarter's growth stand ──
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, {fy_last}'s ${money(eps_now)} stands"
+    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] >= cur_fy]
+    guided = [g for g in guides if g["fy"] == cur_fy][-1:]                 # the latest guide for the current year, else the rollover rule
+    if guided:
+        eps_now = guided[0]["eps"]
+        eps_label = f"{fy_e}: the company's target, '{guided[0]['quote']}' ({guided[0]['source']}, public {guided[0]['published']})"
     fwd = [latest["revenue_pct"]] * 2
     fwd_label = f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenue"
     fwd_short, fwd_period = f"{latest['quarter'][:2]} revenue", latest["quarter"]
@@ -172,9 +187,20 @@ def build(as_of, facts, raw, spx, engine, out):
     assert str(cur_fy) in look, (as_of, "the latest print gives no outlook for the current fiscal year")
     guide_text = (f"No {fy_now} EPS, revenue or margin guide in numbers. Outlook ({latest['source']}), components, no field: "
                   + "; ".join(f"{y}: " + ", ".join(f"'{w}'" for w in ws) for y, ws in sorted(look.items()) if int(y) >= cur_fy))
+    if guided:
+        g = guided[0]
+        guide_text = guide_text.replace(f"No {fy_now} EPS, revenue or margin guide in numbers.",
+                                        f"{fy_now} EPS target in numbers: '{g['quote']}' ({g['source']}, public {g['published']}), changed or withdrawn in no "
+                                        f"filing to date, so it stands. No {fy_now} revenue or operating margin guide in numbers.")
+        assert g["quote"] in guide_text
+    for g in guides:
+        if g["fy"] > cur_fy:
+            guide_text += f"; '{g['quote']}' is a guide for FY{g['fy'] % 100:02d}, not yet the current year"
     said = [w for w in facts.get("quarter_words", []) if w["published"] <= as_of and w["quarter"] not in {p["quarter"] for p in public}]
     for w in said:                           # words on one quarter stand until its print; a quarter's range is no fiscal-year guide
-        guide_text += f"; preliminary {w['quarter']} figures, no field: " + ", ".join(f"'{x}'" for x in w["words"]) + f" ({w['source']})"
+        guide_text += f"; {w.get('label', 'preliminary')} {w['quarter']} figures, no field: " + ", ".join(f"'{x}'" for x in w["words"]) + f" ({w['source']})"
+        if w.get("outlook_words"):
+            guide_text += "; on the year, no field: " + ", ".join(f"'{x}'" for x in w["outlook_words"]) + f" ({w['source']})"
     margin_guided = False                    # no margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -228,7 +254,15 @@ def build(as_of, facts, raw, spx, engine, out):
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date ("
                + "; ".join(f"{k} is scoped to '{sc}'" for _, k, sc in live)
                + f"; Chipotle sells meals in its restaurants, not IT, and {h['theme_reads']['CLOUD']}), so the watch list is empty")
+    if len(live) > 2:                        # from ECOMMERCE's 2015-01-01: every live theme after OFFSHORE read on the vintage 10-K's own words
+        rd = h.get("theme_reads", {})
+        assert all(k in rd for _, k, _ in live[1:]), (as_of, "a live theme the vintage has not read")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a restaurant company on this date ("
+               + "; ".join(f"{k} is scoped to '{sc}'" for _, k, sc in live) + "; Chipotle sells meals in its restaurants; "
+               + "; ".join(rd[k] for _, k, _ in live[1:]) + "), so the watch list is empty")
     cat3 = f"(3) {fy_now} EPS against {fy_last}'s ${money(eps_now)} — the company gives no fiscal-year EPS guide in numbers"
+    if guided:
+        cat3 = f"(3) {fy_now} EPS against the ${money(eps_now)} target — {fy_last} was ${money(eps_hist[last_fy])}"
     cat4 = (f"(4) Food costs — {latest['food_pct']:.1f}% of revenue in {latest['quarter']} against {latest['food_pct_prior']:.1f}% a year before; "
             f"labor {latest['labor_pct']:.1f}% against {latest['labor_pct_prior']:.1f}%")
 
@@ -242,7 +276,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the {'open' if late else 'close'})"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [w["source"] for w in said] + [public[i - 1]["source"], ret["source"], share["source"]]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [w["source"] for w in said] + [g["source"] for g in guides] + [public[i - 1]["source"], ret["source"], share["source"]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "CG0", "published": as_of, "title": "Yahoo Finance daily prices, CMG and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/CMG/history",

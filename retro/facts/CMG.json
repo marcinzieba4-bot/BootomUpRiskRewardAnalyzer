@@ -288,6 +288,209 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312513402765/0001193125-13-402765-index.htm",
    "supports": "Q3 2013 results; outlook for 2013 and 2014",
    "filed": "accepted 2013-10-17 17:57 ET (after the close), so dated the next trading day"
+  },
+  "CG42": {
+   "published": "2014-01-31",
+   "title": "Chipotle Q4 2013 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312514028820/0001193125-14-028820-index.htm",
+   "supports": "Q4 2013 and full-year 2013 results; outlook for 2014",
+   "filed": "accepted 2014-01-30 17:50 ET (after the close), so dated the next trading day"
+  },
+  "CG43": {
+   "published": "2014-02-05",
+   "title": "Chipotle FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312514035451/0001193125-14-035451-index.htm",
+   "supports": "five-year selected data, 2009-2013; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2014-02-04 20:22 ET (after the close), so dated the next trading day"
+  },
+  "CG44": {
+   "published": "2014-04-17",
+   "title": "Chipotle Q1 2014 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312514147184/0001193125-14-147184-index.htm",
+   "supports": "Q1 2014 results; outlook for 2014; an additional $100 million of share repurchases",
+   "filed": "accepted 2014-04-17 13:07 ET (during market hours)"
+  },
+  "CG45": {
+   "published": "2014-07-22",
+   "title": "Chipotle Q2 2014 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312514274234/0001193125-14-274234-index.htm",
+   "supports": "Q2 2014 results; outlook for 2014",
+   "filed": "accepted 2014-07-21 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG46": {
+   "published": "2014-10-21",
+   "title": "Chipotle Q3 2014 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312514376334/0001193125-14-376334-index.htm",
+   "supports": "Q3 2014 results; outlook for 2014 and 2015",
+   "filed": "accepted 2014-10-20 16:18 ET (after the close), so dated the next trading day"
+  },
+  "CG47": {
+   "published": "2015-02-04",
+   "title": "Chipotle Q4 2014 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312515031536/0001193125-15-031536-index.htm",
+   "supports": "Q4 2014 and full-year 2014 results; outlook for 2015; an additional $100 million of share repurchases",
+   "filed": "accepted 2015-02-03 16:17 ET (after the close), so dated the next trading day"
+  },
+  "CG48": {
+   "published": "2015-02-05",
+   "title": "Chipotle FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000119312515033771/0001193125-15-033771-index.htm",
+   "supports": "five-year selected data, 2010-2014; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2015-02-04 16:40 ET (after the close), so dated the next trading day"
+  },
+  "CG49": {
+   "published": "2015-04-22",
+   "title": "Chipotle Q1 2015 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809015000010/0001058090-15-000010-index.htm",
+   "supports": "Q1 2015 results; outlook for 2015",
+   "filed": "accepted 2015-04-21 16:22 ET (after the close), so dated the next trading day"
+  },
+  "CG50": {
+   "published": "2015-07-22",
+   "title": "Chipotle Q2 2015 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809015000028/0001058090-15-000028-index.htm",
+   "supports": "Q2 2015 results; outlook for 2015",
+   "filed": "accepted 2015-07-21 16:24 ET (after the close), so dated the next trading day"
+  },
+  "CG51": {
+   "published": "2015-07-22",
+   "title": "Chipotle 8-K, share repurchases, July 21, 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809015000028/0001058090-15-000028-index.htm",
+   "supports": "a further $100 million of share repurchases",
+   "filed": "accepted 2015-07-21 16:24 ET (after the close), so dated the next trading day"
+  },
+  "CG52": {
+   "published": "2015-10-21",
+   "title": "Chipotle Q3 2015 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809015000041/0001058090-15-000041-index.htm",
+   "supports": "Q3 2015 results; outlook for 2015 and 2016",
+   "filed": "accepted 2015-10-20 16:13 ET (after the close), so dated the next trading day"
+  },
+  "CG53": {
+   "published": "2015-12-07",
+   "title": "Chipotle 8-K, update on the E. coli incident, December 4, 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809015000047/0001058090-15-000047-index.htm",
+   "supports": "ranges for Q4 2015; the 2016 outlook for comparable restaurant sales rescinded; a further $300 million of share repurchases",
+   "filed": "accepted 2015-12-04 16:17 ET (after the close), so dated the next trading day"
+  },
+  "CG54": {
+   "published": "2016-01-06",
+   "title": "Chipotle 8-K, update on Q4 2015, January 6, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000049/0001058090-16-000049-index.htm",
+   "supports": "preliminary figures for Q4 2015; a further $300 million of share repurchases",
+   "filed": "accepted 2016-01-06 08:39 ET (before the open)"
+  },
+  "CG55": {
+   "published": "2016-02-03",
+   "title": "Chipotle Q4 2015 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000052/0001058090-16-000052-index.htm",
+   "supports": "Q4 2015 and full-year 2015 results; outlook for 2016; an additional $300 million of share repurchases",
+   "filed": "accepted 2016-02-02 16:44 ET (after the close), so dated the next trading day"
+  },
+  "CG56": {
+   "published": "2016-02-05",
+   "title": "Chipotle FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000058/0001058090-16-000058-index.htm",
+   "supports": "five-year selected data, 2011-2015; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2016-02-04 20:00 ET (after the close), so dated the next trading day"
+  },
+  "CG57": {
+   "published": "2016-03-16",
+   "title": "Chipotle 8-K, update on Q1 2016, March 15, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000060/0001058090-16-000060-index.htm",
+   "supports": "words on Q1 2016",
+   "filed": "accepted 2016-03-15 16:18 ET (after the close), so dated the next trading day"
+  },
+  "CG58": {
+   "published": "2016-04-27",
+   "title": "Chipotle Q1 2016 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000067/0001058090-16-000067-index.htm",
+   "supports": "Q1 2016 results; outlook for 2016",
+   "filed": "accepted 2016-04-26 16:44 ET (after the close), so dated the next trading day"
+  },
+  "CG59": {
+   "published": "2016-05-12",
+   "title": "Chipotle 8-K, share repurchases, May 11, 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000072/0001058090-16-000072-index.htm",
+   "supports": "a further $100 million of share repurchases",
+   "filed": "accepted 2016-05-11 16:32 ET (after the close), so dated the next trading day"
+  },
+  "CG60": {
+   "published": "2016-07-22",
+   "title": "Chipotle Q2 2016 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000078/0001058090-16-000078-index.htm",
+   "supports": "Q2 2016 results; outlook for 2016",
+   "filed": "accepted 2016-07-21 16:14 ET (after the close), so dated the next trading day"
+  },
+  "CG61": {
+   "published": "2016-10-26",
+   "title": "Chipotle Q3 2016 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809016000086/0001058090-16-000086-index.htm",
+   "supports": "Q3 2016 results; outlook for 2016; targets for 2017; an additional $100 million of share repurchases",
+   "filed": "accepted 2016-10-25 16:23 ET (after the close), so dated the next trading day"
+  },
+  "CG62": {
+   "published": "2017-01-10",
+   "title": "Chipotle 8-K, preliminary results for Q4 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000002/0001058090-17-000002-index.htm",
+   "supports": "preliminary figures for Q4 2016; a further $100 million of share repurchases",
+   "filed": "accepted 2017-01-10 07:49 ET (before the open)"
+  },
+  "CG63": {
+   "published": "2017-02-03",
+   "title": "Chipotle Q4 2016 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000007/0001058090-17-000007-index.htm",
+   "supports": "Q4 2016 and full-year 2016 results; targets for 2017",
+   "filed": "accepted 2017-02-02 16:08 ET (after the close), so dated the next trading day"
+  },
+  "CG64": {
+   "published": "2017-02-07",
+   "title": "Chipotle FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000009/0001058090-17-000009-index.htm",
+   "supports": "five-year selected data, 2012-2016; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2017-02-06 19:05 ET (after the close), so dated the next trading day"
+  },
+  "CG65": {
+   "published": "2017-04-26",
+   "title": "Chipotle Q1 2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000019/0001058090-17-000019-index.htm",
+   "supports": "Q1 2017 results; targets for 2017",
+   "filed": "accepted 2017-04-25 16:15 ET (after the close), so dated the next trading day"
+  },
+  "CG66": {
+   "published": "2017-05-26",
+   "title": "Chipotle 8-K, share repurchases, May 25, 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000023/0001058090-17-000023-index.htm",
+   "supports": "a further $100 million of share repurchases",
+   "filed": "accepted 2017-05-25 18:32 ET (after the close), so dated the next trading day"
+  },
+  "CG67": {
+   "published": "2017-06-19",
+   "title": "Chipotle 8-K, update on Q2 2017, June 19, 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000025/0001058090-17-000025-index.htm",
+   "supports": "words on Q2 2017 costs and the full year",
+   "filed": "accepted 2017-06-19 15:56 ET (during market hours)"
+  },
+  "CG68": {
+   "published": "2017-07-26",
+   "title": "Chipotle Q2 2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000031/0001058090-17-000031-index.htm",
+   "supports": "Q2 2017 results; targets for 2017",
+   "filed": "accepted 2017-07-25 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG69": {
+   "published": "2017-10-25",
+   "title": "Chipotle Q3 2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000042/0001058090-17-000042-index.htm",
+   "supports": "Q3 2017 results; outlook for 2017 and 2018",
+   "filed": "accepted 2017-10-24 16:26 ET (after the close), so dated the next trading day"
+  },
+  "CG70": {
+   "published": "2017-10-25",
+   "title": "Chipotle 8-K, share repurchases, October 24, 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000042/0001058090-17-000042-index.htm",
+   "supports": "a further $100 million of share repurchases",
+   "filed": "accepted 2017-10-24 16:26 ET (after the close), so dated the next trading day"
   }
  },
  "rule_t": {
@@ -1436,6 +1639,496 @@
    "cash_label": "cash and short-term investments",
    "theme_reads": {
     "CLOUD": "the FY2012 10-K does not contain the word cloud"
+   }
+  },
+  {
+   "published": "2014-02-05",
+   "published_note": "FY2013 10-K",
+   "fy_label": "FY13",
+   "sources": [
+    "CG3",
+    "CG13",
+    "CG20",
+    "CG26",
+    "CG31",
+    "CG38",
+    "CG43"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2004": 0.24,
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47
+   },
+   "eps_gaap": {
+    "2004": 0.24,
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47
+   },
+   "eps_sources": {
+    "2004": "CG13",
+    "2005": "CG3",
+    "2006": "CG26",
+    "2007": "CG31",
+    "2008": "CG38",
+    "2009": "CG43",
+    "2010": "CG43",
+    "2011": "CG43",
+    "2012": "CG43",
+    "2013": "CG43"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2004": 470.721,
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591
+   },
+   "diluted_shares_m": {
+    "2004": 25.52,
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY09 from the FY2008, FY2009, FY2010, FY2011 and FY2012 10-Ks), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the history starts with FY04, the first year after losses",
+   "prev_fy_op_margin": 16.57,
+   "prev_fy_op_margin_note": "FY13 income from operations over total revenue (CG43)",
+   "prev_fy_pretax_margin": 16.63,
+   "prev_fy_pretax_margin_note": "FY13 income before income taxes over total revenue (CG43)",
+   "prev_fy_growth": 17.7,
+   "prev_fy_comps": 5.6,
+   "prev_fy_restaurants": 1595,
+   "tax_rate": 0.3874,
+   "tax_note": "FY13 provision over income before income taxes (CG43)",
+   "groups": [
+    [
+     "Revenue",
+     3214.591,
+     17.7
+    ]
+   ],
+   "groups_basis": "FY13 revenue by line of the statement of income",
+   "cash_m": 578.2,
+   "debt_m": 3.4,
+   "fcf_m": 328.9,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2013 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 3214591,
+     "food": 1073514,
+     "labor": 739800,
+     "occupancy": 199107,
+     "other": 347401,
+     "op": 532720
+    },
+    "pretax": 534471,
+    "tax": 207033,
+    "cfo": 528780,
+    "capex": 199926
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2013 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of customer or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2013 10-K names no online retailer as a rival; its online words are its own ordering ('our restaurants accept orders by fax, online or through an iPhone or Android ordering application')",
+    "STREAMING": "the FY2013 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2013 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
+   }
+  },
+  {
+   "published": "2015-02-05",
+   "published_note": "FY2014 10-K",
+   "fy_label": "FY14",
+   "sources": [
+    "CG3",
+    "CG20",
+    "CG26",
+    "CG31",
+    "CG38",
+    "CG43",
+    "CG48"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2005": 0.66,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13
+   },
+   "eps_gaap": {
+    "2005": 1.43,
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13
+   },
+   "eps_sources": {
+    "2005": "CG3",
+    "2006": "CG26",
+    "2007": "CG31",
+    "2008": "CG38",
+    "2009": "CG43",
+    "2010": "CG48",
+    "2011": "CG48",
+    "2012": "CG48",
+    "2013": "CG48",
+    "2014": "CG48"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2005": 627.695,
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269
+   },
+   "diluted_shares_m": {
+    "2005": 26.374,
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY10 from the FY2009, FY2010, FY2011, FY2012 and FY2013 10-Ks), on the shares as reclassified at the 2006 listing; FY05 $0.66, the company's figure without the reversal of its tax valuation allowance ('the tax benefit was a non-recurring event that had no cash impact', CG3; $1.43 reported); the ten years to FY14",
+   "prev_fy_op_margin": 17.3,
+   "prev_fy_op_margin_note": "FY14 income from operations over total revenue (CG48)",
+   "prev_fy_pretax_margin": 17.39,
+   "prev_fy_pretax_margin_note": "FY14 income before income taxes over total revenue (CG48)",
+   "prev_fy_growth": 27.8,
+   "prev_fy_comps": 16.8,
+   "prev_fy_restaurants": 1783,
+   "tax_rate": 0.3765,
+   "tax_note": "FY14 provision over income before income taxes (CG48)",
+   "groups": [
+    [
+     "Revenue",
+     4108.269,
+     27.8
+    ]
+   ],
+   "groups_basis": "FY14 revenue by line of the statement of income",
+   "cash_m": 758.1,
+   "debt_m": 3.2,
+   "fcf_m": 429.5,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2014 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 4108269,
+     "food": 1420994,
+     "labor": 904407,
+     "occupancy": 230868,
+     "other": 434244,
+     "op": 710800
+    },
+    "pretax": 714303,
+    "tax": 268929,
+    "cfo": 682067,
+    "capex": 252590
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2014 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of customer or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2014 10-K names no online retailer as a rival; its online words are its own ordering ('our restaurants accept orders by fax, online or through an iPhone or Android ordering application')",
+    "STREAMING": "the FY2014 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2014 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
+   }
+  },
+  {
+   "published": "2016-02-05",
+   "published_note": "FY2015 10-K",
+   "fy_label": "FY15",
+   "sources": [
+    "CG26",
+    "CG31",
+    "CG38",
+    "CG43",
+    "CG48",
+    "CG56"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1
+   },
+   "eps_gaap": {
+    "2006": 1.28,
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1
+   },
+   "eps_sources": {
+    "2006": "CG26",
+    "2007": "CG31",
+    "2008": "CG38",
+    "2009": "CG43",
+    "2010": "CG48",
+    "2011": "CG56",
+    "2012": "CG56",
+    "2013": "CG56",
+    "2014": "CG56",
+    "2015": "CG56"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2006": 822.93,
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223
+   },
+   "diluted_shares_m": {
+    "2006": 32.465,
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY11 from the FY2010, FY2011, FY2012, FY2013 and FY2014 10-Ks); the ten years to FY15",
+   "prev_fy_op_margin": 16.96,
+   "prev_fy_op_margin_note": "FY15 income from operations over total revenue (CG56)",
+   "prev_fy_pretax_margin": 17.1,
+   "prev_fy_pretax_margin_note": "FY15 income before income taxes over total revenue (CG56)",
+   "prev_fy_growth": 9.6,
+   "prev_fy_comps": 0.2,
+   "prev_fy_restaurants": 2010,
+   "tax_rate": 0.3822,
+   "tax_note": "FY15 provision over income before income taxes (CG56)",
+   "groups": [
+    [
+     "Revenue",
+     4501.223,
+     9.6
+    ]
+   ],
+   "groups_basis": "FY15 revenue by line of the statement of income",
+   "cash_m": 663.2,
+   "debt_m": 3.1,
+   "fcf_m": 425.9,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2015 10-K: 'develops and operates fast-casual, fresh Mexican food restaurants') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.' On food safety: 'any future occurrence of food-borne illness associated with our restaurants would likely have an even more significant negative impact on our sales and our ability to regain customers'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 4501223,
+     "food": 1503835,
+     "labor": 1045726,
+     "occupancy": 262412,
+     "other": 514963,
+     "op": 763589
+    },
+    "pretax": 769867,
+    "tax": 294265,
+    "cfo": 683316,
+    "capex": 257418
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2015 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of customer or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2015 10-K names no online retailer as a rival; its online words are its own ordering ('our restaurants accept orders online or through an iPhone or Android ordering application')",
+    "STREAMING": "the FY2015 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2015 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
+   }
+  },
+  {
+   "published": "2017-02-07",
+   "published_note": "FY2016 10-K",
+   "fy_label": "FY16",
+   "sources": [
+    "CG31",
+    "CG38",
+    "CG43",
+    "CG48",
+    "CG56",
+    "CG64"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77
+   },
+   "eps_gaap": {
+    "2007": 2.13,
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77
+   },
+   "eps_sources": {
+    "2007": "CG31",
+    "2008": "CG38",
+    "2009": "CG43",
+    "2010": "CG48",
+    "2011": "CG56",
+    "2012": "CG64",
+    "2013": "CG64",
+    "2014": "CG64",
+    "2015": "CG64",
+    "2016": "CG64"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2007": 1085.782,
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384
+   },
+   "diluted_shares_m": {
+    "2007": 33.146,
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY12 from the FY2011, FY2012, FY2013, FY2014 and FY2015 10-Ks); the ten years to FY16",
+   "prev_fy_op_margin": 0.89,
+   "prev_fy_op_margin_note": "FY16 income from operations over total revenue (CG64)",
+   "prev_fy_pretax_margin": 0.99,
+   "prev_fy_pretax_margin_note": "FY16 income before income taxes over total revenue (CG64)",
+   "prev_fy_growth": -13.3,
+   "prev_fy_comps": -20.4,
+   "prev_fy_restaurants": 2250,
+   "tax_rate": 0.4079,
+   "tax_note": "FY16 provision over income before income taxes (CG64)",
+   "groups": [
+    [
+     "Revenue",
+     3904.384,
+     -13.3
+    ]
+   ],
+   "groups_basis": "FY16 revenue by line of the statement of income",
+   "cash_m": 417.7,
+   "debt_m": 2.9,
+   "fcf_m": 90.4,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2016 10-K: 'develops and operates restaurants that serve a focused menu of burritos, tacos, burrito bowls and salads, made using fresh, high-quality ingredients') whose regions 'aggregate into one reportable segment'. 'The fast-casual, quick-service and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.' On food safety: 'We may continue to be negatively impacted by food safety incidents associated with our restaurants beginning in the fourth quarter of 2015'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 3904384,
+     "food": 1365580,
+     "labor": 1105001,
+     "occupancy": 293636,
+     "other": 641953,
+     "op": 34567
+    },
+    "pretax": 38739,
+    "tax": 15801,
+    "cfo": 349242,
+    "capex": 258842
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2016 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of customer or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2016 10-K names no online retailer as a rival; its online words are its own ordering ('Our online ordering system allows guests to place orders online or through our mobile app.')",
+    "STREAMING": "the FY2016 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2016 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
    }
   }
  ],
@@ -3034,9 +3727,999 @@
    },
    "note": "",
    "next_print": "Q4 2013 results"
+  },
+  {
+   "quarter": "Q4 2013",
+   "q": 4,
+   "fy": 2013,
+   "published": "2014-01-31",
+   "source": "CG42",
+   "release_time": "accepted 2014-01-30 17:50 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 844147,
+     "food": 285912,
+     "labor": 193818,
+     "occupancy": 52795,
+     "other": 95389,
+     "op": 129104
+    },
+    "prior": {
+     "rev": 699161,
+     "food": 234330,
+     "labor": 167301,
+     "occupancy": 45391,
+     "other": 80350,
+     "op": 102188
+    },
+    "restaurants": 1595,
+    "restaurants0": 1410
+   },
+   "revenue_m": 844.147,
+   "revenue_pct": 20.7,
+   "comps_pct": 9.3,
+   "comps_prior": 3.8,
+   "rl_margin": 25.62,
+   "rl_margin_bp": 104.5,
+   "op_margin": 15.29,
+   "op_margin_bp": 67.8,
+   "restaurants": 1595,
+   "restaurants_pct": 13.1,
+   "avg_sales_k": 2169,
+   "eps_q": 2.53,
+   "eps_q_prior": 1.95,
+   "diluted_shares_m": 31.425,
+   "food_pct": 33.9,
+   "food_pct_prior": 33.5,
+   "labor_pct": 23.0,
+   "labor_pct_prior": 23.9,
+   "driver": "Comparable restaurant sales growth was primarily driven by the impact of increased traffic.",
+   "outlook": {
+    "2014": [
+     "180 – 195 new restaurant openings",
+     "Low to mid single digit comparable restaurant sales excluding any menu price increases",
+     "An estimated effective tax rate of 39.2%, which excludes federal work opportunity and R&D credits, which have not been renewed for 2014."
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2014 results",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 10.47,
+    "revenue_usd_m": 3214.591,
+    "diluted_shares_m": 31.281,
+    "normalization_note": "FY13 $10.47 as reported (CG42)",
+    "op_margin": 16.57,
+    "op_margin_note": "FY13 income from operations over total revenue (CG42)",
+    "pretax_margin": 16.63,
+    "pretax_margin_note": "FY13 income before income taxes over total revenue (CG42)",
+    "growth": 17.7,
+    "comps": 5.6,
+    "restaurants": 1595,
+    "tax_rate": 0.3874,
+    "tax_note": "FY13 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "q": 1,
+   "fy": 2014,
+   "published": "2014-04-17",
+   "source": "CG44",
+   "release_time": "accepted 2014-04-17 13:07 ET (during market hours)",
+   "raw": {
+    "cur": {
+     "rev": 904163,
+     "food": 311792,
+     "labor": 208208,
+     "occupancy": 54846,
+     "other": 95137,
+     "op": 135650
+    },
+    "prior": {
+     "rev": 726751,
+     "food": 239589,
+     "labor": 171469,
+     "occupancy": 47620,
+     "other": 76656,
+     "op": 120044
+    },
+    "restaurants": 1637,
+    "restaurants0": 1458
+   },
+   "revenue_m": 904.163,
+   "revenue_pct": 24.4,
+   "comps_pct": 13.4,
+   "comps_prior": 1.0,
+   "rl_margin": 25.9,
+   "rl_margin_bp": -43.9,
+   "op_margin": 15.0,
+   "op_margin_bp": -151.5,
+   "restaurants": 1637,
+   "restaurants_pct": 12.3,
+   "avg_sales_k": 2226,
+   "eps_q": 2.64,
+   "eps_q_prior": 2.45,
+   "diluted_shares_m": 31.486,
+   "food_pct": 34.5,
+   "food_pct_prior": 33.0,
+   "labor_pct": 23.0,
+   "labor_pct_prior": 23.6,
+   "driver": "Comparable restaurant sales growth was driven primarily by increased traffic and to a lesser extent by an increase in average check and the benefit of one additional trading day in the quarter as compared to the first quarter of 2013.",
+   "outlook": {
+    "2014": [
+     "180 – 195 new restaurant openings",
+     "High single digit comparable restaurant sales increases, excluding any menu price increase",
+     "An effective full year tax rate of approximately 39.1%."
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2014 results"
+  },
+  {
+   "quarter": "Q2 2014",
+   "q": 2,
+   "fy": 2014,
+   "published": "2014-07-22",
+   "source": "CG45",
+   "release_time": "accepted 2014-07-21 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1050073,
+     "food": 363148,
+     "labor": 228529,
+     "occupancy": 56254,
+     "other": 115418,
+     "op": 179842
+    },
+    "prior": {
+     "rev": 816786,
+     "food": 270510,
+     "labor": 185804,
+     "occupancy": 48564,
+     "other": 86296,
+     "op": 146418
+    },
+    "restaurants": 1681,
+    "restaurants0": 1502
+   },
+   "revenue_m": 1050.073,
+   "revenue_pct": 28.6,
+   "comps_pct": 17.3,
+   "comps_prior": 5.5,
+   "rl_margin": 27.31,
+   "rl_margin_bp": -31.7,
+   "op_margin": 17.13,
+   "op_margin_bp": -79.9,
+   "restaurants": 1681,
+   "restaurants_pct": 11.9,
+   "avg_sales_k": 2307,
+   "eps_q": 3.5,
+   "eps_q_prior": 2.82,
+   "diluted_shares_m": 31.474,
+   "food_pct": 34.6,
+   "food_pct_prior": 33.1,
+   "labor_pct": 21.8,
+   "labor_pct_prior": 22.7,
+   "driver": "Comparable restaurant sales growth was driven primarily by increased traffic and to a lesser extent from an increase in average check, which includes the benefit of the nationwide menu price increases that were fully rolled out by the end of the quarter.",
+   "outlook": {
+    "2014": [
+     "180 – 195 new restaurant openings",
+     "Mid-teens comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 39.1%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2014 results"
+  },
+  {
+   "quarter": "Q3 2014",
+   "q": 3,
+   "fy": 2014,
+   "published": "2014-10-21",
+   "source": "CG46",
+   "release_time": "accepted 2014-10-20 16:18 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1084222,
+     "food": 372063,
+     "labor": 230360,
+     "occupancy": 58838,
+     "other": 110957,
+     "op": 207436
+    },
+    "prior": {
+     "rev": 826907,
+     "food": 277503,
+     "labor": 188709,
+     "occupancy": 50128,
+     "other": 89060,
+     "op": 137154
+    },
+    "restaurants": 1724,
+    "restaurants0": 1539
+   },
+   "revenue_m": 1084.222,
+   "revenue_pct": 31.1,
+   "comps_pct": 19.8,
+   "comps_prior": 6.2,
+   "rl_margin": 28.78,
+   "rl_margin_bp": 198.9,
+   "op_margin": 19.13,
+   "op_margin_bp": 254.6,
+   "restaurants": 1724,
+   "restaurants_pct": 12.0,
+   "avg_sales_k": 2403,
+   "eps_q": 4.15,
+   "eps_q_prior": 2.66,
+   "diluted_shares_m": 31.547,
+   "food_pct": 34.3,
+   "food_pct_prior": 33.6,
+   "labor_pct": 21.2,
+   "labor_pct_prior": 22.8,
+   "driver": "Comparable restaurant sales growth was driven primarily by increased traffic and from an increase in average check, which includes the benefit of a nationwide menu price increase that was fully rolled out by the end of the second quarter.",
+   "outlook": {
+    "2014": [
+     "180 - 195 new restaurant openings",
+     "Mid-teens comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 38.5%"
+    ],
+    "2015": [
+     "190-205 new restaurant openings",
+     "Low to mid-single-digit comparable restaurant sales increases",
+     "An estimated effective tax rate of 39.1%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2014 results"
+  },
+  {
+   "quarter": "Q4 2014",
+   "q": 4,
+   "fy": 2014,
+   "published": "2015-02-04",
+   "source": "CG47",
+   "release_time": "accepted 2015-02-03 16:17 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1069811,
+     "food": 373991,
+     "labor": 237310,
+     "occupancy": 60930,
+     "other": 112732,
+     "op": 187872
+    },
+    "prior": {
+     "rev": 844147,
+     "food": 285912,
+     "labor": 193818,
+     "occupancy": 52795,
+     "other": 95389,
+     "op": 129104
+    },
+    "restaurants": 1783,
+    "restaurants0": 1595
+   },
+   "revenue_m": 1069.811,
+   "revenue_pct": 26.7,
+   "comps_pct": 16.1,
+   "comps_prior": 9.3,
+   "rl_margin": 26.63,
+   "rl_margin_bp": 101.0,
+   "op_margin": 17.56,
+   "op_margin_bp": 226.7,
+   "restaurants": 1783,
+   "restaurants_pct": 11.8,
+   "avg_sales_k": 2472,
+   "eps_q": 3.84,
+   "eps_q_prior": 2.53,
+   "diluted_shares_m": 31.542,
+   "food_pct": 35.0,
+   "food_pct_prior": 33.9,
+   "labor_pct": 22.2,
+   "labor_pct_prior": 23.0,
+   "driver": "Comparable restaurant sales growth was primarily driven by an increase in customer visits, as well as the benefit of a nationwide menu price increase taken last summer.",
+   "outlook": {
+    "2015": [
+     "190 – 205 new restaurant openings",
+     "Low to mid-single digit comparable restaurant sales increases",
+     "An estimated effective tax rate of 39.0%, which excludes federal work opportunity and R&D credits, which have not been renewed for 2015."
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2015 results",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 14.13,
+    "revenue_usd_m": 4108.269,
+    "diluted_shares_m": 31.512,
+    "normalization_note": "FY14 $14.13 as reported (CG47)",
+    "op_margin": 17.3,
+    "op_margin_note": "FY14 income from operations over total revenue (CG47)",
+    "pretax_margin": 17.39,
+    "pretax_margin_note": "FY14 income before income taxes over total revenue (CG47)",
+    "growth": 27.8,
+    "comps": 16.8,
+    "restaurants": 1783,
+    "tax_rate": 0.3765,
+    "tax_note": "FY14 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "q": 1,
+   "fy": 2015,
+   "published": "2015-04-22",
+   "source": "CG49",
+   "release_time": "accepted 2015-04-21 16:22 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1089043,
+     "food": 369026,
+     "labor": 244151,
+     "occupancy": 63185,
+     "other": 113541,
+     "op": 197801
+    },
+    "prior": {
+     "rev": 904163,
+     "food": 311792,
+     "labor": 208208,
+     "occupancy": 54846,
+     "other": 95137,
+     "op": 135650
+    },
+    "restaurants": 1831,
+    "restaurants0": 1637
+   },
+   "revenue_m": 1089.043,
+   "revenue_pct": 20.4,
+   "comps_pct": 10.4,
+   "comps_prior": 13.4,
+   "rl_margin": 27.47,
+   "rl_margin_bp": 156.8,
+   "op_margin": 18.16,
+   "op_margin_bp": 316.0,
+   "restaurants": 1831,
+   "restaurants_pct": 11.9,
+   "avg_sales_k": 2516,
+   "eps_q": 3.88,
+   "eps_q_prior": 2.64,
+   "diluted_shares_m": 31.592,
+   "food_pct": 33.9,
+   "food_pct_prior": 34.5,
+   "labor_pct": 22.4,
+   "labor_pct_prior": 23.0,
+   "driver": "Comparable restaurant sales growth was driven primarily by an increase in average check, which includes the benefit of a nationwide menu price increase that was fully rolled out during the second quarter of 2014, and to a lesser extent by increased traffic.",
+   "outlook": {
+    "2015": [
+     "190-205 new restaurant openings",
+     "Low-to-mid single digit comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 38.7%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2015 results"
+  },
+  {
+   "quarter": "Q2 2015",
+   "q": 2,
+   "fy": 2015,
+   "published": "2015-07-22",
+   "source": "CG50",
+   "release_time": "accepted 2015-07-21 16:24 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1197783,
+     "food": 396693,
+     "labor": 270914,
+     "occupancy": 64693,
+     "other": 130359,
+     "op": 227416
+    },
+    "prior": {
+     "rev": 1050073,
+     "food": 363148,
+     "labor": 228529,
+     "occupancy": 56254,
+     "other": 115418,
+     "op": 179842
+    },
+    "restaurants": 1878,
+    "restaurants0": 1681
+   },
+   "revenue_m": 1197.783,
+   "revenue_pct": 14.1,
+   "comps_pct": 4.3,
+   "comps_prior": 17.3,
+   "rl_margin": 27.98,
+   "rl_margin_bp": 67.4,
+   "op_margin": 18.99,
+   "op_margin_bp": 186.0,
+   "restaurants": 1878,
+   "restaurants_pct": 11.7,
+   "avg_sales_k": 2530,
+   "eps_q": 4.45,
+   "eps_q_prior": 3.5,
+   "diluted_shares_m": 31.526,
+   "food_pct": 33.1,
+   "food_pct_prior": 34.6,
+   "labor_pct": 22.6,
+   "labor_pct_prior": 21.8,
+   "driver": "Comparable restaurant sales growth was driven primarily by an increase in average check, which includes the benefit of a nationwide menu price increase that was fully rolled out during the second quarter of 2014.",
+   "outlook": {
+    "2015": [
+     "New restaurant openings at or above the high end of the previously announced range of 190-205",
+     "Low-to-mid single digit comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 38.7%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2015 results"
+  },
+  {
+   "quarter": "Q3 2015",
+   "q": 3,
+   "fy": 2015,
+   "published": "2015-10-21",
+   "source": "CG52",
+   "release_time": "accepted 2015-10-20 16:13 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1216890,
+     "food": 401051,
+     "labor": 270076,
+     "occupancy": 66391,
+     "other": 134879,
+     "op": 234759
+    },
+    "prior": {
+     "rev": 1084222,
+     "food": 372063,
+     "labor": 230360,
+     "occupancy": 58838,
+     "other": 110957,
+     "op": 207436
+    },
+    "restaurants": 1931,
+    "restaurants0": 1724
+   },
+   "revenue_m": 1216.89,
+   "revenue_pct": 12.2,
+   "comps_pct": 2.6,
+   "comps_prior": 19.8,
+   "rl_margin": 28.31,
+   "rl_margin_bp": -46.7,
+   "op_margin": 19.29,
+   "op_margin_bp": 15.9,
+   "restaurants": 1931,
+   "restaurants_pct": 12.0,
+   "avg_sales_k": 2532,
+   "eps_q": 4.59,
+   "eps_q_prior": 4.15,
+   "diluted_shares_m": 31.548,
+   "food_pct": 33.0,
+   "food_pct_prior": 34.3,
+   "labor_pct": 22.2,
+   "labor_pct_prior": 21.2,
+   "driver": "Comparable restaurant sales growth was driven primarily by an increase in customer visits, and to a lesser extent from a menu price increase taken in certain markets in the third quarter of 2015.",
+   "outlook": {
+    "2015": [
+     "We are increasing our guidance to 215-225 new restaurant openings, up from the previously announced range of 190-205",
+     "Low-to-mid single digit comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 38.7%"
+    ],
+    "2016": [
+     "220-235 new restaurant openings",
+     "Low-single digit comparable restaurant sales increases",
+     "An effective full year tax rate of approximately 38.7%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q4 2015 results"
+  },
+  {
+   "quarter": "Q4 2015",
+   "q": 4,
+   "fy": 2015,
+   "published": "2016-02-03",
+   "source": "CG55",
+   "release_time": "accepted 2016-02-02 16:44 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 997507,
+     "food": 337065,
+     "labor": 260585,
+     "occupancy": 68143,
+     "other": 136184,
+     "op": 103613
+    },
+    "prior": {
+     "rev": 1069811,
+     "food": 373991,
+     "labor": 237310,
+     "occupancy": 60930,
+     "other": 112732,
+     "op": 187872
+    },
+    "restaurants": 2010,
+    "restaurants0": 1783
+   },
+   "revenue_m": 997.507,
+   "revenue_pct": -6.8,
+   "comps_pct": -14.6,
+   "comps_prior": 16.1,
+   "rl_margin": 19.6,
+   "rl_margin_bp": -702.4,
+   "op_margin": 10.39,
+   "op_margin_bp": -717.4,
+   "restaurants": 2010,
+   "restaurants_pct": 12.7,
+   "avg_sales_k": 2424,
+   "eps_q": 2.17,
+   "eps_q_prior": 3.84,
+   "diluted_shares_m": 31.312,
+   "food_pct": 33.8,
+   "food_pct_prior": 35.0,
+   "labor_pct": 26.1,
+   "labor_pct_prior": 22.2,
+   "driver": "The decrease in comparable restaurant sales was due to publicity during the quarter surrounding food-borne illness incidents associated with a number of Chipotle restaurants.",
+   "outlook": {
+    "2016": [
+     "220-235 new restaurant openings",
+     "An effective full year tax rate of approximately 39.0%"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'non-recurring costs related to the food-borne illness incidents'",
+   "next_print": "Q1 2016 results",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 15.1,
+    "revenue_usd_m": 4501.223,
+    "diluted_shares_m": 31.494,
+    "normalization_note": "FY15 $15.10 as reported (CG55)",
+    "op_margin": 16.96,
+    "op_margin_note": "FY15 income from operations over total revenue (CG55)",
+    "pretax_margin": 17.1,
+    "pretax_margin_note": "FY15 income before income taxes over total revenue (CG55)",
+    "growth": 9.6,
+    "comps": 0.2,
+    "restaurants": 2010,
+    "tax_rate": 0.3822,
+    "tax_note": "FY15 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "q": 1,
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "CG58",
+   "release_time": "accepted 2016-04-26 16:44 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 834459,
+     "food": 294166,
+     "labor": 257681,
+     "occupancy": 70592,
+     "other": 155189,
+     "op": -46604
+    },
+    "prior": {
+     "rev": 1089043,
+     "food": 369026,
+     "labor": 244151,
+     "occupancy": 63185,
+     "other": 113541,
+     "op": 197801
+    },
+    "restaurants": 2066,
+    "restaurants0": 1831
+   },
+   "revenue_m": 834.459,
+   "revenue_pct": -23.4,
+   "comps_pct": -29.7,
+   "comps_prior": 10.4,
+   "rl_margin": 6.81,
+   "rl_margin_bp": -2065.8,
+   "op_margin": -5.58,
+   "op_margin_bp": -2374.8,
+   "restaurants": 2066,
+   "restaurants_pct": 12.8,
+   "avg_sales_k": 2230,
+   "eps_q": -0.88,
+   "eps_q_prior": 3.88,
+   "diluted_shares_m": 29.893,
+   "food_pct": 35.3,
+   "food_pct_prior": 33.9,
+   "labor_pct": 30.9,
+   "labor_pct_prior": 22.4,
+   "driver": "Comparable restaurant sales declined primarily as a result of a decrease in the number of transactions in our restaurants, and to a lesser extent by a decline in average check, including an impact from sales promotions.",
+   "outlook": {
+    "2016": [
+     "220 - 235 new restaurant openings",
+     "An effective full year tax rate of approximately 38.4%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2016 results"
+  },
+  {
+   "quarter": "Q2 2016",
+   "q": 2,
+   "fy": 2016,
+   "published": "2016-07-22",
+   "source": "CG60",
+   "release_time": "accepted 2016-07-21 16:14 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 998383,
+     "food": 341902,
+     "labor": 276926,
+     "occupancy": 72354,
+     "other": 152156,
+     "op": 40895
+    },
+    "prior": {
+     "rev": 1197783,
+     "food": 396693,
+     "labor": 270914,
+     "occupancy": 64693,
+     "other": 130359,
+     "op": 227416
+    },
+    "restaurants": 2124,
+    "restaurants0": 1878
+   },
+   "revenue_m": 998.383,
+   "revenue_pct": -16.6,
+   "comps_pct": -23.6,
+   "comps_prior": 4.3,
+   "rl_margin": 15.53,
+   "rl_margin_bp": -1244.9,
+   "op_margin": 4.1,
+   "op_margin_bp": -1489.0,
+   "restaurants": 2124,
+   "restaurants_pct": 13.1,
+   "avg_sales_k": 2067,
+   "eps_q": 0.87,
+   "eps_q_prior": 4.45,
+   "diluted_shares_m": 29.34,
+   "food_pct": 34.2,
+   "food_pct_prior": 33.1,
+   "labor_pct": 27.7,
+   "labor_pct_prior": 22.6,
+   "driver": "Comparable restaurant sales declined primarily as a result of a decrease in the number of transactions in our restaurants, and to a lesser extent from a decline in average check.",
+   "outlook": {
+    "2016": [
+     "220 - 235 new restaurant openings",
+     "An effective full year tax rate of approximately 38.6%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2016 results"
+  },
+  {
+   "quarter": "Q3 2016",
+   "q": 3,
+   "fy": 2016,
+   "published": "2016-10-26",
+   "source": "CG61",
+   "release_time": "accepted 2016-10-25 16:23 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1036982,
+     "food": 363900,
+     "labor": 286144,
+     "occupancy": 74201,
+     "other": 166045,
+     "op": 9726
+    },
+    "prior": {
+     "rev": 1216890,
+     "food": 401051,
+     "labor": 270076,
+     "occupancy": 66391,
+     "other": 134879,
+     "op": 234759
+    },
+    "restaurants": 2178,
+    "restaurants0": 1931
+   },
+   "revenue_m": 1036.982,
+   "revenue_pct": -14.8,
+   "comps_pct": -21.9,
+   "comps_prior": 2.6,
+   "rl_margin": 14.15,
+   "rl_margin_bp": -1416.3,
+   "op_margin": 0.94,
+   "op_margin_bp": -1835.4,
+   "restaurants": 2178,
+   "restaurants_pct": 12.8,
+   "avg_sales_k": 1914,
+   "eps_q": 0.27,
+   "eps_q_prior": 4.59,
+   "diluted_shares_m": 29.171,
+   "food_pct": 35.1,
+   "food_pct_prior": 33.0,
+   "labor_pct": 27.6,
+   "labor_pct_prior": 22.2,
+   "driver": "Comparable restaurant sales declined primarily as a result of a decrease in the number of transactions in our restaurants, and to a lesser extent from a decline in average check.",
+   "outlook": {
+    "2016": [
+     "New restaurant openings for the full year at or above the high end of the previously-disclosed range of 220 to 235",
+     "Comparable restaurant sales declines in the low single-digits for the fourth quarter",
+     "An effective full year tax rate of approximately 38.2%, which benefited from the recognition of tax credits earned in prior years"
+    ],
+    "2017": [
+     "195 - 210 new restaurant openings",
+     "Comparable restaurant sales increases in the high single-digits",
+     "Restaurant level operating margins of 20%",
+     "An estimated effective full year tax rate of approximately 39.5%, which will be impacted by volatility due to a recently issued accounting standard that changes how the company accounts for taxes associated with stock-based compensation awards.",
+     "$10.00 earnings per diluted share"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Diluted earnings per share was $0.27, a decrease from $4.59, including $0.29 related to the ShopHouse impairment charge and $0.23 due to the deferral of revenue from Chiptopia'",
+   "next_print": "Q4 2016 results"
+  },
+  {
+   "quarter": "Q4 2016",
+   "q": 4,
+   "fy": 2016,
+   "published": "2017-02-03",
+   "source": "CG63",
+   "release_time": "accepted 2017-02-02 16:08 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1034560,
+     "food": 365612,
+     "labor": 284250,
+     "occupancy": 76489,
+     "other": 168563,
+     "op": 30550
+    },
+    "prior": {
+     "rev": 997507,
+     "food": 337065,
+     "labor": 260585,
+     "occupancy": 68143,
+     "other": 136184,
+     "op": 103613
+    },
+    "restaurants": 2250,
+    "restaurants0": 2010
+   },
+   "revenue_m": 1034.56,
+   "revenue_pct": 3.7,
+   "comps_pct": -4.8,
+   "comps_prior": -14.6,
+   "rl_margin": 13.5,
+   "rl_margin_bp": -610.4,
+   "op_margin": 2.95,
+   "op_margin_bp": -743.4,
+   "restaurants": 2250,
+   "restaurants_pct": 11.9,
+   "avg_sales_k": 1868,
+   "eps_q": 0.55,
+   "eps_q_prior": 2.17,
+   "diluted_shares_m": 29.003,
+   "food_pct": 35.3,
+   "food_pct_prior": 33.8,
+   "labor_pct": 27.5,
+   "labor_pct_prior": 26.1,
+   "driver": "Comparable restaurant sales declined primarily as a result of a decrease in the number of transactions in our restaurants, and to a lesser extent from a decline in average check.",
+   "outlook": {
+    "2017": [
+     "Comparable restaurant sales increases in the high-single digits",
+     "195 - 210 new restaurant openings",
+     "An estimated effective full year tax rate to be between 39.0% and 39.5%, which will be impacted by volatility due to a recently issued accounting standard that changes how we account for taxes associated with stock-based compensation awards."
+    ]
+   },
+   "note": "",
+   "next_print": "Q1 2017 results",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 0.77,
+    "revenue_usd_m": 3904.384,
+    "diluted_shares_m": 29.77,
+    "normalization_note": "FY16 $0.77 as reported (CG63)",
+    "op_margin": 0.89,
+    "op_margin_note": "FY16 income from operations over total revenue (CG63)",
+    "pretax_margin": 0.99,
+    "pretax_margin_note": "FY16 income before income taxes over total revenue (CG63)",
+    "growth": -13.3,
+    "comps": -20.4,
+    "restaurants": 2250,
+    "tax_rate": 0.4079,
+    "tax_note": "FY16 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "q": 1,
+   "fy": 2017,
+   "published": "2017-04-26",
+   "source": "CG65",
+   "release_time": "accepted 2017-04-25 16:15 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1068829,
+     "food": 361795,
+     "labor": 287851,
+     "occupancy": 78962,
+     "other": 150609,
+     "op": 73173
+    },
+    "prior": {
+     "rev": 834459,
+     "food": 294166,
+     "labor": 257681,
+     "occupancy": 70592,
+     "other": 155189,
+     "op": -46604
+    },
+    "restaurants": 2291,
+    "restaurants0": 2066
+   },
+   "revenue_m": 1068.829,
+   "revenue_pct": 28.1,
+   "comps_pct": 17.8,
+   "comps_prior": -29.7,
+   "rl_margin": 17.74,
+   "rl_margin_bp": 1093.0,
+   "op_margin": 6.85,
+   "op_margin_bp": 1243.1,
+   "restaurants": 2291,
+   "restaurants_pct": 10.9,
+   "avg_sales_k": 1931,
+   "eps_q": 1.6,
+   "eps_q_prior": -0.88,
+   "diluted_shares_m": 28.85,
+   "food_pct": 33.8,
+   "food_pct_prior": 35.3,
+   "labor_pct": 26.9,
+   "labor_pct_prior": 30.9,
+   "driver": "Comparable restaurant sales increased due to improved customer traffic, reduced promotional activity, and increased average check.",
+   "outlook": {
+    "2017": [
+     "Comparable restaurant sales increases in the high-single digits",
+     "195 - 210 new restaurant openings",
+     "An estimated effective full year tax rate of approximately 39.0%"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Comparable restaurant sales increased 17.8%, which included a benefit of 0.6% due to previously deferred revenue related to Chiptopia recognized during the quarter.'",
+   "next_print": "Q2 2017 results"
+  },
+  {
+   "quarter": "Q2 2017",
+   "q": 2,
+   "fy": 2017,
+   "published": "2017-07-26",
+   "source": "CG68",
+   "release_time": "accepted 2017-07-25 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1169409,
+     "food": 399152,
+     "labor": 305851,
+     "occupancy": 80321,
+     "other": 163685,
+     "op": 106725
+    },
+    "prior": {
+     "rev": 998383,
+     "food": 341902,
+     "labor": 276926,
+     "occupancy": 72354,
+     "other": 152156,
+     "op": 40895
+    },
+    "restaurants": 2339,
+    "restaurants0": 2124
+   },
+   "revenue_m": 1169.409,
+   "revenue_pct": 17.1,
+   "comps_pct": 8.1,
+   "comps_prior": -23.6,
+   "rl_margin": 18.85,
+   "rl_margin_bp": 331.8,
+   "op_margin": 9.13,
+   "op_margin_bp": 503.0,
+   "restaurants": 2339,
+   "restaurants_pct": 10.1,
+   "avg_sales_k": 1957,
+   "eps_q": 2.32,
+   "eps_q_prior": 0.87,
+   "diluted_shares_m": 28.8,
+   "food_pct": 34.1,
+   "food_pct_prior": 34.2,
+   "labor_pct": 26.2,
+   "labor_pct_prior": 27.7,
+   "driver": "Comparable restaurant sales improved primarily due to an increase in customer visits, along with an increase in average check as a result of a reduction in promotional activity.",
+   "outlook": {
+    "2017": [
+     "Comparable restaurant sales increases in the high single digits",
+     "195 – 210 new restaurant openings",
+     "An estimated effective full year tax rate of approximately 38.4%"
+    ]
+   },
+   "note": "",
+   "next_print": "Q3 2017 results"
+  },
+  {
+   "quarter": "Q3 2017",
+   "q": 3,
+   "fy": 2017,
+   "published": "2017-10-25",
+   "source": "CG69",
+   "release_time": "accepted 2017-10-24 16:26 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1128074,
+     "food": 394567,
+     "labor": 306862,
+     "occupancy": 83199,
+     "other": 162312,
+     "op": 30867
+    },
+    "prior": {
+     "rev": 1036982,
+     "food": 363900,
+     "labor": 286144,
+     "occupancy": 74201,
+     "other": 166045,
+     "op": 9726
+    },
+    "restaurants": 2374,
+    "restaurants0": 2178
+   },
+   "revenue_m": 1128.074,
+   "revenue_pct": 8.8,
+   "comps_pct": 1.0,
+   "comps_prior": -21.9,
+   "rl_margin": 16.06,
+   "rl_margin_bp": 191.1,
+   "op_margin": 2.74,
+   "op_margin_bp": 179.8,
+   "restaurants": 2374,
+   "restaurants_pct": 9.0,
+   "avg_sales_k": 1948,
+   "eps_q": 0.69,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 28.439,
+   "food_pct": 35.0,
+   "food_pct_prior": 35.1,
+   "labor_pct": 27.2,
+   "labor_pct_prior": 27.6,
+   "driver": "The increase in revenue was driven by new restaurant openings and to a lesser extent from an increase in comparable restaurant sales, including a 1.1% benefit from comparing against 2016 revenue, which was lower because of the revenue deferral for outstanding rewards under our limited-time Chiptopia Summer Rewards program.",
+   "outlook": {
+    "2017": [
+     "Comparable restaurant sales increases of about 6.5%",
+     "New restaurant openings slightly below the low end of the previously-disclosed range of 195 to 210",
+     "An estimated effective full year tax rate of approximately 39.1%"
+    ],
+    "2018": [
+     "130 to 150 new restaurant openings",
+     "An estimated effective full year tax rate of approximately 39.0%"
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Diluted earnings per share was $0.69, net of a $0.64 impact from estimated charges recorded related to the data security incident and approximately $0.13 of impacts from Hurricanes Harvey and Irma'",
+   "next_print": "Q4 2017 results"
   }
  ],
- "guides": [],
+ "guides": [
+  {
+   "published": "2016-10-26",
+   "source": "CG61",
+   "fy": 2017,
+   "eps": 10.0,
+   "quote": "$10.00 earnings per diluted share"
+  }
+ ],
  "capital_returns": [
   {
    "published": "2007-02-23",
@@ -3082,6 +4765,61 @@
    "published": "2013-02-06",
    "source": "CG37",
    "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q4 2012 release); no dividend"
+  },
+  {
+   "published": "2014-04-17",
+   "source": "CG44",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q1 2014 release); no dividend"
+  },
+  {
+   "published": "2015-02-04",
+   "source": "CG47",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q4 2014 release); no dividend"
+  },
+  {
+   "published": "2015-07-22",
+   "source": "CG51",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, July 2015); no dividend"
+  },
+  {
+   "published": "2015-12-07",
+   "source": "CG53",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $300 million, exclusive of commissions' (8-K, December 2015); no dividend"
+  },
+  {
+   "published": "2016-01-06",
+   "source": "CG54",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $300 million, exclusive of commissions' (8-K, January 2016); no dividend"
+  },
+  {
+   "published": "2016-02-03",
+   "source": "CG55",
+   "text": "'our Board of Directors has approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock.' (Q4 2015 release); no dividend"
+  },
+  {
+   "published": "2016-05-12",
+   "source": "CG59",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, May 2016); no dividend"
+  },
+  {
+   "published": "2016-10-26",
+   "source": "CG61",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q3 2016 release); no dividend"
+  },
+  {
+   "published": "2017-01-10",
+   "source": "CG62",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, January 2017); no dividend"
+  },
+  {
+   "published": "2017-05-26",
+   "source": "CG66",
+   "text": "'authorized repurchases of Chipotle common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, May 2017); no dividend"
+  },
+  {
+   "published": "2017-10-25",
+   "source": "CG70",
+   "text": "'our Board announced the authorized repurchases of our common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, October 2017); no dividend"
   }
  ],
  "share_classes": [
@@ -3110,6 +4848,68 @@
     "Revenue expected to increase 17.2% to $699.2 million",
     "Comparable restaurant sales expected to increase 3.8%",
     "Restaurant level operating margin expected to be about 24.6%, a decrease of 150 basis points compared to the fourth quarter of 2011"
+   ]
+  },
+  {
+   "published": "2015-12-07",
+   "source": "CG53",
+   "quarter": "Q4 2015",
+   "label": "expected",
+   "words": [
+    "Comparable restaurant sales to be in a range of -8% to -11% (negative)",
+    "Non-recurring expenses during the fourth quarter of 2015 in the range of $6.0 to $8.0 million",
+    "Restaurant level operating margins of 22% to 24%",
+    "Diluted earnings per share in the range of $2.45 to $2.85"
+   ],
+   "outlook_words": [
+    "We are also rescinding our previously-announced 2016 outlook for comparable restaurant sales increases."
+   ]
+  },
+  {
+   "published": "2016-01-06",
+   "source": "CG54",
+   "quarter": "Q4 2015",
+   "label": "updated preliminary",
+   "words": [
+    "Comparable restaurant sales were -14.6% (negative)",
+    "Non-recurring expenses during the fourth quarter of 2015 in the range of $14.0 to $16.0 million",
+    "Restaurant level operating margins of approximately 20% to 21%",
+    "Diluted earnings per share in the range of $1.70 to $1.90"
+   ]
+  },
+  {
+   "published": "2016-03-16",
+   "source": "CG57",
+   "quarter": "Q1 2016",
+   "label": "expected",
+   "words": [
+    "February comparable restaurant sales declines improved to (26.1%)",
+    "For the first quarter 2016, we anticipate restaurant-level operating margin to be in the mid-single digits",
+    "we also expect EPS will be a loss of ($1.00) per share or worse"
+   ]
+  },
+  {
+   "published": "2017-01-10",
+   "source": "CG62",
+   "quarter": "Q4 2016",
+   "words": [
+    "Sales revenue of $1.035 billion",
+    "Comparable restaurant sales decrease of 4.8%",
+    "Restaurant level operating margin to be approximately 13% to 14%",
+    "Diluted earnings per share in the range of approximately $0.50 to $0.58"
+   ]
+  },
+  {
+   "published": "2017-06-19",
+   "source": "CG67",
+   "quarter": "Q2 2017",
+   "label": "expected",
+   "words": [
+    "we continue to expect food costs to be approximately 34.2% of sales",
+    "we expect other operating costs as a percentage of sales for the second quarter to be at or slightly higher than reported for the first quarter"
+   ],
+   "outlook_words": [
+    "For the full year, we continue to expect comparable restaurant sales increases in the high single digits, 195-210 new restaurant openings, and an estimated effective tax rate of approximately 39.0%."
    ]
   }
  ]
