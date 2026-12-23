@@ -95983,9 +95983,117 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of ABNB -->
 
-## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2009
 
-<!-- AMZN section: in progress -->
+The AMZN series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/AMZN.json`), generator
+(`retro/generators/amzn/gen_amzn.py`), builder (`retro/build_amzn.py`, the NFLX builder without its subscriber fields) and engine
+(`retro/templates/amzn_engine.py.tmpl`, the MU engine's signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
+enters an AMZN model, and neither does any 2026 analysis in the repository. Output: `staging/retrospective/AMZN/`.
+
+```bash
+python3 retro/tools/edgar.py index 1018724 <dir>
+python3 retro/tools/edgar.py fetch 1018724 <dir> --from 1997-01-01 --to 2009-12-31 --forms 8-K 8-K/A 10-K 10-K405 10-K/A 10-Q
+python3 -I retro/generators/amzn/gen_amzn.py --filings <dir> --check       # the sheet on disk, byte for byte
+python3 retro/build_amzn.py --weekly 2008-01-01 2009-12-31                  # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMZN/20*/ --no-index
+python3 retro/generators/amzn/controls_amzn.py                              # one altered value per dated fact
+python3 retro/generators/amzn/sens_amzn.py <scratch>                        # how far each call moves the classes
+for c in 2008-01-31 2008-02-11 2008-04-24 2008-07-24 2008-10-23 2009-01-30 2009-04-24 2009-07-24 2009-10-23 2010-01-01; do
+  python3 retro/tools/firewall.py $c AMZN; done
+```
+
+A full-data batch: `www.sec.gov` served every document to the generic client name. Read, by script on labelled rows and in targeted excerpts: the 10-Ks of FY1997 to
+FY2008 (with the FY1999 10-K/A), the earnings releases of Q3 2006 to Q3 2009, the 10-Qs of the built quarters (net sales, operating income and EPS equal the
+releases'), and the first item of every other 8-K of 2007-2009. **Not read:** the earnings calls, the proxy statements, the annual shareholder letters and the 10-Qs'
+notes. 476 strings pass `verbatim.py`. Decided on 2026-12-23, before any AMZN outcome was computed:
+
+- **Prices.** As traded; Yahoo's later split factor is undone (the NOV, AZN, LMT and NFLX rule) and neither the models nor the fact sheet mention it. Of the 32 quarterly high and low
+  closes in the FY2006-FY2008 10-Ks (2005-2008), 31 match to the cent. The exception is the Q2 2005 high: $36.64 in the 10-K, $36.50 in Yahoo. The three splits of
+  1998-1999 precede every per-share fact a model reads.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:07-16:24 ET) and counts from the next trading day. The FY2006 10-K counts from 2007-02-20, the FY2007
+  10-K (a Friday evening) from 2008-02-11. The FY2008 10-K was accepted on the evening of the Q4 2008 release, so both count from 2009-01-30.
+- **EPS: GAAP diluted EPS before the cumulative effect of accounting changes,** each year from the latest 10-K. FY2005 is $0.78 ($0.84 after it). The releases' pro forma
+  figures (to 2004) also exclude stock-based compensation, which recurs, so they are not used.
+- **The history and the P/E window start with FY2004 (2004-01-01).** 1997-2002 are losses.
+  - **FY2003 ($0.08) is excluded, distorted by a one-off benefit** (the mirror of the AAPL FY2002 test). A fourth-quarter change of intent on intercompany balances put a $36M
+    currency gain into $35.3M of net income: "Had we not changed our intent ... we would have had a net loss for 2003" (FY2003 10-K). With the year's one-off charges
+    added back ($24M on redeemed notes, $6M on a swap) $29.3M remains, still under the gain. The euro notes' own currency loss recurs every period and is not a one-off; if it
+    were read as one, the AAPL test would exclude the year from the other side. FY2003 is the first profitable year, so nothing before it is left to keep.
+  - **FY2004 ($1.39) stays.** Its tax benefit is $245M (a $233M benefit where the 10-K gives a $12M expense without the revaluation) against $343M of income without it, so
+    the mirror test is not met, and no GAAP figure without it was published. **It sets BEAR (FY2004 to FY2005, -43.9%/yr) on every date.**
+  - FY2008's $53M gain on the European DVD rental assets is a fraction of $901M of pre-tax income and stays in.
+- **Current-FY EPS: no filing guides EPS,** so the last full year stands (the rollover rule): $0.45 to 2008-01-25, $1.12 to 2009-01-23, $1.49 after. A growing company looks
+  expensive on this basis, in the window as well as on the date.
+- **BASE growth: the next-quarter net sales guide,** a dollar range in every release, against the year-ago quarter from its own release (the CRM level rule). The computed growth
+  rounds to the release's own percentages on every guide. The guides state no currency effect. The full-year ranges (to the Q3 2008 release) set the segment bridge only.
+- **No margin step.** Operating income is guided in dollar ranges for the quarter and, to Q3 2008, the year. No margin is derived from two guided ranges (the MSFT, AAPL, AVGO and LMT
+  rule; INTC 2017, UNH 2008 and UPS 2026 did derive one). The 8-K/A of 2008-07-23, which says the 2008 range leaves out the $53M gain, is a note on that range.
+- **No dividend** ("We have never declared or paid cash dividends on our common stock."). Repurchases are text; BASE's buyback is the diluted-share change (+0.1% to -0.4% a year).
+- **Signals: the NVDA and MU set** with their weights: net sales growth (0.20), gross margin change (0.20), growth of fulfillment, marketing, technology and general expenses less
+  net sales growth (0.15), inventory growth less net sales growth (0.15), operating margin change (0.15). All as published; growth excluding exchange rates is shown beside.
+- **Thresholds by rule T over 1997-2006,** each change from the latest filing published by 2008-01-04 that reports both years, start-up years in (the GOOG and NFLX reading):
+
+  | Signal | 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | net sales growth | 838.57, 312.63, 168.91, 68.43, 13.05, 25.98, 33.84, 31.48, 22.67, 26.16 % | -7 / 13 / 33 / 839 % |
+  | gross margin change | -246.8, 241.9, -419.5, 601.9, 183.2, -33.6, -135.5, -73.2, 87.0, -108.7 bp | -790 / -420 / -50 / 600 bp |
+  | expenses less net sales | -328.37, -89.23, 61.36, -17.15, -26.33, -29.64, -23.57, -12.58, 10.66, 5.70 pp | 143 / 61 / -20 / -328 pp |
+  | inventories less net sales | 632.72, -83.90, 479.02, -89.32, -30.72, 14.89, 11.36, 31.72, -4.75, 28.79 pp | 1252 / 633 / 13 / -89 pp |
+  | operating margin change | 1886.3, 417.2, -1905.7, 566.2, 1807.4, 1483.4, 350.2, 122.8, -126.9, -145.7 bp | -4200 / -1910 / 380 / 1890 bp |
+
+  The start-up years make the BEAR lines very wide: no print of the range scores BEAR on any signal.
+- **Durability: DURABLE, risk 2.** None of the three 10-Ks uses "cyclical" (asserted). OFFSHORE, the one theme live, is scoped to IT services, so the watch list is empty.
+- **Adds nothing:** the note redemptions of 2008 (the next balance sheet carries them), the Toysrus.com settlement 8-K of 2009-06-12 (in the Q2 2009 print as published), the Audible
+  and Zappos agreements, the headquarters lease, the bylaw, officer and director 8-Ks.
+- **Anachronism list:** Prime Instant Video, Fire Phone, Amazon Echo and Prime Day, dated by EDGAR full-text search. This clone fetches old models one at a time, so instead of the
+  models themselves every ticker's fact sheet, builder, generator and template was searched, the source of all model text: none contains a term.
+
+**Checks.** `run` passes on 105 of 105 dates with no warning. `leak_scan --show 9999`: 0 hits in 22,543 pairs, positive control 105 of 105. `forward_refs`: 0. `selftext`: 0 misses of
+542. Controls: 31 altered facts, none changes an earlier date, 28 change the first weekly date on or after publication; the three inert ones were superseded before
+their use (the two July 2007 guides, and the Q4 2008 release's full-year EPS, replaced by the 10-K of the same date). Firewall (after the build, validation outputs and this section were
+committed, before any outcome): 0 files changed and no planted text at all ten cutoffs above (4 to 105 dates each). In memory, a planted print dated 2008-07-01 reaches 2008-07-03 and
+leaves 2008-06-27 byte-identical; the same print citing a later source is stopped by the builder.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 46, FAIR 33, RICH 26 of 105 dates; tiers BUY 20, ACCUMULATE 36, WATCHLIST 23, AVOID 26.**
+- **January 2008 is RICH** (172-197x FY06's $0.45). The Q4 2007 print moves the base to $1.12 and the class to CHEAP in one week with the price down 4%.
+- **2008:** 57-77x to September, CHEAP or FAIR as the price moves through $64-86; CHEAP from 2008-09-05 but for one date, down to 34x on 2008-11-21 (17th percentile).
+- **2009:** on $1.49, CHEAP to 2009-03-06 (39-45x), FAIR from 2009-03-13, RICH on 2009-04-24, in June and on 2009-07-17, and RICH from 2009-09-18 (60-93x).
+- **BASE** is +32.4%/yr, then +34.4%, +37.8%, +32.3%, +14.7%, +13.8%, +10.9%, +16.8% and +28.2% as the guides move. BULL equals BASE on every date, because the EPS history since FY2004's
+  $1.39 has grown more slowly. XBULL jumps to +82.0%/yr with FY2008 (FY2006 to FY2008).
+- **The EPP floor** is 57x on $0.45, 32-40x on $1.12 and 32x on $1.49. The price is above it on every date.
+
+How far each call moves the classes (105 dates rebuilt with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its BEAR value | 73 (to RICH 64) | 0 |
+| **FY2003 kept at $0.08**, history and window from 2003 | 59 (FAIR to CHEAP 33, RICH to FAIR 16, RICH to CHEAP 10) | 85 |
+| BASE on the low end of each guide | 37 (CHEAP to FAIR 24, FAIR to RICH 13) | 34 |
+| **FY2004 excluded too**, history and window from 2005 | 33 (FAIR to CHEAP 23, RICH to FAIR 10) | 60 |
+| BASE on the latest quarter's growth excluding exchange rates | 24 | 46 |
+| FY2004 at $0.81, derived without the tax benefit | 21 (FAIR to CHEAP 12, RICH to FAIR 9) | 35 |
+| BASE on the latest quarter's reported growth | 21 | 40 |
+| BASE on the high end of each guide | 21 | 34 |
+| every data signal at its XBULL value | 18 | 0 |
+| a margin step derived from the full-year guides | 14 (CHEAP to FAIR 13) | 17 |
+| rule T on 2000-2006 | 6 | 0 |
+| the growth factor on ten years of net sales | 2 | 0 |
+| the sales signal excluding exchange rates | 1 | 0 |
+| operating income without the 2008 gain and 2009 settlement | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- FY2003 out and FY2004 in, each a rule applied as written: they fix the window (59, 33 and 21 classes on the other readings), and every other reading gives more CHEAP dates;
+- the next-quarter guide midpoint as BASE, chosen by rule while Amazon's quarters often landed near or above the top of their ranges (visible in the prints);
+- the signal set, chosen by a builder who knows 2008-2009 (rule T then sets the thresholds; 73 classes at BEAR);
+- no margin derived from the guides (14 classes), and DURABLE rather than CYCLICAL (the label only);
+- the parts of the filings listed as not read.
+
+**For the next range (2010-2013).** Start at the Q4 2009 release and the FY2009 10-K, both accepted on 2010-01-28 (counting from 2010-01-29). Append in a second generator that loads this sheet and asserts it
+unchanged. The builder refuses, until an encoding is decided: a missing next-quarter guide, any theme but OFFSHORE (CLOUD is live from 2012-10-30, and Amazon sells the service), an EPS guide,
+events, dividends and a split after the first fact. Test FY2012 and any later loss year on its own 10-K. The restated-quarter field of NFLX is not carried over.
+
+The hindsight results are in `staging/retrospective/AMZN/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of AMZN -->
 
