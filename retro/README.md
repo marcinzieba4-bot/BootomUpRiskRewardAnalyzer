@@ -100048,7 +100048,9 @@ price ranges from the 10-Ks against Yahoo's (within 3%). `retro_tool run` passes
 full-year figures, replaced by the 10-K before the first weekly date). `leak_scan`: 0 hits in 106,635 pairs; its positive control shows in 196 of 209, and the other 13 are the dates after the 10-Q figure, whose only token is one short number.
 `forward_refs`: 6 hits, read: each is the guided year. `selftext`: 15 misses in 768 tokens, read: twelve guide figures the filings print with a comma ("$1,163 million") and the theme's own registry name three times. Models of each vintage were read by eye.
 
-<!-- TDG 2014-2017 firewall -->
+**Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At all 46 cutoffs (each source date of the range, 2014-01-01, 2014-01-03, 2015-01-01, 2015-12-12 and 2018-01-01; 2015-08-04
+is a release date too) 0 files changed and 0 models hold planted text. TDG's block now also plants readings of the themes live from 2015. Positive controls: a print planted on 2016-06-07 reaches 2016-06-10 and leaves 2016-06-03 unchanged,
+and a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that TransDigm kept compounding, and that the shares went far higher after 2017.
 - FY2013 and FY2014 as a gap (101 classes, the largest call): the frozen precedents decide it, and the other reading would make most of 2016 and 2017 CHEAP.
