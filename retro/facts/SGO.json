@@ -1414,6 +1414,654 @@
    "supports": "four chains to be sold",
    "file": "FCECO061136_20211213.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2021/12/FCECO061136_20211213.pdf"
+  },
+  "SG158": {
+   "published": "2022-01-06",
+   "filed": "released 2022-01-06 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2021",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "524,017,595 shares in issue",
+   "file": "FCECO061485_20220106.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/01/FCECO061485_20220106.pdf"
+  },
+  "SG159": {
+   "published": "2022-02-24",
+   "filed": "released 2022-02-24 17:53 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2021 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2021 figures, sales by segment, dividend, 2022 objective",
+   "file": "FCECO062352_20220224.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/02/FCECO062352_20220224.pdf"
+  },
+  "SG160": {
+   "published": "2022-03-23",
+   "filed": "announced available 2022-03-22 19:25 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document d'enregistrement universel 2021 (AMF D.22-0132)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2021 and 2020 figures, share prices, cyclical markets, online trade, electric vehicles",
+   "file": "2022-013200.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2022/D.22-0132/6823A6404DF9FAAF3FD6886EF4CA49EA534B95D213647ADE0EBE48EC9975EDCE.xhtml"
+  },
+  "SG161": {
+   "published": "2022-04-06",
+   "filed": "released 2022-04-06 17:58 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2022",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "524,017,595 shares in issue",
+   "file": "FCECO066686_20220406.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/04/FCECO066686_20220406.pdf"
+  },
+  "SG162": {
+   "published": "2022-04-28",
+   "filed": "released 2022-04-28 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2022 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2022 sales, 2022 objective",
+   "file": "FCECO067056_20220428.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/04/FCECO067056_20220428.pdf"
+  },
+  "SG163": {
+   "published": "2022-05-31",
+   "filed": "released 2022-05-31 18:17 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire Kaycan",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO067422_20220531.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/05/FCECO067422_20220531.pdf"
+  },
+  "SG164": {
+   "published": "2022-06-02",
+   "filed": "released 2022-06-02 08:01 Paris time, before the open",
+   "title": "Saint-Gobain release on the first-half 2022 operating result",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "a record first-half operating result expected",
+   "file": "FCECO067437_20220602.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/06/FCECO067437_20220602.pdf"
+  },
+  "SG165": {
+   "published": "2022-06-10",
+   "filed": "released 2022-06-10 18:02 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 8.9 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "520 million shares in issue",
+   "file": "FCECO067535_20220610.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/06/FCECO067535_20220610.pdf"
+  },
+  "SG166": {
+   "published": "2022-07-07",
+   "filed": "released 2022-07-07 08:05 Paris time, before the open",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2022",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "520,062,038 shares in issue",
+   "file": "FCECO067812_20220707.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/07/FCECO067812_20220707.pdf"
+  },
+  "SG167": {
+   "published": "2022-07-27",
+   "filed": "released 2022-07-27 18:02 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2022 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2022 figures, sales by quarter, 2022 objective",
+   "file": "FCECO068056_20220727.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/07/FCECO068056_20220727.pdf"
+  },
+  "SG168": {
+   "published": "2022-08-01",
+   "filed": "released 2022-08-01 08:03 Paris time, before the open",
+   "title": "Saint-Gobain release on the completed purchase of Kaycan",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the purchase closed on 29 July 2022",
+   "file": "FCECO068161_20220801.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/08/FCECO068161_20220801.pdf"
+  },
+  "SG169": {
+   "published": "2022-09-22",
+   "filed": "released 2022-09-22 08:26 Paris time, before the open",
+   "title": "Saint-Gobain release on the approvals for GCP Applied Technologies",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "closing due on 27 September 2022",
+   "file": "FCECO068569_20220922.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/09/FCECO068569_20220922.pdf"
+  },
+  "SG170": {
+   "published": "2022-10-10",
+   "filed": "released 2022-10-10 17:55 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2022",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "520,062,038 shares in issue",
+   "file": "FCECO068886_20221010.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/10/FCECO068886_20221010.pdf"
+  },
+  "SG171": {
+   "published": "2022-10-27",
+   "filed": "released 2022-10-27 17:43 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain third-quarter 2022 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2022 sales, 2022 objective",
+   "file": "FCECO069068_20221027.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/10/FCECO069068_20221027.pdf"
+  },
+  "SG172": {
+   "published": "2022-12-12",
+   "filed": "released 2022-12-12 08:30 Paris time, before the open",
+   "title": "Saint-Gobain release on the sale of its distribution business in the United Kingdom",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the sale",
+   "file": "FCECO069465_20221212.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2022/12/FCECO069465_20221212.pdf"
+  },
+  "SG173": {
+   "published": "2023-02-06",
+   "filed": "released 2023-02-06 23:17 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 January 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "515,781,821 shares in issue",
+   "file": "FCECO070019_20230206.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/02/FCECO070019_20230206.pdf"
+  },
+  "SG174": {
+   "published": "2023-02-23",
+   "filed": "released 2023-02-23 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2022 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2022 figures, sales by segment, dividend, 2023 margin objective",
+   "file": "FCECO070208_20230223.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/02/FCECO070208_20230223.pdf"
+  },
+  "SG175": {
+   "published": "2023-03-01",
+   "filed": "released 2023-03-01 08:00 Paris time, before the open",
+   "title": "Saint-Gobain release on the completed sale of its distribution business in the United Kingdom",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale closed",
+   "file": "FCECO070256_20230301.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/03/FCECO070256_20230301.pdf"
+  },
+  "SG176": {
+   "published": "2023-03-23",
+   "filed": "announced available 2023-03-22 18:42 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document d'enregistrement universel 2022 (AMF D.23-0135)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2022 and 2021 figures, share prices, economic conditions, online trade, electric vehicles",
+   "file": "2023-013500.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2023/D.23-0135/736B2CFB3E2E8619959114DC40ABF56D9A3A38003183C0C8FA8B1974CFAF0005.xhtml"
+  },
+  "SG177": {
+   "published": "2023-04-11",
+   "filed": "released 2023-04-11 18:08 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "515,791,016 shares in issue",
+   "file": "FCECO070714_20230411.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/04/FCECO070714_20230411.pdf"
+  },
+  "SG178": {
+   "published": "2023-04-27",
+   "filed": "dated 2023-04-27, announced beforehand for after the close, so used from the next trading day (deposited on the register the morning after)",
+   "title": "Saint-Gobain first-quarter 2023 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2023 sales, 2023 margin objective",
+   "file": "FCECO070939_20230427.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/04/FCECO070939_20230427.pdf"
+  },
+  "SG179": {
+   "published": "2023-06-08",
+   "filed": "released 2023-06-08 08:00 Paris time, before the open",
+   "title": "Saint-Gobain release on the first-half 2023 operating margin",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "a double-digit first-half margin expected",
+   "file": "FCECO071386_20230608.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/06/FCECO071386_20230608.pdf"
+  },
+  "SG180": {
+   "published": "2023-06-12",
+   "filed": "released 2023-06-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire Building Products of Canada",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO071447_20230612.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/06/FCECO071447_20230612.pdf"
+  },
+  "SG181": {
+   "published": "2023-07-05",
+   "filed": "released 2023-07-05 23:22 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "513,954,350 shares in issue",
+   "file": "FCECO071679_20230705.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/07/FCECO071679_20230705.pdf"
+  },
+  "SG182": {
+   "published": "2023-07-26",
+   "filed": "released 2023-07-26 18:03 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2023 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2023 figures, sales by quarter, 2023 objective raised",
+   "file": "FCECO071930_20230726.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/07/FCECO071930_20230726.pdf"
+  },
+  "SG183": {
+   "published": "2023-08-21",
+   "filed": "released 2023-08-21 08:14 Paris time, before the open",
+   "title": "Saint-Gobain release on the approval for Building Products of Canada",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "closing due on 1 September 2023",
+   "file": "FCECO072182_20230821.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/08/FCECO072182_20230821.pdf"
+  },
+  "SG184": {
+   "published": "2023-10-10",
+   "filed": "released 2023-10-10 00:13 Paris time, before the open",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "513,996,316 shares in issue",
+   "file": "FCECO072655_20231010.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/10/FCECO072655_20231010.pdf"
+  },
+  "SG185": {
+   "published": "2023-10-10",
+   "filed": "released 2023-10-10 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 7.6 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506 million shares in issue",
+   "file": "FCECO072661_20231010.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/10/FCECO072661_20231010.pdf"
+  },
+  "SG186": {
+   "published": "2023-10-26",
+   "filed": "released 2023-10-26 18:07 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2023 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2023 sales, 2023 objective",
+   "file": "FCECO072833_20231026.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2023/10/FCECO072833_20231026.pdf"
+  },
+  "SG187": {
+   "published": "2024-01-05",
+   "filed": "released 2024-01-05 18:44 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506,438,012 shares in issue",
+   "file": "FCECO073406_20240105.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/01/FCECO073406_20240105.pdf"
+  },
+  "SG188": {
+   "published": "2024-02-21",
+   "filed": "released 2024-02-21 09:54 Paris time, during the session",
+   "title": "Saint-Gobain release on its approach to CSR Limited",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "an indicative offer in Australia",
+   "file": "FCECO073820_20240221.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/02/FCECO073820_20240221.pdf"
+  },
+  "SG189": {
+   "published": "2024-02-26",
+   "filed": "released 2024-02-26 07:02 Paris time, before the open",
+   "title": "Saint-Gobain release on the agreement to acquire CSR Limited",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO073860_20240226.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/02/FCECO073860_20240226.pdf"
+  },
+  "SG190": {
+   "published": "2024-02-29",
+   "filed": "dated 2024-02-29, announced beforehand for after the close, so used from the next trading day (the English text reached the register at 18:01 that day, the French one in July 2024)",
+   "title": "Saint-Gobain 2023 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2023 figures, sales by segment, dividend, 2024 objective",
+   "file": "FCECO073926_20240229.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/02/FCECO073926_20240229.pdf"
+  },
+  "SG191": {
+   "published": "2024-03-13",
+   "filed": "announced available 2024-03-12 18:52 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document d'enregistrement universel 2023 (AMF D.24-0100)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2023 and 2022 figures, share prices, economic conditions, electric vehicles",
+   "file": "2024-010000.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2024/D.24-0100/5F0BA27414CDF3926B3F9C5A9050327E0C1B69E994D39DB7068279989C829439.xhtml"
+  },
+  "SG192": {
+   "published": "2024-04-03",
+   "filed": "released 2024-04-03 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire the Bailey group",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO074288_20240403.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/04/FCECO074288_20240403.pdf"
+  },
+  "SG193": {
+   "published": "2024-04-05",
+   "filed": "released 2024-04-05 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506,453,012 shares in issue",
+   "file": "FCECO074336_20240405.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/04/FCECO074336_20240405.pdf"
+  },
+  "SG194": {
+   "published": "2024-04-25",
+   "filed": "released 2024-04-25 17:57 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2024 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2024 sales, 2024 objective",
+   "file": "FCECO074571_20240425.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/04/FCECO074571_20240425.pdf"
+  },
+  "SG195": {
+   "published": "2024-06-03",
+   "filed": "released 2024-06-03 18:02 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed purchase of the Bailey group",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the purchase closed",
+   "file": "FCECO074996_20240603.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/06/FCECO074996_20240603.pdf"
+  },
+  "SG196": {
+   "published": "2024-06-27",
+   "filed": "released 2024-06-27 07:00 Paris time, before the open",
+   "title": "Saint-Gobain release on the agreement to acquire FOSROC",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO075253_20240627.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/06/FCECO075253_20240627.pdf"
+  },
+  "SG197": {
+   "published": "2024-07-08",
+   "filed": "released 2024-07-08 08:26 Paris time, before the open",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "504,005,802 shares in issue",
+   "file": "FCECO075396_20240708.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/07/FCECO075396_20240708.pdf"
+  },
+  "SG198": {
+   "published": "2024-07-09",
+   "filed": "released 2024-07-09 08:00 Paris time, before the open",
+   "title": "Saint-Gobain release on the completed purchase of CSR Limited",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the purchase closed",
+   "file": "FCECO075429_20240709.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/07/FCECO075429_20240709.pdf"
+  },
+  "SG199": {
+   "published": "2024-07-25",
+   "filed": "dated 2024-07-25, announced beforehand for after the close, so used from the next trading day (deposited on the register the morning after; the half-year report was there that evening)",
+   "title": "Saint-Gobain first-half 2024 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2024 figures, sales by quarter, 2024 objective",
+   "file": "FCECO075630_20240725.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/07/FCECO075630_20240725.pdf"
+  },
+  "SG200": {
+   "published": "2024-08-15",
+   "filed": "released 2024-08-15 19:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire OVNIVER Group",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO075836_20240815.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/08/FCECO075836_20240815.pdf"
+  },
+  "SG201": {
+   "published": "2024-10-04",
+   "filed": "released 2024-10-04 18:28 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "504,005,802 shares in issue",
+   "file": "FCECO076265_20241004.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/10/FCECO076265_20241004.pdf"
+  },
+  "SG202": {
+   "published": "2024-10-29",
+   "filed": "released 2024-10-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2024 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2024 sales, 2024 objective",
+   "file": "FCECO076468_20241029.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/10/FCECO076468_20241029.pdf"
+  },
+  "SG203": {
+   "published": "2024-12-03",
+   "filed": "released 2024-12-03 17:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 5 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "499 million shares in issue",
+   "file": "FCECO076804_20241203.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2024/12/FCECO076804_20241203.pdf"
+  },
+  "SG204": {
+   "published": "2025-01-08",
+   "filed": "released 2025-01-08 19:06 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "499,050,774 shares in issue",
+   "file": "FCECO077115_20250108.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/01/FCECO077115_20250108.pdf"
+  },
+  "SG205": {
+   "published": "2025-01-15",
+   "filed": "released 2025-01-15 18:10 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed purchase of OVNIVER Group",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the purchase closed",
+   "file": "FCECO077208_20250115.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/01/FCECO077208_20250115.pdf"
+  },
+  "SG206": {
+   "published": "2025-02-10",
+   "filed": "released 2025-02-10 08:03 Paris time, before the open",
+   "title": "Saint-Gobain release on the completed purchase of FOSROC",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the purchase closed",
+   "file": "FCECO077433_20250210.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/02/FCECO077433_20250210.pdf"
+  },
+  "SG207": {
+   "published": "2025-02-27",
+   "filed": "released 2025-02-27 18:15 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2024 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2024 figures, 2023 recurring net income restated, sales by segment, dividend, 2025 objective",
+   "file": "FCECO077639_20250227.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/02/FCECO077639_20250227.pdf"
+  },
+  "SG208": {
+   "published": "2025-03-12",
+   "filed": "announced available 2025-03-12 16:26 Paris time, during the session",
+   "title": "Saint-Gobain document d'enregistrement universel 2024 (AMF D.25-0087)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2024 and restated 2023 figures, share prices, economic conditions, electric vehicles",
+   "file": "2025-008700.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2025/D.25-0087/D51B6D3F3C7DDF21F99E8FC15717FB1B47FFDB872F82CBBA1E95065DC71B5AF8.xhtml"
+  },
+  "SG209": {
+   "published": "2025-04-04",
+   "filed": "released 2025-04-04 18:14 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2025",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "499,054,076 shares in issue",
+   "file": "FCECO078074_20250404.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/04/FCECO078074_20250404.pdf"
+  },
+  "SG210": {
+   "published": "2025-04-24",
+   "filed": "released 2025-04-24 17:59 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2025 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2025 sales, 2025 objective",
+   "file": "FCECO078285_20250424.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/04/FCECO078285_20250424.pdf"
+  },
+  "SG211": {
+   "published": "2025-07-04",
+   "filed": "released 2025-07-04 17:52 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2025",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "499,063,699 shares in issue",
+   "file": "FCECO079004_20250704.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/07/FCECO079004_20250704.pdf"
+  },
+  "SG212": {
+   "published": "2025-07-31",
+   "filed": "dated 2025-07-31, announced beforehand for after the close, so used from the next trading day (deposited on the register on 5 August; the half-year report was there that evening)",
+   "title": "Saint-Gobain first-half 2025 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2025 figures, H1 2024 restated, sales by quarter, 2025 objective",
+   "file": "FCECO079351_20250731.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/07/FCECO079351_20250731.pdf"
+  },
+  "SG213": {
+   "published": "2025-10-06",
+   "filed": "dated 2025-10-06 08:00 Paris time, before the open, a day announced beforehand (deposited on the register the day after)",
+   "title": "Saint-Gobain release on its investor day and the Lead & Grow plan",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2025 objective repeated, multi-year ranges for 2026-2030",
+   "file": "FCECO079860_20251006.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/10/FCECO079860_20251006.pdf"
+  },
+  "SG214": {
+   "published": "2025-10-10",
+   "filed": "released 2025-10-10 17:54 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2025",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "499,067,417 shares in issue",
+   "file": "FCECO079915_20251010.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/10/FCECO079915_20251010.pdf"
+  },
+  "SG215": {
+   "published": "2025-10-30",
+   "filed": "released 2025-10-30 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2025 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2025 sales, 2025 objective",
+   "file": "FCECO080081_20251030.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/10/FCECO080081_20251030.pdf"
+  },
+  "SG216": {
+   "published": "2025-12-08",
+   "filed": "released 2025-12-08 08:29 Paris time, before the open",
+   "title": "Saint-Gobain release on the cancellation of 4.2 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "495 million shares in issue",
+   "file": "FCECO080426_20251208.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2025/12/FCECO080426_20251208.pdf"
+  },
+  "SG217": {
+   "published": "2026-01-07",
+   "filed": "released 2026-01-07 18:13 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2025",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "494,824,319 shares in issue",
+   "file": "FCECO080618_20260107.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/01/FCECO080618_20260107.pdf"
+  },
+  "SG218": {
+   "published": "2026-02-26",
+   "filed": "released 2026-02-26 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2025 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2025 figures, sales by region, dividend, 2026 objective",
+   "file": "FCECO081080_20260226.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/02/FCECO081080_20260226.pdf"
+  },
+  "SG219": {
+   "published": "2026-03-12",
+   "filed": "announced available 2026-03-11 17:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document d'enregistrement universel 2025 (AMF D.26-0077)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2025 and 2024 figures, share prices, economic conditions, electric vehicles",
+   "file": "2026-007700.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2026/D.26-0077/1BD68197DBE96A239931696E1672B1AD8422D9DE46272B072E1C251AEC9CFFBC.zip"
+  },
+  "SG220": {
+   "published": "2026-04-03",
+   "filed": "released 2026-04-03 13:30 Paris time, not a trading day, so used from the next one",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2026",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "494,825,319 shares in issue",
+   "file": "FCECO081466_20260403.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/04/FCECO081466_20260403.pdf"
+  },
+  "SG221": {
+   "published": "2026-04-23",
+   "filed": "dated 2026-04-23, announced beforehand for after the close, so used from the next trading day (deposited on the register on 6 May)",
+   "title": "Saint-Gobain first-quarter 2026 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2026 sales, 2026 objective",
+   "file": "FCECO081717_20260423.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/04/FCECO081717_20260423.pdf"
+  },
+  "SG222": {
+   "published": "2026-06-15",
+   "filed": "released 2026-06-15 08:01 Paris time, before the open",
+   "title": "Saint-Gobain release on the sale of its Dahl distribution business in Sweden, Norway and Denmark",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the sale",
+   "file": "FCECO082280_20260615.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/06/FCECO082280_20260615.pdf"
+  },
+  "SG223": {
+   "published": "2026-07-03",
+   "filed": "released 2026-07-03 18:43 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2026",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "494,834,019 shares in issue",
+   "file": "FCECO082488_20260703.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/07/FCECO082488_20260703.pdf"
+  },
+  "SG224": {
+   "published": "2026-07-06",
+   "filed": "released 2026-07-06 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire Xypex",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase",
+   "file": "FCECO082522_20260706.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/07/FCECO082522_20260706.pdf"
+  },
+  "SG225": {
+   "published": "2026-07-30",
+   "filed": "dated 2026-07-30, announced beforehand for after the close, so used from the next trading day (the English text reached the register at 18:03 that day, the French one the morning after)",
+   "title": "Saint-Gobain first-half 2026 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2026 figures, sales by quarter, 2026 objective",
+   "file": "FCECO082847_20260730.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/07/FCECO082847_20260730.pdf"
+  },
+  "SG226": {
+   "published": "2026-10-06",
+   "filed": "released 2026-10-06 18:40 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 September 2026",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "494,834,019 shares in issue",
+   "file": "FCECO083372_20261006.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/10/FCECO083372_20261006.pdf"
+  },
+  "SG227": {
+   "published": "2026-10-27",
+   "filed": "released 2026-10-27 17:01 Paris time, during the session",
+   "title": "Saint-Gobain third-quarter 2026 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2026 sales, 2026 objective",
+   "file": "FCECO083570_20261027.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/10/FCECO083570_20261027.pdf"
+  },
+  "SG228": {
+   "published": "2026-12-02",
+   "filed": "released 2026-12-02 22:30 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed sale of its Dahl distribution business",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale closed on 2 November 2026 (the register's day stands: the release is dated a month earlier)",
+   "file": "FCECO083634_20261102.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/11/FCECO083634_20261102.pdf"
+  },
+  "SG229": {
+   "published": "2026-12-10",
+   "filed": "released 2026-12-10 08:00 Paris time, before the open",
+   "title": "Saint-Gobain release on the sale of its distribution of building materials in Norway, Sweden and the Baltic countries",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the sale",
+   "file": "FCECO083983_20261210.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/ECO/2026/12/FCECO083983_20261210.pdf"
   }
  },
  "history_vintages": [
@@ -3306,6 +3954,606 @@
    "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document d'enregistrement universel 2020, risk factors)",
    "pe_window_start": "2011-01-01",
    "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; to 2012 as the ten-year table of the document de référence 2013 prints it, from 2013 computed on the company's share counts; IFRS throughout; 2012 restated for IAS 19, 2013 for IFRS 10 and 11, the years from 2014 without the packaging division sold in October 2015, the years from 2018 under IFRS 16"
+  },
+  {
+   "published": "2022-03-23",
+   "sources": [
+    "SG160",
+    "SG159",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86",
+    "SG99",
+    "SG111",
+    "SG125",
+    "SG142",
+    "SG158"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY21",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2012": 1.98,
+    "2013": 1.85,
+    "2014": 1.73,
+    "2015": 2.08,
+    "2016": 2.52,
+    "2017": 2.95,
+    "2018": 3.19,
+    "2019": 3.52,
+    "2020": 2.76,
+    "2021": 5.37
+   },
+   "eps_reported": {
+    "2012": 1.3,
+    "2013": 1.07,
+    "2014": 1.7,
+    "2015": 2.31,
+    "2016": 2.36,
+    "2017": 2.83,
+    "2018": 0.73,
+    "2019": 2.58,
+    "2020": 0.86,
+    "2021": 4.81
+   },
+   "revenue_eur_b": {
+    "2012": 43.198,
+    "2013": 41.761,
+    "2014": 38.349,
+    "2015": 39.623,
+    "2016": 39.093,
+    "2017": 40.81,
+    "2018": 41.774,
+    "2019": 42.573,
+    "2020": 38.128,
+    "2021": 44.16
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2012": 531.1,
+    "2013": 555.2,
+    "2014": 561.9,
+    "2015": 560.9,
+    "2016": 555.3,
+    "2017": 553.6,
+    "2018": 546.6,
+    "2019": 544.7,
+    "2020": 532.7,
+    "2021": 524.0
+   },
+   "shares_note": "to 2012 recurring net income / recurring EPS, from 2013 the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 10.21,
+   "prev_fy_op_margin_note": "FY21 operating result €4,507M / sales €44,160M",
+   "prev_fy_rec_margin": 6.37,
+   "prev_fy_sales_growth": 15.8,
+   "prev_fy_op_growth": 57.9,
+   "prev_fy_rec_growth": 91.5,
+   "tax_rate": 0.2605,
+   "tax_note": "FY21 income tax €919M / (operating income €3,936M less net financial expense €408M)",
+   "fcf_label": "FY21",
+   "cf_b": 4.875,
+   "fcf_b": 3.284,
+   "net_debt_b": 7.287,
+   "dividend_annual": 1.63,
+   "dividend_note": "the dividend for 2021 (2021 results release)",
+   "groups": [
+    [
+     "High Performance Solutions",
+     7.511,
+     14.5
+    ],
+    [
+     "Northern Europe",
+     15.028,
+     15.5
+    ],
+    [
+     "Southern Europe, Middle East and Africa",
+     14.044,
+     20.3
+    ],
+    [
+     "Americas",
+     6.815,
+     22.3
+    ],
+    [
+     "Asia-Pacific",
+     1.787,
+     28.5
+    ]
+   ],
+   "groups_basis": "FY21 sales by segment before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document d'enregistrement universel 2021, risk factors)",
+   "pe_window_start": "2012-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; 2012 as the ten-year table of the document de référence 2013 prints it, from 2013 computed on the company's share counts; IFRS throughout; 2012 restated for IAS 19, 2013 for IFRS 10 and 11, the years from 2014 without the packaging division sold in October 2015; the years from 2018 under IFRS 16"
+  },
+  {
+   "published": "2023-03-23",
+   "sources": [
+    "SG176",
+    "SG174",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86",
+    "SG99",
+    "SG111",
+    "SG125",
+    "SG142",
+    "SG158",
+    "SG173"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY22",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2013": 1.85,
+    "2014": 1.73,
+    "2015": 2.08,
+    "2016": 2.52,
+    "2017": 2.95,
+    "2018": 3.19,
+    "2019": 3.52,
+    "2020": 2.76,
+    "2021": 5.37,
+    "2022": 6.47
+   },
+   "eps_reported": {
+    "2013": 1.07,
+    "2014": 1.7,
+    "2015": 2.31,
+    "2016": 2.36,
+    "2017": 2.83,
+    "2018": 0.73,
+    "2019": 2.58,
+    "2020": 0.86,
+    "2021": 4.81,
+    "2022": 5.82
+   },
+   "revenue_eur_b": {
+    "2013": 41.761,
+    "2014": 38.349,
+    "2015": 39.623,
+    "2016": 39.093,
+    "2017": 40.81,
+    "2018": 41.774,
+    "2019": 42.573,
+    "2020": 38.128,
+    "2021": 44.16,
+    "2022": 51.197
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2013": 555.2,
+    "2014": 561.9,
+    "2015": 560.9,
+    "2016": 555.3,
+    "2017": 553.6,
+    "2018": 546.6,
+    "2019": 544.7,
+    "2020": 532.7,
+    "2021": 524.0,
+    "2022": 515.8
+   },
+   "shares_note": "the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 10.42,
+   "prev_fy_op_margin_note": "FY22 operating result €5,337M / sales €51,197M",
+   "prev_fy_rec_margin": 6.51,
+   "prev_fy_sales_growth": 15.9,
+   "prev_fy_op_growth": 18.4,
+   "prev_fy_rec_growth": 18.5,
+   "tax_rate": 0.259,
+   "tax_note": "FY22 income tax €1,082M / (operating income €4,582M less net financial expense €405M)",
+   "fcf_label": "FY22",
+   "cf_b": 5.636,
+   "fcf_b": 3.696,
+   "net_debt_b": 8.232,
+   "dividend_annual": 2.0,
+   "dividend_note": "the dividend for 2022 (2022 results release)",
+   "groups": [
+    [
+     "High Performance Solutions",
+     9.648,
+     14.3
+    ],
+    [
+     "Northern Europe",
+     16.413,
+     12.4
+    ],
+    [
+     "Southern Europe, Middle East and Africa",
+     15.198,
+     12.6
+    ],
+    [
+     "Americas",
+     9.064,
+     13.9
+    ],
+    [
+     "Asia-Pacific",
+     2.132,
+     23.6
+    ]
+   ],
+   "groups_basis": "FY22 sales by segment before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'Les résultats du Groupe sont dès lors sensibles aux conditions macro-économiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2022, risk factors)",
+   "pe_window_start": "2013-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; computed on the company's share counts; IFRS throughout; 2013 restated for IFRS 10 and 11, the years from 2014 without the packaging division sold in October 2015; the years from 2018 under IFRS 16"
+  },
+  {
+   "published": "2024-03-13",
+   "sources": [
+    "SG191",
+    "SG190",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86",
+    "SG99",
+    "SG111",
+    "SG125",
+    "SG142",
+    "SG158",
+    "SG173",
+    "SG187"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY23",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2014": 1.73,
+    "2015": 2.08,
+    "2016": 2.52,
+    "2017": 2.95,
+    "2018": 3.19,
+    "2019": 3.52,
+    "2020": 2.76,
+    "2021": 5.37,
+    "2022": 6.47,
+    "2023": 6.4
+   },
+   "eps_reported": {
+    "2014": 1.7,
+    "2015": 2.31,
+    "2016": 2.36,
+    "2017": 2.83,
+    "2018": 0.73,
+    "2019": 2.58,
+    "2020": 0.86,
+    "2021": 4.81,
+    "2022": 5.82,
+    "2023": 5.27
+   },
+   "revenue_eur_b": {
+    "2014": 38.349,
+    "2015": 39.623,
+    "2016": 39.093,
+    "2017": 40.81,
+    "2018": 41.774,
+    "2019": 42.573,
+    "2020": 38.128,
+    "2021": 44.16,
+    "2022": 51.197,
+    "2023": 47.944
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2014": 561.9,
+    "2015": 560.9,
+    "2016": 555.3,
+    "2017": 553.6,
+    "2018": 546.6,
+    "2019": 544.7,
+    "2020": 532.7,
+    "2021": 524.0,
+    "2022": 515.8,
+    "2023": 506.4
+   },
+   "shares_note": "the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 10.95,
+   "prev_fy_op_margin_note": "FY23 operating result €5,251M / sales €47,944M",
+   "prev_fy_rec_margin": 6.76,
+   "prev_fy_sales_growth": -6.4,
+   "prev_fy_op_growth": -1.6,
+   "prev_fy_rec_growth": -2.8,
+   "tax_rate": 0.2785,
+   "tax_note": "FY23 income tax €1,060M / (operating income €4,231M less net financial expense €425M)",
+   "fcf_label": "FY23",
+   "cf_b": 5.516,
+   "fcf_b": 3.487,
+   "net_debt_b": 7.393,
+   "dividend_annual": 2.1,
+   "dividend_note": "the dividend for 2023 (2023 results release)",
+   "groups": [
+    [
+     "High Performance Solutions",
+     10.083,
+     2.6
+    ],
+    [
+     "Northern Europe",
+     12.614,
+     -5.9
+    ],
+    [
+     "Southern Europe, Middle East and Africa",
+     14.941,
+     -0.9
+    ],
+    [
+     "Americas",
+     9.439,
+     1.9
+    ],
+    [
+     "Asia-Pacific",
+     2.123,
+     5.3
+    ]
+   ],
+   "groups_basis": "FY23 sales by segment before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'Les résultats du Groupe sont dès lors sensibles aux conditions macro-économiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2023, risk factors)",
+   "pe_window_start": "2014-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; computed on the company's share counts; IFRS throughout; the years from 2014 without the packaging division sold in October 2015; the years from 2018 under IFRS 16"
+  },
+  {
+   "published": "2025-03-12",
+   "sources": [
+    "SG208",
+    "SG207",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86",
+    "SG99",
+    "SG111",
+    "SG125",
+    "SG142",
+    "SG158",
+    "SG173",
+    "SG187",
+    "SG204"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY24",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2015": 2.08,
+    "2016": 2.52,
+    "2017": 2.95,
+    "2018": 3.19,
+    "2019": 3.52,
+    "2020": 2.76,
+    "2021": 5.37,
+    "2022": 6.47,
+    "2023": 6.75,
+    "2024": 6.96
+   },
+   "eps_reported": {
+    "2015": 2.31,
+    "2016": 2.36,
+    "2017": 2.83,
+    "2018": 0.73,
+    "2019": 2.58,
+    "2020": 0.86,
+    "2021": 4.81,
+    "2022": 5.82,
+    "2023": 5.27,
+    "2024": 5.7
+   },
+   "revenue_eur_b": {
+    "2015": 39.623,
+    "2016": 39.093,
+    "2017": 40.81,
+    "2018": 41.774,
+    "2019": 42.573,
+    "2020": 38.128,
+    "2021": 44.16,
+    "2022": 51.197,
+    "2023": 47.944,
+    "2024": 46.571
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2015": 560.9,
+    "2016": 555.3,
+    "2017": 553.6,
+    "2018": 546.6,
+    "2019": 544.7,
+    "2020": 532.7,
+    "2021": 524.0,
+    "2022": 515.8,
+    "2023": 506.4,
+    "2024": 499.1
+   },
+   "shares_note": "the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 11.39,
+   "prev_fy_op_margin_note": "FY24 operating result €5,304M / sales €46,571M",
+   "prev_fy_rec_margin": 7.46,
+   "prev_fy_sales_growth": -2.9,
+   "prev_fy_op_growth": 1.0,
+   "prev_fy_rec_growth": 1.7,
+   "tax_rate": 0.2536,
+   "tax_note": "FY24 income tax €994M / (operating income €4,377M less net financial expense €457M)",
+   "fcf_label": "FY24",
+   "cf_b": 5.754,
+   "fcf_b": 3.705,
+   "net_debt_b": 9.778,
+   "dividend_annual": 2.2,
+   "dividend_note": "the dividend for 2024 (2024 results release)",
+   "groups": [
+    [
+     "High Performance Solutions",
+     9.84,
+     -1.9
+    ],
+    [
+     "Northern Europe",
+     11.548,
+     -4.9
+    ],
+    [
+     "Southern Europe, Middle East and Africa",
+     13.93,
+     -7.3
+    ],
+    [
+     "Americas",
+     9.805,
+     1.1
+    ],
+    [
+     "Asia-Pacific",
+     2.642,
+     0.6
+    ]
+   ],
+   "groups_basis": "FY24 sales by segment before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'Les résultats du Groupe sont dès lors sensibles aux conditions macro-économiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2024, risk factors)",
+   "pe_window_start": "2015-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; computed on the company's share counts; IFRS throughout; 2015 without the packaging division sold in October 2015; the years from 2018 under IFRS 16; from 2023 also excluding the amortisation of acquired intangibles, acquisition costs and hyperinflation, the company's definition since its 2024 results"
+  },
+  {
+   "published": "2026-03-12",
+   "sources": [
+    "SG219",
+    "SG218",
+    "SG49",
+    "SG46",
+    "SG59",
+    "SG74",
+    "SG86",
+    "SG99",
+    "SG111",
+    "SG125",
+    "SG142",
+    "SG158",
+    "SG173",
+    "SG187",
+    "SG204",
+    "SG217"
+   ],
+   "company": "Compagnie de Saint-Gobain",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "SGO",
+   "fy_label": "FY25",
+   "business_line": "glass, high-performance materials, construction products and building distribution",
+   "eps_normalized": {
+    "2016": 2.52,
+    "2017": 2.95,
+    "2018": 3.19,
+    "2019": 3.52,
+    "2020": 2.76,
+    "2021": 5.37,
+    "2022": 6.47,
+    "2023": 6.75,
+    "2024": 6.96,
+    "2025": 6.69
+   },
+   "eps_reported": {
+    "2016": 2.36,
+    "2017": 2.83,
+    "2018": 0.73,
+    "2019": 2.58,
+    "2020": 0.86,
+    "2021": 4.81,
+    "2022": 5.82,
+    "2023": 5.27,
+    "2024": 5.7,
+    "2025": 5.83
+   },
+   "revenue_eur_b": {
+    "2016": 39.093,
+    "2017": 40.81,
+    "2018": 41.774,
+    "2019": 42.573,
+    "2020": 38.128,
+    "2021": 44.16,
+    "2022": 51.197,
+    "2023": 47.944,
+    "2024": 46.571,
+    "2025": 46.483
+   },
+   "revenue_label": "sales (chiffre d'affaires et produits accessoires)",
+   "shares_m": {
+    "2016": 555.3,
+    "2017": 553.6,
+    "2018": 546.6,
+    "2019": 544.7,
+    "2020": 532.7,
+    "2021": 524.0,
+    "2022": 515.8,
+    "2023": 506.4,
+    "2024": 499.1,
+    "2025": 494.8
+   },
+   "shares_note": "the company's own count",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 11.39,
+   "prev_fy_op_margin_note": "FY25 operating result €5,293M / sales €46,483M",
+   "prev_fy_rec_margin": 7.12,
+   "prev_fy_sales_growth": -0.2,
+   "prev_fy_op_growth": -0.2,
+   "prev_fy_rec_growth": -4.7,
+   "tax_rate": 0.2471,
+   "tax_note": "FY25 income tax €975M / (operating income €4,551M less net financial expense €606M)",
+   "fcf_label": "FY25",
+   "cf_b": 5.622,
+   "fcf_b": 3.573,
+   "net_debt_b": 10.356,
+   "dividend_annual": 2.3,
+   "dividend_note": "the dividend for 2025 (2025 results release)",
+   "groups": [
+    [
+     "Northern Europe",
+     13.783,
+     -0.4
+    ],
+    [
+     "Southern Europe, Middle East and Africa",
+     16.068,
+     -1.1
+    ],
+    [
+     "Americas",
+     12.957,
+     -1.2
+    ],
+    [
+     "Asia-Pacific",
+     5.256,
+     2.4
+    ]
+   ],
+   "groups_basis": "FY25 sales by region before internal sales, growth at comparable structure and exchange rates",
+   "kind": "CYCLICAL",
+   "why": "'Les résultats du Groupe sont dès lors sensibles aux conditions macroéconomiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2025, risk factors)",
+   "pe_window_start": "2016-01-01",
+   "normalization": "the company's recurring net income over the shares in issue at year-end, excluding only results on disposals, asset write-downs and significant non-recurring provisions, and from 2018 the result on Sika; restructuring and asbestos costs stay in; computed on the company's share counts; IFRS throughout; the years from 2018 under IFRS 16; from 2023 also excluding the amortisation of acquired intangibles, acquisition costs and hyperinflation, the company's definition since its 2024 results"
   }
  ],
  "prints": [
@@ -6837,6 +8085,1261 @@
    "shares_m": 532.6,
    "shares_source": "SG153",
    "next_print": "Q4 2021 print (full-year results, 24 February)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-24",
+   "source": "SG159",
+   "released": "2022-02-24",
+   "release": "Feb 24, annual results",
+   "release_time": "released 2022-02-24 17:53 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11227.0,
+    "rev_prior_m": 10237.0,
+    "half": {
+     "sales": [
+      22029.0,
+      20364.0
+     ],
+     "op": [
+      2131.0,
+      2028.0
+     ],
+     "rec": [
+      1309.0,
+      1198.0
+     ],
+     "cf": [
+      2433.0,
+      2218.0
+     ]
+    }
+   },
+   "sales_b": 11.227,
+   "sales_pct": 9.7,
+   "lfl_pct": 10.8,
+   "lfl_quote": "Total Groupe 10 102 10 237 11 227 +9,7% +13,2% +10,8% +18,2%",
+   "lfl_translation": "(table row) group total: +9.7% as reported, +10.8% at comparable structure and exchange rates",
+   "fwd_pct": 10.8,
+   "fwd_note": "like-for-like sales +10.8% as stated (comparable structure and exchange rates; prices +10.3%, volumes +0.5%; +18.2% against the same quarter of 2019); +9.7% as reported",
+   "half": "H2 2021",
+   "results_new": true,
+   "op_margin": 9.67,
+   "op_margin_bp": -28.5,
+   "op_pct": 5.1,
+   "rec_pct": 9.3,
+   "rec_m": 1309.0,
+   "rec_prior_m": 1198.0,
+   "cf_pct": 9.7,
+   "shares_m": 524.0,
+   "shares_source": "SG158",
+   "next_print": "Q1 2022 print (first-quarter sales, 28 April)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 5.37,
+    "revenue_eur_b": 44.16,
+    "shares_m": 524.0,
+    "prev_fy_op_margin": 10.21,
+    "prev_fy_rec_margin": 6.37,
+    "prev_fy_sales_growth": 15.8,
+    "prev_fy_op_growth": 57.9,
+    "prev_fy_rec_growth": 91.5,
+    "tax_rate": 0.2605,
+    "tax_note": "FY21 income tax €919M / (operating income €3,936M less net financial expense €408M)",
+    "fcf_label": "FY21",
+    "cf_b": 4.875,
+    "fcf_b": 3.284,
+    "net_debt_b": 7.287,
+    "groups": [
+     [
+      "High Performance Solutions",
+      7.511,
+      14.5
+     ],
+     [
+      "Northern Europe",
+      15.028,
+      15.5
+     ],
+     [
+      "Southern Europe, Middle East and Africa",
+      14.044,
+      20.3
+     ],
+     [
+      "Americas",
+      6.815,
+      22.3
+     ],
+     [
+      "Asia-Pacific",
+      1.787,
+      28.5
+     ]
+    ],
+    "groups_basis": "FY21 sales by segment before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY21 operating result €4,507M / sales €44,160M",
+    "normalization_note": "FY21 from the Q4 2021 release (recurring net income €2,815M over the 524.0M shares in issue at year-end: €5.37)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-28",
+   "source": "SG162",
+   "released": "2022-04-28",
+   "release": "Apr 28, first-quarter sales",
+   "release_time": "released 2022-04-28 17:49 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 12007.0,
+    "rev_prior_m": 10379.0,
+    "half": {
+     "sales": [
+      22029.0,
+      20364.0
+     ],
+     "op": [
+      2131.0,
+      2028.0
+     ],
+     "rec": [
+      1309.0,
+      1198.0
+     ],
+     "cf": [
+      2433.0,
+      2218.0
+     ]
+    }
+   },
+   "sales_b": 12.007,
+   "sales_pct": 15.7,
+   "lfl_pct": 16.4,
+   "lfl_quote": "Total Groupe 10 379 12 007 +15,7% +19,0% +16,4%",
+   "lfl_translation": "(table row) group total: +15.7% as reported, +16.4% at comparable structure and exchange rates",
+   "fwd_pct": 16.4,
+   "fwd_note": "like-for-like sales +16.4% as stated (comparable structure and exchange rates; prices +14.5%, volumes +1.9%); +15.7% as reported",
+   "half": "H2 2021",
+   "results_new": false,
+   "op_margin": 9.67,
+   "op_margin_bp": -28.5,
+   "op_pct": 5.1,
+   "rec_pct": 9.3,
+   "rec_m": 1309.0,
+   "rec_prior_m": 1198.0,
+   "cf_pct": 9.7,
+   "shares_m": 524.0,
+   "shares_source": "SG161",
+   "next_print": "Q2 2022 print (half-year results, 27 July)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-27",
+   "source": "SG167",
+   "released": "2022-07-27",
+   "release": "Jul 27, half-year results",
+   "release_time": "released 2022-07-27 18:02 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 13474.0,
+    "rev_prior_m": 11752.0,
+    "half": {
+     "sales": [
+      25481.0,
+      22131.0
+     ],
+     "op": [
+      2791.0,
+      2376.0
+     ],
+     "rec": [
+      1814.0,
+      1506.0
+     ],
+     "cf": [
+      2959.0,
+      2442.0
+     ]
+    }
+   },
+   "sales_b": 13.474,
+   "sales_pct": 14.7,
+   "lfl_pct": 13.8,
+   "lfl_quote": "Total Groupe 11 752 13 474 +14,7% +17,7% +13,8%",
+   "lfl_translation": "(table row) group total: +14.7% as reported, +13.8% at comparable structure and exchange rates",
+   "fwd_pct": 13.8,
+   "fwd_note": "like-for-like sales +13.8% as stated (comparable structure and exchange rates); +14.7% as reported",
+   "half": "H1 2022",
+   "results_new": true,
+   "op_margin": 10.95,
+   "op_margin_bp": 21.7,
+   "op_pct": 17.5,
+   "rec_pct": 20.5,
+   "rec_m": 1814.0,
+   "rec_prior_m": 1506.0,
+   "cf_pct": 21.2,
+   "shares_m": 520.1,
+   "shares_source": "SG166",
+   "next_print": "Q3 2022 print (third-quarter sales, 27 October)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-27",
+   "source": "SG171",
+   "released": "2022-10-27",
+   "release": "Oct 27, third-quarter sales",
+   "release_time": "released 2022-10-27 17:43 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 12921.0,
+    "rev_prior_m": 10802.0,
+    "half": {
+     "sales": [
+      25481.0,
+      22131.0
+     ],
+     "op": [
+      2791.0,
+      2376.0
+     ],
+     "rec": [
+      1814.0,
+      1506.0
+     ],
+     "cf": [
+      2959.0,
+      2442.0
+     ]
+    }
+   },
+   "sales_b": 12.921,
+   "sales_pct": 19.6,
+   "lfl_pct": 13.4,
+   "lfl_quote": "Total Groupe 10 802 12 921 +19,6% +18,8% +13,4%",
+   "lfl_translation": "(table row) group total: +19.6% as reported, +13.4% at comparable structure and exchange rates",
+   "fwd_pct": 13.4,
+   "fwd_note": "like-for-like sales +13.4% as stated (comparable structure and exchange rates; prices +15.0%, volumes -1.6%); +19.6% as reported",
+   "half": "H1 2022",
+   "results_new": false,
+   "op_margin": 10.95,
+   "op_margin_bp": 21.7,
+   "op_pct": 17.5,
+   "rec_pct": 20.5,
+   "rec_m": 1814.0,
+   "rec_prior_m": 1506.0,
+   "cf_pct": 21.2,
+   "shares_m": 520.1,
+   "shares_source": "SG170",
+   "next_print": "Q4 2022 print (full-year results, 23 February)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-23",
+   "source": "SG174",
+   "released": "2023-02-23",
+   "release": "Feb 23, annual results",
+   "release_time": "released 2023-02-23 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 12795.0,
+    "rev_prior_m": 11227.0,
+    "half": {
+     "sales": [
+      25716.0,
+      22029.0
+     ],
+     "op": [
+      2546.0,
+      2131.0
+     ],
+     "rec": [
+      1521.0,
+      1309.0
+     ],
+     "cf": [
+      2677.0,
+      2433.0
+     ]
+    }
+   },
+   "sales_b": 12.795,
+   "sales_pct": 14.0,
+   "lfl_pct": 9.8,
+   "lfl_quote": "Total Groupe 11 227 12 795 +14,0% +12,2% +9,8%",
+   "lfl_translation": "(table row) group total: +14.0% as reported, +9.8% at comparable structure and exchange rates",
+   "fwd_pct": 9.8,
+   "fwd_note": "like-for-like sales +9.8% as stated (comparable structure and exchange rates; prices +12.8%, volumes -3.0%); +14.0% as reported",
+   "half": "H2 2022",
+   "results_new": true,
+   "op_margin": 9.9,
+   "op_margin_bp": 22.7,
+   "op_pct": 19.5,
+   "rec_pct": 16.2,
+   "rec_m": 1521.0,
+   "rec_prior_m": 1309.0,
+   "cf_pct": 10.0,
+   "shares_m": 515.8,
+   "shares_source": "SG173",
+   "next_print": "Q1 2023 print (first-quarter sales, 27 April)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 6.47,
+    "revenue_eur_b": 51.197,
+    "shares_m": 515.8,
+    "prev_fy_op_margin": 10.42,
+    "prev_fy_rec_margin": 6.51,
+    "prev_fy_sales_growth": 15.9,
+    "prev_fy_op_growth": 18.4,
+    "prev_fy_rec_growth": 18.5,
+    "tax_rate": 0.259,
+    "tax_note": "FY22 income tax €1,082M / (operating income €4,582M less net financial expense €405M)",
+    "fcf_label": "FY22",
+    "cf_b": 5.636,
+    "fcf_b": 3.696,
+    "net_debt_b": 8.232,
+    "groups": [
+     [
+      "High Performance Solutions",
+      9.648,
+      14.3
+     ],
+     [
+      "Northern Europe",
+      16.413,
+      12.4
+     ],
+     [
+      "Southern Europe, Middle East and Africa",
+      15.198,
+      12.6
+     ],
+     [
+      "Americas",
+      9.064,
+      13.9
+     ],
+     [
+      "Asia-Pacific",
+      2.132,
+      23.6
+     ]
+    ],
+    "groups_basis": "FY22 sales by segment before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY22 operating result €5,337M / sales €51,197M",
+    "normalization_note": "FY22 from the Q4 2022 release (recurring net income €3,335M over the 515.8M shares in issue at the end of January 2023: €6.47)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-27",
+   "source": "SG178",
+   "released": "2023-04-27",
+   "release": "Apr 27, first-quarter sales",
+   "release_time": "dated 2023-04-27, announced beforehand for after the close, so used from the next trading day (deposited on the register the morning after)",
+   "raw": {
+    "rev_m": 12406.0,
+    "rev_prior_m": 12007.0,
+    "half": {
+     "sales": [
+      25716.0,
+      22029.0
+     ],
+     "op": [
+      2546.0,
+      2131.0
+     ],
+     "rec": [
+      1521.0,
+      1309.0
+     ],
+     "cf": [
+      2677.0,
+      2433.0
+     ]
+    }
+   },
+   "sales_b": 12.406,
+   "sales_pct": 3.3,
+   "lfl_pct": 4.7,
+   "lfl_quote": "Total Groupe 12 007 12 406 +3,3% +4,2% +4,7%",
+   "lfl_translation": "(table row) group total: +3.3% as reported, +4.7% at comparable structure and exchange rates",
+   "fwd_pct": 4.7,
+   "fwd_note": "like-for-like sales +4.7% as stated (comparable structure and exchange rates; prices +10.2%, volumes -5.5%); +3.3% as reported",
+   "half": "H2 2022",
+   "results_new": false,
+   "op_margin": 9.9,
+   "op_margin_bp": 22.7,
+   "op_pct": 19.5,
+   "rec_pct": 16.2,
+   "rec_m": 1521.0,
+   "rec_prior_m": 1309.0,
+   "cf_pct": 10.0,
+   "shares_m": 515.8,
+   "shares_source": "SG177",
+   "next_print": "Q2 2023 print (half-year results, 26 July)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-26",
+   "source": "SG182",
+   "released": "2023-07-26",
+   "release": "Jul 26, half-year results",
+   "release_time": "released 2023-07-26 18:03 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 12548.0,
+    "rev_prior_m": 13474.0,
+    "half": {
+     "sales": [
+      24954.0,
+      25481.0
+     ],
+     "op": [
+      2813.0,
+      2791.0
+     ],
+     "rec": [
+      1821.0,
+      1814.0
+     ],
+     "cf": [
+      2935.0,
+      2959.0
+     ]
+    }
+   },
+   "sales_b": 12.548,
+   "sales_pct": -6.9,
+   "lfl_pct": -1.1,
+   "lfl_quote": "Total Groupe 13 474 12 548 -6,9% -3,4% -1,1%",
+   "lfl_translation": "(table row) group total: -6.9% as reported, -1.1% at comparable structure and exchange rates",
+   "fwd_pct": -1.1,
+   "fwd_note": "like-for-like sales -1.1% as stated (comparable structure and exchange rates; prices +5.9%, volumes -7.0%); -6.9% as reported",
+   "half": "H1 2023",
+   "results_new": true,
+   "op_margin": 11.27,
+   "op_margin_bp": 31.9,
+   "op_pct": 0.8,
+   "rec_pct": 0.4,
+   "rec_m": 1821.0,
+   "rec_prior_m": 1814.0,
+   "cf_pct": -0.8,
+   "shares_m": 514.0,
+   "shares_source": "SG181",
+   "next_print": "Q3 2023 print (third-quarter sales, 26 October)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-26",
+   "source": "SG186",
+   "released": "2023-10-26",
+   "release": "Oct 26, third-quarter sales",
+   "release_time": "released 2023-10-26 18:07 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11566.0,
+    "rev_prior_m": 12921.0,
+    "half": {
+     "sales": [
+      24954.0,
+      25481.0
+     ],
+     "op": [
+      2813.0,
+      2791.0
+     ],
+     "rec": [
+      1821.0,
+      1814.0
+     ],
+     "cf": [
+      2935.0,
+      2959.0
+     ]
+    }
+   },
+   "sales_b": 11.566,
+   "sales_pct": -10.5,
+   "lfl_pct": -3.1,
+   "lfl_quote": "Total Groupe 12 921 11 566 -10,5% -7,0% -3,1%",
+   "lfl_translation": "(table row) group total: -10.5% as reported, -3.1% at comparable structure and exchange rates",
+   "fwd_pct": -3.1,
+   "fwd_note": "like-for-like sales -3.1% as stated (comparable structure and exchange rates; prices +1.9%, volumes -5.0%); -10.5% as reported",
+   "half": "H1 2023",
+   "results_new": false,
+   "op_margin": 11.27,
+   "op_margin_bp": 31.9,
+   "op_pct": 0.8,
+   "rec_pct": 0.4,
+   "rec_m": 1821.0,
+   "rec_prior_m": 1814.0,
+   "cf_pct": -0.8,
+   "shares_m": 506.4,
+   "shares_source": "SG185",
+   "next_print": "Q4 2023 print (full-year results, 29 February)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-29",
+   "source": "SG190",
+   "released": "2024-02-29",
+   "release": "Feb 29, annual results",
+   "release_time": "dated 2024-02-29, announced beforehand for after the close, so used from the next trading day (the English text reached the register at 18:01 that day, the French one in July 2024)",
+   "raw": {
+    "rev_m": 11424.0,
+    "rev_prior_m": 12795.0,
+    "half": {
+     "sales": [
+      22990.0,
+      25716.0
+     ],
+     "op": [
+      2438.0,
+      2546.0
+     ],
+     "rec": [
+      1421.0,
+      1521.0
+     ],
+     "cf": [
+      2581.0,
+      2677.0
+     ]
+    }
+   },
+   "sales_b": 11.424,
+   "sales_pct": -10.7,
+   "lfl_pct": -3.7,
+   "lfl_quote": "Total Groupe 12 795 11 424 -10,7% -6,1% -3,7%",
+   "lfl_translation": "(table row) group total: -10.7% as reported, -3.7% at comparable structure and exchange rates",
+   "fwd_pct": -3.7,
+   "fwd_note": "like-for-like sales -3.7% as stated (comparable structure and exchange rates; prices +0.8%, volumes -4.5%); -10.7% as reported",
+   "half": "H2 2023",
+   "results_new": true,
+   "op_margin": 10.6,
+   "op_margin_bp": 70.4,
+   "op_pct": -4.2,
+   "rec_pct": -6.6,
+   "rec_m": 1421.0,
+   "rec_prior_m": 1521.0,
+   "cf_pct": -3.6,
+   "shares_m": 506.4,
+   "shares_source": "SG187",
+   "next_print": "Q1 2024 print (first-quarter sales, 25 April)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 6.4,
+    "revenue_eur_b": 47.944,
+    "shares_m": 506.4,
+    "prev_fy_op_margin": 10.95,
+    "prev_fy_rec_margin": 6.76,
+    "prev_fy_sales_growth": -6.4,
+    "prev_fy_op_growth": -1.6,
+    "prev_fy_rec_growth": -2.8,
+    "tax_rate": 0.2785,
+    "tax_note": "FY23 income tax €1,060M / (operating income €4,231M less net financial expense €425M)",
+    "fcf_label": "FY23",
+    "cf_b": 5.516,
+    "fcf_b": 3.487,
+    "net_debt_b": 7.393,
+    "groups": [
+     [
+      "High Performance Solutions",
+      10.083,
+      2.6
+     ],
+     [
+      "Northern Europe",
+      12.614,
+      -5.9
+     ],
+     [
+      "Southern Europe, Middle East and Africa",
+      14.941,
+      -0.9
+     ],
+     [
+      "Americas",
+      9.439,
+      1.9
+     ],
+     [
+      "Asia-Pacific",
+      2.123,
+      5.3
+     ]
+    ],
+    "groups_basis": "FY23 sales by segment before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY23 operating result €5,251M / sales €47,944M",
+    "normalization_note": "FY23 from the Q4 2023 release (recurring net income €3,242M over the 506.4M shares in issue at year-end: €6.40)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-25",
+   "source": "SG194",
+   "released": "2024-04-25",
+   "release": "Apr 25, first-quarter sales",
+   "release_time": "released 2024-04-25 17:57 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11356.0,
+    "rev_prior_m": 12406.0,
+    "half": {
+     "sales": [
+      22990.0,
+      25716.0
+     ],
+     "op": [
+      2438.0,
+      2546.0
+     ],
+     "rec": [
+      1421.0,
+      1521.0
+     ],
+     "cf": [
+      2581.0,
+      2677.0
+     ]
+    }
+   },
+   "sales_b": 11.356,
+   "sales_pct": -8.5,
+   "lfl_pct": -5.8,
+   "lfl_quote": "Total Groupe 12 406 11 356 -8,5% -6,3% -5,8%",
+   "lfl_translation": "(table row) group total: -8.5% as reported, -5.8% at comparable structure and exchange rates",
+   "fwd_pct": -5.8,
+   "fwd_note": "like-for-like sales -5.8% as stated (comparable structure and exchange rates; prices -1.1%, volumes -4.7%); -8.5% as reported",
+   "half": "H2 2023",
+   "results_new": false,
+   "op_margin": 10.6,
+   "op_margin_bp": 70.4,
+   "op_pct": -4.2,
+   "rec_pct": -6.6,
+   "rec_m": 1421.0,
+   "rec_prior_m": 1521.0,
+   "cf_pct": -3.6,
+   "shares_m": 506.5,
+   "shares_source": "SG193",
+   "next_print": "Q2 2024 print (half-year results, 25 July)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-25",
+   "source": "SG199",
+   "released": "2024-07-25",
+   "release": "Jul 25, half-year results",
+   "release_time": "dated 2024-07-25, announced beforehand for after the close, so used from the next trading day (deposited on the register the morning after; the half-year report was there that evening)",
+   "raw": {
+    "rev_m": 12108.0,
+    "rev_prior_m": 12548.0,
+    "half": {
+     "sales": [
+      23464.0,
+      24954.0
+     ],
+     "op": [
+      2751.0,
+      2813.0
+     ],
+     "rec": [
+      1706.0,
+      1821.0
+     ],
+     "cf": [
+      2891.0,
+      2935.0
+     ]
+    }
+   },
+   "sales_b": 12.108,
+   "sales_pct": -3.5,
+   "lfl_pct": -3.9,
+   "lfl_quote": "Total Groupe 12 548 12 108 -3,5% -4,1% -3,9%",
+   "lfl_translation": "(table row) group total: -3.5% as reported, -3.9% at comparable structure and exchange rates",
+   "fwd_pct": -3.9,
+   "fwd_note": "like-for-like sales -3.9% as stated (comparable structure and exchange rates; prices -0.8%, volumes -3.1%); -3.5% as reported",
+   "half": "H1 2024",
+   "results_new": true,
+   "op_margin": 11.72,
+   "op_margin_bp": 45.2,
+   "op_pct": -2.2,
+   "rec_pct": -6.3,
+   "rec_m": 1706.0,
+   "rec_prior_m": 1821.0,
+   "cf_pct": -1.5,
+   "shares_m": 504.0,
+   "shares_source": "SG197",
+   "next_print": "Q3 2024 print (third-quarter sales, 29 October)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-29",
+   "source": "SG202",
+   "released": "2024-10-29",
+   "release": "Oct 29, third-quarter sales",
+   "release_time": "released 2024-10-29 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11575.0,
+    "rev_prior_m": 11566.0,
+    "half": {
+     "sales": [
+      23464.0,
+      24954.0
+     ],
+     "op": [
+      2751.0,
+      2813.0
+     ],
+     "rec": [
+      1706.0,
+      1821.0
+     ],
+     "cf": [
+      2891.0,
+      2935.0
+     ]
+    }
+   },
+   "sales_b": 11.575,
+   "sales_pct": 0.1,
+   "lfl_pct": -2.0,
+   "lfl_quote": "Total Groupe 11 566 11 575 +0,1% -3,3% -2,0%",
+   "lfl_translation": "(table row) group total: +0.1% as reported, -2.0% at comparable structure and exchange rates",
+   "fwd_pct": -2.0,
+   "fwd_note": "like-for-like sales -2.0% as stated (comparable structure and exchange rates; prices -0.5%, volumes -1.5%); +0.1% as reported",
+   "half": "H1 2024",
+   "results_new": false,
+   "op_margin": 11.72,
+   "op_margin_bp": 45.2,
+   "op_pct": -2.2,
+   "rec_pct": -6.3,
+   "rec_m": 1706.0,
+   "rec_prior_m": 1821.0,
+   "cf_pct": -1.5,
+   "shares_m": 504.0,
+   "shares_source": "SG201",
+   "next_print": "Q4 2024 print (full-year results, 27 February)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-27",
+   "source": "SG207",
+   "released": "2025-02-27",
+   "release": "Feb 27, annual results (H2 2024 recurring net income on the definition used to mid-2024)",
+   "release_time": "released 2025-02-27 18:15 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11532.0,
+    "rev_prior_m": 11424.0,
+    "half": {
+     "sales": [
+      23107.0,
+      22990.0
+     ],
+     "op": [
+      2553.0,
+      2438.0
+     ],
+     "rec": [
+      1541.0,
+      1421.0
+     ],
+     "cf": [
+      2863.0,
+      2581.0
+     ]
+    }
+   },
+   "sales_b": 11.532,
+   "sales_pct": 0.9,
+   "lfl_pct": -2.7,
+   "lfl_quote": "Total Groupe 11 424 11 532 +0,9% -3,6% -2,7%",
+   "lfl_translation": "(table row) group total: +0.9% as reported, -2.7% at comparable structure and exchange rates",
+   "fwd_pct": -2.7,
+   "fwd_note": "like-for-like sales -2.7% as stated (comparable structure and exchange rates; prices -0.1%, volumes -2.6%); +0.9% as reported",
+   "half": "H2 2024",
+   "results_new": true,
+   "op_margin": 11.05,
+   "op_margin_bp": 44.4,
+   "op_pct": 4.7,
+   "rec_pct": 8.4,
+   "rec_m": 1541.0,
+   "rec_prior_m": 1421.0,
+   "cf_pct": 10.9,
+   "shares_m": 499.1,
+   "shares_source": "SG204",
+   "next_print": "Q1 2025 print (first-quarter sales, 24 April)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 6.96,
+    "revenue_eur_b": 46.571,
+    "shares_m": 499.1,
+    "prev_fy_op_margin": 11.39,
+    "prev_fy_rec_margin": 7.46,
+    "prev_fy_sales_growth": -2.9,
+    "prev_fy_op_growth": 1.0,
+    "prev_fy_rec_growth": 1.7,
+    "tax_rate": 0.2536,
+    "tax_note": "FY24 income tax €994M / (operating income €4,377M less net financial expense €457M)",
+    "fcf_label": "FY24",
+    "cf_b": 5.754,
+    "fcf_b": 3.705,
+    "net_debt_b": 9.778,
+    "groups": [
+     [
+      "High Performance Solutions",
+      9.84,
+      -1.9
+     ],
+     [
+      "Northern Europe",
+      11.548,
+      -4.9
+     ],
+     [
+      "Southern Europe, Middle East and Africa",
+      13.93,
+      -7.3
+     ],
+     [
+      "Americas",
+      9.805,
+      1.1
+     ],
+     [
+      "Asia-Pacific",
+      2.642,
+      0.6
+     ]
+    ],
+    "groups_basis": "FY24 sales by segment before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY24 operating result €5,304M / sales €46,571M",
+    "normalization_note": "FY24 from the Q4 2024 release (recurring net income €3,474M over the 499.1M shares in issue at year-end: €6.96), also without the amortisation of acquired intangibles, acquisition costs and hyperinflation"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-24",
+   "source": "SG210",
+   "released": "2025-04-24",
+   "release": "Apr 24, first-quarter sales (H2 2024 recurring net income on the definition used to mid-2024)",
+   "release_time": "released 2025-04-24 17:59 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11717.0,
+    "rev_prior_m": 11356.0,
+    "half": {
+     "sales": [
+      23107.0,
+      22990.0
+     ],
+     "op": [
+      2553.0,
+      2438.0
+     ],
+     "rec": [
+      1541.0,
+      1421.0
+     ],
+     "cf": [
+      2863.0,
+      2581.0
+     ]
+    }
+   },
+   "sales_b": 11.717,
+   "sales_pct": 3.2,
+   "lfl_pct": -0.3,
+   "lfl_quote": "Total Groupe 11 356 11 717 +3,2% -0,7% -0,3%",
+   "lfl_translation": "(table row) group total: +3.2% as reported, -0.3% at comparable structure and exchange rates",
+   "fwd_pct": -0.3,
+   "fwd_note": "like-for-like sales -0.3% as stated (comparable structure and exchange rates; prices +0.8%, volumes -1.1%); +3.2% as reported",
+   "half": "H2 2024",
+   "results_new": false,
+   "op_margin": 11.05,
+   "op_margin_bp": 44.4,
+   "op_pct": 4.7,
+   "rec_pct": 8.4,
+   "rec_m": 1541.0,
+   "rec_prior_m": 1421.0,
+   "cf_pct": 10.9,
+   "shares_m": 499.1,
+   "shares_source": "SG209",
+   "next_print": "Q2 2025 print (half-year results, 31 July)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "SG212",
+   "released": "2025-07-31",
+   "release": "Jul 31, half-year results (H1 2024 recurring net income restated)",
+   "release_time": "dated 2025-07-31, announced beforehand for after the close, so used from the next trading day (deposited on the register on 5 August; the half-year report was there that evening)",
+   "raw": {
+    "rev_m": 12135.0,
+    "rev_prior_m": 12108.0,
+    "half": {
+     "sales": [
+      23852.0,
+      23464.0
+     ],
+     "op": [
+      2803.0,
+      2751.0
+     ],
+     "rec": [
+      1797.0,
+      1820.0
+     ],
+     "cf": [
+      2918.0,
+      2891.0
+     ]
+    }
+   },
+   "sales_b": 12.135,
+   "sales_pct": 0.2,
+   "lfl_pct": -0.7,
+   "lfl_quote": "Total Groupe 12 108 12 135 +0,2% +3,0% -0,7% -2,8% +3,7%",
+   "lfl_translation": "(table row) group total: +0.2% as reported, -0.7% at comparable structure and exchange rates",
+   "fwd_pct": -0.7,
+   "fwd_note": "like-for-like sales -0.7% as stated (comparable structure and exchange rates; prices +1.1%, volumes -1.8%); +0.2% as reported",
+   "half": "H1 2025",
+   "results_new": true,
+   "op_margin": 11.75,
+   "op_margin_bp": 2.7,
+   "op_pct": 1.9,
+   "rec_pct": -1.3,
+   "rec_m": 1797.0,
+   "rec_prior_m": 1820.0,
+   "cf_pct": 0.9,
+   "shares_m": 499.1,
+   "shares_source": "SG211",
+   "next_print": "Q3 2025 print (third-quarter sales, 30 October)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "SG215",
+   "released": "2025-10-30",
+   "release": "Oct 30, third-quarter sales (H1 2024 recurring net income restated)",
+   "release_time": "released 2025-10-30 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11424.0,
+    "rev_prior_m": 11575.0,
+    "half": {
+     "sales": [
+      23852.0,
+      23464.0
+     ],
+     "op": [
+      2803.0,
+      2751.0
+     ],
+     "rec": [
+      1797.0,
+      1820.0
+     ],
+     "cf": [
+      2918.0,
+      2891.0
+     ]
+    }
+   },
+   "sales_b": 11.424,
+   "sales_pct": -1.3,
+   "lfl_pct": -0.2,
+   "lfl_quote": "Total Groupe 11 575 11 424 -1,3% +1,3% -0,2% -2,6% +1,5%",
+   "lfl_translation": "(table row) group total: -1.3% as reported, -0.2% at comparable structure and exchange rates",
+   "fwd_pct": -0.2,
+   "fwd_note": "like-for-like sales -0.2% as stated (comparable structure and exchange rates; prices +0.7%, volumes -0.9%); -1.3% as reported",
+   "half": "H1 2025",
+   "results_new": false,
+   "op_margin": 11.75,
+   "op_margin_bp": 2.7,
+   "op_pct": 1.9,
+   "rec_pct": -1.3,
+   "rec_m": 1797.0,
+   "rec_prior_m": 1820.0,
+   "cf_pct": 0.9,
+   "shares_m": 499.1,
+   "shares_source": "SG214",
+   "next_print": "Q4 2025 print (full-year results, 26 February)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-26",
+   "source": "SG218",
+   "released": "2026-02-26",
+   "release": "Feb 26, annual results",
+   "release_time": "released 2026-02-26 18:01 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 11207.0,
+    "rev_prior_m": 11532.0,
+    "half": {
+     "sales": [
+      22631.0,
+      23107.0
+     ],
+     "op": [
+      2490.0,
+      2553.0
+     ],
+     "rec": [
+      1512.0,
+      1654.0
+     ],
+     "cf": [
+      2704.0,
+      2863.0
+     ]
+    }
+   },
+   "sales_b": 11.207,
+   "sales_pct": -2.8,
+   "lfl_pct": -0.6,
+   "lfl_quote": "Total Groupe 11 532 11 207 -2,8% +0,6% -0,6% -3,4% +1,2%",
+   "lfl_translation": "(table row) group total: -2.8% as reported, -0.6% at comparable structure and exchange rates",
+   "fwd_pct": -0.6,
+   "fwd_note": "like-for-like sales -0.6% as stated (comparable structure and exchange rates; prices +0.7%, volumes -1.3%); -2.8% as reported",
+   "half": "H2 2025",
+   "results_new": true,
+   "op_margin": 11.0,
+   "op_margin_bp": -4.6,
+   "op_pct": -2.5,
+   "rec_pct": -8.6,
+   "rec_m": 1512.0,
+   "rec_prior_m": 1654.0,
+   "cf_pct": -5.6,
+   "shares_m": 494.8,
+   "shares_source": "SG217",
+   "next_print": "Q1 2026 print (first-quarter sales, 23 April)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 6.69,
+    "revenue_eur_b": 46.483,
+    "shares_m": 494.8,
+    "prev_fy_op_margin": 11.39,
+    "prev_fy_rec_margin": 7.12,
+    "prev_fy_sales_growth": -0.2,
+    "prev_fy_op_growth": -0.2,
+    "prev_fy_rec_growth": -4.7,
+    "tax_rate": 0.2471,
+    "tax_note": "FY25 income tax €975M / (operating income €4,551M less net financial expense €606M)",
+    "fcf_label": "FY25",
+    "cf_b": 5.622,
+    "fcf_b": 3.573,
+    "net_debt_b": 10.356,
+    "groups": [
+     [
+      "Northern Europe",
+      13.783,
+      -0.4
+     ],
+     [
+      "Southern Europe, Middle East and Africa",
+      16.068,
+      -1.1
+     ],
+     [
+      "Americas",
+      12.957,
+      -1.2
+     ],
+     [
+      "Asia-Pacific",
+      5.256,
+      2.4
+     ]
+    ],
+    "groups_basis": "FY25 sales by region before internal sales, growth at comparable structure and exchange rates",
+    "prev_fy_op_margin_note": "FY25 operating result €5,293M / sales €46,483M",
+    "normalization_note": "FY25 from the Q4 2025 release (recurring net income €3,309M over the 494.8M shares in issue at year-end: €6.69), also without the amortisation of acquired intangibles, acquisition costs and hyperinflation"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-23",
+   "source": "SG221",
+   "released": "2026-04-23",
+   "release": "Apr 23, first-quarter sales",
+   "release_time": "dated 2026-04-23, announced beforehand for after the close, so used from the next trading day (deposited on the register on 6 May)",
+   "raw": {
+    "rev_m": 11142.0,
+    "rev_prior_m": 11717.0,
+    "half": {
+     "sales": [
+      22631.0,
+      23107.0
+     ],
+     "op": [
+      2490.0,
+      2553.0
+     ],
+     "rec": [
+      1512.0,
+      1654.0
+     ],
+     "cf": [
+      2704.0,
+      2863.0
+     ]
+    }
+   },
+   "sales_b": 11.142,
+   "sales_pct": -4.9,
+   "lfl_pct": -2.3,
+   "lfl_quote": "Total Groupe 11 717 11 142 -4,9% -2,3% -2,3% -2,6% -0,0%",
+   "lfl_translation": "(table row) group total: -4.9% as reported, -2.3% at comparable structure and exchange rates",
+   "fwd_pct": -2.3,
+   "fwd_note": "like-for-like sales -2.3% as stated (comparable structure and exchange rates; prices +0.0%, volumes -2.3%); -4.9% as reported",
+   "half": "H2 2025",
+   "results_new": false,
+   "op_margin": 11.0,
+   "op_margin_bp": -4.6,
+   "op_pct": -2.5,
+   "rec_pct": -8.6,
+   "rec_m": 1512.0,
+   "rec_prior_m": 1654.0,
+   "cf_pct": -5.6,
+   "shares_m": 494.8,
+   "shares_source": "SG220",
+   "next_print": "Q2 2026 print (half-year results, 30 July)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-30",
+   "source": "SG225",
+   "released": "2026-07-30",
+   "release": "Jul 30, half-year results",
+   "release_time": "dated 2026-07-30, announced beforehand for after the close, so used from the next trading day (the English text reached the register at 18:03 that day, the French one the morning after)",
+   "raw": {
+    "rev_m": 12453.0,
+    "rev_prior_m": 12135.0,
+    "half": {
+     "sales": [
+      23595.0,
+      23852.0
+     ],
+     "op": [
+      2594.0,
+      2803.0
+     ],
+     "rec": [
+      1684.0,
+      1797.0
+     ],
+     "cf": [
+      2845.0,
+      2918.0
+     ]
+    }
+   },
+   "sales_b": 12.453,
+   "sales_pct": 2.6,
+   "lfl_pct": 3.5,
+   "lfl_quote": "Total Groupe 12 135 12 453 +2,6% +2,5% +3,5% +0,1% -1,0%",
+   "lfl_translation": "(table row) group total: +2.6% as reported, +3.5% at comparable structure and exchange rates",
+   "fwd_pct": 3.5,
+   "fwd_note": "like-for-like sales +3.5% as stated (comparable structure and exchange rates; prices +1.6%, volumes +1.9%); +2.6% as reported",
+   "half": "H1 2026",
+   "results_new": true,
+   "op_margin": 10.99,
+   "op_margin_bp": -75.8,
+   "op_pct": -7.5,
+   "rec_pct": -6.3,
+   "rec_m": 1684.0,
+   "rec_prior_m": 1797.0,
+   "cf_pct": -2.5,
+   "shares_m": 494.8,
+   "shares_source": "SG223",
+   "next_print": "Q3 2026 print (third-quarter sales, 27 October)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-27",
+   "source": "SG227",
+   "released": "2026-10-27",
+   "release": "Oct 27, third-quarter sales",
+   "release_time": "released 2026-10-27 17:01 Paris time, during the session",
+   "raw": {
+    "rev_m": 11624.0,
+    "rev_prior_m": 11424.0,
+    "half": {
+     "sales": [
+      23595.0,
+      23852.0
+     ],
+     "op": [
+      2594.0,
+      2803.0
+     ],
+     "rec": [
+      1684.0,
+      1797.0
+     ],
+     "cf": [
+      2845.0,
+      2918.0
+     ]
+    }
+   },
+   "sales_b": 11.624,
+   "sales_pct": 1.8,
+   "lfl_pct": 2.5,
+   "lfl_quote": "Total Groupe 11 424 11 624 +1,8% +0,4% +2,5% +1,4% -2,1%",
+   "lfl_translation": "(table row) group total: +1.8% as reported, +2.5% at comparable structure and exchange rates",
+   "fwd_pct": 2.5,
+   "fwd_note": "like-for-like sales +2.5% as stated (comparable structure and exchange rates; prices +3.2%, volumes -0.7%); +1.8% as reported",
+   "half": "H1 2026",
+   "results_new": false,
+   "op_margin": 10.99,
+   "op_margin_bp": -75.8,
+   "op_pct": -7.5,
+   "rec_pct": -6.3,
+   "rec_m": 1684.0,
+   "rec_prior_m": 1797.0,
+   "cf_pct": -2.5,
+   "shares_m": 494.8,
+   "shares_source": "SG226",
+   "next_print": "Q4 2026 print (full-year results, 18 February)"
   }
  ],
  "guides": [
@@ -7324,6 +9827,202 @@
    "doc": "Q3 2021 document",
    "words": "une très forte progression du résultat d’exploitation à un nouveau plus haut historique sur l’ensemble de l’année avec, au second semestre 2021, un résultat d’exploitation proche du précédent record du second semestre 2020 à structure et taux de change comparables",
    "translation": "a very strong rise in the operating result to a new all-time high for the year, with a second-half operating result close to the record second half of 2020 at comparable structure and exchange rates"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-24",
+   "source": "SG159",
+   "doc": "Q4 2021 document",
+   "words": "nouvelle progression du résultat d’exploitation en 2022 par rapport à 2021 à taux de change comparables",
+   "translation": "a further rise in the operating result in 2022 against 2021 at comparable exchange rates"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-28",
+   "source": "SG162",
+   "doc": "Q1 2022 document",
+   "words": "nouvelle progression du résultat d’exploitation en 2022 par rapport à 2021 à taux de change comparables",
+   "translation": "a further rise in the operating result in 2022 against 2021 at comparable exchange rates"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-06-02",
+   "source": "SG164",
+   "doc": "release of 2 June 2022",
+   "words": "dépasse le niveau record du premier semestre",
+   "translation": "the operating result of the first half of 2022 should exceed the record level of the first half of 2021; a further rise in the operating result in 2022 against 2021 at comparable exchange rates"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-27",
+   "source": "SG167",
+   "doc": "Q2 2022 document",
+   "words": "nouvelle progression du résultat d’exploitation en 2022 par rapport à 2021 à taux de change comparables",
+   "translation": "a further rise in the operating result in 2022 against 2021 at comparable exchange rates"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-27",
+   "source": "SG171",
+   "doc": "Q3 2022 document",
+   "words": "nouvelle progression du résultat d’exploitation en 2022 par rapport à 2021 à taux de change comparables",
+   "translation": "a further rise in the operating result in 2022 against 2021 at comparable exchange rates"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-23",
+   "source": "SG174",
+   "doc": "Q4 2022 document",
+   "words": "vise en 2023 une marge d’exploitation comprise entre 9% et 11%",
+   "translation": "an operating margin of between 9% and 11% in 2023",
+   "margin_pct": [
+    9.0,
+    11.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-27",
+   "source": "SG178",
+   "doc": "Q1 2023 document",
+   "words": "viser en 2023 une marge d’exploitation comprise entre 9% et 11%",
+   "translation": "an operating margin of between 9% and 11% in 2023",
+   "margin_pct": [
+    9.0,
+    11.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-06-08",
+   "source": "SG179",
+   "doc": "release of 8 June 2023",
+   "words": "viser en 2023 une marge d’exploitation comprise entre 9% et 11%",
+   "translation": "an operating margin of between 9% and 11% in 2023, and a double-digit margin in the first half",
+   "margin_pct": [
+    9.0,
+    11.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-26",
+   "source": "SG182",
+   "doc": "Q2 2023 document",
+   "words": "vise désormais, sur l’ensemble de l’année 2023, une marge d’exploitation à deux chiffres",
+   "translation": "now a double-digit operating margin for the whole of 2023, with 9% to 11% in the second half"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-26",
+   "source": "SG186",
+   "doc": "Q3 2023 document",
+   "words": "sur l’ensemble de l’année 2023, un nouveau record de marge d’exploitation",
+   "translation": "a new record operating margin for the whole of 2023, in double digits"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-29",
+   "source": "SG190",
+   "doc": "Q4 2023 document",
+   "words": "vise en 2024 une marge d’exploitation à deux chiffres",
+   "translation": "a double-digit operating margin in 2024"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-25",
+   "source": "SG194",
+   "doc": "Q1 2024 document",
+   "words": "vise en 2024 une marge d’exploitation à deux chiffres",
+   "translation": "a double-digit operating margin in 2024"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-25",
+   "source": "SG199",
+   "doc": "Q2 2024 document",
+   "words": "vise une marge d’exploitation à deux chiffres au second semestre et sur l’ensemble de l’année 2024",
+   "translation": "a double-digit operating margin in the second half and in the whole of 2024"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-29",
+   "source": "SG202",
+   "doc": "Q3 2024 document",
+   "words": "vise une nouvelle progression de la marge d’exploitation en 2024",
+   "translation": "a further rise in the operating margin in 2024"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-27",
+   "source": "SG207",
+   "doc": "Q4 2024 document",
+   "words": "vise en 2025 une marge d’exploitation supérieure à 11,0%",
+   "translation": "an operating margin above 11.0% in 2025"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-24",
+   "source": "SG210",
+   "doc": "Q1 2025 document",
+   "words": "vise en 2025 une marge d’exploitation supérieure à 11,0%",
+   "translation": "an operating margin above 11.0% in 2025"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-31",
+   "source": "SG212",
+   "doc": "Q2 2025 document",
+   "words": "vise en 2025 une marge d’exploitation supérieure à 11,0%",
+   "translation": "an operating margin above 11.0% in 2025"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-06",
+   "source": "SG213",
+   "doc": "release of 6 October 2025",
+   "words": "viser pour l’année 2025 une marge d’exploitation supérieure à 11,0%",
+   "translation": "an operating margin above 11.0% in 2025"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "SG215",
+   "doc": "Q3 2025 document",
+   "words": "vise en 2025 une marge d’exploitation supérieure à 11,0%",
+   "translation": "an operating margin above 11.0% in 2025"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-26",
+   "source": "SG218",
+   "doc": "Q4 2025 document",
+   "words": "vise une marge d’EBITDA de plus de 15,0% en 2026",
+   "translation": "an EBITDA margin of more than 15.0% in 2026, with a first half hit by extreme weather"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-23",
+   "source": "SG221",
+   "doc": "Q1 2026 document",
+   "words": "vise une marge d’EBITDA de plus de 15,0% en 2026",
+   "translation": "an EBITDA margin of more than 15.0% in 2026, with a first half hit by extreme weather"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-30",
+   "source": "SG225",
+   "doc": "Q2 2026 document",
+   "words": "vise en 2026 une marge d’EBITDA de plus de 15,0%",
+   "translation": "an EBITDA margin of more than 15.0% in 2026"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-27",
+   "source": "SG227",
+   "doc": "Q3 2026 document",
+   "words": "vise en 2026 une marge d’EBITDA de plus de 15,0%",
+   "translation": "an EBITDA margin of more than 15.0% in 2026"
   }
  ],
  "dividends": [
@@ -7416,6 +10115,36 @@
    "source": "SG143",
    "annual": 1.33,
    "note": "the dividend for 2020 the board proposes, in cash ('de distribuer en espèces un dividende de 1,33 euro par action')"
+  },
+  {
+   "published": "2022-02-24",
+   "source": "SG159",
+   "annual": 1.63,
+   "note": "the dividend for 2021 the board proposes, in cash ('de distribuer en espèces un dividende en hausse de +23% à 1,63 euro par action')"
+  },
+  {
+   "published": "2023-02-23",
+   "source": "SG174",
+   "annual": 2.0,
+   "note": "the dividend for 2022 the board proposes, in cash ('de distribuer en espèces un dividende en hausse de +23% à 2,00 euros par action')"
+  },
+  {
+   "published": "2024-02-29",
+   "source": "SG190",
+   "annual": 2.1,
+   "note": "the dividend for 2023 the board proposes, in cash ('la distribution en espèces d’un dividende en hausse de +5% à 2,10 euros par action')"
+  },
+  {
+   "published": "2025-02-27",
+   "source": "SG207",
+   "annual": 2.2,
+   "note": "the dividend for 2024 the board proposes, in cash ('la distribution en espèces d’un dividende en hausse de +5% à 2,20 euros par action')"
+  },
+  {
+   "published": "2026-02-26",
+   "source": "SG218",
+   "annual": 2.3,
+   "note": "the dividend for 2025 the board proposes, in cash ('la distribution en espèces d’un dividende en hausse de +4,5% à 2,30 euros par action')"
   }
  ],
  "notes": [
@@ -7892,6 +10621,222 @@
    "published": "2021-12-14",
    "source": "SG157",
    "text": "Portfolio: the last four plumbing and heating chains in the United Kingdom are being sold; GCP Applied Technologies, a maker of construction chemicals, is to be bought for about $2.3B, closing expected by the end of 2022"
+  },
+  {
+   "kind": "basis",
+   "published": "2022-02-25",
+   "source": "SG159",
+   "text": "2021's recurring EPS of €5.37 is the published recurring net income (€2,815M) over the 524.0M shares in issue at year-end, the basis of the earlier years; the release itself prints €5.35, on the average shares in circulation"
+  },
+  {
+   "kind": "writedown",
+   "published": "2022-02-25",
+   "source": "SG159",
+   "text": "Disposal results, write-downs and changes in scope came to -€332M in 2021, of which €265M of write-downs, mainly on businesses being sold; reported net income was €2,521M, the company's recurring net income €2,815M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2022-06-01",
+   "source": "SG163",
+   "text": "Portfolio: Kaycan, a maker of siding and other outside building materials in Canada and the United States, is to be bought for $928M (about €860M); GCP Applied Technologies (about $2.3B, agreed in December 2021) has not closed yet; neither is in any figure"
+  },
+  {
+   "kind": "shares",
+   "published": "2022-06-13",
+   "source": "SG165",
+   "text": "8.9M treasury shares were cancelled on 10 June 2022, which leaves 520M in issue"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2022-08-01",
+   "source": "SG168",
+   "text": "Portfolio: the purchase of Kaycan ($928M) closed on 29 July 2022; GCP Applied Technologies (about $2.3B, agreed in December 2021) has not closed yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2022-09-22",
+   "source": "SG169",
+   "text": "Portfolio: the purchase of GCP Applied Technologies, a maker of construction chemicals with 2021 sales of about $1.0B, has its approvals and is to close on 27 September 2022"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2022-12-12",
+   "source": "SG172",
+   "text": "Portfolio: the merchanting brands in the United Kingdom, Jewson among them, with 2022 sales of about €2.7B and an operating margin of about 2%, are to be sold to the Stark group at a value of £740M (about €850M)"
+  },
+  {
+   "kind": "basis",
+   "published": "2023-02-24",
+   "source": "SG174",
+   "text": "2022's recurring EPS of €6.47 is the published recurring net income (€3,335M) over the 515.8M shares in issue at 31 January 2023 (the notice at year-end is on no register), the basis of the earlier years; the release itself prints €6.48, on the average shares in circulation"
+  },
+  {
+   "kind": "writedown",
+   "published": "2023-02-24",
+   "source": "SG174",
+   "text": "Disposal results, write-downs and changes in scope came to -€493M in 2022, of which €292M of write-downs, mainly on businesses being sold, the distribution in the United Kingdom among them; reported net income was €3,003M, the company's recurring net income €3,335M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2023-03-01",
+   "source": "SG175",
+   "text": "Portfolio: the sale of the merchanting brands in the United Kingdom (2022 sales of about €2.7B) closed on 1 March 2023; the group has no distribution there any more"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2023-06-13",
+   "source": "SG180",
+   "text": "Portfolio: Building Products of Canada, a maker of roof shingles, is to be bought for C$1,325M (about €925M); it is in no figure yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2023-08-21",
+   "source": "SG183",
+   "text": "Portfolio: the purchase of Building Products of Canada (C$1,325M) has its approval and is due to close on 1 September 2023"
+  },
+  {
+   "kind": "shares",
+   "published": "2023-10-11",
+   "source": "SG185",
+   "text": "7.6M treasury shares were cancelled on 10 October 2023, which leaves 506M in issue"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-02-21",
+   "source": "SG188",
+   "text": "Portfolio: Saint-Gobain confirms an indicative, non-binding offer of A$9.00 a share for CSR Limited, an Australian maker of building materials"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-02-26",
+   "source": "SG189",
+   "text": "Portfolio: CSR Limited, an Australian maker of building materials with sales of A$2.7B, is to be bought at a value of A$4.5B (about €2.7B), of which A$1.3B or more of property that can be sold; it is in no figure yet"
+  },
+  {
+   "kind": "basis",
+   "published": "2024-03-01",
+   "source": "SG190",
+   "text": "2023's recurring EPS of €6.40 is the published recurring net income (€3,242M) over the 506.4M shares in issue at year-end, the basis of the earlier years; the release itself prints €6.39, on the average shares in circulation"
+  },
+  {
+   "kind": "writedown",
+   "published": "2024-03-01",
+   "source": "SG190",
+   "text": "Disposal results, write-downs and changes in scope came to -€784M in 2023, of which €238M of write-downs, mainly on businesses sold and sites closed; reported net income was €2,669M, the company's recurring net income €3,242M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-04-04",
+   "source": "SG192",
+   "text": "Portfolio: the Bailey group, a Canadian maker of metal framing, is to be bought for C$880M (about €600M), and CSR Limited in Australia at a value of A$4.5B; neither is in any figure yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-06-04",
+   "source": "SG195",
+   "text": "Portfolio: the purchase of the Bailey group (C$880M) closed on 3 June 2024; that of CSR Limited (A$4.5B) has not closed yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-06-27",
+   "source": "SG196",
+   "text": "Portfolio: FOSROC, a maker of construction chemicals with expected 2024 sales of $487M, is to be bought for $1,025M (about €960M); it and CSR Limited are in no figure yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-07-09",
+   "source": "SG198",
+   "text": "Portfolio: the purchase of CSR Limited (a value of A$4.5B) closed on 9 July 2024; FOSROC ($1,025M) has not closed yet"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2024-08-16",
+   "source": "SG200",
+   "text": "Portfolio: OVNIVER Group, a maker of construction chemicals in Mexico and Central America, is to be bought for $815M (about €740M); it and FOSROC ($1,025M) are in no figure yet"
+  },
+  {
+   "kind": "shares",
+   "published": "2024-12-04",
+   "source": "SG203",
+   "text": "5M treasury shares were cancelled on 3 December 2024, which leaves 499M in issue"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2025-01-16",
+   "source": "SG205",
+   "text": "Portfolio: the purchase of OVNIVER Group ($815M) closed on 15 January 2025; FOSROC ($1,025M) has not closed yet; neither is in the 2024 figures"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2025-02-10",
+   "source": "SG206",
+   "text": "Portfolio: the purchase of FOSROC ($1,025M) has closed, after that of OVNIVER Group in January 2025; neither is in the 2024 figures"
+  },
+  {
+   "kind": "basis",
+   "published": "2025-02-28",
+   "source": "SG207",
+   "text": "2024's recurring EPS of €6.96 is the published recurring net income (€3,474M) over the 499.1M shares in issue at year-end, the basis of the earlier years; the release itself prints €6.95, on the average shares in circulation; the company now also leaves out the amortisation of acquired intangibles, acquisition costs and hyperinflation: on the definition used until then 2024 would be €3,247M (€6.51 a share), and 2023, €3,242M as published, becomes €3,416M"
+  },
+  {
+   "kind": "writedown",
+   "published": "2025-02-28",
+   "source": "SG207",
+   "text": "Disposal results, write-downs and changes in scope came to -€691M in 2024, of which €291M of write-downs, mainly on businesses sold and sites closed, and €233M of amortisation of acquired intangibles; reported net income was €2,844M, the company's recurring net income €3,474M"
+  },
+  {
+   "kind": "basis",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "text": "The history counts 2023 and 2024 on the company's new definition of recurring net income, as its restated accounts do: 2023's recurring EPS is €6.75 for €6.40 before; the years to 2022 stand as published, with the amortisation of acquired intangibles left in"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2025-10-06",
+   "source": "SG213",
+   "text": "Portfolio: the Lead & Grow plan of 6 October 2025 sets out about €12B of growth investment and acquisitions over 2026-2030"
+  },
+  {
+   "kind": "shares",
+   "published": "2025-12-08",
+   "source": "SG216",
+   "text": "4.2M treasury shares were cancelled on 3 December 2025, which leaves 495M in issue"
+  },
+  {
+   "kind": "basis",
+   "published": "2026-02-27",
+   "source": "SG218",
+   "text": "2025's recurring EPS of €6.69 is the published recurring net income (€3,309M) over the 494.8M shares in issue at year-end, the basis of the earlier years; the release itself prints €6.70, on the average shares in circulation, without the amortisation of acquired intangibles, acquisition costs and hyperinflation"
+  },
+  {
+   "kind": "writedown",
+   "published": "2026-02-27",
+   "source": "SG218",
+   "text": "Disposal results, write-downs and changes in scope came to -€511M in 2025, of which €216M of write-downs, mainly on businesses sold and sites closed, and €290M of amortisation of acquired intangibles; reported net income was €2,883M, the company's recurring net income €3,309M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2026-06-15",
+   "source": "SG222",
+   "text": "Portfolio: the specialised distribution business in Sweden, Norway and Denmark, mainly under the Dahl brand, with 2025 sales of about €2B, is to be sold to Kesko at a value of €1,518M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2026-07-07",
+   "source": "SG224",
+   "text": "Portfolio: Xypex, a Canadian maker of waterproofing admixtures with expected 2026 sales of C$110M, is to be bought; the Dahl distribution business (2025 sales of about €2B) is to be sold to Kesko for €1,518M"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2026-12-03",
+   "source": "SG228",
+   "text": "Portfolio: the sale of the Dahl distribution business in Sweden, Norway and Denmark (2025 sales of €2,068M) to Kesko for €1,518M closed on 2 November 2026"
+  },
+  {
+   "kind": "portfolio",
+   "published": "2026-12-10",
+   "source": "SG229",
+   "text": "Portfolio: the distribution of building materials in Norway, Sweden, Estonia and Latvia, with sales of about €1.5B, is to be sold to Mestergruppen at a value of €728M; the sale of the Dahl business closed on 2 November 2026"
   }
  ],
  "events": [],
@@ -8730,6 +11675,342 @@
    "applies": false,
    "text": "CRYPTO is scoped to payments, banks and exchanges",
    "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2021 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "searched": "e-commerce, commerce en ligne, commerce électronique, barrières à l’entrée, intermédiations",
+   "doc": "document d'enregistrement universel 2021",
+   "offering": "the group's own brands sell online too",
+   "applies": true,
+   "text": "the document d'enregistrement universel 2021 names the constant expansion of electronic commerce in distribution",
+   "quote": "la tendance de fond d’expansion constante du commerce électronique",
+   "translation": "[in distribution,] the underlying trend of constant expansion of electronic commerce; the passage adds that the pandemic sped it up",
+   "factor": "the constant expansion of electronic commerce"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2021 names electric vehicles only as customers for the Group's glazing and materials",
+   "searched": "véhicule électrique, voiture électrique, électromobilité, mobilité électrique"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "CRYPTO is scoped to payments, banks and exchanges",
+   "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2021 names artificial intelligence only as a tool of the Group's own plants and sales teams",
+   "searched": "intelligence artificielle, IA, IA générative, ChatGPT"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2022-03-23",
+   "source": "SG160",
+   "applies": false,
+   "text": "GLP1 is scoped to food, drinks and medical devices",
+   "searched": "obésité, GLP-1, sémaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2022 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "searched": "e-commerce, commerce en ligne, commerce électronique, barrières à l’entrée, intermédiations",
+   "doc": "document d'enregistrement universel 2022",
+   "offering": "the group's own brands sell online too",
+   "applies": true,
+   "text": "the document d'enregistrement universel 2022 names the constant expansion of electronic commerce in distribution",
+   "quote": "la tendance de fond d’expansion constante du commerce électronique",
+   "translation": "[in distribution,] the underlying trend of constant expansion of electronic commerce; the passage adds that the pandemic sped it up",
+   "factor": "the constant expansion of electronic commerce"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2022 names electric vehicles only as customers for the Group's glazing and materials",
+   "searched": "véhicule électrique, voiture électrique, électromobilité, mobilité électrique"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "CRYPTO is scoped to payments, banks and exchanges",
+   "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2022 names artificial intelligence only as a tool of the Group's own plants and sales teams",
+   "searched": "intelligence artificielle, IA, IA générative, ChatGPT"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2023-03-23",
+   "source": "SG176",
+   "applies": false,
+   "text": "GLP1 is scoped to food, drinks and medical devices",
+   "searched": "obésité, GLP-1, sémaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "searched": "e-commerce, commerce en ligne, commerce électronique, barrières à l’entrée, intermédiations",
+   "doc": "document d'enregistrement universel 2023",
+   "offering": "the group's own brands sell online too",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2023 no longer names online trade as a threat to building distribution"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2023 names electric vehicles only as customers for the Group's glazing and materials",
+   "searched": "véhicule électrique, voiture électrique, électromobilité, mobilité électrique"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "CRYPTO is scoped to payments, banks and exchanges",
+   "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2023 names artificial intelligence only as a tool of the Group's own plants and sales teams",
+   "searched": "intelligence artificielle, IA, IA générative, ChatGPT"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2024-03-13",
+   "source": "SG191",
+   "applies": false,
+   "text": "GLP1 is scoped to food, drinks and medical devices",
+   "searched": "obésité, GLP-1, sémaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "searched": "e-commerce, commerce en ligne, commerce électronique, barrières à l’entrée, intermédiations",
+   "doc": "document d'enregistrement universel 2024",
+   "offering": "the group's own brands sell online too",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2024 no longer names online trade as a threat to building distribution"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2024 names electric vehicles only as customers for the Group's glazing and materials",
+   "searched": "véhicule électrique, voiture électrique, électromobilité, mobilité électrique"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "CRYPTO is scoped to payments, banks and exchanges",
+   "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2024 names artificial intelligence only as a tool of the Group's own plants and sales teams",
+   "searched": "intelligence artificielle, IA, IA générative, ChatGPT"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-03-12",
+   "source": "SG208",
+   "applies": false,
+   "text": "GLP1 is scoped to food, drinks and medical devices",
+   "searched": "obésité, GLP-1, sémaglutide"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 names the cloud only as a tool of the Group's own information systems",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "searched": "e-commerce, commerce en ligne, commerce électronique, barrières à l’entrée, intermédiations",
+   "doc": "document d'enregistrement universel 2025",
+   "offering": "the group's own brands sell online too",
+   "applies": false,
+   "text": "the document d'enregistrement universel 2025 no longer names online trade as a threat to building distribution"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "STREAMING is scoped to television networks and pay-TV",
+   "searched": "streaming, télévision par câble, chaînes de télévision"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining",
+   "searched": "réserves prouvées, de pétrole, de gaz, de charbon, raffinage, mines de charbon"
+  },
+  {
+   "theme": "EV",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2025 names electric vehicles only as customers for the Group's glazing and materials",
+   "searched": "véhicule électrique, voiture électrique, électromobilité, mobilité électrique"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "CRYPTO is scoped to payments, banks and exchanges",
+   "searched": "crypto, blockchain, chaîne de blocs, bitcoin"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2025 names artificial intelligence only as a tool of the Group's own plants, research and sales teams, and data centres as buildings to supply",
+   "searched": "intelligence artificielle, IA, IA générative, ChatGPT"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-03-12",
+   "source": "SG219",
+   "applies": false,
+   "text": "GLP1 is scoped to food, drinks and medical devices",
+   "searched": "obésité, GLP-1, sémaglutide"
   }
  ],
  "one_off_tests_2010_2013": {
@@ -8894,6 +12175,82 @@
    "eps_recurring": 2.76,
    "eps_reported": 0.86,
    "reported_under_half": true,
+   "reported_over_double": false
+  }
+ },
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/sgo/gen_sgo_2022.py from the French registers (retro/README.md, 'SGO 2022-2026'). Method r2. Do not edit by hand.",
+ "price_basis_2022_2026": {
+  "yahoo_symbol": "SGO.PA",
+  "yearly_high_low": {
+   "2021": [
+    64.93,
+    37.79
+   ],
+   "2022": [
+    67.12,
+    35.18
+   ],
+   "2023": [
+    67.55,
+    45.895
+   ],
+   "2024": [
+    91.14,
+    61.27
+   ],
+   "2025": [
+    106.65,
+    71.92
+   ]
+  },
+  "sources": {
+   "2021": "SG160",
+   "2022": "SG176",
+   "2023": "SG191",
+   "2024": "SG208",
+   "2025": "SG219"
+  },
+  "note": "each year's high and low on Euronext Paris as the annual documents print them; Yahoo's match to the cent, and its last closes too"
+ },
+ "one_off_tests_2022_2026": {
+  "2021": {
+   "published": "2022-02-24",
+   "source": "SG159",
+   "eps_recurring": 5.37,
+   "eps_reported": 4.81,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2022": {
+   "published": "2023-02-23",
+   "source": "SG174",
+   "eps_recurring": 6.47,
+   "eps_reported": 5.82,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2023": {
+   "published": "2024-02-29",
+   "source": "SG190",
+   "eps_recurring": 6.4,
+   "eps_reported": 5.27,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2024": {
+   "published": "2025-02-27",
+   "source": "SG207",
+   "eps_recurring": 6.96,
+   "eps_reported": 5.7,
+   "reported_under_half": false,
+   "reported_over_double": false
+  },
+  "2025": {
+   "published": "2026-02-26",
+   "source": "SG218",
+   "eps_recurring": 6.69,
+   "eps_reported": 5.83,
+   "reported_under_half": false,
    "reported_over_double": false
   }
  }

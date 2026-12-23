@@ -12,6 +12,7 @@ Four releases of 2016 and 2017 are missing from the first; the company's own PDF
 Each file keeps the register's own name; URLS below is the whole list. Later ranges append to it.
 """
 import html
+import io
 import json
 import os
 import re
@@ -19,6 +20,7 @@ import subprocess
 import sys
 import urllib.parse
 import urllib.request
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "retro-research/1.0"}
@@ -199,6 +201,91 @@ URLS = {
     "chiffre_daffaires_des_9_premiers_mois_2018": WENDEL + "chiffre_daffaires_des_9_premiers_mois_2018.pdf",
     "saint-gobain_first-half_2018_results": WENDEL + "saint-gobain_first-half_2018_results.pdf",
     "20180726_Communique_resultats_semestriels_2018_Saint_Gobain": BNAINS + "20180726_Communique_resultats_semestriels_2018_Saint_Gobain.pdf",
+    # 2022-2026 (gen_sgo_2022.py); six releases reached the register one day to four months late, two of them with their English text on the day
+    "FCECO061485_20220106": REG + "ECO/2022/01/FCECO061485_20220106.pdf",
+    "FCECO062352_20220224": REG + "ECO/2022/02/FCECO062352_20220224.pdf",
+    "FCECO066285_20220322": REG + "ECO/2022/03/FCECO066285_20220322.pdf",
+    "FCECO066686_20220406": REG + "ECO/2022/04/FCECO066686_20220406.pdf",
+    "FCECO067056_20220428": REG + "ECO/2022/04/FCECO067056_20220428.pdf",
+    "FCECO067422_20220531": REG + "ECO/2022/05/FCECO067422_20220531.pdf",
+    "FCECO067437_20220602": REG + "ECO/2022/06/FCECO067437_20220602.pdf",
+    "FCECO067535_20220610": REG + "ECO/2022/06/FCECO067535_20220610.pdf",
+    "FCECO067812_20220707": REG + "ECO/2022/07/FCECO067812_20220707.pdf",
+    "FCECO068056_20220727": REG + "ECO/2022/07/FCECO068056_20220727.pdf",
+    "FCECO068161_20220801": REG + "ECO/2022/08/FCECO068161_20220801.pdf",
+    "FCECO068569_20220922": REG + "ECO/2022/09/FCECO068569_20220922.pdf",
+    "FCECO068886_20221010": REG + "ECO/2022/10/FCECO068886_20221010.pdf",
+    "FCECO069068_20221027": REG + "ECO/2022/10/FCECO069068_20221027.pdf",
+    "FCECO069465_20221212": REG + "ECO/2022/12/FCECO069465_20221212.pdf",
+    "FCECO070019_20230206": REG + "ECO/2023/02/FCECO070019_20230206.pdf",
+    "FCECO070208_20230223": REG + "ECO/2023/02/FCECO070208_20230223.pdf",
+    "FCECO070256_20230301": REG + "ECO/2023/03/FCECO070256_20230301.pdf",
+    "FCECO070474_20230322": REG + "ECO/2023/03/FCECO070474_20230322.pdf",
+    "FCECO070714_20230411": REG + "ECO/2023/04/FCECO070714_20230411.pdf",
+    "FCECO070939_20230427": REG + "ECO/2023/04/FCECO070939_20230427.pdf",
+    "FCECO071386_20230608": REG + "ECO/2023/06/FCECO071386_20230608.pdf",
+    "FCECO071447_20230612": REG + "ECO/2023/06/FCECO071447_20230612.pdf",
+    "FCECO071679_20230705": REG + "ECO/2023/07/FCECO071679_20230705.pdf",
+    "FCECO071930_20230726": REG + "ECO/2023/07/FCECO071930_20230726.pdf",
+    "FCECO072182_20230821": REG + "ECO/2023/08/FCECO072182_20230821.pdf",
+    "FCECO072655_20231010": REG + "ECO/2023/10/FCECO072655_20231010.pdf",
+    "FCECO072661_20231010": REG + "ECO/2023/10/FCECO072661_20231010.pdf",
+    "FCECO072833_20231026": REG + "ECO/2023/10/FCECO072833_20231026.pdf",
+    "FCECO073406_20240105": REG + "ECO/2024/01/FCECO073406_20240105.pdf",
+    "FCECO073820_20240221": REG + "ECO/2024/02/FCECO073820_20240221.pdf",
+    "FCECO073860_20240226": REG + "ECO/2024/02/FCECO073860_20240226.pdf",
+    "FCECO073926_20240229": REG + "ECO/2024/02/FCECO073926_20240229.pdf",
+    "FCECO073927_20240229": REG + "ECO/2024/02/FCECO073927_20240229.pdf",
+    "FCECO074053_20240312": REG + "ECO/2024/03/FCECO074053_20240312.pdf",
+    "FCECO074288_20240403": REG + "ECO/2024/04/FCECO074288_20240403.pdf",
+    "FCECO074336_20240405": REG + "ECO/2024/04/FCECO074336_20240405.pdf",
+    "FCECO074571_20240425": REG + "ECO/2024/04/FCECO074571_20240425.pdf",
+    "FCECO074996_20240603": REG + "ECO/2024/06/FCECO074996_20240603.pdf",
+    "FCECO075253_20240627": REG + "ECO/2024/06/FCECO075253_20240627.pdf",
+    "FCECO075396_20240708": REG + "ECO/2024/07/FCECO075396_20240708.pdf",
+    "FCECO075429_20240709": REG + "ECO/2024/07/FCECO075429_20240709.pdf",
+    "FCECO075630_20240725": REG + "ECO/2024/07/FCECO075630_20240725.pdf",
+    "FCECO075636_20240725": REG + "ECO/2024/07/FCECO075636_20240725.pdf",
+    "FCECO075836_20240815": REG + "ECO/2024/08/FCECO075836_20240815.pdf",
+    "FCECO076265_20241004": REG + "ECO/2024/10/FCECO076265_20241004.pdf",
+    "FCECO076468_20241029": REG + "ECO/2024/10/FCECO076468_20241029.pdf",
+    "FCECO076804_20241203": REG + "ECO/2024/12/FCECO076804_20241203.pdf",
+    "FCECO077115_20250108": REG + "ECO/2025/01/FCECO077115_20250108.pdf",
+    "FCECO077208_20250115": REG + "ECO/2025/01/FCECO077208_20250115.pdf",
+    "FCECO077433_20250210": REG + "ECO/2025/02/FCECO077433_20250210.pdf",
+    "FCECO077639_20250227": REG + "ECO/2025/02/FCECO077639_20250227.pdf",
+    "FCECO077779_20250312": REG + "ECO/2025/03/FCECO077779_20250312.pdf",
+    "FCECO078074_20250404": REG + "ECO/2025/04/FCECO078074_20250404.pdf",
+    "FCECO078285_20250424": REG + "ECO/2025/04/FCECO078285_20250424.pdf",
+    "FCECO079004_20250704": REG + "ECO/2025/07/FCECO079004_20250704.pdf",
+    "FCECO079351_20250731": REG + "ECO/2025/07/FCECO079351_20250731.pdf",
+    "FCECO079360_20250731": REG + "ECO/2025/07/FCECO079360_20250731.pdf",
+    "FCECO079860_20251006": REG + "ECO/2025/10/FCECO079860_20251006.pdf",
+    "FCECO079915_20251010": REG + "ECO/2025/10/FCECO079915_20251010.pdf",
+    "FCECO080081_20251030": REG + "ECO/2025/10/FCECO080081_20251030.pdf",
+    "FCECO080426_20251208": REG + "ECO/2025/12/FCECO080426_20251208.pdf",
+    "FCECO080618_20260107": REG + "ECO/2026/01/FCECO080618_20260107.pdf",
+    "FCECO081080_20260226": REG + "ECO/2026/02/FCECO081080_20260226.pdf",
+    "FCECO081218_20260311": REG + "ECO/2026/03/FCECO081218_20260311.pdf",
+    "FCECO081466_20260403": REG + "ECO/2026/04/FCECO081466_20260403.pdf",
+    "FCECO081717_20260423": REG + "ECO/2026/04/FCECO081717_20260423.pdf",
+    "FCECO082280_20260615": REG + "ECO/2026/06/FCECO082280_20260615.pdf",
+    "FCECO082488_20260703": REG + "ECO/2026/07/FCECO082488_20260703.pdf",
+    "FCECO082522_20260706": REG + "ECO/2026/07/FCECO082522_20260706.pdf",
+    "FCECO082847_20260730": REG + "ECO/2026/07/FCECO082847_20260730.pdf",
+    "FCECO082848_20260730": REG + "ECO/2026/07/FCECO082848_20260730.pdf",
+    "FCECO083372_20261006": REG + "ECO/2026/10/FCECO083372_20261006.pdf",
+    "FCECO083570_20261027": REG + "ECO/2026/10/FCECO083570_20261027.pdf",
+    "FCECO083634_20261102": REG + "ECO/2026/11/FCECO083634_20261102.pdf",
+    "FCECO083983_20261210": REG + "ECO/2026/12/FCECO083983_20261210.pdf",
+}
+# the annual documents for 2021 to 2025 are xHTML at the AMF (the last one inside its zip): converted by xhtml() below
+XHTML = {
+    "2022-013200": AMF + "2022/D.22-0132/6823A6404DF9FAAF3FD6886EF4CA49EA534B95D213647ADE0EBE48EC9975EDCE.xhtml",
+    "2023-013500": AMF + "2023/D.23-0135/736B2CFB3E2E8619959114DC40ABF56D9A3A38003183C0C8FA8B1974CFAF0005.xhtml",
+    "2024-010000": AMF + "2024/D.24-0100/5F0BA27414CDF3926B3F9C5A9050327E0C1B69E994D39DB7068279989C829439.xhtml",
+    "2025-008700": AMF + "2025/D.25-0087/D51B6D3F3C7DDF21F99E8FC15717FB1B47FFDB872F82CBBA1E95065DC71B5AF8.xhtml",
+    "2026-007700": AMF + "2026/D.26-0077/1BD68197DBE96A239931696E1672B1AD8422D9DE46272B072E1C251AEC9CFFBC.zip",
 }
 # a release of May 2020 that the register lacks, as London's regulated news service carries it (a web page, its tags stripped)
 PAGES = {"rns_sika_20200527": "https://www.investegate.co.uk/announcement/rns/compagnie-de-st-gobain-sa--cod/completion-of-sale-of-sika-shares-for-chf2-56-bn/6108583"}
@@ -237,7 +324,25 @@ def main(d):
             with open(p, "w", encoding="utf-8") as fh:
                 fh.write(re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", t))) + "\n")
 
+    def xhtml(x):                                # one block a line, tags, styles and embedded pictures dropped
+        name, url = x
+        p = os.path.join(d, name + ".txt")
+        if os.path.exists(p):
+            return
+        b = get(url)
+        if url.endswith(".zip"):
+            z = zipfile.ZipFile(io.BytesIO(b))
+            b = z.read(max((i for i in z.infolist() if i.filename.endswith(".xhtml")), key=lambda i: i.file_size))
+        t = b.decode("utf-8", "replace")
+        t = re.sub(r"(?s)<(script|style|svg)\b.*?</\1>", " ", t[t.find("<body"):])
+        t = re.sub(r"(?s)<ix:header.*?</ix:header>", "", re.sub(r"data:[a-z]+/[\w.+-]+;base64,[A-Za-z0-9+/=]+", "", t))
+        t = re.sub(r"<(/div|/p|/tr|br|/li|/h\d)[^>]*>", "\n", t)
+        t = html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<(/td|/th)[^>]*>", "  ", t))).replace("\xa0", " ")
+        with open(p, "w", encoding="utf-8") as fh:
+            fh.write(re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]{3,}", "  ", t)))
+
     with ThreadPoolExecutor(6) as ex:
+        list(ex.map(xhtml, XHTML.items()))
         list(ex.map(page, PAGES.items()))
         list(ex.map(pdf, URLS.items()))
         list(ex.map(notice, BALO))

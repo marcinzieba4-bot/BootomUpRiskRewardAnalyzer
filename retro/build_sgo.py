@@ -19,7 +19,8 @@ The method r2 inputs map as follows (retro/README.md, "SGO"):
   - prices are as traded and per-share figures as published: the rights issue of February 2009 restates neither,
   - from the 2013 results EPS is recurring net income over the shares in issue at year-end, the basis of the company's own ten-year table
     (last printed in the 2013 document); the count comes from its notice of capital and voting rights,
-  - from the 2019 results the cash measure is EBITDA less net financial expense and tax: the company no longer prints its cash flow.
+  - from the 2019 results the cash measure is EBITDA less net financial expense and tax: the company no longer prints its cash flow,
+  - an operating margin range for the year (2023 only) is method r2's guided margin step while it is the objective in force; a floor is not.
 
 Output goes to staging/retrospective/SGO until the series is added to the archive (--out archive/retrospective/SGO).
 
@@ -28,6 +29,7 @@ Usage
   python3 retro/build_sgo.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_sgo.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_sgo.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_sgo.py --weekly 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SGO/20*/ --no-index
 """
 import argparse
@@ -58,7 +60,8 @@ RULE_T_KEYS = {"sales": (1, False), "op_margin": (10, False), "op": (1, False), 
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "released", "release", "release_time", "raw", "sales_b", "sales_pct", "lfl_pct",
               "lfl_quote", "lfl_translation", "fwd_pct", "fwd_note", "half", "results_new", "op_margin", "op_margin_bp", "op_pct", "rec_pct",
               "rec_m", "rec_prior_m", "cf_pct", "shares_m", "next_print", "fy_actual", "shares_source"}      # the last from the Q4 2013 print
-GUIDE_OPTIONAL = {"measure", "range_pct"}      # a numeric range for a figure the method has no field for (SGO 2014-2017)
+GUIDE_OPTIONAL = {"measure", "range_pct",      # a numeric range for a figure the method has no field for (SGO 2014-2017)
+                  "margin_pct"}                # an operating margin range for the year: the guided margin (SGO 2022-2026)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
@@ -124,7 +127,7 @@ def check_price_basis(facts, px, as_of):
         dd = sorted(d for d in px if d[:4] == y)
         have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
         assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
-    for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021"):      # highs and lows: Yahoo lacks the last session of 2010, 2012 and 2015
+    for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021", "price_basis_2022_2026"):      # highs and lows: Yahoo lacks the last session of 2010, 2012 and 2015
         pb = facts[k]
         for y, want in pb["yearly_high_low"].items():
             if facts["sources"][pb["sources"][y]]["published"] <= as_of:
@@ -197,6 +200,10 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]                    # the last full year's recurring EPS stands (the rollover rule)
     # (SGO 2014-2017) a range for the operating result is not EPS, sales or a margin: it fills no field either
     ranged = f"the objective is a range for {ga['measure']}, not EPS" if ga and ga.get("measure") else ""
+    # (SGO 2022-2026) a range for the year's operating margin, while it is the objective in force: its midpoint is the guided margin (the BMW rule)
+    margin = ga.get("margin_pct") if ga else None
+    if margin:
+        ranged = "the objective is an operating margin range, not EPS"
     eps_label = (f"{fy_e}: " + (ranged or "the objectives are words or a floor, no figure" if ga else "no objective for the year yet")
                  + f", FY{last_fy % 100:02d}'s recurring €{money(eps_now)} stands")
     # no sales guide: the latest quarter's like-for-like growth where its document states one, else the reported growth
@@ -211,8 +218,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_label = f"{latest['quarter']} {basis} sales growth, applied to the year"
     guide_text = (f"{fy_now} objective ({ga['doc']}): '{ga['words']}' (translation: {ga['translation']}); " + (f"{ranged}, sales or a margin: no field" if ranged else "no figure to use") if ga
                   else f"{fy_now}: no objective yet")
-    margin_guided = False                          # no operating margin guide in numbers: no guided step
-    fy_margin_base = h["prev_fy_op_margin"]
+    margin_guided = bool(margin)                   # no operating margin guide in numbers: no guided step
+    fy_margin_base = round(sum(margin) / 2, 3) if margin_guided else h["prev_fy_op_margin"]
+    if margin_guided:
+        guide_text = guide_text.replace(f"{ranged}, sales or a margin: no field", f"its midpoint, {fy_margin_base:.1f}%, against {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}% is the guided margin step")
     # the latest dated note of each kind: the European Commission's glass fines, the 2009 rights issue; from 2010 the shares paid as
     # dividend or cancelled, and the packaging division's listing and sale; from 2014 the basis of EPS, Sika and the cyber-attack
     kinds = {}
@@ -271,7 +280,7 @@ def build(as_of, facts, raw, spx, engine, out):
     empty = "so the watch list is empty"
     ec = reads["ECOMMERCE"] if any(k == "ECOMMERCE" for _, k, _ in live) else None
     if ec:                                             # (SGO 2014-2017) live 2015-01-01, STREAMING 2015-08-04, ENERGY_TRANSITION 2015-12-12
-        others = [reads[k]["text"] for _, k, _ in live if k in ("STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]      # the last two live from 2020-01-01 and 2020-10-21
+        others = [reads[k]["text"] for _, k, _ in live if k in ("STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")]      # the last four live from 2020-01-01, 2020-10-21, 2022-11-30 and 2023-08-08
         scoped = "; ".join(["of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases",
                             reads["CLOUD"]["text"], *others, ec["text"]])
     if ec and ec["applies"]:
@@ -378,7 +387,7 @@ CHECK_REC_MARGIN = {h["prev_fy_rec_margin"]}   # recurring net income / sales, %
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R("Guided year margin step" if margin_guided else h["margin_signal_name"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
 LATEST          = {R({k: latest.get(k) for k in latest_keys})}
@@ -388,7 +397,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no operating margin guide in numbers, so no guided step; the signal uses the latest half's change
+MARGIN_GUIDED   = {margin_guided}   # {"True: an operating margin range for the year, so BASE adds the guided margin step and the signal uses it" if margin_guided else "False: no operating margin guide in numbers, so no guided step; the signal uses the latest half's change"}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
