@@ -5138,7 +5138,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   OXY (in progress)
 <!-- OXY notes end -->
 <!-- VLO notes start -->
-  VLO (in progress)
+  VLO (Valero Energy Corporation, NYSE: VLO, CIK 1035002), the hundred-and-thirty-fifth ticker, sits in `staging/retrospective/VLO` (2008-01-04 to
+  2009-12-31, 105 dates, none refused; CHEAP 104, FAIR 1, tier BUY on all). Today's registrant trades from 1997-08-01, before the first P/E window starts.
+  EPS is the company's own figure without special items where a filing gives the year (1998 $1.14 and 2003 $5.14 before the splits, 2004 $6.66,
+  2005 $6.76, 2006 $8.30 then $8.02, 2007 $7.79, 2008 $5.42), GAAP otherwise. Two splits (2004-10-08, 2005-12-16) halve what was published before
+  each; undo Yahoo's 2013 factor and keep it out of every fact and model. No guide of a year in numbers: the last year's EPS stands and BASE is the
+  latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
+  throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
+  its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
+  refuses dates after 2009, guides, events and a loss year until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  every outcome.json are hindsight.
 <!-- VLO notes end -->
 <!-- MPC notes start -->
   MPC (in progress)
