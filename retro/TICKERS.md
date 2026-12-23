@@ -5158,6 +5158,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $300M Macondo charge stays in 2012 (13 classes, all in 2013) while the quarters use the company's figures without items; both margins do too, the year-ago one from Q3 2010 (`seg_prior_adj_m`, `corp_items_m`).
   The FY2009 10-K recasts 2005 and 2006 ($2.01, $2.04); 1999 leaves the window on 2010-01-28. The last full year's EPS as anchor flips CHEAP to RICH in a week in January 2010; a three-year window moves 35 classes, a
   five-year one 23. Dividend $0.125 from 2013-04-23. CLOUD read: does not apply. SandCastle, PermStim and Battle Red join the anachronism list. A later range starts with the Q4 2013 release (January 2014).
+  2014-2017 (208 dates, README "HAL 2014-2017", `gen_hal_2014.py`): RICH 152, CHEAP 38, FAIR 18. From the Q4 2013 release the company publishes full years without items and the section's rule uses them ($3.00, $3.15, $4.02,
+  $1.56 for 2012-2015; 72 classes against the reported figures). 2016 is a loss on that figure too ($(0.02)), so it leaves the history and the window (`eps_excluded`) and 2015's $1.56 stays the anchor through 2017. The year-ago
+  quarter without items comes from its own release where no table prints it. The Baker Hughes purchase (2014-11-18 to 2016-05-04), an operational update and a guide for one quarter's EPS are display only (`notes`, `quarter_guide`).
 <!-- HAL notes end -->
 <!-- OXY notes start -->
   OXY (Occidental Petroleum Corporation, NYSE: OXY, CIK 797468), the hundred-and-thirty-fourth ticker, sits in `staging/retrospective/OXY`

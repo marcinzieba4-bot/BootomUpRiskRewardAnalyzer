@@ -7531,6 +7531,12 @@ try:
         f["guides"].append({"fy": y0 + 1, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
+        # from 2014: a year excluded as a loss, the reported EPS beside the company's figure, a guide for the next quarter's EPS and the display-only notes
+        v["eps_excluded"] = {str(y0 + 1): "PLANTED"}
+        last["fy_actual"]["eps_reported"], last["quarter_guide"] = -9.99, "PLANTED"
+        for r_ in last["restates"].values():
+            r_["eps_reported"] = -9.99
+        f.setdefault("notes", []).extend({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED", "quote": "PLANTED", "ends": True} for t_ in ("deal", "quarter"))
     # </HAL firewall block>
     # <OXY firewall block>
     if TICKER == "OXY":    # absurd full-year actuals on the planted print and on two later Q4 prints, one of them restating the year before and
